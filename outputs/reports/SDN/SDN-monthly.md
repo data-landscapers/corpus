@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: SDN
 ledger_rows: 40
 not_held: 5
-record: aff0088c171c
+record: a518fdcb97df
 ---
 
 # News, Nov – Dec 2026
@@ -300,7 +300,7 @@ Pakistan and Sudan agreed to widen cooperation on security, cybercrime, police t
 
 **[السودان يطلق أول منصة حكومية وطنية موحدة لمكافآت الثغرات الأمنية](https://www.suna.sd/posts/alsodan-ytlk-aol-mns-hkomy-otny-mohd-lmkafat-althghrat-alamny)** — Sudan News Agency (SUNA), 11 December 2026
 
-BugBounty.sd launched 11 Dec 2026 with vulnerability disclosure and bounty programmes, billed first on the continent.
+Sudan's Ministry of Digital Transformation and Communications launched the national BugBounty.sd platform on 11 December 2026. Its Cybersecurity Agency runs it. The platform offers responsible-disclosure and bounty programmes for government and private institutions. The news agency SUNA called it the first of its kind in Africa.
 
 </div>
 

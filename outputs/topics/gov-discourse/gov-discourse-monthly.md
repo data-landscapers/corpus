@@ -1,10 +1,10 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: gov.discourse
-places: BWA; BFA; TCD; CIV; EGY; ETH; GAB; GMB; GHA; KEN; MWI; MAR; NGA; RWA; SEN; SSD; TZA; ZMB; ZWE
-record: aebaede3194f
+places: BWA; BFA; TCD; CIV; EGY; ETH; GAB; GMB; GHA; GIN; KEN; MWI; MAR; NGA; RWA; SEN; SSD; TZA; ZMB; ZWE
+record: a767470c8ccd
 ---
 
 # News, Nov – Dec 2026
@@ -27,6 +27,8 @@ record: aebaede3194f
 <a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -231,6 +233,22 @@ The Net Rights Coalition urged the Gambian government on 4 December 2026 to upho
 **[Afenyo-Markin calls for repeal of Section 208 of Criminal Offences Act](https://gna.org.gh/2026/11/afenyo-markin-calls-for-repeal-of-section-208-of-criminal-offences-act/)** — Ghana News Agency, 8 November 2026
 
 Minority Leader Alexander Afenyo-Markin called for repeal of Section 208 of Ghana's Criminal Offences Act on 7 November 2026, GNA reported. The section covers false news likely to cause alarm. The Minority is also weighing repeal of Section 76 of the Electronic Communications Act. The Minority Leader said defamation should be handled through civil action.
+
+</div>
+
+</div>
+
+## Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communication authority ban on the Bobluv social-media accounts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Contenus attentatoires à la vie privée : la HAC frappe deux comptes et ordonne leur blocage en Guinée](https://mediaguinee.com/2026/12/contenus-attentatoires-a-la-vie-privee-la-hac-frappe-deux-comptes-et-ordonne-leur-blocage-en-guinee/)** — Mediaguinee, 11 December 2026
+
+Guinea's communications regulator, the HAC, banned all activity and broadcasting by two digital accounts, Bobluv-Officiel224 and ITS_Bobluv. The decision was made public on 11 December 2026. The HAC cited recurring content it judged manifestly unlawful. It said the content seriously intruded on privacy and dignity.
 
 </div>
 

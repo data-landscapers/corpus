@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: MOZ
 ledger_rows: 52
 not_held: 15
-record: 2268b53fa013
+record: 6f656e7618ab
 ---
 
 # News, Nov – Dec 2026
@@ -882,7 +882,7 @@ Summarised under [Training and skills](#training-and-skills).
 
 **[INTIC e UniTiva reforçam cooperação em cibersegurança, protecção de dados e inteligência artificial](https://intic.gov.mz/intic-e-unitiva-reforcam-cooperacao-em-ciberseguranca-proteccao-de-dados-e-inteligencia-artificial/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 11 December 2026
 
-INTIC-UniTiva MoU: training, cyber labs, digital-evidence skills for magistrates, ethical AI.
+Mozambique's INTIC and UniTiva University signed a memorandum of understanding on 11 December 2026 on cybersecurity, personal-data protection, cybercrime and AI training and research. It covers simulation labs, institutional maturity assessments and digital-evidence skills for magistrates and investigators.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: gov.regional
 places: BEN; BWA; BFA; BDI; CMR; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 87892c3d49d7
+record: 45e53b0ce70c
 ---
 
 # News, Nov – Dec 2026

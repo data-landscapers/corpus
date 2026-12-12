@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: dpi.id
 places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
-record: a2e5c79358b1
+record: f432107328fa
 ---
 
 # News, Nov – Dec 2026
@@ -254,6 +254,20 @@ UCL's Institute for Innovation and Public Purpose released its DPI Map dataset o
 **[Réforme de la CNI : L’ONECI ouvre ses accès aux enfants de 5 ans](https://www.linfodrome.com/societe/127887-reforme-de-la-cni-l-oneci-ouvre-ses-acces-aux-enfants-de-5-ans)** — Linfodrome, 21 November 2026
 
 Cote d'Ivoire's civil registration and identification office, ONECI, now enrols children from age 5 for the national identity card. The file needs an original nationality certificate and a birth extract under two years old. It also needs a copy of a parent's identity document and an enrolment stamp of FCFA 5,000.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identification office systems in embassies and consulates</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Modernisation et digitalisation de l’état civil : L’ONECI attend 5 engagements des professionnels des médias](https://www.linfodrome.com/societe/128631-modernisation-et-digitalisation-de-l-etat-civil-l-oneci-attend-5-engagements-des-professionnels-des-medias)** — Linfodrome, 10 December 2026
+
+Côte d'Ivoire's national identification office (ONECI) briefed journalists on 9 December 2026 on digitising civil registration. Its director general asked the media for five commitments.
 
 </div>
 
@@ -548,6 +562,14 @@ Liberian Senate committees examined the national ID concession with OeSD Interna
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[House Makes U-Turn](https://www.liberianobserver.com/news/house-makes-u-turn/article_aa476732-a709-404e-99d7-e8c32313f273.html)** — Liberian Observer, 11 December 2026
+
+Liberia's House of Representatives voted unanimously on 10 December 2026 to approve a US$52 million national identification card concession with OeSD International GmbH. About three weeks earlier, lawmakers had rejected the agreement.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -771,7 +793,7 @@ Nigeria's identity commission, NIMC, said its public key infrastructure will be 
 
 **[NIMC Secures Triple ISO Certification, Strengthens Nigeria's Digital ID System](https://nationalperiscope.com/2026/12/09/nimc-secures-triple-iso-certification-strengthens-nigerias-digital-id-system/)** — National Periscope, 9 December 2026
 
-Nigeria's National Identity Management Commission says it has gained certification to three ISO standards, covering information security, business continuity and privacy management. It says it is the first organisation in the country certified for all three as one integrated system.
+Nigeria's National Identity Management Commission says it has gained certification to three ISO standards. They cover information security, business continuity and privacy management. It says it is the first organisation in the country certified for all three as one integrated system.
 
 </div>
 
@@ -1035,7 +1057,7 @@ Sudan's news agency reported on 1 December 2026 that over 70% of residents in so
 
 **[Sudanhorizon Opens the File on SIM Card Powers of Attorney](https://sudanhorizon.com/sudanhorizon-opens-the-file-on-sim-card-powers-of-attorney-an-understanding-between-the-sudanese-bar-association-and-the-telecommunications-regulatory-authority-companies-deny-receiving-any-decision/)** — Sudanhorizon, 9 December 2026
 
-Sudan's telecoms regulator and the Bar Association agreed on 2 December 2026 to restore lawyer-notarised powers of attorney for SIM card transactions, which the regulator revoked in August. An operator source said on 9 December that no written decision had reached companies.
+Sudan's telecoms regulator and the Bar Association agreed on 2 December 2026 to restore lawyer-notarised powers of attorney for SIM card transactions. The regulator had revoked them in August. An operator source said on 9 December that no written decision had reached companies.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: infra.cybersec
-places: DZA; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; KEN; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZWE
-record: e2db0372231c
+places: DZA; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; KEN; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZMB; ZWE
+record: f5a39d39624d
 ---
 
 # News, Nov – Dec 2026
@@ -75,6 +75,8 @@ record: e2db0372231c
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zambia">Zambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zimbabwe">Zimbabwe</a>
 </nav>
@@ -499,6 +501,20 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Security flaws in the e-visa platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana-linked cyber breach exposes passport details of world leaders, billionaires and royals](https://www.myjoyonline.com/ghana-linked-cyber-breach-exposes-passport-details-of-world-leaders-billionaires-and-royals/)** — MyJoyOnline, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+A WIRED investigation published on 10 December 2026 found security flaws in the immigration platforms of Ghana, Nigeria, Ethiopia and Zambia. In Ghana, up to 1.5 million visa applications were exposed, and administrator accounts could approve or reject visas.
+
+</div>
+
+</div>
+
 ## Ghana
 
 <div class="monthly-story" markdown="1">
@@ -585,6 +601,20 @@ Parts of Ghana's digital payment system were still offline on 2 December 2026, n
 **[University of Ghana reports cyberattack on MIS portal, warns students and staff against sharing PINs](https://www.myjoyonline.com/university-of-ghana-reports-cyberattack-on-mis-portal-warns-students-and-staff-against-sharing-pins/)** — MyJoyOnline, 3 December 2026
 
 The University of Ghana's IT Directorate reported an automated attack on its iEnabler self-service portal. The attack ran from 30 November to 2 December 2026. A small number of staff and student accounts were accessed. Some staff received unsolicited PIN emails. The directorate said it contained the attack on 2 December. It found no evidence that its servers were compromised.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Immigration visa application platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana-linked cyber breach exposes passport details of world leaders, billionaires and royals](https://www.myjoyonline.com/ghana-linked-cyber-breach-exposes-passport-details-of-world-leaders-billionaires-and-royals/)** — MyJoyOnline, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+A WIRED investigation published on 10 December 2026 found security flaws in the immigration platforms of Ghana, Nigeria, Ethiopia and Zambia. In Ghana, up to 1.5 million visa applications were exposed, and administrator accounts could approve or reject visas.
 
 </div>
 
@@ -1263,6 +1293,20 @@ Pakistan and Sudan agreed to widen cooperation on security, cybercrime, police t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National vulnerability reward platform (BugBounty.sd)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[السودان يطلق أول منصة حكومية وطنية موحدة لمكافآت الثغرات الأمنية](https://www.suna.sd/posts/alsodan-ytlk-aol-mns-hkomy-otny-mohd-lmkafat-althghrat-alamny)** — Sudan News Agency (SUNA), 11 December 2026
+
+Sudan's Ministry of Digital Transformation and Communications launched the national BugBounty.sd platform on 11 December 2026. Its Cybersecurity Agency runs it. The platform offers responsible-disclosure and bounty programmes for government and private institutions. The news agency SUNA called it the first of its kind in Africa.
+
+</div>
+
+</div>
+
 ## Tanzania
 
 <div class="monthly-story" markdown="1">
@@ -1327,6 +1371,22 @@ Togo's National Cybersecurity Agency held the first Togo Cyber Arena in Lomé on
 **[Cybersécurité : le Togo lance mFIN-CERT.tg, premier centre sectoriel dédié à la microfinance en Afrique](https://togo24.tg/2026/12/09/cybersecurite-le-togo-lance-mfin-cert-tg-premier-centre-sectoriel-dedie-a-la-microfinance-en-afrique/)** — Togo 24, 9 December 2026
 
 Togo's cybersecurity agency and Cyber Defense Africa set 10 December 2026 for the launch of mFIN-CERT.tg, an incident response centre for microfinance. It is to monitor threats, send alerts and help institutions deal with attacks.
+
+</div>
+
+</div>
+
+## Zambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Security flaws in the immigration platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana-linked cyber breach exposes passport details of world leaders, billionaires and royals](https://www.myjoyonline.com/ghana-linked-cyber-breach-exposes-passport-details-of-world-leaders-billionaires-and-royals/)** — MyJoyOnline, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+
+A WIRED investigation published on 10 December 2026 found security flaws in the immigration platforms of Ghana, Nigeria, Ethiopia and Zambia. In Ghana, up to 1.5 million visa applications were exposed, and administrator accounts could approve or reject visas.
 
 </div>
 

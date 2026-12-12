@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: ZWE
 ledger_rows: 57
 not_held: 5
-record: 101ea0e75355
+record: 10dd03d747a6
 ---
 
 # News, Nov – Dec 2026
@@ -124,7 +124,7 @@ Zimbabwe gazetted rules for virtual asset service providers on 20 November 2026.
 
 **[Finance Minister defends Finance Bill 2026, says govt cannot afford further tax cuts](https://www.newzimbabwe.com/finance-minister-defends-finance-bill-2026-says-govt-cannot-afford-further-tax-cuts/)** — NewZimbabwe, 10 December 2026
 
-Ncube at Second Reading: digital-economy tax measures, US$150 threshold held, IMTT cut cost US$120m.
+Zimbabwe's Finance Minister Mthuli Ncube defended the Finance Bill 2026 at its Second Reading on 8 December 2026. The bill extends tax to the digital economy and keeps the tax-free threshold at US$150. He said the government cannot afford further tax cuts after the cut in the Intermediated Money Transfer Tax, which costs US$120 million.
 
 </div>
 
@@ -530,7 +530,7 @@ Zimbabwe's Financial Intelligence Unit registered Wiremit as the country's first
 
 **[EcoCash deploys AI system to combat fraud, illegal forex trading](https://newsday.co.zw/article/ecocash-deploys-ai-system-to-combat-fraud-illegal-forex-trading)** — NewsDay, 11 December 2026
 
-EcoCash runs a GPU-based AI system monitoring transactions in real time for fraud and illegal forex dealing.
+EcoCash has deployed an AI fraud-management system, reported on 11 December 2026. Running on a GPU supercomputer, it monitors transactions across the agent network in real time to flag suspicious activity, illegal forex trading and regulatory breaches.
 
 </div>
 

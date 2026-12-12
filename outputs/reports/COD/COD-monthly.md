@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: COD
 ledger_rows: 50
 not_held: 6
-record: 28a58226a298
+record: 5b6531e0e7eb
 ---
 
 # News, Nov – Dec 2026
@@ -284,7 +284,7 @@ DR Congo's digital economy minister installed a steering committee for a nationa
 
 **[Économie numérique : Augustin Kibassa Maliba visite le centre de données Raxio à Limete - Actu7.cd](https://actu7.cd/2026/12/11/economie-numerique-augustin-kibassa-maliba-visite-le-centre-de-donnees-raxio-a-limete/)** — Actu7.cd, 11 December 2026
 
-Digital economy minister tours Raxio Kinshasa; sovereign-cloud space for state data announced.
+The Democratic Republic of the Congo's digital economy minister, Augustin Kibassa Maliba, toured the Raxio data centre in Limete, Kinshasa, on 10 December 2026. Raxio said a dedicated space will host the state's critical data. It also said local experts will be trained.
 
 </div>
 
@@ -888,7 +888,7 @@ The Kadea training programme reported on 9 November 2026 that 19,073 Congolese w
 
 **[Inclusion financière, 39 % des adultes congolais ont un compte, loin de la moyenne africaine](https://lepoint.cd/inclusion-financiere-rdc-global-findex-2025-39-pourcent-comptes-mobile-money/)** — Lepoint.cd, 10 December 2026
 
-DRC account ownership 39.2% (2024) vs 58.2% sub-Saharan average; Kenya 90.1% (Global Findex 2025).
+The World Bank's Global Findex 2025 found that 39.2% of adults in the Democratic Republic of the Congo held an account in 2024. The account was at a financial institution or a mobile money operator. That is 19 points below the Sub-Saharan Africa average. It is under half the Kenyan rate.
 
 </div>
 

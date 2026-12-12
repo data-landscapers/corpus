@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: KEN
 ledger_rows: 145
 not_held: 5
-record: 2643d77d9f1c
+record: ae5583f53bb6
 ---
 
 # News, Nov – Dec 2026
@@ -460,7 +460,7 @@ CIVICUS's 2026 report rates Kenya's civic space as repressed. It cites a journal
 
 **[Beyond Anecdotes: How Legal, Technical, and Judicial Actors Are Confronting TFGBV in Kenya](https://www.kictanet.or.ke/stakeholders-unite-to-end-online-gender-violence-kenya/)** — KICTANet, 10 December 2026
 
-KICTANet HerSpace roundtable, 10 Dec 2026; its research puts online violence at one in four Kenyan women aged 15-49.
+KICTANet convened justice-sector actors, regulators, civil society and technologists in Nairobi on 10 December 2026, under its HerSpace Project. The meeting examined data on technology-facilitated gender-based violence in Kenya and routes to justice for victims.
 
 </div>
 
@@ -474,7 +474,7 @@ KICTANet HerSpace roundtable, 10 Dec 2026; its research puts online violence at 
 
 **[KICTANet Warns Against Blanket Child Social Media Bans](https://www.kictanet.or.ke/kictanet-warns-against-blanket-child-social-media-bans/)** — KICTANet, 11 December 2026
 
-KICTANet Policy Brief 39: layered child online safety rules, no blanket bans; Online Safety Bill 2026 under review.
+KICTANet published Policy Brief No. 39 on 11 December 2026. It says Kenya's child online safety laws should rest on data minimisation and risk tiering. It argues against blanket social media bans. It weighs age verification and parental consent against privacy, education and free expression.
 
 </div>
 

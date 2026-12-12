@@ -1,10 +1,10 @@
 ---
 title: Rural digital data capture — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: digital.rural
 places: BDI; ETH; GAB; MOZ; NGA; TZA; UGA; ZMB; ZWE
-record: 4ae2690162ad
+record: aec482b9caaa
 ---
 
 # News, Nov – Dec 2026

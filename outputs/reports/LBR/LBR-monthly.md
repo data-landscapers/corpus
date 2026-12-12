@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: LBR
 ledger_rows: 40
 not_held: 6
-record: 33862b1c6966
+record: 9ea113ae9942
 ---
 
 # News, Nov – Dec 2026
@@ -304,7 +304,7 @@ Liberian Senate committees examined the national ID concession with OeSD Interna
 
 **[House Makes U-Turn](https://www.liberianobserver.com/news/house-makes-u-turn/article_aa476732-a709-404e-99d7-e8c32313f273.html)** — Liberian Observer, 11 December 2026
 
-House reverses 18 Nov rejection; backs USD 52m OeSD ID concession 10 Dec 2026, Senate next.
+Liberia's House of Representatives voted unanimously on 10 December 2026 to approve a US$52 million national identification card concession with OeSD International GmbH. About three weeks earlier, lawmakers had rejected the agreement.
 
 </div>
 
@@ -718,7 +718,7 @@ DataReportal published its Digital 2027 report for Liberia on 5 November 2026. I
 
 **[Liberia: Inside the Road Fund's Bid to Show Liberians Where Their Money Goes](https://frontpageafricaonline.com/liberia-inside-the-road-funds-bid-to-show-liberians-where-their-money-goes/)** — FrontPage Africa, 10 December 2026
 
-Liberia road fund portal: 206 contracts, US$250.6m, US$173.5m paid (8 Dec 2026); dataset downloadable to Excel.
+Liberia's National Road Fund runs a public Contract Management System listing 206 contracts worth US$250.6 million across all 15 counties. US$173.5 million had been paid by 8 December 2026, and the dataset can be downloaded.
 
 </div>
 

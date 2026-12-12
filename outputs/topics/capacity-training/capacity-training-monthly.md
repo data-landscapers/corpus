@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; ZMB; ZWE
-record: bbd350f0c2bb
+record: 15aecc97cf7a
 ---
 
 # News, Nov – Dec 2026
@@ -831,6 +831,22 @@ Al Akhawayn University launched a cybersecurity clinic initiative for Africa wit
 **[UNODC launches initiative to strengthen cyber resilience  among youth in Mozambique](https://clubofmozambique.com/news/unodc-launches-initiative-to-strengthen-cyber-resilience-among-youth-in-mozambique/)** — Club of Mozambique, 9 December 2026
 
 The UN Office on Drugs and Crime has launched the second phase of SaferCyber in Mozambique, sponsored by Tether. It is to train 300 young people around Maputo on cyber fraud and digital finance. The project runs from December 2026 to July 2027.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT institute and UniTiva University cybersecurity, data protection and AI memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[INTIC e UniTiva reforçam cooperação em cibersegurança, protecção de dados e inteligência artificial](https://intic.gov.mz/intic-e-unitiva-reforcam-cooperacao-em-ciberseguranca-proteccao-de-dados-e-inteligencia-artificial/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 11 December 2026
+
+Mozambique's INTIC and UniTiva University signed a memorandum of understanding on 11 December 2026 on cybersecurity, personal-data protection, cybercrime and AI training and research. It covers simulation labs, institutional maturity assessments and digital-evidence skills for magistrates and investigators.
 
 </div>
 

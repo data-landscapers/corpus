@@ -1,10 +1,10 @@
 ---
 title: Domestic budget appropriations and expenditure — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: finance.budget
-places: BEN; CIV; LBR; MLI; MRT; MAR; MOZ; SEN; SYC; SDN; TUN; ZMB; ZWE
-record: e4bd8963c99b
+places: BEN; CIV; LBR; MLI; MRT; MAR; MOZ; SEN; SYC; SOM; SDN; TUN; ZMB; ZWE
+record: 00ceab0c5aed
 ---
 
 # News, Nov – Dec 2026
@@ -27,6 +27,8 @@ record: e4bd8963c99b
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#seychelles">Seychelles</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -249,6 +251,22 @@ Senegal's FCFA 64.97 billion 2027 digital ministry budget cannot go to its 27 No
 **[Seychelles — 2027 Budget — Estimates of Revenue and Expenditure for the Fiscal Year Ending 31st December 2027 — Part 1](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-1-ESTIMATES-OF-REVENUE-AND-EXPENDITURE-FOR-THE-FISCAL-YEAR-ENDING-31ST-DECEMBER-2027-1.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, Republic of Seychelles, 13 November 2026
 
 Seychelles' Ministry of Finance published Part 1 of its 2027 budget book. It contains the estimates of revenue and expenditure for the year ending 31 December 2027. It covers the Appropriation Bill, 2027, which authorises SCR 12,855,170,854 from the Consolidated Fund. It carries forecasts for 2028 to 2029.
+
+</div>
+
+</div>
+
+## Somalia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Domestic budget appropriations for the digital sector</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Appropriation Act for 2027 submitted to Parliament](https://mof.gov.so/storage/documents/2026/11/xihvtskp/Appropriation%20Act%20for%202027%20Submitted%20to%20Parlement.pdf)** — Ministry of Finance, Federal Government of Somalia, 8 November 2026
+
+Somalia's Ministry of Finance published the Appropriation Act for 2027 as submitted to Parliament. The document runs to 150 pages. It was found on the ministry's publications page in November 2026.
 
 </div>
 

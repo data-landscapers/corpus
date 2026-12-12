@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: XCA
 ledger_rows: 9
 not_held: 0
-record: f971562b7805
+record: d2873ea8c83b
 ---
 
 # News, Nov – Dec 2026
@@ -160,7 +160,7 @@ Six Central African states adopted a declaration on AI in higher education in De
 
 **[Zerrouki: The Trans-Saharan Fiber Optic Backbone Project is Recording Tangible Progress](https://news.radioalgerie.dz/en/node/101183)** — Algerian Radio, 11 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XNA/XNA-monthly.html" title="XNA">North Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Liaison Committee ministerial in Algiers 10 Dec 2026: Algeria-Niger link live 6 Oct; Niger-Chad accepted 2 Dec.
+Algeria's minister reported on progress at the second ministerial meeting of the Trans-Saharan Backbone Liaison Committee in Algiers on 10 December 2026. The Algeria-Niger link has been operational since 6 October. The Niger-Chad link was provisionally accepted on 2 December. He proposed inviting Cameroon, Burkina Faso, Benin, Sudan, Senegal and the Central African Republic to join.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 6e02b85a1118
+record: 77aed92ead56
 ---
 
 # News, Nov – Dec 2026
@@ -306,7 +306,7 @@ Cabo Verde's General Labour Inspectorate launched an online portal and case-mana
 
 **[Projeto ORAL reúne 947 mil frases para pôr inteligência artificial a falar cabo-verdiano](https://www.unicv.edu.cv/pt/nots-geral/6177-projeto-oral-reune-947-mil-frases-para-por-inteligencia-artificial-a-falar-cabo-verdiano)** — Universidade de Cabo Verde, 3 December 2026
 
-The University of Cabo Verde and ISCTE of Lisbon presented translation and speech-recognition models for Cabo Verdean Creole on 3 December 2026. Their ORAL project, co-funded by the Organisation of Ibero-American States, gathered about 947,000 sentences and 79 hours of recordings.
+The University of Cabo Verde and ISCTE of Lisbon presented translation and speech-recognition models for Cabo Verdean Creole on 3 December 2026. Their ORAL project is co-funded by the Organisation of Ibero-American States. It gathered about 947,000 sentences and 79 hours of recordings.
 
 </div>
 
@@ -729,6 +729,20 @@ The WHO Africa regional office reported on 4 December 2026 that Ghana's Cyber Se
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">AI Collaborative: Health (AIC:H)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google and Gates-backed initiative puts $40M into AI for health in Africa](https://www.devex.com/news/google-and-gates-backed-initiative-puts-40m-into-ai-for-health-in-africa-114065)** — Devex, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
+
+Emerson Collective, Google.org, the Global Fund and the Gates Foundation launched AI Collaborative: Health, a USD 40 million fund. It pays for AI tools aimed at problems set by health workers and officials. The health ministries of Ghana and Malawi are partners.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Google Africa applied AI lab</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1004,6 +1018,20 @@ Madagascar's National Assembly passed a bill on 8 December 2026 authorising rati
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">AI Collaborative: Health (AIC:H)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google and Gates-backed initiative puts $40M into AI for health in Africa](https://www.devex.com/news/google-and-gates-backed-initiative-puts-40m-into-ai-for-health-in-africa-114065)** — Devex, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Emerson Collective, Google.org, the Global Fund and the Gates Foundation launched AI Collaborative: Health, a USD 40 million fund. It pays for AI tools aimed at problems set by health workers and officials. The health ministries of Ghana and Malawi are partners.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">TNM GPU installation in its data centres</p>
 
 
@@ -1248,6 +1276,20 @@ Data Science Nigeria, with Google support, opened registration for contributors 
 **[From tonal markings to XML files: How Ubini is teaching machines to speak Edo language](https://techcabal.com/2026/11/17/ubini-teaching-machines-to-understand-edo/)** — TechCabal, 17 November 2026
 
 Ubini, a bootstrapped Nigerian company founded in 2024, is building a digital corpus of Edo oral histories, recipes and cultural heritage. It has interviewed about 20 people and transcribed more than 20 hours of recordings. The aim is machine-readable data for language technology. TechCabal notes that few of Africa's more than 2,000 languages have the digital resources needed for AI.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Court AI transcription pilot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI in Nigerian Courts: Can Technology Speed Up Justice?](https://techtrends.africa/ai-in-nigerian-courts/)** — TechTrends Africa, 11 December 2026
+
+Nigeria's courts are piloting AI transcription, and Akwa Ibom's judiciary is one of six selected by the National Judicial Institute in March 2026. The Court of Appeal had 31,618 pending appeals entering the 2025/2026 legal year, down from 41,952.
 
 </div>
 
@@ -1605,7 +1647,7 @@ The East African Community launched its regional digital transformation and AI s
 
 **[One Nation, One Digital Classroom: South Sudan expands access to education through mobile technology](http://mogei.gov.ss/news_details?title=99)** — Ministry of General Education and Instruction, South Sudan, 9 December 2026
 
-South Sudan's education and ICT ministries signed an agreement with MTN, Zain and Digitel on digital schooling. Zain joins MTN in making the Junub Academy learning platform free of data charges, and Digitel will host it in a local data centre.
+South Sudan's education and ICT ministries signed an agreement with MTN, Zain and Digitel on digital schooling. Zain joins MTN in making the Junub Academy learning platform free of data charges. Digitel will host it in a local data centre.
 
 </div>
 

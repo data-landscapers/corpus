@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: TZA
 ledger_rows: 61
 not_held: 4
-record: 8661ca66c29a
+record: 5823eeb29620
 ---
 
 # News, Nov – Dec 2026
@@ -796,7 +796,7 @@ Tanzania's Office of the Attorney General launched three items in Arusha on 26 N
 
 **[Tanzania expands fingerprint identification for HIV care to 3,271 facilities](https://www.biometricupdate.com/202612/tanzania-expands-fingerprint-identification-for-hiv-care-to-3271-facilities)** — Biometric Update, 10 December 2026
 
-Tanzania HIV fingerprint registry: 5 pilot sites (2022) to 3,271 facilities, 2m+ clients, 102,899 transfers (Oct 2026).
+Tanzania's fingerprint identification system for HIV care has grown from five pilot facilities to 3,271 facilities and over two million clients, to October 2026. It has flagged 102,899 clients who moved between facilities.
 
 </div>
 

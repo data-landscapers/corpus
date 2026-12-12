@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: SOM
 ledger_rows: 24
 not_held: 1
-record: 003307816f7d
+record: ff1ce389f291
 ---
 
 # News, Nov – Dec 2026
@@ -144,7 +144,7 @@ IGAD's steering committee for the Horn of Africa digital market project met in M
 
 **[Appropriation Act for 2027 submitted to Parliament](https://mof.gov.so/storage/documents/2026/11/xihvtskp/Appropriation%20Act%20for%202027%20Submitted%20to%20Parlement.pdf)** — Ministry of Finance, Federal Government of Somalia, 8 November 2026
 
-Somalia FY2027 Appropriation Act (Act No. 00027/2026) as submitted to Parliament; US$ annexes by MDA.
+Somalia's Ministry of Finance published the Appropriation Act for 2027 as submitted to Parliament. The document runs to 150 pages. It was found on the ministry's publications page in November 2026.
 
 </div>
 

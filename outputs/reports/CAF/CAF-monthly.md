@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: CAF
 ledger_rows: 8
 not_held: 5
-record: b7451fb2fac3
+record: afe68deee637
 ---
 
 # News, Nov – Dec 2026
@@ -154,7 +154,7 @@ The Central African Republic's statistics institute ICASEES sought validation of
 
 **[ICASEES : l’Equipe Noyau Technique entre dans l’ODP 2.0 avec l’expert du Burkina Faso](https://icasees.org/actualites/448-icasees-equipe-noyau-odp2-expert-burkina-faso-jour3)** — ICASEES, 10 December 2026
 
-CAR statistics institute starts ODP 2.0 SDMX training, first step of national migration from ODP 1.0.
+The Central African Republic's statistics institute (ICASEES) began training on ODP 2.0 on 9 December 2026. ODP 2.0 is the African Development Bank's SDMX-native open data platform. A Burkina Faso INSD expert leads the 7-11 December workshop. The World Bank funds it. It aims to migrate at least two statistical domains as a pilot.
 
 </div>
 

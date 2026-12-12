@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: NGA
 ledger_rows: 151
 not_held: 8
-record: eb0f2c87212c
+record: c341239238a7
 ---
 
 # News, Nov – Dec 2026
@@ -640,7 +640,7 @@ Nigeria's IT agency, NITDA, held a workshop to validate a government enterprise 
 
 **[NITDA Calls for Stronger Governance of Public Sector Technology Projects](https://nitda.gov.ng/nitda-calls-for-stronger-governance-of-public-sector-technology-projects/10024/)** — National Information Technology Development Agency (NITDA), 11 December 2026
 
-NITDA workshop day two: proposed licensing guidelines for Compliance Assurance Firms on federal IT projects.
+NITDA is consulting on licensing guidelines for Compliance Assurance Firms to assure federal IT projects. It announced this at its digital governance workshop on 11 December 2026. The guidelines sit under an IT Project Governance Framework. The framework is based on Section 6 of the NITDA Act 2007.
 
 </div>
 
@@ -1652,7 +1652,7 @@ Nigeria's Securities and Exchange Commission has registered Luno as a digital as
 
 **[SEC NIGERIA Grants Approvals To Digital Asset Exchanges And Other Virtual Asset Service Providers](https://sec.gov.ng/for-investors/keep-track-of-circulars/sec-nigeria-grants-approvals-to-digital-asset-exchanges-and-other-virtual-asset-service-providers/)** — Securities and Exchange Commission, Nigeria, 11 December 2026
 
-Full registration for Quidax, Luno and BC Access under the Investments and Securities Act 2025; circular of 10 Dec 2026.
+SEC Nigeria granted full registration to three digital asset exchanges on 10 December 2026. They are Quidax, Luno FinTech Nigeria and BC Access (Nigeria). The registrations fall under the Investments and Securities Act 2025. The three were among 11 entities approved in principle under its Accelerated Regulatory Incubation Programme.
 
 </div>
 
@@ -2004,7 +2004,7 @@ The Central Bank of Nigeria began adding 57 federal ministries and agencies to i
 
 **[Otti Backs Police Digital Transit System, Calls for Strong Data Protection](https://www.thisdaylive.com/2026/12/11/otti-backs-police-digital-transit-system-calls-for-strong-data-protection/)** — ThisDay, 11 December 2026
 
-Launch of the Police Nationwide Transit E-Manifests system in Abuja; Abia governor urges data-protection compliance.
+The Nigeria Police Force launched its Nationwide Transit E-Manifests system in Abuja on 10 December 2026. Abia State Governor Alex Otti backed it and urged strict adherence to data protection law and citizens' privacy rights.
 
 </div>
 
@@ -2194,7 +2194,7 @@ Ubini, a bootstrapped Nigerian company founded in 2024, is building a digital co
 
 **[AI in Nigerian Courts: Can Technology Speed Up Justice?](https://techtrends.africa/ai-in-nigerian-courts/)** — TechTrends Africa, 11 December 2026
 
-Akwa Ibom court AI transcription pilot (March 2026); Court of Appeal backlog 31,618 appeals, down from 41,952.
+Nigeria's courts are piloting AI transcription, and Akwa Ibom's judiciary is one of six selected by the National Judicial Institute in March 2026. The Court of Appeal had 31,618 pending appeals entering the 2025/2026 legal year, down from 41,952.
 
 </div>
 

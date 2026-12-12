@@ -1,10 +1,10 @@
 ---
 title: Open data — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: data.open
-places: BWA; BFA; CAF; TCD; COD; GNB; KEN; LBY; MWI; MUS; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
-record: 7bb54b4141d7
+places: BWA; BFA; CAF; TCD; COD; GNB; KEN; LBR; LBY; MWI; MUS; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
+record: c1bc0d36a340
 ---
 
 # News, Nov – Dec 2026
@@ -23,6 +23,8 @@ record: 7bb54b4141d7
 <a href="#guinea-bissau">Guinea-Bissau</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -188,6 +190,22 @@ The terms of use for Guinea-Bissau's data on the African Development Bank's High
 **[Beyond the Debate: Kenya's 13th Parliament Faces Accountability Test](https://mzalendo.com/media-centre/posts/beyond-the-debate-13th-parliament-accountability/)** — Mzalendo Trust, 6 December 2026
 
 Mzalendo Trust's 2026 Parliamentary Scorecard, released on 6 December, reports gaps in published voting records on the Finance Bill 2026. It found only 162 of 347 MPs' electronic votes publicly available. It also says 425 of 715 National Assembly statements needing a Government response were unanswered.
+
+</div>
+
+</div>
+
+## Liberia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Road Fund Contract Management System (public contract portal)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia: Inside the Road Fund's Bid to Show Liberians Where Their Money Goes](https://frontpageafricaonline.com/liberia-inside-the-road-funds-bid-to-show-liberians-where-their-money-goes/)** — FrontPage Africa, 10 December 2026
+
+Liberia's National Road Fund runs a public Contract Management System listing 206 contracts worth US$250.6 million across all 15 counties. US$173.5 million had been paid by 8 December 2026, and the dataset can be downloaded.
 
 </div>
 

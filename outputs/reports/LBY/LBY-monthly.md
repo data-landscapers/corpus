@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: LBY
 ledger_rows: 29
 not_held: 3
-record: 11c36f409e14
+record: 4cfcaf55694b
 ---
 
 # News, Nov – Dec 2026
@@ -130,7 +130,7 @@ O3 Group's chairman said the company has invested about US$980 million in three 
 
 **[القابضة للاتصالات تعلن عن تدشين الكابل البحري الدولي (ميدوسا) رسمياً بمدينة مصراتة](https://lana.gov.ly/post.php?id=371972&lang=ar)** — Libyan News Agency (LANA), 11 December 2026
 
-Libya's Medusa cable officially inaugurated at Misrata 11 Dec 2026; 8,700 km, over 20 Tbps, fourth international system.
+Libya's Telecommunications Holding Company inaugurated the Medusa international submarine cable at Zreiq in Misrata on 11 December 2026. Prime Minister Abdulhamid Dbeibah and the heads of the telecoms regulator and the Libyan International Telecommunications Company attended.
 
 </div>
 

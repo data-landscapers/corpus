@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: GIN
 ledger_rows: 22
 not_held: 2
-record: 638cd703e9d9
+record: b265e98da748
 ---
 
 # News, Nov – Dec 2026
@@ -110,7 +110,7 @@ Guinea's telecoms regulator ARPT said on 1 December 2026 that the Republic of Gu
 
 **[Contenus attentatoires à la vie privée : la HAC frappe deux comptes et ordonne leur blocage en Guinée](https://mediaguinee.com/2026/12/contenus-attentatoires-a-la-vie-privee-la-hac-frappe-deux-comptes-et-ordonne-leur-blocage-en-guinee/)** — Mediaguinee, 11 December 2026
 
-HAC bans activity of two social accounts for degrading content violating privacy; decision published 11 Dec 2026.
+Guinea's communications regulator, the HAC, banned all activity and broadcasting by two digital accounts, Bobluv-Officiel224 and ITS_Bobluv. The decision was made public on 11 December 2026. The HAC cited recurring content it judged manifestly unlawful. It said the content seriously intruded on privacy and dignity.
 
 </div>
 

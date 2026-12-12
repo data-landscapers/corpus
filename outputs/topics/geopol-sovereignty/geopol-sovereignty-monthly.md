@@ -1,10 +1,10 @@
 ---
 title: Digital sovereignty — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: geopol.sovereignty
 places: KEN; SLE
-record: 6ffd8c681b23
+record: 0927c73ea9e7
 ---
 
 # News, Nov – Dec 2026

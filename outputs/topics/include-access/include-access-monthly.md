@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: include.access
-places: AGO; BEN; BFA; CPV; TCD; CIV; DJI; EGY; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MRT; MOZ; NGA; RWA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: 02da72de0f44
+places: AGO; BEN; BFA; CPV; TCD; CIV; DJI; COD; EGY; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MRT; MOZ; NGA; RWA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
+record: 56261bc17af8
 ---
 
 # News, Nov – Dec 2026
@@ -23,6 +23,8 @@ record: 02da72de0f44
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#djibouti">Djibouti</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -208,6 +210,22 @@ The national universal service agency ANSUT launched Côte d'Ivoire's subsidised
 **[Le chef de l’Etat préside les travaux de la 17e séance du Conseil des ministres](https://www.adi.dj/article/139179)** — Agence Djiboutienne d’Information, 8 December 2026
 
 Djibouti's cabinet heard that the second African Official Gazettes Forum will meet there on 16 and 17 December 2026. Its themes include digitisation, artificial intelligence and the security of official publications. The disability agency also plans biometric enrolment of persons with disabilities in 2027.
+
+</div>
+
+</div>
+
+## DR Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Account ownership (Global Findex)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inclusion financière, 39 % des adultes congolais ont un compte, loin de la moyenne africaine](https://lepoint.cd/inclusion-financiere-rdc-global-findex-2025-39-pourcent-comptes-mobile-money/)** — Lepoint.cd, 10 December 2026
+
+The World Bank's Global Findex 2025 found that 39.2% of adults in the Democratic Republic of the Congo held an account in 2024. The account was at a financial institution or a mobile money operator. That is 19 points below the Sub-Saharan Africa average. It is under half the Kenyan rate.
 
 </div>
 

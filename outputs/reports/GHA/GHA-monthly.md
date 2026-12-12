@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: GHA
 ledger_rows: 101
 not_held: 9
-record: 691f1b954917
+record: 58ec54ca9d7e
 ---
 
 # News, Nov – Dec 2026
@@ -440,7 +440,7 @@ Ghana's parliamentary communications committee has summoned MTN Ghana and the co
 
 **[MTN outage was caused by a technical malfunction, not a cyberattack – Sam George](https://www.myjoyonline.com/mtn-outage-was-caused-by-a-technical-malfunction-not-a-cyberattack-sam-george/)** — MyJoyOnline, 11 December 2026
 
-HVAC failure pushed switch room above 60C at one of three MTN data centres; 2.8m Accra customers hit 9 Dec 2026.
+Ghana's communications minister told Parliament that MTN's outage of 9 December 2026 was an air-conditioning failure at one of its three data centres, not a cyberattack. About 2.8 million customers in Accra were affected. The National Communications Authority will inspect the facility and MTN's backup arrangements.
 
 </div>
 
@@ -448,7 +448,7 @@ HVAC failure pushed switch room above 60C at one of three MTN data centres; 2.8m
 
 **[NCA to inspect MTN data centre and assess network resilience after outage](https://www.myjoyonline.com/nca-to-inspect-mtn-data-centre-and-assess-network-resilience-after-outage/)** — MyJoyOnline, 11 December 2026
 
-NCA to inspect MTN data centre and test redundancy and disaster recovery; MTN must file incident report.
+Ghana's National Communications Authority will inspect an MTN data centre. It will assess the resilience of critical telecoms infrastructure after the outage of 9 December 2026. The outage affected about 2.8 million customers in Accra. The communications minister told Parliament the regulator must examine MTN's backup arrangements and consider further action.
 
 </div>
 
@@ -700,7 +700,7 @@ The University of Ghana's IT Directorate reported an automated attack on its iEn
 
 **[Ghana-linked cyber breach exposes passport details of world leaders, billionaires and royals](https://www.myjoyonline.com/ghana-linked-cyber-breach-exposes-passport-details-of-world-leaders-billionaires-and-royals/)** — MyJoyOnline, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-WIRED: immigration flaws in six states incl. Ghana, Nigeria, Ethiopia, Zambia; 1.5m Ghana visa applications exposed.
+A WIRED investigation published on 10 December 2026 found security flaws in the immigration platforms of Ghana, Nigeria, Ethiopia and Zambia. In Ghana, up to 1.5 million visa applications were exposed, and administrator accounts could approve or reject visas.
 
 </div>
 
@@ -1404,7 +1404,7 @@ The WHO Africa regional office reported on 4 December 2026 that Ghana's Cyber Se
 
 **[Google and Gates-backed initiative puts $40M into AI for health in Africa](https://www.devex.com/news/google-and-gates-backed-initiative-puts-40m-into-ai-for-health-in-africa-114065)** — Devex, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
 
-AI Collaborative: Health, USD 40m, launched in Bangkok with Ghana and Malawi health ministries.
+Emerson Collective, Google.org, the Global Fund and the Gates Foundation launched AI Collaborative: Health, a USD 40 million fund. It pays for AI tools aimed at problems set by health workers and officials. The health ministries of Ghana and Malawi are partners.
 
 </div>
 

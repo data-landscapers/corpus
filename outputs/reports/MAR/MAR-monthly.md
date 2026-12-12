@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: MAR
 ledger_rows: 67
 not_held: 13
-record: 5060301fbccd
+record: e2ca78e4adec
 ---
 
 # News, Nov – Dec 2026
@@ -108,7 +108,7 @@ Morocco's Court of Accounts recommended completing the telecommunications strate
 
 **[اختلالات نظم المعلومات في مؤسسات عمومية تحت "رادار قضاة الحسابات"](https://www.hespress.com/%d8%a7%d8%ae%d8%aa%d9%84%d8%a7%d9%84%d8%a7%d8%aa-%d9%86%d8%b8%d9%85-%d8%a7%d9%84%d9%85%d8%b9%d9%84%d9%88%d9%85%d8%a7%d8%aa-%d9%81%d9%8a-%d9%85%d8%a4%d8%b3%d8%b3%d8%a7%d8%aa-%d8%b9%d9%85%d9%88%d9%85-1853381.html)** — Hespress, 10 December 2026
 
-Morocco Court of Audit 2025-26 report: IS governance and security gaps at six public bodies, missions 2020-2025.
+Morocco's Court of Audit reported material gaps in information-system governance and security at six public bodies in its 2025-2026 annual report. They included no designated security officers and no recovery plans.
 
 </div>
 
@@ -188,7 +188,7 @@ Morocco's AI minister told parliament in December 2026 that the government is wo
 
 **[Morocco moves to make email addresses mandatory in commercial register](https://en.hespress.com/150925-morocco-moves-to-make-email-addresses-mandatory-in-commercial-register.html)** — Hespress, 10 December 2026
 
-Morocco Bill 62.26: email mandatory and public in commercial register; OMPIC logged 109,644 new registrations in 2025.
+Morocco's Government Council approved Bill 62.26 on 10 December 2026. It makes a declared email address mandatory in the commercial register and public on copies, extracts and certificates.
 
 </div>
 
@@ -754,7 +754,7 @@ A union of artisanal fishing boat owners in Essaouira has protested against a ne
 
 **["منظومة رقمية" ترصد نقص الأدوية](https://www.hespress.com/%d9%85%d9%86%d8%b8%d9%88%d9%85%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%aa%d8%b1%d8%b5%d8%af-%d9%86%d9%82%d8%b5-%d8%a7%d9%84%d8%a3%d8%af%d9%88%d9%8a%d8%a9-1853498.html)** — Hespress, 10 December 2026
 
-Morocco digitises medicines observatory; CDG Incept tenders 12-week advisory for shortage early-warning platform.
+Morocco's medicines agency is moving towards a digital early-warning system for drug shortages. CDG Incept has put out a tender for a 12-week advisory mission to digitise the national medicines observatory, as reported on 10 December 2026.
 
 </div>
 

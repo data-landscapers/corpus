@@ -1,10 +1,10 @@
 ---
 title: Literacy — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: capacity.literacy
-places: BFA; CIV; COD; GAB; GMB; GHA; KEN; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; SDN; TGO; UGA
-record: 572f9b30420b
+places: BFA; CIV; COD; GAB; GMB; GHA; KEN; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; SDN; TGO; UGA; ZMB
+record: e19b98afaaea
 ---
 
 # News, Nov – Dec 2026
@@ -43,6 +43,8 @@ record: 572f9b30420b
 <a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zambia">Zambia</a>
 </nav>
 
 ## Burkina Faso
@@ -374,6 +376,20 @@ The German agency GIZ launched a four-year regional programme on reliable inform
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Financial education manual for women-led small businesses</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’éducation financière demeure un défi au Sénégal, malgré ses ‘’progrès remarquables’’](https://aps.sn/leducation-financiere-demeure-un-defi-au-senegal-malgre-des-progres-importants-responsable/)** — APS, 7 December 2026
+
+Senegal's financial inclusion rate rose from 15% to 76% between 2014 and 2024, as electronic money spread, according to the finance sector directorate (DGSF). Its coordinator said financial education, for women in particular, still has to catch up.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National AI competency frameworks for teachers and students</p>
 
 <div class="bulletin-item" markdown="1">
@@ -459,6 +475,37 @@ Bank of Uganda Deputy Governor Augustus Nuwagaba spoke at the Annual Financial I
 **[UNATU Plans To Distribute 10,000 Laptops To Teachers In Digital Education Drive](https://nilepost.co.ug/news/393729/unatu-plans-to-distribute-10000-laptops-to-teachers-in-digital-education-drive)** — Nile Post, 9 December 2026
 
 Uganda's national teachers' union plans to buy an initial 10,000 laptops for members to pay for in subsidised instalments. It has asked the finance ministry to exempt them from tax.
+
+</div>
+
+</div>
+
+## Zambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social cash transfer digital payments literacy campaign</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Manyinga district to conduct physical headcount exercise of SCT beneficiaries](https://www.lusakatimes.com/2026/12/11/manyinga-district-to-conduct-physical-headcount-exercise-of-sct-beneficiaries/)** — Lusaka Times, 11 December 2026
+
+In Manyinga district, Zambia, the district welfare officer said on 10 December 2026 that SIM and NRC mismatches disrupt Social Cash Transfer payouts. An annual physical headcount of 10,334 beneficiaries will clean the register. Beneficiaries are learning to receive payments digitally.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smart Africa Markets for All programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia Launches Smart Africa Markets for All Programme to Empower Over 30,000 Citizens with Digital Skills](https://youthvillagezm.com/2026/12/zambia-launches-smart-africa-markets-for-all-programme-to-empower-over-30000-citizens-with-digital-skills/)** — Youth Village Zambia, 11 December 2026
+
+Zambia's Vice President Mutale-Nalumango launched the Smart Africa Markets for All programme in December 2026. It targets over 30,000 marketeers with digital, financial-literacy and entrepreneurship training, and more than 500 are enrolled in Chongwe, Monze and Soweto Market.
 
 </div>
 

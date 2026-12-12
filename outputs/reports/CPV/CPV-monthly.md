@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: CPV
 ledger_rows: 25
 not_held: 21
-record: 23771e14a8f5
+record: 0d9e0d1c774a
 ---
 
 # News, Nov – Dec 2026
@@ -334,7 +334,7 @@ Cabo Verde's General Labour Inspectorate launched an online portal and case-mana
 
 **[Projeto ORAL reúne 947 mil frases para pôr inteligência artificial a falar cabo-verdiano](https://www.unicv.edu.cv/pt/nots-geral/6177-projeto-oral-reune-947-mil-frases-para-por-inteligencia-artificial-a-falar-cabo-verdiano)** — Universidade de Cabo Verde, 3 December 2026
 
-The University of Cabo Verde and ISCTE of Lisbon presented translation and speech-recognition models for Cabo Verdean Creole on 3 December 2026. Their ORAL project, co-funded by the Organisation of Ibero-American States, gathered about 947,000 sentences and 79 hours of recordings.
+The University of Cabo Verde and ISCTE of Lisbon presented translation and speech-recognition models for Cabo Verdean Creole on 3 December 2026. Their ORAL project is co-funded by the Organisation of Ibero-American States. It gathered about 947,000 sentences and 79 hours of recordings.
 
 </div>
 

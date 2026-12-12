@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: gov.legislate
 places: DZA; BEN; BWA; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 6afabb5e4120
+record: 000132c3ea83
 ---
 
 # News, Nov – Dec 2026
@@ -921,6 +921,20 @@ The economist Jonah Andrianantoanina has urged Madagascar's deputies to give pri
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybercrime bill overhauling the 2014 law</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[TECHNOLOGIE - La loi sur la cybercriminalité validée](https://www.lexpress.mg/2026/12/technologie-la-loi-sur-la.html)** — L'Express de Madagascar, 11 December 2026
+
+Madagascar's National Assembly adopted a law replacing the 2014 cybercrime law, according to L'Express de Madagascar on 11 December 2026. The text strengthens investigative powers, and the paper reports renewed debate on individual freedoms.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1100,6 +1114,20 @@ On 7 December 2026 Morocco's digital transition minister set out five priorities
 **[نموذج لغوي وطني ومنصة سيادية.. الحكومة تكشف خطتها لتقنين الذكاء الاصطناعي وحماية المعطيات](https://al3omk.com/1217587.html)** — Al3omk, 8 December 2026
 
 Morocco's AI minister told parliament in December 2026 that the government is working on a framework for governing artificial intelligence. Plans include a national open-source language model and a sovereign AI platform for public bodies. He also said adoption of draft law 12.24 on digital services still has to be completed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill 62.26 amending the Commercial Code (email address in the commercial register)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Morocco moves to make email addresses mandatory in commercial register](https://en.hespress.com/150925-morocco-moves-to-make-email-addresses-mandatory-in-commercial-register.html)** — Hespress, 10 December 2026
+
+Morocco's Government Council approved Bill 62.26 on 10 December 2026. It makes a declared email address mandatory in the commercial register and public on copies, extracts and certificates.
 
 </div>
 
@@ -1870,6 +1898,20 @@ Zambia's Minister of Technology and Science, Felix Mutati, visited the Absa Inno
 **[Securities and Exchange (Virtual Asset Service Providers) Rules, 2026 (S.I. 190 of 2026)](https://zilslib.co.zw/wp-content/uploads/2026/11/S.I.-190-of-2026-Securities-and-Exchange-Virtual-Asset-Service-Providers-Rules-2026-NOM.pdf)** — Government of Zimbabwe (Government Gazette supplement), 20 November 2026
 
 Zimbabwe gazetted rules for virtual asset service providers on 20 November 2026. A business needs a securities commission licence in one of five classes, or approval as an issuer. The rules require notice of major cyber incidents within 24 hours, and give existing operators six months to apply.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Finance Bill 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Finance Minister defends Finance Bill 2026, says govt cannot afford further tax cuts](https://www.newzimbabwe.com/finance-minister-defends-finance-bill-2026-says-govt-cannot-afford-further-tax-cuts/)** — NewZimbabwe, 10 December 2026
+
+Zimbabwe's Finance Minister Mthuli Ncube defended the Finance Bill 2026 at its Second Reading on 8 December 2026. The bill extends tax to the digital economy and keeps the tax-free threshold at US$150. He said the government cannot afford further tax cuts after the cut in the Intermediated Money Transfer Tax, which costs US$120 million.
 
 </div>
 

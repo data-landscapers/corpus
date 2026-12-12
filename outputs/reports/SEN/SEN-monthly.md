@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: SEN
 ledger_rows: 67
 not_held: 2
-record: 5e0e700a422e
+record: e4eedf143b53
 ---
 
 # News, Nov – Dec 2026
@@ -1056,7 +1056,7 @@ The German agency GIZ launched a four-year regional programme on reliable inform
 
 **[L’éducation financière demeure un défi au Sénégal, malgré ses ‘’progrès remarquables’’](https://aps.sn/leducation-financiere-demeure-un-defi-au-senegal-malgre-des-progres-importants-responsable/)** — APS, 7 December 2026
 
-Senegal account ownership 15% to 76% (2014-24) via e-money; financial-literacy manual for women-led SMEs validated.
+Senegal's financial inclusion rate rose from 15% to 76% between 2014 and 2024, as electronic money spread, according to the finance sector directorate (DGSF). Its coordinator said financial education, for women in particular, still has to catch up.
 
 </div>
 

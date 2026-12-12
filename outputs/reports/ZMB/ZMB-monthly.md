@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: ZMB
 ledger_rows: 45
 not_held: 27
-record: b6d465c2e0f5
+record: fd13963d760c
 ---
 
 # News, Nov – Dec 2026
@@ -302,7 +302,7 @@ Zambia's technology minister, Felix Mutati, told Parliament in December 2026 tha
 
 **[Ghana-linked cyber breach exposes passport details of world leaders, billionaires and royals](https://www.myjoyonline.com/ghana-linked-cyber-breach-exposes-passport-details-of-world-leaders-billionaires-and-royals/)** — MyJoyOnline, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
 
-WIRED: immigration flaws in six states incl. Ghana, Nigeria, Ethiopia, Zambia; 1.5m Ghana visa applications exposed.
+A WIRED investigation published on 10 December 2026 found security flaws in the immigration platforms of Ghana, Nigeria, Ethiopia and Zambia. In Ghana, up to 1.5 million visa applications were exposed, and administrator accounts could approve or reject visas.
 
 </div>
 
@@ -698,7 +698,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[Manyinga district to conduct physical headcount exercise of SCT beneficiaries](https://www.lusakatimes.com/2026/12/11/manyinga-district-to-conduct-physical-headcount-exercise-of-sct-beneficiaries/)** — Lusaka Times, 11 December 2026
 
-Manyinga to headcount its 10,334 cash-transfer beneficiaries yearly; SIM and NRC mismatches block digital payouts.
+In Manyinga district, Zambia, the district welfare officer said on 10 December 2026 that SIM and NRC mismatches disrupt Social Cash Transfer payouts. An annual physical headcount of 10,334 beneficiaries will clean the register. Beneficiaries are learning to receive payments digitally.
 
 </div>
 
@@ -712,7 +712,7 @@ Manyinga to headcount its 10,334 cash-transfer beneficiaries yearly; SIM and NRC
 
 **[Zambia Launches Smart Africa Markets for All Programme to Empower Over 30,000 Citizens with Digital Skills](https://youthvillagezm.com/2026/12/zambia-launches-smart-africa-markets-for-all-programme-to-empower-over-30000-citizens-with-digital-skills/)** — Youth Village Zambia, 11 December 2026
 
-SAMA launched in Lusaka to train 30,000 market traders in digital and financial skills; 500 enrolled so far.
+Zambia's Vice President Mutale-Nalumango launched the Smart Africa Markets for All programme in December 2026. It targets over 30,000 marketeers with digital, financial-literacy and entrepreneurship training, and more than 500 are enrolled in Chongwe, Monze and Soweto Market.
 
 </div>
 

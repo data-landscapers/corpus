@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: ETH
 ledger_rows: 46
 not_held: 5
-record: 576a4bfcc391
+record: ea2dedb9ddbf
 ---
 
 # News, Nov – Dec 2026
@@ -334,7 +334,7 @@ Ethiopia's Innovation and Technology Minister, Frehiwot Tamru, ordered faster co
 
 **[Ethiopia’s Calub Natural Gas to Power New 80MW Computing Hub under Hong Kong Firm’s Deal](https://www.thereporterethiopia.com/53954/)** — The Reporter, 11 December 2026
 
-80MW gas-powered computing facility at Calub, Somali Region; 192m yuan over three years; adds to 10MW deal.
+Dynasty Digital Holdings, a Hong Kong-listed firm, won shareholder approval for agreements on an 80MW computing facility at Calub in Ethiopia's Somali Region. It will run on natural gas. The firm will build and operate it. The three-year operating contract is expected to earn 192 million yuan in service fees.
 
 </div>
 
@@ -378,7 +378,7 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 
 **[Ghana-linked cyber breach exposes passport details of world leaders, billionaires and royals](https://www.myjoyonline.com/ghana-linked-cyber-breach-exposes-passport-details-of-world-leaders-billionaires-and-royals/)** — MyJoyOnline, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-WIRED: immigration flaws in six states incl. Ghana, Nigeria, Ethiopia, Zambia; 1.5m Ghana visa applications exposed.
+A WIRED investigation published on 10 December 2026 found security flaws in the immigration platforms of Ghana, Nigeria, Ethiopia and Zambia. In Ghana, up to 1.5 million visa applications were exposed, and administrator accounts could approve or reject visas.
 
 </div>
 

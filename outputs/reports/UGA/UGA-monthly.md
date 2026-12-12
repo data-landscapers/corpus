@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: UGA
 ledger_rows: 73
 not_held: 10
-record: 116940ec090f
+record: 2b07d2c92029
 ---
 
 # News, Nov – Dec 2026
@@ -68,7 +68,7 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 **[National Data Centre nears full capacity as ICT sector faces sh88b funding gap](https://www.newvision.co.ug/category/science/national-data-centre-nears-full-capacity-as-i-NV_245663_122026)** — New Vision, 11 December 2026
 
-National data centre at 99% capacity; sh88bn funding gap in FY2026-27 ICT priorities; UGHub links 168 institutions.
+Uganda's outgoing ICT permanent secretary reported on 11 December 2026 that the national data centre is at 99% capacity. The ministry's FY2026-27 priorities face a funding gap of about sh88 billion. The UGHub platform links 168 institutions, and the Information and Communications Bill and national AI strategy are unfinished.
 
 </div>
 

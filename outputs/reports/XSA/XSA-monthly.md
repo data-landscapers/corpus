@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: XSA
 ledger_rows: 7
 not_held: 2
-record: 4f955f68e1df
+record: 9118ffae2b6f
 ---
 
 # News, Nov – Dec 2026
@@ -100,7 +100,7 @@ UNICEF said children from seven Southern African countries presented recommendat
 
 **[SADC Fintech Ecosystem and Regulatory Advancement](https://africanenda.org/resource/sadc-fintech-regulation-2026)** — AfricaNenda Foundation, 9 December 2026
 
-AfricaNenda SADC report lands: fintech ecosystem review, regulatory gaps, recommendations; landing-page abstract only.
+AfricaNenda published a report on the fintech ecosystem of the Southern African Development Community. It reviews regulation and recommends national reforms and regional cooperation, with a more harmonised and proportionate regulatory approach.
 
 </div>
 
@@ -108,7 +108,7 @@ AfricaNenda SADC report lands: fintech ecosystem review, regulatory gaps, recomm
 
 **[Fraud Fears Slow Adoption of Digital Finance in Southern Africa, Foundation Says](https://www.ecofinagency.com/news-finances/1112-61767-fraud-fears-slow-adoption-of-digital-finance-in-southern-africa-foundation-says)** — Ecofin Agency, 11 December 2026
 
-SADC assessment: fraud fears top barrier in five of seven countries; calls for liability limits.
+An AfricaNenda assessment of the Southern African Development Community, reported on 11 December 2026, found that fraud fears and distrust slow digital finance adoption. Transaction-security concerns appeared in five of seven countries studied. The foundation called for clearer complaints procedures and capped customer liability.
 
 </div>
 
@@ -174,7 +174,7 @@ Fifteen COMESA member states validated a Regional Digital Inclusion Strategy and
 
 **[SADC, EU assess progress of €196m regional development portfolio](https://apanews.net/sadc-eu-assess-progress-of-e196m-regional-development-portfolio/)** — African Press Agency (APAnews), 11 December 2026
 
-SADC-EU Gaborone meeting: EUR 195.9m portfolio incl. EUR 20m digital transformation programme.
+The Southern African Development Community and the European Union reaffirmed delivery of a EUR 195.9 million regional portfolio. They met for their quarterly meeting in Gaborone, as reported on 11 December 2026. The portfolio includes a EUR 20 million Digital Transformation Programme. It also includes a EUR 56 million Strategic Corridors Programme.
 
 </div>
 

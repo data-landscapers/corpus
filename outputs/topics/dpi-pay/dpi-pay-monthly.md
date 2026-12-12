@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 89e0c7ebc6bd
+record: 8bfa1bded69b
 ---
 
 # News, Nov – Dec 2026
@@ -2231,6 +2231,14 @@ Nigeria's Securities and Exchange Commission has registered Luno as a digital as
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[SEC NIGERIA Grants Approvals To Digital Asset Exchanges And Other Virtual Asset Service Providers](https://sec.gov.ng/for-investors/keep-track-of-circulars/sec-nigeria-grants-approvals-to-digital-asset-exchanges-and-other-virtual-asset-service-providers/)** — Securities and Exchange Commission, Nigeria, 11 December 2026
+
+SEC Nigeria granted full registration to three digital asset exchanges on 10 December 2026. They are Quidax, Luno FinTech Nigeria and BC Access (Nigeria). The registrations fall under the Investments and Securities Act 2025. The three were among 11 entities approved in principle under its Accelerated Regulatory Incubation Programme.
+
+</div>
+
 </div>
 
 ## Rwanda
@@ -2510,6 +2518,34 @@ The South African Reserve Bank updated its National Payment System Framework and
 **[GoTyme Bank eyes crypto, digital asset rollout in 2027](https://www.itweb.co.za/article/gotyme-bank-eyes-crypto-digital-asset-rollout-in-2027/KBpdgvpmVwm7LEew)** — ITWeb South Africa, 10 December 2026
 
 South Africa's GoTyme Bank plans to offer gold, stablecoins and cryptocurrencies in its app in early 2027. The plan follows authorisation from the Financial Sector Conduct Authority. Customers will not at first be able to send or receive the assets.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Capitec app cross-border transfers on Mama Money's network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SA's Capitec, Mama Money expand cross-border payments](https://www.connectingafrica.com/partnerships/sa-s-capitec-mama-money-expand-cross-border-payments)** — Connecting Africa, 11 December 2026
+
+Capitec clients can send money to 26 countries through the Capitec app, on the cross-border network of the fintech Mama Money, as reported on 11 December 2026. Bank-to-bank transfers reach 13 of those countries. The partnership won Ecosystem Collaboration of the Year at the 2026 SA FinTech Awards.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mukuru Account and Card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mukuru Expands Into Everyday Banking With New Account and Card in South Africa](https://techafricanews.com/2026/12/11/mukuru-account-card-everyday-banking-south-africa/)** — Tech Africa News, 11 December 2026
+
+Mukuru launched an Account and Card in South Africa on 11 December 2026. It extends the company's remittance business into everyday banking. Customers reach it through a community agent network, an app, WhatsApp and USSD. Monthly transactions can reach R150,000.
 
 </div>
 
@@ -3011,6 +3047,20 @@ Zimbabwe's Finance Minister Mthuli Ncube proposed on 19 November 2026 cutting th
 **[Wiremit is now Zimbabwe's first registered crypto company. What does that actually mean for you?](https://www.techzim.co.zw/2026/12/wiremit-is-now-zimbabwes-first-registered-crypto-company-what-does-that-actually-mean-for-you/)** — Techzim, 8 December 2026
 
 Zimbabwe's Financial Intelligence Unit registered Wiremit as the country's first virtual asset service provider on 15 October 2026. The registration is not an operating licence. Under rules issued in November, the licence comes from the securities commission.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EcoCash AI fraud-management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EcoCash deploys AI system to combat fraud, illegal forex trading](https://newsday.co.zw/article/ecocash-deploys-ai-system-to-combat-fraud-illegal-forex-trading)** — NewsDay, 11 December 2026
+
+EcoCash has deployed an AI fraud-management system, reported on 11 December 2026. Running on a GPU supercomputer, it monitors transactions across the agent network in real time to flag suspicious activity, illegal forex trading and regulatory breaches.
 
 </div>
 

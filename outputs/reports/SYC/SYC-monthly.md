@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: SYC
 ledger_rows: 17
 not_held: 6
-record: 0f3f7bfa5d26
+record: cd7aa497b1e9
 ---
 
 # News, Nov – Dec 2026
@@ -156,7 +156,7 @@ DataReportal published its Digital 2027 report on Seychelles on 5 November 2026.
 
 **[Airtel Africa Expands Starlink Satellite-to-Mobile Service to Seychelles](https://techafricanews.com/2026/12/11/airtel-africa-expands-starlink-satellite-to-mobile-service-to-seychelles/)** — Tech Africa News, 11 December 2026
 
-Commercial launch of Starlink direct-to-cell light-data service (messaging, maps, SMS) on Airtel Seychelles.
+Airtel Africa launched Starlink satellite-to-mobile service commercially in Seychelles on 11 December 2026. Compatible smartphones get light data access, such as messaging, maps and SMS, beyond terrestrial coverage and without a dish.
 
 </div>
 

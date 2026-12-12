@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: e232c40453d9
+record: bfef770723d6
 ---
 
 # News, Nov – Dec 2026
@@ -1568,7 +1568,7 @@ Principal Secretary John Tanui said on 6 December 2026 that three NTSA services 
 
 **[MPs must stop mobile money snooping system](https://www.businessdailyafrica.com/bd/opinion-analysis/columnists/mps-must-stop-mobile-money-snooping-system-11246020)** — Business Daily, 10 December 2026
 
-An opinion article of 10 December 2026 asks Kenya's MPs to stop a revenue assurance system contracted by the Communications Authority. The writer says it would collect call records and mobile money transactions on every subscriber, breaching constitutional privacy rights and data protection law.
+An opinion article of 10 December 2026 asks Kenya's MPs to stop a revenue assurance system contracted by the Communications Authority. The writer says it would collect call records and mobile money transactions on every subscriber. The writer says this would breach constitutional privacy rights and data protection law.
 
 </div>
 
@@ -1954,6 +1954,20 @@ Mauritania renewed its Microsoft licence contract by direct award for three year
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Oversight-body recommendations tracking platform (AN-ETAT)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’AN-ETAT présente une plateforme de suivi des recommandations des organes de contrôle](https://lequotidien.mr/lan-etat-presente-une-plateforme-de-suivi-des-recommandations-des-organes-de-controle/)** — Le Quotidien de Nouakchott, 9 December 2026
+
+Mauritania's digital agency AN-ETAT presented a platform for tracking the recommendations of oversight bodies to the steering committee of the anti-corruption strategy, chaired by the Prime Minister. It provides digital follow-up, coordination between departments and execution indicators.
+
+</div>
+
+</div>
+
 ## Mauritius
 
 <div class="monthly-story" markdown="1">
@@ -2185,6 +2199,20 @@ Communications minister Bosun Tijani said on 6 December 2026 that procurement of
 **[CBN rolls out digital service platform for 57 govt agencies](https://punchng.com/cbn-rolls-out-digital-service-platform-for-57-govt-agencies/)** — The Punch, 9 December 2026
 
 The Central Bank of Nigeria began adding 57 federal ministries and agencies to its online service portal on 8 December 2026. The portal takes service requests and documents and lets users track them. Deposit money banks moved onto it in March 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Police Nationwide Transit E-Manifests (NTEM) system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Otti Backs Police Digital Transit System, Calls for Strong Data Protection](https://www.thisdaylive.com/2026/12/11/otti-backs-police-digital-transit-system-calls-for-strong-data-protection/)** — ThisDay, 11 December 2026
+
+The Nigeria Police Force launched its Nationwide Transit E-Manifests system in Abuja on 10 December 2026. Abia State Governor Alex Otti backed it and urged strict adherence to data protection law and citizens' privacy rights.
 
 </div>
 

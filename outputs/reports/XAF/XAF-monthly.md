@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: XAF
 ledger_rows: 135
 not_held: 3
-record: b03e886937e1
+record: 5a972d13e222
 ---
 
 # News, Nov – Dec 2026
@@ -324,7 +324,7 @@ COMESA urged member states to align their digital policies and regulations at a 
 
 **[L'ART partie prenante à la 16ᵉ réunion du Conseil africain des régulateurs](https://regulationartac.org/une-delegation-de-lagence-de-regulation-des-telecommunications-art-conduite-par-son-directeur-general-le-professeur-philemon-zoo-zame-prend-part-a-nairobi-au-kenya-les-10-et-11-decembre-2026/)** — ARTAC, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
-Cameroon ART at 16th African Regulators Council, Nairobi 10-11 Dec 2026; Guinea presidency 40 resolutions, 77% executed.
+Cameroon's telecoms regulator ART sent a delegation led by its director general, Philémon Zoo Zame, to the 16th meeting of the African Regulators Council in Nairobi on 10-11 December 2026. Smart Africa organised the meeting.
 
 </div>
 
@@ -354,7 +354,7 @@ The African Space Agency and the satellite organisation RASCOM signed a memorand
 
 **[African youth back social media ban for under-16s](https://www.itweb.co.za/article/african-youth-back-social-media-ban-for-under-16s/LPp6VMrBllOMDKQz)** — ITWeb South Africa, 11 December 2026
 
-African Youth Survey 2026: 60% of 4,901 respondents in 16 countries back a ban on social media for under-16s.
+The African Youth Survey 2026 questioned 4,901 respondents aged 18-24 in 16 countries. It found that 60% back a government ban on social media for children aged 16 and under. Support runs from 77% in Rwanda to 38% in Zimbabwe. Facebook (55%) ranks ahead of television (53%) as a news source.
 
 </div>
 
@@ -900,7 +900,7 @@ Airtel Africa and Cisco have announced a partnership to offer businesses connect
 
 **[Algeria Seeks to Expand Trans-Saharan Fiber Backbone Across Africa](https://www.ecofinagency.com/news-digital/1112-61738-algeria-seeks-to-expand-trans-saharan-fiber-backbone-across-africa)** — Ecofin Agency, 11 December 2026
 
-Algeria proposes continental Trans-Saharan Backbone; six more states invited to the Liaison Committee.
+Algeria's Minister of Post and Telecommunications, Sid Ali Zerrouki, proposed on 10 December 2026 that more African countries join the Trans-Saharan Backbone fibre project. He spoke at the second ministerial meeting of its Liaison Committee in Algiers. The meeting set seven priorities. It invited six more countries to join.
 
 </div>
 
@@ -1468,7 +1468,7 @@ The African Union Institute for Statistics held a consultative meeting in Nairob
 
 **[8th SHaSA 2 Executive Committee Meeting Concludes in Abuja with Key Decisions to Advance Statistical Harmonisation in Africa](https://statafric.au.int/en/news/press-releases/2026-12-10/8th-shasa-2-executive-committee-meeting-concludes-abuja)** — African Union Institute for Statistics (STATAFRIC), 10 December 2026
 
-SHaSA 2 extended to December 2027; STATAFRIC to design SHaSA 3 with AI and big-data priorities; new Bureau elected.
+STATAFRIC reported on 10 December 2026 on the SHaSA 2 executive committee meeting in Abuja. The committee endorsed a one-year extension of the strategy to December 2027. It asked STATAFRIC to design SHaSA 3 around responsible use of big data, AI and geospatial data. It also called for a continental programme on AI in official statistics.
 
 </div>
 
@@ -1476,7 +1476,7 @@ SHaSA 2 extended to December 2027; STATAFRIC to design SHaSA 3 with AI and big-d
 
 **[8th SHaSA 2 Executive Committee Meeting Concludes in Abuja with Key Decisions to Advance Statistical Harmonisation in Africa](https://statafric.au.int/en/news/press-releases/2026-12-10/8th-shasa-2-executive-committee-meeting-concludes-abuja)** — African Union Institute for Statistics (STATAFRIC), 10 December 2026
 
-SHaSA 2 Executive Committee, Abuja: strategy extended to Dec 2027, STATAFRIC to design SHaSA 3, AI training sought.
+The executive committee of the second African statistics harmonisation strategy (SHaSA 2) met in Abuja on 7-10 December 2026. It endorsed extending the strategy to December 2027 and asked STATAFRIC to lead the design of SHaSA 3.
 
 </div>
 

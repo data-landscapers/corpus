@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: dpi.exchange
 places: DZA; BDI; CMR; TCD; CIV; DJI; COD; EGY; ETH; GAB; GHA; LSO; LBR; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
-record: e6c26b0a485a
+record: ecae8fc1e3b3
 ---
 
 # News, Nov – Dec 2026
@@ -295,7 +295,7 @@ The DRC's electronic-certification authority ANCE signed an agreement in Kinshas
 
 **[Renforcement de la surveillance multisectorielle des maladies : la FAO organise un atelier sur l’élaboration d’un référentiel pour le partage des données sanitaires et des procédures opérationnelles](https://www.lareferenceplus.cd/renforcement-de-la-surveillance-multisectorielle-des-maladies-la-fao-organise-un-atelier-sur-lelaboration-dun-referentiel-pour-le-partage-des-donnees-sanitaires-et-des-procedures-o/)** — La Référence Plus, 8 December 2026
 
-FAO is holding a workshop in Mbanza-Ngungu from 8 to 12 December 2026 to draft a national framework for sharing health data in the Democratic Republic of the Congo. It will also draft operating procedures for work across sectors under the One Health approach.
+FAO is holding a workshop in Mbanza-Ngungu from 8 to 12 December 2026. It will draft a national framework for sharing health data in the Democratic Republic of the Congo. It will also draft operating procedures for work across sectors under the One Health approach.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: ab60a7dcbef3
+record: a766e9989a9a
 ---
 
 # News, Nov – Dec 2026
@@ -549,6 +549,21 @@ Côte d'Ivoire's rural connectivity programme (PNCR) and universal-service agenc
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">5G commercial launch</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN Côte d’Ivoire, premier opérateur à lancer officiellement la 5G en Côte d’Ivoire](https://www.linfodrome.com/high-tech/128692-mtn-cote-d-ivoire-premier-operateur-a-lancer-officiellement-la-5g-en-cote-d-ivoire)** — Linfodrome, 11 December 2026
+
+MTN Côte d'Ivoire launched 5G officially on 11 December 2026, the first operator in the country to do so. It is available in 19 cities, including Abidjan, Bouaké and Yamoussoukro, and the rollout will widen in the coming weeks.
+
+</div>
+
+</div>
+
 ## Djibouti
 
 <div class="monthly-story" markdown="1">
@@ -859,6 +874,22 @@ MTN Ghana's chief technology officer says the company is building 500 network si
 **[MTN Ghana to face Parliament over December 9 network disruption](https://www.citinewsroom.com/2026/12/mtn-ghana-to-face-parliament-over-december-9-network-disruption/)** — Citi Newsroom, 10 December 2026
 
 Ghana's parliamentary communications committee has summoned MTN Ghana and the communications regulator over a nationwide MTN disruption on 9 December 2026. Its chairman said the next day that the cause had not been established.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN outage was caused by a technical malfunction, not a cyberattack – Sam George](https://www.myjoyonline.com/mtn-outage-was-caused-by-a-technical-malfunction-not-a-cyberattack-sam-george/)** — MyJoyOnline, 11 December 2026
+
+Ghana's communications minister told Parliament that MTN's outage of 9 December 2026 was an air-conditioning failure at one of its three data centres, not a cyberattack. About 2.8 million customers in Accra were affected. The National Communications Authority will inspect the facility and MTN's backup arrangements.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCA to inspect MTN data centre and assess network resilience after outage](https://www.myjoyonline.com/nca-to-inspect-mtn-data-centre-and-assess-network-resilience-after-outage/)** — MyJoyOnline, 11 December 2026
+
+Ghana's National Communications Authority will inspect an MTN data centre. It will assess the resilience of critical telecoms infrastructure after the outage of 9 December 2026. The outage affected about 2.8 million customers in Accra. The communications minister told Parliament the regulator must examine MTN's backup arrangements and consider further action.
 
 </div>
 
@@ -1194,6 +1225,14 @@ Libya's LITC said on 7 December 2026 that a Medusa cable vessel had been authori
 **[O3 Group invests nearly $1 billion in Libya digital network buildout](https://energynews.oedigital.com/oil-gas/2026/12/10/o3-group-invests-nearly-1-billion-in-libya-digital-network-buildout)** — Reuters (via OE Digital Energy News), 10 December 2026
 
 O3 Group's chairman said the company has invested about US$980 million in three years in Libyan infrastructure, including the Medusa cable. Trials at a Benghazi data centre were due in December 2026, and the cable's commercial launch in mid-2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[القابضة للاتصالات تعلن عن تدشين الكابل البحري الدولي (ميدوسا) رسمياً بمدينة مصراتة](https://lana.gov.ly/post.php?id=371972&lang=ar)** — Libyan News Agency (LANA), 11 December 2026
+
+Libya's Telecommunications Holding Company inaugurated the Medusa international submarine cable at Zreiq in Misrata on 11 December 2026. Prime Minister Abdulhamid Dbeibah and the heads of the telecoms regulator and the Libyan International Telecommunications Company attended.
 
 </div>
 
@@ -2124,6 +2163,20 @@ DataReportal published its Digital 2027 report on Seychelles on 5 November 2026.
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel satellite-to-mobile service with Starlink</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Africa Expands Starlink Satellite-to-Mobile Service to Seychelles](https://techafricanews.com/2026/12/11/airtel-africa-expands-starlink-satellite-to-mobile-service-to-seychelles/)** — Tech Africa News, 11 December 2026
+
+Airtel Africa launched Starlink satellite-to-mobile service commercially in Seychelles on 11 December 2026. Compatible smartphones get light data access, such as messaging, maps and SMS, beyond terrestrial coverage and without a dish.
+
+</div>
+
+</div>
+
 ## Sierra Leone
 
 <div class="monthly-story" markdown="1">
@@ -2462,6 +2515,34 @@ Vodacom says it is investing R844.3 million in its Southern Gauteng network this
 **[Vodacom — Southern Gauteng network infrastructure investment, 2026](https://techafricanews.com/2026/12/10/vodacom-invests-844-million-southern-gauteng-network-expansion/)** — Vodacom, 10 December 2026
 
 Vodacom says it is investing R844.3 million of its own funds in its Southern Gauteng network this financial year. The programme includes 82 new sites, upgrades to 216 existing ones and wider 4G and 5G coverage.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Openserve fibre-to-the-home take-up</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN’s Telkom Talks Put Openserve’s Fibre at the Centre](https://techafricanews.com/2026/12/11/mtns-telkom-talks-put-openserves-fibre-at-the-centre/)** — Tech Africa News, 11 December 2026
+
+Tech Africa News reported on 11 December 2026 that MTN has renewed its interest in Telkom. The interest centres on Openserve's fixed fibre network of about 1.6 million homes passed and more than 870,000 connected. Vodacom's stake in Maziv, parent of Vumatel and Dark Fibre Africa, is the comparison. A binding deal depends on state shareholder priorities, the form of payment and competition rules.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public service institutions connected under the 2022 spectrum-licence obligations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN reaches major milestone in connecting public service institutions](https://www.itweb.co.za/article/mtn-reaches-major-milestone-in-connecting-public-service-institutions/kLgB1MezQQRq59N4)** — ITWeb South Africa, 11 December 2026
+
+MTN reported on 11 December 2026 that it has passed 75% of the universal access obligations in its 2022 spectrum licence. It has connected 5,363 of 7,166 public service institution sites. It targets 80% by 31 March 2027. It targets full delivery by 31 March 2029.
 
 </div>
 

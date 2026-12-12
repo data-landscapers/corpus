@@ -1,10 +1,10 @@
 ---
 title: Data Storage — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: infra.store
-places: DZA; AGO; BWA; BFA; CMR; EGY; SWZ; ETH; GHA; KEN; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
-record: 8cd179eadc44
+places: DZA; AGO; BWA; BFA; CMR; COD; EGY; SWZ; ETH; GHA; KEN; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
+record: 89fd964b5366
 ---
 
 # News, Nov – Dec 2026
@@ -19,6 +19,8 @@ record: 8cd179eadc44
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -190,6 +192,22 @@ Germany Trade & Invest posted on 17 November 2026 that a KfW-financed tender for
 
 </div>
 
+## DR Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sovereign government cloud</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Économie numérique : Augustin Kibassa Maliba visite le centre de données Raxio à Limete - Actu7.cd](https://actu7.cd/2026/12/11/economie-numerique-augustin-kibassa-maliba-visite-le-centre-de-donnees-raxio-a-limete/)** — Actu7.cd, 11 December 2026
+
+The Democratic Republic of the Congo's digital economy minister, Augustin Kibassa Maliba, toured the Raxio data centre in Limete, Kinshasa, on 10 December 2026. Raxio said a dedicated space will host the state's critical data. It also said local experts will be trained.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -265,6 +283,20 @@ Eswatini's ICT minister told the Senate on 30 November 2026 that no data was com
 **[Ethiopia presses public institutions to consolidate infrastructure under national cloud strategy](https://techreviewafrica.com/news/8212/x)** — Tech Review Africa, 10 November 2026
 
 Ethiopia's Innovation and Technology Minister, Frehiwot Tamru, ordered faster completion of the National Cloud Data Center at the Addis Ababa ICT Park, Tech Review Africa reported on 10 November 2026. She repeated federal directives that public institutions move from their own server rooms onto shared national infrastructure. The centre is still under construction.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Calub gas-powered computing facility (80 MW)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia’s Calub Natural Gas to Power New 80MW Computing Hub under Hong Kong Firm’s Deal](https://www.thereporterethiopia.com/53954/)** — The Reporter, 11 December 2026
+
+Dynasty Digital Holdings, a Hong Kong-listed firm, won shareholder approval for agreements on an 80MW computing facility at Calub in Ethiopia's Somali Region. It will run on natural gas. The firm will build and operate it. The three-year operating contract is expected to earn 192 million yuan in service fees.
 
 </div>
 

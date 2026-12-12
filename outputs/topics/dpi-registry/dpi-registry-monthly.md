@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: dpi.registry
-places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; COD; SWZ; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; UGA; ZWE
-record: 733e03567ee8
+places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; SWZ; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; UGA; ZWE
+record: b526b17a4127
 ---
 
 # News, Nov – Dec 2026
@@ -29,6 +29,8 @@ record: 733e03567ee8
 <a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -334,6 +336,22 @@ Comoros extended its postal code system to Mohéli on 2 December 2026, presentin
 **[Congo Expands Digital Monitoring to New Areas of Commercial Activity](https://www.ecofinagency.com/news-digital/1012-61698-congo-expands-digital-monitoring-to-new-areas-of-commercial-activity)** — Ecofin Agency, 10 December 2026
 
 Congo's trade ministry set out plans on 8 December 2026 for five digital platforms, including a traders' register, an import-export counter and price monitoring. No date was given for them to start operating.
+
+</div>
+
+</div>
+
+## Cote d'Ivoire
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digitisation of civil-status registers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : 25 millions d’actes d’état civil à numériser d’ici 2028](https://www.wearetech.africa/fr/fils/actualites/tech/cote-d-ivoire-25-millions-d-actes-d-etat-civil-a-numeriser-d-ici-2028)** — wearetech.africa, 11 December 2026
+
+Côte d'Ivoire's ONECI announced a target of digitising 25 million civil-registry acts by 2028. They are held in about 500,000 registers across 692 centres. A pilot has digitised 54,887 registers, about 3.8 million acts, and the data will feed the national register of natural persons.
 
 </div>
 
@@ -1030,7 +1048,7 @@ Sudan's General Directorate of Civil Registry says its engineers have restored t
 
 **[Tales of Return Civil Registry Recovers Its Entire Database Despite War Destruction](https://sudanow-magazine.net/page.php?Id=2229&subId=31)** — Sudanow Magazine, 16 November 2026
 
-Sudan's Civil Registry says it has restored its whole database after war damage to its facilities in Khartoum, Al Jazirah and Sennar, Sudanow reported in November 2026. Electronic applications to register young children have begun, both in Sudan and abroad.
+Sudan's Civil Registry says it has restored its whole database, Sudanow reported in November 2026. War had damaged the registry's facilities in Khartoum, Al Jazirah and Sennar. Electronic applications to register young children have begun, both in Sudan and abroad.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: MDG
 ledger_rows: 31
 not_held: 4
-record: 96871909bed5
+record: d51ddbc97c2f
 ---
 
 # News, Nov – Dec 2026
@@ -140,7 +140,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[TECHNOLOGIE - La loi sur la cybercriminalité validée](https://www.lexpress.mg/2026/12/technologie-la-loi-sur-la.html)** — L'Express de Madagascar, 11 December 2026
 
-Madagascar deputies adopt cybercrime law replacing the 2014 act; creates UPIN; Constitutional Court review pending.
+Madagascar's National Assembly adopted a law replacing the 2014 cybercrime law, according to L'Express de Madagascar on 11 December 2026. The text strengthens investigative powers, and the paper reports renewed debate on individual freedoms.
 
 </div>
 

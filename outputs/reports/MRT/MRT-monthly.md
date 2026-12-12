@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: MRT
 ledger_rows: 32
 not_held: 3
-record: 1f560c1402c2
+record: e16c6f213031
 ---
 
 # News, Nov – Dec 2026
@@ -416,7 +416,7 @@ Mauritania renewed its Microsoft licence contract by direct award for three year
 
 **[L’AN-ETAT présente une plateforme de suivi des recommandations des organes de contrôle](https://lequotidien.mr/lan-etat-presente-une-plateforme-de-suivi-des-recommandations-des-organes-de-controle/)** — Le Quotidien de Nouakchott, 9 December 2026
 
-AN-ETAT platform tracks oversight-body recommendations with execution indicators; anti-corruption committee.
+Mauritania's digital agency AN-ETAT presented a platform for tracking the recommendations of oversight bodies to the steering committee of the anti-corruption strategy, chaired by the Prime Minister. It provides digital follow-up, coordination between departments and execution indicators.
 
 </div>
 

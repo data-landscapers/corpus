@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: dpi.mis
 places: DZA; BEN; BWA; CMR; TCD; COM; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MRT; MAR; MOZ; NGA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 9ccf5a7fa23f
+record: 57db6065c38b
 ---
 
 # News, Nov – Dec 2026
@@ -840,6 +840,20 @@ A union of artisanal fishing boat owners in Essaouira has protested against a ne
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National medicines observatory digital early-warning platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**["منظومة رقمية" ترصد نقص الأدوية](https://www.hespress.com/%d9%85%d9%86%d8%b8%d9%88%d9%85%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%aa%d8%b1%d8%b5%d8%af-%d9%86%d9%82%d8%b5-%d8%a7%d9%84%d8%a3%d8%af%d9%88%d9%8a%d8%a9-1853498.html)** — Hespress, 10 December 2026
+
+Morocco's medicines agency is moving towards a digital early-warning system for drug shortages. CDG Incept has put out a tender for a 12-week advisory mission to digitise the national medicines observatory, as reported on 10 December 2026.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -1236,6 +1250,20 @@ WHO's 2026 assessment gave Tanzania 93% for health information system maturity, 
 **[Attorney General launches digital systems and strategic documents toward the implementation of Vision 2050](https://www.oag.go.tz/news/attorney-general-launches-digital-systems-and-strategic-documents-toward-the-implementation-of-vision-2050)** — Office of the Attorney General (Tanzania), 27 November 2026
 
 Tanzania's Office of the Attorney General launched three items in Arusha on 26 November 2026. They are a Legal Sector Management Information System, an electronic library system and its 2026/27-2030/31 Strategic Plan. It also signed a memorandum of understanding with the Public Procurement Regulatory Authority. The memorandum covers oversight of public procurement.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fingerprint identification for HIV care</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania expands fingerprint identification for HIV care to 3,271 facilities](https://www.biometricupdate.com/202612/tanzania-expands-fingerprint-identification-for-hiv-care-to-3271-facilities)** — Biometric Update, 10 December 2026
+
+Tanzania's fingerprint identification system for HIV care has grown from five pilot facilities to 3,271 facilities and over two million clients, to October 2026. It has flagged 102,899 clients who moved between facilities.
 
 </div>
 

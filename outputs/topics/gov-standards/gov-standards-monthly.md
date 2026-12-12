@@ -1,10 +1,10 @@
 ---
 title: Standards — News, November – December 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 subject: gov.standards
 places: DZA; BEN; BWA; CMR; TCD; CIV; DJI; EGY; SWZ; GHA; KEN; LBR; MRT; MAR; NGA; RWA; SEN; ZAF; SDN; TUN; UGA; ZMB
-record: 331da4890eec
+record: 3ee1b343bc16
 ---
 
 # News, Nov – Dec 2026
@@ -204,6 +204,20 @@ Côte d'Ivoire's regulator ARTCI drafted fibre-optic deployment standards and a 
 **[5G en Côte d’Ivoire : L’AIGF précise les conditions du déploiement à grande échelle](https://www.linfodrome.com/economie/128557-5g-en-cote-d-ivoire-l-aigf-precise-les-conditions-du-deploiement-a-grande-echelle)** — Linfodrome, 9 December 2026
 
 Côte d'Ivoire's frequency agency, AIGF, said on 8 December 2026 that 5G will go first to localities of at least 25,000 inhabitants. It reported that 77.7% of 215 planned electromagnetic exposure measurement operations had been completed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator's permanent monitoring of the digital sector's environmental footprint</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Forum sur la normalisation des TICs : La Côte d'Ivoire veut peser dans l'élaboration des normes internationales](https://www.linfodrome.com/economie/128610-forum-sur-la-normalisation-des-tics-la-cote-d-ivoire-veut-peser-dans-l-elaboration-des-normes-internationales)** — Linfodrome, 10 December 2026
+
+Côte d'Ivoire opened its 13th national forum on ICT standardisation in Yamoussoukro on 9-10 December 2026. Minister Djibril Ouattara called for a national ecosystem to shape international standards, and the regulator ARTCI backed more coordinated national expertise.
 
 </div>
 
@@ -505,7 +519,21 @@ Nigeria launched a design system for government websites and digital services in
 
 **[NITDA Moves to Unify Government Digital Systems, Eliminate Duplication](https://von.gov.ng/nitda-moves-to-unify-government-digital-systems-eliminate-duplication/)** — Voice of Nigeria, 10 December 2026
 
-Nigeria's IT agency, NITDA, held a workshop to validate a government enterprise architecture and an interoperability framework. The communications ministry also presented an e-government master plan for 2026 to 2030, which would connect agencies through shared cloud and data exchange.
+Nigeria's IT agency, NITDA, held a workshop to validate a government enterprise architecture and an interoperability framework. The communications ministry also presented an e-government master plan for 2026 to 2030. The plan would connect agencies through shared cloud and data exchange.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Licensing guidelines for Compliance Assurance Firms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NITDA Calls for Stronger Governance of Public Sector Technology Projects](https://nitda.gov.ng/nitda-calls-for-stronger-governance-of-public-sector-technology-projects/10024/)** — National Information Technology Development Agency (NITDA), 11 December 2026
+
+NITDA is consulting on licensing guidelines for Compliance Assurance Firms to assure federal IT projects. It announced this at its digital governance workshop on 11 December 2026. The guidelines sit under an IT Project Governance Framework. The framework is based on Section 6 of the NITDA Act 2007.
 
 </div>
 

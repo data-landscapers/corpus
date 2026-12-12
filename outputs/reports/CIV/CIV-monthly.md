@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: CIV
 ledger_rows: 60
 not_held: 9
-record: 622486348da2
+record: 327ad2c16974
 ---
 
 # News, Nov – Dec 2026
@@ -232,7 +232,7 @@ Côte d'Ivoire's frequency agency, AIGF, said on 8 December 2026 that 5G will go
 
 **[Forum sur la normalisation des TICs : La Côte d'Ivoire veut peser dans l'élaboration des normes internationales](https://www.linfodrome.com/economie/128610-forum-sur-la-normalisation-des-tics-la-cote-d-ivoire-veut-peser-dans-l-elaboration-des-normes-internationales)** — Linfodrome, 10 December 2026
 
-Cote d'Ivoire 13th ICT standardisation forum; seeks national standards ecosystem; 41.4m mobile internet subs Sept 2026.
+Côte d'Ivoire opened its 13th national forum on ICT standardisation in Yamoussoukro on 9-10 December 2026. Minister Djibril Ouattara called for a national ecosystem to shape international standards, and the regulator ARTCI backed more coordinated national expertise.
 
 </div>
 
@@ -396,7 +396,7 @@ Summarised under [New investments](#new-investments).
 
 **[MTN Côte d’Ivoire, premier opérateur à lancer officiellement la 5G en Côte d’Ivoire](https://www.linfodrome.com/high-tech/128692-mtn-cote-d-ivoire-premier-operateur-a-lancer-officiellement-la-5g-en-cote-d-ivoire)** — Linfodrome, 11 December 2026
 
-MTN CI first to launch 5G officially, live in 19 cities, rollout widening in coming weeks.
+MTN Côte d'Ivoire launched 5G officially on 11 December 2026, the first operator in the country to do so. It is available in 19 cities, including Abidjan, Bouaké and Yamoussoukro, and the rollout will widen in the coming weeks.
 
 </div>
 
@@ -544,7 +544,7 @@ Cote d'Ivoire's civil registration and identification office, ONECI, now enrols 
 
 **[Modernisation et digitalisation de l’état civil : L’ONECI attend 5 engagements des professionnels des médias](https://www.linfodrome.com/societe/128631-modernisation-et-digitalisation-de-l-etat-civil-l-oneci-attend-5-engagements-des-professionnels-des-medias)** — Linfodrome, 10 December 2026
 
-ONECI briefs journalists on civil-registry digitalisation: NNI, RNPP, interoperability; 17 consular districts covered.
+Côte d'Ivoire's national identification office (ONECI) briefed journalists on 9 December 2026 on digitising civil registration. Its director general asked the media for five commitments.
 
 </div>
 
@@ -598,7 +598,7 @@ Ecobank Ghana and Mobile Money Fintech Limited launched a cross-border service o
 
 **[Côte d’Ivoire : 25 millions d’actes d’état civil à numériser d’ici 2028](https://www.wearetech.africa/fr/fils/actualites/tech/cote-d-ivoire-25-millions-d-actes-d-etat-civil-a-numeriser-d-ici-2028)** — wearetech.africa, 11 December 2026
 
-ONECI targets 25m civil records digitised by 2028; 3.8m done in pilot, feeding the national persons register.
+Côte d'Ivoire's ONECI announced a target of digitising 25 million civil-registry acts by 2028. They are held in about 500,000 registers across 692 centres. A pilot has digitised 54,887 registers, about 3.8 million acts, and the data will feed the national register of natural persons.
 
 </div>
 

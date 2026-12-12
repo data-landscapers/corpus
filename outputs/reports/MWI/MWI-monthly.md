@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: MWI
 ledger_rows: 49
 not_held: 28
-record: d60dcc22ca57
+record: bd660e05ecdd
 ---
 
 # News, Nov – Dec 2026
@@ -648,7 +648,7 @@ Lilongwe City Council submitted proposals to the Japanese government, reported o
 
 **[Google and Gates-backed initiative puts $40M into AI for health in Africa](https://www.devex.com/news/google-and-gates-backed-initiative-puts-40m-into-ai-for-health-in-africa-114065)** — Devex, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-AI Collaborative: Health, USD 40m, launched in Bangkok with Ghana and Malawi health ministries.
+Emerson Collective, Google.org, the Global Fund and the Gates Foundation launched AI Collaborative: Health, a USD 40 million fund. It pays for AI tools aimed at problems set by health workers and officials. The health ministries of Ghana and Malawi are partners.
 
 </div>
 

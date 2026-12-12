@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-12
 place: ZAF
 ledger_rows: 125
 not_held: 14
-record: 61ad21faf9fd
+record: abbb2147a000
 ---
 
 # News, Nov – Dec 2026
@@ -796,7 +796,7 @@ Vodacom says it is investing R844.3 million of its own funds in its Southern Gau
 
 **[MTN’s Telkom Talks Put Openserve’s Fibre at the Centre](https://techafricanews.com/2026/12/11/mtns-telkom-talks-put-openserves-fibre-at-the-centre/)** — Tech Africa News, 11 December 2026
 
-Analysis of MTN-Telkom talks: Openserve fibre, state stakes and competition risk.
+Tech Africa News reported on 11 December 2026 that MTN has renewed its interest in Telkom. The interest centres on Openserve's fixed fibre network of about 1.6 million homes passed and more than 870,000 connected. Vodacom's stake in Maziv, parent of Vumatel and Dark Fibre Africa, is the comparison. A binding deal depends on state shareholder priorities, the form of payment and competition rules.
 
 </div>
 
@@ -810,7 +810,7 @@ Analysis of MTN-Telkom talks: Openserve fibre, state stakes and competition risk
 
 **[MTN reaches major milestone in connecting public service institutions](https://www.itweb.co.za/article/mtn-reaches-major-milestone-in-connecting-public-service-institutions/kLgB1MezQQRq59N4)** — ITWeb South Africa, 11 December 2026
 
-MTN: 5,363 of 7,166 public service sites connected; 80% by March 2027.
+MTN reported on 11 December 2026 that it has passed 75% of the universal access obligations in its 2022 spectrum licence. It has connected 5,363 of 7,166 public service institution sites. It targets 80% by 31 March 2027. It targets full delivery by 31 March 2029.
 
 </div>
 
@@ -1286,7 +1286,7 @@ South Africa's GoTyme Bank plans to offer gold, stablecoins and cryptocurrencies
 
 **[SA's Capitec, Mama Money expand cross-border payments](https://www.connectingafrica.com/partnerships/sa-s-capitec-mama-money-expand-cross-border-payments)** — Connecting Africa, 11 December 2026
 
-Capitec app sends to 26 countries on Mama Money rails; 13 bank-to-bank.
+Capitec clients can send money to 26 countries through the Capitec app, on the cross-border network of the fintech Mama Money, as reported on 11 December 2026. Bank-to-bank transfers reach 13 of those countries. The partnership won Ecosystem Collaboration of the Year at the 2026 SA FinTech Awards.
 
 </div>
 
@@ -1300,7 +1300,7 @@ Capitec app sends to 26 countries on Mama Money rails; 13 bank-to-bank.
 
 **[Mukuru Expands Into Everyday Banking With New Account and Card in South Africa](https://techafricanews.com/2026/12/11/mukuru-account-card-everyday-banking-south-africa/)** — Tech Africa News, 11 December 2026
 
-Mukuru Account and Card: remittance firm moves into everyday banking, R150,000 monthly limit.
+Mukuru launched an Account and Card in South Africa on 11 December 2026. It extends the company's remittance business into everyday banking. Customers reach it through a community agent network, an app, WhatsApp and USSD. Monthly transactions can reach R150,000.
 
 </div>
 
@@ -2210,7 +2210,7 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 
 **[MEDIA STATEMENT: Information Regulator and Stats SA join hands to advance data collaboration](https://www.statssa.gov.za/?p=20204)** — Statistics South Africa, 11 December 2026
 
-Five-year Information Regulator-Stats SA MoU on data collaboration signed 11 Dec 2026.
+South Africa's Information Regulator and Stats SA signed a five-year memorandum of understanding on data collaboration on 11 December 2026. It covers data exchange, capacity building, case-management analytics and joint policy work on big data, AI and data scraping.
 
 </div>
 
