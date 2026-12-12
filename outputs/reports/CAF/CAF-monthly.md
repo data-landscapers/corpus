@@ -3,9 +3,9 @@ title: Central African Republic — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: CAF
-ledger_rows: 8
+ledger_rows: 12
 not_held: 5
-record: afe68deee637
+record: e67e33e096b8
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,10 @@ record: afe68deee637
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
+<a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
@@ -23,6 +27,50 @@ record: afe68deee637
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geopolitics">Geopolitics</a>
 </nav>
+
+## Governance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
+</nav>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Media regulator's practical guide to monitoring and regulating information disorder</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[HCC dévoile guide pratique pour réguler les désordres de l’information en Centrafrique](https://yacanews.com/2026/12/hcc-presente-guide-veille-regulation-information-centrafrique)** — Ya Ça News, 11 December 2026
+
+Media regulator posts verification chain from detection to legal recommendation, built on OIF election monitoring method.
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#mous-and-other-agreements">MoUs and other agreements</a>
+</nav>
+
+### MoUs and other agreements
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Memorandum with AMINI on data, AI and security infrastructure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La RCA mise sur l’IA pour numériser ses cadastres](https://www.alwihdainfo.com/la-rca-mise-sur-lia-pour-numeriser-ses-cadastres/)** — Alwihda Info, 10 December 2026
+
+Mining, land, farm and forest cadastres to be digitised with AI; Amini scoping mission due in Bangui January 2027.
+
+</div>
+
+</div>
 
 ## ICT Infrastructure
 
@@ -70,6 +118,20 @@ Diaspo-Pay Solution +, a remittance venture, said on 1 December 2026 that it wil
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FICA–Orange Money bank-to-wallet service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Centrafrique : Orange et FICA rapprochent les services bancaires des populations grâce à Orange Money](https://oubanguimedias.com/2026/12/11/centrafrique-orange-et-fica-rapprochent-les-services-bancaires-des-populations-grace-a-orange-money/)** — Oubangui Médias, 11 December 2026
+
+Bank-to-wallet and back over USSD #808#, no internet needed, for customers of microfinance lender FICA.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -97,6 +159,20 @@ The steering committee of the EU-funded MODERO civil-registration project in the
 **[Modernisation de l’état civil : MbetiNet expérimenté en phase pilote dans la commune de Bimbo - LES AUTRES NOUVELLES DE CENTRAFRIQUE](https://journallanoca.com/modernisation-de-letat-civil-mbetinet-experimente-en-phase-pilote-dans-la-commune-de-bimbo/)** — Les Autres Nouvelles de Centrafrique, 23 November 2026
 
 The Central African Republic began piloting MbetiNet, its new civil-registration software, in Bimbo commune from 16 November 2026. Teams are sorting and digitising more than 2,500 registers before any national extension. The EU-funded MODERO project, run by CIVIPOL, supports the work.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cadastre and land-registry digitisation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[La RCA mise sur l’IA pour numériser ses cadastres](https://www.alwihdainfo.com/la-rca-mise-sur-lia-pour-numeriser-ses-cadastres/)** — Alwihda Info, 10 December 2026
+
+Summarised under [MoUs and other agreements](#mous-and-other-agreements).
 
 </div>
 
@@ -158,6 +234,14 @@ The Central African Republic's statistics institute (ICASEES) began training on 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[ICASEES : clôture de l’atelier ODP 2.0, l’Equipe Noyau Technique charge et publie ses premières données](https://icasees.org/actualites/450-icasees-cloture-atelier-odp2-equipe-noyau-chargement-publication)** — ICASEES, 12 December 2026
+
+Core team publishes first exercise datasets on ODP 2.0; official portal to be populated next.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -169,6 +253,14 @@ The Central African Republic's statistics institute (ICASEES) began training on 
 **[ICASEES : l’Equipe Noyau Technique entre dans l’ODP 2.0 avec l’expert du Burkina Faso](https://icasees.org/actualites/448-icasees-equipe-noyau-odp2-expert-burkina-faso-jour3)** — ICASEES, 10 December 2026
 
 Summarised under [Open data](#open-data).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ODIN 2026 : la République Centrafricaine 4e en Afrique et 27e dans le monde](https://icasees.org/actualites/447-odin-2026-rca-4e-afrique-27e-monde)** — ICASEES, 10 December 2026
+
+Score 78 of 100, up from 26 in 2022; openness 93, coverage 59.
 
 </div>
 
