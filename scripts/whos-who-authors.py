@@ -100,7 +100,15 @@ CACHE_MOD = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(CACHE_MOD)
 
 
+# A Wayback copy, `web.archive.org/web/{stamp}[id_]/{original}`: the piece belongs to the
+# original's outlet, not to the Internet Archive (housekeeping 260: 116 rows credited to it).
+WAYBACK = re.compile(r"^(?:[a-z]+://)?(?:www\.)?(?:web\.)?archive\.org/web/[0-9*]+[a-z_]*/(.+)$", re.I)
+
+
 def registrable(url: str) -> str:
+    m = WAYBACK.match((url or "").strip())
+    if m:
+        url = m.group(1)
     s = re.sub(r"^[a-z][a-z0-9+.-]*://", "", (url or "").strip().lower())
     s = s.split("/")[0].split("?")[0].split("#")[0].split("@")[-1].split(":")[0]
     s = re.sub(r"^www\.", "", s).strip(".")
