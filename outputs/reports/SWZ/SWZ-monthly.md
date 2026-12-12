@@ -1,11 +1,11 @@
 ---
 title: Eswatini — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: SWZ
-ledger_rows: 23
+ledger_rows: 28
 not_held: 3
-record: d9dac98e64d7
+record: 1e98d3db2722
 ---
 
 # News, Nov – Dec 2026
@@ -15,9 +15,13 @@ record: d9dac98e64d7
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -127,6 +131,80 @@ UNICEF said children from seven Southern African countries presented recommendat
 **[ISO - ESWASA - Eswatini Standards Authority](https://www.iso.org/member/304927.html)** — International Organization for Standardization, 9 November 2026
 
 The ISO membership page, on file under 9 November 2026, lists the Eswatini Standards Authority as a correspondent member of ISO. It describes a body that opened on 2 April 2007, has sixteen staff and is governed by a ten-member Council. Its technical department holds an information centre, a standards development unit and a testing unit.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Safety and Standards Centre of Excellence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safety as Innovation: An African Stack for Trusted AI](https://9pycxji9q7.ufs.sh/f/PGlsNqFSnHuOQCdKs50Mq0fHPLxlOReVErAbDkstpnjU875a)** — AICE Africa and Eswatini Standards Authority, 25 November 2026
+
+White paper: test, certify, trust, trade; Eswatini test bed, lab accreditation 2028, draft African charter.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenyan firm AICE Africa takes lead in shaping AI safety](https://www.the-star.co.ke/business/2026-12-10-kenyan-firm-aice-africa-takes-lead-in-shaping-ai-safety-and-standards-across-africa)** — The Star, 10 December 2026
+
+Seven-layer safety stack; pilot evaluations from early 2027; accredited testing lab targeted for 2028.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pan-African AI Safety and Standards Charter</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Safety as Innovation: An African Stack for Trusted AI](https://9pycxji9q7.ufs.sh/f/PGlsNqFSnHuOQCdKs50Mq0fHPLxlOReVErAbDkstpnjU875a)** — AICE Africa and Eswatini Standards Authority, 25 November 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenyan firm AICE Africa takes lead in shaping AI safety](https://www.the-star.co.ke/business/2026-12-10-kenyan-firm-aice-africa-takes-lead-in-shaping-ai-safety-and-standards-across-africa)** — The Star, 10 December 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#new-investments">New investments</a>
+</nav>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Eswatini Project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital Eswatini Project aimed at boosting competitiveness and economic growth](https://www.finguardmagazine.com/technology/digital-eswatini-project-aimed-at-boosting-competitiveness-and-economic-growth/)** — FinGuard Magazine, 12 December 2026
+
+2,000 km fibre, 859 schools, 34 post offices as service centres; minister wants results within two years.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[E1.1BN TO BRING GOVT SERVICES CLOSER](https://eswatinipositivenews.online/e1-1bn-to-bring-govt-services-closer/)** — Eswatini Positive News, 12 December 2026
+
+E1.1bn launch; health, education, tax and social protection services to go online; data protection provision.
 
 </div>
 
@@ -252,6 +330,20 @@ The Central Bank of Eswatini launched its Retail Bond Programme on 27 November 2
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Post offices as government payment points</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Digital Eswatini Project aimed at boosting competitiveness and economic growth](https://www.finguardmagazine.com/technology/digital-eswatini-project-aimed-at-boosting-competitiveness-and-economic-growth/)** — FinGuard Magazine, 12 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -337,6 +429,28 @@ Eswatini's Home Affairs Minister Pholile Shakantu told the portfolio committee t
 **[Another govt online services blackout](https://www.eswatiniobserver.com/eswatini-government-online-services-rstp-shutdown/)** — Eswatini Observer, 19 November 2026
 
 Summarised under [Data Storage](#data-storage).
+
+</div>
+
+</div>
+
+## Digitalisation
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
+<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+</nav>
+
+### Digitalisation of sub-national government
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mbabane Vision 2035 smart-city agenda</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mbabane Municipality’s smart city dream starts in the classroom, says Gciniwe Fakudze](https://eswatinipositivenews.online/mbabane-municipalitys-smart-city-dream-starts-in-the-classroom-says-gciniwe-fakudze/)** — Eswatini Positive News, 11 December 2026
+
+Five-driver smart-city vision: remote building applications, nine informal settlements, 2027 hackathons mooted.
 
 </div>
 
