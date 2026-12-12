@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: GAB
-ledger_rows: 35
+ledger_rows: 37
 not_held: 10
-record: c81daa3e064f
+record: 28a2991f344a
 ---
 
 # News, Nov – Dec 2026
@@ -87,6 +87,20 @@ Gabon's digital economy ministry reported that its technical committee met on 2 
 **[Gabon crypto day 2026 : banques et régulateurs à la table de la blockchain](https://www.echosdeleco.com/articles/gabon-crypto-day-2026-banques-et-regulateurs-a-la-table-de-la-blockchain)** — Les Échos de l’Éco, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
 
 Central Africa's financial market regulator, COSUMAF, and the banks BGFIBank Gabon and UBA Gabon attended a crypto-asset event in Libreville on 5 December 2026. The regional Banking Commission has barred credit and payment institutions from holding crypto-assets since May 2022. The report records no new decision.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Media regulator's reporting cooperation with Meta under Law 003/2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon/Régulation des réseaux sociaux : la HAC et le groupe Meta posent les bases d’une coopération - AGP - Agence Gabonaise de Presse](https://agpgabon.ga/gabon-regulation-des-reseaux-sociaux-la-hac-et-le-groupe-meta-posent-les-bases-dune-cooperation/)** — Agence Gabonaise de Presse, 10 December 2026
+
+HAC and Meta plan reporting-tool access, staff training and protection of minors under Law 003/2026.
 
 </div>
 
@@ -175,6 +189,20 @@ Subscribers of the four main mobile operators in Gabon and Cameroon have paid lo
 **[Contribution de l’ARCEP Gabon au magazine CTO InfoSphere : Version française](https://www.arcep.ga/pages/detail_actu/139)** — ARCEP Gabon, 8 December 2026
 
 Gabon's regulator ARCEP reported about 3.23 million mobile lines and 2.42 million internet subscriptions in the second quarter of 2026. It said 5G launched on 26 October 2026. Its president had proposed a Commonwealth Telecommunications Organisation working group on AI and telecom regulation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data-protection authority's cooperation protocol with the AFAPDP</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SIGNATURE D’UNE CONVENTION DE PARTENARIAT ENTRE L’APDPVP ET L’AFAPDP.](https://www.apdpvp.ga/signature-dune-convention-de-partenariat-entre-lapdpvp-et-lafapdp/)** — APDPVP Gabon, 10 December 2026
+
+APDPVP signs one-year renewable, non-binding cooperation agreement with AFAPDP in Brussels, November 2026.
 
 </div>
 
