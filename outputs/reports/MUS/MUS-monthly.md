@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: MUS
-ledger_rows: 38
-not_held: 7
-record: 7e13eda366dc
+ledger_rows: 41
+not_held: 6
+record: 8ca2915ce744
 ---
 
 # News, Nov – Dec 2026
@@ -464,6 +464,20 @@ From 1 December 2026, Mauritius's Traffic Branch offers driving licence procedur
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Schemes of Service management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Intelligence artificielle : 5 000 fonctionnaires appelés à être formés](https://lexpress.mu/s/intelligence-artificielle-5-000-fonctionnaires-appeles-a-etre-formes-565684)** — L’Express, 10 December 2026
+
+Public service minister says government intends to train 5,000 civil servants in responsible, secure use of AI.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -511,6 +525,20 @@ Summarised under [Data Storage](#data-storage).
 **[U.S.-Africa Business Summit : Emtel veut contribuer à faire de Maurice un hub numérique régional](https://defimedia.info/us-africa-business-summit-emtel-veut-contribuer-faire-de-maurice-un-hub-numerique-regional)** — Le Défi Media, 8 December 2026
 
 Emtel's chief executive announced Emtel GPT on 8 December 2026 at the U.S.-Africa Business Summit. The company presents it as a sovereign AI service developed in Mauritius and open to the public.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Enterprise artificial-intelligence adoption</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI Business Barometer : 85% des entreprises sondées utilisent l’IA ou la testent](https://defimedia.info/ai-business-barometer-85-des-entreprises-sondees-utilisent-lia-ou-la-testent)** — Defimedia, 11 December 2026
+
+73 firms: 85% use or test AI, 36% on company-approved tools, 24% say staff are ready, 30% have formal rules.
 
 </div>
 
@@ -663,8 +691,26 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-divides">Digital divides</a>
 </nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zero-rated access to the KOREK! app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Services publics numériques : L'application KOREK! accessible sans forfait Internet ni crédit dès le 15 décembre](https://lexpress.mu/s/lapplication-korek-accessible-sans-forfait-internet-ni-credit-des-le-15-decembre-565728)** — L’Express, 11 December 2026
+
+From 15 December the KOREK! government app works without mobile data or credit on all three operators.
+
+</div>
+
+</div>
 
 ### Digital divides
 
@@ -759,6 +805,22 @@ Summarised under [Data Storage](#data-storage).
 **[Highlights of Cabinet Meeting - Friday 06 November 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2006%20November%202026.pdf)** — Prime Minister's Office, Mauritius, 6 November 2026
 
 Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government of India — Mauritius cell broadcast disaster early warning system, 2026](https://mitci.govmu.org/mitci/mauritius-to-introduce-mobile-based-disaster-early-warning-system/)** — Government of India, 10 December 2026
+
+Rs 120 million grant capex to Mauritius for a cell broadcast early warning system, MoU signed 2026-12-10.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritius to introduce mobile-Based Disaster Early Warning System](https://mitci.govmu.org/mitci/mauritius-to-introduce-mobile-based-disaster-early-warning-system/)** — Ministry of Information Technology, Communication and Innovation, 11 December 2026
+
+Mauritius and India sign MoU for a cell broadcast disaster warning system, grant-funded including Rs 120 million capex.
 
 </div>
 
