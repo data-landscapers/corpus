@@ -66,8 +66,32 @@ title: Stage 5 check — verdicts on every stage 5 cell (housekeeping 120)
 
 **populationregister** (8; 2026-12-12). Holds: BEN, DZA, KEN, NAM, TUN, ZAF, ZWE. Thin: CIV, on a convention signed in April 2026 to interconnect the social registry with ONECI, with no record shown drawn. DZA's count (2023) leaves the window on 1 January 2027.
 
+**qualitystandards** (1), **regionallaw** (1), **regionalpolicy** (7), **revenuecollection** (12), **ruralelectrification** (7), **schoolinternet** (2), **socialprotection** (1), **socialregistry** (2), **startups** (1), **statisticsstrategy** (2), **taxregister** (2), **techhubs** (2) (2026-12-12). Holds: all.
+
+**refugees** (6; 2026-12-12). Holds: ETH, MRT, NGA, RWA, SOM. Thin: DJI, on 158 refugee teachers helped to open bank accounts (March 2024). MRT's count (2023) leaves the window on 1 January 2027.
+
+**retailpayments** (36; 2026-12-12). Holds: 30. Thin: CAF, CMR, COG, GAB, GNQ, TCD, the CEMAC six again. The one-switch row is AfricaNenda's line of November 2023 on GIMACPAY's domestic function. It is outside the window, and held only because the held cell cites it.
+
+**socialexchange** (3; 2026-12-12). Holds: GHA, RWA. Thin: COG, on a joint decree of August 2024 saying what the registry holds, not a working link.
+
+**statisticslaw** (6; 2026-12-12). Holds: BDI, BFA, TGO. By wording: AGO, CIV, GAB. The ladder counts a rule made inside three years as the law applied, so one decree answers questions 3 and 4. Requiring an act under the law moves the three to 4.
+
+**taxadmin** (9; 2026-12-12). Holds: RWA, SLE, TGO, on shares filed online. By wording: CAF, DZA, GNB, MAR, MUS, SEN. "Mandatory for some taxpayers" admits a mandate for large firms (CAF, DZA, GNB, SEN) or for foreign digital suppliers (MAR, MUS) as "mostly online".
+
+## Summary
+
+79 studies, 509 cells (the published `assessment.csv` files, 2026-12-12). cybersecuritylaw's 14 are left to housekeeping 121, which rewrites its rungs 4 and 5 and restages every cell at 4 or 5. Two cells were wrong under their wording and are restaged: BDI ecommercelaw and ETH egovservices. Another 39 are thin, six of them held only by businesspayments' `later_yes`. Nine more stand only by the wording of statisticslaw and taxadmin. Three causes recur:
+
+- **Counts about to age out.** Thirteen cells rest on a 2023 count that leaves the window on 1 January 2027: the CEMAC six in crossborderpayments, CIV accesstoinformationlaw, the three gridreliability surveys, MRT refugees, DZA populationregister and TUN businesspayments. The next rebuild of each lowers them unless a newer figure is found. Age does not expire a stage, but there will then be no source for it.
+- **A launch or connection read as use** (customs SIGMAT, authentication, cloudstrategy, educationmis).
+- **A rule read as its own application** (statisticslaw, businesspayments' `later_yes`, ecommercelaw's corrected BDI).
+
+The law indicators (datagovernance, digitalidlaw, paymentslaw) top out at a rule existing. That is what a law indicator measures, and use has its own indicators (dataexchange, idverification, retailpayments), so these are not sent as overscoring.
+
 ## Wording proposed
 
 - **businesspayments**: question 3 shown by its own row (`must_show: [1, 2, 3]`); moves BEN, DJI, GHA, LBY, SEN, TUN 5 to 3. To Bill.
 - **customs**, rung 5: "exchanges declaration or transit data in operation: messages, transits or an operating phase reported, not a connection or launch"; would move BEN, BFA, GIN, NER, TGO to 4. To Bill.
+- **statisticslaw**, question 4: a decree is not the law applied; moves AGO, CIV, GAB to 4. To Bill (message 223).
+- **taxadmin**, question 4: half or more filed online, or a mandate for all filers; moves CAF, DZA, GNB, MAR, MUS, SEN to 4. To Bill (message 224).
 - **centralbank**, rung 5: a figure for the country's PAPSS traffic. Would move most of 15 to 4. Recorded, not sent: it changes what the indicator measures rather than tightening a reading.
