@@ -1,17 +1,17 @@
 {
-  "iso3": "EGY",
-  "cells": [
-    {
-      "sub_indicator": "law",
-      "stage": "5",
-      "standing": "in-force",
-      "use": "regular",
-      "cap": "",
-      "flags": "",
-      "stage_sources": "EGY-015;EGY-008;EGY-010;EGY-005",
-      "gaps": "",
-      "note": "Regular use (Bill, 2026-10-30): LDSF reports a series of rulings under Law 175/2018 against content creators in November 2025, used for years (EGY-015), beside Economic Court trials under it that month (EGY-008, EGY-010). Restated 2026-11-21 when the People of Internet record behind EGY-004 was retired.",
-      "as_at": "2026-12-01"
-    }
-  ]
+ "iso3": "EGY",
+ "cells": [
+  {
+   "sub_indicator": "law",
+   "stage": "3",
+   "standing": "in-force",
+   "use": "",
+   "cap": "",
+   "flags": "",
+   "stage_sources": "EGY-012;EGY-013",
+   "gaps": "No use of the law to protect people or systems in the last three years has been found.",
+   "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
+   "as_at": "2026-12-12"
+  }
+ ]
 }

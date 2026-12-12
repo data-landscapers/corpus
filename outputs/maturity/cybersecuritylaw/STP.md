@@ -8,4 +8,4 @@
 
 ***Also on file***. [Ponto de contacto permanente 24/7 (Polícia Judiciária)](<https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/110002/152017.pdf>).
 
-***Not found***. No arrest, charge, prosecution, conviction or penalty under the law in the last three years is held.
+***Not found***. No use of the law to protect people or systems in the last three years has been found.

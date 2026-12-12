@@ -80,7 +80,7 @@ title: Stage 5 check — verdicts on every stage 5 cell (housekeeping 120)
 
 ## Summary
 
-79 studies, 509 cells (the published `assessment.csv` files, 2026-12-12). cybersecuritylaw's 14 are left to housekeeping 121, which rewrites its rungs 4 and 5 and restages every cell at 4 or 5. Two cells were wrong under their wording and are restaged: BDI ecommercelaw and ETH egovservices. Another 39 are thin, six of them held only by businesspayments' `later_yes`. Nine more stand only by the wording of statisticslaw and taxadmin. Three causes recur:
+79 studies, 509 cells (the published `assessment.csv` files, 2026-12-12). cybersecuritylaw's 14 went to housekeeping 121, which rewrote rungs 3 to 5 to count only use that protects people or systems: 10 cells left 5, and 4 remain (CIV, GHA, SWZ, ZAF). Two cells were wrong under their wording and are restaged: BDI ecommercelaw and ETH egovservices. Another 39 are thin, six of them held only by businesspayments' `later_yes`. Nine more stand only by the wording of statisticslaw and taxadmin. Three causes recur:
 
 - **Counts about to age out.** Thirteen cells rest on a 2023 count that leaves the window on 1 January 2027: the CEMAC six in crossborderpayments, CIV accesstoinformationlaw, the three gridreliability surveys, MRT refugees, DZA populationregister and TUN businesspayments. The next rebuild of each lowers them unless a newer figure is found. Age does not expire a stage, but there will then be no source for it.
 - **A launch or connection read as use** (customs SIGMAT, authentication, cloudstrategy, educationmis).

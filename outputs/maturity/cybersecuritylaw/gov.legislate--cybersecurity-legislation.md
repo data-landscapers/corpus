@@ -1,6 +1,6 @@
 # Cybersecurity legislation: cybercrime and cybersecurity law
 
-*As at 2026-12-08.*
+*As at 2026-12-12.*
 
 ## The norm
 
@@ -13,16 +13,16 @@ The Malabo Convention's third chapter commits each party to legal measures again
 | 1 Absent | A dated source says the country has no cybercrime or cybersecurity law and no bill for one |
 | 2 Preparing | Yes to 1: a bill, and no law in force |
 | 3 Establishing | Yes to 1 and 2: a law in force |
-| 4 Operating | Yes to 1, 2 and 3: the law has been used |
-| 5 Mature | Yes to all four: the law is in regular use |
+| 4 Operating | Yes to 1, 2 and 3: the law has been used to protect people or systems |
+| 5 Mature | Yes to all four: the law is in regular use to protect people or systems |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 14 |
-| 4 Operating | 10 |
-| 3 Established | 25 |
+| 5 Mature | 4 |
+| 4 Operating | 6 |
+| 3 Established | 39 |
 | 2 Nascent | 5 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -40,15 +40,6 @@ The 2013 cybercrime law is in force and in regular use, with several sextortion 
 - The US Department of Justice states that Rodrigue Herbert Koffi, Bali Jean Michel Daboue and Diawara Mohamed Dit Douba were sentenced to 10 years in prison in Côte d'Ivoire on 24 July 2026 for sextortion, Ivorian defendants being prosecuted under Ivorian cybercrime statutes ([source, 2026-07-24](https://www.justice.gov/opa/pr/ivorian-and-nigerian-men-arrested-and-prosecuted-international-financially-motivated)).
 - The US Department of Justice states that on 22 October Alfred Kassi, Moussa Diaby and Oumar Cisse were each sentenced to 20 years and Oumarou Ouédraogo to 10 years in prison in Côte d'Ivoire over a sextortion network, Ivorian defendants being prosecuted under Ivorian cybercrime statutes ([source, 2026-10-22](https://www.justice.gov/opa/pr/ivorian-and-nigerian-men-arrested-and-prosecuted-international-financially-motivated)).
 
-### Egypt: 5 Mature
-
-A 2018 information technology crimes law is in force; in November 2025 courts convicted a series of content creators under it.
-
-- LDSF says November 2025 brought a series of judicial rulings against content creators, an escalation in the use of the Economic Court and the Anti-Cybercrime Law, whose charges it says authorities have used systematically for years ([source, 2025-11](https://ldsf.info/blog/2025/12/01/escalates-war-on-digital11225/)).
-- LDSF reports the Cairo Economic Court on 29 November 2025 sentenced video blogger Mohamed Abdel Aaty to two years and a fine under the Anti-Cybercrime Law, and sentenced Qamar El-Wekala to six months ([source, 2025-11-29](https://ldsf.info/blog/2025/12/01/escalates-war-on-digital11225/)).
-- The Economic Court tried a blogger on a charge under article 27 of Law 175 of 2018 (running a site to commit a crime) and acquitted her on it, while sentencing her on two other counts ([source, 2025-11-28](https://www.egyptke.com/99712)).
-- The Senate legislative committee is reviewing two impact studies on the effectiveness of Law 175 of 2018 on combating information technology crimes, as an existing law ([source, 2026-04-26](https://www.cairo24.com/2413157)).
-
 ### Eswatini: 5 Mature
 
 The 2022 Computer Crime and Cybercrime Act is in force, and courts took five or more cases under it from 2025 to October 2026.
@@ -63,51 +54,6 @@ The 2020 Cybersecurity Act is in force; in 2026 the regulator reported 22 penalt
 - The regulator's count is 22 penalties on unlicensed providers under Act 1038, as stated by the Minister in Parliament ([source, 2026-11-28](https://www.gbcghanaonline.com/general/csa-imposes-gh%C2%A21-08m-penalty-on-22-unlicensed-cybersecurity-service-providers/2026/)).
 - Techmoonshot says Ghanaian businesses today answer to the Cybersecurity Act of 2020, with a Cybersecurity (Amendment) Bill among the 15 digital bills now before Cabinet and Parliament ([source, 2026-12-01](https://techmoonshot.com/2026/12/01/ghana-digital-bills-11-of-15-reach-cabinet-mps-briefed/)).
 
-### Kenya: 5 Mature
-
-The Computer Misuse and Cybercrimes Act is in force; dozens of social media users have been arrested or prosecuted under it since 2024.
-
-- The Daily Nation says dozens of young social media users have faced arrests and prosecutions under the Act, increasing after the June 2024 protests, including teacher Albert Ojwang, arrested over a social media post and who died in custody in June 2025 ([source, 2025-06](https://nation.africa/kenya/news/major-victory-as-court-declares-illegal-sections-of-cybercrimes-law-used-to-hunt-down-bloggers-activists-5382142)).
-- The NCSA board chair cited the Computer Misuse and Cybercrime Act, 2018 as a pillar of Kenya's legal framework ([source, 2026-11-23](https://www.ca.go.ke/ca-acdf-push-stronger-cybersecurity-skills-and-regional-cooperation-africa)).
-
-### Malawi: 5 Mature
-
-The 2016 Electronic Transactions and Cyber Security Act is in force, and reports show repeated arrests and convictions under it in 2024 to 2026.
-
-- MISA Malawi says the Act was actively used in 2024 to arrest journalists and others and to convict some, listing separate cases including arrests of Kamlepo Kalua, Bon Kalindo, a Mzuzu reverend, Chiyanjano Mbedza and Dyson Mhone, and convictions of Sainani Joshua and pastor Moses Shumba ([source, 2024](https://malawi.misa.org/2025/01/01/2024-year-of-suppressed-critical-voices-in-malawi/)).
-- The Lesotho Times, citing a SADC Parliamentary Forum and Equality Now brief, says Malawi has a cyber law requiring proof of intent to cause reasonable fear for safety ([source, 2026-10](https://lestimes.com/?p=91977)).
-
-### Mali: 5 Mature
-
-Cybercrime provisions in force since December 2024 are in regular use: three journalists were detained under them in 2026.
-
-- MFWA says authorities have systematically used the 2019 Cybercrime Law against journalists, naming cases from November 2024 to June 2026 (Joliba TV guest, Sissoko, Takiou, Keita, Bathily and Doumbia) ([source, 2026-08](https://mfwa.org/issues-in-focus/malis-shrinking-civic-space-imprisonments-bans-and-the-silencing-of-independent-media/)).
-- RSF says journalists Chahana Takiou and Abderhmane Keïta were arrested in June 2026 and charged under the cybercrime law, bringing to three the journalists detained under it, after Sissoko's sentence of 23 March 2026 ([source, 2026-06](https://rsf.org/en/broadcast-suspension-and-arrests-journalists-mali-nearly-six-years-transition-marked-repression)).
-- Human Rights Watch reports Mali has cybercrime legislation under which a national cybercrime court in Bamako operates ([source, 2026-08-03](https://www.hrw.org/news/2026/08/04/journalist-in-mali-sentenced-to-a-year-in-prison)).
-
-### Niger: 5 Mature
-
-The cybercrime law is in force, and in 2025 press bodies said it was used regularly against journalists.
-
-- RSF says seven journalists were targeted by the cybercrime law in two months, with six facing charges, and condemns its abusive application against media professionals ([source, 2025-11-13](https://rsf.org/en/niger-7-journalists-targeted-abusive-use-cybercrime-law-just-2-months)).
-- CPJ said that Niger's cybercrime laws, with sentences increased in 2024, have since been used regularly to detain journalists ([source, 2025-11-07](https://cpj.org/2025/11/in-niger-3-journalists-jailed-on-cybercrime-charges-for-allegedly-sharing-an-invitation/)).
-- EU SEE (Hivos) reports a Niamey court convicted a lawyer under Article 31 of Niger's law on cybercrime on 13 October 2026, showing the law is applied ([source, 2026-10-13](https://eusee.hivos.org/alert/arrest-and-subsequent-conviction-of-human-rights-defender-and-lawyer-lirwana-abdourahmane-for-social-media-post/)).
-
-### Nigeria: 5 Mature
-
-A cybercrime law is in force and in regular use against journalists, activists and critics, among them Omoyele Sowore in 2026.
-
-- SERAP says authorities continue to use section 24 to arrest and charge journalists, bloggers, activists and ordinary citizens, including over posts in WhatsApp alumni groups; no individual case or date is given, so the published date is used ([source, 2026-08-24](https://blueprint.ng/cybercrimes-serap-nge-seek-reform-media-freedom-cites-ecowas-court-verdicts/)).
-- The DSS is prosecuting activist and presidential candidate Omoyele Sowore under the Cybercrimes Act over his description of the President as a criminal, and its Director-General announced on 30 August 2026 that the prosecution would be suspended until after the 2027 election ([source, 2026-08-30](https://punchng.com/sowore-serap-lawyer-demand-dss-withdraw-charges/)).
-- The Southern Africa Litigation Centre says section 24 of Nigeria's Cybercrimes Act is repeatedly used to arrest journalists for their reporting ([source, 2026-10-15](https://www.southernafricalitigationcentre.org/oral-statement-under-item-3-the-human-rights-situation-in-africa/)).
-
-### Sierra Leone: 5 Mature
-
-The 2021 Cyber Security and Crime Act is in force, and five separate cases were brought under it from December 2024 to April 2026.
-
-- A 28-year-old businesswoman was charged with cyberbullying under Section 44(1)(b) of the Cyber Security and Cyber Crime Act 2021, appeared at Pademba Road Court No. 2 in Freetown and was granted bail of NLe 50,000 ([source, 2026-04-13](https://a-zsl.com/businesswoman-appears-in-court-on-cyberbullying-charge-granted-bail/)).
-- A businesswoman was prosecuted in Freetown in April 2026 under Section 44(1)(b) of the Cyber Security and Cyber Crime Act 2021 (Act No. 7 of 2021) ([source, 2026-04-13](https://a-zsl.com/businesswoman-appears-in-court-on-cyberbullying-charge-granted-bail/)).
-
 ### South Africa: 5 Mature
 
 The 2020 Cybercrimes Act is in force, and courts and police acted on it in six or more cases from June 2025 to November 2026.
@@ -115,47 +61,12 @@ The 2020 Cybercrimes Act is in force, and courts and police acted on it in six o
 - A Durban man was sentenced on 20 July 2026 to an effective 20 years including eight years for four counts of contravening the Cybercrimes Act 19 of 2020, over online threats to a judge and prosecutors, per The Post ([source, 2026-07-20](https://thepost.co.za/news/2026-11-18-avinash-ramkistan-denied-urgent-bail-bid-after-20-year-sentence/)).
 - The Lesotho Times, citing a SADC Parliamentary Forum and Equality Now brief, says South Africa's Cybercrimes Act makes sharing intimate images without consent a crime ([source, 2026-10](https://lestimes.com/?p=91977)).
 
-### Sudan: 5 Mature
-
-A cybercrime law is in force and was used repeatedly in 2025 and 2026, including 17 arrest warrants against journalists in July 2026.
-
-- RSF says the Red Sea State cybercrime prosecutor issued 17 arrest warrants on 21 July 2026 against 15 journalists and two outlet editors for defamation, privacy invasion and false information ([source, 2026-07-21](https://rsf.org/en/sudan-army-backed-authorities-are-prosecuting-15-journalists-and-two-media-outlets-under-anti)).
-- The syndicate says complaints were filed under the Cybercrime Act against 47 journalists and media organisations in a single instance, and 18 journalists were declared wanted ([source, 2026-11-02](https://www.dabangasudan.org/en/all-news/article/sudanese-journalists-syndicate-documents-673-violations-and-calls-for-end-to-impunity)).
-- A criminal court in El Obeid sentenced pharmacist Ahmed Suleiman Ahmed Al-Waqi to six years, two of them under Article 19 and one under Article 24 of the Cybercrime Law, after a phone search found anti-war messages (per his lawyer) ([source, 2026-08-16](https://thesudantimes.com/sudan/sudanese-army-accused-of-using-courts-to-silence-anti-war-voices/)).
-- Criminal investigation police arrested journalist Gurashi Awad in River Nile State on a complaint by a General Intelligence Service lieutenant colonel under the 2007 Cybercrime Act, the Sudanese Journalists Syndicate said; he was held at Berber police station ([source, 2026-08-13](https://theweeklyvisionews.net/2026/08/17/journalist-detained-in-sudan-following-cybercrime-complaint-by-intelligence-officer-syndicate-says/)).
-- Front Line Defenders reports that on 20 October 2025 the Criminal Court in Port Sudan convicted lawyer Montaser Abdullah under the Cybercrimes Act and sentenced him to one year and four months in prison and a fine of one million Sudanese pounds ([source, 2025-10-20](https://www.frontlinedefenders.org/en/case/human-rights-defender-montaser-abdullah-may-face-death-penalty)).
-- Sudan's Justice Minister Abdallah Daraf said the Criminal Code amendment was not made to the Cybercrimes Law, which stands as a separate law ([source, 2026-10-23](https://sudantribune.com/article/320352)).
-
-### Tunisia: 5 Mature
-
-Tunisia's cybercrime and cybersecurity decree-laws are in force; six journalists were prosecuted under Decree 54 in the year to April 2026.
-
-- CPJ reports a run of Decree-Law 54 convictions from July 2025 to 2026, including Ramla Dahmani, Khaoula Boukrim (four years, 26 February 2026), Ben Khelifa and Sonia Dahmani ([source, 2026-05](https://cpj.org/2026/09/neither-free-nor-imprisoned-tunisias-journalists-in-legal-limbo/)).
-- The journalists' union SNJT recorded six prosecutions of journalists under Decree 54 between April 2025 and April 2026 ([source, 2026-04](https://www.aljazeera.com/news/2026/10/2/tunisia-softens-its-false-news-penalty-what-really-changed-and-why-now)).
-- Decree 54 of September 2022 makes spreading falsehoods by electronic means an offence; an amendment replacing jail with fines of 10,000 to 20,000 dinars for first offences took effect on 2026-09-30, per Al Jazeera ([source, 2026-09-30](https://www.aljazeera.com/news/2026/10/2/tunisia-softens-its-false-news-penalty-what-really-changed-and-why-now)).
-
-### Uganda: 5 Mature
-
-The Computer Misuse Act is in force, and five separate cases were brought under it from August 2025 to September 2026.
-
-- A human rights lawyer said journalist Timothy Kalyegira was taken to Kira Magistrates Court on 29 June 2026 facing computer misuse charges over content allegedly posted on X; the posts were not disclosed ([source, 2026-06-29](https://nilepost.co.ug/news/352209/missing-journalist-kalyegira-in-custody-faces-computer-misuse-charges)).
-- Nilepost says Uganda's cyber-offence framework is anchored in the Computer Misuse Act, 2011 as amended by the Computer Misuse (Amendment) Act, 2022, with some offences carrying up to 10 years in prison ([source, 2026-09-01](https://nilepost.co.ug/news/368071/three-arrested-over-alleged-fake-news-personal-data-offences-on-social-media)).
-
 ### Benin: 4 Operating
 
-A cybercrime law has been in force since 2018; courts used it in two 2025 cases. Regular use is not known.
+A cybercrime law has been in force since 2018; a court convicted two men of computer fraud under it in 2025.
 
-- The CRIET placed opposition activist Julien Kande in pretrial detention on 12 June 2025 for harassment by electronic communication and publishing false news, with trial set for 1 July ([source, 2025-06-12](https://www.rfi.fr/fr/afrique/20250616-b%C3%A9nin-la-d%C3%A9tention-d-un-militant-pour-ses-publications-en-ligne-relance-le-d%C3%A9bat-sur-le-code-du-num%C3%A9rique)).
 - Benin's CRIET convicted two men on 10 June 2025 of fraud by means of a computer system, sentencing them to 36 and 50 months and a 1 million CFA franc fine each ([source, 2025-06-10](https://africaho.bj/article/criet-deux-cybercriminels-lourdement-condamnes/)).
 - Benin's national digital investigations centre (CNIN) said on 29 May 2026 that offences involving AI images are prosecutable under article 576 of the Digital Code ([source, 2026-05-29](https://www.wearetech.africa/fr/fils/actualites/tech/benin-l-usage-non-autorise-de-l-ia-sur-l-image-d-autrui-peut-couter-44-400-d-amende)).
-
-### Ethiopia: 4 Operating
-
-A 2016 computer crime law is in force; a court convicted a YouTube host under it in 2024. No regular use is on record.
-
-- Birr Metrics reports Yohanis Daniel faced an additional charge under Ethiopia's computer-crime law for recording and live-streaming an August 2024 flight incident on TikTok ([source, 2025-12-03](https://birrmetrics.com/ethiopian-high-court-frees-tiktok-streaming-passenger-and-co-defendants/)).
-- The Federal High Court found Meskerem Abera (Ethio Neqat founder) guilty on two counts under Computer Crime Proclamation No. 958/2016 over two YouTube programmes, per her lawyer to BBC Amharic; sentencing was set for 11 November 2024 ([source, 2024-11-01](https://www.bbc.com/amharic/articles/c80lyxz1l1ko)).
-- Birr Metrics reports Yohanis Daniel faced an additional charge under Ethiopia's computer-crime law for recording and live-streaming an August 2024 flight incident on TikTok ([source, 2025-12-03](https://birrmetrics.com/ethiopian-high-court-frees-tiktok-streaming-passenger-and-co-defendants/)).
 
 ### Guinea: 4 Operating
 
@@ -165,58 +76,34 @@ A cybercrime law has been in force since 2016; courts used it in 2025. Regular u
 - The Kaloum criminal court sentenced a man to five years and a 500,000,000 GNF fine for extortion and fraud through a computer system, with assets confiscated under the laws on money laundering and on cybersecurity, per Guinee360 citing a GIABA 2025 report ([source, 2025-08-10](https://www.guinee360.com/10/08/2025/cyberchantage-un-apprenti-chauffeur-escroque-plus-de-50-000-usd-soffre-deux-vehicules-et-construit-un-video-club-et-un-bar/)).
 - The ministry's secretary-general Nouhan Traore says Guinea has put in place the law on cybersecurity and protection of personal data ([source, 2025-10-14](https://lepunch.net/2025/10/14/intelligence-artificielle-la-guinee-sengage-vers-une-strategie-nationale-via-un-atelier-diagnostic/)).
 
-### Liberia: 4 Operating
+### Malawi: 4 Operating
 
-Cybercrime law in force since 2026; used in September 2026 to arrest a commentator over images of the Vice President.
+The 2016 Electronic Transactions and Cyber Security Act is in force; a man was charged in 2026 with aiding the hacking of officials' phones.
 
-- The Liberian Investigator reports the arrest, days before 15 October 2026, of Jerry Nyantee Wrotto, accused of cyberbullying the Vice President with AI-generated images and videos, as Senator Dopoh said the Executive was enforcing the Act prematurely ([source, 2026-10](https://liberianinvestigator.com/dopoh-liberia-cybercrime-law-enforcement-safeguards/)).
-- The Liberia National Police arrested a citizen, Jerry Nyanti Wratto, for posts about Vice President Koung, held him at police headquarters, and charged him and forwarded him to court on four alleged offences citing sections 10.1, 15.1, 18.1 and 19.1 of the Cybercrime Act; the article gives the arrest as 'this week' of 2026-09-24 ([source, 2026-09](https://allafrica.com/stories/202609240628.html)).
-- Analyst Ernest Tarpeh writes that President Boakai signed the Cybercrime Act into law in 2026, giving courts the tools to prosecute offenders ([source, 2026](https://frontpageafricaonline.com/trapped-on-a-single-fiber-optic-wire-why-the-ltas-cyber-marathon-leaves-liberias-digital-economy-unprotected/)).
+- Nyasa Times reports Collins Magalasi was charged in court under s.83(1) read with s.89 of the 2016 Act with aiding hacking of the President's and officials' phones ([source, 2026-09-02](https://www.nyasatimes.com/magalasi-charged-with-hacking-malawi-presidents-phone-and-senior-officials-numbers/)).
+- The Lesotho Times, citing a SADC Parliamentary Forum and Equality Now brief, says Malawi has a cyber law requiring proof of intent to cause reasonable fear for safety ([source, 2026-10](https://lestimes.com/?p=91977)).
 
-### Libya: 4 Operating
+### Mali: 4 Operating
 
-Law No. 5 of 2022 on cybercrime is in force; in 2024 police said arrest warrants were issued under it. Regular use is not known.
+Cybercrime provisions are in force; in 2025 the cybercrime unit arrested 15 people over fake toll systems. Cases against journalists are not counted.
 
-- Libya's Criminal Investigation head said arrest warrants had been issued against several people under Law no. 5 of 2022 as part of an expanded security campaign ([source, 2024-05-02](https://alwasat.ly/news/libya/437684)).
-- Cabinet Decision 358 of 2026 cites Law No. 5 of 2022 on combating cybercrime among its legal bases, and the page lists that law as in force ([source, 2026-07-15](https://lawsociety.ly/legislation/%d9%82%d8%b1%d8%a7%d8%b1-%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d8%b1%d9%82%d9%85-358-%d9%84%d8%b3%d9%86%d8%a9-2026-%d9%85-%d8%a8%d8%b4%d8%a3%d9%86-%d8%a5%d9%86%d8%b4/)).
+- Mali's cybercrime unit prosecutor confirmed on 13 May 2025 the arrest of 15 toll-post agents and accomplices for breaching the confidentiality, integrity and availability of an information system and fraudulent obtaining, over fake ticket apps ([source, 2025-05-13](https://www.maliweb.net/economie/transport/peages-routiers-15-agents-fossoyeurs-et-complices-arretes-par-le-pole-anti-cybercriminalite-3104904.html)).
+- Mali's data protection authority APDP said Mali has in recent years adopted many texts on electronic transactions, cryptography, personal data protection and the fight against cybercrime, though they lag technology ([source, 2026-12-01](https://malijet.com/a_la_une_du_mali/313105-cotonou-lapdp-du-mali-partage-son-experience-sur-le-droit.html)).
 
-### Madagascar: 4 Operating
+### Sierra Leone: 4 Operating
 
-A 2014 cybercrime law is in force; in January 2026 the Presidency cited it announcing prosecutions for online insults. Regular use is not known.
+The 2021 Cyber Security and Crime Act is in force and three stalking and bullying cases were brought under it in 2025 and 2026.
 
-- The Presidency recalled that article 20 of law 2014-006 on cybercrime, as amended by law 2016-031, sets fines of Ar 2 million to 100 million for insulting officials ([source, 2026-01-08](https://fr.allafrica.com/stories/202601090348.html)).
-- UNCTAD's Cyberlaw Tracker lists Law No. 2016-031 among Madagascar's cybercrime legislation (law year 2016; survey round 2026-11-10) ([source, 2016](https://unctad.org/topic/ecommerce-and-digital-economy/ecommerce-law-reform/summary-adoption-e-commerce-legislation-worldwide)).
-- The Presidency said on 8 January 2026 that prosecutions were under way against people, accounts or pages for online insults and hate against senior officials ([source, 2026-01-08](https://fr.allafrica.com/stories/202601090348.html)).
+- A 28-year-old businesswoman was charged with cyberbullying under Section 44(1)(b) of the Cyber Security and Cyber Crime Act 2021, appeared at Pademba Road Court No. 2 in Freetown and was granted bail of NLe 50,000 ([source, 2026-04-13](https://a-zsl.com/businesswoman-appears-in-court-on-cyberbullying-charge-granted-bail/)).
+- Sierraloaded reports a Freetown councillor charged with cyberstalking and cyberbullying under the Cybersecurity and Crime Act 2021, prosecuted at Pademba Road Court, pleading not guilty on a first appearance with bail granted ([source, 2025-11-25](https://sierraloaded.sl/local/councillor-court-alleged-cyber-charges-mp/)).
+- A businesswoman was prosecuted in Freetown in April 2026 under Section 44(1)(b) of the Cyber Security and Cyber Crime Act 2021 (Act No. 7 of 2021) ([source, 2026-04-13](https://a-zsl.com/businesswoman-appears-in-court-on-cyberbullying-charge-granted-bail/)).
 
-### Mauritania: 4 Operating
+### Uganda: 4 Operating
 
-A cybercrime law has been in force since 2016. In May 2026 two members of parliament were sentenced to four years under it.
+The Computer Misuse Act is in force; eight people were charged with electronic fraud under it in 2026. Cases over posts are not counted.
 
-- Rimweb reports two MPs, arrested under the 2016 cyber-offences law over social media posts, were sentenced to four years by the Nouakchott-Ouest court on 4 May 2026 ([source, 2026-05-04](https://rimweb.net/2026/05/14/deux-deputees-condamnees-pour-flagrance-numerique-le-verdict-fera-t-il-jurisprudence/)).
-- Rimweb reports two MPs were arrested under Mauritania's 2016 law on cyber-offences ([source, 2026-05-04](https://rimweb.net/2026/05/14/deux-deputees-condamnees-pour-flagrance-numerique-le-verdict-fera-t-il-jurisprudence/)).
-
-### Rwanda: 4 Operating
-
-A cybercrime law is in force; a court sentenced two journalists under its Article 39 in November 2026. Regular use is not known.
-
-- A Kigali court sentenced journalists Augustin Nsanzimana and Emmanuel Niyonshuti on 9 November 2026 to three years each, two suspended, and a 1 million franc fine under Article 39 of the cybercrime law, per CPJ ([source, 2026-11-09](https://cpj.org/data/people/augustin-nsanzimana/)).
-- CPJ says two journalists were tried on 8 September 2026 under Article 39 of Rwanda's cybercrime law, which punishes publishing rumours that may incite fear ([source, 2026-09-08](https://cpj.org/data/people/augustin-nsanzimana/)).
-
-### Senegal: 4 Operating
-
-A cybercrime law has been in force since 2008; a man was sentenced in 2024 for an insult made through a computer system.
-
-- Le Soleil reports Moustapha Diakhate was tried and sentenced on 28 November 2024 to two months in prison after a hearing at the Division speciale de cybersecurite for an insult committed through a computer system ([source, 2024-11-28](https://lesoleil.sn/actualites/societe-fait-divers/division-speciale-de-cybersecurite-police-des-reseaux-sociaux-gardien-des-moeurs/)).
-- A 2018 practitioner Q&A states Senegal adopted the Cybercrime Law (Law 2008-10 of 25 January 2008), completing the Penal Code and Penal Procedure Code, and lists the offences and penalties of six months to 10 years; it says no separate cybersecurity act was yet adopted ([source, 2008-01-25](https://www.mondaq.com/data-protection/693598/data-security-and-cybercrime-in-senegal)).
-- Law No. 2026-20 of 10 September 2026 on the protection of critical information infrastructure and digital security, adopted by the National Assembly on 20 August 2026 and promulgated on 10 September 2026, is printed in Journal officiel No. 7939 of 17 October 2026; it sets up a National Cybersecurity Authority and a 24-hour incident notice ([source, 2026-09-10](https://www.vie-publique.sn/docs/83318790-e7fb-46b2-b193-928873e16474/JO-7939-du-17-octobre-2026.pdf)).
-
-### Zambia: 4 Operating
-
-The 2025 Cyber Crimes Act is in force; two women were sentenced under it in July 2025 and a journalist was detained in July 2026.
-
-- CPJ, citing his lawyer and a police statement, reports ZNBC journalist MacPherson Mukuka has been detained at Kabwata Police Station since 17 July 2026 over an alleged violation of Section 10 of the 2025 Cyber Crimes Act for publishing a secret audio recording ([source, 2026-07-17](https://cpj.org/2026/07/zambian-journalist-detained-for-audio-leak-under-cyber-laws-weeks-before-elections/)).
-- CAJ News reports two Chipata women pleaded guilty and were sentenced to 18 and 24 months by a magistrate for TikTok videos insulting the president, under the Cyber Crimes Act ([source, 2025-07-14](https://cajnewsafrica.com/2025/07/16/women-jailed-under-zambias-new-cyber-security-law/)).
-- Amnesty International says the Cyber Security Act and the Cyber Crimes Act 2025 were enacted to repeal and replace the Cyber Security and Cyber Crimes Act No. 2 of 2021 and continue to give broad powers ([source, 2026-08-10](https://www.amnesty.org/en/latest/news/2026/08/zambia-stalled-reforms-risk-reversing-human-rights-gains/)).
+- The Buganda Road Chief Magistrates Court remanded the eight accused, who face a charge of electronic fraud under Section 19 of the Computer Misuse Act, to 13 May 2026 ([source, 2026-04-29](https://plusnews.ug/eight-remanded-over-ugx-6-billion-finance-trust-bank-cyber-fraud/)).
+- Nilepost says Uganda's cyber-offence framework is anchored in the Computer Misuse Act, 2011 as amended by the Computer Misuse (Amendment) Act, 2022, with some offences carrying up to 10 years in prison ([source, 2026-09-01](https://nilepost.co.ug/news/368071/three-arrested-over-alleged-fake-news-personal-data-offences-on-social-media)).
 
 ### Algeria: 3 Established
 
@@ -305,12 +192,26 @@ A cybersecurity and cybercrime law has been in force since 2014; whether it has 
 
 - The ratification law cites Law n°66/AN/14/7ème L of 20 July 2014 on cybersecurity and the fight against cybercrime as part of Djibouti's legal framework ([source, 2014-07-20](https://www.journalofficiel.dj/texte-juridique/loi-n-18-an-23-9eme-ll-portant-ratification-de-la-convention-de-lunion-africaine-sur-la-cybersecurite-et-la-protection-de-donnees-a-caractere-personnel/)).
 
+### Egypt: 3 Established
+
+A 2018 information technology crimes law is in force; every use held is against content creators' speech, which is not counted.
+
+- Youm7 reports that a Public Prosecution course held on 8-12 November 2026 teaches the provisions of Egypt's Law 175 of 2018 on information technology crimes, including search and seizure warrants ([source, 2026-11](https://www.youm7.com/story/2026/11/11/%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%AA%D8%B7%D9%84%D9%82-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%D9%8B%D8%A7-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D9%8B%D8%A7-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/7614234)).
+- CPJ says Article 7 of Egypt's Anti-Cybercrime Law lets the investigating authority order a website blocked ([source, 2026-11-10](https://cpj.org/2026/11/how-egypts-laws-are-used-to-choke-its-independent-press/)).
+
 ### Equatorial Guinea: 3 Established
 
 Ley 7/2024 is in force; in September 2026 the vice-president's lawyers filed four complaints under it, which await the court. No charge is known.
 
 - The Government stated that Ley 7/2024 of 23 December 2024, regulating social networks, computer crimes and cybercrime, is fully in force ([source, 2026-07-01](https://www.guineaecuatorialpress.com/noticias/el_gobierno_recuerda_la_plena_vigencia_de_la_ley_que_regula_el_uso_de_las_redes_sociales_los_delitos_informaticos_y_la_ciber_delincuencia)).
 - A law firm acting for vice-president Teodoro Nguema Obiang Mangue grounded complaints on articles 2, 50 and 60 of Ley 7/2024 on social networks, computer crimes and cybercrime, treated as applicable law in Equatorial Guinea ([source, 2026-09-16](https://www.guineaecuatorialpress.com/noticias/el_despacho_que_representa_a_se_nguema_obiang_mangue_explica_las_acciones_contra_diadario_rombe_y_otras_tres_personas)).
+
+### Ethiopia: 3 Established
+
+A 2016 computer crime law is in force; the cases held are against a YouTube host and a TikTok video, which are not counted.
+
+- Birr Metrics reports Yohanis Daniel faced an additional charge under Ethiopia's computer-crime law for recording and live-streaming an August 2024 flight incident on TikTok ([source, 2025-12-03](https://birrmetrics.com/ethiopian-high-court-frees-tiktok-streaming-passenger-and-co-defendants/)).
+- The Computer Crime Proclamation No. 958/2016 was applied in a conviction by the Federal High Court ([source, 2024-11-01](https://www.bbc.com/amharic/articles/c80lyxz1l1ko)).
 
 ### Gabon: 3 Established
 
@@ -324,6 +225,41 @@ A cybersecurity and cybercrime law, numbered 027/2023, was in force in 2025; no 
 A 2009 act with cybercrime offences is in force and a cybercrime bill was still pending in 2026; no use of either is known.
 
 - The Information and Communications Act, 2009 (No. 2 of 2009) entered into force on 29 May 2009 and carries Part III of Chapter III, 'Computer Misuse and Cyber Crime', creating offences such as unauthorised access to computer data (fine of 200,000 dalasis or up to five years' imprisonment, or both) ([source, 2009-05-29](https://www.wipo.int/wipolex/en/legislation/details/10478)).
+
+### Kenya: 3 Established
+
+The Computer Misuse and Cybercrimes Act is in force; the arrests held are of social media users and journalists over posts, which are not counted.
+
+- The NCSA board chair cited the Computer Misuse and Cybercrime Act, 2018 as a pillar of Kenya's legal framework ([source, 2026-11-23](https://www.ca.go.ke/ca-acdf-push-stronger-cybersecurity-skills-and-regional-cooperation-africa)).
+- The report says Kenya's existing cybersecurity framework rests on the National Computer and Cybercrimes Coordination Committee under the Computer Misuse and Cybercrimes Act, to which the new National Cybersecurity Agency (Legal Notice 89 of 2026) adds capacity; published 2026-09-11, no other date given ([source, 2026-09-11](https://www.the-star.co.ke/news/2026-09-11-kenya-steps-up-push-to-get-new-cyber-agency-running)).
+
+### Liberia: 3 Established
+
+A cybercrime law has been in force since 2026; its one use held, against a commentator, is not counted.
+
+- Analyst Ernest Tarpeh writes that President Boakai signed the Cybercrime Act into law in 2026, giving courts the tools to prosecute offenders ([source, 2026](https://frontpageafricaonline.com/trapped-on-a-single-fiber-optic-wire-why-the-ltas-cyber-marathon-leaves-liberias-digital-economy-unprotected/)).
+- The House committees recommended that any alternative ID arrangement comply with Liberia's Cybercrime Act of 2025, treated as an existing law ([source, 2026-11-18](https://frontpageafricaonline.com/liberia-house-committee-seeks-rejection-of-oesd-id-concession-over-40-identified-legal-and-financial-defects/)).
+
+### Libya: 3 Established
+
+Law No. 5 of 2022 on cybercrime is in force; no use of it that protects people or systems is held.
+
+- Cabinet Decision 358 of 2026 cites Law No. 5 of 2022 on combating cybercrime among its legal bases, and the page lists that law as in force ([source, 2026-07-15](https://lawsociety.ly/legislation/%d9%82%d8%b1%d8%a7%d8%b1-%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d8%b1%d9%82%d9%85-358-%d9%84%d8%b3%d9%86%d8%a9-2026-%d9%85-%d8%a8%d8%b4%d8%a3%d9%86-%d8%a5%d9%86%d8%b4/)).
+- The House of Representatives spokesman said a committee reviewing the telecoms and digital space laws surveyed the laws in force in the telecoms sector, listing among them the cybercrime law ([source, 2026-04-23](https://lana.gov.ly/post.php?id=355718&lang=ar)).
+
+### Madagascar: 3 Established
+
+A 2014 cybercrime law is in force; the prosecutions held are for online insults to officials, which are not counted.
+
+- Tech-Connect says Law n°2014-006 on cybercrime is currently in force in Madagascar and defines offences such as fraudulent access to an information system ([source, 2026-09](https://www.tech-connect.info/madagascar-loi-cybercriminalite-vote-reporte/)).
+- The document says Madagascar already has a national legal framework on cybercrime; it names no law or date, so the published date is used ([source, 2026-09-10](https://newsmada.com/2026/09/10/lutte-contre-la-cybercriminalite-madagascar-signe-le-traite-de-lonu/)).
+
+### Mauritania: 3 Established
+
+A cybercrime law has been in force since 2016; its one use held, against two MPs over posts, is not counted.
+
+- Rimweb reports two MPs were arrested under Mauritania's 2016 law on cyber-offences ([source, 2026-05-04](https://rimweb.net/2026/05/14/deux-deputees-condamnees-pour-flagrance-numerique-le-verdict-fera-t-il-jurisprudence/)).
+- Law no. 2016-007 on cybercrime was adopted by the National Assembly and the Senate and promulgated by the President of the Republic, with 52 articles covering offences, search and interception powers, and international cooperation; the document carries no usable day, so the year is taken from the law number and its published date ([source, 2016](https://mtnima.gov.mr/sites/default/files/loi_2016_-_007_relative_la_cybercriminalite.pdf)).
 
 ### Mauritius: 3 Established
 
@@ -345,11 +281,39 @@ Cybersecurity and cybercrime laws were signed in 2026. No use of the law is know
 - INTIC reports that Mozambique's Law 13/2026 (Cybersecurity) and Law 14/2026 (Cybercrime), both of 1 July 2026, entered into force on 29 September 2026 ([source, 2026-09-29](https://intic.gov.mz/mocambique-eleito-para-o-comite-de-gestao-da-anca-cert-em-representacao-da-africa-austral/)).
 - Communications minister Muchanga said the government has approved the Cybersecurity Law and the Cybercrime Law and that implementation is mandatory for companies operating critical infrastructure ([source, 2026-07-28](https://clubofmozambique.com/news/mozambique-digital-infrastructure-is-as-strategic-as-roads-and-ports-americo-muchanga/)).
 
+### Niger: 3 Established
+
+The cybercrime law is in force; every use held is against journalists or a lawyer, which is not counted.
+
+- EU SEE (Hivos) reports a Niamey court convicted a lawyer under Article 31 of Niger's law on cybercrime on 13 October 2026, showing the law is applied ([source, 2026-10-13](https://eusee.hivos.org/alert/arrest-and-subsequent-conviction-of-human-rights-defender-and-lawyer-lirwana-abdourahmane-for-social-media-post/)).
+- Human Rights Watch says a Niamey prosecutor charged lawyer Abrourahamane Lirwana with spreading data likely to disturb public order under Niger's cybercrime law, which shows the law is in force ([source, 2026-09-21](https://www.hrw.org/news/2026/10/08/nigers-junta-tightens-its-grip-on-free-expression)).
+
+### Nigeria: 3 Established
+
+A cybercrime law is in force; every use held is against journalists, activists and critics, which is not counted.
+
+- Vanguard reports a speaker at a Lagos convening urging citizens and civil society to familiarise themselves with Nigeria's Cybercrime Act ([source, 2026-11-24](https://www.vanguardngr.com/2026/11/experts-raise-alarm-over-digital-violence-call-for-stronger-online-protection-in-nigeria/)).
+- CPJ cites sections 27(b) and 24(2)(a) of Nigeria's Cybercrimes Act as the basis of charges against two journalists ([source, 2026-11-10](https://cpj.org/2026/11/nigerian-court-detains-journalist-daniel-ojukwu-on-cybercrime-charges/)).
+
+### Rwanda: 3 Established
+
+A cybercrime law is in force; its one use held, against two journalists, is not counted.
+
+- The draft media action plan proposes to advocate for reforms to Rwanda's existing Cybercrime Law, among other media-related laws, The New Times reports ([source, 2026-12-02](https://www.newtimes.co.rw/article/40928/news/rwanda/media-freedom-how-rwanda-plans-to-implement-upr-recommendations)).
+- CPJ says two journalists were tried on 8 September 2026 under Article 39 of Rwanda's cybercrime law, which punishes publishing rumours that may incite fear ([source, 2026-09-08](https://cpj.org/data/people/augustin-nsanzimana/)).
+
 ### Sao Tome and Principe: 3 Established
 
 A cybercrime law has been in force since 2017; no case under it is known.
 
 - Lei n.º 15/2017 (Lei sobre Cibercrime), passed by the Assembleia Nacional on 28 June 2017, promulgated on 3 August 2017 and published in the Diário da República on 6 October 2017, creates computer-crime offences and procedural powers and enters into force 30 days after publication (about 5 November 2017) ([source, 2017-11-05](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/110002/152017.pdf)).
+
+### Senegal: 3 Established
+
+A cybercrime law has been in force since 2008; its one use held, a sentence for an insult, is not counted.
+
+- Law No. 2026-20 of 10 September 2026 on the protection of critical information infrastructure and digital security, adopted by the National Assembly on 20 August 2026 and promulgated on 10 September 2026, is printed in Journal officiel No. 7939 of 17 October 2026; it sets up a National Cybersecurity Authority and a 24-hour incident notice ([source, 2026-09-10](https://www.vie-publique.sn/docs/83318790-e7fb-46b2-b193-928873e16474/JO-7939-du-17-octobre-2026.pdf)).
+- A 2018 practitioner Q&A states Senegal adopted the Cybercrime Law (Law 2008-10 of 25 January 2008), completing the Penal Code and Penal Procedure Code, and lists the offences and penalties of six months to 10 years; it says no separate cybersecurity act was yet adopted ([source, 2008-01-25](https://www.mondaq.com/data-protection/693598/data-security-and-cybercrime-in-senegal)).
 
 ### Seychelles: 3 Established
 
@@ -365,6 +329,13 @@ A cybercrime law was signed in February 2026 and put into operation in July 2026
 - An op-ed says the ICT ministry will prioritise implementing the Cybercrime and Computer Misuse Act, treating it as existing law; it gives no enactment date (dated by publication, 2026-09-15) ([source, 2026-09-15](https://www.radiotamazuj.org/en/news/article/op-ed-how-south-sudan-can-leverage-chinas-ai-path-to-bridge-the-digital-divide)).
 - More than 20 civil society, security and media participants were trained in Yei River County on the Cybercrime and Computer Misuse Act 2026; the report treats the Act as current law (dated by publication, 2026-09-09) ([source, 2026-09-09](https://www.onecitizendaily.com/index.php/2026/09/09/over-20-civil-society-and-security-officials-trained-in-yei/)).
 
+### Sudan: 3 Established
+
+A cybercrime law is in force; every use held is against journalists, lawyers and activists, which is not counted.
+
+- The Sudanese Journalists' Syndicate says the Cybercrime Act was recently amended, with Article 51/A of the 1991 Criminal Act, to cover electronic and media publishing ([source, 2026-11-02](https://www.dabangasudan.org/en/all-news/article/sudanese-journalists-syndicate-documents-673-violations-and-calls-for-end-to-impunity)).
+- Sudan's Justice Minister Abdallah Daraf said the Criminal Code amendment was not made to the Cybercrimes Law, which stands as a separate law ([source, 2026-10-23](https://sudantribune.com/article/320352)).
+
 ### Tanzania: 3 Established
 
 A cybercrime law has been in force in Tanzania since 2015; no case under it is known.
@@ -378,6 +349,20 @@ A cybercrime law has been in force since 2018, amended in 2022; no case under it
 
 - Interministerial order 011 of 14 October 2026 cites law 2018-026 of 7 December 2018 on cybersecurity and the fight against cybercrime, as amended by law 2022-009 of 24 June 2022, among its legal bases ([source, 2026-10-14](https://jo-togo.darkaa.com/pdf/276c685934b81a97bb4a3505ef600423866f472505389054f82a695dcf4a0bf0.pdf)).
 - On 3 October 2025 the Lome prosecutor listed the law on cybersecurity and cybercrime among the legal texts that currently frame the use of digital platforms in Togo ([source, 2025-10-03](https://www.republiquetogolaise.tg/justice/0610-11126-plateformes-numeriques-face-aux-derives-et-abus-la-justice-rappelle-a-l-ordre-et-met-en-garde)).
+
+### Tunisia: 3 Established
+
+Tunisia's cybercrime and cybersecurity decree-laws are in force; every use held is against journalists, which is not counted.
+
+- Decree 54 of September 2022 makes spreading falsehoods by electronic means an offence; an amendment replacing jail with fines of 10,000 to 20,000 dinars for first offences took effect on 2026-09-30, per Al Jazeera ([source, 2026-09-30](https://www.aljazeera.com/news/2026/10/2/tunisia-softens-its-false-news-penalty-what-really-changed-and-why-now)).
+- CPJ describes Decree-Law 54 as Tunisia's cybercrime law, under which prosecutions of journalists proceeded in 2026 ([source, 2026-09](https://cpj.org/2026/09/neither-free-nor-imprisoned-tunisias-journalists-in-legal-limbo/)).
+
+### Zambia: 3 Established
+
+The 2025 Cyber Crimes Act is in force; every use held is against a journalist or critics of the president, which is not counted.
+
+- Amnesty International says the Cyber Security Act and the Cyber Crimes Act 2025 were enacted to repeal and replace the Cyber Security and Cyber Crimes Act No. 2 of 2021 and continue to give broad powers ([source, 2026-08-10](https://www.amnesty.org/en/latest/news/2026/08/zambia-stalled-reforms-risk-reversing-human-rights-gains/)).
+- Access Now and the #KeepItOn coalition noted the enactment of the Cybercrimes Act and the Cybersecurity Act and urged the government not to let them become tools to suppress expression; the date is the document's published date ([source, 2026-08-05](https://www.accessnow.org/press-release/keepiton-zambia-internet-access-upcoming-elections/)).
 
 ### Zimbabwe: 3 Established
 

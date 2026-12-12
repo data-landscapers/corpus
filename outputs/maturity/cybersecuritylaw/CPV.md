@@ -8,4 +8,4 @@
 
 ***Also on file***. [CSIRT nacional](<https://www.mf.gov.cv/documents/198414/5793427/Lei%20que%20aprova%20o%20OE%202026.pdf>), [SOC](<https://www.ecofinagency.com/news-digital/3110-50013-cape-verde-steps-up-cybersecurity-efforts-with-national-soc-incident-response-team>), [CSIRT](<https://expressodasilhas.cv/pais/2025/10/30/governo-reforca-capacidade-de-resposta-a-incidentes-ciberneticos-com-lancamento-de-dois-instrumentos/99687>) and [CSIRT RTPE](<https://www.nosi.cv/documents/20121/2842828/PAO_2024.pdf>).
 
-***Not found***. No arrest, charge, prosecution, conviction or penalty under the law in the last three years is held.
+***Not found***. No use of the law to protect people or systems in the last three years has been found.

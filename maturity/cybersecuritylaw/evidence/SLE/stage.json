@@ -1,17 +1,17 @@
 {
-  "iso3": "SLE",
-  "cells": [
-    {
-      "sub_indicator": "law",
-      "stage": "5",
-      "standing": "in-force",
-      "use": "regular",
-      "cap": "",
-      "flags": "",
-      "stage_sources": "SLE-014;SLE-013",
-      "gaps": "Nothing on the four questions.",
-      "note": "Reassessed on SLE-014 and SLE-016: five separate cases under section 44 in two years: December 2024, August 2025, November 2025, January 2026 and April 2026. Four or more cases is regular use, so 5.",
-      "as_at": "2026-12-02"
-    }
-  ]
+ "iso3": "SLE",
+ "cells": [
+  {
+   "sub_indicator": "law",
+   "stage": "4",
+   "standing": "in-force",
+   "use": "used",
+   "cap": "",
+   "flags": "",
+   "stage_sources": "SLE-014;SLE-008;SLE-013",
+   "gaps": "No source shows the law in regular use to protect people or systems in the last two years.",
+   "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
+   "as_at": "2026-12-12"
+  }
+ ]
 }

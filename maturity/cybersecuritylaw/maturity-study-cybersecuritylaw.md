@@ -30,8 +30,8 @@ Asked in order. Each is answered with a date and a link.
 |---|---|---|
 | 1 | Is there a cybercrime or cybersecurity bill or law? | A bill drafted, before parliament or passed, or a law |
 | 2 | Is the law in force? | A law promulgated and in force, standing alone or as part of a larger code. A bill is not a yes |
-| 3 | Has the law been used in the last three years? | A dated arrest, charge, prosecution or conviction under it, or a penalty or order imposed under it by the body it sets up. The source must name the law or an offence only it creates |
-| 4 | Is the law in regular use? | Sources from the last two years showing it used again and again: four or more separate cases under it, each a different arrest, charge, prosecution or conviction; a count of cases under it from a court, prosecutor, police or regulator; or a court, rights body or press union stating that it is used repeatedly. Two or three cases are not regular use |
+| 3 | Has the law been used to protect people or systems in the last three years? | A dated arrest, charge, prosecution or conviction under it for an offence against people or systems (fraud, intrusion, sextortion, child abuse images, stalking or threats of violence), or a penalty or order imposed under it by the body it sets up. The source must name the law or an offence only it creates. A case against a journalist, critic or other speech is not a yes |
+| 4 | Is the law in regular use to protect people or systems? | Sources from the last two years showing it so used again and again: four or more separate cases as question 3 counts them, each a different arrest, charge, prosecution or conviction; a count of such cases from a court, prosecutor, police or regulator; or a court or other public body stating that it is used repeatedly against such offences. Two or three cases are not regular use, and a pattern of cases against speech counts for nothing |
 
 **A private criminal complaint is not use of the law** *(Bill, 2026-10-27)*: question 3 needs the state to act, by arrest, charge, prosecution, conviction or penalty. Equatorial Guinea's complaint leaves it at 3.
 
@@ -48,17 +48,17 @@ Asked in order. Each is answered with a date and a link.
 | 1 Absent | A dated source says the country has no cybercrime or cybersecurity law and no bill for one |
 | 2 Preparing | Yes to 1: a bill, and no law in force |
 | 3 Establishing | Yes to 1 and 2: a law in force |
-| 4 Operating | Yes to 1, 2 and 3: the law has been used |
-| 5 Mature | Yes to all four: the law is in regular use |
+| 4 Operating | Yes to 1, 2 and 3: the law has been used to protect people or systems |
+| 5 Mature | Yes to all four: the law is in regular use to protect people or systems |
 
 - **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114)*: a conviction under the law no longer shows it is in force.
 - **Questions 1 and 2 have no time limit**; a law stands, with its year, until a dated source says it is repealed or struck down.
 - **A statement that there is no law counts for three years.**
-- **Who the law is used against is not judged.** A prosecution of a journalist or a critic under it is a use of the law, and the summary says who was prosecuted.
+- **Use against speech is not maturity** *(Bill, 2026-12-03: "cyber security is meant to protect citizens and free speech, not oppress them")*. A case against a journalist, critic, activist, content creator or other speech is valued `speech` and answers nothing; nor does a rights body's or press union's statement that the law is used against them. Insults, false news, offensive communication, public order and hate-speech charges over posts are speech. Threats of violence, incitement to violence, and the stalking or sexual exploitation of a person protect people. A case whose offence and target are both unstated is valued `unclear` and answers nothing. The summary still says who was prosecuted. Rewritten 2026-12-12 (housekeeping 121); every cell then at 4 or 5 restaged `--kind ladder`.
 - **Ratifying the Budapest or the Malabo Convention is noted and does not change the stage**, as on the data protection law row.
 - **Incidents handled by a response team are not a use of the law**: they belong to the cybersecurity readiness row.
 
-`study.json` holds this as two aspects: `standing` (`in-force`, `bill`, `none`) for questions 1 and 2, and `use` (`regular`, `used`, `unnamed`, `none`) for 3 and 4.
+`study.json` holds this as two aspects: `standing` (`in-force`, `bill`, `none`) for questions 1 and 2, and `use` (`regular`, `used`, `unnamed`, `speech`, `unclear`, `none`) for 3 and 4.
 
 ## 4. The norm
 

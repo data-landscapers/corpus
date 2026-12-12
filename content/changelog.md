@@ -1,3 +1,7 @@
+## 12 December 2026
+
+- The cybercrime law indicator no longer counts arrests and prosecutions of journalists, critics or social media users over what they said as use of the law. Eighteen countries fall, fourteen of them to 3, where no case held protects people or systems.
+
 ## 10 December 2026
 
 - In the non-state finance download, a deal shared by several countries is now credited to its region, and a new `shared_with` column names every country it covers. Totals count each shared deal once, and a country's file shows when its amount is shared.

@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No arrest, charge, prosecution, conviction or penalty under the law in the last three years is held.
+***Not found***. No use of the law to protect people or systems in the last three years has been found.

@@ -1,17 +1,17 @@
 {
-  "iso3": "ZMB",
-  "cells": [
-    {
-      "sub_indicator": "law",
-      "stage": "4",
-      "standing": "in-force",
-      "use": "used",
-      "cap": "",
-      "flags": "",
-      "stage_sources": "ZMB-012;ZMB-014;ZMB-019",
-      "gaps": "No source found shows the law in regular use in the last two years.",
-      "note": "Bill, 2026-12-03: Amnesty International saying the cyber laws are used to arrest critics is not regular use. Two cases are named, the July 2025 sentencing of two women (ZMB-014) and the July 2026 detention of a journalist (ZMB-012), so 4.",
-      "as_at": "2026-12-03"
-    }
-  ]
+ "iso3": "ZMB",
+ "cells": [
+  {
+   "sub_indicator": "law",
+   "stage": "3",
+   "standing": "in-force",
+   "use": "",
+   "cap": "",
+   "flags": "",
+   "stage_sources": "ZMB-019;ZMB-002",
+   "gaps": "No use of the law to protect people or systems in the last three years has been found.",
+   "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
+   "as_at": "2026-12-12"
+  }
+ ]
 }

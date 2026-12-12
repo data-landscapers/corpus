@@ -8,4 +8,4 @@
 
 ***Also on file***. [Agence Nationale de la Cybersécurité (ANCy)](<https://ancy.gouv.tg/wp-content/uploads/2025/06/Loi-n%C2%B0-2022-009-portant-modification-de-la-loi-n%C2%B0-2018-026-du-07-decembre-sur-la-cybersecurite-et-la-lutte-.pdf>), [Agence nationale de la cybersécurité](<https://web.archive.org/web/20190713065808/http://www.jo.gouv.tg:80/sites/default/files/JO/JOS_07_12_2018-63E%20ANNEE%20N%C2%B024TER.pdf>).
 
-***Not found***. No arrest, charge, prosecution, conviction or penalty under the law in the last three years is held.
+***Not found***. No use of the law to protect people or systems in the last three years has been found.

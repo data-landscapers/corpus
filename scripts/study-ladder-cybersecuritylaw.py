@@ -12,7 +12,10 @@ r"""study-ladder-cybersecuritylaw.py — the cybersecurity law study's four ques
 2. **In force**: a `standing` of `in-force`, however old; its year is printed. A later
    `bill` does not undo it: a bill beside a law in force is a revision.
 3. **Used in the last three years**: a `use` of `used` or `regular` dated inside them. A count
-   that does not name the law is `unnamed` and stages nothing *(Bill, 2026-10-30)*.
+   that does not name the law is `unnamed` and stages nothing *(Bill, 2026-10-30)*. **Use
+   against speech is not maturity** *(Bill, 2026-12-03; housekeeping 121)*: a case against a
+   journalist, critic or other speech is `speech`, one whose offence and target are unstated is
+   `unclear`, both set by corrections.csv, and neither answers anything.
 4. **Regular use**: a `use` of `regular` dated inside two years of the as-at and not after it,
    set by corrections.csv on the stager's case-by-case reading *(Bill, 2026-10-30)*.
 
@@ -39,10 +42,10 @@ import study_lib  # noqa: E402
 
 STUDY = "cybersecuritylaw"
 GAPS = {
-    "5": "Nothing on the four questions.",
-    "4": "No source found shows the law in regular use in the last two years.",
-    "3": "No arrest, charge, prosecution, conviction or penalty under the law in the last three "
-         "years is held.",
+    "5": "Nothing further is asked of this indicator.",
+    "4": "No source shows the law in regular use to protect people or systems in the last two "
+         "years.",
+    "3": "No use of the law to protect people or systems in the last three years has been found.",
     "2": "No source found says a cybercrime or cybersecurity law is in force.",
     "1": "",
 }

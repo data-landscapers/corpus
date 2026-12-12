@@ -8,4 +8,4 @@
 
 ***Also on file***. [Agence nationale de sécurité des systèmes d'information (ANSSI)](<https://www.unesco.org/fr/articles/evaluation-du-developpement-de-linternet-en-republique-du-congo>) and [Convention de Malabo](<https://sgg.cg/JO/2020/congo-jo-2020-34-5.pdf>). [Stratégie Nationale de Cybersécurité](<https://fr.linkedin.com/posts/anssi-cg_dans-le-cadre-du-projet-dacceleration-de-activity-7486102141531504641-hbW1>), [Cyberdrill régional UIT](<https://gouvernement.cg/cybersecurite-des-experts-de-la-sous-region-renforcent-les-strategies-de-riposte/>) and a planned [CSIRT](<https://documents1.worldbank.org/curated/en/804131654274496053/pdf/Congo-Republic-of-Congo-Digital-Acceleration-Project.pdf>).
 
-***Not found***. No arrest, charge, prosecution, conviction or penalty under the law in the last three years is held.
+***Not found***. No use of the law to protect people or systems in the last three years has been found.

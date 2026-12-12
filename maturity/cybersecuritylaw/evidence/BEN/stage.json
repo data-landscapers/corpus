@@ -1,17 +1,17 @@
 {
-  "iso3": "BEN",
-  "cells": [
-    {
-      "sub_indicator": "law",
-      "stage": "4",
-      "standing": "in-force",
-      "use": "used",
-      "cap": "",
-      "flags": "",
-      "stage_sources": "BEN-007;BEN-008;BEN-004",
-      "gaps": "No source found shows the law in regular use in the last two years.",
-      "note": "Reassessed on BEN-007 and BEN-008: in June 2025 Benin's special court for economic crime and terrorism held an activist in pretrial detention for harassment by electronic communication, an offence of the 2017 digital code, and convicted two men of fraud by computer system. The law is in force and has been used, two cases are not regular use, so 4.",
-      "as_at": "2026-12-02"
-    }
-  ]
+ "iso3": "BEN",
+ "cells": [
+  {
+   "sub_indicator": "law",
+   "stage": "4",
+   "standing": "in-force",
+   "use": "used",
+   "cap": "",
+   "flags": "",
+   "stage_sources": "BEN-008;BEN-004",
+   "gaps": "No source shows the law in regular use to protect people or systems in the last two years.",
+   "note": "Restaged by hand 2026-12-12 (housekeeping 121): the June 2025 fraud conviction (BEN-008) is the one use that protects people; the activist's pretrial detention for false news (BEN-007) is speech and answers nothing.",
+   "as_at": "2026-12-12"
+  }
+ ]
 }

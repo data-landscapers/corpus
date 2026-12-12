@@ -1,17 +1,17 @@
 {
-  "iso3": "ZAF",
-  "cells": [
-    {
-      "sub_indicator": "law",
-      "stage": "5",
-      "standing": "in-force",
-      "use": "regular",
-      "cap": "",
-      "flags": "",
-      "stage_sources": "ZAF-020;ZAF-004",
-      "gaps": "Nothing on the four questions.",
-      "note": "Reassessed on ZAF-020 and the cases beside it: sentences in June 2025, January, July and October 2026 and charges in November 2026 under the Act are six or more separate cases in two years. Four or more cases is regular use, so 5.",
-      "as_at": "2026-12-02"
-    }
-  ]
+ "iso3": "ZAF",
+ "cells": [
+  {
+   "sub_indicator": "law",
+   "stage": "5",
+   "standing": "in-force",
+   "use": "regular",
+   "cap": "",
+   "flags": "",
+   "stage_sources": "ZAF-020;ZAF-004",
+   "gaps": "Nothing further is asked of this indicator.",
+   "note": "Reassessed on ZAF-020 and the cases beside it: sentences in June 2025, January, July and October 2026 and charges in November 2026 under the Act are six or more separate cases in two years. Four or more cases is regular use, so 5.",
+   "as_at": "2026-12-12"
+  }
+ ]
 }

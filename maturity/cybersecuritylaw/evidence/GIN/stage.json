@@ -1,17 +1,17 @@
 {
-  "iso3": "GIN",
-  "cells": [
-    {
-      "sub_indicator": "law",
-      "stage": "4",
-      "standing": "in-force",
-      "use": "used",
-      "cap": "",
-      "flags": "",
-      "stage_sources": "GIN-007;GIN-008;GIN-002",
-      "gaps": "No source found shows the law in regular use in the last two years.",
-      "note": "Reassessed on GIN-007 and GIN-008: a court tried a man under articles 31 and 32 of the cybercrime law on 14 October 2025, and a court sentenced a man in August 2025 for fraud through a computer system, with assets confiscated under the cybersecurity law. The law is in force and has been used, two cases are not regular use, so 4.",
-      "as_at": "2026-12-02"
-    }
-  ]
+ "iso3": "GIN",
+ "cells": [
+  {
+   "sub_indicator": "law",
+   "stage": "4",
+   "standing": "in-force",
+   "use": "used",
+   "cap": "",
+   "flags": "",
+   "stage_sources": "GIN-007;GIN-008;GIN-002",
+   "gaps": "No source shows the law in regular use to protect people or systems in the last two years.",
+   "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
+   "as_at": "2026-12-12"
+  }
+ ]
 }

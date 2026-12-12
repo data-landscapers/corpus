@@ -1,17 +1,17 @@
 {
-  "iso3": "MLI",
-  "cells": [
-    {
-      "sub_indicator": "law",
-      "stage": "5",
-      "standing": "in-force",
-      "use": "regular",
-      "cap": "",
-      "flags": "",
-      "stage_sources": "MLI-024;MLI-008;MLI-015",
-      "gaps": "Nothing on the four questions.",
-      "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
-      "as_at": "2026-12-01"
-    }
-  ]
+ "iso3": "MLI",
+ "cells": [
+  {
+   "sub_indicator": "law",
+   "stage": "4",
+   "standing": "in-force",
+   "use": "used",
+   "cap": "",
+   "flags": "",
+   "stage_sources": "MLI-027;MLI-030",
+   "gaps": "No source shows the law in regular use to protect people or systems in the last two years.",
+   "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
+   "as_at": "2026-12-12"
+  }
+ ]
 }

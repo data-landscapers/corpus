@@ -8,4 +8,4 @@
 
 ***Also on file***. [Estratégia Nacional de Cibersegurança](<https://pti.ao/lei-da-ciberseguranca-aprovada-na-globalidade/>); [Conselho Nacional de Cibersegurança](<https://pti.ao/lei-da-ciberseguranca-aprovada-na-globalidade/>); [Centro Nacional de Cibersegurança](<https://www.telecompaper.com/news/angola-targets-launch-of-national-cybersecurity-centre-in-2026--1579430>).
 
-***Not found***. No arrest, charge, prosecution, conviction or penalty under the law in the last three years is held.
+***Not found***. No use of the law to protect people or systems in the last three years has been found.

@@ -8,4 +8,4 @@
 
 ***Also on file***. [ANSSI Guinée](<https://anssi.gov.gn/campagne-nationale-de-sensibilisation-et-de-formation-sur-la-cybersecurite-et-la-lutte-contre-la-cybercriminalite/>) is the Agence Nationale de la Sécurité des Systèmes d'Information. It sits under the Ministère de la Communication, de l'Économie Numérique et de l'Innovation.
 
-***Not found***. No source found shows the law in regular use in the last two years.
+***Not found***. No source shows the law in regular use to protect people or systems in the last two years.

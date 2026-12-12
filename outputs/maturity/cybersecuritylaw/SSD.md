@@ -8,4 +8,4 @@
 
 ***Also on file***. [National Cyber-Security Task Force](<https://www.eyeradio.org/controversial-cybercrime-act-takes-effect-amid-free-expression-concerns/>); [National Cyber-Security Steering Committee](<https://www.eyeradio.org/controversial-cybercrime-act-takes-effect-amid-free-expression-concerns/>); [SS-CIRT/CC](<https://www.radiotamazuj.org/en/news/article/explainer-cybercrime-and-computer-misuse-act-2026-chapter-v>); [National Cybercrime Prosecution Unit](<https://internetsociety.org.ss/digital-frontiers-and-legal-bounds-7-impactful-takeaways-from-south-sudans-new-cybercrime-act/>); [national cybercrime department](<https://www.radiotamazuj.org/en/news/article/south-sudan-parliament-passes-controversial-cybercrime-bill>).
 
-***Not found***. No arrest, charge, prosecution, conviction or penalty under the law in the last three years is held.
+***Not found***. No use of the law to protect people or systems in the last three years has been found.

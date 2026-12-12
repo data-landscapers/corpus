@@ -1,17 +1,17 @@
 {
-  "iso3": "MWI",
-  "cells": [
-    {
-      "sub_indicator": "law",
-      "stage": "5",
-      "standing": "in-force",
-      "use": "regular",
-      "cap": "",
-      "flags": "",
-      "stage_sources": "MWI-022;MWI-004",
-      "gaps": "Nothing on the four questions.",
-      "note": "Reassessed on MWI-022: MISA Malawi says the Act was actively used in 2024 to arrest journalists and others and convict some, naming separate cases, and a September 2025 conviction and a September 2026 charge follow. A press body's account of repeated use is regular use, so 5.",
-      "as_at": "2026-12-02"
-    }
-  ]
+ "iso3": "MWI",
+ "cells": [
+  {
+   "sub_indicator": "law",
+   "stage": "4",
+   "standing": "in-force",
+   "use": "used",
+   "cap": "",
+   "flags": "",
+   "stage_sources": "MWI-010;MWI-004",
+   "gaps": "No source shows the law in regular use to protect people or systems in the last two years.",
+   "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
+   "as_at": "2026-12-12"
+  }
+ ]
 }

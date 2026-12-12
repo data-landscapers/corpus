@@ -1,17 +1,17 @@
 {
-  "iso3": "CMR",
-  "cells": [
-    {
-      "sub_indicator": "law",
-      "stage": "3",
-      "standing": "in-force",
-      "use": "",
-      "cap": "",
-      "flags": "",
-      "stage_sources": "CMR-009;CMR-005",
-      "gaps": "No arrest, charge, prosecution, conviction or penalty under the law in the last three years is held.",
-      "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
-      "as_at": "2026-12-01"
-    }
-  ]
+ "iso3": "CMR",
+ "cells": [
+  {
+   "sub_indicator": "law",
+   "stage": "3",
+   "standing": "in-force",
+   "use": "",
+   "cap": "",
+   "flags": "",
+   "stage_sources": "CMR-009;CMR-005",
+   "gaps": "No use of the law to protect people or systems in the last three years has been found.",
+   "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
+   "as_at": "2026-12-01"
+  }
+ ]
 }

@@ -1,17 +1,17 @@
 {
-  "iso3": "SWZ",
-  "cells": [
-    {
-      "sub_indicator": "law",
-      "stage": "5",
-      "standing": "in-force",
-      "use": "regular",
-      "cap": "",
-      "flags": "",
-      "stage_sources": "SWZ-018;SWZ-014",
-      "gaps": "Nothing on the four questions.",
-      "note": "Reassessed on SWZ-018 and the cases beside it: prosecutions under the Act in January, April and October 2026 and in 2025 are five or more separate cases in two years. Four or more cases is regular use, so 5.",
-      "as_at": "2026-12-02"
-    }
-  ]
+ "iso3": "SWZ",
+ "cells": [
+  {
+   "sub_indicator": "law",
+   "stage": "5",
+   "standing": "in-force",
+   "use": "regular",
+   "cap": "",
+   "flags": "",
+   "stage_sources": "SWZ-018;SWZ-014",
+   "gaps": "Nothing further is asked of this indicator.",
+   "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
+   "as_at": "2026-12-12"
+  }
+ ]
 }

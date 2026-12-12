@@ -8,4 +8,4 @@
 
 ***Also on file***. [National Cybersecurity Authority](<https://www.bocra.org.bw/sites/default/files/sites/default/files/documents/Cybersecurity_ACT_-_5%20Nov_2025.pdf>); [National Computer Security Incident Response](<https://dailynews.gov.bw/news-detail/90260>).
 
-***Not found***. No arrest, charge, prosecution, conviction or penalty under the law in the last three years is held.
+***Not found***. No use of the law to protect people or systems in the last three years has been found.

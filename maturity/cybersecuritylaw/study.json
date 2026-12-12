@@ -95,6 +95,8 @@
       "role": "coverage",
       "defer": [
         "unnamed",
+        "speech",
+        "unclear",
         "none"
       ],
       "prefer": [
@@ -105,14 +107,16 @@
         "regular",
         "used",
         "unnamed",
+        "speech",
+        "unclear",
         "none"
       ]
     }
   ],
   "flags": [],
- "ladder": {
-  "counter": "own",
-  "why": "A bespoke rule in scripts/study-ladder-cybersecuritylaw.py, not yet moved into a shared counter; it moves at the study's next whole rebuild (R172)."
- },
- "ladder_rewritten": "2026-12-01"
+  "ladder": {
+    "counter": "own",
+    "why": "A bespoke rule in scripts/study-ladder-cybersecuritylaw.py, not yet moved into a shared counter; it moves at the study's next whole rebuild (R172)."
+  },
+  "ladder_rewritten": "2026-12-12"
 }
