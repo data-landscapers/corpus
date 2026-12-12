@@ -3,9 +3,9 @@ title: Kenya — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: KEN
-ledger_rows: 145
+ledger_rows: 152
 not_held: 5
-record: ae5583f53bb6
+record: f175426b92b5
 ---
 
 # News, Nov – Dec 2026
@@ -510,6 +510,28 @@ Kenya's ICT ministry reported in December 2026 that IGAD ministers meeting in Dj
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vice-presidency of the Smart Africa Council of African Regulators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Smart Africa Council of African Regulators Meeting opens in Nairobi](https://www.ca.go.ke/index.php/smart-africa-council-african-regulators-meeting-opens-nairobi)** — Communications Authority of Kenya, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Koné warns against fragmented AI rules; AI, LEO satellites and affordable access on CAR16 agenda.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya retains Vice-Presidency of Smart Africa Council of African Regulators](https://www.ca.go.ke/kenya-retains-vice-presidency-smart-africa-council-african-regulators)** — Communications Authority of Kenya, 11 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+ARTCI's Adom elected president, Kenya stays vice-president; draft harmonised AI guidelines reviewed.
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -576,6 +598,8 @@ Rigathi Gachagua, leader of Kenya's Democracy for the Citizens Party, vowed on 6
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
 <a href="#mous-and-other-agreements">MoUs and other agreements</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#new-investments">New investments</a>
 </nav>
 
 ### MoUs and other agreements
@@ -655,6 +679,22 @@ The Nairobi Securities Exchange and Circle Internet Group signed a memorandum of
 **[Stablecoin issuer Circle targets Kenya’s capital markets in deal with Nairobi bourse](https://techcabal.com/2026/12/03/circle-nse-stock-market/)** — TechCabal, 3 December 2026
 
 Circle and the Nairobi Securities Exchange signed a memorandum of understanding on 3 December 2026 to explore using USDC and Circle's Arc blockchain. The uses are foreign-investor funding, securities settlement and dividend payments. It follows the exchange's July 2026 memorandum with Tether. TechCabal reports no amount, timeline or Kenyan licence.
+
+</div>
+
+</div>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africa Forward digital investment programme (AFD)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sommet Afrique-France: que sont devenus les 23 milliards d'euros annoncés à Nairobi?](https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261209-sommet-afrique-france-que-sont-devenus-les-23-milliards-d-euros-annonc%C3%A9s-%C3%A0-nairobi)** — RFI, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+AFD board approves Kenya digital programme, no figure given; EUR 23bn Nairobi total mixes unlike money.
 
 </div>
 
@@ -1111,6 +1151,20 @@ A Multi-Agency Technical Committee chaired by ICT Principal Secretary John Tanui
 **[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
 UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Claimed ransomware breach of Kenya Airways</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Airways faces threat of leaked aviation records after Everest claims 244GB data theft](https://techtrendske.co.ke/2026/12/11/kenya-airways-data-breach/)** — TechTrendsKE, 11 December 2026
+
+Everest claims 244GB of engineering, safety, commercial and medical files; deadline 13 December.
 
 </div>
 
@@ -1640,6 +1694,20 @@ Kenya's High Court has suspended enforcement of notices tied to a state digital 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DCI biometric identification system for police clearance (MBIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DCI announces one more county where Kenyans can get Good Conduct certificates in 5 minutes](https://peopledaily.digital/news/dci-announces-one-more-county-where-kenyans-can-get-good-conduct-certificates-in-5-minutes)** — People Daily, 10 December 2026
+
+Wundanyi Huduma Centre gets multi-biometric system; police clearance in under five minutes.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -2118,6 +2186,20 @@ Kenya's Principal Secretary for Medical Services, Dr Ouma Oluga, met a Google De
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National artificial intelligence accelerator programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya AI Accelerator Programme showcases 20 AI use cases to drive local innovation](https://techreviewafrica.com/news/8809/kenya-ai-accelerator-programme-showcases-20-ai-use-cases-to-drive-local-innovation)** — Tech Review Africa, 12 December 2026
+
+Impact Day shows 20 local AI use cases; next phase seeks wider adoption under 2025–2030 AI strategy.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -2149,6 +2231,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 </div>
 
 ### Innovation ecosystem
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">develoPPP Ventures</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Call for applications Ventures – develoPPP](https://www.developpp.de/en/application/ventures/)** — develoPPP (BMZ programme), 15 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+Up to EUR 100,000 matched catalytic funding for start-ups in six countries; call closes 31 December 2026.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2349,6 +2445,20 @@ Summarised under [Connectivity](#connectivity).
 **[Scaling smart cities and economic opportunity](https://nation.africa/kenya/blogs-opinion/blogs/scaling-smart-cities-and-economic-opportunity--11244812)** — Daily Nation, 9 December 2026
 
 Summarised under [Innovation ecosystem](#innovation-ecosystem).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Center for Education and Training in Digital Economy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nairobi and Fujian Universities Bring Digital Business Training to African Students](https://www.educationafricamag.com/learning/excellence-in/higher-education/university-nairobi-fujian-digital-entrepreneurship-training/)** — Education Africa Magazine, 11 December 2026
+
+Two-day online digital-economy forum by University of Nairobi and Fujian University of Technology ends.
 
 </div>
 
