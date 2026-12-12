@@ -1,0 +1,207 @@
+{
+ "schema": 4,
+ "written_utc": "2026-12-12 23:04",
+ "pass": "sweep cycle",
+ "head": "536f5be7784bd8c9aed93edd0f29892adfda82b7",
+ "head_committed_utc": "2026-12-12 23:04",
+ "collection": {
+  "last_admission": "2026-12-12 22:29",
+  "sweep_closed": "2026-12-12 21:18",
+  "ingest_started": "2026-12-12 21:19"
+ },
+ "rotation": {
+  "days": 2,
+  "newest_close": {
+   "day": "2",
+   "jobs": [
+    "SWEEP-FINANCIERS",
+    "SWEEP-IATI",
+    "SWEEP-COUNTRY-DEEP"
+   ],
+   "start": "2026-12-12 21:04",
+   "end": "2026-12-12 22:59",
+   "duration": "1:55",
+   "skipped": false,
+   "in_progress": false
+  },
+  "in_progress": []
+ },
+ "counts": {
+  "items_in": 222,
+  "admitted": 210,
+  "dropped": 11,
+  "screened": 793,
+  "screen_dropped": 592,
+  "pages_over_line": 194,
+  "awaiting_ingest": 0,
+  "raw_sources": 56311
+ },
+ "usage": {
+  "start": {
+   "time_utc": "2026-12-12 21:04",
+   "seven_day": 26.0,
+   "five_hour": null
+  },
+  "sweep": {
+   "time_utc": "2026-12-12 21:18",
+   "seven_day": 27.0,
+   "five_hour": null
+  },
+  "ingest": {
+   "time_utc": "2026-12-12 22:02",
+   "seven_day": 28.0,
+   "five_hour": null
+  },
+  "lint": {
+   "time_utc": "2026-12-12 22:58",
+   "seven_day": 29.0,
+   "five_hour": null
+  },
+  "close": {
+   "time_utc": "2026-12-12 22:59",
+   "seven_day": 29.0,
+   "five_hour": null
+  },
+  "rules": {
+   "time_utc": "2026-12-12 23:02",
+   "seven_day": 29.0,
+   "five_hour": null
+  },
+  "end": {
+   "time_utc": "2026-12-12 23:04",
+   "seven_day": 29.0,
+   "five_hour": null
+  }
+ },
+ "drops": {
+  "night": "2026-12-12",
+  "ingest_coded": true,
+  "sweeps": {
+   "acquire": {
+    "sweep": {},
+    "ingest": {},
+    "admitted": 8,
+    "ingest_drop_rate": 0.0
+   },
+   "citations": {
+    "sweep": {
+     "no-mention-of-data-landscapers": 55,
+     "already-held": 1,
+     "no-development": 1,
+     "out-of-window": 1
+    },
+    "ingest": {},
+    "admitted": 0,
+    "ingest_drop_rate": null
+   },
+   "corpus-queue": {
+    "sweep": {},
+    "ingest": {},
+    "admitted": 1,
+    "ingest_drop_rate": 0.0
+   },
+   "country-deep": {
+    "sweep": {
+     "already-seen": 131,
+     "already-held": 46,
+     "off-topic": 23,
+     "no-development": 11,
+     "inadmissible-origin": 9,
+     "out-of-window": 9,
+     "syndicated-copy": 4,
+     "fails-record-test": 1,
+     "fetch-blocked": 1,
+     "url-dead": 1
+    },
+    "ingest": {
+     "already-held": 1,
+     "no-value": 1
+    },
+    "admitted": 138,
+    "ingest_drop_rate": 0.014
+   },
+   "daily": {
+    "sweep": {
+     "already-seen": 80,
+     "no-development": 30,
+     "already-held": 8,
+     "off-place": 8,
+     "off-topic": 5
+    },
+    "ingest": {
+     "already-held": 2,
+     "no-development": 1
+    },
+    "admitted": 17,
+    "ingest_drop_rate": 0.15
+   },
+   "drop-audit": {
+    "sweep": {},
+    "ingest": {
+     "already-seen": 1,
+     "no-value": 1
+    },
+    "admitted": 3,
+    "ingest_drop_rate": 0.4
+   },
+   "financiers": {
+    "sweep": {
+     "already-seen": 23,
+     "already-held": 19,
+     "off-topic": 7,
+     "syndicated-copy": 7,
+     "out-of-window": 5,
+     "inadmissible-origin": 4,
+     "off-place": 4,
+     "date-unestablished": 2,
+     "not-this-slice": 1
+    },
+    "ingest": {
+     "already-held": 2,
+     "no-development": 1
+    },
+    "admitted": 24,
+    "ingest_drop_rate": 0.111
+   },
+   "off-list": {
+    "sweep": {
+     "already-held": 11,
+     "already-seen": 11,
+     "off-place": 8,
+     "no-development": 4,
+     "out-of-window": 4,
+     "inadmissible-origin": 2,
+     "headline-only-stub": 1,
+     "off-topic": 1,
+     "syndicated-copy": 1
+    },
+    "ingest": {
+     "already-held": 1
+    },
+    "admitted": 14,
+    "ingest_drop_rate": 0.067
+   },
+   "reconcile": {
+    "sweep": {},
+    "ingest": {},
+    "admitted": 1,
+    "ingest_drop_rate": 0.0
+   }
+  },
+  "admitted": 206,
+  "already_held_share": 0.545
+ },
+ "classify": {
+  "records": 30,
+  "place_agree": 0.9,
+  "subject_agree": 0.733
+ },
+ "hygiene": {
+  "housekeeping_next": 262,
+  "trims_rows": 8324,
+  "housekeeping_registered": 0,
+  "words_trimmed": 0,
+  "pages_rewritten": 0,
+  "since": "2026-12-12 23:03"
+ }
+}
