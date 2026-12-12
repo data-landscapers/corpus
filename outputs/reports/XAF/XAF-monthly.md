@@ -3,9 +3,9 @@ title: Africa — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: XAF
-ledger_rows: 135
+ledger_rows: 143
 not_held: 3
-record: 5a972d13e222
+record: 9b06055cb6bd
 ---
 
 # News, Nov – Dec 2026
@@ -328,6 +328,22 @@ Cameroon's telecoms regulator ART sent a delegation led by its director general,
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Smart Africa Council of African Regulators Meeting opens in Nairobi](https://www.ca.go.ke/index.php/smart-africa-council-african-regulators-meeting-opens-nairobi)** — Communications Authority of Kenya, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Koné warns against fragmented AI rules; AI, LEO satellites and affordable access on CAR16 agenda.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya retains Vice-Presidency of Smart Africa Council of African Regulators](https://www.ca.go.ke/kenya-retains-vice-presidency-smart-africa-council-african-regulators)** — Communications Authority of Kenya, 11 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+ARTCI's Adom elected president, Kenya stays vice-president; draft harmonised AI guidelines reviewed.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -401,6 +417,14 @@ COMESA's competition commission said on 5 November 2026 that digital mergers wor
 **[كوت ديفوار: الشبكة الإفريقية لهيئات حماية المعطيات الشخصية NADPA-RAPDP تشيد بعمل الأمانة الدائمة للـCNDP](https://ti9atouna.ma/10951.html)** — ثقتنا (Ti9atouna), 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
 
 The African network of data protection authorities, RAPDP-NADPA, opened an executive bureau meeting in Assinie, Côte d'Ivoire. It runs from 7 to 9 December 2026, Ti9atouna reports. The agenda includes the 2026–2029 strategic plan and budget proposals. The next general assembly is due in Zimbabwe.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Protection des données en Afrique : débats en Côte d’Ivoire](https://fr.apanews.net/technologies/protection-des-donnees-en-afrique-debats-en-cote-divoire/)** — APAnews, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Plan axes to be split among members with KPIs; Geneva AI institute tie-up weighed; next Bureau in Cabo Verde.
 
 </div>
 
@@ -710,6 +734,28 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Harmonised AI Regulatory Guidelines (Africa AI Council)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Smart Africa Council of African Regulators Meeting opens in Nairobi](https://www.ca.go.ke/index.php/smart-africa-council-african-regulators-meeting-opens-nairobi)** — Communications Authority of Kenya, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenya retains Vice-Presidency of Smart Africa Council of African Regulators](https://www.ca.go.ke/kenya-retains-vice-presidency-smart-africa-council-african-regulators)** — Communications Authority of Kenya, 11 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
 ### Open data
 
 <div class="monthly-story" markdown="1">
@@ -789,6 +835,28 @@ MTN Group's update for the nine months to 30 September 2026 put service revenue 
 **[IXPs list — The African IXP Association](https://af-ix.org/ixps-list)** — African IXP Association (AF-IX), 9 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
 
 The African IXP Association's page, on file under 9 November 2026, lists Internet exchange points by country and city with the year each opened. Entries include Angola-IXP in Luanda (2006), Benin IX in Cotonou (2013) and the Kinshasa exchange KINIX in the DRC (2012). The page carries no date of its own.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smart Africa-DIF Guidelines for Digital Infrastructure Financing Models</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Regional Guideline: Guidelines for Digital Infrastructure Financing Models in Africa](https://smartafrica.org/wp-content/uploads/2026/11/EN-SAS-DIF_Regional-Guideline-vF-11.0.pdf)** — Smart Africa / Digital Investment Facility, 16 November 2026
+
+Funding gap or financing gap: instrument choice, term sheet and risk tools for African digital infrastructure.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[From Helsinki to Cape Town: Advancing Africa's digital future](https://haus.fi/en/topical/from-helsinki-to-cape-town-advancing-africas-digital-future/)** — HAUS, 10 December 2026
+
+Initiative closing; Helsinki and Cape Town events; Smart Africa infrastructure financing guideline launched.
 
 </div>
 
@@ -887,6 +955,34 @@ African ICT ministers met in Libreville in October 2026. They asked states to sp
 **[Cisco, Airtel Africa unite in pan-African IoT push](https://www.itweb.africa/article/cisco-airtel-africa-unite-in-pan-african-iot-push/j5alrvQAXrGvpYQk)** — ITWeb Africa, 9 December 2026
 
 Airtel Africa and Cisco have announced a partnership to offer businesses connectivity for the internet of things. It starts in five markets and is to extend across Airtel's 14 countries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">5G Vision 2030 initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[New 5G Vision 2030 eyes 100 Mb/s target for every home, street, business](https://www.engineeringnews.co.za/article/new-5g-vision-2030-eyes-100-mbs-target-for-every-home-street-business-2026-12-11)** — Engineering News, 11 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Huawei-backed 5G initiative and WBBA fibre initiative ION-2030 launched; 100 Mb/s target by 2030.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ION-2030 optical networks initiative in Africa (WBBA)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[New 5G Vision 2030 eyes 100 Mb/s target for every home, street, business](https://www.engineeringnews.co.za/article/new-5g-vision-2030-eyes-100-mbs-target-for-every-home-street-business-2026-12-11)** — Engineering News, 11 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -1882,6 +1978,34 @@ The African Union Commission, UN Women and the Spotlight Initiative published a 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI use and mobile-data exhaustion among surveyed internet users (Opera)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa's internet users are counting on AI to learn and earn with data they buy one day at a time](https://press.opera.com/2026/12/10/state-of-mobile-web-africa-2026/)** — Opera Newsroom, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Survey of nearly 68,000: 67% in three markets use AI daily; 45% of Opera Mini users run out of data daily.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Affordable Devices for All (Smart Africa)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenya retains Vice-Presidency of Smart Africa Council of African Regulators](https://www.ca.go.ke/kenya-retains-vice-presidency-smart-africa-council-african-regulators)** — Communications Authority of Kenya, 11 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
 ### Digital divides
 
 <div class="monthly-story" markdown="1">
@@ -1953,6 +2077,8 @@ An opinion article of December 2026 argues that fraud and weak redress drive wom
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
 <a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#financial-sustainability">Financial sustainability</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mous-and-other-agreements">MoUs and other agreements</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#new-investments">New investments</a>
@@ -1969,6 +2095,22 @@ An opinion article of December 2026 argues that fraud and weak redress drive wom
 **[African Permanent Representatives’ Committee Opens 53rd Ordinary Session Ahead of the 2027 Summit](https://au.int/en/pressreleases/20261204/african-union-permanent-representatives-committee-opens-53rd-ordinary)** — African Union, 4 December 2026
 
 The African Union's Permanent Representatives' Committee opened its 53rd session in Addis Ababa, preparing for the January 2027 summit. The Commission chairperson said international partners still finance about 81% of the Union's programme budget.
+
+</div>
+
+</div>
+
+### Financial sustainability
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">French state subsidy to Digital Africa (programme 110)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Amendement n°001038 au projet de loi de finances pour 2027 (suppression du financement de Digital Africa)](https://politique.pappers.fr/amendement/n001038-projet-loi-finances-2027-AMANR5L17PO838901B3609P0D1N001038)** — Pappers Politique (Assemblée nationale amendment), 10 December 2026
+
+Pending amendment would delete EUR 1.5m for 2027; EUR 17m drawn from programme 110 in 2022–2026.
 
 </div>
 
@@ -2046,6 +2188,20 @@ The OECD and the AfCFTA Secretariat signed a memorandum of understanding in Pari
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Spix Foundation-AUDA-NEPAD partnership on DPI for education</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Spix Foundation partners AUDA-NEPAD to advance digital public infrastructure for education in Africa](https://techreviewafrica.com/news/8801/spix-foundation-partners-auda-nepad-to-advance-digital-public-infrastructure-for-education-in-africa)** — Tech Review Africa, 12 December 2026
+
+Partnership on DPI for education, tied to CESA 2026–2035 and Africa EdTech 2030; no figure given.
+
+</div>
+
+</div>
+
 ### New investments
 
 <div class="monthly-story" markdown="1">
@@ -2071,6 +2227,14 @@ Pan-African venture firm Enza Capital reported a first close of US$21 million on
 **[Data Governance in Africa – Supporting development-oriented and human-centric data regulation, use and infrastructure in Africa](https://www.expertisefrance.fr/en/projects/data-governance-africa-supporting-development-oriented-and-human-centric-data-regulation)** — Expertise France, 17 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
 Expertise France's project page describes its part in the Data Governance in Africa Initiative. The EU funds the programme with EUR 60 million under its Global Gateway strategy. Expertise France supports Earth Observation labs with the Kenya Space Agency and AI work for agritech startups. It also builds data and AI tools for customs and tax authorities in Benin, Côte d'Ivoire and Senegal.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[From Helsinki to Cape Town: Advancing Africa's digital future](https://haus.fi/en/topical/from-helsinki-to-cape-town-advancing-africas-digital-future/)** — HAUS, 10 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
