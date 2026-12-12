@@ -177,3 +177,7 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-05,SSD,data.geospatial--meteorological-use-of-satellite-data,fact,2,3,SSD-004,The South Sudan Meteorological Service printed satellite and gauge rainfall estimates in its own weekly outlook for 4 to 11 November 2026.
 2026-12-05,SWZ,data.geospatial--meteorological-use-of-satellite-data,fact,2,3,SWZ-002;SWZ-001,On 1 November 2026 the Eswatini Meteorological Service issued EUMETSAT satellite images with a thunderstorm update.
 2026-12-05,TGO,data.geospatial--meteorological-use-of-satellite-data,fact,2,4,TGO-002;TGO-003;TGO-004;TGO-005,In July and September 2026 the national meteorology agency issued rain alerts based on its own analysis of satellite images.
+2026-12-12,GNQ,data.geospatial--meteorological-use-of-satellite-data,fact,no evidence,2,GNQ-001,"The AU Commission's PUMA deployment deck of May 2026, never read for Equatorial Guinea, lists a station installed there."
+2026-12-12,STP,data.geospatial--meteorological-use-of-satellite-data,fact,2,3,STP-002;STP-001,"SOFF's 2024 diagnostic, held but never read, says the forecast unit uses EUMETSAT observations."
+2026-12-12,ZMB,data.geospatial--meteorological-use-of-satellite-data,fact,2,3,ZMB-003;ZMB-001,"SOFF's 2024 diagnostic, re-read whole, says forecasters use EUMETSAT data to build and verify forecasts."
+2026-12-12,NGA,data.geospatial--meteorological-use-of-satellite-data,fact,2,3,NGA-002;NGA-001,NiMet's Director General said in May 2025 that the agency relies on satellite systems for its forecasting.

@@ -22,11 +22,11 @@ The Integrated African Strategy on Meteorology asks for sustained access to geos
 |---|---|
 | 5 Mature | 5 |
 | 4 Operating | 8 |
-| 3 Established | 24 |
-| 2 Nascent | 14 |
+| 3 Established | 27 |
+| 2 Nascent | 12 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
-| No evidence | 2 |
+| No evidence | 1 |
 
 ## Countries
 
@@ -248,6 +248,20 @@ The national weather service displayed live Meteosat imagery in 2026; warnings d
 
 - Niger's national meteorological directorate (DMN) runs a live satellite imagery page serving EUMETView/Meteosat products (Natural Colour Enhanced RGB, GEO/LEO-blended precipitation rate, Dust RGB for dust-storm monitoring) ([source, 2026-03](https://www.niger-meteo.ne/image-satelitaire/)).
 
+### Nigeria: 3 Established
+
+NiMet installed a new satellite receiving station in May 2025 and says its forecasting relies on satellite systems; no warning is said to use them.
+
+- NiMet's Director General says the agency relies on satellite systems to fulfil its forecasting mandate, the Meteosat Third Generation station unveiled days earlier giving higher-resolution data for its weather forecasts ([source, 2025-05-13](https://www.nimet.gov.ng/news?id=124)).
+- NiMet says it completed installation of the PUMA 2025 / ClimSA Meteosat Third Generation satellite receiving station at its headquarters on 9 May 2025, replacing the earlier MSG 2015 station ([source, 2025-05-09](https://nimet.gov.ng/news?id=123)).
+
+### Sao Tome and Principe: 3 Established
+
+The weather service's forecasters used EUMETSAT satellite data from its own station in 2024; no warning is said to draw on it.
+
+- SOFF's Country Hydromet Diagnostics says INM's weather forecast unit uses EUMETSAT satellite observations in near real time, from its Synergie-PUMA 2015 station, alongside global model output in its forecasting ([source, 2024-05](https://www.un-soff.org/wp-content/uploads/2024/07/Sao-Tome-and-Principe_CHD.pdf)).
+- The African Union Commission's ClimSA deck lists São Tomé and Príncipe among 41 of 49 member states with a PUMA station installed as at 12 May 2026; the station carries satellite imagery ([source, 2026-05-12](https://www-cdn.eumetsat.int/files/2026-05/7-%20Infrastructure%20and%20Capacity%20Building_AUC_PDF.pdf)).
+
 ### Sierra Leone: 3 Established
 
 The weather agency showed Meteosat satellite products on its own site in 2026; no source found says its warnings draw on satellite data.
@@ -280,6 +294,13 @@ The weather service used satellite imagery in its forecasts in 2024 and 2025; wa
 - Tanzania's National Audit Office reports that the Tanzania Meteorological Authority faced challenges in processing data from satellites and global observation centres because these sources lacked adequate localization ([source, 2025-03](https://www.nao.go.tz/uploads/Performance_Audit_Report_on_the_Management_of_Meteorological_Services.pdf)).
 - The DMI peer review for SOFF says the Tanzania Meteorological Authority relies on EUMETSAT satellite imagery and radars, which are particularly beneficial for nowcasting, to deliver its forecasts ([source, 2024-02](http://alliancehydromet.org/wp-content/uploads/2025/03/CHD-Tanzania-official-version.pdf)).
 
+### Zambia: 3 Established
+
+Forecasters used EUMETSAT satellite data in 2024, and a receiving station was listed as installed in 2026; no warning is said to draw on it.
+
+- SOFF's Country Hydromet Diagnostics says ZMD forecasters take satellite data from EUMETSAT, over EUMETCast to the PUMA system and from the website, and use ADAGUC to visualise it and verify forecasts ([source, 2024-04](https://un-soff.org/wp-content/uploads/2024/07/CHD-Report-Zambia_FINAL_zmd_signed_fully.pdf)).
+- Zambia's Minister of Green Economy and Environment told the National Assembly that the government's investment in meteorological capability includes new high-performance computing facilities and advanced satellite receiving systems ([source, 2025-10-02](https://www.parliament.gov.zm/node/12604)).
+
 ### Angola: 2 Nascent
 
 A satellite receiving station was installed at the weather service by May 2026; its use in forecasts is not known.
@@ -304,6 +325,12 @@ A satellite receiving station was listed as installed in Botswana by May 2026; n
 A satellite receiving station was installed at the weather service by May 2026; its use in forecasts is not known.
 
 - The African Union Commission's ClimSA deck lists Congo among 41 of 49 member states with a PUMA station installed as at 12 May 2026; the station carries satellite imagery ([source, 2026-05-12](https://www-cdn.eumetsat.int/files/2026-05/7-%20Infrastructure%20and%20Capacity%20Building_AUC_PDF.pdf)).
+
+### Equatorial Guinea: 2 Nascent
+
+A satellite receiving station was installed at the weather service by May 2026; its use in forecasts is not known.
+
+- The African Union Commission's ClimSA deck lists Equatorial Guinea among 41 of 49 member states with a PUMA station installed as at 12 May 2026; the station carries satellite imagery ([source, 2026-05-12](https://www-cdn.eumetsat.int/files/2026-05/7-%20Infrastructure%20and%20Capacity%20Building_AUC_PDF.pdf)).
 
 ### Eritrea: 2 Nascent
 
@@ -336,29 +363,11 @@ The national weather service was receiving or installing a satellite data stream
 
 - The African Union Commission says its ad hoc committee inspected ClimSA and PUMA infrastructure deployed and installed in Nouakchott, Mauritania, the reception and processing chain for Meteosat Second and Third Generation data from EUMETSAT ([source, 2025-09-23](https://au.int/sites/default/files/pressreleases/45397-pr-Press_Release_Deployment_Final.pdf)).
 
-### Nigeria: 2 Nascent
-
-The national weather service was receiving or installing a satellite data stream in 2025; its use in forecasts is not on record.
-
-- NiMet says it completed installation of the PUMA 2025 / ClimSA Meteosat Third Generation satellite receiving station at its headquarters on 9 May 2025, replacing the earlier MSG 2015 station ([source, 2025-05-09](https://nimet.gov.ng/news?id=123)).
-
-### Sao Tome and Principe: 2 Nascent
-
-A satellite receiving station was installed at the weather service by May 2026; its use in forecasts is not known.
-
-- The African Union Commission's ClimSA deck lists São Tomé and Príncipe among 41 of 49 member states with a PUMA station installed as at 12 May 2026; the station carries satellite imagery ([source, 2026-05-12](https://www-cdn.eumetsat.int/files/2026-05/7-%20Infrastructure%20and%20Capacity%20Building_AUC_PDF.pdf)).
-
 ### Uganda: 2 Nascent
 
 The national weather service was receiving a satellite data stream in 2026; its use in forecasts is not on record.
 
 - The Ministry of Water and Environment page says the National Meteorological Centre has a Synergie system receiving satellite imagery in twelve infra-red and visible channels, plus an MDD system receiving satellite data and NWP products ([source, 2026](https://mwe.go.ug/about/departments/meteorological-services/forecasting-services)).
-
-### Zambia: 2 Nascent
-
-The national weather service was receiving or installing a satellite data stream in 2025; its use in forecasts is not on record.
-
-- Zambia's Minister of Green Economy and Environment told the National Assembly that the government's investment in meteorological capability includes new high-performance computing facilities and advanced satellite receiving systems ([source, 2025-10-02](https://www.parliament.gov.zm/node/12604)).
 
 ### Zimbabwe: 2 Nascent
 
@@ -371,12 +380,6 @@ The national weather service was receiving a satellite data stream in 2026; its 
 Nothing found since 2023 names satellite data in the national weather service, so no stage is set.
 
 Not established: Nothing found since October 2023 says whether the national weather service receives or uses satellite data.
-
-### Equatorial Guinea: No evidence
-
-Nothing found names satellite data in the national weather service or says there is none, so no stage is set.
-
-Not established: Nothing found says whether the national weather service uses satellite data.
 
 ### Sudan: No evidence
 

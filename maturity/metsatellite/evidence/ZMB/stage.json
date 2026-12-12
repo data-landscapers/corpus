@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "2",
-      "stream": "underway",
+      "stage": "3",
+      "stream": "inservice",
       "warnings": "",
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZMB-001",
-      "gaps": "No source found since November 2023 says the weather service uses satellite data in its forecasts.",
-      "note": "The minister cited advanced satellite receiving systems among the government's investment (October 2025). Nothing says the department's forecasts use them.",
-      "as_at": "2026-12-04"
+      "stage_sources": "ZMB-003;ZMB-001",
+      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
+      "note": "SOFF's diagnostic says ZMD forecasters take EUMETSAT data over EUMETCast and the web and use it to build and verify forecasts (April 2024). The February 2024 nowcasting testbed was a trial, and no warning is said to draw on satellite data.",
+      "as_at": "2026-12-12"
     }
   ]
 }

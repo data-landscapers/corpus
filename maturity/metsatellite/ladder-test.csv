@@ -1,55 +1,55 @@
 iso3,stage,stream,warnings,certified,stage_sources
-AGO,unplaced,,,,
-BDI,2,underway,,,BDI-001
+AGO,2,underway,,,AGO-002
+BDI,3,inservice,,,BDI-001
 BEN,2,underway,,,BEN-001
-BFA,4,inservice,issued,,BFA-003
-BWA,no evidence,,,,
-CAF,2,underway,,,CAF-001
-CIV,no evidence,,,,
-CMR,2,underway,,,CMR-001
-COD,3,inservice,,,COD-002;COD-001
-COG,unplaced,,,,
-COM,unplaced,,,,
-CPV,unplaced,,,,
+BFA,5,inservice,issued,certified,BFA-005
+BWA,2,underway,,,BWA-002;BWA-003
+CAF,3,inservice,,,CAF-003
+CIV,4,inservice,issued,,CIV-002
+CMR,3,inservice,,,CMR-001
+COD,3,inservice,,,COD-003
+COG,2,underway,,,COG-002
+COM,3,inservice,,,COM-004;COM-005
+CPV,3,inservice,,,CPV-003
 DJI,3,inservice,,,DJI-001
-DZA,unplaced,,,,
-EGY,unplaced,,,,
-ERI,no evidence,,,,
+DZA,3,inservice,,,DZA-004
+EGY,5,inservice,issued,certified,EGY-004;EGY-007
+ERI,2,underway,,,ERI-001
 ETH,4,inservice,issued,,ETH-002
 GAB,unplaced,,,,
-GHA,unplaced,,,,
-GIN,unplaced,,,,
-GMB,2,underway,,,GMB-001
-GNB,3,inservice,,,GNB-001
-GNQ,no evidence,,,,
-KEN,2,underway,,,KEN-001
-LBR,2,underway,,,LBR-001
+GHA,3,inservice,,,GHA-008;GHA-007
+GIN,3,inservice,,,GIN-001
+GMB,2,underway,,,GMB-002;GMB-001
+GNB,3,inservice,,,GNB-004;GNB-003
+GNQ,2,underway,,,GNQ-001
+KEN,2,underway,,,KEN-001;KEN-002
+LBR,3,inservice,,,LBR-003
 LBY,4,inservice,issued,,LBY-002
-LSO,3,inservice,,,LSO-001
-MAR,3,inservice,,,MAR-001
-MDG,unplaced,,,,
+LSO,2,underway,,,LSO-002;LSO-001
+MAR,5,inservice,issued,certified,MAR-006;MAR-005
+MDG,3,inservice,,,MDG-003
 MLI,3,inservice,,,MLI-001
-MOZ,4,inservice,issued,,MOZ-004
-MRT,2,underway,,,MRT-001
-MUS,unplaced,,,,
-MWI,2,underway,,,MWI-001
-NAM,unplaced,,,,
-NER,2,underway,,,NER-001
-NGA,2,underway,,,NGA-001
-RWA,3,inservice,,,RWA-001;RWA-002
+MOZ,4,inservice,issued,,MOZ-007;MOZ-004
+MRT,2,underway,,,MRT-002;MRT-001
+MUS,3,inservice,,,MUS-005;MUS-006
+MWI,4,inservice,issued,,MWI-005
+NAM,3,inservice,,,NAM-004
+NER,3,inservice,,,NER-001
+NGA,3,inservice,,,NGA-002
+RWA,5,inservice,issued,certified,RWA-006
 SDN,no evidence,,,,
 SEN,4,inservice,issued,,SEN-002
-SLE,no evidence,,,,
+SLE,3,inservice,,,SLE-002;SLE-003
 SOM,3,inservice,,,SOM-001
-SSD,3,inservice,,,SSD-001
-STP,no evidence,,,,
-SWZ,no evidence,,,,
+SSD,3,inservice,,,SSD-004
+STP,3,inservice,,,STP-002
+SWZ,3,inservice,,,SWZ-002
 SYC,5,inservice,issued,certified,SYC-002
-TCD,3,inservice,,,TCD-001
-TGO,no evidence,,,,
+TCD,3,inservice,,,TCD-003;TCD-001
+TGO,4,inservice,issued,,TGO-003;TGO-005
 TUN,4,inservice,issued,,TUN-003
-TZA,5,inservice,issued,certified,TZA-003
-UGA,unplaced,,,,
-ZAF,3,inservice,,,ZAF-001
-ZMB,3,inservice,,,ZMB-001
-ZWE,3,inservice,,,ZWE-001
+TZA,3,inservice,,,TZA-001;TZA-002
+UGA,2,underway,,,UGA-001;UGA-002
+ZAF,3,inservice,,,ZAF-001;ZAF-003
+ZMB,3,inservice,,,ZMB-003
+ZWE,2,underway,,,ZWE-001;ZWE-002
