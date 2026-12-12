@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: CMR
-ledger_rows: 49
+ledger_rows: 50
 not_held: 4
-record: 7674b0c9c627
+record: e84c581d5cd7
 ---
 
 # News, Nov – Dec 2026
@@ -856,6 +856,8 @@ Summarised under [Data Exchange](#data-exchange).
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
 <a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rural-digital-data-capture">Rural digital data capture</a>
 </nav>
 
 ### Digitalisation of sub-national government
@@ -869,6 +871,22 @@ Summarised under [Data Exchange](#data-exchange).
 **[Cameroun – Innovation technologique : la Communauté urbaine de Douala lance une plateforme numérique pour les actes d'urbanisme](https://direct-info.net/cameroun-innovation-technologique-la-communaute-urbaine-de-douala-lance-une-plateforme-numerique-pour-les-actes-durbanisme/)** — Direct Info, 18 November 2026
 
 Douala's urban community launched an online platform for urban-planning applications on 17 November 2026. Applicants can file and track dossiers online. Those found eligible must still deposit paper copies for verification of signatures. The system is in a transitional phase.
+
+</div>
+
+</div>
+
+### Rural digital data capture
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CamerTrace cocoa and coffee traceability platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Filières cacao et café: Un outil national pour sécuriser les exportations](https://www.cameroon-tribune.cm/article.html/83431/en.html/filieres-cacao-cafe-un-outil-national-pour-securiser-les-exportations)** — Cameroon Tribune, 10 December 2026
+
+Plot-level cocoa and coffee tracing launched in Douala three weeks before the EU deforestation rule applies.
 
 </div>
 
