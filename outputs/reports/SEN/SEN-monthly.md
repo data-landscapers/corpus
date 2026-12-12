@@ -3,9 +3,9 @@ title: Senegal — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: SEN
-ledger_rows: 66
+ledger_rows: 72
 not_held: 2
-record: cd4b5c565d4a
+record: b51b0ebd7d8c
 ---
 
 # News, Nov – Dec 2026
@@ -592,6 +592,14 @@ Senegal opened two days of national consultations on civil registration in Dakar
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[État civil : Matar Ndao clôture les concertations nationales et annonce 2027 comme l’année de l’action](https://directactu.net/2026/12/11/etat-civil-matar-ndao-cloture-les-concertations-nationales-et-annonce-2027-comme-lannee-de-laction/)** — Directactu, 11 December 2026
+
+Seven 2027 priorities: full digitisation, interoperability, anti-fraud, ANEC financial autonomy.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -732,6 +740,14 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Entretien avec… Matar Ndao, Directeur général de l’Agence nationale de l’état civil (Anec) : «Notre ambition est d’atteindre 100% de digitalisation des centres d’état civil»](https://lequotidien.sn/entretien-avec-matar-ndao-directeur-general-de-lagence-nationale-de-letat-civil-anec-notre-ambition-est-datteindre-100-de-digitalisation-des-centres-d/)** — Le Quotidien, 10 December 2026
+
+DG says 23 centres still not fully operational; consular pilot slips to Q1 2027 for lack of funds.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -751,6 +767,20 @@ Senegal's President signed a decree, reported in December 2026, creating a direc
 **[Titres fonciers, hypothèques et guichet unique : les enjeux économiques de la nouvelle administration des terres au Sénégal](https://www.seneweb.com/fr/news/Economie/titres-fonciers-hypotheques-et-guichet-unique-les-enjeux-economiques-de-la-nouvelle-administration-des-terres-au-senegal_n_999005894.html)** — Seneweb, 8 December 2026
 
 A Senegalese decree of 4 December 2026 creates a Directorate General of State Lands, Cadastre and Land Affairs, separating land services from the tax administration. The new body will have units for land disputes, information systems and investment support.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill on computerising civil-status management</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Entretien avec… Matar Ndao, Directeur général de l’Agence nationale de l’état civil (Anec) : «Notre ambition est d’atteindre 100% de digitalisation des centres d’état civil»](https://lequotidien.sn/entretien-avec-matar-ndao-directeur-general-de-lagence-nationale-de-letat-civil-anec-notre-ambition-est-datteindre-100-de-digitalisation-des-centres-d/)** — Le Quotidien, 10 December 2026
+
+Summarised under [Registries](#registries).
 
 </div>
 
@@ -1078,6 +1108,48 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CONNECTA digital-inclusion training programme (Simplon Sénégal)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Réduction de la fracture numérique : un programme de 144,8 millions de FCFA lancé pour la jeunesse](https://www.pressafrik.com/%E2%80%8BReduction-de-la-fracture-numerique-un-programme-de-1448-millions-de-FCFA-lance-pour-la-jeunesse_a315857.html)** — PressAfrik, 10 December 2026
+
+About US$240,000 over 30 months to train 500 young people in Dakar, Thiès and Diourbel.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DELLUSIL hybrid learning route for school dropouts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Expanding Pathways to Learning: Building an Inclusive and Flexible Education System in Senegal](https://www.worldbank.org/en/news/feature/2026/12/10/expanding-learning-pathways-inclusive-education-in-senegal-mastercard-fdn)** — World Bank, 10 December 2026
+
+Hybrid catch-up model targets 15,000 dropouts through 600 digital classes in three regions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Girls-in-STEM grant under Women Leadership in the Public ICT Sector (Enabel)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lignes directrices à l'intention des demandeurs, BEL25003-10007: Accès et rétention des jeunes filles dans les STEM au Sénégal (Women Leadership in public ICT sector)](https://www.enabel.be/app/uploads/2026/12/BEL25003-10007-lignes-directrices-1.pdf)** — Enabel, 11 December 2026
+
+One grant of EUR 75,000-100,000 for girls aged 10-18; proposals due 26 January 2027.
+
+</div>
+
+</div>
+
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -1195,6 +1267,34 @@ Summarised under [AI](#ai).
 **[Senegal, Canada explore cooperation in geomatics and GeoAI](https://www.techreviewafrica.com/news/8670/senegal-canada-explore-cooperation-in-geomatics-and-geoai)** — Tech Review Africa, 4 December 2026
 
 Senegal's inter-institutional geomatics coordination group met Canada's ambassador, reported on 4 December 2026. The meeting, chaired by the head of Sénégal Numérique SA, followed a technical-assistance mission by Natural Resources Canada. The two sides discussed new cooperation in geomatics and GeoAI, and the report records no agreement.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National space centre (SENSAT)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal’s SENSAT seeks stronger African space cooperation following Accra Summit](https://techreviewafrica.com/news/8805/senegals-sensat-seeks-stronger-african-space-cooperation-following-accra-summit)** — TechReviewAfrica, 12 December 2026
+
+Coordinator Gayane Faye: GAINDESAT missions, NINKI-NANKA constellation and space centre open to partners.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NINKI-NANKA satellite constellation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Senegal’s SENSAT seeks stronger African space cooperation following Accra Summit](https://techreviewafrica.com/news/8805/senegals-sensat-seeks-stronger-african-space-cooperation-following-accra-summit)** — TechReviewAfrica, 12 December 2026
+
+Summarised under [Geospatial data](#geospatial-data).
 
 </div>
 
