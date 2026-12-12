@@ -1,12 +1,12 @@
 ---
 title: Guinea: status report
-compiled: 2026-12-10
+compiled: 2026-12-12
 place: GIN
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 8
-sources_cited: 261
+sources_cited: 262
 sections_written: 39
 not_established: 0
 acquire_lines: 45
@@ -36,7 +36,7 @@ Guinea [scores 41.9 of 100 for overall governance in the 2024 Ibrahim Index (202
 ### Data protection
 <!-- gov.protect -->
 
-[The authority provided for in the 2016 cybersecurity and personal data law has never been established](https://cnt.gov.gn/apdp/). [In 2024 a draft law creating the Autorité de Protection des Données Personnelles was still before the National Transition Council](https://cnt.gov.gn/apdp/). [In October 2025 the digital minister said a personal-data bill creating a supervisory authority had been submitted](https://www.africaguinee.com/ia-et-protection-des-donnees-personnelles-la-ministre-rose-pola-pricemou-annonce-des-mesures/). No record of its adoption has been found. [Law L/2016/037/AN of 28 July 2016 covers sensitive categories, biometric data among them](https://www.dlapiperdataprotection.com/?t=law&c=GN). [It sets out rights of access, rectification and erasure](https://www.dlapiperdataprotection.com/?t=law&c=GN).
+[The authority provided for in the 2016 cybersecurity and personal data law has never been established](https://cnt.gov.gn/apdp/). [In 2024 a draft law creating the Autorité de Protection des Données Personnelles was still before the National Transition Council](https://cnt.gov.gn/apdp/). [In October 2025 the digital minister said a personal-data bill creating a supervisory authority had been submitted](https://www.africaguinee.com/ia-et-protection-des-donnees-personnelles-la-ministre-rose-pola-pricemou-annonce-des-mesures/). No record of its adoption has been found. [Law L/2016/037/AN of 28 July 2016 covers sensitive categories, biometric data among them](https://www.dlapiperdataprotection.com/?t=law&c=GN). [It sets out rights of access, rectification and erasure](https://www.dlapiperdataprotection.com/?t=law&c=GN). [On 11 December 2026 the Kaloum prosecutor opened an inquiry into the online spread of an artist's intimate images under the law's articles 43 and 44 on unauthorised disclosure of personal data](https://www.africaguinee.com/diffusion-dimages-intimes-dune-artiste-guineenne-sur-les-reseaux-sociaux-le-parquet-de-kaloum-annonce-louverture-dune-enquete-et-saisit-loprogem/).
 
 [Under the credit bureau law of 30 December 2019, credit databases or their backups may move abroad only with prior central bank authorisation](https://cnt.gov.gn/archive.assemblee/www.assemblee.gov.gn/conakry-le-30-decembre-2019-l20190056an-loi-relative-aux-bureaux-dinformation-sur-le-credit.html). [The bank grants it only where the host country's security measures equal or exceed Guinea's](https://cnt.gov.gn/archive.assemblee/www.assemblee.gov.gn/conakry-le-30-decembre-2019-l20190056an-loi-relative-aux-bureaux-dinformation-sur-le-credit.html). [No comparable mandate applies in other sectors](https://cnt.gov.gn/archive.assemblee/www.assemblee.gov.gn/conakry-le-30-decembre-2019-l20190056an-loi-relative-aux-bureaux-dinformation-sur-le-credit.html). [In January 2026 the government named stronger local data hosting among its priorities for 2026](https://www.wearetech.africa/en/fils-uk/news/tech/guinea-reviews-2025-digital-sector-gains-targets-faster-rollout-in-2026). [In April 2023 Guinea signed the WURI governance framework with other West African pilot states](https://www.zawya.com/en/press-release/africa-press-releases/west-africa-unique-identification-for-regional-integration-and-inclusion-wuri-pilot-countries-adopt-governance-wgrmb9qc). [It set cross-border data-sharing and mutual recognition arrangements for identity credentials](https://www.zawya.com/en/press-release/africa-press-releases/west-africa-unique-identification-for-regional-integration-and-inclusion-wuri-pilot-countries-adopt-governance-wgrmb9qc).
 
