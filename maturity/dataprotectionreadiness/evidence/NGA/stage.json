@@ -10,7 +10,7 @@
    "practice": "ruling",
    "cap": "",
    "flags": "",
-   "stage_sources": "NGA-002;NGA-017;NGA-031",
+   "stage_sources": "NGA-101;NGA-002;NGA-109;NGA-100;NGA-114",
    "gaps": "Nothing on the four questions.",
    "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py."
   }

@@ -10,7 +10,7 @@
    "practice": "implementing",
    "cap": "",
    "flags": "",
-   "stage_sources": "CPV-002;CPV-005",
+   "stage_sources": "CPV-018;CPV-002;CPV-005",
    "gaps": "No ruling of the authority against a named organisation in the last three years has been found.",
    "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py."
   }

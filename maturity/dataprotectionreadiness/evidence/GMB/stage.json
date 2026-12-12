@@ -3,17 +3,17 @@
   "cells": [
     {
       "sub_indicator": "system",
-      "stage": "1",
-      "law": "not-yet",
+      "stage": "3",
+      "law": "in-force",
       "treaty": "ratified",
       "authority": "appointed",
       "practice": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GMB-012;GMB-001",
-      "gaps": "No commencement date for the 2025 Act has been found. The minister said in April 2024 that The Gambia ratified the Malabo Convention in March 2024 (GMB-014); the African Union list of 2 February 2026 records signature only (GMB-007).",
-      "note": "The Act is enacted but no source says it has commenced, so no law is in force and the cell stays at stage 1. Ratification alone does not raise it.",
-      "as_at": "2026-10-18"
+      "stage_sources": "GMB-017;GMB-014;GMB-013",
+      "gaps": "No source dated in the last three years shows an appointed authority registering organisations, taking breach reports, issuing guidance or inspecting.",
+      "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py.",
+      "as_at": "2026-12-12"
     }
   ]
 }

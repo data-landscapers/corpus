@@ -10,7 +10,7 @@
    "practice": "",
    "cap": "",
    "flags": "",
-   "stage_sources": "NER-007;NER-009;NER-010",
+   "stage_sources": "NER-007;NER-012;NER-010",
    "gaps": "No source dated in the last three years shows an appointed authority registering organisations, taking breach reports, issuing guidance or inspecting. Activity under the law is on record, with no authority appointed to carry it out.",
    "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py."
   }
