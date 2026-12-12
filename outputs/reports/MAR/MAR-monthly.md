@@ -3,9 +3,9 @@ title: Morocco — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: MAR
-ledger_rows: 67
+ledger_rows: 71
 not_held: 13
-record: e2ca78e4adec
+record: b4e21ee9c80f
 ---
 
 # News, Nov – Dec 2026
@@ -30,6 +30,8 @@ record: e2ca78e4adec
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
@@ -878,6 +880,48 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Chikaya.ma national complaints portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Idarati recense 2.533 démarches et 874 services numériques](https://consonews.ma/news/service_public/idarati-recense-2-533-demarches-et-874-services-numeriques)** — Consonews, 10 December 2026
+
+Idarati lists 2,533 administrative procedures and 874 digital services; over 500 million data exchanges since 2021.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public services available online</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Idarati recense 2.533 démarches et 874 services numériques](https://consonews.ma/news/service_public/idarati-recense-2-533-demarches-et-874-services-numeriques)** — Consonews, 10 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public services observatory</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Idarati recense 2.533 démarches et 874 services numériques](https://consonews.ma/news/service_public/idarati-recense-2-533-demarches-et-874-services-numeriques)** — Consonews, 10 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1269,6 +1313,28 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Evaluation du système de management de la qualité de la Direction Générale de la Météorologie en vue du renouvellement de sa certification selon la norme ISO 9001 version 2015 (Marché à tranches conditionnelles).](https://www.marches-maroc.com/appels-d-offres/81924-93-2026-dgm-evaluation-du-systeme-de-management-de-la-qualite-de-la-direction-generale-de)** — Marchés-Maroc, 13 November 2026
 
 Morocco's national meteorology directorate has put out an open tender. The tender is for an assessment of its quality-management system, ahead of renewing its ISO 9001:2015 certification. The notice is listed on the Marchés-Maroc aggregator. It gives an estimated budget of 239,700 dirhams. The bid deadline is 7 December 2026.
+
+</div>
+
+</div>
+
+## Geopolitics
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#eu-activities">EU activities</a>
+</nav>
+
+### EU activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EU-Morocco Digital Dialogue</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maroc-Union européenne : Financement, numérique et décarbonation au cœur d’une coopération renforcée](https://aujourdhui.ma/economie/maroc-union-europeenne-financement-numerique-et-decarbonation-au-coeur-dune-cooperation-renforcee)** — Aujourd’hui Le Maroc, 10 December 2026
+
+EU-Morocco digital roadmap runs to 2031, with a EUR 20m five-year support programme from 2027 (briefing of 8 Dec 2026).
 
 </div>
 
