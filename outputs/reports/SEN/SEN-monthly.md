@@ -3,9 +3,9 @@ title: Senegal — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: SEN
-ledger_rows: 67
+ledger_rows: 66
 not_held: 2
-record: e4eedf143b53
+record: cd4b5c565d4a
 ---
 
 # News, Nov – Dec 2026
@@ -57,20 +57,6 @@ record: e4eedf143b53
 **[RESTIC warns of delays in Senegal’s data strategy](https://www.socialnetlink.org/2026/11/27/restic-senegal-national-data-strategy-delays/)** — Socialnetlink, 27 November 2026
 
 Senegal's ICT business grouping RESTIC called in November 2026 for an urgent review of the National Data Strategy 2023-2028. It says the data-governance authority, the data-sharing platform, data-centre upgrades and data repatriation are behind schedule. It also says no framework law on sovereign data or data-centre regulation exists. It names no missed milestone.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National interoperability platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Senegal advances National Interoperability Platform to strengthen digital public services](https://techreviewafrica.com/news/8745/senegal-advances-national-interoperability-platform-to-strengthen-digital-public-services)** — Tech Review Africa, 10 December 2026
-
-Senegal's coordination committee for the National Interoperability Platform met to consolidate the first phase and prepare the second. Phase one starts services in social protection and public finances. Phase two is to add business registration and tax and social wage declarations.
 
 </div>
 
@@ -558,11 +544,11 @@ Senegal's shippers' council, COSEC, and the customs service are setting up a joi
 
 <p class="monthly-story__name">National interoperability platform</p>
 
-<div class="bulletin-item bulletin-item--xref" markdown="1">
+<div class="bulletin-item" markdown="1">
 
 **[Senegal advances National Interoperability Platform to strengthen digital public services](https://techreviewafrica.com/news/8745/senegal-advances-national-interoperability-platform-to-strengthen-digital-public-services)** — Tech Review Africa, 10 December 2026
 
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+Senegal's coordination committee for the National Interoperability Platform met to consolidate the first phase and prepare the second. Phase one starts services in social protection and public finances. Phase two is to add business registration and tax and social wage declarations.
 
 </div>
 
