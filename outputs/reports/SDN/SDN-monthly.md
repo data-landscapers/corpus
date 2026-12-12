@@ -3,9 +3,9 @@ title: Sudan — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: SDN
-ledger_rows: 40
+ledger_rows: 41
 not_held: 5
-record: a518fdcb97df
+record: 78a7ca3fdb25
 ---
 
 # News, Nov – Dec 2026
@@ -536,7 +536,29 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Electronic Early Warning, Alert and Response System (EWARS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Strengthening disease surveillance in Sudan through digital tools and frontline epidemiology training](https://www.emro.who.int/sdn/sudan-news/strengthening-disease-surveillance-in-sudan-through-digital-tools-and-frontline-epidemiology-training.html)** — WHO Regional Office for the Eastern Mediterranean, 10 December 2026
+
+WHO and AfDB: ICT equipment to 100 Sudanese health facilities for disease surveillance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Electronic epidemic-surveillance reporting</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Strengthening disease surveillance in Sudan through digital tools and frontline epidemiology training](https://www.emro.who.int/sdn/sudan-news/strengthening-disease-surveillance-in-sudan-through-digital-tools-and-frontline-epidemiology-training.html)** — WHO Regional Office for the Eastern Mediterranean, 10 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
