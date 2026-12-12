@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "eservices",
-      "stage": "5",
+      "stage": "4",
       "services": "inservice",
       "gateway": "single",
-      "usage": "published",
+      "usage": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ETH-012;ETH-006;ETH-008",
-      "gaps": "The government says eservices.gov.et publishes its usage counts; no figure from it is held.",
-      "note": "More than 130 services are digitised across 25 providers (ETH-008), and MESOB is a Fayda-based one-stop shop for e-government services (ETH-006). The government told the UN E-Government Survey 2026 that eservices.gov.et publishes counts of applications and registered customers (ETH-012), which meets stage 5.",
-      "as_at": "2026-12-09"
+      "stage_sources": "ETH-006;ETH-008",
+      "gaps": "No source found since October 2023 gives users, applications or transactions through the national portal; the government says eservices.gov.et publishes its counts, but no figure from it is held.",
+      "note": "Restaged by hand 2026-12-12 (housekeeping 120): MESOB is a Fayda-based one-stop shop (ETH-006) and more than 130 services are online across 25 providers (ETH-008). The UN survey answer that the portal publishes counts gives no number, so it does not answer question 4.",
+      "as_at": "2026-12-12"
     }
   ]
 }

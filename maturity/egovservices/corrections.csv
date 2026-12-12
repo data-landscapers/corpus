@@ -16,7 +16,7 @@ MAR,008,services,inservice,revalued: underway,Rebuild: one voter-registration se
 MAR,009,services,inservice,revalued: underway,Rebuild: five justice services are not ten or more
 MAR,013,services,inservice,revalued: underway,Rebuild: one school-enrolment service is not ten or more
 GNB,001,services,inservice,revalued: underway,Rebuild: one tax-payment service is not ten or more
-COD,003,gateway,single,revalued: services underway,Rebuild: a digital ID launched in pilot with no ministry's service named on it is not a gateway in service
+COD,003,services,underway,revalued: underway,Rebuild: a digital ID launched in pilot with no ministry's service named on it is not a gateway in service
 CPV,004,services,inservice,revalued: underway,Stage 4c: about ten services analysed on Gov.cv is not a count of ten or more
 DZA,023,services,inservice,revalued: underway,Stage 4c: a few electoral-list services on the electoral authority's portal are not ten or more
 EGY,010,services,inservice,revalued: underway,Stage 4c: a description of what Digital Egypt does gives no count of services
@@ -50,3 +50,4 @@ NER,004,services,inservice,revalued: underway,"Stage 4c: one trade platform's re
 RWA,018,services,inservice,revalued: underway,"Stage 4c: the infrastructure ministry's building-permit system is one office's service online, not a count of ten or more"
 SOM,005,services,inservice,revalued: underway,"Stage 4c: the aviation authority's licensing platform is one office's service online, not a count of ten or more"
 CMR,003,services,inservice,revalued: underway,"Stage 4c: four trade formalities are named, not ten or more services online"
+ETH,012,usage,published,removed,"says the portal publishes counts but gives no number, so it answers no question"
