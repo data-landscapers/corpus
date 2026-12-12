@@ -3,9 +3,9 @@ title: Nigeria — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: NGA
-ledger_rows: 151
-not_held: 8
-record: c341239238a7
+ledger_rows: 154
+not_held: 7
+record: 7714d04fe7ea
 ---
 
 # News, Nov – Dec 2026
@@ -401,6 +401,20 @@ The French Embassy and the Nigeria Data Protection Commission held a workshop in
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Coordinated framework for digital-ecosystem complaints</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NHRC, CSOs move to tackle digital rights violations ahead of 2027 elections](https://guardian.ng/news/nhrc-csos-move-to-tackle-digital-rights-violations-ahead-of-2027-elections/)** — The Guardian (Nigeria), 11 December 2026
+
+Rights commission and Hope Behind Bars Africa plan two-way case referrals and response guidelines before 2027 vote.
 
 </div>
 
@@ -1726,6 +1740,20 @@ The Nigerian Financial Intelligence Unit has launched an online portal for regis
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rivers State Transport Management Information System (RIVTRAMIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RSG Launches Digital Transport Management System To Enhance Security, Accountability](https://moic.rv.gov.ng/rsg-launches-digital-transport-management-system-to-enhance-security-accountability/)** — Rivers State Ministry of Information & Communications, 10 December 2026
+
+Rivers vehicle ID and verification system in five phases; enumeration due February 2027.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -2277,6 +2305,20 @@ Google.org committed US$600,000 to the TechSocietal Development Foundation for N
 **[From Skills to Opportunity: Aligning Digital Skills Development with Nigeria's Future Workforce](https://www.worldbank.org/en/news/feature/2026/12/08/aligning-digital-skills-nigeria-future-workforce-mastercard-fdn)** — World Bank, 8 December 2026
 
 A World Bank–Mastercard Foundation partnership is supporting digital skills work in Nigeria. The account cites a six-week AI tutoring pilot in Edo State, where participants gained in English, AI knowledge and digital skills. A teacher digital competency framework is now part of the National EdTech Strategy launched in November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital Skills and Technical Empowerment Programme (NDSTEP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NDSTEP: Tinubu Targets 95% Digital Literacy Among Students by 2030 as FG Distributes 3,000 Digital Devices to Ondo Students](https://statehouse.gov.ng/ndstep-tinubu-targets-95-digital-literacy-among-students-by-2030-as-fg-distributes-3000-digital-devices-to-ondo-students/)** — The State House, Abuja, 11 December 2026
+
+3,000 devices handed to Ondo students; programme aims to equip one million nationwide, built with the World Bank.
 
 </div>
 
