@@ -40,6 +40,24 @@ title: Stage 5 check — verdicts on every stage 5 cell (housekeeping 120)
 
 **customs** (12; 2026-12-12). Holds: BDI, CIV, GHA, KEN, RWA, TZA, UGA. Thin: BEN, BFA, GIN, NER, TGO. Each rests only on ECOWAS saying it was connected to SIGMAT (July 2024) or that deployment was launched (GIN, October 2025). No transit message or operating phase is shown. Côte d'Ivoire and Ghana have that.
 
+**cybersecurity** (4), **datacentrepower** (1), **datacentres** (4), **dataexchange** (6), **dataprotectionauthority** (4), **dataprotectionlaw** (9), **datatransfers** (1), **digitalskills** (1), **disabilityaccess** (2), **domesticfinancing** (6), **educationexchange** (1), **electoralregister** (12), **fibrebackbone** (6), **g2ppayments** (2), **feedbackportals** (5) (2026-12-12). Holds: all. Counts leaving the window in 2027: UGA's dataexchange (April), DZA's feedbackportals (April).
+
+**dataprotectionreadiness** (13; 2026-12-12). Holds: all but SEN. Thin: SEN. Its counts are of declarations received and authorisations issued, not rulings against anyone.
+
+**datagovernance** (1), **digitalidlaw** (6) (2026-12-12). Holds under the wording. Rung 5 of each is a rule or regulation issued, which is paperwork by design, whatever the country. This is the shape Bill's question names. A rung asking for the rule in use (a body classifying data under it, a bank checking ID under it) would bring all seven to 4.
+
+**ecommercelaw** (4; 2026-12-12). Holds: MAR, MOZ, NAM. Wrong: BDI, restaged 5 to 4 (Corpus 2ba4c6d909). ARCT's call to all platforms to declare conformity is a rule, not the law applied, and no declaration, licence or penalty is known. The correction that read it as applied followed Ghana's reading, which has since been restaged to 3.
+
+**educationmis** (4; 2026-12-12). Holds: MAR, TZA, UGA. Thin: SWZ, on one page subtitle (2024) saying EMIS data are connected to national identity.
+
+**egovservices** (8; 2026-12-12). Holds: BEN, DZA, EGY, KEN, RWA, SDN, ZMB. Wrong: ETH, restaged 5 to 4 (Corpus e747b69f85). The government's UN survey answer says its portal publishes counts but gives none. On the way, two corrections (egovservices COD-003, educationexchange UGA-005) revalued their row to an aspect-and-value string on every rerun. Both were made idempotent.
+
+**exchangepoints** (5; 2026-12-12). Holds: EGY, KEN, NGA, ZAF. Thin: COD. Its second and third cities (Lubumbashi, Goma) rest on an Internet Society page of 2021.
+
+**gendergap** (2; 2026-12-12). Holds: BWA. Thin: SEN. One ARTP survey puts women 17.5% ahead of men. The parity rung ("2 or less") counts that literally.
+
+**gridreliability** (7; 2026-12-12). Holds: all. The survey counts for MAR, SYC and TZA (2023) leave the window on 1 January 2027.
+
 ## Wording proposed
 
 - **businesspayments**: question 3 shown by its own row (`must_show: [1, 2, 3]`); moves BEN, DJI, GHA, LBY, SEN, TUN 5 to 3. To Bill.
