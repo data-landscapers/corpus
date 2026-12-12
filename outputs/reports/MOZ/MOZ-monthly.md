@@ -3,9 +3,9 @@ title: Mozambique — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: MOZ
-ledger_rows: 52
+ledger_rows: 53
 not_held: 15
-record: 6f656e7618ab
+record: c687a5a10d69
 ---
 
 # News, Nov – Dec 2026
@@ -927,6 +927,20 @@ Mozambique's communications regulator INCM and the Financial Sector Deepening Fo
 **[Um computador, uma janela para o futuro: intervenção do Presidente da República na cerimónia de entrega de computadores](https://presidencia.gov.mz/wp-content/uploads/2026/12/DISCURSO-DE-S.-EXCIA-PR-NA-CERIMONIA-DE-ENTREGA-DE-COMPUTADORES-041226.pdf)** — Presidência da República de Moçambique, 4 December 2026
 
 President Chapo spoke in Maputo on 4 December 2026. He said Mozambique had completed national distribution under the second edition of its one-computer-per-student programme for higher education. About 20,000 laptops were given out in two years, with World Bank support. The total was 5,000 in 2025 and 15,000 in 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Education ministry partnership with Machel Fidus on school computers and connectivity</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Governo Avalia Parceria Com Machel Fidus Para Levar Tecnologia a Um Milhão de Estudantes](https://www.diarioeconomico.co.mz/2026/12/10/desenvolvimento-2/governo-avalia-parceria-com-machel-fidus-para-levar-tecnologia-a-um-milhao-de-estudantes/)** — Diário Económico, 10 December 2026
+
+Education ministry weighs Machel Fidus partnership to reach one million students with computers and connectivity.
 
 </div>
 
