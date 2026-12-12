@@ -3,9 +3,9 @@ title: Cape Verde — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: CPV
-ledger_rows: 25
+ledger_rows: 26
 not_held: 21
-record: 0d9e0d1c774a
+record: df7429b4a271
 ---
 
 # News, Nov – Dec 2026
@@ -465,6 +465,20 @@ By 3 December 2026 the first 100 market traders had graduated from Cabo Verde's 
 **[Missão do Grupo de Apoio Orçamental a Cabo Verde](https://www.mf.gov.cv/web/mf/-/miss%C3%A3o-do-grupo-de-apoio-or%C3%A7amental-a-cabo-verde-23-30-de-novembro-de-2026)** — Ministerio das Financas (Cabo Verde), 30 November 2026
 
 Summarised under [ICT Industry](#ict-industry).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Observatório Nacional dos Direitos Humanos (ONDH-CV) and its digital platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Observatório Nacional dos Direitos Humanos pretende tornar visíveis realidades ocultas em Cabo Verde](https://www.inforpress.cv/pt/observatorio-nacional-dos-direitos-humanos-pretende-tornar-visiveis-realidades-ocultas-em-cabo-verde)** — Inforpress, 11 December 2026
+
+Platform to publish rights indicators and maps; CNDHC wants a national network of observatories next.
 
 </div>
 
