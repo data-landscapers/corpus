@@ -1,11 +1,11 @@
 ---
 title: East Africa — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: XEA
 ledger_rows: 30
 not_held: 0
-record: 992ebec52319
+record: abffc3c9162d
 ---
 
 # News, Nov – Dec 2026
@@ -202,6 +202,14 @@ The East African Community presented its AI and digital transformation strategie
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[EAC Regional Digital Transformation Strategy 2026-2031](https://easteco.org/wp-content/uploads/2026/12/EAC-Regional-Digital-Transformation-Strategy_261207_122723.pdf)** — East African Community (EASTECO), 8 December 2026
+
+Four pillars to 2031: harmonised rules, connectivity, digital market, skills; adopted by EAC ministers.
+
+</div>
+
 </div>
 
 ### Data protection
@@ -269,6 +277,14 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[East Africa bets on digital systems to unlock cross-border trade](https://www.thecitizen.co.tz/tanzania/news/national/east-africa-bets-on-digital-systems-to-unlock-cross-border-trade-11242296)** — The Citizen, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[The East African Community Artificial Intelligence Strategy](https://easteco.org/wp-content/uploads/2026/12/EAC-Artificial-Intelligence-Strategy_261207_122623.pdf)** — East African Community (EASTECO), 8 December 2026
+
+First EAC regional AI strategy: seven pillars, partner-state AI assessments and implementation plan.
 
 </div>
 
