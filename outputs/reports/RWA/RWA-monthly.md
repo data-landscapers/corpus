@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: RWA
-ledger_rows: 35
+ledger_rows: 39
 not_held: 7
-record: d38c18ce1ef7
+record: 447f845ceae6
 ---
 
 # News, Nov – Dec 2026
@@ -227,6 +227,8 @@ Rwanda's Chamber of Deputies approved loan agreements on 3 December 2026. Two fu
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#technical-capacity">Technical Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
@@ -260,6 +262,30 @@ The Rwanda Utilities Regulatory Authority said on 30 November 2026 that subscrib
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[MoMo na Airtel Money: Ibyo wamenya kuri *186# na *189# zigiye kwiyongera kuri *182#](https://igihe.com/ikoranabuhanga/article/momo-na-airtel-money-ibyo-wamenya-kuri-186-na-189-zigiye-kwiyongera-kuri-182)** — IGIHE, 12 December 2026
+
+New MoMo and Airtel Money codes *186# and *189# from 27 January 2027 for ported numbers.
+
+</div>
+
+</div>
+
+### Technical Capacity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government low-code development platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Consulting, Upgrading and Standardizing a Low Code Platform (E-Government)](https://www.gtai.de/en/trade/rwanda/tenders/consulting-upgrading-and-standardizing-a-low-code-platform-e-government--2050184)** — Germany Trade & Invest, 11 December 2026
+
+KfW-financed EoI to upgrade Joget low-code platform for over 120 public services.
+
+</div>
+
 </div>
 
 ### Cybersecurity
@@ -286,6 +312,8 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
@@ -419,6 +447,22 @@ The National Bank of Rwanda said on 6 December 2026 that it had told Mobile Mone
 **[Govt plans eKash upgrade for merchant, bill payments](https://www.newtimes.co.rw/article/40992/news/economy/govt-plans-ekash-upgrade-for-merchant-bill-payments)** — The New Times, 6 December 2026
 
 The National Bank of Rwanda plans to add Request to Pay and interoperable QR code payments to eKash, its national payment system. The services, covering merchant, government and bill payments, are to be rolled out progressively. The bank reported 8.88 million eKash users by 2 December 2026.
+
+</div>
+
+</div>
+
+### Sectoral management information systems
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Local development agency monitoring and evaluation information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Consulting, IT-Platform Modernisation and Upgrade (E-Government)](https://www.gtai.de/en/trade/rwanda/tenders/consulting-it-platform-modernisation-and-upgrade-e-government--2050164)** — Germany Trade & Invest, 11 December 2026
+
+KfW-financed EoI to rebuild LODA's monitoring system with national ID and IFMIS links.
 
 </div>
 
@@ -606,6 +650,20 @@ The Rwanda TVET Board graduated 200 technical and vocational teachers in AI-assi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Virtual laboratory and simulation platform for STEM schools</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Consulting, Virtual Lab and Simulation Platform (Education Sector)](https://www.gtai.de/en/trade/rwanda/tenders/consulting-virtual-lab-and-simulation-platform-education-sector--2050176)** — Germany Trade & Invest, 11 December 2026
+
+KfW-financed EoI: at least 120 STEM simulations for Rwandan schools; bids due 14 January 2027.
+
+</div>
+
+</div>
+
 ### Research institutions
 
 <div class="monthly-story" markdown="1">
@@ -697,6 +755,20 @@ The Rwanda Space Agency has presented an early version of an application that us
 **[Rwanda, Chinese tech giant explore deeper cooperation](https://www.newtimes.co.rw/article/40927/news/technology/rwanda-chinese-tech-giant-explore-deeper-cooperation)** — The New Times, 3 December 2026
 
 Rwanda's ICT minister, Paula Musoni, met senior Alibaba Group officials on 2 December 2026 to discuss cooperation in fintech, cloud computing and artificial intelligence. The ministry described the talks as exploring opportunities. No agreement was reported.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Journalists' associations memorandum with China</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI, Women’s Leadership at Centre of New Rwanda-China Media Partnership](https://www.ktpress.rw/2026/12/ai-womens-leadership-at-centre-of-new-rwanda-china-media-partnership/)** — KT Press, 11 December 2026
+
+Rwandan and Chinese journalists' associations sign MoU on AI, training and joint reporting.
 
 </div>
 
