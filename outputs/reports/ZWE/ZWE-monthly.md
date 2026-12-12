@@ -3,9 +3,9 @@ title: Zimbabwe — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: ZWE
-ledger_rows: 57
+ledger_rows: 58
 not_held: 5
-record: 10dd03d747a6
+record: 5c8c31192e8b
 ---
 
 # News, Nov – Dec 2026
@@ -626,6 +626,20 @@ UNDP Zimbabwe opened a request for proposals on 25 November 2026, closing 30 Nov
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated electronic case management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bulawayo courts go digital as JSC rolls out electronic case system](https://www.heraldonline.co.zw/bulawayo-courts-go-digital-as-jsc-rolls-out-electronic-case-system/)** — The Herald (Zimbabwe), 12 December 2026
+
+Five Bulawayo-province magistrates courts due on the electronic case system by 31 December 2026 (Phase 4.5).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -901,6 +915,14 @@ Zimbabwe's Cabinet approved the Q2 2026 postal and telecommunications sector rep
 **[Min Mavetera Calls for Affordable Broadband in Every African Household](https://zimbanews.co.zw/min-mavetera-calls-for-affordable-broadband-in-every-african-household/)** — Zimba News, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabweans used 45.4m GB on WhatsApp in three months](https://www.heraldonline.co.zw/zimbabweans-used-45-4m-gb-on-whatsapp-in-three-months/)** — The Herald (Zimbabwe), 11 December 2026
+
+Q2 2026: WhatsApp 45.42m GB of 191.73m GB total; Facebook overtakes YouTube; X up 361.91% to 2.76m GB.
 
 </div>
 
