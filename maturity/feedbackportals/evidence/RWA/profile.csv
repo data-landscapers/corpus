@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-RWA,feedback,channel,coverage,underway,2026-11-08,RWA-001;RWA-002;RWA-003;RWA-004,,
+RWA,feedback,channel,coverage,inservice,2026-12-11,RWA-005,RWA-003=underway;RWA-001=underway;RWA-002=underway;RWA-004=underway,
 RWA,feedback,reach,coverage,,,,,nothing found
 RWA,feedback,results,coverage,,,,,nothing found

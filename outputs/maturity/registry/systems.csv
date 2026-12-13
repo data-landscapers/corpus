@@ -586,6 +586,7 @@ CIV,register digitisation,Cote d'Ivoire,archive,,ONECI,,2026-10-24-civ-modernisa
 CIV,new digital platform for issuing civil status acts,Cote d'Ivoire,certificate,online platform,ONECI,,2026-10-24-civ-modernisation-et-digitalisation-de-l-etat-civil
 CIV,City Web,CIV,civil,"City Web, linked to the RNPP",ONECI,,2026-12-10-civ-oneci-etat-civil-cityweb-rnpp
 CIV,CityWeb,Cote d'Ivoire,archive,CityWeb software,ONECI,"500,000 registers in 692 centres; pilot 54,887 registers (about 3.8 million acts)",2026-12-11-civ-cote-d-ivoire-25-millions-d-actes-d-etat-civil-a-numeriser-d-ici-2028
+CIV,Commune de Bondoukou,Côte d'Ivoire,certificate,,Mairie de Bondoukou,,2026-12-12-civ-bondoukou-applicatif-communal
 CMR,national civil status database,national civil status database; computerisation of civil status registration centres,civil,,BUNEC,60 of 432 principal civil registration centres; selected councils only; pilot from 2022 in some Yaounde councils,2026-10-08-cm-civil-registration-funding-gap
 CMR,retro-digitalisation of legacy paper archives,retro-digitalization (dual digital entry),archive,,BUNEC,planned for all civil status registration centres,2026-10-08-cm-civil-registration-funding-gap
 CMR,inter-administrative platform linking civil registration and national ID,inter-administrative platform,exchange,,BUNEC,"being deployed; to streamline issuance of national ID cards and passports; planned extension to Ministry of Finance, CNPS and the electoral register",2026-10-08-cm-civil-registration-funding-gap
@@ -2981,6 +2982,7 @@ SEN,Dispositif national de collecte de données et Système d'Information Géogr
 SEN,Registre national de l'etat civil / LGEC,Senegal,civil,LGEC software,ANEC,connected communes,2026-01-22-sen-securisation-des-donnees-de-l-etat-civil-l-anec-et-l-ansd-scellent-un
 SEN,LGEC (logiciel de gestion de l'état civil),Senegal,civil,,ANEC,,2026-12-07-sen-fraude-a-letat-civil-alerte-le-directeur-general-de-lanec
 SEN,Registre national de l'État civil,Senegal,civil,,Agence nationale de l'état civil,national; civil status centres,2026-12-07-sen-modernisation-de-letat-civil-generalisation-du-processus
+SEN,Système de gestion des faits d'état civil,digitalisation des centres d'état civil,civil,,ANEC,local,2026-12-10-sen-entretien-matar-ndao-digitalisation-etat-civil
 SLE,National Identification Number registration and National ID card,NIN registration; National ID card,identity,,National Civil Registration Authority (NCRA),"Biometric enrolment of 100 inmates at Sierra Leone Correctional Service headquarters, Freetown, 17 September 2026",2026-09-18-sle-calabash-ncra-identity-day-inmates
 SLE,NCRA mobile registration teams,mobile registration teams,outreach,,National Civil Registration Authority (NCRA),"Deployed to underserved communities, alongside decentralised NCRA services, for civil registration and national identification",2026-09-18-sle-calabash-ncra-identity-day-inmates
 SLE,National Inmates Identity Management System,National Inmates Identity Management System,identity,,Sierra Leone Correctional Service,Piloted in correctional centres in 2018 and 2020,2026-09-18-sle-calabash-ncra-identity-day-inmates

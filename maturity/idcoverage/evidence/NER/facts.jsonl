@@ -35,3 +35,5 @@
 {"n": 207, "slug": "2026-12-04-tgo-identification-biometrique-le-togo-s-impose-comme-reference-aupres-du-niger", "facts": [], "systems": [], "note": "The document states nothing this study asks for this country."}
 {"n": 211, "slug": "2026-10-05-ner-tillaberi-lancement-officiel-de-lenrolement-pour-la-carte-nationale-di", "facts": [], "systems": [{"system": "carte nationale d'identité biométrique de l'Alliance des États du Sahel (AES)", "country_label": "Niger", "class": "idsystem", "platform": "", "owner": "", "tiers": ""}], "note": "No count or share of people enrolled is given."}
 {"n": 212, "slug": "2026-09-07-ner-lancement-officiel-de-la-carte-didentite-nationale-biometrique-aes-a-t", "facts": [], "systems": [], "note": "No count or share of people enrolled."}
+{"n": 213, "slug": "2026-12-11-ner-niger-looks-to-togos-wuri-experience-as-it-builds-national-population", "facts": [], "systems": [], "note": "No enrolment count for Niger; the 6.9 million figure is Togo's."}
+{"n": 215, "slug": "2026-12-10-ner-anei-togo-eid-study-visit", "facts": [], "systems": [], "note": "No enrolment count or share."}

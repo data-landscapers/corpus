@@ -110,6 +110,8 @@ CIV,eConseil,Cote d'Ivoire,other,,ANSUT,,2024-09-16-civ-cote-d-ivoire-la-platefo
 CIV,NNI,Numéro national d'identification,authentication,,ONECI,,2026-06-25-civ-africa-pay-id-expo-2026-les-defis-de-lidentite-numerique-expliques-par
 CIV,CIV trust,CIV,other,application,,,2026-12-10-civ-oneci-etat-civil-cityweb-rnpp
 CIV,cachet électronique visible (CEV),CIV,other,visible electronic seal on civil-status acts,,,2026-12-10-civ-oneci-etat-civil-cityweb-rnpp
+CIV,MIRKA Lite,Côte d'Ivoire,other,,CNAM,,2026-12-11-civ-cnam-numero-cmu-identifiant-unique-sante
+CIV,CIV Trust,Côte d'Ivoire,other,,,,2026-12-10-civ-mode-emploi-plateforme-actes-etat-civil
 CMR,Family allowance birth-certificate census,Cameroon,other,,Ministry of Finance,,2026-08-10-cameroon-fake-birth-certificates-payroll-fraud-census
 CMR,AILGLES,Cameroon,other,,Government of Cameroon,,2026-08-10-cameroon-fake-birth-certificates-payroll-fraud-census
 CMR,SIGEC,Cameroon,other,,BUNEC with UNDP support,,2026-08-25-undp-bertoua-sigec-digitalisation-etat-civil-est
@@ -158,6 +160,7 @@ COD,RDC-PASS,COD,authentication,RDC-PASS,Tridentity-RDC,,2026-12-04-cod-numeriqu
 COD,ANCE,COD,authentication,national certification authority,state,,2026-12-04-cod-numerique-signature-d-un-protocole-daccord-entre-une-agence-nationale
 COD,RDC-PASS,COD,authentication,RDC-PASS,Tridentity RDC,"principal registration authority, subordinate certification authority",2026-12-04-cod-economie-numerique-l-ance-fait-de-rdc-pass-une-autorite-d-enregistrement-princip
 COD,Fichier général de la population (FGP),COD,authentication,,ONIP,,2026-12-09-cod-carte-identite-onip-souverainete-donnees
+COD,RDC-Pass,DRC,authentication,,,,2026-12-10-cod-rdc-pass-enrolement-medd
 COG,NIU (numero d'identification unique),Congo,other,,,,2025-09-09-campagne-distribution-cni-niu-pointe-noire-ldb
 COG,CNI (carte nationale d'identite),Congo,other,,,,2025-09-09-campagne-distribution-cni-niu-pointe-noire-ldb
 COG,NIU (Numero d'identification unique),Congo,other,,"Ministere des finances, du budget et du portefeuille public",,2025-10-23-cog-relance-des-operations-de-production-de-la-carte-niu
@@ -266,6 +269,7 @@ EGY,Digify Egypt,Egypt,other,electronic customer identification,Digify Egypt (pr
 EGY,Nafeza,Egypt,other,national electronic trade single window,Egyptian Customs Authority / Ministry of Finance,,2025-11-14-egy-finance-minister-the-advance-cargo-information-aci-system-for-air-ship
 EGY,منظومة الهوية الرقمية (digital identity system),EGY,other,,Ministry of Communications and Information Technology,,2026-12-05-egy-mp-bill-amend-telecom-law-sim-identity
 EGY,Mastercard Payment Passkeys,Egypt,other,Android,Mastercard,,2026-12-08-mastercard-android-issuer-wallets-egypt
+EGY,digital identity app,EGY,authentication,Digital Egypt portal,,,2026-12-12-egy-youm7-justice-mcit-protocols-real-estate-registry-digital-services
 ERI,CAPS online portal user account,Eritrea,other,CAPS,"Consulate General of Eritrea, Frankfurt",,2026-12-07-eri-consulate-frankfurt-caps-notices-passport-id-card
 ETH,VeriFayda eKYC,Ethiopia,other,Fayda (eSignet),Faydaverse,,2026-10-09-eth-biometricupdate-fayda-developer-sandbox
 ETH,Fayda eKYC,Ethiopia,other,Fayda,Ethiopia National ID Program (now Faydaverse),,2026-08-24-fayda-digital-id-49-1m-enrolments-ethiopia-biometricupdate
@@ -326,6 +330,7 @@ ETH,Fayda,Ethiopia,authentication,,,,2026-12-05-eth-abay-bank-launches-collatera
 ETH,Interoperable Merchant Port,Ethiopia,other,,EthSwitch,,2026-12-05-eth-abay-bank-launches-collateral-free-digital-loans-diaspora-remittance-a
 ETH,Fayda,Ethiopia,authentication,,,,2026-12-07-ethiopias-banks-turn-to-fayda-digital-id-for-customer-verification
 ETH,Fayda,National Fayda ID,authentication,,FaydaVerse (under Ethiopian Investment Holdings),,2026-09-10-eth-amn-fayda-pilots-zambia-mozambique-burundi
+ETH,electronic signature systems for government services,Ethiopia,authentication,,,,2026-12-11-eth-dem-mint-parliament-review-digital-ethiopia-2030-framework
 GAB,Declaration unique des salaires (DUS),Gabon,other,Gabon Connect (built with Ika Technology),"DGI, CNSS, CNAMGS",,2026-04-29-gabon-dus-tournant-numerique-transparence-salariale
 GAB,Registre biometrique des personnes physiques (RBPP),Gabon,other,,Government of Gabon (Ministry of Interior),,2025-06-23-gabon-legal-digital-id-three-projects
 GAB,Systeme national d'identite digitale (SNID),Gabon,other,,ANINF / Government of Gabon,,2025-06-23-gabon-legal-digital-id-three-projects
@@ -945,6 +950,7 @@ TGO,Togo e-ID,Togo,authentication,MOSIP,ANID,,2026-03-25-tgo-wb-wuri-phase-2-res
 TGO,Autorité de Certification Togolaise,Togo,authentication,,ARCEP Togo,,2020-02-01-tgo-referentiel-recommande-electronique-qualifie-v2-0
 TGO,BIOSECU-CRT,Togo,authentication,reuses the CNSS BIOSECU system built with LIKSOFT,Caisse de Retraites du Togo,,2026-11-17-tgo-biosecu-crt-le-contr-le-de-vie-des-retrait-s-entre-dans-l-re-du-num-ri
 TGO,Vérification d'identité (ANID),Togo,authentication,,ANID,,2026-11-10-tgo-politique-de-protection-des-donnees
+TGO,NIU,numéro d'identification unique,authentication,,ANID,national,2026-12-10-ner-anei-togo-eid-study-visit
 TUN,E-Houwiya,Tunisia,other,,,,2026-09-18-tun-tunisietribune-ministere-agriculture-integre-identite-numerique-e-houwiya
 TUN,Ministry of Agriculture online platforms and services,Tunisia,other,,"Ministry of Agriculture, Water Resources and Fisheries",,2026-09-18-tun-tunisietribune-ministere-agriculture-integre-identite-numerique-e-houwiya
 TUN,Mobile ID,Tunisia,other,,,,2026-06-30-tunisie-apia-hoyia-raqmiya-mobile-id-investissement

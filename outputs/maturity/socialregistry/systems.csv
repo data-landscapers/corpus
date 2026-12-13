@@ -17,6 +17,7 @@ BEN,Registre national des personnes physiques,Benin,other,,ANIP,,2026-07-16-adji
 BEN,Registre Social Unique (RSU),Benin,social,,Ministere des Affaires Sociales et de la Microfinance,,2023-11-22-anip-rsu-bientot-realite
 BEN,Registre National des Personnes Physiques (RNPP),Benin,other,,ANIP,,2026-05-01-ben-construire-la-confiance-l-inclusion-et-l-interoperabilite-playbook-ben
 BEN,Registre Social Unique (RSU),Benin,social,,Ministry of Social Affairs and Microfinance,,2023-11-22-ben-masm-rsu-lancement-mise-en-place
+BEN,Registre social unique,Benin,social,,,,2026-12-10-ben-wendiya-faaba-plateforme-suivi
 BFA,Registre Social Unique (RSU),Burkina Faso,social,,Ministère de l'Action humanitaire et de la Solidarité nationale,,2026-01-06-registre-social-unique-protection-sociale
 BFA,Registre Social Unique,Burkina Faso,social,,Government of Burkina Faso,,2026-07-15-worldbank-new-financing-economic-opportunities-social-protection
 BFA,Registre Social Unique,Burkina Faso,social,,,,2026-06-15-world-bank-bfa-2026-economic-opportunities-resilience
@@ -134,6 +135,7 @@ MAR,RNP-RSU,Morocco,social,,,,2025-05-22-mar-id4africa-rnp-rsu-mosip-targeting
 MAR,Registre social unifié (RSU),Morocco,social,,ANSS,,2026-06-10-mar-anss-un-an-apres-quel-impact-sur-le-soutien-social
 MAR,Unified Social Register,RSU,social,,National Agency for Registers,,2025-12-24-mar-morocco-expands-direct-social-support-with-data-driven-reform
 MAR,Registre social unifié,MAR,social,,,,2026-12-07-mar-lematin-proximity-digital-service-points
+MAR,Registre social unifié,Morocco,social,,,,2026-12-11-mar-telquel-digital-divide-legal-divide
 MDG,Registre social unique (RSU),Madagascar,social,,Ministere de la Population et des Solidarites,,2026-09-10-mdg-newsmada-registre-social-unique-extension
 MDG,Registre social unique (RSU),Madagascar,social,,Ministere de la Population et des Solidarites,,2026-05-13-rsu-2-6-millions-menages-lexpress
 MDG,Registre Social Unique (RSU) / e-Fokontany,Madagascar,social,,PREA,,2026-02-06-prea-rsu-efokontany-comite-technique
@@ -203,6 +205,7 @@ RWA,Ubudehe classification,Rwanda,other,,,,2024-05-06-rwandan-government-launche
 RWA,Imibereho Social Registry,Rwanda,social,,MINALOC,,2024-02-01-rwa-imibereho-dynamic-social-registry-launched
 RWA,Imibereho social registry,Imibereho 2024,social,"Spring Boot, PostgreSQL, Angular",MINALOC,,2025-03-18-rwa-leveraging-interoperability-for-social-impact-in-rwanda
 RWA,Imibereho Dynamic Social Registry,Rwanda,social,,MINALOC,,2025-01-01-rwa-social-protection-project-spp-rwanda-factsheet
+RWA,NSR,Rwanda,social,,,,2026-12-11-rwa-kfw-tender-loda-meis-platform-modernisation
 SDN,unified social registry (السجل الاجتماعي الموحد),Sudan,social,,Ministry of Human Resources and Social Welfare,,"2026-04-19 Ministerial meeting on digital transformation, civil-service reform and unified social registry (SUNA)"
 SDN,unified social registry,Sudan,social,,"Commission for Social Safety, Solidarity and Poverty Reduction",,2025-02-05-sdn-social-solidarity-council-approves-unified-social-registry
 SEN,ERP Pass,ERP Pass,other,,Ministry of Agriculture,,2026-10-10-sen-ledakarois-intrants-agricoles-la-distribution-passe-au-numerique-avec-l

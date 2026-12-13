@@ -125,3 +125,4 @@
 {"n": 458, "slug": "2026-12-10-xaf-african-startups-raise-3-28-billion-in-11-months", "facts": [], "systems": [], "note": "Nothing on mobile money, interoperability or a switch."}
 {"n": 460, "slug": "2026-12-09-zaf-cassava-interview-live-gpus-ahmed-el-beheiry", "facts": [], "systems": [], "note": "Document does not mention retail payments."}
 {"n": 461, "slug": "2026-12-11-xaf-platform-africa-digital-single-market-dialogue-us-africa-business-summit", "facts": [], "systems": [], "note": "Panel report states nothing the study asks about this country."}
+{"n": 463, "slug": "2026-12-12-egy-youm7-justice-mcit-protocols-real-estate-registry-digital-services", "facts": [], "systems": [{"system": "WE Pay", "country_label": "EGY", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "The WE Pay wallet is named only as a planned payment channel for justice services."}

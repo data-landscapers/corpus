@@ -181,3 +181,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-12,STP,data.geospatial--meteorological-use-of-satellite-data,fact,2,3,STP-002;STP-001,"SOFF's 2024 diagnostic, held but never read, says the forecast unit uses EUMETSAT observations."
 2026-12-12,ZMB,data.geospatial--meteorological-use-of-satellite-data,fact,2,3,ZMB-003;ZMB-001,"SOFF's 2024 diagnostic, re-read whole, says forecasters use EUMETSAT data to build and verify forecasts."
 2026-12-12,NGA,data.geospatial--meteorological-use-of-satellite-data,fact,2,3,NGA-002;NGA-001,NiMet's Director General said in May 2025 that the agency relies on satellite systems for its forecasting.
+2026-12-13,BEN,data.geospatial--meteorological-use-of-satellite-data,fact,2,3,BEN-002,"Météo-Bénin's own website shows Meteosat satellite imagery, fire detection and rainfall estimates, so the weather service is using satellite data."

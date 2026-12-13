@@ -22,8 +22,8 @@ The Continental AI Strategy asks for AI adopted in the public sector under a gov
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 21 |
-| 3 Established | 17 |
-| 2 Nascent | 5 |
+| 3 Established | 18 |
+| 2 Nascent | 4 |
 | 1 Absent | 1 |
 | Unplaced | 2 |
 | No evidence | 8 |
@@ -201,6 +201,12 @@ A government body used an AI system in service in 2026; AI in several bodies is 
 - We Are Tech Africa reports the Ivorian government launched EMY 101, an AI conversational assistant on WhatsApp, Messenger and toll-free number 101, giving information on civil status, taxation and ministerial services ([source, 2026-03-18](https://www.wearetech.africa/en/fils-uk/news/tech/cote-d-ivoire-launches-emy-101-ai-chatbot-for-public-services)).
 - TechAfrica News reports the Government of Côte d'Ivoire launched EMY 101, an AI-powered chatbot on WhatsApp and Messenger giving citizens information on civil registration, taxation and land services, announced 15 March 2026 ([source, 2026-03-15](https://techafricanews.com/2026/03/20/cote-divoire-launches-emy-101-ai-chatbot-to-transform-public-service-access/)).
 
+### DR Congo: 3 Established
+
+A digital agency's platform used AI in 2026; no second government body is known to have AI in service.
+
+- The Agency for Digital Development (ADN) says its national platform RDC Connect gives users AI-based personalised recommendations of mentors and opportunities ([source, 2026-12-11](https://acp.cd/business/rdc-les-garanties-et-avantages-dune-plateforme-numerique-presentes-par-une-structure/)).
+
 ### Equatorial Guinea: 3 Established
 
 A government body used an AI system in service in 2025; AI in several bodies is not on record.
@@ -287,12 +293,6 @@ Sudan's higher education ministry has run an admissions chatbot since 2026; no s
 Zambia's revenue authority has run an AI chatbot since 2026; no source found reports other bodies have tendered or tested AI, and rules.
 
 - Zambia Monitor quotes the Zambia Revenue Authority's Commissioner-General saying that on 16 July 2026 the ZRA already has an Artificial Intelligence Unit and has introduced an AI-powered chatbot, an HS Code search engine and a taxpayer nudging system ([source, 2026-07-16](https://www.zambiamonitor.com/techbytes-zra-turns-to-ai-research-to-strengthen-tax-administration/)).
-
-### DR Congo: 2 Nascent
-
-The land ministry was deploying a chatbot on the land law in 2026; whether any AI system is in service is not known.
-
-- The DRC Ministry of Land Affairs, reporting to the Council of Ministers of 28 August 2026, says it is deploying a chatbot, "Assistant Mimpa", to explain the land law to the public ([source, 2026-08-28](https://beto.cd/cadastre-numerisation-archives-foncieres-rntfi/)).
 
 ### Djibouti: 2 Nascent
 

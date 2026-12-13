@@ -1,2 +1,3 @@
 iso3,n,source_slug,sub_indicator,aspect,value,as_of,system,removed,rule,refused_on
+COD,326,2026-12-10-cod-rdc-pass-enrolement-medd,robustness,system,inservice,2026-12-10,RDC-Pass,COD-021,system,2026-12-13
 MUS,137,2024-08-30-mus-digital-identity-card-1-mobile-app-1-id,robustness,assurance,certified,2024-08-29,Mobile ID,MUS-003,"ruled: a minister saying an independent audit was conducted is not a published audit, a certification or a level of assurance set",2026-10-23

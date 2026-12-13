@@ -5,3 +5,9 @@
 {"n": 54, "slug": "2026-11-05-ethio-telecom-zte-deploy-ethiopias-first-pre-commercial-ai-ran-solutio", "facts": [], "systems": [], "note": "No share of people owning a mobile phone given."}
 {"n": 60, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "The line is mobile cellular subscriptions per 100 people, a SIM count, which the study never uses.", "claims": {"wdi-b41c29a7f7": "nothing: SIM subscriptions count, never used"}}
 {"n": 73, "slug": "2026-11-24-eth-ethio-telecom-extends-5g-services-to-43-cities-in-ethiopia", "facts": [], "systems": [], "note": "No share of people owning a mobile phone is given; only 5G city coverage."}
+{"n": 82, "slug": "2026-12-01-ethio-telecom-extends-4g-lte-advanced-coverage-to-17-towns", "facts": [], "systems": [], "note": "Gives network coverage only, no share of people owning a mobile phone."}
+{"n": 84, "slug": "2026-12-03-eth-vodacom-safaricom-auc-accessibility-from-the-start-webinar", "facts": [], "systems": [], "note": "No mobile ownership figure for Ethiopia is stated."}
+{"n": 85, "slug": "2026-12-03-xaf-vodacom-safaricom-ethiopia-auc-digital-accessibility", "facts": [], "systems": [], "note": "No figure for the share of people in Ethiopia who own a mobile phone."}
+{"n": 86, "slug": "2026-12-09-ethio-telecom-4g-lte-advanced-33-towns", "facts": [], "systems": [], "note": "Network coverage only; no phone ownership figure."}
+{"n": 87, "slug": "2026-12-08-xaf-vodacom-safaricom-ethiopia-auc-accessible-digital-services", "facts": [], "systems": [], "note": "No mobile ownership figure for Ethiopia."}
+{"n": 90, "slug": "2026-12-12-eth-ethio-telecom-extends-4g-lte-advanced-rollout-to-12-more-towns-as-nati", "facts": [], "systems": [], "note": "Network coverage figures only; no phone ownership share."}

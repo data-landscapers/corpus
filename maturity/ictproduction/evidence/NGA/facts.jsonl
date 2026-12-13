@@ -10,3 +10,5 @@
 {"n": 54, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "WDI lines give goods-export shares, not ICT service exports over GDP or a plant.", "claims": {"wdi-c8c91ef77f": "nothing: ICT goods exports not assessed", "wdi-20ffaee86b": "nothing: high-tech manufactured exports not assessed"}}
 {"n": 62, "slug": "2026-11-21-sle-sierra-leones-president-julius-maada-bio-closes-west-africa-integration-and-inve", "facts": [], "systems": [], "note": "Names no ICT exports or plant for this country."}
 {"n": 64, "slug": "2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure", "facts": [], "systems": [], "note": "Early-stage chip design training only."}
+{"n": 68, "slug": "2026-12-06-nga-anambra-launches-digital-skills-programme-for-1m-people", "facts": [], "systems": [], "note": "No ICT service export figure and no equipment plant in production; semiconductor engineering is only a course."}
+{"n": 69, "slug": "2026-12-08-xaf-techcabal-mtn-vodacom-reshaped-telecoms-2026", "facts": [], "systems": [], "note": "No ICT export figure or equipment plant is stated."}

@@ -1,3 +1,5 @@
 iso3,system,country_label,class,platform,owner,tiers,sources
 CMR,CAMTEL data centre at Zamengoe,Cameroon,backupsite,,CAMTEL,,2022-06-15-minfopra-camtel-convention-partenariat
 CMR,DGI primary and backup data centres (SIGIT),Cameroon,other,,Direction Generale des Impots,,2025-12-04-cmr-avis-d-appel-d-offres-international-ouvert-n00020-aoio-minfi-dgi-cccm
+CMR,DGI backup data centre,Cameroon,other,,Direction générale des impôts,,2026-12-08-cmr-dgi-liaisons-satellitaires-kfw
+CMR,DGI backup interconnection (satellite links),liaisons d'interconnexion de secours,other,satellite,Direction Générale des Impôts,,2026-12-08-cmr-armp-aoir-dgi-liaisons-secours-kfw

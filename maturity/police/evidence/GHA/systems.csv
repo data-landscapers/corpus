@@ -56,3 +56,7 @@ GHA,INTERPOL I-24/7,I-24/7,exchange,INTERPOL I-24/7,INTERPOL,connection of the p
 GHA,West African Police Information System (WAPIS),WAPIS; WAPIS centre (DACORE),record,"WAPIS, implemented by INTERPOL",Ghana police for the national centre; programme run by INTERPOL with European Union funds,"a data collection and registration centre in Accra and more than 35 units in the capital among police, immigration and prisons, with data entry operators at the Kaneshie police station; the regions to follow",2019-08-01-ner-wapis-newsletter-no-12
 GHA,INTERPOL I-24/7,I-24/7,exchange,INTERPOL I-24/7,INTERPOL,connection of the pilot countries' national systems planned by the end of 2019; not yet made,2019-08-01-ner-wapis-newsletter-no-12
 GHA,TraffiTech-GH,Ghana,single-function,,"Motor Traffic and Transport Department, Ghana Police Service",,2026-11-08-gha-traffitech-gh-protect-motorists-data-from-criminals-kumadoe
+GHA,Electronic Notices of Violation,Ghana,single-function,,"Motor Traffic and Transport Department, Ghana Police Service",,2026-12-03-gha-ignore-electronic-traffic-tickets-and-pay-1-more-daily-from-
+GHA,TrafficTech-GH,TrafficTech-GH,single-function,,,,2026-12-07-gha-traffictech-gh-road-safety-data-control-safeguards
+GHA,TraffiTech-GH,Ghana,single-function,,,,2026-12-09-gha-traffitech-road-crashes-november-muntaka
+GHA,Traffitech-GH,"automated traffic enforcement system, operational since 1 November 2026",single-function,,Ghana Police Service,,2026-12-08-gha-police-warn-fake-traffitech-tickets

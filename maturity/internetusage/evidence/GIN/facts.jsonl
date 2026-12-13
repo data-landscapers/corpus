@@ -19,3 +19,4 @@
 {"n": 72, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "claims": {"wdi-a487929631": "nothing: fixed broadband subscriptions, a count of subscriptions the study never uses"}, "note": "WDI line gives fixed broadband subscriptions per 100 people, not a share of people using the internet."}
 {"n": 74, "slug": "2026-08-15-gin-communique-n003-be-ablogui-2026-relative-a-la-levee-des-perturbations", "facts": [], "systems": [], "note": "A civil-society communique on a lifted internet restriction; it states nothing on fibre, routes or users."}
 {"n": 98, "slug": "2026-12-06-gin-couverture-internet-205-quartiers-hors-reseau", "facts": [], "systems": [], "note": "Gives mobile network coverage only; no share of people using the internet."}
+{"n": 106, "slug": "2026-12-11-gin-hac-condamne-diffusion-images-intimes", "facts": [], "systems": [], "note": "No figure for people using the internet."}

@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-SLE,accessibility,rule,coverage,underway,2026-10-22,SLE-002,,
-SLE,accessibility,delivered,coverage,delivered,2025-11-12,SLE-001,,
+SLE,accessibility,rule,coverage,underway,2026-12-11,SLE-002;SLE-004,,
+SLE,accessibility,delivered,coverage,delivered,2026-12-11,SLE-001;SLE-003,,
 SLE,accessibility,audit,coverage,,,,,nothing found

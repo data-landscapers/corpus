@@ -565,6 +565,7 @@ CIV,digital applications for communication between authorities,digital applicati
 CIV,Réseau national haut débit (RNHD),Côte d'Ivoire,backbone,fibre optic backbone,ANSUT,national,2024-09-10-civ-sikafinance-ansut-relance-rnhd
 CIV,Cityweb,Côte d'Ivoire,application,,ONECI,sous-préfectures; mairies,2024-08-11-civ-digitalisation-l-enregistrement-des-naissances-desormais-possible-depu
 CIV,CityWeb,Cote d'Ivoire,application,software,ONECI,civil status centres,2026-10-24-civ-modernisation-et-digitalisation-de-l-etat-civil
+CIV,Commune de Bondoukou,Côte d'Ivoire,web,,Mairie de Bondoukou,,2026-12-12-civ-bondoukou-applicatif-communal
 CMR,CAMTEL network serving the Ministry of Secondary Education,CAMTEL network,central,,"CAMTEL, for the Ministry of Secondary Education (MINESEC)","183 multimedia centres, more than 400 computer rooms and laboratories, MINESEC central services and several regional and departmental delegations; 130 schools in Adamawa, North and Far North to be interconnected under a framework agreement signed 7 October 2026",2026-10-08-camtel-and-minesec-sign-deal-to-expand-digital-education-across-northe
 CMR,national civil status database,national civil status database,application,,"BUNEC, the National Civil Status Registration Office","computerisation extended to 60 principal civil registration centres of 432 (49 of them in diplomatic missions and consulates), per BUNEC's director general; piloted from 2022 in centres of some councils in Yaounde; digital registration runs only in selected councils beside the dominant paper process; 2,439 secondary and 149 special centres also exist",2026-10-08-cm-civil-registration-funding-gap
 CMR,connection of civil registration centres,,connection,,,named as a challenge in October 2025; no centre stated as connected,2026-10-08-cm-civil-registration-funding-gap
@@ -2170,6 +2171,7 @@ NGA,Project 774 connectivity,Project 774,connection,,"Federal Ministry of Commun
 NGA,Project BRIDGE,Nigeria,backbone,open-access fibre network,Bridge Open Access Limited,,2026-12-02-nga-shettima-launches-1-6bn-project-bridge-to-deploy-90-000km-fibre-networ
 NGA,Project BRIDGE,NGA,connection,open-access terrestrial fibre network,"Bridge Open Access Limited, majority privately owned; FMCIDE oversight",local government offices,2026-12-07-nga-project-bridge-imo-groundbreaking
 NGA,Project 774,Project 774,connection,,"Federal Ministry of Communications, Innovation and Digital Economy",local government area headquarters,2026-12-09-nga-project-bridge-southwest-rollout-ogun
+NGA,RIVTRAMIS,Nigeria (Rivers State),upper-tier,,Rivers State Ministry of Transport,state,2026-12-10-nga-rivers-rivtramis-transport-management-system
 RWA,Mbaza.rw,Mbaza.rw,web,,,citizens' digital feedback platform; tiers not stated,2026-09-17-rwa-newtimes-decentralisation-digital-governance-cells
 RWA,Civil Registration and Vital Statistics (CRVS),CRVS,application,,,"local governance services, tier not stated",2026-08-27-rwanda-decentralisation-digital-delivery-op-ed
 RWA,Mbaza,Mbaza,web,,,citizen feedback: concerns submitted and tracked; tier not stated,2026-08-27-rwanda-decentralisation-digital-delivery-op-ed

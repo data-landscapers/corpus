@@ -81,6 +81,8 @@ BEN,MTN Mobile Money Benin,Benin,retail,mobile money,MTN Mobile Money Benin,,202
 BEN,MTN Mobile Money,Benin,retail,,MTN Benin,,2025-12-01-ben-arcep-observatoire-services-financiers-mobiles-t3-2025
 BEN,Moov Money,Benin,retail,,Moov Africa Benin,,2025-12-01-ben-arcep-observatoire-services-financiers-mobiles-t3-2025
 BEN,Celtiis Cash,Benin,retail,,Celtiis,,2025-12-01-ben-arcep-observatoire-services-financiers-mobiles-t3-2025
+BEN,BCEAO instant payment system,BCEAO's instant payment system,retail,,BCEAO,,2026-12-11-ben-mtn-momo-35-billion-daily
+BEN,MTN MoMo,MTN Mobile Money Benin,retail,,MTN,,2026-12-11-ben-mtn-momo-35-billion-daily
 BFA,Orange Money,Orange Money Burkina Faso,retail,Orange Burkina Faso,,,2026-09-21-bfa-burkina24-orange-max-it-nouvelle-version
 BFA,Max It,Max It,retail,Orange Burkina Faso,,,2026-09-21-bfa-burkina24-orange-max-it-nouvelle-version
 BFA,Orange Money,Burkina Faso,retail,,Orange,,2026-09-21-wearetech-sonar-orange-money-burkina
@@ -138,6 +140,7 @@ BWA,National Retail Payment Switch (NRPS),Botswana,retail,,,,2026-12-07-bwa-inte
 BWA,Smega,BWA,retail,mobile money,Botswana Telecommunications Corporation,,2026-12-10-bwa-btc-interim-results-dividend-suspended
 BWA,Smega,BWA,retail,mobile money,Botswana Telecommunications Corporation,,2026-12-10-bwa-btc-peschel-mobile-number-portability
 BWA,National Retail Payments Switch,Botswana,retail,,,,2026-12-09-bwa-bank-of-botswana-payments-switch-revenue-digitalisation
+BWA,LetsGo Money,Botswana,retail,USSD *185#,Letshego Botswana,,2026-12-10-bwa-letshego-letsgo-money-wallet
 CAF,Telecel Money,Central African Republic,retail,,Telecel Centrafrique,,2026-08-07-central-african-republic-telecel-enerca-digitise-electricity-bill-payment
 CAF,Orange mobile money,Central African Republic,retail,,Orange,,2026-07-28-car-batangafo-month-without-orange-network
 CAF,Orange Money,CAF,retail,,Orange Centrafrique,,2026-07-03-orange-webb-fontaine-paiement-redevance-dpi
@@ -150,6 +153,7 @@ CAF,Orange Money,Centrafrique,retail,USSD #144*672#,Orange Centrafrique,,2024-03
 CAF,Bank Na Koforo,Centrafrique,retail,,Orange Centrafrique,,2024-03-30-caf-centrafrique-lancement-du-paiement-mobile-des-factures-de-lenerca-via
 CAF,GIMACPAY,Central African Republic,other,,,,2026-05-04-caf-la-reponse-que-vous-attendiez-depuis-4-jours-est-la
 CAF,GIMACPAY,Central African Republic,retail,interoperable merchant payment,GIMAC,,2026-07-31-cmr-paiement-marchand-interoperable-bgfibank-cameroun-capte-71-des-montant
+CAF,Orange Money,Orange Money,retail,,Orange Centrafrique,,2026-12-11-caf-orange-fica-bank-to-wallet
 CIV,Orange Money,Cote d'Ivoire,retail,mobile money,Orange Bank Africa,,2026-08-04-linfodrome-feneplaci-frais-scolarite-mobile-money-phase-test
 CIV,Tik Tak,Cote d'Ivoire,other,microcredit,Orange Bank Africa,,2026-08-04-linfodrome-feneplaci-frais-scolarite-mobile-money-phase-test
 CIV,Orange Money,Cote d'Ivoire,retail,mobile money,Orange,,2026-07-29-avec-simocash-l-ivoirien-wilfried-kouame-interconnecte-les-reseaux-d-argent-mobile
@@ -233,6 +237,8 @@ CMR,GIMACPAY,CEMAC (Cameroon),retail,,GIMAC,,2025-08-25-cmr-africanenda-gimac-bu
 CMR,mobile money,Cameroun,retail,,,,2026-12-05-xca-beac-cemac-fintech-forum-douala-annonce
 CMR,Ecobank Mobile,Cameroon,other,FlyGate,Ecobank,,2026-12-08-cmr-transport-aerien-ethiopian-airlines-connecte-flygate-aux-can
 CMR,GIMACPAY,Cameroon,other,regional instant payment system,GIMAC,,2026-11-26-cmr-cemac-gimacpay-appele-a-renforcer-sa-gouvernance-pour-accelerer-les-pa
+CMR,MTN Mobile Money,Cameroon,retail,,MTN,,2026-12-10-cmr-fintechs-acces-services-financiers
+CMR,Orange Money,Cameroon,retail,,Orange,,2026-12-10-cmr-fintechs-acces-services-financiers
 COD,FlashApp,DRC,retail,,Flash,,2026-07-14-mastercard-flash-digital-financial-inclusion-drc-techafricanews
 COD,MainMoney,COD,retail,Keyo palm biometrics,AI.Tech,,2026-05-11-mainmoney-palm-biometrics-financial-inclusion-drc-biometricupdate
 COD,MainMoney,DR Congo,retail,palm-vein payment terminal,MainMoney,,2026-04-30-mainmoney-palm-vein-lancement-actualite
@@ -405,6 +411,7 @@ EGY,Instant Payment Network (IPN),Egypt,retail,instant payment network,Central B
 EGY,mobile wallet portfolios,Egypt,retail,,,,2024-01-29-egy-cbe-fra-prepare-draft-law-for-alternative-financing-fintech-activities
 EGY,Mobile wallets,Egypt,retail,,,,2024-12-01-egy-financial-inclusion-and-payment-systems-services-indicators-december-2
 EGY,Android Issuer Wallets,Egypt,other,"Android NFC, Mastercard Digital Enablement Service",Participating banks; Mastercard,,2026-12-08-mastercard-android-issuer-wallets-egypt
+EGY,WE Pay,EGY,other,,,,2026-12-12-egy-youm7-justice-mcit-protocols-real-estate-registry-digital-services
 ERI,EriTel-linked mobile wallets,Eritrea,retail,mobile wallet,EriTel,,2026-03-30-eritreas-fintech-ecosystem-2026-financial-inclusion
 ERI,M-Nakfa,Eritrea,retail,"mobile wallet, e-float backed by cash deposits",Himbol Community Financial Services,"individual, merchant and agent accounts",2025-01-01-eri-himbol-customers-partners-guide-m-nakfa
 ERI,M-Nakfa,M-Nakfa,retail,,Himbol Community Financial Services,,2025-11-01-eri-terms-and-conditions-of-service
@@ -455,6 +462,10 @@ ETH,EthioPay-IPS,Ethiopia,retail,BPC SmartVista,EthSwitch,,2026-06-04-eth-ethiop
 ETH,telebirr,Ethiopia,retail,mobile money,Ethio telecom,,2026-12-04-eth-ethio-telecom-harari-digital-payments
 ETH,EthioPay-IPS,Ethiopia,retail,EthSwitch,banks and National Bank of Ethiopia,,2025-12-10-eth-ethswitch-launches-national-instant-payment-system-at-the-ethiopia-dig
 ETH,telebirr,ETH,retail,mobile money,Ethio telecom,,2026-12-07-eth-innovation-minister-review-technology-institutions
+ETH,EthSwitch,EthSwitch national payments switch,retail,,EthSwitch,,2026-12-12-eth-ethswitch-reports-72-5-profit-growth-urges-financial-institutions-to-d
+ETH,EthioPay Instant Payment System,EthioPay Instant Payment System,retail,,EthSwitch,,2026-12-11-eth-ena-ethswitch-annual-interoperable-transactions
+ETH,EthSwitch,national payment switch,retail,,EthSwitch S.C.,,2026-12-11-eth-stockmarket-ethswitch-pre-tax-profit-jumps-81-half-from-outside-core
+ETH,EthioPay Instant Payment System,EthioPay Instant Payment System,retail,,,,2026-12-11-eth-stockmarket-ethswitch-pre-tax-profit-jumps-81-half-from-outside-core
 GAB,MADIGIPAIE,Gabon,retail,QR code,,,2026-10-12-gab-biometricupdate-gabon-digital-payment-bill-beac-interoperability
 GAB,Madigipaie,Gabon,retail,QR code,Ministry of Digital Economy,,2026-07-07-gabon-lunion-madigipaie-libreville
 GAB,Madigipaie,GAB,retail,GIMAC QR code,Ministry of Digital Economy,,2026-03-01-gabon-madigipaie-taxigab
@@ -1047,6 +1058,8 @@ RWA,eKash,national digital payment system,retail,,National Bank of Rwanda,,2026-
 RWA,eKash,Rwanda,retail,,,,2026-12-06-xaf-how-digital-infrastructure-is-holding-back-africas-cross-border-trade
 RWA,eKash,Rwanda's National Digital Payment System,retail,,,,2026-12-06-rwa-bnr-orders-mmrl-stop-ekash-charges
 RWA,MTN Mobile Money Rwanda,Rwanda,retail,,MTN Rwanda,,2026-12-08-uga-mtn-momo-launches-cross-border-merchant-payments-acrossea
+RWA,MoMo,Rwanda,retail,,MTN,,2026-12-12-rwa-mnp-momo-airtel-money-ussd-codes
+RWA,Airtel Money,Rwanda,retail,,Airtel,,2026-12-12-rwa-mnp-momo-airtel-money-ussd-codes
 SDN,Baladna Bibasata,Sudan,other,USSD via MTN Sudan,Albalad Bank,,2026-10-06-sdn-alwijha24-albalad-bank-mtn-ussd-baladna-bibasata
 SDN,Bankak,Sudan,retail,banking app,,,2026-09-15-sdn-sudantimes-dagalo-unified-cash-digital-prices-darfur
 SDN,Future Bank application,Sudan,retail,banking app,Future Bank,,2026-09-15-sdn-sudantimes-dagalo-unified-cash-digital-prices-darfur

@@ -19,6 +19,8 @@ BEN,2026-03-25-tgo-wb-wuri-phase-2-restructuring-paper-res01578,,2026-11-11
 BEN,2026-11-17-ben-numerique-sante-cyber-africa-forum-ecofin,,2026-11-28
 BEN,2026-11-27-ben-la-cnss-impose-les-demarches-en-ligne,,2026-11-30
 BEN,2026-11-29-africas-digital-id-revolution-mass-surveillance,,2026-12-05
+BEN,2026-12-09-ben-loi-de-finances-2027-adoptee-plateforme-prestations-sociales-redevance-gsm,,2026-12-13
+BEN,2026-12-10-ben-wendiya-faaba-plateforme-suivi,,2026-12-13
 BFA,2023-12-12-bfa-findev-paiements-sociaux-mobile-money,,2026-10-19
 BFA,2024-12-30-bfa-faso7-jsena-statistiques-education-sige,,2026-10-19
 BFA,2025-07-28-saspp-burkina-faso,,2026-10-19
@@ -41,6 +43,7 @@ CIV,2025-02-01-ben-gulf-of-guinea-joint-response-plan-2024-regional-report,,2026
 CIV,2025-06-19-civ-ceremonie-de-lancement-du-registre-social-unique-du-paiement-de-transf,,2026-11-15
 CIV,2025-09-11-cote-divoire-atelier-interoperabilite-sig-rsu-protection-sociale,,2026-10-19
 CIV,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+CIV,2026-04-03-civ-l-oneci-et-le-bcpfs-scellent-une-convention-strategique-au-service-de,,2026-12-13
 CIV,2026-04-03-rsu-convention-bcpfs-oneci,,2026-10-19
 CIV,2026-04-24-civ-registre-social-unique-rsu-des-menages-pauvres-et-vulnerables-plus-de,,2026-11-15
 CIV,2026-05-01-civ-country-playbook-cote-d-ivoire-id4africa-2026-29,,2026-11-08
@@ -182,12 +185,14 @@ MAR,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 MAR,2025-12-24-mar-morocco-expands-direct-social-support-with-data-driven-reform,,2026-11-06
 MAR,2026-06-10-mar-anss-un-an-apres-quel-impact-sur-le-soutien-social,,2026-11-06
 MAR,2026-07-19-mar-lematin-minhaty-bourse-massar-rsu,,2026-10-19
+MAR,2026-12-07-mar-assabah-anss-it-data-security-procurement-plan,,2026-12-13
 MDG,2024-06-21-mdg-service-pour-le-paiement-des-transferts-monetaires-par-le-mobile-money,,2026-11-06
 MDG,2024-07-11-mdg-service-pour-le-paiement-des-transferts-monetaires-par-qr-code-sur-la,,2026-11-15
 MDG,2024-12-16-mdg-fid-tdr-assca-tmnc-mobile-money,,2026-10-19
 MDG,2025-07-30-mdg-fid-paiement-transferts-fsp-qr-code-pgp,,2026-10-19
 MDG,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 MDG,2026-01-17-mdg-madagascar-registre-social-unique-pres-de-deux-millions-de-menages-ins,,2026-11-15
+MDG,2026-06-12-mdg-anticipatory-action-for-drought-in-southern-madagascar-calibrating-tri,,2026-12-13
 MDG,2026-10-09-mdg-fid-mobile-money-transfer-tender-eager,,2026-10-19
 MDG,2026-10-15-mdg-recrutement-d-un-cabinet-pour-la-conception-le-developpement-et-l-acco,,2026-11-15
 MLI,2023-12-12-mli-worldbank-jigisemejiri-mobile-money-pilot,,2026-10-19
@@ -287,11 +292,13 @@ SDN,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 SDN,2026-06-16-sdn-alnser-social-safety-commission-sudani-sah-ussd-cash-transfers,,2026-11-06
 SDN,2026-08-26-sdn-wfp-feasibility-study-national-social-registry,,2026-11-15
 SDN,2026-10-23-sdn-sudan-press-syndicate-rejects-criminal-code-amendment,,2026-11-06
+SDN,2026-11-16-sdn-tales-of-return-civil-registry-recovers-its-entire-database-despite-wa,,2026-12-13
 SDN,2026-12-03-why-connectivity-matters-in-crisis-convening-the-mena-ecosystem,,2026-12-05
 SEN,2023-11-01-sen-dgpsn-registre-national-unique-interoperability,,2026-10-19
 SEN,2023-12-18-crs-301-20230103130007-2023-empowering-districts-and-schools-with-data-a-digit,,2026-11-06
 SEN,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 SEN,2026-06-17-aps-rnu-extension-996194-menages,,2026-10-19
+SEN,2026-06-17-sen-building-ai-that-speaks-wolof-reclaiming-the-digital-future-for-west-a,,2026-12-13
 SEN,2026-06-22-sen-protection-sociale-le-gouvernement-accelere-la-reforme-du-registre-nat,,2026-11-15
 SEN,2026-09-01-sen-la-poste-et-mobile-money-comment-seront-versees-les-bourses-de-securit,,2026-11-06
 SEN,2026-09-08-sen-bourses-familiales-le-rnu-compte-1-000-649-menages-apres-la-recertific,,2026-11-15
@@ -308,6 +315,7 @@ SOM,2025-01-01-som-unconditional-cash-transfer,,2026-11-06
 SOM,2025-04-01-som-somalia-drought-insurance-payout-bulletin-2024-25-deyr-season,,2026-10-23
 SOM,2025-08-10-som-unicef-legal-identity-birth-registration,,2026-10-19
 SOM,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+SOM,2026-03-10-som-mobile-money-service-providers-play-an-important-role-in-facilitating,,2026-12-13
 SOM,2026-04-07-som-no-one-filed-a-claim-71-290-pastoralist-families-got-paid-anyway,,2026-10-23
 SOM,2026-05-13-somalia-boost-you-additional-financing-project-paper,,2026-10-19
 SOM,2026-09-28-som-drought-takaful-insurance-delivers-us-3-43-million-to-17-373-somali-pa,,2026-11-28
@@ -320,6 +328,7 @@ SSD,2025-07-09-ssd-mtn-south-sudan-expands-its-network-to-rural-abuyong,,2026-11
 SSD,2025-09-18-cash-transfers-helping-women-south-sudan,,2026-10-19
 SSD,2025-12-06-ssd-canh-sat-viet-nam-thiet-ke-thanh-cong-he-thong-quan-ly-toi-pham-tai-na,,2026-11-15
 SSD,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+SSD,2026-06-10-ssd-silicon-resilience-inside-juba-s-first-all-female-ai-revolution,,2026-12-13
 SSD,2026-08-04-mafs-shabaka-meisha-payment-delays-statement,,2026-10-19
 SSD,2026-12-03-why-connectivity-matters-in-crisis-convening-the-mena-ecosystem,,2026-12-05
 STP,2024-01-01-stp-em-powered-by-openimis-the-island-nation-sao-tome-and-principe-is-effe,,2026-11-06
@@ -389,6 +398,11 @@ ZMB,2026-08-22-zambiamonitor-social-cash-transfer-july-august-2026,,2026-10-19
 ZMB,2026-10-22-xaf-african-governments-customers-for-local-ai,,2026-11-06
 ZMB,2026-11-27-zmb-zambia-social-cash-transfer-beneficiaries-encouraged-to-embrace-digita,,2026-11-30
 ZMB,2026-12-01-zmb-government-trains-social-welfare-officers,,2026-12-05
+ZMB,2026-12-06-zmb-what-the-80-ngwee-mobile-money-levy-means-for-zambia,,2026-12-13
+ZMB,2026-12-11-zmb-manyinga-district-to-conduct-physical-headcount-exercise-of-sct-beneficiaries,,2026-12-13
+ZMB,2026-12-12-zmb-kalomo-sct-beneficiaries-digital-payment,,2026-12-13
+ZMB,2026-12-12-zmb-kasempa-digital-payment-literacy-sct,,2026-12-13
+ZMB,2026-12-12-zmb-mobile-network-providers-urged-to-expand-sct,,2026-12-13
 ZWE,2023-08-18-zwe-healthtimes-ispmis-launch,,2026-10-19
 ZWE,2024-07-02-zwe-cash-transfer-scheme-lacks-transparency,,2026-11-06
 ZWE,2024-09-10-zwe-twenty-eighth-post-cabinet-press-briefing,,2026-11-06

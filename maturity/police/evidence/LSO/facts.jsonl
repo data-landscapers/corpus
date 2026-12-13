@@ -35,3 +35,7 @@
 {"n": 52, "slug": "2026-06-26-lso-starlink-s-reach-in-lesotho-extends-to-police-and-disaster-management", "facts": [], "systems": [{"system": "Starlink connectivity for police stations", "country_label": "Lesotho", "class": "enabling", "platform": "Starlink", "owner": "Starlink", "tiers": ""}], "note": "Starlink gives police stations connectivity only; no station record system stated."}
 {"n": 56, "slug": "2024-09-29-lso-media-statement-on-commemoration-of-the-international-day-for-universa", "facts": [], "systems": [], "note": "The document says nothing about police station records."}
 {"n": 62, "slug": "2024-07-20-lso-upsurge-in-serious-crimes", "facts": [], "systems": [], "note": "Crime counts only (statistics class); no station-level digital record stated."}
+{"n": 64, "slug": "2026-11-30-lso-cyber-criminals-outpace-financial-defences", "facts": [], "systems": [], "note": "Document states nothing this study asks."}
+{"n": 66, "slug": "2026-09-07-misa-calls-for-thorough-investigation-into-abduction-and-torture-of-lesotho-edit", "facts": [], "systems": [], "note": "Nothing on police station records."}
+{"n": 67, "slug": "2026-12-05-xsa-dsd-sa-child-online-safety-maseru", "facts": [], "systems": [], "note": "Nothing on police station records."}
+{"n": 68, "slug": "2024-10-08-lso-no-statute-on-public-s-right-to-information", "facts": [], "systems": [], "note": "Mentions the Mounted Police Service only as not sufficiently consulted on a cyber bill; nothing on station records."}

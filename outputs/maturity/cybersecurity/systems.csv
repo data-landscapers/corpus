@@ -207,6 +207,7 @@ COG,Security operations centre (SOC),"centre opérationnel de sécurité (SOC), 
 COG,National CERT,"centre national de réponse aux incidents de cybersécurité (Cert), planned",other,,Government,,2026-12-09-cog-nze-soc-and-national-cert-plan
 COG,Agence nationale de sécurité des systèmes d'information (ANSSI),ANSSI,response,,,,2026-12-09-cog-makosso-cybersecurity-by-design-egov
 COG,Agence nationale de la sécurité des systèmes d'information (Anssi),Anssi,response,,state,,2026-12-09-cog-aci-nze-egov-platform-cyber-capacity
+COG,ANSSI,Agence nationale de la sécurité des systèmes d'information,response,,,,2026-12-12-cog-aci-cybersecurity-week-cloture-protocoles-cslc-africacert
 COM,Direction Nationale de la Cybersecurite (ANADEN),Comoros,response,,ANADEN,national,2021-11-04-ancs-about-direction-nationale-cybersecurite
 COM,Portail National de Cybersécurité,ANADEN,other,web portal,ANADEN,,2024-05-15-com-presentation-officielle-du-portail-national-de-la-cybersecurite
 CPV,CSIRT RTPE,Cabo Verde,response,,"NOSi, E.P.E.",,2025-10-31 Cabo Verde launches national SOC and CSIRT
@@ -305,6 +306,7 @@ ETH,INSA,Information Network Security Administration,response,,,,2026-06-11-eth-
 ETH,Information Network Security Administration (INSA),INSA,response,,government,national,2026-11-28-eth-ethiopia-must-move-beyond-using-technology-to-creating-and-owning-it
 ETH,Information Network Security Administration (INSA),Ethiopia,response,,INSA,,2026-05-02-eth-insa-inks-proclamation-to-bolster-cybersecurity-defenses
 ETH,INSA,Information Network Security Administration,response,,,,2026-11-21-shebamiles-breach-tests-ethiopia-s-72-hour-data-rule
+ETH,Ethio-CERT,Ethio-CERT,response,,,,2026-12-12-eth-informafrica-evisa-flaw-data-protection-accountability
 GAB,ANINF,Gabon,other,,Gabon government,,2026-10-08-gabon-cybersecurite-attaques-ia-kaspersky-libreville
 GAB,CSIRT (Computer Attack Warning and Response Centre),Gabon CSIRT,response,,,,2018-02-20-iati-46002-p-z1-gz0-001-gabon-ict-backbone-feasibility-study
 GAB,ANINF,Agence nationale des infrastructures numériques et des fréquences,response,,Gabon,,2026-09-10-gab-gabonreview-aninf-alertes-polemique-clarification
@@ -607,6 +609,8 @@ MUS,CERT-MU,CERT-MU,response,,,,2026-12-10-mus-cyber86999-victim-support-topfm
 MUS,Cyber@86999,Cyber@86999,other,,,,2026-12-10-mus-cyber86999-victim-support-topfm
 MUS,CERT-MU,Computer Emergency Response Team of Mauritius (CERTMU),response,,"Ministry of Information Technology, Communication and Innovation",,2026-12-11-mus-cybercriminalite-face-au-harcelement-en-ligne-composez-le-86999
 MUS,Cyber@86999,Cyber@86999,other,86999 helpline,CERT-MU,,2026-12-11-mus-cybercriminalite-face-au-harcelement-en-ligne-composez-le-86999
+MUS,Cyber@86999,National Cybercrime Reporting and Assistance Platform,response,,"Ministry of Information Technology, Communication and Innovation",,2026-12-11-mus-mitci-cyber86999-launch-release
+MUS,CERT-MU,Computer Emergency Response Team of Mauritius,response,,,,2026-12-11-mus-mitci-cyber86999-launch-release
 MWI,Malawi Computer Emergency Response Team (MwCERT),MwCERT,response,,MACRA,,2026-03-26-world-bank-cybersecurity-data-protection-support-techafricanews
 MWI,Malawi CERT (MCERT),Malawi CERT,response,,Malawi Communications Regulatory Authority,,2016-11-04-malawi-electronic-transactions-and-cyber-security-act
 MWI,Malawi national CIRT,Malawi national CIRT,response,,,,2018-09-13-sadc-media-statement-cybersecurity-workshop-cyber-drill
@@ -845,6 +849,8 @@ TGO,ANCy,Togo,response,,State,,2026-11-20-tgo-cybersecurite-le-togo-organise-son
 TGO,Agence Nationale de la Cybersecurite (ANCy),ANCy,response,,Togo,,2026-12-02-tgo-ancy-tgo-cyber-arena
 TGO,mFIN-CERT.tg,mFIN-CERT.tg,other,,ANCy and Cyber Defense Africa,,2026-12-09-tgo-cybersecurite-le-togo-lance-mfin-cert-tg-premier-centre-sectoriel-dedie-a-l
 TGO,Agence Nationale de la Cybersécurité (ANCy),ANCy,other,,,,2026-12-09-tgo-cybersecurite-le-togo-lance-mfin-cert-tg-premier-centre-sectoriel-dedie-a-l
+TGO,CERT.tg,CERT.tg,response,,National Cybersecurity Agency (ANCy),,2026-12-11-tgo-mfin-cert-tg-lance
+TGO,mFIN-CERT.tg,mFIN-CERT.tg,other,,ANCy and Cyber Defense Africa,,2026-12-11-tgo-mfin-cert-tg-lance
 TUN,ANSI,ANSI,response,,,,2026-08-07-tunisia-cyberattacks-ransomware-surge-economiste-maghrebin
 TUN,ANCS,ANCS,response,,,,2026-09-29-tun-challenges-cybersecurite-deux-circulaires
 TUN,ANCS,ANCS,response,,,,2026-09-22-tun-cybersecurite-circulaire-entreprises-publiques

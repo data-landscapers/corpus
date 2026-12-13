@@ -135,3 +135,6 @@
 {"n": 222, "slug": "2026-12-04-civ-inclusion-numerique-150-femmes-et-jeunes-filles-danyama-formees-a-l-au", "facts": [], "systems": [], "note": "The Anyama town hall is a partner; nothing on its office connection."}
 {"n": 223, "slug": "2026-07-08-civ-fiche-projet-modernisation-et-renforcement-du-systeme-national-de-stat", "facts": [], "systems": [], "note": "Nothing on the connection of local government offices."}
 {"n": 226, "slug": "2025-07-19-civ-1ere-journee-portes-ouvertes-du-centre-national-de-calcul", "facts": [], "systems": [], "note": "Nothing on local government office connections."}
+{"n": 230, "slug": "2026-12-12-civ-bondoukou-applicatif-communal", "facts": [], "systems": [{"system": "Commune de Bondoukou", "country_label": "Côte d'Ivoire", "class": "web", "platform": "", "owner": "Mairie de Bondoukou", "tiers": ""}], "note": "An announced app for residents; nothing on the town hall's own connection."}
+{"n": 231, "slug": "2026-12-12-civ-maritimafrica-scope-africa-port-cyber-workshop", "facts": [], "systems": [], "note": "A port cybersecurity workshop; nothing on local government offices."}
+{"n": 232, "slug": "2026-12-12-civ-quipux-cgi-cocody-angre", "facts": [], "systems": [], "note": "A private concessionaire's transport administration centres; nothing on local government offices."}

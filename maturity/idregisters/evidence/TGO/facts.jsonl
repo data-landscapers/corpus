@@ -37,3 +37,5 @@
 {"n": 220, "slug": "2026-12-04-ner-identification-biometrique-le-niger-etudie-le-modele-e-id-du-togo", "facts": [], "systems": [], "note": "Document states nothing this study asks for this country."}
 {"n": 221, "slug": "2026-12-04-tgo-identification-biometrique-le-togo-s-impose-comme-reference-aupres-du-niger", "facts": [], "systems": [], "note": "The document states nothing this study asks for this country."}
 {"n": 229, "slug": "2026-11-10-tgo-politique-de-protection-des-donnees", "facts": [], "systems": [{"system": "Registre social des personnes et des ménages (RSPM)", "country_label": "Togo", "class": "register", "platform": "", "owner": "ANID", "tiers": ""}], "note": "The social registry is described with a household identification number; the document does not say it uses the national identification number."}
+{"n": 230, "slug": "2026-12-10-ner-anei-togo-eid-study-visit", "facts": [], "systems": [], "note": "No public register keyed on the number is named."}
+{"n": 231, "slug": "2026-12-10-tgo-lome-data-center-occupe-a-45-pour-cent", "facts": [], "systems": [], "note": "No register keyed on the ID number is mentioned."}

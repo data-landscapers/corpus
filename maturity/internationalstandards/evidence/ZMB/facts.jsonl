@@ -7,3 +7,4 @@
 {"n": 103, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "World Bank WDI lines state IMF data standard, national accounts and BoP manual; none is an aspect of this study.", "claims": {"wdi-2a2253709c": "nothing: IMF data standard not assessed", "wdi-c6d5634ec1": "nothing: national accounts not assessed", "wdi-2f4f6a41e9": "nothing: BoP manual not assessed"}}
 {"n": 134, "slug": "2026-11-11-xaf-gpsdd-statcom-10-nso-leadership", "facts": [], "systems": [], "note": "Nothing stated."}
 {"n": 137, "slug": "2024-01-09-zmb-zambia-enacts-new-access-to-information-law", "facts": [], "systems": [], "note": "The document states nothing on standards bodies or international standards."}
+{"n": 146, "slug": "2024-05-30-zmb-zra-pilots-asycuda-advanced-cargo-information-airports", "facts": [], "systems": [], "note": "A module built to IATA and WCO specifications is a system built to a standard, not adoption of one."}

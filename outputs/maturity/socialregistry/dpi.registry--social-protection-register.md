@@ -22,8 +22,8 @@ The African Union's Protocol on Social Protection asks states for a social regis
 |---|---|
 | 5 Mature | 2 |
 | 4 Operating | 18 |
-| 3 Established | 10 |
-| 2 Nascent | 16 |
+| 3 Established | 11 |
+| 2 Nascent | 15 |
 | 1 Absent | 1 |
 | Unplaced | 2 |
 | No evidence | 5 |
@@ -166,6 +166,12 @@ The social registry took in national ID numbers automatically in 2026; which pro
 - The World Bank says the e-ID system is fully interoperable with the RSPM, enabling automatic ingestion of unique identification numbers ([source, 2026-03](https://documents1.worldbank.org/curated/en/099032526174532318/pdf/P169594-5fd6786a-2b45-425b-95b6-0e79d792a6fb.pdf)).
 - The World Bank says Togo has operationalised a dynamic social registry (RSPM) that its e-ID feeds ([source, 2026-03](https://documents1.worldbank.org/curated/en/099032526174532318/pdf/P169594-5fd6786a-2b45-425b-95b6-0e79d792a6fb.pdf)).
 
+### Benin: 3 Established
+
+Benin's social registry was used in 2026 to pick households for an apprenticeship pilot; use by a second programme is not known.
+
+- The ministry states that the pilot's 600 girls come from the poorest households identified through the Registre social unique ([source, 2026-12-10](https://pmepe.gouv.bj/article/140/wendiya-faaba-awaou-baco-lance-plateforme-numerique-renforcer-suivi-jeunes-filles-apprentissage)).
+
 ### Burkina Faso: 3 Established
 
 A social registry was in service in 2026; no source found reports its use by two or more programmes.
@@ -237,13 +243,6 @@ Angola began piloting its social registry in one municipality in 2026; no source
 
 - The pilot phase of Angola's Cadastro Social Unico began in Sumbe municipality, Cuanza-Sul, registering households, with the minister saying the first operational stage will inform progressive national expansion (Angop) ([source, 2026-08-24](https://angop.ao/noticias/sociedade/cadastro-social-nico-inicia-fase-piloto-no-sumbe/)).
 - Angola's Ministry of Social Action opened the pilot launch of the Cadastro Social Unico in Sumbe, Cuanza-Sul, training 79 participants on the platform, to test the methodology before progressive expansion to other provinces (Angop) ([source, 2026-08-24](https://angop.ao/noticias/sociedade/ministra-orienta-lancamento-piloto-do-cadastro-social-unico/)).
-
-### Benin: 2 Nascent
-
-A social registry was under way in 2026; none in service is on record.
-
-- Le Matinal reports the Conseil des ministres created the Registre Social Unique, an information system for eligibility decisions and household data, described as a system 'en cours de mise en place' ([source, 2026-01-21](https://lematinal.bj/registre-social-unique-au-benin-la-protection-des-plus-vulnerables-renforcee/)).
-- ANIP/WURI-Benin reports a launch and scoping workshop was opened for setting up the Registre Social Unique, financed by the World Bank WURI project and due to be effective in six months ([source, 2023-11-22](https://anip.bj/le-registre-social-unique-rsu-bientot-une-realite/)).
 
 ### Botswana: 2 Nascent
 

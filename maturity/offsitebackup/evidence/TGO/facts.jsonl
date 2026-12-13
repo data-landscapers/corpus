@@ -8,3 +8,7 @@
 {"n": 40, "slug": "2026-06-02 SIN, ST Digital to deploy cloud services at Lomé data center", "facts": [], "systems": [{"system": "Lomé Data Centre", "country_label": "Togo", "class": "other", "platform": "", "owner": "SIN (state-owned)", "tiers": "Tier III"}], "note": "States a Tier III Lomé Data Centre and a private cloud partnership, but no backup or disaster-recovery site."}
 {"n": 41, "slug": "2026-05-28-st-digital-sin-partenariat-lome-data-centre-cloud-prive", "facts": [], "systems": [], "note": "Private-cloud catalogue at one Tier 3 data centre; no backup site, place or recovery plan stated."}
 {"n": 42, "slug": "2025-07-01 Togo Data Center Market Briefing (Xalam Analytics)", "facts": [], "systems": [], "note": "Source page is a stub with no body text on backup sites."}
+{"n": 44, "slug": "2026-11-30-techs-tg-togo-nigeria-data-parks", "facts": [], "systems": [], "note": "A planned Togo site expected to provide backup, with no site chosen; nothing in service."}
+{"n": 48, "slug": "2026-11-10-tgo-politique-de-protection-des-donnees", "facts": [], "systems": [], "note": "Backups and an incident recovery arrangement are mentioned, with no separate site or place named."}
+{"n": 49, "slug": "2026-12-10-tgo-lome-data-center-occupe-a-45-pour-cent", "facts": [], "systems": [], "note": "No backup or recovery site is mentioned."}
+{"n": 50, "slug": "2026-12-10-ner-anei-togo-eid-study-visit", "facts": [], "systems": [], "note": "Continuity arrangements at Lomé Data Centre are mentioned; no second site is named."}

@@ -82,6 +82,7 @@ CIV,Plateforme d'Interopérabilité de l'Administration (UXP),CIV,exchange,Cyber
 CIV,plateforme d'interoperabilite de l'administration publique,Cote d'Ivoire,exchange,,SNDI,,2025-09-26-civ-cote-d-ivoire-l-interoperabilite-un-catalyseur-de-la-transformation-di
 CIV,IAN (Integrated Administration Network),Cote d'Ivoire,exchange,,Public,,2026-11-06-dpi-map-2026-11-12
 CIV,national interoperability platform (health),Cote d'Ivoire,other,,Health Ministry,,2026-10-05-nga-nigeria-moves-to-break-health-data-silos-joining-an-africa-wide-intero
+CIV,Concentrateur (CICMU),Côte d'Ivoire,other,,CNAM,,2026-12-11-civ-cnam-numero-cmu-identifiant-unique-sante
 CMR,national interoperability infrastructure,Cameroon,exchange,,,,2026-08-21-biometricupdate-cameroon-national-interoperability-infrastructure
 CMR,CNEF IT platform,Cameroon,other,,CNEF,,2023-06-07-cnef-essential-actor-for-financial-inclusion-in-cameroun
 CMR,"plateforme nationale d'interoperabilite (OpenHIM, OpenFn)",Cameroon,other,"OpenHIM, OpenFn on a server at CAMTEL",Ministry of Public Health,,2026-11-03-cmr-sant-num-rique-le-cameroun-acc-l-re-l-interconnexion-de-ses-syst-mes-d
@@ -603,6 +604,7 @@ ZMB,Government Service Bus,Government Service Bus,exchange,DotGov Solutions,Smar
 ZMB,Government Service Bus,Government Service Bus,exchange,,Government of Zambia,,2026-11-10-zmb-zambia-world-bank-ict-survey-digital-investment
 ZMB,Government Enterprise Service Bus and Unified Payment Gateway,Zambia,exchange,,,,2025-12-18-worldbank-govtech-dataset-dec2025
 ZMB,Data Exchange System,ZMB,exchange,,SMART Zambia Institute in Office of the President,,2026-11-06-dpi-map-2026-11-12
+ZMB,Government Service Bus,Government Service Bus,exchange,,,,2026-12-11-zmb-zema-fully-digital-service-platform
 ZWE,Government Service Bus,Zimbabwe,exchange,,"Ministry of ICT, Postal and Courier Services",,2026-05-08-zwe-mavetera-enterprise-architecture-linkedin
 ZWE,Ndarama Enterprise Resource Planning system,Zimbabwe,other,,"Ministry of ICT, Postal and Courier Services",,2026-07-30-zimbabwe-ndarama-launch-ai-sovereignty-digital-gold
 ZWE,Government Service Bus,Government Service Bus,other,,"Ministry of ICT, Postal and Courier Services",,2026-05-11-zwe-government-orders-ministries-to-integrate-ict-systems

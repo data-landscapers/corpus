@@ -268,7 +268,7 @@ Digital land registration was under way in 2026; none in service is on record.
 
 ### Central African Republic: 2 Nascent
 
-Digital land registration was under way in 2024; none in service is on record.
+Digital land registration was under way in 2026; none in service is on record.
 
 - The UNDP and the finance ministry signed a US$1.6 million agreement on 8 April 2024 that supports development of a pilot electronic land management system, the e-cadastre, to digitise the cadastre service now kept on paper, per the UNDP representative ([source, 2024-04-08](https://oubanguimedias.com/2024/04/14/le-pnud-et-le-gouvernement-centrafricain-signent-un-accord-de-1-6-millions-de-dollars-pour-le-projet-de-digitalisation/)).
 - UNDP and the finance ministry signed a US$1,600,000 agreement on 8 April 2024 supporting the e-cadastre pilot ([source, 2024-04-08](https://oubanguimedias.com/2024/04/14/le-pnud-et-le-gouvernement-centrafricain-signent-un-accord-de-1-6-millions-de-dollars-pour-le-projet-de-digitalisation/)).
@@ -308,7 +308,7 @@ Digital land registration was under way in 2026; none in service is on record.
 
 ### Libya: 2 Nascent
 
-Digital land registration was under way in 2024; none in service is on record.
+Digital land registration was under way in 2026; none in service is on record.
 
 - Justice ministry says electronic archiving of the Real Estate Registration Authority's work has reached about 85% in some branches ([source, 2024-01-08](https://alwasat.ly/news/libya/425506)).
 

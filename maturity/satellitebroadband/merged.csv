@@ -42,6 +42,7 @@ BEN,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
 BEN,2026-07-17-starlink-launches-27th-african-country-ivory-coast,,2026-10-19
 BEN,2026-11-24-xwa-t-l-communications-dans-l-uemoa-les-acteurs-plaident-pour-une-int-grat,,2026-11-26
 BEN,2026-12-02-xaf-starlink-s-expansion-across-30-african-countries-sparks-debate-over-digital-sove,,2026-12-02
+BEN,2026-12-04-ben-meteo-benin-image-satellitaire,,2026-12-13
 BFA,2024-03-15 Undersea cables for Africa's internet retrace history and leave digital gaps as they connect continents,,2026-10-19
 BFA,2024-03-20-burkina-arcep-communique-commercialisation-irreguliere-starlink,,2026-10-19
 BFA,2024-07-18-starlink-battles-africa-regulators-semafor,,2026-10-19
@@ -171,6 +172,8 @@ CIV,2026-10-05-nga-nigeria-moves-to-break-health-data-silos-joining-an-africa-wi
 CIV,2026-11-13-civ-linfodrome-leo-satellites-mobile-rural-connectivity-panel,,2026-11-21
 CIV,2026-11-24-xwa-t-l-communications-dans-l-uemoa-les-acteurs-plaident-pour-une-int-grat,,2026-11-26
 CIV,2026-12-09-civ-aigf-5g-deployment-conditions,,2026-12-11
+CIV,2026-12-11-civ-linfodrome-mtn-premier-operateur-5g-lancement,,2026-12-13
+CIV,2026-12-11-ken-smart-africa-council-african-regulators-16th-meeting,,2026-12-13
 CMR,2024-04-30-cameroon-starlink-equipment-seizures,,2026-10-19
 CMR,2024-07-18-starlink-battles-africa-regulators-semafor,,2026-10-19
 CMR,2024-12-06-starlink-destabilizing-power-africa-elpais,,2026-10-19
@@ -372,6 +375,7 @@ GIN,2026-07-17-starlink-launches-27th-african-country-ivory-coast,,2026-10-19
 GIN,2026-08-10-conversation-starlinkisation-afrique,,2026-10-19
 GIN,2026-08-31-starlink-16-nouveaux-marches-africains-agenceecofin,,2026-10-19
 GIN,2026-10-05-nga-nigeria-moves-to-break-health-data-silos-joining-an-africa-wide-intero,,2026-11-21
+GIN,2026-12-11-ken-smart-africa-council-african-regulators-16th-meeting,,2026-12-13
 GMB,2014-05-01-pura-gambia-guidelines-vsat-licences,,2026-11-11
 GMB,2024-07-23-mofa-gambia-explores-starlink-services,,2026-10-19
 GMB,2025-07-10-govt-due-diligence-us-pressure-starlink-standard,,2026-10-19
@@ -494,6 +498,8 @@ KEN,2026-12-04-ken-high-court-orders-ca-to-cut-termination-rates,,2026-12-05
 KEN,2026-12-04-ken-nyanza-digital-summit-2026-concludes-with-call-for-stronger-partnershi,,2026-12-05
 KEN,2026-12-07-xaf-africas-telecom-industry-faces-growing-pressure-as-satellite-internet,,2026-12-08
 KEN,2026-12-09-ken-ca-isaboke-jamhuri-fibre-wifi-digitised-services,,2026-12-11
+KEN,2026-12-10-ken-smart-africa-council-african-regulators-opens-nairobi,,2026-12-13
+KEN,2026-12-11-ken-smart-africa-council-african-regulators-16th-meeting,,2026-12-13
 LBR,2024-01-24-lbr-csquared-350km-backbone-civ-guinea-borders,,2026-10-19
 LBR,2024-03-15 Undersea cables for Africa's internet retrace history and leave digital gaps as they connect continents,,2026-10-19
 LBR,2025-01-10-lbr-starlink-goes-live-in-liberia,,2026-11-15
@@ -536,6 +542,7 @@ LBY,2026-10-19-lby-techafricanews-o3-group-fact-sheet-medusa-landing,,2026-10-19
 LBY,2026-10-20-medusa-submarine-cable-system-completes-shore-end-installation-in-liby,,2026-10-22
 LBY,2026-12-07-lby-medusa-cable-landing-misrata,,2026-12-08
 LBY,2026-12-10-lby-o3-980m-medusa-benghazi-data-centre,,2026-12-11
+LBY,2026-12-12-lby-telecom-authority-medusa-cable-landing-points,,2026-12-13
 LSO,2024-04-19-crasa-13th-annual-general-meeting,,2026-10-19
 LSO,2024-10-01-lso-lca-licensing-fees-amendment-consultation,,2026-10-19
 LSO,2025-02-20-lso-public-consultation-notice-starlink-licence-application,,2026-11-04
@@ -800,6 +807,7 @@ NGA,2026-09-24-nga-nuran-wireless-starlink-backhaul-pilot,,2026-10-19
 NGA,2026-11-10-africa-technology-policy-tracker-2026-11-10,,2026-11-11
 NGA,2026-11-13-nga-ground-segment,,2026-11-15
 NGA,2026-12-02-xaf-starlink-s-expansion-across-30-african-countries-sparks-debate-over-digital-sove,,2026-12-02
+NGA,2026-12-11-nga-telecoms-2026-gridlock-lawmakers-spectrum-incentive,,2026-12-13
 RWA,2025-03-12-rwa-dpa-digital-digest-rwanda-2025-edition,,2026-10-22
 RWA,2025-10-03-rwa-rwandan-govt-agrees-to-integration-of-starlink-gateway-with-national-f,,2026-11-15
 RWA,2025-10-14-xaf-starlink-expanding-in-africa,,2026-11-15
@@ -906,18 +914,27 @@ SLE,2024-07-01-sle-uadf-launch-rural-telephony-project,,2026-10-19
 SLE,2024-07-11-sle-how-the-un-is-connecting-the-world-s-classrooms,,2026-11-15
 SLE,2024-07-18-starlink-battles-africa-regulators-semafor,,2026-10-19
 SLE,2024-09-17-sle-global-internet-service-provider-starlink-now-licensed-to-operate-in-s,,2026-11-15
+SLE,2025-01-01-michcom-ix,,2026-12-13
 SLE,2025-01-31-starlink-university-internet-elcome,,2026-10-19
+SLE,2025-06-23-sogeb-leonecom-fibre-interconnection,,2026-12-13
+SLE,2025-07-11-sierra-leone-second-submarine-cable,,2026-12-13
 SLE,2025-07-21-lbr-liberia-ecowas-plan-second-subsea-cable-for-five-west-african-countrie,,2026-11-11
+SLE,2025-08-16-slixp-feasibility-study-completed,,2026-12-13
 SLE,2025-10-03-sierra-leone-moice-digital-leap-minister-bah-connectivity-update,,2026-10-19
 SLE,2026-01-01-sle-satellite-imagery,,2026-12-05
 SLE,2026-03-13-natca-spectrum-pricing-mwc-barcelona,,2026-10-19
+SLE,2026-04-17-natca-hq-national-data-centre,,2026-12-13
 SLE,2026-05-05-sierra-leone-400m-telecom-usage-gap,,2026-10-19
 SLE,2026-05-19-le360-starlink-operationnel-dans-un-pays-africain-sur-deux,,2026-10-19
+SLE,2026-06-16-transco-clsg-fibre-expansion-techafricanews,,2026-12-13
 SLE,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
 SLE,2026-07-17-starlink-launches-27th-african-country-ivory-coast,,2026-10-19
 SLE,2026-07-27-demby-launches-starlink-300-health-facilities,,2026-10-19
 SLE,2026-07-28-health-minister-starlink-jmb-pediatric-hospital,,2026-10-19
+SLE,2026-11-18-sle-libertyonlinetv-waiis-2026-outcomes,,2026-12-13
+SLE,2026-11-18-sle-national-cable-consortium-second-cable-sierratel-international,,2026-12-13
 SLE,2026-12-08-sle-natca-satellite-service-regulations-workshop,,2026-12-09
+SLE,2026-12-08-sle-telecom-operators-tariff-review-natca,,2026-12-13
 SOM,2024-02-07-som-waxa-uu-salka-ku-hayo-walaaca-laga-qabo-in-internetka-laga-jaro-soomaa,,2026-11-11
 SOM,2025-04-13-nca-grants-starlink-license,,2026-10-19
 SOM,2025-04-14-starlink-license-somalia,,2026-10-19
@@ -980,6 +997,7 @@ SYC,2026-07-22-starlink-seychelles-launch,,2026-10-19
 SYC,2026-07-22-statehouse-seychelles-starlink-soft-launch,,2026-10-19
 SYC,2026-07-24-seychelles-starlink-begins-operations,,2026-10-19
 SYC,2026-07-28-starlink-adds-cote-divoire-and-seychelles-reaching-28-african-countries,,2026-10-19
+SYC,2026-12-11-syc-airtel-africa-expands-starlink-satellite-to-mobile-service-to-seychell,,2026-12-13
 TCD,2024-03-12-tcd-chad-s-recent-outages-highlight-resiliency-gaps,,2026-11-11
 TCD,2024-10-01-tcd-imageries-satellitaires,,2026-12-05
 TCD,2025-03-13-chad-starlink-licence-portail,,2026-10-19

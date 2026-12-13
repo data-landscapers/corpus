@@ -6,3 +6,4 @@
 {"n": 44, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "claims": {"wdi-060e4563b6": "nothing: fixed broadband subscriptions, a count of subscriptions the study never uses"}, "note": "WDI line gives fixed broadband subscriptions per 100 people, not a share of people using the internet."}
 {"n": 51, "slug": "2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre", "facts": [], "systems": [], "note": "Only a fixed-line subscription rate, not users."}
 {"n": 54, "slug": "2026-11-21-xea-eastafrican-digital-freedom-declining-iiag-2026", "facts": [], "systems": [], "note": "The document states nothing this study asks of this country."}
+{"n": 62, "slug": "2026-12-11-syc-airtel-africa-expands-starlink-satellite-to-mobile-service-to-seychell", "facts": [], "systems": [], "note": "Direct-to-phone light-data service is not satellite broadband and states no exchange, route or usage share."}

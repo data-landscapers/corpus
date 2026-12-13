@@ -22,6 +22,7 @@ BEN,Annuaire des statistiques sanitaires 2019,Annuaire des statistiques sanitair
 BFA,Systeme d'information des localites (SIL) geospatial analysis report,SIL 2024 geospatial analysis report,other,,INSD,,2025-09-23-systeme-information-localites-analyse-geospatiale
 BFA,Annuaire statistique 2024 (Ministere de la Sante),Burkina Faso,admin,Endos-BF,"Ministere de la Sante, DGESS","facility, district, region, national",2025-04-01-bfa-annuaire-statistique-2024
 BFA,Annuaire statistique national 2024 (edition 2025),Burkina Faso,admin,Open Data for Africa platform (Excel version),INSD,national,2025-12-01-bfa-insd-annuaire-statistique-national-2024
+BFA,Annuaire du ministère en charge des mines,Annuaire du ministère en charge des mines,other,,Ministry in charge of mines,,2026-12-07-bfa-artisanal-gold-production-study-data-gap
 BWA,Vital Statistics Report 2024,Vital Statistics Report 2024,vital,,Statistics Botswana,,2026-08-01-statistics-botswana-vital-statistics-report-2024
 BWA,Births and Deaths Registration System (BDRS),Births and Deaths Registration System,other,"partially automated, integrated with the National Identification System",Department of Civil and National Registration,"35 district offices, 17 on-site health facility points",2026-08-01-statistics-botswana-vital-statistics-report-2024
 BWA,DHIS2,DHIS2,other,DHIS2,Ministry of Health,all public facilities,2019-08-01-bwa-botswana-his-indicators
@@ -45,6 +46,7 @@ CMR,Rapport sur les statistiques de l'état civil au Cameroun (2018-2022),Camero
 CMR,DHIS2,Cameroon,other,DHIS2,MINSANTE,,2023-08-01-ins-cameroun-rapport-statistiques-etat-civil-2018-2022
 CMR,"Annuaire statistique de la region du Nord-Ouest, edition 2023",Annuaire statistique de la region du Nord-Ouest 2023,admin,,Institut National de la Statistique,,2024-08-12-cmr-annuaire-statistique-de-la-region-du-nord-ouest-edition-2023
 CMR,Public dashboard of health statistics,dashboard.minsante.cm,other,web dashboard,"MINSANTE, Cellule des Informations Sanitaires","national, subnational",2026-09-10-cmr-press-release-public-dashboard-of-health-statistics-and-report-on-mort
+CMR,SIRH,Computerized Human Resources System,other,,Ministry of Defence,,2026-12-03-cmr-cameroon-defense-forces-inaugurate-digital-personnel-system
 COD,"Fonction Publique en Chiffres, Edition 2025",Fonction Publique en Chiffres 2025,other,,"Cellule de Mise en Oeuvre de la Réforme de l'Administration (CMRAP), Ministère de la Fonction Publique",,2026-05-14-fonction-publique-en-chiffres-2025
 COD,Masina civil registration digitalisation pilot (DHIS2),DR Congo,vital,DHIS2,"UNICEF, BCNUDH, UNHCR, UNFPA with INS and Masina civil registry",commune,2025-08-18-rdc-masina-digitalisation-etat-civil
 COD,"Annuaire statistique de l'enseignement preprimaire, primaire et secondaire 2023-2024",Annuaire statistique scolaire 2023-2024,admin,,Ministry of National Education,,2026-10-03-cod-rdc-lannuaire-statistique-scolaire-2023-2024-desormais-accessible-au-p
@@ -60,6 +62,7 @@ CPV,INE vital statistics service,INE vital statistics from civil registration,vi
 CPV,Civil registration computer applications,Civil registration system,other,,"Directorate of Registries, Notaries and Identification",,2017-11-01-cpv-crvs-birth-marriage-and-death-registration-in-cabo-verde
 CPV,ADA/Master Data project,Cabo Verde,admin,,INE Cabo Verde,,2024-12-01-cpv-coopstat-26-master-data-visita-ine-portugal
 CPV,Relatorio Estatistico 2022,Cabo Verde,admin,,Ministerio da Saude,,2024-07-01-cpv-minsaude-relatorio-estatistico-2022
+CPV,Projecto Master Data,Master Data,admin,,INE Cabo Verde,national,2026-12-11-cpv-inforpress-ine-microdados-master-data
 DJI,Observatoire de l'Emploi et des Qualifications (ONEQ) employment database,ONEQ labour-market database,other,,ANEFIP / ministry in charge of employment,,2015-09-21-journalofficiel-decret-2015-263-oneq
 DJI,"Civil registration (paper registers, decentralized civil registrars)",Djibouti civil registration,other,paper,civil registrars,,2017-12-05-unicef-crvs-djibouti-country-profile
 DJI,Annuaire statistique 2024,Djibouti,admin,,INSTAD,,2024-01-01-dji-instad-annuaire-statistique-edition-2024
@@ -71,12 +74,14 @@ DZA,SME economic information system,النظام المعلوماتي الاقت
 DZA,Unified market supply and price monitoring information system,نظام معلوماتي موحد لمتابعة تموين السوق,other,,Ministry of Internal Trade and National Market Regulation,,2026-04-27-unified-market-supply-monitoring-system-echorouk
 DZA,ONS demography report 2020-2023,Rapport sur la démographie en Algérie 2020-2023,admin,,Office national des statistiques,,2024-07-13-dza-econostrum-ons-demographie-natalite-esperance-vie
 DZA,Démographie algérienne 2020 à 2023 (N°1030),Algeria,vital,,Office National des Statistiques (ONS),,2024-07-01-dza-ons-demographie-algerienne-2020-2023-n1030
+DZA,NAIS,plateforme NAIS,other,NAIS,,,2026-11-21-dza-aides-agricoles-les-satellites-verifient-desormais-ce-que-declarent-le
 EGY,CAPMAS monthly and annual births and deaths reports,CAPMAS monthly and annual reports of births and deaths,vital,central births and deaths database,CAPMAS,,2026-07-17-egypt-crvs-journey-2017-2026
 EGY,"Central births and deaths database (4,571 health offices)",Egypt CRVS automation,other,,Ministry of Health,,2026-07-17-egypt-crvs-journey-2017-2026
 EGY,Egyptian Birth and Death Registration System (EBDRS),EBDRS,other,"central database over 4,571 health offices",Ministry of Planning and Ministry of Health,,2019-10-14-uneca-electronic-birth-and-death-registration-system-in-egypt
 EGY,Digital Labour Platform (منصة العمل الرقمية),Digital Labour Platform,other,,Ministry of Labour,,2026-07-28-masrawy-national-labour-market-data-platform-egypt
 EGY,Proposed national labour-market data and systems platform,National labour-market data platform (proposal),other,,Senate committee proposal,,2026-07-28-masrawy-national-labour-market-data-platform-egypt
 EGY,Statistical Yearbook 2024 (115th edition),Statistical Yearbook 2024,other,capmas.gov.eg,CAPMAS,,2025-01-27-egy-ahram-capmas-statistical-yearbook-2024
+EGY,Statistical business registers (السجلات الإحصائية للأعمال),السجلات الإحصائية للأعمال,other,,CAPMAS,,2026-12-09-egy-capmas-euromed-statisticians-forum-porto
 ERI,Foreign trade statistics,"Foreign trade statistics 2003-2004 (compiled, unpublished)",admin,,National Statistics Office,,2007-01-08-norad-eritrea-nso-statistics-norway-mid-term-review
 ERI,Eritrea Population and Health Survey (EPHS 2025),EPHS 2025,other,CAPI,National Statistics Office,,2026-05-08 Eritrea strengthens data systems with EPHS 2025 (UNDP)
 ERI,National accounts 2023,National accounts 2023,other,,National Statistics Office,,2026-05-08 Eritrea strengthens data systems with EPHS 2025 (UNDP)
@@ -224,6 +229,7 @@ MWI,Vital Statistics Report (2015-2022),Vital Statistics Report 2015-2022,admin,
 MWI,Electronic birth registration system (eBRS),Malawi,vital,,National Registration Bureau,health facility; district registration office; headquarters,2025-04-01-mwi-nso-vital-statistics-report-civil-registration
 MWI,CRVS project through the National Registration Bureau (PEPFAR),Malawi,other,,National Registration Bureau,,2024-01-01-crs-302-2024001640-2024-global-aids-scaling-up-and-improving-quality-of-ci
 MWI,Statistical Yearbook 2023,Statistical Yearbook 2023 (40th edition),other,,National Statistical Office,,2023-01-01-mwi-statistical-yearbook-2023
+MWI,PSRIMS Public Portal,PSRIMS,other,,Public Sector Reform Management Department,national,2026-12-12-mwi-psrims-public-sector-reform-progress-portal
 NAM,DHIS2,DHIS2 routine health facility data,other,DHIS2,Ministry of Health,,2025-06-01-nam-namibia-analysis-report-2025-analysis-of-reproductive-maternal-newborn
 NAM,2023 vital statistics report,2023 vital statistics report,vital,,,,2025-06-01-nam-namibia-analysis-report-2025-analysis-of-reproductive-maternal-newborn
 NAM,National Labour Market Information System (NaLMIS),NaLMIS,other,,Namibia Statistics Agency with Ministry of Justice and Labour Relations,,2026-09-25-nam-nampa-labour-market-info-system
@@ -276,6 +282,7 @@ SLE,SPRINT (Social Protection Registry for Integrated National Targeting),Sierra
 SLE,Provisional Annual Report on Vital Events 2024,Sierra Leone,admin,,National Civil Registration Authority,,2025-01-01-sle-ncra-releases-2024-provisional-report-on-vital-statistics
 SLE,Provisional Annual Report on Vital Events 2023,Sierra Leone,admin,,National Civil Registration Authority,,2023-12-31-sle-ncra-reveals-vital-statistics-for-sierra-leone-in-2023
 SLE,2024 Crime Statistics Report,Sierra Leone Police Crime Statistics Report 2024,admin,,Sierra Leone Police,,2025-03-06-sle-sierra-leone-police-unveils-2024-crime-statistics-report
+SLE,National Population and Housing Census (sixth),Population and Housing Census 2026,other,,Statistics Sierra Leone,,2026-12-04-sle-chief-minister-hails-2026-census-says-government-funded-95-of-exercise
 SOM,Somalia CRVS system,Civil Registration and Vital Statistics system,other,,"Directorate General of Civil Registration and Vital Statistics, Ministry of Interior",,2026-06-07-somalia-interior-minister-crvs-update
 SOM,Somalia CRVS system,Civil registration (municipal),other,,Municipalities; MoIFAR,,2021-12-01-somalia-unfpa-crvs-country-profile
 SOM,Digital crime statistics system,Digital crime statistics system,other,,Somali Police Force; created with UNODC,,2022-07-05-somalia-unodc-criminal-investigation-programme
@@ -370,6 +377,7 @@ ZMB,INRIS,Integrated National Registration Information System,other,,DNRPC,,2025
 ZMB,INRIS,Integrated National Registration Information System,other,,Ministry of Home Affairs and Internal Security,,2022-11-22-zmb-launch-of-the-national-civil-registration-and-vital-statistics-policy
 ZMB,Sample Based Registration System with Vital Statistics (SRS-VS),SRS-VS,other,,Ministry of Health / ZNPHI,,2026-05-07-zambia-launches-srs-vs-silent-deaths
 ZMB,National Information Platform for Nutrition (NIPN Zambia),NIPN Zambia,other,,National Food and Nutrition Commission with Zambia Statistics Agency,,2026-04-18-nipn-holds-legacy-event
+ZMB,SRS-VS / Verbal Autopsy Case Management System,VACMS,other,CIDRZ,Zambia National Public Health Institute,sentinel communities,2026-12-11-zmb-verbal-autopsy-case-management-system
 ZWE,CRVS-Health interoperability platform,CRVS-Health interoperability platform,other,secure interoperability platform exchanging birth and death notifications; validation against the National Population Register,Civil Registry Department with Ministry of Health and Child Care,,2026-07-18-zwe-crvs-health-integration-egmrg-presentation
 ZWE,Vital Statistics Report 2023-2024,Vital Statistics Report 2023-2024,vital,,ZIMSTAT with Civil Registry Department,,2026-06-17-zimstat-vital-statistics-report-2023-2024
 ZWE,Zimbabwe civil registration and vital statistics system,Zimbabwe CRVS strategic action plan 2023-2027,other,,civil registration,,2024-12-11-zwe-birth-registration-steadily-increases-worldwide-but-150-million-childr

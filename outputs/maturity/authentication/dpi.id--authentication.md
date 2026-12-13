@@ -329,8 +329,8 @@ A platform to check ID numbers online was being built in 2025; whether it is in 
 
 An authentication or e-signature service was under way in 2026; none in service is on record.
 
+- The environment ministry states that RDC-Pass, the official digital identifier, is enrolling ministry staff, and quotes the minister saying the project is now operational ([source, 2026-12-10](https://medd.gouv.cd/identification-numerique-la-ministre-marie-nyange-ndambo-recoit-des-agents-de-rdc-pass/)).
 - Agence Ecofin reports Minister Kibassa Maliba said on 28 September 2026 that RDC-PASS, launched in June to identify and authenticate Congolese for digital services, entered a first operational phase in September with 50 enrolment agents trained ([source, 2026-09-28](https://www.agenceecofin.com/actualites-numerique/3009-142019-rdc-strategies-identite-numerique-et-cybersecurite-au-bilan-d-un-an-de-reformes)).
-- Oeil d'Afrique reports that RDC-PASS, a digital identifier meant to provide biometric authentication for SIM registration, unified access to administrative platforms and automated customer identity checks, was activated on 13 June 2026 under a 20-year public-private partnership, with 50 enrolment agents trained on 15 September 2026 and a pilot phase in Kinshasa to follow ([source, 2026-09-15](https://oeildafrique.com/2026/09/17/rdc-pass-identite-numerique/)).
 
 ### Gabon: 2 Nascent
 

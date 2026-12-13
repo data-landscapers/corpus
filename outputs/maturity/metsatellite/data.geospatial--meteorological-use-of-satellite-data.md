@@ -22,8 +22,8 @@ The Integrated African Strategy on Meteorology asks for sustained access to geos
 |---|---|
 | 5 Mature | 5 |
 | 4 Operating | 8 |
-| 3 Established | 27 |
-| 2 Nascent | 12 |
+| 3 Established | 28 |
+| 2 Nascent | 11 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
 | No evidence | 1 |
@@ -129,6 +129,12 @@ The national weather service issued warnings drawing on satellite data in 2024; 
 In 2026 the weather office used satellite data in its forecast models; no source ties its warnings to satellite data.
 
 - An ONM official said Algeria daily exchanges millions of data with the WMO network, including from new-generation satellites, which help track clouds and storm zones and make its numerical models finer ([source, 2026-03-23](https://algeriezoom.com/algerie-l-onm-muscle-ses-moyens-pour-des-previsions-meteo-plus-precises/)).
+
+### Benin: 3 Established
+
+The weather service showed satellite products on its website in 2026; warnings drawn from them are not known.
+
+- Météo-Bénin's own website shows Meteosat SEVIRI satellite products, including infrared and natural-colour imagery, active fire detection and blended satellite precipitation estimates ([source, 2026-12-04](https://www.meteobenin.bj/image-satellitaire/)).
 
 ### Burundi: 3 Established
 
@@ -306,12 +312,6 @@ Forecasters used EUMETSAT satellite data in 2024, and a receiving station was li
 A satellite receiving station was installed at the weather service by May 2026; its use in forecasts is not known.
 
 - The African Union Commission's ClimSA deck lists Angola among 41 of 49 member states with a PUMA station installed as at 12 May 2026; the station carries satellite imagery ([source, 2026-05-12](https://www-cdn.eumetsat.int/files/2026-05/7-%20Infrastructure%20and%20Capacity%20Building_AUC_PDF.pdf)).
-
-### Benin: 2 Nascent
-
-The national weather service was receiving or installing a satellite data stream in 2024; its use in forecasts is not on record.
-
-- The Beninese government says a new PUMA station for processing Meteosat Third Generation data would be installed in Benin during the 16th EUMETSAT User Forum in Cotonou, 16-20 September 2024 ([source, 2024-09-17](https://www.gouv.bj/article/2777/meteo-benin-renforce-systeme-satellitaire-travers-eumetsat/)).
 
 ### Botswana: 2 Nascent
 

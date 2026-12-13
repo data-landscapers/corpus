@@ -23,10 +23,10 @@ The African Union's Protocol on Social Protection asks for a social protection i
 | 5 Mature | 3 |
 | 4 Operating | 10 |
 | 3 Established | 14 |
-| 2 Nascent | 15 |
+| 2 Nascent | 16 |
 | 1 Absent | 0 |
 | Unplaced | 3 |
-| No evidence | 9 |
+| No evidence | 8 |
 
 ## Countries
 
@@ -216,6 +216,12 @@ A link between social protection systems was under way in 2026; none in service 
 - The ministry (MASFAMU) says the modernisation and expansion phase of the Cadastro Social Único, launched 20 July 2026, promotes interoperability between public institutions and integration of databases ([source, 2026-07-20](https://masfamu.gov.ao/home)).
 - MASFAMU launched the Cadastro Social Único on 20 July 2026 and says it will allow articulation between social programmes, local administration, civil registries, public institutions and sectoral databases ([source, 2026-07-20](https://angop.ao/noticias/sociedade/angola-lanca-cadastro-social-unico-para-gestao-de-accoes-sociais/)).
 
+### Benin: 2 Nascent
+
+A programme platform using the national ID number was piloted in 2026; no exchange of data in use is on record.
+
+- The ministry states that the World Bank-supported Wendiya Faaba platform, launched on 10 December 2026 as a pilot for 600 girls, ties each beneficiary's file to her NPI, while the minister called for further talks on its interoperability with the Registre social unique ([source, 2026-12-10](https://pmepe.gouv.bj/article/140/wendiya-faaba-awaou-baco-lance-plateforme-numerique-renforcer-suivi-jeunes-filles-apprentissage)).
+
 ### Burkina Faso: 2 Nascent
 
 A 2026 World Bank project funds linking the social registry to displaced-persons and health-insurance databases; no data exchange in use is known.
@@ -323,12 +329,6 @@ Not established: Nothing found since October 2023 names social protection system
 Nothing found since 2023 names social protection systems exchanging data, so no stage is set.
 
 Not established: Nothing found since October 2023 names social protection systems exchanging data.
-
-### Benin: No evidence
-
-Nothing found names social protection systems exchanging data or says there is none, so no stage is set.
-
-Not established: Nothing found names social protection systems exchanging data, or says there is none.
 
 ### Comoros: No evidence
 

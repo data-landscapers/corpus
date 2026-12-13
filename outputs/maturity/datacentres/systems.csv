@@ -94,6 +94,7 @@ BEN,ST Digital,ST Digital,other,,ST Digital,,2026-06-11 Can Africa supply it's o
 BEN,National Tier 3 Datacenter,National Tier 3 Datacenter and MEF Datacenter,other,,state,Tier 3,2025-05-01-ben-the-beninese-experience-with-data-sharing-platforms
 BEN,Celtiis Cloud,Benin,datacentre,,Societe beninoise d'infrastructure numerique (SBIN),,2026-08-24-ben-afterwork-celtiis-business-celtiis-business-celebre-2-ans-de-croissanc
 BEN,Data Center de Calavi,Benin,datacentre,,,,2026-08-24-ben-afterwork-celtiis-business-celtiis-business-celebre-2-ans-de-croissanc
+BEN,Abomey-Calavi data centre,centre de données d'Abomey-Calavi,other,,,,2026-12-12-ben-wardip2-missions-conseil-gouvernance-donnees
 BFA,Virtix,Virtix,datacentre,,Virtual Technologies & Solutions (VTS),Tier III (stated),2025-07-15-btw-virtual-technologies-solutions-burkina-virtix
 BFA,Balkuy data centre (Ouagadougou),centre de données de Balkuy,other,,Orange,,2023-03-14-deux-nouveaux-centres-de-donnees-d-orange-vont-etre-solarises-en-afrique-pv-maga
 BFA,Balkuy data centre (Ouagadougou),Balkuy,other,,Orange,,2023-03-10-orange-deploying-solar-panels-at-data-centers-in-cote-d-ivoire-and-burkina-faso
@@ -1977,6 +1978,8 @@ TGO,ST Digital,,other,,ST Digital,,2026-06-11 Can Africa supply it's own digital
 TGO,Lomé Data Centre,Togo,datacentre,,,,2026-01-01-tgo-ldc-infrastructure
 TGO,Lomé Data Centre,Togo,datacentre,,Société d'Infrastructures Numériques (SIN),Tier III (Uptime Institute),2026-05-28-tgo-togo-la-sin-et-st-digital-sallient-pour-une-offre-de-services-de-cloud
 TGO,centre de données national,Togo,datacentre,,,,2026-11-10-tgo-politique-de-protection-des-donnees
+TGO,Lomé Data Center,Lomé Data Center,datacentre,,,Tier III,2026-12-10-tgo-lome-data-center-occupe-a-45-pour-cent
+TGO,Lomé Data Centre,Lomé Data Centre,datacentre,,Société d'infrastructures numériques (operator),,2026-12-10-ner-anei-togo-eid-study-visit
 TUN,SoleCrypt Bizerte data center,"Bizerte, Tunisia",other,,SoleCrypt,,2026-02-06-dcd-solecrypt-schneider-bizerte-data-center
 TUN,Syntys Tunisia data centres,Tunisia,datacentre,,Syntys (Ooredoo),,2025-11-03-ooredoo-syntys-data-centres-presentation
 TUN,Orange Tunisie Kalaa Kebira data centre,Kalaa Kebira data centre,datacentre,,Orange Tunisie,Tier III (operator),2025-05-08-dcd-orange-tunisie-data-center-kalaa-kebira-sousse
@@ -2137,6 +2140,7 @@ UGA,"National Data Centre, Statistics House, Kampala",Uganda,other,,Government o
 UGA,"NITA-U central data centre, Statistics House",Statistics House data centre,other,,NITA-U,,2024-11-04-uga-police-probe-nita-over-shs700b-internet-project
 UGA,Raxio UG1 (Kampala),Raxio UG1,datacentre,,Raxio Group,Tier III,2026-11-12-workonline-extends-into-uganda-raxio-kampala
 UGA,National data centre,National data centre,other,,Government of Uganda,,2026-12-11-uga-national-data-centre-nears-full-capacity-as-ict-sector-faces-sh88b
+UGA,National Data Centre,UGA,other,,,,2026-12-11-uga-akandwanaho-ict-permanent-secretary-ughub
 ZAF,"Equinix King Air Industria, Cape Town",ZAF,other,,Equinix,,2026-10-12-zaf-dailymaverick-foxglove-cape-town-data-centre-appeal
 ZAF,Continent 8 Johannesburg data center,ZAF,datacentre,,Continent 8 Technologies,,2026-10-05-dcd-continent-8-johannesburg-data-center
 ZAF,"Equinix King Air Industria, Cape Town",ZAF,other,,Equinix,,2026-09-17-zaf-techcentral-cape-town-data-centre-planning-rules-equinix

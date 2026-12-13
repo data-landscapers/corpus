@@ -15,3 +15,7 @@
 {"n": 74, "slug": "2026-11-21-sle-sierra-leones-president-julius-maada-bio-closes-west-africa-integration-and-inve", "facts": [], "systems": [], "note": "Nothing on a backup site for this country."}
 {"n": 75, "slug": "2026-11-20-gha-government-to-relaunch-gifmis-ghana-news-agency", "facts": [], "systems": [], "note": "Business continuity management named only as an audit priority; no backup site stated."}
 {"n": 76, "slug": "2026-11-27-xaf-when-essential-services-go-offline-africa-s-digital-vulnerabilities", "facts": [], "systems": [], "note": "Nothing stated."}
+{"n": 78, "slug": "2026-11-30-gha-the-architecture-of-control-how-ghana-can-secure-its-digital-and-finan", "facts": [], "systems": [], "note": "Calls for rehearsed failover but states no backup site."}
+{"n": 79, "slug": "2026-12-04-gha-ghanas-banks-digitised-faster-than-theyre-secured-a-warning", "facts": [], "systems": [], "note": "Only recommends continuity plans for banks; no government backup site stated."}
+{"n": 82, "slug": "2026-12-08-cod-margins-id-group-15-year-identity-contract", "facts": [], "systems": [], "note": "No backup site."}
+{"n": 84, "slug": "2026-12-11-gha-nca-to-inspect-mtn-data-centre-network-resilience-after-outage", "facts": [], "systems": [], "note": "Operator backup arrangements to be reviewed; no government backup site stated."}

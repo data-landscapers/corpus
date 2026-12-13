@@ -52,3 +52,4 @@
 {"n": 210, "slug": "2026-09-12-gmb-sao-launches-in-the-gambia-its-fifth-licensed-country", "facts": [{"sub_indicator": "centralbank", "aspect": "mandate", "value": "licensing", "fact": "Sao says it is licensed by the Central Bank of The Gambia as a payment service provider.", "as_of": "2026-09-12", "date_precision": "day", "system": "Sao Wallet", "class": "oversight"}], "systems": [], "note": ""}
 {"n": 211, "slug": "2026-12-08-gmb-gambiaj-sonatel-comium-ministry-not-approved", "facts": [], "systems": [], "note": "Telecom share transfer under regulatory review; nothing on the central bank or payment systems."}
 {"n": 212, "slug": "2026-12-07-gmb-sonatel-acquiert-35-pourcent-comium-gambia", "facts": [], "systems": [], "note": "Nothing on the central bank or payment oversight."}
+{"n": 222, "slug": "2026-12-10-gmb-gra-electronic-invoicing-system-vat", "facts": [], "systems": [], "note": "No central bank role mentioned."}

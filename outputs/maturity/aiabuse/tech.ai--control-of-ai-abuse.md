@@ -198,8 +198,9 @@ A rule or authority on harms from AI was being drafted in 2026; none in force is
 
 ### Madagascar: 2 Nascent
 
-A 2026 cybercrime bill raising penalties for AI-aided fraud was postponed in parliament; no rule on AI harms in force is on record.
+A cybercrime bill raising penalties for AI-aided fraud passed the National Assembly in 2026; no rule on AI harms in force is known.
 
+- The National Assembly says that in presenting bill 042/2026 to reform the cybercrime law, adopted by deputies on 10 December 2026, technicians cited the abusive use of artificial intelligence among the new forms of cybercrime calling for the revision ([source, 2026-12-10](https://www.assemblee-nationale.mg/fr/article/lutte-contre-la-cybercriminalite-une-reforme-du-cadre-juridique-en-vigueur/)).
 - Tech-Connect reports that Madagascar's draft cybercrime bill 042/2026 doubles penalties for online fraud facilitated by artificial intelligence, and its examination was postponed sine die as at 5 September 2026 ([source, 2026-09-05](https://www.tech-connect.info/madagascar-loi-cybercriminalite-vote-reporte/)).
 
 ### Malawi: 2 Nascent

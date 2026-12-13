@@ -1,16 +1,17 @@
 {
- "iso3": "RWA",
- "cells": [
-  {
-   "sub_indicator": "standards",
-   "stage": "no evidence",
-   "standing": "",
-   "use": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "Nothing found names technical standards for government systems to exchange data, or says there are none.",
-   "note": "Counted from the four questions by study-ladder-interoperabilitystandards.py."
-  }
- ]
+  "iso3": "RWA",
+  "cells": [
+    {
+      "sub_indicator": "standards",
+      "stage": "3",
+      "standing": "published",
+      "use": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "RWA-001",
+      "gaps": "No source found names the standards or says when they were issued, or says a law, decree, regulation or circular requires public bodies to use them.",
+      "note": "A KfW-financed call of December 2026 says the upgraded government platform must comply with national API standards and interoperability frameworks (RWA-001), so standards are published. A tender condition is not an instrument requiring public bodies to use them, so not 4.",
+      "as_at": "2026-12-13"
+    }
+  ]
 }

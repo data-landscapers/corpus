@@ -1,3 +1,5 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
 KEN,rule,standing,coverage,in-force,2026-09-09,KEN-001,,
-KEN,rule,use,coverage,means,2026-09-09,KEN-002,,
+KEN,rule,open,coverage,localised,2026-08-06,KEN-003,,
+KEN,rule,route,coverage,means,2026-09-09,KEN-002,,
+KEN,rule,africa,coverage,none,2026-09-08,KEN-004;KEN-005,,

@@ -9,10 +9,10 @@
       "enforced": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MDG-001",
+      "stage_sources": "MDG-002;MDG-001",
       "gaps": "No source found says a rule on AI harms is in force or that a body is designated over AI.",
-      "note": "Cybercrime bill 042/2026 doubles penalties for online fraud aided by AI, a published bill on a harm from AI, which meets the draft rung. Its examination was postponed sine die in September 2026, so nothing is in force.",
-      "as_at": "2026-11-25"
+      "note": "Cybercrime bill 042/2026, adopted by deputies on 10 December 2026, addresses AI-aided fraud, which meets the draft rung. No source shows it promulgated, so no rule in force.",
+      "as_at": "2026-12-13"
     }
   ]
 }

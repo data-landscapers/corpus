@@ -53,3 +53,4 @@
 {"n": 217, "slug": "2026-11-13-gmb-special-report-comcach-introduces-gambias-first-visa-linked-mobile-wal", "facts": [], "systems": [], "note": "The document states nothing this study asks."}
 {"n": 218, "slug": "2026-12-08-gmb-gambiaj-sonatel-comium-ministry-not-approved", "facts": [], "systems": [], "note": "Telecom share transfer under regulatory review; nothing on electronic tax or fee payment."}
 {"n": 219, "slug": "2026-12-07-gmb-sonatel-acquiert-35-pourcent-comium-gambia", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes, duties or fees."}
+{"n": 230, "slug": "2026-12-10-gmb-gra-electronic-invoicing-system-vat", "facts": [], "systems": [{"system": "Electronic Invoicing System", "country_label": "Gambia", "class": "other", "platform": "", "owner": "Gambia Revenue Authority", "tiers": ""}], "note": "E-invoicing only; no electronic payment of taxes or fees stated."}

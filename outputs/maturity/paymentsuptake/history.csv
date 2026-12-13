@@ -145,3 +145,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-11,ZMB,dpi.pay--population-uptake,ladder,3,3,ZMB-004,"Ladder rewritten and the held Global Findex 2025 tables read: 72.7% with an account, 71.2% paying digitally; stage held"
 2026-12-11,ZWE,dpi.pay--population-uptake,ladder,unplaced,2,ZWE-002,"Ladder rewritten and the held Global Findex 2025 tables read: 49.5% with an account, 46.7% paying digitally; unplaced to 2"
 2026-12-11,BDI,dpi.pay--population-uptake,review,no evidence,3,BDI-001,"A held 2024 national survey, not read before, puts adults with a transaction account at 63.7%: stage 3"
+2026-12-13,RWA,dpi.pay--population-uptake,fact,3,3,RWA-002;RWA-001,"A December 2026 report that 86% of adults had or had used mobile money measures use, not account holding, so the stage is unchanged."

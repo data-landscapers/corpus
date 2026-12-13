@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "govai",
-      "stage": "2",
-      "use": "underway",
+      "stage": "3",
+      "use": "inservice",
       "bodies": "",
       "rules": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "COD-002",
-      "gaps": "No source found since October 2023 says an AI system is in service in a government body.",
-      "note": "Reassessed 2026-11-12, no evidence to 2: the land ministry was deploying its Assistant Mimpa chatbot in August 2026 (COD-002), a yes to question 1. Deploying is not shown in service, so not 3.",
-      "as_at": "2026-11-12"
+      "stage_sources": "COD-003",
+      "gaps": "No source found since October 2023 says AI is in service in two or more government bodies.",
+      "note": "The Agency for Digital Development says its platform RDC Connect gives users AI recommendations (COD-003). The land ministry's chatbot is only being deployed, so no second body is shown.",
+      "as_at": "2026-12-13"
     }
   ]
 }

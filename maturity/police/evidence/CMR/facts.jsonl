@@ -57,3 +57,7 @@
 {"n": 97, "slug": "2026-11-26-cameroon-to-verify-over-580000-birth-certificates-in-family-allowance-audit", "facts": [], "systems": [], "note": "Nothing on police station records."}
 {"n": 100, "slug": "2025-05-15-cmr-visite-de-travail-de-larcep-du-tchad-a-lart", "facts": [], "systems": [], "note": "Nothing on police stations or records."}
 {"n": 101, "slug": "2024-04-01-caf-termes-de-reference-du-seminaire-free-roaming", "facts": [], "systems": [], "note": "Document is about roaming; nothing on police."}
+{"n": 107, "slug": "2026-12-03-cmr-cameroon-defense-forces-inaugurate-digital-personnel-system", "facts": [], "systems": [{"system": "SIRH", "country_label": "Computerized Human Resources System", "class": "personnel", "platform": "", "owner": "Ministry of Defence", "tiers": ""}], "note": "Personnel system, not a station record of reports or cases."}
+{"n": 109, "slug": "2026-06-23-cmr-scanner-inspection-of-containers-developments-technological-innovation", "facts": [], "systems": [], "note": "Police appear only as a planned user of a scanner data-sharing platform; nothing on station records."}
+{"n": 110, "slug": "2026-12-07-cmr-ami-plateformes-suivi-evaluation-snd30", "facts": [], "systems": [], "note": "Nothing on police or gendarmerie records."}
+{"n": 112, "slug": "2026-12-10-cmr-camertrace-tracabilite-cacao-cafe", "facts": [], "systems": [], "note": "A cocoa and coffee traceability platform; nothing on police."}

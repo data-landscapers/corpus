@@ -22,6 +22,7 @@ BEN,2025-01-01-ben-transformer-les-donnees-geospatiales-du-benin-en-levier-de-po
 BEN,2025-10-07-ben-akademiya2063-derpin-plateformes,,2026-10-19
 BEN,2026-02-11-doi-org-qjrms-satellite-precipitation-benin,,2026-10-19
 BEN,2026-11-17-xaf-expertise-france-data-governance-in-africa-initiative,,2026-11-24
+BEN,2026-12-04-ben-meteo-benin-image-satellitaire,,2026-12-13
 BFA,2023-05-01-bfa-gwp-alerte-precoce-secheresse,,2026-10-19
 BFA,2024-01-01-bfa-estimation-des-rendements-fourragers-des-paturages-dans-les-espaces-cl,,2026-11-24
 BFA,2024-04-01-bfa-national-report-of-the-burkina-faso-12th-wmo-unep-ozone-research-manag,,2026-12-05
@@ -45,6 +46,8 @@ BWA,2026-03-25-crop-yield-drought-indices-agricultural-monitoring,,2026-10-19
 BWA,2026-08-19-digital-earth-africa-aws-satellite-data,,2026-10-19
 BWA,2026-10-26-lso-2026-2027-agricultural-season,,2026-11-24
 BWA,2026-11-25-xaf-amini-wants-to-turn-africa-s-paper-archives-into-data-for-ai,,2026-11-26
+BWA,2026-12-10-xaf-8th-shasa-2-executive-committee-meeting-concludes-in-abuja,,2026-12-13
+BWA,2026-12-10-xaf-statafric-8th-shasa-2-executive-committee-abuja,,2026-12-13
 CAF,2021-04-19-caf-wfp-analyse-satellitaire-surfaces-cultivees,,2026-10-19
 CAF,2024-10-18-caf-centrafrique-le-gouvernement-alerte-sur-le-risque-d-inondations-devast,,2026-12-05
 CAF,2025-06-02-caf-republique-centrafricaine-les-inondations-meurtrieres-a-bangui-menacen,,2026-12-05
@@ -153,6 +156,9 @@ EGY,2026-09-24-egy-ema-early-warning-120-stations-3-radars,,2026-11-12
 EGY,2026-11-18-egy-cairo24-new-delta-satellite-pest-monitoring-48-hours,,2026-11-24
 EGY,2026-12-02-egy-elbalad-egyptian-space-agency-four-satellites-70cm-africa,,2026-12-09
 EGY,2026-12-08-proparco-digital-africa-seed-funding-before-market-believes,,2026-12-09
+EGY,2026-12-10-egy-elaosboa-cairo-university-data-science-conference-recommendations,,2026-12-13
+EGY,2026-12-10-xaf-8th-shasa-2-executive-committee-meeting-concludes-in-abuja,,2026-12-13
+EGY,2026-12-10-xaf-statafric-8th-shasa-2-executive-committee-abuja,,2026-12-13
 ERI,2025-09-19-eri-fao-locust-early-warning-training,,2026-10-19
 ERI,2025-10-01-eri-report-of-monitoring-early-warning-of-desert-locust-desert-locust-moni,,2026-11-24
 ERI,2025-12-01-eri-up-irrigated-area-monitoring-sentinel2,,2026-10-19
@@ -213,6 +219,9 @@ GHA,2026-11-19-ghana-moves-to-establish-space-agency-to-strengthen-local-geospat
 GHA,2026-11-26-gha-gmet-commissions-modern-operational-block-to-improve-weather-forecasti,,2026-12-05
 GHA,2026-12-09-gha-google-blog-accra-ai-centre-applied-ai-lab-demo-day,,2026-12-11
 GHA,2026-12-09-google-accra-ai-community-centre-first-year,,2026-12-11
+GHA,2026-12-10-xaf-8th-shasa-2-executive-committee-meeting-concludes-in-abuja,,2026-12-13
+GHA,2026-12-10-xaf-statafric-8th-shasa-2-executive-committee-abuja,,2026-12-13
+GHA,2026-12-11-gha-ghana-space-agency-could-provide-framework-to-coordinate-national-spac,,2026-12-13
 GIN,2023-04-01-gin-anasa-atlas-zonage-agro-ecologique,,2026-10-19
 GIN,2025-10-17-zaf-wacren-lagos-cape-town-ren-interconnection-zaoxi,,2026-11-12
 GIN,2025-10-20-gin-guinea-takes-a-step-toward-climate-resilience-launch-of-the-climagui-p,,2026-11-12
@@ -249,6 +258,8 @@ GNQ,2025-11-19-wmo-crews-central-africa-seamless-forecasting-and-warning,,2026-1
 GNQ,2026-02-12-wmo-strengthening-collaboration-central-africa-early-warnings,,2026-12-09
 GNQ,2026-09-17-gnq-guinea-ecuatorial-impulsa-una-iniciativa-estrategica-para-dotarse-de-s,,2026-11-12
 GNQ,2026-10-22-gnq-la-guinee-equatoriale-assume-la-presidence-de-la-commission-de-statistique,,2026-11-06
+GNQ,2026-12-10-xaf-8th-shasa-2-executive-committee-meeting-concludes-in-abuja,,2026-12-13
+GNQ,2026-12-10-xaf-statafric-8th-shasa-2-executive-committee-abuja,,2026-12-13
 KEN,2024-01-01-ken-ksa-and-geoglam-group-on-earth-observations-global-agricultural-monito,,2026-12-09
 KEN,2024-08-28-ken-eumetsat-installs-receiving-stations-for-kenya-s-meteosat-third-genera,,2026-11-12
 KEN,2024-10-08-ken-klip-contribution-to-big-four-key-intervention,,2026-11-24
@@ -553,6 +564,7 @@ SEN,2026-12-04-sen-techreviewafrica-senegal-canada-geomatics-geoai,,2026-12-09
 SEN,2026-12-09-gha-google-blog-accra-ai-centre-applied-ai-lab-demo-day,,2026-12-11
 SEN,2026-12-09-google-accra-ai-community-centre-first-year,,2026-12-11
 SEN,2026-12-09-sen-saltis-2026-ases-geospatial-ai-platform-cdp-ai-authorisations,,2026-12-11
+SEN,2026-12-12-sen-sensat-african-space-cooperation-data-sharing,,2026-12-13
 SLE,2024-07-01-sle-farmerline-mocti-mou-krio-language-model,,2026-10-19
 SLE,2024-10-01-sle-africa-regional-forum-on-data-governance-and-digital-government,,2026-11-12
 SLE,2025-01-01-sle-building-data-driven-agricultural-policy-in-sierra-leone,,2026-10-22
@@ -601,6 +613,7 @@ SSD,2026-07-01-soff-south-sudan-semi-annual-narrative-report-investment-phase-pr
 SSD,2026-07-06-south-sudan-joint-food-security-monitor,,2026-10-19
 SSD,2026-11-01-ssd-weekly-weather-outlook-monitoring-and-forecast-04-11-november-2026,,2026-12-05
 STP,2024-11-25-stp-tri-in-sao-tome-and-principe-setting-up-a-carbon-credit-system-with-lo,,2026-12-09
+STP,2026-12-12-stp-resislands-disaster-data-ecosystem-workshop,,2026-12-13
 SWZ,2021-10-01-swz-ctcn-uav-satellite-agri-monitoring,,2026-10-19
 SWZ,2024-11-04-swz-swazimet-agromet-update-2024-25-issue-03,,2026-11-24
 SWZ,2025-01-01-swz-akvo-droughtmap-hub-handbook,,2026-10-19
@@ -676,6 +689,8 @@ TZA,2026-09-24-thecitizen-tza-finland-geospatial-data-tanzania-innovation,,2026-
 TZA,2026-09-25-thecitizen-tza-space-technology-agriculture-2026,,2026-10-19
 TZA,2026-10-20-comesa-idea-tanzania-least-cost-digital-infrastructure,,2026-11-06
 TZA,2026-10-31-tza-tanzania-expresses-interest-in-angosat-2,,2026-11-06
+TZA,2026-12-10-xaf-8th-shasa-2-executive-committee-meeting-concludes-in-abuja,,2026-12-13
+TZA,2026-12-10-xaf-statafric-8th-shasa-2-executive-committee-abuja,,2026-12-13
 UGA,2024-01-01-uga-unma-amendment-act-2024,,2026-11-12
 UGA,2024-05-08-uga-uganda-aviation-could-lose-key-iso-certification-as-meteorological-aut,,2026-11-12
 UGA,2024-06-18-uga-fate-of-meteorology-staff-in-the-balance-after-merger,,2026-11-12

@@ -100,3 +100,7 @@
 {"n": 542, "slug": "2026-12-09-ethio-telecom-4g-lte-advanced-33-towns", "facts": [], "systems": [], "note": "Mobile coverage expansion only; nothing on the central bank."}
 {"n": 543, "slug": "2026-12-09-ethiopia-et-rss2-satellite-assembly-china", "facts": [], "systems": [], "note": "The central bank is not mentioned."}
 {"n": 544, "slug": "2025-12-17-eth-gpu-workloads-are-now-running-on-zergaw-cloud", "facts": [], "systems": [], "note": "Nothing on the central bank or payment systems."}
+{"n": 548, "slug": "2026-12-12-eth-ethswitch-reports-72-5-profit-growth-urges-financial-institutions-to-d", "facts": [], "systems": [], "note": "The national switch is reported, but the central bank is not mentioned."}
+{"n": 549, "slug": "2026-12-11-eth-ena-ethswitch-annual-interoperable-transactions", "facts": [], "systems": [], "note": "The national switch is reported, but nothing is said of the central bank's mandate, licensing or oversight."}
+{"n": 550, "slug": "2026-12-11-eth-stockmarket-ethswitch-pre-tax-profit-jumps-81-half-from-outside-core", "facts": [], "systems": [{"system": "EthSwitch", "country_label": "national payment switch", "class": "other", "platform": "", "owner": "EthSwitch S.C.", "tiers": ""}], "note": "A national switch run by EthSwitch S.C.; no central bank role stated."}
+{"n": 551, "slug": "2026-12-12-eth-ethio-telecom-extends-4g-lte-advanced-rollout-to-12-more-towns-as-nati", "facts": [], "systems": [], "note": "No central bank role stated."}

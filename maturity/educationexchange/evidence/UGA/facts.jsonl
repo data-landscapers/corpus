@@ -17,3 +17,5 @@
 {"n": 70, "slug": "2025-08-05-moz-report-finds-education-digital-transformation-affordable-and-scalable", "facts": [], "systems": [], "note": "Document states nothing this study asks for this country."}
 {"n": 76, "slug": "2026-11-10-uga-nin-is-tin", "facts": [], "systems": [], "note": "The document states nothing this study asks."}
 {"n": 77, "slug": "2026-03-31-uga-government-takes-over-national-digital-health-systems-from-makerere-un", "facts": [], "systems": [], "note": "Nothing on education."}
+{"n": 84, "slug": "2025-12-12-uga-uict-graduates-600-as-leaders-push-for-a-digitally-skilled-uganda", "facts": [], "systems": [{"system": "EMIS", "country_label": "Uganda", "class": "other", "platform": "", "owner": "Ministry of Education and Sports", "tiers": ""}], "note": "EMIS is named on its own; no link to another education system is stated."}
+{"n": 88, "slug": "2026-12-11-uga-national-data-centre-nears-full-capacity-as-ict-sector-faces-sh88b", "facts": [], "systems": [], "note": "Payroll integration is not stated as an education link."}

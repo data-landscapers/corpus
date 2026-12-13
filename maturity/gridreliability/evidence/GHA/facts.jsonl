@@ -6,3 +6,10 @@
 {"n": 36, "slug": "2025-10-27-gha-the-hidden-tax-on-ghana-s-digital-future-a-path-to-faster-cheaper-inte", "facts": [], "systems": [], "note": "Says the grid has frequent interruptions but gives no count."}
 {"n": 39, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "WDI lines give transmission losses, share of firms with outages and sales lost; none is outages a month.", "claims": {"wdi-6220e30489": "nothing: transmission losses, not assessed", "wdi-b52cf52674": "nothing: share of firms, not outages a month", "wdi-5e94c5b2f8": "nothing: sales lost, not assessed"}}
 {"n": 51, "slug": "2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure", "facts": [], "systems": [], "note": "Not stated."}
+{"n": 55, "slug": "2026-12-04-gha-3news-dig-once-fibre-policy", "facts": [], "systems": [], "note": "States no outage count or interruption frequency for the grid."}
+{"n": 56, "slug": "2024-05-15-xaf-the-race-to-fix-africa-s-poor-weather-forecasting", "facts": [], "systems": [], "note": "Nothing the study asks is stated for this country."}
+{"n": 57, "slug": "2026-12-03-gha-is-ghana-ready-for-an-artificial-intelligence-driven-healthc", "facts": [], "systems": [], "note": "Power outages are mentioned as a general barrier, with no count or interruption frequency."}
+{"n": 59, "slug": "2026-12-07-gha-mtn-ghana-cable-theft-power-outages-disruptions", "facts": [], "systems": [], "note": "MTN's CTO cites extended ECG power outages draining site batteries, but gives no count or frequency of outages."}
+{"n": 60, "slug": "2026-12-06-xwa-ecowas-regulate-digital-service-providers-transposition", "facts": [], "systems": [], "note": "Named only as a destination of the West African Gas Pipeline; outages are mentioned for the region with no count."}
+{"n": 61, "slug": "2026-12-09-gha-mtn-1-1bn-network-upgrade", "facts": [], "systems": [], "note": "Power interruptions mentioned with no count."}
+{"n": 63, "slug": "2026-12-10-xaf-opera-state-of-the-mobile-web-africa-2026", "facts": [], "systems": [], "note": "Power cuts are named by survey respondents without any count for the country."}

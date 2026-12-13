@@ -1,16 +1,17 @@
 {
- "iso3": "MDG",
- "cells": [
-  {
-   "sub_indicator": "rule",
-   "stage": "no evidence",
-   "standing": "",
-   "use": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "Nothing found names a rule that data must be kept in the country, or says there is none.",
-   "note": "Counted from the four questions by study-ladder-datalocalisation.py."
-  }
- ]
+  "iso3": "MDG",
+  "cells": [
+    {
+      "sub_indicator": "rule",
+      "stage": "2",
+      "standing": "draft",
+      "use": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MDG-001",
+      "gaps": "No source found says a rule that data must be kept in the country is in force.",
+      "note": "Counted from the four questions: the National Assembly adopted bill 052/2026 on 10 December 2026, not shown promulgated, so a rule being written (MDG-001), stage 2.",
+      "as_at": "2026-12-13"
+    }
+  ]
 }

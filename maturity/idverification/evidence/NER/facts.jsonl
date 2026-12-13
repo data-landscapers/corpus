@@ -22,3 +22,4 @@
 {"n": 71, "slug": "2023-12-23-ner-ccp-mobile-une-plateforme-de-transactions-financieres-mise-au-point-pa", "facts": [], "systems": [], "note": "KYC is mentioned with no link to the national ID."}
 {"n": 74, "slug": "2026-10-05-ner-tillaberi-lancement-officiel-de-lenrolement-pour-la-carte-nationale-di", "facts": [], "systems": [], "note": "No other system is said to check people against the ID."}
 {"n": 75, "slug": "2026-09-07-ner-lancement-officiel-de-la-carte-didentite-nationale-biometrique-aes-a-t", "facts": [], "systems": [], "note": "No other system checking people against the ID is mentioned."}
+{"n": 76, "slug": "2026-12-10-ner-anei-togo-eid-study-visit", "facts": [], "systems": [], "note": "No service checking against an ID stated."}

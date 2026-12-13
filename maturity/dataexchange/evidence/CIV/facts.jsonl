@@ -25,3 +25,4 @@
 {"n": 73, "slug": "2026-11-19-cote-d-ivoire-aip-commerce-exterieur-le-gouvernement-digitalise-la-delivrance-des", "facts": [], "systems": [], "note": "A single-window module for export authorisations is a portal service, not a government data exchange platform."}
 {"n": 74, "slug": "2026-11-26-xwa-linfodrome-nff-cotonou-pi-spi-fintechs-uemoa-portefeuille-electronique", "facts": [], "systems": [], "note": "Not stated."}
 {"n": 76, "slug": "2026-11-28-xwa-fintech-linteroperabilite-a-lepreuve-des-usages", "facts": [], "systems": [], "note": "Nothing on government data exchange."}
+{"n": 80, "slug": "2026-12-11-civ-cnam-numero-cmu-identifiant-unique-sante", "facts": [], "systems": [{"system": "Concentrateur (CICMU)", "country_label": "Côte d'Ivoire", "class": "other", "platform": "", "owner": "CNAM", "tiers": ""}], "note": "The concentrator is a health-insurance claims hub, not a government data exchange platform."}

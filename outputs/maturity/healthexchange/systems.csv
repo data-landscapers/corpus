@@ -58,6 +58,7 @@ CIV,DHIS2,Côte d'Ivoire,other,DHIS2,Direction de l'Informatique et de l'Informa
 CIV,MAGPI,Côte d'Ivoire,other,,Institut National d'Hygiène Publique,all 33 regions and 113 districts,2024-07-30-jmir-outbreak-surveillance-systems-cote-divoire
 CIV,SORMAS,Côte d'Ivoire,other,SORMAS,Institut National d'Hygiène Publique,"pilot in 2 regions and 11 districts, from July-August 2021 to June 2023",2024-07-30-jmir-outbreak-surveillance-systems-cote-divoire
 CIV,Sante CIV,Cote d'Ivoire,other,appointments,,,2026-09-30-civ-intelligent-health-systems
+CIV,Concentrateur (CICMU),Côte d'Ivoire,exchange,,CNAM,,2026-12-11-civ-cnam-numero-cmu-identifiant-unique-sante
 CMR,"Pandemic Fund Cameroon pandemic prevention, preparedness and response project (national health information systems interoperability)",Cameroon,exchange,,Ministry of Public Health,,2026-08-01-pandemic-fund-cmr-2026-record
 CMR,plateforme nationale d'interoperabilite,Cameroon,exchange,"OpenHIM, OpenFn",Ministry of Public Health,,2026-11-03-cmr-sant-num-rique-le-cameroun-acc-l-re-l-interconnexion-de-ses-syst-mes-d
 CMR,DHIS2-BUNEC birth and death transmission,Cameroun,other,DHIS2,MINSANTE,,2024-06-12-cmr-minsante-l-architecture-de-la-sante-numerique-se-dessine
@@ -178,6 +179,7 @@ LSO,eRegister,Lesotho,other,"open-source client-level electronic register for HI
 LSO,DHIS2,Lesotho,other,District Health Information Software 2,Ministry of Health (PEPFAR-supported since 2015),national,2025-05-12-bmc-healthcare-workers-perceptions-emr-mafeteng-lesotho
 LSO,Hospital-based EMR,Lesotho,other,,Ministry of Health,16 public hospitals,2025-05-12-bmc-healthcare-workers-perceptions-emr-mafeteng-lesotho
 LSO,eRegister integration with national DHIS2,Lesotho,exchange,,Ministry of Health,,2025-05-12-bmc-healthcare-workers-perceptions-emr-mafeteng-lesotho
+LSO,Health Information Exchange,Lesotho,exchange,,,,2026-12-11-lso-youth-health-information-systems-interoperability
 MAR,MOHIM (Morocco Health Interoperability and Maturity Lab) / CI-SIS Morocco,Morocco,other,"HL7 FHIR, DICOM, SNOMED CT profiles; IHE Gazelle test suite","Center for e-Health Innovation (CIeS), Mohammed V University, with the Ministry of Health and Social Protection",,2026-05-14-mohim-project-interoperability-digital-health-africa
 MAR,DHIS2,Morocco,other,DHIS2 (PostgreSQL database),Ministere de la Sante et de la Protection Sociale (MSPS),national,2026-08-10-morocco-dhis2-health-data-audit
 MAR,CNIE 2.0 Trusted Third-Party Identity Verification,Morocco,other,,DGSN,,2024-12-24-barlamane-dgsn-recap-cnie-2-0
@@ -369,6 +371,7 @@ TUN,Electronic Health Records pilot (DMI),Tunisia,other,,,,2025-04-02-worldbank-
 TUN,SAMU paper reporting,Tunisia,other,,,,2025-04-02-worldbank-tunisia-health-system-strengthening-pid
 TUN,Health System Strengthening Project information systems,Tunisia,exchange,,Ministry of Health,,2025-04-02-worldbank-tunisia-health-system-strengthening-pid
 TUN,licensed telemedicine platform (unnamed),Tunisie,other,,private initiative licensed by the Ministry of Public Health,,2026-11-20-tun-alchourouk-health-ministry-licensed-telemedicine-platform
+TUN,Digital hospital (phase 1),Tunisia,other,,,,2026-12-11-tun-conseil-ministeriel-transformation-numerique-administration
 TZA,GOTHOMIS (Government of Tanzania Health Operations Management Information System),Tanzania,other,,Government of Tanzania (PORALG),"facility; used in over 3,500 facilities",2025-08-01-path-digital-innovation-pandemic-control-tanzania
 TZA,DHIS2,Tanzania,other,DHIS2,Ministry of Health Tanzania,,2021-01-01-usaid-tza-digital-square-tanza-2021-digital-square-tanzania-pepfar-strengthening-capacity
 TZA,Health Data Universal API (HDU API) integrated EMR system,Tanzania,exchange,HDU API,Ministry of Health,"district, regional referral, zonal, specialised and national hospitals",2026-10-13-tza-thecitizen-222-health-facilities-digital-records

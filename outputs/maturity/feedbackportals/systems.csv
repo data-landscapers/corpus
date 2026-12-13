@@ -5,11 +5,14 @@ BEN,Doton,Benin,feedback,mobile app,Commune of Adjarra,commune,2025-02-16-ben-dp
 BEN,denonciation.bj,Benin,feedback,"web, phone",Cellule d'Analyse et de Traitements des Plaintes et Denonciations,,2022-12-01-ben-gouvbj-plateforme-plaintes-denonciations
 BEN,Saisine en ligne du Médiateur de la République,Bénin,feedback,online complaint submission,Médiateur de la République,,2023-11-15-ben-les4verites-mediateur-saisine-en-ligne-697
 BEN,ARCEP complaints back-office,Benin,feedback,,ARCEP Benin,,2026-06-17-ben-telecoms-comment-l-arcep-benin-compte-automatiser-la-gestion-des-litig
+BEN,ASK Government Portal,Benin,feedback,web,Government of Benin,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 BFA,DenonciationPro,Burkina Faso,feedback,web,Commission de Régulation des Dysfonctionnements,,2026-02-25-bfa-digitalmagazine-crd-denonciationpro
 BFA,plaintes.gov.bf,Burkina Faso,feedback,web portal,Ministry of Public Service,,2019-03-05-bfa-sidwaya-plateforme-plaintes-usagers
 BFA,Alerte-BCLCC,Alerte-BCLCC,other,,BCLCC,,2025-07-10-bfa-le-burkina-intensifie-ses-efforts-en-faveur-de-la-cybersecurite
 BFA,Lafiako,Burkina Faso,feedback,web platform,Ministry of Health,national,2026-11-02-bfa-lafiako-plateforme-numerique-plaintes-sante
 BFA,Alerte BCLCC,Burkina Faso,other,web and mobile app,BCLCC,,2025-04-02-bfa-burkina-faso-alerte-une-vaste-campagne-de-desinformation-en-cours-bclc
+BFA,plateforme de gestion des plaintes et des dénonciations relatives aux aménagements et aux constructions illégaux,plateforme de gestion des plaintes et des dénonciations,other,,Ministère de la Construction de la Patrie,,2026-12-10-bfa-construction-ministry-three-platforms
+BFA,plaintes-dénonciations,plaintes-dénonciations,other,web platform,Ministry of Construction,,2026-12-10-bfa-burkina-trois-nouvelles-plateformes-numeriques-pour-simplifier-les-procedures-dans-le-secteur-de-la-construction
 BWA,BW Speaks,Botswana,feedback,web,Parliament of Botswana,,2022-07-29-bwa-mmegi-parly-launches-bwspeaks
 BWA,Botswana Speaks,Botswana,feedback,web,Government of Botswana,,2025-12-18-worldbank-govtech-dataset-dec2025
 CIV,Miliê,Côte d'Ivoire,feedback,web portal,Ministry of Administrative Modernisation,,2019-02-07-civ-abidjannet-portail-citoyen-milie
@@ -75,12 +78,15 @@ LBY,Citizen Service Centre (CSC),Libya,feedback,"Facebook, email",Office of the 
 LBY,Citizen Service Centre (CSC),Libya,feedback,email (first stage),"Government of National Unity, Prime Minister",,2021-10-12-lby-libyaherald-citizen-service-centre
 LBY,Ministry of Health online complaints link,Libya,feedback,web,Ministry of Health,,2026-08-31-lby-health-ministry-online-complaints-link
 LBY,National electronic inquiry service (1415 call centre),Libya,other,call centre,Ministry of Local Government,,2023-12-04-lby-national-electronic-inquiry-service-launched
+LBY,Competition and Anti-Monopoly Council online complaints form,LBY,other,web form on the council's official website,Competition and Anti-Monopoly Council,,2026-12-08-lby-competition-council-online-complaints-form
 LSO,National Contact Centre,Lesotho,feedback,telephone and email,"Ministry of Communications, Science, Technology and Innovation",,2024-08-30-lso-govls-national-contact-centre-pro-workshop
 MAR,Chikaya.ma,Morocco,feedback,national web platform,Ministry of Digital Transition,"ministries, public institutions, territorial communities",2026-01-02-mar-mwn-chikaya-163694-complaints-2025
 MAR,Chikaya.ma,Morocco,feedback,national complaints portal,Ministry of Digital Transition and Administration Reform,"38 departments, 116 public institutions, 1,590 local authorities",2025-09-04-mar-aujourdhui-chikaya-1-6-million-plaintes
 MAR,Chikaya.ma,Morocco,feedback,national complaints portal,Ministry of Digital Transition and Administration Reform,"38 departments, 116 public institutions, 1,590 local authorities",2025-06-02-mar-h24info-chikaya-75pc-seghrouchni
 MAR,Chikaya.ma,Morocco,feedback,web portal,Ministry of Digital Transition,,2025-01-09-mar-moroccans-filed-over-177-000-complaints-through-national-portal-in-202
 MAR,Chikaya.ma,Morocco,feedback,,,,2024-01-01-mar-ogp-mo0028-digitalization-administrative-acts-procedures
+MAR,Je Donne Mon Avis,Morocco,feedback,web,Ministry of Digital Transition and Administrative Reform,,2019-04-01-mar-oecd-voix-citoyenne-communication-medias-gouvernement-ouvert
+MAR,Chikaya,Morocco,feedback,Chikaya,,,2026-12-10-mar-idarati-procedures-digital-services-count
 MDG,Fitsarana valio ny tarainako,Madagascar,feedback,website (www.fitsarana-valio-tarainako.mg),Ministry of Justice,,2024-02-27-mdg-2424mg-justice-site-doleances
 MDG,Transport ministry irregularity reporting platform,mtm.gov.mg reporting platform,other,,Ministry of Transport and Meteorology,,2026-11-17-mdg-transport-ministry-irregularity-reporting-platform
 MOZ,RECO,Moçambique,feedback,web,AURAS,water and sanitation sector,2026-06-29-moz-auras-plataforma-reco-reclamacoes
@@ -89,6 +95,8 @@ MRT,Registre Social,Mauritania,other,,,,2024-05-15-mrt-decret-2024-073-creation-
 MRT,Ain,Mauritanie,feedback,app,Ministry of Digital Transformation and Administrative Modernisation,national,2025-05-21-mrt-ami-ain-96pct-plaintes-traitees
 MUS,Citizen Support Unit (CSU),Mauritius,feedback,"www.csu.mu, customised free software by Mauritius Telecom",Prime Minister's Office,"35 Citizen Advice Bureaux, 95 Citizen Support Corners",2020-09-09-mus-mazavaroo-csu-835pct-plaintes-traitees
 MUS,KOREK,Mauritius,feedback,mobile app,"Ministry of Information Technology, Communication and Innovation",,2026-05-14-mus-application-korek-462-310-enregistrements-depuis-janvier-2026
+MUS,Citizen complaints portal,Mauritius,feedback,web,,,2018-12-19-mus-cib-digital-government-transformation-strategy-2018-2022
+MUS,Citizen Support Portal,Mauritius,feedback,web,Citizen Support Unit,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 MWI,Shape Malawi's Digital and AI Future Portal,Malawi,other,web portal,"Ministry of ICT, Department of E-Government, with UNDP",national,"2026-02-20 Malawi validates AI strategy, digital transformation policy - CAJ News Africa"
 MWI,Online Citizen Engagement Platform,Malawi,feedback,,Independent Complaints Commission,,2025-06-04-mwi-undp-icc-online-complaints-platform
 NAM,Ovakalimo,Namibia,feedback,ovakalimo.org,Walvis Bay Municipality,municipal,2025-11-18-nam-futuremedia-walvis-bay-ovakalimo
@@ -101,10 +109,12 @@ NGA,Cybercrime Rapid Response Centre (Project E247CR2C),Nigeria,other,,EFCC,,202
 NGA,Public Complaints Commission online portal,Nigeria,feedback,,Public Complaints Commission,,2025-10-24-nga-public-complaints-commission-to-launch-online-portal-for-case-reportin
 NGA,ReportGov.ng,Nigeria,feedback,website,Presidential Enabling Business Environment Council (PEBEC),,2024-12-01-nga-nitda-bpp-and-frsc-emerge-worst-agencies-for-customer-complaints-resol
 NGA,ReportGov.NG,Nigeria,feedback,web,PEBEC,,2024-08-29-nga-nerc-leads-53-mdas-on-complaint-resolution
+NGA,ReportGov.ng,Nigeria,feedback,web,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 RWA,e-Citizen Complaints,Rwanda,feedback,online software,Government of Rwanda (MINALOC page),,2026-06-03-rwanda-citizens-assembly-guidelines-revised-2026
 RWA,Mbaza,Mbaza,feedback,,MINALOC,,2026-11-08-rwa-raia-agentic-ai-poc
 RWA,Irembo,Rwanda,other,web portal,Government of Rwanda,,2024-01-01-rwa-rwandas-data-governance-navigating-data-governance-in-the-public-secto
 RWA,Grievance redressal platform,Grievance redressal platform,feedback,,MINALOC,,2025-03-18-rwa-leveraging-interoperability-for-social-impact-in-rwanda
+RWA,Mbaza,Rwanda,feedback,Mbaza,,,2026-12-11-rwa-kfw-tender-loda-meis-platform-modernisation
 SDN,Khartoum State WhatsApp complaints service,Sudan,feedback,WhatsApp,Khartoum State government,state,2025-08-08-sdn-sudanplatform-khartoum-whatsapp-complaints
 SEN,Mécanisme de Gestion des Plaintes (MGP),Senegal,other,"WhatsApp, e-mail, web form, physical boxes","Ministère de l'Energie, du Pétrole et des Mines (DGCSO)",oil and gas sector,2026-03-18-mepm-senegal-mecanisme-gestion-plaintes-petrole-gaz
 SEN,Médiateur de la République,Senegal,other,,Médiateur de la République,national,2026-02-14-mediateur-republique-requetes-t4-2025

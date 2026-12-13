@@ -22,11 +22,11 @@ The African Union's Digital Transformation Strategy asks for technical standards
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 3 |
-| 3 Established | 9 |
+| 3 Established | 10 |
 | 2 Nascent | 9 |
 | 1 Absent | 1 |
 | Unplaced | 2 |
-| No evidence | 30 |
+| No evidence | 29 |
 
 ## Countries
 
@@ -81,6 +81,12 @@ Mozambique's interoperability regulation sets standards for public information s
 The prime minister's office set common technical standards for government systems in 2026; whether they are compulsory is not known.
 
 - Minister Theofelus said the Office of the Prime Minister has set common technical standards for government institutions upgrading or replacing information systems, to improve interoperability ([source, 2026-12-02](https://thebrief.com.na/2026/12/namibias-data-protection-bill-to-advance-in-parliament-in-february-2027/)).
+
+### Rwanda: 3 Established
+
+A 2026 tender cites national API standards a government platform must meet; no rule requiring public bodies to use them is known.
+
+- A KfW-financed expression of interest refers to existing national API standards and interoperability frameworks with which the upgraded government platform must comply ([source, 2026-12-11](https://www.gtai.de/en/trade/rwanda/tenders/consulting-upgrading-and-standardizing-a-low-code-platform-e-government--2050184)).
 
 ### South Africa: 3 Established
 
@@ -308,12 +314,6 @@ Nothing found names technical standards for government systems to exchange data 
 Not established: Nothing found names technical standards for government systems to exchange data, or says there are none.
 
 ### Niger: No evidence
-
-Nothing found names technical standards for government systems to exchange data or says there are none, so no stage is set.
-
-Not established: Nothing found names technical standards for government systems to exchange data, or says there are none.
-
-### Rwanda: No evidence
 
 Nothing found names technical standards for government systems to exchange data or says there are none, so no stage is set.
 

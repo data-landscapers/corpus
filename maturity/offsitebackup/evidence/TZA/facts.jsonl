@@ -7,3 +7,4 @@
 {"n": 60, "slug": "2023-12-01-tza-cloud-computing-guidelines-for-financial-service-providers-2023", "facts": [], "systems": [], "note": "It requires backup contingencies in providers' cloud contracts, and names no backup site of a public body."}
 {"n": 79, "slug": "2025-03-19-tza-kamati-ya-kudumu-ya-bunge-ya-miundombinu-yatoa-wito-kwa-taasisi-na-mas", "facts": [], "systems": [], "note": "The TTCL national data centre is described as a hosting service for 211 institutions; no backup site is named."}
 {"n": 83, "slug": "2026-11-17-tza-serikali-yaimarisha-uwezo-wa-kituo-cha-taifa-cha-kuhifadhi-data", "facts": [], "systems": [], "note": "No backup site mentioned."}
+{"n": 95, "slug": "2026-12-11-tza-experts-secure-digital-future", "facts": [], "systems": [], "note": "No backup or disaster-recovery site is mentioned."}

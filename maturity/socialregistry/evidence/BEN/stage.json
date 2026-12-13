@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "social",
-      "stage": "2",
-      "registry": "underway",
+      "stage": "3",
+      "registry": "inservice",
       "programmes": "",
       "linked": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BEN-001;BEN-002",
-      "gaps": "No source found since November 2023 says the social registry is in service.",
-      "note": "Rebuild: the Council of Ministers created the RSU, still being set up in January 2026 (BEN-001), after a 2023 kick-off. Nothing says it is in service, so not 3.",
-      "as_at": "2026-11-13"
+      "stage_sources": "BEN-004",
+      "gaps": "No source says two or more programmes use the social registry, or that it is linked to the national ID.",
+      "note": "The ministry says the 600 girls of a 2026 apprenticeship pilot come from the poorest households identified through the registry (BEN-004), so it is in service, where January 2026 still had it being set up (BEN-001). One programme is named, so not 4.",
+      "as_at": "2026-12-13"
     }
   ]
 }

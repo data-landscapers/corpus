@@ -24,3 +24,5 @@ RWA,018,service,inservice,removed,"Stage 4c: an opinion piece's unverified claim
 ZAF,034,service,underway,removed,"Stage 4c: an opinion piece's unverified claim, not evidence"
 GAB,007,service,inservice,revalued: underway,Stage 4c: the agency's PKI is said to secure the data on an ID card whose issue was only being launched; no authentication of a person in use is stated
 MWI,047,service,inservice,revalued: underway,Stage 4c: the bureau said it will provide digital ID verification at voter registration; no use is stated
+COD,026,service,inservice,revalued: underway,Stage 4c 2026-12-13: enrolment of ministry staff is not authentication in use
+COD,027,remote,wallet,revalued: service:underway,"Stage 4c 2026-12-13: a description of what the identifier is for, with services to follow enrolment"

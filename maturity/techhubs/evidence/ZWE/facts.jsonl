@@ -33,3 +33,4 @@
 {"n": 189, "slug": "2026-04-09-xaf-strathclyde-digital-health-sovereignty-dataset-workbook", "facts": [], "systems": [], "note": "No hub or technology park stated."}
 {"n": 191, "slug": "2026-12-10-zwe-cabinet-committee-to-probe-high-data-costs", "facts": [], "systems": [], "note": "Nothing on technology hubs."}
 {"n": 192, "slug": "2026-12-09-zwe-zim-launches-ai-institute-to-drive-nations-digital-ambitions-accelerate-ai", "facts": [], "systems": [], "note": "The AI institute is a centre of excellence; no hub, incubator or park hosting a cohort of startups is stated."}
+{"n": 194, "slug": "2026-12-11-zwe-mavetera-fourth-industrial-revolution", "facts": [], "systems": [{"system": "TelOne Centre for Learning Innovation Hub", "country_label": "ZWE", "class": "other", "platform": "", "owner": "TelOne", "tiers": ""}], "note": "The innovation hub is described as a training centre's prototyping laboratory; no hosting or support of startups is stated."}

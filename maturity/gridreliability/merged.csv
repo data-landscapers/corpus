@@ -1,5 +1,6 @@
 iso3,source_slug,read,merged_on
 AGO,2021-01-21-world-bank-pad3510-angola-electricity-sector-improvement-and-access,,2026-10-19
+AGO,2024-05-15-xaf-the-race-to-fix-africa-s-poor-weather-forecasting,,2026-12-13
 AGO,2025-07-23-ago-protestos-corte-da-internet-levanta-suspeitas-de-censura,,2026-11-29
 AGO,2025-12-23-xaf-inside-the-race-to-fire-up-africa-s-power-hungry-data-centres,,2026-11-06
 AGO,2026-03-31-xaf-resilience-and-resistance-internet-shutdowns-in-africa-in-2025,,2026-11-29
@@ -17,9 +18,11 @@ BDI,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
 BEN,2026-02-06-sbee-bj-saifi-saidi-2025,,2026-10-19
 BEN,2026-02-10-beninintelligent-bj-sbpe-sbee-perturbations,,2026-10-19
 BEN,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
+BEN,2026-12-06-xwa-ecowas-regulate-digital-service-providers-transposition,,2026-12-13
 BEN,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
 BFA,2024-11-01-bfa-monitoring-et-regulation-du-service-public-de-lelectricite-en-milieu-r,,2026-11-29
 BFA,2025-08-01-arse-rapport-activite-2024,,2026-10-19
+BFA,2025-11-20-bfa-semaine-du-numerique-2025-infrastructures-et-souverainete-des-donnees,,2026-12-13
 BFA,2026-01-23-bfa-souverainete-numerique-le-burkina-faso-inaugure-deux-data-center-de-3,,2026-11-29
 BFA,2026-02-20-bfa-burkina-faso-zoom-sur-les-12-chantiers-strategiques-du-ministere-de-la,,2026-11-06
 BFA,2026-08-07-aib-bobo2-centrale-thermique-264mw,,2026-10-19
@@ -58,9 +61,12 @@ CMR,2026-08-12-cmr-arsel-socadel-indicateurs-performance-2025,,2026-11-09
 CMR,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 CMR,2026-10-22-cmr-gilbert-ngono-onguene-la-numerisation-ne-peut-fonctionner-sans-une-ene,,2026-11-06
 CMR,2026-10-29-cmr-cameroun-coupures-d-electricite-126-heures-par-client-en-2025-selon-l,,2026-11-06
+CMR,2026-12-04-cmr-connectivite-bancaire-camtel-et-l-apeccam-coalisent,,2026-12-13
+CMR,2026-12-08-cmr-connect-three-procurement-platforms,,2026-12-13
 CMR,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
 COD,2024-07-01-are-rapport-annuel-2023,,2026-10-19
 COD,2025-12-23-xaf-inside-the-race-to-fire-up-africa-s-power-hungry-data-centres,,2026-11-06
+COD,2026-01-29-cod-yamify-sassocie-a-oadc-texaf-kinshasa,,2026-12-13
 COD,2026-02-19-cod-rdc-gabon-signature-protocole-accord-roaming-acp,,2026-11-29
 COD,2026-03-31-xaf-resilience-and-resistance-internet-shutdowns-in-africa-in-2025,,2026-11-29
 COD,2026-04-27-tcd-internet-shutdowns-won-t-solve-central-africa-s-political-crises,,2026-11-29
@@ -68,6 +74,7 @@ COD,2026-05-01-cod-access-to-electricity-who-remains-without-power,,2026-11-29
 COD,2026-06-02-cod-connectivite-des-batiments-administratifs-de-gouvernorats-et-de-145-te,,2026-11-29
 COD,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 COD,2026-11-18-cod-rdc-deux-organisations-denoncent-la-mauvaise-qualite-des-telecommunications,,2026-11-29
+COD,2026-12-05-cod-walikale-l-instabilite-des-reseaux-vodacom-airtel-et-orange-penalise-a,,2026-12-13
 COD,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
 COG,2024-05-07-world-bank-pasel-project-appraisal-document-congo,,2026-10-19
 COG,2026-02-18-cog-arpce-apres-la-panne-du-wacs-operateurs-congolais-cable-2africa,,2026-11-11
@@ -75,6 +82,7 @@ COG,2026-04-27-tcd-internet-shutdowns-won-t-solve-central-africa-s-political-cri
 COG,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 COG,2026-10-17-cog-aci-arpce-livre-blanc-indicateurs-marche,,2026-11-06
 COG,2026-10-27-cog-crise-du-carburant-les-reseaux-telecoms-a-bout-de-souffle,,2026-11-06
+COG,2026-12-04-cog-ecomatin-e2c-pret-60-milliards-fcfa-parel,,2026-12-13
 COG,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
 COM,2025-01-14-com-lexterieur-mef-declaration-legislatives,,2026-10-19
 COM,2026-05-18-com-webinaire-souverainete-appropriation-des-systemes-de-sante-numeriques,,2026-11-29
@@ -101,6 +109,7 @@ EGY,2026-09-01-egy-electricity-outage-indicators-fy2025-26,,2026-11-06
 EGY,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 EGY,2026-10-20-egy-egypts-play-to-become-an-exporter-of-computing-power,,2026-11-06
 EGY,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure,,2026-11-29
+EGY,2026-12-07-egy-eetc-hassan-allam-data-centre-power-mou,,2026-12-13
 EGY,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
 ERI,2026-01-24-shabait-president-isaias-interview-12-minigrid-energy-plan,,2026-10-19
 ERI,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
@@ -112,17 +121,21 @@ ETH,2026-05-01-cod-access-to-electricity-who-remains-without-power,,2026-11-29
 ETH,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 ETH,2026-10-31-eth-authorities-bid-for-digital-quality-sparks-fury-among-cash-strapped-bu,,2026-11-06
 ETH,2026-11-21-xea-eastafrican-digital-freedom-declining-iiag-2026,,2026-11-29
+ETH,2026-12-10-xaf-opera-state-of-the-mobile-web-africa-2026,,2026-12-13
 ETH,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
 GAB,2025-04-23-seeg-plan-strategique-investissement-relance-energie-eau,,2026-10-19
 GAB,2025-10-28-gab-identifiant-unique-vers-une-modernisation-numerique-des-soins-au-gabon,,2026-11-29
 GAB,2025-11-04-gabon-power-outages-karpowership,,2026-10-19
 GAB,2026-01-22-gab-communique-mise-au-point-de-l-aninf-sur-le-traitement-de-la-solde-de-l,,2026-11-06
 GAB,2026-02-19-cod-rdc-gabon-signature-protocole-accord-roaming-acp,,2026-11-29
+GAB,2026-03-12-gab-gabon-courts-u-s-investors-to-finance-power-for-planned-ai-data-center,,2026-12-13
 GAB,2026-04-01-gab-recherche-sur-les-competences-financieres-et-numeriques,,2026-11-29
 GAB,2026-04-27-tcd-internet-shutdowns-won-t-solve-central-africa-s-political-crises,,2026-11-29
 GAB,2026-06-15-gabonreview-separation-definitive-activites-seeg,,2026-10-19
 GAB,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
+GAB,2026-12-05-gab-inclusion-financiere-au-gabon-le-telephone-a-pris-de-vitesse-la-banque,,2026-12-13
 GAB,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
+GHA,2024-05-15-xaf-the-race-to-fix-africa-s-poor-weather-forecasting,,2026-12-13
 GHA,2025-10-27-gha-the-hidden-tax-on-ghana-s-digital-future-a-path-to-faster-cheaper-inte,,2026-11-06
 GHA,2025-11-01-2025-electricity-supply-plan-for-ghana,,2026-10-19
 GHA,2026-01-01-gha-onix-infrastructure-solar-farm-power-water,,2026-10-19
@@ -130,7 +143,14 @@ GHA,2026-08-21-myjoyonline-nita-power-outages-cost-of-digital-services,,2026-10-
 GHA,2026-08-28-government-launches-ghs598m-electrification-project-for-206-volta-communities,,2026-11-06
 GHA,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 GHA,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure,,2026-11-29
+GHA,2026-12-03-gha-is-ghana-ready-for-an-artificial-intelligence-driven-healthc,,2026-12-13
+GHA,2026-12-04-gha-3news-dig-once-fibre-policy,,2026-12-13
+GHA,2026-12-06-xwa-ecowas-regulate-digital-service-providers-transposition,,2026-12-13
+GHA,2026-12-07-gha-mtn-ghana-cable-theft-power-outages-disruptions,,2026-12-13
+GHA,2026-12-09-gha-mtn-1-1bn-network-upgrade,,2026-12-13
+GHA,2026-12-10-xaf-opera-state-of-the-mobile-web-africa-2026,,2026-12-13
 GHA,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
+GIN,2024-05-15-xaf-the-race-to-fix-africa-s-poor-weather-forecasting,,2026-12-13
 GIN,2024-06-28-gin-l-acces-a-l-energie-un-levier-pour-accelerer-la-realisation-des-object,,2026-11-29
 GIN,2025-06-03-sen-will-the-ecowas-judgment-on-senegal-redefine-digital-rights-in-francop,,2026-11-29
 GIN,2025-11-21-evaluation-finale-cap-ministere-energie,,2026-10-19
@@ -162,9 +182,12 @@ GNQ,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
 KEN,2025-12-23-xaf-inside-the-race-to-fire-up-africa-s-power-hungry-data-centres,,2026-11-06
 KEN,2026-03-31-xaf-resilience-and-resistance-internet-shutdowns-in-africa-in-2025,,2026-11-29
 KEN,2026-08-11-kenya-power-vre-grid-stability-statement,,2026-10-19
+KEN,2026-09-10-ken-in-turkana-doctors-use-ai-to-step-up-tuberculosis-screening,,2026-12-13
 KEN,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 KEN,2026-11-21-xea-eastafrican-digital-freedom-declining-iiag-2026,,2026-11-29
 KEN,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure,,2026-11-29
+KEN,2026-12-09-apc-igf-kenya-learnings-digital-rights-host-country,,2026-12-13
+KEN,2026-12-10-xaf-opera-state-of-the-mobile-web-africa-2026,,2026-12-13
 KEN,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
 LBR,2025-02-01-liberia-lerc-annual-report-2024,,2026-10-19
 LBR,2025-02-07-liberia-power-shortage-cote-divoire,,2026-10-19
@@ -177,7 +200,9 @@ LBY,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 LSO,2026-08-29-lec-transmission-distribution,,2026-10-19
 LSO,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 LSO,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
+MAR,2024-05-15-xaf-the-race-to-fix-africa-s-poor-weather-forecasting,,2026-12-13
 MAR,2024-07-02-morocco-anre-decision-03-24-indicateurs-qualite-reseau,,2026-10-19
+MAR,2025-02-03-mar-experience-marocaine-en-matiere-de-la-dematerialisation-de-la-delivran,,2026-12-13
 MAR,2025-05-21-mar-paiement-electronique-les-etablissements-de-paiement-et-les-filiales-d,,2026-11-29
 MAR,2025-07-18-mar-data-centers-au-maroc-comment-ca-marche,,2026-11-29
 MAR,2025-12-23-xaf-inside-the-race-to-fire-up-africa-s-power-hungry-data-centres,,2026-11-06
@@ -192,6 +217,7 @@ MDG,2026-07-01-soff-madagascar-semi-annual-narrative-report-investment-phase-pro
 MDG,2026-08-14-worldbank-toamasina-grid-recovery-cyclone-gezani,,2026-10-19
 MDG,2026-08-29-newsmada-tac1-ambohimanambola-loadshedding,,2026-10-19
 MDG,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
+MDG,2026-10-26-mdg-arrest-of-youth-activists-land-rights-activist-vote-on-restrictive-dra,,2026-12-13
 MDG,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
 MLI,2024-01-01-mli-afribone-a-propos-solar-data-center,,2026-10-19
 MLI,2025-04-25-mli-norfund-crei-mobile-towers-solar,,2026-10-19
@@ -200,6 +226,7 @@ MLI,2025-06-05-mli-acquisition-et-dotation-en-materiels-informatique-ainsi-que-l
 MLI,2026-09-04-mli-mali-s-shrinking-civic-space-imprisonments-bans-and-the-silencing-of-i,,2026-11-29
 MLI,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 MLI,2026-11-26-mli-paiements-numeriques-en-commune-iv-des-avancees-des-centres-encore-a-la-pei,,2026-11-29
+MLI,2026-11-30-mli-digitalisation-des-communes-au-mali-des-outils-numriques-mais-pour-que,,2026-12-13
 MLI,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
 MOZ,2024-09-16-moz-impact-of-access-to-sustainable-energy-survey-2022,,2026-11-29
 MOZ,2025-12-23-xaf-inside-the-race-to-fire-up-africa-s-power-hungry-data-centres,,2026-11-06
@@ -241,6 +268,9 @@ NGA,2026-05-01-cod-access-to-electricity-who-remains-without-power,,2026-11-29
 NGA,2026-07-01-nerc-q1-2026-quarterly-report,,2026-10-19
 NGA,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 NGA,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure,,2026-11-29
+NGA,2026-12-08-nga-world-bank-mastercard-fdn-digital-skills-future-workforce,,2026-12-13
+NGA,2026-12-10-xaf-opera-state-of-the-mobile-web-africa-2026,,2026-12-13
+NGA,2026-12-11-nga-telecoms-2026-gridlock-lawmakers-spectrum-incentive,,2026-12-13
 NGA,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
 RWA,2016-03-29-rura-regulation-02-el-ews-rura-2016-electricity-quality-of-service,,2026-10-19
 RWA,2025-09-17-rwa-new-power-tariffs-small-consumers-manufacturers-are-biggest-winners,,2026-11-06
@@ -311,6 +341,7 @@ TCD,2026-03-31-xaf-resilience-and-resistance-internet-shutdowns-in-africa-in-202
 TCD,2026-04-27-tcd-internet-shutdowns-won-t-solve-central-africa-s-political-crises,,2026-11-29
 TCD,2026-08-20-rfi-delestages-recurrents-ndjamena-incendie-centrale-farcha,,2026-10-19
 TCD,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
+TCD,2026-10-27-tcd-digital-rights-chad,,2026-12-13
 TCD,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
 TGO,2025-06-03-sen-will-the-ecowas-judgment-on-senegal-redefine-digital-rights-in-francop,,2026-11-29
 TGO,2025-12-12-tgo-energies-le-taux-d-electrification-national-passe-desormais-a-75,,2026-11-29
@@ -319,6 +350,7 @@ TGO,2026-02-18-arse-togo-rapport-activites-2024,,2026-10-19
 TGO,2026-03-31-xaf-resilience-and-resistance-internet-shutdowns-in-africa-in-2025,,2026-11-29
 TGO,2026-06-29-togo-ministre-energie-causes-coupures-delestages,,2026-10-19
 TGO,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
+TGO,2026-12-06-xwa-ecowas-regulate-digital-service-providers-transposition,,2026-12-13
 TGO,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
 TUN,2016-01-01-tunisie-cni-centre-national-backup-continuite-activite,,2026-10-19
 TUN,2025-11-11-tunisie-worldbank-tereg-430m-approuve,,2026-10-19
@@ -338,6 +370,7 @@ TZA,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 TZA,2026-11-06-tza-m-mama-emergency-referral-costs-mobile-money,,2026-11-09
 TZA,2026-11-20-tza-citizen-digital-systems-global-outages,,2026-11-29
 TZA,2026-11-21-xea-eastafrican-digital-freedom-declining-iiag-2026,,2026-11-29
+TZA,2026-12-10-xaf-opera-state-of-the-mobile-web-africa-2026,,2026-12-13
 TZA,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
 UGA,2025-12-23-xaf-inside-the-race-to-fire-up-africa-s-power-hungry-data-centres,,2026-11-06
 UGA,2026-02-22-uga-uganda-courts-to-go-paperless-starting-june-what-does-it-mean,,2026-11-29
@@ -362,6 +395,10 @@ ZAF,2026-10-14-zaf-vodacom-kzn-r1-billion-network-investment,,2026-10-19
 ZAF,2026-11-17-zaf-itweb-teraco-wind-wheeling-sediba-solar,,2026-11-29
 ZAF,2026-11-18-zaf-itweb-eskom-nyati-data-centres-surplus-capacity,,2026-11-29
 ZAF,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure,,2026-11-29
+ZAF,2026-12-05-zaf-geordin-hill-lewis-holds-the-key-to-south-africas-data-centre-future,,2026-12-13
+ZAF,2026-12-05-zaf-sa-pitches-power-surplus-to-data-centre-investors,,2026-12-13
+ZAF,2026-12-08-zaf-eskom-interim-results-5gw-surplus-data-centres,,2026-12-13
+ZAF,2026-12-10-xaf-opera-state-of-the-mobile-web-africa-2026,,2026-12-13
 ZAF,ref:enterprise-surveys-outages@2026-09-24,,2026-10-19
 ZMB,2024-06-24-zmb-capacity-tower-sector-energy,,2026-10-19
 ZMB,2024-09-19-zmb-how-does-zambia-accelerate-its-internet-resilience,,2026-11-06

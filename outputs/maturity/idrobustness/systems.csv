@@ -50,6 +50,7 @@ BEN,"ANIP records, ANIP BJ app and portal",Benin,other,,ANIP,,2026-10-23-ben-ben
 BEN,RNPP,ANIP,idsystem,,ANIP,,2025-01-01-ben-foundational-identity-4
 BEN,Carte Nationale d'Identite Biometrique (CNIB),Benin,idsystem,,ANIP,,2025-03-01-ben-anip-carte-identite-biometrique-prestations
 BEN,National Register of Persons,"National Register of Persons (RNPP), NPI",idsystem,,,,2024-12-20-idtechwire-giz-benin-digital-identity-eservices-tender
+BEN,Numéro personnel d'identification (NPI),Benin,idsystem,,,,2026-12-10-ben-wendiya-faaba-plateforme-suivi
 BFA,CIB-AES,Burkina Faso,idsystem,,Alliance des Etats du Sahel; ONI technical support,,2026-08-27-bfa-aib-cib-aes-arbinda
 BFA,CNIB,Burkina Faso,idsystem,,Office Nationale d'Identification (ONI),,2026-08-25-cnib-carte-nationale-identite-burkinabe
 BFA,Carte d'identité biométrique AES (CIB-AES),Burkina Faso,idsystem,,Office national d'identification (ONI),card,2025-12-02-cib-aes-lancement-traore-enrolement
@@ -125,6 +126,7 @@ CIV,National identification number (NNI),Côte d'Ivoire,idsystem,,ONECI,,2025-01
 CIV,Registre National des Personnes Physiques (RNPP),Côte d'Ivoire,idsystem,,ONECI,,2024-05-30-civ-id4africa-2024-le-dg-de-l-oneci-parle-de-l-inclusion-des-deplaces-de-f
 CIV,Registre National des Personnes Physiques (RNPP),Côte d'Ivoire,idsystem,,ONECI,,2026-04-03-civ-l-oneci-et-le-bcpfs-scellent-une-convention-strategique-au-service-de
 CIV,Numéro national d'identification (NNI),Côte d'Ivoire,idsystem,,ONECI,,2026-12-10-civ-linfodrome-oneci-modernisation-digitalisation-etat-civil
+CIV,NNI and new CNI,Côte d'Ivoire,idsystem,,ONECI,,2026-12-10-civ-mode-emploi-plateforme-actes-etat-civil
 CMR,Carte nationale d'identité,Cameroon,idsystem,,DGSN,,2026-07-27-cameroon-yaounde-5-national-id-cards-delivered
 CMR,Carte jeune biometrique,Cameroon,other,,MINJEC,,2026-09-15-cmr-journalducameroun-minjec-nera-pulse-carte-jeune-biometrique
 CMR,national digital ID,Cameroon,idsystem,,,,2026-06-11-student-digital-id-program-mtn-biometricupdate
@@ -271,6 +273,7 @@ ETH,Fayda digital ID,Ethiopia,idsystem,,,,2026-11-28-eth-biometric-identity-in-a
 ETH,Fayda,Ethiopia,idsystem,,National ID Program,,2026-12-02-xaf-biometricupdate-experts-shared-standards-africa-dpi
 ETH,Fayda,Ethiopia,idsystem,,,,2026-12-07-ethiopias-banks-turn-to-fayda-digital-id-for-customer-verification
 ETH,Fayda,National Fayda ID,idsystem,,FaydaVerse (under Ethiopian Investment Holdings),,2026-09-10-eth-amn-fayda-pilots-zambia-mozambique-burundi
+ETH,Fayda,Fayda national digital ID,idsystem,,,,2026-12-12-eth-informafrica-evisa-flaw-data-protection-accountability
 GAB,Carte nationale d'identité électronique (CNIE),Gabon,idsystem,,Ministry of Interior,,2026-06-03-gabon-cnie-enrolment-figures-assembly
 GAB,Gabon national digital ID system,Gabon,idsystem,,Government of Gabon,,2026-09-11-gabon-digital-id-interoperability-implementation
 GAB,National Digital Identity System,Gabon,idsystem,,ANINF,,2026-09-09-techafricanews-gabon-four-digital-projects
@@ -385,6 +388,7 @@ KEN,Multi-Biometric Identification System,Kenya,other,,National Police Service,,
 KEN,Maisha Namba,Maisha Namba,idsystem,,,,2025-04-21-advox-digital-id-africa-inclusion-or-privacy-threat
 KEN,Kenya national ID card,KEN,idsystem,,,,2026-11-12-xaf-africas-uncollected-national-id-cards-mass-issuance
 KEN,Maisha Namba,Kenya,idsystem,,,,2026-12-10-ken-kisero-revenue-assurance-system-surveillance-opinion
+KEN,National Identity Card,Kenya,idsystem,,,,2026-12-10-ken-dci-mbis-good-conduct-certificates-taita-taveta
 LBR,National identification card,Liberia,idsystem,,National Identification Registry,,2026-09-17-lbr-allafrica-nir-free-id-cards-disadvantaged-only
 LBR,National identity infrastructure,Liberia,idsystem,,National Identification Registry,,2026-09-17-lbr-newdawn-nir-appeals-legislature-oesd-bot-ratification
 LBR,National Identification Registry digital ID platform,Liberia,idsystem,OeSD International,NIR,,2026-09-08-lbr-nir-oesd-digital-id-concession
@@ -412,6 +416,7 @@ LBR,National Identification Registry biometric platform,Liberia,idsystem,Techno 
 LBR,National Identification Registry,Liberia,idsystem,,National Identification Registry,,2026-12-01-lbr-nir-documents-burkinabe-migrants
 LBR,biometric national identification concession,Liberia,idsystem,,National Identification Registry; OeSD International GmbH proposed as concessionaire,,2026-12-04-lbr-oesd-id-concession-faces-senate-scrutiny
 LBR,NIDCRVS,Liberia,idsystem,,OeSD International GmbH (proposed BOT concession),,2026-12-11-lbr-liberia-house-reverses-and-approves-52m-national-id-concession-oesd
+LBR,National identification system,"biometric identification system (Techno Brain, 2017)",idsystem,Techno Brain,National Identification Registry,national,2026-12-11-lbr-investigator-house-ratifies-oesd-id-deal
 LBY,National Number (الرقم الوطني),Libya,idsystem,unified electronic civil status system,Civil Status Authority (مصلحة الأحوال المدنية),,2026-09-27-lby-alwasat-national-number-fraud-civil-registry
 LBY,National Number system,Libya,idsystem,,Civil Registry Authority,,2026-04-19-fake-national-numbers-for-sale-alwasat
 LBY,National Identification Number,Libya,idsystem,,Civil Registry Authority,,2026-01-02-attorney-general-civil-registry-id-fraud-crackdown-libyaherald
@@ -458,6 +463,7 @@ MAR,CNIE,Morocco,idsystem,,,,2024-03-24-mar-lematin-bac-2024-cnie-services-elect
 MAR,Massar,Morocco,other,,Ministry of National Education,,2024-04-23-mar-massar-registration-digital-identity-learner-register
 MAR,CNIE,Morocco,idsystem,,DGSN,,2026-01-01-mar-country-playbook-maroc-souverainete-et-inclusion-numerique
 MAR,Electronic CNIE,Morocco,other,,DGSN,,2024-10-07-mar-dgsn-bank-al-maghrib-identity-verification-protocol
+MAR,carte nationale d'identité électronique,Morocco,idsystem,,,,2026-12-11-mar-telquel-digital-divide-legal-divide
 MDG,IDMS,Madagascar,idsystem,,Government of Madagascar (PRODIGY/UGD),,2026-03-10-ami-idms-audit-firm-digital-gov-mg
 MDG,IDMS,MDG,idsystem,,Presidency / UGD (PRODIGY),,2026-03-02-ugd-idms-audit-tdr
 MDG,Izaho tokana,Madagascar,idsystem,,Ministry of Interior and Decentralisation,,2026-09-17-mdg-2424-izaho-tokana-2-phase-deux
@@ -818,6 +824,7 @@ TGO,e-ID Togo,Togo,idsystem,,ANID,,2025-05-24-tgo-identification-biometrique-au-
 TGO,e-ID,Togo,idsystem,,ANID,,2026-12-04-ner-identification-biometrique-le-niger-etudie-le-modele-e-id-du-togo
 TGO,ANID national biometric ID system,Togo,idsystem,MOSIP (World Bank WURI),Agence nationale d'identification (ANID),,2026-12-04-tgo-identification-biometrique-le-togo-s-impose-comme-reference-aupres-du-niger
 TGO,e-ID (NIU),Togo,idsystem,,ANID,,2026-11-10-tgo-politique-de-protection-des-donnees
+TGO,Système e-ID,e-ID togolaise,idsystem,,ANID,national,2026-12-10-ner-anei-togo-eid-study-visit
 TUN,Biometric national identity card,Tunisia,idsystem,,Ministry of Interior,,2024-04-23 Tunisia - Biometric ID card and passport usage to begin in H1 2025
 TUN,Biometric ID (chip-enabled biometric identity card),Tunisia,idsystem,,Ministry of Interior,,2024-03-07 Eight years in the making - Tunisia's Biometric ID and Passport Bills risk rights
 TUN,Biometric Passport,Tunisia,other,,Ministry of Interior,,2024-03-07 Eight years in the making - Tunisia's Biometric ID and Passport Bills risk rights

@@ -23,9 +23,9 @@ The AU Data Policy Framework asks for localisation of certain categories of data
 | 5 Mature | 0 |
 | 4 Operating | 8 |
 | 3 Established | 1 |
-| 2 Nascent | 34 |
+| 2 Nascent | 35 |
 | 1 Absent | 0 |
-| Unplaced | 8 |
+| Unplaced | 7 |
 | No evidence | 3 |
 
 ## Countries
@@ -290,6 +290,12 @@ Tanzania aims to own and control its government systems; no rule in force covers
 
 - Daily News reports the minister said government is expanding open-source technology across public institutions so that it owns and controls its digital infrastructure and protects critical government information ([source, 2026-08](https://dailynews.co.tz/govt-expands-open-source-technology-use/)).
 
+### Togo: 2 Nascent
+
+A 2026 report gives keeping sensitive state data in Togo as an aim of its digital strategy; no rule in force is known.
+
+- Startup Medias states that keeping sensitive data such as civil records, tax registers and payment platforms in the country is a central argument of Togo's digital strategy ([source, 2026-12-10](https://startupmedias.africa/articles/togo-lome-data-center-occupe-45-pour-cent)).
+
 ### Tunisia: 2 Nascent
 
 Government cloud labels from 2024 make control of state data a stated goal; no source found reports a rule keeping state data in the country.
@@ -344,12 +350,6 @@ Not established: Nothing found since October 2023 says whether control of state 
 The only fact found is Somaliland's 2025 start on a government data centre, which does not cover Somalia, so no stage is set.
 
 Not established: The one fact is Somaliland's plan for a government data centre (SOM-001); nothing found since October 2023 covers the federal government.
-
-### Togo: Unplaced
-
-Identity data was hosted in Togo in 2025, but no goal or rule on state data is known, so no stage is set.
-
-Not established: No source found since October 2023 says control of state data is a stated goal or a rule in force; the domestic hosting of identity data (TGO-001) does not answer that.
 
 ### Uganda: Unplaced
 

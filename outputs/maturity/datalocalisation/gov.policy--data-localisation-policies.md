@@ -23,10 +23,10 @@ The African Union's Data Policy Framework, of 2022, asks states to keep only cer
 | 5 Mature | 0 |
 | 4 Operating | 13 |
 | 3 Established | 14 |
-| 2 Nascent | 2 |
+| 2 Nascent | 3 |
 | 1 Absent | 1 |
 | Unplaced | 1 |
-| No evidence | 23 |
+| No evidence | 22 |
 
 ## Countries
 
@@ -219,6 +219,12 @@ The Gambia's unsigned 2023 government cloud policy would keep classified state d
 
 - The Government Cloud Policy (version 2.0, 29 June 2023, commissioned by the Ministry of Communications and Digital Economy) says government data classed 'Classified' shall be stored and processed within The Gambia, on a government private cloud or on-premises, and 'Sensitive' data on a government private cloud or public cloud hosted in The Gambia, in the absence of any law on data residence; its issue date and effective date are left blank pending sign-off ([source, 2023-06-29](https://policies.gov.gm/d/b007fc10-80d2-11ef-b086-029254d29bb1)).
 
+### Madagascar: 2 Nascent
+
+The National Assembly adopted a bill in 2026 keeping a copy of data in Madagascar; no rule in force is known.
+
+- The National Assembly says it adopted bill 052/2026 on electronic communications on 10 December 2026, which extends the in-country hosting duty so that the original copy of data collected in Madagascar is kept there in data centres certified to recognised international standards ([source, 2026-12-10](https://www.assemblee-nationale.mg/fr/article/projet-de-loi-sur-les-communications-electroniques-consecration-de-la-concurrence-et-de-linvestissement/)).
+
 ### Sudan: 1 Absent
 
 Sudan has no law requiring data to be kept in the country, a July 2026 study says, and none is being written.
@@ -295,12 +301,6 @@ Not established: Nothing found names a rule that data must be kept in the countr
 ### Liberia: No evidence
 
 Nothing found says Liberia has a rule keeping data in the country, or says it has none, so no stage is set.
-
-Not established: Nothing found names a rule that data must be kept in the country, or says there is none.
-
-### Madagascar: No evidence
-
-Nothing found says Madagascar has a rule keeping data in the country, or says it has none, so no stage is set.
 
 Not established: Nothing found names a rule that data must be kept in the country, or says there is none.
 

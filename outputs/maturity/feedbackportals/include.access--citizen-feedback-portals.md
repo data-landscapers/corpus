@@ -226,9 +226,10 @@ A digital channel for complaints about public services was under way in 2025; on
 
 ### Rwanda: 2 Nascent
 
-A digital channel for complaints about public services was under way in 2026; one in service is not on record.
+A national platform took complaints about public services in 2026; how many it has handled is not known.
 
 - The Ministry of Local Government states that the revised Citizens' Assembly guidelines have assembly reports supported by the electronic software e-Citizen Complaints, which is used to receive and solve citizens' complaints online ([source, 2026-06-03](https://www.minaloc.gov.rw/news-detail/citizens-assembly-guidelines-revised)).
+- A KfW-financed expression of interest published by Germany Trade & Invest describes Mbaza as Rwanda's centralised citizen engagement and complaints platform ([source, 2026-12-11](https://www.gtai.de/en/trade/rwanda/tenders/consulting-it-platform-modernisation-and-upgrade-e-government--2050164)).
 
 ### Seychelles: 2 Nascent
 

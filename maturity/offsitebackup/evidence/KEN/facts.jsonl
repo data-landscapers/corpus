@@ -11,3 +11,7 @@
 {"n": 89, "slug": "2025-07-08-ken-konza-cloud-partners", "facts": [], "systems": [], "note": "Konza seeks investors for a secondary data centre and vendors for backup services; no backup site in service for a public body is stated."}
 {"n": 90, "slug": "2024-02-08-ken-nakuru-county-explores-partnership-with-konza-technopolis-data-center", "facts": [], "systems": [], "note": "Disaster recovery mentioned as a general data centre capability; no backup site named."}
 {"n": 111, "slug": "2026-11-27-xaf-when-essential-services-go-offline-africa-s-digital-vulnerabilities", "facts": [], "systems": [], "note": "Nothing stated."}
+{"n": 115, "slug": "2026-12-05-ken-kenya-tenders-world-bank-funded-government-cyber-defence-hub", "facts": [], "systems": [], "note": "A disaster recovery site on Government Cloud is planned under a tender, not in service, and no place is named."}
+{"n": 116, "slug": "2026-11-17-ken-ict-authority-rfp-government-security-operations-center", "facts": [], "systems": [], "note": "No backup site is stated."}
+{"n": 119, "slug": "2026-12-10-ken-data-centre-partnerships-power-kabogo", "facts": [], "systems": [{"system": "Data embassy in Uganda (proposed)", "country_label": "Kenya", "class": "other", "platform": "", "owner": "Government of Kenya", "tiers": ""}], "note": "A data embassy in Uganda is only a concept; no backup site is in service."}
+{"n": 121, "slug": "2026-12-11-ken-kenya-airways-everest-ransomware-claim", "facts": [], "systems": [], "note": "No backup or recovery site is mentioned."}

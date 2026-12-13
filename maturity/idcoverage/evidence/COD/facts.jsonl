@@ -53,3 +53,5 @@
 {"n": 283, "slug": "2026-12-09-cod-carte-identite-onip-souverainete-donnees", "facts": [], "systems": [], "note": "No count of people enrolled; the 2022 voter file is a starting base that omits minors."}
 {"n": 284, "slug": "2026-02-19-cod-rdc-la-ceni-remet-le-fichier-electoral-2022-a-lonip-pour-lancer-la-con", "facts": [], "systems": [], "note": "No count or share of people enrolled in a national ID; only that no national ID card has been issued since 1986."}
 {"n": 285, "slug": "2025-03-08-cod-vers-une-identite-nationale-legale-et-accessible-pour-tous-les-congola", "facts": [], "systems": [{"system": "Carte d'Identité Nationale", "country_label": "Carte d'Identité Nationale", "class": "idsystem", "platform": "", "owner": "ONIP", "tiers": ""}], "note": "No count or share of people enrolled is given."}
+{"n": 286, "slug": "2026-12-11-xaf-platform-africa-digital-single-market-dialogue-us-africa-business-summit", "facts": [], "systems": [], "note": "Panel report states nothing the study asks about this country."}
+{"n": 287, "slug": "2026-12-10-cod-rdc-pass-enrolement-medd", "facts": [], "systems": [], "note": "No count or share of people enrolled."}

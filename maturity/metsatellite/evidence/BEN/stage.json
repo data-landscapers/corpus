@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "2",
-      "stream": "underway",
+      "stage": "3",
+      "stream": "inservice",
       "warnings": "",
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BEN-001",
-      "gaps": "No source found since October 2023 says: does it use it in forecasts.",
-      "note": "A PUMA station for Meteosat Third Generation data was to be installed in September 2024. Nothing says it is used in forecasts.",
-      "as_at": "2026-12-04"
+      "stage_sources": "BEN-002",
+      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
+      "note": "Météo-Bénin shows Meteosat products on its own site (BEN-002), which answers question 2. No warning drawn from them is reported.",
+      "as_at": "2026-12-13"
     }
   ]
 }

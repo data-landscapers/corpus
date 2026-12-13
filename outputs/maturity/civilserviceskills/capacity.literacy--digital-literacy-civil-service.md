@@ -284,7 +284,7 @@ Digital-skills training for civil servants was under way in 2025; a standing pro
 
 ### Mauritius: 2 Nascent
 
-Digital-skills training for civil servants was under way in 2025; a standing programme is not on record.
+Digital-skills training for civil servants was under way in 2026; a standing programme is not on record.
 
 - The Atal Bihari Vajpayee Institute of Public Service and Innovation offers a four-level Digital Transformation for Organisational Excellence Programme, sponsored by the Ministry of Public Service and Administrative Reforms, teaching public officers IT skills, Maupass and Mausign, EDMS and AI, with no number trained stated ([source, 2025](https://www.aipsi.mu/index.php/featured-courses/digital-transformation-for-organisational-excellence-programme-2)).
 - The Ministry of Information Technology, Communication and Innovation says its Digital Leadership Training for civil officers and National Digital Literacy Campaign equip public officers, with no number trained given ([source, 2025-06-23](https://civilservice.govmu.org/Documents/reports%20and%20publication/E-newsletter%20Issue%20June%202025.pdf)).
@@ -353,7 +353,7 @@ Officials attended digital-skills courses in 2025 and 2026; no standing programm
 
 ### Togo: 2 Nascent
 
-Digital-skills training for civil servants was under way in 2025; a standing programme is not on record.
+Digital-skills training for civil servants was under way in 2026; a standing programme is not on record.
 
 - CEGA and Togo's Ministry of Public Service Efficiency and Digital Transformation announced a new Data Ambassadors Program under the Togo Data Lab to train 27 data specialists in government, and expect to train 70 government data scientists in the first two years ([source, 2025-12-03](https://cega.berkeley.edu/article/togo-expands-data-lab-to-drive-durable-policy-innovation-with-support-from-google-org/)).
 

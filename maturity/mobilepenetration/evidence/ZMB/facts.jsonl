@@ -2,3 +2,4 @@
 {"n": 25, "slug": "2026-03-24-zmb-itu-zamstats-2025-ict-survey-highlights", "facts": [], "systems": [], "note": "The document states nothing this study asks for Zambia."}
 {"n": 30, "slug": "2025-09-17-zmb-airtel-ihs-build-152-telecom-towers-in-zambia", "facts": [], "systems": [], "note": "Tower rollout story; no population internet-use share, local government office connection, data price or phone-ownership share."}
 {"n": 35, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "The line is mobile cellular subscriptions per 100 people, a SIM count, which the study never uses.", "claims": {"wdi-a7901b8689": "nothing: SIM subscriptions count, never used"}}
+{"n": 51, "slug": "2026-12-07-xsa-worldbank-mobile-phone-data-official-statistics", "facts": [], "systems": [], "note": "Only a SADC-wide mobile penetration estimate (95.2 per cent); no ownership figure for the country."}

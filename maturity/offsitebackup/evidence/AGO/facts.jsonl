@@ -7,3 +7,5 @@
 {"n": 45, "slug": "2024-09-01-ago-bpc-desafia-bna", "facts": [], "systems": [], "note": "BPC's disaster-recovery backup is at Bravantic premises in no named place, so distance is not known."}
 {"n": 46, "slug": "2026-09-07-ago-lei-de-autorizacao-legislativa-n-o-12-26-regime-juridico-da-assinatura", "facts": [], "systems": [], "note": "Geographic redundancy is only a requirement for certification entities the decree may set, no backup site stated."}
 {"n": 48, "slug": "2026-06-01-ago-executivo-quer-garantir-continuidade-dos-servicos-digitais-do-estado", "facts": [], "systems": [], "note": "Modernisation and disaster-recovery site only authorised for procurement; none in service."}
+{"n": 55, "slug": "2026-10-08-ago-angola-lei-da-ciberseguranca", "facts": [], "systems": [], "note": "Requires continuity and disaster recovery measures of some providers; names no backup site or its place."}
+{"n": 59, "slug": "2026-12-08-ago-raxio-ao1-uptime-tier-iii-constructed-facility", "facts": [], "systems": [], "note": "No public body's backup or recovery site is mentioned."}

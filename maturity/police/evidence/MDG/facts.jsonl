@@ -41,3 +41,7 @@
 {"n": 56, "slug": "2026-11-02-mdg-un-an-apres-le-coup-d-etat-militaire-les-pratiques-autoritaires-aneant", "facts": [], "systems": [], "note": "Document states nothing on police station records."}
 {"n": 60, "slug": "2025-10-08-mdg-declaration-de-son-excellence-monsieur-tehindrazanarivelo-djacoba-a-s", "facts": [], "systems": [], "note": "Nothing on police."}
 {"n": 68, "slug": "2026-11-23-mdg-andry-rabarisoa-et-johanna-randrianasolo-conseil-detat-simplifier-pour", "facts": [], "systems": [], "note": "Nothing on police station records."}
+{"n": 71, "slug": "2026-10-26-mdg-arrest-of-youth-activists-land-rights-activist-vote-on-restrictive-dra", "facts": [], "systems": [], "note": "Nothing on police station records."}
+{"n": 75, "slug": "2026-11-03-mdg-assemblee-nationale-ordre-du-jour-3-au-18-novembre-2026", "facts": [], "systems": [], "note": "Proposed order paper; the cybercrime convention ratification bill says nothing on police station records."}
+{"n": 77, "slug": "2026-12-10-mdg-finance-ministry-cyberattack", "facts": [], "systems": [], "note": "National police named only as an alleged target of the breach; no station record system is mentioned."}
+{"n": 78, "slug": "2026-12-12-mdg-cyberattacks-platforms-offline-passport-services", "facts": [], "systems": [{"system": "National Police website, online passport application services", "country_label": "Madagascar", "class": "public", "platform": "", "owner": "Police nationale", "tiers": ""}], "note": "Only a public website and online passport service; nothing on how stations record reports or cases."}

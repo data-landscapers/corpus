@@ -66,6 +66,8 @@ CIV,CityWeb,Cote d'Ivoire,civil,CityWeb,ONECI,,2026-05-01-civ-deploiement-a-lint
 CIV,CityWeb,Cote d'Ivoire,civil,software,ONECI,civil status centres,2026-10-24-civ-modernisation-et-digitalisation-de-l-etat-civil
 CIV,City Web,CIV,civil,City Web,ONECI,,2026-12-10-civ-oneci-etat-civil-cityweb-rnpp
 CIV,ONECI civil registry computerisation,Côte d'Ivoire,civil,,ONECI,,2026-12-10-civ-linfodrome-oneci-modernisation-digitalisation-etat-civil
+CIV,plateforme de demande et d'obtention des actes d'état civil,Côte d'Ivoire,other,,ONECI,,2026-12-10-civ-mode-emploi-plateforme-actes-etat-civil
+CIV,Commune de Bondoukou,Côte d'Ivoire,other,,Mairie de Bondoukou,,2026-12-12-civ-bondoukou-applicatif-communal
 CMR,BUNEC civil registry digitisation,Cameroon,civil,,BUNEC,,2026-09-16-cmr-ecomatin-bunec-52-milliards-numerisation-etat-civil
 CMR,SIGEC,Cameroon,civil,,BUNEC,commune,2026-08-25-undp-bertoua-sigec-digitalisation-etat-civil-est
 CMR,SANEC,Cameroon,civil,,BUNEC,commune,2026-08-25-undp-bertoua-sigec-digitalisation-etat-civil-est
@@ -353,6 +355,8 @@ SEN,logiciel de gestion des faits d'etat civil,Senegal,civil,,ANEC,,2026-11-16-e
 SEN,LGEC (logiciel de gestion de l'état civil),Senegal,civil,,ANEC,,2026-12-07-sen-fraude-a-letat-civil-alerte-le-directeur-general-de-lanec
 SEN,Sama État Civil,Senegal,other,Sama État Civil,ANEC,,2026-12-07-sen-fraude-a-letat-civil-alerte-le-directeur-general-de-lanec
 SEN,Registre national de l'État civil,Senegal,civil,,Agence nationale de l'état civil,national; civil status centres,2026-12-07-sen-modernisation-de-letat-civil-generalisation-du-processus
+SEN,Système de gestion des faits d'état civil,digitalisation des centres d'état civil,civil,,ANEC,local,2026-12-10-sen-entretien-matar-ndao-digitalisation-etat-civil
+SEN,Sama État Civil,Sama Etat Civil,other,,ANEC,national,2026-12-10-sen-entretien-matar-ndao-digitalisation-etat-civil
 SLE,NCRA integrated CRVS and ID services,Sierra Leone,civil,,NCRA,"regional and district offices, mobile centres",2025-05-22-sle-civil-registration-in-sierra-leone-progress-and-policy-reforms
 SLE,NIN system,Sierra Leone,other,,NCRA,,2025-05-22-sle-civil-registration-in-sierra-leone-progress-and-policy-reforms
 SLE,digital birth registration system,Sierra Leone,civil,portable digital device,National Civil Registration Authority (NCRA),"district registration officers, community health centres",2026-10-06-sle-unicef-children-digital-public-infrastructure

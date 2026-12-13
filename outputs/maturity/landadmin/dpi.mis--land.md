@@ -23,10 +23,10 @@ The AU Framework and Guidelines on Land Policy asks for a computerised land info
 | 5 Mature | 5 |
 | 4 Operating | 4 |
 | 3 Established | 15 |
-| 2 Nascent | 16 |
+| 2 Nascent | 17 |
 | 1 Absent | 1 |
 | Unplaced | 5 |
-| No evidence | 8 |
+| No evidence | 7 |
 
 ## Countries
 
@@ -196,6 +196,12 @@ A land information system was under way in 2026; none in service is on record.
 
 - The Ministry of Habitat and Urban Development, under the World Bank-financed Sustainable Cities and Land Management Project, is selecting candidates on 2 June 2026 to design, supply and install a Land Information System (SIF) in Yaounde and Douala ([source, 2026-06-02](https://www.armp.cm/details?id_publication=6404&type_publication=AMI)).
 
+### Central African Republic: 2 Nascent
+
+Digitising the land cadastre was agreed with a company in 2026; no system in service is known.
+
+- Alwihda Info reports that the Central African Republic is to digitise its land, mining, agricultural and forest cadastres with AI company Amini under a framework agreement signed in September 2026, with a first scoping mission expected in Bangui from January 2027 ([source, 2026-12-08](https://www.alwihdainfo.com/la-rca-mise-sur-lia-pour-numeriser-ses-cadastres/)).
+
 ### Chad: 2 Nascent
 
 A land information system was under way in 2026; none in service is on record.
@@ -326,12 +332,6 @@ Nothing found since 2023 names a land information system, so no stage is set.
 Not established: Only a 2020 registry digitisation project and a 2022 account of the paper registry are held, before the three years.
 
 ### Angola: No evidence
-
-Nothing found names a land information system or says there is none, so no stage is set.
-
-Not established: Nothing found says how land transactions are processed.
-
-### Central African Republic: No evidence
 
 Nothing found names a land information system or says there is none, so no stage is set.
 

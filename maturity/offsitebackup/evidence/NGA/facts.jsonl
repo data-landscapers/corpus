@@ -34,3 +34,12 @@
 {"n": 141, "slug": "2026-10-21-nga-von-build-2026-shared-compute-ai-infrastructure", "facts": [], "systems": [], "note": "Only a planned Nigeria-Togo data park and a pooled compute proposal; no backup site in service stated."}
 {"n": 142, "slug": "2026-11-27-xaf-when-essential-services-go-offline-africa-s-digital-vulnerabilities", "facts": [], "systems": [], "note": "Nothing stated."}
 {"n": 144, "slug": "2026-11-29-nga-infragora-picks-lagos-free-zone-as-site-for-1bn-data-center", "facts": [], "systems": [], "note": "Asaba campus is only a planned disaster-recovery centre; no backup site in service."}
+{"n": 145, "slug": "2026-11-30-south-africa-s-infragora-signs-preliminary-deal-for-up-to-1bn-nigeri", "facts": [], "systems": [], "note": "Asaba disaster-recovery site is planned, not in service."}
+{"n": 146, "slug": "2026-11-30-techs-tg-togo-nigeria-data-parks", "facts": [], "systems": [], "note": "A planned site abroad for backup; nothing in service."}
+{"n": 147, "slug": "2026-11-29-lagos-delta-data-centres-target-1bn-investment", "facts": [], "systems": [], "note": "The Delta State disaster recovery campus is planned, not in service."}
+{"n": 150, "slug": "2026-12-07-nga-nimc-pki-january-2027-rollout", "facts": [], "systems": [], "note": "ISO 22301 certification is reported but no backup or disaster-recovery site is named."}
+{"n": 151, "slug": "2026-12-07-nga-data-localisation-bank-operational-risks", "facts": [], "systems": [], "note": "Disaster recovery is discussed for financial institutions in general; no public body's backup site."}
+{"n": 154, "slug": "2026-12-09-nga-cbn-data-localisation-deadline-offshore-vendors", "facts": [], "systems": [], "note": "Advice on backup concentration for financial firms; no public body's backup site."}
+{"n": 155, "slug": "2026-12-08-nga-nimc-three-iso-standards-identity-data", "facts": [], "systems": [], "note": "A business continuity standard is adopted, but no backup site is stated."}
+{"n": 157, "slug": "2026-12-09-nga-nimc-secures-triple-iso-certification-strengthens-nigeria-s-digital-id", "facts": [], "systems": [], "note": "A business continuity certification, with no backup or recovery site named."}
+{"n": 158, "slug": "2026-04-21-cod-uca-and-oadc-strengthens-digital-sovereignty-across-africa", "facts": [], "systems": [], "note": "No public body's backup site is mentioned."}

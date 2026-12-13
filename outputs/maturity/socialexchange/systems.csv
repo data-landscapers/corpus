@@ -32,6 +32,8 @@ BEN,ARCH (Assurance pour le renforcement du capital humain),Benin,other,,governm
 BEN,Gbessoké productive social safety nets programme 2023-2026,Benin,other,,government of Benin,,2026-01-21-registre-social-unique-protection-vulnerables
 BEN,Registre Social Unique (RSU),Benin,exchange,,Ministère des Affaires Sociales et de la Microfinance; built by DW/Technologies Wevioo/Stratec-ARC under WURI-Bénin,,2023-11-22-anip-rsu-bientot-realite
 BEN,Programme de Filets de Protection Sociale Productifs (PFPSP) GBESSOKE,Benin,other,electronic transfers to mobile phones on secured SIM cards,Ministere des Affaires Sociales et de la Microfinance,,2025-09-22-gbessoke-transferts-monetaires-demarrage
+BEN,Wendiya Faaba,Benin,exchange,,ProDIJ,,2026-12-10-ben-wendiya-faaba-plateforme-suivi
+BEN,Plateforme nationale des prestations sociales,Benin,exchange,,government,,2026-12-09-ben-loi-de-finances-2027-adoptee-plateforme-prestations-sociales-redevance-gsm
 BFA,Registre Social Unique (RSU),Burkina Faso,exchange,,Ministry of Humanitarian Action and National Solidarity,,2026-07-15-worldbank-new-financing-economic-opportunities-social-protection
 BFA,Registre Social Unique (RSU),Burkina Faso,exchange,,Ministry of Humanitarian Action and National Solidarity,,2026-01-06-registre-social-unique-protection-sociale
 BFA,Registre Social Unique (RSU),Burkina Faso,exchange,,Ministry of Humanitarian Action and National Solidarity,,2025-07-28-saspp-burkina-faso
@@ -207,6 +209,7 @@ MAR,Registre social unifié (RSU),Morocco,exchange,government interoperability p
 MAR,Registre national de la population (RNP),Morocco,other,,Ministry of Interior,,2024-10-23-aujourdhui-extension-identifiant-digital-civil-social
 MAR,Jisr,Maroc,exchange,,Agence de développement du digital (ADD),,2024-02-09-mar-lavieeco-plateforme-jisr-55-millions-operations
 MAR,Registre social unifié,MAR,exchange,plateforme nationale d'échange de données entre administrations,,,2026-12-07-mar-lematin-proximity-digital-service-points
+MAR,Registre social unifié,Morocco,exchange,,,,2026-12-11-mar-telquel-digital-divide-legal-divide
 MDG,Registre social unique (RSU),Madagascar,other,,Ministry of Population and Solidarities,,2026-09-10-mdg-newsmada-registre-social-unique-extension
 MDG,Registre social unique (RSU),Madagascar,other,,Ministry of Population and Solidarities,,2026-05-13-rsu-2-6-millions-menages-lexpress
 MDG,RSU / e-Fokontany,Madagascar,other,,,,2026-02-06-prea-rsu-efokontany-comite-technique
@@ -296,6 +299,7 @@ NAM,Integrated Social Assistance System (ISAS),Namibia,exchange,,"Ministry of Ge
 NAM,Integrated Management Information System (IMIS) for social protection,Namibia,exchange,,"Ministry of Gender Equality, Poverty Eradication and Social Welfare",,2021-03-23-social-protection-policy-2021-2030
 NAM,National Population Register,Namibia,other,,Ministry of Home Affairs and Immigration,,2021-03-23-social-protection-policy-2021-2030
 NAM,WayaMe instant payment network,Namibia,exchange,Unified Payments Interface-enabled technology,Instant Payments Namibia,,2026-06-19-nam-bank-windhoek-letshego-go-live-on-wayame-network
+NAM,GIPF pension administration system,pension administration system,other,,Government Institutions Pension Fund (GIPF),,2026-12-09-nam-gipf-namra-data-interface-mou
 NER,Registre Social Unifié (RSU),Niger,exchange,,,,2025-09-09-lesahel-rsu-500000-menages
 NER,Registre Social Unifié (RSU),Niger,exchange,,,,2025-09-03-actuniger-niger-feuille-route-protection-sociale
 NER,Registre Social Unifié (RSU),Niger,exchange,,Primature / DNPGCA,,2018-07-27-rsu-niger-bibliotheque-textes-fondateurs
@@ -317,6 +321,7 @@ RWA,Imibereho dynamic social registry,Rwanda,exchange,,MINALOC,,2026-03-17-rwand
 RWA,"MEIS (Monitoring and Evaluation Information System, LODA)",Rwanda,other,,LODA,,2026-03-17-rwanda-social-protection-transformation-project-additional-financing
 RWA,PGMIS (Poverty Graduation Management Information System),Rwanda,other,,,,2026-03-17-rwanda-social-protection-transformation-project-additional-financing
 RWA,Imibereho Dynamic Social Registry,Rwanda,other,,MINALOC,,2025-01-01-rwa-social-protection-project-spp-rwanda-factsheet
+RWA,LODA MEIS,Rwanda,exchange,"microservices, secure APIs",Local Administrative Entities Development Agency (LODA),,2026-12-11-rwa-kfw-tender-loda-meis-platform-modernisation
 SDN,Unified social registry (نظام السجل الاجتماعي الموحد),Sudan,exchange,,Ministry of Human Resources and Social Welfare,,"2026-04-19 Ministerial meeting on digital transformation, civil-service reform and unified social registry (SUNA)"
 SDN,Sudan Family Support Program unified registration platform and automated payment module,Sudan,other,,World Bank / Government of Sudan,,2026-01-01-sudan-family-support-program-delivering-hope
 SDN,SEND-P (Shared Distribution Network Platform),Sudan,other,,Cash Consortium of Sudan and CGAP,,2025-12-15-send-shared-cash-platform-technical-specs
@@ -413,6 +418,7 @@ TGO,Voter list,Togo,other,biometric voter registration,national independent elec
 TGO,Safety Nets and Basic Services Project (FSB) cash transfers,Togo,other,"in-person survey registration, proxy means testing",,"rural, February 2018 to December 2021",2023-09-01-togo-novissi-harnessing-artificial-intelligence-social-protection
 TGO,Registre social des personnes et des ménages (RSPM),Togo,exchange,,Agence nationale d'identification (ANID),,2023-04-24-togo-jo-decret-2023-043-registre-social-personnes-menages
 TGO,RSPM,Togo,other,,,,2025-04-07-tgo-id4africa-rsia-inter-administration-data-exchange
+TGO,Registre social des personnes et des ménages (RSPM),Togo,other,,ANID,,2026-11-10-tgo-politique-de-protection-des-donnees
 TUN,Khadamet,Tunisia,exchange,"mobile app, digital identity login",Ministry of Communication Technologies,,2026-09-13-tun-lapresse-khadamet-50000-utilisateurs-dix-jours
 TUN,Khadamet,Tunisia,exchange,"mobile app, digital identity login",Ministry of Communication Technologies,,2026-09-02-tun-khadamet-analyst-critique
 TUN,Khadamet,Tunisia,exchange,"mobile app, digital identity login",Ministry of Communication Technologies,,2026-09-02-tun-khadamet-radioexpressfm

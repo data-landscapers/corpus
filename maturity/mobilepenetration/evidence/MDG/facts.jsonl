@@ -3,3 +3,4 @@
 {"n": 30, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "The line is mobile cellular subscriptions per 100 people, a SIM count, which the study never uses.", "claims": {"wdi-88f9820555": "nothing: SIM subscriptions count, never used"}}
 {"n": 33, "slug": "2026-11-12-acces-a-internet-madagascar-veut-reduire-la-fracture-numerique", "facts": [], "systems": [], "note": "No share of people owning a phone stated."}
 {"n": 41, "slug": "2026-11-26-xaf-axian-telecom-revenue-rises-23-to-1-5-billion-in-nine-months", "facts": [], "systems": [], "note": "Operator subscriber counts only; no share of people owning a phone."}
+{"n": 45, "slug": "2026-12-07-xsa-worldbank-mobile-phone-data-official-statistics", "facts": [], "systems": [], "note": "Only a SADC-wide mobile penetration estimate (95.2 per cent); no ownership figure for the country."}

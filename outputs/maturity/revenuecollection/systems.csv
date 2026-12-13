@@ -54,6 +54,7 @@ CIV,Facture normalisée électronique (FNE),Côte d'Ivoire,other,,Direction gén
 CIV,Reçu numérique électronique (RNE),Côte d'Ivoire,other,,Direction générale des impôts,,2026-09-07-civ-aip-fenacci-observatoire-fne
 CIV,TresorPay,Cote d'Ivoire,other,electronic payment platform,Tresor public de Cote d'Ivoire,,2026-03-27-clotchor-secongo-digitalisation-collectivites-fratmat
 CIV,TresorPay,Cote d'Ivoire,revenue,,Tresor public,,2025-09-15-civ-cote-d-ivoire-modernisation-des-finances-de-l-etat-le-tresor-public-ac
+CIV,Commune de Bondoukou,Côte d'Ivoire,other,,Mairie de Bondoukou,,2026-12-12-civ-bondoukou-applicatif-communal
 CMR,Tresor Pay,Cameroon,revenue,,Ministry of Finance,,2025-06-05-cameroon-mandates-digital-payment-platform-non-tax-revenues
 CMR,PAPSS,Cameroon,other,Pan-African Payment and Settlement System,PAPSS,"Extended Network, inbound only",2026-06-01-papss-payments-network-coverage-june-2026
 CMR,SIGIT,SIGIT,other,,Directorate General of Taxation,,2026-04-10-kfw-cmr-2026-sigit-tax-duty-management-system
@@ -125,6 +126,7 @@ EGY,Nafeza,Nafeza,revenue,,Customs,,2024-01-04-egy-e-payment-collection-services
 EGY,Max it,Egypt,other,app,Orange Egypt,,2026-11-14-orange-egypte-parquet-general-services-numeriques-ia
 EGY,Orange Cash,Egypt,other,wallet app,Orange Egypt,,2026-11-14-orange-egypte-parquet-general-services-numeriques-ia
 EGY,Egyptian Tax Authority AI for real-estate disposition tax calculation and clearance,Egypt,other,,Egyptian Tax Authority,,2026-09-14-egy-eta-ai-real-estate-tax-calculation
+EGY,Digital Justice Services system,EGY,revenue,WE Pay,Ministry of Justice,,2026-12-12-egy-youm7-justice-mcit-protocols-real-estate-registry-digital-services
 ETH,Unified Government Payment Platform (UGPP),Ethiopia,revenue,EthSwitch,EthSwitch,,2026-10-01-ethswitch-unveils-unified-government-payment-platform
 ETH,Unified Government Payment Platform,Ethiopia,revenue,EthioPay CBP,"Ministry of Finance, National Bank of Ethiopia, EthSwitch",,2026-08-22-addisfortune-ethiopia-unified-government-payment-platform-health-pilot
 ETH,M-PESA Tax Payment Mini App,Ethiopia,revenue,M-PESA Super App,M-PESA Ethiopia,,2026-07-28-m-pesa-ethiopia-launches-digital-tax-payment-service-for-amhara-region
@@ -133,6 +135,7 @@ ETH,Federal Government Electronic Payment Directive 71/2020,Ethiopia,other,,Mini
 ETH,Electronic Invoice Management System,Ethiopia,other,,INSA for the Ministry of Revenues,,2024-10-08-eth-insa-e-invoice-system
 ETH,e-tax system,Ethiopia,revenue,,Ministry of Revenues,,2024-01-16-eth-ministry-embarks-on-e-tax-services
 ETH,telebirr,Ethiopia,revenue,mobile money app and USSD,Ethio telecom,federal and regional,2026-07-14-eth-ethiopia-expands-mobile-tax-payments-nationwide-through-telebirr
+ETH,Central Billing System,Central Billing System,revenue,,EthSwitch,,2026-12-12-eth-ethswitch-reports-72-5-profit-growth-urges-financial-institutions-to-d
 GAB,e-tax,Gabon,revenue,e-tax.dgi.ga,Direction Générale des Impôts (DGI),,2025-08-18-gabon-etax-dgi-portal-launch
 GAB,Digitax Gabon,Gabon,other,,,,2025-08-18-gabon-etax-dgi-portal-launch
 GAB,Libreville municipal revenue digitalisation system,Gabon,revenue,,"Libreville city, Treasury",,2026-07-07-gabon-lunion-madigipaie-libreville
@@ -170,6 +173,7 @@ GMB,digital payment gateway,Gambia,revenue,,Accountant General's Department,,202
 GMB,Integrated Tax Administration System (ITAS),ITAS,revenue,World Bank-funded Public Administration Modernisation for Citizen-Centric Service Delivery Project,Gambia Revenue Authority,,2026-06-23-gmb-gra-hosts-workshop-on-itas
 GMB,GovPay,The Gambia,revenue,digital payment platform,Accountant General's Department,,2026-04-10-gmb-aps-wallet-powers-the-gambia-s-digital-future-with-govpay-partnership
 GMB,Wazzam,GMB,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
+GMB,Electronic Invoicing System,Gambia,other,,Gambia Revenue Authority,,2026-12-10-gmb-gra-electronic-invoicing-system-vat
 GNB,PAPSS,Guinea-Bissau,other,Pan-African Payment and Settlement System,PAPSS,"Extended Network, inbound only",2026-06-01-papss-payments-network-coverage-june-2026
 GNB,Strengthening Tax Administration Capacity Project in West Africa (STACP-WA),Guinea-Bissau,revenue,,West African Tax Administration Forum (WATAF),,2026-08-18-african-development-bank-wataf-2026-stacp-wa
 GNB,Kontaktu,Guinea-Bissau,revenue,,Direção-Geral das Contribuições e Impostos (DGCI),,2026-01-12-kontaktu-mef-gw-portal
@@ -437,6 +441,7 @@ ZMB,Integrated Payment System,Zambia,revenue,"TaxOnApp, TaxOnPhone, Customs Port
 ZMB,Zampay,Zampay,revenue,national payments portal,Government of Zambia,,2025-10-09-zmb-zambia-visa-sign-mou-to-accelerate-digital-payments-push
 ZMB,SZI talks with MTN MoMo,Zambia,other,,Smart Zambia Institute,,2026-11-16-zmb-ecofin-smart-zambia-mtn-momo-government-payments
 ZMB,electronic invoicing system,Zambia,other,VAT e-invoicing,,,2026-12-08-zmb-five-bills-vat-einvoicing-mobile-money-levy
+ZMB,ZEMA digital service platform,ZEMA digital service platform,revenue,,Zambia Environmental Management Agency,,2026-12-11-zmb-zema-fully-digital-service-platform
 ZWE,TaRMS,Zimbabwe,revenue,,ZIMRA,,2023-10-01-zwe-zimra-tarms-single-account-payments
 ZWE,TaRMS,Zimbabwe Revenue Authority Tax and Revenue Management System,revenue,,Zimbabwe Revenue Authority,,2024-03-01-zwe-zimra-tarms-release-2-live
 ZWE,ZINARA multi-currency e-wallet platform,Zimbabwe,revenue,"iOS, Android, web, USSD",ZINARA,,2026-10-24-zwe-zinara-rolls-out-multi-currency-e-wallet-platform

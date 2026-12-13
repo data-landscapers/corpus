@@ -168,3 +168,6 @@
 {"n": 467, "slug": "2026-12-10-mar-tribune-ai-banking-regulation", "facts": [{"sub_indicator": "aiharm", "aspect": "rule", "value": "inforce", "fact": "Soufiane Sentissi, a banking lawyer writing an opinion column in TelQuel, states that Law 09-08 on personal data protection and Law 05-20 on cybersecurity also apply to AI.", "as_of": "2026-12-10", "date_precision": "day", "system": "Law 09-08; Law 05-20", "class": "aiharm"}], "systems": [], "note": ""}
 {"n": 468, "slug": "2026-01-07-mar-n-one-et-onecloud-annoncent-la-mise-en-service-dinfrastructures-gpu-au", "facts": [], "systems": [], "note": "A commercial GPU offer; no rule, authority or enforcement on AI harms is stated."}
 {"n": 469, "slug": "2025-01-01-mar-un-cluster-ia-au-sein-de-linpt", "facts": [], "systems": [], "note": "A university computing announcement; nothing on AI harms."}
+{"n": 473, "slug": "2026-12-10-mar-escwa-morocco-open-data-workshop", "facts": [], "systems": [], "note": "An open data workshop; nothing on rules or an authority on AI harms."}
+{"n": 474, "slug": "2026-12-10-mar-hcp-forum-data-territoires", "facts": [], "systems": [], "note": "A forum announcement; no rule or authority on AI harms."}
+{"n": 475, "slug": "2026-12-10-mar-idarati-procedures-digital-services-count", "facts": [], "systems": [], "note": "A responsible AI framework is only announced as a next step."}

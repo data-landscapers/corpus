@@ -119,3 +119,10 @@
 {"n": 606, "slug": "2026-12-08-xea-ecofin-eac-digital-ai-strategies-launch", "facts": [], "systems": [], "note": "No e-procurement stated for Rwanda."}
 {"n": 607, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [{"system": "Umucyo", "country_label": "Rwanda", "class": "procurement", "platform": "", "owner": "", "tiers": ""}], "note": "Database record states no fact the study's aspects can hold.", "claims": {"unegov-ce1c038428": "nothing: held as RWA-002"}}
 {"n": 616, "slug": "2026-12-08-igihe-ai-can-find-software-weaknesses-rwanda-fintech-boss", "facts": [], "systems": [], "note": "Nothing on government e-procurement."}
+{"n": 618, "slug": "2026-12-11-xaf-africas-private-sector-dpi-coalition-sets-priorities-for-cross-border", "facts": [], "systems": [], "note": "The document states nothing for this study and country."}
+{"n": 621, "slug": "2026-12-12-rwa-mnp-momo-airtel-money-ussd-codes", "facts": [], "systems": [], "note": "No government e-procurement mentioned."}
+{"n": 622, "slug": "2026-12-11-rwa-asu-first-mastercard-foundation-scholars-graduate-kepler", "facts": [], "systems": [], "note": "Nothing on e-procurement."}
+{"n": 623, "slug": "2026-12-11-rwa-kfw-tender-loda-meis-platform-modernisation", "facts": [], "systems": [{"system": "e Procurement systems", "country_label": "Rwanda", "class": "procurement", "platform": "", "owner": "", "tiers": ""}], "note": "E-procurement is named only as a system to integrate with; its service and use are not described."}
+{"n": 624, "slug": "2026-12-10-rwa-newtimes-ministry-ai-every-discipline-full-report", "facts": [], "systems": [], "note": "Nothing on government procurement."}
+{"n": 625, "slug": "2026-12-11-xea-pisani-op-ed-eac-single-digital-market", "facts": [], "systems": [], "note": "Nothing on e-procurement."}
+{"n": 626, "slug": "2026-12-10-xea-eu-eac-single-digital-market-op-ed", "facts": [], "systems": [], "note": "Nothing on e-procurement."}

@@ -13,3 +13,5 @@
 {"n": 46, "slug": "2026-05-18-com-webinaire-souverainete-appropriation-des-systemes-de-sante-numeriques", "facts": [], "systems": [], "note": "No outage figure."}
 {"n": 47, "slug": "2026-04-27-tcd-internet-shutdowns-won-t-solve-central-africa-s-political-crises", "facts": [], "systems": [], "note": "Article on internet shutdowns; states nothing for this study."}
 {"n": 48, "slug": "2026-03-31-xaf-resilience-and-resistance-internet-shutdowns-in-africa-in-2025", "facts": [], "systems": [], "note": "Document covers internet shutdowns, not the power grid."}
+{"n": 63, "slug": "2026-12-04-cmr-connectivite-bancaire-camtel-et-l-apeccam-coalisent", "facts": [], "systems": [], "note": "No outage frequency figure stated."}
+{"n": 64, "slug": "2026-12-08-cmr-connect-three-procurement-platforms", "facts": [], "systems": [{"system": "Power outages in some regions", "country_label": "recurring power outages in some regions, no count", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Outages are mentioned for some regions only, with no frequency figure."}
