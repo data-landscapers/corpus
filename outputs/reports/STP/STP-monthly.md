@@ -1,11 +1,11 @@
 ---
 title: Sao Tome and Principe — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: STP
-ledger_rows: 6
+ledger_rows: 7
 not_held: 5
-record: c6aa20ea2265
+record: 2bff8e5d74e7
 ---
 
 # News, Nov – Dec 2026
@@ -108,6 +108,8 @@ South Korea's development agency KOICA has tendered for network equipment for th
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
@@ -121,6 +123,22 @@ South Korea's development agency KOICA has tendered for network equipment for th
 **[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 Six southern African countries drew up 12-month plans to use mobile phone data in official statistics, the World Bank reports. The plans, made at an October 2026 workshop in Gaborone, include finalising data access agreements with mobile operators. Several countries had already tabled drafts.
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Multi-hazard early warning roadmap 2026-2029</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[São Tomé e Príncipe capacita profissionais para reforço de respostas a desastres naturais](https://rstp.st/2026/12/12/sao-tome-e-principe-capacita-profissionais-para-reforco-de-respostas-a-desastres-naturais/)** — Rádio Somos Todos Primos (RSTP), 12 December 2026
+
+National disaster-data maturity assessed; report to map institutions and data flows with an action plan.
 
 </div>
 
