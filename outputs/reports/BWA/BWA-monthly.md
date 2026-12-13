@@ -1,11 +1,11 @@
 ---
 title: Botswana — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: BWA
-ledger_rows: 37
+ledger_rows: 38
 not_held: 4
-record: 541eb1471397
+record: af66f0b215cb
 ---
 
 # News, Nov – Dec 2026
@@ -443,6 +443,20 @@ The Bank of Botswana governor launched a revised Code of Good Banking Conduct an
 **[Mukuru Partners PayPal to Enable Direct Withdrawals to Wallets in Botswana](https://techafricanews.com/2026/11/26/mukuru-partners-paypal-direct-withdrawals-wallets-botswana/)** — Tech Africa News, 26 November 2026
 
 Mukuru and PayPal said on 26 November 2026 that eligible customers in Botswana can now move PayPal balances into a Mukuru Wallet. The service is aimed at freelancers and others paid from abroad. The wallet can be linked to a Mukuru Card. The 2024 FinScope survey cited found 94% of adults use financial products, and about four in ten have no bank account.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Letshego LetsGo Money wallet and payment card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Letshego Launches LetsGo Money Mobile Wallet and Payment Card](https://weekendpost.co.bw/letshego-launches-letsgo-money-mobile-wallet-and-payment-card/)** — Weekend Post, 10 December 2026
+
+Lender adds USSD wallet and card for unbanked users while seeking a banking licence.
 
 </div>
 
