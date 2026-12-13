@@ -1,11 +1,11 @@
 ---
 title: North Africa — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: XNA
-ledger_rows: 7
+ledger_rows: 8
 not_held: 0
-record: 73da3d68db6e
+record: 1b6ea8cf7f8a
 ---
 
 # News, Nov – Dec 2026
@@ -89,6 +89,20 @@ Arab League media experts met in Cairo on 7 December 2026 to discuss two draft g
 **[Arab region advances common vision for digital development and AI governance](https://www.unescwa.org/news/arab-region-advances-common-vision-digital-development-and-ai-governance)** — United Nations Economic and Social Commission for Western Asia (ESCWA), 6 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
 The UN Economic and Social Commission for Western Asia held the sixth session of its Committee on Technology for Development in Tunis on 4 and 5 November 2026. It reported that networks cover 95% of the Arab region's population while 70% use the internet. Arabic accounts for about 1% of websites. The session discussed a second Arab Digital Agenda and a common Arab AI framework with the League of Arab States, both in preparation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Arab regional guiding framework on AI in elections (League of Arab States)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ArabEMBs advance regional cooperation and responsible AI in elections](https://www.undp.org/arab-states/news/arabembs-advance-regional-cooperation-and-responsible-ai-elections)** — United Nations Development Programme, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
+
+Survey of 11 Arab election bodies: seven already use AI, ten name cybersecurity a critical concern.
 
 </div>
 
