@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: MAR
 ledger_rows: 71
 not_held: 13
-record: b4e21ee9c80f
+record: 77aa64121c06
 ---
 
 # News, Nov – Dec 2026
@@ -888,7 +888,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Idarati recense 2.533 démarches et 874 services numériques](https://consonews.ma/news/service_public/idarati-recense-2-533-demarches-et-874-services-numeriques)** — Consonews, 10 December 2026
 
-Idarati lists 2,533 administrative procedures and 874 digital services; over 500 million data exchanges since 2021.
+Morocco's digital transition ministry reported 2,533 administrative procedures on the Idarati portal and 874 digital services reachable through it, as published on 10 December 2026. It also counted more than 500 million data exchanges between administrations since 2021.
 
 </div>
 
@@ -1334,7 +1334,7 @@ Morocco's national meteorology directorate has put out an open tender. The tende
 
 **[Maroc-Union européenne : Financement, numérique et décarbonation au cœur d’une coopération renforcée](https://aujourdhui.ma/economie/maroc-union-europeenne-financement-numerique-et-decarbonation-au-coeur-dune-cooperation-renforcee)** — Aujourd’hui Le Maroc, 10 December 2026
 
-EU-Morocco digital roadmap runs to 2031, with a EUR 20m five-year support programme from 2027 (briefing of 8 Dec 2026).
+The EU Delegation set out a digital roadmap with Morocco running to 2031, at a media briefing on 8 December 2026. It includes a EUR 20 million support programme for 2027 to 2031 covering infrastructure, regulation, research and start-ups.
 
 </div>
 

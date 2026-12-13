@@ -1,11 +1,11 @@
 ---
 title: Central African Republic — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: CAF
 ledger_rows: 12
 not_held: 5
-record: e67e33e096b8
+record: 56e60d5e0541
 ---
 
 # News, Nov – Dec 2026
@@ -44,7 +44,7 @@ record: e67e33e096b8
 
 **[HCC dévoile guide pratique pour réguler les désordres de l’information en Centrafrique](https://yacanews.com/2026/12/hcc-presente-guide-veille-regulation-information-centrafrique)** — Ya Ça News, 11 December 2026
 
-Media regulator posts verification chain from detection to legal recommendation, built on OIF election monitoring method.
+The Central African Republic's communication council has published online a guide to handling information disorder, reported on 11 December 2026. It covers detection, assessment, monitoring and decisions, using a method developed with the Francophonie organisation for elections.
 
 </div>
 
@@ -66,7 +66,7 @@ Media regulator posts verification chain from detection to legal recommendation,
 
 **[La RCA mise sur l’IA pour numériser ses cadastres](https://www.alwihdainfo.com/la-rca-mise-sur-lia-pour-numeriser-ses-cadastres/)** — Alwihda Info, 10 December 2026
 
-Mining, land, farm and forest cadastres to be digitised with AI; Amini scoping mission due in Bangui January 2027.
+The Central African Republic plans to digitise its mining, land, agricultural and forest cadastres with the AI company Amini. Economy Minister Marc Mandaba chaired a video meeting with the firm on 8 December 2026. A first scoping mission is expected in Bangui from January 2027.
 
 </div>
 
@@ -126,7 +126,7 @@ Diaspo-Pay Solution +, a remittance venture, said on 1 December 2026 that it wil
 
 **[Centrafrique : Orange et FICA rapprochent les services bancaires des populations grâce à Orange Money](https://oubanguimedias.com/2026/12/11/centrafrique-orange-et-fica-rapprochent-les-services-bancaires-des-populations-grace-a-orange-money/)** — Oubangui Médias, 11 December 2026
 
-Bank-to-wallet and back over USSD #808#, no internet needed, for customers of microfinance lender FICA.
+Orange Centrafrique and the finance company FICA now let customers move money between a FICA account and an Orange Money wallet. The service runs on a USSD code, so it needs no internet connection or branch visit.
 
 </div>
 
@@ -238,7 +238,7 @@ The Central African Republic's statistics institute (ICASEES) began training on 
 
 **[ICASEES : clôture de l’atelier ODP 2.0, l’Equipe Noyau Technique charge et publie ses premières données](https://icasees.org/actualites/450-icasees-cloture-atelier-odp2-equipe-noyau-chargement-publication)** — ICASEES, 12 December 2026
 
-Core team publishes first exercise datasets on ODP 2.0; official portal to be populated next.
+The Central African Republic's statistics institute closed a training workshop on 11 December 2026 for its open data platform team. Participants each prepared a dataset, loaded it to the national portal and took it through to publication. The African Development Bank supplies the platform.
 
 </div>
 
@@ -260,7 +260,7 @@ Summarised under [Open data](#open-data).
 
 **[ODIN 2026 : la République Centrafricaine 4e en Afrique et 27e dans le monde](https://icasees.org/actualites/447-odin-2026-rca-4e-afrique-27e-monde)** — ICASEES, 10 December 2026
 
-Score 78 of 100, up from 26 in 2022; openness 93, coverage 59.
+The Central African Republic scored 78 out of 100 on Open Data Watch's ODIN 2026. The national statistics institute reported the result in December 2026. It places the country 4th in Africa and 27th of 197. The 2022 score was 26.
 
 </div>
 

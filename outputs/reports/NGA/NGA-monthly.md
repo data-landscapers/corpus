@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: NGA
 ledger_rows: 154
 not_held: 7
-record: 7714d04fe7ea
+record: 012ff8d24ff3
 ---
 
 # News, Nov – Dec 2026
@@ -414,7 +414,7 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 
 **[NHRC, CSOs move to tackle digital rights violations ahead of 2027 elections](https://guardian.ng/news/nhrc-csos-move-to-tackle-digital-rights-violations-ahead-of-2027-elections/)** — The Guardian (Nigeria), 11 December 2026
 
-Rights commission and Hope Behind Bars Africa plan two-way case referrals and response guidelines before 2027 vote.
+Nigeria's human rights commission moved to coordinate the response to digital rights violations before the 2027 elections. The plan was reported on 11 December 2026. It proposes case referrals with Hope Behind Bars Africa. It also proposes minimum guidelines on data access, surveillance and digital evidence.
 
 </div>
 
@@ -1748,7 +1748,7 @@ The Nigerian Financial Intelligence Unit has launched an online portal for regis
 
 **[RSG Launches Digital Transport Management System To Enhance Security, Accountability](https://moic.rv.gov.ng/rsg-launches-digital-transport-management-system-to-enhance-security-accountability/)** — Rivers State Ministry of Information & Communications, 10 December 2026
 
-Rivers vehicle ID and verification system in five phases; enumeration due February 2027.
+Rivers State launched RIVTRAMIS, a transport management information system that will issue identification codes to commercial vehicles. Enumeration is due to begin in Port Harcourt and Obio/Akpor in February 2027.
 
 </div>
 
@@ -2318,7 +2318,7 @@ A World Bank–Mastercard Foundation partnership is supporting digital skills wo
 
 **[NDSTEP: Tinubu Targets 95% Digital Literacy Among Students by 2030 as FG Distributes 3,000 Digital Devices to Ondo Students](https://statehouse.gov.ng/ndstep-tinubu-targets-95-digital-literacy-among-students-by-2030-as-fg-distributes-3000-digital-devices-to-ondo-students/)** — The State House, Abuja, 11 December 2026
 
-3,000 devices handed to Ondo students; programme aims to equip one million nationwide, built with the World Bank.
+Nigeria's presidency pledged digital literacy for 95% of students by 2030, as the NDSTEP programme handed out 3,000 devices in Ondo. The programme is designed to equip one million students.
 
 </div>
 

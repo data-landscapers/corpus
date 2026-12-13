@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: ZMB
 ledger_rows: 50
 not_held: 27
-record: 5f7552e5f24a
+record: c43fd9feb2dd
 ---
 
 # News, Nov – Dec 2026
@@ -310,7 +310,7 @@ A WIRED investigation published on 10 December 2026 found security flaws in the 
 
 **[God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)** — Eaton Works, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-Researcher's own disclosure: API flaws in Nigerian, Ethiopian, Zambian and Ghanaian border systems, since fixed.
+Security researcher Eaton Zveare published flaws he found in passport, visa and immigration systems in Nigeria, Ethiopia, Zambia, Ghana and elsewhere. He reports access to records including 1.3 million Ethiopian e-visa applications. His account, presented at Black Hat Europe on 10 December 2026, says all the flaws have been fixed.
 
 </div>
 
@@ -388,7 +388,7 @@ The South African Revenue Service said it signed an agreement with the Zambia Re
 
 **[Procurement Plan for Consultancy Services for the Integration, Interoperability and Data Exchange of Eservices (Smart Zambia Institute)](https://www.tendersontime.com/tenders-details/procurement-plan-consultancy-services-integration-interoperability-and-data-exchange-eservices-oper-928ff43/)** — TendersOnTime, 10 December 2026
 
-Self-financed consultancy for e-service integration and data exchange; aggregator notice, estimated deadline Feb 2027.
+Zambia's Smart Zambia Institute listed consultancy work on e-service integration and data exchange in a procurement plan notice published on 10 December 2026. It is self-financed and due for national competitive bidding. No tender has been issued yet.
 
 </div>
 
@@ -532,7 +532,7 @@ Zambia's social services ministry received 44 Starlink kits from Both Ends Belie
 
 **[Zambia strengthens access to healthcare through digital innovation](https://www.ilo.org/resource/article/zambia-strengthens-access-healthcare-through-digital-innovation)** — International Labour Organization, 11 December 2026
 
-openIMIS system to unify registration, claims and payments; 4.7 million members, about 8,000 claims a day.
+Zambia's health insurance authority is having an integrated management information system built on the openIMIS software. The ILO reported this on 11 December 2026. The EU funds the work and a three-firm consortium holds an ILO contract. A pilot comes before national rollout.
 
 </div>
 
@@ -640,7 +640,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[ZEMA GOES FULLY DIGITAL TO CUT DELAYS BOOST TRANSPARENCY](https://lusakastar.com/news/zema-goes-fully-digital-to-cut-delays-boost-transparency)** — Lusaka Star, 11 December 2026
 
-30 manual processes removed; services tied to the Government Service Bus, three weeks ahead of deadline.
+The Zambia Environmental Management Agency launched a digital service platform for applications, payments and tracking, reported on 11 December 2026. It removes 30 manual processes and links to the Government Service Bus.
 
 </div>
 
@@ -654,7 +654,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[Zambia : Government Launches Zambia Investment Attractiveness Dashboard](https://www.lusakatimes.com/2026/12/11/government-launches-zambia-investment-attractiveness-dashboard/)** — Lusaka Times, 11 December 2026
 
-ZDA platform with International Trade Centre and EU support compares FDI competitiveness across COMESA and beyond.
+Zambia's government launched an Investment Attractiveness Dashboard, reported on 11 December 2026. It presents data on investment flows, sectors, skills, infrastructure and potential tariff savings, and was developed with international trade partners and EU support.
 
 </div>
 
@@ -892,7 +892,7 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 
 **[Zambia launches digital system to uncover causes of community deaths](https://soundofafrica.rw/zambia-launches-digital-system-to-uncover-causes-of-community-deaths/)** — Sound of Africa, 11 December 2026
 
-Public mortality data from community surveillance in four provinces; CIDRZ built the architecture, Gates-backed.
+Zambia launched a public website for its digital verbal autopsy system on 10 December 2026, with preliminary mortality findings. Community surveillance runs in four provinces, with expansion to the other six under way.
 
 </div>
 

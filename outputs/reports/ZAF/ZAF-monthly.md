@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: ZAF
 ledger_rows: 130
 not_held: 14
-record: de171c5381c6
+record: 04a70f8b57bb
 ---
 
 # News, Nov – Dec 2026
@@ -824,7 +824,7 @@ MTN reported on 11 December 2026 that it has passed 75% of the universal access 
 
 **[MTN South Africa invests R300 million in Free State network infrastructure](https://techreviewafrica.com/news/8804/mtn-south-africa-invests-r300-million-in-free-state-network-infrastructure)** — Tech Review Africa, 12 December 2026
 
-About R300m on Free State networks and R43.1m on social and digital programmes in 2026; 37 schools connected.
+MTN South Africa says it invested about R300 million in Free State network infrastructure in 2026. It put another R43.1 million into social and digital development. It reports 37 schools and a nursing college connected. It also reports 300 graduates of digital skills programmes.
 
 </div>
 
@@ -924,7 +924,7 @@ A fund managed by AIIM has bought JNB11, a 16MW data centre in Johannesburg, fro
 
 **[Microsoft's Copilot may be sending your data offshore](https://techcentral.co.za/microsofts-copilot-data-offshore/289391/)** — TechCentral, 10 December 2026
 
-Claude on by default for most SA Copilot business customers; queries may be processed in the US, EU or elsewhere.
+A white paper co-written by Microsoft says South African Copilot queries may be processed in the US, the EU or elsewhere. It says such processing is a cross-border transfer under the data protection law. TechCentral notes that South Africa is missing from Microsoft's April 2026 list for in-country processing.
 
 </div>
 
@@ -1852,7 +1852,7 @@ Google Research is working with South Africa's Presidency and Stellenbosch Unive
 
 **[President Ramaphosa meets with Sam Altman, Chief Executive Officer of OpenAI](https://www.thepresidency.gov.za/president-ramaphosa-meets-sam-altman-chief-executive-officer-openai)** — The Presidency of the Republic of South Africa, 12 December 2026
 
-Virtual meeting with Sam Altman; working team to explore AI in public services and OpenAI Academy skills.
+President Ramaphosa met OpenAI's Sam Altman by video on 11 December 2026. They discussed AI in public services and skills training, and the President pitched South Africa as an AI infrastructure hub. A working team is to take up technical talks.
 
 </div>
 
@@ -2158,7 +2158,7 @@ Summarised under [AI](#ai).
 
 **[“一带一路”电商谷跨境电商人才培养项目在学校结业](https://www.zjiet.edu.cn/2026/1210/c3043a73097/page.htm)** — 浙江经贸职业技术学院, 10 December 2026
 
-One-year cross-border e-commerce course for South African students in Zhejiang closes with 7 December ceremony.
+South African students completed a one-year cross-border e-commerce programme run by a Zhejiang trade college, at a ceremony by video on 7 December 2026. The course combined Chinese language, e-commerce skills and work on company projects.
 
 </div>
 
@@ -2166,7 +2166,7 @@ One-year cross-border e-commerce course for South African students in Zhejiang c
 
 **[South African Students Celebrate E-Commerce Graduation in China](https://inner-city-gazette.com/south-african-students-celebrate-e-commerce-graduation-in-china/)** — Inner City Gazette, 12 December 2026
 
-19 South Africans graduate from Hangzhou e-commerce programme; W&RSETA chief executive attends.
+Nineteen South African students graduated from an e-commerce training programme at a trade institute in Hangzhou, China. The head of the Wholesale and Retail SETA attended and urged them to turn the skills into businesses and jobs.
 
 </div>
 
@@ -2180,7 +2180,7 @@ One-year cross-border e-commerce course for South African students in Zhejiang c
 
 **[校长郭福春率团参加中国—南非数字商贸产教联盟成立大会](https://www.zjiet.edu.cn/2026/1211/c108a73130/page.htm)** — 浙江经贸职业技术学院, 11 December 2026
 
-Alliance unveiled with W&RSETA among organisers; Zhejiang college in talks on joint training of South Africans.
+South Africa's Wholesale and Retail SETA and a Chinese e-commerce education committee opened a digital commerce alliance between industry and educators. The report of 11 December 2026 does not give the date of the meeting.
 
 </div>
 

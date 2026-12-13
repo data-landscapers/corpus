@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: UGA
 ledger_rows: 76
 not_held: 10
-record: 711e239ffaed
+record: cd37619eb95d
 ---
 
 # News, Nov – Dec 2026
@@ -394,7 +394,7 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 
 **[Uganda’s public internet cost slashes by nearly 90% in 12 years](http://ict.go.ug/media/news/ugandas-public-internet-cost-slashes-by-nearly-90-in-12-years)** — Ministry of ICT and National Guidance (Uganda), 11 December 2026
 
-US$300 per Mbps in 2014 to US$35; 5,373.8 km of fibre connects 1,740 government sites.
+Uganda puts its public internet price at US$35 per Mbps, against US$300 in 2014. A ministry engineer said on 10 December 2026 that 5,373.8 km of government fibre connects 1,740 sites.
 
 </div>
 
@@ -888,7 +888,7 @@ UNDP is seeking a firm to build and pilot an SMS and USSD platform in Uganda for
 
 **[Govt to phase out manual procurement in 100 entities by January 2027](https://www.monitor.co.ug/uganda/news/national/govt-to-phase-out-manual-procurement-in-100-entities-by-january-2027-11245614)** — Daily Monitor, 10 December 2026
 
-eGP 2.0 mandatory for 100 more entities from 1 January 2027; 136 of 441 on the system.
+Uganda will bar parallel manual procurement in 100 public entities from January 2027, the Acting Accountant General said on 9 December 2026. They must run the whole cycle on the electronic procurement system. That brings coverage to 136 of 441 entities, with 2029 the target for all.
 
 </div>
 
@@ -1060,7 +1060,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Uganda launches online platform to identify and support innovations nationwide](https://techreviewafrica.com/news/8792/uganda-launches-online-platform-to-identify-and-support-innovations-nationwide)** — Tech Review Africa, 11 December 2026
 
-Innovate Uganda platform, launched in Karamoja, to identify, profile and monitor innovations nationwide.
+Uganda's science ministry launched the Innovate Uganda online platform in Moroto, Karamoja, reported on 11 December 2026. It is to identify, profile, monitor and support innovations across the country.
 
 </div>
 

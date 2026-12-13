@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: GAB
 ledger_rows: 37
 not_held: 10
-record: 28a2991f344a
+record: f7f30b59782c
 ---
 
 # News, Nov – Dec 2026
@@ -100,7 +100,7 @@ Central Africa's financial market regulator, COSUMAF, and the banks BGFIBank Gab
 
 **[Gabon/Régulation des réseaux sociaux : la HAC et le groupe Meta posent les bases d’une coopération - AGP - Agence Gabonaise de Presse](https://agpgabon.ga/gabon-regulation-des-reseaux-sociaux-la-hac-et-le-groupe-meta-posent-les-bases-dune-cooperation/)** — Agence Gabonaise de Presse, 10 December 2026
 
-HAC and Meta plan reporting-tool access, staff training and protection of minors under Law 003/2026.
+Gabon's media regulator, the HAC, and Meta agreed the basis for cooperation on social network regulation, reported on 10 December 2026. Meta committed to give authorised HAC staff access to its reporting tools and to provide training. The HAC is beginning to apply a law of 5 October 2026.
 
 </div>
 
@@ -202,7 +202,7 @@ Gabon's regulator ARCEP reported about 3.23 million mobile lines and 2.42 millio
 
 **[SIGNATURE D’UNE CONVENTION DE PARTENARIAT ENTRE L’APDPVP ET L’AFAPDP.](https://www.apdpvp.ga/signature-dune-convention-de-partenariat-entre-lapdpvp-et-lafapdp/)** — APDPVP Gabon, 10 December 2026
 
-APDPVP signs one-year renewable, non-binding cooperation agreement with AFAPDP in Brussels, November 2026.
+Gabon's data protection authority signed a cooperation agreement with AFAPDP, the francophone association of data protection authorities. The agreement runs for one year, is renewable and is not binding. It was signed in Brussels around the global privacy assembly of 16 to 19 November 2026.
 
 </div>
 

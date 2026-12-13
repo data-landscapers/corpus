@@ -1,11 +1,11 @@
 ---
 title: East Africa — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: XEA
 ledger_rows: 30
 not_held: 0
-record: abffc3c9162d
+record: 0e8e1a8fdf03
 ---
 
 # News, Nov – Dec 2026
@@ -206,7 +206,7 @@ The East African Community presented its AI and digital transformation strategie
 
 **[EAC Regional Digital Transformation Strategy 2026-2031](https://easteco.org/wp-content/uploads/2026/12/EAC-Regional-Digital-Transformation-Strategy_261207_122723.pdf)** — East African Community (EASTECO), 8 December 2026
 
-Four pillars to 2031: harmonised rules, connectivity, digital market, skills; adopted by EAC ministers.
+The East African Community's digital transformation strategy for 2026 to 2031 rests on four pillars. These are law and regulation, connectivity, the digital economy, and skills and innovation. It requires interoperability, including baseline rules for cross-border data transfers. National incident response teams are to cooperate.
 
 </div>
 
@@ -284,7 +284,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[The East African Community Artificial Intelligence Strategy](https://easteco.org/wp-content/uploads/2026/12/EAC-Artificial-Intelligence-Strategy_261207_122623.pdf)** — East African Community (EASTECO), 8 December 2026
 
-First EAC regional AI strategy: seven pillars, partner-state AI assessments and implementation plan.
+The East African Community's AI strategy of 2026 sets seven objectives, among them harmonised governance, skills, research and regional compute infrastructure. Its priority sectors include health, agriculture, education and trade. It provides for phased implementation that allows for partner states' different starting points.
 
 </div>
 

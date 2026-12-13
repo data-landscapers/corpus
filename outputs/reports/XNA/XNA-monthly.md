@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-13
 place: XNA
 ledger_rows: 8
 not_held: 0
-record: 1b6ea8cf7f8a
+record: 13da0750186c
 ---
 
 # News, Nov – Dec 2026
@@ -102,7 +102,7 @@ The UN Economic and Social Commission for Western Asia held the sixth session of
 
 **[ArabEMBs advance regional cooperation and responsible AI in elections](https://www.undp.org/arab-states/news/arabembs-advance-regional-cooperation-and-responsible-ai-elections)** — United Nations Development Programme, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
-Survey of 11 Arab election bodies: seven already use AI, ten name cybersecurity a critical concern.
+Arab election bodies discussed AI at their organisation's assembly in Amman on 29 and 30 November 2026. Tunisia's election authority presented a survey finding that seven of 11 bodies already use AI tools. The League of Arab States said it would propose a regional framework.
 
 </div>
 

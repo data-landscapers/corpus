@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: MUS
 ledger_rows: 41
 not_held: 6
-record: 8ca2915ce744
+record: c922cb108748
 ---
 
 # News, Nov – Dec 2026
@@ -472,7 +472,7 @@ From 1 December 2026, Mauritius's Traffic Branch offers driving licence procedur
 
 **[Intelligence artificielle : 5 000 fonctionnaires appelés à être formés](https://lexpress.mu/s/intelligence-artificielle-5-000-fonctionnaires-appeles-a-etre-formes-565684)** — L’Express, 10 December 2026
 
-Public service minister says government intends to train 5,000 civil servants in responsible, secure use of AI.
+Mauritius intends to train 5,000 civil servants in the responsible and secure use of AI. The public service minister said so in a parliamentary answer reported on 10 December 2026.
 
 </div>
 
@@ -538,7 +538,7 @@ Emtel's chief executive announced Emtel GPT on 8 December 2026 at the U.S.-Afric
 
 **[AI Business Barometer : 85% des entreprises sondées utilisent l’IA ou la testent](https://defimedia.info/ai-business-barometer-85-des-entreprises-sondees-utilisent-lia-ou-la-testent)** — Defimedia, 11 December 2026
 
-73 firms: 85% use or test AI, 36% on company-approved tools, 24% say staff are ready, 30% have formal rules.
+A survey of 73 Mauritian firms, reported on 11 December 2026, found that 85% use or are testing AI. Only 36% use tools the company has approved, and 30% have formal rules for staff.
 
 </div>
 
@@ -706,7 +706,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Services publics numériques : L'application KOREK! accessible sans forfait Internet ni crédit dès le 15 décembre](https://lexpress.mu/s/lapplication-korek-accessible-sans-forfait-internet-ni-credit-des-le-15-decembre-565728)** — L’Express, 11 December 2026
 
-From 15 December the KOREK! government app works without mobile data or credit on all three operators.
+Mauritius's KOREK! government app will work without mobile data or phone credit on all three operators from 15 December 2026. This comes before the digital driving licence takes effect on 1 January 2027.
 
 </div>
 
@@ -812,7 +812,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[Government of India — Mauritius cell broadcast disaster early warning system, 2026](https://mitci.govmu.org/mitci/mauritius-to-introduce-mobile-based-disaster-early-warning-system/)** — Government of India, 10 December 2026
 
-Rs 120 million grant capex to Mauritius for a cell broadcast early warning system, MoU signed 2026-12-10.
+India is giving Mauritius a cell broadcast disaster early warning system under a memorandum signed on 10 December 2026. The full grant includes Rs 120 million of capital expenditure, and India provides the software free. The release does not say which rupee is meant.
 
 </div>
 
@@ -820,7 +820,7 @@ Rs 120 million grant capex to Mauritius for a cell broadcast early warning syste
 
 **[Mauritius to introduce mobile-Based Disaster Early Warning System](https://mitci.govmu.org/mitci/mauritius-to-introduce-mobile-based-disaster-early-warning-system/)** — Ministry of Information Technology, Communication and Innovation, 11 December 2026
 
-Mauritius and India sign MoU for a cell broadcast disaster warning system, grant-funded including Rs 120 million capex.
+Mauritius and India signed a memorandum on 10 December 2026 for a disaster early warning system using cell broadcast. India's grant includes Rs 120 million of capital spending, and its telecoms research centre C-DOT supplies the software free.
 
 </div>
 

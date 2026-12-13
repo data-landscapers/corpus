@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-13
 place: SOM
 ledger_rows: 25
 not_held: 1
-record: 5582deef2c2e
+record: 661870cbccfc
 ---
 
 # News, Nov – Dec 2026
@@ -50,7 +50,7 @@ record: 5582deef2c2e
 
 **[Somaliland oo Diyaarinaysa Istaraatiijiyadda Hal-abuurka Dijitaalka ah ee 2027–2031](https://hadhwanaagnews.ca/mobile/articles/55382/Somaliland-oo-Diyaarinaysa-Istaraatiijiyadda-Hal-abuurka-Dijitaalka-ah-ee-20272031)** — Hadhwanaag Media Network, 11 December 2026
 
-Draft five-year strategy consulted in Hargeysa; prepared under World Bank-financed EA-RDIP, not yet approved.
+Somaliland's ICT ministry has opened consultation on a draft digital innovation strategy for 2027 to 2031. The consultancy KCG presented it, with support under a World Bank-financed regional project. The draft has not been approved.
 
 </div>
 

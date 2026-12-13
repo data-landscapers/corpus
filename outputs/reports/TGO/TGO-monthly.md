@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: TGO
 ledger_rows: 47
 not_held: 12
-record: 86337b3cb32d
+record: 8a64b69d08bc
 ---
 
 # News, Nov – Dec 2026
@@ -142,7 +142,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Togo : la HARC renforce l'encadrement des acteurs du numérique](https://techs.tg/2026/12/11/togo-la-harc-renforce-lencadrement-des-acteurs-du-numerique/)** — Techs Togo, 11 December 2026
 
-Online audiovisual media file by 18 December; authorisation conventions due at the 28-31 December 2026 session.
+Togo's media regulator is moving to license online audiovisual media. A communiqué of 11 November 2026 gave operators until 18 December to file, ahead of authorisation agreements due at the session of 28 to 31 December.
 
 </div>
 
@@ -248,7 +248,7 @@ Togo's home fibre subscriptions fell 1.2% in the third quarter of 2026 to 151,59
 
 **[Togo : le Lomé Data Center occupé à 45 %, le pari de la demande reste à gagner](https://startupmedias.africa/articles/togo-lome-data-center-occupe-45-pour-cent)** — Startup Medias, 10 December 2026
 
-Ministry's 1 December 2026 progress report puts occupancy at 45%, with no measurement date or unit.
+Togo's Lomé Data Center is 45% occupied, according to a digital ministry progress report of 1 December 2026, as relayed on 10 December. The report gives no measurement date or unit.
 
 </div>
 
@@ -332,7 +332,7 @@ Togo's cybersecurity agency and Cyber Defense Africa set 10 December 2026 for th
 
 **[Cybersécurité : le Togo lance un CERT dédié à la microfinance](https://www.republiquetogolaise.tg/gouvernance-economique/1112-12585-cybersecurite-le-togo-lance-un-cert-dedie-a-la-microfinance)** — Togo Officiel (République Togolaise), 11 December 2026
 
-Launched 10 December 2026 by ANCy and Cyber Defense Africa; 4.8m microfinance beneficiaries at 30 September.
+Togo's cybersecurity agency and Cyber Defense Africa launched mFIN-CERT.tg in Lomé on 10 December 2026, an incident response centre for microfinance. The sector counted 4.8 million beneficiaries and 517 billion CFA francs in deposits at 30 September 2026.
 
 </div>
 
@@ -760,7 +760,7 @@ Summarised under [Data protection](#data-protection).
 
 **[Togo selects nine startups for second phase of Gov-EdTech Innovation Challenge](https://techreviewafrica.com/news/8780/togo-selects-nine-startups-for-second-phase-of-gov-edtech-innovation-challenge)** — Tech Review Africa, 11 December 2026
 
-Nine startups build training prototypes for 20,000 officials; two-week Djanta Tech Hub bootcamp.
+Nine Togolese education technology start-ups entered incubation on 7 December 2026 under a government innovation challenge. They are designing training content for a programme to give 20,000 public officials basic digital skills.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: CIV
 ledger_rows: 66
 not_held: 9
-record: ae5fc939a717
+record: 03967da447c9
 ---
 
 # News, Nov – Dec 2026
@@ -486,7 +486,7 @@ Police arrested 17 suspected members of a sextortion and cybercrime network in A
 
 **[Clôture de l'atelier régional Scope Africa à l'ISMI : Cap sur des ports africains plus sûrs et cyber-résilients](https://maritimafrica.com/cloture-de-latelier-regional-scope-africa-a-lismi-cap-sur-des-ports-africains-plus-surs-et-cyber-resilients/)** — Maritimafrica, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
 
-EU-funded SCOPE Africa: 22 port auditors certified, national and regional roadmaps drawn up; diagnostics from 2027.
+West and Central African port officials drafted port cybersecurity roadmaps at an EU-funded workshop in Abidjan that closed on 11 December 2026. The workshop certified 22 auditors. From 2027 the project plans port assessments, security plans and training.
 
 </div>
 
@@ -532,7 +532,7 @@ Côte d'Ivoire's trade ministry launched online issuance of prior export authori
 
 **[La CNAM annonce une phase expérimentale du numéro CMU comme identifiant unique de santé de chaque patient à partir de janvier 2027](https://www.aip.ci/cote-divoire-aip-la-cnam-annonce-une-phase-experimentale-du-numero-cmu-comme-identifiant-unique-de-sante-de-chaque-patient-a-partir-de-janvier-2027/)** — Agence Ivoirienne de Presse, 11 December 2026
 
-CMU number trial as sole patient ID from January 2027, mandatory July 2027; 27.4m enrolled at 6 Dec 2026.
+Côte d'Ivoire's health insurance fund will trial the universal health coverage number as each patient's unique health identifier from 1 January 2027. Use becomes mandatory from July 2027. The fund reported 27,428,257 people enrolled, or 84% of the population, on 6 December 2026.
 
 </div>
 
@@ -704,7 +704,7 @@ Côte d'Ivoire's Ministry of Tourism and Leisure launched a digital one-stop sho
 
 **[Une agence CGI Digital de nouvelle génération renforce l’offre de services aux usagers à Abobo](https://www.aip.ci/cote-divoire-aip-une-agence-cgi-digital-de-nouvelle-generation-renforce-loffre-de-services-aux-usagers-a-abobo/)** — Agence Ivoirienne de Presse, 10 December 2026
 
-422m CFA francs, 17 counters, 500-600 users a day; part of a programme worth over 1bn CFA francs.
+Quipux Afrique's new transport administration centre opened in Abobo, Abidjan, on 10 December 2026. It has 17 counters, self-service kiosks and capacity for 500 to 600 users a day, at a cost of 422 million CFA francs. A mobile application lets users start some procedures remotely.
 
 </div>
 
@@ -712,7 +712,7 @@ Côte d'Ivoire's Ministry of Tourism and Leisure launched a digital one-stop sho
 
 **[Quipux Afrique renforce l’accès aux services administratifs avec un CGI de nouvelle génération à Cocody Angré](https://www.aip.ci/cote-divoire-aip-transports-routiers-quipux-afrique-renforce-lacces-aux-services-administratifs-avec-un-cgi-de-nouvelle-generation-a-cocody-angre/)** — Agence Ivoirienne de Presse, 12 December 2026
 
-18 counters and self-service kiosks; Quipux counts 41 transport centres and will convert 10 more from 2027.
+Quipux Afrique opened two transport administration centres in Abidjan, at Abobo on 10 December 2026 and Cocody Angré the next day. Both pair counters with self-service kiosks. The company counted 41 centres nationally and plans to convert ten more from 2027.
 
 </div>
 
@@ -734,7 +734,7 @@ Côte d'Ivoire's Ministry of Tourism and Leisure launched a digital one-stop sho
 
 **[Un applicatif numérique annoncé pour faciliter les démarches administratives des populations à Bondoukou](https://www.aip.ci/cote-divoire-aip-un-applicatif-numerique-annonce-pour-faciliter-les-demarches-administratives-des-populations-a-bondoukou/)** — Agence Ivoirienne de Presse, 12 December 2026
 
-Mayor plans app for birth extracts, e-payments to the Treasury, fault reports and trader tax tracking.
+Bondoukou's mayor announced on 11 December 2026 a planned municipal app. It would take requests for documents such as birth extracts, accept payments to the Treasury and receive reports of local problems. No launch date was given.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: MOZ
 ledger_rows: 53
 not_held: 15
-record: c687a5a10d69
+record: bb3ba8f431e5
 ---
 
 # News, Nov – Dec 2026
@@ -940,7 +940,7 @@ President Chapo spoke in Maputo on 4 December 2026. He said Mozambique had compl
 
 **[Governo Avalia Parceria Com Machel Fidus Para Levar Tecnologia a Um Milhão de Estudantes](https://www.diarioeconomico.co.mz/2026/12/10/desenvolvimento-2/governo-avalia-parceria-com-machel-fidus-para-levar-tecnologia-a-um-milhao-de-estudantes/)** — Diário Económico, 10 December 2026
 
-Education ministry weighs Machel Fidus partnership to reach one million students with computers and connectivity.
+Mozambique's Education Ministry discussed a partnership with the Machel Fidus association on 9 December 2026. The aim is to bring computers, IT rooms and internet to at least one million students. Both sides are willing to formalise it in a memorandum.
 
 </div>
 

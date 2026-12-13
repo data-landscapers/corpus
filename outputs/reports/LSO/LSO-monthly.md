@@ -1,11 +1,11 @@
 ---
 title: Lesotho — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: LSO
 ledger_rows: 14
 not_held: 4
-record: 12b2fec9b57f
+record: 2426cd66b35b
 ---
 
 # News, Nov – Dec 2026
@@ -270,7 +270,7 @@ Lesotho's Independent Electoral Commission told Parliament's Law and Justice Com
 
 **[The 117th IOM Council Offered Lesotho a Platform to Advocate for Safe Legal Labour Migration, Stronger Borders and Protection for Basotho on the Move](https://www.gov.ls/security/the-117th-iom-council-offered-lesotho-a-platform-to-advocate-for-safe-legal-labour-migration-stronger-borders-and-protection-for-basotho-on-the-move/)** — Government of Lesotho, 11 December 2026
 
-Lesotho assesses 13 entry points ahead of phased MIDAS border-data system, with IOM and World Bank support.
+Lesotho told the IOM Council, meeting on 9 to 11 December 2026, that assessments at 13 entry points are complete. They will guide the phased introduction of the MIDAS migration data system, with IOM support and World Bank financing.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: CPV
 ledger_rows: 26
 not_held: 21
-record: df7429b4a271
+record: cc0f39d9bb40
 ---
 
 # News, Nov – Dec 2026
@@ -478,7 +478,7 @@ Summarised under [ICT Industry](#ict-industry).
 
 **[Observatório Nacional dos Direitos Humanos pretende tornar visíveis realidades ocultas em Cabo Verde](https://www.inforpress.cv/pt/observatorio-nacional-dos-direitos-humanos-pretende-tornar-visiveis-realidades-ocultas-em-cabo-verde)** — Inforpress, 11 December 2026
 
-Platform to publish rights indicators and maps; CNDHC wants a national network of observatories next.
+Cabo Verde launched a National Human Rights Observatory on 11 December 2026, run through the national human rights commission. It has a digital platform with indicators, charts, maps and reference documents.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: SEN
 ledger_rows: 72
 not_held: 2
-record: b51b0ebd7d8c
+record: e8bf19694740
 ---
 
 # News, Nov – Dec 2026
@@ -596,7 +596,7 @@ Senegal opened two days of national consultations on civil registration in Dakar
 
 **[État civil : Matar Ndao clôture les concertations nationales et annonce 2027 comme l’année de l’action](https://directactu.net/2026/12/11/etat-civil-matar-ndao-cloture-les-concertations-nationales-et-annonce-2027-comme-lannee-de-laction/)** — Directactu, 11 December 2026
 
-Seven 2027 priorities: full digitisation, interoperability, anti-fraud, ANEC financial autonomy.
+Senegal's national consultations on civil status closed on 11 December 2026, with the registry agency naming 2027 the year of action. Its seven priorities include full digitisation, links with state information systems, action on document fraud and financial autonomy.
 
 </div>
 
@@ -744,7 +744,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[Entretien avec… Matar Ndao, Directeur général de l’Agence nationale de l’état civil (Anec) : «Notre ambition est d’atteindre 100% de digitalisation des centres d’état civil»](https://lequotidien.sn/entretien-avec-matar-ndao-directeur-general-de-lagence-nationale-de-letat-civil-anec-notre-ambition-est-datteindre-100-de-digitalisation-des-centres-d/)** — Le Quotidien, 10 December 2026
 
-DG says 23 centres still not fully operational; consular pilot slips to Q1 2027 for lack of funds.
+The head of Senegal's civil registry agency says a lack of funds in 2026 stalled full digitisation of civil status centres. The consular pilot planned for August 2026 moved to the first quarter of 2027. He says national use of the Sama État Civil platform needs a modernising law.
 
 </div>
 
@@ -1116,7 +1116,7 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 **[Réduction de la fracture numérique : un programme de 144,8 millions de FCFA lancé pour la jeunesse](https://www.pressafrik.com/%E2%80%8BReduction-de-la-fracture-numerique-un-programme-de-1448-millions-de-FCFA-lance-pour-la-jeunesse_a315857.html)** — PressAfrik, 10 December 2026
 
-About US$240,000 over 30 months to train 500 young people in Dakar, Thiès and Diourbel.
+Simplon Sénégal launched CONNECTA on 10 December 2026, a 30-month digital inclusion programme backed by the Internet Society Foundation. The programme has 144,832,176 CFA francs to train 500 people aged 18 to 35 in Dakar, Thiès and Diourbel.
 
 </div>
 
@@ -1130,7 +1130,7 @@ About US$240,000 over 30 months to train 500 young people in Dakar, Thiès and D
 
 **[Expanding Pathways to Learning: Building an Inclusive and Flexible Education System in Senegal](https://www.worldbank.org/en/news/feature/2026/12/10/expanding-learning-pathways-inclusive-education-in-senegal-mastercard-fdn)** — World Bank, 10 December 2026
 
-Hybrid catch-up model targets 15,000 dropouts through 600 digital classes in three regions.
+Senegal's education ministry has designed DELLUSIL, a digital and offline route back to learning for children who left primary school. It targets 15,000 learners through 600 digital classes over two years in Dakar, Diourbel and Sédhiou. The World Bank, writing on 10 December 2026, places it within an IDA-financed project.
 
 </div>
 
@@ -1144,7 +1144,7 @@ Hybrid catch-up model targets 15,000 dropouts through 600 digital classes in thr
 
 **[Lignes directrices à l'intention des demandeurs, BEL25003-10007: Accès et rétention des jeunes filles dans les STEM au Sénégal (Women Leadership in public ICT sector)](https://www.enabel.be/app/uploads/2026/12/BEL25003-10007-lignes-directrices-1.pdf)** — Enabel, 11 December 2026
 
-One grant of EUR 75,000-100,000 for girls aged 10-18; proposals due 26 January 2027.
+Enabel has opened a call for proposals for one grant, with an indicative EUR 100,000, to widen girls' access to science and technology studies in Senegal. Work starts in Kaolack, Fatick, Kaffrine and Tambacounda. Proposals are due on 26 January 2027.
 
 </div>
 
@@ -1280,7 +1280,7 @@ Senegal's inter-institutional geomatics coordination group met Canada's ambassad
 
 **[Senegal’s SENSAT seeks stronger African space cooperation following Accra Summit](https://techreviewafrica.com/news/8805/senegals-sensat-seeks-stronger-african-space-cooperation-following-accra-summit)** — TechReviewAfrica, 12 December 2026
 
-Coordinator Gayane Faye: GAINDESAT missions, NINKI-NANKA constellation and space centre open to partners.
+Senegal's space programme named data sharing, engineer training and joint missions as openings for South-South cooperation. It pointed to planned satellite missions and a national space centre. This followed a space leaders' summit in Accra on 8 to 10 December 2026.
 
 </div>
 

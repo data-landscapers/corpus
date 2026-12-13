@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-13
 place: NAM
 ledger_rows: 47
 not_held: 8
-record: f47797380891
+record: bf16e8cf2d98
 ---
 
 # News, Nov – Dec 2026
@@ -628,7 +628,7 @@ Namibia's Roads Authority has limited cash payments to N$5,000 at 11 vehicle and
 
 **[Namibia: integration protects over 500,000 children from measles, rubella and polio](https://www.afro.who.int/countries/namibia/news/namibia-integration-protects-over-500000-children-measles-rubella-and-polio)** — WHO Regional Office for Africa, 10 December 2026
 
-DIGIT-HCM workflow assessed in live campaign; preliminary 545,789 measles-rubella doses as of 19 Nov 2026.
+Namibia's health ministry assessed the DIGIT-HCM campaign workflow, with GIS tracking, during its measles-rubella and polio campaign of 9 to 18 November 2026. Preliminary figures of 19 November showed 545,789 children vaccinated against measles and rubella.
 
 </div>
 

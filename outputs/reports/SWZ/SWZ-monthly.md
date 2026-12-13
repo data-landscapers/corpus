@@ -1,11 +1,11 @@
 ---
 title: Eswatini — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: SWZ
 ledger_rows: 28
 not_held: 3
-record: 1e98d3db2722
+record: d1c839c31a93
 ---
 
 # News, Nov – Dec 2026
@@ -144,7 +144,7 @@ The ISO membership page, on file under 9 November 2026, lists the Eswatini Stand
 
 **[Safety as Innovation: An African Stack for Trusted AI](https://9pycxji9q7.ufs.sh/f/PGlsNqFSnHuOQCdKs50Mq0fHPLxlOReVErAbDkstpnjU875a)** — AICE Africa and Eswatini Standards Authority, 25 November 2026
 
-White paper: test, certify, trust, trade; Eswatini test bed, lab accreditation 2028, draft African charter.
+AICE Africa and the Eswatini Standards Authority set out a framework for AI safety built on seven layers, from cybersecurity to societal resilience. Their white paper proposes Eswatini as the test bed, with a national centre and an independent testing lab. Programme dates after February 2027 depend on funding, accreditation and partner decisions.
 
 </div>
 
@@ -152,7 +152,7 @@ White paper: test, certify, trust, trade; Eswatini test bed, lab accreditation 2
 
 **[Kenyan firm AICE Africa takes lead in shaping AI safety](https://www.the-star.co.ke/business/2026-12-10-kenyan-firm-aice-africa-takes-lead-in-shaping-ai-safety-and-standards-across-africa)** — The Star, 10 December 2026
 
-Seven-layer safety stack; pilot evaluations from early 2027; accredited testing lab targeted for 2028.
+Eswatini's standards authority and AICE Africa presented a white paper on AI safety at a Mbabane roundtable on 3 December 2026. It proposes pilot evaluations of two to three AI systems from early 2027 and an accredited testing lab in 2028. It also offers a draft continental charter for discussion.
 
 </div>
 
@@ -196,7 +196,7 @@ Summarised under [Standards](#standards).
 
 **[Digital Eswatini Project aimed at boosting competitiveness and economic growth](https://www.finguardmagazine.com/technology/digital-eswatini-project-aimed-at-boosting-competitiveness-and-economic-growth/)** — FinGuard Magazine, 12 December 2026
 
-2,000 km fibre, 859 schools, 34 post offices as service centres; minister wants results within two years.
+Eswatini launched the Digital Eswatini Project on 11 December 2026, financed by the World Bank. It is to lay 2,000 km of fibre and bring Wi-Fi to 859 schools and 134 health centres. It will also turn 34 post offices into government service centres.
 
 </div>
 
@@ -204,7 +204,7 @@ Summarised under [Standards](#standards).
 
 **[E1.1BN TO BRING GOVT SERVICES CLOSER](https://eswatinipositivenews.online/e1-1bn-to-bring-govt-services-closer/)** — Eswatini Positive News, 12 December 2026
 
-E1.1bn launch; health, education, tax and social protection services to go online; data protection provision.
+Eswatini launched the World Bank-funded Digital Eswatini Project, worth E1.1 billion. It is to widen connectivity, put more public services online and train 200,000 people in digital skills. It also provides for cybersecurity and data protection.
 
 </div>
 
@@ -450,7 +450,7 @@ Summarised under [Data Storage](#data-storage).
 
 **[Mbabane Municipality’s smart city dream starts in the classroom, says Gciniwe Fakudze](https://eswatinipositivenews.online/mbabane-municipalitys-smart-city-dream-starts-in-the-classroom-says-gciniwe-fakudze/)** — Eswatini Positive News, 11 December 2026
 
-Five-driver smart-city vision: remote building applications, nine informal settlements, 2027 hackathons mooted.
+Mbabane's municipal council set out a Vision 2035 smart city agenda, with digital transformation and smart governance among five drivers. Remote filing of building applications and hackathons are under consideration for 2027.
 
 </div>
 

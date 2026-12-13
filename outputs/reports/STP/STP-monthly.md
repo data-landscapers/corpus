@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-13
 place: STP
 ledger_rows: 7
 not_held: 5
-record: 2bff8e5d74e7
+record: a975a180b2e6
 ---
 
 # News, Nov – Dec 2026
@@ -138,7 +138,7 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 
 **[São Tomé e Príncipe capacita profissionais para reforço de respostas a desastres naturais](https://rstp.st/2026/12/12/sao-tome-e-principe-capacita-profissionais-para-reforco-de-respostas-a-desastres-naturais/)** — Rádio Somos Todos Primos (RSTP), 12 December 2026
 
-National disaster-data maturity assessed; report to map institutions and data flows with an action plan.
+São Tomé and Príncipe held a workshop on disaster risk data from 7 to 11 December 2026. It assessed national data maturity and trained participants in flood modelling, with Green Climate Fund financing.
 
 </div>
 

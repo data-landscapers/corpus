@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-13
 place: MRT
 ledger_rows: 33
 not_held: 3
-record: 9dfd5286b782
+record: c1a0918c9878
 ---
 
 # News, Nov – Dec 2026
@@ -328,7 +328,7 @@ Mauritania's education ministry opened a workshop in Tekant on 11 November 2026.
 
 **[تدشين نظام معلومات تسيير الموارد البشرية بوزارة الصحة](https://elhadeth.mr/node/34617)** — El Hadeth, 12 December 2026
 
-Health ministry launches a human-resources information system covering all public health workers.
+Mauritania's health ministry launched a human resources information system on 12 December 2026. It will track public health staff by grade, speciality, qualification and location, and identify what facilities need.
 
 </div>
 

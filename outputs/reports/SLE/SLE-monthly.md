@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-13
 place: SLE
 ledger_rows: 40
 not_held: 4
-record: 33c35de687f1
+record: 52c62ae8d280
 ---
 
 # News, Nov – Dec 2026
@@ -712,7 +712,7 @@ The statement sets out gender-responsive budgets for fifteen ministries and agen
 
 **[DSTI Officially Launches 'Leh Wi Tok' Mobile Application](https://owlpress-sl.com/dsti-officially-launches-leh-wi-tok-mobile-application/)** — OWLPRESS, 11 December 2026
 
-Free app with 800-plus sign-language videos and text-to-sign, launched at a Makeni school for the deaf.
+Sierra Leone's science and innovation directorate launched Leh Wi Tok, a free sign language learning app with more than 800 videos. It also converts text to sign. UNICEF funded the work with the education ministry.
 
 </div>
 

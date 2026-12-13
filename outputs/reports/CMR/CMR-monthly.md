@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: CMR
 ledger_rows: 50
 not_held: 4
-record: e84c581d5cd7
+record: 9586898d9593
 ---
 
 # News, Nov – Dec 2026
@@ -886,7 +886,7 @@ Douala's urban community launched an online platform for urban-planning applicat
 
 **[Filières cacao et café: Un outil national pour sécuriser les exportations](https://www.cameroon-tribune.cm/article.html/83431/en.html/filieres-cacao-cafe-un-outil-national-pour-securiser-les-exportations)** — Cameroon Tribune, 10 December 2026
 
-Plot-level cocoa and coffee tracing launched in Douala three weeks before the EU deforestation rule applies.
+Cameroon's cocoa and coffee interprofessional council and the European Forest Institute began rolling out CamerTrace in Douala on 9 December 2026. The national platform is to give plot-level traceability evidence. The EU Deforestation Regulation applies from 30 December 2026.
 
 </div>
 

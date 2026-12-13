@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-13
 place: DZA
 ledger_rows: 42
 not_held: 6
-record: 3c87428a7d0f
+record: 6be8a1d19605
 ---
 
 # News, Nov – Dec 2026
@@ -518,7 +518,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Regulating Crypto in Africa: Who Is Moving Forward and Who Is Holding Back](https://techtrends.africa/regulating-crypto-in-africa/)** — TechTrends Africa, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-South Africa licenses, Kenya and Ghana move to licensing, Algeria criminalises, Morocco's bill pending.
+A survey of crypto regulation finds South Africa furthest advanced in supervision, with Kenya and Ghana moving from law to licensing. Algeria criminalised crypto activity in 2025, while Morocco's ban stands pending a draft law. The article argues that legalising an industry and supervising it are different tasks.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-13
 place: XWA
 ledger_rows: 43
 not_held: 1
-record: 24a2b4451bd8
+record: b3f4130a858c
 ---
 
 # News, Nov – Dec 2026
@@ -404,7 +404,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Clôture de l'atelier régional Scope Africa à l'ISMI : Cap sur des ports africains plus sûrs et cyber-résilients](https://maritimafrica.com/cloture-de-latelier-regional-scope-africa-a-lismi-cap-sur-des-ports-africains-plus-surs-et-cyber-resilients/)** — Maritimafrica, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
 
-EU-funded SCOPE Africa: 22 port auditors certified, national and regional roadmaps drawn up; diagnostics from 2027.
+West and Central African port officials drafted port cybersecurity roadmaps at an EU-funded workshop in Abidjan that closed on 11 December 2026. The workshop certified 22 auditors. From 2027 the project plans port assessments, security plans and training.
 
 </div>
 

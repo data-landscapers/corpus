@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-13
 place: LBY
 ledger_rows: 30
 not_held: 3
-record: 663688c52974
+record: 3f9263495d58
 ---
 
 # News, Nov – Dec 2026
@@ -296,7 +296,7 @@ Tripoli's security directorate opened upgraded licensing offices on 10 December 
 
 **[اطلاق منظومة الأرشفة الإلكترونية بمصلحة التسجيل العقاري سرت](https://lana.gov.ly/post.php?id=371930&lang=ar)** — Libyan News Agency (LANA), 11 December 2026
 
-Sirte land registry opens electronic archive 11 Dec 2026; full data entry expected to take a year, paper records kept.
+Libya's Real Estate Registration Authority launched electronic archiving at its Sirte branch, reported on 11 December 2026. Entering all the city's property files is expected to take a year, and paper records will be kept.
 
 </div>
 

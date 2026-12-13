@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-13
 place: GMB
 ledger_rows: 23
 not_held: 2
-record: f68c5af3741b
+record: 894e349a3f74
 ---
 
 # News, Nov – Dec 2026
@@ -58,7 +58,7 @@ The Gambia Bureau of Statistics said at a national forum opened on 18 November 2
 
 **[Introduction of an Electronic Invoicing System for VAT and Other Taxes](https://www.gra.gm/news/4ccc6fb1-f4a0-11f1-96d0-029254d29bb1)** — Gambia Revenue Authority, 10 December 2026
 
-Cabinet approves e-invoicing regulation for VAT and other taxes; pilot under way before nationwide rollout.
+The Gambia's government has approved electronic invoicing for VAT and other taxes, and Cabinet has approved the regulation, the revenue authority said. A pilot with selected taxpayers will come before national deployment, for which no date is given.
 
 </div>
 

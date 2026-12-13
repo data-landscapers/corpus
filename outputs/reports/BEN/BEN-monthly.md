@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: BEN
 ledger_rows: 65
 not_held: 5
-record: b626d610e7ab
+record: fee62862b9c2
 ---
 
 # News, Nov – Dec 2026
@@ -134,7 +134,7 @@ Benin's telecoms and postal regulator ARCEP created four standing committees at 
 
 **[Western Africa Regional Digital Integration Program - Series of Projects 2 (P500628): Procurement Plan, revised 9 December 2026](https://documents.worldbank.org/curated/en/099120926103512985/pdf/P500628-71e63052-0b96-460a-bba2-99413328f899.pdf)** — World Bank, 9 December 2026
 
-Benin's WARDIP2 tables list two new US$1.2m advisory missions, invitation due 6 January 2027.
+A World Bank procurement plan for the WARDIP2 programme, revised on 9 December 2026, carries Benin's activities in its tables, though its text names Liberia. The tables list two new advisory missions estimated at US$1.2 million each.
 
 </div>
 
@@ -142,7 +142,7 @@ Benin's WARDIP2 tables list two new US$1.2m advisory missions, invitation due 6 
 
 **[Intelligence artificielle au Bénin : l’évaluation de la stratégie 2023-2027 programmée pour février 2027](https://beninwebtv.bj/benin-intelligence-artificielle-evaluation-strategie-2027/)** — Bénin Web TV, 12 December 2026
 
-AI strategy evaluation due February 2027; two national data strategy studies marked cancelled.
+Benin's mid-term evaluation of its 2023 to 2027 AI and big data strategy is due to be completed on 27 February 2027. The WARDIP2 procurement plan updated on 9 December 2026 also shows two national data strategy studies cancelled.
 
 </div>
 
@@ -164,7 +164,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Numérique au Bénin : deux missions de conseil estimées à 1,2 million de dollars chacune](https://beninwebtv.com/benin-wardip2-missions-conseil-infrastructures-gouvernance-numerique/)** — Bénin Web TV, 12 December 2026
 
-Two planned $1.2m advisory missions on digital infrastructure and data governance; signature due September 2027.
+Benin's WARDIP2 procurement plan, updated on 9 December 2026, adds two advisory missions on digital infrastructure and on digital and data governance. Each is estimated at US$1.2 million, with signature scheduled for September 2027. No award has been made.
 
 </div>
 
@@ -628,7 +628,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[WENDIYA FAABA : Awaou Baco lance une plateforme numérique pour renforcer le suivi de 600 jeunes filles en apprentissage](https://pmepe.gouv.bj/article/140/wendiya-faaba-awaou-baco-lance-plateforme-numerique-renforcer-suivi-jeunes-filles-apprentissage)** — Ministère des PME et de la Promotion de l’Emploi (Bénin), 10 December 2026
 
-600 apprentice girls tracked by national ID number across 46 communes; World Bank-supported.
+Benin launched Wendiya Faaba on 10 December 2026, a World Bank-supported platform that follows 600 apprentice girls aged 15 to 20. Each file is tied to the national identification number. Interoperability with the social registry is still under discussion.
 
 </div>
 
@@ -1172,7 +1172,7 @@ Summarised under [Open data](#open-data).
 
 **[Image satellitaire](https://www.meteobenin.bj/image-satellitaire/)** — Météo-Bénin, 4 December 2026
 
-National weather service publishes Meteosat SEVIRI imagery, fire detection and blended rainfall estimates.
+Météo-Bénin's satellite imagery page presents Meteosat products covering cloud and land colour, active fires and rainfall estimates. It explains how the products are derived and what they can be used for.
 
 </div>
 

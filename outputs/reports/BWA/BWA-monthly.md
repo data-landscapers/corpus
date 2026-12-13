@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-13
 place: BWA
 ledger_rows: 38
 not_held: 4
-record: af66f0b215cb
+record: a10e34fd8896
 ---
 
 # News, Nov – Dec 2026
@@ -456,7 +456,7 @@ Mukuru and PayPal said on 26 November 2026 that eligible customers in Botswana c
 
 **[Letshego Launches LetsGo Money Mobile Wallet and Payment Card](https://weekendpost.co.bw/letshego-launches-letsgo-money-mobile-wallet-and-payment-card/)** — Weekend Post, 10 December 2026
 
-Lender adds USSD wallet and card for unbanked users while seeking a banking licence.
+Letshego Botswana has launched LetsGo Money, a mobile wallet with a payment card, as reported on 10 December 2026. It works over USSD without a bank account or smartphone. The company is working towards a banking licence.
 
 </div>
 

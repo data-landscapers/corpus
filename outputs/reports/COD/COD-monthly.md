@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: COD
 ledger_rows: 52
 not_held: 6
-record: c1069ee9a00d
+record: 0f6b28d86bc3
 ---
 
 # News, Nov – Dec 2026
@@ -382,7 +382,7 @@ FAO is holding a workshop in Mbanza-Ngungu from 8 to 12 December 2026. It will d
 
 **[La RDC et l’Égypte signent deux accords sur le transport maritime et les ports](https://congointer.info/2026/12/10/rdc-egypte-deux-accords-transport-maritime-ports/)** — Congo Inter, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
-Kinshasa, 10 Dec: port IT systems to be linked and traffic data shared; no ports or timetable named.
+The DR Congo and Egypt signed two memoranda on maritime transport and ports in Kinshasa on 10 December 2026. They provide for linking port computer systems and sharing maritime traffic data. Neither the ports nor a timetable is named.
 
 </div>
 
@@ -406,7 +406,7 @@ Summarised under [Data Exchange](#data-exchange).
 
 **[Identification numérique : la ministre Marie Nyange Ndambo reçoit des agents de RDC-Pass](https://medd.gouv.cd/identification-numerique-la-ministre-marie-nyange-ndambo-recoit-des-agents-de-rdc-pass/)** — Ministère de l’Environnement, Développement durable et Nouvelle Économie du climat (RDC), 10 December 2026
 
-Minister enrolled 10 December; agents to cover cabinet, ministry staff and supervised bodies.
+RDC-Pass enrolment agents began registering staff of the DR Congo's environment ministry on 10 December 2026, starting with the minister. The operation is due to extend to the whole administration and its supervised bodies.
 
 </div>
 
@@ -480,7 +480,7 @@ Actualite.cd reported that an Inspection generale des finances audit of the DR C
 
 **[RDC : le Gouvernement veut mettre en place un système numérique centralisé pour la paie des agents publics](https://7sur7.cd/2026/12/10/rdc-le-gouvernement-veut-mettre-en-place-un-systeme-numerique-centralise-pour-la-paie)** — 7sur7.cd, 10 December 2026
 
-IGF puts one payroll platform, hiring to payment, before the prime minister after audit flagged irregularities.
+The DR Congo's finance inspectorate proposed a single digital platform for the whole public payroll chain on 9 December 2026. It did so at a meeting chaired by the prime minister, after auditing civil service payment statements. Priority actions have still to be defined.
 
 </div>
 
@@ -870,7 +870,7 @@ DR Congo's digital transformation project unit, UG PTN, is recruiting a body to 
 
 **[RDC : les garanties et avantages d’une plateforme numérique présentés par une structure](https://acp.cd/business/rdc-les-garanties-et-avantages-dune-plateforme-numerique-presentes-par-une-structure/)** — Agence Congolaise de Presse, 11 December 2026
 
-ADN platform promises sovereign data storage, AI mentor matching and protection for unlaunched innovations.
+The DR Congo's digital development agency presented RDC Connect, a national platform for the digital sector, reported on 11 December 2026. It matches project holders with ministries, regulators, investors and researchers using a compatibility score.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: EGY
 ledger_rows: 97
 not_held: 28
-record: 1a75b94fa754
+record: 90e7f37e4f91
 ---
 
 # News, Nov – Dec 2026
@@ -812,7 +812,7 @@ Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a l
 
 **[La RDC et l’Égypte signent deux accords sur le transport maritime et les ports](https://congointer.info/2026/12/10/rdc-egypte-deux-accords-transport-maritime-ports/)** — Congo Inter, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
-Kinshasa, 10 Dec: port IT systems to be linked and traffic data shared; no ports or timetable named.
+The DR Congo and Egypt signed two memoranda on maritime transport and ports in Kinshasa on 10 December 2026. They provide for linking port computer systems and sharing maritime traffic data. Neither the ports nor a timetable is named.
 
 </div>
 
@@ -1056,7 +1056,7 @@ Egypt's remote general power-of-attorney service on the Digital Egypt platform c
 
 **[وزيرا العدل والاتصالات يوقعان بروتوكولين لتطوير الشهر العقاري وإطلاق خدمات إلكترونية جديدة](https://www.youm7.com/story/2026/12/12/%D9%88%D8%B2%D9%8A%D8%B1%D8%A7-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%8A%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D8%A8%D8%B1%D9%88%D8%AA%D9%88%D9%83%D9%88%D9%84%D9%8A%D9%86-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D9%88%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA/7652709)** — Youm7, 12 December 2026
 
-Power-of-attorney checks for 38 banks, 'My Properties' lookup, remote copies by digital ID; registry to link via GSB.
+Egypt's justice and communications ministries signed two protocols on 12 December 2026 on digital justice services and automating the property registry. New registry services let 38 banks check powers of attorney. A pilot offers certified copies remotely through the digital ID app.
 
 </div>
 
@@ -1544,7 +1544,7 @@ Egypt's information technology development agency ITIDA launched the fifth round
 
 **[Call for applications Ventures – develoPPP](https://www.developpp.de/en/application/ventures/)** — develoPPP (BMZ programme), 15 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-Up to EUR 100,000 matched catalytic funding for start-ups in six countries; call closes 31 December 2026.
+The develoPPP Ventures call runs from 15 November to 31 December 2026 in Egypt, Kenya, Nigeria, Rwanda, South Africa and Tanzania. Egyptian start-ups can apply for the first time, for 100,000 euros in catalytic funding. Applicants need initial revenues and a scalable model with development relevance.
 
 </div>
 
@@ -1700,7 +1700,7 @@ Egypt's foreign and education ministries have launched an online lessons platfor
 
 **[Vodafone Foundation signs five-year agreement to expand digital learning in 70 Egyptian schools](https://techreviewafrica.com/news/8769/vodafone-foundation-signs-five-year-agreement-to-expand-digital-learning-in-70-egyptian-schools)** — Tech Review Africa, 11 December 2026
 
-Five-year deal: Instant Network Schools in 70 schools for 78,000 students; ministry to take growing ownership.
+The Vodafone Foundation signed a five-year agreement with Egypt's education ministry, reported on 11 December 2026, to run Instant Network Schools in 70 schools. It is to reach 78,000 students and equip 15,000 young people with skills.
 
 </div>
 

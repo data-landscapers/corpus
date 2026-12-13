@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: ETH
 ledger_rows: 55
 not_held: 5
-record: 64060fd6ad42
+record: 1700e2e0fd50
 ---
 
 # News, Nov – Dec 2026
@@ -74,7 +74,7 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 **[Ethiopia advances third earth-observation satellite as Minister outlines technology reforms](https://www.digitaleconomymag.com/2026/12/Ethiopia-advances-third-earth-bservatio-atellite-as-Minister-outlines-technology-reforms/)** — Digital Economy Magazine, 11 December 2026
 
-Ethiopian parliament's 9 December review: ET-RSS2 satellite, ministry reviews, e-signature services and device blocking.
+Ethiopia's innovation ministry told parliament on 9 December 2026 that its third earth observation satellite is being assembled and tested in China. It also reported work on electronic signatures and payments for remote access to government services. A five-year strategic framework is being prepared.
 
 </div>
 
@@ -330,7 +330,7 @@ Ethio telecom has extended 4G LTE-Advanced service to 33 more towns in southern 
 
 **[Ethio telecom extends 4G LTE-Advanced rollout to 12 more towns as national coverage target rises to 95%](https://techreviewafrica.com/news/8799/ethio-telecom-extends-4g-lte-advanced-rollout-to-12-more-towns-as-national-coverage-target-rises-to-95)** — Tech Review Africa, 12 December 2026
 
-Twelve more towns get LTE-Advanced; 2026/27 plan targets 95% 4G population and 54% geographic coverage.
+Ethio telecom announced 4G LTE-Advanced service in 12 more southern and south-western towns, reported on 12 December 2026. Its target is 95% 4G population coverage by the end of 2026/27, against 82.23% in 2025/26.
 
 </div>
 
@@ -426,7 +426,7 @@ A WIRED investigation published on 10 December 2026 found security flaws in the 
 
 **[God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)** — Eaton Works, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-Researcher's own disclosure: API flaws in Nigerian, Ethiopian, Zambian and Ghanaian border systems, since fixed.
+Security researcher Eaton Zveare published flaws he found in passport, visa and immigration systems in Nigeria, Ethiopia, Zambia, Ghana and elsewhere. He reports access to records including 1.3 million Ethiopian e-visa applications. His account, presented at Black Hat Europe on 10 December 2026, says all the flaws have been fixed.
 
 </div>
 
@@ -434,7 +434,7 @@ Researcher's own disclosure: API flaws in Nigerian, Ethiopian, Zambian and Ghana
 
 **[Ethiopia Fixed Its E-Visa Flaw. Now It Has to Account for It.](https://informafrica.net/2026/12/12/ethiopia-evisa-flaw-accountability/)** — Inform Africa, 12 December 2026
 
-Analyst: Ethiopia's 2024 data law requires breach notice to the regulator within 72 hours; none publicly shown.
+An InformAfrica commentary says the Ethiopian e-visa flaw, fixed in June 2026, raises duties under the data protection law. It points to a 72-hour duty to notify the regulator and affected people. It also says only system logs could show who else gained access.
 
 </div>
 
@@ -494,7 +494,7 @@ Ethiopian start-up Medrafa says more than 200 community pharmacies use its manag
 
 **[EthSwitch Announces Annual Processing of 1.26 Trillion Birr in Interoperable Transactions](https://www.ena.et/web/eng/w/eng_10075250)** — Ethiopian News Agency, 11 December 2026
 
-1.26 trillion birr in interoperable transactions across 387 million; new five-year plan runs 2026/27 to 2030/31.
+EthSwitch, Ethiopia's national payment switch, reported 1.26 trillion birr in interoperable transactions for 2025/26, the state news agency said on 11 December 2026. Net profit after tax rose 72.5% to 1.81 billion birr. The company has started a new five-year strategy.
 
 </div>
 
@@ -502,7 +502,7 @@ Ethiopian start-up Medrafa says more than 200 community pharmacies use its manag
 
 **[EthSwitch Pre-Tax Profit Jumps 81% to ETB 2.57 Billion, but Half the Gain Came From Outside Its Core Business](https://www.stockmarket.et/ethswitch-pre-tax-profit-jumps-81-to-etb-2-57-billion-but-half-the-gain-came-from-outside-its-core-business/)** — StockMarket.et, 11 December 2026
 
-Other income up to ETB 921.6m, incl. FX gains and donor grants; switch carries about 4.7% of national transactions.
+EthSwitch's pre-tax profit rose 81% to 2.57 billion birr in 2025/26. Non-operating income, including foreign exchange gains and donor grants, explains about half of the increase. Person-to-person transfers and interoperable ATM fees make up about 97% of operating revenue.
 
 </div>
 
@@ -510,7 +510,7 @@ Other income up to ETB 921.6m, incl. FX gains and donor grants; switch carries a
 
 **[EthSwitch reports 72.5% profit growth, urges financial institutions to deepen interoperability](https://techreviewafrica.com/news/8803/ethswitch-reports-72-5-profit-growth-urges-financial-institutions-to-deepen-interoperability)** — Tech Review Africa, 12 December 2026
 
-P2P transfers 242.6m, up from 128.3m; profit 1.81bn birr; banks urged to drop bilateral arrangements.
+EthSwitch told its annual meeting on 10 December 2026 that interoperable person-to-person transfers rose 89% by count to 242.6 million in 2025/26. It reported net profit up 72.5% and urged banks to route more traffic through the national switch.
 
 </div>
 
@@ -702,7 +702,7 @@ Summarised under [Data Exchange](#data-exchange).
 
 **[በከተሞች የዲጂታል አድራሻ ሥርዓትን ተግባራዊ በማድረግ የተሻለ አገልግሎት ለመስጠት እየተሰራ ነው](https://www.ena.et/web/amh/w/amh_10069212)** — Ethiopian News Agency (Amharic), 10 December 2026
 
-Arba Minch, Wolaita Sodo, Dilla and Jinka to get digital addresses under a 100-day plan.
+South Ethiopia Region is introducing a digital address system in Arba Minch, Wolaita Sodo, Dilla and Jinka, the state news agency reported on 10 December 2026. The aim is to finish within a 100-day plan.
 
 </div>
 

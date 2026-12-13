@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: AGO
 ledger_rows: 24
 not_held: 6
-record: f3ce475f3803
+record: 3079ff04a8d6
 ---
 
 # News, Nov – Dec 2026
@@ -64,7 +64,7 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 **[IRPC de "olho" nos negócios digitais e prevê período de adaptação até 2 anos](https://www.expansao.co.ao/angola/detalhe/irpc-de-olho-nos-negocios-digitais-e-preve-periodo-de-adaptacao-ate-2-anos-76590.html)** — Expansão, 11 December 2026
 
-New corporate tax code reaches digital income and services; in force January 2027, pending promulgation.
+Angola's new corporate income tax code, approved by the National Assembly on 27 November 2026, taxes digital income and digital and technology services. It takes effect on 1 January 2027, with one to two years for adaptation. It was still awaiting promulgation when reported.
 
 </div>
 
@@ -258,7 +258,7 @@ Electronic invoicing becomes mandatory in Angola from 1 January for taxpayers in
 
 **[Angola regista 184 milhões de facturas electrónicas reportadas à AGT até Novembro](https://forbesafricalusofona.com/angola-regista-184-milhoes-de-facturas-electronicas-reportadas-a-agt-ate-novembro/)** — Forbes África Lusófona, 11 December 2026
 
-184m e-invoices from over 93,000 taxpayers reported to AGT by end of November 2026.
+Angola's tax administration had received about 184 million electronic invoices by the end of November 2026. They came from more than 93,000 taxpayers. A secretary of state gave the figures on 11 December.
 
 </div>
 

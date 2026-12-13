@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: MWI
 ledger_rows: 52
 not_held: 28
-record: f64f341345cf
+record: d7084f5464d2
 ---
 
 # News, Nov – Dec 2026
@@ -550,7 +550,7 @@ Over a third of Malawi's civil servants were still without November salaries on 
 
 **[PSRIMS Public Portal | Malawi Public Sector Reform Progress](https://reforms.gov.mw/)** — Public Sector Reform Management Department, Malawi, 12 December 2026
 
-Overall reform progress 22.19%; 229 reform areas not reported; 33 approved reports public.
+Malawi publishes ministries' reform results on a public portal. As updated on 12 December 2026, only one of 93 had a published figure for the third quarter of 2026, and 24 for any of the first three quarters.
 
 </div>
 
@@ -630,7 +630,7 @@ The Malawi Revenue Authority launched a portal on 8 December 2026 where business
 
 **[Malawi gets poor score on innovation ranking](https://mwnation.com/malawi-gets-poor-score-on-innovation-ranking/)** — Nation Online, 11 December 2026
 
-Public Sector Innovation Outlook 2026 presented 10 Dec; Malawi ranked 126 of 139 on Global Innovation Index 2026.
+Malawi's Office of the President and Cabinet presented a public sector innovation outlook on 10 December 2026. It names digital transformation, staff capacity and service automation as priorities. It links a weak global innovation ranking to the lack of formal tracking of public sector innovation.
 
 </div>
 

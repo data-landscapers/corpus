@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: RWA
 ledger_rows: 39
 not_held: 7
-record: 447f845ceae6
+record: 3e12808fdea8
 ---
 
 # News, Nov – Dec 2026
@@ -266,7 +266,7 @@ The Rwanda Utilities Regulatory Authority said on 30 November 2026 that subscrib
 
 **[MoMo na Airtel Money: Ibyo wamenya kuri *186# na *189# zigiye kwiyongera kuri *182#](https://igihe.com/ikoranabuhanga/article/momo-na-airtel-money-ibyo-wamenya-kuri-186-na-189-zigiye-kwiyongera-kuri-182)** — IGIHE, 12 December 2026
 
-New MoMo and Airtel Money codes *186# and *189# from 27 January 2027 for ported numbers.
+Rwanda will introduce new mobile money codes from 27 January 2027, when number portability opens. Users who change operator between MTN and Airtel will keep access to their existing wallet through a dedicated code.
 
 </div>
 
@@ -282,7 +282,7 @@ New MoMo and Airtel Money codes *186# and *189# from 27 January 2027 for ported 
 
 **[Consulting, Upgrading and Standardizing a Low Code Platform (E-Government)](https://www.gtai.de/en/trade/rwanda/tenders/consulting-upgrading-and-standardizing-a-low-code-platform-e-government--2050184)** — Germany Trade & Invest, 11 December 2026
 
-KfW-financed EoI to upgrade Joget low-code platform for over 120 public services.
+A KfW-financed request for expressions of interest seeks a firm to upgrade and standardise Rwanda's low-code government platform, built on Joget. The platform is to support digitising more than 120 priority public services. Submissions close on 14 January 2027.
 
 </div>
 
@@ -462,7 +462,7 @@ The National Bank of Rwanda plans to add Request to Pay and interoperable QR cod
 
 **[Consulting, IT-Platform Modernisation and Upgrade (E-Government)](https://www.gtai.de/en/trade/rwanda/tenders/consulting-it-platform-modernisation-and-upgrade-e-government--2050164)** — Germany Trade & Invest, 11 December 2026
 
-KfW-financed EoI to rebuild LODA's monitoring system with national ID and IFMIS links.
+A KfW-financed request for expressions of interest seeks a firm to rebuild the monitoring system of Rwanda's local development agency, LODA. It would connect to national ID, the social registry, financial management and e-procurement. Submissions close on 14 January 2027, and no value is stated.
 
 </div>
 
@@ -658,7 +658,7 @@ The Rwanda TVET Board graduated 200 technical and vocational teachers in AI-assi
 
 **[Consulting, Virtual Lab and Simulation Platform (Education Sector)](https://www.gtai.de/en/trade/rwanda/tenders/consulting-virtual-lab-and-simulation-platform-education-sector--2050176)** — Germany Trade & Invest, 11 December 2026
 
-KfW-financed EoI: at least 120 STEM simulations for Rwandan schools; bids due 14 January 2027.
+A KfW-financed request for expressions of interest seeks a firm to build a virtual laboratory platform for Rwandan schools. It covers science lessons in general and technical education. It calls for at least 120 interactive simulations and teacher training. Submissions are due by 14 January 2027.
 
 </div>
 
@@ -768,7 +768,7 @@ Rwanda's ICT minister, Paula Musoni, met senior Alibaba Group officials on 2 Dec
 
 **[AI, Women’s Leadership at Centre of New Rwanda-China Media Partnership](https://www.ktpress.rw/2026/12/ai-womens-leadership-at-centre-of-new-rwanda-china-media-partnership/)** — KT Press, 11 December 2026
 
-Rwandan and Chinese journalists' associations sign MoU on AI, training and joint reporting.
+Rwandan and Chinese journalists' associations signed a memorandum on 11 December 2026 covering training, exchanges and joint reporting, including on AI. A joint working group is proposed to draw up initiatives within six months.
 
 </div>
 

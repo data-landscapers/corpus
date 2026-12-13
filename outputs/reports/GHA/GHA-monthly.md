@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: GHA
 ledger_rows: 101
 not_held: 9
-record: f03c0733b364
+record: 9490b95781eb
 ---
 
 # News, Nov – Dec 2026
@@ -708,7 +708,7 @@ A WIRED investigation published on 10 December 2026 found security flaws in the 
 
 **[God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)** — Eaton Works, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Researcher's own disclosure: API flaws in Nigerian, Ethiopian, Zambian and Ghanaian border systems, since fixed.
+Security researcher Eaton Zveare published flaws he found in passport, visa and immigration systems in Nigeria, Ethiopia, Zambia, Ghana and elsewhere. He reports access to records including 1.3 million Ethiopian e-visa applications. His account, presented at Black Hat Europe on 10 December 2026, says all the flaws have been fixed.
 
 </div>
 

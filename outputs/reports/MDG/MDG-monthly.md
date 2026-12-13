@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: MDG
 ledger_rows: 33
 not_held: 4
-record: a8cd41a15de3
+record: 74fd02ea1374
 ---
 
 # News, Nov – Dec 2026
@@ -110,7 +110,7 @@ Madagascar's government withdrew bill 040/2026 on electronic communications from
 
 **[Projet de loi n°052/2026 du 30 novembre 2026 sur les communications électroniques et les infrastructures numériques (Madagascar), texte déposé](https://pub-7e0d3a35c1b949698a7ced344fa56252.r2.dev/textes/052/2026/PL-052-2026_PRINCIPAL_FR.pdf)** — Assemblée nationale de Madagascar, 30 November 2026
 
-150-article bill replacing the 2005 telecoms law: exclusive operator rights voided, six months to conform.
+Madagascar's bill 052/2026, as tabled, would replace the 2005 telecommunications law. It ends monopolies and exclusive rights, lets operators negotiate interconnection prices and tightens oversight of data centres. Operators would have to be established in the country.
 
 </div>
 
@@ -134,7 +134,7 @@ The economist Jonah Andrianantoanina has urged Madagascar's deputies to give pri
 
 **[PROJET DE LOI SUR LES COMMUNICATIONS ELECTRONIQUES : CONSECRATION DE LA CONCURRENCE ET DE L’INVESTISSEMENT](https://www.assemblee-nationale.mg/fr/article/projet-de-loi-sur-les-communications-electroniques-consecration-de-la-concurrence-et-de-linvestissement/)** — Assemblée nationale de Madagascar, 11 December 2026
 
-Deputies adopt bill 052/2026: limits on satellite-mobile licensing, wider in-country data copy duty.
+Madagascar's National Assembly adopted the electronic communications bill on 10 December 2026. It reserves mobile satellite services to holders of particular satellite licences. Original copies of data collected in the country must be kept there in certified data centres.
 
 </div>
 
@@ -156,7 +156,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[LUTTE CONTRE LA CYBERCRIMINALITÉ : UNE RÉFORME DU CADRE JURIDIQUE EN VIGUEUR](https://www.assemblee-nationale.mg/fr/article/lutte-contre-la-cybercriminalite-une-reforme-du-cadre-juridique-en-vigueur/)** — Assemblée nationale de Madagascar, 10 December 2026
 
-Deputies adopt bill 042/2026 replacing the 2014 cybercrime law and creating a digital investigation agency (APIN).
+Madagascar's National Assembly passed bill 042/2026 on 10 December 2026, rewriting the 2014 cybercrime law. The new text provides for a Digital Protection and Investigation Agency. It responds to online fraud, attacks on computer systems, crypto-asset crime and misuse of AI.
 
 </div>
 
@@ -294,7 +294,7 @@ Madagascar has asked the World Bank for an additional USD 100 million IBRD credi
 
 **[Discours du Team Leader de l'unité croissance verte, inclusive et durable, représentant le PNUD à la cérémonie d’ouverture officielle de l’atelier Digital Readiness Assessment for Madagascar's Minigrids](https://www.undp.org/fr/madagascar/discours/discours-du-team-leader-de-lunite-croissance-verte-inclusive-et-durable-representant-le-pnud-la-ceremonie-douverture-officielle)** — UNDP Madagascar, 10 December 2026
 
-Madagascar opens digital readiness assessment of minigrids; UNDP aims at a 2026-2030 minigrid digitalisation strategy.
+Madagascar's government and UNDP opened a workshop to assess the digital readiness of electricity minigrids, in a speech published on 10 December 2026. The assessment is meant to feed a national minigrid digitalisation strategy for 2026 to 2030.
 
 </div>
 
@@ -338,7 +338,7 @@ Madagascar's Ministry of Economy and Finance confirmed a cyberattack on 10 Decem
 
 **[Cyberattaques : plusieurs plateformes institutionnelles mises hors service](https://www.madagascar-tribune.com/Cyberattaques-plusieurs-plateformes-institutionnelles-mises-hors-service.html)** — Madagascar-Tribune, 12 December 2026
 
-Online passport applications go down; Prime Minister's office tells ministries to suspend affected systems.
+Madagascar's national police suspended its website, including online passport applications, amid cyberattacks reported on 12 December 2026. The Prime Minister's office told ministries to stop using affected systems.
 
 </div>
 

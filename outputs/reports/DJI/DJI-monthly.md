@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: DJI
 ledger_rows: 27
 not_held: 10
-record: b9e282bdeae9
+record: 311fd72ec44a
 ---
 
 # News, Nov – Dec 2026

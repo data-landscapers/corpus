@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: KEN
 ledger_rows: 152
 not_held: 5
-record: f175426b92b5
+record: 285f47306024
 ---
 
 # News, Nov – Dec 2026
@@ -518,7 +518,7 @@ Kenya's ICT ministry reported in December 2026 that IGAD ministers meeting in Dj
 
 **[Smart Africa Council of African Regulators Meeting opens in Nairobi](https://www.ca.go.ke/index.php/smart-africa-council-african-regulators-meeting-opens-nairobi)** — Communications Authority of Kenya, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Koné warns against fragmented AI rules; AI, LEO satellites and affordable access on CAR16 agenda.
+The 16th Smart Africa Council of African Regulators opened in Nairobi on 10 December 2026. Delegates took up AI regulation, low-orbit satellites and affordable access. Smart Africa's director general urged regulators to move from dialogue to harmonised rules.
 
 </div>
 
@@ -526,7 +526,7 @@ Koné warns against fragmented AI rules; AI, LEO satellites and affordable acces
 
 **[Kenya retains Vice-Presidency of Smart Africa Council of African Regulators](https://www.ca.go.ke/kenya-retains-vice-presidency-smart-africa-council-african-regulators)** — Communications Authority of Kenya, 11 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-ARTCI's Adom elected president, Kenya stays vice-president; draft harmonised AI guidelines reviewed.
+The Smart Africa regulators' council met in Nairobi on 10 and 11 December 2026. It elected Roger Félix Adom of Côte d'Ivoire's regulator as president and kept Kenya as vice-president. Members reviewed draft harmonised guidelines on AI regulation.
 
 </div>
 
@@ -694,7 +694,7 @@ Circle and the Nairobi Securities Exchange signed a memorandum of understanding 
 
 **[Sommet Afrique-France: que sont devenus les 23 milliards d'euros annoncés à Nairobi?](https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261209-sommet-afrique-france-que-sont-devenus-les-23-milliards-d-euros-annonc%C3%A9s-%C3%A0-nairobi)** — RFI, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-AFD board approves Kenya digital programme, no figure given; EUR 23bn Nairobi total mixes unlike money.
+The French Development Agency's board has approved Africa Forward, a digital investment programme in Kenya, the agency's Africa director told RFI. The report of 10 December 2026 gives no amount or approval date.
 
 </div>
 
@@ -1164,7 +1164,7 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 
 **[Kenya Airways faces threat of leaked aviation records after Everest claims 244GB data theft](https://techtrendske.co.ke/2026/12/11/kenya-airways-data-breach/)** — TechTrendsKE, 11 December 2026
 
-Everest claims 244GB of engineering, safety, commercial and medical files; deadline 13 December.
+The Everest ransomware group listed Kenya Airways on its leak site on 10 December 2026. It claims to hold 244.33GB of data, including medical records, and threatened publication on 13 December. The claim is unverified.
 
 </div>
 
@@ -1702,7 +1702,7 @@ Kenya's High Court has suspended enforcement of notices tied to a state digital 
 
 **[DCI announces one more county where Kenyans can get Good Conduct certificates in 5 minutes](https://peopledaily.digital/news/dci-announces-one-more-county-where-kenyans-can-get-good-conduct-certificates-in-5-minutes)** — People Daily, 10 December 2026
 
-Wundanyi Huduma Centre gets multi-biometric system; police clearance in under five minutes.
+Kenya's Directorate of Criminal Investigations said on 10 December 2026 that its biometric identification system has reached Wundanyi Huduma Centre in Taita Taveta. Police clearance certificates there now take under five minutes.
 
 </div>
 
@@ -2194,7 +2194,7 @@ Kenya's Principal Secretary for Medical Services, Dr Ouma Oluga, met a Google De
 
 **[Kenya AI Accelerator Programme showcases 20 AI use cases to drive local innovation](https://techreviewafrica.com/news/8809/kenya-ai-accelerator-programme-showcases-20-ai-use-cases-to-drive-local-innovation)** — Tech Review Africa, 12 December 2026
 
-Impact Day shows 20 local AI use cases; next phase seeks wider adoption under 2025–2030 AI strategy.
+The Kenya AI Accelerator Programme showcased 20 AI use cases from local developers at its Impact Day, reported on 12 December 2026. Next steps involve government, universities, industry and development partners helping the solutions grow.
 
 </div>
 
@@ -2240,7 +2240,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Call for applications Ventures – develoPPP](https://www.developpp.de/en/application/ventures/)** — develoPPP (BMZ programme), 15 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-Up to EUR 100,000 matched catalytic funding for start-ups in six countries; call closes 31 December 2026.
+The develoPPP Ventures call runs from 15 November to 31 December 2026 in Egypt, Kenya, Nigeria, Rwanda, South Africa and Tanzania. Egyptian start-ups can apply for the first time, for 100,000 euros in catalytic funding. Applicants need initial revenues and a scalable model with development relevance.
 
 </div>
 
@@ -2458,7 +2458,7 @@ Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 **[Nairobi and Fujian Universities Bring Digital Business Training to African Students](https://www.educationafricamag.com/learning/excellence-in/higher-education/university-nairobi-fujian-digital-entrepreneurship-training/)** — Education Africa Magazine, 11 December 2026
 
-Two-day online digital-economy forum by University of Nairobi and Fujian University of Technology ends.
+The University of Nairobi and China's Fujian University of Technology ran a two-day online forum on digital business. It ended on 4 December 2026. More than 35 students from African universities took part. Topics included online retail, digital marketing and AI.
 
 </div>
 

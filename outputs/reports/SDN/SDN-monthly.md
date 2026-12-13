@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: SDN
 ledger_rows: 41
 not_held: 5
-record: 78a7ca3fdb25
+record: 9ca61480bf70
 ---
 
 # News, Nov – Dec 2026
@@ -542,7 +542,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Strengthening disease surveillance in Sudan through digital tools and frontline epidemiology training](https://www.emro.who.int/sdn/sudan-news/strengthening-disease-surveillance-in-sudan-through-digital-tools-and-frontline-epidemiology-training.html)** — WHO Regional Office for the Eastern Mediterranean, 10 December 2026
 
-WHO and AfDB: ICT equipment to 100 Sudanese health facilities for disease surveillance.
+The World Health Organization said on 10 December 2026 that it has supplied ICT equipment to 100 health facilities across Sudan's 18 states. The African Development Bank supported the supply for electronic disease surveillance. Routine surveillance covers under 20% of facilities and remains largely on paper.
 
 </div>
 

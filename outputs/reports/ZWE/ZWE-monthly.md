@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: ZWE
 ledger_rows: 58
 not_held: 5
-record: 5c8c31192e8b
+record: a544320b5221
 ---
 
 # News, Nov – Dec 2026
@@ -634,7 +634,7 @@ UNDP Zimbabwe opened a request for proposals on 25 November 2026, closing 30 Nov
 
 **[Bulawayo courts go digital as JSC rolls out electronic case system](https://www.heraldonline.co.zw/bulawayo-courts-go-digital-as-jsc-rolls-out-electronic-case-system/)** — The Herald (Zimbabwe), 12 December 2026
 
-Five Bulawayo-province magistrates courts due on the electronic case system by 31 December 2026 (Phase 4.5).
+Zimbabwe's Judicial Service Commission said on 11 December 2026 that five courts in Bulawayo province will move to electronic case management by 31 December. The phase completes the rollout in magistrates' courts.
 
 </div>
 
@@ -922,7 +922,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Zimbabweans used 45.4m GB on WhatsApp in three months](https://www.heraldonline.co.zw/zimbabweans-used-45-4m-gb-on-whatsapp-in-three-months/)** — The Herald (Zimbabwe), 11 December 2026
 
-Q2 2026: WhatsApp 45.42m GB of 191.73m GB total; Facebook overtakes YouTube; X up 361.91% to 2.76m GB.
+Zimbabweans used more than 45.4 million gigabytes on WhatsApp in the second quarter of 2026, according to the telecoms regulator. That was up 23.57% on the first quarter and nearly a quarter of all data traffic.
 
 </div>
 

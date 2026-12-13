@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: GIN
 ledger_rows: 24
 not_held: 2
-record: 9e1c8db5e48e
+record: 5165503b60b7
 ---
 
 # News, Nov – Dec 2026
@@ -78,7 +78,7 @@ Guinea's national data governance strategy was formally handed to the digital ec
 
 **[Clôture de l’atelier de validation des livrables de la réforme du secteur postal](https://mceni.gov.gn/cloture-de-latelier-de-validation-des-livrables-de-la-reforme-du-secteur-postal/)** — Ministère de la Communication, de l’Economie Numérique et de l’Innovation (Guinée), 11 December 2026
 
-Guinea validates 11 postal reform deliverables, including a 2025-2029 sector policy and a draft postal law.
+Guinea's digital economy ministry closed validation of 11 postal reform deliverables on 10 December 2026. They include a sector policy for 2025 to 2029, a draft postal law and a performance contract with the national post office.
 
 </div>
 
@@ -110,7 +110,7 @@ Guinea's digital agency ANDE closed a four-day review of the national digital-tr
 
 **[Diffusion d’images intimes d’une artiste guinéenne sur les réseaux sociaux : le parquet de Kaloum annonce l’ouverture d’une enquête et saisit l’OPROGEM](https://www.africaguinee.com/diffusion-dimages-intimes-dune-artiste-guineenne-sur-les-reseaux-sociaux-le-parquet-de-kaloum-annonce-louverture-dune-enquete-et-saisit-loprogem/)** — Africaguinee.com, 11 December 2026
 
-Kaloum prosecutor opens inquiry into intimate images under Penal Code and 2016 data protection law.
+Guinea's Kaloum prosecutor announced an inquiry into the online spread of an artist's intimate images, reported on 11 December 2026. It will examine unauthorised disclosure of personal data under the 2016 cybersecurity and data protection law, alongside privacy offences.
 
 </div>
 

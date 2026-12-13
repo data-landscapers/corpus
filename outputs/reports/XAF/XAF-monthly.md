@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: XAF
 ledger_rows: 143
 not_held: 3
-record: 9b06055cb6bd
+record: cd1b7d06a1c4
 ---
 
 # News, Nov – Dec 2026
@@ -332,7 +332,7 @@ Cameroon's telecoms regulator ART sent a delegation led by its director general,
 
 **[Smart Africa Council of African Regulators Meeting opens in Nairobi](https://www.ca.go.ke/index.php/smart-africa-council-african-regulators-meeting-opens-nairobi)** — Communications Authority of Kenya, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Koné warns against fragmented AI rules; AI, LEO satellites and affordable access on CAR16 agenda.
+The 16th Smart Africa Council of African Regulators opened in Nairobi on 10 December 2026. Delegates took up AI regulation, low-orbit satellites and affordable access. Smart Africa's director general urged regulators to move from dialogue to harmonised rules.
 
 </div>
 
@@ -340,7 +340,7 @@ Koné warns against fragmented AI rules; AI, LEO satellites and affordable acces
 
 **[Kenya retains Vice-Presidency of Smart Africa Council of African Regulators](https://www.ca.go.ke/kenya-retains-vice-presidency-smart-africa-council-african-regulators)** — Communications Authority of Kenya, 11 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-ARTCI's Adom elected president, Kenya stays vice-president; draft harmonised AI guidelines reviewed.
+The Smart Africa regulators' council met in Nairobi on 10 and 11 December 2026. It elected Roger Félix Adom of Côte d'Ivoire's regulator as president and kept Kenya as vice-president. Members reviewed draft harmonised guidelines on AI regulation.
 
 </div>
 
@@ -424,7 +424,7 @@ The African network of data protection authorities, RAPDP-NADPA, opened an execu
 
 **[Protection des données en Afrique : débats en Côte d’Ivoire](https://fr.apanews.net/technologies/protection-des-donnees-en-afrique-debats-en-cote-divoire/)** — APAnews, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
-Plan axes to be split among members with KPIs; Geneva AI institute tie-up weighed; next Bureau in Cabo Verde.
+The bureau of the African network of data protection authorities met in Assinie on 7 to 9 December 2026. It agreed to share the axes of its 2026 to 2029 plan, with performance indicators. Cross-border transfers, AI, fintech and cybersecurity are listed as future themes.
 
 </div>
 
@@ -848,7 +848,7 @@ The African IXP Association's page, on file under 9 November 2026, lists Interne
 
 **[Regional Guideline: Guidelines for Digital Infrastructure Financing Models in Africa](https://smartafrica.org/wp-content/uploads/2026/11/EN-SAS-DIF_Regional-Guideline-vF-11.0.pdf)** — Smart Africa / Digital Investment Facility, 16 November 2026
 
-Funding gap or financing gap: instrument choice, term sheet and risk tools for African digital infrastructure.
+Smart Africa's regional guideline on financing digital infrastructure argues that Sub-Saharan Africa's gap is mainly one of bankability and demand. It asks users to tell a funding gap from a financing gap before choosing an instrument. It treats regulatory reform on spectrum, rights of way and open access as often more powerful than subsidy.
 
 </div>
 
@@ -856,7 +856,7 @@ Funding gap or financing gap: instrument choice, term sheet and risk tools for A
 
 **[From Helsinki to Cape Town: Advancing Africa's digital future](https://haus.fi/en/topical/from-helsinki-to-cape-town-advancing-africas-digital-future/)** — HAUS, 10 December 2026
 
-Initiative closing; Helsinki and Cape Town events; Smart Africa infrastructure financing guideline launched.
+The Digital Investment Facility launched a guideline on financing digital infrastructure, developed with Smart Africa, at Cape Town events on 16 to 18 November 2026. The launch came as the EU-backed Data Governance in Africa Initiative approached its close.
 
 </div>
 
@@ -968,7 +968,7 @@ Airtel Africa and Cisco have announced a partnership to offer businesses connect
 
 **[New 5G Vision 2030 eyes 100 Mb/s target for every home, street, business](https://www.engineeringnews.co.za/article/new-5g-vision-2030-eyes-100-mbs-target-for-every-home-street-business-2026-12-11)** — Engineering News, 11 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-Huawei-backed 5G initiative and WBBA fibre initiative ION-2030 launched; 100 Mb/s target by 2030.
+Huawei and other participants launched the 5G Vision 2030 initiative at Africa Tech Festival, held on 17 to 19 November 2026. It targets consistent speeds of 100 Mb/s for every home, street and business by 2030.
 
 </div>
 
@@ -1986,7 +1986,7 @@ The African Union Commission, UN Women and the Spotlight Initiative published a 
 
 **[Africa's internet users are counting on AI to learn and earn with data they buy one day at a time](https://press.opera.com/2026/12/10/state-of-mobile-web-africa-2026/)** — Opera Newsroom, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Survey of nearly 68,000: 67% in three markets use AI daily; 45% of Opera Mini users run out of data daily.
+Opera's survey, published on 10 December 2026, found that 67% of internet users polled in Kenya, Nigeria and South Africa use AI daily. It also found that 45% of surveyed Opera Mini users run out of mobile data every day. Neither sample is nationally representative.
 
 </div>
 
@@ -2110,7 +2110,7 @@ The African Union's Permanent Representatives' Committee opened its 53rd session
 
 **[Amendement n°001038 au projet de loi de finances pour 2027 (suppression du financement de Digital Africa)](https://politique.pappers.fr/amendement/n001038-projet-loi-finances-2027-AMANR5L17PO838901B3609P0D1N001038)** — Pappers Politique (Assemblée nationale amendment), 10 December 2026
 
-Pending amendment would delete EUR 1.5m for 2027; EUR 17m drawn from programme 110 in 2022–2026.
+An amendment to France's 2027 finance bill, tabled on 10 December 2026, would delete the EUR 1.5 million appropriation for Digital Africa. The Proparco subsidiary finances African digital start-ups and received EUR 17 million from the programme between 2022 and 2026. The amendment was pending when retrieved.
 
 </div>
 
@@ -2196,7 +2196,7 @@ The OECD and the AfCFTA Secretariat signed a memorandum of understanding in Pari
 
 **[Spix Foundation partners AUDA-NEPAD to advance digital public infrastructure for education in Africa](https://techreviewafrica.com/news/8801/spix-foundation-partners-auda-nepad-to-advance-digital-public-infrastructure-for-education-in-africa)** — Tech Review Africa, 12 December 2026
 
-Partnership on DPI for education, tied to CESA 2026–2035 and Africa EdTech 2030; no figure given.
+The Spix Foundation announced a partnership with AUDA-NEPAD on digital public infrastructure for education, reported on 12 December 2026. It is aligned with the continental education strategy and edtech plan. No funding figure is given.
 
 </div>
 
