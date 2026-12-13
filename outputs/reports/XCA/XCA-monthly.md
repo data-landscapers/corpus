@@ -1,11 +1,11 @@
 ---
 title: Central Africa — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: XCA
-ledger_rows: 9
+ledger_rows: 10
 not_held: 0
-record: d2873ea8c83b
+record: 8e81b37a369c
 ---
 
 # News, Nov – Dec 2026
@@ -143,6 +143,8 @@ Six Central African states adopted a declaration on AI in higher education in De
 <nav class="article-toc monthly-subnav" aria-label="Topics under Shared systems and infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cybersecurity">Cybersecurity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
@@ -161,6 +163,22 @@ Six Central African states adopted a declaration on AI in higher education in De
 **[Zerrouki: The Trans-Saharan Fiber Optic Backbone Project is Recording Tangible Progress](https://news.radioalgerie.dz/en/node/101183)** — Algerian Radio, 11 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XNA/XNA-monthly.html" title="XNA">North Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 Algeria's minister reported on progress at the second ministerial meeting of the Trans-Saharan Backbone Liaison Committee in Algiers on 10 December 2026. The Algeria-Niger link has been operational since 6 October. The Niger-Chad link was provisionally accepted on 2 December. He proposed inviting Cameroon, Burkina Faso, Benin, Sudan, Senegal and the Central African Republic to join.
+
+</div>
+
+</div>
+
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SCOPE Africa port cybersecurity project (EU)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Clôture de l'atelier régional Scope Africa à l'ISMI : Cap sur des ports africains plus sûrs et cyber-résilients](https://maritimafrica.com/cloture-de-latelier-regional-scope-africa-a-lismi-cap-sur-des-ports-africains-plus-surs-et-cyber-resilients/)** — Maritimafrica, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+EU-funded SCOPE Africa: 22 port auditors certified, national and regional roadmaps drawn up; diagnostics from 2027.
 
 </div>
 
