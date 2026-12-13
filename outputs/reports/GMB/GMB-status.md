@@ -1,12 +1,12 @@
 ---
 title: Gambia: status report
-compiled: 2026-12-11
+compiled: 2026-12-13
 place: GMB
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 23
-sources_cited: 307
+sources_cited: 308
 sections_written: 39
 not_established: 0
 acquire_lines: 39
@@ -229,7 +229,7 @@ In October 2026 [the largest opposition party put its dataset at 183,163 records
 
 As at June 2026 [the Integrated Tax Administration System had reached taxpayer sensitisation but not rollout, so e-registration, e-filing and e-payment were not live](https://www.voicegambia.com/2026/06/17/gra-says-new-itas-will-transform-tax-administration-in-the-gambia/). [The contract was first awarded to SOGEMA Technologies of Canada, which went bankrupt](https://www.gra.gm/news/4f0f3845-b049-11f0-b086-029254d29bb1). [An Arabsoft and Tunisie Micro-Informatique consortium was engaged at USD 7,270,192.20 in October 2025](https://www.gra.gm/news/4f0f3845-b049-11f0-b086-029254d29bb1). [The 24-month build is designed to interoperate with the Central Bank, the Accountant General's Department, the Companies Registry, the national identity system and ASYCUDA World](https://thepoint.gm/africa/gambia/headlines/gra-signs-7-2m-with-arabsofttmi-consortium-to-boost-itas). [In October 2026 the finance minister said its core modules were under development, with full operation set for the fourth quarter of 2027](https://assembly.gm/news/2027-budget-speech).
 
-In March 2026 [the customs stack comprised ASYCUDA World, a National Single Window, automated weighbridges, OCR cameras at all entry and exit points and electronically verifiable excise stamps](https://www.gra.gm/news/26fd4242-17b6-11f1-b086-029254d29bb1). [A Digital Tax Invoicing System was launched in July 2025](https://standard.gm/govt-launches-digital-tax-invoicing-system).
+In March 2026 [the customs stack comprised ASYCUDA World, a National Single Window, automated weighbridges, OCR cameras at all entry and exit points and electronically verifiable excise stamps](https://www.gra.gm/news/26fd4242-17b6-11f1-b086-029254d29bb1). [The finance minister launched the e-invoicing project in July 2025](https://standard.gm/govt-launches-digital-tax-invoicing-system). [In December 2026 the revenue authority said Cabinet had approved its regulation, with a pilot among selected taxpayers to precede a nationwide rollout for which no date was given](https://www.gra.gm/news/4ccc6fb1-f4a0-11f1-96d0-029254d29bb1).
 
 [The Ministry of Basic and Secondary Education has run a DHIS2-based education management information system since 2018](https://dhis2.org/gambia-emis-tracker/). [Its SEMIS App was scaled nationally by 2021, capturing learner data on offline-capable devices](https://education.dhis2.org/implementation/the-gambia/). [In September 2026 the ministry launched the Education Data Center, a public DHIS2 portal consolidating census, attendance and learner records](https://education.dhis2.org/the-gambia-launches-online-education-data-centre/). [The Health Management Information System identifies patients by the national identification number generated at civil registration](https://www.biometricupdate.com/202208/the-gambia-launches-new-biometric-crvs-and-health-insurance-scheme). [The two ministries signed a memorandum in July 2026 to link their systems, with the integration not yet operational](https://gambiana.com/mobse-and-health-ministry-sign-deal-to-link-education-and-health-data-systems/). The [national health policy of 2024 described the health information system as paper at facilities and electronic at the seven regional directorates and the ministry](https://moh.gov.gm/wp-content/uploads/2026/05/FINAL-NATIONAL-HEALTH-POLICY_28-FEB-2024.pdf). [The main referral hospital launched a pilot electronic medical record developed by the medical research unit](https://thepoint.gm/africa/gambia/national-news/efsth-launches-emr-system) (2023). [In November 2023 the health ministry's HMIS unit reported DHIS2 as its main reporting system, with 75.6% timeliness and 84.2% completeness](https://www.healthdatacollaborative.org/fileadmin/uploads/hdc/Documents/2023/Documents/The_Gambia_-_Marketplace_Poster_HIS_Status_and_Priorities.pdf). [The HMIS Policy 2017–2025 made interoperability with other health systems an objective](https://policies.gov.gm/f/caa65bd5-5bad-11ec-9b31-029254d29bb1); no successor has been found.
 
