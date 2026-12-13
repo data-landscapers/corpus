@@ -1,11 +1,11 @@
 ---
 title: Namibia — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: NAM
-ledger_rows: 46
+ledger_rows: 47
 not_held: 8
-record: 9f045dd57171
+record: f47797380891
 ---
 
 # News, Nov – Dec 2026
@@ -445,6 +445,8 @@ FIRST, the global incident-response forum, published an interview on 4 December 
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
@@ -611,6 +613,22 @@ Summarised under [Connectivity](#connectivity).
 **[RA resumes Karibib driving tests, introduces cash limits at Natis offices](https://www.namibian.com.na/ra-resumes-karibib-driving-tests-introduces-cash-limits-at-natis-offices/)** — The Namibian, 7 December 2026
 
 Namibia's Roads Authority has limited cash payments to N$5,000 at 11 vehicle and traffic registration (Natis) offices from 1 December 2026. Larger sums must be paid by card or electronic transfer. The authority says the measure supports a move towards a cashless economy.
+
+</div>
+
+</div>
+
+### Sectoral management information systems
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DIGIT-HCM health campaign management platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Namibia: integration protects over 500,000 children from measles, rubella and polio](https://www.afro.who.int/countries/namibia/news/namibia-integration-protects-over-500000-children-measles-rubella-and-polio)** — WHO Regional Office for Africa, 10 December 2026
+
+DIGIT-HCM workflow assessed in live campaign; preliminary 545,789 measles-rubella doses as of 19 Nov 2026.
 
 </div>
 
