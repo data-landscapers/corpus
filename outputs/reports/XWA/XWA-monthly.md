@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: XWA
-ledger_rows: 42
+ledger_rows: 43
 not_held: 1
-record: 30d41c493f80
+record: 24a2b4451bd8
 ---
 
 # News, Nov – Dec 2026
@@ -391,6 +391,20 @@ The West African Monetary Union's Banking Commission adopted minimum cybersecuri
 **[ECOWAS targets operational counter-terrorism force by 2027](https://businessday.ng/news/article/ecowas-targets-operational-counter-terrorism-force-by-2027/)** — BusinessDay, 1 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SCOPE Africa port cybersecurity project (EU)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Clôture de l'atelier régional Scope Africa à l'ISMI : Cap sur des ports africains plus sûrs et cyber-résilients](https://maritimafrica.com/cloture-de-latelier-regional-scope-africa-a-lismi-cap-sur-des-ports-africains-plus-surs-et-cyber-resilients/)** — Maritimafrica, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+EU-funded SCOPE Africa: 22 port auditors certified, national and regional roadmaps drawn up; diagnostics from 2027.
 
 </div>
 
