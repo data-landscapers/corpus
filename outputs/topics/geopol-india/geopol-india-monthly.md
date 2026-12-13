@@ -1,13 +1,13 @@
 ---
-title: India activities — News, October – November 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: India activities — News, November – December 2026
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: geopol.india
 places: MUS
-record: 8eb8362d39e6
+record: c9f7c17676b2
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#mauritius">Mauritius</a>
@@ -17,21 +17,22 @@ record: 8eb8362d39e6
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">State Informatics-Tata Consultancy Services memorandum</p>
+<p class="monthly-story__name">Cell-broadcast early warning system with India</p>
+
 
 <div class="bulletin-item" markdown="1">
 
-**[Partenariat SIL–TCS : Maurice accélère sa transformation numérique](https://www.topfm.mu/actualites/partenariat-sil-tcs-maurice-accelere-sa-transformation-numerique)** — Top FM, 16 October 2026
+**[Government of India — Mauritius cell broadcast disaster early warning system, 2026](https://mitci.govmu.org/mitci/mauritius-to-introduce-mobile-based-disaster-early-warning-system/)** — Government of India, 10 December 2026
 
-Mauritius's State Informatics Limited and India's Tata Consultancy Services signed a memorandum of understanding on 15 October 2026 covering digital solutions, skills transfer and modernisation of public and private services. ICT minister Avinash Ramtohul presented it as part of Mauritius-India technology cooperation; no value or timetable was given.
+India is giving Mauritius a cell broadcast disaster early warning system under a memorandum signed on 10 December 2026. The full grant includes Rs 120 million of capital expenditure, and India provides the software free. The release does not say which rupee is meant.
 
 </div>
 
 <div class="bulletin-item" markdown="1">
 
-**[Mauritius’ SIL signs MoU with TCS to strengthen digital transformation](https://techafricanews.com/2026/10/19/mauritius-sil-signs-mou-tcs-digital-transformation/)** — TechAfrica News, 19 October 2026
+**[Mauritius to introduce mobile-Based Disaster Early Warning System](https://mitci.govmu.org/mitci/mauritius-to-introduce-mobile-based-disaster-early-warning-system/)** — Ministry of Information Technology, Communication and Innovation, 11 December 2026
 
-Mauritius' State Informatics Ltd signed a memorandum of understanding with India's Tata Consultancy Services on digital transformation, technology cooperation and innovation. IT Minister Avinash Ramtohul said it would support knowledge transfer and local digital skills, and he pointed to the planned AI City and the automation of public-sector workflows.
+Mauritius and India signed a memorandum on 10 December 2026 for a disaster early warning system using cell broadcast. India's grant includes Rs 120 million of capital spending, and its telecoms research centre C-DOT supplies the software free.
 
 </div>
 

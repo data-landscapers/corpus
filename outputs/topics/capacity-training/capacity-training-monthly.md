@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; ZMB; ZWE
-record: 15aecc97cf7a
+record: 6ab530a1c74e
 ---
 
 # News, Nov – Dec 2026
@@ -626,6 +626,22 @@ Kenya's Defence Principal Secretary, Patrick Mariru, argues in an opinion articl
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Center for Education and Training in Digital Economy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nairobi and Fujian Universities Bring Digital Business Training to African Students](https://www.educationafricamag.com/learning/excellence-in/higher-education/university-nairobi-fujian-digital-entrepreneurship-training/)** — Education Africa Magazine, 11 December 2026
+
+The University of Nairobi and China's Fujian University of Technology ran a two-day online forum on digital business. It ended on 4 December 2026. More than 35 students from African universities took part. Topics included online retail, digital marketing and AI.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -1150,6 +1166,20 @@ The Rwanda TVET Board graduated 200 technical and vocational teachers in AI-assi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Virtual laboratory and simulation platform for STEM schools</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Consulting, Virtual Lab and Simulation Platform (Education Sector)](https://www.gtai.de/en/trade/rwanda/tenders/consulting-virtual-lab-and-simulation-platform-education-sector--2050176)** — Germany Trade & Invest, 11 December 2026
+
+A KfW-financed request for expressions of interest seeks a firm to build a virtual laboratory platform for Rwandan schools. It covers science lessons in general and technical education. It calls for at least 120 interactive simulations and teacher training. Submissions are due by 14 January 2027.
+
+</div>
+
+</div>
+
 ## Senegal
 
 <div class="monthly-story" markdown="1">
@@ -1161,6 +1191,48 @@ The Rwanda TVET Board graduated 200 technical and vocational teachers in AI-assi
 **[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Sightsavers opened applications on 2 December 2026 for Digital Futures, a programme supported by the Mastercard Foundation. Over 4.5 years it will support more than 12,000 young people with disabilities in Kenya, Nigeria, Ghana, Zambia, Senegal, Tanzania and Zimbabwe to build digital skills, find work and start businesses. No funding amount is stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CONNECTA digital-inclusion training programme (Simplon Sénégal)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Réduction de la fracture numérique : un programme de 144,8 millions de FCFA lancé pour la jeunesse](https://www.pressafrik.com/%E2%80%8BReduction-de-la-fracture-numerique-un-programme-de-1448-millions-de-FCFA-lance-pour-la-jeunesse_a315857.html)** — PressAfrik, 10 December 2026
+
+Simplon Sénégal launched CONNECTA on 10 December 2026, a 30-month digital inclusion programme backed by the Internet Society Foundation. The programme has 144,832,176 CFA francs to train 500 people aged 18 to 35 in Dakar, Thiès and Diourbel.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DELLUSIL hybrid learning route for school dropouts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Expanding Pathways to Learning: Building an Inclusive and Flexible Education System in Senegal](https://www.worldbank.org/en/news/feature/2026/12/10/expanding-learning-pathways-inclusive-education-in-senegal-mastercard-fdn)** — World Bank, 10 December 2026
+
+Senegal's education ministry has designed DELLUSIL, a digital and offline route back to learning for children who left primary school. It targets 15,000 learners through 600 digital classes over two years in Dakar, Diourbel and Sédhiou. The World Bank, writing on 10 December 2026, places it within an IDA-financed project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Girls-in-STEM grant under Women Leadership in the Public ICT Sector (Enabel)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lignes directrices à l'intention des demandeurs, BEL25003-10007: Accès et rétention des jeunes filles dans les STEM au Sénégal (Women Leadership in public ICT sector)](https://www.enabel.be/app/uploads/2026/12/BEL25003-10007-lignes-directrices-1.pdf)** — Enabel, 11 December 2026
+
+Enabel has opened a call for proposals for one grant, with an indicative EUR 100,000, to widen girls' access to science and technology studies in Senegal. Work starts in Kaolack, Fatick, Kaffrine and Tambacounda. Proposals are due on 26 January 2027.
 
 </div>
 
@@ -1363,6 +1435,43 @@ The MTN SA Foundation reported that 743 unemployed young people graduated from i
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">W&RSETA cross-border e-commerce training in Zhejiang</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[“一带一路”电商谷跨境电商人才培养项目在学校结业](https://www.zjiet.edu.cn/2026/1210/c3043a73097/page.htm)** — 浙江经贸职业技术学院, 10 December 2026
+
+South African students completed a one-year cross-border e-commerce programme run by a Zhejiang trade college, at a ceremony by video on 7 December 2026. The course combined Chinese language, e-commerce skills and work on company projects.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[South African Students Celebrate E-Commerce Graduation in China](https://inner-city-gazette.com/south-african-students-celebrate-e-commerce-graduation-in-china/)** — Inner City Gazette, 12 December 2026
+
+Nineteen South African students graduated from an e-commerce training programme at a trade institute in Hangzhou, China. The head of the Wholesale and Retail SETA attended and urged them to turn the skills into businesses and jobs.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">China-South Africa digital commerce industry-education alliance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[校长郭福春率团参加中国—南非数字商贸产教联盟成立大会](https://www.zjiet.edu.cn/2026/1211/c108a73130/page.htm)** — 浙江经贸职业技术学院, 11 December 2026
+
+South Africa's Wholesale and Retail SETA and a Chinese e-commerce education committee opened a digital commerce alliance between industry and educators. The report of 11 December 2026 does not give the date of the meeting.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -1420,6 +1529,21 @@ The Dutch foreign ministry reports a EUR 20,000 grant to train IT professionals 
 **[PROGRAMME SIFA : 1 000 jeunes formés aux compétences numériques au Togo](https://www.education.gouv.tg/programme-sifa-1-000-jeunes-formes-aux-competences-numeriques-au-togo/)** — Ministère de l'Education Nationale, 3 November 2026
 
 Togo's education ministry reported that 1,000 young people have been trained in digital skills under the African Union's Skills Initiative for Africa. AUDA-NEPAD runs the programme with German funding through KfW, and the firm SAYNA operates it in Togo. Training covers ten digital trades and is delivered through 15 public and private hubs in all five regions.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gov-EdTech Innovation Challenge</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo selects nine startups for second phase of Gov-EdTech Innovation Challenge](https://techreviewafrica.com/news/8780/togo-selects-nine-startups-for-second-phase-of-gov-edtech-innovation-challenge)** — Tech Review Africa, 11 December 2026
+
+Nine Togolese education technology start-ups entered incubation on 7 December 2026 under a government innovation challenge. They are designing training content for a programme to give 20,000 public officials basic digital skills.
 
 </div>
 

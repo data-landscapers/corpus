@@ -1,10 +1,10 @@
 ---
 title: MoUs and other agreements — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: finance.mou
-places: BEN; BWA; BDI; CIV; COD; EGY; KEN; MUS; MOZ; NGA; SEN; ZAF; TZA; TUN
-record: 60e5bcee88d5
+places: BEN; BWA; BDI; CAF; CIV; COD; EGY; KEN; MUS; MOZ; NGA; SEN; ZAF; TZA; TUN
+record: 9734cfe32d2c
 ---
 
 # News, Nov – Dec 2026
@@ -15,6 +15,8 @@ record: 60e5bcee88d5
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -104,6 +106,22 @@ Botswana Fibre Networks signed a memorandum with EIMC on 11 November 2026 to dig
 **[FTS of Russia and Burundi’s Ministry of Finance, Budget and Digital Economy Sign Memorandum of Understanding and Technical Cooperation](https://www.nalog.gov.ru/eng/media/news/16679221/)** — Federal Tax Service of Russia, 26 November 2026
 
 Burundi's finance and digital economy ministry signed a memorandum with Russia's Federal Tax Service on 26 November 2026. It names three priorities: tax digitalisation, technical assistance and training. Russian VAT, cash-register and civil register systems were shown to the Burundian delegation.
+
+</div>
+
+</div>
+
+## Central African Republic
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Memorandum with AMINI on data, AI and security infrastructure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La RCA mise sur l’IA pour numériser ses cadastres](https://www.alwihdainfo.com/la-rca-mise-sur-lia-pour-numeriser-ses-cadastres/)** — Alwihda Info, 10 December 2026
+
+The Central African Republic plans to digitise its mining, land, agricultural and forest cadastres with the AI company Amini. Economy Minister Marc Mandaba chaired a video meeting with the firm on 8 December 2026. A first scoping mission is expected in Bangui from January 2027.
 
 </div>
 
@@ -376,6 +394,14 @@ Tanzania and Estonia agreed on 17 November 2026 to deepen cooperation on e-servi
 **[Tunisie-Indonésie : la télémédecine et la fabrication de médicaments au cœur des discussions](https://www.lapresse.tn/2026/11/20/tunisie-indonesie-la-telemedecine-et-la-fabrication-de-medicaments-au-coeur-des-discussions/)** — La Presse de Tunisie, 20 November 2026
 
 Tunisia's health minister met Indonesia's ambassador on 20 November 2026 to discuss telemedicine, the digital hospital, health records, health AI, vaccines and medical devices. The two sides said they would continue preparing a memorandum of understanding. No agreement was signed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[تونس وأندونيسيا توقعان مذكرة تفاهم لتعزيز التعاون في الصناعات الصيدلانية وإنتاج اللقاحات والصحة الرقمية](https://www.radiojeunes.tn/article/6b1d406cda2f5e5f98fc27bc/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%A3%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D8%A7-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%81%D9%8A_%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D8%A7%D9%86%D9%8A%D8%A9_%D9%88%D8%A5%D9%86%D8%AA%D8%A7%D8%AC_%D8%A7%D9%84%D9%84%D9%82%D8%A7%D8%AD%D8%A7%D8%AA_%D9%88%D8%A7%D9%84%D8%B5%D8%AD%D8%A9_%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9)** — Radio Jeunes (Radio Tunisienne), 12 December 2026
+
+Tunisia and Indonesia signed a health memorandum in Tokyo on 12 December 2026 that includes digital health. It also covers pharmaceuticals, vaccine production and technology transfer, with no sum stated.
 
 </div>
 

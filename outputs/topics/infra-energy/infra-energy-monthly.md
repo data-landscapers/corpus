@@ -1,16 +1,18 @@
 ---
 title: Energy — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: infra.energy
-places: BDI; MOZ; SLE; ZAF
-record: f78f1dc1eb81
+places: BDI; MDG; MOZ; SLE; ZAF
+record: 054f3641d2a8
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#burundi">Burundi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -30,6 +32,22 @@ record: f78f1dc1eb81
 **[Econet Burundi Invests $6.5 Million in Solar-Powered Telecom Network](https://techafricanews.com/2026/11/09/econet-burundi-invests-6-5-million-in-solar-powered-telecom-network/)** — Tech Africa News, 9 November 2026
 
 Econet Wireless Burundi broke ground in Bujumbura on 5 November 2026 on solar power for its network. The USD 2.5 million first phase of a USD 6.5 million programme covers about a third of its sites by July 2027. GEFI Solutions SEZ arranged the financing under a CRDB Bank guarantee. The company targets renewable power across the network by December 2028.
+
+</div>
+
+</div>
+
+## Madagascar
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital readiness assessment of the electricity minigrid sub-sector</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Discours du Team Leader de l'unité croissance verte, inclusive et durable, représentant le PNUD à la cérémonie d’ouverture officielle de l’atelier Digital Readiness Assessment for Madagascar's Minigrids](https://www.undp.org/fr/madagascar/discours/discours-du-team-leader-de-lunite-croissance-verte-inclusive-et-durable-representant-le-pnud-la-ceremonie-douverture-officielle)** — UNDP Madagascar, 10 December 2026
+
+Madagascar's government and UNDP opened a workshop to assess the digital readiness of electricity minigrids, in a speech published on 10 December 2026. The assessment is meant to feed a national minigrid digitalisation strategy for 2026 to 2030.
 
 </div>
 

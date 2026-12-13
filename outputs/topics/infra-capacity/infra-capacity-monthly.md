@@ -1,10 +1,10 @@
 ---
 title: Technical Capacity — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: infra.capacity
-places: BDI; TCD; CIV; GHA; KEN; ZAF
-record: 18c97b1aeecc
+places: BDI; TCD; CIV; GHA; KEN; RWA; ZAF
+record: eacb2d2614d2
 ---
 
 # News, Nov – Dec 2026
@@ -19,6 +19,8 @@ record: 18c97b1aeecc
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 </nav>
@@ -98,6 +100,22 @@ The Bank of Ghana has launched ECOMS, a currency-operations system built by its 
 **[Kenya's Accession to the Digital Public Goods Alliance and the 50-in-5 Campaign](https://www.ict.go.ke/kenyas-accession-digital-public-goods-alliance-and-50-5-campaign)** — Ministry of Information, Communications and the Digital Economy (Kenya), 17 November 2026
 
 The ICT ministry announced on 17 November 2026 that Kenya had joined the Digital Public Goods Alliance and the 50-in-5 campaign. Kenya committed to design, launch and scale digital identity, payments and data exchange. A national digital public infrastructure roadmap is in development.
+
+</div>
+
+</div>
+
+## Rwanda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government low-code development platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Consulting, Upgrading and Standardizing a Low Code Platform (E-Government)](https://www.gtai.de/en/trade/rwanda/tenders/consulting-upgrading-and-standardizing-a-low-code-platform-e-government--2050184)** — Germany Trade & Invest, 11 December 2026
+
+A KfW-financed request for expressions of interest seeks a firm to upgrade and standardise Rwanda's low-code government platform, built on Joget. The platform is to support digitising more than 120 priority public services. Submissions close on 14 January 2027.
 
 </div>
 

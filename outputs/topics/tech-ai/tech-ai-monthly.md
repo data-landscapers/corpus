@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 77aed92ead56
+record: 925f3f211ed1
 ---
 
 # News, Nov – Dec 2026
@@ -926,6 +926,20 @@ Kenya's Principal Secretary for Medical Services, Dr Ouma Oluga, met a Google De
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National artificial intelligence accelerator programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya AI Accelerator Programme showcases 20 AI use cases to drive local innovation](https://techreviewafrica.com/news/8809/kenya-ai-accelerator-programme-showcases-20-ai-use-cases-to-drive-local-innovation)** — Tech Review Africa, 12 December 2026
+
+The Kenya AI Accelerator Programme showcased 20 AI use cases from local developers at its Impact Day, reported on 12 December 2026. Next steps involve government, universities, industry and development partners helping the solutions grow.
+
+</div>
+
+</div>
+
 ## Libya
 
 <div class="monthly-story" markdown="1">
@@ -1103,6 +1117,20 @@ Mauritius's education ministry invited expressions of interest on 6 November 202
 **[U.S.-Africa Business Summit : Emtel veut contribuer à faire de Maurice un hub numérique régional](https://defimedia.info/us-africa-business-summit-emtel-veut-contribuer-faire-de-maurice-un-hub-numerique-regional)** — Le Défi Media, 8 December 2026
 
 Emtel's chief executive announced Emtel GPT on 8 December 2026 at the U.S.-Africa Business Summit. The company presents it as a sovereign AI service developed in Mauritius and open to the public.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Enterprise artificial-intelligence adoption</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI Business Barometer : 85% des entreprises sondées utilisent l’IA ou la testent](https://defimedia.info/ai-business-barometer-85-des-entreprises-sondees-utilisent-lia-ou-la-testent)** — Defimedia, 11 December 2026
+
+A survey of 73 Mauritian firms, reported on 11 December 2026, found that 85% use or are testing AI. Only 36% use tools the company has approved, and 30% have formal rules for staff.
 
 </div>
 
@@ -1617,6 +1645,20 @@ South Africa's Presidency, Google and Stellenbosch University announced two AI p
 **[We’re co-designing an AI research assistant for policymakers.](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/)** — Google Research (The Keyword), 9 December 2026
 
 Google Research is working with South Africa's Presidency and Stellenbosch University on Policy Compass. The early-stage AI research assistant for policymakers will be tested on real cases over two years. It uses public data only, and people make the decisions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government engagement with OpenAI</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[President Ramaphosa meets with Sam Altman, Chief Executive Officer of OpenAI](https://www.thepresidency.gov.za/president-ramaphosa-meets-sam-altman-chief-executive-officer-openai)** — The Presidency of the Republic of South Africa, 12 December 2026
+
+President Ramaphosa met OpenAI's Sam Altman by video on 11 December 2026. They discussed AI in public services and skills training, and the President pitched South Africa as an AI infrastructure hub. A working team is to take up technical talks.
 
 </div>
 

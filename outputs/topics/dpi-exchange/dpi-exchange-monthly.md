@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: dpi.exchange
 places: DZA; BDI; CMR; TCD; CIV; DJI; COD; EGY; ETH; GAB; GHA; LSO; LBR; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
-record: ecae8fc1e3b3
+record: fbacc3c8bc19
 ---
 
 # News, Nov – Dec 2026
@@ -219,6 +219,20 @@ Côte d'Ivoire's trade ministry launched online issuance of prior export authori
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CICMU health-claims data concentrator and MIRKA Lite electronic care form</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La CNAM annonce une phase expérimentale du numéro CMU comme identifiant unique de santé de chaque patient à partir de janvier 2027](https://www.aip.ci/cote-divoire-aip-la-cnam-annonce-une-phase-experimentale-du-numero-cmu-comme-identifiant-unique-de-sante-de-chaque-patient-a-partir-de-janvier-2027/)** — Agence Ivoirienne de Presse, 11 December 2026
+
+Côte d'Ivoire's health insurance fund will trial the universal health coverage number as each patient's unique health identifier from 1 January 2027. Use becomes mandatory from July 2027. The fund reported 27,428,257 people enrolled, or 84% of the population, on 6 December 2026.
+
+</div>
+
+</div>
+
 ## Djibouti
 
 <div class="monthly-story" markdown="1">
@@ -241,7 +255,7 @@ Djibouti's customs administration and its partners are to review the consultatio
 
 <div class="bulletin-item" markdown="1">
 
-**[Corridor Djibouti-Ethiopie : le port et le rail vont connecter leurs systèmes](https://www.adi.dj/article/139169)** — Agence Djiboutienne d'Information, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+**[Corridor Djibouti-Ethiopie : le port et le rail vont connecter leurs systèmes](https://web.archive.org/web/20261205024125/https://www.adi.dj/article/139169)** — Agence Djiboutienne d'Information, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
 
 The heads of Djibouti's port community system operator DPCS and the Ethio-Djibouti Railway met in Djibouti and discussed a system-to-system connection between the two. It would cover real-time train tracking, electronic manifests and digital exchange of freight documents. The agency ADI reported the meeting on 4 December 2026.
 
@@ -296,6 +310,20 @@ The DRC's electronic-certification authority ANCE signed an agreement in Kinshas
 **[Renforcement de la surveillance multisectorielle des maladies : la FAO organise un atelier sur l’élaboration d’un référentiel pour le partage des données sanitaires et des procédures opérationnelles](https://www.lareferenceplus.cd/renforcement-de-la-surveillance-multisectorielle-des-maladies-la-fao-organise-un-atelier-sur-lelaboration-dun-referentiel-pour-le-partage-des-donnees-sanitaires-et-des-procedures-o/)** — La Référence Plus, 8 December 2026
 
 FAO is holding a workshop in Mbanza-Ngungu from 8 to 12 December 2026. It will draft a national framework for sharing health data in the Democratic Republic of the Congo. It will also draft operating procedures for work across sectors under the One Health approach.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DRC-Egypt port systems interconnection memoranda</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La RDC et l’Égypte signent deux accords sur le transport maritime et les ports](https://congointer.info/2026/12/10/rdc-egypte-deux-accords-transport-maritime-ports/)** — Congo Inter, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+The DR Congo and Egypt signed two memoranda on maritime transport and ports in Kinshasa on 10 December 2026. They provide for linking port computer systems and sharing maritime traffic data. Neither the ports nor a timetable is named.
 
 </div>
 
@@ -361,6 +389,20 @@ Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a l
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egypt-DRC port systems interconnection memoranda</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La RDC et l’Égypte signent deux accords sur le transport maritime et les ports](https://congointer.info/2026/12/10/rdc-egypte-deux-accords-transport-maritime-ports/)** — Congo Inter, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+
+The DR Congo and Egypt signed two memoranda on maritime transport and ports in Kinshasa on 10 December 2026. They provide for linking port computer systems and sharing maritime traffic data. Neither the ports nor a timetable is named.
+
+</div>
+
+</div>
+
 ## Ethiopia
 
 <div class="monthly-story" markdown="1">
@@ -369,7 +411,7 @@ Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a l
 
 <div class="bulletin-item" markdown="1">
 
-**[Corridor Djibouti-Ethiopie : le port et le rail vont connecter leurs systèmes](https://www.adi.dj/article/139169)** — Agence Djiboutienne d'Information, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
+**[Corridor Djibouti-Ethiopie : le port et le rail vont connecter leurs systèmes](https://web.archive.org/web/20261205024125/https://www.adi.dj/article/139169)** — Agence Djiboutienne d'Information, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
 
 The heads of Djibouti's port community system operator DPCS and the Ethio-Djibouti Railway met in Djibouti and discussed a system-to-system connection between the two. It would cover real-time train tracking, electronic manifests and digital exchange of freight documents. The agency ADI reported the meeting on 4 December 2026.
 
@@ -386,6 +428,36 @@ The heads of Djibouti's port community system operator DPCS and the Ethio-Djibou
 **[Ethiopian Healthtech Startup Medrafa Digitises 200+ Pharmacies, Records 678,533 Medicines Dispensed](https://techparley.com/ethiopian-healthtech-startup-medrafa-digitises-200-pharmacies-records-678533-medicines-dispensed/)** — Techparley Africa, 9 December 2026
 
 Ethiopian start-up Medrafa says more than 200 community pharmacies use its management software, which had recorded 678,533 medicines dispensed by the end of August 2026. It is also developing OpenTena, an open-source platform for exchanging health information.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EthSwitch national switch</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EthSwitch Announces Annual Processing of 1.26 Trillion Birr in Interoperable Transactions](https://www.ena.et/web/eng/w/eng_10075250)** — Ethiopian News Agency, 11 December 2026
+
+EthSwitch, Ethiopia's national payment switch, reported 1.26 trillion birr in interoperable transactions for 2025/26, the state news agency said on 11 December 2026. Net profit after tax rose 72.5% to 1.81 billion birr. The company has started a new five-year strategy.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[EthSwitch Pre-Tax Profit Jumps 81% to ETB 2.57 Billion, but Half the Gain Came From Outside Its Core Business](https://www.stockmarket.et/ethswitch-pre-tax-profit-jumps-81-to-etb-2-57-billion-but-half-the-gain-came-from-outside-its-core-business/)** — StockMarket.et, 11 December 2026
+
+EthSwitch's pre-tax profit rose 81% to 2.57 billion birr in 2025/26. Non-operating income, including foreign exchange gains and donor grants, explains about half of the increase. Person-to-person transfers and interoperable ATM fees make up about 97% of operating revenue.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[EthSwitch reports 72.5% profit growth, urges financial institutions to deepen interoperability](https://techreviewafrica.com/news/8803/ethswitch-reports-72-5-profit-growth-urges-financial-institutions-to-deepen-interoperability)** — Tech Review Africa, 12 December 2026
+
+EthSwitch told its annual meeting on 10 December 2026 that interoperable person-to-person transfers rose 89% by count to 242.6 million in 2025/26. It reported net profit up 72.5% and urged banks to route more traffic through the national switch.
 
 </div>
 
@@ -718,6 +790,20 @@ Senegal's shippers' council, COSEC, and the customs service are setting up a joi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National interoperability platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal advances National Interoperability Platform to strengthen digital public services](https://techreviewafrica.com/news/8745/senegal-advances-national-interoperability-platform-to-strengthen-digital-public-services)** — Tech Review Africa, 10 December 2026
+
+Senegal's coordination committee for the National Interoperability Platform met to consolidate the first phase and prepare the second. Phase one starts services in social protection and public finances. Phase two is to add business registration and tax and social wage declarations.
+
+</div>
+
+</div>
+
 ## Seychelles
 
 <div class="monthly-story" markdown="1">
@@ -925,6 +1011,20 @@ The African Tax Administration Forum and the Zambia Revenue Authority signed a M
 **[SARS advances connected customs corridor to accelerate trade across Southern Africa | South African Revenue Service](https://www.sars.gov.za/media-release/sars-advances-connected-customs-corridor-to-accelerate-trade-across-southern-africa/)** — South African Revenue Service, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
 The South African Revenue Service said it signed an agreement with the Zambia Revenue Authority on the Friday before 23 November 2026. The agreement is to exchange customs consignment data before goods reach the border. A similar arrangement with Malawi was signed on 30 July 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Consultancy for e-service integration, interoperability and data exchange</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Procurement Plan for Consultancy Services for the Integration, Interoperability and Data Exchange of Eservices (Smart Zambia Institute)](https://www.tendersontime.com/tenders-details/procurement-plan-consultancy-services-integration-interoperability-and-data-exchange-eservices-oper-928ff43/)** — TendersOnTime, 10 December 2026
+
+Zambia's Smart Zambia Institute listed consultancy work on e-service integration and data exchange in a procurement plan notice published on 10 December 2026. It is self-financed and due for national competitive bidding. No tender has been issued yet.
 
 </div>
 

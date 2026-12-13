@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: gov.protect
-places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MAR; MOZ; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA
-record: b79641f1f5e6
+places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MAR; MOZ; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA
+record: 4357580bfa91
 ---
 
 # News, Nov – Dec 2026
@@ -35,6 +35,8 @@ record: b79641f1f5e6
 <a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -465,6 +467,22 @@ Ghana's Communications Minister Sam George said on 27 November 2026 that public 
 **[6 members of Parliament initiate private bill to tighten protection of Ghana’s health data](https://www.graphic.com.gh/news/politics/6-members-of-parliament-initiate-private-bill-to-tighten-protection-of-ghanas-health-data.html)** — Graphic Online, 30 November 2026
 
 Six MPs on Ghana's Parliamentary Committee on Human Rights initiated a Private Members' Bill on 30 November 2026. It would amend the Data Protection Act, 2012 (Act 843) and the Public Health Act, 2012 (Act 851). Identifiable medical records could not be transferred abroad without parliamentary approval.
+
+</div>
+
+</div>
+
+## Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prosecutions under the cybersecurity and data-protection law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Diffusion d’images intimes d’une artiste guinéenne sur les réseaux sociaux : le parquet de Kaloum annonce l’ouverture d’une enquête et saisit l’OPROGEM](https://www.africaguinee.com/diffusion-dimages-intimes-dune-artiste-guineenne-sur-les-reseaux-sociaux-le-parquet-de-kaloum-annonce-louverture-dune-enquete-et-saisit-loprogem/)** — Africaguinee.com, 11 December 2026
+
+Guinea's Kaloum prosecutor announced an inquiry into the online spread of an artist's intimate images, reported on 11 December 2026. It will examine unauthorised disclosure of personal data under the 2016 cybersecurity and data protection law, alongside privacy offences.
 
 </div>
 
@@ -1006,6 +1024,20 @@ The French Embassy and the Nigeria Data Protection Commission held a workshop in
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Coordinated framework for digital-ecosystem complaints</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NHRC, CSOs move to tackle digital rights violations ahead of 2027 elections](https://guardian.ng/news/nhrc-csos-move-to-tackle-digital-rights-violations-ahead-of-2027-elections/)** — The Guardian (Nigeria), 11 December 2026
+
+Nigeria's human rights commission moved to coordinate the response to digital rights violations before the 2027 elections. The plan was reported on 11 December 2026. It proposes case referrals with Hope Behind Bars Africa. It also proposes minimum guidelines on data access, surveillance and digital evidence.
 
 </div>
 

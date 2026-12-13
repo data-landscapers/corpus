@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: dpi.mis
-places: DZA; BEN; BWA; CMR; TCD; COM; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MRT; MAR; MOZ; NGA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 57db6065c38b
+places: DZA; BEN; BWA; CMR; TCD; COM; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
+record: 5ef934f056ad
 ---
 
 # News, Nov – Dec 2026
@@ -44,6 +44,8 @@ record: 57db6065c38b
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#lesotho">Lesotho</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
@@ -58,7 +60,11 @@ record: 57db6065c38b
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#namibia">Namibia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sao-tome-and-principe">Sao Tome and Principe</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -142,6 +148,21 @@ Benin's justice ministry received equipment worth $2.3 million funded by the Uni
 **[One platform for all? What Benin's e-tax rollout to small businesses can tell us about inclusive digital public infrastructure | ICTD](https://ictd.ac/general/benins-e-tax-rollout-small-businesses-digital-public-infrastructure/)** — International Centre for Tax and Development (ICTD), 19 November 2026
 
 Researchers at the International Centre for Tax and Development reported on 19 November 2026 on an October visit to small-business tax centres in Cotonou. Registration on the SIGIBé platform now requires the national identification number, and confirmation codes go by email. Many small taxpayers lack an email address, so help desks file for them.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wendiya Faaba apprenticeship tracking platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WENDIYA FAABA : Awaou Baco lance une plateforme numérique pour renforcer le suivi de 600 jeunes filles en apprentissage](https://pmepe.gouv.bj/article/140/wendiya-faaba-awaou-baco-lance-plateforme-numerique-renforcer-suivi-jeunes-filles-apprentissage)** — Ministère des PME et de la Promotion de l’Emploi (Bénin), 10 December 2026
+
+Benin launched Wendiya Faaba on 10 December 2026, a World Bank-supported platform that follows 600 apprentice girls aged 15 to 20. Each file is tied to the national identification number. Interoperability with the social registry is still under discussion.
 
 </div>
 
@@ -655,6 +676,36 @@ Kenya's High Court has suspended enforcement of notices tied to a state digital 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DCI biometric identification system for police clearance (MBIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DCI announces one more county where Kenyans can get Good Conduct certificates in 5 minutes](https://peopledaily.digital/news/dci-announces-one-more-county-where-kenyans-can-get-good-conduct-certificates-in-5-minutes)** — People Daily, 10 December 2026
+
+Kenya's Directorate of Criminal Investigations said on 10 December 2026 that its biometric identification system has reached Wundanyi Huduma Centre in Taita Taveta. Police clearance certificates there now take under five minutes.
+
+</div>
+
+</div>
+
+## Lesotho
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Migration Information and Data Analysis System (MIDAS) at points of entry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The 117th IOM Council Offered Lesotho a Platform to Advocate for Safe Legal Labour Migration, Stronger Borders and Protection for Basotho on the Move](https://www.gov.ls/security/the-117th-iom-council-offered-lesotho-a-platform-to-advocate-for-safe-legal-labour-migration-stronger-borders-and-protection-for-basotho-on-the-move/)** — Government of Lesotho, 11 December 2026
+
+Lesotho told the IOM Council, meeting on 9 to 11 December 2026, that assessments at 13 entry points are complete. They will guide the phased introduction of the MIDAS migration data system, with IOM support and World Bank financing.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -763,6 +814,20 @@ Over a third of Malawi's civil servants were still without November salaries on 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public Sector Reforms Information Management System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PSRIMS Public Portal | Malawi Public Sector Reform Progress](https://reforms.gov.mw/)** — Public Sector Reform Management Department, Malawi, 12 December 2026
+
+Malawi publishes ministries' reform results on a public portal. As updated on 12 December 2026, only one of 93 had a published figure for the third quarter of 2026, and 24 for any of the first three quarters.
+
+</div>
+
+</div>
+
 ## Mauritania
 
 <div class="monthly-story" markdown="1">
@@ -788,6 +853,20 @@ Université de Nouakchott launched a blockchain-based platform on 10 November 20
 **[تيكنت تحتضن ورشة لتقييم نتائج مسابقة دخول الإعدادية ومراجعة التسجيل عبر منصة «سراج»](https://ainmauritanie.net/archives/4884)** — عين موريتانيا, 11 November 2026
 
 Mauritania's education ministry opened a workshop in Tekant on 11 November 2026. It reviews the 2026 results of the entrance competition for first-year lower secondary school. It also assesses candidate registration for national exams on the Siraj platform, ahead of the 2027 round. The workshop runs until 15 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Health ministry human-resources management information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تدشين نظام معلومات تسيير الموارد البشرية بوزارة الصحة](https://elhadeth.mr/node/34617)** — El Hadeth, 12 December 2026
+
+Mauritania's health ministry launched a human resources information system on 12 December 2026. It will track public health staff by grade, speciality, qualification and location, and identify what facilities need.
 
 </div>
 
@@ -865,6 +944,22 @@ Morocco's medicines agency is moving towards a digital early-warning system for 
 **[How AI is helping Mozambique to boost vaccine decision-making](https://www.gavi.org/vaccineswork/how-ai-helping-mozambique-boost-vaccine-decision-making)** — Gavi VaccinesWork, 4 November 2026
 
 Mozambique announced in September 2026 that it is extending its PAAD immunisation analytics platform from 15 districts to more than 80 across six provinces. The Ministry of Health and Zenysis developed it with Gavi support. It links more than a dozen health systems without replacing them.
+
+</div>
+
+</div>
+
+## Namibia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DIGIT-HCM health campaign management platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Namibia: integration protects over 500,000 children from measles, rubella and polio](https://www.afro.who.int/countries/namibia/news/namibia-integration-protects-over-500000-children-measles-rubella-and-polio)** — WHO Regional Office for Africa, 10 December 2026
+
+Namibia's health ministry assessed the DIGIT-HCM campaign workflow, with GIS tracking, during its measles-rubella and polio campaign of 9 to 18 November 2026. Preliminary figures of 19 November showed 545,789 children vaccinated against measles and rubella.
 
 </div>
 
@@ -993,6 +1088,22 @@ A solar-powered electronic records system has replaced paper registers in 50 pri
 **[Beyond the Gift of Blood: How NBSA Is Building a Digitally Connected and Sustainable Blood Transfusion System in Nigeria](https://www.thisdaylive.com/2026/12/09/beyond-the-gift-of-blood-how-nbsa-is-building-a-digitally-connected-and-sustainable-blood-transfusion-system-in-nigeria/)** — ThisDay, 9 December 2026
 
 A signed article describes reforms at Nigeria's National Blood Service Agency, including a National Blood Management System inaugurated in June 2026. The platform covers licensing of blood establishments, screening, quality assurance, safety reporting and logistics.
+
+</div>
+
+</div>
+
+## Rwanda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Local development agency monitoring and evaluation information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Consulting, IT-Platform Modernisation and Upgrade (E-Government)](https://www.gtai.de/en/trade/rwanda/tenders/consulting-it-platform-modernisation-and-upgrade-e-government--2050164)** — Germany Trade & Invest, 11 December 2026
+
+A KfW-financed request for expressions of interest seeks a firm to rebuild the monitoring system of Rwanda's local development agency, LODA. It would connect to national ID, the social registry, financial management and e-procurement. Submissions close on 14 January 2027, and no value is stated.
 
 </div>
 
@@ -1183,9 +1294,11 @@ Sudan's Taxation Chamber ended paper invoices on 15 November 2026, after a three
 </div>
 
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Electronic epidemic-surveillance reporting</p>
+
 
 <div class="bulletin-item" markdown="1">
 
@@ -1387,6 +1500,20 @@ Zambia's social services ministry received 44 Starlink kits from Both Ends Belie
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National health insurance integrated management information system (openIMIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia strengthens access to healthcare through digital innovation](https://www.ilo.org/resource/article/zambia-strengthens-access-healthcare-through-digital-innovation)** — International Labour Organization, 11 December 2026
+
+Zambia's health insurance authority is having an integrated management information system built on the openIMIS software. The ILO reported this on 11 December 2026. The EU funds the work and a three-firm consortium holds an ILO contract. A pilot comes before national rollout.
+
+</div>
+
+</div>
+
 ## Zimbabwe
 
 <div class="monthly-story" markdown="1">
@@ -1435,6 +1562,20 @@ UNDP Zimbabwe opened a request for proposals on national health data ingestion o
 **[TA to Develop National Health Data Warehouse, Data Marts and Analytics](https://www.ungm.org/Public/Notice/323611)** — UNDP Zimbabwe (via UN Global Marketplace), 25 November 2026
 
 UNDP Zimbabwe opened a request for proposals on 25 November 2026, closing 30 November, to build the National Health Data Warehouse (UNDP-ZWE-02224). The work covers the warehouse, domain data marts and a secure analytics and reporting platform, with health ministry training and handover within 28 calendar days. Data ingestion is to be contracted separately.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated electronic case management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bulawayo courts go digital as JSC rolls out electronic case system](https://www.heraldonline.co.zw/bulawayo-courts-go-digital-as-jsc-rolls-out-electronic-case-system/)** — The Herald (Zimbabwe), 12 December 2026
+
+Zimbabwe's Judicial Service Commission said on 11 December 2026 that five courts in Bulawayo province will move to electronic case management by 31 December. The phase completes the rollout in magistrates' courts.
 
 </div>
 

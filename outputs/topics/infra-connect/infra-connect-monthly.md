@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: a766e9989a9a
+record: 0df09a8ef100
 ---
 
 # News, Nov – Dec 2026
@@ -800,6 +800,14 @@ Ethio telecom extended 4G LTE Advanced coverage to 17 more towns in southern and
 **[Ethio Telecom Extends 4G LTE-Advanced Coverage to 33 More Ethiopian Towns](https://techafricanews.com/2026/12/09/ethio-telecom-extends-4g-lte-advanced-coverage-33-ethiopian-towns/)** — Tech Africa News, 9 December 2026
 
 Ethio telecom has extended 4G LTE-Advanced service to 33 more towns in southern and south-western Ethiopia. They include Dilla, Yirgacheffe and Bule Hora in the coffee-growing belt.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethio telecom extends 4G LTE-Advanced rollout to 12 more towns as national coverage target rises to 95%](https://techreviewafrica.com/news/8799/ethio-telecom-extends-4g-lte-advanced-rollout-to-12-more-towns-as-national-coverage-target-rises-to-95)** — Tech Review Africa, 12 December 2026
+
+Ethio telecom announced 4G LTE-Advanced service in 12 more southern and south-western towns, reported on 12 December 2026. Its target is 95% 4G population coverage by the end of 2026/27, against 82.23% in 2025/26.
 
 </div>
 
@@ -2087,6 +2095,14 @@ The Rwanda Utilities Regulatory Authority said on 30 November 2026 that subscrib
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[MoMo na Airtel Money: Ibyo wamenya kuri *186# na *189# zigiye kwiyongera kuri *182#](https://igihe.com/ikoranabuhanga/article/momo-na-airtel-money-ibyo-wamenya-kuri-186-na-189-zigiye-kwiyongera-kuri-182)** — IGIHE, 12 December 2026
+
+Rwanda will introduce new mobile money codes from 27 January 2027, when number portability opens. Users who change operator between MTN and Airtel will keep access to their existing wallet through a dedicated code.
+
+</div>
+
 </div>
 
 ## Senegal
@@ -2548,6 +2564,20 @@ MTN reported on 11 December 2026 that it has passed 75% of the universal access 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN Free State network investment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN South Africa invests R300 million in Free State network infrastructure](https://techreviewafrica.com/news/8804/mtn-south-africa-invests-r300-million-in-free-state-network-infrastructure)** — Tech Review Africa, 12 December 2026
+
+MTN South Africa says it invested about R300 million in Free State network infrastructure in 2026. It put another R43.1 million into social and digital development. It reports 37 schools and a nursing college connected. It also reports 300 graduates of digital skills programmes.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -2796,6 +2826,20 @@ Togo's home fibre subscriptions fell 1.2% in the third quarter of 2026 to 151,59
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile network population coverage</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo : le Lomé Data Center occupé à 45 %, le pari de la demande reste à gagner](https://startupmedias.africa/articles/togo-lome-data-center-occupe-45-pour-cent)** — Startup Medias, 10 December 2026
+
+Togo's Lomé Data Center is 45% occupied, according to a digital ministry progress report of 1 December 2026, as relayed on 10 December. The report gives no measurement date or unit.
+
+</div>
+
+</div>
+
 ## Tunisia
 
 <div class="monthly-story" markdown="1">
@@ -2929,6 +2973,20 @@ Uganda launched its first submarine fibre-optic cable under Lake Victoria, the D
 **[AXIAN Telecom Revenue Rises 23% to $1.5 Billion in Nine Months](https://techafricanews.com/2026/11/26/axian-telecom-revenue-rises-23-percent-to-1-5-billion/)** — Tech Africa News, 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
 AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months to September 2026, up 23% from $1.224 billion, and adjusted EBITDA of $626 million, up 20%. Digital and mobile financial services grew 38%. Nine-month profit fell to $41 million from $196 million, partly from a fair-value loss on its Jumia investment. Subscribers rose 11% to 47.8 million.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Backbone Infrastructure, phases one to four</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Uganda’s public internet cost slashes by nearly 90% in 12 years](http://ict.go.ug/media/news/ugandas-public-internet-cost-slashes-by-nearly-90-in-12-years)** — Ministry of ICT and National Guidance (Uganda), 11 December 2026
+
+Uganda puts its public internet price at US$35 per Mbps, against US$300 in 2014. A ministry engineer said on 10 December 2026 that 5,373.8 km of government fibre connects 1,740 sites.
 
 </div>
 

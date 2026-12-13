@@ -1,16 +1,18 @@
 ---
 title: Rural digital data capture — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: digital.rural
-places: BDI; ETH; GAB; MOZ; NGA; TZA; UGA; ZMB; ZWE
-record: aec482b9caaa
+places: BDI; CMR; ETH; GAB; MOZ; NGA; TZA; UGA; ZMB; ZWE
+record: 652bd36d459f
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#burundi">Burundi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -40,6 +42,22 @@ record: aec482b9caaa
 **[SES expands rural school connectivity](https://itweb.africa/article/ses-expands-rural-school-connectivity/WnpNgq21E5EMVrGd)** — ITWeb Africa, 17 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
 
 SES and the ITU's Partner2Connect coalition plan to connect 30 rural schools in Malawi, Burundi, Zambia and Zimbabwe by satellite by the end of 2026. The schools have an estimated 20,000 to 30,000 students and teachers. The schools form part of SES's pledge to connect 100 schools worldwide.
+
+</div>
+
+</div>
+
+## Cameroon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CamerTrace cocoa and coffee traceability platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Filières cacao et café: Un outil national pour sécuriser les exportations](https://www.cameroon-tribune.cm/article.html/83431/en.html/filieres-cacao-cafe-un-outil-national-pour-securiser-les-exportations)** — Cameroon Tribune, 10 December 2026
+
+Cameroon's cocoa and coffee interprofessional council and the European Forest Institute began rolling out CamerTrace in Douala on 9 December 2026. The national platform is to give plot-level traceability evidence. The EU Deforestation Regulation applies from 30 December 2026.
 
 </div>
 

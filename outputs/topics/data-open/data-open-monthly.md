@@ -1,10 +1,10 @@
 ---
 title: Open data — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: data.open
 places: BWA; BFA; CAF; TCD; COD; GNB; KEN; LBR; LBY; MWI; MUS; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
-record: c1bc0d36a340
+record: 8e0a7338e0a0
 ---
 
 # News, Nov – Dec 2026
@@ -126,6 +126,36 @@ Burkina Faso ranks first in Africa and ninth of 197 countries in the 2026 Open D
 **[ICASEES : la Politique de diffusion des données et la procédure d’anonymisation soumises à la validation des acteurs du Système Statistique National](https://icasees.org/actualites/438-icasees-politique-de-diffusion-des-donnees-et-procedure-d-anonymisation-soumises-a-la-validation-du-ssn)** — Institut Centrafricain des Statistiques et des Études Économiques et Sociales (ICASEES), 24 November 2026
 
 The Central African Republic's statistics institute ICASEES sought validation of two draft data texts on 24-25 November 2026. A dissemination policy offers free aggregates and controlled access to microdata; a second text sets anonymisation rules. A ministerial instrument is to adopt them; the World Bank's HISWACA project funded the workshop.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National open government data portal or catalogue</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASEES : clôture de l’atelier ODP 2.0, l’Equipe Noyau Technique charge et publie ses premières données](https://icasees.org/actualites/450-icasees-cloture-atelier-odp2-equipe-noyau-chargement-publication)** — ICASEES, 12 December 2026
+
+The Central African Republic's statistics institute closed a training workshop on 11 December 2026 for its open data platform team. Participants each prepared a dataset, loaded it to the national portal and took it through to publication. The African Development Bank supplies the platform.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Open Data Inventory score</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[ODIN 2026 : la République Centrafricaine 4e en Afrique et 27e dans le monde](https://icasees.org/actualites/447-odin-2026-rca-4e-afrique-27e-monde)** — ICASEES, 10 December 2026
+
+The Central African Republic scored 78 out of 100 on Open Data Watch's ODIN 2026. The national statistics institute reported the result in December 2026. It places the country 4th in Africa and 27th of 197. The 2022 score was 26.
 
 </div>
 

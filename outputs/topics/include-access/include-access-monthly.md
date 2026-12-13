@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: include.access
-places: AGO; BEN; BFA; CPV; TCD; CIV; DJI; COD; EGY; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MRT; MOZ; NGA; RWA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: 56261bc17af8
+places: AGO; BEN; BFA; CPV; TCD; CIV; DJI; COD; EGY; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MRT; MUS; MOZ; NGA; RWA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
+record: 8d1ac5845ea1
 ---
 
 # News, Nov – Dec 2026
@@ -43,6 +43,8 @@ record: 56261bc17af8
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -242,6 +244,20 @@ The World Bank's Global Findex 2025 found that 39.2% of adults in the Democratic
 **[Foreign Ministry: Launch of "Madrasetak Fi Masr" Platform for Egyptians Abroad](https://www.cairo.gov.eg/en/news/2026/december/8/516b1dab51c74d15b11cca74d7eb6538)** — Cairo Governorate Portal, 8 December 2026
 
 Egypt's foreign and education ministries have launched an online lessons platform for Egyptian pupils living abroad. It covers the national curriculum from Grade 4 to Grade 11.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Instant Network Schools (Vodafone Foundation and education ministry)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodafone Foundation signs five-year agreement to expand digital learning in 70 Egyptian schools](https://techreviewafrica.com/news/8769/vodafone-foundation-signs-five-year-agreement-to-expand-digital-learning-in-70-egyptian-schools)** — Tech Review Africa, 11 December 2026
+
+The Vodafone Foundation signed a five-year agreement with Egypt's education ministry, reported on 11 December 2026, to run Instant Network Schools in 70 schools. It is to reach 78,000 students and equip 15,000 young people with skills.
 
 </div>
 
@@ -473,6 +489,22 @@ Mauritania's digital transformation ministry opened a GIZ-supported digital spac
 
 </div>
 
+## Mauritius
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zero-rated access to the KOREK! app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Services publics numériques : L'application KOREK! accessible sans forfait Internet ni crédit dès le 15 décembre](https://lexpress.mu/s/lapplication-korek-accessible-sans-forfait-internet-ni-credit-des-le-15-decembre-565728)** — L’Express, 11 December 2026
+
+Mauritius's KOREK! government app will work without mobile data or phone credit on all three operators from 15 December 2026. This comes before the digital driving licence takes effect on 1 January 2027.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -506,6 +538,20 @@ Mozambique's communications regulator INCM and the Financial Sector Deepening Fo
 **[Um computador, uma janela para o futuro: intervenção do Presidente da República na cerimónia de entrega de computadores](https://presidencia.gov.mz/wp-content/uploads/2026/12/DISCURSO-DE-S.-EXCIA-PR-NA-CERIMONIA-DE-ENTREGA-DE-COMPUTADORES-041226.pdf)** — Presidência da República de Moçambique, 4 December 2026
 
 President Chapo spoke in Maputo on 4 December 2026. He said Mozambique had completed national distribution under the second edition of its one-computer-per-student programme for higher education. About 20,000 laptops were given out in two years, with World Bank support. The total was 5,000 in 2025 and 15,000 in 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Education ministry partnership with Machel Fidus on school computers and connectivity</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Governo Avalia Parceria Com Machel Fidus Para Levar Tecnologia a Um Milhão de Estudantes](https://www.diarioeconomico.co.mz/2026/12/10/desenvolvimento-2/governo-avalia-parceria-com-machel-fidus-para-levar-tecnologia-a-um-milhao-de-estudantes/)** — Diário Económico, 10 December 2026
+
+Mozambique's Education Ministry discussed a partnership with the Machel Fidus association on 9 December 2026. The aim is to bring computers, IT rooms and internet to at least one million students. Both sides are willing to formalise it in a memorandum.
 
 </div>
 
@@ -593,6 +639,20 @@ Seychelles stakeholders validated three commitments for the Third OGP National A
 **[Government of Sierra Leone FY2027 Gender Budget Statement](https://mof.gov.sl/wp-content/uploads/2026/11/FY2027_Gender_Budget_Statement.pdf)** — Ministry of Finance (Sierra Leone), 1 November 2026
 
 The statement sets out gender-responsive budgets for fifteen ministries and agencies for FY2027. The communications and technology ministry has a gender budget of SLe 900,000. This includes SLe 300,000 of donor funds to connect 100 schools, and SLe 100,000 for a cyber desk on online harassment.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Leh Wi Tok communication app for speech and hearing-impaired people</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DSTI Officially Launches 'Leh Wi Tok' Mobile Application](https://owlpress-sl.com/dsti-officially-launches-leh-wi-tok-mobile-application/)** — OWLPRESS, 11 December 2026
+
+Sierra Leone's science and innovation directorate launched Leh Wi Tok, a free sign language learning app with more than 800 videos. It also converts text to sign. UNICEF funded the work with the education ministry.
 
 </div>
 
@@ -756,6 +816,14 @@ Zimbabwe's Cabinet approved the Q2 2026 postal and telecommunications sector rep
 
 </div>
 
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabweans used 45.4m GB on WhatsApp in three months](https://www.heraldonline.co.zw/zimbabweans-used-45-4m-gb-on-whatsapp-in-three-months/)** — The Herald (Zimbabwe), 11 December 2026
+
+Zimbabweans used more than 45.4 million gigabytes on WhatsApp in the second quarter of 2026, according to the telecoms regulator. That was up 23.57% on the first quarter and nearly a quarter of all data traffic.
+
+</div>
 
 </div>
 

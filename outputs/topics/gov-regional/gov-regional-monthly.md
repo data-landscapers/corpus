@@ -1,10 +1,10 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: gov.regional
 places: BEN; BWA; BFA; BDI; CMR; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 45e53b0ce70c
+record: ac6b109c450c
 ---
 
 # News, Nov – Dec 2026
@@ -494,6 +494,20 @@ Gabon's regulator ARCEP reported about 3.23 million mobile lines and 2.42 millio
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data-protection authority's cooperation protocol with the AFAPDP</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SIGNATURE D’UNE CONVENTION DE PARTENARIAT ENTRE L’APDPVP ET L’AFAPDP.](https://www.apdpvp.ga/signature-dune-convention-de-partenariat-entre-lapdpvp-et-lafapdp/)** — APDPVP Gabon, 10 December 2026
+
+Gabon's data protection authority signed a cooperation agreement with AFAPDP, the francophone association of data protection authorities. The agreement runs for one year, is renewable and is not binding. It was signed in Brussels around the global privacy assembly of 16 to 19 November 2026.
+
+</div>
+
+</div>
+
 ## Ghana
 
 <div class="monthly-story" markdown="1">
@@ -615,6 +629,28 @@ Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that 
 **[Kenya: Intergovernmental Authority on Development (IGAD) Advances Regional Digital Integration](https://www.africa-newsroom.com/press/kenya-intergovernmental-authority-on-development-igad-advances-regional-digital-integration?lang=en)** — Ministry of Information, Communications and the Digital Economy, Kenya (APO Group), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Kenya's ICT ministry reported in December 2026 that IGAD ministers meeting in Djibouti endorsed four regional digital deliverables. They cover spectrum management, public-private partnerships, a cyber threat information centre and harmonised cybersecurity law. The ministry says Kenya's proposals on AI and data centres are reflected in the communiqué.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vice-presidency of the Smart Africa Council of African Regulators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Smart Africa Council of African Regulators Meeting opens in Nairobi](https://www.ca.go.ke/index.php/smart-africa-council-african-regulators-meeting-opens-nairobi)** — Communications Authority of Kenya, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The 16th Smart Africa Council of African Regulators opened in Nairobi on 10 December 2026. Delegates took up AI regulation, low-orbit satellites and affordable access. Smart Africa's director general urged regulators to move from dialogue to harmonised rules.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya retains Vice-Presidency of Smart Africa Council of African Regulators](https://www.ca.go.ke/kenya-retains-vice-presidency-smart-africa-council-african-regulators)** — Communications Authority of Kenya, 11 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The Smart Africa regulators' council met in Nairobi on 10 and 11 December 2026. It elected Roger Félix Adom of Côte d'Ivoire's regulator as president and kept Kenya as vice-president. Members reviewed draft harmonised guidelines on AI regulation.
 
 </div>
 

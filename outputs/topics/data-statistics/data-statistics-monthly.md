@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: data.statistics
-places: DZA; AGO; BWA; BFA; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GIN; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: d4a9129fc7b8
+places: DZA; AGO; BWA; BFA; CPV; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GIN; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
+record: f2727057dad1
 ---
 
 # News, Nov – Dec 2026
@@ -17,6 +17,8 @@ record: d4a9129fc7b8
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -170,6 +172,22 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 **[Burkina Faso : La production artisanale d'or estimée à 32,5 tonnes en 2025](https://lefaso.net/spip.php?article151330)** — leFaso.net, 7 December 2026
 
 Burkina Faso's statistics institute, INSD, put artisanal gold output at 32.5 tonnes in 2025, in results presented on 7 December 2026. It revised 2024 output to 25.1 tonnes, against 10.7 tonnes carried in the national accounts on a 2017 survey baseline. Data collection covered 318 sites and 9,740 miners between April and June 2026.
+
+</div>
+
+</div>
+
+## Cape Verde
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Observatório Nacional dos Direitos Humanos (ONDH-CV) and its digital platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Observatório Nacional dos Direitos Humanos pretende tornar visíveis realidades ocultas em Cabo Verde](https://www.inforpress.cv/pt/observatorio-nacional-dos-direitos-humanos-pretende-tornar-visiveis-realidades-ocultas-em-cabo-verde)** — Inforpress, 11 December 2026
+
+Cabo Verde launched a National Human Rights Observatory on 11 December 2026, run through the national human rights commission. It has a digital platform with indicators, charts, maps and reference documents.
 
 </div>
 
@@ -776,6 +794,20 @@ Expertise France opened recruitment on 30 November 2026 for a transport data ana
 **[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 Six southern African countries drew up 12-month plans to use mobile phone data in official statistics, the World Bank reports. The plans, made at an October 2026 workshop in Gaborone, include finalising data access agreements with mobile operators. Several countries had already tabled drafts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sample Registration System with Vital Statistics and its verbal autopsy system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia launches digital system to uncover causes of community deaths](https://soundofafrica.rw/zambia-launches-digital-system-to-uncover-causes-of-community-deaths/)** — Sound of Africa, 11 December 2026
+
+Zambia launched a public website for its digital verbal autopsy system on 10 December 2026, with preliminary mortality findings. Community surveillance runs in four provinces, with expansion to the other six under way.
 
 </div>
 

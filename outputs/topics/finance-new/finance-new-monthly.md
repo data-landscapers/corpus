@@ -1,10 +1,10 @@
 ---
 title: New investments — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: finance.new
-places: DZA; BEN; BFA; COG; CIV; DJI; COD; EGY; ETH; GMB; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; SLE; ZAF; SDN; TZA
-record: 16dfccc52c03
+places: DZA; BEN; BFA; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; SLE; ZAF; SDN; TZA
+record: c377b5b6224e
 ---
 
 # News, Nov – Dec 2026
@@ -26,9 +26,13 @@ record: 16dfccc52c03
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#eswatini">Eswatini</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gambia">Gambia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -233,6 +237,30 @@ The Egyptian Electricity Transmission Company has signed a memorandum with a Has
 
 </div>
 
+## Eswatini
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Eswatini Project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital Eswatini Project aimed at boosting competitiveness and economic growth](https://www.finguardmagazine.com/technology/digital-eswatini-project-aimed-at-boosting-competitiveness-and-economic-growth/)** — FinGuard Magazine, 12 December 2026
+
+Eswatini launched the Digital Eswatini Project on 11 December 2026, financed by the World Bank. It is to lay 2,000 km of fibre and bring Wi-Fi to 859 schools and 134 health centres. It will also turn 34 post offices into government service centres.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[E1.1BN TO BRING GOVT SERVICES CLOSER](https://eswatinipositivenews.online/e1-1bn-to-bring-govt-services-closer/)** — Eswatini Positive News, 12 December 2026
+
+Eswatini launched the World Bank-funded Digital Eswatini Project, worth E1.1 billion. It is to widen connectivity, put more public services online and train 200,000 people in digital skills. It also provides for cybersecurity and data protection.
+
+</div>
+
+</div>
+
 ## Ethiopia
 
 <div class="monthly-story" markdown="1">
@@ -326,6 +354,22 @@ The African Development Bank posted an expression of interest on 6 November 2026
 **[EOI - Gambia - Digital Literacy Policy and Strategy Formulation - DIGEST](https://www.afdb.org/en/documents/eoi-gambia-digital-literacy-policy-strategy-98330)** — African Development Bank, 6 November 2026
 
 The African Development Bank posted an expression of interest on 6 November 2026 for a consultancy to formulate a National Digital Literacy Policy and a five-year strategy plan for the Gambia, covering 2027 to 2032. The scope includes an implementation roadmap, a financing plan and a monitoring framework. No award has been announced.
+
+</div>
+
+</div>
+
+## Kenya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africa Forward digital investment programme (AFD)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sommet Afrique-France: que sont devenus les 23 milliards d'euros annoncés à Nairobi?](https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261209-sommet-afrique-france-que-sont-devenus-les-23-milliards-d-euros-annonc%C3%A9s-%C3%A0-nairobi)** — RFI, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The French Development Agency's board has approved Africa Forward, a digital investment programme in Kenya, the agency's Africa director told RFI. The report of 10 December 2026 gives no amount or approval date.
 
 </div>
 

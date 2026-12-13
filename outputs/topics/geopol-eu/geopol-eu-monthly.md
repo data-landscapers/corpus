@@ -1,10 +1,10 @@
 ---
 title: EU activities — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: geopol.eu
-places: EGY; KEN
-record: dfc6909bcee1
+places: EGY; KEN; MAR
+record: fac362557c69
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: dfc6909bcee1
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#morocco">Morocco</a>
 </nav>
 
 ## Egypt
@@ -58,6 +60,22 @@ The European Commission and Kenya's Office of the Data Protection Commissioner a
 **[Kenya and EU Advance Digital Partnership Talks to Unlock Investment Opportunities](https://techafricanews.com/2026/11/16/kenya-eu-digital-partnership-investment-opportunities/)** — TechAfrica News, 16 November 2026
 
 Kenya's ICT Principal Secretary expects technical talks on an EU data-adequacy decision to end positively. He spoke on 13 November 2026 before the EU-Kenya Digital Dialogue. The meeting also covered digital public infrastructure, AI, digital identity and cybersecurity.
+
+</div>
+
+</div>
+
+## Morocco
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EU-Morocco Digital Dialogue</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maroc-Union européenne : Financement, numérique et décarbonation au cœur d’une coopération renforcée](https://aujourdhui.ma/economie/maroc-union-europeenne-financement-numerique-et-decarbonation-au-coeur-dune-cooperation-renforcee)** — Aujourd’hui Le Maroc, 10 December 2026
+
+The EU Delegation set out a digital roadmap with Morocco running to 2031, at a media briefing on 8 December 2026. It includes a EUR 20 million support programme for 2027 to 2031 covering infrastructure, regulation, research and start-ups.
 
 </div>
 

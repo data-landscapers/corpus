@@ -1,16 +1,18 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: gov.legislate
-places: DZA; BEN; BWA; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 000132c3ea83
+places: DZA; AGO; BEN; BWA; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: bb6bdf68c6c8
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -74,6 +76,8 @@ record: 000132c3ea83
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#togo">Togo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
@@ -94,6 +98,22 @@ record: 000132c3ea83
 **[مشروع وطني لتوحيد العناوين و ترقيم مداخل العمارات](https://www.aljazairalyoum.dz/%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%88%d8%b7%d9%86%d9%8a-%d9%84%d8%aa%d9%88%d8%ad%d9%8a%d8%af-%d8%a7%d9%84%d8%b9%d9%86%d8%a7%d9%88%d9%8a%d9%86-%d9%88-%d8%aa%d8%b1%d9%82%d9%8a%d9%85-%d9%85%d8%af%d8%a7/)** — الجزائر اليوم, 5 November 2026
 
 Al Jazair Al Youm reported, citing sources, that Algerian authorities have drafted a joint ministerial order on address signs. It would standardise street name plates, building entrance numbering and municipal addressing plans. The draft follows a government meeting on the national addressing strategy to 2030.
+
+</div>
+
+</div>
+
+## Angola
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Corporate income tax code (IRPC), digital income provisions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IRPC de "olho" nos negócios digitais e prevê período de adaptação até 2 anos](https://www.expansao.co.ao/angola/detalhe/irpc-de-olho-nos-negocios-digitais-e-preve-periodo-de-adaptacao-ate-2-anos-76590.html)** — Expansão, 11 December 2026
+
+Angola's new corporate income tax code, approved by the National Assembly on 27 November 2026, taxes digital income and digital and technology services. It takes effect on 1 January 2027, with one to two years for adaptation. It was still awaiting promulgation when reported.
 
 </div>
 
@@ -633,6 +653,20 @@ Central Africa's financial market regulator, COSUMAF, and the banks BGFIBank Gab
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Media regulator's reporting cooperation with Meta under Law 003/2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon/Régulation des réseaux sociaux : la HAC et le groupe Meta posent les bases d’une coopération - AGP - Agence Gabonaise de Presse](https://agpgabon.ga/gabon-regulation-des-reseaux-sociaux-la-hac-et-le-groupe-meta-posent-les-bases-dune-cooperation/)** — Agence Gabonaise de Presse, 10 December 2026
+
+Gabon's media regulator, the HAC, and Meta agreed the basis for cooperation on social network regulation, reported on 10 December 2026. Meta committed to give authorised HAC staff access to its reporting tools and to provide training. The HAC is beginning to apply a law of 5 October 2026.
+
+</div>
+
+</div>
+
 ## Gambia
 
 <div class="monthly-story" markdown="1">
@@ -644,6 +678,20 @@ Central Africa's financial market regulator, COSUMAF, and the banks BGFIBank Gab
 **[Gambia’s 20-Year-Old Statistics Law Can’t Handle AI and Data Revolution, GBoS Warns](https://alkambatimes.com/gambias-20-year-old-statistics-law-cant-handle-ai-and-data-revolution-gbos-warns/)** — The Alkamba Times, 19 November 2026
 
 The Gambia Bureau of Statistics said at a national forum opened on 18 November 2026 that the Statistics Act 2005 is no longer fit for purpose. It wants a revised law in place next year. It says the Act sets no clear duty to share data and no common standards across ministries. The National Statistics Council asked for stable budget funding for the Bureau.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Invoicing System Regulation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Introduction of an Electronic Invoicing System for VAT and Other Taxes](https://www.gra.gm/news/4ccc6fb1-f4a0-11f1-96d0-029254d29bb1)** — Gambia Revenue Authority, 10 December 2026
+
+The Gambia's government has approved electronic invoicing for VAT and other taxes, and Cabinet has approved the regulation, the revenue authority said. A pilot with selected taxpayers will come before national deployment, for which no date is given.
 
 </div>
 
@@ -905,6 +953,14 @@ Madagascar's National Assembly put off the vote on access-to-public-information 
 
 <div class="bulletin-item" markdown="1">
 
+**[Projet de loi n°052/2026 du 30 novembre 2026 sur les communications électroniques et les infrastructures numériques (Madagascar), texte déposé](https://pub-7e0d3a35c1b949698a7ced344fa56252.r2.dev/textes/052/2026/PL-052-2026_PRINCIPAL_FR.pdf)** — Assemblée nationale de Madagascar, 30 November 2026
+
+Madagascar's bill 052/2026, as tabled, would replace the 2005 telecommunications law. It ends monopolies and exclusive rights, lets operators negotiate interconnection prices and tightens oversight of data centres. Operators would have to be established in the country.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Loi sur le numérique : Enjeux majeurs pour la 4e révolution industrielle](https://midi-madagasikara.mg/loi-sur-le-numerique-enjeux-majeurs-pour-la-4e-revolution-industrielle/)** — Midi Madagasikara, 3 December 2026
 
 Madagascar's Council of Ministers approved a revised bill on electronic communication and digital infrastructure around 1 December 2026. The government had withdrawn the earlier text from the National Assembly after the sector minister resigned. The bill would replace the 2005 law, and Midi Madagasikara notes that Madagascar ranks 184th of 193 countries for digital infrastructure.
@@ -919,12 +975,28 @@ The economist Jonah Andrianantoanina has urged Madagascar's deputies to give pri
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[PROJET DE LOI SUR LES COMMUNICATIONS ELECTRONIQUES : CONSECRATION DE LA CONCURRENCE ET DE L’INVESTISSEMENT](https://www.assemblee-nationale.mg/fr/article/projet-de-loi-sur-les-communications-electroniques-consecration-de-la-concurrence-et-de-linvestissement/)** — Assemblée nationale de Madagascar, 11 December 2026
+
+Madagascar's National Assembly adopted the electronic communications bill on 10 December 2026. It reserves mobile satellite services to holders of particular satellite licences. Original copies of data collected in the country must be kept there in certified data centres.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Cybercrime bill overhauling the 2014 law</p>
 
+
+<div class="bulletin-item" markdown="1">
+
+**[LUTTE CONTRE LA CYBERCRIMINALITÉ : UNE RÉFORME DU CADRE JURIDIQUE EN VIGUEUR](https://www.assemblee-nationale.mg/fr/article/lutte-contre-la-cybercriminalite-une-reforme-du-cadre-juridique-en-vigueur/)** — Assemblée nationale de Madagascar, 10 December 2026
+
+Madagascar's National Assembly passed bill 042/2026 on 10 December 2026, rewriting the 2014 cybercrime law. The new text provides for a Digital Protection and Investigation Agency. It responds to online fraud, attacks on computer systems, crypto-asset crime and misuse of AI.
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1781,6 +1853,22 @@ The Sudanese Journalists' Syndicate counted 673 violations against journalists f
 **[From Abu Dhabi to Dar es Salaam: Lessons on payments, open finance and supervision — UNCDF Policy Accelerator](https://policyaccelerator.uncdf.org/whats-new/from-abu-dhabi-to-dar-es-salaam-lessons-on-payments-open-finance-supervision)** — UNCDF Policy Accelerator, 9 November 2026
 
 The Bank of Tanzania is reviewing its National Payment System regulatory framework, UNCDF reported in November 2026. In October 2026 it sent a ten-member delegation to the Central Bank of the UAE for a peer exchange. Further sessions, including on tiered licensing for payment providers, are planned.
+
+</div>
+
+</div>
+
+## Togo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Media regulator's authorisation of online audiovisual media</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo : la HARC renforce l'encadrement des acteurs du numérique](https://techs.tg/2026/12/11/togo-la-harc-renforce-lencadrement-des-acteurs-du-numerique/)** — Techs Togo, 11 December 2026
+
+Togo's media regulator is moving to license online audiovisual media. A communiqué of 11 November 2026 gave operators until 18 December to file, ahead of authorisation agreements due at the session of 28 to 31 December.
 
 </div>
 

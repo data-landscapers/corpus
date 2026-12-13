@@ -1,16 +1,18 @@
 ---
 title: Geospatial data — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: data.geospatial
-places: DZA; BDI; COD; EGY; ETH; KEN; LBR; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SSD; TUN
-record: e914b2457ede
+places: DZA; BEN; BDI; COD; EGY; ETH; KEN; LBR; LBY; MLI; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SSD; TUN
+record: 8a27d44d5293
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -38,6 +40,8 @@ record: e914b2457ede
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sao-tome-and-principe">Sao Tome and Principe</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#seychelles">Seychelles</a>
@@ -58,6 +62,22 @@ record: e914b2457ede
 **[المعركة المقبلة تصنعها التكنولوجيا.. كيف تعيد الجزائر بناء ما أفسدته الحرائق؟](https://www.echoroukonline.com/%d8%a7%d9%84%d9%85%d8%b9%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%85%d9%82%d8%a8%d9%84%d8%a9-%d8%aa%d8%b5%d9%86%d8%b9%d9%87%d8%a7-%d8%a7%d9%84%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a%d8%a7-%d9%83)** — Echorouk El Yawmi, 5 December 2026
 
 An Algerian press report of December 2026 describes satellite mapping of areas burnt that year. The forest service and the space agency ASAL did the work. The report calls for linking the national emergency plan, ORSEC, to digital maps to guide restoration.
+
+</div>
+
+</div>
+
+## Benin
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National meteorological agency</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Image satellitaire](https://www.meteobenin.bj/image-satellitaire/)** — Météo-Bénin, 4 December 2026
+
+Météo-Bénin's satellite imagery page presents Meteosat products covering cloud and land colour, active fires and rainfall estimates. It explains how the products are derived and what they can be used for.
 
 </div>
 
@@ -360,6 +380,22 @@ The Nigerian Meteorological Agency and GeoSphere Austria signed a cooperation me
 **[Rwanda Space Agency Unveils Smart Irrigation Application to Guide Irrigation Planning With Satellite Data](https://spaceinafrica.com/2026/12/08/rwanda-space-agency-unveils-smart-irrigation-application-to-guide-irrigation-planning-with-satellite-data/)** — Space in Africa, 8 December 2026
 
 The Rwanda Space Agency has presented an early version of an application that uses satellite data to guide irrigation planning. It belongs to the French-supported GeoHub project. Final validation and operation are scheduled for early 2027.
+
+</div>
+
+</div>
+
+## Sao Tome and Principe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Multi-hazard early warning roadmap 2026-2029</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[São Tomé e Príncipe capacita profissionais para reforço de respostas a desastres naturais](https://rstp.st/2026/12/12/sao-tome-e-principe-capacita-profissionais-para-reforco-de-respostas-a-desastres-naturais/)** — Rádio Somos Todos Primos (RSTP), 12 December 2026
+
+São Tomé and Príncipe held a workshop on disaster risk data from 7 to 11 December 2026. It assessed national data maturity and trained participants in flood modelling, with Green Climate Fund financing.
 
 </div>
 

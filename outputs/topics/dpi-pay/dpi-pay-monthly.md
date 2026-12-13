@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 8bfa1bded69b
+record: 238865a035b5
 ---
 
 # News, Nov – Dec 2026
@@ -215,6 +215,22 @@ Algeria's social insurance fund CNAS and Algerie Poste signed a framework agreem
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Law criminalising crypto-asset activity (July 2025)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Regulating Crypto in Africa: Who Is Moving Forward and Who Is Holding Back](https://techtrends.africa/regulating-crypto-in-africa/)** — TechTrends Africa, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+A survey of crypto regulation finds South Africa furthest advanced in supervision, with Kenya and Ghana moving from law to licensing. Algeria criminalised crypto activity in 2025, while Morocco's ban stands pending a draft law. The article argues that legalising an industry and supervising it are different tasks.
+
+</div>
+
+</div>
+
 ## Angola
 
 <div class="monthly-story" markdown="1">
@@ -336,6 +352,20 @@ The Bank of Botswana governor launched a revised Code of Good Banking Conduct an
 **[Mukuru Partners PayPal to Enable Direct Withdrawals to Wallets in Botswana](https://techafricanews.com/2026/11/26/mukuru-partners-paypal-direct-withdrawals-wallets-botswana/)** — Tech Africa News, 26 November 2026
 
 Mukuru and PayPal said on 26 November 2026 that eligible customers in Botswana can now move PayPal balances into a Mukuru Wallet. The service is aimed at freelancers and others paid from abroad. The wallet can be linked to a Mukuru Card. The 2024 FinScope survey cited found 94% of adults use financial products, and about four in ten have no bank account.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Letshego LetsGo Money wallet and payment card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Letshego Launches LetsGo Money Mobile Wallet and Payment Card](https://weekendpost.co.bw/letshego-launches-letsgo-money-mobile-wallet-and-payment-card/)** — Weekend Post, 10 December 2026
+
+Letshego Botswana has launched LetsGo Money, a mobile wallet with a payment card, as reported on 10 December 2026. It works over USSD without a bank account or smartphone. The company is working towards a banking licence.
 
 </div>
 
@@ -504,6 +534,20 @@ Cabo Verde's stock exchange presented a new auction platform for government debt
 **[Diaspo-Pay Solution + : une entreprise centrafricaine prépare son lancement entre Bangui et la diaspora](https://startupmedias.africa/articles/diaspo-pay-solution-transfert-argent-diaspora)** — Startup Médias, 4 December 2026
 
 Diaspo-Pay Solution +, a remittance venture, said on 1 December 2026 that it will start in Bangui before opening in Nîmes, France. Its Central African company was registered in Bangui on 23 November 2026 and still awaits a licence.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FICA–Orange Money bank-to-wallet service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Centrafrique : Orange et FICA rapprochent les services bancaires des populations grâce à Orange Money](https://oubanguimedias.com/2026/12/11/centrafrique-orange-et-fica-rapprochent-les-services-bancaires-des-populations-grace-a-orange-money/)** — Oubangui Médias, 11 December 2026
+
+Orange Centrafrique and the finance company FICA now let customers move money between a FICA account and an Orange Money wallet. The service runs on a USSD code, so it needs no internet connection or branch visit.
 
 </div>
 
@@ -735,6 +779,14 @@ The Central Bank of Congo published a notice on 23 November 2026 that it has lic
 **[RDC : discordances des effectifs, manque de fiabilité des bases de données et incohérences dans les listings de paie, les principales défaillances révélées par l’audit de l’état liquidatif de la paie des fonctionnaires](https://actualite.cd/2026/11/22/rdc-discordances-des-effectifs-manque-de-fiabilite-des-bases-de-donnees-et-incoherences)** — Actualite.cd, 22 November 2026
 
 Actualite.cd reported that an Inspection generale des finances audit of the DR Congo civil-service payroll was presented to the Council of Ministers on 20 November 2026. It found unreliable databases and mismatches between payroll statements and listings. President Tshisekedi ordered payroll files unified and duplicates removed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : le Gouvernement veut mettre en place un système numérique centralisé pour la paie des agents publics](https://7sur7.cd/2026/12/10/rdc-le-gouvernement-veut-mettre-en-place-un-systeme-numerique-centralise-pour-la-paie)** — 7sur7.cd, 10 December 2026
+
+The DR Congo's finance inspectorate proposed a single digital platform for the whole public payroll chain on 9 December 2026. It did so at a meeting chaired by the prime minister, after auditing civil service payment statements. Priority actions have still to be defined.
 
 </div>
 
@@ -2545,7 +2597,7 @@ Capitec clients can send money to 26 countries through the Capitec app, on the c
 
 **[Mukuru Expands Into Everyday Banking With New Account and Card in South Africa](https://techafricanews.com/2026/12/11/mukuru-account-card-everyday-banking-south-africa/)** — Tech Africa News, 11 December 2026
 
-Mukuru launched an Account and Card in South Africa on 11 December 2026. It extends the company's remittance business into everyday banking. Customers reach it through a community agent network, an app, WhatsApp and USSD. Monthly transactions can reach R150,000.
+Mukuru launched an Account and Card in South Africa in September 2026. It extends the company's remittance business into everyday banking. Customers reach it through a community agent network, an app, WhatsApp and USSD. Monthly transactions can reach R150,000.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: digital.localgov
-places: AGO; BEN; BFA; CMR; TCD; COM; COD; ETH; GAB; KEN; MWI; MLI; MRT; MAR; NGA; SOM; ZAF; SDN; UGA
-record: 87ff918513e2
+places: AGO; BEN; BFA; CMR; TCD; COM; CIV; COD; SWZ; ETH; GAB; KEN; MWI; MLI; MRT; MAR; NGA; SOM; ZAF; SDN; UGA
+record: 78d00cff8b2c
 ---
 
 # News, Nov – Dec 2026
@@ -22,7 +22,11 @@ record: 87ff918513e2
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cote-divoire">Cote d'Ivoire</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -145,6 +149,22 @@ Comoros's finance ministry began network cabling of its 23 sites across the thre
 
 </div>
 
+## Cote d'Ivoire
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Commune de Bondoukou municipal application</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Un applicatif numérique annoncé pour faciliter les démarches administratives des populations à Bondoukou](https://www.aip.ci/cote-divoire-aip-un-applicatif-numerique-annonce-pour-faciliter-les-demarches-administratives-des-populations-a-bondoukou/)** — Agence Ivoirienne de Presse, 12 December 2026
+
+Bondoukou's mayor announced on 11 December 2026 a planned municipal app. It would take requests for documents such as birth extracts, accept payments to the Treasury and receive reports of local problems. No launch date was given.
+
+</div>
+
+</div>
+
 ## DR Congo
 
 <div class="monthly-story" markdown="1">
@@ -192,6 +212,22 @@ On 18 November 2026 Kinshasa governor Daniel Bumba granted motorcycle-taxi rider
 **[Kinshasa : le gouvernement provincial instaure le paiement électronique des impôts et taxes](https://7sur7.cd/2026/12/08/kinshasa-le-gouvernement-provincial-instaure-le-paiement-electronique-des-impots-et)** — 7sur7.cd, 8 December 2026
 
 Kinshasa's provincial government is introducing electronic payment of city taxes and fees by mobile money and bank card. Payment counters are planned at collection sites across the 24 communes. Official electronic receipts carry the same legal value as paper ones.
+
+</div>
+
+</div>
+
+## Eswatini
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mbabane Vision 2035 smart-city agenda</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mbabane Municipality’s smart city dream starts in the classroom, says Gciniwe Fakudze](https://eswatinipositivenews.online/mbabane-municipalitys-smart-city-dream-starts-in-the-classroom-says-gciniwe-fakudze/)** — Eswatini Positive News, 11 December 2026
+
+Mbabane's municipal council set out a Vision 2035 smart city agenda, with digital transformation and smart governance among five drivers. Remote filing of building applications and hackathons are under consideration for 2027.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Literacy — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: capacity.literacy
 places: BFA; CIV; COD; GAB; GMB; GHA; KEN; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; SDN; TGO; UGA; ZMB
-record: e19b98afaaea
+record: a7d58f3decdd
 ---
 
 # News, Nov – Dec 2026
@@ -345,6 +345,20 @@ Google.org committed US$600,000 to the TechSocietal Development Foundation for N
 **[From Skills to Opportunity: Aligning Digital Skills Development with Nigeria's Future Workforce](https://www.worldbank.org/en/news/feature/2026/12/08/aligning-digital-skills-nigeria-future-workforce-mastercard-fdn)** — World Bank, 8 December 2026
 
 A World Bank–Mastercard Foundation partnership is supporting digital skills work in Nigeria. The account cites a six-week AI tutoring pilot in Edo State, where participants gained in English, AI knowledge and digital skills. A teacher digital competency framework is now part of the National EdTech Strategy launched in November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital Skills and Technical Empowerment Programme (NDSTEP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NDSTEP: Tinubu Targets 95% Digital Literacy Among Students by 2030 as FG Distributes 3,000 Digital Devices to Ondo Students](https://statehouse.gov.ng/ndstep-tinubu-targets-95-digital-literacy-among-students-by-2030-as-fg-distributes-3000-digital-devices-to-ondo-students/)** — The State House, Abuja, 11 December 2026
+
+Nigeria's presidency pledged digital literacy for 95% of students by 2030, as the NDSTEP programme handed out 3,000 devices in Ondo. The programme is designed to equip one million students.
 
 </div>
 

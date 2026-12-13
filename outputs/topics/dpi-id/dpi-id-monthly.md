@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: dpi.id
 places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
-record: f432107328fa
+record: fd60435d44ed
 ---
 
 # News, Nov – Dec 2026
@@ -274,6 +274,21 @@ Côte d'Ivoire's national identification office (ONECI) briefed journalists on 9
 </div>
 
 ## DR Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">RDC-PASS national digital identity platform</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Identification numérique : la ministre Marie Nyange Ndambo reçoit des agents de RDC-Pass](https://medd.gouv.cd/identification-numerique-la-ministre-marie-nyange-ndambo-recoit-des-agents-de-rdc-pass/)** — Ministère de l’Environnement, Développement durable et Nouvelle Économie du climat (RDC), 10 December 2026
+
+RDC-Pass enrolment agents began registering staff of the DR Congo's environment ministry on 10 December 2026, starting with the minister. The operation is due to extend to the whole administration and its supervised bodies.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -859,6 +874,14 @@ The head of Senegal's civil registration agency, ANEC, said on 5 December 2026 t
 **[Etat civil : des concertations nationales pour un système moderne et sécurisé](https://aps.sn/etat-civil-des-concertations-nationales-pour-un-systeme-moderne-et-securise/)** — Agence de Presse Sénégalaise, 10 December 2026
 
 Senegal opened two days of national consultations on civil registration in Dakar on 10 December 2026. They address digitisation and problems including fragmented governance, document fraud and a legal framework not suited to digital records.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[État civil : Matar Ndao clôture les concertations nationales et annonce 2027 comme l’année de l’action](https://directactu.net/2026/12/11/etat-civil-matar-ndao-cloture-les-concertations-nationales-et-annonce-2027-comme-lannee-de-laction/)** — Directactu, 11 December 2026
+
+Senegal's national consultations on civil status closed on 11 December 2026, with the registry agency naming 2027 the year of action. Its seven priorities include full digitisation, links with state information systems, action on document fraud and financial autonomy.
 
 </div>
 

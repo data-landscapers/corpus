@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: bfef770723d6
+record: 7eb9ea3869c3
 ---
 
 # News, Nov – Dec 2026
@@ -228,6 +228,14 @@ Angola's tax administration AGT aims to bring two million taxpayers onto electro
 **[Empresas podem enfrentar desafios com o novo modelo de facturação](https://topangola.com/economia/empresas-podem-enfrentar-desafios-com-o-novo-modelo-de-facturacao)** — Top Angola, 6 December 2026
 
 Electronic invoicing becomes mandatory in Angola from 1 January for taxpayers in the general and simplified VAT regimes. The tax administration's figures show more than 85,000 taxpayers already on the system. Businesses face penalties if they do not adapt their systems.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola regista 184 milhões de facturas electrónicas reportadas à AGT até Novembro](https://forbesafricalusofona.com/angola-regista-184-milhoes-de-facturas-electronicas-reportadas-a-agt-ate-novembro/)** — Forbes África Lusófona, 11 December 2026
+
+Angola's tax administration had received about 184 million electronic invoices by the end of November 2026. They came from more than 93,000 taxpayers. A secretary of state gave the figures on 11 December.
 
 </div>
 
@@ -677,6 +685,28 @@ Côte d'Ivoire's Ministry of Tourism and Leisure launched a digital one-stop sho
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated road-transport administration centres (CGI) run by Quipux Afrique</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Une agence CGI Digital de nouvelle génération renforce l’offre de services aux usagers à Abobo](https://www.aip.ci/cote-divoire-aip-une-agence-cgi-digital-de-nouvelle-generation-renforce-loffre-de-services-aux-usagers-a-abobo/)** — Agence Ivoirienne de Presse, 10 December 2026
+
+Quipux Afrique's new transport administration centre opened in Abobo, Abidjan, on 10 December 2026. It has 17 counters, self-service kiosks and capacity for 500 to 600 users a day, at a cost of 422 million CFA francs. A mobile application lets users start some procedures remotely.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Quipux Afrique renforce l’accès aux services administratifs avec un CGI de nouvelle génération à Cocody Angré](https://www.aip.ci/cote-divoire-aip-transports-routiers-quipux-afrique-renforce-lacces-aux-services-administratifs-avec-un-cgi-de-nouvelle-generation-a-cocody-angre/)** — Agence Ivoirienne de Presse, 12 December 2026
+
+Quipux Afrique opened two transport administration centres in Abidjan, at Abobo on 10 December 2026 and Cocody Angré the next day. Both pair counters with self-service kiosks. The company counted 41 centres nationally and plans to convert ten more from 2027.
+
+</div>
+
+</div>
+
 ## Djibouti
 
 <div class="monthly-story" markdown="1">
@@ -851,6 +881,7 @@ Vetogate reported on 9 November 2026 that Egypt's Digital Egypt platform offers 
 Egypt's remote general power-of-attorney service on the Digital Egypt platform checks a face scan from the digital identity app against state biometric records. It then issues a one-time remote e-signature certificate for each transaction, on infrastructure built by ITIDA, Youm7 reported on 11 November 2026. The launch date has not been stated.
 
 </div>
+
 
 </div>
 
@@ -1857,6 +1888,20 @@ The Malawi Revenue Authority launched a portal on 8 December 2026 where business
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Malawi Public Sector Innovation Outlook 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malawi gets poor score on innovation ranking](https://mwnation.com/malawi-gets-poor-score-on-innovation-ranking/)** — Nation Online, 11 December 2026
+
+Malawi's Office of the President and Cabinet presented a public sector innovation outlook on 10 December 2026. It names digital transformation, staff capacity and service automation as priorities. It links a weak global innovation ranking to the lack of formal tracking of public sector innovation.
+
+</div>
+
+</div>
+
 ## Mali
 
 <div class="monthly-story" markdown="1">
@@ -1993,6 +2038,20 @@ Mauritius's public service minister, Raj Pentiah, said on 29 November 2026 that 
 **[Permis de conduire : Les démarches administratives passent au numérique à travers l'E-appointment dès ce 1er décembre 2026](https://topfm.mu/actualites/permis-de-conduire-les-demarches-administrative-passent-au-numérique-travers-le-appointment-des-ce)** — Top FM Mauritius, 1 December 2026
 
 From 1 December 2026, Mauritius's Traffic Branch offers driving licence procedures through an online E-Appointment portal, accessed with MauPass. Users can pay and book tests online. Counter assistance remains. The aim is to reduce crowding at the Casernes centrales office.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Schemes of Service management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Intelligence artificielle : 5 000 fonctionnaires appelés à être formés](https://lexpress.mu/s/intelligence-artificielle-5-000-fonctionnaires-appeles-a-etre-formes-565684)** — L’Express, 10 December 2026
+
+Mauritius intends to train 5,000 civil servants in the responsible and secure use of AI. The public service minister said so in a parliamentary answer reported on 10 December 2026.
 
 </div>
 
@@ -3113,6 +3172,20 @@ UNDP is seeking a firm to build and pilot an SMS and USSD platform in Uganda for
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Government Procurement system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt to phase out manual procurement in 100 entities by January 2027](https://www.monitor.co.ug/uganda/news/national/govt-to-phase-out-manual-procurement-in-100-entities-by-january-2027-11245614)** — Daily Monitor, 10 December 2026
+
+Uganda will bar parallel manual procurement in 100 public entities from January 2027, the Acting Accountant General said on 9 December 2026. They must run the whole cycle on the electronic procurement system. That brings coverage to 136 of 441 entities, with 2029 the target for all.
+
+</div>
+
+</div>
+
 ## Zambia
 
 <div class="monthly-story" markdown="1">
@@ -3152,6 +3225,36 @@ The Public Service Pensions Fund showed its Biometric Life Verification System a
 **[Zambia discontinues manual passport applications, moves fully online — Mwebantu](https://www.mwebantu.com/zambia-discontinues-manual-passport-applications-moves-fully-online/)** — Mwebantu, 18 November 2026
 
 Zambia's Ministry of Home Affairs and Internal Security ended manual passport application forms with immediate effect, Mwebantu reported on 18 November 2026. New applications, renewals and related services now go through the Online Passport Application System. It has run alongside the manual process since December 2025.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zambia Environmental Management Agency digital service platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ZEMA GOES FULLY DIGITAL TO CUT DELAYS BOOST TRANSPARENCY](https://lusakastar.com/news/zema-goes-fully-digital-to-cut-delays-boost-transparency)** — Lusaka Star, 11 December 2026
+
+The Zambia Environmental Management Agency launched a digital service platform for applications, payments and tracking, reported on 11 December 2026. It removes 30 manual processes and links to the Government Service Bus.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zambia Investment Attractiveness Dashboard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia : Government Launches Zambia Investment Attractiveness Dashboard](https://www.lusakatimes.com/2026/12/11/government-launches-zambia-investment-attractiveness-dashboard/)** — Lusaka Times, 11 December 2026
+
+Zambia's government launched an Investment Attractiveness Dashboard, reported on 11 December 2026. It presents data on investment flows, sectors, skills, infrastructure and potential tariff savings, and was developed with international trade partners and EU support.
 
 </div>
 

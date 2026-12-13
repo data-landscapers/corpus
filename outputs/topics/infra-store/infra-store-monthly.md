@@ -1,10 +1,10 @@
 ---
 title: Data Storage — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: infra.store
 places: DZA; AGO; BWA; BFA; CMR; COD; EGY; SWZ; ETH; GHA; KEN; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
-record: 89fd964b5366
+record: af141f5dc2c3
 ---
 
 # News, Nov – Dec 2026
@@ -656,6 +656,20 @@ Six schools, residents, a church and the group Foxglove objected on 14 October 2
 **[Octotel backer AIIM buys hyperscale data centre in Johannesburg](https://techcentral.co.za/octotel-aiim-hyperscale-data-centre/289415/)** — TechCentral, 10 December 2026
 
 A fund managed by AIIM has bought JNB11, a 16MW data centre in Johannesburg, from Vantage Data Centers, in a deal closed on 30 November 2026. The price was not disclosed, and one unnamed hyperscaler leases the whole facility.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Microsoft 365 Copilot in-country processing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Microsoft's Copilot may be sending your data offshore](https://techcentral.co.za/microsofts-copilot-data-offshore/289391/)** — TechCentral, 10 December 2026
+
+A white paper co-written by Microsoft says South African Copilot queries may be processed in the US, the EU or elsewhere. It says such processing is a cross-border transfer under the data protection law. TechCentral notes that South Africa is missing from Microsoft's April 2026 list for in-country processing.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: dpi.registry
-places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; SWZ; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; UGA; ZWE
-record: b526b17a4127
+places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; UGA; ZWE
+record: f8844d96025b
 ---
 
 # News, Nov – Dec 2026
@@ -35,6 +35,8 @@ record: b526b17a4127
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eswatini">Eswatini</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -439,6 +441,22 @@ Eswatini's World Bank-financed youth project EYEOP has begun field data collecti
 
 </div>
 
+## Ethiopia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital addressing system (eDAS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[በከተሞች የዲጂታል አድራሻ ሥርዓትን ተግባራዊ በማድረግ የተሻለ አገልግሎት ለመስጠት እየተሰራ ነው](https://www.ena.et/web/amh/w/amh_10069212)** — Ethiopian News Agency (Amharic), 10 December 2026
+
+South Ethiopia Region is introducing a digital address system in Arba Minch, Wolaita Sodo, Dilla and Jinka, the state news agency reported on 10 December 2026. The aim is to finish within a 100-day plan.
+
+</div>
+
+</div>
+
 ## Gambia
 
 <div class="monthly-story" markdown="1">
@@ -677,6 +695,20 @@ Tripoli's security directorate opened upgraded licensing offices on 10 December 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Real estate registry electronic archiving</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اطلاق منظومة الأرشفة الإلكترونية بمصلحة التسجيل العقاري سرت](https://lana.gov.ly/post.php?id=371930&lang=ar)** — Libyan News Agency (LANA), 11 December 2026
+
+Libya's Real Estate Registration Authority launched electronic archiving at its Sirte branch, reported on 11 December 2026. Entering all the city's property files is expected to take a year, and paper records will be kept.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -907,6 +939,20 @@ UNHCR announced on 23 November 2026 that Nigeria and UNHCR launched the Digital 
 **[NFIU Unveils Trust Portal to Tackle Wealth Concealment, Other Financial Crimes](https://www.thisdaylive.com/2026/12/07/nfiu-unveils-trust-portal-to-tackle-wealth-concealment-other-financial-crimes/)** — ThisDay, 7 December 2026
 
 The Nigerian Financial Intelligence Unit has launched an online portal for registering trusts and other legal arrangements, ThisDay reported on 7 December 2026. It records information including who ultimately owns or controls them, for use by competent authorities. The unit says it replaces a largely manual process.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rivers State Transport Management Information System (RIVTRAMIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RSG Launches Digital Transport Management System To Enhance Security, Accountability](https://moic.rv.gov.ng/rsg-launches-digital-transport-management-system-to-enhance-security-accountability/)** — Rivers State Ministry of Information & Communications, 10 December 2026
+
+Rivers State launched RIVTRAMIS, a transport management information system that will issue identification codes to commercial vehicles. Enumeration is due to begin in Port Harcourt and Obio/Akpor in February 2027.
 
 </div>
 

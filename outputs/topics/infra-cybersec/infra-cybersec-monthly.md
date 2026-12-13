@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: infra.cybersec
 places: DZA; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; KEN; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZMB; ZWE
-record: f5a39d39624d
+record: 6ca06e80aa2f
 ---
 
 # News, Nov – Dec 2026
@@ -415,6 +415,20 @@ Police arrested 17 suspected members of a sextortion and cybercrime network in A
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SCOPE Africa port cybersecurity project (EU)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Clôture de l'atelier régional Scope Africa à l'ISMI : Cap sur des ports africains plus sûrs et cyber-résilients](https://maritimafrica.com/cloture-de-latelier-regional-scope-africa-a-lismi-cap-sur-des-ports-africains-plus-surs-et-cyber-resilients/)** — Maritimafrica, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+West and Central African port officials drafted port cybersecurity roadmaps at an EU-funded workshop in Abidjan that closed on 11 December 2026. The workshop certified 22 auditors. From 2027 the project plans port assessments, security plans and training.
+
+</div>
+
+</div>
+
 ## Djibouti
 
 <div class="monthly-story" markdown="1">
@@ -510,6 +524,22 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 **[Ghana-linked cyber breach exposes passport details of world leaders, billionaires and royals](https://www.myjoyonline.com/ghana-linked-cyber-breach-exposes-passport-details-of-world-leaders-billionaires-and-royals/)** — MyJoyOnline, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 A WIRED investigation published on 10 December 2026 found security flaws in the immigration platforms of Ghana, Nigeria, Ethiopia and Zambia. In Ghana, up to 1.5 million visa applications were exposed, and administrator accounts could approve or reject visas.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)** — Eaton Works, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Security researcher Eaton Zveare published flaws he found in passport, visa and immigration systems in Nigeria, Ethiopia, Zambia, Ghana and elsewhere. He reports access to records including 1.3 million Ethiopian e-visa applications. His account, presented at Black Hat Europe on 10 December 2026, says all the flaws have been fixed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia Fixed Its E-Visa Flaw. Now It Has to Account for It.](https://informafrica.net/2026/12/12/ethiopia-evisa-flaw-accountability/)** — Inform Africa, 12 December 2026
+
+An InformAfrica commentary says the Ethiopian e-visa flaw, fixed in June 2026, raises duties under the data protection law. It points to a 72-hour duty to notify the regulator and affected people. It also says only system logs could show who else gained access.
 
 </div>
 
@@ -615,6 +645,14 @@ The University of Ghana's IT Directorate reported an automated attack on its iEn
 **[Ghana-linked cyber breach exposes passport details of world leaders, billionaires and royals](https://www.myjoyonline.com/ghana-linked-cyber-breach-exposes-passport-details-of-world-leaders-billionaires-and-royals/)** — MyJoyOnline, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 A WIRED investigation published on 10 December 2026 found security flaws in the immigration platforms of Ghana, Nigeria, Ethiopia and Zambia. In Ghana, up to 1.5 million visa applications were exposed, and administrator accounts could approve or reject visas.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)** — Eaton Works, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Security researcher Eaton Zveare published flaws he found in passport, visa and immigration systems in Nigeria, Ethiopia, Zambia, Ghana and elsewhere. He reports access to records including 1.3 million Ethiopian e-visa applications. His account, presented at Black Hat Europe on 10 December 2026, says all the flaws have been fixed.
 
 </div>
 
@@ -738,6 +776,20 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Claimed ransomware breach of Kenya Airways</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Airways faces threat of leaked aviation records after Everest claims 244GB data theft](https://techtrendske.co.ke/2026/12/11/kenya-airways-data-breach/)** — TechTrendsKE, 11 December 2026
+
+The Everest ransomware group listed Kenya Airways on its leak site on 10 December 2026. It claims to hold 244.33GB of data, including medical records, and threatened publication on 13 December. The claim is unverified.
+
+</div>
+
+</div>
+
 ## Libya
 
 <div class="monthly-story" markdown="1">
@@ -779,6 +831,20 @@ Madagascar's economy and finance ministry suspended general internet access on h
 **[CYBERSÉCURITÉ – Le ministère de l’Économie et des Finances dit prendre des mesures pour se protéger d’une cyberattaque dont il se dit victime](https://www.2424.mg/cybersecurite-le-ministere-de-leconomie-et-des-finances-dit-prendre-des-mesures-pour-se-proteger-dune-cyberattaque-dont-il-se-dit-victime)** — 2424.mg, 10 December 2026
 
 Madagascar's Ministry of Economy and Finance confirmed a cyberattack on 10 December 2026. It said the threat had been contained and public services were not interrupted.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Suspension of government platforms amid cyberattacks, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattaques : plusieurs plateformes institutionnelles mises hors service](https://www.madagascar-tribune.com/Cyberattaques-plusieurs-plateformes-institutionnelles-mises-hors-service.html)** — Madagascar-Tribune, 12 December 2026
+
+Madagascar's national police suspended its website, including online passport applications, amid cyberattacks reported on 12 December 2026. The Prime Minister's office told ministries to stop using affected systems.
 
 </div>
 
@@ -1374,6 +1440,14 @@ Togo's cybersecurity agency and Cyber Defense Africa set 10 December 2026 for th
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Cybersécurité : le Togo lance un CERT dédié à la microfinance](https://www.republiquetogolaise.tg/gouvernance-economique/1112-12585-cybersecurite-le-togo-lance-un-cert-dedie-a-la-microfinance)** — Togo Officiel (République Togolaise), 11 December 2026
+
+Togo's cybersecurity agency and Cyber Defense Africa launched mFIN-CERT.tg in Lomé on 10 December 2026, an incident response centre for microfinance. The sector counted 4.8 million beneficiaries and 517 billion CFA francs in deposits at 30 September 2026.
+
+</div>
+
 </div>
 
 ## Zambia
@@ -1387,6 +1461,14 @@ Togo's cybersecurity agency and Cyber Defense Africa set 10 December 2026 for th
 **[Ghana-linked cyber breach exposes passport details of world leaders, billionaires and royals](https://www.myjoyonline.com/ghana-linked-cyber-breach-exposes-passport-details-of-world-leaders-billionaires-and-royals/)** — MyJoyOnline, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
 
 A WIRED investigation published on 10 December 2026 found security flaws in the immigration platforms of Ghana, Nigeria, Ethiopia and Zambia. In Ghana, up to 1.5 million visa applications were exposed, and administrator accounts could approve or reject visas.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)** — Eaton Works, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Security researcher Eaton Zveare published flaws he found in passport, visa and immigration systems in Nigeria, Ethiopia, Zambia, Ghana and elsewhere. He reports access to records including 1.3 million Ethiopian e-visa applications. His account, presented at Black Hat Europe on 10 December 2026, says all the flaws have been fixed.
 
 </div>
 

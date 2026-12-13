@@ -1,10 +1,10 @@
 ---
 title: China activities — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: geopol.china
 places: ETH; GAB; RWA; TGO; ZMB
-record: a52ca052618d
+record: 09c46ae70165
 ---
 
 # News, Nov – Dec 2026
@@ -80,6 +80,20 @@ Gabon Infos reported on 9 November 2026 three memoranda between the Gabonese sta
 **[Rwanda, Chinese tech giant explore deeper cooperation](https://www.newtimes.co.rw/article/40927/news/technology/rwanda-chinese-tech-giant-explore-deeper-cooperation)** — The New Times, 3 December 2026
 
 Rwanda's ICT minister, Paula Musoni, met senior Alibaba Group officials on 2 December 2026 to discuss cooperation in fintech, cloud computing and artificial intelligence. The ministry described the talks as exploring opportunities. No agreement was reported.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Journalists' associations memorandum with China</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI, Women’s Leadership at Centre of New Rwanda-China Media Partnership](https://www.ktpress.rw/2026/12/ai-womens-leadership-at-centre-of-new-rwanda-china-media-partnership/)** — KT Press, 11 December 2026
+
+Rwandan and Chinese journalists' associations signed a memorandum on 11 December 2026 covering training, exchanges and joint reporting, including on AI. A joint working group is proposed to draw up initiatives within six months.
 
 </div>
 

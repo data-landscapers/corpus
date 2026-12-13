@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: gov.policy
-places: DZA; AGO; BEN; BWA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; MDG; MWI; MRT; MAR; MOZ; NAM; NER; NGA; SEN; SYC; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 82a46ef0a1be
+places: DZA; AGO; BEN; BWA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; MDG; MWI; MRT; MAR; MOZ; NAM; NER; NGA; SEN; SYC; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: b154a78e19f1
 ---
 
 # News, Nov – Dec 2026
@@ -65,6 +65,8 @@ record: 82a46ef0a1be
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#seychelles">Seychelles</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -190,6 +192,36 @@ Benin's health minister Benjamin Hounkpatin set out a digital health roadmap at 
 **[Bénin : l'ARCEP crée quatre comités permanents pour renforcer la régulation](https://beninwebtv.bj/benin-arcep-quatre-comites-permanents-regulation/)** — Bénin Web TV, 1 December 2026
 
 Benin's telecoms and postal regulator ARCEP created four standing committees at its council session on 30 November 2026, announced on 1 December. They cover infrastructure and security, economic and postal matters, legal matters, and technology and innovation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National data strategy</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Intelligence artificielle au Bénin : l’évaluation de la stratégie 2023-2027 programmée pour février 2027](https://beninwebtv.bj/benin-intelligence-artificielle-evaluation-strategie-2027/)** — Bénin Web TV, 12 December 2026
+
+Benin's mid-term evaluation of its 2023 to 2027 AI and big data strategy is due to be completed on 27 February 2027. The WARDIP2 procurement plan updated on 9 December 2026 also shows two national data strategy studies cancelled.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Strategic advisory missions on digital infrastructure and on digital and data governance</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Numérique au Bénin : deux missions de conseil estimées à 1,2 million de dollars chacune](https://beninwebtv.com/benin-wardip2-missions-conseil-infrastructures-gouvernance-numerique/)** — Bénin Web TV, 12 December 2026
+
+Benin's WARDIP2 procurement plan, updated on 9 December 2026, adds two advisory missions on digital infrastructure and on digital and data governance. Each is estimated at US$1.2 million, with signature scheduled for September 2027. No award has been made.
 
 </div>
 
@@ -449,6 +481,20 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Innovation ministry five-year strategic framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia advances third earth-observation satellite as Minister outlines technology reforms](https://www.digitaleconomymag.com/2026/12/Ethiopia-advances-third-earth-bservatio-atellite-as-Minister-outlines-technology-reforms/)** — Digital Economy Magazine, 11 December 2026
+
+Ethiopia's innovation ministry told parliament on 9 December 2026 that its third earth observation satellite is being assembled and tested in China. It also reported work on electronic signatures and payments for remote access to government services. A five-year strategic framework is being prepared.
+
+</div>
+
+</div>
+
 ## Gabon
 
 <div class="monthly-story" markdown="1">
@@ -536,6 +582,20 @@ Guinea's Ministry of Communication, Telecommunications and Digital Economy held 
 **[Gouvernance numérique et obligation de résultats : Fana Soumah fixe les priorités de son département](https://wondima.com/gouvernance-numerique-et-obligation-de-resultats-fana-soumah-fixe-les-priorites-de-son-departement/)** — Wondima, 9 December 2026
 
 Guinea's national data governance strategy was formally handed to the digital economy minister, Fana Soumah, on 7 December 2026. It had been validated at a workshop in Conakry the previous week.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Postal sector reform: sector policy 2025-2029 and draft postal law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Clôture de l’atelier de validation des livrables de la réforme du secteur postal](https://mceni.gov.gn/cloture-de-latelier-de-validation-des-livrables-de-la-reforme-du-secteur-postal/)** — Ministère de la Communication, de l’Economie Numérique et de l’Innovation (Guinée), 11 December 2026
+
+Guinea's digital economy ministry closed validation of 11 postal reform deliverables on 10 December 2026. They include a sector policy for 2025 to 2029, a draft postal law and a performance contract with the national post office.
 
 </div>
 
@@ -927,20 +987,6 @@ Senegal's ICT business grouping RESTIC called in November 2026 for an urgent rev
 
 </div>
 
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National interoperability platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Senegal advances National Interoperability Platform to strengthen digital public services](https://techreviewafrica.com/news/8745/senegal-advances-national-interoperability-platform-to-strengthen-digital-public-services)** — Tech Review Africa, 10 December 2026
-
-Senegal's coordination committee for the National Interoperability Platform met to consolidate the first phase and prepare the second. Phase one starts services in social protection and public finances. Phase two is to add business registration and tax and social wage declarations.
-
-</div>
-
-</div>
-
 ## Seychelles
 
 <div class="monthly-story" markdown="1">
@@ -952,6 +998,22 @@ Senegal's coordination committee for the National Interoperability Platform met 
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
+
+</div>
+
+</div>
+
+## Somalia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Somaliland Digital Innovation Strategy 2027-2031</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somaliland oo Diyaarinaysa Istaraatiijiyadda Hal-abuurka Dijitaalka ah ee 2027–2031](https://hadhwanaagnews.ca/mobile/articles/55382/Somaliland-oo-Diyaarinaysa-Istaraatiijiyadda-Hal-abuurka-Dijitaalka-ah-ee-20272031)** — Hadhwanaag Media Network, 11 December 2026
+
+Somaliland's ICT ministry has opened consultation on a draft digital innovation strategy for 2027 to 2031. The consultancy KCG presented it, with support under a World Bank-financed regional project. The draft has not been approved.
 
 </div>
 

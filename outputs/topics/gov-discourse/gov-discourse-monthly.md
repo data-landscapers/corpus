@@ -1,10 +1,10 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 subject: gov.discourse
-places: BWA; BFA; TCD; CIV; EGY; ETH; GAB; GMB; GHA; GIN; KEN; MWI; MAR; NGA; RWA; SEN; SSD; TZA; ZMB; ZWE
-record: a767470c8ccd
+places: BWA; BFA; CAF; TCD; CIV; EGY; ETH; GAB; GMB; GHA; GIN; KEN; MWI; MAR; NGA; RWA; SEN; SSD; TZA; ZMB; ZWE
+record: fae4824e20d0
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: a767470c8ccd
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -78,6 +80,22 @@ Botswana's government told Parliament on 1 December 2026 that it has no law requ
 **[Burkina Faso : l’ARCOD prête serment, les internautes de 5 000 abonnés concernés](https://www.scoop-afrique.com/articles/burkina-faso-arcod-serment-regulation-medias-internautes-decembre-2026)** — Scoop Afrique, 6 December 2026
 
 Members of Burkina Faso's new communication and data protection regulator, ARCOD, were sworn in on 4 December 2026, Scoop Afrique reports. Its founding law, adopted in August, brings under its authority the publications of internet users with at least 5,000 followers. The penalties for those users were not detailed at the ceremony.
+
+</div>
+
+</div>
+
+## Central African Republic
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Media regulator's practical guide to monitoring and regulating information disorder</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[HCC dévoile guide pratique pour réguler les désordres de l’information en Centrafrique](https://yacanews.com/2026/12/hcc-presente-guide-veille-regulation-information-centrafrique)** — Ya Ça News, 11 December 2026
+
+The Central African Republic's communication council has published online a guide to handling information disorder, reported on 11 December 2026. It covers detection, assessment, monitoring and decisions, using a method developed with the Francophonie organisation for elections.
 
 </div>
 
