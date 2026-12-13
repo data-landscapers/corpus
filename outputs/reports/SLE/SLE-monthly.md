@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: SLE
-ledger_rows: 39
+ledger_rows: 40
 not_held: 4
-record: cff03f195249
+record: 33c35de687f1
 ---
 
 # News, Nov – Dec 2026
@@ -699,6 +699,20 @@ Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In
 **[Government of Sierra Leone FY2027 Gender Budget Statement](https://mof.gov.sl/wp-content/uploads/2026/11/FY2027_Gender_Budget_Statement.pdf)** — Ministry of Finance (Sierra Leone), 1 November 2026
 
 The statement sets out gender-responsive budgets for fifteen ministries and agencies for FY2027. The communications and technology ministry has a gender budget of SLe 900,000. This includes SLe 300,000 of donor funds to connect 100 schools, and SLe 100,000 for a cyber desk on online harassment.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Leh Wi Tok communication app for speech and hearing-impaired people</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DSTI Officially Launches 'Leh Wi Tok' Mobile Application](https://owlpress-sl.com/dsti-officially-launches-leh-wi-tok-mobile-application/)** — OWLPRESS, 11 December 2026
+
+Free app with 800-plus sign-language videos and text-to-sign, launched at a Makeni school for the deaf.
 
 </div>
 
