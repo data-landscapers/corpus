@@ -10,7 +10,7 @@
 
 **Period.** The text [sets a target timeline of 2028 for its objectives](<https://moc.gov.gh/wp-content/uploads/2023/03/Ghana-Digital-Economy-Policy-Strategy.pdf>) and a review every four years.
 
-**Delivery plan.** The [implementation framework lists strategic actions with assigned responsibilities](<https://moc.gov.gh/wp-content/uploads/2023/03/Ghana-Digital-Economy-Policy-Strategy.pdf>). Quick wins fall within 6 months, medium-term actions at 6 to 18 months and long-term ones at 18 to 48 months. No cost is stated.
+**Delivery plan.** The [implementation framework lists strategic actions with assigned responsibilities](<https://moc.gov.gh/wp-content/uploads/2023/03/Ghana-Digital-Economy-Policy-Strategy.pdf>). Quick wins fall within 6 months, medium-term actions at 6 to 18 months and long-term ones at 18 to 48 months.
 
 **Reporting.** The [policy text assigns responsibilities for each strategic action](<https://moc.gov.gh/wp-content/uploads/2023/03/Ghana-Digital-Economy-Policy-Strategy.pdf>) and sets a review every four years.
 

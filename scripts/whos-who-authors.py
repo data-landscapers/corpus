@@ -83,7 +83,7 @@ PLATFORMS = {"linkedin.com", "medium.com", "youtube.com", "scribd.com", "x.com",
 # A contributed piece: an opinion section in the URL, an opinion desk's tag line, or a closing
 # line describing the author in a post that is not the press's. *Blog*, *analysis* and
 # *features* are left out: news sites file reporting under them.
-SECTION = re.compile(r"/(opinions?|op-?eds?|thought-leaders?|columnists?|commentary|viewpoints?|"
+SECTION = re.compile(r"/(opinions?|opiniao|opini%c3%a3o|opiniones|op-?eds?|thought-leaders?|columnists?|commentary|viewpoints?|"
                      r"letters|tribunes?|chroniques?|guest-?(?:column|post|writer)s?)(?:/|-|$)", re.I)
 TAGLINE = re.compile(r"\bthe (?:writer|author|columnist)s? (?:is|are|was|,)|writes? in (?:his|her|their) "
                      r"(?:personal|own) capacity|views expressed[^.\n]{0,80}(?:author|writer)|"
