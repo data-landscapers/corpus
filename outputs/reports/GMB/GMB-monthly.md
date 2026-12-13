@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: GMB
-ledger_rows: 21
+ledger_rows: 23
 not_held: 2
-record: e829991754fa
+record: f68c5af3741b
 ---
 
 # News, Nov – Dec 2026
@@ -45,6 +45,20 @@ record: e829991754fa
 **[Gambia’s 20-Year-Old Statistics Law Can’t Handle AI and Data Revolution, GBoS Warns](https://alkambatimes.com/gambias-20-year-old-statistics-law-cant-handle-ai-and-data-revolution-gbos-warns/)** — The Alkamba Times, 19 November 2026
 
 The Gambia Bureau of Statistics said at a national forum opened on 18 November 2026 that the Statistics Act 2005 is no longer fit for purpose. It wants a revised law in place next year. It says the Act sets no clear duty to share data and no common standards across ministries. The National Statistics Council asked for stable budget funding for the Bureau.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Invoicing System Regulation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Introduction of an Electronic Invoicing System for VAT and Other Taxes](https://www.gra.gm/news/4ccc6fb1-f4a0-11f1-96d0-029254d29bb1)** — Gambia Revenue Authority, 10 December 2026
+
+Cabinet approves e-invoicing regulation for VAT and other taxes; pilot under way before nationwide rollout.
 
 </div>
 
@@ -237,6 +251,20 @@ The Gambia's GICTA unveiled a prototype Integrated Digital Cabinet Management Sy
 **[IEC: All Logistics in Place for Presidential Election, but Digital Results System Suspended — Askanwi](https://www.askanwi.com/news/iec-all-logistics-in-place-for-presidential-election-but-digital-results-system-suspended)** — Askanwi, 2 December 2026
 
 The Gambia's Independent Electoral Commission announced on 2 December 2026 that its digital results system and geographic information system are suspended for the presidential election of 5 December, because they had not been tested. Results will be collated manually. The Commission chairperson said all logistical arrangements are in place.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GRA digital tax invoicing</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Introduction of an Electronic Invoicing System for VAT and Other Taxes](https://www.gra.gm/news/4ccc6fb1-f4a0-11f1-96d0-029254d29bb1)** — Gambia Revenue Authority, 10 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
