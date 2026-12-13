@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: LBY
-ledger_rows: 29
+ledger_rows: 30
 not_held: 3
-record: 4cfcaf55694b
+record: 663688c52974
 ---
 
 # News, Nov – Dec 2026
@@ -283,6 +283,20 @@ Libya's commercial registry offices recorded 48,598 electronic transactions from
 **[مدير أمن طرابلس يفتتح المرافق المطوّرة بقسم التراخيص ويدشّن منظومات التحول الرقمي](https://lana.gov.ly/post.php?id=371909&lang=ar)** — وكالة الأنباء الليبية (وال), 10 December 2026
 
 Tripoli's security directorate opened upgraded licensing offices on 10 December 2026. New systems there handle the issue and renewal of driving licences and the registration of vehicles.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Real estate registry electronic archiving</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اطلاق منظومة الأرشفة الإلكترونية بمصلحة التسجيل العقاري سرت](https://lana.gov.ly/post.php?id=371930&lang=ar)** — Libyan News Agency (LANA), 11 December 2026
+
+Sirte land registry opens electronic archive 11 Dec 2026; full data entry expected to take a year, paper records kept.
 
 </div>
 
