@@ -94,7 +94,7 @@ The state's own money is 28.8% of the digital lines of the 2026 budget as voted,
 <!-- finance.new -->
 
 <!-- derived -->
-Senegal's digital estate has drawn 172 external commitments, worth about US$1.4 billion on windows running from 2015 to 2034 (November 2026). That is money committed, not money moved. Chinese state finance is the largest single source, around a third of the total across four commitments (2015-2021). Grants outnumber debt by count, 151 of the 172, but the debt carries most of the money (2015-2026).
+Senegal's digital estate has drawn 174 external commitments, worth about US$1.4 billion on windows running from 2013 to 2034 (December 2026). That is money committed, not money moved. Chinese state finance is the largest single source, around a third of the total across four commitments (2015-2021). Grants outnumber debt by count, 151 of the 174, but the debt carries most of the money (2015-2026).
 
 [In 2026 Senegal's own digital budget is CFA 81.06 billion, up 38.7% on the year before](https://www.wearetech.africa/en/fils-uk/news/tech/senegal-maps-2026-digital-drive-with-world-bank-backing). [The World Bank alone has committed CFA 95.05 billion to the 2026 digital programme](https://www.wearetech.africa/en/fils-uk/news/tech/senegal-maps-2026-digital-drive-with-world-bank-backing). [BOAD is lending XOF 30.9 billion, about US$52 million, for the digital transformation of public services over 2026–2028](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-46021-2026028).
 
