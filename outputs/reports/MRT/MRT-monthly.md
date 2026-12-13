@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: MRT
-ledger_rows: 32
+ledger_rows: 33
 not_held: 3
-record: e16c6f213031
+record: 9dfd5286b782
 ---
 
 # News, Nov – Dec 2026
@@ -315,6 +315,20 @@ Université de Nouakchott launched a blockchain-based platform on 10 November 20
 **[تيكنت تحتضن ورشة لتقييم نتائج مسابقة دخول الإعدادية ومراجعة التسجيل عبر منصة «سراج»](https://ainmauritanie.net/archives/4884)** — عين موريتانيا, 11 November 2026
 
 Mauritania's education ministry opened a workshop in Tekant on 11 November 2026. It reviews the 2026 results of the entrance competition for first-year lower secondary school. It also assesses candidate registration for national exams on the Siraj platform, ahead of the 2027 round. The workshop runs until 15 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Health ministry human-resources management information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تدشين نظام معلومات تسيير الموارد البشرية بوزارة الصحة](https://elhadeth.mr/node/34617)** — El Hadeth, 12 December 2026
+
+Health ministry launches a human-resources information system covering all public health workers.
 
 </div>
 
