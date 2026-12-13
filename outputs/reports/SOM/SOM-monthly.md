@@ -1,11 +1,11 @@
 ---
 title: Somalia — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-13
+period: 2026-11-01 to 2026-12-13
 place: SOM
-ledger_rows: 24
+ledger_rows: 25
 not_held: 1
-record: ff1ce389f291
+record: 5582deef2c2e
 ---
 
 # News, Nov – Dec 2026
@@ -33,10 +33,28 @@ record: ff1ce389f291
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 </nav>
+
+### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Somaliland Digital Innovation Strategy 2027-2031</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somaliland oo Diyaarinaysa Istaraatiijiyadda Hal-abuurka Dijitaalka ah ee 2027–2031](https://hadhwanaagnews.ca/mobile/articles/55382/Somaliland-oo-Diyaarinaysa-Istaraatiijiyadda-Hal-abuurka-Dijitaalka-ah-ee-20272031)** — Hadhwanaag Media Network, 11 December 2026
+
+Draft five-year strategy consulted in Hargeysa; prepared under World Bank-financed EA-RDIP, not yet approved.
+
+</div>
+
+</div>
 
 ### Legislation and regulation
 
