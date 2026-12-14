@@ -10,10 +10,10 @@
       "practice": "ruling",
       "cap": "",
       "flags": "",
-      "stage_sources": "CIV-020;CIV-019;CIV-002;CIV-018",
+      "stage_sources": "CIV-022;CIV-021;CIV-020;CIV-019;CIV-002;CIV-018",
       "gaps": "Nothing on the four questions.",
       "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py.",
-      "as_at": "2026-12-12"
+      "as_at": "2026-12-14"
     }
   ]
 }

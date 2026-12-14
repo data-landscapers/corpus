@@ -8,10 +8,10 @@
       "rulings": "ruled",
       "cap": "",
       "flags": "",
-      "stage_sources": "CIV-007;CIV-003",
-      "gaps": "No count of the authority's decisions, fines or complaints settled for a period ending in the last two years has been found; its decisions register lists decisions to January 2024 without a count. Agence Ecofin reported no financial sanction in July 2026 (CIV-005), which a warning and formal notice is not.",
-      "note": "Stage 4 on the authority's decision 2024-0996 of 16 January 2024, a warning and formal notice to the ministry METFPA and Kaydan Groupe, inside three years (CIV-007). No published count of its decisions for a recent period is held, so not stage 5.",
-      "as_at": "2026-11-02"
+      "stage_sources": "CIV-016;CIV-015;CIV-007;CIV-003",
+      "gaps": "No count of the authority's decisions, fines or complaints settled for a period ending in the last two years has been found; its decisions register lists decisions to January 2024 without a count. Agence Ecofin reported no financial sanction in July 2026 (CIV-005); the warnings and formal notices on record are not fines.",
+      "note": "Stage 4 on the authority's decisions against named organisations inside three years, the latest 2025-1233 of 2 May 2025, a warning and formal notice to IPS-CGRAE (CIV-016), after 2024-1177 of 30 October 2024 (CIV-015) and 2024-0996 of 16 January 2024 (CIV-007). No published count of its decisions for a recent period is held, so not stage 5.",
+      "as_at": "2026-12-14"
     }
   ]
 }

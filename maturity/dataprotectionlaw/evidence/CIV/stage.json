@@ -11,10 +11,10 @@
       "last12": "advancing",
       "cap": "",
       "flags": "advancing",
-      "stage_sources": "CIV-003;CIV-009;CIV-025;CIV-023;CIV-024;CIV-026;CIV-039",
-      "gaps": "No published count of decisions, sanctions or complaints settled for a stated year, so application is not reported. The newest named decision on record is of 30 October 2024 (CIV-039).",
-      "note": "Law 2013-450 is in force with regulations issued and the authority acting, and named formal notices of 16 January 2024 (CIV-023) and 30 October 2024 (CIV-039) apply it, so stage 4. Stage 5 needs a reported year's count, and none is held.",
-      "as_at": "2026-12-13"
+      "stage_sources": "CIV-003;CIV-009;CIV-025;CIV-023;CIV-024;CIV-026;CIV-039;CIV-041",
+      "gaps": "No published count of decisions, sanctions or complaints settled for a stated year, so application is not reported. The newest named decision on record is of 2 May 2025 (CIV-041).",
+      "note": "Law 2013-450 is in force with regulations issued and the authority acting, and named decisions of 16 January 2024 (CIV-023), 30 October 2024 (CIV-039) and 2 May 2025 (CIV-041) apply it, so stage 4. Stage 5 needs a reported year's count, and none is held.",
+      "as_at": "2026-12-14"
     }
   ]
 }

@@ -161,7 +161,7 @@ Cabo Verde's data protection law is in force and its commission decided 297 requ
 
 ### Cote d'Ivoire: 4 Operating
 
-Côte d'Ivoire's 2013 data protection law is applied, with a formal notice to named controllers in 2024; no yearly count of decisions is known.
+Côte d'Ivoire's 2013 data protection law is applied, with formal notices to named controllers in 2024 and 2025; no yearly decision count has been found.
 
 *Advancing.*
 
@@ -172,6 +172,7 @@ Côte d'Ivoire's 2013 data protection law is applied, with a formal notice to na
 - The Autorite de protection de la Republique de Cote d'Ivoire lists its own dated decisions from 2016 to January 2024 ([source, 2024-01-16](https://www.autoritedeprotection.ci/decisions/)).
 - The authority's register lists normative decisions, including 2021-0676 of 4 August 2021 setting the control procedure and 2023-0920 of 20 July 2023 approving the 2023 controls list ([source, 2023-07-20](https://www.autoritedeprotection.ci/decisions/)).
 - Decision 2024-1177 of Côte d'Ivoire's data protection authority, published by ARTCI, gave NAS Ivoire Menzies Aviation a formal notice and warning on personal data protection ([source, 2024-10-30](https://artci.ci/decision-n2024-1177-de-lautorite-de-protection-de-la-republique-de-cote-divoire-en-date-du-30-octobre-2024-portant-mise-en-demeure-et-avertissement-de-la-societe-nas-ivoire-menzies-aviation/)).
+- Decision no. 2025-1233 of 2 May 2025 of Côte d'Ivoire's data protection authority gave the state pension fund IPS-CGRAE a warning and 60 days' formal notice to correct the breaches its sworn agents found at the San Pedro office on 13 to 16 May 2024, among them processing without authorisation and a transfer to Microsoft's cloud without authorisation ([source, 2025-05-02](https://artci.ci/dec_n2025-1233-2/)).
 
 ### Egypt: 4 Operating
 

@@ -48,8 +48,10 @@ A data protection law has been in force since 2025, the commission is working, a
 
 ### Cote d'Ivoire: 5 Mature
 
-A data protection law is in force and its authority issued a formal notice to a named ministry and company in January 2024.
+A data protection law is in force and its authority gave formal notice to named organisations in 2024 and May 2025.
 
+- Decision no. 2025-1233 of 2 May 2025 of Côte d'Ivoire's data protection authority gave the state pension fund IPS-CGRAE a warning and 60 days' formal notice to correct the breaches its sworn agents found at the San Pedro office on 13 to 16 May 2024, among them processing without authorisation and a transfer to Microsoft's cloud without authorisation ([source, 2025-05-02](https://artci.ci/dec_n2025-1233-2/)).
+- Decision no. 2024-1177 of 30 October 2024 of Côte d'Ivoire's data protection authority, published by ARTCI, gave the company NAS Ivoire Menzies Aviation a formal notice and a warning on personal data protection ([source, 2024-10-30](https://artci.ci/decision-n2024-1177-de-lautorite-de-protection-de-la-republique-de-cote-divoire-en-date-du-30-octobre-2024-portant-mise-en-demeure-et-avertissement-de-la-societe-nas-ivoire-menzies-aviation/)).
 - The authority's decisions register lists decision no. 2024-0996 of 16 January 2024, a warning and formal notice to the ministry METFPA and the company Kaydan Groupe on data protection ([source, 2024-01-16](https://www.autoritedeprotection.ci/decisions/)).
 - ARTCI's CERTINUM platform, launched 2 July 2026, manages online authorisation requests for personal data processing, and ARTCI gave guidance to 35 bodies at a 25-27 November 2026 workshop ([source, 2026-11-27](https://www.aip.ci/cote-divoire-aip-donnees-personnelles-lartci-passe-a-la-phase-des-controles-de-terrain-en-janvier-2027/)).
 - ARTCI launched Certinum on 2 July 2026, an online platform for compliance and processing-authorisation requests under the personal data protection regime, replacing about 100 paper files handled each month; the document does not name the law ([source, 2026-07-02](https://www.fratmat.info/article/2642985/economie/ntic/protection-des-donnees-a-caractere-personnel-certinum-entre-en-service-pour-accelerer-la-conformite-numerique-en-cote-divoire)).

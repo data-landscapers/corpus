@@ -82,8 +82,10 @@ Botswana has an authority, and in July 2026 it ruled against a government body; 
 
 ### Cote d'Ivoire: 4 Operating
 
-Côte d'Ivoire's data protection authority warned two named bodies with a formal notice in January 2024; no published count of its decisions is known.
+Côte d'Ivoire's data protection authority gave named bodies formal notice in 2024 and 2025; no published count of its decisions has been found.
 
+- Decision no. 2025-1233 of 2 May 2025 of Côte d'Ivoire's data protection authority gave the state pension fund IPS-CGRAE a warning and 60 days' formal notice to correct the breaches its sworn agents found at the San Pedro office on 13 to 16 May 2024, among them processing without authorisation and a transfer to Microsoft's cloud without authorisation ([source, 2025-05-02](https://artci.ci/dec_n2025-1233-2/)).
+- Decision no. 2024-1177 of 30 October 2024 of Côte d'Ivoire's data protection authority, published by ARTCI, gave the company NAS Ivoire Menzies Aviation a formal notice and a warning on personal data protection ([source, 2024-10-30](https://artci.ci/decision-n2024-1177-de-lautorite-de-protection-de-la-republique-de-cote-divoire-en-date-du-30-octobre-2024-portant-mise-en-demeure-et-avertissement-de-la-societe-nas-ivoire-menzies-aviation/)).
 - The Autorite de protection's decisions register lists decision no. 2024-0996 of 16 January 2024 giving a warning and formal notice to the ministry METFPA and the company Kaydan Groupe on data protection ([source, 2024-01-16](https://www.autoritedeprotection.ci/decisions/)).
 - ARTCI, styling itself the Autorité de Protection des Données Personnelles, issued a communique on 3 August 2026 inviting controllers to use CERTINUM, which it says it launched on 2 July 2026, so the body is acting as the authority ([source, 2026-08-03](https://artci.ci/lartci-invite-les-entreprises-a-privilegier-la-plateforme-certinum/)).
 
