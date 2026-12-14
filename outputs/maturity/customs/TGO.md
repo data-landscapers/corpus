@@ -10,4 +10,4 @@
 
 ***Also on file***. [Gest-exo](<https://www.togofirst.com/en/economic-governance/0110-17200-togo-launches-online-platform-for-tax-exemptions-and-waivers>); [Gest Exo](<https://www.republicoftogo.com/toutes-les-rubriques/eco-finance/exonerations-douanieres-l-otr-inaugure-une-nouvelle-plateforme-en-ligne>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No transit message exchanged through SIGMAT has been found, nor a transit count or operating phase.

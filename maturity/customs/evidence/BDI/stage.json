@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "customs",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "window": "window",
-      "exchange": "exchange",
+      "exchange": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BDI-004;BDI-001;BDI-003",
-      "gaps": "",
-      "note": "Restaged by hand 2026-11-11 (housekeeping 57): the statistics institute's 2024 yearbook builds trade figures from the OBR's automated customs system, Sydonia World (BDI-004); with the electronic single window of February 2026 and the EAC platform, every step is met.",
-      "as_at": "2026-12-01"
+      "stage_sources": "BDI-001;BDI-004",
+      "gaps": "No source found since October 2023 shows customs exchanging declaration or transit data in operation through a system open to its whole regional community: messages, transits or an operating phase, not a connection or launch. TradeMark Africa says in January 2025 that its customs system is interconnected through the EAC Single Customs Territory platform; no declaration or message it exchanged is shown.",
+      "note": "Ruling, message 222 (Bill, 2026-12-14): connection alone does not answer question 4. TradeMark Africa's statement that Burundi's customs system is interconnected through the EAC platform (BDI-003) shows no data exchanged, so stage 4 on Sydonia World and the electronic single window (BDI-004, BDI-001); staged low.",
+      "as_at": "2026-12-14"
     }
   ]
 }

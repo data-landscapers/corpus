@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "customs",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "window": "window",
-      "exchange": "exchange",
+      "exchange": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "RWA-002;RWA-005;RWA-004",
-      "gaps": "",
-      "note": "Restaged by hand 2026-11-11 (housekeeping 57): the revenue authority's 2025 Tax Handbook names the Rwanda electronic Single Window among the systems it facilitates trade through (RWA-005); with ASYCUDA World and the EAC platform, every step is met.",
-      "as_at": "2026-12-01"
+      "stage_sources": "RWA-007;RWA-005;RWA-002",
+      "gaps": "No source found since October 2023 shows customs exchanging declaration or transit data in operation through a system open to its whole regional community: messages, transits or an operating phase, not a connection or launch. TradeMark Africa says in January 2025 that its customs system is interconnected through the EAC Single Customs Territory platform; no declaration or message it exchanged is shown.",
+      "note": "Ruling, message 222 (Bill, 2026-12-14): connection alone does not answer question 4. TradeMark Africa's statement that Rwanda's customs system is interconnected through the EAC platform (RWA-004) shows no data exchanged, so stage 4 on ASYCUDA World and the ReSW single window (RWA-002, RWA-005, RWA-007); staged low.",
+      "as_at": "2026-12-14"
     }
   ]
 }

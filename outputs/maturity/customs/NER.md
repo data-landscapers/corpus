@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No transit message exchanged through SIGMAT has been found, nor a transit count or operating phase.

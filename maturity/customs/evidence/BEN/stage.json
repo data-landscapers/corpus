@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "customs",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "window": "window",
-      "exchange": "exchange",
+      "exchange": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BEN-012",
-      "gaps": "",
-      "note": "ECOWAS says Benin's customs was connected to SIGMAT, the community's transit data exchange system, in July 2024, so stage 5. Webb Customs runs at all ports, airports and land borders and is interconnected with the National Single Window.",
-      "as_at": "2026-12-01"
+      "stage_sources": "BEN-018;BEN-017",
+      "gaps": "No source found since October 2023 shows customs exchanging declaration or transit data in operation through a system open to its whole regional community: messages, transits or an operating phase, not a connection or launch. ECOWAS says it was connected to SIGMAT in July 2024; no transit message, count or operating phase is shown. TradeMark Africa's November 2026 statement that its node exchanges transit information shows no messages.",
+      "note": "Ruling, message 222 (Bill, 2026-12-14): connection alone does not answer question 4. ECOWAS's July 2024 connection to SIGMAT (BEN-012) and later statements of a working node show no transit messages, so stage 4 on Webb Customs and the GUCE single window (BEN-017, BEN-018).",
+      "as_at": "2026-12-14"
     }
   ]
 }

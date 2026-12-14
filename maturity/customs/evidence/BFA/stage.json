@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "customs",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "window": "window",
-      "exchange": "exchange",
+      "exchange": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BFA-008",
-      "gaps": "",
-      "note": "ECOWAS says Burkina Faso's customs was connected to SIGMAT, the community's transit data exchange system, in July 2024, so stage 5. Sylvie 2, the electronic single window interfaced with SYDONIA, was relaunched in February 2025.",
-      "as_at": "2026-12-01"
+      "stage_sources": "BFA-004;BFA-005",
+      "gaps": "No source found since October 2023 shows customs exchanging declaration or transit data in operation through a system open to its whole regional community: messages, transits or an operating phase, not a connection or launch. ECOWAS says it was connected to SIGMAT in July 2024; no transit message, count or operating phase is shown.",
+      "note": "Ruling, message 222 (Bill, 2026-12-14): connection alone does not answer question 4. ECOWAS's July 2024 connection to SIGMAT (BFA-008) shows no transit messages, so stage 4 on SYDONIA and the Sylvie 2 single window (BFA-005, BFA-004).",
+      "as_at": "2026-12-14"
     }
   ]
 }
