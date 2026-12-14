@@ -1,6 +1,6 @@
 # Meteorological use of satellite data: satellite data in weather services
 
-*As at 2026-12-04.*
+*As at 2026-12-14.*
 
 ## The norm
 
@@ -20,8 +20,8 @@ The Integrated African Strategy on Meteorology asks for sustained access to geos
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 5 |
-| 4 Operating | 8 |
+| 5 Mature | 0 |
+| 4 Operating | 13 |
 | 3 Established | 28 |
 | 2 Nascent | 11 |
 | 1 Absent | 0 |
@@ -30,46 +30,12 @@ The Integrated African Strategy on Meteorology asks for sustained access to geos
 
 ## Countries
 
-### Burkina Faso: 5 Mature
+### Burkina Faso: 4 Operating
 
-The weather service used satellite data in forecasts and warnings in 2025 and gained ISO 9001 certification that year.
+The weather service used satellite data in forecasts and warnings in 2025; whether its ISO 9001 certificate covers public forecasts is not stated.
 
 - ANAM states that the PUMA 2025 and CLIMSA stations strengthen its forecasting capacity and that the higher-resolution satellite images raise the precision of its short- and medium-term forecasts ([source, 2025-08](https://meteoburkina.bf/news/lanam-poursuit-la-modernisation-de-ses-infrastructures-des-stations-de-derni%C3%A8re-g%C3%A9n%C3%A9ration-pour-mieux-servir-le-burkina-faso/)).
 - ANAM states that the 10-minute satellite data reception is decisive for tracking fast weather events and for issuing more responsive early alerts, and that the images help early detection of violent storms ([source, 2025-08](https://meteoburkina.bf/news/lanam-poursuit-la-modernisation-de-ses-infrastructures-des-stations-de-derni%C3%A8re-g%C3%A9n%C3%A9ration-pour-mieux-servir-le-burkina-faso/)).
-- ANAM's slide deck states that the agency obtained ISO 9001 (2015 version) certification in 2025 ([source, 2025](https://climateservices.it/wp-content/uploads/2025/10/2_SLAPIS_Coop-et-Meteo-Sawadogo.pdf)).
-
-### Egypt: 5 Mature
-
-The weather service used satellite data in forecasts and warnings in 2026 and renewed ISO 9001 certification in 2025.
-
-- Egyptian Meteorological Authority forecasting director Mahmoud Shahin says third-generation satellites give images of the atmosphere about every two and a half minutes, which support forecasting and early warning by tracking clouds, fog and dust storms ([source, 2026-09-24](https://www.egyptke.com/293734)).
-- Shahin says the Authority has applied an early warning system since 2020 that combines observation, including satellites, with numerical models to deliver warnings to citizens and agencies ([source, 2026-09-24](https://www.egyptke.com/293734)).
-- The Egyptian Meteorological Authority renewed its ISO 9001:2015 quality management certification in 2025, per the Ministry of Civil Aviation's year-in-review ([source, 2025](https://www.civilaviation.gov.eg/Media/NewsDetails?NewsID=1620&title=%D8%AD%D8%B5%D8%A7%D8%AF+%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9+%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9+%D9%84%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF+%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9+%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9+%D9%84%D8%B9%D8%A7%D9%85+2025)).
-
-### Morocco: 5 Mature
-
-The weather service used satellite data in forecasts and warnings in 2025 and kept its ISO 9001 certification that year.
-
-- Morocco's Direction generale de la meteorologie (DGM) says its observation draws on satellite images refreshed every ten minutes to track weather systems ([source, 2025-12-21](https://fr.le360.ma/societe/de-lobservation-aux-alertes-comment-la-dgm-prepare-ses-bulletins-meteo_74T4ZDGOOZEBTD4RQVUTJNIYPE/)).
-- SNRT News reports a Moroccan General Directorate of Meteorology spokesman saying it acquired third-generation satellite receivers, with 400 automatic stations and 12 radars, to improve forecast accuracy ([source, 2025-03](https://snrtnews.com/article/117313)).
-- SNRT News reports the General Directorate of Meteorology saying its observation upgrade, including satellite receivers, enables accurate warning bulletins ([source, 2025-03](https://snrtnews.com/article/117313)).
-- Morocco's national meteorology directorate awarded Certi-Trust Africa and Middle East a MAD 48,000 order on 29 October 2025 for a second follow-up audit to maintain its ISO 9001 (2015) quality management certification ([source, 2025-10-29](https://tenderly.ma/marches-attribues/audit-de-suivi-n2-pour-le-maintien-de-la-certification-du-systeme-290704)).
-
-### Rwanda: 5 Mature
-
-The weather service used satellite data in forecasts and warnings in 2026 and is ISO 9001-certified.
-
-- Meteo Rwanda's deck says it runs PUMA-2025 reception stations giving real-time processing and visualisation of MTG satellite data alongside its radar network ([source, 2026-05](https://www-cdn.eumetsat.int/files/2026-05/9%20-RWANDA_MTG_and_Radar_Synergy_PDF.pdf)).
-- Meteo Rwanda says its severe thunderstorm warning lead time rose from 15 minutes in 2021 to a projected 60 minutes in 2026, with a significant jump since MTG start, and describes impact-based flash flood and storm warnings ([source, 2026-05](https://www-cdn.eumetsat.int/files/2026-05/9%20-RWANDA_MTG_and_Radar_Synergy_PDF.pdf)).
-- Meteo Rwanda's deck states its operations are ISO 9001:2015 certified ([source, 2026-05](https://www-cdn.eumetsat.int/files/2026-05/9%20-RWANDA_MTG_and_Radar_Synergy_PDF.pdf)).
-
-### Seychelles: 5 Mature
-
-The weather authority used satellite data in its forecasts and warnings in 2026 and holds ISO 9001 certification.
-
-- The South African Weather Service peer review says the Seychelles Meteorological Authority's forecasting section has access to EUMETSAT satellite products through the internet and that access to satellite data assists its nowcasting services ([source, 2025-06-12](https://alliancehydromet.org/wp-content/uploads/2025/06/CHD-Report-Seychelles-final-draft_12June2025.pdf)).
-- The Minister said at the 20 March 2026 event that observations from weather stations, satellites and ocean monitoring form the foundation of the Seychelles Meteorological Authority's forecasts and warnings ([source, 2026-03-20](https://www.meteo.sc/news/seychelles-celebrates-world-meteorological-day-2026-marks-55-years-of-aviation-meteorological-services-and-strengthens-partnership-with-geosphere-austria/)).
-- The South African Weather Service peer review says the Seychelles Meteorological Authority has implemented a QMS with ISO 9001/2015 certification for international air navigation in full, also covering climate services ([source, 2025-06-12](https://alliancehydromet.org/wp-content/uploads/2025/06/CHD-Report-Seychelles-final-draft_12June2025.pdf)).
 
 ### Cote d'Ivoire: 4 Operating
 
@@ -77,6 +43,13 @@ The weather service issued warnings from satellite nowcasts in 2024; ISO 9001 ce
 
 - Daouda Konaté, director of Côte d'Ivoire's national meteorology service, says Meteosat data enable forecasters to deliver the nowcasts that underpin its early warning platforms ([source, 2024](https://www.preventionweb.net/news/towards-early-warnings-all-africa)).
 - Konaté says an orange alert was issued when unprecedented rainfall was predicted in Abidjan in June 2024, on early warning platforms underpinned by Meteosat nowcasts ([source, 2024-06](https://www.preventionweb.net/news/towards-early-warnings-all-africa)).
+
+### Egypt: 4 Operating
+
+The weather service used satellite data in forecasts and warnings in 2026; whether its ISO 9001 certificate covers public forecasts is not stated.
+
+- Egyptian Meteorological Authority forecasting director Mahmoud Shahin says third-generation satellites give images of the atmosphere about every two and a half minutes, which support forecasting and early warning by tracking clouds, fog and dust storms ([source, 2026-09-24](https://www.egyptke.com/293734)).
+- Shahin says the Authority has applied an early warning system since 2020 that combines observation, including satellites, with numerical models to deliver warnings to citizens and agencies ([source, 2026-09-24](https://www.egyptke.com/293734)).
 
 ### Ethiopia: 4 Operating
 
@@ -97,17 +70,39 @@ The weather service issued flood warnings drawing on satellite rainfall estimate
 - Malawi's Department of Climate Change and Meteorological Services says it uses the Flash Flood Guidance System, which integrates satellite rainfall estimates with ground observations and hydrological models, to produce real-time flash flood risk maps ([source, 2025-04-17](https://www.metmalawi.gov.mw/news/flash-flood-warnings-what-you-need-to-know-before-its-too-late/)).
 - Malawi's Department of Climate Change and Meteorological Services says it issues flash flood warnings generated with tools including the Flash Flood Guidance System, which uses satellite rainfall estimates ([source, 2025-04-17](https://www.metmalawi.gov.mw/news/flash-flood-warnings-what-you-need-to-know-before-its-too-late/)).
 
+### Morocco: 4 Operating
+
+The weather service used satellite data in forecasts and warnings in 2025; whether its ISO 9001 certificate covers public forecasts is not stated.
+
+- Morocco's Direction generale de la meteorologie (DGM) says its observation draws on satellite images refreshed every ten minutes to track weather systems ([source, 2025-12-21](https://fr.le360.ma/societe/de-lobservation-aux-alertes-comment-la-dgm-prepare-ses-bulletins-meteo_74T4ZDGOOZEBTD4RQVUTJNIYPE/)).
+- SNRT News reports a Moroccan General Directorate of Meteorology spokesman saying it acquired third-generation satellite receivers, with 400 automatic stations and 12 radars, to improve forecast accuracy ([source, 2025-03](https://snrtnews.com/article/117313)).
+- SNRT News reports the General Directorate of Meteorology saying its observation upgrade, including satellite receivers, enables accurate warning bulletins ([source, 2025-03](https://snrtnews.com/article/117313)).
+
 ### Mozambique: 4 Operating
 
 The national weather service issued warnings drawing on satellite data in 2023; ISO 9001 certification is not on record.
 
 - WMO says meteorological warnings based on satellite-aided forecasts were disseminated through community radio and volunteers, and ahead of Cyclone Freddy in 2023 ([source, 2023](https://wmo.int/site/science-action/weather-forecasts-and-early-warnings/mozambiques-life-saving-early-warning-systems)).
 
+### Rwanda: 4 Operating
+
+The weather service used satellite data in forecasts and warnings in 2026; whether its current ISO 9001 certificate covers public forecasts is not stated.
+
+- Meteo Rwanda's deck says it runs PUMA-2025 reception stations giving real-time processing and visualisation of MTG satellite data alongside its radar network ([source, 2026-05](https://www-cdn.eumetsat.int/files/2026-05/9%20-RWANDA_MTG_and_Radar_Synergy_PDF.pdf)).
+- Meteo Rwanda says its severe thunderstorm warning lead time rose from 15 minutes in 2021 to a projected 60 minutes in 2026, with a significant jump since MTG start, and describes impact-based flash flood and storm warnings ([source, 2026-05](https://www-cdn.eumetsat.int/files/2026-05/9%20-RWANDA_MTG_and_Radar_Synergy_PDF.pdf)).
+
 ### Senegal: 4 Operating
 
 The national weather service issued warnings drawing on satellite data in 2026; ISO 9001 certification is not on record.
 
 - ANACIM's head of forecasting says MTG Lightning Imager data are critical during the rainy season for alerting communities to extreme weather ([source, 2026-05-18](http://www.eumetsat.int/features/forecasting-storm-speed-across-africa)).
+
+### Seychelles: 4 Operating
+
+The weather authority used satellite data in forecasts and warnings in 2026; its ISO 9001 certificate covers aeronautical services only.
+
+- The South African Weather Service peer review says the Seychelles Meteorological Authority's forecasting section has access to EUMETSAT satellite products through the internet and that access to satellite data assists its nowcasting services ([source, 2025-06-12](https://alliancehydromet.org/wp-content/uploads/2025/06/CHD-Report-Seychelles-final-draft_12June2025.pdf)).
+- The Minister said at the 20 March 2026 event that observations from weather stations, satellites and ocean monitoring form the foundation of the Seychelles Meteorological Authority's forecasts and warnings ([source, 2026-03-20](https://www.meteo.sc/news/seychelles-celebrates-world-meteorological-day-2026-marks-55-years-of-aviation-meteorological-services-and-strengthens-partnership-with-geosphere-austria/)).
 
 ### Togo: 4 Operating
 

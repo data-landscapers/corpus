@@ -10,4 +10,4 @@
 
 ***Also on file***. [Amtar supercomputer](<https://fr.le360.ma/societe/de-lobservation-aux-alertes-comment-la-dgm-prepare-ses-bulletins-meteo_74T4ZDGOOZEBTD4RQVUTJNIYPE/>).
 
-***Not found***. Nothing found shows which warnings draw on satellite data and which on radar or stations.
+***Not found***. Nothing found says which services the ISO 9001 certificate covers, or which warnings draw on satellite data.

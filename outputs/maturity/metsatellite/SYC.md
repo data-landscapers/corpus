@@ -6,8 +6,8 @@
 
 **Warnings issued.** On 20 March 2026 the minister [said that observations from weather stations, satellites and ocean monitoring form the foundation](<https://www.meteo.sc/news/seychelles-celebrates-world-meteorological-day-2026-marks-55-years-of-aviation-meteorological-services-and-strengthens-partnership-with-geosphere-austria/>) of the authority's forecasts and warnings.
 
-**ISO 9001 certified.** The same peer review says the authority [holds ISO 9001:2015 certification](<https://alliancehydromet.org/wp-content/uploads/2025/06/CHD-Report-Seychelles-final-draft_12June2025.pdf>) for international air navigation services. The review says the quality management system is in place in full for air navigation and also covers climate services.
+**ISO 9001 certified.** The authority says it [passed BSI's annual surveillance audit on 3 and 4 November 2026](<https://www.meteo.sc/news/sma-successfully-passes-surveillance-audit-setting-the-stage-for-broader-iso-certification/>). The audit keeps its ISO 9001:2015 certification for aeronautical meteorological services. The authority says it is working towards certification covering its other services.
 
 ***Also on file***. [GCF FP161 regional early warning project](<https://www.greenclimate.fund/portfolio/projects/fp161>).
 
-***Not found***. No source found says how far satellite data shape each of the authority's warnings.
+***Not found***. No source found says the ISO 9001 certificate covers public forecasts or warnings, or how far satellite data shape each warning.

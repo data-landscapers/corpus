@@ -10,4 +10,4 @@
 
 ***Also on file***. [Sentinel 1-3 receiving station (NARSS)](<https://gate.ahram.org.eg/News/3287870.aspx>); [NARSS winter crop map](<https://www.dailynewsegypt.com/2024/11/05/narss-agriculture-ministry-launch-map-of-winter-crops/>).
 
-***Not found***. Nothing found shows how far satellite data shapes each warning.
+***Not found***. Nothing found says which services the ISO 9001 certificate covers, or how far satellite data shapes each warning.

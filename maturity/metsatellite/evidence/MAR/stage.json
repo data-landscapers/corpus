@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "5",
+      "stage": "4",
       "stream": "inservice",
       "warnings": "issued",
-      "certified": "certified",
+      "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MAR-001;MAR-003;MAR-004;MAR-005",
-      "gaps": "Nothing found shows which warnings draw on satellite data and which on radar or stations.",
-      "note": "The DGM says its satellite receivers serve accurate warning bulletins (March 2025), read as BFA-003 is, and it ordered an audit to keep ISO 9001:2015 in October 2025. Each step is met on its own evidence.",
-      "as_at": "2026-12-04"
+      "stage_sources": "MAR-001;MAR-003;MAR-004",
+      "gaps": "The DGM keeps ISO 9001:2015 through audits ordered in 2025 and 2026, but no source found states which services the certificate covers.",
+      "note": "The DGM says its satellite receivers serve its warning bulletins (March 2025). No source shows its ISO 9001 certificate covers public forecasts or warnings, so not 5.",
+      "as_at": "2026-12-14"
     }
   ]
 }

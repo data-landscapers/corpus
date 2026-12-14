@@ -10,4 +10,4 @@
 
 ***Also on file***. [CLIMSA station](<https://meteoburkina.bf/news/lanam-poursuit-la-modernisation-de-ses-infrastructures-des-stations-de-derni%C3%A8re-g%C3%A9n%C3%A9ration-pour-mieux-servir-le-burkina-faso/>).
 
-***Not found***. Nothing found says which services the certification covers.
+***Not found***. Nothing found says which services the certification covers, or that it covers public forecasts or warnings.

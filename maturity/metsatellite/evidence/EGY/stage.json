@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "5",
+      "stage": "4",
       "stream": "inservice",
       "warnings": "issued",
-      "certified": "certified",
+      "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "EGY-002;EGY-003;EGY-004",
-      "gaps": "Nothing found shows how far satellite data shapes each warning.",
-      "note": "The authority's forecasting and early warning director says satellite images feed its forecasts and its early warning system (September 2026), and it renewed ISO 9001:2015 in 2025. Each step is met on its own evidence.",
-      "as_at": "2026-12-04"
+      "stage_sources": "EGY-002;EGY-003",
+      "gaps": "The authority renewed ISO 9001:2015 in 2025, but no source found states which services the certificate covers.",
+      "note": "The authority's forecasting and early warning director says satellite images feed its forecasts and early warning system (September 2026). No source shows its ISO 9001 certificate covers public forecasts or warnings, so not 5.",
+      "as_at": "2026-12-14"
     }
   ]
 }
