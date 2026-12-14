@@ -68,6 +68,7 @@ COD,SNIA-RDC (Stratégie Nationale de l'Intelligence Artificielle),RDC,strategy,
 COD,Plan National du Numérique – Horizon 2025,DR Congo,other,,,,2019-09-01-rdc-plan-national-numerique-horizon-2025
 COD,Stratégie nationale de l'intelligence artificielle (SNIA),RDC,strategy,,Ministère de l'Économie numérique,,2026-08-04-cod-rdc-s-e-augustin-kibassa-lance-la-politique-sectorielle-de-l-economie
 COD,SNIA-RDC (Stratégie nationale de l'intelligence artificielle),RDC,strategy,,Ministère de l'Économie numérique,,2026-07-31-cod-rdc-le-projet-de-strategie-nationale-de-l-intelligence-artificielle-va
+COD,stratégie nationale de l'intelligence artificielle,RDC,strategy,,Government of the DRC,,2026-12-14-cod-tshisekedi-11000-km-fibre-5g-state-of-nation
 COM,Comores Numerique 2028,Comoros,other,,Anaden,,2025-02-13-com-alwatwan-comores-pas-de-politique-ia
 COM,Digital Readiness Assessment (DRA),Comores,other,,Anaden and UNDP,,2026-11-23-com-alwatwan-anaden-pnud-evaluation-preparation-numerique
 CPV,Estratégia de Economia Digital de Cabo Verde,Cabo Verde,other,,,,2025-12-18-worldbank-govtech-dataset-dec2025
@@ -125,6 +126,7 @@ ETH,National Artificial Intelligence Policy,Ethiopia,strategy,,National AI Insti
 ETH,A National AI Policy Ethiopia,Ethiopia,strategy,,,,2026-11-10-africa-technology-policy-tracker-2026-11-10
 ETH,Digital Ethiopia Strategy,Ethiopia,other,,,,2026-11-10-africa-technology-policy-tracker-2026-11-10
 ETH,National AI Policy,Ethiopia,strategy,,,,2025-12-18-worldbank-govtech-dataset-dec2025
+ETH,AI policy,Ethiopia,strategy,,,,2026-12-13-eth-ai-institute-language-data-sovereignty
 GAB,Comité technique national pour l'Intelligence artificielle (CTN-IA),Gabon,other,,,,2025-03-20-gab-agp-atelier-strategie-nationale-ia
 GAB,MIA (Moov Interactive Assistant),MIA,other,"voice call, USSD, SMS",Moov Africa Gabon Telecom,,2026-08-24-infosgabon-moov-mia-assistant-vocal-sans-internet
 GAB,Missamou,Missamou,other,Facebook Messenger,Government of Gabon,,2025-07-17-gab-wearetech-missamou-chatbot-gouvernemental
@@ -150,6 +152,7 @@ GHA,National AI Strategy 2025-2035,Ghana,other,,"Ministry of Communication, Digi
 GHA,National AI Strategy,Ghana,strategy,,,,2026-11-25-gha-national-ai-centre-what-does-the-2027-ghana-budget-mean-for-a-young-pe
 GHA,National AI Centre,Ghana,other,,,,2026-11-25-gha-national-ai-centre-what-does-the-2027-ghana-budget-mean-for-a-young-pe
 GHA,National Artificial Intelligence Strategy,Ghana,strategy,,"Ministry of Communication, Digital Technology and Innovations",,2026-11-29-ghana-plans-300m-national-ai-compute-centre
+GHA,National Artificial Intelligence Strategy 2025-2035,Ghana,strategy,,"Ministry of Communication, Digital Technology and Innovations",,2026-12-14-gha-op-ed-ai-consent-reversible-ai
 GIN,Feuille de route nationale IA 2026-2035,Guinea,strategy,,MPTEN,,2026-01-01-gin-mpten-realisations-2025
 GIN,national AI roadmap 2026-2035,Guinea,strategy,,Ministry in charge of ICT,,2025-12-22-gin-guinea-validates-10-year-national-ai-roadmap
 GIN,National AI strategy,Guinea,strategy,,Ministry of Higher Education and Scientific Research,,2026-09-23-gin-la-cite-des-sciences-et-de-l-innovation-au-coeur-du-digital-cooperatio
@@ -186,6 +189,10 @@ KEN,Kenya National AI Strategy 2025-2030,Kenya,strategy,,,,2026-12-07-ken-giz-te
 KEN,Kenya National Artificial Intelligence Strategy 2025–2030,KEN,strategy,,Government of Kenya,,2026-12-09-ken-ca-isaboke-jamhuri-fibre-wifi-digitised-services
 KEN,Kenya's AI Strategy 2025-2030,Kenya,strategy,,,,2026-04-14-ken-kenya-s-digital-pride-the-dawn-of-ai-sovereignty
 KEN,Artificial Intelligence Strategy 2025–2030,KEN,strategy,,Government of Kenya,,2026-12-12-ken-kenya-ai-accelerator-programme-showcases-20-ai-use-cases-to-drive-loca
+KEN,National AI Strategy,Kenya,strategy,,,,2026-12-14-igf-2026-nairobi-kenya-calls-for-equitable-sharing-of-indigenous-knowledge-in-ai
+KEN,AI and Emerging Technologies Policy,Kenya,strategy,,,,2026-12-14-igf-2026-nairobi-kenya-calls-for-equitable-sharing-of-indigenous-knowledge-in-ai
+KEN,National AI Strategy 2025–2030,Kenya,strategy,,Government of Kenya,,2026-12-14-igf-2026-nairobi-kenya-opens-internet-governance-forum-2026-in-nairobi
+KEN,AI and Other Emerging Technologies Policy (draft),Kenya,strategy,,"Ministry of Information, Communications and the Digital Economy",,2026-12-14-ken-ai-bill-planned-january-2027
 LBY,National Artificial Intelligence Strategy 2026-2030,National Artificial Intelligence Strategy 2026-2030,strategy,,,,2026-06-01-lana-dbeibah-adopts-ai-ethics-charter-national-strategy
 LBY,National Strategy for Artificial Intelligence in the State of Libya 2025-2030,National Strategy for Artificial Intelligence in the State of Libya 2025-2030,strategy,,,,2025-10-30-national-ai-strategy-2025-2030-published-libyaherald
 LBY,National Artificial Intelligence Strategy 2025-2030,National Artificial Intelligence Strategy 2025-2030,strategy,,,,2026-05-03-gia-meeting-launch-executive-initiatives-national-ai-strategy
@@ -262,6 +269,7 @@ NGA,National Artificial Intelligence Strategy,Nigeria,strategy,,"Federal Ministr
 NGA,National AI Trust,Nigeria,other,,"Federal Executive Council / Federal Ministry of Communications, Innovation and Digital Economy",,2025-02-04-nga-minister-in-a-world-s-first-nigeria-establishes-national-ai-trust
 NGA,National Artificial Intelligence Strategy (NAIS),Nigeria,strategy,,,,2026-11-25-nga-nigeria-ai-governance-forum-launched-at-abuja-tech-week-2026-a-strateg
 NGA,National AI Strategy,National AI Strategy,strategy,,,,2026-12-10-nga-nigeria-establishes-45-member-group-to-advance-synthetic-intelligence
+NGA,National Artificial Intelligence Strategy,Nigeria,strategy,,,,2026-12-14-nga-fg-google-100000-career-certificate-scholarships-3mtt
 RWA,Rwanda national AI policy,National AI Policy,strategy,,Ministry of ICT and Innovation; RURA,,2026-07-28-how-african-governments-are-regulating-ai
 RWA,Rwanda national AI policy,national AI policy,strategy,,Ministry of ICT and Innovation,,2026-05-04 The World's Most Needed AI Governance Framework Doesn't Exist Yet. Africa Should Build It
 RWA,Rwanda national AI policy,Rwanda's AI policy,strategy,,,,2026-10-02-globalcenter-building-ai-vs-using-it-africa-smes
@@ -334,12 +342,14 @@ ZAF,Draft national AI policy,South Africa,strategy,policy document,Department of
 ZAF,national AI policy,South Africa,strategy,,Department of Communications and Digital Technologies,,2026-11-24-zaf-sa-officials-fail-to-brief-parliament-on-ai-policy-redraft-as-mps-weig
 ZAF,National AI Policy Framework,South Africa,other,,Department of Communications and Digital Technology,,2026-12-01-financial-sector-authorities-consult-on-governance-and-regulatory-considerations
 ZAF,draft Artificial Intelligence Policy,South Africa,strategy,,Department of Communications and Digital Technologies,,2026-12-05-xaf-mg-illusion-of-african-ai-sovereignty
+ZAF,National AI Policy Framework,South Africa,strategy,,,,2026-12-14-zaf-cdh-ai-framework-fintechs
 ZMB,Zambia National AI Strategy,ZMB,strategy,,Government of Zambia,,2025-11-19-zmb-decoding-zambia-s-national-ai-strategy-through-a-just-ai-lens
 ZMB,"AI Center of Excellence, University of Zambia",Zambia,other,,Ministry of Technology and Science with Google and ZAMREN,,2025-08-28-zmb-zambia-rolls-out-a-i-blueprint-to-boost-economy-jobs
 ZMB,Zambia's existing AI strategy,Zambia,strategy,,Ministry of Technology and Science,,2026-11-09-zmb-zambia-china-ai-data-centre-cooperation
 ZMB,National Artificial Intelligence Strategy 2024-2026,Zambia,strategy,,Ministry of Technology and Science,,2024-01-01-national-ai-strategy-2024-2026
 ZMB,National AI Council,Zambia,other,,Ministry of Technology and Science,,2024-01-01-national-ai-strategy-2024-2026
 ZMB,Artificial Intelligence Strategy,Zambia,strategy,,Ministry of Technology and Science,,2024-07-04-zmb-artificial-intelligence-strategy-to-be-launched-on-independence-day
+ZMB,National Artificial Intelligence Strategy (2024–2026),National AI Strategy 2024–2026,strategy,,,,2026-12-14-zmb-zambian-economist-ai-productivity
 ZWE,Zimbabwe National Artificial Intelligence Strategy 2026-2030,National AI Strategy (2026-2030),strategy,,"Ministry of ICT, Postal and Courier Services",national,2026-05-22-cipesa-zimbabwe-ai-strategy-policy-lessons
 ZWE,Zimbabwe National Artificial Intelligence Strategy 2026-2030,National AI Strategy (2026-2030),strategy,,"Ministry of ICT, Postal and Courier Services",national,2026-03-16-ai-strategy-mandates-local-storage
 ZWE,Zimbabwe National Artificial Intelligence Strategy 2026-2030,National AI Strategy (2026-2030),strategy,,"Ministry of ICT, Postal and Courier Services",national,2026-03-16-mnangagwa-launches-five-year-ai-strategy
@@ -373,3 +383,4 @@ ZWE,National Artificial Intelligence Strategy 2026-2030,Zimbabwe,strategy,,Gover
 ZWE,National Artificial Intelligence Strategy 2026–2030,ZWE,strategy,,Government of Zimbabwe,,2026-12-11-zwe-mavetera-fourth-industrial-revolution
 ZWE,2026–2030 National Artificial Intelligence Strategy,ZWE,strategy,,Government of Zimbabwe,,2026-12-10-zwe-national-ai-institute-project-pangolin
 ZWE,Zimbabwe Artificial Intelligence Institute,ZWE,other,,Government of Zimbabwe with Econet,,2026-12-10-zwe-national-ai-institute-project-pangolin
+ZWE,National Artificial Intelligence Strategy 2026-2030,Zimbabwe,strategy,,,,2026-12-13-zwe-mavetera-telone-graduation-digital-skills

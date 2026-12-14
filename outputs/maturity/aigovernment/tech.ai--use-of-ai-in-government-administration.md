@@ -23,9 +23,9 @@ The Continental AI Strategy asks for AI adopted in the public sector under a gov
 | 5 Mature | 0 |
 | 4 Operating | 21 |
 | 3 Established | 18 |
-| 2 Nascent | 4 |
+| 2 Nascent | 5 |
 | 1 Absent | 1 |
-| Unplaced | 2 |
+| Unplaced | 1 |
 | No evidence | 8 |
 
 ## Countries
@@ -253,7 +253,7 @@ The ICT ministry ran a government chatbot it was upgrading as DIVA in 2025; no s
 
 ### Mozambique: 3 Established
 
-Mozambique's central bank has run an AI chatbot since 2025; no source found says whether other government bodies use AI.
+Mozambique's central bank and justice ministry use AI tools, reported in 2025 and 2026; rules for government AI use are not known.
 
 - Diario Economico reports the Banco de Mocambique recently launched BmChat, an AI chatbot available 24 hours a day on WhatsApp, Facebook and its website, answering questions on statistics, credit data, interest and exchange rates and inflation ([source, 2025-11-24](https://www.diarioeconomico.co.mz/2025/11/24/trends/bmchat-o-assistente-de-ia-do-banco-de-mocambique-para-atendimento-permanente/)).
 
@@ -290,9 +290,15 @@ Sudan's higher education ministry has run an admissions chatbot since 2026; no s
 
 ### Zambia: 3 Established
 
-Zambia's revenue authority has run an AI chatbot since 2026; no source found reports other bodies have tendered or tested AI, and rules.
+Zambia's revenue authority has run an AI chatbot since 2026; no other body is known to use AI in service, and rules are not known.
 
 - Zambia Monitor quotes the Zambia Revenue Authority's Commissioner-General saying that on 16 July 2026 the ZRA already has an Artificial Intelligence Unit and has introduced an AI-powered chatbot, an HS Code search engine and a taxpayer nudging system ([source, 2026-07-16](https://www.zambiamonitor.com/techbytes-zra-turns-to-ai-research-to-strengthen-tax-administration/)).
+
+### Botswana: 2 Nascent
+
+Botswana's intellectual property office joined an AI tools programme in 2026; no AI system in service in government is known.
+
+- WIPO's Juneho Jang said Botswana's IP office joined Phase One of the Global AI Access Group in July, enabling its examiners to use commercial AI-powered search and analytical tools ([source, 2026-07](https://dailynews.co.tz/how-africa-moves-towards-a-single-intellectual-property-register-as-zanzibar-hosts-landmark-meeting/)).
 
 ### Djibouti: 2 Nascent
 
@@ -323,12 +329,6 @@ Somalia's standards bureau was building a system with an AI chatbot in 2026; no 
 A 2025 report says AI in the Comoros is limited to personal uses; no government body has been found using or testing AI.
 
 - Al-watwan reports that AI in the Comoros is limited so far to personal uses, with no national AI policy yet, according to an Anaden official ([source, 2025-02-12](https://alwatwan.net/societe/intelligence-artificielle-i-les-comores-ne-disposent-toujours-pas-d%E2%80%99une-politique-en-mati%C3%A8re-d%E2%80%99ia.html)).
-
-### Botswana: Unplaced
-
-Nothing found since 2023 names AI in public administration, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether a government body uses an AI system.
 
 ### Guinea: Unplaced
 

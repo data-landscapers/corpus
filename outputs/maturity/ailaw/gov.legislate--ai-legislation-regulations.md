@@ -24,9 +24,9 @@ The African Union's Continental AI Strategy, adopted in 2024, asks member states
 | 4 Operating | 0 |
 | 3 Established | 8 |
 | 2 Nascent | 14 |
-| 1 Absent | 22 |
+| 1 Absent | 23 |
 | Unplaced | 0 |
-| No evidence | 10 |
+| No evidence | 9 |
 
 ## Countries
 
@@ -259,6 +259,12 @@ In 2025 Malawi had passed no dedicated AI law; an AI bill is announced but no dr
 
 - Higher Education Minister Jessie Kabwila acknowledged that Malawi has not yet passed a dedicated AI law ([source, 2025-06-25](https://www.maravipost.com/malawis-higher-education-minister-dr-kabwila-reaffirms-govt-commitment-on-ethical-inclusive-ai-development/)).
 
+### Mali: 1 Absent
+
+Mali's data protection authority said in 2026 that AI-specific legislation is still needed; no draft of one is known.
+
+- The president of Mali's data protection authority (APDP), Mamoudou Samassekou, says the 2013 personal data law appears insufficient for emerging technologies and that the legal framework must be completed by AI-specific legislation ([source, 2026-12-14](https://amap.ml/2026/12/14/protection-des-donnees-personnelles-lapdp-plaide-pour-une-loi-specifique-sur-lintelligence-artificielle/)).
+
 ### Rwanda: 1 Absent
 
 A review of September 2026 says Rwanda has no AI act and relies on its 2023 AI policy; no draft is named.
@@ -342,12 +348,6 @@ Nothing found names a law or binding rule on AI, or a draft of one, or says ther
 Not established: Nothing found names a law or binding rule on AI, or a draft of one, or says there is none.
 
 ### Madagascar: No evidence
-
-Nothing found names a law or binding rule on AI, or a draft of one, or says there is none, so no stage is set.
-
-Not established: Nothing found names a law or binding rule on AI, or a draft of one, or says there is none.
-
-### Mali: No evidence
 
 Nothing found names a law or binding rule on AI, or a draft of one, or says there is none, so no stage is set.
 

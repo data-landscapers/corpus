@@ -116,3 +116,7 @@
 {"n": 395, "slug": "2026-12-11-zwe-mavetera-fourth-industrial-revolution", "facts": [], "systems": [{"system": "Sentia", "country_label": "ZWE", "class": "other", "platform": "", "owner": "TelOne Centre for Learning", "tiers": ""}], "note": "Only training-centre prototypes are named; no public sector system is building or using an AI tool."}
 {"n": 396, "slug": "2026-12-10-zwe-national-ai-institute-project-pangolin", "facts": [], "systems": [], "note": "Sector adoption is a strategy aim; no AI tool in a public sector system is stated."}
 {"n": 397, "slug": "2026-12-12-civ-rapdp-bureau-assinie-plan-action-2026-2029", "facts": [], "systems": [], "note": "No sectoral AI tool mentioned."}
+{"n": 398, "slug": "2026-12-12-zwe-regulating-ai-zimbabwe-record-of-law", "facts": [], "systems": [], "note": "AI scan diagnosis, weather and crop tools are mentioned, but no public body operating them is named."}
+{"n": 399, "slug": "2026-12-14-zwe-masiyiwa-yamurai-ai-maths-science", "facts": [], "systems": [], "note": "Yamurai is a company's learning platform, using the national curriculum, with no public body stated as building or using it."}
+{"n": 400, "slug": "2026-12-13-zwe-mavetera-telone-graduation-digital-skills", "facts": [], "systems": [], "note": "Only student prototypes from TelOne's learning centre, with no public sector use stated."}
+{"n": 401, "slug": "2026-12-14-tza-africa-ip-register-zanzibar-meeting", "facts": [], "systems": [], "note": "No AI tool in a sector system stated."}

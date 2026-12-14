@@ -47,3 +47,6 @@
 {"n": 126, "slug": "2026-12-05-lby-lana-libya-eu-digital-transformation-ai-cooperation", "facts": [], "systems": [], "note": "No sectoral AI tool is stated."}
 {"n": 127, "slug": "2026-12-07-lby-unesco-ai-readiness-assessment-ministry", "facts": [], "systems": [], "note": "States no sectoral AI tool."}
 {"n": 131, "slug": "2026-12-10-xna-arabembs-responsible-ai-elections", "facts": [], "systems": [], "note": "No sectoral AI tool is stated for Libya."}
+{"n": 132, "slug": "2026-05-13-lby-electronic-extortion-cases-rising", "facts": [], "systems": [], "note": "Nothing on AI in a sector's public system."}
+{"n": 133, "slug": "2026-12-14-tun-cour-des-comptes-plateforme-ia-sanad", "facts": [], "systems": [{"system": "Diwan Bot", "country_label": "LBY", "class": "other", "platform": "", "owner": "Court of Accounts of Libya", "tiers": ""}], "note": "An audit body's own AI tool, its function not described; not shown as a sector system tool."}
+{"n": 134, "slug": "2026-12-13-lby-exhibitions-authority-metaexpo-agreement", "facts": [], "systems": [], "note": "An agreement on AI for exhibitions and conferences states no tool under way or in service in a public sector system."}

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "census",
-      "stage": "3",
+      "stage": "4",
       "census": "taken",
-      "results": "",
+      "results": "final",
       "survey": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "CAF-003;CAF-002",
-      "gaps": "No source found reports preliminary or final results of the census published; provisional results were reviewed internally in September 2026.",
-      "note": "RGPH-4 has been counted and its first provisional results were reviewed by a committee in September 2026, but none are stated as published, so stage 3 and not 4.",
-      "as_at": "2026-10-26"
+      "stage_sources": "CAF-011;CAF-010",
+      "gaps": "No source found reports results of a national household survey published since October 2023.",
+      "note": "The statistics institute presented the main results of the RGPH-4 on 10 December 2026. No household survey results published since October 2023 are held, so not stage 5.",
+      "as_at": "2026-12-14"
     }
   ]
 }

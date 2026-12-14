@@ -121,6 +121,7 @@ ETH,Smart Court solutions,Ethiopia,sectorai,,Ethiopian Artificial Intelligence I
 ETH,AIR RAN,Ethio telecom AIR RAN,other,ZTE AIREngine,Ethio telecom,,2026-11-05-ethio-telecom-zte-deploy-ethiopias-first-pre-commercial-ai-ran-solutio
 ETH,HealthPulse AI,Ethiopia,sectorai,eCHIS,,,2025-10-31-eth-new-study-confirms-artificial-intelligence-boosts-malaria-diagnosis-ac
 ETH,AI-powered digital X-ray system for TB screening,ETH,sectorai,,Ministry of Health,,2025-10-14-eth-ethiopia-among-pioneers-in-rolling-out-ai-powered-digital-x-ray-for-tb
+ETH,Farmer.Chat,Ethiopia,other,,Digital Green,,2025-11-11-crs-1601-2025014349-01-2025-ai-advisory-digital-green-farmer-chat
 GHA,AI-enabled disease surveillance,Ghana,sectorai,,Ministry of Health and Ghana Health Service,,2026-10-12-gha-who-undp-ai-digital-health-strategy-review
 GHA,GRA AI and machine learning analytics,Ghana,sectorai,,Ghana Revenue Authority,,2025-05-22-gha-ghanaweb-gra-ai-ml-tax-leakages
 GHA,Publican AI,Ghana,sectorai,,"Ghana Revenue Authority, Customs Division (CTSB)",,2026-06-12-gha-gra-says-publican-ai-boosting-revenue-mobilisation-trade-compliance
@@ -137,6 +138,8 @@ GHA,Publican Trade Solution,Ghana,sectorai,,Ghana Revenue Authority,,2026-03-30-
 GHA,TraffiTech-GH,Ghana,other,,,,2026-12-09-gha-traffitech-road-crashes-november-muntaka
 GHA,Experience AI,Ghana,other,,Raspberry Pi Foundation; Google DeepMind; STEMAIDE Africa,,2026-12-10-gha-experience-ai-launch-gikace
 GHA,AI Collaborative: Health (AIC:H),Ghana,other,,"Emerson Collective, Google.org, Global Fund, Gates Foundation Exemplars with health ministries",,2026-12-09-gha-aic-h-40m-ai-for-health-in-africa
+GHA,AI tutor,GHA,other,,,,2026-12-12-xgl-world-bank-group-calls-for-ai-driven-development-that-creates-jobs-and
+GHA,MechAfrica,Ghana,other,MechAfrica,MechLink,,2026-12-14-elvis-gyasi-owusu-mechafrica-offline-farmers
 GIN,Plateforme numerique de suivi des alertes du COU-SP,Guinee,other,,ANSS / Ministere de la Sante et de l'Hygiene publique,,2026-09-15-gin-guineejet-anss-oim-ia-urgences-sanitaires
 GMB,National Misinformation and Disinformation Response Centre (NMDRC),The Gambia,other,AI-powered platform built by Dundal Systems,Ministry of Information,,2026-04-27-grts-gambia-national-misinformation-disinformation-response-centre
 GMB,Rental Tax Compliance System (rTCS),Rental Tax Compliance System,sectorai,RippleNami ML model,Ministry of Finance and Economic Affairs / Gambia Revenue Authority,,2026-05-01-gmb-dial-rental-tax-compliance-ml-case-study
@@ -174,6 +177,7 @@ LBR,AI X-ray machines for TB screening,Liberia,sectorai,AI-enabled X-ray,Ministr
 LBR,AI-powered virtual information assistant,Liberia,other,,Civil Service Agency,,2026-08-06-lbr-civil-service-agency-launches-monthly-electronic-newsletter
 LBR,Palava Innovations platform,Liberia,other,mobile app with offline symptom checker and SMS/USSD triage,"Palava Innovations, Inc",,2026-04-27-lbr-ai-powered-digital-health-education-civic-empowerment-platform-for-lib
 LBR,Artificial Intelligence-enabled digital X-ray systems (FUJIFILM with Qure.ai),Liberia,sectorai,FUJIFILM digital X-ray integrated with Qure.ai,"Ministry of Health, National Leprosy and Tuberculosis Control Program",,2025-12-16-lbr-moh-partners-roll-out-artificial-intelligence-x-ray-systems-for-tb-scr
+LBY,Diwan Bot,LBY,other,,Court of Accounts of Libya,,2026-12-14-tun-cour-des-comptes-plateforme-ia-sanad
 LSO,Automatic Compliance Project (ACP),Lesotho,sectorai,,Revenue Services Lesotho with Land Administration Authority,,2024-09-16-lso-newsday-rsl-automatic-compliance-project
 LSO,qXR,Lesotho,sectorai,Qure.ai chest X-ray AI,Qure.ai,seven community screening sites,2024-03-04-lso-ai-healthcare-revolution-in-lesotho-combating-tb
 LSO,AI agricultural extension chatbot,Lesotho,sectorai,,Ministry of ICST with Ministry of Agriculture,,2026-10-23-lso-lesotho-urged-to-turn-innovation-into-jobs-and-economic-growth-lesotho
@@ -233,6 +237,7 @@ MRT,AGRIFEMIA,Mauritania,sectorai,AGRIFEMIA,Office national de la météorologie
 MRT,Virtual teachers and assistants pilot,Mauritania,sectorai,,MTNIMA,,2024-11-21-mrt-un-stand-du-mtnima-sur-l-ia-en-marge-de-la-conference-des-femmes-creat
 MRT,Multilingual translation for national unity pilot,Mauritania,other,,MTNIMA,,2024-11-21-mrt-un-stand-du-mtnima-sur-l-ia-en-marge-de-la-conference-des-femmes-creat
 MRT,CNAM AI application,MRT,sectorai,,Caisse nationale d'assurance maladie (CNAM),,2025-11-28-mrt-les-ministres-de-la-sante-et-de-la-transformation-numerique-supervisen
+MRT,ADPPCGPT assistant on the SIGAR platform,Mauritania,sectorai,SIGAR,Inland fisheries and aquaculture development agency,,2026-12-14-mrt-sigar-platform-tablets-inland-fisheries-undp
 MUS,myt learn,Mauritius,other,learning platform for secondary school students and teachers,Mauritius Telecom,,2026-08-16-mauritius-telecom-ceo-aws-partnership-interview
 MUS,MyTLearn,Mauritius,sectorai,AI tutor and teacher coach,Mauritius Telecom with the Ministry of Education,,2026-07-16-mauritius-telecom-allmyt-keynote-sovereign-ai-platformafrica
 MUS,Rodrigues AI learning tool,Rodrigues AI learning tool,sectorai,,Mauritius Telecom,,2026-06-24-mus-mauritius-telecom-ai-learning-lead-to-national-ai-registry
@@ -284,6 +289,8 @@ NGA,"5,000 AI-enabled surveillance cameras for Plateau State",Nigeria,other,,Fed
 NGA,Edo State GenAI after-school tutoring pilot,six-week teacher-supported AI tutoring pilot for pupils,other,generative AI,,,2026-12-08-nga-world-bank-mastercard-fdn-digital-skills-future-workforce
 NGA,Lagos State Smart Health Information Platform (SHIP),Nigeria,other,SHIP,Lagos State government,state,2026-12-08-nga-lagos-ai-digital-health-records-ship
 NGA,LexScript AI court transcription,Nigeria,sectorai,,LexScript AI (vendor); Akwa Ibom State Judiciary,state court,2026-12-11-nga-ai-in-nigerian-courts
+NGA,Nigeria AI Scaling Hub,Nigeria,other,,,,2025-11-19-crs-1601-2025014510-01-2025-nigeria-ai-scaling-hub-implementation
+NGA,Farmer.Chat,Nigeria,other,,Digital Green,,2025-11-11-crs-1601-2025014349-03-2025-ai-advisory-digital-green-farmer-chat
 RWA,Horizon1000,Rwanda,sectorai,,Gates Foundation and OpenAI,primary healthcare clinics,2026-01-22 Gates Foundation and OpenAI Commit $50m to AI-Powered Health Systems in Africa
 RWA,Kubaka.gov.rw,Rwanda,other,national building permits platform,MININFRA and Rwanda Housing Authority,,2025-11-05-rwa-yesterday-our-team-at-the-rwanda-ministry-of-infrastructure-mininfra-a
 RWA,Chidi,Rwanda,sectorai,Anthropic Claude model,ALX,pilot with educators and higher learning institutions,2025-11-18-rwa-alx-anthropic-and-the-government-of-rwanda-launch-landmark-ai-learning
@@ -363,6 +370,7 @@ TUN,AI interpretation of brain CT scans,TUN,sectorai,,La Rabta hospital,,2025-06
 TUN,Préservation de l’eau,TUN,sectorai,,Faculté des Sciences de Tunis; CRDA Manouba and Gabès,,2025-09-26-tun-manouba-lia-au-service-du-projet-pilote-intelligent-la-preservation-de
 TUN,AI risk analysis,Tunisia,sectorai,,Tunisian Customs,,2026-12-06-tun-la-douane-tunisienne-celebre-70-ans-de-tunisification-et-accelere-sa-transition-numerique
 TUN,ELM digital library,Tunisia,sectorai,"AI digital library for students (LLMs, web and mobile applications)",Ministry of higher education,,2024-06-04-tun-we-have-just-completed-the-installation-of-the-new-digital-library-enh
+TUN,Sanad,TUN,other,Diwan Bot,Court of Accounts of Tunisia,,2026-12-14-tun-cour-des-comptes-plateforme-ia-sanad
 TZA,e-IDSR,Tanzania,other,DHIS2,Ministry of Health,,2025-03-31-tza-dhis2-ai-alert-triage-surveillance
 TZA,Event-based surveillance (EBS) with AI triage tool,Tanzania,sectorai,DHIS2,Ministry of Health,,2025-03-31-tza-dhis2-ai-alert-triage-surveillance
 TZA,IDRAS,Tanzania,sectorai,,Tanzania Revenue Authority,,2026-01-27-tza-mfumo-wa-idras-kuunganishwa-na-ai-kulinda-taarifa-binafsi
@@ -426,3 +434,4 @@ ZWE,AI and drone quelea control pilot,Zimbabwe,sectorai,,UNDP,,2025-05-12-zwe-ja
 ZWE,InferAir with InferRead,Zimbabwe,sectorai,AI chest X-ray computer-aided detection with portable X-ray,Infervision with the Ministry of Health and Child Care,,2024-09-10-zwe-boosting-tb-dectection-in-rural-zimbabwe-using-infervision-s-ai-and-ul
 ZWE,Smart Traffic Management System,Zimbabwe,sectorai,AI-powered traffic cameras,Ministry of Home Affairs,,2026-11-22-zwe-mp-begs-government-to-waive-traffic-fines-cites-ai-system-errors
 ZWE,EOSTAT,Zimbabwe,sectorai,,,,2026-01-30-zwe-fao-showcases-ai-driven-agriculture-solutions-at-zimbabwe-defence-univ
+ZWE,Sentia,ZWE,other,,TelOne Centre for Learning,,2026-12-11-zwe-mavetera-fourth-industrial-revolution

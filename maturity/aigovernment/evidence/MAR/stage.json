@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "MAR-002;MAR-007",
       "gaps": "No source found says the government has issued rules or a register for its own use of AI.",
-      "note": "Fact 2026-10-21: the tax directorate's taxpayer chatbot joins the digital transition ministry's Idarati AI, so two government bodies have AI in service; no rules or register have been found.",
-      "as_at": "2026-10-21"
+      "note": "Two government bodies have AI in service in different sectors. The DGSSI's December 2026 guide sets good practice for secure use of AI, not rules from the authority for cross-government digital governance, so not stage 5.",
+      "as_at": "2026-12-14"
     }
   ]
 }

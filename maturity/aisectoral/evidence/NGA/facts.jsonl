@@ -215,3 +215,22 @@
 {"n": 983, "slug": "2026-12-12-nga-class54-offline-first-edtech-app-african-students", "facts": [], "systems": [], "note": "A private exam-preparation app; no public sector AI tool."}
 {"n": 984, "slug": "2026-12-11-nga-ndstep-95-percent-digital-literacy-2030", "facts": [], "systems": [], "note": "No AI tool in a public sector system; AI is only a module topic."}
 {"n": 985, "slug": "2026-12-11-nga-telecoms-2026-gridlock-lawmakers-spectrum-incentive", "facts": [], "systems": [], "note": "No AI tool in a public sector."}
+{"n": 986, "slug": "2026-12-13-nga-ai-summit-policy-test-stakeholders", "facts": [], "systems": [], "note": "Sectoral AI uses are only urged or proposed; no public body's tool is stated."}
+{"n": 987, "slug": "2026-12-13-nga-court-serap-ndpc-inec-ai-images", "facts": [], "systems": [], "note": "No AI tool in a public sector system is stated."}
+{"n": 988, "slug": "2026-12-13-nga-inec-dismisses-18m-dead-voters-claim", "facts": [], "systems": [], "note": "No AI tool in a public sector system is stated."}
+{"n": 989, "slug": "2026-12-13-nga-mtn-kano-400-fibre-cuts", "facts": [], "systems": [], "note": "No AI tool in a public sector system is mentioned."}
+{"n": 990, "slug": "2026-12-13-nga-op-ed-immigration-breach-cybersecurity-reform", "facts": [], "systems": [], "note": "The only AI mentioned is an assistant in the border management system, not a tool in one of the assessed sectors."}
+{"n": 991, "slug": "2026-12-13-nga-zenith-cbn-bank-auditors-ai-cyber-risk", "facts": [], "systems": [], "note": "No AI tool in a public sector system is stated."}
+{"n": 992, "slug": "2026-12-12-nga-experts-ai-healthcare-needs-local-data", "facts": [], "systems": [], "note": "Experts describe what AI could do in healthcare; no tool under way or in service in a public body is stated."}
+{"n": 993, "slug": "2026-12-12-nga-ondo-3000-tablets-ndstep", "facts": [], "systems": [], "note": "Tablet apps covering AI as a learning subject are not an AI tool doing a public sector's work."}
+{"n": 994, "slug": "2026-12-12-sle-bio-pledges-digital-research-centre-baze-university", "facts": [], "systems": [], "note": "No AI tool in a public sector system is stated."}
+{"n": 996, "slug": "2026-12-11-nga-expert-data-centres-groundwater", "facts": [], "systems": [], "note": "AI for groundwater monitoring is only a proposal; no public tool is stated."}
+{"n": 997, "slug": "2026-12-11-nga-get-deeptech-accelerator-n80m", "facts": [], "systems": [], "note": "No AI tool in a public body's sector work; AI is only a target area of a private accelerator."}
+{"n": 999, "slug": "2026-11-20-nga-afreximbank-canex-creations-equity-investment-cream", "facts": [], "systems": [], "note": "No AI tool in a public sector system is stated."}
+{"n": 1000, "slug": "2026-12-14-nga-fg-google-100000-career-certificate-scholarships-3mtt", "facts": [], "systems": [], "note": "No AI tool in a public sector system is stated."}
+{"n": 1001, "slug": "2026-12-14-nga-ndpc-mandatory-dpias-ai", "facts": [], "systems": [], "note": "No AI tool in a public sector system is named."}
+{"n": 1002, "slug": "2026-12-14-south-africans-turn-smartphones-into-income-generating-tools", "facts": [], "systems": [], "note": "No AI tool in a public sector system is named."}
+{"n": 1003, "slug": "2026-12-14-trans-saharan-fibre-backbone-six-new-countries", "facts": [], "systems": [], "note": "Fibre backbone story; no AI tool in a sector system stated."}
+{"n": 1004, "slug": "2026-12-12-nga-nitda-coordinating-digital-cooperation", "facts": [], "systems": [], "note": "No AI tool in a public sector system is stated."}
+{"n": 1005, "slug": "2025-11-19-crs-1601-2025014510-01-2025-nigeria-ai-scaling-hub-implementation", "facts": [], "systems": [{"system": "Nigeria AI Scaling Hub", "country_label": "Nigeria", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "A donor commitment to establish a platform; no AI tool or public body is named."}
+{"n": 1006, "slug": "2025-11-11-crs-1601-2025014349-03-2025-ai-advisory-digital-green-farmer-chat", "facts": [], "systems": [{"system": "Farmer.Chat", "country_label": "Nigeria", "class": "other", "platform": "", "owner": "Digital Green", "tiers": ""}], "note": "A donor commitment to an NGO-delivered advisory service; no public body is named as building or using it."}

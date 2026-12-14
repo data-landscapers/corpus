@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "govai",
-      "stage": "unplaced",
-      "use": "",
+      "stage": "2",
+      "use": "underway",
       "bodies": "",
       "rules": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says whether a government body uses an AI system.",
-      "note": "Reassessed 2026-11-24: the Huawei agreement covers AI for police work the president wants deployed, which is intent and not a body testing or using a system, so no rung is set.",
-      "as_at": "2026-11-24"
+      "stage_sources": "BWA-002",
+      "gaps": "No source found says a government body uses an AI system in service.",
+      "note": "WIPO says Botswana's intellectual property office joined a programme in July 2026 that lets its examiners use commercial AI search tools. No use in service is reported, so not stage 3.",
+      "as_at": "2026-12-14"
     }
   ]
 }

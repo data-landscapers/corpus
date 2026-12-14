@@ -53,3 +53,6 @@
 {"n": 211, "slug": "2026-12-08-gmb-gambiaj-sonatel-comium-ministry-not-approved", "facts": [], "systems": [], "note": "Telecom share transfer under regulatory review; nothing on the central bank or payment systems."}
 {"n": 212, "slug": "2026-12-07-gmb-sonatel-acquiert-35-pourcent-comium-gambia", "facts": [], "systems": [], "note": "Nothing on the central bank or payment oversight."}
 {"n": 222, "slug": "2026-12-10-gmb-gra-electronic-invoicing-system-vat", "facts": [], "systems": [], "note": "No central bank role mentioned."}
+{"n": 223, "slug": "2026-12-14-gmb-sonatel-monty-comium-digital-sovereignty", "facts": [], "systems": [], "note": "Mobile money is mentioned in passing; nothing on the central bank's payments role."}
+{"n": 224, "slug": "2025-11-26-crs-1601-2025014613-01-2025-tazama-poc-the-gambia", "facts": [], "systems": [{"system": "instant payment system (unnamed)", "country_label": "Gambia", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Refers to an instant payment system but states no central bank role."}
+{"n": 225, "slug": "2025-01-01-crs-1601-2024011340-01-2025-the-gambia-digital-for-development", "facts": [], "systems": [], "note": "Donor's intention to pilot a payment system; no central bank role stated."}

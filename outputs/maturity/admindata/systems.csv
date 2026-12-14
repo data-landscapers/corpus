@@ -23,6 +23,7 @@ BFA,Systeme d'information des localites (SIL) geospatial analysis report,SIL 202
 BFA,Annuaire statistique 2024 (Ministere de la Sante),Burkina Faso,admin,Endos-BF,"Ministere de la Sante, DGESS","facility, district, region, national",2025-04-01-bfa-annuaire-statistique-2024
 BFA,Annuaire statistique national 2024 (edition 2025),Burkina Faso,admin,Open Data for Africa platform (Excel version),INSD,national,2025-12-01-bfa-insd-annuaire-statistique-national-2024
 BFA,Annuaire du ministère en charge des mines,Annuaire du ministère en charge des mines,other,,Ministry in charge of mines,,2026-12-07-bfa-artisanal-gold-production-study-data-gap
+BFA,Annuaire statistique national,Annuaire statistique national 2022,other,,INSD,,2026-12-13-bfa-odin-2026-donnees-ouvertes-premier-africain
 BWA,Vital Statistics Report 2024,Vital Statistics Report 2024,vital,,Statistics Botswana,,2026-08-01-statistics-botswana-vital-statistics-report-2024
 BWA,Births and Deaths Registration System (BDRS),Births and Deaths Registration System,other,"partially automated, integrated with the National Identification System",Department of Civil and National Registration,"35 district offices, 17 on-site health facility points",2026-08-01-statistics-botswana-vital-statistics-report-2024
 BWA,DHIS2,DHIS2,other,DHIS2,Ministry of Health,all public facilities,2019-08-01-bwa-botswana-his-indicators
@@ -39,6 +40,7 @@ CIV,city web,city web,other,software,Ministère de l'Intérieur et de la Sécuri
 CIV,SIMT (Système d'Information sur le Marché du Travail),SIMT,other,SDMX-compliant data platform,ONEF (Observatoire national de l'emploi et de la formation),,2026-06-23-cote-divoire-lancement-simt
 CIV,Stad (Système de traitement et d'analyse de données statistiques),Stad,other,digital platform,"Observatoire de la fluidité des transports (Oft), with Cntig",,2026-04-15-oft-stad-plateforme-transports-fratmat
 CIV,Annuaire statistique d'etat civil 2025,Annuaire statistique d'etat civil 2025,admin,,DESPSE,,2026-07-31-civ-le-taux-d-enregistrement-annuel-des-naissances-progresse-a-57-6-en-202
+CIV,"Annuaire statistique 2020-2025 du ministère du Commerce, de l'Industrie et de l'Artisanat",Annuaire statistique 2020-2025,other,,"Ministère du Commerce, de l'Industrie et de l'Artisanat (DPSP)",,2026-12-14-civ-commerce-annuaire-statistique-systeme-information
 CMR,"Annuaire statistique de la région de l'Adamaoua, édition 2025",Annuaire statistique régional Adamaoua 2025,admin,,"Institut National de la Statistique (INS), Agence régionale de l'Adamaoua",,2026-08-07-ins-annuaire-statistique-adamaoua-2025
 CMR,Système d'enregistrement des faits d'état civil (ESEC),Système ESEC,other,,BUNEC / MINDDEVEL,,2024-01-01-cmr-minddevel-plan-strategique-esec-2025-2029
 CMR,Fichier national de l'état civil,Fichier national de l'état civil,other,,BUNEC,,2026-08-10-cameroon-cdhc-civil-registry-interoperability
@@ -373,6 +375,7 @@ ZAF,Statistics of insolvencies (P0043.2),"Statistics of insolvencies, June 2026"
 ZAF,Statistics of liquidations (P0043.1),Statistics of liquidations,admin,,Statistics South Africa,,2026-07-21-data-on-insolvencies-now-available
 ZAF,Residential Property Price Index (P0160),Residential Property Price Index,other,,Statistics South Africa,,2026-06-04-residential-property-price-index-sources-and-methods
 ZAF,Export and Import Unit Value Indices,Export and Import Unit Value Indices,other,,Statistics South Africa,,2026-03-19-export-and-import-unit-value-indices-sources-and-methods
+ZAF,Remote Access Data Enclave (RADE),Remote Access Data Enclave,other,,"DataFirst, University of Cape Town",,2026-12-04-zaf-uct-datafirst-remote-access-data-enclave
 ZMB,Electronic Form 13 death notification (KoboToolbox) with dashboard,"E-reporting of death notifications, pilot July 2024-June 2025",other,KoboToolbox on Ministry of Health servers,"DNRPC with Ministry of Health, Bloomberg D4H",,2025-09-12-role-of-digital-systems-in-improving-death-reporting
 ZMB,INRIS,Integrated National Registration Information System,other,,DNRPC,,2025-09-12-role-of-digital-systems-in-improving-death-reporting
 ZMB,INRIS,Integrated National Registration Information System,other,,Ministry of Home Affairs and Internal Security,,2022-11-22-zmb-launch-of-the-national-civil-registration-and-vital-statistics-policy

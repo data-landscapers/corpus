@@ -58,3 +58,6 @@
 {"n": 217, "slug": "2026-12-07-gmb-sonatel-acquiert-35-pourcent-comium-gambia", "facts": [], "systems": [], "note": "A company release on a telecoms stake; nothing on public e-procurement."}
 {"n": 218, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "Names e-GP regulations (2022) only; no statement that the system is built, piloted or in service.", "claims": {"unegov-1c0de80874": "nothing: regulations for an e-GP system, none stated as built or in service"}}
 {"n": 228, "slug": "2026-12-10-gmb-gra-electronic-invoicing-system-vat", "facts": [], "systems": [], "note": "E-invoicing for tax; no government e-procurement."}
+{"n": 229, "slug": "2026-12-14-gmb-sonatel-monty-comium-digital-sovereignty", "facts": [], "systems": [], "note": "Unsigned column on a telecom share sale; nothing on e-procurement."}
+{"n": 230, "slug": "2025-11-26-crs-1601-2025014613-01-2025-tazama-poc-the-gambia", "facts": [], "systems": [], "note": "Grant for a fraud-detection proof of concept; nothing on government e-procurement."}
+{"n": 231, "slug": "2025-01-01-crs-1601-2024011340-01-2025-the-gambia-digital-for-development", "facts": [], "systems": [], "note": "Donor grant to pilot a payment system for the underserved; nothing on government e-procurement."}

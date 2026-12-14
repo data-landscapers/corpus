@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "census",
-      "stage": "unplaced",
-      "census": "",
+      "stage": "2",
+      "census": "preparing",
       "results": "",
       "survey": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "The last census on record was counted in 2007, and a June 2026 source says none has been completed since. No census in preparation since October 2023 has been found, and no source says none is being prepared.",
-      "note": "Addis Fortune (ETH-008, June 2026) says there has been no census since 2007 but calls the census delayed, not abandoned, so the whole of rung 1 is not met. No census counted in ten years or in preparation is held, so no rung is reached.",
-      "as_at": "2026-11-15"
+      "stage_sources": "ETH-009",
+      "gaps": "No source found reports a census counted since October 2016.",
+      "note": "The World Bank approved a project on 11 December 2026 that is intended to support preparations for a census. The last census was counted in 2007, so not stage 3.",
+      "as_at": "2026-12-14"
     }
   ]
 }

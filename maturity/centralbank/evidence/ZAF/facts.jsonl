@@ -126,3 +126,5 @@
 {"n": 764, "slug": "2026-12-11-xsa-sadc-urged-to-cooperate-to-fight-cyber-crime", "facts": [], "systems": [], "note": "The document is about SADC cyber crime cooperation and states nothing about this study for South Africa."}
 {"n": 769, "slug": "2026-12-12-zaf-araxi-payments-global-expansion", "facts": [], "systems": [], "note": "Mentions regulatory changes on digital payments but names no central bank role, switch or PAPSS."}
 {"n": 770, "slug": "2026-12-13-xaf-adeniyi-interconnected-border-systems-cpact", "facts": [], "systems": [], "note": "No central bank role over payments is mentioned."}
+{"n": 771, "slug": "2026-12-14-zaf-cdh-ai-framework-fintechs", "facts": [], "systems": [{"system": "National payment system", "country_label": "South Africa", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Final rules on payment activities and exemptions are awaited, but the document does not say the SARB drafts them, nor state that it licenses providers or oversees a switch."}
+{"n": 772, "slug": "2026-12-14-investors-have-choices-american-gulf-capital-africa", "facts": [], "systems": [], "note": "Nothing on the central bank's payments role."}

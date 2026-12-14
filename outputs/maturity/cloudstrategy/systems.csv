@@ -76,6 +76,7 @@ COD,Cloud souverain,Cloud souverain,other,,Ministere de l'Economie numerique,,20
 COD,"National datacenter, Kinshasa",premier datacenter national,other,"Huawei-built; 54 servers, 1,278 TB",Government (Primature),,2023-11-08-cod-ciomag-premier-datacenter-national
 COD,Wiocc data centre,centre de données Wiocc,other,open-access model,Private (Wiocc),private market,2026-03-01-cod-ptn-tdr-hebergement-donnees-publiques
 COD,Raxio data centre,centre Raxio,other,"Tier III, about 400 racks",Private (Raxio),private market,2026-03-01-cod-ptn-tdr-hebergement-donnees-publiques
+COD,Cloud souverain de la RDC,RDC,other,,,,2026-12-12-cod-kibassa-formation-cloud-souverain
 COG,"data center national (Bacongo, Brazzaville)",data center national,other,,Government of Congo; financed by the African Development Bank group,,2026-09-24-cog-aci-data-center-82-pourcent
 COG,Data center de Bacongo (data center national),Data center,other,,Government of Congo; built with the African Development Bank,,2026-09-24-cog-vox-vpm-inspecte-data-center-solaire
 COG,"Congo Telecom datacentres (Brazzaville, Pointe-Noire, Oyo) and security operations centre",datacenters de Congo Telecom,other,,Congo Telecom,,2026-08-13-congo-telecom-ministerial-review-connectivity
@@ -122,6 +123,7 @@ EGY,Cloud First Policy,Egypt,policy,,Supreme Council of Digital Society,,2024-01
 EGY,Government Cloud,Egypt,other,,Government of Egypt,,2024-01-01-egypt-cloud-first-policy-2024-mcit
 EGY,National data center strategy,Egypt,other,,Government of Egypt,,2026-11-12-egy-hyperscalers-want-clear-rules-data-centers
 EGY,Cloud First policy,Egypt,policy,,Supreme Council for Digital Society,,2024-09-16-egy-youm7-ten-controls-government-cloud-contracts
+EGY,Cloud-first policy,Egypt,policy,,,,2026-12-14-egy-data-centre-strategy-q1-2027
 ERI,Eritel Nextcloud (Private Cloud Services),Eritel Private Cloud Services,other,"Nextcloud, offered as Platform-as-a-Service",Eritel Telecom Corporation,,2026-08-31-eritel-private-cloud-services
 ETH,own cloud infrastructure (built under Digital Ethiopia 2025),Ethiopia's own cloud infrastructure,other,,INSA,,2025-12-21 PM Abiy launches Digital Ethiopia 2030 strategy
 ETH,Gotera Cloud (G-Cloud),Gotera Cloud (G-Cloud),other,,Information Network Security Administration (INSA),"e-government, local institutions, digital finance and other sectors",2026-04-06-insa-empowering-ethiopia-digital-sovereignty-gotera-cloud

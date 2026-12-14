@@ -90,6 +90,7 @@ CAF,Priority survey (PS) 2008,PS 2008,survey,,,,2026-10-08-world-development-ind
 CAF,Population census 2003,Census 2003,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
 CAF,RGPH-4,RGPH-4,census,tablets,ICASEES,,2025-09-01-caf-education-annuaire-statistique-2023-2024
 CAF,RGPH-4,RGPH-4,census,,ICASEES,,2026-12-09-xca-icasees-atelier-odp2-sdmx-cemac
+CAF,RGPH-4,RGPH-4 2025-2026,census,CAPI tablet collection,ICASEES,national,2026-12-12-caf-rgph4-resultats-6-millions-icasees
 CIV,MICS 2026,MICS 2026,survey,,ANStat with UNICEF,,2026-05-11-cote-divoire-mics-2026-phase-nationale-collecte-anstat-unicef
 CIV,MICS 2026,MICS 2026,survey,,ANStat with UNICEF,,2026-05-11-unicef-civ-2026-mics-2026-equipment
 CIV,RGEE-CI,RGEE-CI 2025,other,,ANStat,,2025-06-07-recensement-general-entreprises-etablissements-rgee-ci
@@ -118,6 +119,7 @@ CMR,Priority survey (PS) 2014,PS 2014,survey,,,,2026-10-08-world-development-ind
 CMR,Malaria Indicator Survey 2020-2021,MIS 2020-21,other,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 CMR,Population census 2005,Census 2005,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
 CMR,ECAM5 2021-2022,ECAM5 2021-2022,census,,Institut National de la Statistique,,2024-04-30-cmr-resultats-de-la-5eme-enquete-camerounaise-aupres-des-menages-ecam5-com
+CMR,4th General Population and Housing Census,4th General Population and Housing Census 2026,census,,,,2026-10-08-cmr-protection-factsheet-unhcr-cameroon-multi-country-office-mco-jan-aug-2
 COD,RGPH-2,RGPH-2 2026,census,,"Institut national de la statistique, Bureau central de recensement; Ministry of Plan",,2026-10-01-cod-recensement-identification-et-enrolement-en-rdc-ce-quil-faut
 COD,RGPH-2,RGPH-2 2026,census,,"Institut national de la statistique, Bureau central de recensement; Ministry of Plan",,2026-09-01-cod-cartographie-recensement-numerique-okapi
 COD,RGPH-2,RGPH-2 2026,census,,"Institut national de la statistique, Bureau central de recensement; Ministry of Plan",,2026-07-11-rgph-2-donnees-fiables-planification-actualite
@@ -131,6 +133,7 @@ COD,RGPH-2,RGPH-2 2026,census,,"Institut national de la statistique, Bureau cent
 COD,RGPH2,RGPH-2 (in preparation),census,,"Institut national de la statistique (INS), with Bureau central du recensement",,2026-08-20-elitenews-ins-rgph2-cartographie-censitaire
 COD,RGPH-2,RGPH-2,census,,Ministry of Plan with the Institut national de la statistique,,2026-10-31-recensement-numerique-beni
 COD,1-2-3 survey 2012/13,1-2-3 2012/13,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
+COD,recensement,Recensement 2027,census,,,,2026-12-14-cod-recensement-echeances-etat-civil-identification
 COG,RGPH-5,RGPH-5 2025,census,,Institut national de la statistique (INS),,2025-11-29-adiac-ins-atelier-validation-indicateurs-rgph-5
 COG,"Enquete harmonisee sur les conditions de vie des menages (EHCVM), second edition",EHCVM 2026,survey,,INS with HISWACA/World Bank,,2026-02-11-aci-hiswaca-comite-pilotage-valide-ptba-2026
 COG,Enquete sur l'emploi et le secteur informel du Congo (ESIC),ESIC 2026,survey,,INS with HISWACA/World Bank,,2026-02-11-aci-hiswaca-comite-pilotage-valide-ptba-2026
@@ -161,6 +164,7 @@ COM,EDSMI 2012,EDSMI 2012,survey,,,,2026-10-08-world-development-indicators-sele
 COM,Integrated household survey 2013,IHS 2013,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 COM,RGPH-5,RGPH-5 2027,census,tablets,,,2026-12-04-com-alwatwan-rgph5-phase-pilote-denombrement-2027
 COM,recensement général de la population et de l'habitat,RGPH 2027,census,,,,2026-12-07-com-codes-postaux-moheli-adressage
+COM,RGPH-5,RGPH-5 2027,census,,INSEED,,2026-12-14-com-inseed-rgph5-formation-recensement-pilote
 CPV,VI Recenseamento Geral da Agricultura,RGA 2025,other,,Ministry of Agriculture and Environment,,2025-07-25-lancado-vi-recenseamento-geral-agricultura
 CPV,IV IDRF 2022-2023,IDRF 2022-2023,survey,,INE Cabo Verde,,2026-07-25-anacao-banco-mundial-ine-pobreza-estatisticas
 CPV,III IDRF 2015,IDRF 2015,survey,,INE Cabo Verde,,2026-07-25-anacao-banco-mundial-ine-pobreza-estatisticas
@@ -499,6 +503,7 @@ NER,Demographic and Health Survey 2017,Niger,survey,,,,2026-10-08-world-developm
 NER,CWIQ/Priority survey (PS) 2014,Niger,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 NER,Population census 2012,Niger,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
 NER,2024 Agricultural Loss Survey,Enquete sur les pertes agricoles 2024,other,INS Central Data Catalogue,Ministry of Agriculture and Livestock,,2025-10-10-ner-first-data-release-under-50x2030-in-niger-the-2024-agricultural-loss-s
+NER,RGPH-5,RGPH-5,census,,Institut national de la statistique (INS),,2026-12-14-ner-census-digital-mapping-projects
 NGA,Katsina State General Household Survey,Katsina General Household Survey 2026,other,,Katsina State Government,,2026-08-28-vanguard-katsina-data-driven-governance
 NGA,Nigeria population census 2006,Census 2006,census,,National Population Commission,,2025-03-08-nigerias-first-biometric-census
 NGA,Nigeria biometric population census,Biometric census (planned),census,"digital tablets, biometric devices",National Population Commission,,2025-03-08-nigerias-first-biometric-census
@@ -574,6 +579,7 @@ SLE,2026 Population and Housing Census,Population and Housing Census 2026,census
 SLE,2026 Population and Housing Census,Census 2026,census,electronic tablets,Statistics Sierra Leone,,2026-12-02-sle-unfpa-hails-sierra-leones-first-fully-digital-census
 SLE,2026 Population and Housing Census,Census 2026,census,digital tablets (first fully digital census),Statistics Sierra Leone,,2026-12-05-sle-census-2026-apc-raises-alarm-over-2-551-unvisited-enumeration-areas
 SLE,2026 Population and Housing Census,Census 2026,census,digitised enumeration maps,Statistics Sierra Leone,,2026-12-04-sle-chief-minister-hails-2026-census-says-government-funded-95-of-exercise
+SLE,2026 Population and Housing Census,Population and Housing Census 2026,census,tablet collection,Statistics Sierra Leone,national,2026-12-12-sle-apc-digital-census-recovery-plan
 SOM,MICS-7,MICS-7 2026,survey,,"SNBS with World Bank, UNICEF, WHO",,2026-03-26-snbs-mics-7-launch
 SOM,Somali Population and Housing Census (SPHC),SPHC,census,,SNBS,,2025-09-21-somalia-population-housing-census-programme
 SOM,Somalia Demographic and Health Survey,DHS 2020,survey,,,,2026-03-02-somali-women-financial-inclusion-digital-divide-study
@@ -727,6 +733,7 @@ ZMB,2022 Census of Population and Housing,Census 2022,census,,Zambia Statistics 
 ZMB,National Agricultural Census (NAC),Zambia,other,,,,2024-01-01-crs-932-2024002985-2024-tcpf-technical-assistance-on-the-preparation-of-na
 ZMB,National Agricultural Census (NAC),NAC,other,,Ministry of Agriculture and ZamStats,,2024-09-30-iati-xm-dac-41301-752880-tcpf-technical-assistance-on-the-preparation-of-national-agr
 ZMB,2022 Census of Population and Housing,Census 2022,census,,Zambia Statistics Agency,,2024-06-04-zmb-worldpop-zamstats-gridded-population-v2-release-cc-by
+ZMB,2025 Labour Force Survey,LFS 2025,survey,,,,2026-12-14-zmb-zambian-economist-ai-productivity
 ZWE,Household Budget Survey 2026/27,HBS 2026/27,survey,,ZIMSTAT,,2026-08-06-zimbabwe-zimstat-household-survey-preparations
 ZWE,2023 Economic Census,Economic Census 2023,other,,ZIMSTAT,,2025-07-24-zimbabwenow-76-percent-businesses-unregistered
 ZWE,ED46 annual school census,ED46 school census,other,,Ministry of Primary and Secondary Education,,2025-07-21-zimbabwe-climate-smart-school-census

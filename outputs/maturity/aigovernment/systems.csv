@@ -27,6 +27,7 @@ BFA,Chatbot on legislative texts (LegiBurkina),Burkina Faso,govai,LegiBurkina,Mi
 BFA,LegiChat,LegiChat,govai,,Secretariat general of the government,,2026-07-07-bfa-lintelligence-artificielle-au-burkina-faso-mise-a-jour-2026
 BFA,CITADEL French-Moore speech translation,Burkina Faso,govai,Burkina-en-marche.gov.bf,CITADEL,,2026-04-06-bfa-intelligence-artificielle-le-centre-dexcellence-interdisciplinaire-en
 BWA,Pula Assistant,"Pula Assistant (planned citizen assistant of the Batswana AI Trust, pilot late 2027)",other,offline voice assistant,Batswana AI Trust,,2026-08-01-bwa-ngari-botswana-the-setswana-ai-commons
+BWA,Global AI Access Group AI search and analytical tools,BWA,govai,commercial service providers,Intellectual property office of Botswana,,2026-12-14-tza-africa-ip-register-zanzibar-meeting
 CIV,EMY 101,Côte d'Ivoire,govai,WhatsApp and Messenger,Government of Côte d'Ivoire,,2026-03-20-emy-101-ai-chatbot-public-services-techafricanews
 CIV,EMY 101,Côte d'Ivoire,govai,"WhatsApp, Messenger, toll-free 101",Government of Côte d'Ivoire,,2026-03-19-emy-101-ai-chatbot-wearetech
 CIV,national apprenticeship placement platform,Cote d'Ivoire,govai,,"Ministry of Youth Promotion, Professional Integration and Civic Service",,2025-07-17-civ-journee-mondiale-des-competences-des-jeunes-51601-jeunes-formes-aux-me
@@ -90,6 +91,7 @@ ETH,Smart Police Station,Smart Police Station,govai,,Ethiopian AI Institute / Et
 ETH,Ethiopian Media Authority AI system,Ethiopia,govai,,Ethiopian Media Authority,,2026-05-01-eth-state-to-forge-a-knowledge-based-economy-with-ai-university
 ETH,National Election Board AI tools,Ethiopia,govai,,National Election Board of Ethiopia,,2026-05-01-eth-state-to-forge-a-knowledge-based-economy-with-ai-university
 ETH,Smart Police Station,Ethiopia,other,,Government of Ethiopia,,2026-05-01-eth-state-to-forge-a-knowledge-based-economy-with-ai-university
+ETH,one-stop service software,Ethiopia,govai,,,,2026-12-13-eth-ai-institute-language-data-sovereignty
 GAB,Missamou,Missamou,govai,Facebook Messenger,Government of Gabon,,2025-07-17-gab-wearetech-missamou-chatbot-gouvernemental
 GHA,AI-powered multi-hazard chatbot,Ghana,govai,chatbot,NADMO,"national, ten regional offices trained",2026-07-30-ghanas-disaster-agency-turns-to-ai-to-reach-people-before-the-water-does
 GHA,GhanaChat,Ghana,other,,"Ministry of Communication, Digital Technology and Innovations",,2026-10-25-gha-bright-simons-flags-computing-capacity-error-in-ghanas-ai-strategy-and-ques
@@ -138,6 +140,7 @@ LBY,Nissa AI,Nissa AI,govai,built on Google Gemma 3,National Authority for Infor
 LBY,integrated digital platform,Libya,govai,AI-supported ministry platform,Ministry of Labour and Rehabilitation,,2026-04-13-lby-labour-ministry-ai-integrated-digital-platform-progress
 LBY,LIBI GPT,Libya,other,generative AI model,Smart Co,,2025-10-28-lby-libi-gpt-generative-ai-model-launch
 LBY,Diwan Bot,Libya,govai,AI platform,Libya Audit Bureau,,2026-11-28-lby-diwan-bot-ai-audit-platform-libya-tunisia
+LBY,Diwan Bot,LBY,govai,,Court of Accounts of Libya,,2026-12-14-tun-cour-des-comptes-plateforme-ia-sanad
 LSO,"FAO digital agriculture extension chatbot (TCP/LES/4002, Digital Villages Initiative)",Lesotho,other,chatbot,"FAO with Ministry of Agriculture, Food Security and Nutrition",national,2026-05-11-lesotho-dar-fao-chatbot-content-scrutiny
 LSO,Generative AI CRM (tender),Lesotho,govai,,Revenue Services Lesotho,,2024-07-22-lso-rsl-tender-generative-ai-crm
 MAR,Idarati AI,Morocco,govai,sovereign unified AI platform,Ministry of Digital Transition and Administration Reform,,2026-09-11-mar-detafour-siyada-raqmiya-dhaka-istinai
@@ -166,6 +169,7 @@ MAR,virtual assistants (trials),MAR,govai,,public administration,,2026-12-06-mar
 MAR,Sovereign AI platform for public administrations,منصة سيادية للذكاء الاصطناعي,govai,national infrastructure,government,,2026-12-08-mar-al3omk-ai-regulation-sovereign-platform
 MAR,Idarati (إدارتي) integrated assistant,Morocco,govai,Idarati,"Ministry of AI, Digital Transition and Administration Reform",,2026-12-06-mar-telquel-national-open-source-llm-2027
 MAR,Meeting assistant,Morocco,govai,,"Ministry of AI, Digital Transition and Administration Reform",,2026-12-06-mar-telquel-national-open-source-llm-2027
+MAR,ANSS AI chatbot on WhatsApp,chatbot basé sur l'intelligence artificielle,govai,WhatsApp,Agence nationale du soutien social (ANSS),,2026-12-12-mar-anss-ai-chatbot-social-support
 MDG,Logipenal,Madagascar,other,,Judicial authorities,,2026-06-08-wearetech-madagascar-digital-criminal-records-platform
 MDG,Customs AI for data analysis and risk,Madagascar,govai,,Madagascar Customs,,2025-08-22-mdg-newsmada-douane-univ-antananarivo-data-ai
 MDG,chatbot douanier,Madagascar,govai,,Direction générale des douanes,,2025-05-23-mdg-la-douane-malagasy-a-la-foire-internationale-de-madagascar-cap-sur-la
@@ -180,6 +184,7 @@ MOZ,Artificial Intelligence Policy,Mozambique,other,,Banco de Mocambique,,2026-1
 MOZ,PAAD,Advanced Data Analytics Platform (PAAD),other,Zenysis Harmony,Ministry of Health (MISAU),,2026-11-04-moz-how-ai-is-helping-mozambique-to-boost-vaccine-decision-making
 MOZ,Registries and Notary Services portal,Mozambique,other,online portal,"DNRN, Ministry of Justice",,2026-11-30-moz-registries-and-notary-services-online-portal-offers-criminal-record-certificates
 MOZ,Sistema de Digitalizacao dos Servicos dos Registos e Notariado,Mozambique,govai,Bravantic Mocambique,Ministry of Justice,,2026-11-30-moz-birth-records-digitised-4-7m
+MOZ,Global AI Access Group AI search and analytical tools,MOZ,govai,commercial service providers,Intellectual property office of Mozambique,,2026-12-14-tza-africa-ip-register-zanzibar-meeting
 MRT,Commission nationale des concours platform,Mauritania,govai,digital competitive-exam platform,Commission nationale des concours,,2026-02-25-mauritanie-conseil-ministres-decret-concours-numeriques-ia-recrutement-3000-agents
 MRT,Mourchid,Mauritania,govai,,"Ministry of Youth Empowerment, Employment, Sports and Civil Service",,2026-06-26-mrt-erribat-mourchid-ai-government-assistant
 MRT,solution d'IA dédiée à la sécurité routière,Mauritania,govai,"smart cameras, computer vision",Agence numérique de l'État (AN-État) under MTNIMA; operated by DGSN,,2025-12-26-mrt-la-mauritanie-met-en-service-une-solution-dia-dediee-a-la-securite-rou
@@ -190,6 +195,7 @@ MRT,Murshid,Mauritania,govai,AI assistant,"Ministry of Youth Empowerment, Employ
 MRT,Techghil AI job-matching platforms,Techghil AI job-matching platforms,govai,,Agence nationale pour l'emploi (Techghil),,2026-11-26-mrt-tashghil-employment-agency-launches-ai-job-platforms
 MRT,Hassaniya machine translator and public chatbot,Mauritania,other,Fine-tuned MADLAD-400 3B,,,2026-10-25-mrt-make-it-work-then-make-it-better-building-a-hassaniya-machine-translat
 MRT,SUSTAIN national smart strategic monitoring platform,منصة رقمية وطنية ذكية,other,planned monitoring platform for SCAPP and SDGs,Government of Mauritania with UNDP,,2026-12-10-mrt-aioun-smart-data-collection-workshop
+MRT,ADPPCGPT assistant on the SIGAR platform,Mauritania,other,SIGAR,Inland fisheries and aquaculture development agency,,2026-12-14-mrt-sigar-platform-tablets-inland-fisheries-undp
 MUS,Digital Interactive Virtual Assistant (DIVA),Mauritius,govai,chatbot with AI agents,"Ministry of Information Technology, Communication and Innovation",,2026-01-01-prb-report-2026-digitalisation-ai-readiness
 MUS,myt learn,Mauritius,other,AI learning platform for secondary school students and teachers,Mauritius Telecom,,2026-08-16-mauritius-telecom-ceo-aws-partnership-interview
 MUS,Kevin AI,Mauritius,other,Mauritian Creole-speaking AI,Mauritius Telecom,,2026-08-16-mauritius-telecom-ceo-aws-partnership-interview
@@ -256,6 +262,7 @@ RWA,Kubaka AI agent,Rwanda,govai,Kubaka.gov.rw,MININFRA and Rwanda Housing Autho
 RWA,AI-Powered Commodity Classification System,Rwanda,govai,UMUCYO e-Procurement,RISA and RPPA,,2025-01-01-rwa-call-for-proposals-ai-powered-commodity-classification-system-for-rwan
 RWA,Mbaza Chatbot,RWA,other,,,,2024-02-01-rwa-digital-transformation-digital-economy-cluster
 RWA,Tunga Agricultural Chatbot,Rwanda,other,,,,2026-03-25-rwa-rwanda-s-tunga-ai-project-releases-open-source-kinyarwanda-ai-models-a
+RWA,Global AI Access Group AI search and analytical tools,RWA,govai,commercial service providers,Intellectual property office of Rwanda,,2026-12-14-tza-africa-ip-register-zanzibar-meeting
 SDN,Chatbot on admission.gov.sd,Sudan,govai,admission.gov.sd,Ministry of Higher Education and Scientific Research,,2026-09-25-sdn-soudan-un-assistant-automatise-pour-repondre-immediatement-aux-questio
 SDN,Baladna,Baladna platform,other,,Digital Transformation Authority,,2026-11-06-sdn-suna-digital-transformation-reconstruction-un-governance-summit
 SDN,Baldna,Sudan,other,,Ministry of Digital Transformation,,2026-11-11-sdn-digital-transformation-minister-itu-pp26
@@ -289,6 +296,7 @@ TUN,Nawwarni,Nawwarni,govai,RNE website; mobile apps planned,Registre national d
 TUN,Sanad,Tunisia,govai,AI platform (Diwan Bot adapted),Tunisia Court of Accounts,,2026-11-28-lby-diwan-bot-ai-audit-platform-libya-tunisia
 TUN,AI risk analysis,Tunisia,other,,Tunisian Customs,,2026-12-06-tun-la-douane-tunisienne-celebre-70-ans-de-tunisification-et-accelere-sa-transition-numerique
 TUN,ELM digital library,Tunisia,other,"AI digital library for students (LLMs, web and mobile applications)",Ministry of higher education,,2024-06-04-tun-we-have-just-completed-the-installation-of-the-new-digital-library-enh
+TUN,Sanad,TUN,govai,Diwan Bot,Court of Accounts of Tunisia,,2026-12-14-tun-cour-des-comptes-plateforme-ia-sanad
 TZA,FAQ chatbot for the Tanzania Ports Authority,Tanzania,govai,,Tanzania Ports Authority,,2026-08-03-tpa-faq-chatbot-tanzania-ports-authority
 TZA,Msaada AI,Tanzania,govai,Tanzania Tourist Board website; e-Mrejesho,e-Government Authority (e-GA),,2026-07-25-tza-e-ga-yaendeleza-ubunifu-wa-mifumo-inayotumia-akili-unde
 TZA,Muhtasari AI,Tanzania,govai,,e-Government Authority (e-GA),,2026-07-25-tza-e-ga-yaendeleza-ubunifu-wa-mifumo-inayotumia-akili-unde
@@ -310,6 +318,7 @@ UGA,Ministry of Local Government AI agent,Uganda,govai,conversational assistant,
 UGA,Intelligent Transport Monitoring System (ITMS),UGA,govai,Joint Stock Company Global Security,Uganda Police,,2026-09-21-uga-ai-70-how-uganda-is-embracing-the-technology
 UGA,National Land Information System (NLIS),Blockchain-based National Land Information System supported by AI,other,blockchain and AI,"Ministry of Lands, Housing and Urban Development",,2026-12-10-uga-govt-adopts-blockchain-ai-to-combat-land-sale-fraud
 UGA,eGP 2.0,Electronic Government Procurement system,other,,"Ministry of Finance, Planning and Economic Development",,2026-12-10-uga-egp-phase-out-manual-procurement-january-2027
+UGA,N7 approval mechanism,Uganda,other,,,,2026-12-14-uga-cipesa-napbhr-digital-rights
 ZAF,Electronic Travel Authorisation (ETA),South Africa,govai,,Department of Home Affairs,,2026-10-02-itweb-sa-eta-machine-learning-visa-adjudication
 ZAF,Electronic Travel Authorisation (ETA),South Africa,govai,"biometric verification, machine learning, eMCS 2.0",Department of Home Affairs,,2026-08-06-wheels-up-for-electronic-travel-authorisation-visas
 ZAF,Batho Pele AI Chatbot,South Africa,govai,"Meta Llama models, built with Juicetel",Department of Public Service and Administration,national,2026-08-01-innovation-meets-impact-as-minister-buthelezi-launches-batho-pele-ai-chatbot
@@ -336,6 +345,7 @@ ZMB,ZRA AI-powered chatbot,Zambia,govai,,Zambia Revenue Authority,,2026-07-16-zm
 ZMB,ZRA taxpayer nudging system,Zambia,other,,Zambia Revenue Authority,,2026-07-16-zmb-techbytes-zra-turns-to-ai-research-to-strengthen-tax-administration
 ZMB,SMART Zambia AI chatbot,Zambia,other,chatbot,SMART Zambia,planned,2025-01-30-zmb-zambia-to-introduce-ai-power-system-to-tackle-misinformation-disinform
 ZMB,ZRA AI-powered chatbot,Zambia,govai,,Zambia Revenue Authority,,2026-11-13-zmb-zra-zamtel-turn-to-local-innovation-to-drive-economic-growth
+ZMB,Global AI Access Group AI search and analytical tools,ZMB,govai,commercial service providers,Intellectual property office of Zambia,,2026-12-14-tza-africa-ip-register-zanzibar-meeting
 ZWE,National Budget Automation System (Blue Book System),Zimbabwe,govai,,,,2026-09-23-zwe-sirdc-budget-automation-pilot
 ZWE,Learner's Hub Chatbot,Zimbabwe,govai,UChat Africa,Ministry of Primary and Secondary Education,,2026-04-23-zwe-government-launches-learner-s-hub-chatbot-at-zitf
 ZWE,Pangolin AI,Zimbabwe,other,national AI and data platform,"Ministry of ICT, Postal and Courier Services",,2026-10-28-zimbabwe-to-fully-operationalise-pangolin-ai-platform-by-q1-2027

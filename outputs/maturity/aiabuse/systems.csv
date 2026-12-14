@@ -24,6 +24,7 @@ EGY,Egyptian Center for Responsible AI (ECRAI),Egypt,aiharm,,National Council fo
 EGY,Egyptian Charter for Responsible AI,Egypt,other,,NCAI,,2026-01-01-egy-mcit-artificial-intelligence-page
 EGY,Chat Egypt,Egypt,other,AI fact-checking platform,Cabinet,,2026-11-30-egy-egypt-warns-citizens-about-dangers-of-ai-digital-disinformation
 EGY,Egyptian Charter for Responsible AI,Egypt,other,,,,2024-08-01-egy-mcit-national-ai-strategy-update-africa-nde-forum-nairobi
+EGY,Egyptian National Charter and Guidelines for Responsible AI for Children,Egypt,other,,Ministry of Communications and Information Technology,,2026-12-14-egy-national-charter-responsible-ai-children
 ETH,Draft AI Proclamation,Ethiopia,aiharm,,Ethiopian Artificial Intelligence Institute,,2026-05-01-eth-kas-ai-cybersecurity-mapping-interface
 GAB,Comité National Technique pour l'IA (CTN-IA),Gabon,other,,Government of Gabon with UNESCO support,,2024-08-02-unesco-global-ai-ethics-governance-observatory-gabon
 GAB,Ordonnance n°0011/PR/2026,Gabon,aiharm,,Presidency of Gabon,,2026-04-16-gab-village-justice-droit-reseaux-sociaux-ordonnances-analyse
@@ -34,6 +35,7 @@ GHA,Cyber Security Authority social media monitoring team,CSA social media monit
 GHA,Bank of Ghana AI directive for the financial sector,Ghana,aiharm,,Bank of Ghana,,2026-10-29-gha-bog-to-introduce-ai-directive-for-financial-sector
 GHA,Emerging Technologies Bill,Ghana,aiharm,,"Ministry of Communication, Digital Technology and Innovations",,2026-02-26-gha-moc-keynote-national-data-protection-conference-2026
 GHA,Cyber and Information Security Directive,Ghana,aiharm,,Bank of Ghana,,2026-12-08-gha-ghana-ai-ambition-ready-to-govern-it
+GHA,"Data Protection Bill, 2025",Ghana,aiharm,,,,2026-12-14-gha-op-ed-ai-consent-reversible-ai
 GIN,Haute Autorite de la Communication (HAC),Guinea,other,,HAC,,2025-11-28-hac-interdit-medias-contenus-generes-par-ia
 GNQ,"Ley Núm. 7/2024 regulating social media use, computer crimes and cybercrime",Guinea Ecuatorial,other,,Government of Equatorial Guinea,,2026-07-01-gobierno-recuerda-plena-vigencia-ley-7-2024-redes-sociales
 GNQ,ANIAD,Autoridad Nacional de Inteligencia Artificial y Datos,aiharm,,"Ministerio de Transportes, Telecomunicaciones y Sistemas de Inteligencia Artificial",,2025-08-27-guinea-ecuatorial-ley-inteligencia-artificial-aniad
@@ -43,6 +45,9 @@ KEN,Artificial Intelligence Bill 2026,Kenya,aiharm,,,,2026-12-01-equality-now-ke
 KEN,regulatory framework for AI-enabled services and digital platforms,Kenya,aiharm,,Communications Authority of Kenya,,2026-12-08-ken-ca-ai-digital-platforms-framework
 KEN,"AI, Digital Platforms, and Emerging Technologies Regulatory Framework",KEN,aiharm,,Communications Authority of Kenya,,2026-12-08-ken-ipris-ca-ai-digital-platforms-regulatory-framework
 KEN,"Online Safety Bill, 2026",Kenya,aiharm,,,,2026-12-11-xaf-africa-law-tech-festival-2026-nairobi-ai-governance
+KEN,"Artificial Intelligence Bill, 2026",Kenya,aiharm,,Senator Karen Nyamu (sponsor),,2026-12-14-ken-ai-bill-planned-january-2027
+KEN,Guidance on the use of AI systems,Kenya,aiharm,,Office of the Data Protection Commissioner,,2026-12-14-ken-ai-bill-planned-january-2027
+KEN,Artificial Intelligence (AI) Policy for the Judiciary of Kenya,Kenya,aiharm,,Judiciary of Kenya,,2026-12-12-ken-judiciary-ai-policy-rules
 LBY,National Charter for AI Ethics,Libya,other,,General Information Authority,,2026-07-22-lby-smex-libya-ai-strategy-built-without-participation
 LBY,National oversight body for AI ethics (proposed),Libya,aiharm,,Council of Ministers,,2026-07-22-lby-smex-libya-ai-strategy-built-without-participation
 LBY,General Authority for Media Content Monitoring,Libya,other,,State,,2026-11-12-lby-zaytuna-media-conference-ai-content-monitoring-guide
@@ -51,6 +56,7 @@ LBY,National Charter for AI Ethics,Libya,other,,Ministry of State for Digital Ec
 MAR,CNDP,Morocco,other,,,,2025-03-18-mar-cndp-communique-ia-protection-donnees-auditions
 MAR,Circular 26/49 on AI use in courts,Morocco,aiharm,,Supreme Council of the Judiciary,,2026-11-30-mar-judicial-council-ai-guidelines-courts
 MAR,CSPJ Circular No. 49/26,Morocco,aiharm,,Supreme Council of the Judicial Power,,2026-12-02-mar-morocco-sets-rules-for-ai-use-in-courts-warns-against-automated-judicial-decisions
+MAR,Loi n° 09-08,Morocco,aiharm,,CNDP,,2026-12-13-mar-law-09-08-ai-data-protection
 MDG,vbg.pn.gov.mg reporting platform,Madagascar,other,web and Android app,Police nationale (DSIT),,2026-07-30-madagascar-police-digital-platform-gbv-disappearances
 MOZ,National Commission for Artificial Intelligence (CNIA),Mozambique,aiharm,,Council of Ministers,,2026-05-06-cnia-begins-advising-government-on-ai-clubofmozambique
 MOZ,Comissão Nacional de Inteligência Artificial (CNIA),Moçambique,aiharm,,Conselho de Ministros,,2026-03-11-moz-governo-de-mocambique-cria-comissao-nacional-de-inteligencia-artificia
@@ -89,9 +95,11 @@ TUN,Draft organic law on personal data protection,Tunisia,aiharm,,Assembly of th
 TUN,Tunisia national AI strategy (draft),Tunisia,other,,Ministry of Communication Technologies,,2025-02-06-tun-ia-une-strategie-nationale-tunisienne-sera-soumise-a-une-large-consult
 TZA,Data Protection Commission,Tanzania,other,,,,2025-07-29-tanzania-charts-path-responsible-ai
 TZA,Guidelines for the Secure and Ethical Use of Artificial Intelligence in Tanzania (Draft),Tanzania,aiharm,,MICIT,,2024-06-01-tza-micit-draft-guidelines-secure-ethical-ai
+UGA,"Data Protection and Privacy Act, Cap 97",Uganda,aiharm,,Personal Data Protection Office,,2026-12-14-uga-cipesa-napbhr-digital-rights
 ZAF,Electoral Code of Conduct Countering Disinformation in the Local Government Elections,South Africa,aiharm,,Electoral Commission of South Africa,,2026-09-04-zaf-electoral-code-countering-disinformation-gn4138
 ZAF,"IEC partnership with Google, Meta, Microsoft, TikTok and Moxii Africa on election disinformation",South Africa,other,,Electoral Commission (IEC),,2026-10-30-ai-exacerbates-election-disinformation-say-experts
 ZAF,National AI Policy Framework,South Africa,other,,DCDT,,2024-10-01-zaf-dcdt-national-ai-policy-framework
+ZAF,Protection of Personal Information Act 4 of 2013 (POPIA),South Africa,aiharm,,,,2026-12-14-zaf-cdh-ai-framework-fintechs
 ZWE,"Zimbabwe AI Ethics Framework (committed, to be tabled by end of Q1 2027)",Zimbabwe,other,,"Ministry of ICT, Postal and Courier Services",,2026-07-30-zimbabwe-ndarama-launch-ai-sovereignty-digital-gold
 ZWE,Zimbabwe National AI Charter,Zimbabwe,other,,Cabinet,,2026-11-18-zwe-zimbabwe-approves-national-ai-charter-setting-ethical-standards-and-fr
 ZWE,National Digital Regulatory Committee (NDRC),Zimbabwe,aiharm,,POTRAZ (host),,2026-03-16-zwe-new-governance-structure-to-drive-national-ai-adoption

@@ -21,11 +21,11 @@ The African Charter on Statistics (2009) and SHaSA 2 ask each country to produce
 | Stage | Countries |
 |---|---|
 | 5 Mature | 13 |
-| 4 Operating | 12 |
-| 3 Established | 18 |
-| 2 Nascent | 8 |
+| 4 Operating | 13 |
+| 3 Established | 17 |
+| 2 Nascent | 9 |
 | 1 Absent | 1 |
-| Unplaced | 2 |
+| Unplaced | 1 |
 | No evidence | 0 |
 
 ## Countries
@@ -140,6 +140,13 @@ The RGPHAE 2024 was counted in 2024 and its preliminary results published in Mar
 - Decree 100/032 of 27 March 2025 publishes preliminary results of the RGPHAE 2024 census, counting 12,332,788 residents and 2,724,457 ordinary households, pending definitive results; the decree gives no enumeration date, so the census edition year is used ([source, 2024](https://presidence.gov.bi/wp-content/uploads/2025/04/decret-RGPHAE-2024.pdf)).
 - INSBU's results pages state the RGPHAE 2024 census was carried out in 2024, counting 12,332,788 residents by exhaustive enumeration; the results shown are preliminary, published under decree 100/032 of 27 March 2025 ([source, 2024](https://www.insbu.bi/resultatRGPHAE2024)).
 
+### Central African Republic: 4 Operating
+
+Main results of the census counted in 2025 and 2026 were presented in December 2026; no household survey published since 2023 is known.
+
+- ICASEES officially presented the main results of RGPH-4 to the National Census Commission on 10 December 2026, counting 6,656,269 inhabitants against 3,895,139 in 2003 ([source, 2026-12-10](https://icasees.org/actualites/449-rgph4-resultats-6659269-habitants-premiere-pierre-r5)).
+- ICASEES states that the main enumeration of the fourth population and housing census (RGPH-4), fully digital, ran from 8 December 2025 to 31 January 2026 ([source, 2026-01-31](https://icasees.org/actualites/449-rgph4-resultats-6659269-habitants-premiere-pierre-r5)).
+
 ### Djibouti: 4 Operating
 
 Final results of the RGPH-3 2024 were published in 2026; no household survey published since 2023 is known.
@@ -229,13 +236,6 @@ A population census was counted in 2021; no release of its results is known.
 
 - The World Bank's WDI lists 2021 as the latest population census for Cabo Verde ([source, 2021](https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators)).
 - The World Bank's SPI lists population censuses for Cabo Verde in 2000, 2010 and 2021 within its scoring window; the latest year is used ([source, 2021](https://github.com/worldbank/SPI)).
-
-### Central African Republic: 3 Established
-
-The RGPH-4 was counted and in tabulation in October 2026; no source found says whether any results are published.
-
-- ICASEES says the RGPH-4 census data has been collected and is in cleaning and tabulation at a 2-5 October 2026 retreat in Boali, after the CTIR committee reviewed first provisional results on 23-25 September 2026 ([source, 2026-10](https://www.icasees.org/index.php/actualites/425-icasees-retraite-de-travail-consacree-a-lapurement-et-a-la-tabulation-des-donnees-du-rgph-4)).
-- ICASEES held the restitution of the third phase of data cleaning of the RGPH-4, the country's first digital census, whose results are not yet final; no enumeration date is given, so the document's published date is used ([source, 2026-08-07](https://www.icasees.org/index.php/actualites/398-icasees-la-troisieme-phase-dapurement-du-rgph-4-franchit-une-nouvelle-etape-vers-la-finalisation-des-resultats-du-recensement)).
 
 ### Chad: 3 Established
 
@@ -344,6 +344,12 @@ A population census was being prepared in 2026; none counted since 2016 is known
 - The National Statistics Council's 27 August 2026 session was to validate the project document, social-mobilisation communication document and resource-mobilisation strategy for the fifth General Population and Housing Census (CGPV-V) and hear progress on it as an operation under way ([source, 2026-08-27](https://www.guineaecuatorialpress.com/noticias/el_consejo_nacional_de_estadistica_analiza_los_avances_de_las_principales_operaciones_estadisticas_del_pais)).
 - The Scientific Committee validated the project document, communication strategy and resource-mobilisation strategy for the fifth census on 20 August 2026 (reported date) ([source, 2026-08-20](https://ahoraeg.com/politica/2026/08/20/el-comite-cientifico-valida-los-documentos-estrategicos-del-v-censo-de-poblacion-y-del-i-agropecuario/)).
 
+### Ethiopia: 2 Nascent
+
+The World Bank approved support for census preparations in December 2026; no census counted since 2016 is known.
+
+- BiFinances reports that the statistics modernisation project the World Bank approved on 11 December 2026 is intended to support preparations for a population and housing census in Ethiopia ([source, 2026-12-11](https://bifinances.com/en/actualites/ethiopia-world-bank-statistics-modernisation-december-2026)).
+
 ### Libya: 2 Nascent
 
 A population census was being prepared in 2024; none counted since 2016 is known.
@@ -382,12 +388,6 @@ A population census was being prepared in 2025; none counted since 2016 is known
 A 2026 source says no census has been counted in ten years and none is being prepared.
 
 - UNECA's synopsis of African population statistics (August 2026) states that Eritrea has not conducted a population census since independence ([source, 2026-08](https://datalab.uneca.org/docs-acs/sites/default/files/ood-documents/Population-Summary.pdf)).
-
-### Ethiopia: Unplaced
-
-The last census on record was counted in 2007; none since 2016 or in preparation is known, so no stage is set.
-
-Not established: The last census on record was counted in 2007, and a June 2026 source says none has been completed since. No census in preparation since October 2023 has been found, and no source says none is being prepared.
 
 ### Sudan: Unplaced
 
