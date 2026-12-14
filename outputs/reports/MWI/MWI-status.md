@@ -1,12 +1,12 @@
 ---
 title: Malawi: status report
-compiled: 2026-12-12
+compiled: 2026-12-14
 place: MWI
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 8
-sources_cited: 286
+sources_cited: 287
 sections_written: 39
 not_established: 0
 acquire_lines: 44
@@ -157,7 +157,7 @@ Malawi sits in the [top tier of the ITU's Global Cybersecurity Index](https://ww
 
 In March 2026 MACRA [said the data protection authority and the national computer emergency response team should become independent institutions](https://techafricanews.com/2026/03/26/malawi-secures-world-bank-backing-to-strengthen-cybersecurity-and-data-protection-frameworks/). Both operate under MACRA, the telecoms regulator. The Data Protection Act 2024 [directs breach notification to it within 72 hours](https://itlawco.com/focus-areas/data-protection-and-privacy/malawis-data-protection-act-2024-an-overview/). Work on the cybersecurity and data protection frameworks is [carrying World Bank support](https://techafricanews.com/2026/03/26/malawi-secures-world-bank-backing-to-strengthen-cybersecurity-and-data-protection-frameworks/) (March 2026). The central bank's [payments strategy for 2026-2030 puts cybersecurity and resilience to power and connectivity failure among its objectives](https://itweb.africa/article/malawi-unveils-digital-payments-roadmap/KPNG8v8NQLZM4mwD).
 
-In October 2026 the lands minister [said the ministry's land information system had been hacked about two weeks earlier, exposing title deeds](https://www.nyasatimes.com/minister-chipungu-reveals-hackers-targeted-malawis-land-database/). At the same national cyber drill the justice minister [said the government hoped to table a cybercrime bill in the February-April 2027 session](https://www.nyasatimes.com/malawi-pushes-tough-new-laws-to-track-expose-and-jail-online-scammers/). The ICT minister [announced a review of the 2016 Act and the Communications Act](https://www.nyasatimes.com/minister-chipungu-reveals-hackers-targeted-malawis-land-database/). The [information ministry's National Cybersecurity Strategy ran from 2019 to 2024](https://api.pppc.mw/storage/160/National-Cybers-col.pdf). Its successor [went to regional consultations in December 2025](https://www.linkedin.com/posts/jolly-chibwana-486620156_moderated-regional-stakeholder-consultations-activity-7402990349041872896-kMyt).
+In October 2026 the lands minister [said the ministry's land information system had been hacked about two weeks earlier, exposing title deeds](https://www.nyasatimes.com/minister-chipungu-reveals-hackers-targeted-malawis-land-database/). At the same national cyber drill the justice minister [said the government hoped to table a cybercrime bill in the February-April 2027 session](https://www.nyasatimes.com/malawi-pushes-tough-new-laws-to-track-expose-and-jail-online-scammers/). The ICT minister [announced a review of the 2016 Act and the Communications Act](https://www.nyasatimes.com/minister-chipungu-reveals-hackers-targeted-malawis-land-database/). In December 2025 the police [said their Cyber Crime and Forensics Unit handled 12 to 17 digital abuse cases a month, and called the Act's penalties too small to deter](https://mwnation.com/harassers-silence-women-online/). The [information ministry's National Cybersecurity Strategy ran from 2019 to 2024](https://api.pppc.mw/storage/160/National-Cybers-col.pdf). Its successor [went to regional consultations in December 2025](https://www.linkedin.com/posts/jolly-chibwana-486620156_moderated-regional-stakeholder-consultations-activity-7402990349041872896-kMyt).
 
 ## DPI
 
