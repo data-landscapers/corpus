@@ -1,11 +1,11 @@
 ---
 title: Comoros — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: COM
-ledger_rows: 12
+ledger_rows: 14
 not_held: 22
-record: 76f5ed3c6a4d
+record: 5a84ae943937
 ---
 
 # News, Nov – Dec 2026
@@ -22,6 +22,8 @@ record: 76f5ed3c6a4d
 <a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -81,6 +83,20 @@ Yas Comores, formerly Telma, marked ten years of operation by launching five dig
 **[Yas Comores a fêté ses dix ans !](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/yas-comores-a-f%C3%AAt%C3%A9-ses-dix-ans-!-.html)** — La Gazette des Comores, 10 December 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yas Comores operations and business support systems replacement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
+
+Whale Cloud to replace OSS/BSS platforms in Tanzania, Madagascar, Senegal, Togo and Comoros; no value stated.
 
 </div>
 
@@ -228,6 +244,28 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 
 </div>
 
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+</nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National asylum system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gestion des migrants aux Comores Le ministère de l’ntérieur dément tout dysfonctionnement](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/gestion-des-migrants-aux-comores-le-minist%C3%A8re-de-l%E2%80%99nt%C3%A9rieur-d%C3%A9ment-tout-dysfonctionnement-.html)** — La Gazette des Comores, 2 December 2026
+
+Interior Ministry rejects UNHCR asylum attestations issued to three Congolese without consultation.
+
+</div>
+
+</div>
+
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
@@ -245,6 +283,14 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 **[Recensement général de la population et de l'habitat (RGPH) : une phase pilote prévue avant le dénombrement général fin 2027](https://alwatwan.net/societe/recensement-g%C3%A9n%C3%A9ral-de-la-population-et-de-l%E2%80%99habitat-%28rgph%29-une-phase-pilote-pr%C3%A9vue-avant-le-d%C3%A9nombrement-g%C3%A9n%C3%A9ral-fin-2027.html)** — Al-Watwan, 4 December 2026
 
 Organisers of Comoros's fifth census told the governor and prefects of Ngazidja on 3 December 2026 that a tablet-based pilot will run from December 2026 to January 2027. The general enumeration follows from September to December 2027. At least 1,500 enumerators, controllers and supervisors will be mobilised.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Enquête pilote RGPH5 : L’INSEED se prépare au recensement pilote à travers une formation](https://www.lagazettedescomores.com/soci%C3%A9t%C3%A9/enqu%C3%AAte-pilote-rgph5-l%E2%80%99inseed-se-pr%C3%A9pare-au-recensement-pilote-%C3%A0-travers-une-formation-.html)** — La Gazette des Comores, 14 December 2026
+
+Trainers in Moroni 9-18 Dec; enumerators 23 Dec-5 Jan on tablets, collection apps and confidentiality rules.
 
 </div>
 
