@@ -3,9 +3,9 @@ title: Gabon — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: GAB
-ledger_rows: 38
+ledger_rows: 39
 not_held: 10
-record: 50c38e30174a
+record: e587a655a1ee
 ---
 
 # News, Nov – Dec 2026
@@ -722,6 +722,8 @@ International expert Alain Brilleau held a second mission at Gabon's statistics 
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
 <a href="#china-activities">China activities</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gulfuae-activities">Gulf/UAE activities</a>
 </nav>
 
 ### China activities
@@ -743,6 +745,22 @@ Gabon's government and Huawei signed three memoranda of understanding and a dona
 **[Gabon : Huawei et l’État concluent trois accords pour accélérer la transformation numérique du pays](https://gaboninfos.com/gabon-huawei-etat-concluent-trois-accords-accelerer-transformation-numerique-pays/)** — Gabon Infos, 9 November 2026
 
 Gabon Infos reported on 9 November 2026 three memoranda between the Gabonese state and Huawei, signed in Shanghai. They cover fibre, Wi-Fi 6 and 5G for public universities, and AI training centres. The security accord covers smart urban surveillance, border-zone systems and linked security infrastructure.
+
+</div>
+
+</div>
+
+### Gulf/UAE activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">United Arab Emirates cooperation on digitising public services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Économie numérique : le Gabon et les Émirats arabes unis préparent la numérisation des services publics - AGP - Agence Gabonaise de Presse](https://agpgabon.ga/economie-numerique-le-gabon-et-les-emirats-arabes-unis-preparent-la-numerisation-des-services-publics/)** — Agence Gabonaise de Presse, 14 December 2026
+
+Week-long UAE mission; interconnected administration from 2027, criminal records without resubmitting birth papers.
 
 </div>
 
