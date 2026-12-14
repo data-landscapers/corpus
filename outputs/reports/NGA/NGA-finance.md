@@ -1,6 +1,6 @@
 ---
 title: Nigeria: finance
-compiled: 2026-12-11
+compiled: 2026-12-14
 place: NGA
 ---
 
@@ -37,7 +37,7 @@ place: NGA
 <tfoot><tr><th scope="row">All topics</th><td class="num">1,911</td><td class="num">522</td><td class="num">100</td><td class="num">297</td><td class="num">1,260</td><td class="num">755</td><td class="num total">4,845</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/NGA/all-finance.html">Full table &mdash; 3,437 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/NGA/all-finance.html">Full table &mdash; 3,438 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/NGA/NGA-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -105,6 +105,6 @@ place: NGA
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/NGA/finance.html">Full table &mdash; 352 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/NGA/finance.html">Full table &mdash; 353 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/NGA/NGA-nonstate.csv" download>&darr; Download CSV</a>
 </div>
