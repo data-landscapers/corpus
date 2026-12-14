@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: XAF
 ledger_rows: 145
 not_held: 3
-record: a1613f1360ac
+record: 12abf131f5ad
 ---
 
 # News, Nov – Dec 2026
@@ -541,6 +541,14 @@ AFRINIC's proposed compliance dashboard is in a last call closing on 15 December
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[African Network Information Centre (AFRINIC)-38 brings Africa’s Internet community together in Cape Town to shape the policies underpinning its digital future](https://www.africa-newsroom.com/press/african-network-information-centre-afrinic38-brings-africas-internet-community-together-in-cape-town-to-shape-the-policies-underpinning-its-digital-future?lang=en)** — AFRINIC (via APO Group / Africa Newsroom), 18 November 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[AFRINIC-38 Public Policy Meeting: Minutes of Meeting, 18 November 2026](https://www.afrinic.net/ppm-afrinic-38)** — AFRINIC, 18 November 2026
 
 Summarised under [Standards](#standards).
 
