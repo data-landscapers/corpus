@@ -253,6 +253,7 @@ LADDER_HELD = {
     ("interoperabilitylaw", "GIN"): "a law for one sector places nothing (rebuild of 2026-11-10)",
     ("interoperabilitylaw", "MUS"): "a law for one sector places nothing (rebuild of 2026-11-10)",
     ("paymentslaw", "SOM"): "message 35: a provider licensing regime answers question 3",
+    ("refugees", "LSO"): "Bill, 2026-12-14, when in doubt go low: the refugee ID-card freeze in force since July 2025 holds Lesotho at 1",
 }
 
 

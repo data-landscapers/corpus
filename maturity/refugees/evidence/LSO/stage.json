@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "4",
-      "registration": "documented",
+      "stage": "1",
+      "registration": "none",
       "access": "open",
       "counted": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LSO-005;LSO-002",
-      "gaps": "No source found since October 2023 counts refugees or displaced people with a SIM, an account or a digital ID. A freeze on refugee identity cards begun in July 2025 was still in force in August 2026, and refugees then said lapsed papers kept them from M-Pesa and banks.",
-      "note": "Stage 4: UNHCR registered 165 refugees and asylum-seekers individually in 2024 (LSO-005), and the 2024 SIM regulations let asylum seekers register SIMs (LSO-002); the 2025 freeze bars one document and does not set stage 1 where people are shown registered. No count is held, so not 5.",
+      "stage_sources": "LSO-001;LSO-003",
+      "gaps": "UNHCR registered 165 refugees and asylum-seekers in 2024 and the 2024 SIM rules admit asylum seekers, but no source says the July 2025 freeze on refugee identity cards has ended.",
+      "note": "Stage 1: a freeze on refugee identity cards and travel documents, begun in July 2025, was in force in August 2026, and refugees said lapsed papers kept them from M-Pesa and banks (LSO-001, LSO-003). Held at 1 under Bill's go-low rule of 2026-12-14.",
       "as_at": "2026-12-14"
     }
   ]

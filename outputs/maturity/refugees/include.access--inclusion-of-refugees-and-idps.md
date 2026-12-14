@@ -20,11 +20,11 @@ The Kampala Convention asks for registers and documents for internally displaced
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 10 |
-| 4 Operating | 8 |
-| 3 Established | 25 |
+| 5 Mature | 9 |
+| 4 Operating | 7 |
+| 3 Established | 26 |
 | 2 Nascent | 3 |
-| 1 Absent | 2 |
+| 1 Absent | 3 |
 | Unplaced | 2 |
 | No evidence | 4 |
 
@@ -103,14 +103,6 @@ In 2023, 58% of displaced people had mobile money accounts and 3.3% bank account
 - UNHCR's report says refugees in Zambia have the ability to open bank accounts and hold SIM cards with mobile money accounts ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/Zambia%20ARR%202024.pdf)).
 - The Bank of Zambia survey report, citing NFIS II, says that as of 2023 only 3.3 percent of forcibly displaced people in Zambia had bank accounts and 58 percent had mobile money accounts ([source, 2023](https://www.boz.zm/sites/default/files/2026-03/Survey_Report_on_Access_to_Finance_by_Forcibly_Displaced_People_2024.pdf)).
 
-### Zimbabwe: 5 Mature
-
-UNHCR counts 74.66% of refugees with a bank or mobile money account in 2024; no rule on refugee SIM or account access has been found.
-
-- UNHCR's Zimbabwe results report says 16,898 refugees and asylum-seekers (72% of 23,444 recorded) were individually registered in proGres at 31 December 2024, and 1,268 were newly registered in 2024 ([source, 2024-12-31](https://www.unhcr.org/sites/default/files/2025-06/Zimbabwe%20ARR%202024.pdf)).
-- Zimbabwe's Deputy Minister told UNHCR's 75th ExCom that all migrants in Zimbabwe, including refugees, have access to birth and national identity card registration ([source, 2024-10](https://www.unhcr.org/sites/default/files/2024-10/32-Zimbabwe.pdf)).
-- UNHCR's indicator 13.1 puts the share of refugees and asylum-seekers in Zimbabwe with an account at a bank or other financial institution or a mobile-money provider at 74.66% in 2024, against 24.05% at baseline ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/Zimbabwe%20ARR%202024.pdf)).
-
 ### Burundi: 4 Operating
 
 54,343 refugees were registered at Busuma by 2026, and SIM registration takes refugees' papers; how many refugees hold a SIM or account is not known.
@@ -146,13 +138,6 @@ Over 650,000 refugees held identity cards in 2024 and may register SIMs since 20
 
 - The Commissioner of Refugee Affairs said 12,750 refugee identity cards lay uncollected at centres including Dadaab (6,099) and Kakuma and Kalobeyei (2,302), among over 650,000 registered refugees and asylum-seekers, reports The Eastleigh Voice ([source, 2024-02-16](https://eastleighvoice.co.ke/news/18991/refugees-given-30-days-to-collect-unclaimed-id-cards)).
 - GSMA reports that on 30 May 2025 the Kenyan government enacted Legal Notice No. 90, formally recognising Refugee Identity Cards for SIM card registration for the first time, opening mobile connectivity and financial services to refugees ([source, 2025-05-30](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma_resources/connecting-refugees-in-kenya-overcoming-policy-barriers-to-accessing-digital-services/)).
-
-### Lesotho: 4 Operating
-
-UNHCR registered 165 refugees in 2024 and asylum seekers may register SIMs, but refugee identity cards have been frozen since July 2025.
-
-- UNHCR's South Africa MCO 2024 results report counts 165 refugees and asylum-seekers registered on an individual basis in Lesotho in 2024 ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/South%20Africa%20MCO%20ARR%202024.pdf)).
-- The National Assembly portfolio committee allowed the 2024 SIM Registration Amendment Regulations, which create a registration category letting asylum seekers register SIM cards on their asylum-seeker certificate, validated with the Commissioner of Refugees, and noted the registration allows mobile financial transactions ([source, 2024-03](https://nationalassembly.parliament.ls/wp-content/uploads/2024/03/communications-Regulations-1.pdf)).
 
 ### South Sudan: 4 Operating
 
@@ -328,6 +313,13 @@ Refugees or displaced people were registered and documented in 2026; their acces
 - UNHCR says that by 31 March 2026, 22,474 individuals and 7,746 births were registered through mobile and continuous registration in Uganda ([source, 2026-03-31](https://data.unhcr.org/en/documents/download/123053)).
 - The Office of the Prime Minister says its Department of Refugees receives and documents refugees and issues refugee identity cards, household attestation forms, asylum seeker certificates and conventional travel documents ([source, 2025-12-04](https://opm.go.ug/refugees/)).
 
+### Zimbabwe: 3 Established
+
+16,898 refugees were registered by 2024 and UNHCR counts 74.66% with an account; whether refugees may open one by rule is not known.
+
+- UNHCR's Zimbabwe results report says 16,898 refugees and asylum-seekers (72% of 23,444 recorded) were individually registered in proGres at 31 December 2024, and 1,268 were newly registered in 2024 ([source, 2024-12-31](https://www.unhcr.org/sites/default/files/2025-06/Zimbabwe%20ARR%202024.pdf)).
+- The report says a Civil Registry mission supported by UNHCR issued 2,439 national IDs to refugees aged 16 and above, 464 birth certificates and 15 death certificates in Tongogara settlement in 2024 ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/Zimbabwe%20ARR%202024.pdf)).
+
 ### Guinea: 2 Nascent
 
 Registration or a digital service for refugees or displaced people was under way in 2026; documents issued are not on record.
@@ -352,6 +344,13 @@ Registration or a digital service for refugees or displaced people was under way
 A 2026 source says refugees or displaced people are not registered or are barred from digital services.
 
 - UNHCR's Rights Mapping and Analysis Platform states Equatorial Guinea has no domestic framework for refugee status determination, so there are no formal procedures for asylum seekers to apply for refugee status and no established rights or entitlements for refugees ([source, 2026-09-02](https://rimap.unhcr.org/countries/equatorial-guinea)).
+
+### Lesotho: 1 Absent
+
+Refugee identity cards have been frozen since July 2025, and in 2026 refugees said lapsed papers barred them from M-Pesa and banks.
+
+- The Lesotho Times reports that a government freeze on issuing refugee identity cards and travel documents, begun in July 2025 after corruption allegations against refugee and passport officials, was still in force in its second year, with hundreds of refugees left without valid documents ([source, 2026-08-22](https://lestimes.com/?p=91350)).
+- The chairperson of the Refugees Welfare Committee says refugees cannot access M-Pesa, Mukuru or banking because their documents have lapsed, and some bank accounts have been frozen ([source, 2026-08-22](https://lestimes.com/?p=91350)).
 
 ### Tanzania: 1 Absent
 
