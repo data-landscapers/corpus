@@ -1,11 +1,11 @@
 ---
 title: East Africa — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: XEA
-ledger_rows: 30
+ledger_rows: 31
 not_held: 0
-record: 0e8e1a8fdf03
+record: 90387b1c4dc2
 ---
 
 # News, Nov – Dec 2026
@@ -231,6 +231,20 @@ An East African Community official told data protection regulators in Brussels i
 **[EAC Advances Regional Framework for Trusted Cross-Border Data Flows and Data Protection](https://www.eac.int/eadrip-news-updates/eardrip-press-releases/3625-eac-advances-regional-framework-for-trusted-cross-border-data-flows-and-data-protection)** — East African Community, 23 November 2026
 
 The East African Community reported that legislative drafters and data protection experts from Partner States met in Moshi from 17 to 21 November 2026. They produced a legislative scheme for a proposed regional bill on cross-border data flows. The Secretariat aims to consolidate the bill by 15 February 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IGAD regional mechanism for cross-border data transfers (standard contractual clauses)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IGAD Convenes Regional Data Protection Authorities to Advance a Common Framework for Cross-Border Data Transfers](https://igad.int/igad-convenes-regional-data-protection-authorities-to-advance-a-common-framework-for-cross-border-data-transfers/)** — IGAD, 13 December 2026
+
+Seven DPAs to weigh standard contractual clauses for regional data transfers, Nairobi 14–16 December 2026.
 
 </div>
 
@@ -535,6 +549,14 @@ The East African Community launched a portal for young people in agribusiness in
 **[IGAD Advances Digital Innovation for Resilient Food Systems in the Region.](https://igad.int/igad-advances-digital-innovation-for-resilient-food-systems-in-the-region/)** — IGAD, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
 IGAD held its first Digital Agro-Climate Advisory Services Knowledge Fair in Entebbe on 1-4 December 2026. The fair falls under the World Bank-backed Food Systems Resilience Program. IGAD reported a regional portal and knowledge network under development. A Regional Digital Agriculture Strategy is still to be finalised.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IGAD launches digital platform to support farmers with real-time climate data](https://ntv.co.ug/news/national-news/igad-launches-digital-platform-to-support-farmers-with-real-time-climate-data)** — NTV Uganda, 12 December 2026
+
+Regional platform gives farmers and pastoralists weather, crop, pest and price updates across IGAD states.
 
 </div>
 
