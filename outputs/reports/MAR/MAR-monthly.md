@@ -3,9 +3,9 @@ title: Morocco — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: MAR
-ledger_rows: 74
+ledger_rows: 77
 not_held: 13
-record: a58a9d363a79
+record: 15c8a591e99e
 ---
 
 # News, Nov – Dec 2026
@@ -1102,6 +1102,28 @@ Morocco's Supreme Council of the Judiciary issued circular 26/49 on the use of A
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">DGSSI guide to secure use of artificial intelligence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guide de bonnes pratiques pour une utilisation sécurisée de l'intelligence artificielle (version 1.0)](https://www.dgssi.gov.ma/sites/default/files/publications/pdf/2026-12/Guide-de-bonnes-pratiques-utilisation-IA_DGSSI.pdf)** — Direction Générale de la Sécurité des Systèmes d'Information (DGSSI), 1 December 2026
+
+Non-binding DGSSI guide: authorisation matrix by data class, AI tool type and agent autonomy.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IA dans le secteur public : la DGSSI appelle à la prudence](https://ecoactu.ma/ia-dans-le-secteur-public-la-dgssi-appelle-prudence/)** — EcoActu, 14 December 2026
+
+DGSSI guide warns public bodies on data leaks, AI agents and prompt injection; urges least privilege.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Portable ultrasound and AI breast-cancer screening study</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1109,6 +1131,20 @@ Morocco's Supreme Council of the Judiciary issued circular 26/49 on the use of A
 **[الذكاء الاصطناعي يواكب كشف السرطان](https://www.hespress.com/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d9%88%d8%a7%d9%83%d8%a8-%d9%83%d8%b4%d9%81-%d8%a7%d9%84%d8%b3%d8%b1%d8%b7%d8%a7%d9%86-1850770.html)** — Hespress, 5 December 2026
 
 Morocco's Lalla Salma Foundation and the International Agency for Research on Cancer plan a breast cancer study. It will test portable ultrasound and AI for early detection. A May 2026 assessment found 2.6% of screened women referred for diagnosis. The expected range was 5% to 7%.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social support agency AI chatbot for direct-aid beneficiaries</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’Agence du soutien social prépare un chatbot IA pour accompagner les bénéficiaires](https://lematin.ma/economie/lagence-du-soutien-social-prepare-un-chatbot-ia-pour-les-beneficiaires/380722)** — Le Matin.ma, 12 December 2026
+
+ANSS tenders a WhatsApp AI chatbot for direct-aid beneficiaries: 70,000 conversations a day, data hosted in-house.
 
 </div>
 
@@ -1269,8 +1305,26 @@ Al Akhawayn University launched a cybersecurity clinic initiative for Africa wit
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-divides">Digital divides</a>
 </nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Foreign residents and refugees in the registers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Réfugiés au Maroc : Analyse des derniers chiffres du HCR Maroc](https://enass.ma/refugies-au-maroc-analyse-des-derniers-chiffres-du-hcr-maroc/)** — ENASS, 25 November 2026
+
+UNHCR registrations at 21,580 (30 Sep 2026); asylum seekers down 13.8% since December 2025.
+
+</div>
+
+</div>
 
 ### Digital divides
 
