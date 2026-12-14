@@ -38,7 +38,7 @@ last_reviewed: 2026-10-03
    - **A source in scope does not make every fact in it in scope.** The window selects *rows*, not facts; where the standing position is all a row offers, leave it out of the prose and let the ledger carry it.
    - **Moving a window on is an editing job.** The renderer carries every narrative block across; BUILD removes what has aged out and writes in what has arrived.
 
-6. **Verify before moving on**:
+6. **Verify before moving on**, from `scripts/.workroot/` as with step 5's render (from the repo root they stop on a stale catalogue):
 
    ```bash
    python scripts/report-render.py --unit {ISO3} --check
