@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: MDG
-ledger_rows: 33
+ledger_rows: 38
 not_held: 4
-record: 74fd02ea1374
+record: 9d155c4a5c21
 ---
 
 # News, Nov – Dec 2026
@@ -304,6 +304,20 @@ Madagascar's government and UNDP opened a workshop to assess the digital readine
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National police cybercrime service (Service central de lutte contre la cybercriminalite)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Depuis les assises de la police : 3.360 suspects arrêtés](https://newsmada.com/2026/11/30/depuis-les-assises-de-la-police-3-360-suspects-arretes/)** — Newsmada, 30 November 2026
+
+Police report 466 cybercrime files and 170 suspects remanded since their 2026 national conference.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Finance ministry suspension of staff internet access</p>
 
 <div class="bulletin-item" markdown="1">
@@ -516,10 +530,26 @@ Madagascar's customs directorate began issuing the Modèle n° 1 registration ce
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BASY EKY violence and trafficking reporting app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BASY EKY : Une application pour faciliter le signalement des VBG](https://midi-madagasikara.mg/basy-eky-une-application-pour-faciliter-le-signalement-des-vbg/)** — Midi Madagasikara, 11 December 2026
+
+App launched 7 Dec 2026 routes victim and witness reports to care services; national roll-out intended.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-industry">ICT Industry</a>
 </nav>
 
 ### AI
@@ -547,6 +577,22 @@ Madagascar's customs service runs an e-Tariff platform and a round-the-clock cha
 **[Madagascar et l’OMCIA : un engagement renforcé dans le développement de l’intelligence artificielle](https://www.assemblee-nationale.mg/fr/article/madagascar-et-lomcia-un-engagement-renforce-dans-le-developpement-de-lintelligence-artificielle/)** — Assemblée nationale de Madagascar, 8 December 2026
 
 Madagascar's National Assembly passed a bill on 8 December 2026 authorising ratification of the agreement founding the World AI Cooperation Organization. China initiated the body, and 29 countries signed the agreement in Shanghai on 16 July 2026.
+
+</div>
+
+</div>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile-game account boosting work in Antsirabe</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Infocom – Affaire Delta force à Antsirabe : Les ouvriers du jeu mobile toujours en activité](https://midi-madagasikara.mg/infocom-affaire-delta-force-a-antsirabe-les-ouvriers-du-jeu-mobile-toujours-en-activite/)** — Midi Madagasikara, 12 December 2026
+
+Young Malagasy play 12-15 hours a day for Chinese-run account boosting, paid via Binance or Orange Money.
 
 </div>
 
@@ -592,6 +638,8 @@ Yas Madagascar certified the first 150 women entrepreneurs from its free digital
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#open-data">Open data</a>
 </nav>
 
 ### National statistics
@@ -624,6 +672,22 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 
 </div>
 
+### Open data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Observatoire des Mines de Madagascar (miningobs.mg)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TRANSPARENCE - Un observatoire surveille le secteur extractif](https://www.lexpress.mg/2026/12/transparence-un-observatoire-surveille.html)** — L'Express de Madagascar, 12 December 2026
+
+Civil-society platform miningobs.mg opens to publish mining information and take reports from the field.
+
+</div>
+
+</div>
+
 ## Geopolitics
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
@@ -641,6 +705,20 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 **[CYBERCRIMINALITÉ - Les États-Unis renforcent la coopération judiciaire](https://www.lexpress.mg/2026/11/cybercriminalite-les-etats-unis.html)** — L'Express de Madagascar, 9 November 2026
 
 Madagascar and the United States signed a judicial cooperation agreement against cybercrime on 6 November 2026 in Washington. Madagascar's justice minister signed with Jeanine Pirro, US prosecutor for the District of Columbia. Pirro heads the Scam Center Strike Force. A US Justice Department report credited FBI cooperation with dismantling 13 scam centres in Madagascar.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">US extradition request in the Madagascar NFT scam-centre case</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le ministère de la Justice affirme ne pas avoir engagé de poursuites contre les cinq Africains réclamés par Washington avant la demande d’extradition](https://www.2424.mg/cyberescroquerie-le-ministere-de-la-justice-affirme-navoir-jamais-engage-de-poursuites-contre-les-cinq-africains-recherches-par-washington)** — 2424.mg, 13 November 2026
+
+Justice ministry says five Africans wanted by the US over investment scams faced no prior case in Madagascar.
 
 </div>
 
