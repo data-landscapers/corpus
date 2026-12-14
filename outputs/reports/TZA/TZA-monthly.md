@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: TZA
-ledger_rows: 62
+ledger_rows: 63
 not_held: 4
-record: 4a4efc27ffb4
+record: 8e94b2c2fe59
 ---
 
 # News, Nov – Dec 2026
@@ -1097,6 +1097,20 @@ Summarised under [Data Storage](#data-storage).
 **[Call for applications Ventures – develoPPP](https://www.developpp.de/en/application/ventures/)** — develoPPP (BMZ programme), 15 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
 The develoPPP Ventures call runs from 15 November to 31 December 2026 in Egypt, Kenya, Nigeria, Rwanda, South Africa and Tanzania. Egyptian start-ups can apply for the first time, for 100,000 euros in catalytic funding. Applicants need initial revenues and a scalable model with development relevance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">COSTECH and Incheon Innovation Cluster prototype-to-market programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania, South Korea plan joint technology programme for 2027](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-south-korea-plan-joint-technology-programme-for-2027-11249154)** — The Citizen, 13 December 2026
+
+COSTECH and Incheon cluster plan 2027 prototype-to-market programme under a September 2026 MoU.
 
 </div>
 
