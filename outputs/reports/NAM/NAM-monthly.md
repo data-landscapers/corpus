@@ -3,9 +3,9 @@ title: Namibia — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: NAM
-ledger_rows: 48
+ledger_rows: 50
 not_held: 8
-record: 6fdb4ba9156a
+record: 62fa268058b0
 ---
 
 # News, Nov – Dec 2026
@@ -552,6 +552,20 @@ Payment fraud cost Namibians N$32.45 million in the first half of 2026, up 18.9%
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Cash assistance to refugees through mobile money</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Namibia preferred haven for refugees, asylum seekers… as Osire Refugee Camp population influx hits nearly 7 000](https://neweralive.na/namibia-preferred-haven-for-refugees-asylum-seekers-as-osire-refugee-camp-population-influx-hits-nearly-7-000/)** — New Era, 13 November 2026
+
+Osire camp audit counts 6,873 refugees and asylum seekers (2026); about 40% of residents have internet.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Value settled by Namibian banks through SADC-RTGS</p>
 
 <div class="bulletin-item" markdown="1">
@@ -740,6 +754,14 @@ Namibia's communications regulator, CRAN, received 247 entries for its 2026 inno
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[AI-powered school management app wins CRAN’s 2026 Tech Challenge](https://thebrief.com.na/2026/12/ai-powered-school-management-app-wins-crans-2026-tech-challenge/)** — The Brief, 13 December 2026
+
+Schools Information and Data System takes N$70,000 top prize; three winners share N$150,000.
+
+</div>
+
 </div>
 
 ## Inclusion
@@ -751,6 +773,20 @@ Namibia's communications regulator, CRAN, received 247 entries for its 2026 inno
 </nav>
 
 ### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Refugees and asylum seekers, verified count</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Namibia preferred haven for refugees, asylum seekers… as Osire Refugee Camp population influx hits nearly 7 000](https://neweralive.na/namibia-preferred-haven-for-refugees-asylum-seekers-as-osire-refugee-camp-population-influx-hits-nearly-7-000/)** — New Era, 13 November 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
