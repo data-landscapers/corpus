@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: SDN
-ledger_rows: 41
+ledger_rows: 44
 not_held: 5
-record: 9ca61480bf70
+record: fa67d4c53c3e
 ---
 
 # News, Nov – Dec 2026
@@ -145,6 +145,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[محافظ بنك السودان المركزي توقع مذكرة تفاهم مع محافظ البنك المركزي المصري](https://cbos.gov.sd/ar/news/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%AA%D9%88%D9%82%D8%B9-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%85%D8%B9-%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A)** — Central Bank of Sudan, 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
 The central banks of Sudan and Egypt signed a memorandum of understanding in Cairo on 26 November 2026. It covers settlement of trade payments, exchange of supervisory data and cooperation on payment systems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Saharan Fibre Backbone liaison committee membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
+
+AfDB's 2016 appraisal put the Niger-Chad component at 62.26m units of account; commercial operation still pending.
 
 </div>
 
@@ -324,6 +338,28 @@ Sudan's Ministry of Digital Transformation and Communications launched the natio
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Foreign Number system for refugees</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[معتمدية اللاجئين تعكف على إصدار بطاقات اللجوء تمهيدا لتسليمها للاجئين بولاية النيل الأبيض](https://almasarnews.com/33203-2/)** — المسار نيوز, 8 November 2026
+
+Sudan White Nile resumes asylum cards, printing over 2,800 for refugees holding foreigner numbers.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+Sudan FINs and refugee ID cards; Chad biometric registration at 66%; Fayda issuance at Ura site.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Smart identity card upgrade (Mühlbauer)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -461,6 +497,20 @@ The Central Bank of Sudan signed a contract in November 2026 for a national inst
 **[ورشة عمل تطوير آليات التنسيق ومتطلبات التحول الرقمي](https://www.suna.sd/posts/orsh-alyat-altnsyk-omttlbat-althol-alrkmy-tbda-aaamalha)** — Sudan News Agency (SUNA), 29 November 2026
 
 Sudan's Ministry of Federal Governance and Rural Development opened a workshop in Omdurman on 29 November 2026, with the finance and digital transformation ministries, on coordinating digital transformation between the centre and the states. Khartoum's governor cited the Baladna platform and the Isali receipt system. He welcomed a decision to move fully to electronic payment by 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN MoMo mobile money</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[State finance minister attends relaunch of MTN MoMo service](https://suna.sd/posts/ozyr-aldol-balmaly-yshark-fy-aaaad-atlak-khdm-momo-momo-mn-shrk-mtn-alsodan-fntk-lldfaa-aabr-almobayl)** — Sudan News Agency (SUNA), 14 December 2026
+
+Relaunched in Khartoum over USSD, needing neither internet nor smartphone; open to people without bank accounts.
 
 </div>
 
@@ -667,6 +717,14 @@ The health ministry of Sudan's Gedaref State announced a new directorate for dig
 **[وزارة مالية الخرطوم توقع عقداً مع بنك أمدرمان الوطني للانضمام إلى منظومة «إيصالي» للتحصيل الإلكتروني](https://abagnews.com/archives/42280)** — Abag News, 8 December 2026
 
 Khartoum State's finance ministry has signed Omdurman National Bank up to Isali, the government electronic collection system. Residents will be able to pay licence, land, waste and permit fees through the bank's app and branches. It is the second bank to join, after Bank of Nile.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[North Kordofan finance ministry activates Isali electronic revenue collection](https://suna.sd/posts/ozar-almaly-bolay-shmal-krdfan-tfaal-brnamg-aysal-balshrak-maa-albnok)** — Sudan News Agency (SUNA), 14 December 2026
+
+State revenue agency and local banks sign to activate electronic collection; war had halted account digitisation.
 
 </div>
 
