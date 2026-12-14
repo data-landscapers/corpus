@@ -8,4 +8,4 @@
 
 ***Also on file***. The [Treasury digital platform](<https://sgg.cg/JO/2026/congo-jo-2026-3-3.pdf>).
 
-***Not found***. The amount the SIM-terminal tax has collected is not stated.
+***Not found***. The amount the SIM-terminal tax has collected is not stated. No spending figure from 2024 on reaches half of what was budgeted: 13.5% of the programme was spent in 2025, excluding personnel.

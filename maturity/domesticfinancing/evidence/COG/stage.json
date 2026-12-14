@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "financing",
-      "stage": "5",
-      "budget": "spent",
+      "stage": "4",
+      "budget": "rose",
       "commitment": "acted",
       "cap": "",
       "flags": "",
-      "stage_sources": "COG-013;COG-004;COG-005;COG-007",
-      "gaps": "All four questions are answered.",
-      "note": "Counted from the four questions by study-ladder-domesticfinancing.py.",
-      "as_at": "2026-11-01"
+      "stage_sources": "COG-004;COG-005;COG-018",
+      "gaps": "No source gives a spending figure for a year from 2024 that is half or more of what was budgeted or available. The 2025 execution report gives XAF 3.16 billion spent on the digital programme against a revised XAF 23.35 billion, 13.5% excluding personnel.",
+      "note": "The digital programme rose 30.5% for 2026, and the SIM-terminal tax set up by the 2026 finance law has been collected since June 2026. Spending of 13.5% of the 2025 programme is not volume, so not 5.",
+      "as_at": "2026-12-14"
     }
   ]
 }

@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "financing",
-      "stage": "5",
-      "budget": "spent",
+      "stage": "4",
+      "budget": "rose",
       "commitment": "acted",
       "cap": "",
       "flags": "",
-      "stage_sources": "KEN-018;KEN-005;KEN-004;KEN-016",
-      "gaps": "All four questions are answered.",
-      "note": "Reassessed under Bill's ruling of 2026-11-03 (messages-for-bill 64: only the whole ministry's budget sets question 2): the falls reported are for the digital superhighway package and projects, and the budget tables' digital lines held in both years rose 16.8% for 2026/27 (KEN-016). A fund acting and published spending were already held, so 5.",
-      "as_at": "2026-11-03"
+      "stage_sources": "KEN-005;KEN-004;KEN-016",
+      "gaps": "No source gives a spending figure for a year from 2024 that is half or more of what was budgeted or available. The Universal Service Fund's KES 5.55 billion spent in 2024/25 has no budget printed beside it.",
+      "note": "The digital lines held in both years rose 16.8% for 2026/27, and the Universal Service Fund pays for projects. No spending figure is set against a budget for the same lines, so not 5.",
+      "as_at": "2026-12-14"
     }
   ]
 }

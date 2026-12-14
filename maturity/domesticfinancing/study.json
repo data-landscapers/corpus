@@ -124,7 +124,7 @@
         "In the past three years the state budget gave money to a digital ministry, a digital agency or a named digital programme. A line paid wholly by a loan or grant does not count.",
         "That money was higher in the latest budget than in the one before, in the country's own currency and not adjusted for inflation. Lower or the same holds a country at stage 2, whatever else it has.",
         "In the past three years a fund, levy or tax assigned by law to digital programmes was created, collected money or paid for a project, or the government put state money to a digital programme it had said the country must pay for itself. A fund abolished, or held only in an old law, does not count.",
-        "A budget execution report, settlement law, audited accounts or the fund's own account gives what was actually spent, for a year from 2024."
+        "A budget execution report, settlement law, audited accounts or the fund's own account, for a year from 2024, shows half or more of what was budgeted or available was actually spent; a spending total with nothing to set it against does not count."
       ],
       "criteria_of": "603490bc1c85"
     }
@@ -174,8 +174,8 @@
   ],
   "flags": [],
   "searched": "2026-11-01",
- "ladder": {
-  "counter": "own",
-  "why": "A bespoke rule in scripts/study-ladder-domesticfinancing.py, not yet moved into a shared counter; it moves at the study's next whole rebuild (R172)."
- }
+  "ladder": {
+    "counter": "own",
+    "why": "A bespoke rule in scripts/study-ladder-domesticfinancing.py, not yet moved into a shared counter; it moves at the study's next whole rebuild (R172)."
+  }
 }

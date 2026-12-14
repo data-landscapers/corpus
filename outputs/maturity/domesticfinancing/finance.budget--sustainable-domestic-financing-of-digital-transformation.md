@@ -14,14 +14,14 @@ Agenda 2063, Goal 20, asks that Africa take full responsibility for financing it
 | 2 Preparing | Yes to 1: the budget gives money to digital transformation |
 | 3 Establishing | Yes to 1 and 2: and the money rose in the latest budget |
 | 4 Operating | Yes to 1, 2 and 3: and the government said it must be paid for at home, and acted |
-| 5 Mature | Yes to all four: and what was spent is published |
+| 5 Mature | Yes to all four: and most of the money was spent |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 6 |
-| 4 Operating | 6 |
+| 5 Mature | 3 |
+| 4 Operating | 9 |
 | 3 Established | 18 |
 | 2 Nascent | 22 |
 | 1 Absent | 0 |
@@ -30,15 +30,6 @@ Agenda 2063, Goal 20, asks that Africa take full responsibility for financing it
 
 ## Countries
 
-### Congo: 5 Mature
-
-The 2026 budget raises the digital programme 30.5% to 30.1 billion CFA francs, and a SIM-terminal tax funds digital; its yield is unknown.
-
-- The budget execution report at 31 December 2025 (Annex 4, dated 2026-03-02) gives XAF 3,158,525,582 actually spent on programme 118 against a revised XAF 23,348,037,007, 13.5%; the spending figure excludes personnel but the revised figure includes it, so the rate is a floor; the ministry's line, not a fund ([source, 2025-12-31](https://sgg.cg/JO/2024/congo-jo-2024-15-sp.pdf)).
-- The tax on new SIM-card digital terminals (RTN), in force since 1 June 2026, was reported by ADEN's director general to the National Assembly's finance committee on 16 July 2026 as operating, with collection mechanism and first results presented; proceeds are to fund connectivity, digital services and digital transformation, within the national strategy for financing digital transformation. No law is named and no yield is given ([source, 2026-06-01](https://aden.cg/2026/07/23/taxe-sur-les-nouveaux-terminaux-numeriques-a-cartes-sim-rtn-laden-fait-le-point-de-son-operationnalisation-devant-la-commission-economie-et-finances-de-lassemblee-nationale/)).
-- The director general of the digital economy agency ADEN told the National Assembly's finance committee on 16 July 2026 that a tax on newly imported SIM-equipped terminals, set up by the 2026 finance law and in force since 1 June 2026, is paid by importers by bank transfer and is meant to finance the digital ecosystem's structuring projects and connectivity; the article does not name the provision that assigns the yield or give any amount collected ([source, 2026-06-01](https://www.adiac-congo.com/content/assemblee-nationale-presentation-de-la-taxe-sur-les-nouveaux-terminaux-numeriques-cartes-sim)).
-- The record gives the programme at FCFA 23,093,583,163 for 2025 and FCFA 30,139,589,283 for 2026, a rise of 30.5%, against 3.9% for the whole general budget ([source, 2025-12-31](https://sgg.cg/JO/2026/congo-jo-2026-3-3.pdf)).
-
 ### DR Congo: 5 Mature
 
 The universal service fund signed its first rural subsidies in 2026 and 2025 digital spending is published; how much was paid out is not known.
@@ -46,24 +37,6 @@ The universal service fund signed its first rural subsidies in 2026 and 2025 dig
 - The Situation provisoire de l'exécution du budget au 31 décembre 2025 shows Section 71 paid (paiements) FC 31,358,784,468 against a voted credit of FC 60,627,481,411 (51.7%), with FC 68,278,687,329 ordonnanced; the ministry's line, no collections ([source, 2026-04-01](https://www.budget.gouv.cd/wp-content/uploads/budget2025/budget2025_rect/lf_2025_depenses.pdf)).
 - The FDSU signed its first subsidy conventions with Vodacom, Airtel, Africell and Orange on 8 August 2026, mobilising universal service resources to fund 40 pilot sites in underserved areas ([source, 2026-08-08](https://www.fdsu.cd/blog/rdc-le-fdsu-passe-du-diagnostic-a-laction-avec-les-premieres-conventions-de-subvention-pour-la-connectivite-universelle)).
 - Section 71 rose from FC 60,627,481,411 in 2025 to FC 226,713,223,741 in 2026 (+274%), which the document says is substantially a transfer of the ICT mandate from section 52, not new money ([source, 2025-12-29](https://www.budget.gouv.cd/wp-content/uploads/budget2026/lf_2026_depenses_final.pdf)).
-
-### Kenya: 5 Mature
-
-Kenya's digital budget lines rose 16.8% for 2026/27, the Universal Service Fund pays for projects and spending is published.
-
-- Budget tables: 14,692,677,000 KES is published as actually spent on digital lines for 2024/25, in a document published after that year ended. Dated by the document that gives the figure ([source, 2026-07-01](https://www.ca.go.ke/sites/default/files/2026-07/Annual%20Report%20FY%202024-2025.pdf)).
-- The Communications Authority is implementing a Digital Skilling Project through its Universal Service Fund to train 120,000 people across 19 counties over three years; no amount or founding law is given ([source, 2026-08-19](https://techafricanews.com/2026/08/19/kenya-targets-120000-people-for-digital-skills-training-across-19-counties/)).
-- The Universal Service Fund, administered by the Communications Authority, funded the Digital Superhighway backbone and metro fibre procurement (tenders expected to cost over Sh15 billion per the petitioner), and a 1 October 2024 Attorney-General advisory was relied on by the CA in processing payments; the document does not name the law assigning the fund, and the High Court quashed the advisory on 2026-09-04 but did not nullify the contracts ([source, 2024-10](https://www.pulse.co.ke/story/ag-opinion-clearing-sh15bn-digital-superhighway-tender-quashed-2026090416090271184)).
-- Budget tables: the 37 digital line(s) held in both 2025/26 and 2026/27 total 43,931,556,738 KES for 2026/27, higher than the same lines for 2025/26, +16.8 per cent; 49 lines are held for 2026/27. Dated by the budget document ([source, 2026-06-01](https://treasury.go.ke/sites/default/files/Budget%20Books/Budget%20books%202026-2027/FY%202026%202027%20Programme%20Based%20Budget%20Book_Approved.pdf)).
-
-### Mali: 5 Mature
-
-The state's digital lines rose 4.1 per cent for 2026, and the universal access fund published its collections and spending for early 2026.
-
-- The Prime Minister's office reports that in the first half of 2026 AGEFAU collected FCFA 23,178,333,210 (56% of a FCFA 41,151,471,000 forecast) and spent FCFA 3,188,967,162 (8% of the annual budget); the fund's own collections and spending are both given ([source, 2026-06](https://primature.ml/11e-session-ordinaire-du-conseil-dadministration-de-lagence-de-gestion-du-fonds-dacces-universel/)).
-- An opinion piece by a named analyst says Mali's universal access fund is fed by a legal levy of 1% to 2% of operators' turnover, run by AGEFAU under the Prime Minister's office, and that the fund is collected today with chronic delays and operator arrears; no amount is given, and the date is the document's publication date ([source, 2026-07-27](https://www.maliweb.net/contributions/deviations-institutionnelles-et-oligopole-du-numerique-en-afrique-de-louest-la-manne-sequestree-aux-origines-de-la-captation-du-fonds-dacces-universel-au-mali-3118719.html)).
-- The fund agency collected FCFA 23.18bn in the first half of 2026 and is financing network extension, access centres, school computer rooms and training of 1,000 young people from its revised 2026 budget ([source, 2026-07-23](https://primature.ml/11e-session-ordinaire-du-conseil-dadministration-de-lagence-de-gestion-du-fonds-dacces-universel/)).
-- Budget tables: the 7 digital line(s) held in both 2025 and 2026 total 10,339,800,000 XOF for 2026, higher than the same lines for 2025, +4.1 per cent; 103 lines are held for 2026. Dated by the budget document ([source, 2025-10-02](https://finances.ml/sites/default/files/2025-10/DPPD-PAP2026-2028_27-09-2025.pdf)).
 
 ### South Africa: 5 Mature
 
@@ -77,7 +50,7 @@ The digital and postal access budget rises for 2026/27 and the universal service
 
 In 2026/27 the ICT ministry's budget rises to 144.7 billion shillings and a levy-funded universal access fund pays out; nothing further is unknown.
 
-- Budget tables: 68,070,000,000 UGX is published as actually spent on digital lines for FY 2024/25, in a document published after that year ended. Dated by the document that gives the figure ([source, 2025-12-22](https://www.oag.go.ug/storage/reports/ICT_FIIT_AGCY_2024_25_1775882812.pdf)).
+- The Auditor General's FY 2024/25 audit of the Uganda Communications Universal Service and Access Fund gives UGX 68.07 billion spent against an approved budget of UGX 66.18 billion, 103 per cent ([source, 2025-12-22](https://www.oag.go.ug/storage/reports/ICT_FIIT_AGCY_2024_25_1775882812.pdf)).
 - The Uganda Communications Commission re-advertised on 2026-09-29, through UCUSAF, which draws on levies paid by telecom operators, a call for one implementing partner to run Phase III of the National e-Booster Programme planned for FY2026/27; the document does not name the law that sets up the levy ([source, 2026-09-29](https://pmldaily.com/news/2026/09/ucc-seeks-partner-to-accelerate-local-ict-innovations-under-third-e-booster-phase.html)).
 - ATC Uganda paid UGX 20.9 billion to the Uganda Communications Commission as its statutory 2% of gross annual revenue under the Uganda Communications Act, 2013, to finance UCUSAF; the UCC Executive Director said half goes to the Consolidated Fund and half is retained by UCC for UCUSAF; no event date is given, so the document's published date is used ([source, 2026-08-05](https://techafricanews.com/2026/08/05/atc-uganda-contributes-ugx-20-9-billion-to-advance-digital-inclusion/)).
 - The Ministry of ICT and National Guidance vote total (GoU, excluding arrears) is UGX 144.696 billion for FY2026/27 against an approved UGX 105.963 billion for FY2025/26, which is higher; both figures are the ministry's own and external financing is zero in both years ([source, 2026](https://budget.finance.go.ug/sites/default/files/Sector%20Spending%20Agency%20Budgets%20and%20Performance/Ministry%20of%20ICT%20and%20National%20Guidance_26.pdf)).
@@ -98,12 +71,36 @@ Burundi's 2026/27 budget raised its digital lines 7.3% and a universal service f
 - The Fonds de Service Universel des TIC, funded by a 1% levy on operators' turnover under decree 100/054 of 29 March 2024 (restructuring decree 100/186 of 16 October 2017), pays for three pilot Villages Numeriques at BIF 4,811,751,000 in its revised FY2025/26 plan, plus six new telecentres and fibre connections ([source, 2025-07](https://armp.gov.bi/wp-content/uploads/2025/11/PLAN_PREVISIONNEL__DE_PASSATION_DES_MARCHES_revise__2025-2026-a-publier-le_12_nov_2025.pdf)).
 - Budget tables: the 3 digital line(s) held in both 2025/26 and 2026/27 total 3,236,082,542 BIF for 2026/27, higher than the same lines for 2025/26, +7.3 per cent; 74 lines are held for 2026/27. Dated by the budget document ([source, 2026-06-30](https://finances.gov.bi/index.php/2026/07/04/loi-n-1-10-du-30-juin-portant-fixation-du-budget-general-de-letat-pour-lexercice-2026-2027/)).
 
+### Congo: 4 Operating
+
+The digital programme rose 30.5% for 2026 and a SIM-terminal tax funds digital work; 13.5% of the 2025 programme was spent.
+
+- The tax on new SIM-card digital terminals (RTN), in force since 1 June 2026, was reported by ADEN's director general to the National Assembly's finance committee on 16 July 2026 as operating, with collection mechanism and first results presented; proceeds are to fund connectivity, digital services and digital transformation, within the national strategy for financing digital transformation. No law is named and no yield is given ([source, 2026-06-01](https://aden.cg/2026/07/23/taxe-sur-les-nouveaux-terminaux-numeriques-a-cartes-sim-rtn-laden-fait-le-point-de-son-operationnalisation-devant-la-commission-economie-et-finances-de-lassemblee-nationale/)).
+- The director general of the digital economy agency ADEN told the National Assembly's finance committee on 16 July 2026 that a tax on newly imported SIM-equipped terminals, set up by the 2026 finance law and in force since 1 June 2026, is paid by importers by bank transfer and is meant to finance the digital ecosystem's structuring projects and connectivity; the article does not name the provision that assigns the yield or give any amount collected ([source, 2026-06-01](https://www.adiac-congo.com/content/assemblee-nationale-presentation-de-la-taxe-sur-les-nouveaux-terminaux-numeriques-cartes-sim)).
+- Budget tables: the 1 digital line(s) held in both 2025 and 2026 total 30,139,589,283 XAF for 2026, higher than the same lines for 2025, +30.5 per cent; 4 lines are held for 2026. Dated by the budget document ([source, 2026-01-05](https://sgg.cg/JO/2026/congo-jo-2026-3-3.pdf)).
+
 ### Guinea: 4 Operating
 
 Guinea's digital lines nearly doubled in the 2025 budget, and a May 2026 decree created a fund financed by a levy; spending is unknown.
 
 - A decree signed by President Doumbouya on 21 May 2026 created the Digital Sovereignty Fund (FSN), to be financed primarily by revenue from the new 3% Digital Compliance Fee (RCN) on foreign digital services, to fund technology infrastructure, cybersecurity, training and innovation; the story reports creation, not yet any money collected or paid, and enforcement follows a six-month transition ([source, 2026-05-21](https://www.ecofinagency.com/news-digital/2605-55916-guinea-introduces-3-tax-on-foreign-digital-services)).
 - Budget tables: the 4 digital line(s) held in both 2024 and 2025 total 13,441,441,299 GNF for 2025, higher than the same lines for 2024, +98.9 per cent; 113 lines are held for 2025. Dated by the budget document ([source, 2024-12-31](https://mbudget.gov.gn/wp-content/uploads/loi-de-finance-2025.pdf)).
+
+### Kenya: 4 Operating
+
+Kenya's digital budget lines rose 16.8% for 2026/27 and the Universal Service Fund pays for projects; the share of budget spent is unknown.
+
+- The Communications Authority is implementing a Digital Skilling Project through its Universal Service Fund to train 120,000 people across 19 counties over three years; no amount or founding law is given ([source, 2026-08-19](https://techafricanews.com/2026/08/19/kenya-targets-120000-people-for-digital-skills-training-across-19-counties/)).
+- The Universal Service Fund, administered by the Communications Authority, funded the Digital Superhighway backbone and metro fibre procurement (tenders expected to cost over Sh15 billion per the petitioner), and a 1 October 2024 Attorney-General advisory was relied on by the CA in processing payments; the document does not name the law assigning the fund, and the High Court quashed the advisory on 2026-09-04 but did not nullify the contracts ([source, 2024-10](https://www.pulse.co.ke/story/ag-opinion-clearing-sh15bn-digital-superhighway-tender-quashed-2026090416090271184)).
+- Budget tables: the 37 digital line(s) held in both 2025/26 and 2026/27 total 43,931,556,738 KES for 2026/27, higher than the same lines for 2025/26, +16.8 per cent; 49 lines are held for 2026/27. Dated by the budget document ([source, 2026-06-01](https://treasury.go.ke/sites/default/files/Budget%20Books/Budget%20books%202026-2027/FY%202026%202027%20Programme%20Based%20Budget%20Book_Approved.pdf)).
+
+### Mali: 4 Operating
+
+The state's digital lines rose 4.1 per cent for 2026 and the universal access fund pays for projects; it spent 8% by mid-year.
+
+- An opinion piece by a named analyst says Mali's universal access fund is fed by a legal levy of 1% to 2% of operators' turnover, run by AGEFAU under the Prime Minister's office, and that the fund is collected today with chronic delays and operator arrears; no amount is given, and the date is the document's publication date ([source, 2026-07-27](https://www.maliweb.net/contributions/deviations-institutionnelles-et-oligopole-du-numerique-en-afrique-de-louest-la-manne-sequestree-aux-origines-de-la-captation-du-fonds-dacces-universel-au-mali-3118719.html)).
+- The fund agency collected FCFA 23.18bn in the first half of 2026 and is financing network extension, access centres, school computer rooms and training of 1,000 young people from its revised 2026 budget ([source, 2026-07-23](https://primature.ml/11e-session-ordinaire-du-conseil-dadministration-de-lagence-de-gestion-du-fonds-dacces-universel/)).
+- Budget tables: the 7 digital line(s) held in both 2025 and 2026 total 10,339,800,000 XOF for 2026, higher than the same lines for 2025, +4.1 per cent; 103 lines are held for 2026. Dated by the budget document ([source, 2025-10-02](https://finances.ml/sites/default/files/2025-10/DPPD-PAP2026-2028_27-09-2025.pdf)).
 
 ### Mozambique: 4 Operating
 

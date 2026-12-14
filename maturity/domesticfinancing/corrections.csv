@@ -53,3 +53,6 @@ KEN,007,budget,fell,revalued: allocated,"Bill, 2026-11-03, messages-for-bill 64:
 KEN,008,budget,rose,revalued: allocated,"Bill, 2026-11-03, messages-for-bill 64: only the whole digital ministry's budget for both years sets question 2; one project, not the ministry"
 SEN,013,budget,fell,removed,"a draft rejected in committee is not yet a budget (housekeeping 104, 2026-11-30)"
 MLI,020,budget,allocated,removed,"4c 2026-12-02: repeats MLI-018, the same 2027 AGEFAU budget"
+COG,013,budget,spent,revalued: allocated,"Bill's ruling 220, 2026-12-14: stage 5 needs evidence of volume, half or more of what was budgeted actually spent; XAF 3.16 billion of a revised XAF 23.35 billion is 13.5%"
+KEN,018,budget,spent,revalued: allocated,"Bill's ruling 220, 2026-12-14: stage 5 needs evidence of volume, half or more of what was budgeted actually spent; the tables hold no 2024/25 budget for the same lines to set KES 14.69 billion against"
+MLI,003,budget,spent,revalued: allocated,"Bill's ruling 220, 2026-12-14: stage 5 needs evidence of volume, half or more of what was budgeted actually spent; the fund spent 8% of its annual budget in the first half of 2026"

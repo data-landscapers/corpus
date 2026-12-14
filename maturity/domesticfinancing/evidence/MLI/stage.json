@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "financing",
-      "stage": "5",
-      "budget": "spent",
+      "stage": "4",
+      "budget": "rose",
       "commitment": "acted",
       "cap": "",
       "flags": "",
-      "stage_sources": "MLI-003;MLI-001;MLI-004;MLI-010",
-      "gaps": "All four questions are answered.",
-      "note": "Counted from the four questions by study-ladder-domesticfinancing.py. Reassessed 2026-11-02: AGETIC's draft 2026 budget, 0.67% below 2025 (MLI-014), is one agency's board budget, so the budget tables' 2026 rise (MLI-010) still decides.",
-      "as_at": "2026-11-02"
+      "stage_sources": "MLI-001;MLI-004;MLI-010",
+      "gaps": "No source gives a spending figure for a year from 2024 that is half or more of what was budgeted or available. The universal access fund spent FCFA 3.19 billion in the first half of 2026, 8% of its annual budget.",
+      "note": "The digital lines held in both years rose 4.1% for 2026, and the levy-fed universal access fund is collecting and paying for projects. It had spent 8% of its 2026 budget by mid-year, so not 5.",
+      "as_at": "2026-12-14"
     }
   ]
 }

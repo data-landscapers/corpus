@@ -33,7 +33,7 @@ Asked in order. Each is answered with a date and a link.
 | 1 | Has the state budget given money to digital transformation in the last three years? | A finance law, budget estimate or dated story naming an amount for a digital ministry, a digital agency or a named digital programme or project, in a budget year from 2024 |
 | 2 | Is that money higher in the latest budget than in the one before? | The digital ministry's budget, or the digital lines held for both years taken together, higher in the latest budget year than the year before, in the country's own currency. **Lower or the same is a no** |
 | 3 | Has the government said digital transformation must be paid for from the country's own resources, and acted on it, in the last three years? | A dated statement by the head of state, a minister, a budget speech or a national strategy, **and** an act that follows it: a fund, levy or tax assigned to digital programmes by law, or state money put to the programme the statement named. A law creating such a fund or levy is both at once |
-| 4 | Has the government published what was actually spent? | A budget execution report, settlement law or audited accounts giving the amount spent on the digital ministry, agency or programme, or a fund's published account of what it collected and spent, for a year from 2024 |
+| 4 | Was most of the money actually spent? | A budget execution report, settlement law or audited accounts for the digital ministry, agency or programme, or a fund's published account, for a year from 2024, showing half or more of what was budgeted or available was actually spent |
 
 ## 3. The ladders
 
@@ -45,7 +45,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Preparing | Yes to 1: the budget gives money to digital transformation |
 | 3 Establishing | Yes to 1 and 2: and the money rose in the latest budget |
 | 4 Operating | Yes to 1, 2 and 3: and the government said it must be paid for at home, and acted |
-| 5 Mature | Yes to all four: and what was spent is published |
+| 5 Mature | Yes to all four: and most of the money was spent |
 
 - **Corpus's own budget tables answer three of the four before anything is read**: a digital line from 2024 or later for 52 countries, lines in both of the last two budget years for 44, and an amount spent for 28.
 - **A fall in the latest budget is a no to question 2 and stops the count, whatever comes after.**
@@ -59,6 +59,8 @@ Asked in order. Each is answered with a date and a link.
 - **Where a source gives the digital ministry's budget for both years, that sets question 2**; otherwise the lines the tables hold in both years, added up. A country with no line in both years is not answered.
 - **A fall the source puts down to a mandate moving between budget heads is not a fall where both heads are held and together rose.** *(Added in the run.)*
 - **Only the whole digital ministry's budget for both years sets question 2** *(Bill, 2026-11-03, messages-for-bill 64)*: a rise or fall for one programme, project or agency does not override the budget tables, and nor does a ministry figure with no amount for the year before. AGO, DJI 2→3; KEN 2→5; CIV 5→2; MRT 3→2.
+- **A levy-fed fund seen paying answers question 3 without a statement** *(Bill, 2026-12-14, message 220)*: a fund fed by a levy assigned by law, shown collecting or paying for a project in the last three years, is the commitment and the act at once. Angola stays at 4.
+- **Stage 5 needs evidence of volume** *(Bill, 2026-12-14, message 220)*: a spending figure counts for question 4 only where the same source, or one for the same year, shows it is half or more of what was budgeted or available. A spending total with nothing to set it against does not answer it. Congo (13.5% of the revised programme), Mali (the fund spent 8% of its annual budget by mid-2026) and Kenya (a fund total with no budget beside it) fall 5→4. DR Congo (51.7% of the ministry's voted credit paid in 2025), South Africa (the access fund spent R1,088 million of about R1,740 million available in 2025/26) and Uganda (the access fund spent UGX 68.07 billion against a budget of 66.18 billion in 2024/25) hold at 5.
 
 `study.json` holds this as two aspects: `budget` (`allocated`, `rose`, `fell`, `spent`, `none`) for questions 1, 2 and 4 and stage 1; `commitment` (`stated`, `acted`, `abolished`) for question 3.
 

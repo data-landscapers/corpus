@@ -8,4 +8,4 @@
 
 ***Also on file***. [AGEFAU's revised 2026 budget of 27,886,688,000 CFA francs, 32% below the initial 41,151,471,000 within the same year](<https://agefaumali.com/archives/11e-session-ordinaire-du-conseil-dadministration-de-lagence-de-gestion-du-fonds-dacces-universel-agefau/>).
 
-***Not found***. Nothing: all four questions are answered.
+***Not found***. No spending figure from 2024 on reaches half of what was budgeted: the fund had spent 8% of its 2026 budget by mid-year.

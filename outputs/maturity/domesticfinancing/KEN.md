@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No spending figure from 2024 on is set against a budget for the same lines: the Universal Service Fund's spending has no budget beside it.
