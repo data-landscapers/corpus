@@ -1,12 +1,12 @@
 ---
 title: Mali: status report
-compiled: 2026-12-10
+compiled: 2026-12-14
 place: MLI
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 7
-sources_cited: 234
+sources_cited: 235
 sections_written: 39
 not_established: 1
 acquire_lines: 46
@@ -25,7 +25,7 @@ In 2025 [the government acknowledged that the Mali Numérique 2020 strategy had 
 ### Legislation and regulation
 <!-- gov.legislate -->
 
-A [decree of 25 February 2026 approved the national cybersecurity strategy and its 2026-2030 action plan](https://sgg-mali.ml/JO/2026/mali-jo-2026-04.pdf). [It was gazetted on 6 March 2026 without the annexed strategy text](https://sgg-mali.ml/JO/2026/mali-jo-2026-04.pdf). [Ordonnance n° 2011-023/P-RM of 28 September 2011 governs telecommunications, ICT and posts, including universal access](https://sgg-mali.ml/JO/2011/mali-jo-2011-46.pdf). [Loi n° 2016-012 of 6 May 2016 covers electronic transactions, exchanges and services](https://sgg-mali.ml/JO/2016/mali-jo-2016-22.pdf). [Loi n° 2019-056 of 2019 represses cybercrime](https://sgg-mali.ml/JO/2019/mali-jo-2019-43.pdf). [Loi n° 2016-005 of 24 February 2016 governs public statistics](https://sgg-mali.ml/JO/2016/mali-jo-2016-12.pdf).
+A [decree of 25 February 2026 approved the national cybersecurity strategy and its 2026-2030 action plan](https://sgg-mali.ml/JO/2026/mali-jo-2026-04.pdf). [It was gazetted on 6 March 2026 without the annexed strategy text](https://sgg-mali.ml/JO/2026/mali-jo-2026-04.pdf). [Ordonnance n° 2011-023/P-RM of 28 September 2011 governs telecommunications, ICT and posts, including universal access](https://sgg-mali.ml/JO/2011/mali-jo-2011-46.pdf). [Loi n° 2016-012 of 6 May 2016 covers electronic transactions, exchanges and services](https://sgg-mali.ml/JO/2016/mali-jo-2016-22.pdf). [Loi n° 2019-056 of 2019 repressed cybercrime](https://sgg-mali.ml/JO/2019/mali-jo-2019-43.pdf); [the penal code of 13 December 2024 writes its offences into Book V, from article 511-1, and repeals the 2001 code](https://faolex.fao.org/docs/pdf/mli233185.pdf). [Loi n° 2016-005 of 24 February 2016 governs public statistics](https://sgg-mali.ml/JO/2016/mali-jo-2016-12.pdf).
 
 On 12 March 2026 [the telecoms regulator reiterated the prohibition on importing, selling or using non-homologated Starlink and WiFi Zone equipment, and warned of sanctions](https://lepays.ml/starlink-wifi-zone-non-homologues-lamrtp-rappelle-linterdiction/). [The reiteration rests on the existing homologation regime and cites no article numbers](https://lepays.ml/starlink-wifi-zone-non-homologues-lamrtp-rappelle-linterdiction/).
 
