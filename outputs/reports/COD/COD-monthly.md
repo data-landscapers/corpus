@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: COD
-ledger_rows: 52
+ledger_rows: 53
 not_held: 6
-record: 0f6b28d86bc3
+record: b53318f3d9d5
 ---
 
 # News, Nov – Dec 2026
@@ -143,6 +143,20 @@ A presidential ordinance read on 4 December 2026 named the board of ARPTIC, whic
 **[Christian Bosembe : « Que ce soit des faits ou pas des faits, quand il s'agit de l'armée, la ligne est rouge »](https://actualite.cd/2026/12/07/christian-bosembe-que-ce-soit-des-faits-ou-pas-des-faits-quand-il-sagit-de-larmee-la)** — ACTUALITE.CD, 7 December 2026
 
 DR Congo's media regulator president defended a list of about 120 X accounts accused of apology for terrorism. He announced a second list and said about 2,000 accounts had gone to platforms. He treated criticism of the army as off limits. He conceded the 2011 law mainly targets broadcast and print.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill revising the public procurement law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Assemblée nationale : le projet de loi relatif aux marchés publics déclaré recevable](https://actualite.cd/2026/12/12/assemblee-nationale-le-projet-de-loi-relatif-aux-marches-publics-declare-recevable)** — ACTUALITE.CD, 12 December 2026
+
+National Assembly admits bill replacing Law 10/010 of 2010 on 11 Dec; sent to committee; procedures to go digital.
 
 </div>
 
