@@ -3,9 +3,9 @@ title: Zambia — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: ZMB
-ledger_rows: 54
-not_held: 27
-record: 910c0a75c68d
+ledger_rows: 57
+not_held: 26
+record: d6818580b28f
 ---
 
 # News, Nov – Dec 2026
@@ -374,6 +374,28 @@ Security researcher Eaton Zveare published flaws he found in passport, visa and 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Zambia Investigates Security Concerns over Immigration Management System](https://breakingnewszambia.com/posts/zambia-investigates-security-concerns-over-immigration-management-system)** — breakingnewszambia.com, 12 December 2026
+
+Zambia Cyber Security Agency opens investigation into Immigration Management System security concerns.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CastleRAT malware infections on public and private systems</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia detects high-risk malware infection](https://cajnewsafrica.com/2026/12/14/zambia-detects-high-risk-malware-infection/)** — cajnewsafrica.com, 14 December 2026
+
+CastleRAT found on public, private and school systems; some account logins may have been accessed.
+
+</div>
+
 </div>
 
 ## DPI
@@ -554,6 +576,20 @@ The Bankers Association of Zambia urged businesses and traders in December 2026 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zanaco stablecoin trade-settlement pilot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zanaco and RD Technologies Sign Term Sheet to Explore More Efficient Zambia-Asia Trade Settlement](https://www.prnewswire.com/news-releases/zanaco-and-rd-technologies-sign-term-sheet-to-explore-more-efficient-zambiaasia-trade-settlement-302961615.html)** — PR Newswire, 13 December 2026
+
+A Zambian bank explores stablecoin settlement for businesses paying suppliers in Asia.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -704,6 +740,14 @@ The Zambia Environmental Management Agency launched a digital service platform f
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[ZEMA targets K45 million in additional revenue through digitisation in 2027](https://www.zambiamonitor.com/zema-targets-k45-million-in-additional-revenue-through-digitisation-in-2027/)** — Zambia Monitor, 13 December 2026
+
+Zambia's environment regulator projects K45m extra revenue in 2027 and about 30% lower costs from digital services.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -715,6 +759,20 @@ The Zambia Environmental Management Agency launched a digital service platform f
 **[Zambia : Government Launches Zambia Investment Attractiveness Dashboard](https://www.lusakatimes.com/2026/12/11/government-launches-zambia-investment-attractiveness-dashboard/)** — Lusaka Times, 11 December 2026
 
 Zambia's government launched an Investment Attractiveness Dashboard, reported on 11 December 2026. It presents data on investment flows, sectors, skills, infrastructure and potential tariff savings, and was developed with international trade partners and EU support.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public Protector toll-free complaints line and electronic case management</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government Digitalises Public Protector Services](https://www.lusakatimes.com/2026/12/14/government-digitalises-public-protector-services/)** — lusakatimes.com, 14 December 2026
+
+Toll-free line and case-system kit for Public Protector; Zamtel only; 2,560 of 5,020 complaints resolved.
 
 </div>
 
