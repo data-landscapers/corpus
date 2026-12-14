@@ -124,7 +124,7 @@ Digital-skills training for civil servants was under way in 2024; a standing pro
 Digital-skills training for civil servants was under way in 2026; a standing programme is not on record.
 
 - The article lists Despacho Presidencial n.º 324/26 among recent authorisations for training local agents in digital skills, reported 2026-09-08 ([source, 2026-09-08](https://pti.ao/o-pais-avanca-para-uma-administracao-publica-com-inteligencia-artificial/)).
-- The IMA, under the PADA project, issued terms of reference (version 1.1, 15 May 2026) to procure an e-learning platform for the civil-service school ENAPP to carry the Programa de Competências Digitais for the public sector ([source, 2026-05-15](https://c2a.portais.gov.ao/uploads/Td_R_Apoio_a_ENAPP_na_Digitalizacao_da_Oferta_Formativa_E_learning_e052ddd6ac.pdf)).
+- The IMA, under the PADA project, revised terms of reference (version 1.1, 15 May 2026) to procure an e-learning platform for the civil-service school ENAPP to carry the Programa de Competências Digitais for the public sector ([source, 2026-05-15](https://c2a.portais.gov.ao/uploads/Td_R_Apoio_a_ENAPP_na_Digitalizacao_da_Oferta_Formativa_E_learning_e052ddd6ac.pdf)).
 
 ### Benin: 2 Nascent
 
