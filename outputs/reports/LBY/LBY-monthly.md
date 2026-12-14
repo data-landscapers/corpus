@@ -3,9 +3,9 @@ title: Libya — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: LBY
-ledger_rows: 32
+ledger_rows: 37
 not_held: 3
-record: 0ec529cb29eb
+record: c2b5bf0d9c85
 ---
 
 # News, Nov – Dec 2026
@@ -21,6 +21,8 @@ record: 0ec529cb29eb
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#capacity">Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
@@ -29,12 +31,30 @@ record: 0ec529cb29eb
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 </nav>
+
+### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Business environment reform programme with the African Development Bank</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NESDB Partners with African Development Bank on Libya Business Reform](https://libyaherald.com/2026/12/national-economic-social-development-board-discusses-with-african-development-bank-business-environment-reform/)** — Libya Herald, 13 December 2026
+
+Libya's NESDB and AfDB agree to work on business-environment reform, including digital transformation.
+
+</div>
+
+</div>
 
 ### Legislation and regulation
 
@@ -254,6 +274,20 @@ Libya's Wahda Bank selected Backbase to build its digital banking platform, repo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sadad Libya electronic transaction platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[LPTIC Launches Sadad Libya E-Services Platform at Taqnya 2026](https://libyaherald.com/2026/12/lptic-launches-sadad-libya-e-services-at-taqnya-2026-show)** — Libya Herald, 14 December 2026
+
+LPTIC chairman announces Sadad Libya e-services platform at the Taqnya 2026 telecoms show.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -450,6 +484,20 @@ The education ministry of Libya's Government of National Unity launched a pilot 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dawlati e-government services platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الدبيبة يعلن إطلاق النسخة التجريبية لمنصة «دولتي» للخدمات الحكومية الإلكترونية](https://alsabaah.ly/%D8%A7%D9%84%D8%AF%D8%A8%D9%8A%D8%A8%D8%A9%D9%84/)** — Al Sabah, 14 December 2026
+
+Trial of the Dawlati government services portal, three years awaited.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -514,6 +562,28 @@ Libya's national commission for education, culture and science met the digital e
 
 </div>
 
+## Capacity
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#training-and-skills">Training and skills</a>
+</nav>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNDP and GIA data-systems partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Advancing human development in Libya through digital transformation and sustainability](https://www.undp.org/libya/press-releases/advancing-human-development-libya-through-digital-transformation-and-sustainability)** — UNDP Libya, 14 December 2026
+
+Libya's seventh national human development report ties gains from digital services to connectivity and skills.
+
+</div>
+
+</div>
+
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -521,6 +591,20 @@ Libya's national commission for education, culture and science met the digital e
 </nav>
 
 ### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Security registration card for Sudanese refugees, Alkufra</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+Sudan FINs and refugee ID cards; Chad biometric registration at 66%; Fayda issuance at Ura site.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
