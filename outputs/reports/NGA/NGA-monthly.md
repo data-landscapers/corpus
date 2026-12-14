@@ -3,9 +3,9 @@ title: Nigeria — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: NGA
-ledger_rows: 165
+ledger_rows: 166
 not_held: 7
-record: bfa020731dcb
+record: 7c7248041330
 ---
 
 # News, Nov – Dec 2026
@@ -305,6 +305,20 @@ On 7 December 2026 the head of the Nigeria Customs Service asked the National As
 **[Cardoso inaugurates Virtual Asset Office](https://www.vanguardngr.com/2026/12/cardoso-inaugurates-virtual-asset-office/)** — Vanguard, 13 December 2026
 
 Nigeria's central bank governor opened the Virtual Asset Office in Abuja on 11 December 2026. It is the operational base of the council created by a July presidential executive order.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NAFDAC Pharmaceutical Products (Traceability) Regulations 2024</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Blockchain Is Being Used to Fight Counterfeit Drugs in Africa](https://techtrends.africa/how-blockchain-is-being-used-to-fight-counterfeit-drugs-in-africa/)** — TechTrends Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Explainer: Nigeria's drug traceability rules phase in from January 2027; blockchain is optional to them.
 
 </div>
 
@@ -947,6 +961,14 @@ The Nigerian Communications Commission is considering an Incentive-Based Spectru
 **[Nigeria Activates Two NUCAP Connectivity Towers in Delta State](https://techafricanews.com/2026/11/18/nigeria-activates-two-nucap-connectivity-towers-delta-state/)** — Tech Africa News, 18 November 2026
 
 Nigeria switched on two NUCAP connectivity towers at Ogheye and Oboghoro in Warri North, Delta State, the first of 34 sites planned in the state. The towers came with devices for 50 students in each community, phones for 100 women and 100 laptops for Odokun Secondary School. The community medical centre gained remote diagnostics.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[With China's Industrial Bank tower deal, FG advances connectivity to millions, says Permanent Secretary](https://extraordinairepeople.com/2026/12/14/with-chinas-industrial-bank-tower-deal-fg-advances-connectivity-to-millions-perm-sec/)** — Extraordinaire People News, 14 December 2026
+
+China's Industrial Bank to finance at least 1,000 NUCAP tower sites; no sum stated.
 
 </div>
 
@@ -2531,6 +2553,14 @@ Nigeria's digital economy ministry opened the 3MTT Delivery Network to training 
 **[Nigeria Opens ₦4 Billion Funding Applications for 3MTT Cohort 5 Delivery Partners](https://techafricanews.com/2026/11/11/nigeria-3mtt-cohort-5-opens-4-billion-funding-applications/)** — Tech Africa News, 11 November 2026
 
 Nigeria opened applications on 11 November 2026 for about ₦4 billion of outcome-linked funding for delivery partners of 3MTT Cohort 5. The EU and Denmark fund it through GIZ, HAUS and ESTDEV, with a MacArthur Foundation grant. Applications close on 30 November 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG, Google announce 100,000 AI, tech scholarships under 3MTT from January 2027](https://nairametrics.com/2026/12/14/fg-google-announce-100000-ai-tech-scholarships-under-3mtt-from-january-2027/)** — Nairametrics, 14 December 2026
+
+100,000 Google Career Certificate scholarships through 3MTT from January 2027.
 
 </div>
 
