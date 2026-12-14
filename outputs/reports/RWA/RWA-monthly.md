@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: RWA
-ledger_rows: 39
+ledger_rows: 40
 not_held: 7
-record: 3e12808fdea8
+record: 6d1f7bf6cd15
 ---
 
 # News, Nov – Dec 2026
@@ -687,6 +687,20 @@ The Rwanda Space Agency, the University of Rwanda and STAR.VISION Aerospace sign
 </nav>
 
 ### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Registered refugee and asylum-seeker population</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda - Population Dashboard: Overview of Refugees and Asylum-seekers](https://reliefweb.int/attachments/a43851dc-4907-5b3c-8a0f-c46cc3ddea63/2026.pdf)** — UNHCR, 30 November 2026
+
+140,972 registered people of concern as of 30 November 2026, from UNHCR ProGres registration data.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
