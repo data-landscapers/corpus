@@ -3,9 +3,9 @@ title: Benin — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: BEN
-ledger_rows: 66
+ledger_rows: 69
 not_held: 5
-record: c7195ff433ba
+record: b6d183c99f31
 ---
 
 # News, Nov – Dec 2026
@@ -293,6 +293,20 @@ Benin's data protection authority, the Apdp, presented its 2027 budget to the Na
 **[Lutte contre la corruption à l’ère du numérique: La Déclaration de Cotonou trace de nouvelles pistes d’action](https://www.lanation.bj/actualites/lutte-contre-la-corruption-a-lere-du-numerique-la-declaration-de-cotonou-trace-de-nouvelles-pistes-daction)** — La Nation, 4 December 2026
 
 A conference on corruption in the digital era met in Cotonou from 1 to 3 December 2026 and adopted the Declaration of Cotonou. It calls for public whistleblowing platforms, regional information exchange, e-procurement and AI-based risk analysis with data-protection safeguards. Benin's anti-corruption high commission pledged to implement it, according to La Nation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Saharan fibre backbone liaison committee membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
+
+AfDB's 2016 appraisal put the Niger-Chad component at 62.26m units of account; commercial operation still pending.
 
 </div>
 
@@ -778,6 +792,28 @@ The World Customs Organization's secretary general visited Benin Customs on 30 N
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online tracking and payment platform for state suppliers' invoices</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin : dès janvier, les factures des prestataires de l’État traçables en ligne](https://lanouvelletribune.info/2026/12/benin-des-janvier-les-factures-des-prestataires-de-letat-tracables-en-ligne/)** — La Nouvelle Tribune, 14 December 2026
+
+Wadagni calls late supplier payments a calamity; blames procedure, not cash, and puts ministers on follow-up.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Simplification administrative : la digitalisation des services publics s’accélère](https://www.lanation.bj/actualites/simplification-administrative-la-digitalisation-des-services-publics-saccelere)** — La Nation, 14 December 2026
+
+Tell-us-once rule and a January platform to track and pay state suppliers' invoices, president tells deputies.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1069,6 +1105,20 @@ Benin was named the first pilot country of a UNESCO-backed AI initiative at a Ch
 **[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 The Association for the Development of Education in Africa has joined the Global Commission for Human Connection, launched on 4 December 2026. The commission studies relationships in education in the age of AI. Related work includes AI competency frameworks for Benin, Burundi, Côte d'Ivoire and Senegal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Six science high schools programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Bénin mise sur la formation et l’innovation pour préparer l’avenir](https://www.24haubenin.info/?Le-Benin-mise-sur-la-formation-et-l-innovation-pour-preparer-l-avenir=)** — 24 Heures au Bénin, 14 December 2026
+
+State of the nation: six science high schools, an AI ministry and AI technical advisers in every ministry.
 
 </div>
 
