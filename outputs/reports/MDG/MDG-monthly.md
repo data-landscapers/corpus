@@ -3,9 +3,9 @@ title: Madagascar — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: MDG
-ledger_rows: 38
+ledger_rows: 42
 not_held: 4
-record: b05fae164f37
+record: b9caca5f6a22
 ---
 
 # News, Nov – Dec 2026
@@ -22,6 +22,8 @@ record: b05fae164f37
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -356,11 +358,35 @@ Madagascar's national police suspended its website, including online passport ap
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattaque: plusieurs sites institutionnels et ministériels temporairement suspendus](https://newsmada.com/2026/12/14/cyberattaque-plusieurs-sites-institutionnels-et-ministeriels-temporairement-suspendus/)** — NewsMada, 14 December 2026
+
+Justice, interior, defence and other ministries take sites offline; only finance confirmed attacked.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank and financial institutions' cyberattack alert, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CYBERSÉCURITÉ – Les institutions publiques et financières malgaches en alerte face à une vague de cyberattaques](https://www.2424.mg/cybersecurite-les-institutions-publiques-et-financieres-malgaches-en-alerte-face-a-une-vague-de-cyberattaques)** — 2424.mg, 14 December 2026
+
+BFM and financial institutions warn of a wave of cyberattacks; some banks suspend mobile apps.
+
+</div>
+
 </div>
 
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
@@ -371,6 +397,22 @@ Madagascar's national police suspended its website, including online passport ap
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Toamasina port community system (SPAT)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PORT DE TOAMASINA – La SPAT lance le projet de digitalisation des opérations portuaires](https://www.2424.mg/port-de-toamasina-la-spat-lance-le-projet-de-digitalisation-des-operations-portuaires)** — 2424.mg, 13 December 2026
+
+Three-month Atsatel contract to design a port community system; first modules envisaged from June 2027.
+
+</div>
+
+</div>
 
 ### Digital Identity and CRVS
 
@@ -598,6 +640,20 @@ Paid game account boosting has resumed in Antsirabe, Madagascar, Midi Madagasika
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yas operations and business support systems replacement (Whale Cloud)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
+
+Whale Cloud to replace OSS/BSS platforms in Tanzania, Madagascar, Senegal, Togo and Comoros; no value stated.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -629,6 +685,28 @@ Construction of a Digital Center funded by the World Bank's DECIM project began 
 **[Ampela Online : 150 femmes entrepreneures formées au numérique pour développer leurs activités](https://midi-madagasikara.mg/ampela-online-150-femmes-entrepreneures-formees-au-numerique-pour-developper-leurs-activites/)** — Midi Madagasikara, 4 December 2026
 
 Yas Madagascar certified the first 150 women entrepreneurs from its free digital-skills course on 3 December 2026. The two-month Ampela Online programme covers digital business, social media promotion and customer relations.
+
+</div>
+
+</div>
+
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+</nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ambohitrimanjaka commune digital library (Orange Madagascar partnership)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ambohitrimanjaka: quand le numérique dessine l’avenir](https://newsmada.com/2026/12/14/ambohitrimanjaka-quand-le-numerique-dessine-lavenir/)** — NewsMada, 14 December 2026
+
+Ambohitrimanjaka opens a digital library with broadband under a five-year Orange Madagascar partnership.
 
 </div>
 
