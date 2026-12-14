@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: XAF
-ledger_rows: 143
+ledger_rows: 145
 not_held: 3
-record: cd1b7d06a1c4
+record: 51fc1bb3078b
 ---
 
 # News, Nov – Dec 2026
@@ -360,6 +360,20 @@ The African Space Agency and the satellite organisation RASCOM signed a memorand
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Monrovia Declaration (Conference of Speakers and Presidents of African Legislatures)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Parliament Leaders Adopt Landmark Monrovia Declaration](https://von.gov.ng/african-parliament-leaders-adopt-landmark-monrovia-declaration/)** — Voice of Nigeria, 12 December 2026
+
+Speakers of African legislatures commit to laws for e-commerce, data governance, digital payments and digital trade.
+
+</div>
+
+</div>
+
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -462,6 +476,28 @@ China's State Administration for Market Regulation reported on a China-Africa st
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">AFRINIC IPv6 policy proposal AFPUB-2026-v6-001 (IPv6 as a criterion in IPv4 soft landing)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC-38 Public Policy Meeting: Minutes of Meeting, 18 November 2026](https://www.afrinic.net/ppm-afrinic-38)** — AFRINIC, 18 November 2026
+
+Rough consensus on compliance dashboard once appendices go; staff, legal and member exchanges recorded.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Consensus claimed in mail, still open in AFRINIC's register](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-consensus-claimed-register-under-discussion)** — BTW Media, 23 November 2026
+
+On 22 November 2026 a co-author said IPv6 proposal AFPUB-2026-v6-001-DRAFT03 reached consensus at the AFRINIC-38 meeting. AFRINIC's proposal register still listed the draft as Under Discussion, version 3.0. The AFRINIC-38 meeting page shows no policy outcome, and a participant objected the same day.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">AFRINIC policy proposal: Policy Compliance Dashboard</p>
 
 <div class="bulletin-item" markdown="1">
@@ -469,6 +505,30 @@ China's State Administration for Market Regulation reported on a China-Africa st
 **[African Network Information Centre (AFRINIC)-38 brings Africa’s Internet community together in Cape Town to shape the policies underpinning its digital future](https://www.africa-newsroom.com/press/african-network-information-centre-afrinic38-brings-africas-internet-community-together-in-cape-town-to-shape-the-policies-underpinning-its-digital-future?lang=en)** — AFRINIC (via APO Group / Africa Newsroom), 18 November 2026
 
 AFRINIC set its AFRINIC-38 Public Policy Meeting for Cape Town on 18 November 2026, alongside Africa Tech Festival, with ISPA South Africa as local host. Six draft policy proposals were on the agenda. They include an IPv4 pool exhaustion framework, IPv6 deployment as a criterion in the IPv4 soft landing and a policy compliance dashboard.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[AFRINIC-38 Public Policy Meeting: Minutes of Meeting, 18 November 2026](https://www.afrinic.net/ppm-afrinic-38)** — AFRINIC, 18 November 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AfriNIC Policy Compliance Dashboard (AFPUB-2026-GEN-002-DRAFT03)](https://www.afrinic.net/afpub-2026-gen-002-draft03)** — AFRINIC, 23 November 2026
+
+Draft policy text: automated member compliance checks, alerts to staff, and powers up to member closure.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC dashboard findings need staff check, minutes show](https://newsghana.com.gh/afrinic-dashboard-findings-need-staff-check-minutes-show/)** — News Ghana, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Draft-03 in last call to 15 December; co-author says findings need staff audit, opponents warn of revocation.
 
 </div>
 
@@ -497,20 +557,6 @@ Summarised under [Standards](#standards).
 **[AFRINIC added nine Co-Chair tests to a one-sentence role](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-nine-doors-two-chair-job)** — BTW Media, 23 November 2026
 
 Guidelines approved by AFRINIC's Board on 4 February 2026 set nine eligibility tests for policy co-chairs. The Consolidated Policy Manual describes the role in one sentence on administrative functions. Mailing-list participants disputed the tests, including Resource Member nominations; no resolution appeared by 22 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AFRINIC IPv6 policy proposal AFPUB-2026-v6-001 (IPv6 as a criterion in IPv4 soft landing)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Consensus claimed in mail, still open in AFRINIC's register](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-consensus-claimed-register-under-discussion)** — BTW Media, 23 November 2026
-
-On 22 November 2026 a co-author said IPv6 proposal AFPUB-2026-v6-001-DRAFT03 reached consensus at the AFRINIC-38 meeting. AFRINIC's proposal register still listed the draft as Under Discussion, version 3.0. The AFRINIC-38 meeting page shows no policy outcome, and a participant objected the same day.
 
 </div>
 
@@ -1134,6 +1180,28 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Seme-Krake and Mfum-Ekok one-stop border post pilots (Nigeria, Benin, Cameroon)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AfCFTA Seeks Faster Customs Digitalisation To Boost African Trade](https://newnationalstar.com/afcfta-seeks-faster-customs-digitalisation-to-boost-african-trade/)** — New National Star, 11 December 2026
+
+Abuja CPACT: Mene urges interoperable customs; Nigeria, Cameroon and Benin customs chiefs sign a pact.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Adeniyi Pushes for Interconnected Border Systems to Boost Intra-African Trade](https://theeconomictimes.com.ng/2026/12/13/adeniyi-pushes-for-interconnected-border-systems-to-boost-intra-african-trade/)** — The Economic Times, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+Nigeria, Benin and Cameroon to pilot one-stop border posts with connected customs systems at Sèmè-Kraké and Mfum-Ekok.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -1565,14 +1633,6 @@ The African Union Institute for Statistics held a consultative meeting in Nairob
 **[8th SHaSA 2 Executive Committee Meeting Concludes in Abuja with Key Decisions to Advance Statistical Harmonisation in Africa](https://statafric.au.int/en/news/press-releases/2026-12-10/8th-shasa-2-executive-committee-meeting-concludes-abuja)** — African Union Institute for Statistics (STATAFRIC), 10 December 2026
 
 STATAFRIC reported on 10 December 2026 on the SHaSA 2 executive committee meeting in Abuja. The committee endorsed a one-year extension of the strategy to December 2027. It asked STATAFRIC to design SHaSA 3 around responsible use of big data, AI and geospatial data. It also called for a continental programme on AI in official statistics.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[8th SHaSA 2 Executive Committee Meeting Concludes in Abuja with Key Decisions to Advance Statistical Harmonisation in Africa](https://statafric.au.int/en/news/press-releases/2026-12-10/8th-shasa-2-executive-committee-meeting-concludes-abuja)** — African Union Institute for Statistics (STATAFRIC), 10 December 2026
-
-The executive committee of the second African statistics harmonisation strategy (SHaSA 2) met in Abuja on 7-10 December 2026. It endorsed extending the strategy to December 2027 and asked STATAFRIC to lead the design of SHaSA 3.
 
 </div>
 
@@ -2197,6 +2257,14 @@ The OECD and the AfCFTA Secretariat signed a memorandum of understanding in Pari
 **[Spix Foundation partners AUDA-NEPAD to advance digital public infrastructure for education in Africa](https://techreviewafrica.com/news/8801/spix-foundation-partners-auda-nepad-to-advance-digital-public-infrastructure-for-education-in-africa)** — Tech Review Africa, 12 December 2026
 
 The Spix Foundation announced a partnership with AUDA-NEPAD on digital public infrastructure for education, reported on 12 December 2026. It is aligned with the continental education strategy and edtech plan. No funding figure is given.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AUDA-NEPAD signs MoU with Spix Foundation to Support Member States in Delivering Quality Digital Learning](https://africaneyereport.com/auda-nepad-signs-mou-with-spix-foundation-to-support-member-states-in-delivering-quality-digital-learning/)** — African Eye Report, 13 December 2026
+
+MoU to back the Africa EdTech 2030 plan with an offline-first learning platform and policy support.
 
 </div>
 
