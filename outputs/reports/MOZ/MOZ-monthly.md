@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: MOZ
-ledger_rows: 53
+ledger_rows: 54
 not_held: 15
-record: bb3ba8f431e5
+record: ed6f8f6683b2
 ---
 
 # News, Nov – Dec 2026
@@ -743,6 +743,20 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 **[Chapo launches PROSPERA to strengthen households' productive capacity](https://aimnews.org/2026/11/11/chapo-launches-prospera-to-strengthen-households-productive-capacity/)** — Agência de Informação de Moçambique (AIM), 11 November 2026
 
 Mozambique's PROSPERA project, launched on 11 November 2026, connects farmers with extension services, finance and markets. Its 'Olá Produtor' service uses AI, backed by experts, to answer farmers' questions, President Daniel Chapo said. A national seed tracking and labelling system will let producers check seeds by QR code and SMS.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">WhatsApp forecast chatbot for extension workers (INAM, Resiliência Crescente)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NAMPULA E ZAMBÉZIA: Agricultores ganham 15 dias para antecipar riscos climáticos](https://www.jornalnoticias.co.mz/destaque/nampula-e-zambezia-agricultores-ganham-15-dias-para-antecipar-riscos-climaticos/)** — Jornal Noticias, 11 December 2026
+
+WhatsApp chatbot gives 15-day forecasts; pilot in Ribáuè and Mecubúri, aim just over 500,000 farmers.
 
 </div>
 
