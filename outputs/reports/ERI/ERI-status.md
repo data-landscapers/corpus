@@ -1,12 +1,12 @@
 ---
 title: Eritrea: status report
-compiled: 2026-12-11
+compiled: 2026-12-14
 place: ERI
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-20
 intersections_read: 24
-sources_cited: 133
+sources_cited: 134
 sections_written: 39
 not_established: 3
 acquire_lines: 19
@@ -154,7 +154,7 @@ In 2022 [technical and ICT capacity for civil registration was inadequate at bot
 
 Eritrea sits in [the lowest tier, Building, of the ITU Global Cybersecurity Index 2024](https://www.itu.int/pub/D-HDB-GCI.01-2024), the tier for scores of 0 to 20. In 2024 [no national cybersecurity strategy had been published](https://dig.watch/countries/eritrea). [The information ministry reported a large cyberattack on the national internet system on 24 May 2024](https://shabait.com/2024/05/26/massive-cyber-attack-against-eritreas-internet-system/). [It said defensive measures stopped the attack without interrupting service](https://shabait.com/2024/05/26/massive-cyber-attack-against-eritreas-internet-system/), and it named no attacker.
 
-The [2015 Penal Code was drafted to provide for computer crimes](https://www.unodc.org/cld/uploads/res/document/penal-code_html/PENAL_CODE_ERITREA.pdf) but [had not been enacted as at April 2026](https://reporting.acerwc.africa/sites/default/files/2026-07/503.26_Eritrea%20Concluding%20Observations%2022.07.2026.pdf). In January 2026 Eritrea was [outside the Eastern Africa Regional Digital Integration Project](https://igad.int/eardip/), [IGAD's programme on data governance, cybersecurity and cross-border data flows](https://igad.int/eardip/).
+The [2015 Penal Code was drafted to provide for computer crimes](https://www.unodc.org/cld/uploads/res/document/penal-code_html/PENAL_CODE_ERITREA.pdf) but [had not been enacted as at April 2026](https://reporting.acerwc.africa/sites/default/files/2026-07/503.26_Eritrea%20Concluding%20Observations%2022.07.2026.pdf). [Eritrean authorities took down a darknet market selling hacking tools and cybercrime-as-a-service components during INTERPOL's Africa Cyber Surge operation, July to November 2022](https://www.interpol.int/en/News-and-Events/News/2022/Operation-across-Africa-identifies-cyber-criminals-and-at-risk-online-infrastructure). In January 2026 Eritrea was [outside the Eastern Africa Regional Digital Integration Project](https://igad.int/eardip/), [IGAD's programme on data governance, cybersecurity and cross-border data flows](https://igad.int/eardip/).
 
 In January 2026 the President said that [secure platforms and a data-protection architecture must be established before detailed personal data is collected for a planned diaspora database](https://shabait.com/2026/01/24/president-isaias-afwerkis-interview-with-local-media-outlets-third-and-final-part/).
 
