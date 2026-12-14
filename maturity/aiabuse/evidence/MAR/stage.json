@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "aiharm",
-      "stage": "4",
+      "stage": "3",
       "rule": "inforce",
-      "authority": "designated",
+      "authority": "",
       "enforced": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MAR-008;MAR-011",
-      "gaps": "No source found since October 2023 gives an enforcement or redress decision about a harm from AI.",
-      "note": "Organic Law 53.25 and HACA decision 50-26 bind AI-generated electoral content, and the CNDP has the mission of ensuring AI processing of personal data complies with Law 09-08, which meets questions 2 and 3. The CNDP mission carries the authority rung, and no enforcement decision is held.",
-      "as_at": "2026-11-24"
+      "stage_sources": "MAR-006;MAR-012;MAR-023",
+      "gaps": "No source found since October 2023 says a body is designated by law or decree with a mandate over AI harms or AI systems. No enforcement or redress decision about a harm from AI is held.",
+      "note": "Organic Law 53.25 and HACA decision 50-26 address AI-generated electoral content, a rule in force that meets question 2. The CNDP saying that AI processing falls under Law 09-08 is its own statement, not a designation by law or decree.",
+      "as_at": "2026-12-14"
     }
   ]
 }

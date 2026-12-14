@@ -21,8 +21,8 @@ The Continental AI Strategy asks for risk-based regulation, an independent overs
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 6 |
-| 3 Established | 14 |
+| 4 Operating | 5 |
+| 3 Established | 15 |
 | 2 Nascent | 13 |
 | 1 Absent | 10 |
 | Unplaced | 1 |
@@ -57,13 +57,6 @@ Financial rules in force since 2021 make the Financial Services Commission super
 - The Financial Services Commission made the Financial Services (Robotic and Artificial Intelligence Enabled Advisory Services) Rules 2021 on 12 June 2021, in operation that day, requiring a licence for AI-enabled advisory services, board-level controls on algorithm performance and independent algorithm evaluation reports at least every two years ([source, 2021-06-12](https://www.fscmauritius.org/media/101852/annex-1-128_the-financial-services-robotic-and-artificial-intelligence-enabled-advisory-services-rules-2021.pdf)).
 - The Rules make the Financial Services Commission the licensing and supervisory body for AI-enabled advisory services, receiving algorithm evaluation reports and approving the evaluators ([source, 2021-06-12](https://www.fscmauritius.org/media/101852/annex-1-128_the-financial-services-robotic-and-artificial-intelligence-enabled-advisory-services-rules-2021.pdf)).
 - The blog by Vishal Askurn says the Data Protection Act 2017 is particularly relevant where AI systems process personal information, covering profiling and automated processing ([source, 2026-09-28](https://defimedia.info/blog-artificial-intelligence-mauritius-progress-regulation-and-road-ahead)).
-
-### Morocco: 4 Operating
-
-A body was designated with a mandate over AI in 2026; enforcement is not on record.
-
-- EuroMedAI says HACA, the audiovisual authority, adopted Decision No. 50-26 on AI-generated electoral content on radio and television, and the CNDP issued guidance in late August 2026 asking that AI-produced content be identified ([source, 2026-06-16](https://euromedai.org/en/ai-morocco-2026-elections-legal-framework/)).
-- The CNDP stated that one of its missions is to ensure that AI processing of personal data complies with Law 09-08 ([source, 2025-03-18](https://www.cndp.ma/wp-content/uploads/2025/03/CNDP-Communique-IA-et-protection-des-donnees-a-caractere-personnel-FR.pdf)).
 
 ### Nigeria: 4 Operating
 
@@ -120,6 +113,14 @@ A 2019 data protection act is reported to regulate automated decisions; an AI Co
 
 - The draft strategy's assessment says the Data Protection Act (2019) regulates automated decision-making; it also says Kenya has no specific AI law ([source, 2019](https://web.archive.org/web/20250223103530/https://ict.go.ke/sites/default/files/2025-01/Kenya%20National%20AI%20Strategy%20(Draft)%20for%20Public%20Validation%20%20%5B14-01-2025%5D.pdf)).
 - The Star reports the Senate ICT Committee recommended the Senate not proceed with the Artificial Intelligence Bill, 2026, which would create an Office of the AI Commissioner with powers to investigate violations, audit and impose sanctions, with fines up to Sh5 million; the article gives no date for the report, so its publication date is used ([source, 2026-10-15](https://www.the-star.co.ke/news/2026-10-15-senate-committee-shoots-down-nyamus-bill-on-ai)).
+
+### Morocco: 3 Established
+
+A 2026 law and broadcast decision address AI election content; no body designated by law over AI harms has been found.
+
+- EuroMedAI says Organic Law No. 53.25, promulgated by Dahir No. 1.25.70 on 16 January 2026, names AI tools among the means of electoral offences, including a new Article 51 bis on fabricated content, with penalties of 2 to 5 years and MAD 50,000-100,000 ([source, 2026-01-16](https://euromedai.org/en/ai-morocco-2026-elections-legal-framework/)).
+- The Leveraged Years says article 6 of CSCA decision 50-26, deliberated on 16 June 2026, bars licensed radio and television from broadcasting AI-generated or AI-transformed election content liable to mislead the public or harm the integrity of the electoral debate, with a narrow labelled exception, for the election period from 15 August 2026 ([source, 2026-06-16](https://www.theleveragedyears.com/ai-regulation-news/morocco-haca-decision-50-26-electoral-ai-content-2026)).
+- A TelQuel opinion article states that Morocco's data-protection Law 09-08 applies to AI-era processing, its article 11 restricting decisions with legal effects based solely on certain automated profiling and its article 7 giving a right to know the logic of automated processing ([source, 2026-12-13](https://telquel.ma/instant-t/2026/12/13/proteger-les-donnees-a-lere-de-lia-le-maroc-peut-il-encore-se-contenter-de-sa-loi-de-2009_2022818/)).
 
 ### Niger: 3 Established
 
