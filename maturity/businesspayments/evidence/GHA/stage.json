@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "endtoend": "endtoend",
-      "reported": "reported",
+      "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GHA-002",
-      "gaps": "",
-      "note": "Rebuild: 5,048 contracts had been awarded on GHANEPS from 3,205 tenders by April 2024 (GHA-002), and its use is mandatory for all public entities (GHA-004).",
-      "as_at": "2026-10-23"
+      "stage_sources": "GHA-004;GHA-005;GHA-006",
+      "gaps": "No source found gives a figure showing half or more of government tenders, contracts or procurement spending run through GHANEPS; the board chairman put utilisation at about 45% in October 2025.",
+      "note": "All public entities must use GHANEPS (November 2023), with full adoption enforced from January 2026. Utilisation of about 45% (October 2025) is under half, so not 5.",
+      "as_at": "2026-12-14"
     }
   ]
 }

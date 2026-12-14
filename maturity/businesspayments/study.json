@@ -1,8 +1,6 @@
 {
  "id": "businesspayments",
  "study_file": "maturity-study-businesspayments.md",
- "later_yes": true,
- "must_show": [1, 2],
  "pass": "first",
  "searched": "2026-10-23",
  "window_from": "2023-10-01",
@@ -96,7 +94,7 @@
     "An e-procurement system is procured, being built or piloted.",
     "Government tenders are published or bid online through a system in service.",
     "E-procurement runs from tender to award or payment, or is required of all public bodies.",
-    "A source from the past three years gives a figure for e-procurement: tenders, value or share of purchasing through it."
+    "A source from the past three years gives a figure showing half or more of government tenders, contracts or procurement spending run through the e-procurement system; a count with no share does not count."
    ],
    "criteria_of": "15e0fa561c08"
   }
@@ -153,7 +151,7 @@
   "counter": "first",
   "sub": "business",
   "gaps": {
-   "4": "No source found since October 2023 gives a figure for e-procurement.",
+   "4": "No source found since October 2023 gives a figure showing half or more of government tenders or procurement spending run through e-procurement.",
    "3": "No source found since October 2023 says e-procurement runs end to end or is required of all public bodies.",
    "2": "No source found since October 2023 says: is an e-procurement system in service.",
    "1": "No source found since October 2023 says: is e-procurement under way.",

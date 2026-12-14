@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
-      "endtoend": "",
-      "reported": "reported",
+      "endtoend": "endtoend",
+      "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZAF-005;ZAF-007",
-      "gaps": "Treasury said in October 2025 that procurement is still largely paper based, with a fully automated end-to-end tendering solution due by 2027/28 (ZAF-008), against the September 2026 deck listing eTenders functions through award (ZAF-006); end to end is not settled.",
-      "note": "National Treasury's September 2026 deck gives eTenders an average of 3,300 tenders and 1,800 awards a month (ZAF-007), a figure for e-procurement, with online bid submission (ZAF-005).",
-      "as_at": "2026-10-24"
+      "stage_sources": "ZAF-006;ZAF-007",
+      "gaps": "No source found gives a figure showing half or more of government tenders, contracts or procurement spending run through e-procurement. Treasury said in October 2025 that procurement was still largely paper based; 3,300 tenders a month gives no share.",
+      "note": "National Treasury's September 2026 deck says eTenders runs from planning through award to contract management. Its 3,300 tenders a month give no share of procurement, so not 5.",
+      "as_at": "2026-12-14"
     }
   ]
 }

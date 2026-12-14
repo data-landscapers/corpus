@@ -10,4 +10,4 @@
 
 ***Also on file***. [Malawi Police electronic traffic fine payment](<https://itweb.africa/article/malawi-police-digitises-traffic-fines/JBwEr7n3lrzM6Db2>); [TNM Mpamba](<https://itweb.africa/article/malawi-police-digitises-traffic-fines/JBwEr7n3lrzM6Db2>); [Airtel Money](<https://itweb.africa/article/malawi-police-digitises-traffic-fines/JBwEr7n3lrzM6Db2>); [Social cash transfer programmes](<https://malawi24.com/2026/09/04/macra-sounds-alarm-over-rising-digital-scams/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found gives a figure showing half or more of government tenders, contracts or spending run through MANePS.

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "endtoend": "endtoend",
-      "reported": "reported",
+      "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "UGA-006",
-      "gaps": "",
-      "note": "Rebuild: the 36 entities on EGP had done more than 38,000 contracts on it by April 2026 (UGA-006); rollout reached 136 entities in July 2026 (UGA-003).",
-      "as_at": "2026-10-23"
+      "stage_sources": "UGA-004;UGA-012;UGA-011",
+      "gaps": "No source found gives a figure showing half or more of government tenders, contracts or procurement spending run through e-procurement. 136 of 441 public entities were on eGP 2.0 by July 2026.",
+      "note": "eGP 2.0 runs bidding through to contract signing, and all 441 entities are to migrate by 2029. Only 136 of 441 were on it in July 2026, so not 5.",
+      "as_at": "2026-12-14"
     }
   ]
 }

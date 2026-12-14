@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No figure for the share of all government purchasing that goes through e-GP has been found.
+***Not found***. No source found gives a figure showing half or more of government tenders, contracts or spending run through e-GP.

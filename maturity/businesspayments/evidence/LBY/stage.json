@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "5",
+      "stage": "3",
       "system": "inservice",
-      "endtoend": "endtoend",
-      "reported": "reported",
+      "endtoend": "",
+      "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBY-002",
-      "gaps": "",
-      "note": "Rebuild: 189 government entities published tenders and 626 bids were announced on Attaat in July 2025 (LBY-002).",
-      "as_at": "2026-10-23"
+      "stage_sources": "LBY-001;LBY-002",
+      "gaps": "No source found says Attaat runs end to end or is required of all public bodies; 189 entities publishing tenders in July 2025 gives no share.",
+      "note": "Government entities publish tenders on Attaat (July 2025), so a system is in service. Nothing shows procurement run end to end through it, so not 4.",
+      "as_at": "2026-12-14"
     }
   ]
 }

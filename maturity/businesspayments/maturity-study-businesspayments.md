@@ -31,7 +31,7 @@ Asked in order. Each is answered with a date and a link.
 | 1 | Is e-procurement under way? | A source from the last three years says an e-procurement system is procured, being built or piloted |
 | 2 | Is an e-procurement system in service? | A source from the last three years says government tenders are published or bid online through a system in service |
 | 3 | Does it run end to end across government? | A source from the last three years says e-procurement runs from tender to award or payment, or is required of all public bodies |
-| 4 | Is its use reported with figures? | A source from the last three years gives a figure for e-procurement: tenders, value or share of purchasing through it |
+| 4 | Does most procurement run through it? | A source from the last three years gives a figure showing half or more of government tenders, contracts or procurement spending run through the e-procurement system |
 
 ## 3. The ladders
 
@@ -45,7 +45,7 @@ Asked in order. Each is answered with a date and a link.
 | 4 End to end | Yes to 3 |
 | 5 Use reported | Yes to 4 |
 
-**Settled as worded** *(Bill, 2026-10-23)*: a figure for e-procurement counts without a separate end-to-end yes, and a count of public bodies or users registered is not a figure for e-procurement. It stands as an exception to the rule that each step must be met *(message 114)*: `study.json` → `"later_yes": true`, with questions 1 and 2 still shown by their own evidence.
+**Volume, and its own end-to-end yes** *(Bill, 2026-12-14, message 221)*. A usage figure no longer answers question 3: end to end is shown by its own row, as every step is, and `later_yes` is withdrawn. Question 4 needs evidence of volume, a figure showing half or more of tenders, contracts or spending through the system; a count of tenders, awards or value with no share does not answer it, and nor does a count of public bodies or users registered. Benin, Djibouti, Libya, Senegal and Tunisia, with no end-to-end yes in the window, fall 5→3. Cameroon, Ghana (utilisation about 45%), Kenya, Liberia, Malawi, South Africa, Tanzania, Uganda and Zambia, with counts and no share of half or more, fall 5→4; Ghana's 2023 mandate for all public entities, enforced from January 2026, answers question 3. Ethiopia (65% of government procurement electronic in EFY 2016) and Mauritius (4,938 of 8,757 contracts in 2023/24) hold at 5.
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. `study.json` holds this as three aspects: `system` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `endtoend` (`endtoend`) for 3 and `reported` (`reported`) for 4.
 

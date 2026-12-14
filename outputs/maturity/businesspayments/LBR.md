@@ -10,4 +10,4 @@
 
 ***Also on file***. [instant payment system](<https://www.linkedin.com/posts/africanenda_bringing-every-stakeholder-to-the-table-isnt-activity-7494679350248820736--7a1>).
 
-***Not found***. No figure for the share of government purchasing through e-GP has been found.
+***Not found***. No source found gives a figure showing half or more of government tenders, contracts or spending run through e-GP.

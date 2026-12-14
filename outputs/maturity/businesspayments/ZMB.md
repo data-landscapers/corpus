@@ -10,4 +10,4 @@
 
 ***Also on file***. [CIPS](<https://www.zambiamonitor.com/zambia-says-rmb-payment-system-can-cut-trade-costs-deepen-china-investment/>); [Government Service Bus](<https://itweb.africa/article/digital-services-strengthen-zambia-finances/JBwEr7n3zk3M6Db2>); [ZamPortal](<https://itweb.africa/article/digital-services-strengthen-zambia-finances/JBwEr7n3zk3M6Db2>); [ZamPay](<https://itweb.africa/article/digital-services-strengthen-zambia-finances/JBwEr7n3zk3M6Db2>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found gives a figure showing half or more of government tenders, contracts or spending run through e-GP.

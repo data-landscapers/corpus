@@ -10,4 +10,4 @@
 
 ***Also on file***. [PAPSS](<https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found gives a figure showing half or more of government tenders, contracts or spending run through COLEPS.

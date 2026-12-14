@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "endtoend": "endtoend",
-      "reported": "reported",
+      "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZMB-003",
-      "gaps": "",
-      "note": "Rebuild: 14,732 tenders from 431 entities were published on E-GP in the third quarter of 2024 (ZMB-003).",
-      "as_at": "2026-10-23"
+      "stage_sources": "ZMB-002;ZMB-005;ZMB-003",
+      "gaps": "No source found gives a figure showing half or more of government tenders, contracts or procurement spending run through e-procurement. 14,732 tenders in the third quarter of 2024 gives no share.",
+      "note": "ZPPA directs that all public procurement run exclusively on e-GP. Its 14,732 tenders in a quarter of 2024 give no share of procurement, so not 5.",
+      "as_at": "2026-12-14"
     }
   ]
 }

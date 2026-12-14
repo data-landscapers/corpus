@@ -10,4 +10,4 @@
 
 ***Also on file***. [PI-SPI](<https://www.seneweb.com/fr/news/Economie/mobile-money-pourquoi-le-duel-orange-money-wave-ne-resume-plus-le-marche_n_505004.html>); [Orange Money](<https://www.seneweb.com/fr/news/Economie/mobile-money-pourquoi-le-duel-orange-money-wave-ne-resume-plus-le-marche_n_505004.html>); [Wave](<https://www.seneweb.com/fr/news/Economie/mobile-money-pourquoi-le-duel-orange-money-wave-ne-resume-plus-le-marche_n_505004.html>); [Max it](<https://www.wearetech.africa/en/fils-uk/news/tech/senegal-sonatel-connects-max-it-app-to-dakar-bus-rapid-transit-network>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. APPEL's first phase stops at the opening of bids, and generalisation is targeted for January 2027. No share of procurement through it has been found.

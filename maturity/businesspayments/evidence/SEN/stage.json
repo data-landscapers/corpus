@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "5",
+      "stage": "3",
       "system": "inservice",
-      "endtoend": "endtoend",
-      "reported": "reported",
+      "endtoend": "",
+      "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SEN-005",
-      "gaps": "",
-      "note": "Rebuild: 15 procedures, nine with electronic bid opening, had run on APPEL by February 2026 (SEN-005); generalisation is targeted for January 2027 (SEN-001).",
-      "as_at": "2026-10-23"
+      "stage_sources": "SEN-006;SEN-010",
+      "gaps": "APPEL is in its first phase, covering publication, submission and opening of bids, with generalisation targeted for January 2027; 15 procedures gives no share.",
+      "note": "APPEL runs tender publication and electronic bid submission and opening (February 2026). Its first phase stops before award, and it is not yet required of all bodies, so not 4.",
+      "as_at": "2026-12-14"
     }
   ]
 }

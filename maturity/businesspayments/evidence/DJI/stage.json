@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "5",
+      "stage": "3",
       "system": "inservice",
       "endtoend": "",
-      "reported": "reported",
+      "reported": "",
       "cap": "",
       "flags": "",
       "stage_sources": "DJI-002;DJI-003",
-      "gaps": "Bids are not yet submitted online: electronic submission is planned for 2026-2028 and a whole-cycle platform for 2027. Nothing found says the portal is required of all public bodies within the window.",
-      "note": "The procurement portal publishes tenders and results (DJI-002) and was reported in October 2026 to list 1,300 published contracts and 1,227 awards (DJI-003); a figure counts without an end-to-end yes.",
-      "as_at": "2026-10-24"
+      "gaps": "No source found says the portal runs end to end or is required of all public bodies; it publishes notices and awards, and 1,300 contracts since 2021 gives no share.",
+      "note": "The procurement portal publishes tenders and awards (October 2026), so a system is in service. Nothing shows procurement run end to end through it, so not 4.",
+      "as_at": "2026-12-14"
     }
   ]
 }

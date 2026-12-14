@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found gives a figure showing half or more of government tenders, contracts or spending run through eGP.

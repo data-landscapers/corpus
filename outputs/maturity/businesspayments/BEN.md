@@ -10,4 +10,4 @@
 
 ***Also on file***. [PI-SPI](<https://www.lanation.bj/numerique/plateforme-interoperable-du-systeme-de-paiement-instantane-banques-et-mobile-money-desormais-interconnectes-a-100-dans-luemoa>); [MTN Mobile Money](<https://fraternite.bj/transactions-financieres-au-benin-le-mobile-money-pour-contourner-la-taxe-sur-les-paiements-en-especes/>); [Moov Money](<https://fraternite.bj/transactions-financieres-au-benin-le-mobile-money-pour-contourner-la-taxe-sur-les-paiements-en-especes/>); [Celtiis Cash](<https://fraternite.bj/transactions-financieres-au-benin-le-mobile-money-pour-contourner-la-taxe-sur-les-paiements-en-especes/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found says SIGMaP runs end to end or is required of all public bodies, or that most tenders go through it.

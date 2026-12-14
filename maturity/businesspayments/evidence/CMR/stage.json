@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "endtoend": "endtoend",
-      "reported": "reported",
+      "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "CMR-003",
-      "gaps": "",
-      "note": "Rebuild: Coleps awarded 1,173 contracts from 2,334 published notices in 2025 (CMR-003).",
-      "as_at": "2026-10-23"
+      "stage_sources": "CMR-002;CMR-006;CMR-011",
+      "gaps": "No source found gives a figure showing half or more of government tenders, contracts or procurement spending run through e-procurement. COLEPS processed 4,669 contracts in the first half of 2026, and exclusive electronic award is compulsory only from 2027.",
+      "note": "COLEPS runs from tender notice to monitoring of execution under the December 2024 order. Its counts (4,669 contracts in early 2026) give no share of procurement, so not 5.",
+      "as_at": "2026-12-14"
     }
   ]
 }

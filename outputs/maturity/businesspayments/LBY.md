@@ -10,4 +10,4 @@
 
 ***Also on file***. [Moamalat Financial Services Company](<https://libyaherald.com/2026/10/electronic-transactions-reached-865-billion-libyan-dinars-by-end-of-september-2026-cbl/>); [CIPS](<https://www.scmp.com/news/china/diplomacy/article/3364171/why-chinese-yuan-could-soon-be-africas-most-important-currency>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found says Attaat runs end to end or is required of all public bodies, or gives a share of tenders through it.

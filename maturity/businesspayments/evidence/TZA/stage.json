@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "endtoend": "endtoend",
-      "reported": "reported",
+      "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TZA-012;TZA-002",
-      "gaps": "",
-      "note": "NeST had handled 397,395 procurement proceedings worth 40.4 trillion shillings by August 2026 (TZA-012), and the 2023 Act mandates it for all procurement (TZA-003), so stage 5.",
-      "as_at": "2026-10-30"
+      "stage_sources": "TZA-015;TZA-011;TZA-016",
+      "gaps": "No source found gives a figure showing half or more of government tenders, contracts or procurement spending run through e-procurement. NeST processed 430,643 tenders worth Sh42.6 trillion from September 2023 to October 2026, a count with no share.",
+      "note": "The 2023 Act requires all procurement through NeST, which runs from registration to payment. Its 430,643 tenders are a count with no share of procurement, so not 5.",
+      "as_at": "2026-12-14"
     }
   ]
 }

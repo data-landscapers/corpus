@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "endtoend": "endtoend",
-      "reported": "reported",
+      "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "KEN-013;KEN-002",
-      "gaps": "The KSh 18.3 billion processed through e-GP is the Treasury's own figure, given in November 2026; no share of all government purchasing has been found.",
-      "note": "All government procurement goes through e-GP from 1 July 2026 (KEN-002), and the Treasury said in November 2026 that contracts worth about KSh 18.3 billion had been processed through it (KEN-013).",
-      "as_at": "2026-11-05"
+      "stage_sources": "KEN-002;KEN-007;KEN-013",
+      "gaps": "No source found gives a figure showing half or more of government tenders, contracts or procurement spending run through e-procurement. KSh 18.3 billion processed and 402 tenders uploaded give no share.",
+      "note": "All government procurement must go through e-GP from July 2026, a platform covering the whole cycle. KSh 18.3 billion processed gives no share of procurement, so not 5.",
+      "as_at": "2026-12-14"
     }
   ]
 }

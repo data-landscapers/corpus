@@ -10,4 +10,4 @@
 
 ***Also on file***. [PAPSS](<https://en.africanmanager.com/tunisian-banks-urged-to-join-pan-african-papss-system/>).
 
-***Not found***. No figure for the value or share of purchasing through TUNEPS has been found.
+***Not found***. No source found since October 2023 states the 2019 mandate afresh. No figure for the value or share of purchasing through TUNEPS has been found.
