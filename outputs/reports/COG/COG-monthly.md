@@ -1,11 +1,11 @@
 ---
 title: Congo — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: COG
-ledger_rows: 24
+ledger_rows: 25
 not_held: 6
-record: ef8d1737db1b
+record: aae85ee66e6b
 ---
 
 # News, Nov – Dec 2026
@@ -439,8 +439,26 @@ Summarised under [Cybersecurity](#cybersecurity).
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 </nav>
+
+### Literacy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">School awareness campaign on digital violence (EF2C)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Genre: les élèves édifiés sur les ''violences numériques''](https://www.adiac-congo.com/content/genre-les-eleves-edifies-sur-les-violences-numeriques-172785)** — Les Depeches de Brazzaville, 12 December 2026
+
+EF2C reports reaching over 420 lycée pupils in north Brazzaville, 25 Nov to 10 Dec 2026.
+
+</div>
+
+</div>
 
 ### Training and skills
 
