@@ -120,10 +120,10 @@ A 2009 act with cybercrime offences is in force, and a court sentenced a man for
 
 ### Guinea: 4 Operating
 
-A cybercrime law has been in force since 2016; courts used it in 2025. Regular use is not known.
+A cybercrime law has been in force since 2016; courts used it in 2025 and 2026. Regular use is not known.
 
+- The Kaloum criminal court on Monday 19 January 2026 convicted two men of fraudulent intrusion into a computer system and harm to Skye Bank's image, over more than 600 million GNF, sentencing each to 24 months, 10 suspended, and a 5 million GNF fine, per Djamana Info (the article prints the year as 2025 on its date of publication) ([source, 2026-01-19](https://djamanainfo.com/affaire-skye-bank-deux-condamnations-a-24-mois-de-prison-un-prevenu-acquitte/)).
 - The Dixinn court of first instance tried on 14 October 2025 a man, held since 12 August 2024, for recording and sharing personal data under articles 31 and 32 of the cybercrime law and article 872 of the penal code ([source, 2025-10-14](https://agpguinee.com/guinee-justice-mamady-conde-juge-pour-diffusion-illegale-de-donnees-personnelles/)).
-- The Kaloum criminal court sentenced a man to five years and a 500,000,000 GNF fine for extortion and fraud through a computer system, with assets confiscated under the laws on money laundering and on cybersecurity, per Guinee360 citing a GIABA 2025 report ([source, 2025-08-10](https://www.guinee360.com/10/08/2025/cyberchantage-un-apprenti-chauffeur-escroque-plus-de-50-000-usd-soffre-deux-vehicules-et-construit-un-video-club-et-un-bar/)).
 - The ministry's secretary-general Nouhan Traore says Guinea has put in place the law on cybersecurity and protection of personal data ([source, 2025-10-14](https://lepunch.net/2025/10/14/intelligence-artificielle-la-guinee-sengage-vers-une-strategie-nationale-via-un-atelier-diagnostic/)).
 
 ### Madagascar: 4 Operating
@@ -179,14 +179,15 @@ The 2025 Cyber Crimes Act is in force; a 2024 data-access charge under its prede
 
 ### Zimbabwe: 4 Operating
 
-Cybercrime offences in the criminal code are in force, and a man was jailed in 2026 for cyber-bullying a former partner.
+Cybercrime offences in the criminal code are in force, and courts convicted two people of cyber offences in 2026; regular use is not known.
 
+- An Inyathi magistrate convicted a woman of cyber-bullying and harassment under Section 164B of the Cyber and Data Protection Act for abusive WhatsApp messages sent on 29 July to a hospital nurse aide, and fined her US$300, The Herald reported; the conviction is dated by the article's published date ([source, 2026-10-20](https://www.heraldonline.co.zw/inyathi-woman-fined-us300-for-whatsapp-harassment/)).
 - NewZimbabwe reports a Bindura magistrate jailed a man who unlawfully entered his former partner's social media accounts and posted obscene content there ([source, 2026-03-07](https://www.newzimbabwe.com/dont-weaponise-social-media-to-settle-personal-scores-court-tells-man-for-cyberbullying-ex-girlfriend/)).
 - POTRAZ's Director General stated on 24 January 2026 that Zimbabwe has no standalone cyber crimes act, and that cybercrime offences (hacking, data interference, cyber-bullying, child abuse material and others, ss.163-168) are in force in Part VIII of the Criminal Law (Codification and Reform) Act [Chapter 9:23], as amended in 2021 ([source, 2026-01-24](https://news.pindula.co.zw/2026/01/25/there-is-no-separate-cyber-crimes-act-in-zimbabwe-potraz/)).
 
 ### Botswana: 3 Established
 
-A 2025 cybersecurity act awaits commencement and the 2018 cybercrime act stays in force until then; no use of either is known.
+A 2025 cybersecurity act awaits commencement and the 2018 cybercrime act stays in force; its one 2026 use found was against speech.
 
 - The Cybersecurity Act, 2025 (Act No. 21 of 2025) was assented to on 5 November 2025 and gazetted on 11 November 2025; its commencement is on a date the Minister appoints by Order, shown as on notice, and it repeals and replaces the Cybercrime and Computer Related Crimes Act 2018 ([source, 2025-11-05](https://www.bocra.org.bw/sites/default/files/sites/default/files/documents/Cybersecurity_ACT_-_5%20Nov_2025.pdf)).
 
@@ -240,7 +241,7 @@ Cybercrime offences are in the Penal Code in force since 2021; a separate cybers
 
 ### DR Congo: 3 Established
 
-A digital code has been in force since 2023, and in August 2026 police were told to enforce it; no case is known.
+A digital code has been in force since 2023; its one case found, in 2026, punished speech, so use protecting people is not known.
 
 - The Attorney General at the Court of Cassation told judicial police officers on 17 August 2026 to take up offences under the Digital Code on their own initiative, treating the Code as in force ([source, 2026-08-17](https://acp.cd/anglais/drc-judicial-police-officers-advised-to-prosecute-perpetrators-of-digital-offences/)).
 - ACP states that the Code du numérique, promulgated in 2023, makes non-consensual sharing of intimate content, privacy breaches and cyberharassment criminal offences in the DRC ([source, 2023](https://acp.cd/genre/violence-numerique-une-proposition-de-loi-de-protection-des-victimes-annoncee-a-kinshasa/)).

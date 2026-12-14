@@ -1,17 +1,17 @@
 {
- "iso3": "GIN",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "4",
-   "standing": "in-force",
-   "use": "used",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "GIN-007;GIN-008;GIN-002",
-   "gaps": "No source shows the law in regular use to protect people or systems in the last two years.",
-   "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
-   "as_at": "2026-12-12"
-  }
- ]
+  "iso3": "GIN",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "4",
+      "standing": "in-force",
+      "use": "used",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "GIN-013;GIN-007;GIN-002",
+      "gaps": "No source shows the law in regular use to protect people or systems in the last two years.",
+      "note": "The law is in force, and three cases protecting people or systems are on record in two years: a computer intrusion conviction in January 2026 and cases in August and October 2025. Three cases are not regular use, so not 5.",
+      "as_at": "2026-12-14"
+    }
+  ]
 }
