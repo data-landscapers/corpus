@@ -3,9 +3,9 @@ title: Kenya — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: KEN
-ledger_rows: 155
+ledger_rows: 160
 not_held: 5
-record: b075cc0f247b
+record: 1bc7a21e4e6e
 ---
 
 # News, Nov – Dec 2026
@@ -215,6 +215,20 @@ The Communications Authority of Kenya is developing a regulatory framework for A
 **[Shaping an inclusive, secure and future-ready digital economy in Kenya](https://ipris.digital/shaping-an-inclusive-secure-and-future-ready-digital-economy-in-kenya/)** — iPRIS, 8 December 2026
 
 The Communications Authority of Kenya is developing a regulatory framework for AI, digital platforms and emerging technologies. It covers consumer redress, deepfakes and scams, algorithmic fairness and personal data. The framework is not yet final.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Accession to the Budapest Convention on Cybercrime</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya moves to strengthen fight against online fraud as Parliament approves cybercrime treaty](https://www.pulse.co.ke/story/kenya-approves-budapest-convention-on-cybercrime-as-parliament-clears-accession-2026121207102511845)** — Pulse Kenya, 12 December 2026
+
+National Assembly approves Budapest Convention accession; applies three months after instrument is deposited.
 
 </div>
 
@@ -1494,6 +1508,20 @@ A lawyer has asked Kenya's Competition Authority to freeze Kenya Power's plan to
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank directive on payment service providers' customer and merchant verification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBK Tightens Digital Payment and AI Verification Rules](https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules)** — The Kenyan Wall Street, 14 December 2026
+
+Four verification levels, two factors, deepfake detection for biometrics and no AI-only approvals for payment onboarding.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1993,6 +2021,20 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 **[MPs must stop mobile money snooping system](https://www.businessdailyafrica.com/bd/opinion-analysis/columnists/mps-must-stop-mobile-money-snooping-system-11246020)** — Business Daily, 10 December 2026
 
 An opinion article of 10 December 2026 asks Kenya's MPs to stop a revenue assurance system contracted by the Communications Authority. The writer says it would collect call records and mobile money transactions on every subscriber. The writer says this would breach constitutional privacy rights and data protection law.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Police Service Information Management System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenyans to report crimes via digital OB system from January 2027](https://www.kenyanews.go.ke/kenyans-to-report-crimes-via-digital-ob-system-from-january-2027/)** — Kenya News Agency, 14 December 2026
+
+Remote crime reporting promised from January 2027, alongside CCTV in six urban centres.
 
 </div>
 
@@ -2522,6 +2564,20 @@ The University of Nairobi and China's Fujian University of Technology ran a two-
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smart Africa Digital Academy and Kenya School of Government partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Smart Africa Partners Kenya School of Government to Train 500 Public Officials](https://techafricanews.com/2026/12/14/smart-africa-kenya-school-government-train-500-public-officials/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Five-year MoU; 500 officials to be trained in 2027 on digital infrastructure, AI and service design.
+
+</div>
+
+</div>
+
 ### Research institutions
 
 <div class="monthly-story" markdown="1">
@@ -2542,6 +2598,8 @@ Rongo University was awarded a UNESCO Chair on Ethical Artificial Intelligence f
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
 <a href="#access-to-services">Access to services</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-divides">Digital divides</a>
 </nav>
 
 ### Access to services
@@ -2583,6 +2641,22 @@ Safaricom said Fuliza, its M-PESA overdraft service, earned KES 4.9 billion in t
 **[Early-Stage Capital Alone Will Not Build a Commercial Assistive Technology Market in Africa](https://techafricanews.com/2026/12/09/momentous-pilot-fund-assistive-technology-africa/)** — Tech Africa News, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 The Assistive Technologies for Disability Trust and the Judith Neilson Foundation have launched a US$500,000 pilot fund. It will invest in up to five early-stage African startups building digital solutions for disabled people, with technical assistance alongside the money.
+
+</div>
+
+</div>
+
+### Digital divides
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Adult internet use (After Access survey)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From connectivity to meaningful digital inclusion in Kenya: Preliminary findings](https://researchictafrica.net/research/from-connectivity-to-meaningful-digital-inclusion-in-kenya-preliminary-findings/)** — Research ICT Africa, 14 December 2026
+
+Adult internet use 61% in 2026 against 27% in 2012; only 29% of users reach government services online.
 
 </div>
 
