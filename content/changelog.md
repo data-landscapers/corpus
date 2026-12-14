@@ -1,3 +1,7 @@
+## 14 December 2026
+
+- Stage 5 on eight maturity indicators now needs evidence of volume, such as half or more of tenders processed or returns filed online, not a mandate, a connection or activity alone. Forty-three cells fall, most to 4; an arrest over speech about a leader no longer counts as AI harms enforcement.
+
 ## 12 December 2026
 
 - The cybercrime law indicator no longer counts arrests and prosecutions of journalists, critics or social media users over what they said as use of the law. Eighteen countries fall, fourteen of them to 3, where no case held protects people or systems.
