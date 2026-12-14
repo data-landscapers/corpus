@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: GMB
-ledger_rows: 23
+ledger_rows: 25
 not_held: 2
-record: 894e349a3f74
+record: 1e0021e5bc39
 ---
 
 # News, Nov – Dec 2026
@@ -113,6 +113,8 @@ The African Development Bank posted an expression of interest on 6 November 2026
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
@@ -121,6 +123,22 @@ The African Development Bank posted an expression of interest on 6 November 2026
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Alport Banjul terminal operating system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GRA Commissioner General Warns Clearing Agents Against Misconduct](https://foroyaa.net/article/gra-commissioner-general-warns-clearing-agents-against-misconduct)** — Foroyaa, 14 December 2026
+
+Customs AGM: duty waivers now in the Single Window; Banjul cargo about 2.8m tonnes to September 2026.
+
+</div>
+
+</div>
 
 ### Digital Identity and CRVS
 
@@ -265,6 +283,20 @@ The Gambia's Independent Electoral Commission announced on 2 December 2026 that 
 **[Introduction of an Electronic Invoicing System for VAT and Other Taxes](https://www.gra.gm/news/4ccc6fb1-f4a0-11f1-96d0-029254d29bb1)** — Gambia Revenue Authority, 10 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Duty Waiver Application System</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[GRA Commissioner General Warns Clearing Agents Against Misconduct](https://foroyaa.net/article/gra-commissioner-general-warns-clearing-agents-against-misconduct)** — Foroyaa, 14 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
 
 </div>
 
