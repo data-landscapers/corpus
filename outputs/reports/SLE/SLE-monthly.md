@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: SLE
-ledger_rows: 40
+ledger_rows: 41
 not_held: 4
-record: 52c62ae8d280
+record: 44ed19659560
 ---
 
 # News, Nov – Dec 2026
@@ -648,6 +648,8 @@ Sierra Leone's communications ministry presented two investment proposals at WAI
 <a href="#literacy">Literacy</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#research-institutions">Research institutions</a>
 </nav>
 
 ### Literacy
@@ -677,6 +679,22 @@ Statistics Sierra Leone published snapshots of its 2025-26 household survey, run
 **[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
 Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In Africa reported on 27 November 2026. About 1,000 creative professionals get access to the Gemini assistant and other AI tools. They are in Nigeria, Ghana, Kenya, South Africa and Sierra Leone. It was announced at Google's Africa Cloud Summit in Johannesburg, on a date not stated.
+
+</div>
+
+</div>
+
+### Research institutions
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Research Centre at Baze University, Abuja, pledged by the President</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bio pledges digital research centre, endowment fund for Baze University](https://www.vanguardngr.com/2026/12/bio-pledges-digital-research-centre-endowment-fund-for-baze-university/)** — Vanguard, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Bio pledges Digital Research Centre; proposes one-stop West African business registration platform.
 
 </div>
 
