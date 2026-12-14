@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "4",
-      "build": "underway",
+      "stage": "3",
+      "build": "inservice",
       "compute": "",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MRT-007;MRT-004",
-      "gaps": "No source found since October 2023 says national AI computing, models or datasets are open to named users.",
-      "note": "MauriAI of Nouakchott has published Hassaniya speech datasets (MRT-004), and SupNum's research unit works on a platform of two NVIDIA DGX Spark stations (MRT-007). No outside user of it is named, so not 5.",
-      "as_at": "2026-12-11"
+      "stage_sources": "MRT-004",
+      "gaps": "SupNum's two NVIDIA DGX Spark stations are desktop AI computers; no source found since October 2023 says a facility with GPU servers or AI accelerators is in service in the country.",
+      "note": "MauriAI of Nouakchott has publicly released Hassaniya speech datasets (October 2026). The only AI computing found is two desktop DGX Spark stations, so not 4.",
+      "as_at": "2026-12-14"
     }
   ]
 }

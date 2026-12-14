@@ -46,3 +46,7 @@ TZA,376,compute,compute,removed,Stage 4c 2026-12-11 (compute:compute): the sourc
 GAB,189,build,inservice,revalued: underway,"Stage 4c 2026-12-11: a launch dated 2025, while the platform was presented on 7 October 2026 as available soon; no release is shown"
 GAB,191,build,inservice,revalued: underway,"Stage 4c 2026-12-11: a launch dated 2025, while the platform was presented on 7 October 2026 as available soon; no release is shown"
 TZA,375,shared,shared,removed,Stage 4c 2026-12-11 (shared:shared): the lab counts researchers without saying any came from outside the university that runs it
+SWZ,002,build,inservice,removed,"Bill's ruling 219, 2026-12-14: a maker named after the country, with no stated base, does not show the model was built there"
+MDG,003,compute,compute,removed,"Bill's ruling 218, 2026-12-14: NVIDIA DGX Spark units are desktop AI computers, not a facility with GPU servers"
+MRT,007,compute,compute,removed,"Bill's ruling 218, 2026-12-14: two NVIDIA DGX Spark stations are desktop AI computers, not a facility with GPU servers"
+TZA,006,compute,compute,removed,"Bill's ruling 218, 2026-12-14: a single GPU workstation is not a facility with GPU servers; TZA-016's GPU servers carry the stage"

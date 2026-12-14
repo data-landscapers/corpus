@@ -177,3 +177,7 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-11,GAB,tech.ai--development-of-national-regional-ai-systems,fact,2,2,GAB-001;GAB-004,A ministry dates Obone AI's launch to 2025 and a later report calls it coming soon; no release is read.
 2026-12-11,TZA,tech.ai--development-of-national-regional-ai-systems,fact,4,4,TZA-006,A university lab counts 16 researchers using its infrastructure without saying any are from outside.
 2026-12-11,ZWE,tech.ai--development-of-national-regional-ai-systems,fact,4,4,ZWE-005,A national institute's computing platform went live in December 2026; no user is named.
+2026-12-14,MDG,tech.ai--development-of-national-regional-ai-systems,ruling,4,3,MDG-004,"A facility with GPU servers is needed; desktop AI computers such as NVIDIA DGX Spark units do not count, and no other AI computing has been found."
+2026-12-14,MRT,tech.ai--development-of-national-regional-ai-systems,ruling,4,3,MRT-004,"A facility with GPU servers is needed; desktop AI computers such as NVIDIA DGX Spark units do not count, and no other AI computing has been found."
+2026-12-14,TZA,tech.ai--development-of-national-regional-ai-systems,ruling,4,4,TZA-016;TZA-015,Desktop AI computers and a single GPU workstation do not count; the University of Dodoma's GPU servers keep AI computing in service.
+2026-12-14,SWZ,tech.ai--development-of-national-regional-ai-systems,ruling,3,2,SWZ-001,"A maker named after the country, with no source stating its base, does not show the model was built there; no other model in service has been found."

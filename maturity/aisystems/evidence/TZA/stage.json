@@ -1,18 +1,18 @@
 {
- "iso3": "TZA",
- "cells": [
-  {
-   "sub_indicator": "localai",
-   "stage": "4",
-   "build": "inservice",
-   "compute": "compute",
-   "shared": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "TZA-006",
-   "gaps": "The AfriAI Lab counts 16 researchers on its infrastructure (TZA-016) without saying any came from outside the University of Dodoma.",
-   "note": "GPU computing is in service at Mzumbe University and the University of Dodoma. The Dodoma lab counts its users but not outside ones, so not 5.",
-   "as_at": "2026-12-11"
-  }
- ]
+  "iso3": "TZA",
+  "cells": [
+    {
+      "sub_indicator": "localai",
+      "stage": "4",
+      "build": "inservice",
+      "compute": "compute",
+      "shared": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "TZA-016;TZA-015",
+      "gaps": "The AfriAI Lab counts 16 researchers on its infrastructure without saying any came from outside the University of Dodoma.",
+      "note": "The University of Dodoma's AfriAI Lab runs NVIDIA A30 and A6000 GPU servers and shares its crop-disease datasets. No outside user of that computing is named, so not 5.",
+      "as_at": "2026-12-14"
+    }
+  ]
 }

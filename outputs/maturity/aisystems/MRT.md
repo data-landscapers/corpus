@@ -4,10 +4,10 @@
 
 **Model, dataset or computing.** [In June 2026 the digital transformation ministry and the World Bank agreed to mobilise more funds for data infrastructure and data sharing](<https://saharamedias.net/257839/>). [The aim is to widen AI use and develop intelligent systems under WARDIP](<https://saharamedias.net/257839/>). [In September 2026 researchers presented Enemray, a Hassaniya language model trained on a new Mauritanian corpus](<https://arxiv.org/abs/2609.14829>). [In October 2026 MauriAI of Nouakchott said it had published two Hassaniya speech datasets](<https://doi.org/10.5281/zenodo.23400929>).
 
-**AI computing.** [In October 2026 SupNum said its accredited research unit relies on a computing platform of two NVIDIA DGX Spark stations](<https://supnum.mr/habilitation-ursia/>).
+**AI computing.** [In October 2026 SupNum said its accredited research unit relies on a computing platform of two NVIDIA DGX Spark stations](<https://supnum.mr/habilitation-ursia/>). No facility with GPU servers has been found.
 
 **Shared with users.** No source found since October 2023 says national AI computing, models or datasets are open to named users. The nearest fact: [MauriAI's speech datasets were public in October 2026](<https://doi.org/10.5281/zenodo.23400929>).
 
 ***Also on file***. None found.
 
-***Not found***. No source found since October 2023 says national AI computing, models or datasets are open to named users.
+***Not found***. No source found since October 2023 says a facility with GPU servers or AI accelerators is in service in the country.

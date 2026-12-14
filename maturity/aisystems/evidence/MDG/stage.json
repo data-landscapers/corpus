@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "4",
-      "build": "underway",
+      "stage": "3",
+      "build": "inservice",
       "compute": "",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MDG-003;MDG-004",
-      "gaps": "No source found since October 2023 says national AI computing, models or datasets are open to named users. The number of Ingedata's DGX Spark units is not stated.",
-      "note": "Artifisialy released a Malagasy speech model (MDG-004), and Ingedata's NVIDIA DGX Spark units are in the country with a team working on them (MDG-003). No outside user of that computing is named, so not 5.",
-      "as_at": "2026-12-11"
+      "stage_sources": "MDG-004",
+      "gaps": "Ingedata's NVIDIA DGX Spark units are desktop AI computers; no source found since October 2023 says a facility with GPU servers or AI accelerators is in service in the country.",
+      "note": "Artifisialy released ABIDI v1, a Malagasy text-to-speech model, as a free public alpha in November 2025. The only AI computing found is desktop DGX Spark units, so not 4.",
+      "as_at": "2026-12-14"
     }
   ]
 }

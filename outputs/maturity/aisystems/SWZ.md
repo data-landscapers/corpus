@@ -2,7 +2,7 @@
 
 ## AI built at home
 
-**Model, dataset or computing.** [In October 2024 the Royal Science and Technology Park of Eswatini and the University of Eswatini signed an AI MoU](<https://ivi.ac.rs/en/news/memorandum-of-understanding-signed-between-serbia-and-eswatini-to-strengthen-cooperation-in-artificial-intelligence/>). [Their partners are Serbia's Institute for AI and Science and Technology Park Novi Sad](<https://ivi.ac.rs/en/news/memorandum-of-understanding-signed-between-serbia-and-eswatini-to-strengthen-cooperation-in-artificial-intelligence/>). [Its key focus is developing language models and generative AI in siSwati](<https://ivi.ac.rs/en/news/memorandum-of-understanding-signed-between-serbia-and-eswatini-to-strengthen-cooperation-in-artificial-intelligence/>). [In 2026 AI Eswatini published AfriBERTa-siSwati, a language model it developed for siSwati](<https://huggingface.co/AIEswatini/afriberta-siswati>).
+**Model, dataset or computing.** [In October 2024 the Royal Science and Technology Park of Eswatini and the University of Eswatini signed an AI MoU](<https://ivi.ac.rs/en/news/memorandum-of-understanding-signed-between-serbia-and-eswatini-to-strengthen-cooperation-in-artificial-intelligence/>). [Their partners are Serbia's Institute for AI and Science and Technology Park Novi Sad](<https://ivi.ac.rs/en/news/memorandum-of-understanding-signed-between-serbia-and-eswatini-to-strengthen-cooperation-in-artificial-intelligence/>). [Its key focus is developing language models and generative AI in siSwati](<https://ivi.ac.rs/en/news/memorandum-of-understanding-signed-between-serbia-and-eswatini-to-strengthen-cooperation-in-artificial-intelligence/>). [In 2026 a Hugging Face card said AI Eswatini developed and published AfriBERTa-siSwati](<https://huggingface.co/AIEswatini/afriberta-siswati>), a siSwati language model. The card does not say where AI Eswatini is based.
 
 **AI computing.** No source found since October 2023 says a facility with GPUs or AI accelerators is in service in the country. The nearest fact found: [in October 2024 Eswatini signed an AI MoU with Serbian partners](<https://ivi.ac.rs/en/news/memorandum-of-understanding-signed-between-serbia-and-eswatini-to-strengthen-cooperation-in-artificial-intelligence/>).
 
@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found since October 2023 says a facility with GPUs or AI accelerators is in service in the country.
+***Not found***. No source found places AI Eswatini in the country, or shows a model built there in service. No source found since October 2023 says a facility with GPUs or AI accelerators is in service in the country.

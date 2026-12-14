@@ -30,7 +30,7 @@ Asked in order. Each is answered with a date and a link.
 |---|---|---|
 | 1 | Is a national AI model, dataset or AI computing facility under way? | A source from the last three years says one is being built, piloted, or planned with a named builder, funder or site |
 | 2 | Is one built or hosted in the country in service? | A source from the last three years shows an AI model built in the country released or in use, a dataset built in the country for AI published, or AI computing in service in the country |
-| 3 | Is AI computing in service in the country? | A source from the last three years says a facility with GPUs or other AI accelerators is in service in the country |
+| 3 | Is AI computing in service in the country? | A source from the last three years says a facility with GPU servers or other AI accelerators is in service in the country; desktop AI computers and workstations do not count |
 | 4 | Is it shared with users? | A source from the last three years says national AI computing, models or datasets are open to researchers, startups or other countries, with users from outside the body that runs them named or counted |
 
 ## 3. The ladders
@@ -54,6 +54,8 @@ Asked in order. Each is answered with a date and a link.
 - **Built in the country** *(Bill, message 175; question 2 rewritten under R185, 2026-12-09)*: a source shows it by naming a maker based there (a body, company, university, startup or team that the source places there or calls the country's own) or by saying the work was done there. A foreign partner does not disqualify where such a maker is named. An organisation of the country counts though its founder studies abroad. A model of a national language, a launch or use in the country, an individual placed abroad, or a record naming no maker or place shows nothing.
 - **Computing is in the country only where a source places the hardware there.** A service sold in the country on hardware whose site is not stated is under way, not in service.
 - **In service means released or in use.** A pilot or an unreleased prototype is under way.
+- **A maker's name does not place it** *(Bill, 2026-12-14, message 219)*: a maker called after the country, such as "AI Eswatini", with no source stating its base, does not show the work was done there. Eswatini falls 3→2.
+- **A facility means GPU servers, not desktops** *(Bill, 2026-12-14, message 218)*: desktop AI computers, such as NVIDIA DGX Spark units, and a single GPU workstation do not answer question 3. Madagascar and Mauritania fall 4→3; Tanzania stays at 4 on the University of Dodoma's NVIDIA A30 and A6000 GPU servers.
 
 ## 4. The norm
 

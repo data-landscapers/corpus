@@ -21,9 +21,9 @@ The Continental AI Strategy asks that a country can manage its own data and AI, 
 | Stage | Countries |
 |---|---|
 | 5 Mature | 6 |
-| 4 Operating | 14 |
-| 3 Established | 23 |
-| 2 Nascent | 9 |
+| 4 Operating | 12 |
+| 3 Established | 24 |
+| 2 Nascent | 10 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
 | No evidence | 2 |
@@ -102,25 +102,11 @@ A ministry platform offered researchers free GPU time in 2026; how many were giv
 - An MCIT adviser's slides state that the Applied Innovation Center has a set of 68 GPUs, a high-performance computer of 0.1 PFLOP established in 2021 ([source, 2024-08](https://www.ctc-n.org/sites/default/files/2024-09/Session%204_1_Egypt%20National%20AI%20Strategy%20%28Updated%29.pdf)).
 - The MCIT Applied Innovation Center built homegrown AI applications including the Karnak LLM, Loghat and Bel Masry, the minister said ([source, 2026-09](https://techafricanews.com/2026/09/25/egypt-ai-council-national-ai-strategy-quantum-computing/)).
 
-### Madagascar: 4 Operating
-
-A company had compact AI computers at work in 2025; no outside user of them is known.
-
-- Ingedata announced the arrival in Madagascar of its new NVIDIA DGX Spark units, each built on the GB10 Grace Blackwell superchip; an employee reports being in the first team working with the machine ([source, 2025-11-06](https://www.linkedin.com/posts/faliniaina-francki-andriatsilavo-41a577265_dgxspark-activity-7392128377274486785-d4mZ)).
-- Artifisialy announced that, with '100% Malagasy' talent, it released ABIDI v1, its first text-to-speech model for the Malagasy language, as a free public alpha ([source, 2025-11-04](https://www.linkedin.com/posts/tombo-andriamahatana_abidi-artifisialy-ttsmalagasy-activity-7391438735847936000-MWv_)).
-
 ### Malawi: 4 Operating
 
 AI computing was in service in the country in 2026; no source found reports its use by others.
 
 - UNDP's programme procured and deployed country-hosted GPU compute in Malawi ([source, 2026-09-17](https://www.undp.org/africa/publications/local-ai-compute-infrastructure-africa-lessons-six-country-hosted-deployments-governance-and-effective-use)).
-
-### Mauritania: 4 Operating
-
-A national institute's research unit had two AI computing stations in 2026; no outside user of them is known.
-
-- SupNum states that its research unit URSIA, one of whose two axes covers AI and data, relies on a computing platform of two NVIDIA DGX Spark stations ([source, 2026-10-31](https://supnum.mr/habilitation-ursia/)).
-- Mohamed Lamine Bewa of MauriAI, Nouakchott, states that the speech datasets Hassaniya Read Speech v1 and Hassaniya Speech Test v1 are publicly released on Hugging Face ([source, 2026-10-15](https://doi.org/10.5281/zenodo.23400929)).
 
 ### Mauritius: 4 Operating
 
@@ -142,9 +128,10 @@ AI computing was in service in the country in 2026; no source found reports its 
 
 ### Tanzania: 4 Operating
 
-AI computing was in service in the country in 2026; no source found reports its use by others.
+A university ran GPU servers for AI in 2026; no outside user of them is known.
 
-- Ghent University's IDLab-AIRO says it installed a new GPU workstation at Mzumbe University in Morogoro, from which a workshop served LLMs, image generation and speech pipelines, as the university's new Centre for AI Research and Innovation (CAIRI) was inaugurated ([source, 2026-04](https://airo.ugent.be/news/202604_workshop_at_mzumbe/)).
+- The AfriAI Lab at the University of Dodoma says it runs NVIDIA A30 and A6000 GPU servers for model development and evaluation ([source, 2026](https://afriailab.udom.ac.tz/resources/)).
+- The AfriAI Lab at the University of Dodoma shares labelled crop-disease image datasets totalling 102,668 images, collected on Tanzanian farms and published in Data in Brief, according to the lab ([source, 2026](https://afriailab.udom.ac.tz/resources/)).
 
 ### Togo: 4 Operating
 
@@ -241,12 +228,6 @@ Open Tigrinya datasets for AI were published by 2026; no source found reports AI
 
 - GeezLab's GLaRe programme lists open Tigrinya datasets, including the TiNC24 NER corpus (200K+ words) and the TiPOSC24 part-of-speech corpus (118K+ tokens), both led by students at Mai Nefhi College of Engineering ([source, 2026](https://research.geezlab.com/)).
 
-### Eswatini: 3 Established
-
-A siSwati language model by AI Eswatini was public in 2026; AI computing in the country is not known.
-
-- A Hugging Face model card says AI Eswatini developed AfriBERTa-siSwati, a language model fine-tuned for siSwati on 114,839 English-siSwati sentence pairs, and published it there ([source, 2026](https://huggingface.co/AIEswatini/afriberta-siswati)).
-
 ### Ghana: 3 Established
 
 Ghana-built AI models were in use in 2026 at a health AI lab and the statistics service; AI computing in service is not known.
@@ -273,12 +254,24 @@ An AI model or dataset built in the country was in service in 2025; AI computing
 
 - Libya Herald reports the LIBIGPT project, the first generative AI model in Libya, implemented by Smart Co for Technology Projects and Artificial Intelligence, was announced in Tripoli ([source, 2025-10-27](https://libyaherald.com/2025/10/libyas-first-ai-system-libigpt-launched-in-presence-of-minister-of-economy-and-trade)).
 
+### Madagascar: 3 Established
+
+A startup released a Malagasy speech model in 2025; the only AI computers found are desktop units, so no GPU facility is known.
+
+- Artifisialy announced that, with '100% Malagasy' talent, it released ABIDI v1, its first text-to-speech model for the Malagasy language, as a free public alpha ([source, 2025-11-04](https://www.linkedin.com/posts/tombo-andriamahatana_abidi-artifisialy-ttsmalagasy-activity-7391438735847936000-MWv_)).
+
 ### Mali: 3 Established
 
 An AI model or dataset built in the country was in service in 2025; AI computing is not on record.
 
 - RobotsMali AI4D Lab in Bamako released 612 hours of transcribed Bambara speech, fine-tuned ASR models (Parakeet and QuartzNet based, deployed in the An Be Kalan app) and the 45-recording Nyana-Eval benchmark, as part of African Next Voices ([source, 2025-11-26](https://robotsmali.org/en/african-next-voices-robotsmali-releases-major-bambara-dataset-models-research-tools/)).
 - RobotsMali AI4D Lab published two open-source Bambara speech-recognition models, Soloni-114M TDT-CTC and QuartzNet-15x5, trained on about 35 hours of Bambara audio, with weights on Hugging Face ([source, 2025-02-13](https://robotsmali.org/en/robotsmali-ai4d-lab-devoile-deux-modeles-open-source-pour-la-reconnaissance-vocale-en-bambara/)).
+
+### Mauritania: 3 Established
+
+A Nouakchott group released Hassaniya speech datasets in 2026; the only AI computers found are desktop units, so no GPU facility is known.
+
+- Mohamed Lamine Bewa of MauriAI, Nouakchott, states that the speech datasets Hassaniya Read Speech v1 and Hassaniya Speech Test v1 are publicly released on Hugging Face ([source, 2026-10-15](https://doi.org/10.5281/zenodo.23400929)).
 
 ### Mozambique: 3 Established
 
@@ -321,6 +314,12 @@ A national AI model, dataset or computing facility was under way in 2024; none b
 A university lecturer was building a Fang and Bubi dataset in 2026; no released model or AI computing is known.
 
 - Fulbright Specialist Valerie Riggs writes that an engineering faculty member she met in Equatorial Guinea during her April 2026 visit to the Afro-American University of Central Africa was already building a Fang and Bubi vocabulary dataset ([source, 2026-04](https://www.baltimoreteachernetwork.org/newsletter/what-happens-when-ai-doesnt-know-your-community)).
+
+### Eswatini: 2 Nascent
+
+An AI MoU of 2024 plans siSwati language models; no model built in the country is known to be in service.
+
+- The Institute for AI of Serbia, Science and Technology Park Novi Sad, the Royal Science and Technology Park of Eswatini and the University of Eswatini signed an MoU whose key focus is developing language models and generative AI in siSwati ([source, 2024-10-19](https://ivi.ac.rs/en/news/memorandum-of-understanding-signed-between-serbia-and-eswatini-to-strengthen-cooperation-in-artificial-intelligence/)).
 
 ### Gabon: 2 Nascent
 
