@@ -3,9 +3,9 @@ title: Tanzania — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: TZA
-ledger_rows: 63
+ledger_rows: 68
 not_held: 4
-record: b1c1834b3aab
+record: efe2cfa8186f
 ---
 
 # News, Nov – Dec 2026
@@ -78,6 +78,20 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National e-commerce policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FCC yataka sera ya taifa biashara mtandaoni](https://habarileo.co.tz/fcc-yataka-sera-ya-taifa-biashara-mtandaoni/)** — habarileo.co.tz, 14 December 2026
+
+Commission research finds online trade split among regulators, with no policy or guidance; proposes one.
+
+</div>
+
+</div>
+
 ### Legislation and regulation
 
 <div class="monthly-story" markdown="1">
@@ -89,6 +103,20 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 **[From Abu Dhabi to Dar es Salaam: Lessons on payments, open finance and supervision — UNCDF Policy Accelerator](https://policyaccelerator.uncdf.org/whats-new/from-abu-dhabi-to-dar-es-salaam-lessons-on-payments-open-finance-supervision)** — UNCDF Policy Accelerator, 9 November 2026
 
 The Bank of Tanzania is reviewing its National Payment System regulatory framework, UNCDF reported in November 2026. In October 2026 it sent a ten-member delegation to the Central Bank of the UAE for a peer exchange. Further sessions, including on tiered licensing for payment providers, are planned.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Service licensing under the Electronic and Postal Communications Act (Cap. 306)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kiama wauza Wi-Fi mtaani, TCRA yasema...](https://www.mwananchi.co.tz/mw/habari/kitaifa/kiama-wauza-wi-fi-mtaani-tcra-yasema--11249114)** — mwananchi.co.tz, 14 December 2026
+
+TCRA warns unlicensed neighbourhood hotspot sellers; traders cite a Sh750,000 fee and seek a small-seller permit.
 
 </div>
 
@@ -526,6 +554,20 @@ Tanzania's communications regulator and the International Telecommunication Unio
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yas operations and business support systems replacement (Whale Cloud)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
+
+Whale Cloud to replace OSS/BSS platforms in Tanzania, Madagascar, Senegal, Togo and Comoros; no value stated.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -575,6 +617,20 @@ On 18 November 2026 Tanzania's home affairs minister told operators to deactivat
 **[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
 UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Air Tanzania secure network (SITA Connect Go)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Air Tanzania Deploys SITA Connect Go Across 15 Airports to Strengthen Network Security](https://airlines.africa/air-tanzania-deploys-sita-connect-go-across-15-airports-to-strengthen-network-security/)** — Airlines Africa, 13 December 2026
+
+Zero-trust networking for Air Tanzania across 15 airports and its Dar es Salaam headquarters.
 
 </div>
 
@@ -797,6 +853,20 @@ Tanzania's Office of the Attorney General launched three items in Arusha on 26 N
 **[Tanzania expands fingerprint identification for HIV care to 3,271 facilities](https://www.biometricupdate.com/202612/tanzania-expands-fingerprint-identification-for-hiv-care-to-3271-facilities)** — Biometric Update, 10 December 2026
 
 Tanzania's fingerprint identification system for HIV care has grown from five pilot facilities to 3,271 facilities and over two million clients, to October 2026. It has flagged 102,899 clients who moved between facilities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zanzibar Blue Economy Management Information System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zanzibar launches digital system to track blue economy projects](https://ippmedia.co.tz/the-guardian/news/local-news/read/zanzibar-launches-digital-system-to-track-blue-economy-projects-2026-12-14-120842)** — ippmedia.co.tz, 14 December 2026
+
+Single platform tracks marine projects, budgets and funders; AI analysis planned; four technical guidelines issued.
 
 </div>
 
