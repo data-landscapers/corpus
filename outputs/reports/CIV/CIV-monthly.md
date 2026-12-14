@@ -3,9 +3,9 @@ title: Cote d'Ivoire — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: CIV
-ledger_rows: 72
+ledger_rows: 76
 not_held: 9
-record: b79de43b1d5f
+record: eac5cb9ab3a2
 ---
 
 # News, Nov – Dec 2026
@@ -668,6 +668,28 @@ Summarised under [Data Exchange](#data-exchange).
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Electronic freight-exchange management platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : le Groupe de la Banque africaine de développement accorde près de 120 millions d’euros pour renforcer la gouvernance des finances publiques, des transports et de l’énergie](https://www.afdb.org/fr/news-and-events/press-releases/cote-divoire-groupe-banque-africaine-developpement-99334)** — Groupe de la Banque africaine de développement, 10 December 2026
+
+AfDB primary: €119.75m PATEGI-II budget support; e-invoicing, digital customs, freight exchange platform.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : la BAD prête 120 M€ et vise les exonérations fiscales](https://bankfinancemag.com/a-la-une/cote-divoire-la-bad-prete-120-me-et-vise-les-exonerations-fiscales/)** — Bank Finance Magazine, 12 December 2026
+
+AfDB's €119.75m loan to Côte d'Ivoire backs wider e-invoicing, digital customs and an online freight exchange.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Universal health insurance number as single patient identifier</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -777,6 +799,34 @@ Côte d'Ivoire's drinking water office ONEP announced a reporting platform on 11
 **[Un applicatif numérique annoncé pour faciliter les démarches administratives des populations à Bondoukou](https://www.aip.ci/cote-divoire-aip-un-applicatif-numerique-annonce-pour-faciliter-les-demarches-administratives-des-populations-a-bondoukou/)** — Agence Ivoirienne de Presse, 12 December 2026
 
 Bondoukou's mayor announced on 11 December 2026 a planned municipal app. It would take requests for documents such as birth extracts, accept payments to the Treasury and receive reports of local problems. No launch date was given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SIKA LOCAL local-revenue and investment programme (UNDP, UN Joint SDG Fund)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[#AUTONOMIEFINANCIÈRE DES COLLECTIVITÉS | LA DGDDL LANCE LE PROJET SIKA LOCAL](http://dgddl.gouv.ci/affiche_actualite?actu=529)** — DGDDL, 14 December 2026
+
+USD 3m UN Joint SDG Fund programme backs e-collection of commune taxes, a support fund and local financing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SYGIDAN-Recettes commune revenue software</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[#AUTONOMIEFINANCIÈRE DES COLLECTIVITÉS | LA DGDDL LANCE LE PROJET SIKA LOCAL](http://dgddl.gouv.ci/affiche_actualite?actu=529)** — DGDDL, 14 December 2026
+
+Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
 
 </div>
 
@@ -1050,6 +1100,14 @@ Côte d'Ivoire's universal service agency, ANSUT, handed over digital innovation
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP/Un centre d’innovation de la culture numérique mis à la disposition des élèves à Ferkessédougou](https://www.aip.ci/cote-divoire-aip-un-centre-dinnovation-de-la-culture-numerique-mis-a-la-disposition-des-eleves-a-ferkessedougou/)** — Agence Ivoirienne de Presse, 13 December 2026
+
+24 computers, internet and projector at Ferkessédougou lycée; ninth ANSUT centre.
+
+</div>
+
 </div>
 
 ### Training and skills
@@ -1259,6 +1317,20 @@ Orange Côte d'Ivoire, Orange Money and Orange Bank Africa signed an agreement o
 **[Education nationale : Le MENAET renforce les capacités de 320 agents en analyse des données statistiques](https://www.linfodrome.com/societe/128406-education-nationale-le-menaet-renforce-les-capacites-de-320-agents-en-analyse-des-donnees-statistiques)** — Linfodrome, 5 December 2026
 
 Côte d'Ivoire's education ministry is training 320 staff in education statistics in Yamoussoukro from 23 November to 18 December 2026. The national statistics school certifies the course. It forms part of a data programme run by ADEA and the Mastercard Foundation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trade ministry statistical yearbook 2020-2025</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP /Annuaire statistique : le ministère du Commerce appelle à des données fiables pour une meilleure prise de décision](https://www.aip.ci/cote-divoire-aip-annuaire-statistiques-le-directeur-de-cabinet-du-ministere-du-commerce-appelle-a-des-donnees-fiables-pour-une-meilleure-prise-de-decision/)** — Agence Ivoirienne de Presse, 14 December 2026
+
+Commerce ministry reviews 2020-2025 statistical yearbook and seeks a secure sector database and dashboard.
 
 </div>
 
