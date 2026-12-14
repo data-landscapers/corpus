@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: TUN
-ledger_rows: 60
+ledger_rows: 63
 not_held: 4
-record: 084f8b957041
+record: effa0521ff0a
 ---
 
 # News, Nov – Dec 2026
@@ -233,6 +233,8 @@ Tunisia and Indonesia signed a health memorandum in Tokyo on 12 December 2026 th
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#energy">Energy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
@@ -283,6 +285,22 @@ Tunisia had 456,224 fixed-wireless access subscriptions in October 2026, against
 **[Les abonnements à l'internet fixe 5G en hausse de 183,4 %](https://www.mosaiquefm.net/fr/national-tunisie/1539586/les-abonnements-a-l-internet-fixe-5g-en-hausse-de-183-4)** — Mosaique FM, 7 December 2026
 
 Tunisia had 456,224 5G fixed wireless subscriptions at the end of October 2026, up 183.4% from 160,967 a year earlier, according to the regulator, INT. The total was 9,425 in February 2025.
+
+</div>
+
+</div>
+
+### Energy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Utility smart meter deployment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[انقطاعات ظرفية للتيار الكهربائي بعدد من مناطق الكرم من 14 إلى 19 ديسمبر لتركيز عدادات ذكية](https://www.alchourouk.com/article/%D8%A7%D9%86%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B8%D8%B1%D9%81%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A-%D8%A8%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A7%D9%84%D9%83%D8%B1%D9%85-%D9%85%D9%86-14-%D8%A5%D9%84%D9%89-19-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%B2-%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D8%B0%D9%83%D9%8A%D8%A9)** — Al Chourouk, 13 December 2026
+
+Six days of rolling cuts in El Kram, 14-19 December 2026, as STEG swaps existing meters for smart ones.
 
 </div>
 
@@ -511,6 +529,20 @@ Tunisia held a national workshop on 30 November 2026 to draft a roadmap for a un
 **[La Douane tunisienne célèbre 70 ans de tunisification et accélère sa transition numérique](https://www.tunisienumerique.com/la-douane-tunisienne-celebre-70-ans-de-tunisification-et-accelere-sa-transition-numerique/)** — Tunisie Numérique, 6 December 2026
 
 Tunisian Customs said on 6 December 2026 that first test phases of its new SINDA 2 information system should begin in January 2027. It aims at paperless procedures through electronic signature. It also plans a unified digital space linking ministries and traders.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Diabetic retinopathy tele-screening project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[زغوان: المؤتمر الـ26 لجمعية الأطباء يبحث توظيف الذكاء الاصطناعي في الطب](https://www.alchourouk.com/article/%D8%B2%D8%BA%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D9%8026-%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B7%D8%A8)** — Al Chourouk, 12 December 2026
+
+Ophthalmologist: health ministry developing tele-imaging diagnosis and diabetic retinopathy tele-screening.
 
 </div>
 
@@ -857,6 +889,20 @@ Tunisia's BTK Bank announced Kridi'Bclic, a digital credit platform, on 7 Decemb
 **[اتصالات تونس تستعيد صدارة سوق الاتصالات في 2026](https://www.alchourouk.com/article/%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D9%88%D9%86%D8%B3-%D8%AA%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-2026)** — Al Chourouk, 9 December 2026
 
 Tunisia's telecom operators and internet providers earned 334.1 million dinars in October 2026, up 6.3% on a year earlier, according to regulator data. Tunisie Telecom regained first place by revenue during 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tunis stock exchange Optiq trading system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[بورصة تونس تطوّر نظام التداول](https://www.alchourouk.com/article/%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D9%88%D9%86%D8%B3-%D8%AA%D8%B7%D9%88%D9%91%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%84)** — Al Chourouk, 11 December 2026
+
+New Optiq trading system live 14 December 2026; leftover orders purged at 11 December close.
 
 </div>
 
