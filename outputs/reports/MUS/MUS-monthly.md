@@ -3,9 +3,9 @@ title: Mauritius — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: MUS
-ledger_rows: 44
+ledger_rows: 48
 not_held: 6
-record: c6b09f2ec8a5
+record: 967c0bfac549
 ---
 
 # News, Nov – Dec 2026
@@ -419,6 +419,8 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
@@ -449,6 +451,22 @@ The Higher Education Commission of Mauritius issued Addendum No 2 on 19 November
 **[U.S.-Africa Business Summit : Questions à... Marcelo Aleman : «Maurice peut aujourd’hui devenir la plateforme numérique de l’Afrique»](https://lexpress.mu/node/565468)** — L'Express (Maurice), 5 December 2026
 
 In an interview, Emtel chief executive Marcelo Aleman argued that Mauritius can become a digital platform for Africa. He named digital payments, sovereign cloud, a data centre and cybersecurity as the company's growth areas. He said the country still needs more energy and computing capacity.
+
+</div>
+
+</div>
+
+### Sectoral management information systems
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Social Security digitisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ile Maurice: Des réformes engagées, des échéances en 2027](https://fr.allafrica.com/stories/202612130091.html)** — L'Express (allAfrica), 13 December 2026
+
+About 6m of 10.5m archive pages digitised; pension app past 700,000 visits and 11,000 online claims.
 
 </div>
 
@@ -535,6 +553,34 @@ From 1 December 2026, Mauritius's Traffic Branch offers driving licence procedur
 **[Intelligence artificielle : 5 000 fonctionnaires appelés à être formés](https://lexpress.mu/s/intelligence-artificielle-5-000-fonctionnaires-appeles-a-etre-formes-565684)** — L’Express, 10 December 2026
 
 Mauritius intends to train 5,000 civil servants in the responsible and secure use of AI. The public service minister said so in a parliamentary answer reported on 10 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online application for the State Age Pension</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ile Maurice: Des réformes engagées, des échéances en 2027](https://fr.allafrica.com/stories/202612130091.html)** — L'Express (allAfrica), 13 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National multi-hazard emergency alert system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyclones, inondations... : Maurice veut prévenir la population directement sur les téléphones](https://www.agenceecofin.com/actualites-numerique/1412-144391-cyclones-inondations--maurice-veut-prevenir-la-population-directement-sur-les-telephones)** — Agence Ecofin, 14 December 2026
+
+Audit office history: warning system launched 2016, broadcast centre phase showed no progress by mid-2024.
 
 </div>
 
@@ -785,6 +831,20 @@ Mauritius's KOREK! government app will work without mobile data or phone credit 
 **[Launching of ADAS](https://mdpa.govmu.org/mdpa/index.php/launching-of-adas/)** — Mauritius Digital Promotion Agency, 2 December 2026
 
 Mauritius launched the Assisted Digital Access Scheme at Montagne Blanche on 2 December 2026. The Mauritius Digital Promotion Agency leads it under the ICT Digital Transformation Blueprint 2025-2029, with the ICT Authority and Mauritius Post. It aims to give vulnerable communities basic digital skills and encourage use of digital public services.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Internet Gratis: free internet for Social Register households</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ile Maurice: Des réformes engagées, des échéances en 2027](https://fr.allafrica.com/stories/202612130091.html)** — L'Express (allAfrica), 13 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
 
 </div>
 
