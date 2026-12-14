@@ -1,6 +1,6 @@
 ---
 title: Equatorial Guinea: status report
-compiled: 2026-12-11
+compiled: 2026-12-14
 place: GNQ
 region: XCA
 built_by: STATUS-INIT
@@ -113,7 +113,7 @@ On 28 December 2025 [the Ministry of Transport, Telecommunications and Artificia
 [Equatorial Guinea received USD 11.2 million in official development assistance in 2023, 53rd of 54 African states and USD 6.7 per head](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-gq.pdf). [The European Commission has no delegation in the country and runs its cooperation from Yaoundé](https://international-partnerships.ec.europa.eu/countries/equatorial-guinea_es). [ITU technical assistance to eight Central African states, Equatorial Guinea among them, collected ICT indicators from 2021 to 2023 and has closed](https://www.itu.int/en/ITU-D/Regional-Presence/Africa/Documents/2023/RDF/reference/session-1-BDT-projects-RIs_RDFAFR2023.pdf). On 30 January 2026 [EGSA Eloita put a US$50 million proposal to the Vice-President to stand up a new operator, TELGESA](https://www.guineaecuatorialpress.com/noticias/la_empresa_egsa_eloita_presenta_al_gobierno_una_propuesta_de_inversion_de_50_millones_de_dolares_usa). [The proposal was under negotiation, not agreed](https://www.guineaecuatorialpress.com/noticias/la_empresa_egsa_eloita_presenta_al_gobierno_una_propuesta_de_inversion_de_50_millones_de_dolares_usa). [A World Bank operation with the telecommunications ministry was still in preparation](https://www.guineaecuatorialpress.com/noticias/el_ministerio_de_telecomunicaciones_acelera_la_transformacion_digital_con_el_respaldo_del_grupo_banco_mundial) (September 2026).
 
 <!-- derived -->
-Nineteen external commitments from 2015 to 2026 are on the record, worth USD 476.3 million. The two Chinese loans, of 2015 and 2019, account for 99 per cent of that money and are the only debt. The other 17, from 2015 to 2026, are grants totalling USD 3.9 million, 15 of them for official statistics. UNDP's grant of USD 1.6 million in 2026, for health digitalisation, e-governance and technology entrepreneurship, is the only commitment over USD 0.1 million recorded since 2019.
+Twenty external commitments from 2015 to 2026 are on the record, worth USD 476.3 million. The two Chinese loans, of 2015 and 2019, account for 99 per cent of that money and are the only debt. The other 18, from 2015 to 2026, are grants totalling USD 3.9 million, 16 of them for official statistics. UNDP's grant of USD 1.6 million in 2026, for health digitalisation, e-governance and technology entrepreneurship, is the only commitment over USD 0.1 million recorded since 2019.
 
 ## ICT Infrastructure
 

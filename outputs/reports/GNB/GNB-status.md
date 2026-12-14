@@ -6,7 +6,7 @@ region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-27
 intersections_read: 22
-sources_cited: 198
+sources_cited: 200
 sections_written: 39
 not_established: 2
 acquire_lines: 31
@@ -344,6 +344,8 @@ In 2021 [close to 43 per cent of Bissau-Guineans remained outside the formal fin
 [ENTD.GW, adopted in March 2025, includes Intervenção 13: operational norms safeguarding full access to digital public services for people with special needs](http://faolex.fao.org/docs/pdf/gbs235634.pdf). [It was scheduled for January to September 2025](http://faolex.fao.org/docs/pdf/gbs235634.pdf). The strategy also provides for [a Portal do Cidadão as a single point of entry to state services](http://faolex.fao.org/docs/pdf/gbs235634.pdf). [Guinea-Bissau is bound by the disability convention but has not accepted the inquiry procedure by which a failure of its obligations could be examined](https://tbinternet.ohchr.org/_layouts/TreatyBodyExternal/Treaty.aspx?CountryID=72&Lang=EN).
 
 [Decreto n.º 7/2018 records the refugees it covers as 98 per cent Senegalese from Casamance](http://citizenshiprightsafrica.org/wp-content/uploads/2021/07/Guinea-Bissau-Decreto-7_2018-refugiados.pdf). [Many of them had lived in Guinea-Bissau for more than twenty-five years](http://citizenshiprightsafrica.org/wp-content/uploads/2021/07/Guinea-Bissau-Decreto-7_2018-refugiados.pdf). [The decree definitively approves their local integration as naturalised citizens](http://citizenshiprightsafrica.org/wp-content/uploads/2021/07/Guinea-Bissau-Decreto-7_2018-refugiados.pdf). [UNHCR began registering the nearly 10,000 Senegalese refugees for national identity cards in 2018](https://reliefweb.int/report/guinea-bissau/guinea-bissau-naturalizes-senegalese-refugees), [cards that also open the way to a passport](https://reliefweb.int/report/guinea-bissau/guinea-bissau-naturalizes-senegalese-refugees).
+
+[The law provides for asylum, and since UNHCR closed its office in early 2022 the national refugee body has issued and renewed refugee cards](https://2021-2025.state.gov/reports/2023-country-reports-on-human-rights-practices/guinea-bissau/) (2023). [It had limited capacity to identify asylum seekers or determine refugee status](https://2021-2025.state.gov/reports/2023-country-reports-on-human-rights-practices/guinea-bissau/). [A recognised refugee's card gives access to work, school and health care](http://angnoticias.blogspot.com/2023/06/dia-mundial-de-refugiados-guine-bissau.html) (June 2023).
 
 ### Digital divides
 <!-- include.divides -->
