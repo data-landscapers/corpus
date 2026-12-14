@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: ETH
-ledger_rows: 55
+ledger_rows: 62
 not_held: 5
-record: 1700e2e0fd50
+record: 8e8842b2bd85
 ---
 
 # News, Nov – Dec 2026
@@ -576,6 +576,20 @@ Every returnee passing through the IOM transit centre in Addis Ababa now leaves 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Refugee and asylum-seeker registration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+Sudan FINs and refugee ID cards; Chad biometric registration at 66%; Fayda issuance at Ura site.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -609,6 +623,62 @@ Addis Fortune reported on 28 November 2026 that PAPSS expects its first transact
 **[Abay Bank launches collateral-free digital loans, diaspora remittance app and Fayda-based remote account opening](https://www.fintechgate.net/259276)** — Fintech Gate, 5 December 2026
 
 Abay Bank of Ethiopia launched four digital services on 5 December 2026. They are remote account opening verified through the Fayda national digital ID, the Abay Derash collateral-free digital loan, the AbayRemit diaspora remittance app and a merchant portal. The merchant portal runs on EthSwitch's interoperable payment infrastructure.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EthBirr shared white-label wallet</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EthSwitch S.C. Annual Report 2025/26 (for the year ended June 30, 2026)](https://ethswitch.com/wp-content/uploads/2026/12/EthSwitch-Annual-Report-25-26-Finall.pdf)** — EthSwitch S.C., 10 December 2026
+
+National switch's audited year: 387m interoperable transactions, ETB 1.26tn, channel tables and accounts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EthSwitch AI fraud management</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[EthSwitch S.C. Annual Report 2025/26 (for the year ended June 30, 2026)](https://ethswitch.com/wp-content/uploads/2026/12/EthSwitch-Annual-Report-25-26-Finall.pdf)** — EthSwitch S.C., 10 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EthSwitch Central Billing System</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[EthSwitch S.C. Annual Report 2025/26 (for the year ended June 30, 2026)](https://ethswitch.com/wp-content/uploads/2026/12/EthSwitch-Annual-Report-25-26-Finall.pdf)** — EthSwitch S.C., 10 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EthSwitch Digital Lending Platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[EthSwitch S.C. Annual Report 2025/26 (for the year ended June 30, 2026)](https://ethswitch.com/wp-content/uploads/2026/12/EthSwitch-Annual-Report-25-26-Finall.pdf)** — EthSwitch S.C., 10 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
@@ -896,6 +966,20 @@ Ethiopia's Addis AI, founded in 2023, builds speech and text models for seven Af
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mella Agent AI assistant</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia Pushes AI Innovation, Calls for Africa-Wide Technology Collaboration](https://www.ena.et/web/eng/w/eng_10085791)** — Ethiopian News Agency, 13 December 2026
+
+EAII head cites five-language datasets, Mella Agent assistant and a National Data Center being established.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -1057,6 +1141,28 @@ Ethiopia's Ministry of National Strategy reported in November 2026 that rebasing
 **[Ethiopia’s GDP Rebase Captures Growth in Digital Financial Services](https://techafricanews.com/2026/11/09/ethiopia-gdp-rebase-captures-growth-in-digital-financial-services/)** — Tech Africa News, 9 November 2026
 
 Ethiopia's rebased national accounts put 2024/25 GDP at 24.03 trillion birr, against 15.09 trillion under the previous series, Tech Africa News reported on 9 November 2026. The reference year moved from 2015/16 to 2024/25 with IMF technical assistance, and digital financial services and ride-hailing platforms entered the count. Preliminary 2025/26 GDP is 31.86 trillion birr.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Bank Modernizing Ethiopia's Statistical System project (P513304)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Modernizing Ethiopia's Statistical System (P513304): World Bank project record, board approved 11 December 2026](https://projects.worldbank.org/en/projects-operations/project-detail/P513304)** — World Bank, 11 December 2026
+
+IDA credit of USD 50m approved 11 December 2026 for Ethiopia's national statistical system; closes 2031.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia: World Bank approves modernisation of official statistics](https://bifinances.com/en/actualites/ethiopia-world-bank-statistics-modernisation-december-2026)** — BiFinances, 13 December 2026
+
+US$50m IDA credit approved 11 December 2026 for Ethiopia's statistical system; appraisal baselines and targets.
 
 </div>
 
