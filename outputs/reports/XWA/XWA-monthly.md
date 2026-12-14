@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: XWA
-ledger_rows: 43
+ledger_rows: 44
 not_held: 1
-record: b3f4130a858c
+record: 44dbed48eb00
 ---
 
 # News, Nov – Dec 2026
@@ -468,6 +468,22 @@ ECOWAS Heads of Immigration adopted the Freetown Declaration on 4 November 2026.
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[ECOWAS biometric ID card to become valid travel document from January 2027](https://www.citinewsroom.com/2026/12/ecowas-biometric-id-card-to-become-valid-travel-document-from-january-2027/)** — Citi Newsroom, 13 December 2026
+
+Summit of 13 December 2026: biometric card valid at air, land and sea borders from 1 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[La Cédéao annonce une brigade antiterroriste pour mi-2027 et avance sur son projet de monnaie unique](https://www.rfi.fr/fr/afrique/20261213-la-c%C3%A9d%C3%A9ao-annonce-une-brigade-antiterroriste-pour-mi-2027-et-avance-sur-son-projet-de-monnaie-unique)** — RFI, 13 December 2026
+
+Abuja summit: antiterrorist brigade by July 2027, biometric ID travel, eco roadmap 2027–2030.
+
+</div>
+
 </div>
 
 ### Digital Payments and Fintech
@@ -663,6 +679,20 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 **[La réforme prudentielle de l’UMOA](https://magazinedelafrique.com/african-banker/la-reforme-prudentielle-de-lumoa/)** — New African - Le Magazine de l’Afrique, 8 December 2026
 
 A practitioner's commentary examines the 12 circulars that the West African monetary union's Banking Commission adopted on 1 December 2026. They take effect progressively from 1 January 2027 and include a dedicated cybersecurity framework. The governance rules now expressly cover payment and electronic money institutions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UMOA uniform banking law of 16 June 2023</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UMOA 2027 : un droit unifié, des systèmes divisés](https://www.financialafrik.com/2026/12/11/umoa-2027-un-droit-unifie-des-systemes-divises/)** — Financial Afrik, 11 December 2026
+
+WAMU banks and fintechs face one rulebook from January 2027 but lack a common incident taxonomy.
 
 </div>
 
