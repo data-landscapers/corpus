@@ -3,9 +3,9 @@ title: Djibouti — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: DJI
-ledger_rows: 28
+ledger_rows: 29
 not_held: 10
-record: 0b3fc1d0092e
+record: b7b0af2295de
 ---
 
 # News, Nov – Dec 2026
@@ -81,6 +81,20 @@ Djibouti will host the second African Forum of Official Gazettes on 16 and 17 De
 **[Corne de l’Afrique : l’IGAD veut faire tomber ses frontières numériques](https://www.adi.dj/article/139181)** — Agence Djiboutienne d’Information, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 IGAD ministers meeting in Djibouti closed a World Bank-financed regional digital integration project with four instruments. They cover spectrum management, licensing and infrastructure sharing, alignment of cybersecurity laws and a regional information-sharing centre. A roadmap runs from 2027 to 2029, and each state must still write the reforms into national law.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AfCFTA implementation roadmap</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Djibouti lance sa feuille de route pour tirer profit du libre-échange africain](https://adi.dj/article/139201)** — Agence Djiboutienne d’Information, 14 December 2026
+
+Three priorities: trade facilitation, digital customs, and bringing women, youth and SMEs into regional trade.
 
 </div>
 
