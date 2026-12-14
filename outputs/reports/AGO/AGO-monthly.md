@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: AGO
-ledger_rows: 24
+ledger_rows: 29
 not_held: 6
-record: 3079ff04a8d6
+record: d57c3cab59f2
 ---
 
 # News, Nov – Dec 2026
@@ -92,6 +92,8 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
@@ -149,6 +151,36 @@ Angola plans to raise the number of active Conecta Angola satellite sites from 4
 **[Raxio’s Angola data centre achieves Uptime Institute Tier III constructed facility certification](https://datacentresafrica.com/raxios-angola-data-centre-achieves-uptime-institute-tier-iii-constructed-facility-certification/)** — Data Centres Africa, 8 December 2026
 
 Raxio's Luanda data centre now holds Uptime Institute Tier III certification for its first phase as built. The company announced this on 8 December 2026. The USD 30 million site opened in October 2025, already certified for design.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Advance passenger information system data centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inaugurado Centro de Dados do Sistema Nacional de Informação Antecipada de passageiros](https://rna.ao/rna.ao/2026/12/14/inaugurado-centro-de-dados-do-sistema-nacional-de-informacao-antecipada-de-passageiros/)** — Rádio Nacional de Angola, 14 December 2026
+
+Advance Passenger Information data centre at Luanda's new airport; minister puts investment at about USD 10 million.
+
+</div>
+
+</div>
+
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Share of African botnet detections (Interpol)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cibersegurança: especialista considera Angola despreparada para responder a ciberataques](https://www.menosfios.com/ciberseguranca-especialista-considera-angola-despreparada-para-responder-a-ciberataques/)** — Menos Fios, 14 December 2026
+
+Academic says Angola is unready for cyberattacks, citing its 38% share of botnet detections in Interpol data.
 
 </div>
 
@@ -356,6 +388,28 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SILAC 2.0 commercial licensing system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Diário da República fica grátis na Internet e alvará comercial passa a ser digital e sem prazo](https://bugo.news/diario-da-republica-gratis-online-alvara-comercial-digital-silac/)** — Bugô, 13 December 2026
+
+Angola's official gazette Series I free online; commercial permit to become digital with no expiry (SILAC 2.0).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Modernização do Estado deve promover a dignidade do cidadão](https://topangola.com/politica/modernizacao-do-estado-deve-promover-a-dignidade-do-cidadao)** — Top Angola, 14 December 2026
+
+SILAC 2.0: single digital commercial licence with no expiry; minister links digitisation to data protection.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -458,6 +512,10 @@ Summarised under [Connectivity](#connectivity).
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#open-data">Open data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
@@ -471,6 +529,62 @@ Summarised under [Connectivity](#connectivity).
 **[Corredor do Lobito aposta na inteligência de dados com criação de Observatório de Transportes e apoio europeu de 5 milhões de euros](https://www.fetrans.ao/artigo/corredor-do-lobito-aposta-na-inteligncia-de-dados-com-criao-de-observatrio-de-transportes-e-apoio-europeu-de-5-milhes-de-euros)** — FETRANS Notícias, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Expertise France opened recruitment on 30 November 2026 for a transport data analyst. The analyst will help set up a transport observatory for the Lobito Corridor. A European Union project of 5 million euros funds the work, run with GIZ and Enabel.
+
+</div>
+
+</div>
+
+### Open data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Free online access to the official gazette (Diário da República)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Diário da República fica grátis na Internet e alvará comercial passa a ser digital e sem prazo](https://bugo.news/diario-da-republica-gratis-online-alvara-comercial-digital-silac/)** — Bugô, 13 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola: Governo Cria Plataforma Digital Para Consulta Gratuita da Legislação](https://www.diarioeconomico.co.mz/2026/12/14/mundo/angola/angola-governo-cria-plataforma-digital-para-consulta-gratuita-da-legislacao/)** — Diário Económico, 14 December 2026
+
+Free First Series online; Series II and III due 2027, archive from 1975 later, act-submission portal pilot.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Modernização do Estado deve promover a dignidade do cidadão](https://topangola.com/politica/modernizacao-do-estado-deve-promover-a-dignidade-do-cidadao)** — Top Angola, 14 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Observa+ Comercial satellite-data platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MINTTICS reforça aposta na economia digital com lançamento de novas plataformas](https://pti.ao/minttics-reforca-aposta-na-economia-digital-com-lancamento-de-novas-plataformas/)** — Plataforma de Tecnologia e Inovação, 14 December 2026
+
+15 December launch preview: Observa+ satellite data for start-ups, Angola Cloud for state data.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Novas plataformas tecnológicas reforçam oportunidades na economia digital angolana](https://press.digi.ao/artigo/novas-plataformas-tecnologicas-reforcam-oportunidades-na-economia-digital-angolana/)** — DigiPress, 14 December 2026
+
+Observa+ Comercial and Angola Cloud launch set for 15 December; INFOSI-WiConnect MoU and start-up kits.
 
 </div>
 
