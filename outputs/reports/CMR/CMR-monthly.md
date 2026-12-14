@@ -3,9 +3,9 @@ title: Cameroon — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: CMR
-ledger_rows: 51
+ledger_rows: 53
 not_held: 4
-record: 0fd8fb06d72b
+record: 215050479c4d
 ---
 
 # News, Nov – Dec 2026
@@ -118,6 +118,22 @@ Cameroon's finance bill for 2027, published in December 2026, balances the state
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Budget 2027 au Cameroun : Le numérique doté d’une enveloppe supérieure à celle de 2026 - Digital Business Africa](https://www.digitalbusiness.africa/budget-2027-au-cameroun-le-numerique-dote-dune-enveloppe-superieure-a-celle-de-2026/)** — Digital Business Africa, 10 December 2026
+
+Cameroon's posts and telecoms ministry gets FCFA 33.7bn in the 2027 finance bill, up from FCFA 29.2bn in 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
+
+Levy on cash of FCFA 100,000 or more steers payments to two foreign-owned mobile money operators.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -132,6 +148,22 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Budget 2027 au Cameroun : Le numérique doté d’une enveloppe supérieure à celle de 2026 - Digital Business Africa](https://www.digitalbusiness.africa/budget-2027-au-cameroun-le-numerique-dote-dune-enveloppe-superieure-a-celle-de-2026/)** — Digital Business Africa, 10 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -141,6 +173,22 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Projet de loi portant loi de finances de la République du Cameroun pour l'exercice 2027](https://www.dgb.cm/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-2027-PRC-Final-version-francais_OK.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 3 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Budget 2027 au Cameroun : Le numérique doté d’une enveloppe supérieure à celle de 2026 - Digital Business Africa](https://www.digitalbusiness.africa/budget-2027-au-cameroun-le-numerique-dote-dune-enveloppe-superieure-a-celle-de-2026/)** — Digital Business Africa, 10 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
 
@@ -168,6 +216,22 @@ Cameroon's draft 2027 finance law would raise the excise duty on electronic comm
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Budget 2027 au Cameroun : Le numérique doté d’une enveloppe supérieure à celle de 2026 - Digital Business Africa](https://www.digitalbusiness.africa/budget-2027-au-cameroun-le-numerique-dote-dune-enveloppe-superieure-a-celle-de-2026/)** — Digital Business Africa, 10 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -185,6 +249,22 @@ L'Economie reported on 3 December 2026 on Cameroon's draft 2027 finance law. It 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Projet de loi portant loi de finances de la République du Cameroun pour l'exercice 2027](https://www.dgb.cm/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-2027-PRC-Final-version-francais_OK.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 3 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Budget 2027 au Cameroun : Le numérique doté d’une enveloppe supérieure à celle de 2026 - Digital Business Africa](https://www.digitalbusiness.africa/budget-2027-au-cameroun-le-numerique-dote-dune-enveloppe-superieure-a-celle-de-2026/)** — Digital Business Africa, 10 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
 
@@ -225,6 +305,22 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Cameroun : les fintech déclareraient leurs flux à la douane](https://notreafrik.com/fintech-douane-cameroun/)** — NotreAfrik, 6 December 2026
 
 Cameroon's draft 2027 finance law, published in early December 2026, would require fintech operators to send customs each month the details of payments linked to their clients' imports and exports. Parliament has yet to pass it.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Budget 2027 au Cameroun : Le numérique doté d’une enveloppe supérieure à celle de 2026 - Digital Business Africa](https://www.digitalbusiness.africa/budget-2027-au-cameroun-le-numerique-dote-dune-enveloppe-superieure-a-celle-de-2026/)** — Digital Business Africa, 10 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -324,6 +420,22 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Budget 2027 au Cameroun : Le numérique doté d’une enveloppe supérieure à celle de 2026 - Digital Business Africa](https://www.digitalbusiness.africa/budget-2027-au-cameroun-le-numerique-dote-dune-enveloppe-superieure-a-celle-de-2026/)** — Digital Business Africa, 10 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -333,6 +445,22 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Projet de loi portant loi de finances de la République du Cameroun pour l'exercice 2027](https://www.dgb.cm/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-2027-PRC-Final-version-francais_OK.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 3 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Budget 2027 au Cameroun : Le numérique doté d’une enveloppe supérieure à celle de 2026 - Digital Business Africa](https://www.digitalbusiness.africa/budget-2027-au-cameroun-le-numerique-dote-dune-enveloppe-superieure-a-celle-de-2026/)** — Digital Business Africa, 10 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
 
@@ -538,6 +666,20 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Claimed ransomware breach of the Ministry of Defence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hyflock claim against Cameroon's Ministry of Defence: what is known, what is not](https://obs-cc.org/en/hyflock-claim-ministry-of-defence-cameroon/)** — Obs-cc, 13 December 2026
+
+Hyflock claims 6m-plus Defence Ministry records, listed 9 Nov 2026; intrusion unverified, ministry silent at 30 Nov.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -688,6 +830,22 @@ Summarised under [Data protection](#data-protection).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Budget 2027 au Cameroun : Le numérique doté d’une enveloppe supérieure à celle de 2026 - Digital Business Africa](https://www.digitalbusiness.africa/budget-2027-au-cameroun-le-numerique-dote-dune-enveloppe-superieure-a-celle-de-2026/)** — Digital Business Africa, 10 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -710,6 +868,22 @@ Summarised under [Data protection](#data-protection).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Budget 2027 au Cameroun : Le numérique doté d’une enveloppe supérieure à celle de 2026 - Digital Business Africa](https://www.digitalbusiness.africa/budget-2027-au-cameroun-le-numerique-dote-dune-enveloppe-superieure-a-celle-de-2026/)** — Digital Business Africa, 10 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -721,6 +895,20 @@ Summarised under [Data protection](#data-protection).
 **[Transport aérien : Ethiopian Airlines connecte FlyGate aux canaux de paiement d’Ecobank](https://leconomie.info/article/transport-aerien-ethiopian-airlines-connecte-flygate-aux-canaux-de-paiement-decobank)** — Le quotidien L'Economie, 8 December 2026
 
 Ethiopian Airlines has linked its FlyGate booking platform to Ecobank's payment channels in Cameroon. From 7 December 2026 customers can pay for tickets in CFA francs by mobile, online or at a branch. Fees and integration costs were not disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mint Code Solutions payment licence (dLocal)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fintech : dLocal rachète le camerounais Mint Code Solutions dans une opération globale de 13,2 milliards de FCFA](https://www.wearetech.africa/fr/fils/breves/breves-simple/fintech-dlocal-rachete-le-camerounais-mint-code-solutions-dans-une-operation-globale-de-13-2-milliards-de-fcfa)** — wearetech.africa, 14 December 2026
+
+dLocal's filings show it took 100% of Cameroon's Mint Code Solutions in a USD 23.7m debt-settled deal (February 2026).
 
 </div>
 
@@ -773,6 +961,22 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Cameroun : les fintech déclareraient leurs flux à la douane](https://notreafrik.com/fintech-douane-cameroun/)** — NotreAfrik, 6 December 2026
 
 Summarised under [Data protection](#data-protection).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Budget 2027 au Cameroun : Le numérique doté d’une enveloppe supérieure à celle de 2026 - Digital Business Africa](https://www.digitalbusiness.africa/budget-2027-au-cameroun-le-numerique-dote-dune-enveloppe-superieure-a-celle-de-2026/)** — Digital Business Africa, 10 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
