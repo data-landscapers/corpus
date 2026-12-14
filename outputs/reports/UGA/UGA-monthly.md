@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: UGA
-ledger_rows: 76
+ledger_rows: 77
 not_held: 10
-record: cd37619eb95d
+record: aed015958da4
 ---
 
 # News, Nov – Dec 2026
@@ -395,6 +395,20 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 **[Uganda’s public internet cost slashes by nearly 90% in 12 years](http://ict.go.ug/media/news/ugandas-public-internet-cost-slashes-by-nearly-90-in-12-years)** — Ministry of ICT and National Guidance (Uganda), 11 December 2026
 
 Uganda puts its public internet price at US$35 per Mbps, against US$300 in 2014. A ministry engineer said on 10 December 2026 that 5,373.8 km of government fibre connects 1,740 sites.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Uganda Telecom revival agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Museveni Orders Cancellation of Deal With New UTel Investor](https://nilepost.co.ug/business/394432/museveni-orders-cancellation-of-deal-with-new-utel-investor)** — Nile Post, 11 December 2026
+
+Letter of 15 November to the Prime Minister: end ROWAD's 60% deal, capitalise UTel with $100m of state money.
 
 </div>
 
