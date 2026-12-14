@@ -3,8 +3,8 @@ title: Gulf/UAE activities — News, November – December 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: geopol.gulf
-places: BDI; DJI; SEN
-record: d4a33aada6fd
+places: BDI; DJI; GAB; SEN
+record: 1d837411e5cd
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: d4a33aada6fd
 <a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#djibouti">Djibouti</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 </nav>
@@ -44,6 +46,22 @@ Burundi's finance and digital economy minister, Alain Ndikumana, asked Saudi Ara
 **[Développement des centres de données : ce que le Qatar peut apporter à Djibouti](https://www.agenceecofin.com/actualites-numerique/1711-143485-developpement-des-centres-de-donnees-ce-que-le-qatar-peut-apporter-a-djibouti)** — Agence Ecofin, 17 November 2026
 
 Djibouti's telecoms minister discussed a data-centre partnership with Qatar's ICT minister in Doha on 13 November 2026. No modalities were stated. The World Bank's September 2026 diagnostic found Djibouti's two main data centres close to full use.
+
+</div>
+
+</div>
+
+## Gabon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">United Arab Emirates cooperation on digitising public services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Économie numérique : le Gabon et les Émirats arabes unis préparent la numérisation des services publics - AGP - Agence Gabonaise de Presse](https://agpgabon.ga/economie-numerique-le-gabon-et-les-emirats-arabes-unis-preparent-la-numerisation-des-services-publics/)** — Agence Gabonaise de Presse, 14 December 2026
+
+Gabon's digital economy minister met a United Arab Emirates delegation in December 2026 to prepare the linking of public administrations from 2027. The aim is that people no longer resubmit documents the state already holds.
 
 </div>
 

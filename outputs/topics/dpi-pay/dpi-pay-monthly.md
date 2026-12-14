@@ -4,7 +4,7 @@ compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: eb3f95b9bd31
+record: 5fa9b5226b96
 ---
 
 # News, Nov – Dec 2026
@@ -488,6 +488,20 @@ UBA Cameroun told customers it now applies a special charge of FCFA 4 per transa
 **[Transport aérien : Ethiopian Airlines connecte FlyGate aux canaux de paiement d’Ecobank](https://leconomie.info/article/transport-aerien-ethiopian-airlines-connecte-flygate-aux-canaux-de-paiement-decobank)** — Le quotidien L'Economie, 8 December 2026
 
 Ethiopian Airlines has linked its FlyGate booking platform to Ecobank's payment channels in Cameroon. From 7 December 2026 customers can pay for tickets in CFA francs by mobile, online or at a branch. Fees and integration costs were not disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mint Code Solutions payment licence (dLocal)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fintech : dLocal rachète le camerounais Mint Code Solutions dans une opération globale de 13,2 milliards de FCFA](https://www.wearetech.africa/fr/fils/breves/breves-simple/fintech-dlocal-rachete-le-camerounais-mint-code-solutions-dans-une-operation-globale-de-13-2-milliards-de-fcfa)** — wearetech.africa, 14 December 2026
+
+Payments company dLocal bought Cameroon's Mint Code Solutions in February 2026, its accounts to September show. The USD 23.7 million deal extinguished debt and also covered assets of AZA Finance.
 
 </div>
 
@@ -1289,6 +1303,20 @@ UNCDF issued a request for proposals on 9 December 2026 for a firm to help small
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecel Cash network-neutral e-wallet</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Telecel Ghana eyes stronger 2026 after GH¢1bn profit in 2025 – CEO](https://b2bgh.com/telecel-ghana-eyes-stronger-2026-after-gh%c2%a21bn-profit-in-2025-ceo/)** — B&FT Online, 14 December 2026
+
+Telecel Ghana's chief executive reported a first annual profit of about GH¢1 billion for 2025. He plans to raise network investment by about 150 per cent in 2026, and the company must roll out 5G by March 2027.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -1314,6 +1342,20 @@ Guinea's central bank began work on its 2027-2030 national payment systems strat
 **[Paiement numérique et inclusion financière : la GuiM accélère avec NimbaPay et fixe le cap vers Simandou 2040](https://www.africaguinee.com/paiement-numerique-et-inclusion-financiere-la-guim-accelere-avec-nimbapay-et-fixe-le-cap-vers-simandou-2040/)** — Africa Guinée, 26 November 2026
 
 Guineenne de Monetique shareholders met on 25 November 2026. They heard that NimbaPay processed over GNF 100 billion in its first four months. The national card switch handled 139,934 transactions in 2025, up from 29,419 in 2024, with seven banks live.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AVIMEG certified mobile-money points of sale</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : l’AVIMEG lance officiellement ses activités pour renforcer la sécurité des transactions électroniques](https://www.influencesnews.com/2026/12/12/guinee-lavimeg-lance-officiellement-ses-activites-pour-renforcer-la-securite-des-transactions-electroniques/)** — Influencesnews, 12 December 2026
+
+Mobile-money agents and users in Guinea formed an association, AVIMEG, in December 2026 to counter fraud such as fake text messages. It plans certified points of sale and a route for recovering mistaken transfers.
 
 </div>
 
@@ -1593,6 +1635,20 @@ A lawyer has asked Kenya's Competition Authority to freeze Kenya Power's plan to
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank directive on payment service providers' customer and merchant verification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBK Tightens Digital Payment and AI Verification Rules](https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules)** — The Kenyan Wall Street, 14 December 2026
+
+A December 2026 directive from the Central Bank of Kenya bars payment service providers from taking on customers or merchants on an AI decision alone. It also sets four levels of identity verification and requires incidents to be reported within 24 hours.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -1692,6 +1748,20 @@ Liberia's National Transit Authority announced cashless fares paid with transit 
 **[Wahda Bank picks Backbase for digital banking](https://www.thepaypers.com/fintech/news/wahda-bank-selects-backbase-for-digital-banking-platform-in-libya)** — The Paypers, 5 November 2026
 
 Libya's Wahda Bank selected Backbase to build its digital banking platform, reported on 5 November 2026. Business banking goes live first in 2027, with online account opening by electronic identity verification. Retail banking for more than 500,000 customers follows, with links to the LYPay and OnePay instant payment systems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sadad Libya electronic transaction platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[LPTIC Launches Sadad Libya E-Services Platform at Taqnya 2026](https://libyaherald.com/2026/12/lptic-launches-sadad-libya-e-services-at-taqnya-2026-show)** — Libya Herald, 14 December 2026
+
+Libya's state telecommunications holding company, LPTIC, announced Sadad Libya in December 2026. It is an electronic transaction platform for citizens and institutions.
 
 </div>
 
@@ -1990,6 +2060,20 @@ Payment fraud reached N$32.45 million in the first half of 2026, up 18.9% on a y
 **[Namibians lose N$32.45 million to payment fraud](https://www.namibian.com.na/namibians-lose-n32-45-million-to-payment-fraud/)** — The Namibian, 15 November 2026
 
 Payment fraud cost Namibians N$32.45 million in the first half of 2026, up 18.9% from N$27.29 million a year earlier, according to the Bank of Namibia's Financial Stability Report. Electronic fund transfer fraud accounted for N$21.87 million, or 67.4%, and was up 47.3% year on year. The report links it to phishing and vishing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cash assistance to refugees through mobile money</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Namibia preferred haven for refugees, asylum seekers… as Osire Refugee Camp population influx hits nearly 7 000](https://neweralive.na/namibia-preferred-haven-for-refugees-asylum-seekers-as-osire-refugee-camp-population-influx-hits-nearly-7-000/)** — New Era, 13 November 2026
+
+A government verification from April to May 2026 counted 6,873 refugees and asylum seekers at Namibia's Osire camp. Internet connections reach about 40% of residents there, and grid electricity about 60% of homes. Officials want farming at the camp to expand as food aid has tightened.
 
 </div>
 
@@ -2645,6 +2729,20 @@ South African financial technology group Araxi said it is seeking international 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MoneyBadger crypto settlement service for property and vehicle purchases</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africa's MoneyBadger launches a bitcoin settlement service](https://www.wearetech.africa/fr/fils/breves/breves-simple/le-sud-africain-moneybadger-lance-un-service-de-reglement-en-bitcoin)** — wearetech.africa, 14 December 2026
+
+MoneyBadger, a South African firm, has launched a service for buying property and vehicles with bitcoin or other cryptocurrencies. It checks identity and source of funds before paying the seller in rand, crypto or both.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -2752,6 +2850,20 @@ The Central Bank of Sudan signed a contract in November 2026 for a national inst
 **[ورشة عمل تطوير آليات التنسيق ومتطلبات التحول الرقمي](https://www.suna.sd/posts/orsh-alyat-altnsyk-omttlbat-althol-alrkmy-tbda-aaamalha)** — Sudan News Agency (SUNA), 29 November 2026
 
 Sudan's Ministry of Federal Governance and Rural Development opened a workshop in Omdurman on 29 November 2026, with the finance and digital transformation ministries, on coordinating digital transformation between the centre and the states. Khartoum's governor cited the Baladna platform and the Isali receipt system. He welcomed a decision to move fully to electronic payment by 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN MoMo mobile money</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[State finance minister attends relaunch of MTN MoMo service](https://suna.sd/posts/ozyr-aldol-balmaly-yshark-fy-aaaad-atlak-khdm-momo-momo-mn-shrk-mtn-alsodan-fntk-lldfaa-aabr-almobayl)** — Sudan News Agency (SUNA), 14 December 2026
+
+MTN Sudan's financial technology arm relaunched its MoMo mobile money service in Khartoum on 14 December 2026. It works over USSD, so users need neither internet access nor a smartphone.
 
 </div>
 
@@ -3110,6 +3222,20 @@ Zambia began training social welfare officers in digital literacy on 1 December 
 **[BAZ Urges Businesses To Adopt Cashless Payment Systems](https://www.lusakatimes.com/2026/12/04/baz-urges-businesses-to-adopt-cashless-payment-systems/)** — Lusaka Times, 4 December 2026
 
 The Bankers Association of Zambia urged businesses and traders in December 2026 to accept cashless payments now that cheques are phased out. It said a national QR code system is being prepared.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zanaco stablecoin trade-settlement pilot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zanaco and RD Technologies Sign Term Sheet to Explore More Efficient Zambia-Asia Trade Settlement](https://www.prnewswire.com/news-releases/zanaco-and-rd-technologies-sign-term-sheet-to-explore-more-efficient-zambiaasia-trade-settlement-302961615.html)** — PR Newswire, 13 December 2026
+
+Zambia's Zanaco and Hong Kong's RD Technologies signed a term sheet to explore stablecoin-supported settlement of business payments to Asian suppliers. Technical validation, talks with regulators and a controlled pilot are still to come.
 
 </div>
 

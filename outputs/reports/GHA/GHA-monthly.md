@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: GHA
 ledger_rows: 107
 not_held: 9
-record: 87c7c569987a
+record: 5990740bf4f6
 ---
 
 # News, Nov – Dec 2026
@@ -722,7 +722,7 @@ Security researcher Eaton Zveare published flaws he found in passport, visa and 
 
 **[Over 5,000 cyber incidents recorded from January to October 2026 - CSA](https://gna.org.gh/2026/12/over-5000-cyber-incidents-recorded-from-january-to-october-2026-csa/)** — Ghana News Agency, 12 December 2026
 
-5,183 cyber incidents January-October 2026; losses about GHS 229.7m, mostly unauthorised access.
+Ghana's Cyber Security Authority recorded 5,183 cyber incidents from January to October 2026, more than in the whole of 2025. Reported losses were about GHS 229.7 million, mostly from unauthorised access.
 
 </div>
 
@@ -736,7 +736,7 @@ Security researcher Eaton Zveare published flaws he found in passport, visa and 
 
 **[Ghana Partners UNICEF to Strengthen Child Online Protection](https://techafricanews.com/2026/12/14/ghana-unicef-child-online-protection-partnership/)** — Tech Africa News, 14 December 2026
 
-Legislative changes expected in force 2027; joint work plan due Q1; telecom operator guidelines early 2027.
+Ghana's digital ministry and UNICEF agreed in December 2026 to formalise a partnership on child online protection. A joint work plan is due in the first quarter of 2027, and legislative changes are expected to take effect that year.
 
 </div>
 
@@ -744,7 +744,7 @@ Legislative changes expected in force 2027; joint work plan due Q1; telecom oper
 
 **[Ghana, UNICEF to strengthen child online protection](https://www.connectingafrica.com/digital-inclusion/ghana-unicef-to-strengthen-child-online-protection)** — Connecting Africa, 14 December 2026
 
-Ministry and UNICEF to formalise partnership; joint work plan due Q1 2027, telecom child-safety guidelines early 2027.
+Ghana's communications minister and UNICEF agreed on a partnership to protect children online. A joint work plan is expected in early 2027, and child-safety guidelines for telecom operators are due early next year.
 
 </div>
 
@@ -1200,7 +1200,7 @@ UNCDF issued a request for proposals on 9 December 2026 for a firm to help small
 
 **[Telecel Ghana eyes stronger 2026 after GH¢1bn profit in 2025 – CEO](https://b2bgh.com/telecel-ghana-eyes-stronger-2026-after-gh%c2%a21bn-profit-in-2025-ceo/)** — B&FT Online, 14 December 2026
 
-About GH¢1bn profit for 2025; 5G rollout due by March 2027; US$200m Huawei network deal from 2027.
+Telecel Ghana's chief executive reported a first annual profit of about GH¢1 billion for 2025. He plans to raise network investment by about 150 per cent in 2026, and the company must roll out 5G by March 2027.
 
 </div>
 
@@ -1660,7 +1660,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Prioritise service over wealth, titles – Apaak tells Pentecost University graduates](https://gna.org.gh/2026/12/prioritise-service-over-wealth-titles-apaak-tells-pentecost-university-graduates/)** — Ghana News Agency, 13 December 2026
 
-Engineering Village for robotics, 3D printing and electric vehicles, KfW-supported, due September 2027.
+Pentecost University in Ghana is developing an Engineering Village with support from Germany's KfW, for training in robotics, automation, 3D printing and electric vehicles. It is expected to open in September 2027, and no funding figure was given.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: DJI
 ledger_rows: 29
 not_held: 10
-record: b7b0af2295de
+record: 954af40235c1
 ---
 
 # News, Nov – Dec 2026
@@ -94,7 +94,7 @@ IGAD ministers meeting in Djibouti closed a World Bank-financed regional digital
 
 **[Djibouti lance sa feuille de route pour tirer profit du libre-échange africain](https://adi.dj/article/139201)** — Agence Djiboutienne d’Information, 14 December 2026
 
-Three priorities: trade facilitation, digital customs, and bringing women, youth and SMEs into regional trade.
+Djibouti launched a roadmap for the African Continental Free Trade Area, reported in December 2026. Digitising customs is one of its three priorities.
 
 </div>
 

@@ -3,8 +3,8 @@ title: Regional collaboration — News, November – December 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: gov.regional
-places: BEN; BWA; BFA; BDI; CMR; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 81d4b644c3fc
+places: BEN; BWA; BFA; BDI; CMR; CAF; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
+record: 86b49cf63774
 ---
 
 # News, Nov – Dec 2026
@@ -19,6 +19,8 @@ record: 81d4b644c3fc
 <a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -68,6 +70,8 @@ record: 81d4b644c3fc
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#senegal">Senegal</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#somalia">Somalia</a>
@@ -100,6 +104,20 @@ record: 81d4b644c3fc
 **[Lutte contre la corruption à l’ère du numérique: La Déclaration de Cotonou trace de nouvelles pistes d’action](https://www.lanation.bj/actualites/lutte-contre-la-corruption-a-lere-du-numerique-la-declaration-de-cotonou-trace-de-nouvelles-pistes-daction)** — La Nation, 4 December 2026
 
 A conference on corruption in the digital era met in Cotonou from 1 to 3 December 2026 and adopted the Declaration of Cotonou. It calls for public whistleblowing platforms, regional information exchange, e-procurement and AI-based risk analysis with data-protection safeguards. Benin's anti-corruption high commission pledged to implement it, according to La Nation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Saharan fibre backbone liaison committee membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
+
+Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African Republic, Senegal and Sudan onto the Trans-Saharan fibre committee. Their participation has yet to be confirmed.
 
 </div>
 
@@ -197,6 +215,20 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Saharan fibre backbone liaison committee membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
+
+Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African Republic, Senegal and Sudan onto the Trans-Saharan fibre committee. Their participation has yet to be confirmed.
+
+</div>
+
+</div>
+
 ## Burundi
 
 <div class="monthly-story" markdown="1">
@@ -224,6 +256,22 @@ A committee of the East African Legislative Assembly visited Burundi on 2-6 Nove
 **[Fin des surtaxes d’itinérance : le Gabon donne l’exemple à ses voisins](https://actu241ga.com/fin-des-surtaxes-ditinerance-le-gabon-donne-lexemple-a-ses-voisins/)** — Actu241, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
 
 Subscribers of the four main mobile operators in Gabon and Cameroon have paid local rates across the border since 10 November 2026. Actu241 reports the change. Regional regulators had counted only two of 213 planned operator links across the Central African economic community in April 2024.
+
+</div>
+
+</div>
+
+## Central African Republic
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Saharan fibre backbone liaison committee</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a>
+
+Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African Republic, Senegal and Sudan onto the Trans-Saharan fibre committee. Their participation has yet to be confirmed.
 
 </div>
 
@@ -374,6 +422,20 @@ Djibouti will host the second African Forum of Official Gazettes on 16 and 17 De
 **[Corne de l’Afrique : l’IGAD veut faire tomber ses frontières numériques](https://www.adi.dj/article/139181)** — Agence Djiboutienne d’Information, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 IGAD ministers meeting in Djibouti closed a World Bank-financed regional digital integration project with four instruments. They cover spectrum management, licensing and infrastructure sharing, alignment of cybersecurity laws and a regional information-sharing centre. A roadmap runs from 2027 to 2029, and each state must still write the reforms into national law.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AfCFTA implementation roadmap</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Djibouti lance sa feuille de route pour tirer profit du libre-échange africain](https://adi.dj/article/139201)** — Agence Djiboutienne d’Information, 14 December 2026
+
+Djibouti launched a roadmap for the African Continental Free Trade Area, reported in December 2026. Digitising customs is one of its three priorities.
 
 </div>
 
@@ -1258,6 +1320,22 @@ A COMESA workshop to validate a draft model policy and regulatory framework for 
 
 </div>
 
+## Senegal
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Saharan Backbone liaison committee membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
+
+Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African Republic, Senegal and Sudan onto the Trans-Saharan fibre committee. Their participation has yet to be confirmed.
+
+</div>
+
+</div>
+
 ## Sierra Leone
 
 <div class="monthly-story" markdown="1">
@@ -1428,6 +1506,20 @@ The central banks of Sudan and Egypt signed a memorandum of understanding in Cai
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Saharan Fibre Backbone liaison committee membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
+
+Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African Republic, Senegal and Sudan onto the Trans-Saharan fibre committee. Their participation has yet to be confirmed.
+
+</div>
+
+</div>
+
 ## Tanzania
 
 <div class="monthly-story" markdown="1">
@@ -1563,6 +1655,20 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 **[Multistakeholder Talks Shape East Africa’s AI Governance Agenda](https://www.kictanet.or.ke/east-africa-ai-governance-multistakeholder-igf-2026/)** — KICTANet, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 The 13th East Africa Internet Governance Forum met in Kampala on 2 and 3 December 2026. The Internet Society organised it with the East African Community and Uganda's Ministry of ICT. Officials, judges, regulators and legislators argued that AI rules need joint regional design. Delegates were asked to carry their conclusions to the global IGF in Nairobi. That meeting runs from 14 to 18 December.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">COMESA regional digital infrastructure planning platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[East African ICT Infrastructure Plans Stalled by Implementation, Tax Differences](https://nilepost.co.ug/businesses/394872/east-african-ict-infrastructure-plans-stalled-by-implementation-tax-differences)** — nilepost.co.ug, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+COMESA is developing a regional platform to coordinate shared investment in roads, power, water and fibre, officials told a Kampala ICT meeting in December 2026. A Ugandan ministry officer said regional infrastructure-sharing frameworks remain largely unimplemented.
 
 </div>
 

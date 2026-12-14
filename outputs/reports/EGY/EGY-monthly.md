@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: EGY
 ledger_rows: 102
 not_held: 28
-record: 9ed8aa65fd6f
+record: afc11407c793
 ---
 
 # News, Nov – Dec 2026
@@ -340,7 +340,7 @@ Egypt's Financial Regulatory Authority issued Circular No. 11 of 2026, announced
 
 **[Amnesty exposes US and UK firms fuelling supply chains tied to human rights abuses](https://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/)** — Amnesty International, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
 
-Kryptos Logic and Claritas named in Intellexa exploit supply chain; Egyptian and Angolan targets cited.
+Amnesty International reported in December 2026 that US firm Kryptos Logic supplied zero-day exploits to the spyware maker Intellexa between 2021 and 2024. Its forensic analysis indicates they were used against an Egyptian activist, Ahmed Eltantawy, and an Angolan journalist, Teixeira Cândido.
 
 </div>
 
@@ -348,7 +348,7 @@ Kryptos Logic and Claritas named in Intellexa exploit supply chain; Egyptian and
 
 **[The Spyware Supply Chain: behind Intellexa's zero-day arsenal](https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal)** — Amnesty International Security Lab, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
 
-Technical briefing attributes Intellexa's zero-days used in Egypt and Angola to US firm Kryptos Logic.
+Amnesty International's Security Lab reported in December 2026 that the US firm Kryptos Logic supplied hacking exploits to the spyware company Intellexa. It says they were used against targets including the Egyptian activist Ahmed Eltantawy. Kryptos Logic replied that it stopped working with Intellexa after the US Treasury designation of March 2024.
 
 </div>
 
@@ -1758,7 +1758,7 @@ Egypt's communications ministry joined a UN Population Fund workshop on 3 Decemb
 
 **[Egypt’s new asylum law: will refugees be left in legal limbo?](https://www.developmentaid.org/news-stream/post/214638/egypt-new-asylum-law)** — DevelopmentAid, 11 November 2026
 
-Egypt moves asylum registration from UNHCR to the state under Law 164, with documentation gaps feared.
+Egypt's 2024 asylum law, phased in from August 2026, moves refugee registration and status decisions from UNHCR to a government committee. In a DevelopmentAid report, a legal researcher said the committee had not started work nearly two months after the June 2026 regulations. Critics point to broad grounds for exclusion and unclear treatment of people UNHCR has already recognised.
 
 </div>
 

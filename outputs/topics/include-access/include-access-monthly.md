@@ -3,13 +3,15 @@ title: Access to services — News, November – December 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: include.access
-places: AGO; BEN; BFA; CPV; TCD; CIV; DJI; COD; EGY; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MRT; MUS; MOZ; NGA; RWA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: b8aa57b8ce13
+places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; ETH; GAB; GHA; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
+record: 747825e86d85
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
@@ -18,7 +20,11 @@ record: b8aa57b8ce13
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#central-african-republic">Central African Republic</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -38,6 +44,8 @@ record: b8aa57b8ce13
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#madagascar">Madagascar</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
@@ -45,6 +53,8 @@ record: b8aa57b8ce13
 <a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -68,6 +78,22 @@ record: b8aa57b8ce13
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zimbabwe">Zimbabwe</a>
 </nav>
+
+## Algeria
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Djezzy and NESDA framework agreement on microenterprises' digital inclusion</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Convention-cadre entre Djezzy et Nesda pour promouvoir l'inclusion numérique des microentreprises](https://news.radioalgerie.dz/fr/node/101484)** — Radio Algérienne, 14 December 2026
+
+Algeria's operator Djezzy and the entrepreneurship agency NESDA signed a framework agreement on 14 December 2026. It offers microenterprises connectivity and cloud services, and access to Djezzy's subcontracting.
+
+</div>
+
+</div>
 
 ## Angola
 
@@ -147,6 +173,30 @@ Cabo Verde launched an online portal for its labour inspectorate on 3 November 2
 
 </div>
 
+## Central African Republic
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Refugee registration and feedback systems</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mise à jour opérationnelle, juillet - septembre 2026](https://reliefweb.int/attachments/d84bd20e-ae66-5d3f-859f-27fd708d527d/2026_HCR_RCA_Mise_a_jour_operationnelle_septembre_FINAL.pdf)** — HCR RCA, 1 November 2026
+
+UNHCR counted 62,634 refugees and asylum seekers in the Central African Republic at 30 September 2026, most of them Sudanese. It reported that 3,602 Chadian refugees were registered biometrically at Betoko between July and September.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
+
+</div>
+
+</div>
+
 ## Chad
 
 <div class="monthly-story" markdown="1">
@@ -158,6 +208,36 @@ Cabo Verde launched an online portal for its labour inspectorate on 3 November 2
 **[Réfugiés : Les premières cartes biométriques délivrées au Tchad](https://www.atpe.td/refugies-les-premieres-cartes-biometriques-delivrees-au-tchad/)** — Agence Tchadienne de Presse Ecrite (ATPE), 4 December 2026
 
 Chad held a ceremony on 4 December 2026 that the national press agency reports as the first issue of biometric identity cards to refugees. The cards carry a national identification number. The UNHCR-backed project aims to enrol 15,000 refugees by the end of 2026 and 50,000 by its close.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cost of a low-use mobile data basket as a share of monthly income</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Sahel cherche de nouvelles routes internet vers la mer](https://www.latribune.fr/article/afrique/32000289863830/le-sahel-cherche-de-nouvelles-routes-internet-vers-la-mer)** — La Tribune Afrique, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+
+La Tribune Afrique reported in December 2026 on new internet routes from the Sahel to the Mediterranean. Niger and Algeria linked their fibre networks in October 2026, and the Niger to Chad segment passed provisional technical acceptance in December. That segment could give Chadian operators another route once it is in service.
+
+</div>
+
+</div>
+
+## Comoros
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National asylum system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gestion des migrants aux Comores Le ministère de l’ntérieur dément tout dysfonctionnement](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/gestion-des-migrants-aux-comores-le-minist%C3%A8re-de-l%E2%80%99nt%C3%A9rieur-d%C3%A9ment-tout-dysfonctionnement-.html)** — La Gazette des Comores, 2 December 2026
+
+Comoros's Interior Ministry denied on 1 December 2026 that its handling of migrants was failing. It also rejected asylum-seeker attestations that it says UNHCR issued to three Congolese without consulting the authorities.
 
 </div>
 
@@ -262,6 +342,20 @@ The World Bank's Global Findex 2025 found that 39.2% of adults in the Democratic
 </div>
 
 ## Egypt
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Executive regulations of the foreigners asylum law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt’s new asylum law: will refugees be left in legal limbo?](https://www.developmentaid.org/news-stream/post/214638/egypt-new-asylum-law)** — DevelopmentAid, 11 November 2026
+
+Egypt's 2024 asylum law, phased in from August 2026, moves refugee registration and status decisions from UNHCR to a government committee. In a DevelopmentAid report, a legal researcher said the committee had not started work nearly two months after the June 2026 regulations. Critics point to broad grounds for exclusion and unclear treatment of people UNHCR has already recognised.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -429,6 +523,20 @@ The Assistive Technologies for Disability Trust and the Judith Neilson Foundatio
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Security registration card for Sudanese refugees, Alkufra</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Digital accessibility policy</p>
 
 <div class="bulletin-item" markdown="1">
@@ -436,6 +544,22 @@ The Assistive Technologies for Disability Trust and the Judith Neilson Foundatio
 **[إمكانية الوصول الرقمي لذوي الإعاقة محور ندوة علمية في بنغازي](https://www.lananews.com/ar/?p=516638)** — صحيفة الأنباء الليبية, 28 November 2026
 
 A seminar in Benghazi on 28 November 2026 discussed digital access for people with disabilities. The National Centre for Disability Research organised it with the Arab University of Science and Technology. An official of Libya's General Information Authority said the national digital accessibility policy was issued around the end of 2024. It is being updated. Recommendations included applying the international web accessibility guidelines.
+
+</div>
+
+</div>
+
+## Madagascar
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ambohitrimanjaka commune digital library (Orange Madagascar partnership)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ambohitrimanjaka: quand le numérique dessine l’avenir](https://newsmada.com/2026/12/14/ambohitrimanjaka-quand-le-numerique-dessine-lavenir/)** — NewsMada, 14 December 2026
+
+Ambohitrimanjaka has opened the first digital library among the communes of Ambohidratrimo district in Madagascar. It has computers and broadband under a five-year partnership with Orange Madagascar.
 
 </div>
 
@@ -533,6 +657,22 @@ Mauritius's KOREK! government app will work without mobile data or phone credit 
 
 </div>
 
+## Morocco
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Foreign residents and refugees in the registers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Réfugiés au Maroc : Analyse des derniers chiffres du HCR Maroc](https://enass.ma/refugies-au-maroc-analyse-des-derniers-chiffres-du-hcr-maroc/)** — ENASS, 25 November 2026
+
+UNHCR had 21,580 people registered in Morocco at 30 September 2026, down from 22,370 in December 2025, ENASS reported. The agency said the total had risen again to 21,934 by 23 November.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -610,6 +750,20 @@ Nigeria's humanitarian affairs minister, Bernard Doro, handed ten Mobile One-Sto
 </div>
 
 ## Rwanda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Registered refugee and asylum-seeker population</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda - Population Dashboard: Overview of Refugees and Asylum-seekers](https://reliefweb.int/attachments/a43851dc-4907-5b3c-8a0f-c46cc3ddea63/2026.pdf)** — UNHCR, 30 November 2026
+
+UNHCR's dashboard records 140,972 refugees, asylum seekers and others of concern in Rwanda as at 30 November 2026. It shows about 107,000 people, or 88.8%, with biometric enrolment.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -702,6 +856,20 @@ South Africa's Parliament launched an online e-Petitions system on 30 November 2
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN and Opera free daily Opera Mini browsing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africans turn smartphones into income-generating tools](https://www.itweb.co.za/article/south-africans-turn-smartphones-into-income-generating-tools/nWJadvbNW4avbjO1)** — ITWeb South Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+An Opera survey of its own users found 38% of South African respondents had been paid from abroad for work or business in the past year. Some 26% said they had earned money from content they posted.
+
+</div>
+
+</div>
+
 ## Tanzania
 
 <div class="monthly-story" markdown="1">
@@ -767,6 +935,20 @@ Uganda's NITA-U invited bids on 9 November 2026 for telecentre infrastructure an
 **[MTN Uganda Teams Up with MOGO to Offer Smartphone Financing Plans](https://www.telecomreviewafrica.com/articles/telecom-operators/29523-mtn-uganda-teams-up-with-mogo-to-offer-smartphone-financing-plans/)** — Africa Telecom Review, 27 November 2026
 
 MTN Uganda and MOGO launched instalment financing for TECNO, Infinix and itel smartphones. Repayment runs up to 52 weeks, with 3GB of monthly data for three months. MOGO says it has financed more than 300,000 smartphones in Uganda since April 2025. It says only 38% of internet-capable devices in Uganda are smartphones.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Refugee Documentation Information Pack for Uganda</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why govt has developed refugees' information pack](https://www.newvision.co.ug/category/news/why-govt-has-developed-refugees-information-p-NV_245066_112026)** — New Vision, 29 November 2026
+
+Uganda's Office of the Prime Minister and the International Rescue Committee launched a guide to refugee documents in Kampala in November 2026. It explains how to get and replace papers, open bank accounts and work. At the launch, an official said registration of refugees' phone numbers had resumed after the communications regulator suspended it.
 
 </div>
 

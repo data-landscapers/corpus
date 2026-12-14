@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: LBY
 ledger_rows: 37
 not_held: 3
-record: c2b5bf0d9c85
+record: cc1ca3815d05
 ---
 
 # News, Nov – Dec 2026
@@ -50,7 +50,7 @@ record: c2b5bf0d9c85
 
 **[NESDB Partners with African Development Bank on Libya Business Reform](https://libyaherald.com/2026/12/national-economic-social-development-board-discusses-with-african-development-bank-business-environment-reform/)** — Libya Herald, 13 December 2026
 
-Libya's NESDB and AfDB agree to work on business-environment reform, including digital transformation.
+Libya's National Economic and Social Development Board said it has agreed to work with the African Development Bank on business-environment reform. The programme covers business procedures, government services, digital transformation and governance. No funding figure was given.
 
 </div>
 
@@ -282,7 +282,7 @@ Libya's Wahda Bank selected Backbase to build its digital banking platform, repo
 
 **[LPTIC Launches Sadad Libya E-Services Platform at Taqnya 2026](https://libyaherald.com/2026/12/lptic-launches-sadad-libya-e-services-at-taqnya-2026-show)** — Libya Herald, 14 December 2026
 
-LPTIC chairman announces Sadad Libya e-services platform at the Taqnya 2026 telecoms show.
+Libya's state telecommunications holding company, LPTIC, announced Sadad Libya in December 2026. It is an electronic transaction platform for citizens and institutions.
 
 </div>
 
@@ -492,7 +492,7 @@ The education ministry of Libya's Government of National Unity launched a pilot 
 
 **[الدبيبة يعلن إطلاق النسخة التجريبية لمنصة «دولتي» للخدمات الحكومية الإلكترونية](https://alsabaah.ly/%D8%A7%D9%84%D8%AF%D8%A8%D9%8A%D8%A8%D8%A9%D9%84/)** — Al Sabah, 14 December 2026
 
-Trial of the Dawlati government services portal, three years awaited.
+Libya's Government of National Unity launched a trial version of Dawlati, an online government services platform, in December 2026. It offers civil status certificates, grant services for wives and children, and the economic number.
 
 </div>
 
@@ -578,7 +578,7 @@ Libya's national commission for education, culture and science met the digital e
 
 **[Advancing human development in Libya through digital transformation and sustainability](https://www.undp.org/libya/press-releases/advancing-human-development-libya-through-digital-transformation-and-sustainability)** — UNDP Libya, 14 December 2026
 
-Libya's seventh national human development report ties gains from digital services to connectivity and skills.
+Libya's General Information Authority and UNDP launched the country's seventh human development report on 14 December 2026, focused on digitalisation. It finds that gaps in connectivity and digital skills can limit who benefits from online services.
 
 </div>
 
@@ -600,7 +600,7 @@ Libya's seventh national human development report ties gains from digital servic
 
 **[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
-Sudan FINs and refugee ID cards; Chad biometric registration at 66%; Fayda issuance at Ura site.
+UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
 
 </div>
 

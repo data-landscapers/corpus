@@ -3,8 +3,8 @@ title: Digital Identity and CRVS — News, November – December 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: dpi.id
-places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
-record: 8e5c24cda491
+places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA
+record: 37da289786df
 ---
 
 # News, Nov – Dec 2026
@@ -46,6 +46,8 @@ record: 8e5c24cda491
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritania">Mauritania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
@@ -61,6 +63,8 @@ record: 8e5c24cda491
 <a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-sudan">South Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -302,6 +306,22 @@ DR Congo's identification office confirmed that national ID enrolment will open 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Carte d’identité en RDC : ce que l’on sait du PPP de 15 ans avec Margins](https://bankable.africa/fr/actualites/1412-4208-carte-d-identite-en-rdc-ce-que-l-on-sait-du-ppp-de-15-ans-avec-margins)** — Bankable, 14 December 2026
+
+DR Congo's 2027 draft finance law schedules CDF 264.3 billion for its identification office over 2027 to 2029. The country also has a 15-year partnership with Margins ID Group for biometric identity cards.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[DRC Awards 15-Year National ID Card Production Contract to Margins ID Group](https://techafricanews.com/2026/12/14/drc-awards-15-year-national-id-card-production-contract-to-margins-id-group/)** — Tech Africa News, 14 December 2026
+
+ICPS, a subsidiary of Margins ID Group, is to make the DR Congo's national identity cards under a 15-year public-private partnership with the identification office, ONIP, Tech Africa News reported in December 2026.
+
+</div>
+
 </div>
 
 ## Egypt
@@ -406,6 +426,20 @@ Faydaverse staff told the Capital newspaper, in a report of 22 November 2026, th
 **[Ethiopia’s Returnee Support Model Emerges as Regional Benchmark, Says IOM Officer](https://www.ena.et/web/eng/w/eng_9982178)** — Ethiopian News Agency (ENA), 25 November 2026
 
 Every returnee passing through the IOM transit centre in Addis Ababa now leaves with a Fayda digital ID and access to banking. The centre receives about 7,000 returnees a year, and many used to leave without identity documents.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Refugee and asylum-seeker registration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
 
 </div>
 
@@ -642,6 +676,22 @@ Madagascar's interior minister said on national television on 1 November 2026 th
 **[Malawi’s Nzika digital ID bounced at the bank](https://malawi24.com/2026/11/09/malawis-nzika-digital-id-bounced-at-the-bank/)** — Malawi24, 9 November 2026
 
 Some Malawian banks are refusing the Nzika digital ID wallet, Zodiak Online reported on 9 November 2026. The wallet launched on 16 September 2026. The Bankers Association of Malawi says it is still a pilot with one bank. The National Registration Bureau promised it the card's validity but set no compliance deadline.
+
+</div>
+
+</div>
+
+## Mauritania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Refugee registration and biometric identity card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Economic inclusion in Mauritania](https://reliefweb.int/attachments/2f094836-9a8d-55f7-ada8-d40d22df0fcd/UNHCR%20Mauritania%20-%20Economic%20Inclusion%20Factsheet.pdf)** — UNHCR, 1 November 2026
+
+A UNHCR factsheet of November 2026 says 68% of refugees in Mauritania use no formal financial service. Without a national identification number they cannot open a bank or mobile money account, or obtain a SIM card. The central bank first cited the refugee card as acceptable identification in December 2025.
 
 </div>
 
@@ -1028,7 +1078,45 @@ The South African Revenue Service began the next phase of facial biometric ident
 
 </div>
 
+## South Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Refugee and returnee registration and identity documents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
+
+</div>
+
+</div>
+
 ## Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Foreign Number system for refugees</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[معتمدية اللاجئين تعكف على إصدار بطاقات اللجوء تمهيدا لتسليمها للاجئين بولاية النيل الأبيض](https://almasarnews.com/33203-2/)** — المسار نيوز, 8 November 2026
+
+Sudan's refugee commission said on 8 November 2026 that it had resumed asylum cards in White Nile State. It began printing more than 2,800 for registered refugees who hold foreigner identification numbers.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1175,6 +1263,28 @@ Uganda's parliamentary accounts committee reported in November 2026 on the ident
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Nationwide refugee verification exercise, 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PS Kakooza assesses refugee verification progress in Kiryandongo](https://opm.go.ug/ps-kakooza-assesses-refugee-verification-progress-in-kiryandongo/)** — Office of the Prime Minister, 3 November 2026
+
+Uganda's Office of the Prime Minister reported in November 2026 that biometric verification had reached 15.24% of refugees and asylum seekers at Kiryandongo settlement. The government runs the national exercise with UNHCR every two years.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
+
+UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National identification number and the taxpayer number</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1224,6 +1334,20 @@ Internal Affairs Minister Ephraim Kamuntu told Parliament on 18 November 2026 th
 **[Uganda Establishes National Root Certification Authority for Secure Digital Services](https://techafricanews.com/2026/11/19/uganda-establishes-national-root-certification-authority/)** — Tech Africa News, 19 November 2026
 
 Uganda's National Information Technology Authority completed the key-generation and signing ceremony for its national public key infrastructure, reported on 19 November 2026. The ceremony created a National Root Certification Authority and an issuing authority under the UDAP-GovNet project. It is the basis for verifiable electronic signatures. The ceremony date is not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Six-month extension for SIM cards registered on refugee documents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UCC Extends Refugee SIM Card Validity.](https://connectrefugee.kreativecampus.org/ucc-extends-refugee-sim-card-validity/)** — ConnectRefugee, 7 December 2026
+
+The Uganda Communications Commission has given SIM cards registered with refugee identity documents or attestation letters six more months beyond expiry. MTN and Airtel may not cut them off solely because those documents lapse. Refugee verification and document renewal are continuing.
 
 </div>
 

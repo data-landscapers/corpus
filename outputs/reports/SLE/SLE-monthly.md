@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: SLE
 ledger_rows: 44
 not_held: 4
-record: 23c37a271c56
+record: bdd95d3fb59a
 ---
 
 # News, Nov – Dec 2026
@@ -406,7 +406,7 @@ Sierra Leone's online business registration system, launched on 10 November 2026
 
 **[Sierra Leone Police receive digital equipment to strengthen firearms tracking](https://sierraloaded.sl/news/sierra-leone-police-receive-digital-equipment/)** — Sierraloaded, 12 December 2026
 
-ArmStriker database for firearm and ammunition records; three donated computers, locally made weapons a gap.
+Sierra Leone's police have received computers to run ArmStriker, a database for registering and tracing firearms and ammunition. The Centre for Arms Violence Reduction developed the system.
 
 </div>
 
@@ -422,7 +422,7 @@ ArmStriker database for firearm and ammunition records; three donated computers,
 
 **[Strengthening Agribusiness Information Systems and Institutional Capacity for Evidence-Based Agribusiness Development in Sierra Leone](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-41301-764604)** — Food and Agriculture Organization (FAO), 1 November 2026
 
-USD 150,000 FAO grant for a digital agribusiness information system in Sierra Leone, committed November 2026.
+FAO committed a USD 150,000 grant in November 2026 to a digital system for registering and monitoring Sierra Leone's agribusinesses. The project is planned to run to 2028.
 
 </div>
 
@@ -492,7 +492,7 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 **[Sierra Leone reports sharp drop in maternal and child mortality](https://apanews.net/sierra-leone-reports-sharp-drop-in-maternal-and-child-mortality/)** — APAnews, 13 December 2026
 
-Prex app follows pregnancies nationwide; maternal mortality down 32% in 300-day campaign, deputy minister says.
+Sierra Leone's deputy health minister said hospitals and community health centres now use the Prex app to follow women through pregnancy and after birth. Campaign figures put the fall in maternal mortality at 32 per cent.
 
 </div>
 
@@ -864,7 +864,7 @@ The opposition All Peoples Congress census technical committee released a monito
 
 **[APC demands recovery plan over undercounting and missing field staff](https://sierraloaded.sl/news/apc-urges-urgent-recovery-plan-census-final/)** — Sierraloaded, 12 December 2026
 
-Nine-point plan cites tablet faults, unsynchronised records and unassigned areas; asks for disaggregated coverage data.
+Sierra Leone's opposition APC has asked Statistics Sierra Leone for a funded plan to close gaps in the digital census, due to end on 18 December 2026. The party cites incomplete listing, faulty tablets and weak connectivity.
 
 </div>
 

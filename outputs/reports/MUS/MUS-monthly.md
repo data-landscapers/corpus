@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: MUS
 ledger_rows: 48
 not_held: 6
-record: 967c0bfac549
+record: 199924d12d07
 ---
 
 # News, Nov – Dec 2026
@@ -466,7 +466,7 @@ In an interview, Emtel chief executive Marcelo Aleman argued that Mauritius can 
 
 **[Ile Maurice: Des réformes engagées, des échéances en 2027](https://fr.allafrica.com/stories/202612130091.html)** — L'Express (allAfrica), 13 December 2026
 
-About 6m of 10.5m archive pages digitised; pension app past 700,000 visits and 11,000 online claims.
+Mauritius's social security minister reports that about six million of 10.5 million archive pages have been digitised. A new online estimator for the State Age Pension has also drawn more than 700,000 visits.
 
 </div>
 
@@ -580,7 +580,7 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 **[Cyclones, inondations... : Maurice veut prévenir la population directement sur les téléphones](https://www.agenceecofin.com/actualites-numerique/1412-144391-cyclones-inondations--maurice-veut-prevenir-la-population-directement-sur-les-telephones)** — Agence Ecofin, 14 December 2026
 
-Audit office history: warning system launched 2016, broadcast centre phase showed no progress by mid-2024.
+Mauritius began testing cell broadcast disaster alerts to mobile phones on 11 December 2026. India is supplying the software free and granting 120 million Mauritian rupees for capital costs. The National Audit Office had reported no progress on the broadcast centre as at mid-2024.
 
 </div>
 

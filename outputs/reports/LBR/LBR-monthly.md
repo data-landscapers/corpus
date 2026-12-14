@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: LBR
 ledger_rows: 42
 not_held: 6
-record: edcc5b7db903
+record: c9d9bfd001a9
 ---
 
 # News, Nov – Dec 2026
@@ -584,7 +584,7 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 **[Liberia Introduces Mandatory Health Declaration and Screening for All Arriving Travellers](https://atqnews.com/aviation-west-african-country-liberia-introduces-mandatory-health-declaration-and-screening-for-all-arriving-travellers/)** — ATQ News, 12 December 2026
 
-All arrivals at Roberts International must file online health declaration and show QR code.
+Liberia's airport authority announced on 9 December 2026 that all arriving travellers must file an online health declaration and show a QR code. The form asks about symptoms and travel, and seeks consent to contact tracing.
 
 </div>
 
@@ -746,7 +746,7 @@ Liberia's National Road Fund runs a public Contract Management System listing 20
 
 **[Liberia Records World’s Largest Open Data Improvement](https://www.thenewdawnliberia.com/liberia-records-worlds-largest-open-data-improvement/)** — The New Dawn, 14 December 2026
 
-ODIN 2026 score up 28 points to 59, rank 97th, as reported by the statistics institute.
+Liberia's statistics office says the country made the largest gain among 197 in the 2026 Open Data Inventory. Its score rose from 31 in 2024 to 59, and its rank from 186th to 97th.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: AGO
 ledger_rows: 29
 not_held: 6
-record: d57c3cab59f2
+record: 3b9162c12c0d
 ---
 
 # News, Nov – Dec 2026
@@ -164,7 +164,7 @@ Raxio's Luanda data centre now holds Uptime Institute Tier III certification for
 
 **[Inaugurado Centro de Dados do Sistema Nacional de Informação Antecipada de passageiros](https://rna.ao/rna.ao/2026/12/14/inaugurado-centro-de-dados-do-sistema-nacional-de-informacao-antecipada-de-passageiros/)** — Rádio Nacional de Angola, 14 December 2026
 
-Advance Passenger Information data centre at Luanda's new airport; minister puts investment at about USD 10 million.
+Angola has opened a data centre for advance passenger information at Luanda's new international airport. The Transport Minister put the investment at about USD 10 million.
 
 </div>
 
@@ -180,7 +180,7 @@ Advance Passenger Information data centre at Luanda's new airport; minister puts
 
 **[Cibersegurança: especialista considera Angola despreparada para responder a ciberataques](https://www.menosfios.com/ciberseguranca-especialista-considera-angola-despreparada-para-responder-a-ciberataques/)** — Menos Fios, 14 December 2026
 
-Academic says Angola is unready for cyberattacks, citing its 38% share of botnet detections in Interpol data.
+An academic at Agostinho Neto University says Angola is not ready to respond to cyberattacks. Interpol's 2026 Africa assessment put the country at 38% of botnet detections across 36 African states. He wants more training of national staff and stronger incident response.
 
 </div>
 
@@ -396,7 +396,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Diário da República fica grátis na Internet e alvará comercial passa a ser digital e sem prazo](https://bugo.news/diario-da-republica-gratis-online-alvara-comercial-digital-silac/)** — Bugô, 13 December 2026
 
-Angola's official gazette Series I free online; commercial permit to become digital with no expiry (SILAC 2.0).
+Angola has made Series I of its official gazette free to read and download online. A digital commercial permit with no expiry date, under the SILAC 2.0 licensing system, was due to be presented on 14 December 2026.
 
 </div>
 
@@ -404,7 +404,7 @@ Angola's official gazette Series I free online; commercial permit to become digi
 
 **[Modernização do Estado deve promover a dignidade do cidadão](https://topangola.com/politica/modernizacao-do-estado-deve-promover-a-dignidade-do-cidadao)** — Top Angola, 14 December 2026
 
-SILAC 2.0: single digital commercial licence with no expiry; minister links digitisation to data protection.
+Angola presented SILAC 2.0 on 14 December 2026, a system for applying for and tracking commercial licences online. It issues a single licence with no expiry date.
 
 </div>
 
@@ -552,7 +552,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[Angola: Governo Cria Plataforma Digital Para Consulta Gratuita da Legislação](https://www.diarioeconomico.co.mz/2026/12/14/mundo/angola/angola-governo-cria-plataforma-digital-para-consulta-gratuita-da-legislacao/)** — Diário Económico, 14 December 2026
 
-Free First Series online; Series II and III due 2027, archive from 1975 later, act-submission portal pilot.
+Angola opened free online access to the First Series of its official gazette in December 2026. The Second and Third Series are due in 2027, with the archive from 1975 to follow. A portal for submitting acts electronically is entering a pilot.
 
 </div>
 
@@ -576,7 +576,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[MINTTICS reforça aposta na economia digital com lançamento de novas plataformas](https://pti.ao/minttics-reforca-aposta-na-economia-digital-com-lancamento-de-novas-plataformas/)** — Plataforma de Tecnologia e Inovação, 14 December 2026
 
-15 December launch preview: Observa+ satellite data for start-ups, Angola Cloud for state data.
+Ahead of a 15 December 2026 event in Luanda, the telecommunications ministry said Angola Cloud would store and process state data. The programme also included Observa+ Comercial for satellite data and a planned agreement between INFOSI and WiConnect.
 
 </div>
 
@@ -584,7 +584,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[Novas plataformas tecnológicas reforçam oportunidades na economia digital angolana](https://press.digi.ao/artigo/novas-plataformas-tecnologicas-reforcam-oportunidades-na-economia-digital-angolana/)** — DigiPress, 14 December 2026
 
-Observa+ Comercial and Angola Cloud launch set for 15 December; INFOSI-WiConnect MoU and start-up kits.
+Angola's telecommunications ministry and its information society institute, INFOSI, set 15 December 2026 to launch Observa+ Comercial and Angola Cloud. The first is meant to let start-ups, universities and researchers build services on satellite data.
 
 </div>
 

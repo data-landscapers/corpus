@@ -3,14 +3,16 @@ title: Geospatial data — News, November – December 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: data.geospatial
-places: DZA; BEN; BDI; COD; EGY; ETH; KEN; LBR; LBY; MLI; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SSD; TUN
-record: 1b6b44a31e83
+places: DZA; AGO; BEN; BDI; COD; EGY; ETH; KEN; LBR; LBY; MLI; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SSD; TGO; TUN
+record: eaf20ae181ec
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -48,6 +50,8 @@ record: 1b6b44a31e83
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-sudan">South Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#togo">Togo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
 </nav>
 
@@ -62,6 +66,30 @@ record: 1b6b44a31e83
 **[المعركة المقبلة تصنعها التكنولوجيا.. كيف تعيد الجزائر بناء ما أفسدته الحرائق؟](https://www.echoroukonline.com/%d8%a7%d9%84%d9%85%d8%b9%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%85%d9%82%d8%a8%d9%84%d8%a9-%d8%aa%d8%b5%d9%86%d8%b9%d9%87%d8%a7-%d8%a7%d9%84%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a%d8%a7-%d9%83)** — Echorouk El Yawmi, 5 December 2026
 
 An Algerian press report of December 2026 describes satellite mapping of areas burnt that year. The forest service and the space agency ASAL did the work. The report calls for linking the national emergency plan, ORSEC, to digital maps to guide restoration.
+
+</div>
+
+</div>
+
+## Angola
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Observa+ Comercial satellite-data platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MINTTICS reforça aposta na economia digital com lançamento de novas plataformas](https://pti.ao/minttics-reforca-aposta-na-economia-digital-com-lancamento-de-novas-plataformas/)** — Plataforma de Tecnologia e Inovação, 14 December 2026
+
+Ahead of a 15 December 2026 event in Luanda, the telecommunications ministry said Angola Cloud would store and process state data. The programme also included Observa+ Comercial for satellite data and a planned agreement between INFOSI and WiConnect.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Novas plataformas tecnológicas reforçam oportunidades na economia digital angolana](https://press.digi.ao/artigo/novas-plataformas-tecnologicas-reforcam-oportunidades-na-economia-digital-angolana/)** — DigiPress, 14 December 2026
+
+Angola's telecommunications ministry and its information society institute, INFOSI, set 15 December 2026 to launch Observa+ Comercial and Angola Cloud. The first is meant to let start-ups, universities and researchers build services on satellite data.
 
 </div>
 
@@ -444,6 +472,22 @@ The Seychelles Meteorological Authority said on 4 November 2026 that it passed a
 **[Weekly Weather Outlook, Monitoring and Forecast, 04 - 11 November 2026](https://meteosouthsudan.com.ss/documents/95/South_Sudan_Weekly_Outlook___04_-_11_November_2026.pdf)** — South Sudan Meteorological Service, 1 November 2026
 
 The South Sudan Meteorological Service published a weekly outlook covering 4 to 11 November 2026. It reports rainfall observed between 24 and 31 October, gives county forecasts, and warns of heat stress on 4 and 5 November.
+
+</div>
+
+</div>
+
+## Togo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National geospatial information system under the UN Integrated Geospatial Information Framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Togo mise sur l’information géospatiale pour accélérer son développement](https://www.republicoftogo.com/toutes-les-rubriques/developpement/le-togo-mise-sur-l-information-geospatiale-pour-accelerer-son-developpement)** — republicoftogo.com, 14 December 2026
+
+Togo is hosting a UN-backed conference on geospatial information in Lomé from 15 to 18 December 2026. The aim is to set priorities for modernising the national system and sharing data between government bodies.
 
 </div>
 

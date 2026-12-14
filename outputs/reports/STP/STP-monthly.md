@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: STP
 ledger_rows: 9
 not_held: 5
-record: 72865b8d7001
+record: 7df1d7c17904
 ---
 
 # News, Nov – Dec 2026
@@ -38,7 +38,7 @@ record: 72865b8d7001
 
 **[São Tomé & Príncipe: 59% of the Companhia Santomense de Telecomunicacoes network went silent for 6 h](https://geocables.com/cable-news/sao-tome-principe-operator-outage-20261212)** — GeoCables, 12 December 2026
 
-GeoCables measurement: 58 of 98 normally online addresses unresponsive from 11:00 UTC; cause not given.
+GeoCables measurements show part of Companhia Santomense de Telecomunicações' network unresponsive for six hours on 12 December 2026. Of 98 addresses normally online, 58 stopped answering. The measurements give no cause.
 
 </div>
 
@@ -146,7 +146,7 @@ South Korea's development agency KOICA has tendered for network equipment for th
 
 **[CNJ trains 50 young people in computing and entrepreneurship under the Youth with a Future project](https://rstp.st/2026/12/14/cnj-capacita-50-jovens-em-informatica-e-empreendedorismo-no-ambito-do-projeto-juventude-com-futuro/)** — Rádio Somos Todos Primos, 14 December 2026
 
-KOICA-funded project: 30 young people trained in computing, 20 in entrepreneurship.
+São Tomé and Príncipe's National Youth Council has trained 30 young people in computing and 20 in entrepreneurship. KOICA funded the project through UNDP.
 
 </div>
 

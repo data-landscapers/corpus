@@ -3,14 +3,16 @@ title: Cybersecurity — News, November – December 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: infra.cybersec
-places: DZA; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; KEN; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZMB; ZWE
-record: 4488dc9a91a8
+places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; KEN; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZMB; ZWE
+record: 131835f90594
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -106,6 +108,22 @@ Aida Mecheri, Algeria's national delegate for child protection, announced on 19 
 **[Police bring 43 suspects before prosecutor over fake official accounts used to defraud citizens](https://algerianow.com/en/police-bring-43-suspects-before-prosecutor-over-fake-official-accounts-mwtl8c69)** — Algeria Now, 23 November 2026
 
 Algerian police brought 43 suspects before a cybercrime prosecutor over fake social media accounts posing as public services. Police put the number of victims at more than 600.
+
+</div>
+
+</div>
+
+## Angola
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Share of African botnet detections (Interpol)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cibersegurança: especialista considera Angola despreparada para responder a ciberataques](https://www.menosfios.com/ciberseguranca-especialista-considera-angola-despreparada-para-responder-a-ciberataques/)** — Menos Fios, 14 December 2026
+
+An academic at Agostinho Neto University says Angola is not ready to respond to cyberattacks. Interpol's 2026 Africa assessment put the country at 38% of botnet detections across 36 African states. He wants more training of national staff and stronger incident response.
 
 </div>
 
@@ -259,6 +277,20 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Claimed ransomware breach of the Ministry of Defence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hyflock claim against Cameroon's Ministry of Defence: what is known, what is not](https://obs-cc.org/en/hyflock-claim-ministry-of-defence-cameroon/)** — Obs-cc, 13 December 2026
+
+The ransomware group Hyflock claimed in November 2026 to hold more than six million records from Cameroon's Ministry of Defence. No independent source had confirmed an intrusion three weeks later, and the ministry had not commented.
+
+</div>
+
+</div>
+
 ## Cape Verde
 
 <div class="monthly-story" markdown="1">
@@ -320,6 +352,28 @@ Cabo Verde's interbank payments operator SISP reported an IT security incident o
 **[Comunicado do Banco de Cabo Verde sobre incidente de segurança na rede vinti4 (SISP)](https://www.bcv.cv/pt/O%20Banco/Sala%20de%20Imprensa/Arquivo/Paginas/Comunicado-5-de-dezembro-de-2026.aspx)** — Banco de Cabo Verde, 5 December 2026
 
 The Banco de Cabo Verde issued a statement on 5 December 2026 on a security incident at SISP, which runs the vinti4 card network. Banks have been told and have applied fraud controls and monitoring to cards and payment accounts. Payment services were not affected. The central bank will keep watching the case under its oversight powers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SCOPE Africa port cybersecurity project (EU)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Clôture de l'atelier régional Scope Africa à l'ISMI : Cap sur des ports africains plus sûrs et cyber-résilients](https://maritimafrica.com/cloture-de-latelier-regional-scope-africa-a-lismi-cap-sur-des-ports-africains-plus-surs-et-cyber-resilients/)** — Maritimafrica, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+West and Central African port officials drafted port cybersecurity roadmaps at an EU-funded workshop in Abidjan that closed on 11 December 2026. The workshop certified 22 auditors. From 2027 the project plans port assessments, security plans and training.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Enapor testa capacidade de resposta a crises cibernéticas no setor portuário](https://mindelinsite.com/atualidade/enapor-testa-capacidade-de-resposta-a-crises-ciberneticas-no-setor-portuario/)** — Mindel Insite, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Enapor, Cabo Verde's port company, joined a full-scale cyber-crisis exercise in Abidjan from 8 to 11 December 2026. It was held for the 11 partner ports of the EU-funded SCOPE Africa project.
 
 </div>
 
@@ -672,6 +726,20 @@ Security researcher Eaton Zveare published flaws he found in passport, visa and 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Reported cybercrime losses and incident reports</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Over 5,000 cyber incidents recorded from January to October 2026 - CSA](https://gna.org.gh/2026/12/over-5000-cyber-incidents-recorded-from-january-to-october-2026-csa/)** — Ghana News Agency, 12 December 2026
+
+Ghana's Cyber Security Authority recorded 5,183 cyber incidents from January to October 2026, more than in the whole of 2025. Reported losses were about GHS 229.7 million, mostly from unauthorised access.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -884,6 +952,28 @@ Madagascar's national police suspended its website, including online passport ap
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattaque: plusieurs sites institutionnels et ministériels temporairement suspendus](https://newsmada.com/2026/12/14/cyberattaque-plusieurs-sites-institutionnels-et-ministeriels-temporairement-suspendus/)** — NewsMada, 14 December 2026
+
+A cyberattack on the website of Madagascar's finance ministry led the government to take several public websites offline, as reported in December 2026. The finance ministry is the only body officially identified as attacked; other suspensions are precautionary. No date for restoring all sites has been announced.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank and financial institutions' cyberattack alert, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CYBERSÉCURITÉ – Les institutions publiques et financières malgaches en alerte face à une vague de cyberattaques](https://www.2424.mg/cybersecurite-les-institutions-publiques-et-financieres-malgaches-en-alerte-face-a-une-vague-de-cyberattaques)** — 2424.mg, 14 December 2026
+
+Madagascar's central bank and financial institutions warned on 14 December 2026 of a surge in cyberattacks on public and financial bodies. Some institutions suspended digital services and banks suspended mobile apps; no targets or scale were given.
+
+</div>
+
 </div>
 
 ## Mali
@@ -913,6 +1003,7 @@ Mali's computer incident response centre ML-CERT launched a web platform for rep
 Mali's National Transitional Council voted on 19 November 2026, by 119 votes in favour, to ratify the ordinance creating the national information-systems security agency (ANSSI). The agency is to protect critical digital infrastructure and coordinate the response to cyberattacks. The responsible committee asked for more staff, technical means and funding for it.
 
 </div>
+
 
 </div>
 
@@ -1468,6 +1559,20 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Air Tanzania secure network (SITA Connect Go)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Air Tanzania Deploys SITA Connect Go Across 15 Airports to Strengthen Network Security](https://airlines.africa/air-tanzania-deploys-sita-connect-go-across-15-airports-to-strengthen-network-security/)** — Airlines Africa, 13 December 2026
+
+Air Tanzania is installing SITA Connect Go, a secure software-defined network, at its Dar es Salaam headquarters and across 15 regional airports, according to a December 2026 report.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -1533,6 +1638,28 @@ A WIRED investigation published on 10 December 2026 found security flaws in the 
 **[God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)** — Eaton Works, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 Security researcher Eaton Zveare published flaws he found in passport, visa and immigration systems in Nigeria, Ethiopia, Zambia, Ghana and elsewhere. He reports access to records including 1.3 million Ethiopian e-visa applications. His account, presented at Black Hat Europe on 10 December 2026, says all the flaws have been fixed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia Investigates Security Concerns over Immigration Management System](https://breakingnewszambia.com/posts/zambia-investigates-security-concerns-over-immigration-management-system)** — breakingnewszambia.com, 12 December 2026
+
+Zambia's Cyber Security Agency said on 11 December 2026 that it was investigating security concerns about the immigration management system. The Department of Immigration and Smart Zambia Institute are involved, and any effect on stored data had not been established.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CastleRAT malware infections on public and private systems</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia detects high-risk malware infection](https://cajnewsafrica.com/2026/12/14/zambia-detects-high-risk-malware-infection/)** — cajnewsafrica.com, 14 December 2026
+
+Zambia's Cyber Security Agency warned in December 2026 of CastleRAT malware infections in public and private organisations, including schools. It said some user accounts and login details may have been accessed.
 
 </div>
 

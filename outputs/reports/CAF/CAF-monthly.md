@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: CAF
 ledger_rows: 16
 not_held: 5
-record: f7fd46548290
+record: 7590b9c7770b
 ---
 
 # News, Nov – Dec 2026
@@ -50,7 +50,7 @@ record: f7fd46548290
 
 **[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a>
 
-AfDB's 2016 appraisal put the Niger-Chad component at 62.26m units of account; commercial operation still pending.
+Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African Republic, Senegal and Sudan onto the Trans-Saharan fibre committee. Their participation has yet to be confirmed.
 
 </div>
 
@@ -216,7 +216,7 @@ Summarised under [MoUs and other agreements](#mous-and-other-agreements).
 
 **[Louma sets December 25 public release for its Bangui services app](https://techacrossafrica.com/2026/12/12/louma-sets-december-25-public-release-for-its-bangui-services-app/)** — Tech Across Africa, 12 December 2026
 
-Louma's Bangui app for shops, transport and payments is listed for public release on 25 December 2026.
+Louma Technologies has given 25 December 2026 as the public release date for its Bangui app covering shops, restaurants, transport bookings and payments. It had earlier announced 1 December, and has published no user or merchant numbers.
 
 </div>
 
@@ -260,7 +260,7 @@ The minister spoke at the ITU conference in Doha on 11 November 2026. He called 
 
 **[Mise à jour opérationnelle, juillet - septembre 2026](https://reliefweb.int/attachments/d84bd20e-ae66-5d3f-859f-27fd708d527d/2026_HCR_RCA_Mise_a_jour_operationnelle_septembre_FINAL.pdf)** — HCR RCA, 1 November 2026
 
-CAR: biometric registration of Chadian refugees at Betoko and Sudanese refugees at Birao, Q3 2026.
+UNHCR counted 62,634 refugees and asylum seekers in the Central African Republic at 30 September 2026, most of them Sudanese. It reported that 3,602 Chadian refugees were registered biometrically at Betoko between July and September.
 
 </div>
 
@@ -268,7 +268,7 @@ CAR: biometric registration of Chadian refugees at Betoko and Sudanese refugees 
 
 **[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
-Sudan FINs and refugee ID cards; Chad biometric registration at 66%; Fayda issuance at Ura site.
+UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
 
 </div>
 
@@ -292,7 +292,7 @@ Sudan FINs and refugee ID cards; Chad biometric registration at 66%; Fayda issua
 
 **[RGPH-4 : la Centrafrique compte 6 656 269 habitants, l’ICASEES pose la première pierre de son siège R+5](https://icasees.org/actualites/449-rgph4-resultats-6659269-habitants-premiere-pierre-r5)** — ICASEES, 12 December 2026
 
-CAR's fourth census counts 6,656,269 people (10 December 2026), up 71% on 2003, from a fully digital enumeration.
+The Central African Republic's statistics institute presented census results on 10 December 2026 showing 6,656,269 people. The count was fully digital and had World Bank support. The 2003 census had recorded 3,895,139.
 
 </div>
 

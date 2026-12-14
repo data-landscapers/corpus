@@ -3,8 +3,8 @@ title: Data Exchange — News, November – December 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: dpi.exchange
-places: DZA; BDI; CMR; TCD; CIV; DJI; COD; EGY; ETH; GAB; GHA; LSO; LBR; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
-record: 1d173cbf3e12
+places: DZA; BDI; CMR; TCD; CIV; DJI; COD; EGY; ETH; GAB; GMB; GHA; LSO; LBR; LBY; MDG; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
+record: 1db1e01292a7
 ---
 
 # News, Nov – Dec 2026
@@ -30,6 +30,8 @@ record: 1d173cbf3e12
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gambia">Gambia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#lesotho">Lesotho</a>
@@ -37,6 +39,8 @@ record: 1d173cbf3e12
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -493,6 +497,22 @@ Gabon's Interior Minister, Edgard Moukoumbi, met INTERPOL's president in Hong Ko
 
 </div>
 
+## Gambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Alport Banjul terminal operating system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GRA Commissioner General Warns Clearing Agents Against Misconduct](https://foroyaa.net/article/gra-commissioner-general-warns-clearing-agents-against-misconduct)** — Foroyaa, 14 December 2026
+
+The head of the Gambia Revenue Authority warned customs clearing agents in December 2026 that breaches could cost them their licences. He cited five years of customs digitalisation, including ASYCUDA World and a national single window. Alport Banjul said it plans a terminal operating system before March.
+
+</div>
+
+</div>
+
 ## Ghana
 
 <div class="monthly-story" markdown="1">
@@ -574,6 +594,22 @@ Libya's labour minister, Ali al-Abed, said on 19 November 2026 that he and his E
 **[وزير العمل: ربط إلكتروني وقاعدة بيانات مشتركة لتنظيم تشغيل العمالة المصرية في ليبيا](https://www.youm7.com/story/2026/11/20/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B1%D8%A8%D8%B7-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%88%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9/7625973)** — Youm7, 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
 Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a labour agreement in Cairo on 19 November. It provides for a shared database of Egyptian workers in Libya and for reactivating the electronic link between the two labour ministries. Egypt is preparing labour offices in Tripoli and Benghazi, and one in Dubai.
+
+</div>
+
+</div>
+
+## Madagascar
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Toamasina port community system (SPAT)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PORT DE TOAMASINA – La SPAT lance le projet de digitalisation des opérations portuaires](https://www.2424.mg/port-de-toamasina-la-spat-lance-le-projet-de-digitalisation-des-operations-portuaires)** — 2424.mg, 13 December 2026
+
+Madagascar's Toamasina port authority has hired Atsatel for about three months to prepare a port community system. The work covers design, governance, financing and the tender for an integrator. First modules are envisaged from June 2027, subject to conditions.
 
 </div>
 

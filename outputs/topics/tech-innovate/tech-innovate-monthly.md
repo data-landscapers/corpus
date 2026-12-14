@@ -3,13 +3,15 @@ title: Innovation ecosystem — News, November – December 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: tech.innovate
-places: BEN; BFA; BDI; CMR; CPV; COM; CIV; COD; EGY; SWZ; ETH; GMB; GHA; KEN; MWI; MRT; MUS; NAM; NGA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA
-record: a7349f06ed63
+places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; COM; CIV; COD; EGY; SWZ; ETH; GMB; GHA; KEN; MWI; MRT; MUS; NAM; NER; NGA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA
+record: e3eaa4277734
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
@@ -19,6 +21,8 @@ record: a7349f06ed63
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -46,6 +50,8 @@ record: a7349f06ed63
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#namibia">Namibia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#niger">Niger</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
@@ -62,6 +68,22 @@ record: a7349f06ed63
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
 </nav>
+
+## Algeria
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital and green entrepreneurship development project (Germany and EU co-financed, with GIZ)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الجزائر تدعم 65 مشروعاً مبتكراً لتعزيز التكنولوجيا الزراعية والمقاولاتية الخضراء](https://www.elbilad.net/national/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA%D8%AF%D8%B9%D9%85-65-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7-%D9%85%D8%A8%D8%AA%D9%83%D8%B1%D8%A7-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1-147074)** — El Bilad, 14 December 2026
+
+Algeria signed grant agreements for 65 agritech projects, 40 at idea stage and 25 from labelled start-ups, as reported in December 2026. Germany and the European Union co-finance the programme, with coaching running to March 2027.
+
+</div>
+
+</div>
 
 ## Benin
 
@@ -138,6 +160,22 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 **[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
+
+</div>
+
+</div>
+
+## Central African Republic
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Louma services and payments app for Bangui</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Louma sets December 25 public release for its Bangui services app](https://techacrossafrica.com/2026/12/12/louma-sets-december-25-public-release-for-its-bangui-services-app/)** — Tech Across Africa, 12 December 2026
+
+Louma Technologies has given 25 December 2026 as the public release date for its Bangui app covering shops, restaurants, transport bookings and payments. It had earlier announced 1 December, and has published no user or merchant numbers.
 
 </div>
 
@@ -616,6 +654,30 @@ La Turbine, the incubator of ER Group in Mauritius, ran its 2026 Innovation Chal
 **[Nam Innovators Reveal Themselves to CRAN](https://www.thevillager.com.na/national/2026/nam-innovators-reveal-themselves-to-cran/)** — The Villager, 8 December 2026
 
 Namibia's communications regulator, CRAN, received 247 entries for its 2026 innovation competition, up from 110 the year before. It doubled the number of finalists to ten, who were due to pitch in Windhoek on 11 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI-powered school management app wins CRAN’s 2026 Tech Challenge](https://thebrief.com.na/2026/12/ai-powered-school-management-app-wins-crans-2026-tech-challenge/)** — The Brief, 13 December 2026
+
+Namibia's communications regulator, CRAN, awarded its 2026 Tech Challenge to an AI-enabled school administration app, the Schools Information and Data System. The winner received N$70,000 from a N$150,000 prize pool.
+
+</div>
+
+</div>
+
+## Niger
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Start-up ecosystem partnership with Algeria</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Entrepreneuriat: Alger et Niamey posent les jalons d’un partenariat entre leurs écosystèmes de start-up](https://lechodalgerie.dz/entrepreneuriat-alger-et-niamey-posent-les-jalons-dun-partenariat-entre-leurs-ecosystemes-de-start-up/)** — L'Echo d'Algérie, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
+
+Algeria and Niger have opened talks on linking their start-up ecosystems. Their ministers discussed joint entrepreneurship training at a meeting in Algiers, reported in December 2026.
 
 </div>
 

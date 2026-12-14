@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: DZA
 ledger_rows: 51
 not_held: 6
-record: b17ae11f50ef
+record: ad9503de4afb
 ---
 
 # News, Nov – Dec 2026
@@ -124,7 +124,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[فضاء تكنولوجي آمن وموحّد تحت السيادة الوطنية](https://www.ech-chaab.com/new/2026/12/14/%d9%81%d8%b6%d8%a7%d8%a1-%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a-%d8%a2%d9%85%d9%86-%d9%88%d9%85%d9%88%d8%ad%d9%91%d8%af-%d8%aa%d8%ad%d9%80%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%af%d8%a9/)** — Ech-Chaab, 14 December 2026
 
-High Commission for Digitisation: omnibus digitalisation bill in final study at the government General Secretariat.
+Algeria's High Commission for Digitisation said on 13 December 2026 that the government's General Secretariat is completing its study of a digitalisation bill. The commission described rules on digital rights, sovereignty and official digital documents, alongside a sovereign data-exchange network.
 
 </div>
 
@@ -302,7 +302,7 @@ DZ Watch reported on 19 November 2026 that a consortium led by China Railway Con
 
 **[L’Algérie bâtît sa souveraineté numérique: Un levier économique majeur à l’horizon](https://lechodalgerie.dz/lalgerie-batit-sa-souverainete-numerique-un-levier-economique-majeur-a-lhorizon/)** — L’Echo d’Algérie, 14 December 2026
 
-Column maps Algeria's data-centre build, from the Mohammadia-Blida hub to a planned Tier IV site at Lakhdaria.
+A column in L'Echo d'Algérie maps the country's data-centre build, from the government services hub at Mohammadia and Blida to sites in Oran and Bouira. It cites a November 2026 contract of 39.8 billion dinars for a Chinese consortium to build a disaster recovery centre. Mobilis's planned Tier IV site has no commissioning date.
 
 </div>
 
@@ -672,7 +672,7 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 **[La numérisation du dossier médical, une "nécessité incontournable"](https://news.radioalgerie.dz/fr/node/101366)** — Radio Algérienne, 13 December 2026
 
-Health minister calls digital medical record essential; second national evaluation set for 15 March 2027.
+Algeria's health minister told health establishments in December 2026 to put the electronic medical record into everyday use. A central dashboard ranks how far each uses it, and a second assessment is due on 15 March 2027.
 
 </div>
 
@@ -826,7 +826,7 @@ At the sixth follow-up meeting on Algeria's national AI strategy, the higher edu
 
 **[Lancement prochain de cinq programmes de recherche répondant aux priorités nationales](https://news.radioalgerie.dz/fr/node/101269)** — Radio Algérienne, 13 December 2026
 
-Five national research programmes to include cybersecurity and AI; local biometric chip project near 40% done.
+Algeria's higher education and research minister announced five national research programmes in December 2026, including cybersecurity and artificial intelligence. He also said a local biometric chip project was nearly 40% complete.
 
 </div>
 
@@ -856,7 +856,7 @@ Summarised under [New investments](#new-investments).
 
 **[الجزائر تدعم 65 مشروعاً مبتكراً لتعزيز التكنولوجيا الزراعية والمقاولاتية الخضراء](https://www.elbilad.net/national/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA%D8%AF%D8%B9%D9%85-65-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7-%D9%85%D8%A8%D8%AA%D9%83%D8%B1%D8%A7-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1-147074)** — El Bilad, 14 December 2026
 
-Grants for 65 agritech projects, 40 ideas and 25 start-ups, under a German and EU co-financed programme.
+Algeria signed grant agreements for 65 agritech projects, 40 at idea stage and 25 from labelled start-ups, as reported in December 2026. Germany and the European Union co-finance the programme, with coaching running to March 2027.
 
 </div>
 
@@ -926,7 +926,7 @@ Summarised under [ICT Industry](#ict-industry).
 
 **[Convention-cadre entre Djezzy et Nesda pour promouvoir l'inclusion numérique des microentreprises](https://news.radioalgerie.dz/fr/node/101484)** — Radio Algérienne, 14 December 2026
 
-Djezzy and NESDA framework deal: connectivity, cloud and subcontracting access for microenterprises.
+Algeria's operator Djezzy and the entrepreneurship agency NESDA signed a framework agreement on 14 December 2026. It offers microenterprises connectivity and cloud services, and access to Djezzy's subcontracting.
 
 </div>
 

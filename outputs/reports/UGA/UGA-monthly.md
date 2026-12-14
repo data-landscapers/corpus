@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: UGA
 ledger_rows: 83
 not_held: 10
-record: 6c590731b0a1
+record: ecd88cb435e0
 ---
 
 # News, Nov – Dec 2026
@@ -82,7 +82,7 @@ Uganda's outgoing ICT permanent secretary reported on 11 December 2026 that the 
 
 **[Five Years of Uganda’s NAPBHR: Progress, Lessons and Priorities for Business and Digital Rights](https://cipesa.org/2026/12/five-years-of-ugandas-napbhr-progress-lessons-and-priorities-for-business-and-digital-rights/)** — CIPESA, 14 December 2026
 
-2021-2026 business and human rights plan had no digital rights provisions; evaluation flags data and AI for successor.
+CIPESA reported in December 2026 that Uganda's 2021 to 2026 plan on business and human rights had no digital rights provisions. The plan's final evaluation names digital inclusion, data governance, responsible AI and platform regulation as priorities for its successor.
 
 </div>
 
@@ -274,7 +274,7 @@ The 13th East Africa Internet Governance Forum met in Kampala on 2 and 3 Decembe
 
 **[East African ICT Infrastructure Plans Stalled by Implementation, Tax Differences](https://nilepost.co.ug/businesses/394872/east-african-ict-infrastructure-plans-stalled-by-implementation-tax-differences)** — nilepost.co.ug, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Ministry officer: sharing frameworks unimplemented, tax regimes diverge; COMESA building regional planning platform.
+COMESA is developing a regional platform to coordinate shared investment in roads, power, water and fibre, officials told a Kampala ICT meeting in December 2026. A Ugandan ministry officer said regional infrastructure-sharing frameworks remain largely unimplemented.
 
 </div>
 
@@ -542,7 +542,7 @@ Uganda's parliamentary accounts committee reported in November 2026 on the ident
 
 **[PS Kakooza assesses refugee verification progress in Kiryandongo](https://opm.go.ug/ps-kakooza-assesses-refugee-verification-progress-in-kiryandongo/)** — Office of the Prime Minister, 3 November 2026
 
-Uganda biometric verification of refugees reaches 15.24% coverage at Kiryandongo settlement.
+Uganda's Office of the Prime Minister reported in November 2026 that biometric verification had reached 15.24% of refugees and asylum seekers at Kiryandongo settlement. The government runs the national exercise with UNHCR every two years.
 
 </div>
 
@@ -550,7 +550,7 @@ Uganda biometric verification of refugees reaches 15.24% coverage at Kiryandongo
 
 **[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
 
-Sudan FINs and refugee ID cards; Chad biometric registration at 66%; Fayda issuance at Ura site.
+UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
 
 </div>
 
@@ -620,7 +620,7 @@ Uganda's National Information Technology Authority completed the key-generation 
 
 **[UCC Extends Refugee SIM Card Validity.](https://connectrefugee.kreativecampus.org/ucc-extends-refugee-sim-card-validity/)** — ConnectRefugee, 7 December 2026
 
-UCC gives six-month grace to SIMs registered on refugee IDs; MTN and Airtel barred from cutting them.
+The Uganda Communications Commission has given SIM cards registered with refugee identity documents or attestation letters six more months beyond expiry. MTN and Airtel may not cut them off solely because those documents lapse. Refugee verification and document renewal are continuing.
 
 </div>
 
@@ -1194,7 +1194,7 @@ Uganda's national teachers' union plans to buy an initial 10,000 laptops for mem
 
 **[Beyond The Suit And Tie: Why Uganda’s Creative Economy Deserves A Chance](https://nilepost.co.ug/features/394864/beyond-the-suit-and-tie-why-ugandas-creative-economy-deserves-a-chance)** — Nile Post, 14 December 2026
 
-Next Creata targets 9,000+ young women trained by end-2028; C2D2 music-creator programme to launch with UgaTunes.
+Uganda's Next Media expects its Next Creata programme to train over 9,000 young women in four cities by the end of 2028. It is adding C2D2, a digital-skills course for music creators, with UgaTunes.
 
 </div>
 
@@ -1276,7 +1276,7 @@ MTN Uganda and MOGO launched instalment financing for TECNO, Infinix and itel sm
 
 **[Why govt has developed refugees' information pack](https://www.newvision.co.ug/category/news/why-govt-has-developed-refugees-information-p-NV_245066_112026)** — New Vision, 29 November 2026
 
-OPM-IRC guide to refugee papers for bank accounts, SIM cards and work; launched November 2026.
+Uganda's Office of the Prime Minister and the International Rescue Committee launched a guide to refugee documents in Kampala in November 2026. It explains how to get and replace papers, open bank accounts and work. At the launch, an official said registration of refugees' phone numbers had resumed after the communications regulator suspended it.
 
 </div>
 

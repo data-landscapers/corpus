@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: CMR
 ledger_rows: 53
 not_held: 4
-record: 215050479c4d
+record: 4acb00a23eb4
 ---
 
 # News, Nov – Dec 2026
@@ -122,7 +122,7 @@ Cameroon's finance bill for 2027, published in December 2026, balances the state
 
 **[Budget 2027 au Cameroun : Le numérique doté d’une enveloppe supérieure à celle de 2026 - Digital Business Africa](https://www.digitalbusiness.africa/budget-2027-au-cameroun-le-numerique-dote-dune-enveloppe-superieure-a-celle-de-2026/)** — Digital Business Africa, 10 December 2026
 
-Cameroon's posts and telecoms ministry gets FCFA 33.7bn in the 2027 finance bill, up from FCFA 29.2bn in 2026.
+Cameroon's Senate passed the 2027 finance bill on 9 December 2026, allotting FCFA 33.7 billion to posts and telecommunications, against FCFA 29.2 billion in 2026. Priorities include rural connectivity and cybersecurity.
 
 </div>
 
@@ -130,7 +130,7 @@ Cameroon's posts and telecoms ministry gets FCFA 33.7bn in the 2027 finance bill
 
 **[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
 
-Levy on cash of FCFA 100,000 or more steers payments to two foreign-owned mobile money operators.
+Cameroon's draft 2027 finance law proposed a 1% stamp duty on cash payments of FCFA 100,000 or more. An observatory analysis warned that it would push payers towards Orange and MTN mobile money. The article's fate in the adopted law was not confirmed.
 
 </div>
 
@@ -674,7 +674,7 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 
 **[Hyflock claim against Cameroon's Ministry of Defence: what is known, what is not](https://obs-cc.org/en/hyflock-claim-ministry-of-defence-cameroon/)** — Obs-cc, 13 December 2026
 
-Hyflock claims 6m-plus Defence Ministry records, listed 9 Nov 2026; intrusion unverified, ministry silent at 30 Nov.
+The ransomware group Hyflock claimed in November 2026 to hold more than six million records from Cameroon's Ministry of Defence. No independent source had confirmed an intrusion three weeks later, and the ministry had not commented.
 
 </div>
 
@@ -908,7 +908,7 @@ Ethiopian Airlines has linked its FlyGate booking platform to Ecobank's payment 
 
 **[Fintech : dLocal rachète le camerounais Mint Code Solutions dans une opération globale de 13,2 milliards de FCFA](https://www.wearetech.africa/fr/fils/breves/breves-simple/fintech-dlocal-rachete-le-camerounais-mint-code-solutions-dans-une-operation-globale-de-13-2-milliards-de-fcfa)** — wearetech.africa, 14 December 2026
 
-dLocal's filings show it took 100% of Cameroon's Mint Code Solutions in a USD 23.7m debt-settled deal (February 2026).
+Payments company dLocal bought Cameroon's Mint Code Solutions in February 2026, its accounts to September show. The USD 23.7 million deal extinguished debt and also covered assets of AZA Finance.
 
 </div>
 

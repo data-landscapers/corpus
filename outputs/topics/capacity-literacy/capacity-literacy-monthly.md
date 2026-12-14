@@ -4,7 +4,7 @@ compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: capacity.literacy
 places: BFA; CPV; COG; CIV; COD; GAB; GMB; GHA; KEN; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; SDN; TGO; UGA; ZMB
-record: 47c49558a376
+record: c11a8583d2ab
 ---
 
 # News, Nov – Dec 2026
@@ -161,6 +161,14 @@ Cote d'Ivoire's digital-transition ministry trained the heads and boards of its 
 **[Côte d'Ivoire: Inclusion numérique, l'ANSUT déploie ses CICN dans six localités pour réduire la fracture numérique - KOACI](https://www.koaci.com/article/2026/12/02/cote-divoire/technologie/cote-divoire-inclusion-numerique-lansut-deploie-ses-cicn-dans-six-localites-pour-reduire-la-fracture-numerique_203279.html)** — KOACI, 2 December 2026
 
 Côte d'Ivoire's universal service agency, ANSUT, handed over digital innovation and culture centres in secondary schools in six localities between 25 November and 2 December 2026. They are Sakassou, Bongouanou, Dabou, Djékanou, Kouto and Katiola. Each opened with public phone-based digital-skills sessions run with the NGO Les Amazones du Web.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP/Un centre d’innovation de la culture numérique mis à la disposition des élèves à Ferkessédougou](https://www.aip.ci/cote-divoire-aip-un-centre-dinnovation-de-la-culture-numerique-mis-a-la-disposition-des-eleves-a-ferkessedougou/)** — Agence Ivoirienne de Presse, 13 December 2026
+
+Côte d'Ivoire's digital transition minister and ANSUT, the universal service agency, handed a digital innovation centre to the Lycée moderne of Ferkessédougou in December 2026. It has 24 computers with internet access. The press agency AIP counts it as ANSUT's ninth such centre.
 
 </div>
 

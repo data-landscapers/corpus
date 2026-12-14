@@ -4,7 +4,7 @@ compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: gov.protect
 places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MAR; MOZ; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB
-record: b976d1cd303e
+record: 63c4ddc4bc6e
 ---
 
 # News, Nov – Dec 2026
@@ -230,6 +230,8 @@ Cameroon's draft 2027 finance law, published in early December 2026, would requi
 
 </div>
 
+
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -303,6 +305,28 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 **[اشتراط الموافقة المسبقة من العميل.. "الرقابة المالية" تلزم الشركات بتعديل وثائق التأمين التزامًا بقانون حماية البيانات الشخصية](https://fra.gov.eg/fra_news/%d8%a7%d8%b4%d8%aa%d8%b1%d8%a7%d8%b7-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d9%81%d9%82%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d8%a8%d9%82%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%b9%d9%85%d9%8a%d9%84-%d8%a7%d9%84/)** — Financial Regulatory Authority (Egypt), 29 November 2026
 
 Egypt's Financial Regulatory Authority issued Circular No. 11 of 2026, announced on 29 November 2026. It requires insurers to get customers' prior written consent before disclosing insurance data to insurance bodies and credit-rating or credit-inquiry companies. Insurers have six months to amend policies and applications. Consent may not be used for marketing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Predator spyware use against Egyptian opposition figures</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Amnesty exposes US and UK firms fuelling supply chains tied to human rights abuses](https://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/)** — Amnesty International, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+
+Amnesty International reported in December 2026 that US firm Kryptos Logic supplied zero-day exploits to the spyware maker Intellexa between 2021 and 2024. Its forensic analysis indicates they were used against an Egyptian activist, Ahmed Eltantawy, and an Angolan journalist, Teixeira Cândido.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Spyware Supply Chain: behind Intellexa's zero-day arsenal](https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal)** — Amnesty International Security Lab, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+
+Amnesty International's Security Lab reported in December 2026 that the US firm Kryptos Logic supplied hacking exploits to the spyware company Intellexa. It says they were used against targets including the Egyptian activist Ahmed Eltantawy. Kryptos Logic replied that it stopped working with Intellexa after the US Treasury designation of March 2024.
 
 </div>
 

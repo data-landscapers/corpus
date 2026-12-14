@@ -3,8 +3,8 @@ title: Registries — News, November – December 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: dpi.registry
-places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; UGA; ZWE
-record: 0299ed600306
+places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; TUN; UGA; ZWE
+record: 8cf60db02e6a
 ---
 
 # News, Nov – Dec 2026
@@ -73,6 +73,8 @@ record: 0299ed600306
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -406,6 +408,14 @@ DR Congo's entrepreneurship minister said on 8 December 2026 that companies can 
 **[RDC : plus de 1,8 million de dossiers fonciers identifiés, seulement 14,8 % numérisés](https://www.congojournal.com/articles/13827/rdc-plus-de-1-8-million-de-dossiers-fonciers-identifies-seulement-14-8-numerises)** — Congo Journal, 23 November 2026
 
 The Democratic Republic of the Congo's land affairs minister reported to the Council of Ministers on 20 November 2026. Digitisation of land archives had identified 1,822,051 files, of which 14.8 per cent were digitised. The work began in Kinshasa on 17 August 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : 48 000 DOSSIERS FONCIERS NUMÉRISÉS, UN PREMIER PAS VERS LA SOUVERAINETÉ FONCIÈRE ET LA MODERNISATION DU TERRITOIRE](https://expobeton-newsletter.net/rdc-48-000-dossiers-fonciers-numerises-un-premier-pas-vers-la-souverainete-fonciere-et-la-modernisation-du-territoire/)** — Expobeton Newsletter, 14 December 2026
+
+President Tshisekedi told the Congolese Parliament on 14 December 2026 that over 48,000 land files had been digitised during the year. The work covered 25 land registry districts, against a national target of 149.
 
 </div>
 
@@ -1081,6 +1091,20 @@ Sierra Leone's online business registration system, launched on 10 November 2026
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ArmStriker firearms and ammunition database (Sierra Leone Police)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone Police receive digital equipment to strengthen firearms tracking](https://sierraloaded.sl/news/sierra-leone-police-receive-digital-equipment/)** — Sierraloaded, 12 December 2026
+
+Sierra Leone's police have received computers to run ArmStriker, a database for registering and tracing firearms and ammunition. The Centre for Arms Violence Reduction developed the system.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -1147,6 +1171,22 @@ Sudan's ministers of livestock and of digital transformation agreed on 3 Decembe
 **[27 155 actes d'état civil numérisés : ce que le partenariat entre le Togo et le PNUD a déjà permis](https://r-freenews.com/27-155-actes-detat-civil-numerises-ce-que-le-pa/)** — R Free News, 19 November 2026
 
 A workshop in Lomé on 18 and 19 November 2026 evaluated the 2024 to 2027 cooperation programme between Togo and the UNDP. The UNDP said it helped digitise 27,155 civil-status records in 2025. The conclusions are to shape the 2028 to 2032 programme.
+
+</div>
+
+</div>
+
+## Tunisia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Business register 2027 regularisation amnesty</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RNE : comment régulariser sa situation en ligne avec Mobile ID ?](https://www.tunisienumerique.com/rne-regularisation-en-ligne-mobile-id-2027/)** — Tunisie Numérique, 13 December 2026
+
+Tunisia's business register will run its 2027 regularisation amnesty wholly online, from January to June 2027. Its director general urged users to obtain the Mobile ID digital identity first.
 
 </div>
 

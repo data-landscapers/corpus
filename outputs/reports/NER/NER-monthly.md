@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: NER
 ledger_rows: 24
 not_held: 1
-record: 4362208eb730
+record: ce4925078d87
 ---
 
 # News, Nov – Dec 2026
@@ -68,7 +68,7 @@ Niger's communications ministry seeks FCFA 16.896 billion, about USD 28 million,
 
 **[Niger : de nouvelles règles pour les médias et les influenceurs font débat](https://airinfoagadez.com/2026/12/13/niger-de-nouvelles-regles-pour-les-medias-et-les-influenceurs-font-debat/)** — Aïr Info, 13 December 2026
 
-Web outlets need authorisation; pages with 10,000 followers must declare and pay 250,000 CFA francs for ten years.
+Niger's communications regulator adopted rules in November 2026 requiring online media to obtain authorisation. Bloggers and influencers with at least 10,000 followers must declare their activity, including income sources and a recent criminal record extract.
 
 </div>
 
@@ -226,7 +226,7 @@ Chad provisionally accepted 559 km of Trans-Saharan fibre on 2 December 2026, op
 
 **[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
 
-AfDB's 2016 appraisal put the Niger-Chad component at 62.26m units of account; commercial operation still pending.
+Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African Republic, Senegal and Sudan onto the Trans-Saharan fibre committee. Their participation has yet to be confirmed.
 
 </div>
 
@@ -328,7 +328,7 @@ Niger's Minister of Communication, Hamani Kargné, made his first official visit
 
 **[Entrepreneuriat: Alger et Niamey posent les jalons d’un partenariat entre leurs écosystèmes de start-up](https://lechodalgerie.dz/entrepreneuriat-alger-et-niamey-posent-les-jalons-dun-partenariat-entre-leurs-ecosystemes-de-start-up/)** — L'Echo d'Algérie, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
 
-Algiers and Niamey discuss joint start-up training and links between their innovation ecosystems.
+Algeria and Niger have opened talks on linking their start-up ecosystems. Their ministers discussed joint entrepreneurship training at a meeting in Algiers, reported in December 2026.
 
 </div>
 
@@ -380,7 +380,7 @@ The third Niger Digital Day, organised by the Digital Niger association, closed 
 
 **[Niger : l’intelligence artificielle fait son entrée dans la formation professionnelle](https://www.journalduniger.com/niger-ia-digitalisation-formation-professionnelle-dhy-technologie/)** — Journal du Niger, 14 December 2026
 
-Three-year, renewable convention brings AI and digital tools into Niger's vocational training.
+Niger's vocational training ministry signed a three-year, renewable agreement with DHY Technologie on 11 December 2026. It covers bringing digital tools and AI into courses, training instructors and adding internships.
 
 </div>
 
@@ -468,7 +468,7 @@ On African Statistics Day, 18 November 2026, Niger's National Institute of Stati
 
 **[Niger : des cartes numériques pour mieux répondre aux besoins des populations](http://nigerdiaspora.net/econonomie/niger-des-cartes-numeriques-pour-mieux-repondre-aux-besoins-des-populations)** — NigerDiaspora, 14 December 2026
 
-Census maps offered to World Bank and AfDB project teams for targeting and monitoring.
+Niger's statistics institute showed digital maps from the fifth population census to coordinators of World Bank and African Development Bank projects, as reported in December 2026. It offered the georeferenced data for targeting and monitoring their work.
 
 </div>
 

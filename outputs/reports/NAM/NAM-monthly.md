@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: NAM
 ledger_rows: 50
 not_held: 8
-record: 62fa268058b0
+record: 5bda66b3b698
 ---
 
 # News, Nov – Dec 2026
@@ -558,7 +558,7 @@ Payment fraud cost Namibians N$32.45 million in the first half of 2026, up 18.9%
 
 **[Namibia preferred haven for refugees, asylum seekers… as Osire Refugee Camp population influx hits nearly 7 000](https://neweralive.na/namibia-preferred-haven-for-refugees-asylum-seekers-as-osire-refugee-camp-population-influx-hits-nearly-7-000/)** — New Era, 13 November 2026
 
-Osire camp audit counts 6,873 refugees and asylum seekers (2026); about 40% of residents have internet.
+A government verification from April to May 2026 counted 6,873 refugees and asylum seekers at Namibia's Osire camp. Internet connections reach about 40% of residents there, and grid electricity about 60% of homes. Officials want farming at the camp to expand as food aid has tightened.
 
 </div>
 
@@ -758,7 +758,7 @@ Namibia's communications regulator, CRAN, received 247 entries for its 2026 inno
 
 **[AI-powered school management app wins CRAN’s 2026 Tech Challenge](https://thebrief.com.na/2026/12/ai-powered-school-management-app-wins-crans-2026-tech-challenge/)** — The Brief, 13 December 2026
 
-Schools Information and Data System takes N$70,000 top prize; three winners share N$150,000.
+Namibia's communications regulator, CRAN, awarded its 2026 Tech Challenge to an AI-enabled school administration app, the Schools Information and Data System. The winner received N$70,000 from a N$150,000 prize pool.
 
 </div>
 

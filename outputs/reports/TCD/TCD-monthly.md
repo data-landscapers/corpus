@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: TCD
 ledger_rows: 32
 not_held: 23
-record: bb7a3e15f911
+record: afe0ea4c9051
 ---
 
 # News, Nov – Dec 2026
@@ -184,7 +184,7 @@ Chad provisionally accepted its 559 km section of the Trans-Saharan fibre backbo
 
 **[Batha: fibre now links Ngoura, Ati and Oum-Hadjer](https://manara.td/batha-la-fibre-optique-relie-desormais-ngoura-ati-et-oum-hadjer/)** — manara.td, 14 December 2026
 
-405 km Ngoura–Ati–Oum-Hadjer fibre line received in Batha province.
+Chad took administrative reception in December 2026 of a 405 km fibre line linking Ngoura, Ati and Oum-Hadjer in Batha province.
 
 </div>
 
@@ -552,7 +552,7 @@ Chad held a ceremony on 4 December 2026 that the national press agency reports a
 
 **[Le Sahel cherche de nouvelles routes internet vers la mer](https://www.latribune.fr/article/afrique/32000289863830/le-sahel-cherche-de-nouvelles-routes-internet-vers-la-mer)** — La Tribune Afrique, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
 
-Chad internet use about 13% (2024), data basket 9.84% of monthly GNI per head (2025); Algerian and Libyan routes weighed.
+La Tribune Afrique reported in December 2026 on new internet routes from the Sahel to the Mediterranean. Niger and Algeria linked their fibre networks in October 2026, and the Niger to Chad segment passed provisional technical acceptance in December. That segment could give Chadian operators another route once it is in service.
 
 </div>
 

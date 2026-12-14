@@ -3,13 +3,15 @@ title: ICT Industry — News, November – December 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: tech.industry
-places: BEN; BWA; CPV; CIV; EGY; GNQ; SWZ; GMB; GIN; KEN; MDG; MAR; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
-record: 57c06f838d50
+places: DZA; BEN; BWA; CPV; CIV; EGY; GNQ; SWZ; GMB; GIN; KEN; MDG; MAR; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
+record: 7e11e1f18cb0
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
@@ -48,6 +50,22 @@ record: 57c06f838d50
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zimbabwe">Zimbabwe</a>
 </nav>
+
+## Algeria
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Local electronic and biometric chip design project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lancement prochain de cinq programmes de recherche répondant aux priorités nationales](https://news.radioalgerie.dz/fr/node/101269)** — Radio Algérienne, 13 December 2026
+
+Algeria's higher education and research minister announced five national research programmes in December 2026, including cybersecurity and artificial intelligence. He also said a local biometric chip project was nearly 40% complete.
+
+</div>
+
+</div>
 
 ## Benin
 
@@ -357,6 +375,20 @@ Paid game account boosting has resumed in Antsirabe, Madagascar, Midi Madagasika
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yas operations and business support systems replacement (Whale Cloud)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
+
+Yas Group has signed Whale Cloud to modernise its operations and business support systems, as reported in December 2026. The work covers Tanzania, Madagascar, Senegal, Togo and Comoros, as well as Wananchi Group. No contract value was given.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -392,6 +424,20 @@ Sonatel announced on 7 December 2026 that it is taking a 35% stake in the Gambia
 **[Sonatel Group to acquire 35% of Comium Gambia](https://www.connectingafrica.com/investment/sonatel-group-to-acquire-35-of-comium-gambia)** — Connecting Africa, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
 
 Sonatel has agreed with Monty Group to acquire 35% of Comium Gambia for an undisclosed sum. Full ownership is expected later, and approvals are still required. Omdia put Comium third in the mobile market. Its share was 17% at the end of September 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yas operations and business support systems replacement (Whale Cloud)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
+
+Yas Group has signed Whale Cloud to modernise its operations and business support systems, as reported in December 2026. The work covers Tanzania, Madagascar, Senegal, Togo and Comoros, as well as Wananchi Group. No contract value was given.
 
 </div>
 
@@ -462,6 +508,20 @@ Telkom SA issued a cautionary announcement on 16 November 2026 telling sharehold
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Waltons and Taxi Connect WhatsApp stationery ordering and delivery pilot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Waltons, Taxi Connect pilot WhatsApp stationery delivery in Soweto and Alexandra](https://www.itweb.co.za/article/waltons-taxi-connect-pilot-whatsapp-stationery-delivery-in-soweto-and-alexandra/KzQenqjy1QdMZd2r)** — ITWeb South Africa, 14 December 2026
+
+Waltons and Taxi Connect are testing stationery orders by WhatsApp, delivered by local drivers in Soweto and Alexandra. ITWeb reported in December 2026 that the pilot runs to 31 January 2027.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -473,6 +533,20 @@ Telkom SA issued a cautionary announcement on 16 November 2026 telling sharehold
 **[BoD-TPME : les start-up togolaises peuvent déposer leur logiciel](https://actulome.com/bod-tpme-appel-startups-solutions-numeriques/)** — ActuLome, 21 November 2026
 
 Togo has invited start-ups and developers to list locally built software on BoD-TPME, its public digital toolbox for small businesses, ActuLome reported on 21 November 2026. The call opened in the week of 20 November. No selection criteria or closing date have been published, and the catalogue had mainly listed international open-source tools.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yas operations and business support systems replacement (Whale Cloud)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
+
+Yas Group has signed Whale Cloud to modernise its operations and business support systems, as reported in December 2026. The work covers Tanzania, Madagascar, Senegal, Togo and Comoros, as well as Wananchi Group. No contract value was given.
 
 </div>
 

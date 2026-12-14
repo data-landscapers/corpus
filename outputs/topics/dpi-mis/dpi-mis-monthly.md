@@ -3,8 +3,8 @@ title: Sectoral management information systems — News, November – December 2
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: dpi.mis
-places: DZA; BEN; BWA; CMR; TCD; COM; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 13b236288431
+places: DZA; BEN; BWA; CMR; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
+record: 4fbedcf4119f
 ---
 
 # News, Nov – Dec 2026
@@ -21,6 +21,8 @@ record: 13b236288431
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#comoros">Comoros</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#djibouti">Djibouti</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -55,6 +57,8 @@ record: 13b236288431
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -116,6 +120,22 @@ Algeria's customs directorate opened an operations centre in Algiers on 14 Novem
 **[Aides agricoles : les satellites vérifient désormais ce que déclarent les agriculteurs d'El Oued](https://maghrebemergent.news/fr/aides-agricoles-les-satellites-verifient-desormais-ce-que-declarent-les-agriculteurs-del-oued/)** — Maghreb Emergent, 21 November 2026
 
 Maghreb Emergent reported in November 2026 that Algeria's NAIS farm monitoring platform had entered operational use, notably in El Oued. It combines satellite imagery, drones and field surveys to identify crops and estimate production. The data is also meant to strengthen checks on public farm support.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic patient record and remote monitoring</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La numérisation du dossier médical, une "nécessité incontournable"](https://news.radioalgerie.dz/fr/node/101366)** — Radio Algérienne, 13 December 2026
+
+Algeria's health minister told health establishments in December 2026 to put the electronic medical record into everyday use. A central dashboard ranks how far each uses it, and a second assessment is due on 15 March 2027.
 
 </div>
 
@@ -254,6 +274,30 @@ On 13 November 2026 the Comoros customs director general, Djaanfar Salim Allaoui
 
 </div>
 
+## Cote d'Ivoire
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic freight-exchange management platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : le Groupe de la Banque africaine de développement accorde près de 120 millions d’euros pour renforcer la gouvernance des finances publiques, des transports et de l’énergie](https://www.afdb.org/fr/news-and-events/press-releases/cote-divoire-groupe-banque-africaine-developpement-99334)** — Groupe de la Banque africaine de développement, 10 December 2026
+
+The African Development Bank approved a €119.75 million budget support loan to Côte d'Ivoire, announced on 10 December 2026. The supported reforms include wider electronic invoicing, digital customs procedures and an electronic freight exchange platform.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : la BAD prête 120 M€ et vise les exonérations fiscales](https://bankfinancemag.com/a-la-une/cote-divoire-la-bad-prete-120-me-et-vise-les-exonerations-fiscales/)** — Bank Finance Magazine, 12 December 2026
+
+The African Development Bank approved a €119.75 million budget-support loan to Côte d'Ivoire, announced on 10 December 2026. The linked reforms include wider use of standardised electronic invoicing, digital customs procedures and an online freight exchange. No timetable or targets were given.
+
+</div>
+
+</div>
+
 ## Djibouti
 
 <div class="monthly-story" markdown="1">
@@ -323,6 +367,20 @@ The Democratic Republic of the Congo's social security fund, the CNSS, provision
 **[RDC – Climat : la GIZ et le MEDD-NEC lancent la mise en place d’une base de données pour mieux gérer l’eau, l’énergie et les écosystèmes](https://medd.gouv.cd/rdc-climat-la-giz-et-le-medd-nec-lancent-la-mise-en-place-dune-base-de-donnees-pour-mieux-gerer-leau-lenergie-et-les-ecosystemes/)** — Ministère de l’Environnement (MEDD-NEC), 9 December 2026
 
 Germany's GIZ and Congolese ministries held a workshop on 8 December 2026 on the method for building a shared database on water, energy and ecosystems. Maniema is to be the pilot province.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">America First Global Health Strategy memorandum of understanding</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DR Congo–United States: $900 Million Partnership to Accelerate Healthcare System Transformation](https://afiyafrica.com/index.php/en/dr-congo/dr-congo-united-states-900-million-partnership-to-accelerate-healthcare-system-transformation/)** — Afiyafrica, 12 December 2026
+
+DR Congo's health minister told provincial authorities that money under the five-year, US$900 million health agreement with the United States depends on meeting agreed indicators. One of its three aims for 2030 is reliable health data through digitalisation.
 
 </div>
 
@@ -830,6 +888,20 @@ Over a third of Malawi's civil servants were still without November salaries on 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National Food Systems Monitoring, Evaluation and Learning Dashboard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Terms of Reference for the Design and Development of the National Food Systems Monitoring, Evaluation and Learning Framework Dashboard](https://www.mwapata.mw/_files/ugd/dd6c2f_1452230023844a45b45730647f005a7b.pdf)** — MwAPATA Institute, 12 December 2026
+
+Malawi is seeking a supplier for an open-source dashboard to monitor its food systems against 61 indicators, hosted by the National Planning Commission. The budget ceiling is EUR 6,000, paid in kwacha, and proposals close on 23 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Public Sector Reforms Information Management System</p>
 
 <div class="bulletin-item" markdown="1">
@@ -889,6 +961,36 @@ Mauritania's health ministry launched a human resources information system on 12
 **[تدشين نظام معلومات تسيير الموارد البشرية بوزارة الصحة](https://elhadeth.mr/node/34617)** — El Hadeth, 12 December 2026
 
 Mauritania's health ministry launched a human resources information system on 12 December 2026. It will track public health staff by grade, speciality, qualification and location, and identify what facilities need.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SIGAR data platform of the inland fisheries and aquaculture agency</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تحديث منصة «SIGAR» وتسليم 123 جهازًا لوحيًا لدعم رقمنة قطاع الصيد القاري في موريتانيا](https://ainmauritanie.net/archives/6257)** — عين موريتانيا, 14 December 2026
+
+Mauritania's inland fisheries agency presented an upgraded SIGAR data platform on 14 December 2026 and received 123 tablets funded by UNDP. Satellite monitoring widened from seven lakes to 16 during 2026.
+
+</div>
+
+</div>
+
+## Mauritius
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Social Security digitisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ile Maurice: Des réformes engagées, des échéances en 2027](https://fr.allafrica.com/stories/202612130091.html)** — L'Express (allAfrica), 13 December 2026
+
+Mauritius's social security minister reports that about six million of 10.5 million archive pages have been digitised. A new online estimator for the State Age Pension has also drawn more than 700,000 visits.
 
 </div>
 
@@ -1151,6 +1253,20 @@ The EU-funded Mais Igual project consulted institutions in São Tomé and Prínc
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Livestock animal-flow digitalisation project (FAO, with Morocco)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Appui à la modernisation des systèmes d'abattage et digitalisation des flux d'animaux dans la filière bétail-viande à travers la coopération Sud-Sud Sénégal–Maroc](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-41301-765881)** — Food and Agriculture Organization (FAO), 1 November 2026
+
+FAO committed US$400,000 in November 2026 to modernise slaughtering in Senegal and put livestock movements on digital systems. Morocco is the South-South partner. The activity record does not say how much goes to the digital part.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Shared patient record (dossier patient partage)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1175,6 +1291,20 @@ Matlaboul Fawzeyni hospital in Touba has become Senegal's first level-3 hospital
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Agribusiness enterprise information system (FAO TCP/SIL/4104)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Strengthening Agribusiness Information Systems and Institutional Capacity for Evidence-Based Agribusiness Development in Sierra Leone](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-41301-764604)** — Food and Agriculture Organization (FAO), 1 November 2026
+
+FAO committed a USD 150,000 grant in November 2026 to a digital system for registering and monitoring Sierra Leone's agribusinesses. The project is planned to run to 2028.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">School feeding programme monitoring data system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1182,6 +1312,23 @@ Matlaboul Fawzeyni hospital in Touba has become Senegal's first level-3 hospital
 **[EU and WFP Support Strengthened Data Systems for Sierra Leone’s School Feeding Programme | World Food Programme](https://www.wfp.org/news/eu-and-wfp-support-strengthened-data-systems-sierra-leones-school-feeding-programme)** — World Food Programme, 9 November 2026
 
 The EU is giving EUR 2 million over two years through WFP for Sierra Leone's school feeding data, WFP said on 9 November 2026. More than 80 government staff are to be trained in monitoring and evaluation. Open Data Kit and School Connect are being introduced for school-feeding data.
+
+</div>
+
+</div>
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PReSTrack pregnancy registration and tracking app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone reports sharp drop in maternal and child mortality](https://apanews.net/sierra-leone-reports-sharp-drop-in-maternal-and-child-mortality/)** — APAnews, 13 December 2026
+
+Sierra Leone's deputy health minister said hospitals and community health centres now use the Prex app to follow women through pregnancy and after birth. Campaign figures put the fall in maternal mortality at 32 per cent.
 
 </div>
 
@@ -1399,6 +1546,20 @@ Tanzania's Office of the Attorney General launched three items in Arusha on 26 N
 **[Tanzania expands fingerprint identification for HIV care to 3,271 facilities](https://www.biometricupdate.com/202612/tanzania-expands-fingerprint-identification-for-hiv-care-to-3271-facilities)** — Biometric Update, 10 December 2026
 
 Tanzania's fingerprint identification system for HIV care has grown from five pilot facilities to 3,271 facilities and over two million clients, to October 2026. It has flagged 102,899 clients who moved between facilities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zanzibar Blue Economy Management Information System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zanzibar launches digital system to track blue economy projects](https://ippmedia.co.tz/the-guardian/news/local-news/read/zanzibar-launches-digital-system-to-track-blue-economy-projects-2026-12-14-120842)** — ippmedia.co.tz, 14 December 2026
+
+Zanzibar has launched an information system that records blue economy projects, their budgets, funders and milestones in one place. The government plans to add AI later.
 
 </div>
 

@@ -4,7 +4,7 @@ compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 3a8fe3ad8aba
+record: 56cd73c9d61e
 ---
 
 # News, Nov – Dec 2026
@@ -671,6 +671,20 @@ Ethiopia's Addis AI, founded in 2023, builds speech and text models for seven Af
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mella Agent AI assistant</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia Pushes AI Innovation, Calls for Africa-Wide Technology Collaboration](https://www.ena.et/web/eng/w/eng_10085791)** — Ethiopian News Agency, 13 December 2026
+
+Ethiopia's Artificial Intelligence Institute said on 13 December 2026 that it is building datasets in five local languages. It also said the country is setting up a National Data Center.
+
+</div>
+
+</div>
+
 ## Gabon
 
 <div class="monthly-story" markdown="1">
@@ -1249,6 +1263,28 @@ Morocco's Supreme Council of the Judiciary issued circular 26/49 on the use of A
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">DGSSI guide to secure use of artificial intelligence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guide de bonnes pratiques pour une utilisation sécurisée de l'intelligence artificielle (version 1.0)](https://www.dgssi.gov.ma/sites/default/files/publications/pdf/2026-12/Guide-de-bonnes-pratiques-utilisation-IA_DGSSI.pdf)** — Direction Générale de la Sécurité des Systèmes d'Information (DGSSI), 1 December 2026
+
+Morocco's cybersecurity authority, DGSSI, published non-binding guidance on secure AI use in December 2026 for bodies covered by cybersecurity law 05-20. Its authorisation matrix rules out public or merely contracted AI services for information classed as sensitive.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IA dans le secteur public : la DGSSI appelle à la prudence](https://ecoactu.ma/ia-dans-le-secteur-public-la-dgssi-appelle-prudence/)** — EcoActu, 14 December 2026
+
+Morocco's cybersecurity authority has published a guide to using AI in public administration. It matches types of tool to the sensitivity of data and calls for human approval of sensitive actions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Portable ultrasound and AI breast-cancer screening study</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1256,6 +1292,20 @@ Morocco's Supreme Council of the Judiciary issued circular 26/49 on the use of A
 **[الذكاء الاصطناعي يواكب كشف السرطان](https://www.hespress.com/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d9%88%d8%a7%d9%83%d8%a8-%d9%83%d8%b4%d9%81-%d8%a7%d9%84%d8%b3%d8%b1%d8%b7%d8%a7%d9%86-1850770.html)** — Hespress, 5 December 2026
 
 Morocco's Lalla Salma Foundation and the International Agency for Research on Cancer plan a breast cancer study. It will test portable ultrasound and AI for early detection. A May 2026 assessment found 2.6% of screened women referred for diagnosis. The expected range was 5% to 7%.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social support agency AI chatbot for direct-aid beneficiaries</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’Agence du soutien social prépare un chatbot IA pour accompagner les bénéficiaires](https://lematin.ma/economie/lagence-du-soutien-social-prepare-un-chatbot-ia-pour-les-beneficiaires/380722)** — Le Matin.ma, 12 December 2026
+
+Morocco's social-support agency has tendered a WhatsApp chatbot for direct-aid beneficiaries, working in classical Arabic, darija and French. Personal data is to be anonymised before any external AI model sees it.
 
 </div>
 
@@ -1954,6 +2004,24 @@ Zimbabwe's Home Affairs Minister Kazembe Kazembe told the National Assembly that
 **[MP begs Government to waive traffic fines, cites AI system errors](https://www.newzimbabwe.com/mp-begs-government-to-waive-traffic-fines-cites-ai-system-errors/)** — NewZimbabwe, 22 November 2026
 
 Opposition MP Zivai Mhetu asked Parliament to waive fines issued by Harare's AI-powered Smart Traffic Management System, citing errors and more than six million violations since June 2026. Leader of Government Business Ziyambi Ziyambi refused. He said unpaid fines are collected when drivers pass tollgates or renew vehicle licences at ZINARA.
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yamurai maths and science learning platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Masiyiwa wants Yamurai AI platform to teach maths and science in African languages](https://dailynews.co.zw/masiyiwa-wants-yamurai-ai-platform-to-teach-maths-and-science-in-african-languages/)** — dailynews.co.zw, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Cassava AI is building its Yamurai platform to teach maths and science free in African languages, starting with Zimbabwe's curriculum in Shona and Ndebele. It was reported as expected within six months.
 
 </div>
 

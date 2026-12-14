@@ -3,8 +3,8 @@ title: Legislation and regulation — News, November – December 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: gov.legislate
-places: DZA; AGO; BEN; BWA; CMR; CPV; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 4048ae46fbf5
+places: DZA; AGO; BEN; BWA; CMR; CPV; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 9c5c19ae09c0
 ---
 
 # News, Nov – Dec 2026
@@ -54,6 +54,8 @@ record: 4048ae46fbf5
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mali">Mali</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
@@ -61,6 +63,8 @@ record: 4048ae46fbf5
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#namibia">Namibia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#niger">Niger</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -102,6 +106,23 @@ record: 4048ae46fbf5
 **[مشروع وطني لتوحيد العناوين و ترقيم مداخل العمارات](https://www.aljazairalyoum.dz/%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%88%d8%b7%d9%86%d9%8a-%d9%84%d8%aa%d9%88%d8%ad%d9%8a%d8%af-%d8%a7%d9%84%d8%b9%d9%86%d8%a7%d9%88%d9%8a%d9%86-%d9%88-%d8%aa%d8%b1%d9%82%d9%8a%d9%85-%d9%85%d8%af%d8%a7/)** — الجزائر اليوم, 5 November 2026
 
 Al Jazair Al Youm reported, citing sources, that Algerian authorities have drafted a joint ministerial order on address signs. It would standardise street name plates, building entrance numbering and municipal addressing plans. The draft follows a government meeting on the national addressing strategy to 2030.
+
+</div>
+
+</div>
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digitalisation law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[فضاء تكنولوجي آمن وموحّد تحت السيادة الوطنية](https://www.ech-chaab.com/new/2026/12/14/%d9%81%d8%b6%d8%a7%d8%a1-%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a-%d8%a2%d9%85%d9%86-%d9%88%d9%85%d9%88%d8%ad%d9%91%d8%af-%d8%aa%d8%ad%d9%80%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%af%d8%a9/)** — Ech-Chaab, 14 December 2026
+
+Algeria's High Commission for Digitisation said on 13 December 2026 that the government's General Secretariat is completing its study of a digitalisation bill. The commission described rules on digital rights, sovereignty and official digital documents, alongside a sovereign data-exchange network.
 
 </div>
 
@@ -228,6 +249,8 @@ Cameroon's draft 2027 Finance Bill, in its version of 19 November 2026, would ob
 </div>
 
 
+
+
 </div>
 
 
@@ -245,6 +268,8 @@ Cameroon's draft 2027 finance law would raise the excise duty on electronic comm
 
 </div>
 
+
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -258,6 +283,8 @@ Cameroon's draft 2027 finance law would raise the excise duty on electronic comm
 L'Economie reported on 3 December 2026 on Cameroon's draft 2027 finance law. It would make online booking platforms collect the tourist tax on nights booked with non-professional hosts. A new article 221 bis of the tax code sets FCFA 2,000 a night for furnished lets. Platforms would remit monthly. Those that do not register with the tax authority could be banned from the market.
 
 </div>
+
+
 
 
 </div>
@@ -972,6 +999,20 @@ The Communications Authority of Kenya is developing a regulatory framework for A
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Accession to the Budapest Convention on Cybercrime</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya moves to strengthen fight against online fraud as Parliament approves cybercrime treaty](https://www.pulse.co.ke/story/kenya-approves-budapest-convention-on-cybercrime-as-parliament-clears-accession-2026121207102511845)** — Pulse Kenya, 12 December 2026
+
+Kenya's National Assembly has approved accession to the Budapest Convention on Cybercrime, as reported in December 2026. The government must still deposit the instrument of accession, and the treaty takes effect for Kenya three months later.
+
+</div>
+
+</div>
+
 ## Libya
 
 <div class="monthly-story" markdown="1">
@@ -1119,6 +1160,22 @@ Malawi's regulator MACRA has begun work on a framework against online audiovisua
 **[AI-driven growth could hit 4 percent](https://times.mw/ai-driven-growth-could-hit-4-percent/)** — The Times, 9 December 2026
 
 Malawi's information minister said the government is preparing an AI policy with UNDP support. A legal framework is to follow. At the same summit, TNM's chief executive said AI could raise economic growth by up to 4 per cent by 2030.
+
+</div>
+
+</div>
+
+## Mali
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI-specific law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Protection des données personnelles : l’APDP plaide pour une loi spécifique sur l’intelligence artificielle](https://amap.ml/2026/12/14/protection-des-donnees-personnelles-lapdp-plaide-pour-une-loi-specifique-sur-lintelligence-artificielle/)** — AMAP, 14 December 2026
+
+The head of Mali's data protection authority has called for a law specific to artificial intelligence. He said the 2013 personal data law does not cover emerging technologies well enough.
 
 </div>
 
@@ -1376,6 +1433,28 @@ Mozambique's Tax Authority issued rules on 4 December 2026 requiring payment int
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revision of the Telecommunications Law (Law 4/2016)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AR aprova revisão da Lei das Telecomunicações](https://mznews.co.mz/ar-aprova-revisao-da-lei-das-telecomunicacoes/)** — MZNews, 14 December 2026
+
+Mozambique's parliament approved a bill amending the 2016 telecommunications law at its general reading in December 2026. It would strengthen the regulator and data protection, and add rules for suspending services on public security grounds. New internet access providers would be exempt from regulatory fees for 12 years.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[INCM ganha poderes para desligar serviços de telefonia e internet em casos de emergências graves](https://opais.co.mz/incm-ganha-poderes-para-desligar-servicos-de-telefonia-e-internet-em-casos-de-emergencias-graves/)** — O País, 14 December 2026
+
+Mozambique's parliament approved a revised telecommunications law on 14 December 2026, reported as a first, general vote by one outlet and as awaiting promulgation by another. It would allow court-ordered suspension of phone or internet services in serious emergencies, and judge-ordered retention of call and location data.
+
+</div>
+
+</div>
+
 ## Namibia
 
 <div class="monthly-story" markdown="1">
@@ -1401,6 +1480,22 @@ Namibia's Communications Regulatory Authority is developing a regulatory sandbox
 **[Namibia's Data Protection Bill to advance in Parliament in February](https://thebrief.com.na/2026/12/namibias-data-protection-bill-to-advance-in-parliament-in-february-2027/)** — The Brief (Namibia), 2 December 2026
 
 Namibia's ICT Minister, Emma Theofelus, said in a report of 2 December 2026 that the Data Protection Bill has been certified by the Attorney General and tabled in the National Assembly. It is to be motivated in February 2027. She added that the Office of the Prime Minister has set common technical standards for government systems, with the Ministry of Home Affairs the first institution certified interoperable. N$75 million is committed this financial year to connectivity.
+
+</div>
+
+</div>
+
+## Niger
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ONC deliberation on authorising broadcast and online media and declaring influencers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Niger : de nouvelles règles pour les médias et les influenceurs font débat](https://airinfoagadez.com/2026/12/13/niger-de-nouvelles-regles-pour-les-medias-et-les-influenceurs-font-debat/)** — Aïr Info, 13 December 2026
+
+Niger's communications regulator adopted rules in November 2026 requiring online media to obtain authorisation. Bloggers and influencers with at least 10,000 followers must declare their activity, including income sources and a recent criminal record extract.
 
 </div>
 
@@ -1602,6 +1697,20 @@ Nigeria's central bank governor opened the Virtual Asset Office in Abuja on 11 D
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NAFDAC Pharmaceutical Products (Traceability) Regulations 2024</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Blockchain Is Being Used to Fight Counterfeit Drugs in Africa](https://techtrends.africa/how-blockchain-is-being-used-to-fight-counterfeit-drugs-in-africa/)** — TechTrends Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Nigeria's drug regulator will start enforcing its medicine traceability rules on 1 January 2027, beginning with narcotics and controlled substances. The rules require serialised barcodes and leave blockchain optional.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -1671,6 +1780,20 @@ SeneNews reported that a Senegalese National Assembly committee sitting on bill 
 **[Cybersécurité : publication de la loi n° 2026-20 sur la sécurité numérique](https://www.osiris.sn/cybersecurite-publication-de-la-loi-no-2026-20-sur-la-securite-numerique.html)** — OSIRIS, 27 November 2026
 
 Senegal published Law No. 2026-20 on digital security in its Journal officiel. It sets up a National Cybersecurity Authority. Operators of critical infrastructure must name information-security officers, run audits and continuity plans, and notify incidents within 24 hours. Cybersecurity providers working on critical infrastructure are to be licensed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Draft General Tax Code (2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[New General Tax Code: digital economy, mobile money and foreign platforms in the tax base](https://www.socialnetlink.org/2026/12/14/nouveau-code-general-des-impots-economie-numerique-mobile-money/)** — SocialNetLink, 14 December 2026
+
+Senegal's Council of Ministers adopted a draft General Tax Code in December 2026 that extends the tax base to the digital economy and electronic money. It would tax non-resident digital firms with a significant presence. The National Assembly has yet to vote, and no rates were published.
 
 </div>
 
@@ -1951,6 +2074,20 @@ The Sudanese Journalists' Syndicate counted 673 violations against journalists f
 **[From Abu Dhabi to Dar es Salaam: Lessons on payments, open finance and supervision — UNCDF Policy Accelerator](https://policyaccelerator.uncdf.org/whats-new/from-abu-dhabi-to-dar-es-salaam-lessons-on-payments-open-finance-supervision)** — UNCDF Policy Accelerator, 9 November 2026
 
 The Bank of Tanzania is reviewing its National Payment System regulatory framework, UNCDF reported in November 2026. In October 2026 it sent a ten-member delegation to the Central Bank of the UAE for a peer exchange. Further sessions, including on tiered licensing for payment providers, are planned.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Service licensing under the Electronic and Postal Communications Act (Cap. 306)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kiama wauza Wi-Fi mtaani, TCRA yasema...](https://www.mwananchi.co.tz/mw/habari/kitaifa/kiama-wauza-wi-fi-mtaani-tcra-yasema--11249114)** — mwananchi.co.tz, 14 December 2026
+
+Tanzania's communications regulator, TCRA, warned on 11 December 2026 that selling internet or Wi-Fi access without a licence is illegal. The warning comes as informal resale of neighbourhood hotspots spreads.
 
 </div>
 

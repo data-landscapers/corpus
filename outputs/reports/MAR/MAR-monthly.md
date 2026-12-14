@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: MAR
 ledger_rows: 77
 not_held: 13
-record: 15c8a591e99e
+record: 5aa304f0f335
 ---
 
 # News, Nov – Dec 2026
@@ -1108,7 +1108,7 @@ Morocco's Supreme Council of the Judiciary issued circular 26/49 on the use of A
 
 **[Guide de bonnes pratiques pour une utilisation sécurisée de l'intelligence artificielle (version 1.0)](https://www.dgssi.gov.ma/sites/default/files/publications/pdf/2026-12/Guide-de-bonnes-pratiques-utilisation-IA_DGSSI.pdf)** — Direction Générale de la Sécurité des Systèmes d'Information (DGSSI), 1 December 2026
 
-Non-binding DGSSI guide: authorisation matrix by data class, AI tool type and agent autonomy.
+Morocco's cybersecurity authority, DGSSI, published non-binding guidance on secure AI use in December 2026 for bodies covered by cybersecurity law 05-20. Its authorisation matrix rules out public or merely contracted AI services for information classed as sensitive.
 
 </div>
 
@@ -1116,7 +1116,7 @@ Non-binding DGSSI guide: authorisation matrix by data class, AI tool type and ag
 
 **[IA dans le secteur public : la DGSSI appelle à la prudence](https://ecoactu.ma/ia-dans-le-secteur-public-la-dgssi-appelle-prudence/)** — EcoActu, 14 December 2026
 
-DGSSI guide warns public bodies on data leaks, AI agents and prompt injection; urges least privilege.
+Morocco's cybersecurity authority has published a guide to using AI in public administration. It matches types of tool to the sensitivity of data and calls for human approval of sensitive actions.
 
 </div>
 
@@ -1144,7 +1144,7 @@ Morocco's Lalla Salma Foundation and the International Agency for Research on Ca
 
 **[L’Agence du soutien social prépare un chatbot IA pour accompagner les bénéficiaires](https://lematin.ma/economie/lagence-du-soutien-social-prepare-un-chatbot-ia-pour-les-beneficiaires/380722)** — Le Matin.ma, 12 December 2026
 
-ANSS tenders a WhatsApp AI chatbot for direct-aid beneficiaries: 70,000 conversations a day, data hosted in-house.
+Morocco's social-support agency has tendered a WhatsApp chatbot for direct-aid beneficiaries, working in classical Arabic, darija and French. Personal data is to be anonymised before any external AI model sees it.
 
 </div>
 
@@ -1320,7 +1320,7 @@ Al Akhawayn University launched a cybersecurity clinic initiative for Africa wit
 
 **[Réfugiés au Maroc : Analyse des derniers chiffres du HCR Maroc](https://enass.ma/refugies-au-maroc-analyse-des-derniers-chiffres-du-hcr-maroc/)** — ENASS, 25 November 2026
 
-UNHCR registrations at 21,580 (30 Sep 2026); asylum seekers down 13.8% since December 2025.
+UNHCR had 21,580 people registered in Morocco at 30 September 2026, down from 22,370 in December 2025, ENASS reported. The agency said the total had risen again to 21,934 by 23 November.
 
 </div>
 

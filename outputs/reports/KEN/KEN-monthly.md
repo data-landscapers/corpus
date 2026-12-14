@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: KEN
 ledger_rows: 160
 not_held: 5
-record: 1bc7a21e4e6e
+record: b6db461ab269
 ---
 
 # News, Nov – Dec 2026
@@ -228,7 +228,7 @@ The Communications Authority of Kenya is developing a regulatory framework for A
 
 **[Kenya moves to strengthen fight against online fraud as Parliament approves cybercrime treaty](https://www.pulse.co.ke/story/kenya-approves-budapest-convention-on-cybercrime-as-parliament-clears-accession-2026121207102511845)** — Pulse Kenya, 12 December 2026
 
-National Assembly approves Budapest Convention accession; applies three months after instrument is deposited.
+Kenya's National Assembly has approved accession to the Budapest Convention on Cybercrime, as reported in December 2026. The government must still deposit the instrument of accession, and the treaty takes effect for Kenya three months later.
 
 </div>
 
@@ -1516,7 +1516,7 @@ A lawyer has asked Kenya's Competition Authority to freeze Kenya Power's plan to
 
 **[CBK Tightens Digital Payment and AI Verification Rules](https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules)** — The Kenyan Wall Street, 14 December 2026
 
-Four verification levels, two factors, deepfake detection for biometrics and no AI-only approvals for payment onboarding.
+A December 2026 directive from the Central Bank of Kenya bars payment service providers from taking on customers or merchants on an AI decision alone. It also sets four levels of identity verification and requires incidents to be reported within 24 hours.
 
 </div>
 
@@ -2034,7 +2034,7 @@ An opinion article of 10 December 2026 asks Kenya's MPs to stop a revenue assura
 
 **[Kenyans to report crimes via digital OB system from January 2027](https://www.kenyanews.go.ke/kenyans-to-report-crimes-via-digital-ob-system-from-january-2027/)** — Kenya News Agency, 14 December 2026
 
-Remote crime reporting promised from January 2027, alongside CCTV in six urban centres.
+Kenya's Interior Cabinet Secretary said in December 2026 that the public will be able to file police Occurrence Book reports by mobile phone from January 2027. A police command and control centre is nearing completion.
 
 </div>
 
@@ -2572,7 +2572,7 @@ The University of Nairobi and China's Fujian University of Technology ran a two-
 
 **[Smart Africa Partners Kenya School of Government to Train 500 Public Officials](https://techafricanews.com/2026/12/14/smart-africa-kenya-school-government-train-500-public-officials/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Five-year MoU; 500 officials to be trained in 2027 on digital infrastructure, AI and service design.
+Smart Africa's Digital Academy and the Kenya School of Government signed a five-year agreement in Nairobi in December 2026. They plan to train 500 public officials in 2027, in areas including digital public infrastructure and artificial intelligence.
 
 </div>
 
@@ -2656,7 +2656,7 @@ The Assistive Technologies for Disability Trust and the Judith Neilson Foundatio
 
 **[From connectivity to meaningful digital inclusion in Kenya: Preliminary findings](https://researchictafrica.net/research/from-connectivity-to-meaningful-digital-inclusion-in-kenya-preliminary-findings/)** — Research ICT Africa, 14 December 2026
 
-Adult internet use 61% in 2026 against 27% in 2012; only 29% of users reach government services online.
+Preliminary 2026 survey results from Research ICT Africa show 61% of Kenyan adults using the internet, up from about 27% in 2012. Among users, only 21% bank online and 29% access government services.
 
 </div>
 

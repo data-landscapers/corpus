@@ -3,13 +3,15 @@ title: Open data — News, November – December 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: data.open
-places: BWA; BFA; CAF; TCD; COD; GNB; KEN; LBR; LBY; MDG; MWI; MUS; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
-record: bc38ca4a5c46
+places: AGO; BWA; BFA; CAF; TCD; COD; GNB; KEN; LBR; LBY; MDG; MWI; MUS; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
+record: d52772978384
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#angola">Angola</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
@@ -48,6 +50,24 @@ record: bc38ca4a5c46
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
 </nav>
+
+## Angola
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Free online access to the official gazette (Diário da República)</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola: Governo Cria Plataforma Digital Para Consulta Gratuita da Legislação](https://www.diarioeconomico.co.mz/2026/12/14/mundo/angola/angola-governo-cria-plataforma-digital-para-consulta-gratuita-da-legislacao/)** — Diário Económico, 14 December 2026
+
+Angola opened free online access to the First Series of its official gazette in December 2026. The Second and Third Series are due in 2027, with the archive from 1975 to follow. A portal for submitting acts electronically is entering a pilot.
+
+</div>
+
+
+</div>
 
 ## Botswana
 
@@ -243,6 +263,20 @@ Liberia's National Road Fund runs a public Contract Management System listing 20
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Open Data Inventory score</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia Records World’s Largest Open Data Improvement](https://www.thenewdawnliberia.com/liberia-records-worlds-largest-open-data-improvement/)** — The New Dawn, 14 December 2026
+
+Liberia's statistics office says the country made the largest gain among 197 in the 2026 Open Data Inventory. Its score rose from 31 in 2024 to 59, and its rank from 186th to 97th.
+
+</div>
+
+</div>
+
 ## Libya
 
 <div class="monthly-story" markdown="1">
@@ -416,6 +450,20 @@ MzansiData launched a tool on 10 November 2026 covering each of South Africa's 2
 **[Transparency Portal Beta - National Treasury](https://data.etenders.gov.za/home/index)** — National Treasury, 11 November 2026
 
 South Africa's National Treasury runs a beta Transparency Portal of eTender procurement data, last updated on 11 November 2026. It counts 169,559 tenders published, 73,447 awards and 8,366 contracts, a subset of eTender data. Monthly OCDS data from May 2021 is downloadable under a CC BY 4.0 licence, with a REST API.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DataFirst Remote Access Data Enclave (University of Cape Town)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UCT innovation opens new doors for African researchers](https://www.news.uct.ac.za/article/-2026-12-03-uct-innovation-opens-new-doors-for-african-researchers)** — UCT News, 4 December 2026
+
+The University of Cape Town gave its DataFirst unit a 2026 service award for a remote enclave where approved researchers analyse sensitive data free of charge. The university calls it Africa's first trusted research environment.
 
 </div>
 

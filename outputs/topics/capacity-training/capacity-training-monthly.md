@@ -3,8 +3,8 @@ title: Training and skills — News, November – December 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: capacity.training
-places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; ZMB; ZWE
-record: 3e810ee7316b
+places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 834c315ed50f
 ---
 
 # News, Nov – Dec 2026
@@ -46,6 +46,8 @@ record: 3e810ee7316b
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#libya">Libya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
@@ -64,6 +66,8 @@ record: 3e810ee7316b
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sao-tome-and-principe">Sao Tome and Principe</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
@@ -79,6 +83,8 @@ record: 3e810ee7316b
 <a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -158,6 +164,20 @@ Benin was named the first pilot country of a UNESCO-backed AI initiative at a Ch
 **[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 The Association for the Development of Education in Africa has joined the Global Commission for Human Connection, launched on 4 December 2026. The commission studies relationships in education in the age of AI. Related work includes AI competency frameworks for Benin, Burundi, Côte d'Ivoire and Senegal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Six science high schools programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Bénin mise sur la formation et l’innovation pour préparer l’avenir](https://www.24haubenin.info/?Le-Benin-mise-sur-la-formation-et-l-innovation-pour-preparer-l-avenir=)** — 24 Heures au Bénin, 14 December 2026
+
+Benin's president said in December 2026 that the country now has a ministry for artificial intelligence and an AI technical adviser in each ministry. He also cited a programme for six science-focused secondary schools.
 
 </div>
 
@@ -595,6 +615,21 @@ Experience AI, a schools programme from the Raspberry Pi Foundation and Google D
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pentecost University Engineering Village</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Prioritise service over wealth, titles – Apaak tells Pentecost University graduates](https://gna.org.gh/2026/12/prioritise-service-over-wealth-titles-apaak-tells-pentecost-university-graduates/)** — Ghana News Agency, 13 December 2026
+
+Pentecost University in Ghana is developing an Engineering Village with support from Germany's KfW, for training in robotics, automation, 3D printing and electric vehicles. It is expected to open in September 2027, and no funding figure was given.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -656,6 +691,20 @@ The University of Nairobi and China's Fujian University of Technology ran a two-
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smart Africa Digital Academy and Kenya School of Government partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Smart Africa Partners Kenya School of Government to Train 500 Public Officials](https://techafricanews.com/2026/12/14/smart-africa-kenya-school-government-train-500-public-officials/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Smart Africa's Digital Academy and the Kenya School of Government signed a five-year agreement in Nairobi in December 2026. They plan to train 500 public officials in 2027, in areas including digital public infrastructure and artificial intelligence.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -675,6 +724,22 @@ The Central Bank of Liberia and the Mojaloop Foundation launched the Mojaloop In
 **[Saamoi Seeks Local Expertise to Drive Liberia’s Digital Payment System](https://www.liberianobserver.com/news/saamoi-seeks-local-expertise-to-drive-liberia-s-digital-payment-system/article_61727852-3271-4469-8ded-68a223837345.html)** — Liberian Observer, 9 December 2026
 
 Liberia's central bank governor, Henry Saamoi, called on local developers to build and maintain the country's digital payment systems. He spoke at the close of a Mojaloop hackathon held from 1 to 8 December 2026. One team's prototype for government service payments is to be shown to the President.
+
+</div>
+
+</div>
+
+## Libya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNDP and GIA data-systems partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Advancing human development in Libya through digital transformation and sustainability](https://www.undp.org/libya/press-releases/advancing-human-development-libya-through-digital-transformation-and-sustainability)** — UNDP Libya, 14 December 2026
+
+Libya's General Information Authority and UNDP launched the country's seventh human development report on 14 December 2026, focused on digitalisation. It finds that gaps in connectivity and digital skills can limit who benefits from online services.
 
 </div>
 
@@ -912,6 +977,20 @@ The third Niger Digital Day, organised by the Digital Niger association, closed 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vocational training ministry convention with DHY Technologie on digital tools and AI</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Niger : l’intelligence artificielle fait son entrée dans la formation professionnelle](https://www.journalduniger.com/niger-ia-digitalisation-formation-professionnelle-dhy-technologie/)** — Journal du Niger, 14 December 2026
+
+Niger's vocational training ministry signed a three-year, renewable agreement with DHY Technologie on 11 December 2026. It covers bringing digital tools and AI into courses, training instructors and adding internships.
+
+</div>
+
+</div>
+
 ## Nigeria
 
 <div class="monthly-story" markdown="1">
@@ -945,6 +1024,14 @@ Nigeria's digital economy ministry opened the 3MTT Delivery Network to training 
 **[Nigeria Opens ₦4 Billion Funding Applications for 3MTT Cohort 5 Delivery Partners](https://techafricanews.com/2026/11/11/nigeria-3mtt-cohort-5-opens-4-billion-funding-applications/)** — Tech Africa News, 11 November 2026
 
 Nigeria opened applications on 11 November 2026 for about ₦4 billion of outcome-linked funding for delivery partners of 3MTT Cohort 5. The EU and Denmark fund it through GIZ, HAUS and ESTDEV, with a MacArthur Foundation grant. Applications close on 30 November 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG, Google announce 100,000 AI, tech scholarships under 3MTT from January 2027](https://nairametrics.com/2026/12/14/fg-google-announce-100000-ai-tech-scholarships-under-3mtt-from-january-2027/)** — Nairametrics, 14 December 2026
+
+Nigeria's communications ministry and Google announced 100,000 funded Google Career Certificate scholarships under the 3MTT programme. Distribution starts in January 2027.
 
 </div>
 
@@ -1194,6 +1281,22 @@ A KfW-financed request for expressions of interest seeks a firm to build a virtu
 
 </div>
 
+## Sao Tome and Principe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Juventude com Futuro youth computing training (CNJ, KOICA through UNDP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CNJ trains 50 young people in computing and entrepreneurship under the Youth with a Future project](https://rstp.st/2026/12/14/cnj-capacita-50-jovens-em-informatica-e-empreendedorismo-no-ambito-do-projeto-juventude-com-futuro/)** — Rádio Somos Todos Primos, 14 December 2026
+
+São Tomé and Príncipe's National Youth Council has trained 30 young people in computing and 20 in entrepreneurship. KOICA funded the project through UNDP.
+
+</div>
+
+</div>
+
 ## Senegal
 
 <div class="monthly-story" markdown="1">
@@ -1419,6 +1522,14 @@ South Africa's Ministry of Higher Education and Training announced that Deputy M
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Soweto college opens a centre for practical AI and digital training](https://techacrossafrica.com/2026/12/14/soweto-college-opens-a-centre-for-practical-ai-and-digital-training/)** — Tech Across Africa, 14 December 2026
+
+South Africa's first Google Innovation Centre opened on 4 December 2026 at a technical college campus in Soweto. It follows a March agreement between Google and the higher education department on AI and digital skills.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1582,6 +1693,22 @@ The EU's ambassador to Tunisia stressed the value of e-commerce for small firms.
 **[إسناد شهادات اعتماد لـ 16 خبيرا تونسيا في مجال التجارة الإلكترونية](https://www.alchourouk.com/article/%D8%A5%D8%B3%D9%86%D8%A7%D8%AF-%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D9%84%D9%80-16-%D8%AE%D8%A8%D9%8A%D8%B1%D8%A7-%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A7-%D9%81%D9%8A-%D9%85%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9)** — Al Chourouk, 7 December 2026
 
 Sixteen Tunisian specialists in e-commerce for services received certification on 7 December 2026, after more than eight months of training. They supported 110 firms with online selling and access to digital markets. The European Union and Germany's development ministry co-fund the regional project, which GIZ and the International Trade Centre implement.
+
+</div>
+
+</div>
+
+## Uganda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Next Creata digital creative skills programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Beyond The Suit And Tie: Why Uganda’s Creative Economy Deserves A Chance](https://nilepost.co.ug/features/394864/beyond-the-suit-and-tie-why-ugandas-creative-economy-deserves-a-chance)** — Nile Post, 14 December 2026
+
+Uganda's Next Media expects its Next Creata programme to train over 9,000 young women in four cities by the end of 2028. It is adding C2D2, a digital-skills course for music creators, with UgaTunes.
 
 </div>
 

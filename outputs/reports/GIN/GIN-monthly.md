@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: GIN
 ledger_rows: 26
 not_held: 2
-record: 2130bc5310ad
+record: 212ac93ad6b6
 ---
 
 # News, Nov – Dec 2026
@@ -290,7 +290,7 @@ Guineenne de Monetique shareholders met on 25 November 2026. They heard that Nim
 
 **[Guinée : l’AVIMEG lance officiellement ses activités pour renforcer la sécurité des transactions électroniques](https://www.influencesnews.com/2026/12/12/guinee-lavimeg-lance-officiellement-ses-activites-pour-renforcer-la-securite-des-transactions-electroniques/)** — Influencesnews, 12 December 2026
 
-New mobile-money agents and users association targets SMS fraud, erroneous transfers and point-of-sale certification.
+Mobile-money agents and users in Guinea formed an association, AVIMEG, in December 2026 to counter fraud such as fake text messages. It plans certified points of sale and a route for recovering mistaken transfers.
 
 </div>
 

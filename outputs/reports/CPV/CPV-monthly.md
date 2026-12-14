@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: CPV
 ledger_rows: 28
 not_held: 21
-record: 8354c2b30fc0
+record: 7e3c780bf4fa
 ---
 
 # News, Nov – Dec 2026
@@ -184,7 +184,7 @@ West and Central African port officials drafted port cybersecurity roadmaps at a
 
 **[Enapor testa capacidade de resposta a crises cibernéticas no setor portuário](https://mindelinsite.com/atualidade/enapor-testa-capacidade-de-resposta-a-crises-ciberneticas-no-setor-portuario/)** — Mindel Insite, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
-Abidjan exercise, 8-11 December, for 11 partner ports under EU-funded SCOPE Africa; regional roadmap session.
+Enapor, Cabo Verde's port company, joined a full-scale cyber-crisis exercise in Abidjan from 8 to 11 December 2026. It was held for the 11 partner ports of the EU-funded SCOPE Africa project.
 
 </div>
 
@@ -526,7 +526,7 @@ Cabo Verde launched a National Human Rights Observatory on 11 December 2026, run
 
 **[Cabo Verde: Governo Cria Observatório Para Monitorizar Direitos Humanos Com 141 Indicadores](https://www.diarioeconomico.co.mz/2026/12/14/mundo/africa/cabo-verde-governo-cria-observatorio-para-monitorizar-direitos-humanos-com-141-indicadores/)** — Diário Económico, 14 December 2026
 
-141 indicators in three areas, a complaints tracker, partner-validated data; created by Resolution 2/2026.
+Cabo Verde launched a National Human Rights Observatory in December 2026, with 141 indicators on human rights, children and LGBTQIA+ people. The platform also lets citizens file complaints and track them. Partner institutions supply and validate the data, under the National Commission for Human Rights and Citizenship.
 
 </div>
 

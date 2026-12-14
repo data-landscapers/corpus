@@ -4,7 +4,7 @@ compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: digital.rural
 places: BDI; CMR; ETH; GAB; MOZ; NGA; TZA; UGA; ZMB; ZWE
-record: e1ac94b3ac9c
+record: dd6068430e2b
 ---
 
 # News, Nov – Dec 2026
@@ -230,6 +230,21 @@ SES and the ITU's Partner2Connect coalition plan to connect 30 rural schools in 
 **[Three year free internet for 10 Zim schools](https://www.heraldonline.co.zw/three-year-free-internet-for-10-zim-schools/)** — The Herald (Zimbabwe), 6 November 2026
 
 ITU's Bureau for Telecommunication Development director Cosmas Zavazava said ten Zimbabwean schools connected by satellite will get free internet for three years (reported 6 November 2026). The schools are in ITU's Partner2Connect programme with SES. Nine are connected and the last is due online by 10 November.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Econet Group school and university connectivity</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Econet Group connects nearly 800 schools, universities to free Wi-Fi, expanding access to digital learning](https://dailynews.co.zw/econet-group-connects-nearly-800-schools-universities-to-free-wi-fi-expanding-access-to-digital-learning/)** — dailynews.co.zw, 14 December 2026
+
+Econet Group companies have connected close to 800 Zimbabwean schools and universities to free internet, according to a December 2026 report. Liquid Intelligent Technologies accounts for 689 schools and targets 750 by June 2027.
 
 </div>
 

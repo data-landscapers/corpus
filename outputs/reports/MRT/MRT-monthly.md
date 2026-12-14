@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: MRT
 ledger_rows: 35
 not_held: 3
-record: 17f637c206f3
+record: e42876aef9cb
 ---
 
 # News, Nov – Dec 2026
@@ -286,7 +286,7 @@ Mauritania's Ministry of Digital Transformation signed a memorandum of understan
 
 **[Economic inclusion in Mauritania](https://reliefweb.int/attachments/2f094836-9a8d-55f7-ada8-d40d22df0fcd/UNHCR%20Mauritania%20-%20Economic%20Inclusion%20Factsheet.pdf)** — UNHCR, 1 November 2026
 
-Mauritania: refugees cannot get a bank account, mobile money or SIM without a national ID number.
+A UNHCR factsheet of November 2026 says 68% of refugees in Mauritania use no formal financial service. Without a national identification number they cannot open a bank or mobile money account, or obtain a SIM card. The central bank first cited the refugee card as acceptable identification in December 2025.
 
 </div>
 
@@ -368,7 +368,7 @@ Mauritania's health ministry launched a human resources information system on 12
 
 **[تحديث منصة «SIGAR» وتسليم 123 جهازًا لوحيًا لدعم رقمنة قطاع الصيد القاري في موريتانيا](https://ainmauritanie.net/archives/6257)** — عين موريتانيا, 14 December 2026
 
-UNDP supplies 123 tablets; SIGAR platform adds Arabic and French voice assistant and 16-lake satellite watch.
+Mauritania's inland fisheries agency presented an upgraded SIGAR data platform on 14 December 2026 and received 123 tablets funded by UNDP. Satellite monitoring widened from seven lakes to 16 during 2026.
 
 </div>
 

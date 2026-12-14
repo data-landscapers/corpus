@@ -3,8 +3,8 @@ title: Connectivity — News, November – December 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: infra.connect
-places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: e55dde6ba850
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 7999973ead3d
 ---
 
 # News, Nov – Dec 2026
@@ -26,6 +26,8 @@ record: e55dde6ba850
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#comoros">Comoros</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
@@ -37,6 +39,8 @@ record: e55dde6ba850
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#equatorial-guinea">Equatorial Guinea</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -77,6 +81,8 @@ record: e55dde6ba850
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rwanda">Rwanda</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sao-tome-and-principe">Sao Tome and Principe</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -305,6 +311,20 @@ Paratus Botswana announced in December 2026 that its uncapped home internet now 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Seriteq and DemshiTelco open-access fibre memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Seriteq Business Solutions Partners with DemshiTelco to Expand Fibre Connectivity in Botswana](https://na.co.bw/seriteq-business-solutions-partners-with-demshitelco-to-expand-fibre-connectivity-in-botswana/)** — News&All Botswana, 13 December 2026
+
+Seriteq Business Solutions of Botswana has signed an agreement with Namibia's DemshiTelco to sell fibre broadband over an open-access wholesale network. Francistown and Tlokweng are among the first places planned.
+
+</div>
+
+</div>
+
 ## Burkina Faso
 
 <div class="monthly-story" markdown="1">
@@ -504,6 +524,36 @@ Internet Society Pulse lists one active internet exchange point in Chad in Novem
 **[TIC : Le Tchad se connecte à la fibre optique dorsale transsaharienne](https://www.ndjamenaactu.com/2026/12/02/tic-le-tchad-se-connecte-a-la-fibre-optique-dorsale-transsaharienne/)** — N'Djaména Actu, 2 December 2026
 
 Chad provisionally accepted its 559 km section of the Trans-Saharan fibre backbone at Ngouri, in Lac province, on 2 December 2026. The section links Chad to Niger and serves Massaguet, Massakory, Ngouri, Bol, Liwa, Rig-Rig and Daboua. It was financed with EUR 28.907 million from the European Union and the African Development Bank.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fibre axes Ngoura-Ati-Oum-Hadjer and Ati-Mongo, Batha province</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Batha: fibre now links Ngoura, Ati and Oum-Hadjer](https://manara.td/batha-la-fibre-optique-relie-desormais-ngoura-ati-et-oum-hadjer/)** — manara.td, 14 December 2026
+
+Chad took administrative reception in December 2026 of a 405 km fibre line linking Ngoura, Ati and Oum-Hadjer in Batha province.
+
+</div>
+
+</div>
+
+## Comoros
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yas Comores operations and business support systems replacement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
+
+Yas Group has signed Whale Cloud to modernise its operations and business support systems, as reported in December 2026. The work covers Tanzania, Madagascar, Senegal, Togo and Comoros, as well as Wananchi Group. No contract value was given.
 
 </div>
 
@@ -774,6 +824,22 @@ Equatorial Guinea's Vice-President Nguema Obiang Mangue gave GETESA until Februa
 **[Equatorial Guinea Restores Access to Facebook, TikTok After Nearly Three-Month Ban](https://newspotng.com/equatorial-guinea-restores-access-to-facebook-tiktok-after-nearly-three-month-ban/)** — Newspot Nigeria (AFP), 30 November 2026
 
 Equatorial Guinea restored direct access to Facebook and TikTok on 30 November 2026. Authorities had throttled speeds and blocked both platforms since 2 September. Users in Malabo and Bata still reported intermittent outages. AFP reported that the ban followed a viral video accusing the vice president of corruption. Authorities gave no explanation for the restoration.
+
+</div>
+
+</div>
+
+## Eswatini
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State operator's exclusive middle-mile licence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sannah's manifesto for the coming digital revolution](https://swazibridge.com/article/index.php?iywtrre=d1Si)** — Swazi Bridge, 13 December 2026
+
+Of the World Bank's US$65 million for Digital Eswatini, approved in June 2026, US$26 million is a government-guaranteed loan to the state operator EPTC, Swazi Bridge reported. It goes mainly to a pension shortfall. The project ties funding to performance targets and to opening EPTC's middle-mile network market.
 
 </div>
 
@@ -1850,6 +1916,20 @@ Chad provisionally accepted 559 km of Trans-Saharan fibre on 2 December 2026, op
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Sahara fibre backbone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
+
+Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African Republic, Senegal and Sudan onto the Trans-Saharan fibre committee. Their participation has yet to be confirmed.
+
+</div>
+
+</div>
+
 ## Nigeria
 
 <div class="monthly-story" markdown="1">
@@ -2001,6 +2081,14 @@ The Nigerian Communications Commission is considering an Incentive-Based Spectru
 **[Nigeria Activates Two NUCAP Connectivity Towers in Delta State](https://techafricanews.com/2026/11/18/nigeria-activates-two-nucap-connectivity-towers-delta-state/)** — Tech Africa News, 18 November 2026
 
 Nigeria switched on two NUCAP connectivity towers at Ogheye and Oboghoro in Warri North, Delta State, the first of 34 sites planned in the state. The towers came with devices for 50 students in each community, phones for 100 women and 100 laptops for Odokun Secondary School. The community medical centre gained remote diagnostics.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[With China's Industrial Bank tower deal, FG advances connectivity to millions, says Permanent Secretary](https://extraordinairepeople.com/2026/12/14/with-chinas-industrial-bank-tower-deal-fg-advances-connectivity-to-millions-perm-sec/)** — Extraordinaire People News, 14 December 2026
+
+Nigeria's communications ministry and China's Industrial Bank have agreed a deal for at least 1,000 rural tower sites under the NUCAP programme, reported in December 2026. No value, terms or signing date were given.
 
 </div>
 
@@ -2159,6 +2247,22 @@ The Rwanda Utilities Regulatory Authority said on 30 November 2026 that subscrib
 **[MoMo na Airtel Money: Ibyo wamenya kuri *186# na *189# zigiye kwiyongera kuri *182#](https://igihe.com/ikoranabuhanga/article/momo-na-airtel-money-ibyo-wamenya-kuri-186-na-189-zigiye-kwiyongera-kuri-182)** — IGIHE, 12 December 2026
 
 Rwanda will introduce new mobile money codes from 27 January 2027, when number portability opens. Users who change operator between MTN and Airtel will keep access to their existing wallet through a dedicated code.
+
+</div>
+
+</div>
+
+## Sao Tome and Principe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Outages on the CST network (GeoCables measurement)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[São Tomé & Príncipe: 59% of the Companhia Santomense de Telecomunicacoes network went silent for 6 h](https://geocables.com/cable-news/sao-tome-principe-operator-outage-20261212)** — GeoCables, 12 December 2026
+
+GeoCables measurements show part of Companhia Santomense de Telecomunicações' network unresponsive for six hours on 12 December 2026. Of 98 addresses normally online, 58 stopped answering. The measurements give no cause.
 
 </div>
 
@@ -2842,6 +2946,20 @@ Zanzibar officials told the fifth Digital Infrastructure Stakeholders Conference
 **[Tanzania, ITU advance school connectivity plans through GIGA Co-Design Workshop](https://techreviewafrica.com/news/8711/tanzania-itu-advance-school-connectivity-plans-through-giga-co-design-workshop)** — Tech Review Africa, 7 December 2026
 
 Tanzania's communications regulator and the International Telecommunication Union held a school connectivity workshop in Dar es Salaam from 30 November to 4 December 2026. National institutions worked through infrastructure modelling under the Giga Tanzania Project. The report records no decision.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yas operations and business support systems replacement (Whale Cloud)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
+
+Yas Group has signed Whale Cloud to modernise its operations and business support systems, as reported in December 2026. The work covers Tanzania, Madagascar, Senegal, Togo and Comoros, as well as Wananchi Group. No contract value was given.
 
 </div>
 

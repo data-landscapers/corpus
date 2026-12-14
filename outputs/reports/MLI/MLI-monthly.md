@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: MLI
 ledger_rows: 34
 not_held: 1
-record: 4fbd4c3373dd
+record: 46164ad27ea2
 ---
 
 # News, Nov – Dec 2026
@@ -50,7 +50,7 @@ record: 4fbd4c3373dd
 
 **[Protection des données personnelles : l’APDP plaide pour une loi spécifique sur l’intelligence artificielle](https://amap.ml/2026/12/14/protection-des-donnees-personnelles-lapdp-plaide-pour-une-loi-specifique-sur-lintelligence-artificielle/)** — AMAP, 14 December 2026
 
-Mali's data authority says the 2013 law falls short on AI and calls for a dedicated AI statute.
+The head of Mali's data protection authority has called for a law specific to artificial intelligence. He said the 2013 personal data law does not cover emerging technologies well enough.
 
 </div>
 

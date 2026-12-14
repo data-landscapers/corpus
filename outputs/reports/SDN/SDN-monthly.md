@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: SDN
 ledger_rows: 44
 not_held: 5
-record: fa67d4c53c3e
+record: ea31720465dc
 ---
 
 # News, Nov – Dec 2026
@@ -158,7 +158,7 @@ The central banks of Sudan and Egypt signed a memorandum of understanding in Cai
 
 **[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
 
-AfDB's 2016 appraisal put the Niger-Chad component at 62.26m units of account; commercial operation still pending.
+Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African Republic, Senegal and Sudan onto the Trans-Saharan fibre committee. Their participation has yet to be confirmed.
 
 </div>
 
@@ -344,7 +344,7 @@ Sudan's Ministry of Digital Transformation and Communications launched the natio
 
 **[معتمدية اللاجئين تعكف على إصدار بطاقات اللجوء تمهيدا لتسليمها للاجئين بولاية النيل الأبيض](https://almasarnews.com/33203-2/)** — المسار نيوز, 8 November 2026
 
-Sudan White Nile resumes asylum cards, printing over 2,800 for refugees holding foreigner numbers.
+Sudan's refugee commission said on 8 November 2026 that it had resumed asylum cards in White Nile State. It began printing more than 2,800 for registered refugees who hold foreigner identification numbers.
 
 </div>
 
@@ -352,7 +352,7 @@ Sudan White Nile resumes asylum cards, printing over 2,800 for refugees holding 
 
 **[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
-Sudan FINs and refugee ID cards; Chad biometric registration at 66%; Fayda issuance at Ura site.
+UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
 
 </div>
 
@@ -510,7 +510,7 @@ Sudan's Ministry of Federal Governance and Rural Development opened a workshop i
 
 **[State finance minister attends relaunch of MTN MoMo service](https://suna.sd/posts/ozyr-aldol-balmaly-yshark-fy-aaaad-atlak-khdm-momo-momo-mn-shrk-mtn-alsodan-fntk-lldfaa-aabr-almobayl)** — Sudan News Agency (SUNA), 14 December 2026
 
-Relaunched in Khartoum over USSD, needing neither internet nor smartphone; open to people without bank accounts.
+MTN Sudan's financial technology arm relaunched its MoMo mobile money service in Khartoum on 14 December 2026. It works over USSD, so users need neither internet access nor a smartphone.
 
 </div>
 
@@ -724,7 +724,7 @@ Khartoum State's finance ministry has signed Omdurman National Bank up to Isali,
 
 **[North Kordofan finance ministry activates Isali electronic revenue collection](https://suna.sd/posts/ozar-almaly-bolay-shmal-krdfan-tfaal-brnamg-aysal-balshrak-maa-albnok)** — Sudan News Agency (SUNA), 14 December 2026
 
-State revenue agency and local banks sign to activate electronic collection; war had halted account digitisation.
+North Kordofan's revenue agency signed with several banks on 14 December 2026 to activate the Isali electronic collection system. The state finance ministry presented it as a resumption of reforms that the war had halted.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: BEN
 ledger_rows: 69
 not_held: 5
-record: b6d183c99f31
+record: 3271279853c6
 ---
 
 # News, Nov – Dec 2026
@@ -306,7 +306,7 @@ A conference on corruption in the digital era met in Cotonou from 1 to 3 Decembe
 
 **[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
 
-AfDB's 2016 appraisal put the Niger-Chad component at 62.26m units of account; commercial operation still pending.
+Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African Republic, Senegal and Sudan onto the Trans-Saharan fibre committee. Their participation has yet to be confirmed.
 
 </div>
 
@@ -800,7 +800,7 @@ The World Customs Organization's secretary general visited Benin Customs on 30 N
 
 **[Bénin : dès janvier, les factures des prestataires de l’État traçables en ligne](https://lanouvelletribune.info/2026/12/benin-des-janvier-les-factures-des-prestataires-de-letat-tracables-en-ligne/)** — La Nouvelle Tribune, 14 December 2026
 
-Wadagni calls late supplier payments a calamity; blames procedure, not cash, and puts ministers on follow-up.
+President Romuald Wadagni told Benin's National Assembly on 14 December 2026 that state suppliers will be able to track their invoices online from January. He blamed late payments on slow procedures and said the state has the money to pay.
 
 </div>
 
@@ -808,7 +808,7 @@ Wadagni calls late supplier payments a calamity; blames procedure, not cash, and
 
 **[Simplification administrative : la digitalisation des services publics s’accélère](https://www.lanation.bj/actualites/simplification-administrative-la-digitalisation-des-services-publics-saccelere)** — La Nation, 14 December 2026
 
-Tell-us-once rule and a January platform to track and pay state suppliers' invoices, president tells deputies.
+President Wadagni told Benin's deputies in December 2026 that an automated platform to track and pay suppliers' invoices is due in January 2027. He also set out a tell-us-once rule. Citizens should not be asked for documents the administration itself issues.
 
 </div>
 
@@ -1118,7 +1118,7 @@ The Association for the Development of Education in Africa has joined the Global
 
 **[Le Bénin mise sur la formation et l’innovation pour préparer l’avenir](https://www.24haubenin.info/?Le-Benin-mise-sur-la-formation-et-l-innovation-pour-preparer-l-avenir=)** — 24 Heures au Bénin, 14 December 2026
 
-State of the nation: six science high schools, an AI ministry and AI technical advisers in every ministry.
+Benin's president said in December 2026 that the country now has a ministry for artificial intelligence and an AI technical adviser in each ministry. He also cited a programme for six science-focused secondary schools.
 
 </div>
 

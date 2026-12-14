@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: TGO
 ledger_rows: 52
 not_held: 12
-record: 6b6d8726da76
+record: bb171fe9c412
 ---
 
 # News, Nov – Dec 2026
@@ -220,7 +220,7 @@ Summarised under [Data protection](#data-protection).
 
 **[Togo Issues New Telecom Equipment Homologation Rules](https://globalvalidity.com/togo-arcep-issues-new-rules-for-equipment-homologation-and-installer-approval/)** — globalvalidity.com, 14 December 2026
 
-Decision 152 of 23 Sep 2026: prior approval for terminal and radio kit, five-year validity, 2001 rules repealed.
+Togo's telecoms regulator, ARCEP, issued new equipment approval rules in September 2026. Terminal and radio equipment needs prior approval, certificates last five years and installers must be approved. The decision applies a UEMOA directive of 2023 and repeals the 2001 rules.
 
 </div>
 
@@ -726,7 +726,7 @@ Togo has invited start-ups and developers to list locally built software on BoD-
 
 **[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
 
-Whale Cloud to replace OSS/BSS platforms in Tanzania, Madagascar, Senegal, Togo and Comoros; no value stated.
+Yas Group has signed Whale Cloud to modernise its operations and business support systems, as reported in December 2026. The work covers Tanzania, Madagascar, Senegal, Togo and Comoros, as well as Wananchi Group. No contract value was given.
 
 </div>
 
@@ -878,7 +878,7 @@ Togo's reform and financial programmes secretariat keeps a library of 642 docume
 
 **[Le Togo mise sur l’information géospatiale pour accélérer son développement](https://www.republicoftogo.com/toutes-les-rubriques/developpement/le-togo-mise-sur-l-information-geospatiale-pour-accelerer-son-developpement)** — republicoftogo.com, 14 December 2026
 
-Lomé conference, 15-18 Dec 2026, to set priorities for national geospatial system and inter-agency data sharing.
+Togo is hosting a UN-backed conference on geospatial information in Lomé from 15 to 18 December 2026. The aim is to set priorities for modernising the national system and sharing data between government bodies.
 
 </div>
 

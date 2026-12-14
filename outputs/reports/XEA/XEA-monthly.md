@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: XEA
 ledger_rows: 32
 not_held: 0
-record: fb38d9aae1e2
+record: 26a2d977446f
 ---
 
 # News, Nov – Dec 2026
@@ -392,7 +392,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[COMESA Urges Innovative Financing for Digital Connectivity Across Eastern and Southern Africa](https://sableafrica.com/comesa-urges-innovative-financing-for-digital-connectivity-across-eastern-and-southern-africa/)** — Sable, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Consultative meeting on least-cost infrastructure planning urges private capital and infrastructure sharing.
+A COMESA official called for more private investment and new financing models to expand broadband in Eastern and Southern Africa. He also urged governments to share infrastructure and to plan networks alongside energy, transport and water projects.
 
 </div>
 
@@ -400,7 +400,7 @@ Consultative meeting on least-cost infrastructure planning urges private capital
 
 **[East African ICT Infrastructure Plans Stalled by Implementation, Tax Differences](https://nilepost.co.ug/businesses/394872/east-african-ict-infrastructure-plans-stalled-by-implementation-tax-differences)** — nilepost.co.ug, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
-Ministry officer: sharing frameworks unimplemented, tax regimes diverge; COMESA building regional planning platform.
+COMESA is developing a regional platform to coordinate shared investment in roads, power, water and fibre, officials told a Kampala ICT meeting in December 2026. A Ugandan ministry officer said regional infrastructure-sharing frameworks remain largely unimplemented.
 
 </div>
 

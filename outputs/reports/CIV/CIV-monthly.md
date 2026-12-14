@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: CIV
 ledger_rows: 76
 not_held: 9
-record: eac5cb9ab3a2
+record: 0740e24363b0
 ---
 
 # News, Nov – Dec 2026
@@ -674,7 +674,7 @@ Summarised under [Data Exchange](#data-exchange).
 
 **[Côte d’Ivoire : le Groupe de la Banque africaine de développement accorde près de 120 millions d’euros pour renforcer la gouvernance des finances publiques, des transports et de l’énergie](https://www.afdb.org/fr/news-and-events/press-releases/cote-divoire-groupe-banque-africaine-developpement-99334)** — Groupe de la Banque africaine de développement, 10 December 2026
 
-AfDB primary: €119.75m PATEGI-II budget support; e-invoicing, digital customs, freight exchange platform.
+The African Development Bank approved a €119.75 million budget support loan to Côte d'Ivoire, announced on 10 December 2026. The supported reforms include wider electronic invoicing, digital customs procedures and an electronic freight exchange platform.
 
 </div>
 
@@ -682,7 +682,7 @@ AfDB primary: €119.75m PATEGI-II budget support; e-invoicing, digital customs,
 
 **[Côte d’Ivoire : la BAD prête 120 M€ et vise les exonérations fiscales](https://bankfinancemag.com/a-la-une/cote-divoire-la-bad-prete-120-me-et-vise-les-exonerations-fiscales/)** — Bank Finance Magazine, 12 December 2026
 
-AfDB's €119.75m loan to Côte d'Ivoire backs wider e-invoicing, digital customs and an online freight exchange.
+The African Development Bank approved a €119.75 million budget-support loan to Côte d'Ivoire, announced on 10 December 2026. The linked reforms include wider use of standardised electronic invoicing, digital customs procedures and an online freight exchange. No timetable or targets were given.
 
 </div>
 
@@ -812,7 +812,7 @@ Bondoukou's mayor announced on 11 December 2026 a planned municipal app. It woul
 
 **[#AUTONOMIEFINANCIÈRE DES COLLECTIVITÉS | LA DGDDL LANCE LE PROJET SIKA LOCAL](http://dgddl.gouv.ci/affiche_actualite?actu=529)** — DGDDL, 14 December 2026
 
-USD 3m UN Joint SDG Fund programme backs e-collection of commune taxes, a support fund and local financing.
+Côte d'Ivoire's decentralisation directorate launched SIKA LOCAL in December 2026 to raise commune revenue through electronic tax collection. The programme with UNDP covers eight local authorities and carries US$3 million from the UN Joint SDG Fund.
 
 </div>
 
@@ -1104,7 +1104,7 @@ Côte d'Ivoire's universal service agency, ANSUT, handed over digital innovation
 
 **[Côte d’Ivoire-AIP/Un centre d’innovation de la culture numérique mis à la disposition des élèves à Ferkessédougou](https://www.aip.ci/cote-divoire-aip-un-centre-dinnovation-de-la-culture-numerique-mis-a-la-disposition-des-eleves-a-ferkessedougou/)** — Agence Ivoirienne de Presse, 13 December 2026
 
-24 computers, internet and projector at Ferkessédougou lycée; ninth ANSUT centre.
+Côte d'Ivoire's digital transition minister and ANSUT, the universal service agency, handed a digital innovation centre to the Lycée moderne of Ferkessédougou in December 2026. It has 24 computers with internet access. The press agency AIP counts it as ANSUT's ninth such centre.
 
 </div>
 
@@ -1330,7 +1330,7 @@ Côte d'Ivoire's education ministry is training 320 staff in education statistic
 
 **[Côte d’Ivoire-AIP /Annuaire statistique : le ministère du Commerce appelle à des données fiables pour une meilleure prise de décision](https://www.aip.ci/cote-divoire-aip-annuaire-statistiques-le-directeur-de-cabinet-du-ministere-du-commerce-appelle-a-des-donnees-fiables-pour-une-meilleure-prise-de-decision/)** — Agence Ivoirienne de Presse, 14 December 2026
 
-Commerce ministry reviews 2020-2025 statistical yearbook and seeks a secure sector database and dashboard.
+Côte d'Ivoire's commerce ministry opened a two-day workshop on 14 December 2026 to validate its statistical yearbook for 2020 to 2025. A senior official also called for a statistical information system, a secure database and a dashboard of sector indicators.
 
 </div>
 

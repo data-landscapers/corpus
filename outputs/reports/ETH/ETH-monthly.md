@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: ETH
 ledger_rows: 62
 not_held: 5
-record: 8e8842b2bd85
+record: 62fcc012269e
 ---
 
 # News, Nov – Dec 2026
@@ -584,7 +584,7 @@ Every returnee passing through the IOM transit centre in Addis Ababa now leaves 
 
 **[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
-Sudan FINs and refugee ID cards; Chad biometric registration at 66%; Fayda issuance at Ura site.
+UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
 
 </div>
 
@@ -636,7 +636,7 @@ Abay Bank of Ethiopia launched four digital services on 5 December 2026. They ar
 
 **[EthSwitch S.C. Annual Report 2025/26 (for the year ended June 30, 2026)](https://ethswitch.com/wp-content/uploads/2026/12/EthSwitch-Annual-Report-25-26-Finall.pdf)** — EthSwitch S.C., 10 December 2026
 
-National switch's audited year: 387m interoperable transactions, ETB 1.26tn, channel tables and accounts.
+EthSwitch, Ethiopia's national payment switch, reported 387 million interoperable transactions in the year to June 2026. Profit after tax was about ETB 1.81 billion. Participating banks and wallet providers moved to its EthioPay instant payment system during the year.
 
 </div>
 
@@ -974,7 +974,7 @@ Ethiopia's Addis AI, founded in 2023, builds speech and text models for seven Af
 
 **[Ethiopia Pushes AI Innovation, Calls for Africa-Wide Technology Collaboration](https://www.ena.et/web/eng/w/eng_10085791)** — Ethiopian News Agency, 13 December 2026
 
-EAII head cites five-language datasets, Mella Agent assistant and a National Data Center being established.
+Ethiopia's Artificial Intelligence Institute said on 13 December 2026 that it is building datasets in five local languages. It also said the country is setting up a National Data Center.
 
 </div>
 
@@ -1154,7 +1154,7 @@ Ethiopia's rebased national accounts put 2024/25 GDP at 24.03 trillion birr, aga
 
 **[Modernizing Ethiopia's Statistical System (P513304): World Bank project record, board approved 11 December 2026](https://projects.worldbank.org/en/projects-operations/project-detail/P513304)** — World Bank, 11 December 2026
 
-IDA credit of USD 50m approved 11 December 2026 for Ethiopia's national statistical system; closes 2031.
+The World Bank's board approved a US$50 million IDA credit for Ethiopia's statistical system on 11 December 2026. The project closes at the end of 2031. It funds priority surveys, administrative data, better national accounts and price statistics, and new dissemination platforms.
 
 </div>
 
@@ -1162,7 +1162,7 @@ IDA credit of USD 50m approved 11 December 2026 for Ethiopia's national statisti
 
 **[Ethiopia: World Bank approves modernisation of official statistics](https://bifinances.com/en/actualites/ethiopia-world-bank-statistics-modernisation-december-2026)** — BiFinances, 13 December 2026
 
-US$50m IDA credit approved 11 December 2026 for Ethiopia's statistical system; appraisal baselines and targets.
+The World Bank approved a US$50 million IDA credit on 11 December 2026 to modernise Ethiopia's official statistics. The Ethiopian Statistical Service will implement the project, which closes at the end of 2031.
 
 </div>
 

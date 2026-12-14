@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: GMB
 ledger_rows: 25
 not_held: 2
-record: 1e0021e5bc39
+record: 84fcf9a8c412
 ---
 
 # News, Nov – Dec 2026
@@ -134,7 +134,7 @@ The African Development Bank posted an expression of interest on 6 November 2026
 
 **[GRA Commissioner General Warns Clearing Agents Against Misconduct](https://foroyaa.net/article/gra-commissioner-general-warns-clearing-agents-against-misconduct)** — Foroyaa, 14 December 2026
 
-Customs AGM: duty waivers now in the Single Window; Banjul cargo about 2.8m tonnes to September 2026.
+The head of the Gambia Revenue Authority warned customs clearing agents in December 2026 that breaches could cost them their licences. He cited five years of customs digitalisation, including ASYCUDA World and a national single window. Alport Banjul said it plans a terminal operating system before March.
 
 </div>
 

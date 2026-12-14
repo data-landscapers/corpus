@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: NGA
 ledger_rows: 166
 not_held: 7
-record: 7c7248041330
+record: 8633aea0828b
 ---
 
 # News, Nov – Dec 2026
@@ -318,7 +318,7 @@ Nigeria's central bank governor opened the Virtual Asset Office in Abuja on 11 D
 
 **[How Blockchain Is Being Used to Fight Counterfeit Drugs in Africa](https://techtrends.africa/how-blockchain-is-being-used-to-fight-counterfeit-drugs-in-africa/)** — TechTrends Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Explainer: Nigeria's drug traceability rules phase in from January 2027; blockchain is optional to them.
+Nigeria's drug regulator will start enforcing its medicine traceability rules on 1 January 2027, beginning with narcotics and controlled substances. The rules require serialised barcodes and leave blockchain optional.
 
 </div>
 
@@ -968,7 +968,7 @@ Nigeria switched on two NUCAP connectivity towers at Ogheye and Oboghoro in Warr
 
 **[With China's Industrial Bank tower deal, FG advances connectivity to millions, says Permanent Secretary](https://extraordinairepeople.com/2026/12/14/with-chinas-industrial-bank-tower-deal-fg-advances-connectivity-to-millions-perm-sec/)** — Extraordinaire People News, 14 December 2026
 
-China's Industrial Bank to finance at least 1,000 NUCAP tower sites; no sum stated.
+Nigeria's communications ministry and China's Industrial Bank have agreed a deal for at least 1,000 rural tower sites under the NUCAP programme, reported in December 2026. No value, terms or signing date were given.
 
 </div>
 
@@ -2560,7 +2560,7 @@ Nigeria opened applications on 11 November 2026 for about ₦4 billion of outcom
 
 **[FG, Google announce 100,000 AI, tech scholarships under 3MTT from January 2027](https://nairametrics.com/2026/12/14/fg-google-announce-100000-ai-tech-scholarships-under-3mtt-from-january-2027/)** — Nairametrics, 14 December 2026
 
-100,000 Google Career Certificate scholarships through 3MTT from January 2027.
+Nigeria's communications ministry and Google announced 100,000 funded Google Career Certificate scholarships under the 3MTT programme. Distribution starts in January 2027.
 
 </div>
 

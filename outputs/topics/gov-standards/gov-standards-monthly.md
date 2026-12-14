@@ -3,8 +3,8 @@ title: Standards — News, November – December 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: gov.standards
-places: DZA; BEN; BWA; CMR; TCD; CIV; DJI; EGY; SWZ; GHA; KEN; LBR; MRT; MAR; NGA; RWA; SEN; ZAF; SDN; TUN; UGA; ZMB
-record: 9add061d80c6
+places: DZA; BEN; BWA; CMR; TCD; CIV; DJI; EGY; SWZ; GHA; KEN; LBR; MRT; MAR; NGA; RWA; SEN; ZAF; SDN; TGO; TUN; UGA; ZMB
+record: fddc2121fad4
 ---
 
 # News, Nov – Dec 2026
@@ -47,6 +47,8 @@ record: 9add061d80c6
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -634,6 +636,22 @@ South Africa's Prudential Authority issued a discussion paper on 9 December 2026
 **[ISO - SSMO - Sudanese Standards and Metrology Organization](https://www.iso.org/member/2078.html)** — International Organization for Standardization, 9 November 2026
 
 The ISO membership page, on file under 9 November 2026, lists the Sudanese Standards and Metrology Organization as a member body. It describes a government body set up in 1993, with headquarters in Khartoum, state offices and 15 laboratories, and lists its memberships of regional and international standards bodies. The page carries no date of its own.
+
+</div>
+
+</div>
+
+## Togo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Homologation of electronic-communications equipment and approval of installers (Decision 152/ARCEP/DG/26)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo Issues New Telecom Equipment Homologation Rules](https://globalvalidity.com/togo-arcep-issues-new-rules-for-equipment-homologation-and-installer-approval/)** — globalvalidity.com, 14 December 2026
+
+Togo's telecoms regulator, ARCEP, issued new equipment approval rules in September 2026. Terminal and radio equipment needs prior approval, certificates last five years and installers must be approved. The decision applies a UEMOA directive of 2023 and repeals the 2001 rules.
 
 </div>
 

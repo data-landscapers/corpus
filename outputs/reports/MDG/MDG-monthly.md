@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: MDG
 ledger_rows: 42
 not_held: 4
-record: b9caca5f6a22
+record: aa74f8391781
 ---
 
 # News, Nov – Dec 2026
@@ -362,7 +362,7 @@ Madagascar's national police suspended its website, including online passport ap
 
 **[Cyberattaque: plusieurs sites institutionnels et ministériels temporairement suspendus](https://newsmada.com/2026/12/14/cyberattaque-plusieurs-sites-institutionnels-et-ministeriels-temporairement-suspendus/)** — NewsMada, 14 December 2026
 
-Justice, interior, defence and other ministries take sites offline; only finance confirmed attacked.
+A cyberattack on the website of Madagascar's finance ministry led the government to take several public websites offline, as reported in December 2026. The finance ministry is the only body officially identified as attacked; other suspensions are precautionary. No date for restoring all sites has been announced.
 
 </div>
 
@@ -376,7 +376,7 @@ Justice, interior, defence and other ministries take sites offline; only finance
 
 **[CYBERSÉCURITÉ – Les institutions publiques et financières malgaches en alerte face à une vague de cyberattaques](https://www.2424.mg/cybersecurite-les-institutions-publiques-et-financieres-malgaches-en-alerte-face-a-une-vague-de-cyberattaques)** — 2424.mg, 14 December 2026
 
-BFM and financial institutions warn of a wave of cyberattacks; some banks suspend mobile apps.
+Madagascar's central bank and financial institutions warned on 14 December 2026 of a surge in cyberattacks on public and financial bodies. Some institutions suspended digital services and banks suspended mobile apps; no targets or scale were given.
 
 </div>
 
@@ -408,7 +408,7 @@ BFM and financial institutions warn of a wave of cyberattacks; some banks suspen
 
 **[PORT DE TOAMASINA – La SPAT lance le projet de digitalisation des opérations portuaires](https://www.2424.mg/port-de-toamasina-la-spat-lance-le-projet-de-digitalisation-des-operations-portuaires)** — 2424.mg, 13 December 2026
 
-Three-month Atsatel contract to design a port community system; first modules envisaged from June 2027.
+Madagascar's Toamasina port authority has hired Atsatel for about three months to prepare a port community system. The work covers design, governance, financing and the tender for an integrator. First modules are envisaged from June 2027, subject to conditions.
 
 </div>
 
@@ -648,7 +648,7 @@ Paid game account boosting has resumed in Antsirabe, Madagascar, Midi Madagasika
 
 **[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
 
-Whale Cloud to replace OSS/BSS platforms in Tanzania, Madagascar, Senegal, Togo and Comoros; no value stated.
+Yas Group has signed Whale Cloud to modernise its operations and business support systems, as reported in December 2026. The work covers Tanzania, Madagascar, Senegal, Togo and Comoros, as well as Wananchi Group. No contract value was given.
 
 </div>
 
@@ -706,7 +706,7 @@ Yas Madagascar certified the first 150 women entrepreneurs from its free digital
 
 **[Ambohitrimanjaka: quand le numérique dessine l’avenir](https://newsmada.com/2026/12/14/ambohitrimanjaka-quand-le-numerique-dessine-lavenir/)** — NewsMada, 14 December 2026
 
-Ambohitrimanjaka opens a digital library with broadband under a five-year Orange Madagascar partnership.
+Ambohitrimanjaka has opened the first digital library among the communes of Ambohidratrimo district in Madagascar. It has computers and broadband under a five-year partnership with Orange Madagascar.
 
 </div>
 

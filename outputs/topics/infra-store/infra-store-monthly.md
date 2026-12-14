@@ -4,7 +4,7 @@ compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: infra.store
 places: DZA; AGO; BWA; BFA; CMR; COD; EGY; SWZ; ETH; GHA; KEN; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
-record: 490e40ba3512
+record: c4ad6af1f017
 ---
 
 # News, Nov – Dec 2026
@@ -81,6 +81,7 @@ DZ Watch reported on 19 November 2026 that a consortium led by China Railway Con
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -108,6 +109,20 @@ Algeria published three presidential decrees in Journal officiel no. 81. They cr
 **[Raxio’s Angola data centre achieves Uptime Institute Tier III constructed facility certification](https://datacentresafrica.com/raxios-angola-data-centre-achieves-uptime-institute-tier-iii-constructed-facility-certification/)** — Data Centres Africa, 8 December 2026
 
 Raxio's Luanda data centre now holds Uptime Institute Tier III certification for its first phase as built. The company announced this on 8 December 2026. The USD 30 million site opened in October 2025, already certified for design.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Advance passenger information system data centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inaugurado Centro de Dados do Sistema Nacional de Informação Antecipada de passageiros](https://rna.ao/rna.ao/2026/12/14/inaugurado-centro-de-dados-do-sistema-nacional-de-informacao-antecipada-de-passageiros/)** — Rádio Nacional de Angola, 14 December 2026
+
+Angola has opened a data centre for advance passenger information at Luanda's new international airport. The Transport Minister put the investment at about USD 10 million.
 
 </div>
 
@@ -203,6 +218,14 @@ Germany Trade & Invest posted on 17 November 2026 that a KfW-financed tender for
 **[Économie numérique : Augustin Kibassa Maliba visite le centre de données Raxio à Limete - Actu7.cd](https://actu7.cd/2026/12/11/economie-numerique-augustin-kibassa-maliba-visite-le-centre-de-donnees-raxio-a-limete/)** — Actu7.cd, 11 December 2026
 
 The Democratic Republic of the Congo's digital economy minister, Augustin Kibassa Maliba, toured the Raxio data centre in Limete, Kinshasa, on 10 December 2026. Raxio said a dedicated space will host the state's critical data. It also said local experts will be trained.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Économie numérique : Augustin Kibassa Maliba encourage les agents en formation à prendre leurs responsabilités dans la gestion du futur Cloud souverain - Augustin Kibassa](https://augustinkibassa.cd/2026/12/12/economie-numerique-augustin-kibassa-maliba-encourage-les-agents-en-formation-a-prendre-leurs-responsabilites-dans-la-gestion-du-futur-cloud-souverain/)** — Augustin Kibassa, 12 December 2026
+
+DR Congo's digital economy minister visited staff training at Huawei's centre on 10 December 2026 to run the government's sovereign cloud. The cloud is due to enter service at the end of December. BUROTOP IRIS is supplying data-centre equipment under a project backed by the World Bank and the French Development Agency.
 
 </div>
 
@@ -441,6 +464,20 @@ Mozambique's Prime Minister, Maria Benvinda Levi, said on 2 December 2026 that m
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vodacom VodaCloud local hosting service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodacom Mozambique launches VodaCloud for local data hosting](https://techreviewafrica.com/news/8835/vodacom-mozambique-launches-vodacloud-for-local-data-hosting)** — Tech Review Africa, 14 December 2026
+
+Vodacom Mozambique has launched VodaCloud, a service that hosts organisations' data inside the country. Huawei is its technology partner.
+
+</div>
+
+</div>
+
 ## Nigeria
 
 <div class="monthly-story" markdown="1">
@@ -642,6 +679,14 @@ Berkshire Partners announced on 3 December 2026 that it has completed the sale o
 **[Huge Joburg data centre plan sparks opposition as residents fear infrastructure strain](https://www.dailymaverick.co.za/article/2026-12-06-huge-joburg-data-centre-plan-sparks-opposition-as-residents-fear-infrastructure-strain/)** — Daily Maverick, 6 December 2026
 
 Six schools, residents, a church and the group Foxglove objected on 14 October 2026 to an application for a 42,723m² data centre at Chartwell, north of Johannesburg. It forms part of a 57,523m² campus needing a 120 MVA electricity allocation. The city said on 6 December that the application will go to its Municipal Planning Tribunal.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Little-known developer wins environmental green light for giant Joburg data centre](https://techcentral.co.za/chartwell-data-centre-environmental-approval/289585/)** — TechCentral, 14 December 2026
+
+Gauteng's environment department authorised the contested Chartwell data centre campus north of Johannesburg on 17 September 2026. TechCentral reported this in December, citing town planners for the developer, Maccon Investment Holdings.
 
 </div>
 

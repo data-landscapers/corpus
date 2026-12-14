@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: SWZ
 ledger_rows: 30
 not_held: 3
-record: ab08e15eeeba
+record: 92d96c050eca
 ---
 
 # News, Nov – Dec 2026
@@ -230,7 +230,7 @@ Eswatini launched the World Bank-funded Digital Eswatini Project, worth E1.1 bil
 
 **[Sannah's manifesto for the coming digital revolution](https://swazibridge.com/article/index.php?iywtrre=d1Si)** — Swazi Bridge, 13 December 2026
 
-US$26m of Digital Eswatini's US$65m goes to the state telecoms and post firm, mainly for a pension shortfall.
+Of the World Bank's US$65 million for Digital Eswatini, approved in June 2026, US$26 million is a government-guaranteed loan to the state operator EPTC, Swazi Bridge reported. It goes mainly to a pension shortfall. The project ties funding to performance targets and to opening EPTC's middle-mile network market.
 
 </div>
 

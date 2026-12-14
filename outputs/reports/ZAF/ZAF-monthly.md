@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: ZAF
 ledger_rows: 139
 not_held: 14
-record: 6069eb3be1a8
+record: 8669003b698c
 ---
 
 # News, Nov – Dec 2026
@@ -932,7 +932,7 @@ Six schools, residents, a church and the group Foxglove objected on 14 October 2
 
 **[Little-known developer wins environmental green light for giant Joburg data centre](https://techcentral.co.za/chartwell-data-centre-environmental-approval/289585/)** — TechCentral, 14 December 2026
 
-Gauteng authorised contested Chartwell campus on 17 September, say developer's planners; filings differ on value, jobs.
+Gauteng's environment department authorised the contested Chartwell data centre campus north of Johannesburg on 17 September 2026. TechCentral reported this in December, citing town planners for the developer, Maccon Investment Holdings.
 
 </div>
 
@@ -1420,7 +1420,7 @@ South African financial technology group Araxi said it is seeking international 
 
 **[South Africa's MoneyBadger launches a bitcoin settlement service](https://www.wearetech.africa/fr/fils/breves/breves-simple/le-sud-africain-moneybadger-lance-un-service-de-reglement-en-bitcoin)** — wearetech.africa, 14 December 2026
 
-MoneyBadger settles property and vehicle purchases paid in crypto, paying sellers in rand or crypto.
+MoneyBadger, a South African firm, has launched a service for buying property and vehicles with bitcoin or other cryptocurrencies. It checks identity and source of funds before paying the seller in rand, crypto or both.
 
 </div>
 
@@ -2006,7 +2006,7 @@ Telkom SA issued a cautionary announcement on 16 November 2026 telling sharehold
 
 **[Waltons, Taxi Connect pilot WhatsApp stationery delivery in Soweto and Alexandra](https://www.itweb.co.za/article/waltons-taxi-connect-pilot-whatsapp-stationery-delivery-in-soweto-and-alexandra/KzQenqjy1QdMZd2r)** — ITWeb South Africa, 14 December 2026
 
-WhatsApp ordering with minibus-taxi delivery in two townships; pilot runs to 31 January 2027.
+Waltons and Taxi Connect are testing stationery orders by WhatsApp, delivered by local drivers in Soweto and Alexandra. ITWeb reported in December 2026 that the pilot runs to 31 January 2027.
 
 </div>
 
@@ -2216,7 +2216,7 @@ South Africa's Ministry of Higher Education and Training announced that Deputy M
 
 **[Soweto college opens a centre for practical AI and digital training](https://techacrossafrica.com/2026/12/14/soweto-college-opens-a-centre-for-practical-ai-and-digital-training/)** — Tech Across Africa, 14 December 2026
 
-South Africa's first Google Innovation Centre opens at a Soweto TVET campus; no completion figures yet.
+South Africa's first Google Innovation Centre opened on 4 December 2026 at a technical college campus in Soweto. It follows a March agreement between Google and the higher education department on AI and digital skills.
 
 </div>
 
@@ -2362,7 +2362,7 @@ South Africa's Parliament launched an online e-Petitions system on 30 November 2
 
 **[South Africans turn smartphones into income-generating tools](https://www.itweb.co.za/article/south-africans-turn-smartphones-into-income-generating-tools/nWJadvbNW4avbjO1)** — ITWeb South Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-South Africa: 26% of Opera respondents earned from content; 38% were paid from abroad.
+An Opera survey of its own users found 38% of South African respondents had been paid from abroad for work or business in the past year. Some 26% said they had earned money from content they posted.
 
 </div>
 
@@ -2460,7 +2460,7 @@ South Africa's National Treasury runs a beta Transparency Portal of eTender proc
 
 **[UCT innovation opens new doors for African researchers](https://www.news.uct.ac.za/article/-2026-12-03-uct-innovation-opens-new-doors-for-african-researchers)** — UCT News, 4 December 2026
 
-Free remote enclave for sensitive microdata, with output disclosure checks; UCT calls it Africa's first.
+The University of Cape Town gave its DataFirst unit a 2026 service award for a remote enclave where approved researchers analyse sensitive data free of charge. The university calls it Africa's first trusted research environment.
 
 </div>
 

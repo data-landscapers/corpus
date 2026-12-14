@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: MWI
 ledger_rows: 53
 not_held: 28
-record: 428c12e54698
+record: 1c3cc5f611f9
 ---
 
 # News, Nov – Dec 2026
@@ -550,7 +550,7 @@ Over a third of Malawi's civil servants were still without November salaries on 
 
 **[Terms of Reference for the Design and Development of the National Food Systems Monitoring, Evaluation and Learning Framework Dashboard](https://www.mwapata.mw/_files/ugd/dd6c2f_1452230023844a45b45730647f005a7b.pdf)** — MwAPATA Institute, 12 December 2026
 
-Terms of reference: open-source dashboard for 61 food-system indicators, district to national, under EUR 6,000.
+Malawi is seeking a supplier for an open-source dashboard to monitor its food systems against 61 indicators, hosted by the National Planning Commission. The budget ceiling is EUR 6,000, paid in kwacha, and proposals close on 23 December 2026.
 
 </div>
 

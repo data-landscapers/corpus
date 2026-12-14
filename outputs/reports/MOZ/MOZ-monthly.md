@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: MOZ
 ledger_rows: 57
 not_held: 15
-record: b0d09a2379c0
+record: 7bb1065a72a9
 ---
 
 # News, Nov – Dec 2026
@@ -200,7 +200,7 @@ Mozambique's Tax Authority issued rules on 4 December 2026 requiring payment int
 
 **[AR aprova revisão da Lei das Telecomunicações](https://mznews.co.mz/ar-aprova-revisao-da-lei-das-telecomunicacoes/)** — MZNews, 14 December 2026
 
-Parliament approves telecom law revision in generality and by consensus, including a shutdown regime.
+Mozambique's parliament approved a bill amending the 2016 telecommunications law at its general reading in December 2026. It would strengthen the regulator and data protection, and add rules for suspending services on public security grounds. New internet access providers would be exempt from regulatory fees for 12 years.
 
 </div>
 
@@ -208,7 +208,7 @@ Parliament approves telecom law revision in generality and by consensus, includi
 
 **[INCM ganha poderes para desligar serviços de telefonia e internet em casos de emergências graves](https://opais.co.mz/incm-ganha-poderes-para-desligar-servicos-de-telefonia-e-internet-em-casos-de-emergencias-graves/)** — O País, 14 December 2026
 
-Mozambique's parliament passes telecom law revision with court-ordered shutdown and data retention powers.
+Mozambique's parliament approved a revised telecommunications law on 14 December 2026, reported as a first, general vote by one outlet and as awaiting promulgation by another. It would allow court-ordered suspension of phone or internet services in serious emergencies, and judge-ordered retention of call and location data.
 
 </div>
 
@@ -482,7 +482,7 @@ Mozambique's Prime Minister, Maria Benvinda Levi, said on 2 December 2026 that m
 
 **[Vodacom Mozambique launches VodaCloud for local data hosting](https://techreviewafrica.com/news/8835/vodacom-mozambique-launches-vodacloud-for-local-data-hosting)** — Tech Review Africa, 14 December 2026
 
-Local hosting service for organisations, with Huawei as technology partner; regulators INCM and INTIC attended.
+Vodacom Mozambique has launched VodaCloud, a service that hosts organisations' data inside the country. Huawei is its technology partner.
 
 </div>
 
@@ -770,7 +770,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[Presidente da República quer diáspora mais envolvida no desenvolvimento de Moçambique](https://presidencia.gov.mz/?p=3760)** — Presidência da República de Moçambique, 13 December 2026
 
-Chapo tells diaspora in Cairo that a remote-services platform is in test, with the Citizen Portal due in 2027.
+President Daniel Chapo said Mozambique is testing remote public-service procedures, with a citizen portal due to open in 2027. He said people, including those abroad, would be able to renew identity documents without visiting an office.
 
 </div>
 

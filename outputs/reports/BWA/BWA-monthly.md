@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: BWA
 ledger_rows: 39
 not_held: 4
-record: 3cecb3ee63f7
+record: 417f8bcea173
 ---
 
 # News, Nov – Dec 2026
@@ -282,7 +282,7 @@ Paratus Botswana announced in December 2026 that its uncapped home internet now 
 
 **[Seriteq Business Solutions Partners with DemshiTelco to Expand Fibre Connectivity in Botswana](https://na.co.bw/seriteq-business-solutions-partners-with-demshitelco-to-expand-fibre-connectivity-in-botswana/)** — News&All Botswana, 13 December 2026
 
-Open-access fibre MoU with service levels; first deployments in Francistown and Tlokweng.
+Seriteq Business Solutions of Botswana has signed an agreement with Namibia's DemshiTelco to sell fibre broadband over an open-access wholesale network. Francistown and Tlokweng are among the first places planned.
 
 </div>
 

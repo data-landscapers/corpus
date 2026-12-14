@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: SEN
 ledger_rows: 77
 not_held: 2
-record: ddefc6f19d58
+record: a7ac02afb61f
 ---
 
 # News, Nov – Dec 2026
@@ -130,7 +130,7 @@ Senegal published Law No. 2026-20 on digital security in its Journal officiel. I
 
 **[New General Tax Code: digital economy, mobile money and foreign platforms in the tax base](https://www.socialnetlink.org/2026/12/14/nouveau-code-general-des-impots-economie-numerique-mobile-money/)** — SocialNetLink, 14 December 2026
 
-Draft tax code would tax foreign digital firms with a significant presence; no rate or threshold yet published.
+Senegal's Council of Ministers adopted a draft General Tax Code in December 2026 that extends the tax base to the digital economy and electronic money. It would tax non-resident digital firms with a significant presence. The National Assembly has yet to vote, and no rates were published.
 
 </div>
 
@@ -204,7 +204,7 @@ The head of Senegal's space studies agency proposed a national geospatial AI pla
 
 **[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
 
-AfDB's 2016 appraisal put the Niger-Chad component at 62.26m units of account; commercial operation still pending.
+Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African Republic, Senegal and Sudan onto the Trans-Saharan fibre committee. Their participation has yet to be confirmed.
 
 </div>
 
@@ -828,7 +828,7 @@ Summarised under [Registries](#registries).
 
 **[Appui à la modernisation des systèmes d'abattage et digitalisation des flux d'animaux dans la filière bétail-viande à travers la coopération Sud-Sud Sénégal–Maroc](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-41301-765881)** — Food and Agriculture Organization (FAO), 1 November 2026
 
-FAO commits USD 400,000 in Senegal to slaughter modernisation and digital tracking of livestock flows, November 2026.
+FAO committed US$400,000 in November 2026 to modernise slaughtering in Senegal and put livestock movements on digital systems. Morocco is the South-South partner. The activity record does not say how much goes to the digital part.
 
 </div>
 
@@ -908,7 +908,7 @@ Summarised under [Domestic budget appropriations and expenditure](#domestic-budg
 
 **[SODAV sets up an advisory council and two digital platforms](https://lequotidien.sn/pour-etre-plus-moderne-et-plus-proche-des-acteurs-culturels-la-sodav-se-dote-dun-conseil-consultatif-et-de-deux-plateformes-numeriques/)** — Le Quotidien, 12 December 2026
 
-Private-copying remuneration platform plus online membership, works declaration, licensing and payment.
+SODAV, Senegal's copyright collecting society, presented one platform for managing private-copying payments and another for membership, work declarations, licences and fees. The private-copying levy was not yet in force when this was reported in December 2026.
 
 </div>
 
@@ -1042,7 +1042,7 @@ Sonatel has agreed with Monty Group to acquire 35% of Comium Gambia for an undis
 
 **[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
 
-Whale Cloud to replace OSS/BSS platforms in Tanzania, Madagascar, Senegal, Togo and Comoros; no value stated.
+Yas Group has signed Whale Cloud to modernise its operations and business support systems, as reported in December 2026. The work covers Tanzania, Madagascar, Senegal, Togo and Comoros, as well as Wananchi Group. No contract value was given.
 
 </div>
 

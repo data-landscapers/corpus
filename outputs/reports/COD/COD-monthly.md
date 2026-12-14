@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: COD
 ledger_rows: 55
 not_held: 6
-record: 7d7896351f88
+record: e864f1721793
 ---
 
 # News, Nov – Dec 2026
@@ -306,7 +306,7 @@ The Democratic Republic of the Congo's digital economy minister, Augustin Kibass
 
 **[Économie numérique : Augustin Kibassa Maliba encourage les agents en formation à prendre leurs responsabilités dans la gestion du futur Cloud souverain - Augustin Kibassa](https://augustinkibassa.cd/2026/12/12/economie-numerique-augustin-kibassa-maliba-encourage-les-agents-en-formation-a-prendre-leurs-responsabilites-dans-la-gestion-du-futur-cloud-souverain/)** — Augustin Kibassa, 12 December 2026
 
-DR Congo's sovereign cloud is announced for end-December 2026 as state staff train to run it.
+DR Congo's digital economy minister visited staff training at Huawei's centre on 10 December 2026 to run the government's sovereign cloud. The cloud is due to enter service at the end of December. BUROTOP IRIS is supplying data-centre equipment under a project backed by the World Bank and the French Development Agency.
 
 </div>
 
@@ -450,7 +450,7 @@ DR Congo's identification office confirmed that national ID enrolment will open 
 
 **[Carte d’identité en RDC : ce que l’on sait du PPP de 15 ans avec Margins](https://bankable.africa/fr/actualites/1412-4208-carte-d-identite-en-rdc-ce-que-l-on-sait-du-ppp-de-15-ans-avec-margins)** — Bankable, 14 December 2026
 
-CDF 264bn public investment planned for ONIP; Margins PPP tariffs, revenue split and guarantees undisclosed.
+DR Congo's 2027 draft finance law schedules CDF 264.3 billion for its identification office over 2027 to 2029. The country also has a 15-year partnership with Margins ID Group for biometric identity cards.
 
 </div>
 
@@ -458,7 +458,7 @@ CDF 264bn public investment planned for ONIP; Margins PPP tariffs, revenue split
 
 **[DRC Awards 15-Year National ID Card Production Contract to Margins ID Group](https://techafricanews.com/2026/12/14/drc-awards-15-year-national-id-card-production-contract-to-margins-id-group/)** — Tech Africa News, 14 December 2026
 
-Margins subsidiary ICPS to produce DR Congo's national ID cards under the 15-year PPP with ONIP.
+ICPS, a subsidiary of Margins ID Group, is to make the DR Congo's national identity cards under a 15-year public-private partnership with the identification office, ONIP, Tech Africa News reported in December 2026.
 
 </div>
 
@@ -620,7 +620,7 @@ The Democratic Republic of the Congo's land affairs minister reported to the Cou
 
 **[RDC : 48 000 DOSSIERS FONCIERS NUMÉRISÉS, UN PREMIER PAS VERS LA SOUVERAINETÉ FONCIÈRE ET LA MODERNISATION DU TERRITOIRE](https://expobeton-newsletter.net/rdc-48-000-dossiers-fonciers-numerises-un-premier-pas-vers-la-souverainete-fonciere-et-la-modernisation-du-territoire/)** — Expobeton Newsletter, 14 December 2026
 
-State of the nation figure: 48,000+ land files digitised in 25 of 149 registry districts during 2026.
+President Tshisekedi told the Congolese Parliament on 14 December 2026 that over 48,000 land files had been digitised during the year. The work covered 25 land registry districts, against a national target of 149.
 
 </div>
 
@@ -706,7 +706,7 @@ Germany's GIZ and Congolese ministries held a workshop on 8 December 2026 on the
 
 **[DR Congo–United States: $900 Million Partnership to Accelerate Healthcare System Transformation](https://afiyafrica.com/index.php/en/dr-congo/dr-congo-united-states-900-million-partnership-to-accelerate-healthcare-system-transformation/)** — Afiyafrica, 12 December 2026
 
-Five-year $900m US health MOU: funding tied to indicators, digitised health data a 2030 goal.
+DR Congo's health minister told provincial authorities that money under the five-year, US$900 million health agreement with the United States depends on meeting agreed indicators. One of its three aims for 2030 is reliable health data through digitalisation.
 
 </div>
 
@@ -1010,7 +1010,7 @@ The World Bank's Global Findex 2025 found that 39.2% of adults in the Democratic
 
 **[RDC : lancement du Réseau national des femmes pour l'inclusion numérique](https://acp.cd/business/rdc-lancement-du-reseau-national-des-femmes-pour-linclusion-numerique/)** — Agence Congolaise de Presse, 14 December 2026
 
-Women’s digital inclusion network launched; ministry cites 67m mobile subscriptions and 30.5% internet use.
+A National Network of Women for Digital Inclusion was launched in Kinshasa in December 2026. A representative of the digital minister set out four priorities, including connecting all 145 territories and producing data broken down by sex.
 
 </div>
 

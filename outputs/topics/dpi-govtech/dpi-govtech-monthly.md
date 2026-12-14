@@ -4,7 +4,7 @@ compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 68fed384a11a
+record: f42f19ca03d9
 ---
 
 # News, Nov – Dec 2026
@@ -319,6 +319,29 @@ Two public hospitals in Luanda are introducing online requests for outpatient ap
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SILAC 2.0 commercial licensing system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Diário da República fica grátis na Internet e alvará comercial passa a ser digital e sem prazo](https://bugo.news/diario-da-republica-gratis-online-alvara-comercial-digital-silac/)** — Bugô, 13 December 2026
+
+Angola has made Series I of its official gazette free to read and download online. A digital commercial permit with no expiry date, under the SILAC 2.0 licensing system, was due to be presented on 14 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Modernização do Estado deve promover a dignidade do cidadão](https://topangola.com/politica/modernizacao-do-estado-deve-promover-a-dignidade-do-cidadao)** — Top Angola, 14 December 2026
+
+Angola presented SILAC 2.0 on 14 December 2026, a system for applying for and tracking commercial licences online. It issues a single licence with no expiry date.
+
+</div>
+
+</div>
+
 ## Benin
 
 <div class="monthly-story" markdown="1">
@@ -458,6 +481,28 @@ Benin's social security fund, the CNSS, said on 27 November 2026 that it will go
 **[Coopération douanière internationale : le Secrétaire général de l'OMD salue les avancées de la Douane béninoise](https://douanes.gouv.bj/cooperation-douaniere-internationale-le-secretaire-general-de-lomd-salue-les-avancees-de-la-douane-beninoise/)** — Direction Générale des Douanes, 2 December 2026
 
 The World Customs Organization's secretary general visited Benin Customs on 30 November 2026. The administration presented its digital modernisation, including AI checks for anomalies in its customs system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online tracking and payment platform for state suppliers' invoices</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin : dès janvier, les factures des prestataires de l’État traçables en ligne](https://lanouvelletribune.info/2026/12/benin-des-janvier-les-factures-des-prestataires-de-letat-tracables-en-ligne/)** — La Nouvelle Tribune, 14 December 2026
+
+President Romuald Wadagni told Benin's National Assembly on 14 December 2026 that state suppliers will be able to track their invoices online from January. He blamed late payments on slow procedures and said the state has the money to pay.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Simplification administrative : la digitalisation des services publics s’accélère](https://www.lanation.bj/actualites/simplification-administrative-la-digitalisation-des-services-publics-saccelere)** — La Nation, 14 December 2026
+
+President Wadagni told Benin's deputies in December 2026 that an automated platform to track and pay suppliers' invoices is due in January 2027. He also set out a tell-us-once rule. Citizens should not be asked for documents the administration itself issues.
 
 </div>
 
@@ -1641,6 +1686,20 @@ An opinion article of 10 December 2026 asks Kenya's MPs to stop a revenue assura
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Police Service Information Management System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenyans to report crimes via digital OB system from January 2027](https://www.kenyanews.go.ke/kenyans-to-report-crimes-via-digital-ob-system-from-january-2027/)** — Kenya News Agency, 14 December 2026
+
+Kenya's Interior Cabinet Secretary said in December 2026 that the public will be able to file police Occurrence Book reports by mobile phone from January 2027. A police command and control centre is nearing completion.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -1694,6 +1753,24 @@ Liberia's Consulate General in New York now takes online payment through its web
 **[MME Trains, Certifies Geologists, Mining Consultancy Firms on Licensing Procedures](https://www.liberianobserver.com/news/mme-trains-certifies-geologists-mining-consultancy-firms-on-licensing-procedures/article_0216311d-d201-42e2-b3c4-c0080794ab97.html)** — Liberian Observer, 16 November 2026
 
 The Ministry of Mines and Energy says its online mining licence and permit system is fully operational. It trained and certified geologists and consultancy firms on the platform. The training also covered the Revenue Authority's online payment system.
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online arrival health declaration (poe.nphil.gov.lr)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia Introduces Mandatory Health Declaration and Screening for All Arriving Travellers](https://atqnews.com/aviation-west-african-country-liberia-introduces-mandatory-health-declaration-and-screening-for-all-arriving-travellers/)** — ATQ News, 12 December 2026
+
+Liberia's airport authority announced on 9 December 2026 that all arriving travellers must file an online health declaration and show a QR code. The form asks about symptoms and travel, and seeks consent to contact tracing.
 
 </div>
 
@@ -1794,6 +1871,20 @@ Libya's Tripoli-based Justice Ministry held a workshop on 6 December 2026 on ele
 **[القريو يشهد إطلاق المرحلة التجريبية لمنصة «دروسي» ضمن مشروع التعليم الإلكتروني](https://lana.gov.ly/post.php?id=371911&lang=ar)** — وكالة الأنباء الليبية (وال), 10 December 2026
 
 The education ministry of Libya's Government of National Unity launched a pilot of the Droosi e-learning platform on 10 December 2026. Content can be downloaded once and used without a continuous internet connection.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dawlati e-government services platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الدبيبة يعلن إطلاق النسخة التجريبية لمنصة «دولتي» للخدمات الحكومية الإلكترونية](https://alsabaah.ly/%D8%A7%D9%84%D8%AF%D8%A8%D9%8A%D8%A8%D8%A9%D9%84/)** — Al Sabah, 14 December 2026
+
+Libya's Government of National Unity launched a trial version of Dawlati, an online government services platform, in December 2026. It offers civil status certificates, grant services for wives and children, and the economic number.
 
 </div>
 
@@ -2107,6 +2198,21 @@ Mauritius intends to train 5,000 civil servants in the responsible and secure us
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National multi-hazard emergency alert system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyclones, inondations... : Maurice veut prévenir la population directement sur les téléphones](https://www.agenceecofin.com/actualites-numerique/1412-144391-cyclones-inondations--maurice-veut-prevenir-la-population-directement-sur-les-telephones)** — Agence Ecofin, 14 December 2026
+
+Mauritius began testing cell broadcast disaster alerts to mobile phones on 11 December 2026. India is supplying the software free and granting 120 million Mauritian rupees for capital costs. The National Audit Office had reported no progress on the broadcast centre as at mid-2024.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -2163,6 +2269,24 @@ On 24 November 2026, Morocco's road-safety agency NARSA presented E-ROKHSATI for
 **[Mozambique: New e-auction platform strengthens transparency in asset recovery](https://clubofmozambique.com/news/mozambique-new-e-auction-platform-strengthens-transparency-in-asset-recovery/)** — Club of Mozambique, 6 November 2026
 
 Mozambique's Asset Management Office launched an e-auction platform for assets seized from crime, Finance Minister Carla Loveira said at a Maputo seminar reported on 6 November 2026. The first auction offers 14 seized vehicles at starting prices of 70% of appraised value. The platform also has an asset-management module, a business-intelligence tool and a public monitoring portal.
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Citizen Portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Presidente da República quer diáspora mais envolvida no desenvolvimento de Moçambique](https://presidencia.gov.mz/?p=3760)** — Presidência da República de Moçambique, 13 December 2026
+
+President Daniel Chapo said Mozambique is testing remote public-service procedures, with a citizen portal due to open in 2027. He said people, including those abroad, would be able to renew identity documents without visiting an office.
 
 </div>
 
@@ -2468,6 +2592,21 @@ Senegal's Ministry of Mines and Geology validated its integrated mining-sector d
 **[Diaspora : Vers un nouveau système sécurisé de délivrance des cartes consulaires sénégalaises](https://www.seneweb.com/fr/news/Societe/diaspora-towards-a-new-secure-system-for-issuing-senegalese-consular-cards_n_999003334.html)** — Seneweb, 11 November 2026
 
 Senegal's foreign ministry (MIAAESE) and the Caisse des Dépôts et Consignations signed a convention on 9 November 2026 to build a secure system for issuing and tracking consular cards for Senegalese abroad, Seneweb reported. The CDC's digital subsidiary, Synapsys Conseil, will deliver it. The stated aim is simpler procedures and traceable, authentic consular documents.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SODAV online membership and rights-management platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SODAV sets up an advisory council and two digital platforms](https://lequotidien.sn/pour-etre-plus-moderne-et-plus-proche-des-acteurs-culturels-la-sodav-se-dote-dun-conseil-consultatif-et-de-deux-plateformes-numeriques/)** — Le Quotidien, 12 December 2026
+
+SODAV, Senegal's copyright collecting society, presented one platform for managing private-copying payments and another for membership, work declarations, licences and fees. The private-copying levy was not yet in force when this was reported in December 2026.
 
 </div>
 
@@ -3322,6 +3461,14 @@ The Zambia Environmental Management Agency launched a digital service platform f
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[ZEMA targets K45 million in additional revenue through digitisation in 2027](https://www.zambiamonitor.com/zema-targets-k45-million-in-additional-revenue-through-digitisation-in-2027/)** — Zambia Monitor, 13 December 2026
+
+The Zambia Environmental Management Agency expects K45 million in extra revenue in 2027 from fully digital environmental impact assessment services. It also projects operating costs about 30% lower. The environment minister gave the figures at the launch of the eZEMA platform in Lusaka.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3333,6 +3480,20 @@ The Zambia Environmental Management Agency launched a digital service platform f
 **[Zambia : Government Launches Zambia Investment Attractiveness Dashboard](https://www.lusakatimes.com/2026/12/11/government-launches-zambia-investment-attractiveness-dashboard/)** — Lusaka Times, 11 December 2026
 
 Zambia's government launched an Investment Attractiveness Dashboard, reported on 11 December 2026. It presents data on investment flows, sectors, skills, infrastructure and potential tariff savings, and was developed with international trade partners and EU support.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public Protector toll-free complaints line and electronic case management</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government Digitalises Public Protector Services](https://www.lusakatimes.com/2026/12/14/government-digitalises-public-protector-services/)** — lusakatimes.com, 14 December 2026
+
+Zambia's Public Protector has received ICT equipment and opened a toll-free complaints line, which so far only Zamtel subscribers can use. The office had resolved 2,560 of 5,020 maladministration complaints by 30 September 2026.
 
 </div>
 
@@ -3363,6 +3524,20 @@ The Zimbabwe Media Commission has begun piloting an online accreditation system.
 **[Zimbabwe sets digital transformation targets for Zimpost, including AI-powered route optimisation](https://techreviewafrica.com/news/8532/zimbabwe-sets-digital-transformation-targets-for-zimpost-including-ai-powered-route-optimisation)** — Tech Review Africa, 26 November 2026
 
 ICT minister Tatenda Mavetera set targets for Zimbabwe's postal operator at its 2027 strategy workshop. Salary arrears are to be cleared by 31 December 2026. A digital services platform, a mobile app, drone deliveries and AI route planning are due by 30 June 2027. She cited a 16% fall in letter volumes.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Single vehicle compliance disc</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Motorists set for one-stop vehicle compliance disc in major shake-up](https://newshour.co.zw/motorists-set-for-one-stop-vehicle-compliance-disc-in-major-shake-up/)** — News Hour, 13 December 2026
+
+Zimbabwe's road administration, ZINARA, plans one disc with a QR code for vehicle licence, insurance and radio licence, paid through its own e-wallet. Rollout is expected by March 2027.
 
 </div>
 

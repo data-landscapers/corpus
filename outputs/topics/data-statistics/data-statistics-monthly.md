@@ -3,8 +3,8 @@ title: National statistics — News, November – December 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: data.statistics
-places: DZA; AGO; BWA; BFA; CPV; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: b6a4f4fe6414
+places: DZA; AGO; BWA; BFA; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
+record: fea40d737f95
 ---
 
 # News, Nov – Dec 2026
@@ -19,6 +19,8 @@ record: b6a4f4fe6414
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -193,6 +195,30 @@ Cabo Verde launched a National Human Rights Observatory on 11 December 2026, run
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Cabo Verde: Governo Cria Observatório Para Monitorizar Direitos Humanos Com 141 Indicadores](https://www.diarioeconomico.co.mz/2026/12/14/mundo/africa/cabo-verde-governo-cria-observatorio-para-monitorizar-direitos-humanos-com-141-indicadores/)** — Diário Económico, 14 December 2026
+
+Cabo Verde launched a National Human Rights Observatory in December 2026, with 141 indicators on human rights, children and LGBTQIA+ people. The platform also lets citizens file complaints and track them. Partner institutions supply and validate the data, under the National Commission for Human Rights and Citizenship.
+
+</div>
+
+</div>
+
+## Central African Republic
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fourth general population and housing census (RGPH-4)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RGPH-4 : la Centrafrique compte 6 656 269 habitants, l’ICASEES pose la première pierre de son siège R+5](https://icasees.org/actualites/449-rgph4-resultats-6659269-habitants-premiere-pierre-r5)** — ICASEES, 12 December 2026
+
+The Central African Republic's statistics institute presented census results on 10 December 2026 showing 6,656,269 people. The count was fully digital and had World Bank support. The 2003 census had recorded 3,895,139.
+
+</div>
+
 </div>
 
 ## Chad
@@ -225,6 +251,14 @@ Organisers of Comoros's fifth census told the governor and prefects of Ngazidja 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Enquête pilote RGPH5 : L’INSEED se prépare au recensement pilote à travers une formation](https://www.lagazettedescomores.com/soci%C3%A9t%C3%A9/enqu%C3%AAte-pilote-rgph5-l%E2%80%99inseed-se-pr%C3%A9pare-au-recensement-pilote-%C3%A0-travers-une-formation-.html)** — La Gazette des Comores, 14 December 2026
+
+Comoros' statistics institute is training staff for the pilot of its fifth population and housing census, as reported in December 2026. Controllers and enumerators on the islands will train into January 2027, using tablets and data collection applications.
+
+</div>
+
 </div>
 
 ## Congo
@@ -254,6 +288,20 @@ Congo's statistics institute and MTN Congo agreed to form a joint working group,
 **[Education nationale : Le MENAET renforce les capacités de 320 agents en analyse des données statistiques](https://www.linfodrome.com/societe/128406-education-nationale-le-menaet-renforce-les-capacites-de-320-agents-en-analyse-des-donnees-statistiques)** — Linfodrome, 5 December 2026
 
 Côte d'Ivoire's education ministry is training 320 staff in education statistics in Yamoussoukro from 23 November to 18 December 2026. The national statistics school certifies the course. It forms part of a data programme run by ADEA and the Mastercard Foundation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trade ministry statistical yearbook 2020-2025</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP /Annuaire statistique : le ministère du Commerce appelle à des données fiables pour une meilleure prise de décision](https://www.aip.ci/cote-divoire-aip-annuaire-statistiques-le-directeur-de-cabinet-du-ministere-du-commerce-appelle-a-des-donnees-fiables-pour-une-meilleure-prise-de-decision/)** — Agence Ivoirienne de Presse, 14 December 2026
+
+Côte d'Ivoire's commerce ministry opened a two-day workshop on 14 December 2026 to validate its statistical yearbook for 2020 to 2025. A senior official also called for a statistical information system, a secure database and a dashboard of sector indicators.
 
 </div>
 
@@ -326,6 +374,28 @@ Ethiopia's Ministry of National Strategy reported in November 2026 that rebasing
 **[Ethiopia’s GDP Rebase Captures Growth in Digital Financial Services](https://techafricanews.com/2026/11/09/ethiopia-gdp-rebase-captures-growth-in-digital-financial-services/)** — Tech Africa News, 9 November 2026
 
 Ethiopia's rebased national accounts put 2024/25 GDP at 24.03 trillion birr, against 15.09 trillion under the previous series, Tech Africa News reported on 9 November 2026. The reference year moved from 2015/16 to 2024/25 with IMF technical assistance, and digital financial services and ride-hailing platforms entered the count. Preliminary 2025/26 GDP is 31.86 trillion birr.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Bank Modernizing Ethiopia's Statistical System project (P513304)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Modernizing Ethiopia's Statistical System (P513304): World Bank project record, board approved 11 December 2026](https://projects.worldbank.org/en/projects-operations/project-detail/P513304)** — World Bank, 11 December 2026
+
+The World Bank's board approved a US$50 million IDA credit for Ethiopia's statistical system on 11 December 2026. The project closes at the end of 2031. It funds priority surveys, administrative data, better national accounts and price statistics, and new dissemination platforms.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia: World Bank approves modernisation of official statistics](https://bifinances.com/en/actualites/ethiopia-world-bank-statistics-modernisation-december-2026)** — BiFinances, 13 December 2026
+
+The World Bank approved a US$50 million IDA credit on 11 December 2026 to modernise Ethiopia's official statistics. The Ethiopian Statistical Service will implement the project, which closes at the end of 2031.
 
 </div>
 
@@ -563,6 +633,20 @@ On African Statistics Day, 18 November 2026, Niger's National Institute of Stati
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fifth general population and housing census</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Niger : des cartes numériques pour mieux répondre aux besoins des populations](http://nigerdiaspora.net/econonomie/niger-des-cartes-numeriques-pour-mieux-repondre-aux-besoins-des-populations)** — NigerDiaspora, 14 December 2026
+
+Niger's statistics institute showed digital maps from the fifth population census to coordinators of World Bank and African Development Bank projects, as reported in December 2026. It offered the georeferenced data for targeting and monitoring their work.
+
+</div>
+
+</div>
+
 ## Nigeria
 
 <div class="monthly-story" markdown="1">
@@ -690,6 +774,14 @@ Sierra Leone's Chief Minister said on 4 December 2026 that the Government had pa
 **[Census 2026: APC Raises Alarm Over 2,551 Unvisited Enumeration Areas](https://sierraloaded.sl/news/apc-census-flag-2551-unvisited-areas/)** — SierraLoaded, 5 December 2026
 
 The opposition All Peoples Congress census technical committee released a monitoring report on 3 December 2026. It says 2,551 enumeration areas in nine districts were unvisited by the close of the first day of enumeration, 2 December, with Tonkolili accounting for 744. It also reports household listing below 30% and tablet, GPS and geo-fence faults. These are the party's claims.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[APC demands recovery plan over undercounting and missing field staff](https://sierraloaded.sl/news/apc-urges-urgent-recovery-plan-census-final/)** — Sierraloaded, 12 December 2026
+
+Sierra Leone's opposition APC has asked Statistics Sierra Leone for a funded plan to close gaps in the digital census, due to end on 18 December 2026. The party cites incomplete listing, faulty tablets and weak connectivity.
 
 </div>
 

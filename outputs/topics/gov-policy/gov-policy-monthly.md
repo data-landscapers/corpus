@@ -3,8 +3,8 @@ title: Strategies, plans and policies — News, November – December 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: gov.policy
-places: DZA; AGO; BEN; BWA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; SEN; SYC; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 6bfbf3ed440f
+places: DZA; AGO; BEN; BWA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; SEN; SYC; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: ebd92efe95e0
 ---
 
 # News, Nov – Dec 2026
@@ -45,6 +45,8 @@ record: 6bfbf3ed440f
 <a href="#lesotho">Lesotho</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -665,6 +667,22 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 </div>
 
+## Libya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Business environment reform programme with the African Development Bank</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NESDB Partners with African Development Bank on Libya Business Reform](https://libyaherald.com/2026/12/national-economic-social-development-board-discusses-with-african-development-bank-business-environment-reform/)** — Libya Herald, 13 December 2026
+
+Libya's National Economic and Social Development Board said it has agreed to work with the African Development Bank on business-environment reform. The programme covers business procedures, government services, digital transformation and governance. No funding figure was given.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -1121,6 +1139,20 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National e-commerce policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FCC yataka sera ya taifa biashara mtandaoni](https://habarileo.co.tz/fcc-yataka-sera-ya-taifa-biashara-mtandaoni/)** — habarileo.co.tz, 14 December 2026
+
+Tanzania's Fair Competition Commission has proposed a national e-commerce policy, as reported in December 2026. Its research found several bodies regulating online trade, without a policy, operating guidance or adequate coordination.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -1256,6 +1288,20 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 **[National Data Centre nears full capacity as ICT sector faces sh88b funding gap](https://www.newvision.co.ug/category/science/national-data-centre-nears-full-capacity-as-i-NV_245663_122026)** — New Vision, 11 December 2026
 
 Uganda's outgoing ICT permanent secretary reported on 11 December 2026 that the national data centre is at 99% capacity. The ministry's FY2026-27 priorities face a funding gap of about sh88 billion. The UGHub platform links 168 institutions, and the Information and Communications Bill and national AI strategy are unfinished.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Action Plan on Business and Human Rights</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Five Years of Uganda’s NAPBHR: Progress, Lessons and Priorities for Business and Digital Rights](https://cipesa.org/2026/12/five-years-of-ugandas-napbhr-progress-lessons-and-priorities-for-business-and-digital-rights/)** — CIPESA, 14 December 2026
+
+CIPESA reported in December 2026 that Uganda's 2021 to 2026 plan on business and human rights had no digital rights provisions. The plan's final evaluation names digital inclusion, data governance, responsible AI and platform regulation as priorities for its successor.
 
 </div>
 

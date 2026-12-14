@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: TUN
 ledger_rows: 64
 not_held: 4
-record: f281f3f7c3d9
+record: 22ab81670080
 ---
 
 # News, Nov – Dec 2026
@@ -474,7 +474,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[RNE : comment régulariser sa situation en ligne avec Mobile ID ?](https://www.tunisienumerique.com/rne-regularisation-en-ligne-mobile-id-2027/)** — Tunisie Numérique, 13 December 2026
 
-Tunisia's business-register amnesty of January to June 2027 will be online only, with Mobile ID the way in.
+Tunisia's business register will run its 2027 regularisation amnesty wholly online, from January to June 2027. Its director general urged users to obtain the Mobile ID digital identity first.
 
 </div>
 

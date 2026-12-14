@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: XAF
 ledger_rows: 148
 not_held: 3
-record: aaec3d6824f2
+record: 8463d6f57506
 ---
 
 # News, Nov – Dec 2026
@@ -1492,7 +1492,7 @@ Absa announced a partnership with TerraPay for cross-border payments, including 
 
 **[Hercle, CrissCross target African payments market](https://www.itweb.africa/article/hercle-crisscross-target-african-payments-market/KPNG8v8NAWbM4mwD)** — ITWeb Africa, 14 December 2026
 
-Europe-Africa payments tie-up pairs stablecoin and fiat liquidity with payouts in more than 30 African markets.
+Hercle and CrissCross announced a payments partnership in December 2026. It joins Hercle's regulated stablecoin and currency liquidity in Europe with CrissCross's exchange, collection and payout services in over 30 African markets.
 
 </div>
 
@@ -1508,7 +1508,7 @@ Europe-Africa payments tie-up pairs stablecoin and fiat liquidity with payouts i
 
 **[How Africa moves towards a single intellectual property register as Zanzibar hosts landmark meeting](https://dailynews.co.tz/how-africa-moves-towards-a-single-intellectual-property-register-as-zanzibar-hosts-landmark-meeting/)** — dailynews.co.tz, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-Five offices signed with WIPO, five more in pipeline; January 2027 proposed to onboard the pilot group.
+WIPO, the Japan Patent Office and African intellectual property offices met in Zanzibar in late 2026 on a common Africa IP Register. Offices in Botswana, Kenya, Mozambique, Rwanda and Zambia had signed cooperation agreements with WIPO. January 2027 was proposed for bringing on the first group.
 
 </div>
 
@@ -2026,7 +2026,7 @@ Al Akhawayn University launched a cybersecurity clinic initiative for Africa wit
 
 **[Smart Africa Partners Kenya School of Government to Train 500 Public Officials](https://techafricanews.com/2026/12/14/smart-africa-kenya-school-government-train-500-public-officials/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Five-year MoU; 500 officials to be trained in 2027 on digital infrastructure, AI and service design.
+Smart Africa's Digital Academy and the Kenya School of Government signed a five-year agreement in Nairobi in December 2026. They plan to train 500 public officials in 2027, in areas including digital public infrastructure and artificial intelligence.
 
 </div>
 

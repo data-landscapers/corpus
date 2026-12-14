@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: ZWE
 ledger_rows: 61
 not_held: 5
-record: 20235dd0d761
+record: 43de26d1ee6f
 ---
 
 # News, Nov – Dec 2026
@@ -678,7 +678,7 @@ ICT minister Tatenda Mavetera set targets for Zimbabwe's postal operator at its 
 
 **[Motorists set for one-stop vehicle compliance disc in major shake-up](https://newshour.co.zw/motorists-set-for-one-stop-vehicle-compliance-disc-in-major-shake-up/)** — News Hour, 13 December 2026
 
-QR disc to merge licence, insurance and radio fee, paid by ZINARA e-wallet; rollout due by March 2027.
+Zimbabwe's road administration, ZINARA, plans one disc with a QR code for vehicle licence, insurance and radio licence, paid through its own e-wallet. Rollout is expected by March 2027.
 
 </div>
 
@@ -728,7 +728,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Econet Group connects nearly 800 schools, universities to free Wi-Fi, expanding access to digital learning](https://dailynews.co.zw/econet-group-connects-nearly-800-schools-universities-to-free-wi-fi-expanding-access-to-digital-learning/)** — dailynews.co.zw, 14 December 2026
 
-Liquid reaches 689 schools, InfraCo 100 more; unprompted by government, per the report.
+Econet Group companies have connected close to 800 Zimbabwean schools and universities to free internet, according to a December 2026 report. Liquid Intelligent Technologies accounts for 689 schools and targets 750 by June 2027.
 
 </div>
 
@@ -844,7 +844,7 @@ Summarised under [AI](#ai).
 
 **[Masiyiwa wants Yamurai AI platform to teach maths and science in African languages](https://dailynews.co.zw/masiyiwa-wants-yamurai-ai-platform-to-teach-maths-and-science-in-african-languages/)** — dailynews.co.zw, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Free maths and science tutor planned within six months; Shona comprehension put at 95 percent.
+Cassava AI is building its Yamurai platform to teach maths and science free in African languages, starting with Zimbabwe's curriculum in Shona and Ndebele. It was reported as expected within six months.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: TZA
 ledger_rows: 68
 not_held: 4
-record: efe2cfa8186f
+record: ff839ba280ba
 ---
 
 # News, Nov – Dec 2026
@@ -86,7 +86,7 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 **[FCC yataka sera ya taifa biashara mtandaoni](https://habarileo.co.tz/fcc-yataka-sera-ya-taifa-biashara-mtandaoni/)** — habarileo.co.tz, 14 December 2026
 
-Commission research finds online trade split among regulators, with no policy or guidance; proposes one.
+Tanzania's Fair Competition Commission has proposed a national e-commerce policy, as reported in December 2026. Its research found several bodies regulating online trade, without a policy, operating guidance or adequate coordination.
 
 </div>
 
@@ -116,7 +116,7 @@ The Bank of Tanzania is reviewing its National Payment System regulatory framewo
 
 **[Kiama wauza Wi-Fi mtaani, TCRA yasema...](https://www.mwananchi.co.tz/mw/habari/kitaifa/kiama-wauza-wi-fi-mtaani-tcra-yasema--11249114)** — mwananchi.co.tz, 14 December 2026
 
-TCRA warns unlicensed neighbourhood hotspot sellers; traders cite a Sh750,000 fee and seek a small-seller permit.
+Tanzania's communications regulator, TCRA, warned on 11 December 2026 that selling internet or Wi-Fi access without a licence is illegal. The warning comes as informal resale of neighbourhood hotspots spreads.
 
 </div>
 
@@ -562,7 +562,7 @@ Tanzania's communications regulator and the International Telecommunication Unio
 
 **[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
 
-Whale Cloud to replace OSS/BSS platforms in Tanzania, Madagascar, Senegal, Togo and Comoros; no value stated.
+Yas Group has signed Whale Cloud to modernise its operations and business support systems, as reported in December 2026. The work covers Tanzania, Madagascar, Senegal, Togo and Comoros, as well as Wananchi Group. No contract value was given.
 
 </div>
 
@@ -630,7 +630,7 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 
 **[Air Tanzania Deploys SITA Connect Go Across 15 Airports to Strengthen Network Security](https://airlines.africa/air-tanzania-deploys-sita-connect-go-across-15-airports-to-strengthen-network-security/)** — Airlines Africa, 13 December 2026
 
-Zero-trust networking for Air Tanzania across 15 airports and its Dar es Salaam headquarters.
+Air Tanzania is installing SITA Connect Go, a secure software-defined network, at its Dar es Salaam headquarters and across 15 regional airports, according to a December 2026 report.
 
 </div>
 
@@ -866,7 +866,7 @@ Tanzania's fingerprint identification system for HIV care has grown from five pi
 
 **[Zanzibar launches digital system to track blue economy projects](https://ippmedia.co.tz/the-guardian/news/local-news/read/zanzibar-launches-digital-system-to-track-blue-economy-projects-2026-12-14-120842)** — ippmedia.co.tz, 14 December 2026
 
-Single platform tracks marine projects, budgets and funders; AI analysis planned; four technical guidelines issued.
+Zanzibar has launched an information system that records blue economy projects, their budgets, funders and milestones in one place. The government plans to add AI later.
 
 </div>
 

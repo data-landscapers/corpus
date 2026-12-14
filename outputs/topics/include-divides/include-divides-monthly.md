@@ -3,8 +3,8 @@ title: Digital divides — News, November – December 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: include.divides
-places: AGO; BFA; CPV; CIV; ERI; ETH; GHA; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; SDN; TZA; ZWE
-record: 7ade725121d0
+places: AGO; BFA; CPV; CIV; COD; ERI; ETH; GHA; KEN; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; SDN; TZA; ZWE
+record: 2855abba1c0e
 ---
 
 # News, Nov – Dec 2026
@@ -18,11 +18,15 @@ record: 7ade725121d0
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#dr-congo">DR Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eritrea">Eritrea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -106,6 +110,22 @@ By 3 December 2026 the first 100 market traders had graduated from Cabo Verde's 
 **[Côte d'Ivoire : Orange lance une ligne annuelle de 250 millions FCFA pour les femmes entrepreneures du WIC](https://www.agenceecofin.com/actualites-services/0612-144128-cote-d-ivoire-orange-lance-une-ligne-annuelle-de-250-millions-fcfa-pour-les-femmes-entrepreneures-du-wic)** — Agence Ecofin, 6 December 2026
 
 Orange Côte d'Ivoire, Orange Money and Orange Bank Africa signed an agreement on 4 December 2026 with the Women Investment Club for an annual FCFA 250 million financing line for women-led businesses. Terms were not disclosed.
+
+</div>
+
+</div>
+
+## DR Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Network of Women for Digital Inclusion (Renafin)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : lancement du Réseau national des femmes pour l'inclusion numérique](https://acp.cd/business/rdc-lancement-du-reseau-national-des-femmes-pour-linclusion-numerique/)** — Agence Congolaise de Presse, 14 December 2026
+
+A National Network of Women for Digital Inclusion was launched in Kinshasa in December 2026. A representative of the digital minister set out four priorities, including connecting all 145 territories and producing data broken down by sex.
 
 </div>
 
@@ -206,6 +226,22 @@ Ghana's communications investment fund, GIFEC, says upgrading about 2,016 rural 
 **[GH¢45m budget allocation inadequate for GIFEC's rural 4G upgrade plan - Rashid Tanko Computer](https://www.myjoyonline.com/gh%C2%A245m-budget-allocation-inadequate-for-gifecs-rural-4g-upgrade-plan-rashid-tanko-computer/)** — MyJoyOnline, 6 December 2026
 
 GIFEC's chief executive, Rashid Tanko Computer, said GH¢45 million in the 2027 Budget falls short. He put the cost of upgrading rural telephony sites from 3G to 4G at over GH¢1 billion. About 460 of 2,016 sites in the current project remain unfinished.
+
+</div>
+
+</div>
+
+## Kenya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Adult internet use (After Access survey)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From connectivity to meaningful digital inclusion in Kenya: Preliminary findings](https://researchictafrica.net/research/from-connectivity-to-meaningful-digital-inclusion-in-kenya-preliminary-findings/)** — Research ICT Africa, 14 December 2026
+
+Preliminary 2026 survey results from Research ICT Africa show 61% of Kenyan adults using the internet, up from about 27% in 2012. Among users, only 21% bank online and 29% access government services.
 
 </div>
 

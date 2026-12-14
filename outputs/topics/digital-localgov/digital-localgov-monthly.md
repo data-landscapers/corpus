@@ -4,7 +4,7 @@ compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 subject: digital.localgov
 places: AGO; BEN; BFA; CMR; TCD; COM; CIV; COD; SWZ; ETH; GAB; KEN; MWI; MLI; MRT; MAR; NAM; NGA; SOM; ZAF; SDN; UGA
-record: 1b42d89549af
+record: cabf9e45d9d8
 ---
 
 # News, Nov – Dec 2026
@@ -643,6 +643,14 @@ The health ministry of Sudan's Gedaref State announced a new directorate for dig
 **[وزارة مالية الخرطوم توقع عقداً مع بنك أمدرمان الوطني للانضمام إلى منظومة «إيصالي» للتحصيل الإلكتروني](https://abagnews.com/archives/42280)** — Abag News, 8 December 2026
 
 Khartoum State's finance ministry has signed Omdurman National Bank up to Isali, the government electronic collection system. Residents will be able to pay licence, land, waste and permit fees through the bank's app and branches. It is the second bank to join, after Bank of Nile.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[North Kordofan finance ministry activates Isali electronic revenue collection](https://suna.sd/posts/ozar-almaly-bolay-shmal-krdfan-tfaal-brnamg-aysal-balshrak-maa-albnok)** — Sudan News Agency (SUNA), 14 December 2026
+
+North Kordofan's revenue agency signed with several banks on 14 December 2026 to activate the Isali electronic collection system. The state finance ministry presented it as a resumption of reforms that the war had halted.
 
 </div>
 

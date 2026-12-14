@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: COM
 ledger_rows: 14
 not_held: 22
-record: 5a84ae943937
+record: c94e83c01250
 ---
 
 # News, Nov – Dec 2026
@@ -96,7 +96,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
 
-Whale Cloud to replace OSS/BSS platforms in Tanzania, Madagascar, Senegal, Togo and Comoros; no value stated.
+Yas Group has signed Whale Cloud to modernise its operations and business support systems, as reported in December 2026. The work covers Tanzania, Madagascar, Senegal, Togo and Comoros, as well as Wananchi Group. No contract value was given.
 
 </div>
 
@@ -260,7 +260,7 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 
 **[Gestion des migrants aux Comores Le ministère de l’ntérieur dément tout dysfonctionnement](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/gestion-des-migrants-aux-comores-le-minist%C3%A8re-de-l%E2%80%99nt%C3%A9rieur-d%C3%A9ment-tout-dysfonctionnement-.html)** — La Gazette des Comores, 2 December 2026
 
-Interior Ministry rejects UNHCR asylum attestations issued to three Congolese without consultation.
+Comoros's Interior Ministry denied on 1 December 2026 that its handling of migrants was failing. It also rejected asylum-seeker attestations that it says UNHCR issued to three Congolese without consulting the authorities.
 
 </div>
 
@@ -290,7 +290,7 @@ Organisers of Comoros's fifth census told the governor and prefects of Ngazidja 
 
 **[Enquête pilote RGPH5 : L’INSEED se prépare au recensement pilote à travers une formation](https://www.lagazettedescomores.com/soci%C3%A9t%C3%A9/enqu%C3%AAte-pilote-rgph5-l%E2%80%99inseed-se-pr%C3%A9pare-au-recensement-pilote-%C3%A0-travers-une-formation-.html)** — La Gazette des Comores, 14 December 2026
 
-Trainers in Moroni 9-18 Dec; enumerators 23 Dec-5 Jan on tablets, collection apps and confidentiality rules.
+Comoros' statistics institute is training staff for the pilot of its fifth population and housing census, as reported in December 2026. Controllers and enumerators on the islands will train into January 2027, using tablets and data collection applications.
 
 </div>
 
