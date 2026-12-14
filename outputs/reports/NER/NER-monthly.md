@@ -1,11 +1,11 @@
 ---
 title: Niger — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: NER
-ledger_rows: 19
+ledger_rows: 24
 not_held: 1
-record: 32070859f0ee
+record: 4362208eb730
 ---
 
 # News, Nov – Dec 2026
@@ -21,6 +21,8 @@ record: 32070859f0ee
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#technology">Technology</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
@@ -32,6 +34,8 @@ record: 32070859f0ee
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -49,6 +53,22 @@ record: 32070859f0ee
 **[Transformation numérique, IA et souveraineté des données](https://www.f2in.ne/opportunites/transformation-numerique-ia-souverainete-donnees/)** — F2IN (Gouvernement du Niger, MCNTI), 24 November 2026
 
 Niger's communications ministry seeks FCFA 16.896 billion, about USD 28 million, for AI governance and digital services. The 48-month project, listed for the F2IN investment forum of 24-26 November 2026, includes a sovereign cloud. It plans over 20 e-services, with UNDP named as integrator.
+
+</div>
+
+</div>
+
+### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ONC deliberation on authorising broadcast and online media and declaring influencers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Niger : de nouvelles règles pour les médias et les influenceurs font débat](https://airinfoagadez.com/2026/12/13/niger-de-nouvelles-regles-pour-les-medias-et-les-influenceurs-font-debat/)** — Aïr Info, 13 December 2026
+
+Web outlets need authorisation; pages with 10,000 followers must declare and pay 250,000 CFA francs for ten years.
 
 </div>
 
@@ -198,6 +218,20 @@ Chad provisionally accepted 559 km of Trans-Saharan fibre on 2 December 2026, op
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Sahara fibre backbone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
+
+AfDB's 2016 appraisal put the Niger-Chad component at 62.26m units of account; commercial operation still pending.
+
+</div>
+
+</div>
+
 ### Cybersecurity
 
 <div class="monthly-story" markdown="1">
@@ -278,6 +312,28 @@ Niger's Minister of Communication, Hamani Kargné, made his first official visit
 
 </div>
 
+## Technology
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
+<a href="#innovation-ecosystem">Innovation ecosystem</a>
+</nav>
+
+### Innovation ecosystem
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Start-up ecosystem partnership with Algeria</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Entrepreneuriat: Alger et Niamey posent les jalons d’un partenariat entre leurs écosystèmes de start-up](https://lechodalgerie.dz/entrepreneuriat-alger-et-niamey-posent-les-jalons-dun-partenariat-entre-leurs-ecosystemes-de-start-up/)** — L'Echo d'Algérie, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
+
+Algiers and Niamey discuss joint start-up training and links between their innovation ecosystems.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -311,6 +367,20 @@ Niger's tourism and crafts minister launched a 72-hour digital skills course on 
 **[Niger Digital Day trains more than 874 young people in AI and digital skills across eight regions](https://techreviewafrica.com/news/8672/x)** — Tech Review Africa, 4 December 2026
 
 The third Niger Digital Day, organised by the Digital Niger association, closed in Niamey on 28 and 29 November 2026. It trained more than 874 young people in AI and digital skills across all eight regions, from more than 3,880 applications. Tech Review Africa reported on 4 December that the programme has trained over 1,370 people since 2022.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vocational training ministry convention with DHY Technologie on digital tools and AI</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Niger : l’intelligence artificielle fait son entrée dans la formation professionnelle](https://www.journalduniger.com/niger-ia-digitalisation-formation-professionnelle-dhy-technologie/)** — Journal du Niger, 14 December 2026
+
+Three-year, renewable convention brings AI and digital tools into Niger's vocational training.
 
 </div>
 
@@ -385,6 +455,20 @@ Niger's National Institute of Statistics published its statistical yearbook for 
 **[Célébration à Niamey de la 36è édition de la Journée Africaine de la Statistique - Agence Nigérienne de Presse](https://anp.ne/celebration-a-niamey-de-la-36e-edition-de-la-journee-africaine-de-la-statistique/)** — Agence Nigérienne de Presse, 19 November 2026
 
 On African Statistics Day, 18 November 2026, Niger's National Institute of Statistics announced a reorganisation under a signed order. It creates three new central directorates, including one for research, data science and innovation. The national nutrition information platform is to become a central directorate.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fifth general population and housing census</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Niger : des cartes numériques pour mieux répondre aux besoins des populations](http://nigerdiaspora.net/econonomie/niger-des-cartes-numeriques-pour-mieux-repondre-aux-besoins-des-populations)** — NigerDiaspora, 14 December 2026
+
+Census maps offered to World Bank and AfDB project teams for targeting and monitoring.
 
 </div>
 
