@@ -1,12 +1,12 @@
 ---
 title: Lesotho: status report
-compiled: 2026-12-12
+compiled: 2026-12-14
 place: LSO
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 8
-sources_cited: 260
+sources_cited: 263
 sections_written: 39
 not_established: 0
 acquire_lines: 31
@@ -73,6 +73,8 @@ The [Office of the Auditor-General's Strategic Plan 2026–2031, launched on 8 A
 
 ### Public debate and participation in policymaking
 <!-- gov.discourse -->
+
+On 11 December 2026 China's embassy [demanded that Lesotho outlets withdraw articles arising from a Taiwan-sponsored media visit from all platforms and publish corrections](https://lestimes.com/?p=92188). [The Lesotho Times, which reported the demand, had published the interview at issue](https://lestimes.com/?p=92188).
 
 The [public perception of freedom of speech score dropped 17.7 points over 2014–2023 to 61.5 of 100](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ls.pdf), 22nd of 54 African states. The expert-assessed [freedom of expression and belief measure is one of the country's ten best scores, at 87.5 of 100 and 7th of 54](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ls.pdf), down 4.1 points. [Media freedom fell 14.0 points to 48.6 of 100 and 35th place](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ls.pdf) over the same period. [Digital freedom, covering censorship, shutdowns and digital rights, fell 8.6 points to 77.1 of 100](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ls.pdf), and ranks 13th.
 
@@ -168,7 +170,7 @@ The [Auditor-General's Strategic Plan 2026–2031, launched on 8 August 2026 and
 
 Lesotho [launched an interim national Computer Security Incident Response Team in August 2026](https://lesothotribune.co.ls/interim-csirt-lesotho-cybersecurity-launch/). It is interim because it operates ahead of the Cybersecurity Bill that would give it statutory powers. At the launch the government said it had [appointed its first Chief Information Security Officer and was setting up a national Security Operations Centre](https://lesothotribune.co.ls/interim-csirt-lesotho-cybersecurity-launch/). The Bill was [still at stakeholder consultation in September 2026, its second round after a draft circulated in August, with the communications authority designated as the interim response team](https://www.gov.ls/development/stakeholders-engage-on-cybersecurity-bill-2026/). The companion Cybercrime Bill was [awaiting National Assembly approval](https://lesothotribune.co.ls/interim-csirt-lesotho-cybersecurity-launch/) as at August 2026.
 
-The government [warned the public in August 2025 about AI-generated deepfake videos impersonating King Letsie III and the Prime Minister, with no dedicated cyber law to enforce against them](https://digitalrightsalliance.africa/lesotho-government-warns-public-on-deep-fakes-amid-lack-of-cyber-law/). The ICT ministry's principal secretary [tied rising AI-enabled threats to the stalled bill in January 2026](https://www.gov.ls/ict/ramashamole-urges-lca-to-safeguard-end-users-against-cyber-attacks/). [In September 2026 MISA reported that Newsday Media had suffered a severe cyberattack on its website and email after its investigative reporting](https://misa.org/blog/media_violations/misa-calls-for-thorough-investigation-into-abduction-and-torture-of-lesotho-editor/). [No cross-government data-sharing legislation was in force in 2024](https://www.policyvault.africa/wp-content/uploads/2025/09/LSO61.pdf).
+The government [warned the public in August 2025 about AI-generated deepfake videos impersonating King Letsie III and the Prime Minister, with no dedicated cyber law to enforce against them](https://digitalrightsalliance.africa/lesotho-government-warns-public-on-deep-fakes-amid-lack-of-cyber-law/). The police service's [Cybercrime Unit was set up in August 2022](https://publiceyenews.com/2023/05/10/spotlight-on-digital-hygiene-to-curb-crime/), and in 2023 it [was charging online offences under the Penal Code for want of a cyber law](https://newsdayonline.co.ls/scammers-target-police-through-social-media/). The ICT ministry's principal secretary [tied rising AI-enabled threats to the stalled bill in January 2026](https://www.gov.ls/ict/ramashamole-urges-lca-to-safeguard-end-users-against-cyber-attacks/). [In September 2026 MISA reported that Newsday Media had suffered a severe cyberattack on its website and email after its investigative reporting](https://misa.org/blog/media_violations/misa-calls-for-thorough-investigation-into-abduction-and-torture-of-lesotho-editor/). [No cross-government data-sharing legislation was in force in 2024](https://www.policyvault.africa/wp-content/uploads/2025/09/LSO61.pdf).
 
 In 2020 [no comprehensive, independent or recurring security audit or penetration-testing regime covered the national identity system as a whole](https://documents1.worldbank.org/curated/en/099020105272229623/pdf/P17240506b49010ca0801303b9d1f9d01a7.pdf). Its interface access was controlled by IP whitelisting and passphrases. The country sits in the [evolving tier of the ITU Global Cybersecurity Index](https://statbase.org/data/lso-global-cybersecurity-index/) for 2024.
 
