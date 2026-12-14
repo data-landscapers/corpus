@@ -1,12 +1,12 @@
 ## Site users
 
-Weekly users, from October 2026. Someone visiting on two days counts twice.
+Weekly users, from October 2026; the current week is paler. Someone visiting on two days counts twice.
 
 <!-- stat: site-users -->
 
 ## Site pages
 
-Pages viewed each week, from October 2026.
+Pages viewed each week, from October 2026; the current week is paler.
 
 <!-- stat: site-pages -->
 
@@ -34,14 +34,8 @@ Top 15 countries by views of their pages, from October 2026.
 
 <!-- stat: site-countries -->
 
-## Alert subscribers
-
-Confirmed subscribers to catalogue alerts, at the last reading each month.
-
-<!-- stat: subscribers -->
-
 ## Citations
 
-Most recent citations of this work, up to 10.
+Most recent citations of this work, up to 30.
 
 <!-- stat: citations -->

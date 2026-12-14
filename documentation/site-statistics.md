@@ -24,12 +24,12 @@ Rows = topics. Columns = Months
 ## Site users (corpus-logs\site-analytics-access.csv)
 
 A bar chart showing weekly totals of users visiting the site over past six months (starting Oct 2026)
-x-axis weeks (display month only in axis labels) y-axis total users
+x-axis weeks (display month only in axis labels) y-axis total users; the current week drawn paler
 
 ## Site pages (corpus-logs\site-analytics-pages.csv)
 
 A bar chart showing weekly totals of pages visited over past six months (starting Oct 2026)
-x-axis weeks (display month only in axis labels) y-axis total pages
+x-axis weeks (display month only in axis labels) y-axis total pages; the current week drawn paler
 
 ## Site countries (corpus-logs\site-analytics-countries.csv)
 
@@ -45,13 +45,9 @@ A table of each referring source's share of a month's page loads, months as colu
 
 Visitors arriving on a link tagged `?ref=li` (or `ref=linkedin`, `utm_source=linkedin`) and their page views that day, months as columns, people only (Bill, 2026-11-26).
 
-## Alert subscribers (corpus-logs\site-analytics-subscribers.csv)
-
-Confirmed subscribers at the last reading of each month (R194). Search impressions join this section once a Search Console account exists (R176).
-
 ## Citations (corpus-manage\citations.csv)
 
-Most recent 10 citations.
+Most recent 30 citations.
 Format as per csv
 
 

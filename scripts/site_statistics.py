@@ -12,8 +12,9 @@ tagged to several countries or topics counts once under each. Regional codes (`X
 of the country tables.
 
 Weekly site figures come from the daily `site-analytics-access.csv`, because `-pages.csv` holds
-months only. Weeks run Monday to Sunday and only complete weeks are drawn. A week's users is the
-sum of its daily users, so someone returning on a second day counts twice.
+months only. Weeks run Monday to Sunday; the week still running is drawn paler, as the cyber
+incidents chart draws its current month (Bill, 2026-12-14). A week's users is the sum of its daily
+users, so someone returning on a second day counts twice.
 """
 from __future__ import annotations
 
@@ -33,7 +34,6 @@ CATALOGUE = CORPUS / "outputs" / "catalogue" / "raw-catalogue.json"
 ACCESS = CORPUS / "corpus-logs" / "site-analytics-access.csv"
 SITE_COUNTRIES = CORPUS / "corpus-logs" / "site-analytics-countries.csv"
 REFERRERS = CORPUS / "corpus-logs" / "site-analytics-referrers.csv"
-SUBSCRIBERS = CORPUS / "corpus-logs" / "site-analytics-subscribers.csv"
 LINKEDIN = CORPUS / "corpus-logs" / "site-analytics-linkedin.csv"
 COUNTRIES = CORPUS / "lookups" / "countries.csv"
 TAXONOMY = CORPUS / "lookups" / "taxonomy.csv"
@@ -41,7 +41,7 @@ CITATIONS = Path(EXCHANGE) / "citations.csv"
 
 SITE_START = date(2026, 10, 1)     # the specification's "starting Oct 2026"
 TOP = 15
-RECENT_CITATIONS = 10
+RECENT_CITATIONS = 30
 WEEKS = 26
 DIRECTIVE = re.compile(r"^<!--\s*stat:\s*([\w-]+)\s*-->\s*$", re.M)
 
@@ -75,8 +75,9 @@ def nice_ticks(top: int) -> list[int]:
     return list(range(0, top + 1, step))
 
 
-def bar_chart(bars: list[tuple[str, str, int]], label: str) -> str:
-    """`bars` is (axis label or "", tooltip name, value), in order."""
+def bar_chart(bars: list[tuple[str, str, int]], label: str, partial_last: bool = False) -> str:
+    """`bars` is (axis label or "", tooltip name, value), in order. `partial_last` draws the last
+    bar paler, for a period not yet over."""
     if not bars:
         raise SystemExit(f"site_statistics: nothing to draw for {label!r}.")
     ticks = nice_ticks(max(v for _, _, v in bars))
@@ -84,11 +85,12 @@ def bar_chart(bars: list[tuple[str, str, int]], label: str) -> str:
     grid = "".join(f'<span class="stat-tick" style="bottom:{t / scale * 100:.2f}%"><b>{t:,}</b></span>'
                    for t in ticks)
     show = len(bars) <= 12
+    last = len(bars) - 1
     cols = "".join(
         f'<div class="stat-col" title="{escape(name)}: {v:,}">'
-        f'<div class="stat-bar" style="height:{v / scale * 100:.2f}%">'
+        f'<div class="stat-bar{" stat-bar--partial" if partial_last and k == last else ""}" style="height:{v / scale * 100:.2f}%">'
         + (f'<span class="stat-val">{v:,}</span>' if show else "") + "</div></div>"
-        for _, name, v in bars)
+        for k, (_, name, v) in enumerate(bars))
     axis = "".join(f'<span>{escape(a)}</span>' for a, _, _ in bars)
     summary = "; ".join(f"{name}: {v:,}" for _, name, v in bars)
     return (f'<figure class="stat-chart" role="img" aria-label="{escape(label)}. {escape(summary)}">'
@@ -182,21 +184,23 @@ def acquired_topics(data: Data) -> str:
 
 
 def weekly(data: Data, column: int, label: str) -> str:
-    last = max(data.access)
+    last = max(max(data.access), date.today())   # the week running at build time, even before its first day's figures
     start = SITE_START + timedelta(days=(7 - SITE_START.weekday()) % 7)
     weeks, monday = [], start
-    while monday + timedelta(days=6) <= last:
+    while monday <= last:
         days = [monday + timedelta(days=k) for k in range(7)]
         weeks.append((monday, sum(data.access[d][column] for d in days if d in data.access)))
         monday += timedelta(days=7)
     weeks = weeks[-WEEKS:]
+    partial = weeks[-1][0] + timedelta(days=6) > last
     seen, bars = set(), []
-    for m, v in weeks:
+    for k, (m, v) in enumerate(weeks):
         ym = m.strftime("%Y-%m")
+        so_far = " so far" if partial and k == len(weeks) - 1 else ""
         bars.append((m.strftime("%b") if ym not in seen else "",
-                     f"Week of {m.day} {m.strftime('%b %Y')}", v))
+                     f"Week of {m.day} {m.strftime('%b %Y')}{so_far}", v))
         seen.add(ym)
-    return bar_chart(bars, label)
+    return bar_chart(bars, label, partial)
 
 
 def site_users(data: Data) -> str:
@@ -298,22 +302,10 @@ def linkedin(data: Data) -> str:
             f"<tbody>{body}</tbody></table></div>" + to_date(last))
 
 
-def subscribers(data: Data) -> str:
-    """R194: the alert list's confirmed subscribers at the last reading of each month."""
-    by_month = {}
-    for r in rows_of(SUBSCRIBERS):
-        by_month[r["Date"][:7]] = (r["Date"], int(r["Subscribers"]))
-    head = "".join(f'<th class="num">{month_label(m)}</th>' for m in sorted(by_month))
-    body = "".join(f'<td class="num">{n:,}</td>' for _, n in (by_month[m] for m in sorted(by_month)))
-    last = max(d for d, _ in by_month.values())
-    return (f'<div class="stat-table"><table><thead><tr><th></th>{head}</tr></thead>'
-            f"<tbody><tr><td>Subscribers</td>{body}</tr></tbody></table></div>" + to_date(last))
-
-
 BLOCKS = {"monthly": monthly, "acquired-countries": acquired_countries,
           "acquired-topics": acquired_topics, "site-users": site_users, "site-pages": site_pages,
           "site-countries": site_countries, "referrers": referrer_sources, "linkedin": linkedin,
-          "subscribers": subscribers, "citations": citations}
+          "citations": citations}
 
 
 def fill(text: str) -> str:
