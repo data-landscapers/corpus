@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: MUS
-ledger_rows: 41
+ledger_rows: 44
 not_held: 6
-record: c922cb108748
+record: ce07685b53ee
 ---
 
 # News, Nov – Dec 2026
@@ -35,10 +35,28 @@ record: c922cb108748
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 </nav>
+
+### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ITU G5 collaborative regulation framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Highlights of Cabinet Meeting, Friday 11 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20-%20Friday%2011%20December%20%202026.pdf)** — Prime Minister's Office, Republic of Mauritius, 11 December 2026
+
+Digital driving licence valid for enforcement from 1 January 2027; licence photocopies no longer accepted.
+
+</div>
+
+</div>
 
 ### Legislation and regulation
 
@@ -115,6 +133,50 @@ Mauritius's land transport minister told the National Assembly that a ministeria
 **[Avinash Ramtohul, ministre des TIC : « Nous ne pouvons pas combattre les crimes de demain avec les outils d’hier »](https://www.lemauricien.com/le-mauricien/avinash-ramtohul-ministre-des-tic-nous-ne-pouvons-pas-combattre-les-crimes-de-demain-avec-les-outils-dhier/725341/)** — Le Mauricien, 10 December 2026
 
 Mauritius's ICT minister told the National Assembly that the National Crime Agency bills would create a Cybercrime Division within the agency. He said some 6,264 cyber incidents had been reported between 1 January and 7 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[«National Crime Agency Bill» : Une agence constitutionnelle pour traquer le crime, sous contrôle judiciaire et parlementaire](https://lexpress.mu/s/une-agence-constitutionnelle-pour-traquer-le-crime-sous-controle-judiciaire-et-parlementaire-565771)** — L'Express (Maurice), 13 December 2026
+
+29 amendments; judge must authorise interception, six-month limit; illegal interception up to Rs 5m and 10 years.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data Protection (Fees) Regulations 2020</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Highlights of Cabinet Meeting, Friday 11 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20-%20Friday%2011%20December%20%202026.pdf)** — Prime Minister's Office, Republic of Mauritius, 11 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Road Traffic (Amendment) Act 2026: digital driving licence and online penalties</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conseil des ministres : Permis de conduire : les photocopies refusées dès le 1ᵉʳ janvier](https://lexpress.mu/s/permis-de-conduire-les-photocopies-refusees-des-le-1-janvier-565733)** — L'Express (Maurice), 11 December 2026
+
+Cabinet approves digital licence regulations; photocopies no longer accepted as proof from 1 January 2027.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Highlights of Cabinet Meeting, Friday 11 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20-%20Friday%2011%20December%20%202026.pdf)** — Prime Minister's Office, Republic of Mauritius, 11 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -821,6 +883,14 @@ India is giving Mauritius a cell broadcast disaster early warning system under a
 **[Mauritius to introduce mobile-Based Disaster Early Warning System](https://mitci.govmu.org/mitci/mauritius-to-introduce-mobile-based-disaster-early-warning-system/)** — Ministry of Information Technology, Communication and Innovation, 11 December 2026
 
 Mauritius and India signed a memorandum on 10 December 2026 for a disaster early warning system using cell broadcast. India's grant includes Rs 120 million of capital spending, and its telecoms research centre C-DOT supplies the software free.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Situations d’urgence : Des alertes sur téléphone portable bientôt opérationnelles](https://lexpress.mu/s/des-alertes-sur-telephone-portable-bientot-operationnelles-565760)** — L'Express (Maurice), 12 December 2026
+
+Nationwide test alerts in English and French under way before launch; public told to take no action.
 
 </div>
 
