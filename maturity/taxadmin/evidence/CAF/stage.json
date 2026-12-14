@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "taxsystem",
-      "stage": "5",
+      "stage": "4",
       "filing": "inservice",
       "payment": "electronic",
-      "uptake": "most",
+      "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "CAF-017;CAF-016;CAF-011",
-      "gaps": "No share of returns filed online is held; in August 2025 the minister said more than half of the large taxpayers concerned still did not use e-Tax.",
-      "note": "The finance minister's communiqué of 7 August 2025 requires large taxpayers to file and pay through e-Tax under threat of sanctions (CAF-017, CAF-016), so online filing is mandatory for some taxpayers, the top rung. Filing and payment on e-Tax since 2025 (CAF-010, CAF-011) meet the rungs below.",
-      "as_at": "2026-11-15"
+      "stage_sources": "CAF-016;CAF-011;CAF-010",
+      "gaps": "No share of returns filed online, and no mandate covering all filers, has been found; the August 2025 mandate covers large taxpayers, more than half of whom the minister said still did not use e-Tax.",
+      "note": "Ruling, message 224 (Bill, 2026-12-14): the August 2025 mandate covers large taxpayers only (CAF-017), which no longer answers question 4. Filing and payment on e-Tax since 2025 (CAF-016, CAF-011) hold stage 4.",
+      "as_at": "2026-12-14"
     }
   ]
 }

@@ -10,4 +10,4 @@
 
 ***Also on file***. [SENTAX](<https://www.dgid.sn/sentax>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No share of all returns filed online, and no mandate covering all filers, has been found.

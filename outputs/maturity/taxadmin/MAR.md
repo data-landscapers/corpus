@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No share of returns filed online has been found. The mandate found in the last three years covers non-resident suppliers of digital services only.
+***Not found***. No share of all returns filed online has been found. The mandate found in the last three years covers non-resident suppliers of digital services only.

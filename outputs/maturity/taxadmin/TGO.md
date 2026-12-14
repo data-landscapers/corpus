@@ -10,4 +10,4 @@
 
 ***Also on file***. [Hospi-connect and Hospi-gestion](<https://www.togofirst.com/fr/gestion-publique/2903-13745-au-togo-une-commune-lance-la-teledeclaration-des-naissances-avec-l-appui-du-pnud>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No share of all returns filed online has been found.

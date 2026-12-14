@@ -1,6 +1,6 @@
 # Tax: tax
 
-*As at 2026-11-13.*
+*As at 2026-12-14.*
 
 ## The norm
 
@@ -20,8 +20,8 @@ TADAT asks for electronic filing and payment of all core taxes, filing mandatory
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 9 |
-| 4 Operating | 18 |
+| 5 Mature | 3 |
+| 4 Operating | 24 |
 | 3 Established | 12 |
 | 2 Nascent | 9 |
 | 1 Absent | 0 |
@@ -30,54 +30,19 @@ TADAT asks for electronic filing and payment of all core taxes, filing mandatory
 
 ## Countries
 
-### Algeria: 5 Mature
-
-Online filing was mandatory or used by most taxpayers in 2026.
-
-- AlgerieZoom reports that electronic filing is mandatory for DGE taxpayers and, under instruction 31/2026, for real-profit regime and simplified non-commercial-profession taxpayers, though 2025 returns other than series G n°50 may still be filed on paper ([source, 2026-05-06](https://algeriezoom.com/impots-algerie-5-changements-generalisation-jibayatic/)).
-
-### Central African Republic: 5 Mature
-
-Since 2025 large taxpayers must file and pay taxes online; the share of returns filed online is not known.
-
-- The minister requires online filing by large taxpayers under threat of sanctions after systematic audits from early September 2025, while saying more than half of those concerned still do not use e-Tax ([source, 2025-08-07](https://ecomatin.net/fiscalite-bangui-menace-de-sanctionner-les-grandes-entreprises-qui-boudent-la-plateforme-e-tax)).
-- The finance minister's communiqué of 7 August 2025 says e-Tax, the tax e-filing and e-payment platform, was launched more than five months earlier, with all tax operations meant to be online since 22 March 2025 ([source, 2025-08-07](https://ecomatin.net/fiscalite-bangui-menace-de-sanctionner-les-grandes-entreprises-qui-boudent-la-plateforme-e-tax)).
-- ITWeb Africa states the e-tax platform allows electronic tax payments, backed by the EU under a 24-month service contract ([source, 2025-01-31](https://itweb.africa/article/central-african-republic-advances-with-tax-digitalisation/rW1xL75n43RMRk6m)).
-
-### Guinea-Bissau: 5 Mature
-
-Large and medium taxpayers must file tax returns online, and taxes can be paid by mobile money; the share filed online is not known.
-
-- The IMF says electronic filing has been mandatory for all large and medium taxpayers since March 2022 ([source, 2022-03](https://www.imf.org/en/publications/high-level-summary-technical-assistance-reports/issues/2024/04/30/guinea-bissau-further-improvements-in-tax-compliance-548436)).
-- The DGCI's Kontaktu platform lets taxpayers declare their taxes online, per O Democrata GB ([source, 2024-07-23](https://www.odemocratagb.com/?p=49407)).
-- Kontaktu lets taxpayers pay taxes by bank transfer, Orange Money and Mobile Money, per O Democrata GB ([source, 2024-07-23](https://www.odemocratagb.com/?p=49407)).
-
 ### Mauritius: 5 Mature
 
-Online filing was mandatory or used by most taxpayers in 2026.
+In 2022/23 almost all tax returns were filed online, and individuals and every company must file and pay electronically.
 
-- The Mauritius Revenue Authority says all VAT returns from foreign digital-service suppliers must be submitted electronically through its systems ([source, 2026-01-01](https://web.archive.org/web/20260318220034/https://www.mra.mu/eservices1/vat-eservices/vat-on-digital-or-electronic-services-from-foreign-suppliers)).
-
-### Morocco: 5 Mature
-
-Since 2026 foreign digital suppliers must file and pay VAT online, and other taxpayers can too; the share filed online is not known.
-
-- Decree 2.25.862 of 27 November 2025 requires non-resident suppliers of remote digital services to register on the tax administration's electronic platform, file VAT returns electronically each quarter and pay electronically, entering into force six months after publication ([source, 2025-11-27](https://ecoactu.ma/wp-content/uploads/2025/12/decret-pour-la-TVA-sur-les-services-a-distance-au-Maroc-fournis-par-des-prestataires-non-residents-Art-115-Bis-du-CGI.pdf)).
-- Hespress reports that the Direction generale des impots launched in May 2026 the electronic platform "Taxation on Digital Services" for foreign providers of remote services, under decree 2.25.862 which sets how they register, declare their Moroccan turnover and pay VAT ([source, 2026-05](https://fr.hespress.com/489385-publicite-meta-applique-la-tva-au-maroc-des-octobre.html)).
-- The DGI says Simpl lets taxpayers pay taxes online (telepaiements), with payment methods including direct debit and multichannel ([source, 2024-09](https://aujourdhui.ma/economie/e-services-la-dgi-etoffe-son-systeme-simpl)).
+- The MRA's 2022/23 integrated annual report says it reached e-filing of tax returns in almost all cases ([source, 2023](https://www.mra.mu/download/AnnualReport22-23.pdf)).
+- The MRA states it is now a legal obligation for individuals to submit income tax returns and pay electronically, due 15 October 2025 ([source, 2025-01-01](https://www.mra.mu/download/IndividualeFilingGuide.pdf)).
+- The MRA says every company is required to file its return of income and pay tax electronically ([source, 2025-04](https://www.mra.mu/download/TaxBasicsForNewlyIncorporatedCompanies.pdf)).
 
 ### Rwanda: 5 Mature
 
 Rwanda reported 96 to 100 percent of main-tax filings made electronically in 2023/24, with payment by mobile money and online banking.
 
 - The Rwanda Revenue Authority's 7th edition tax statistics put the share of filings made electronically at about 96 to 100 percent across excise, corporate income tax, PAYE, personal income tax and VAT in 2020/21 to 2023/24 ([source, 2024](https://www.rra.gov.rw/fileadmin/user_upload/RRA_Tax_Statistics_2023-2024.pdf)).
-
-### Senegal: 5 Mature
-
-Online filing was mandatory or used by most taxpayers in 2026.
-
-- The DGID says use of SENTAX is mandatory and paper returns are no longer accepted for Large Enterprise Directorate taxpayers from 1 September 2026, and for the Dakar medium-enterprise centres and regulated professions centre from 1 October 2026 ([source, 2026-09](https://www.dgid.sn/sentax)).
-- The DGID says use of SENTAX becomes mandatory for all declarations and payments of Large Enterprises Directorate taxpayers from 1 September 2026, and paper returns are no longer accepted by that directorate ([source, 2026-09-01](https://www.dgid.sn/storage/uploads/communique-sentax-1790185473.pdf)).
 
 ### Sierra Leone: 5 Mature
 
@@ -87,11 +52,13 @@ In 2025 all income tax and GST returns were filed online, and taxes could be pai
 - The NRA Commissioner General says everyone who files income tax and GST does so digitally on ITAS, fully operational since 2021, with no manual filing ([source, 2025-08-22](https://awokonewspapersl.com/nra-hits-100-digital-tax-filing-compliance-as-sierra-leones-revenue-reforms-accelerate/)).
 - NRA Commissioner General Jeneba Bangura said that through ITAS taxpayers can pay electronically, and that wallet money and mobile money now allow payments to be made electronically ([source, 2025-12](https://sierraloaded.sl/news/nra-digital-tax-mobile-payments-modernise/)).
 
-### Togo: 5 Mature
+### Algeria: 4 Operating
 
-Online filing was mandatory or used by most taxpayers in 2025.
+Since 2026 taxes are filed and paid online and larger taxpayers must file online; the share of all returns filed online is not known.
 
-- The OTR statistics page of 20 February 2026 puts the share of VAT returns filed online at 100% in 2025 for the DGE and DME directorates, and 26% for the DCIG/DOFAN/DOFR directorates ([source, 2025](https://web.archive.org/web/20260210160443/https://otr.tg/index.php/fr/impots/statistiques-performances/teledeclaration-et-telepaiement.html)).
+- The DGI guide says taxes, duties and levies declared online on the Jibaya'tic portal can be paid online ([source, 2026-08](https://www.upgrowth.dz/actualites/paiement-impots-en-ligne-algerie-guide-jibayatic-dgi)).
+- The DGI guide says online payment via Jibaya'tic by bank transfer or CIB/Edahabia card is available for declared obligations ([source, 2026-08](https://www.upgrowth.dz/actualites/paiement-impots-en-ligne-algerie-guide-jibayatic-dgi)).
+- AlgerieZoom reports that the DGI's Jibayatic tele-declaration and tele-payment system, in which only large-enterprise (DGE) taxpayers were previously required to file electronically, is generalised to all local tax structures under DGI instruction 31/2026 of 6 May 2026 ([source, 2026-05-06](https://algeriezoom.com/impots-algerie-5-changements-generalisation-jibayatic/)).
 
 ### Benin: 4 Operating
 
@@ -119,6 +86,14 @@ Taxes could be filed and paid online through the tax directorate's platforms in 
 
 - LeFisk reports that registration duties for 3 public-procurement acts are assessed and paid online through the tax directorate DGI platform registrations.dgi.cm, by mobile money or DGI OTP ([source, 2026-08-15](https://lefisk.cm/blog/enregistrement-actes-en-ligne-dgi-cameroun-registrations-guide)).
 - LeFisk describes ATOM as the tax directorate's online filing (tele-declaration) system already in use for declarations, before the new registrations platform; no date is given, so the article's published date is used ([source, 2026-08-15](https://lefisk.cm/blog/enregistrement-actes-en-ligne-dgi-cameroun-registrations-guide)).
+
+### Central African Republic: 4 Operating
+
+Since 2025 taxes are filed and paid online and large taxpayers must file online; the share of all returns filed online is not known.
+
+- The finance minister's communiqué of 7 August 2025 says e-Tax, the tax e-filing and e-payment platform, was launched more than five months earlier, with all tax operations meant to be online since 22 March 2025 ([source, 2025-08-07](https://ecomatin.net/fiscalite-bangui-menace-de-sanctionner-les-grandes-entreprises-qui-boudent-la-plateforme-e-tax)).
+- ITWeb Africa states the e-tax platform allows electronic tax payments, backed by the EU under a 24-month service contract ([source, 2025-01-31](https://itweb.africa/article/central-african-republic-advances-with-tax-digitalisation/rW1xL75n43RMRk6m)).
+- ITWeb Africa quotes the director general of taxes saying the e-tax registration and e-filing modules were fully operational; the platform allows electronic tax filing ([source, 2025-01-31](https://itweb.africa/article/central-african-republic-advances-with-tax-digitalisation/rW1xL75n43RMRk6m)).
 
 ### Chad: 4 Operating
 
@@ -167,6 +142,14 @@ Taxes could be filed and paid online through the eTax platform in 2026; how many
 - The eTax platform also allows online payment (télépaiement) of taxes, according to We are Tech ([source, 2026-05](https://www.wearetech.africa/fr/fils/actualites/tech/la-guinee-lance-neuf-chantiers-numeriques-pour-moderniser-l-administration)).
 - The government has launched the eTax platform for online tax declaration (télédéclaration), according to We are Tech ([source, 2026-05](https://www.wearetech.africa/fr/fils/actualites/tech/la-guinee-lance-neuf-chantiers-numeriques-pour-moderniser-l-administration)).
 
+### Guinea-Bissau: 4 Operating
+
+Taxes are filed online and paid by mobile money, and large and medium taxpayers must file online; the share of all returns is not known.
+
+- The DGCI's Kontaktu platform lets taxpayers declare their taxes online, per O Democrata GB ([source, 2024-07-23](https://www.odemocratagb.com/?p=49407)).
+- Kontaktu lets taxpayers pay taxes by bank transfer, Orange Money and Mobile Money, per O Democrata GB ([source, 2024-07-23](https://www.odemocratagb.com/?p=49407)).
+- The IMF says electronic tax payment options in Guinea-Bissau increased from zero to six since March 2022, with banks and telecoms offering them ([source, 2024-05](https://www.imf.org/en/publications/high-level-summary-technical-assistance-reports/issues/2024/04/30/guinea-bissau-further-improvements-in-tax-compliance-548436)).
+
 ### Kenya: 4 Operating
 
 Tax returns were filed online and taxes paid through the tax system in 2026; whether most returns are filed online is not known.
@@ -208,11 +191,34 @@ Taxes could be filed online and paid electronically in 2026; no source found rep
 
 - The Direction Générale des Impôts says its STT system lets taxpayers pay their taxes online and add their means of payment ([source, 2026-09-16](https://impots.gov.mr/DGI/teleservices.html)).
 
+### Morocco: 4 Operating
+
+In 2025 taxpayers filed 5,031,004 returns online and paid 91.4% of tax revenue electronically; the share of all returns filed online is not known.
+
+- The DGI says SIMPL lets taxpayers file returns online, with 5,031,004 e-filed returns in 2025 ([source, 2025](https://fr.le360.ma/economie/impots-914-des-recettes-fiscales-encaissees-par-telepaiement-en-2025_UYH2TYM6ENA5HCQIPRGMWZML44/)).
+- The DGI says SIMPL lets taxpayers pay taxes electronically, with 91.4% of tax revenue tele-paid in 2025 ([source, 2025](https://fr.le360.ma/economie/impots-914-des-recettes-fiscales-encaissees-par-telepaiement-en-2025_UYH2TYM6ENA5HCQIPRGMWZML44/)).
+
 ### Nigeria: 4 Operating
 
 Taxes could be filed online and paid electronically in 2025; no source found reports mandatory or majority online filing.
 
 - FIRS directed that all tax payments must originate from assessments on TaxPro Max, which the article says handles payment processing ([source, 2025-04-30](https://theeconomictimes.com.ng/2025/04/30/firs-orders-banks-to-shut-down-unauthorised-tax-collection-accounts-mandates-use-of-taxpro-max/)).
+
+### Senegal: 4 Operating
+
+Since 2026 large and Dakar medium firms must file and pay taxes online; the share of all returns filed online is not known.
+
+- The DGID says SENTAX is its online platform for tax filing (télédéclaration), replacing ETAX for large-enterprise taxpayers ([source, 2026-09-01](https://www.dgid.sn/sentax)).
+- The DGID says SENTAX handles online payment (télépaiement) of taxes and levies ([source, 2026-09-01](https://www.dgid.sn/sentax)).
+
+### Togo: 4 Operating
+
+In 2025 large and medium firms filed all VAT returns online and other firms 26%; the share of all returns filed online is not known.
+
+- The OTR launched the e-TPU platform on 17 September 2026 for online declaration and assessment of the Taxe Professionnelle Unique by micro and small enterprises, per Togo-Presse ([source, 2026-09-17](https://togopresse.tg/faciliter-lacces-aux-services-administratifs-et-le-paiement-en-ligne-la-plateforme-e-tpu-de-lotr-lancee/)).
+- The OTR's e-TPU platform, launched 17 September 2026, lets taxpayers pay the Taxe Professionnelle Unique online from a phone, tablet or computer, per the OTR commissioner general quoted by Togo-Presse ([source, 2026-09-17](https://togopresse.tg/faciliter-lacces-aux-services-administratifs-et-le-paiement-en-ligne-la-plateforme-e-tpu-de-lotr-lancee/)).
+- The OTR statistics page of 20 February 2026 reports VAT returns filed electronically (teledeclaration) at 100% for the DGE and DME directorates and 26% for DCIG/DOFAN/DOFR in 2025 ([source, 2025](https://web.archive.org/web/20260210160443/https://otr.tg/index.php/fr/impots/statistiques-performances/teledeclaration-et-telepaiement.html)).
+- The OTR statistics page of 20 February 2026 reports VAT paid electronically (telepaiement) at 100% for the DGE and DME directorates and 24% for DCIG/DOFAN/DOFR in 2025 ([source, 2025](https://web.archive.org/web/20260210160443/https://otr.tg/index.php/fr/impots/statistiques-performances/teledeclaration-et-telepaiement.html)).
 
 ### Botswana: 3 Established
 

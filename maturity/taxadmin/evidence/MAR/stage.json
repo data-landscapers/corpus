@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "taxsystem",
-      "stage": "5",
+      "stage": "4",
       "filing": "inservice",
       "payment": "electronic",
-      "uptake": "most",
+      "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MAR-007;MAR-006;MAR-002",
-      "gaps": "No share of returns filed online is held; the mandate found covers non-resident suppliers of digital services, and the 2017 mandate for all firms is older than three years.",
-      "note": "Decree 2.25.862 makes electronic VAT filing and payment mandatory for non-resident suppliers of digital services, and the DGI platform for it opened in May 2026. Online filing is mandatory for some taxpayers, which is the top rung.",
-      "as_at": "2026-10-30"
+      "stage_sources": "MAR-008;MAR-009",
+      "gaps": "No share of returns filed online has been found: the DGI counts 5,031,004 e-filed returns in 2025 without a total; the 2017 mandate for firms is older than three years and the 2025 decree covers non-resident digital suppliers only.",
+      "note": "Ruling, message 224 (Bill, 2026-12-14): the 2025 decree covers non-resident digital suppliers only (MAR-007), which no longer answers question 4. SIMPL filing and payment in 2025 (MAR-008, MAR-009) hold stage 4.",
+      "as_at": "2026-12-14"
     }
   ]
 }

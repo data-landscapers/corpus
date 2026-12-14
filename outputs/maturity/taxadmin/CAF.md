@@ -10,4 +10,4 @@
 
 ***Also on file***. [SYSTEMIF](<http://news.abangui.com/h/88755.html>); [eTVA](<https://africa24tv.com/reportage-centrafrique-la-digitalisation-pour-stimuler-les-finances-publiques>).
 
-***Not found***. No share of returns filed online has been found.
+***Not found***. No share of all returns filed online, and no mandate covering all filers, has been found.

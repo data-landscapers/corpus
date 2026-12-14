@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "taxsystem",
-      "stage": "5",
+      "stage": "4",
       "filing": "inservice",
       "payment": "electronic",
-      "uptake": "most",
+      "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "DZA-003",
-      "gaps": "",
-      "note": "Rebuild 2026-11-13: Jibayatic filing is mandatory for DGE and, under instruction 31/2026, for real-profit taxpayers (DZA-003), with remote payment opened in May 2026 (DZA-002), so 5 holds.",
-      "as_at": "2026-11-13"
+      "stage_sources": "DZA-004;DZA-005;DZA-001",
+      "gaps": "No share of returns filed online, and no mandate covering all filers, has been found; electronic filing is mandatory for DGE and real-regime taxpayers (2026), and remote payment is optional for the rest.",
+      "note": "Ruling, message 224 (Bill, 2026-12-14): the 2026 mandates cover DGE and real-regime taxpayers only (DZA-003, DZA-010), which no longer answers question 4. Filing and payment on Jibayatic (DZA-004, DZA-005) hold stage 4.",
+      "as_at": "2026-12-14"
     }
   ]
 }

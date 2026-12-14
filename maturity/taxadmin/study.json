@@ -60,7 +60,7 @@
     "An integrated tax administration or e-filing system is procured, piloted or being built.",
     "Taxpayers can file returns online for at least one core tax.",
     "Taxes can be paid online, by bank transfer or by mobile money, through the tax authority's system.",
-    "Online filing is mandatory for some taxpayers, or half or more of returns are filed online."
+    "Half or more of returns are filed online, or online filing is mandatory for all filers. A mandate for large firms or foreign digital suppliers alone does not reach this stage."
    ],
    "criteria_of": "381a91dd5c0a"
   }
@@ -118,7 +118,7 @@
   "counter": "first",
   "sub": "taxsystem",
   "gaps": {
-   "4": "No source found since October 2023 says online filing is mandatory or used for half or more of returns.",
+   "4": "No source found since October 2023 says half or more of returns are filed online, or that online filing is mandatory for all filers.",
    "3": "No source found since October 2023 says taxes can be paid electronically through the tax authority's system.",
    "2": "No source found since October 2023 says: can tax returns be filed online.",
    "1": "No source found since October 2023 says: is an electronic tax system under way.",
