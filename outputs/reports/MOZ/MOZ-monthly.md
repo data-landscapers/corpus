@@ -3,9 +3,9 @@ title: Mozambique — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: MOZ
-ledger_rows: 54
+ledger_rows: 57
 not_held: 15
-record: fe7978f64dcc
+record: b0d09a2379c0
 ---
 
 # News, Nov – Dec 2026
@@ -187,6 +187,28 @@ Mozambique's Council of Ministers approved the Regulation of the Interoperabilit
 **[Mozambique: Tax Authority sets withholding rules for digital goods and services](https://clubofmozambique.com/news/mozambique-tax-authority-sets-withholding-rules-for-digital-goods-and-services/)** — Club of Mozambique, 4 December 2026
 
 Mozambique's Tax Authority issued rules on 4 December 2026 requiring payment intermediaries to withhold tax on digital goods and services. The rates are 16% for value added tax and 10% for income taxes. Cryptocurrencies, cloud and streaming are covered.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revision of the Telecommunications Law (Law 4/2016)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AR aprova revisão da Lei das Telecomunicações](https://mznews.co.mz/ar-aprova-revisao-da-lei-das-telecomunicacoes/)** — MZNews, 14 December 2026
+
+Parliament approves telecom law revision in generality and by consensus, including a shutdown regime.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[INCM ganha poderes para desligar serviços de telefonia e internet em casos de emergências graves](https://opais.co.mz/incm-ganha-poderes-para-desligar-servicos-de-telefonia-e-internet-em-casos-de-emergencias-graves/)** — O País, 14 December 2026
+
+Mozambique's parliament passes telecom law revision with court-ordered shutdown and data retention powers.
 
 </div>
 
@@ -447,6 +469,20 @@ Summarised under [Connectivity](#connectivity).
 **[Mozambique: More than 40 institutions already using electronic signatures](https://clubofmozambique.com/news/mozambique-more-than-40-institutions-already-using-electronic-signatures/)** — Club of Mozambique, 2 December 2026
 
 Mozambique's Prime Minister, Maria Benvinda Levi, said on 2 December 2026 that more than 40 institutions use advanced electronic signatures. Over 5,000 documents have been signed in the pilot of the digital certification system. The root certification authority was set up in June 2025. She said the cybersecurity and cybercrime laws are in force and a draft data protection law is before parliament. The government has licensed 10 new data centres.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vodacom VodaCloud local hosting service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodacom Mozambique launches VodaCloud for local data hosting](https://techreviewafrica.com/news/8835/vodacom-mozambique-launches-vodacloud-for-local-data-hosting)** — Tech Review Africa, 14 December 2026
+
+Local hosting service for organisations, with Huawei as technology partner; regulators INCM and INTIC attended.
 
 </div>
 
@@ -721,6 +757,20 @@ Mozambique's digital transformation agency and State Procurement Centre signed a
 **[Agência de Transformação Digital e a Central de Aquisições unem-se para digitalizar as contratações públicas](https://mznews.co.mz/agencia-de-transformacao-digital-e-a-central-de-aquisicoes-unem-se-para-digitalizar-as-contratacoes-publicas/)** — MZNews, 8 December 2026
 
 Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Citizen Portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Presidente da República quer diáspora mais envolvida no desenvolvimento de Moçambique](https://presidencia.gov.mz/?p=3760)** — Presidência da República de Moçambique, 13 December 2026
+
+Chapo tells diaspora in Cairo that a remote-services platform is in test, with the Citizen Portal due in 2027.
 
 </div>
 
