@@ -52,17 +52,36 @@ GAPS = {
     "2": "No source found names a second international fibre route in service.",
     "1": "",
 }
-NOISE = re.compile(r"\b(submarine|subsea|undersea|cable|cables|system|fibre|fiber|optic|link|"
-                   r"the|c[aâ]ble|sous-marin|cabo|submarino)\b", re.I)
+# Words that describe a route without naming it (housekeeping 270): "the single submarine
+# cable", "neighbouring terrestrial links" and "the existing landing station" name nothing.
+GENERIC = {"submarine", "subsea", "undersea", "cable", "cables", "system", "fibre", "fiber", "optic",
+           "link", "links", "line", "the", "cable", "sous", "marin", "cabo", "submarino", "single",
+           "existing", "second", "new", "international", "terrestrial", "neighbouring",
+           "neighboring", "neighbours", "neighbors", "coastal", "via", "to", "through", "and",
+           "of", "national", "network", "backbone", "landing", "station", "terminal", "s",
+           "branch", "route", "routes", "connection", "connections"}
 
 
-def route_key(system: str) -> str:
-    """A route's name with the generic words dropped, so `the WACS cable` and `WACS` agree. A
-    route a source leaves unnamed gives no key: "the country's single cable" is not a second."""
+def route_names(system: str) -> list[frozenset]:
+    """The token sets a route's name gives: the name, and any parenthetical as an alias, so
+    `ACE (Africa Coast to Europe)` and `Africa Coast to Europe (ACE)` are one route. Empty where
+    the source leaves it unnamed or names it only generically: "the country's single cable" is
+    not a second."""
     if "unnamed" in (system or "").lower():
-        return ""
-    name = re.sub(r"\(.*?\)", "", study_lib.fold(system or ""))
-    return re.sub(r"[^a-z0-9]", "", NOISE.sub("", name).lower())
+        return []
+    folded = study_lib.fold(system or "").lower()
+    parts = [re.sub(r"\(.*?\)", " ", folded)] + re.findall(r"\((.*?)\)", folded)
+    out = []
+    for part in parts:
+        toks = frozenset(t for t in re.split(r"[^a-z0-9]+", part) if len(t) > 1 and t not in GENERIC)
+        if toks:
+            out.append(toks)
+    return out
+
+
+def same_route(a: list[frozenset], b: list[frozenset]) -> bool:
+    """One name's words inside the other's: `Uganda` and `Uganda to Juba` are one line."""
+    return any(x <= y or y <= x for x in a for y in b)
 
 
 def last_day(as_of: str) -> dt.date:
@@ -88,7 +107,8 @@ def correct(rows: list[dict], fixes: list[dict]) -> tuple[list[dict], int]:
     return out, changed
 
 
-def stage(rows: list[dict], as_at: dt.date, high: tuple[str, ...] = ()) -> dict:
+def stage(rows: list[dict], as_at: dt.date, high: tuple[str, ...] = (),
+          not_second: tuple[str, ...] = ()) -> dict:
     # A year alone, in the as-at's own year, stands for the as-at: the source was published by it.
     day = lambda a: as_at if a == str(as_at.year) else last_day(a)  # noqa: E731
     live = [(day(r["as_of"]), r) for r in rows if day(r["as_of"]) <= as_at]
@@ -104,13 +124,18 @@ def stage(rows: list[dict], as_at: dt.date, high: tuple[str, ...] = ()) -> dict:
     independent = pick("routes", ("independent",))
     two = pick("routes", ("two", "independent"))
     if not two:
-        named = {}
+        # Distinct routes by name. A row a reader ruled is not a second route (`corrections.csv`
+        # action `not a second route`: a bilateral link, a connection not shown carrying
+        # traffic abroad) still answers question 1 but never makes a second.
+        named: list[tuple[list[frozenset], str]] = []
         for _, r in live:
-            k = route_key(r.get("system", ""))
-            if r["aspect"] == "routes" and r["value"] == "one" and k and k not in named:
-                named[k] = r["row_id"]
+            if r["aspect"] != "routes" or r["value"] != "one" or r["row_id"] in not_second:
+                continue
+            names = route_names(r.get("system", ""))
+            if names and not any(same_route(names, n) for n, _ in named):
+                named.append((names, r["row_id"]))
         if len(named) >= 2:
-            two = [(None, i) for i in list(named.values())[:2]]
+            two = [(None, i) for _, i in named[:2]]
     one = pick("routes", ("one", "two", "independent"))
     positive = pick("routes", ("independent", "two", "one"), n=1)
     none = pick("routes", ("none",), three)
@@ -162,7 +187,9 @@ def main(argv=None) -> int:
         if changed and not a.dry:
             study_lib.write_csv(path, study_lib.EVIDENCE_FIELDS, rows)
         cell = stage(rows, study_lib.counted_at(os.path.join(base, iso, "stage.json"), as_at),
-                     tuple(h["row_id"] for h in high if h["iso3"] == iso))
+                     tuple(h["row_id"] for h in high if h["iso3"] == iso),
+                     tuple(f"{f['iso3']}-{f['n']}" for f in fixes
+                           if f["iso3"] == iso and f["action"] == "not a second route"))
         count[cell["stage"]] = count.get(cell["stage"], 0) + 1
         line = {"sub_indicator": "routes", "stage": cell["stage"], "routes": cell["routes"],
                 "access": cell["access"], "cap": "", "flags": "",
