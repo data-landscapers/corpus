@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: LBY
-ledger_rows: 30
+ledger_rows: 32
 not_held: 3
-record: 3f9263495d58
+record: ade9b128ba4a
 ---
 
 # News, Nov – Dec 2026
@@ -29,10 +29,28 @@ record: 3f9263495d58
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 </nav>
+
+### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Law No. 5 of 2022 on combating cybercrimes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اللجنة المشكلة بقرار رئيس مجلس النواب رقم (115) لسنة 2025، بشأن دراسة وبحث القوانين المتعلقة بالاتصالات والفضاء الرقمي لمناقشة قانون الجرائم الإلكترونية](https://parliament.ly/%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A9-%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-7/)** — مجلس النواب الليبي, 15 November 2026
+
+Libyan House committee on digital-space laws meets on gaps in the cybercrime law, November 2026.
+
+</div>
+
+</div>
 
 ### Data protection
 
@@ -131,6 +149,20 @@ O3 Group's chairman said the company has invested about US$980 million in three 
 **[القابضة للاتصالات تعلن عن تدشين الكابل البحري الدولي (ميدوسا) رسمياً بمدينة مصراتة](https://lana.gov.ly/post.php?id=371972&lang=ar)** — Libyan News Agency (LANA), 11 December 2026
 
 Libya's Telecommunications Holding Company inaugurated the Medusa international submarine cable at Zreiq in Misrata on 11 December 2026. Prime Minister Abdulhamid Dbeibah and the heads of the telecoms regulator and the Libyan International Telecommunications Company attended.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ghat to Tahala fibre link</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[دخول خط اتصالات جديد الخدمة في غات](https://alwasat.ly/news/488194)** — Alwasat (Bawabat Al-Wasat), 11 December 2026
+
+Southwestern town's new line goes live after fibre cable rerouting by Ghat and Ubari telecom offices.
 
 </div>
 
