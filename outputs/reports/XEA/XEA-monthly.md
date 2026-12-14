@@ -3,9 +3,9 @@ title: East Africa — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: XEA
-ledger_rows: 31
+ledger_rows: 32
 not_held: 0
-record: ba837664b5b5
+record: fb38d9aae1e2
 ---
 
 # News, Nov – Dec 2026
@@ -379,6 +379,28 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[Kenya: Intergovernmental Authority on Development (IGAD) Advances Regional Digital Integration](https://www.africa-newsroom.com/press/kenya-intergovernmental-authority-on-development-igad-advances-regional-digital-integration?lang=en)** — Ministry of Information, Communications and the Digital Economy, Kenya (APO Group), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IDEA least-cost digital infrastructure planning consultancy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[COMESA Urges Innovative Financing for Digital Connectivity Across Eastern and Southern Africa](https://sableafrica.com/comesa-urges-innovative-financing-for-digital-connectivity-across-eastern-and-southern-africa/)** — Sable, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Consultative meeting on least-cost infrastructure planning urges private capital and infrastructure sharing.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[East African ICT Infrastructure Plans Stalled by Implementation, Tax Differences](https://nilepost.co.ug/businesses/394872/east-african-ict-infrastructure-plans-stalled-by-implementation-tax-differences)** — nilepost.co.ug, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+Ministry officer: sharing frameworks unimplemented, tax regimes diverge; COMESA building regional planning platform.
 
 </div>
 
