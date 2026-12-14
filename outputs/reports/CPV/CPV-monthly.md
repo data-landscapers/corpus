@@ -3,9 +3,9 @@ title: Cape Verde — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: CPV
-ledger_rows: 27
+ledger_rows: 28
 not_held: 21
-record: 5d691cf9579d
+record: 8354c2b30fc0
 ---
 
 # News, Nov – Dec 2026
@@ -163,6 +163,28 @@ Cabo Verde's interbank payments operator SISP reported an IT security incident o
 **[Comunicado do Banco de Cabo Verde sobre incidente de segurança na rede vinti4 (SISP)](https://www.bcv.cv/pt/O%20Banco/Sala%20de%20Imprensa/Arquivo/Paginas/Comunicado-5-de-dezembro-de-2026.aspx)** — Banco de Cabo Verde, 5 December 2026
 
 The Banco de Cabo Verde issued a statement on 5 December 2026 on a security incident at SISP, which runs the vinti4 card network. Banks have been told and have applied fraud controls and monitoring to cards and payment accounts. Payment services were not affected. The central bank will keep watching the case under its oversight powers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SCOPE Africa port cybersecurity project (EU)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Clôture de l'atelier régional Scope Africa à l'ISMI : Cap sur des ports africains plus sûrs et cyber-résilients](https://maritimafrica.com/cloture-de-latelier-regional-scope-africa-a-lismi-cap-sur-des-ports-africains-plus-surs-et-cyber-resilients/)** — Maritimafrica, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+West and Central African port officials drafted port cybersecurity roadmaps at an EU-funded workshop in Abidjan that closed on 11 December 2026. The workshop certified 22 auditors. From 2027 the project plans port assessments, security plans and training.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Enapor testa capacidade de resposta a crises cibernéticas no setor portuário](https://mindelinsite.com/atualidade/enapor-testa-capacidade-de-resposta-a-crises-ciberneticas-no-setor-portuario/)** — Mindel Insite, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Abidjan exercise, 8-11 December, for 11 partner ports under EU-funded SCOPE Africa; regional roadmap session.
 
 </div>
 
@@ -497,6 +519,14 @@ Summarised under [ICT Industry](#ict-industry).
 **[Observatório Nacional dos Direitos Humanos pretende tornar visíveis realidades ocultas em Cabo Verde](https://www.inforpress.cv/pt/observatorio-nacional-dos-direitos-humanos-pretende-tornar-visiveis-realidades-ocultas-em-cabo-verde)** — Inforpress, 11 December 2026
 
 Cabo Verde launched a National Human Rights Observatory on 11 December 2026, run through the national human rights commission. It has a digital platform with indicators, charts, maps and reference documents.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cabo Verde: Governo Cria Observatório Para Monitorizar Direitos Humanos Com 141 Indicadores](https://www.diarioeconomico.co.mz/2026/12/14/mundo/africa/cabo-verde-governo-cria-observatorio-para-monitorizar-direitos-humanos-com-141-indicadores/)** — Diário Económico, 14 December 2026
+
+141 indicators in three areas, a complaints tracker, partner-validated data; created by Resolution 2/2026.
 
 </div>
 
