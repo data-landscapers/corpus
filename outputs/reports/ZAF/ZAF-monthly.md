@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: ZAF
-ledger_rows: 130
+ledger_rows: 135
 not_held: 14
-record: 04a70f8b57bb
+record: cf0df4d5ba27
 ---
 
 # News, Nov – Dec 2026
@@ -109,6 +109,34 @@ In November 2026 a position paper presented to Parliament's communications commi
 **[Commission Settles with X Corp. and Concludes Voluntary Undertaking with X.AI](https://www.compcom.co.za/wp-content/uploads/2026/11/Media-Statement-Commission-reaches-settlement-agreement-with-XCorp-and-undertaking-with-XAI-18-November-2026.pdf)** — Competition Commission of South Africa, 18 November 2026
 
 South Africa's Competition Commission announced on 18 November 2026 a settlement with X Corp. and a voluntary undertaking from X.AI. Both companies withdrew their Competition Tribunal appeals against the media inquiry's remedies. X Corp's publisher support and digital literacy duties become two-year commitments. X.AI will train publishers twice a year on Grok settings.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybercrimes Act commencement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Question NW4394 to the Acting Minister of Police](https://pmg.org.za/committee-question/42038/)** — Parliamentary Monitoring Group, 25 November 2026
+
+SAPS: Cybercrimes Act mutual legal assistance sections 48-52 still not in force (Nov 2026).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybercrimes Act investigations, prosecutions and convictions</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Question NW4394 to the Acting Minister of Police](https://pmg.org.za/committee-question/42038/)** — Parliamentary Monitoring Group, 25 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -930,6 +958,20 @@ A white paper co-written by Microsoft says South African Copilot queries may be 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Human rights commission inquiry into data centres</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rights watchdog mulls subpoenas in data centre inquiry](https://www.timeslive.co.za/news/business/2026-12-12-rights-watchdog-mulls-subpoenas-in-data-centre-inquiry/)** — TimesLIVE (Sunday Times), 12 December 2026
+
+Commission weighs statutory subpoenas as some government stakeholders withhold information; no report date set.
+
+</div>
+
+</div>
+
 ### Energy
 
 <div class="monthly-story" markdown="1">
@@ -1132,6 +1174,20 @@ The web host HostAfrica said an attacker had read certain server credentials, di
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cloned South African Computer Journal website</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Editorial: Taking on the clones!](https://sacj.org.za/article/view/31229)** — South African Computer Journal (SACJ), 13 December 2026
+
+Editor says a cloned SACJ site published 14 never-reviewed papers, which OpenAlex then harvested.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -1329,6 +1385,20 @@ Capitec clients can send money to 26 countries through the Capitec app, on the c
 **[Mukuru Expands Into Everyday Banking With New Account and Card in South Africa](https://techafricanews.com/2026/12/11/mukuru-account-card-everyday-banking-south-africa/)** — Tech Africa News, 11 December 2026
 
 Mukuru launched an Account and Card in South Africa in September 2026. It extends the company's remittance business into everyday banking. Customers reach it through a community agent network, an app, WhatsApp and USSD. Monthly transactions can reach R150,000.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pay@ bill-payment platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Araxi targets global expansion as payments market shifts](https://www.timeslive.co.za/news/business/2026-12-12-araxi-targets-global-expansion-as-payments-market-shifts/)** — TimesLIVE (Sunday Times), 12 December 2026
+
+Terminal sales fell 58% in the half-year to September 2026; Halo Dot and Pay@ to carry expansion abroad.
 
 </div>
 

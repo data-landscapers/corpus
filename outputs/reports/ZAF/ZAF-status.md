@@ -1,12 +1,12 @@
 ---
 title: South Africa: status report
-compiled: 2026-12-12
+compiled: 2026-12-14
 place: ZAF
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 12
-sources_cited: 375
+sources_cited: 376
 sections_written: 39
 not_established: 1
 acquire_lines: 49
@@ -151,7 +151,7 @@ In February 2026 [the communications department told Parliament that mission-cri
 
 [Data centre infrastructure used by government entities must sit inside the country; no general localisation mandate applies beyond that](https://www.ensafrica.com/news/detail/8715/south-africas-new-national-cloud-and-data-pol/) (2024). [A March 2025 consultation paper would keep payment clearing and settlement data in the country](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation-oversight-and-supervision/document-for-comments/doc-for-comments-2025/Cloud%20computing%20and%20offshoring%20of%20data%20consultation%20paper_March%202025.pdf). [The Reserve Bank's draft Crypto Asset Manual would let providers host offshore within a group, but not in a sanctioned country](https://www.treasury.gov.za/comm_media/press/2026/Draft%20Crypto%20Assets%20Manual%202026-07-31.pdf) (July 2026).
 
-In May 2026 [the Human Rights Commission opened an inquiry into whether data-centre frameworks meet constitutional obligations](https://www.sahrc.org.za/index.php/sahrc-media/news-2/item/4479-media-advisory-south-african-human-rights-commission-calls-for-public-submissions-on-data-centres-and-human-rights-in-south-africa). In September 2026 [the commission said it had received more than 250 submissions](https://www.africanews.com/2026/09/04/civil-society-groups-in-south-africa-call-for-temporary-halt-to-new-data-centres/). [It named the key issue as the transparency of information on electricity and water demand, land use and community impacts](https://www.africanews.com/2026/09/04/civil-society-groups-in-south-africa-call-for-temporary-halt-to-new-data-centres/). It has published no finding, timetable or report date.
+In May 2026 [the Human Rights Commission opened an inquiry into whether data-centre frameworks meet constitutional obligations](https://www.sahrc.org.za/index.php/sahrc-media/news-2/item/4479-media-advisory-south-african-human-rights-commission-calls-for-public-submissions-on-data-centres-and-human-rights-in-south-africa). [It named opaque information on electricity, water, land use and community impacts as the key issue](https://www.africanews.com/2026/09/04/civil-society-groups-in-south-africa-call-for-temporary-halt-to-new-data-centres/) (September 2026). [In December 2026 the commission said it had begun drafting, was weighing subpoenas against unresponsive government stakeholders and had set no report date](https://www.timeslive.co.za/news/business/2026-12-12-rights-watchdog-mulls-subpoenas-in-data-centre-inquiry/).
 
 [Amazon Web Services opened its Cape Town region, its first in Africa, in April 2020](https://aws.amazon.com/about-aws/whats-new/2020/04/announcing-aws-africa-cape-town-region/). [Microsoft put R20.4 billion into its two South African regions over the three years to March 2025](https://news.microsoft.com/source/emea/features/microsoft-invests-zar-5-4bn-in-south-africa/). [In April 2026 it committed a further R5.4 billion for land, power and water readiness](https://africa.businessinsider.com/local/markets/microsoft-picks-south-africa).
 
