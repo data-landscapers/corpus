@@ -22467,7 +22467,7 @@
   "2026-12-12-zmb-zcsa-statement-immigration-system-security": {
     "published": "2026-12-12",
     "written": "2026-12-14",
-    "summary": "Zambia's Cyber Security Agency said on 11 December 2026 that it was investigating security concerns about the immigration management system. The Department of Immigration and Smart Zambia Institute are involved, and any effect on stored data had not been established."
+    "summary": "Zambia's Cyber Security Agency said on 11 December 2026 that it was investigating security concerns about the immigration management system. The Department of Immigration and Smart Zambia Institute are involved. Any effect on stored data had not been established."
   },
   "2026-12-12-zwe-are-digital-systems-safe-in-ai-age": {
     "published": "2026-12-12",
@@ -22717,7 +22717,7 @@
   "2026-12-13-tza-air-tanzania-sita-connect-go": {
     "published": "2026-12-13",
     "written": "2026-12-14",
-    "summary": "Air Tanzania is installing SITA Connect Go, a secure software-defined network, at its Dar es Salaam headquarters and across 15 regional airports, according to a December 2026 report."
+    "summary": "Air Tanzania is installing SITA Connect Go, a secure software-defined network, according to a December 2026 report. It covers the Dar es Salaam headquarters and 15 regional airports."
   },
   "2026-12-13-tza-katambi-whatsapp-monitoring-privacy-debate": {
     "published": "2026-12-13",
@@ -22847,7 +22847,12 @@
   "2026-12-14-amnesty-hidden-exploits-spyware-supply-chain": {
     "published": "2026-12-14",
     "written": "2026-12-14",
-    "summary": "Amnesty International reported in December 2026 that US firm Kryptos Logic supplied zero-day exploits to the spyware maker Intellexa between 2021 and 2024. Its forensic analysis indicates they were used against an Egyptian activist, Ahmed Eltantawy, and an Angolan journalist, Teixeira Cândido."
+    "summary": "Amnesty International reported in December 2026 that US firm Kryptos Logic supplied zero-day exploits to the spyware maker Intellexa. The supply ran between 2021 and 2024. Amnesty's forensic analysis indicates they were used against an Egyptian activist, Ahmed Eltantawy. An Angolan journalist, Teixeira Cândido, was also targeted."
+  },
+  "2026-12-14-asml-match-act-g20": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "The Netherlands planned to use the December 2026 G20 summit to challenge proposed US chip export controls under the MATCH Act. The bill would restrict sales and services in China by ASML, the Dutch maker of chip manufacturing equipment."
   },
   "2026-12-14-ben-digitalisation-services-publics-saccelere": {
     "published": "2026-12-14",
@@ -22862,17 +22867,37 @@
   "2026-12-14-ben-online-invoice-tracking-state-suppliers": {
     "published": "2026-12-14",
     "written": "2026-12-14",
-    "summary": "President Romuald Wadagni told Benin's National Assembly on 14 December 2026 that state suppliers will be able to track their invoices online from January. He blamed late payments on slow procedures and said the state has the money to pay."
+    "summary": "President Romuald Wadagni addressed Benin's National Assembly on 14 December 2026. He said state suppliers will be able to track their invoices online from January. He blamed late payments on slow procedures and said the state has the money to pay."
+  },
+  "2026-12-14-bfa-resina-retransmission-souverainete-numerique": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Burkina Faso's digital ministry says the national broadcaster carried the 11 December parade live over the government's own fibre network, RESINA. The broadcast did not use mobile networks. The ministry presents this as an example of digital sovereignty."
+  },
+  "2026-12-14-carnegie-ai-development-dividend-national-plans": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "A Carnegie Endowment paper argues that few countries have turned their AI strategies into funded, sequenced investments. It proposes government-led national transformation plans, with regional hubs connecting them to technical talent and capital."
+  },
+  "2026-12-14-chinese-scholars-g20-global-south-priorities": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Chinese scholars want Beijing to promote developing countries' priorities at the December 2026 G20 summit, including accessible AI and development finance. They warn that sidelining these issues and excluding South Africa could weaken developing countries' confidence in the G20."
   },
   "2026-12-14-civ-commerce-annuaire-statistique-systeme-information": {
     "published": "2026-12-14",
     "written": "2026-12-14",
-    "summary": "Côte d'Ivoire's commerce ministry opened a two-day workshop on 14 December 2026 to validate its statistical yearbook for 2020 to 2025. A senior official also called for a statistical information system, a secure database and a dashboard of sector indicators."
+    "summary": "Côte d'Ivoire's commerce ministry opened a two-day workshop on 14 December 2026. It is to validate the ministry's statistical yearbook for 2020 to 2025. A senior official also called for a statistical information system, a secure database and a dashboard of sector indicators."
   },
   "2026-12-14-civ-dgddl-sika-local-recettes-electroniques": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "Côte d'Ivoire's decentralisation directorate launched SIKA LOCAL in December 2026 to raise commune revenue through electronic tax collection. The programme with UNDP covers eight local authorities and carries US$3 million from the UN Joint SDG Fund."
+  },
+  "2026-12-14-cmr-unhcr-irhis-data-breach": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "UNHCR said on 4 December 2026 that an attacker had accessed its refugee health platform, possibly affecting about 660,000 people in 11 countries, including Cameroon. No country figure has been published. An observatory warns people in Cameroon to beware of fraudulent messages posing as UNHCR."
   },
   "2026-12-14-cod-48000-dossiers-fonciers-numerises": {
     "published": "2026-12-14",
@@ -22884,10 +22909,25 @@
     "written": "2026-12-14",
     "summary": "DR Congo's 2027 draft finance law schedules CDF 264.3 billion for its identification office over 2027 to 2029. The country also has a 15-year partnership with Margins ID Group for biometric identity cards."
   },
+  "2026-12-14-cod-recensement-echeances-etat-civil-identification": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "President Tshisekedi set July 2027 for the DR Congo census count. He told the government to publish results that year. Identification, civil registration and the census must be coordinated. Their purposes stay separate and personal data protected."
+  },
   "2026-12-14-cod-renafin-femmes-inclusion-numerique": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "A National Network of Women for Digital Inclusion was launched in Kinshasa in December 2026. A representative of the digital minister set out four priorities, including connecting all 145 territories and producing data broken down by sex."
+  },
+  "2026-12-14-cod-sadc-donnees-agricoles-sosar-ii": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "The DR Congo agriculture ministry opened a workshop in Mbanza-Ngungu on 14 December. The Food and Agriculture Organization backs it. It covers farm information tools and post-harvest losses, to support regional trade."
+  },
+  "2026-12-14-cod-tshisekedi-11000-km-fibre-5g-state-of-nation": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "President Tshisekedi told Parliament that over 11,000 km of fibre is planned. The World Bank and France's development agency support the project. He said commercial 5G is being prepared."
   },
   "2026-12-14-com-inseed-rgph5-formation-recensement-pilote": {
     "published": "2026-12-14",
@@ -22914,10 +22954,20 @@
     "written": "2026-12-14",
     "summary": "Cabo Verde launched a National Human Rights Observatory in December 2026, with 141 indicators on human rights, children and LGBTQIA+ people. The platform also lets citizens file complaints and track them. Partner institutions supply and validate the data, under the National Commission for Human Rights and Citizenship."
   },
+  "2026-12-14-dfc-strategy-africa-value-chains-infrastructure": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Caroline Vik of the US International Development Finance Corporation set out its African priorities: supply chains, strategic sectors and trade infrastructure. Data centres, subsea cables and fibre from trusted vendors are among them. The agency says it has committed more than $14 billion across the continent."
+  },
   "2026-12-14-dji-adi-feuille-de-route-zlecaf-douanes-numeriques": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "Djibouti launched a roadmap for the African Continental Free Trade Area, reported in December 2026. Digitising customs is one of its three priorities."
+  },
+  "2026-12-14-dji-alqarn-numerisation-journal-al-umma": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Djibouti's communication minister, Mohamed Abdoulkader Moussa, reviewed the digitisation of the newspaper La Nation, called Al Umma in Arabic. A test version of the platform is running and issues dating back to 1954 have been scanned. He wants the service live in the third quarter; the account gives no year."
   },
   "2026-12-14-dlocal-rachete-mint-code-solutions": {
     "published": "2026-12-14",
@@ -22927,7 +22977,7 @@
   "2026-12-14-drc-awards-15-year-national-id-card-production-contract-to-margins-id-group": {
     "published": "2026-12-14",
     "written": "2026-12-14",
-    "summary": "ICPS, a subsidiary of Margins ID Group, is to make the DR Congo's national identity cards under a 15-year public-private partnership with the identification office, ONIP, Tech Africa News reported in December 2026."
+    "summary": "ICPS, a subsidiary of Margins ID Group, is to make the DR Congo's national identity cards, Tech Africa News reported in December 2026. The work falls under a 15-year public-private partnership with the identification office, ONIP."
   },
   "2026-12-14-dza-65-projets-agritech-entrepreneuriat-numerique": {
     "published": "2026-12-14",
@@ -22937,7 +22987,7 @@
   "2026-12-14-dza-digitalisation-bill-final-study-stage": {
     "published": "2026-12-14",
     "written": "2026-12-14",
-    "summary": "Algeria's High Commission for Digitisation said on 13 December 2026 that the government's General Secretariat is completing its study of a digitalisation bill. The commission described rules on digital rights, sovereignty and official digital documents, alongside a sovereign data-exchange network."
+    "summary": "Algeria's High Commission for Digitisation spoke on a digitalisation bill on 13 December 2026. It said the government's General Secretariat is completing its study of the bill. The commission described rules on digital rights, sovereignty and official digital documents. It also described a sovereign data-exchange network."
   },
   "2026-12-14-dza-djezzy-nesda-inclusion-numerique-microentreprises": {
     "published": "2026-12-14",
@@ -22949,15 +22999,100 @@
     "written": "2026-12-14",
     "summary": "A column in L'Echo d'Algérie maps the country's data-centre build, from the government services hub at Mohammadia and Blida to sites in Oran and Bouira. It cites a November 2026 contract of 39.8 billion dinars for a Chinese consortium to build a disaster recovery centre. Mobilis's planned Tier IV site has no commissioning date."
   },
+  "2026-12-14-dza-horizons-interoperabilite-reseau-souverain": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "An official of Algeria's High Commission for Digitalisation said public bodies exchange data over a secure national network that is independent of the internet. She said the data governance system treats data as a sovereign asset of the state."
+  },
   "2026-12-14-egy-amnesty-securitylab-intellexa-zero-day-supply-chain": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "Amnesty International's Security Lab reported in December 2026 that the US firm Kryptos Logic supplied hacking exploits to the spyware company Intellexa. It says they were used against targets including the Egyptian activist Ahmed Eltantawy. Kryptos Logic replied that it stopped working with Intellexa after the US Treasury designation of March 2024."
   },
+  "2026-12-14-egy-data-centre-strategy-q1-2027": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Egypt's Cabinet information centre expects a national data-centre strategy in the first quarter of 2027. Its analysis argues that hosting and computing would keep more value in Egypt than carrying transit traffic alone. It names land, building permits and access to telecom infrastructure as remaining barriers."
+  },
+  "2026-12-14-egy-developpp-ventures-launches-egypt-flat6labs": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Germany's develoPPP Ventures opened in Egypt with Flat6Labs in December 2026. Selected start-ups can receive EUR 100,000 without giving up equity, provided they match it with private investment. Applications close on 31 December 2026."
+  },
+  "2026-12-14-egy-national-charter-responsible-ai-children": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Youm7 examines the charter on responsible AI for children that Egypt's communications ministry issued in December 2026. The charter sets nine values, requires controls suited to a child's age and bars discrimination between children. The paper asks how those principles can be enforced and who answers when a child is harmed."
+  },
+  "2026-12-14-egypts-banknbox-softpos-technology-adopted-by-12-financial-institutions": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "banknbox says 12 banks and electronic payment companies in Egypt have adopted its SoftPOS technology. It turns compatible smartphones into terminals that take contactless payments."
+  },
+  "2026-12-14-egypts-valu-partners-elgameya-to-bring-digital-savings-circles-to-its-app": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "The Egyptian fintech companies Valu and ElGameya will offer digital savings circles to eligible customers inside the Valu app. Members of a circle pay in regularly and take turns receiving the pooled sum. ElGameya reports more than one million registered users."
+  },
+  "2026-12-14-elvis-gyasi-owusu-mechafrica-offline-farmers": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "A profile describes MechAfrica, a platform led by Ghanaian engineer Elvis Gyasi Owusu that links farmers to mechanisation, crop treatment and transport providers. Farmers can send requests by short code from a basic phone, without internet access."
+  },
+  "2026-12-14-eth-ena-egp-369-institutions": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Ethiopia's procurement authority reported in December 2026 that 369 federal institutions and branches now buy entirely through the electronic government procurement system. It said digitising public procurement and property management has helped protect public resources from malpractice."
+  },
+  "2026-12-14-eu-cloud-sovereignty-collides-gdpr": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Kenneth Propp of the Atlantic Council argues that the EU's proposed Cloud and AI Development Act does not fully conform to its data protection law. The European Data Protection Supervisor identified areas of potential tension in July 2026."
+  },
+  "2026-12-14-european-capital-for-rural-networks-arrives-with-supplier-conditions": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Tech Africa News analyses Vodafone's €433 million European loan and grant package, announced on 1 December, for networks in five African countries. The financed rollout names Ericsson and Nokia as suppliers. The article asks whether that dependence will raise costs over the equipment's life."
+  },
+  "2026-12-14-fpif-ai-new-extractive-economy": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "A Foreign Policy In Focus essay calls the AI economy extractive, both of minerals, energy and water and of people's data. It argues that the leading firms profit mainly from controlling and selling data."
+  },
+  "2026-12-14-g20-ai-rules-without-us-china": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Britain opened its G20 presidency by seeking global AI principles, after the United States and China offered little on AI safety at the Miami summit. It proposes a Manchester Compact for the November 2027 summit."
+  },
+  "2026-12-14-g20-leaders-press-trump-ai": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Several G20 leaders used the Miami summit in December 2026 to urge President Trump to support regulation of AI. Trump prefers to let developers police themselves."
+  },
+  "2026-12-14-g20-miami-burnham-ai-safety-compact": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "The British prime minister, Andy Burnham, is seeking G20 support in Miami for global AI safety standards, to be agreed when the UK hosts next year. He acknowledged that bringing in the United States and China will be difficult. His principles include human control of AI and independent evaluation in laboratories."
+  },
   "2026-12-14-gab-emirats-numerisation-services-publics-interconnexion": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "Gabon's digital economy minister met a United Arab Emirates delegation in December 2026 to prepare the linking of public administrations from 2027. The aim is that people no longer resubmit documents the state already holds."
+  },
+  "2026-12-14-gabon-sigrh-systeme-numerique-agents-publics": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Gabon plans a single human resources system for public servants, due to be operating in 2027. Ministers met in December 2026 on a planned hackathon to help build it. It is meant to connect with the payroll, budget and national identification systems."
+  },
+  "2026-12-14-gha-dobiison-ashanti-empire-immersive-game-afd": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Selasie Awity, founder of the Ghanaian studio Dobiison, has unveiled an immersive game about the Ashanti Kingdom and the creation of the Golden Stool. The French Development Agency is reported to have supported it, with no amount stated."
+  },
+  "2026-12-14-gha-op-ed-ai-consent-reversible-ai": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "An opinion writer in ModernGhana argues that Ghana has an AI strategy but no AI-specific law in force. Consent to data processing, the author says, is not public consent to automated decisions. People need to be told, to be able to refuse, and to have decisions that can be reversed."
   },
   "2026-12-14-gha-telecel-ceo-2025-profit-network-investment": {
     "published": "2026-12-14",
@@ -22969,35 +23104,100 @@
     "written": "2026-12-14",
     "summary": "Ghana's digital ministry and UNICEF agreed in December 2026 to formalise a partnership on child online protection. A joint work plan is due in the first quarter of 2027, and legislative changes are expected to take effect that year."
   },
+  "2026-12-14-gin-kankan-parquet-derives-numeriques": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "The public prosecutor in Kankan, Guinea, warned in December 2026 that posting or sharing defamatory, insulting or non-consensual intimate content can lead to prosecution. Penalties can reach five years in prison and a fine of 300 million Guinean francs."
+  },
+  "2026-12-14-gmb-cg-credits-barrow-gra-digital-reforms": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "The Gambia's revenue chief, Yankuba Darboe, credited President Barrow's backing for the authority's digital reforms despite strong resistance. He said collections reached D25.3 billion in 2025. He also warned clearing agents that breaking customs rules can bring fines or loss of their licence."
+  },
   "2026-12-14-gmb-gra-commissioner-warns-clearing-agents": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "The head of the Gambia Revenue Authority warned customs clearing agents in December 2026 that breaches could cost them their licences. He cited five years of customs digitalisation, including ASYCUDA World and a national single window. Alport Banjul said it plans a terminal operating system before March."
+  },
+  "2026-12-14-gmb-sonatel-monty-comium-digital-sovereignty": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "A column in The Standard argues that Sonatel's purchase of 35% of Gambian operator Comium may have transferred management control without regulatory approval. The communications ministry has said no approval was granted. The column asks the regulator, PURA, to publish a reasoned ruling."
   },
   "2026-12-14-hercle-crisscross-african-payments": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "Hercle and CrissCross announced a payments partnership in December 2026. It joins Hercle's regulated stablecoin and currency liquidity in Europe with CrissCross's exchange, collection and payout services in over 30 African markets."
   },
+  "2026-12-14-how-accion-ventures-thinks-about-african-fintech": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Accion Ventures managing partner Amee Parbhoo spoke to TechCabal. Africa has had just under 20% of the fund's investment. Early African bets were digital lenders. Newer ones build tools for other financial firms."
+  },
   "2026-12-14-how-blockchain-is-being-used-to-fight-counterfeit-drugs-in-africa": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "Nigeria's drug regulator will start enforcing its medicine traceability rules on 1 January 2027, beginning with narcotics and controlled substances. The rules require serialised barcodes and leave blockchain optional."
   },
+  "2026-12-14-igf-2026-nairobi-kenya-calls-for-equitable-sharing-of-indigenous-knowledge-in-ai": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Kenya told the Internet Governance Forum in Nairobi that AI use of indigenous knowledge needs consent. Holders should take part and share benefits. It is drafting an AI policy and reviewing its data rules."
+  },
+  "2026-12-14-igf-2026-nairobi-kenya-opens-internet-governance-forum-2026-in-nairobi": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Kenya's ICT Cabinet Secretary, William Kabogo, and UN Under-Secretary-General Li Junhua marked the opening of the Internet Governance Forum in Nairobi. This year's theme is governing the internet in the age of intelligence."
+  },
+  "2026-12-14-investors-have-choices-american-gulf-capital-africa": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "A summit panel in Mauritius on 9 December discussed how to draw American and Gulf investment into Africa. Mauritius's junior finance minister pitched the country as a host for AI data and cybersecurity centres serving the continent. Speakers also disagreed on whether stablecoins would ease cross-border payments."
+  },
+  "2026-12-14-ken-ai-bill-planned-january-2027": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Kenya's ICT ministry plans to develop an AI and Other Emerging Technologies Bill in January 2027. Its draft policy is being revised after consultation closed on 4 August 2026. The revision goes next to the Attorney-General for validation."
+  },
+  "2026-12-14-ken-ca-igf-2026-joint-approach-digital-policy": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Kenya's Communications Authority called in December 2026 for government, industry, civil society and technical experts to shape digital policy together. The call came as Nairobi hosted the Internet Governance Forum."
+  },
   "2026-12-14-ken-cbk-psp-identity-verification-directive": {
     "published": "2026-12-14",
     "written": "2026-12-14",
-    "summary": "A December 2026 directive from the Central Bank of Kenya bars payment service providers from taking on customers or merchants on an AI decision alone. It also sets four levels of identity verification and requires incidents to be reported within 24 hours."
+    "summary": "A December 2026 directive from the Central Bank of Kenya applies to payment service providers. It bars them from taking on customers or merchants on an AI decision alone. It also sets four levels of identity verification. Incidents must be reported within 24 hours."
   },
   "2026-12-14-ken-digital-occurrence-book-reporting-january-2027": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "Kenya's Interior Cabinet Secretary said in December 2026 that the public will be able to file police Occurrence Book reports by mobile phone from January 2027. A police command and control centre is nearing completion."
   },
+  "2026-12-14-ken-mfa-hosts-un-internet-governance-forum-2026": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "The 21st UN Internet Governance Forum opened in Nairobi on 14 December 2026 and runs to 18 December. Kenya's foreign ministry said more than 5,000 delegates were expected."
+  },
   "2026-12-14-ken-ria-meaningful-digital-inclusion-preliminary-findings": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "Preliminary 2026 survey results from Research ICT Africa show 61% of Kenyan adults using the internet, up from about 27% in 2012. Among users, only 21% bank online and 29% access government services."
+  },
+  "2026-12-14-kenya-germany-discuss-stronger-cooperation-in-digital-transformation-ai-and-cybe": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Kenyan and German officials discussed cooperation on data protection, cybersecurity, AI and the digital economy, Tech Review Africa reported in December 2026. They also covered progress towards mutual data protection adequacy between Kenya and the European Union."
+  },
+  "2026-12-14-kenya-meta-explore-collaboration-to-drive-digital-economy": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Kenya's ICT Cabinet Secretary met a Meta delegation to discuss online safety, content regulation, AI policy and connectivity. Their talks also covered digital literacy and the plan to extend fibre to 100,000 kilometres."
+  },
+  "2026-12-14-lbr-it-expert-challenges-nir-oesd-deal": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Ounzuba Kemeh-Gama, who says he led the original design of Liberia's biometric ID system, has asked lawmakers to defer ratifying the NIR-OeSD concession. His letter of 7 December 2026 questions the company's record and its selection without competing bids."
   },
   "2026-12-14-lbr-largest-open-data-improvement-odin": {
     "published": "2026-12-14",
@@ -23019,10 +23219,30 @@
     "written": "2026-12-14",
     "summary": "Libya's General Information Authority and UNDP launched the country's seventh human development report on 14 December 2026, focused on digitalisation. It finds that gaps in connectivity and digital skills can limit who benefits from online services."
   },
+  "2026-12-14-mar-ai-five-risks-five-opportunities": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "A TelQuel feature weighs AI's risks and opportunities for Morocco in jobs, data centres, sovereignty, profitability and public administration. It cites an estimate that AI will affect 4.6 million Moroccan jobs by 2030."
+  },
+  "2026-12-14-mar-cndp-dataverse-ai-individual-rights": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Morocco's data authority president said AI use of personal data must follow the law. He spoke at a Khouribga hackathon. Innovation, he argued, needs safeguards for rights and freedoms."
+  },
   "2026-12-14-mar-dgssi-guide-ai-public-sector": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "Morocco's cybersecurity authority has published a guide to using AI in public administration. It matches types of tool to the sensitivity of data and calls for human approval of sensitive actions."
+  },
+  "2026-12-14-mar-ecofin-245m-startup-funding": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Morocco plans to make nearly 2.5 billion dirhams (US$245 million) available to fund startups under its Digital Morocco 2030 strategy. Two venture capital funds have made first investments, and the government wants 3,000 recognised startups by 2030."
+  },
+  "2026-12-14-match-act-export-controls-allies": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "CEPA examines a US bill that would press the Netherlands and Japan to match new controls on chipmaking tools sold to China. It warns that suppliers face US penalties if they refuse and Chinese retaliation if they comply. The bill was stalled in Congress."
   },
   "2026-12-14-mdg-ambohitrimanjaka-orange-digital-library": {
     "published": "2026-12-14",
@@ -23044,6 +23264,16 @@
     "written": "2026-12-14",
     "summary": "The head of Mali's data protection authority has called for a law specific to artificial intelligence. He said the 2013 personal data law does not cover emerging technologies well enough."
   },
+  "2026-12-14-mli-cyber-citizenship-campaign": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "A private initiative in Mali began a training module on digital citizenship on 11 December, for users of the Chine Sougouba app. Topics included disinformation, artificial intelligence and digital law. The organiser, Allaye Guindo, wants to reach a million people."
+  },
+  "2026-12-14-modi-g20-fast-cross-border-payments": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "India's prime minister, Narendra Modi, proposed three G20 initiatives, on deregulation, credit ratings and cross-border transfers. He argued that mistaken views of creditworthiness raise borrowing costs for countries in the Global South. The transfer proposal seeks faster, cheaper and safer remittances."
+  },
   "2026-12-14-moneybadger-bitcoin-settlement-service": {
     "published": "2026-12-14",
     "written": "2026-12-14",
@@ -23057,7 +23287,12 @@
   "2026-12-14-moz-telecom-law-revision-regulator-shutdown-powers": {
     "published": "2026-12-14",
     "written": "2026-12-14",
-    "summary": "Mozambique's parliament approved a revised telecommunications law on 14 December 2026, reported as a first, general vote by one outlet and as awaiting promulgation by another. It would allow court-ordered suspension of phone or internet services in serious emergencies, and judge-ordered retention of call and location data."
+    "summary": "Mozambique's parliament approved a revised telecommunications law on 14 December 2026. One outlet reported this as a first, general vote; another said the law awaits promulgation. It would allow court-ordered suspension of phone or internet services in serious emergencies. Judges could also order retention of call and location data."
+  },
+  "2026-12-14-mrt-enabel-sigrh-health-workforce-system": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Mauritania's health ministry launched a human resources system in December 2026 covering more than 11,000 health workers from recruitment to retirement. It uses biometric identification and is hosted in the country. Belgium's Enabel provided technical support under an EU-funded project."
   },
   "2026-12-14-mrt-sigar-platform-tablets-inland-fisheries-undp": {
     "published": "2026-12-14",
@@ -23069,6 +23304,16 @@
     "written": "2026-12-14",
     "summary": "Mauritius began testing cell broadcast disaster alerts to mobile phones on 11 December 2026. India is supplying the software free and granting 120 million Mauritian rupees for capital costs. The National Audit Office had reported no progress on the broadcast centre as at mid-2024."
   },
+  "2026-12-14-mus-mlc-zero-rating-digital-driving-licence": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "The Mauritius Labour Congress has welcomed the zero-rating of the KOREK! app, which carries the digital driving licence. It asks that police accept a certified photocopy of the licence from drivers without smartphones."
+  },
+  "2026-12-14-nala-acquires-fca-authorised-mon-remit-to-expand-uk-payments-operations": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Payments company NALA has bought Mon Remit, a London remittance firm authorised by the UK Financial Conduct Authority. The change of ownership was approved in October 2026 and gives NALA its own UK payment institution."
+  },
   "2026-12-14-ner-census-digital-mapping-projects": {
     "published": "2026-12-14",
     "written": "2026-12-14",
@@ -23079,20 +23324,65 @@
     "written": "2026-12-14",
     "summary": "Niger's vocational training ministry signed a three-year, renewable agreement with DHY Technologie on 11 December 2026. It covers bringing digital tools and AI into courses, training instructors and adding internships."
   },
+  "2026-12-14-ner-saje-2026-aes-digital-sovereignty": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "A youth enterprise and employment fair opened in Niamey, running from 12 to 18 December 2026, on AI, digital sovereignty and jobs. A consortium from the Alliance of Sahel States co-organises it, with Morocco as guest of honour."
+  },
   "2026-12-14-nga-fg-google-100000-career-certificate-scholarships-3mtt": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "Nigeria's communications ministry and Google announced 100,000 funded Google Career Certificate scholarships under the 3MTT programme. Distribution starts in January 2027."
+  },
+  "2026-12-14-nga-nba-president-cybercrimes-act-journalists": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "The head of the Nigerian Bar Association, Oyinkansola Badejo-Okusanya, criticised the use of the Cybercrimes Act against journalists. She cited the prosecution of two Foundation for Investigative Journalism reporters. She asked the Attorney-General and the police chief to review pending cases under the law."
+  },
+  "2026-12-14-nga-ndpc-mandatory-dpias-ai": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "A Nigeria Data Protection Commission officer called for mandatory data protection impact assessments, ethical reviews and technical audits for AI systems. He said the audits should cover training datasets and automated decisions, to address bias and unauthorised data harvesting."
   },
   "2026-12-14-nga-nucap-china-industrial-bank-tower-deal": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "Nigeria's communications ministry and China's Industrial Bank have agreed a deal for at least 1,000 rural tower sites under the NUCAP programme, reported in December 2026. No value, terms or signing date were given."
   },
+  "2026-12-14-nga-plateau-4000-tablets-ndstep-afd-colleges": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Nigeria's federal government has given 4,000 tablets to students in Plateau State under its NDSTEP programme. The state governor said the French development agency AFD is financing work on three technical institutions, without giving a sum."
+  },
+  "2026-12-14-nigeria-national-theatre-where-the-internet-stops": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Lagos's National Theatre reopened in October 2025 after restoration but still lacks dependable internet indoors, TechCabal reports. Engineers argue that the National Building Code should require ducts and space for telecoms equipment."
+  },
+  "2026-12-14-pick-n-pay-suspends-online-shopping-amid-security-incident-probe": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "South African retailer Pick n Pay took its asap! app and website offline on 12 December 2026 after an attempted intrusion. An initial investigation found that attackers reached the personal information of 34 customers. The company said it had begun notifying the Information Regulator."
+  },
+  "2026-12-14-rwa-satellite-smart-irrigation-platform": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "The Rwanda Space Agency is developing a satellite-based application to show where and when irrigation is needed. An early version is undergoing technical validation before ministries review it for use by agricultural planners."
+  },
+  "2026-12-14-rwanda-space-agency-holds-consultations-with-eu-french-agencies-on-geohub-phase": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "The Rwanda Space Agency discussed a second phase of GeoHub, the national geospatial data platform, with the EU delegation and two French agencies. The first phase deployed tools in agriculture, irrigation and forestry."
+  },
   "2026-12-14-sahel-new-internet-routes-to-the-sea": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "La Tribune Afrique reported in December 2026 on new internet routes from the Sahel to the Mediterranean. Niger and Algeria linked their fibre networks in October 2026, and the Niger to Chad segment passed provisional technical acceptance in December. That segment could give Chadian operators another route once it is in service."
+  },
+  "2026-12-14-sdn-ethical-hacking-platform-design": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Sudan's digital ministry introduced BugBounty.sd on 11 December, where researchers can report security flaws to participating organisations in confidence. Cash rewards are expected only later. The national cybersecurity agency can intervene if an organisation misses its deadline to fix a flaw."
   },
   "2026-12-14-sdn-mtn-momo-relaunch-ussd": {
     "published": "2026-12-14",
@@ -23104,10 +23394,25 @@
     "written": "2026-12-14",
     "summary": "North Kordofan's revenue agency signed with several banks on 14 December 2026 to activate the Isali electronic collection system. The state finance ministry presented it as a resumption of reforms that the war had halted."
   },
+  "2026-12-14-sen-mesri-interoperable-architecture": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Senegal's higher education ministry validated the workflows for its planned applications at a workshop in August 2026. It approved its digital roadmap in July and intends to deploy seven interoperable software systems."
+  },
   "2026-12-14-sen-tax-code-digital-economy": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "Senegal's Council of Ministers adopted a draft General Tax Code in December 2026 that extends the tax base to the digital economy and electronic money. It would tax non-resident digital firms with a significant presence. The National Assembly has yet to vote, and no rates were published."
+  },
+  "2026-12-14-sle-appn-assembly-egp-rollout": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Sierra Leone hosted the African Public Procurement Network assembly in December 2026. Vice President Jalloh urged compatible digital procurement platforms. Over 500 firms have registered on the national system since January."
+  },
+  "2026-12-14-sle-salima-bah-digital-creators": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Sierra Leone's communications minister, Salima Bah, said the government is talking to TikTok, Google, YouTube and Meta about wider monetisation for local creators. It is also exploring joint action with other African countries. She called for more training, finance and intellectual property protection."
   },
   "2026-12-14-smart-africa-partners-kenya-school-of-government-to-train-500-public-officials": {
     "published": "2026-12-14",
@@ -23127,22 +23432,37 @@
   "2026-12-14-tcd-batha-fibre-ngoura-ati-oum-hadjer": {
     "published": "2026-12-14",
     "written": "2026-12-14",
-    "summary": "Chad took administrative reception in December 2026 of a 405 km fibre line linking Ngoura, Ati and Oum-Hadjer in Batha province."
+    "summary": "Chad took administrative reception of a new fibre line in December 2026. The 405 km line links Ngoura, Ati and Oum-Hadjer in Batha province."
   },
   "2026-12-14-tgo-arcep-equipment-homologation-rules": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "Togo's telecoms regulator, ARCEP, issued new equipment approval rules in September 2026. Terminal and radio equipment needs prior approval, certificates last five years and installers must be approved. The decision applies a UEMOA directive of 2023 and repeals the 2001 rules."
   },
+  "2026-12-14-tgo-identification-biometrique-keran": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Mass biometric enrolment began on 14 December 2026 at 114 centres in Togo's Kéran prefecture and is due to last a month. The World Bank-backed e-ID project aims to give every resident a unique identification number."
+  },
   "2026-12-14-tgo-information-geospatiale-un-igif": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "Togo is hosting a UN-backed conference on geospatial information in Lomé from 15 to 18 December 2026. The aim is to set priorities for modernising the national system and sharing data between government bodies."
   },
+  "2026-12-14-the-market-data-problem-why-african-farmers-still-sell-at-a-loss": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "An explainer says many African smallholders sell at a loss. They lack timely price and buyer information. Price services help, but farmers also need transport, storage and processing."
+  },
   "2026-12-14-trans-saharan-fibre-backbone-six-new-countries": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African Republic, Senegal and Sudan onto the Trans-Saharan fibre committee. Their participation has yet to be confirmed."
+  },
+  "2026-12-14-tun-cour-des-comptes-plateforme-ia-sanad": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Tunisia's Court of Accounts has set up Sanad, an artificial intelligence platform for its audit work. It was adapted from Diwan Bot, a tool built by Libya's audit court, whose technical team installed it in Tunisia."
   },
   "2026-12-14-tza-africa-ip-register-zanzibar-meeting": {
     "published": "2026-12-14",
@@ -23167,17 +23487,37 @@
   "2026-12-14-uga-cipesa-napbhr-digital-rights": {
     "published": "2026-12-14",
     "written": "2026-12-14",
-    "summary": "CIPESA reported in December 2026 that Uganda's 2021 to 2026 plan on business and human rights had no digital rights provisions. The plan's final evaluation names digital inclusion, data governance, responsible AI and platform regulation as priorities for its successor."
+    "summary": "CIPESA reported in December 2026 on Uganda's 2021 to 2026 plan on business and human rights. It found the plan had no digital rights provisions. The plan's final evaluation names priorities for its successor. They are digital inclusion, data governance, responsible AI and platform regulation."
   },
   "2026-12-14-uga-east-african-ict-infrastructure-sharing-stalled": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "COMESA is developing a regional platform to coordinate shared investment in roads, power, water and fibre, officials told a Kampala ICT meeting in December 2026. A Ugandan ministry officer said regional infrastructure-sharing frameworks remain largely unimplemented."
   },
+  "2026-12-14-uga-mutabazi-trust-ai-governance-op-ed": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "In an opinion column, Godfrey Mutabazi asks Uganda to publish an online ledger of every AI system that government bodies propose or run. He also wants impact assessments before high-risk uses, and a way for people to challenge decisions."
+  },
   "2026-12-14-uga-next-creata-c2d2-digital-creative-skills": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "Uganda's Next Media expects its Next Creata programme to train over 9,000 young women in four cities by the end of 2028. It is adding C2D2, a digital-skills course for music creators, with UgaTunes."
+  },
+  "2026-12-14-uga-utel-rowad-backbone-control": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "A commentary asks who should control Uganda's national fibre backbone. It is central to Rowad Capital's proposed US$225 million UTel investment. Museveni wrote that government should cancel if Rowad failed to invest."
+  },
+  "2026-12-14-undp-kenyan-partners-showcase-15-home-grown-ai-innovations-at-accelerator-impact": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Kenyan startups, public institutions and universities presented 15 AI innovations on 11 December 2026, aimed at public services and green technology. The accelerator is run by UNDP with the ICT ministry, the Technopolis Development Authority and Pathways Technologies."
+  },
+  "2026-12-14-us-taiwan-export-control-ai-compute": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "A Just Security analysis says US controls now address both where advanced AI chips go and who rents their computing power remotely. Taiwan has committed to align with US rules, but its draft bill covers only shipments. The author argues that it should cover rental too."
   },
   "2026-12-14-vodacom-mozambique-launches-vodacloud-for-local-data-hosting": {
     "published": "2026-12-14",
@@ -23189,10 +23529,45 @@
     "written": "2026-12-14",
     "summary": "Waltons and Taxi Connect are testing stationery orders by WhatsApp, delivered by local drivers in Soweto and Alexandra. ITWeb reported in December 2026 that the pilot runs to 31 January 2027."
   },
+  "2026-12-14-what-it-will-take-to-scale-africas-cloud-adoption": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "An Amazon Web Services regional manager said aligned rules could ease cloud adoption. The company now focuses on Kenya, Nigeria and South Africa. It understands their rules better."
+  },
+  "2026-12-14-whatsapp-wobbles-while-metas-status-page-shrugs": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Outage trackers recorded problems with WhatsApp and other Meta services on 14 December, including reports from South Africa's main cities. Meta's status page listed faults only in some business products."
+  },
+  "2026-12-14-world-bank-group-ai-academy-brings-together-officials-from-25-countries-to-devel": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "More than 100 officials from over 25 countries attended the World Bank Group's AI Academy for Governments in Seoul in October 2026. Over two days, delegations identified what was holding back AI in their countries and designed responses."
+  },
+  "2026-12-14-world-stops-waiting-us-china-ai-deal": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "POLITICO reports that diplomats and safety advocates expect no US-China agreement on AI risks at the G20 summit in Florida. Middle powers are meeting AI company chiefs there and looking to the United Kingdom for leadership."
+  },
+  "2026-12-14-xaf-kariuki-beyond-the-ai-race-what-africa-needs-to-govern": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "In a LinkedIn essay, Magdalene Kariuki argues that African AI governance should be judged by results in health, farming and public institutions. The essay proposes that regional bodies coordinate infrastructure, standards and data arrangements. It defines sovereignty as the ability to set the terms of technological dependence."
+  },
+  "2026-12-14-xgl-google-unesco-super-creators-toolkit-igf": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "UNESCO and Google launched a free guide for content creators on informed and ethical use of AI, at the Internet Governance Forum. It was piloted in Kenya, Egypt, Brazil and Indonesia and tested by 140 creators."
+  },
   "2026-12-14-yas-group-partners-whale-cloud-to-modernise-telecom-operations-across-five-afric": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "Yas Group has signed Whale Cloud to modernise its operations and business support systems, as reported in December 2026. The work covers Tanzania, Madagascar, Senegal, Togo and Comoros, as well as Wananchi Group. No contract value was given."
+  },
+  "2026-12-14-zaf-cdh-ai-framework-fintechs": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "The law firm Cliffe Dekker Hofmeyr explains what a 1 December discussion paper from South Africa's financial regulators could mean for fintechs. The paper sets no requirements, though existing laws already apply to AI. It raises risk-based oversight of uses such as credit assessment and fraud detection."
   },
   "2026-12-14-zaf-chartwell-data-centre-environmental-authorisation": {
     "published": "2026-12-14",
@@ -23204,10 +23579,20 @@
     "written": "2026-12-14",
     "summary": "South Africa's first Google Innovation Centre opened on 4 December 2026 at a technical college campus in Soweto. It follows a March agreement between Google and the higher education department on AI and digital skills."
   },
+  "2026-12-14-zmb-mafinga-sct-digital-literacy-campaign": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "Mafinga District in Zambia has launched a digital literacy campaign for people receiving Social Cash Transfers. It aims to help them use digital payment services safely."
+  },
   "2026-12-14-zmb-public-protector-digitalisation-toll-free": {
     "published": "2026-12-14",
     "written": "2026-12-14",
     "summary": "Zambia's Public Protector has received ICT equipment and opened a toll-free complaints line, which so far only Zamtel subscribers can use. The office had resolved 2,560 of 5,020 maladministration complaints by 30 September 2026."
+  },
+  "2026-12-14-zmb-zambian-economist-ai-productivity": {
+    "published": "2026-12-14",
+    "written": "2026-12-14",
+    "summary": "A Zambian Economist article argues that AI cannot raise productivity without reliable power, affordable internet, roads and finance. It urges government to apply AI to specific problems, build local skills and show what each project has achieved."
   },
   "2026-12-14-zmb-zcsa-castlerat-malware-alert": {
     "published": "2026-12-14",
