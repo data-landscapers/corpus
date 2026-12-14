@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: TGO
-ledger_rows: 47
+ledger_rows: 49
 not_held: 12
-record: 8a64b69d08bc
+record: a60735f9bf59
 ---
 
 # News, Nov – Dec 2026
@@ -36,6 +36,8 @@ record: 8a64b69d08bc
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -122,6 +124,20 @@ Togo's media regulator, HARC, has made social media regulation a priority for 20
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Cybersecurity and cybercrime statute and its 2022 amendments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Shrinking Civic Space in Togo: A Situational Report on Freedom of Expression, Press Freedom and Digital Rights in Togo, September 2025 – September 2026](https://mfwa.org/wp-content/uploads/2026/11/Togo-FoE-Annual-Report_2025-2026-designed-2.pdf)** — Media Foundation for West Africa, 1 November 2026
+
+Year to September 2026: cyber and penal law used against online critics despite press-code protection.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Media regulator's rules for influencers and unlicensed web TV and radio</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -187,6 +203,22 @@ Togo's data protection authority, the IPDCP, presented certificates to 28 data p
 **[Protection des données personnelles : 28 Correspondants certifiés par l’IPDCP - IPDCP](https://ipdcp.tg/protection-des-donnees-personnelles-28-correspondants-certifies-par-lipdcp/)** — IPDCP, 18 November 2026
 
 Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public prosecutor's policy of criminal prosecution for social-media misuse</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The Shrinking Civic Space in Togo: A Situational Report on Freedom of Expression, Press Freedom and Digital Rights in Togo, September 2025 – September 2026](https://mfwa.org/wp-content/uploads/2026/11/Togo-FoE-Annual-Report_2025-2026-designed-2.pdf)** — Media Foundation for West Africa, 1 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
