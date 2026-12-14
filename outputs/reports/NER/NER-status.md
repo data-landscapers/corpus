@@ -6,7 +6,7 @@ region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 9
-sources_cited: 248
+sources_cited: 249
 sections_written: 39
 not_established: 1
 acquire_lines: 33
@@ -50,7 +50,7 @@ One ordonnance and three décrets, the whole identity stack, were enacted inside
 ### Regional collaboration
 <!-- gov.regional -->
 
-[Niger withdrew from ECOWAS in 2024 with Mali and Burkina Faso, leaving the bloc's shared regional digital rails](https://www.biometricupdate.com/202603/focus-on-sahel-digital-sovereignty). [It builds the same interoperability through the Alliance of Sahel States](https://www.biometricupdate.com/202603/focus-on-sahel-digital-sovereignty). [On the Ibrahim Index's Regional Integration measure, covering trade, movement and regulatory alignment, Niger scored 41.3 out of 100 in 2023](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ne.pdf). [It ranked 32nd of 54 African states, down 2.9 points over the decade](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ne.pdf).
+[Niger's withdrawal from ECOWAS, with Mali and Burkina Faso, took effect on 29 January 2025](https://www.ecowas.int/wp-content/uploads/2025/01/FINAL_Press-Statement-_-ECOWAS-_-Withdrawal-BURKINA_MALI_NIGER.pdf). [It left the bloc's shared regional digital rails](https://www.biometricupdate.com/202603/focus-on-sahel-digital-sovereignty). [It builds the same interoperability through the Alliance of Sahel States](https://www.biometricupdate.com/202603/focus-on-sahel-digital-sovereignty). [On the Ibrahim Index's Regional Integration measure, covering trade, movement and regulatory alignment, Niger scored 41.3 out of 100 in 2023](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ne.pdf). [It ranked 32nd of 54 African states, down 2.9 points over the decade](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ne.pdf).
 
 [BCEAO Instruction n°003-03-2025 of 18 March 2025 governs customer identification across the monetary union](https://www.bceao.int/sites/default/files/2025-04/Instruction%20n%C2%B0003-03-2025%20du%2018%20mars%2025relative%20%C3%A0%20l%27identification-%20la%20v%C3%A9rification%20de%20l%27identit%C3%A9%20et%20la%20connaissance%20de%20la%20client%C3%A8le%20par%20les%20institutions%20financi%C3%A8re.pdf). Leaving ECOWAS kept Niger in the monetary union, where most of its regional payment systems sit. [The BCEAO operates the SICA-UEMOA retail clearing system and the STAR-UEMOA real-time gross settlement system](https://www.bceao.int/en/content/payment-systems-management). [Niger's banks and Treasury use both, and there is no Niger-only instant retail payment system](https://www.bceao.int/en/content/payment-systems-management). Beyond the union, [Niger reaches the PAPSS network for inbound payments only](https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf) (June 2026). [It does so through a licensed extended-network partner's mobile wallet, not as a direct participant](https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf).
 
@@ -199,7 +199,7 @@ Two foundational-identity tracks are running at once: a sovereignty-branded AES 
 [As at 28 February 2026 one structure in Niger held a BCEAO payment-institution licence under the 2024 payment-services instruction, out of thirty-one across the West African Monetary Union](https://www.bceao.int/fr/communique-presse/liste-des-etablissements-de-paiement-agrees-dans-lumoa-au-28-fevrier-2026).
 
 <!-- derived -->
-That single licence is the joint-smallest payment-institution sector in the union alongside Guinea-Bissau, against nine in Côte d'Ivoire and eleven in Senegal, and about three per cent of the union's licensed institutions.
+That single licence under the 2024 instruction ties Guinea-Bissau's for the fewest in the union, against nine in Côte d'Ivoire and eleven in Senegal: about three per cent of the union's total.
 
 [On 29 June 2026 the banking commission's register for Niger listed 14 banks, five payment institutions and one electronic-money issuer, Airtel Money Niger](https://www.bceao.int/sites/default/files/inline-files/6%20-%20Liste%20Niger_2026.pdf). [It recorded ZEYNA as struck off](https://www.bceao.int/sites/default/files/inline-files/6%20-%20Liste%20Niger_2026.pdf). [On 30 September 2026 eleven Nigerien banks, Airtel Money Niger and i-FUTUR were among 175 authorised to offer PI-SPI instant payments publicly](https://ns2.bceao.int/sites/default/files/inline-files/Liste%20des%20participants_PI-SPI_30_sept_2026_0.pdf). [Instruction n°001-01-2024 requires providers to segregate client funds and apply strong customer authentication](https://ns2.bceao.int/sites/default/files/inline-files/Instruction%20N%C2%B0001-01-2024%20relative%20aux%20services%20de%20paiement%20dans%20l%27UMOA%20%20ok.pdf).
 
