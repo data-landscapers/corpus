@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: ZMB
-ledger_rows: 50
+ledger_rows: 54
 not_held: 27
-record: c43fd9feb2dd
+record: bb9b4fe34d6b
 ---
 
 # News, Nov – Dec 2026
@@ -40,6 +40,8 @@ record: c43fd9feb2dd
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -146,6 +148,22 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+### Data protection
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Office of the Data Protection Commissioner</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia 2026, Final Report, General Elections 13 August 2026](https://zambianeye.com/wp-content/uploads/2026/11/EU-Election-Observer-Mission-Report-for-Zambia-elections-2026.pdf)** — European Union Election Observation Mission, 1 November 2026
+
+EU observers: 2025 cyber laws curtailed online speech; Cyber Security Agency's role should be narrowed.
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -201,6 +219,20 @@ ZAMRA's guideline sets up a pharmaceutical authentication and traceability syste
 </div>
 
 ### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital systems in the 2026 general election</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Zambia 2026, Final Report, General Elections 13 August 2026](https://zambianeye.com/wp-content/uploads/2026/11/EU-Election-Observer-Mission-Report-for-Zambia-elections-2026.pdf)** — European Union Election Observation Mission, 1 November 2026
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -293,6 +325,34 @@ Zambia's technology minister, Felix Mutati, told Parliament in December 2026 tha
 </div>
 
 ### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Law Association challenge to the 2025 cyber Acts</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Zambia 2026, Final Report, General Elections 13 August 2026](https://zambianeye.com/wp-content/uploads/2026/11/EU-Election-Observer-Mission-Report-for-Zambia-elections-2026.pdf)** — European Union Election Observation Mission, 1 November 2026
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zambia Cyber Security Agency</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Zambia 2026, Final Report, General Elections 13 August 2026](https://zambianeye.com/wp-content/uploads/2026/11/EU-Election-Observer-Mission-Report-for-Zambia-elections-2026.pdf)** — European Union Election Observation Mission, 1 November 2026
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
