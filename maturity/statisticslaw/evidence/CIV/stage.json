@@ -1,16 +1,17 @@
 {
- "iso3": "CIV",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "5",
-   "standing": "in-force",
-   "reach": "applied",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "CIV-002;CIV-001",
-   "gaps": "Nothing on the four questions.",
-   "note": "Counted from the four questions by study-ladder-statisticslaw.py."
-  }
- ]
+  "iso3": "CIV",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "4",
+      "standing": "in-force",
+      "reach": "rules",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "CIV-002;CIV-001",
+      "gaps": "No source found dates an act done under the law in the last three years beyond a decree: its council or board appointed or meeting, a standard, calendar or statistical visa issued, or a penalty.",
+      "note": "Ruling, message 223 (Bill, 2026-12-14): a decree made under the law answers question 3 only. The three decrees of 18 June 2025 (CIV-002) are rules made under the law (CIV-001), so stage 4; no visa granted or council meeting under them is held.",
+      "as_at": "2026-12-14"
+    }
+  ]
 }

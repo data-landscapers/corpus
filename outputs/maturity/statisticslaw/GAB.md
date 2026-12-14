@@ -8,4 +8,4 @@
 
 ***Also on file***. [Système statistique national](<https://agpgabon.ga/gabon-conseil-des-ministres-vers-la-revision-du-cadre-legal-du-systeme-statistique-national/>); [Institut National de la Statistique](<https://journal-officiel.ga/21242-0314-pr-mpp-/>); [Direction Générale de la Statistique (Institut National de la Statistique)](<https://web.archive.org/web/20240721195955/https://economie.gouv.ga/direction-generale-de-la-statistique/>).
 
-***Not found***. No source found shows the statistics council meeting under the law.
+***Not found***. No act under the law beyond a decree has been found in the last three years: no council meeting, statistical visa or penalty.

@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found shows the statistics council meeting or a visa granted under the decrees.
+***Not found***. No act under the law beyond the decrees has been found: no council meeting and no visa granted under them.

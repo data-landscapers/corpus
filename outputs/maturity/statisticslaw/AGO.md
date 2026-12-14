@@ -8,4 +8,4 @@
 
 ***Also on file***. [Estratégia nacional de desenvolvimento da estatística](<https://angop.ao/noticias/economia/ine-inicia-recolha-de-contribuicoes-para-nova-lei-estatistica/>); [Conselho Nacional de Estatística](<https://lex.ao/docs/presidente-da-republica/2026/decreto-presidencial-n-o-43-26-de-10-de-marco/>).
 
-***Not found***. No source found shows the statistics council meeting or a penalty under the law.
+***Not found***. No act under the law beyond a decree has been found in the last three years: no council meeting, statistical visa or penalty.

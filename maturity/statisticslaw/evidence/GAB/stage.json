@@ -1,16 +1,17 @@
 {
- "iso3": "GAB",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "5",
-   "standing": "in-force",
-   "reach": "applied",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "GAB-004;GAB-001",
-   "gaps": "Nothing on the four questions.",
-   "note": "Counted from the four questions by study-ladder-statisticslaw.py."
-  }
- ]
+  "iso3": "GAB",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "4",
+      "standing": "in-force",
+      "reach": "rules",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "GAB-004;GAB-001",
+      "gaps": "No source found dates an act done under the law in the last three years beyond a decree: its council or board appointed or meeting, a standard, calendar or statistical visa issued, or a penalty.",
+      "note": "Ruling, message 223 (Bill, 2026-12-14): a decree made under the law answers question 3 only. Decree 0314/PR/MPP of August 2024 (GAB-004) is a rule made under the law (GAB-001), so stage 4; no council meeting or other act under the law is held.",
+      "as_at": "2026-12-14"
+    }
+  ]
 }

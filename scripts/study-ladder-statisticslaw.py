@@ -12,8 +12,9 @@ r"""study-ladder-statisticslaw.py — the statistics law study's four questions,
 2. **In force**: a `standing` of `in-force`, however old; its year is printed. A later
    `draft` does not undo it: a bill beside a law in force is its replacement being written.
 3. **Rules made under it**: a `reach` of `rules`, of any age.
-4. **Applied**: a `reach` of `applied`, or of `rules`, dated inside three years of the
-   as-at: a rule made under the law in that time is the law applied.
+4. **Applied**: a `reach` of `applied` dated inside three years of the as-at. A decree or
+   rule made under the law answers question 3 only, however recent *(Bill, 2026-12-14,
+   message 223)*.
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114)*: a later
 yes no longer answers the earlier ones, and a cell takes the last rung its evidence reaches
@@ -41,8 +42,9 @@ import study_lib  # noqa: E402
 STUDY = "statisticslaw"
 GAPS = {
     "5": "Nothing on the four questions.",
-    "4": "No source found dates an act done under the law in the last three years: its council "
-         "or board appointed or meeting, a standard or calendar issued, a rule made or a penalty.",
+    "4": "No source found dates an act done under the law in the last three years beyond a "
+         "decree: its council or board appointed or meeting, a standard, calendar or statistical "
+         "visa issued, or a penalty.",
     "3": "No source found names a decree, regulation or order made under the law.",
     "2": "No source found says a statistics law is in force.",
     "1": "",
@@ -80,7 +82,7 @@ def stage(rows: list[dict], as_at: dt.date) -> dict:
         r["row_id"] for d, r in live if r["aspect"] == aspect and r["value"] in values
         and (since is None or d >= since)][:n]
     law, draft = pick("standing", ("in-force",)), pick("standing", ("draft",))
-    applied = pick("reach", ("applied", "rules"), three)
+    applied = pick("reach", ("applied",), three)
     rules = pick("reach", ("rules",))
     none = pick("standing", ("none",), three)
     if not rows:

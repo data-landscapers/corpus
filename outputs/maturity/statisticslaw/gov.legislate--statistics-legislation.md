@@ -20,8 +20,8 @@ The African Charter on Statistics (2009) obliges its parties to bring national l
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 6 |
-| 4 Operating | 9 |
+| 5 Mature | 3 |
+| 4 Operating | 12 |
 | 3 Established | 38 |
 | 2 Nascent | 1 |
 | 1 Absent | 0 |
@@ -29,13 +29,6 @@ The African Charter on Statistics (2009) obliges its parties to bring national l
 | No evidence | 0 |
 
 ## Countries
-
-### Angola: 5 Mature
-
-Angola's 2011 statistics law is in force; a March 2026 decree under it reset the statistics institute's statute, and a revision is in consultation.
-
-- Decreto Presidencial n.º 43/26 of 10 March 2026 is the organic statute of INE, setting it up as central executive body of the national statistical system under the Lei do Sistema de Estatística Nacional and revoking the 2017 statute ([source, 2026-03-10](https://lex.ao/docs/presidente-da-republica/2026/decreto-presidencial-n-o-43-26-de-10-de-marco/)).
-- The document is the text of Angola's Lei n.º 3/11 of 14 January 2011, the Lei do Sistema Estatístico Nacional, passed by the Assembleia Nacional and published in the Diário da República I Série n.º 9 on that date; it replaces the 1996 statistics law (Lei n.º 15/96) and sets up the national statistical system ([source, 2011-01-14](https://lex.ao/docs/assembleia-nacional/2011/lei-n-o-3-11-de-14-de-janeiro/)).
 
 ### Burkina Faso: 5 Mature
 
@@ -54,20 +47,6 @@ Burundi's statistics law, amended in 2021 and 2023, has decrees on its council a
 - A 2024 visa decision cites decrees 100/152 and 100/153 of 16 November 2022, which create the national statistical information committee (CNIS) and the national statistical authority, the statistics institute INSBU, and set their composition and rules ([source, 2022-11-16](https://www.insbu.bi/documents/visas/DECISION-N%C2%B0540.95.637.2024-DU-22.07.2024-PORTANT-OCTROI-DU-VISA-STATISTIQUE-AU-PROTOCOLE-DE-LETUDE-DEVALUATION-DIMPACTS-SOCIO-ECONOMIQUES-DU-PHENOMENE-EL-NINO-AU-BURUNDI.pdf)).
 - Loi n°1/18 of 24 July 2023 amends the 2021 statistics law: it sets up the national statistical authority, the national statistical information committee (CNIS) and its technical committee, makes nationally representative surveys subject to a statistical visa, and enters into force on promulgation ([source, 2023-07-24](https://www.insbu.bi/documents/lois/Loi-N%C2%B0-1-18-du-24-juillet-2023-portant-organisation-du-SSN-du-Burundi.pdf)).
 
-### Cote d'Ivoire: 5 Mature
-
-Côte d'Ivoire's 2013 statistics law, amended in 2020, is in force, and three decrees applying it were adopted in June 2025.
-
-- On 18 June 2025 the Council of Ministers adopted three decrees applying the statistics law: on the visa for surveys and censuses by bodies of the National Statistical System, on the pricing of statistical products and services, and on passing administrative files to the system's administrations for statistical use ([source, 2025-06-18](https://web.sgg.gouv.ci/publications/conseils-des-ministres/details/3009)).
-- The Council of Ministers communiqué of 18 June 2025 names law 2020-950 of 7 December 2020, amending and completing law 2013-537 of 30 July 2013 on the organisation of the National Statistical System, as the law its decrees apply ([source, 2020-12-07](https://web.sgg.gouv.ci/publications/conseils-des-ministres/details/3009)).
-
-### Gabon: 5 Mature
-
-Gabon's statistics law, amended in 2022, is in force; an August 2024 decree under it approved the statistics institute's statutes.
-
-- Décret n°0314/PR/MPP of 1 August 2024 (signed 2 August, published in Journal Officiel n°31 of 15 August 2024) approves the statutes of the Institut National de la Statistique, citing the statistics law among its legal bases ([source, 2024-08-01](https://journal-officiel.ga/21242-0314-pr-mpp-/)).
-- The state news agency reports that loi n°15/2014 of 7 January 2015 instituting and organising the national statistical system, as modified by loi n°016/2022 of 6 September 2022, is the legislation currently in force ([source, 2015](https://agpgabon.ga/gabon-conseil-des-ministres-vers-la-revision-du-cadre-legal-du-systeme-statistique-national/)).
-
 ### Togo: 5 Mature
 
 Togo's 2011 statistics law is in force with decrees of 2012 and 2015, and its statistics council met in June 2026.
@@ -83,6 +62,13 @@ Algeria's 1994 legislative decree on statistics is in force with a 1995 decree u
 - Executive Decree 95-159 of 3 June 1995 restates the statutes of the ONS, made under Articles 11 and 17 of Legislative Decree 94-01 ([source, 1995-06-03](https://web.archive.org/web/20090728235000/http://unstats.un.org:80/unsd/dnss/docViewer.aspx?docID=2193)).
 - An ONS presentation of 1 July 2025 states that Legislative Decree 94-01 of 15 January 1994 remains the legal basis of official statistics in Algeria and makes the ONS the central authority, and that the law is under review for Big Data and digital change ([source, 1994](https://unstats.un.org/unsd/methodology/dataquality/meetings/training-wks-Jul2025/Session2_ALGERIA.pdf)).
 
+### Angola: 4 Operating
+
+Angola's 2011 statistics law is in force and a March 2026 decree reset the institute's statute; acts under it beyond decrees are not known.
+
+- Decreto Presidencial n.º 43/26 of 10 March 2026 is the organic statute of INE, setting it up as central executive body of the national statistical system under the Lei do Sistema de Estatística Nacional and revoking the 2017 statute ([source, 2026-03-10](https://lex.ao/docs/presidente-da-republica/2026/decreto-presidencial-n-o-43-26-de-10-de-marco/)).
+- The document is the text of Angola's Lei n.º 3/11 of 14 January 2011, the Lei do Sistema Estatístico Nacional, passed by the Assembleia Nacional and published in the Diário da República I Série n.º 9 on that date; it replaces the 1996 statistics law (Lei n.º 15/96) and sets up the national statistical system ([source, 2011-01-14](https://lex.ao/docs/assembleia-nacional/2011/lei-n-o-3-11-de-14-de-janeiro/)).
+
 ### Cameroon: 4 Operating
 
 Cameroon's 2020 statistics law is in force with an implementing decree of December 2021; nothing done under it since is known.
@@ -97,6 +83,13 @@ Chad's 2019 statistics law is in force with three decrees of July 2019 under it;
 - The same page lists three decrees dated July 2019 setting out the attributions, organisation and operation of the National Statistics Council, INSEED and the National Statistics Development Fund, alongside an undated decree on the CSS and CPS ([source, 2019-07](https://www.inseed.td/index.php/systeme-statistique-national/textes-reglementaires)).
 - INSEED's regulatory-texts page names Loi N°026/PR/2019 on the organisation and regulation of statistical activities in Chad as the statistics law, which makes INSEED the central body of the national statistical system, and lists the law as dated June 2019 ([source, 2019-06](https://www.inseed.td/index.php/systeme-statistique-national/textes-reglementaires)).
 
+### Cote d'Ivoire: 4 Operating
+
+Côte d'Ivoire's statistics law, amended in 2020, is in force, with three decrees under it in June 2025; acts beyond decrees are not known.
+
+- On 18 June 2025 the Council of Ministers adopted three decrees applying the statistics law: on the visa for surveys and censuses by bodies of the National Statistical System, on the pricing of statistical products and services, and on passing administrative files to the system's administrations for statistical use ([source, 2025-06-18](https://web.sgg.gouv.ci/publications/conseils-des-ministres/details/3009)).
+- The Council of Ministers communiqué of 18 June 2025 names law 2020-950 of 7 December 2020, amending and completing law 2013-537 of 30 July 2013 on the organisation of the National Statistical System, as the law its decrees apply ([source, 2020-12-07](https://web.sgg.gouv.ci/publications/conseils-des-ministres/details/3009)).
+
 ### Djibouti: 4 Operating
 
 Djibouti's 2019 statistics institute law, amended in 2021, has decrees on the institute's statutes and board; no act under it since 2023 is known.
@@ -104,6 +97,13 @@ Djibouti's 2019 statistics institute law, amended in 2021, has decrees on the in
 - Décret n° 2023-185/PR/MEFI, made under the 2019 statistics institute law and INSTAD's 2021 statutes, names the eleven members of the institute's board for three-year terms renewable once, in force from 6 July 2023 ([source, 2023-07-06](https://www.journalofficiel.dj/texte-juridique/decret-n2023-185-pr-mefi-portant-nomination-des-membres-du-conseil-dadministration-de-linstitut-de-la-statistique-de-djibouti-instad/)).
 - Decree 2023-185 cites Décret n° 2021-236/PR/MEFI of 20 September 2021 setting the statutes of the statistics institute INSTAD, made under the 2019 statistics institute law as amended in 2021 ([source, 2021-09-20](https://www.journalofficiel.dj/texte-juridique/decret-n2023-185-pr-mefi-portant-nomination-des-membres-du-conseil-dadministration-de-linstitut-de-la-statistique-de-djibouti-instad/)).
 - Loi n° 108/AN/20/8ème L of 18 February 2021 amends the 2019 law, renaming the institute INSTAD, attaching it to the ministry in charge of statistics and giving it five technical directorates and regional statistics offices; it enters into force on promulgation ([source, 2021-02-18](https://www.journalofficiel.dj/texte-juridique/loi-n108-an-20-8eme-l-portant-modification-de-la-loi-n26-an-18-8eme-l-relative-a-la-creation-de-linstitut-national-de-la-statistique-de-djibouti-insd/)).
+
+### Gabon: 4 Operating
+
+Gabon's statistics law, amended in 2022, is in force, with an August 2024 decree under it; acts beyond decrees are not known.
+
+- Décret n°0314/PR/MPP of 1 August 2024 (signed 2 August, published in Journal Officiel n°31 of 15 August 2024) approves the statutes of the Institut National de la Statistique, citing the statistics law among its legal bases ([source, 2024-08-01](https://journal-officiel.ga/21242-0314-pr-mpp-/)).
+- The state news agency reports that loi n°15/2014 of 7 January 2015 instituting and organising the national statistical system, as modified by loi n°016/2022 of 6 September 2022, is the legislation currently in force ([source, 2015](https://agpgabon.ga/gabon-conseil-des-ministres-vers-la-revision-du-cadre-legal-du-systeme-statistique-national/)).
 
 ### Guinea: 4 Operating
 
