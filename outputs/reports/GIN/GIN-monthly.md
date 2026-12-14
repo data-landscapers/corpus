@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: GIN
-ledger_rows: 24
+ledger_rows: 25
 not_held: 2
-record: 5165503b60b7
+record: 7aff4fb3bcfb
 ---
 
 # News, Nov – Dec 2026
@@ -143,6 +143,20 @@ Guinea's telecoms regulator ARPT said on 1 December 2026 that the Republic of Gu
 **[Contenus attentatoires à la vie privée : la HAC frappe deux comptes et ordonne leur blocage en Guinée](https://mediaguinee.com/2026/12/contenus-attentatoires-a-la-vie-privee-la-hac-frappe-deux-comptes-et-ordonne-leur-blocage-en-guinee/)** — Mediaguinee, 11 December 2026
 
 Guinea's communications regulator, the HAC, banned all activity and broadcasting by two digital accounts, Bobluv-Officiel224 and ITS_Bobluv. The decision was made public on 11 December 2026. The HAC cited recurring content it judged manifestly unlawful. It said the content seriously intruded on privacy and dignity.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Culture ministry measures against online harassment between fan communities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dérives entre communautés de fans : « le numérique n’est pas un espace de non-droit », rappelle le ministre de la Culture](https://mediaguinee.com/2026/12/derives-entre-communautes-de-fans-le-numerique-nest-pas-un-espace-de-non-droit-rappelle-le-ministre-de-la-culture/)** — Mediaguinee, 11 December 2026
+
+Stage bans for artists backing online abusers; victim support for complaints; communiqué of 10 Dec 2026.
 
 </div>
 
