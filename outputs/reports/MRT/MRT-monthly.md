@@ -3,9 +3,9 @@ title: Mauritania — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: MRT
-ledger_rows: 33
+ledger_rows: 35
 not_held: 3
-record: ae66dea665f1
+record: 17f637c206f3
 ---
 
 # News, Nov – Dec 2026
@@ -267,12 +267,30 @@ Mauritania's Ministry of Digital Transformation signed a memorandum of understan
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Refugee registration and biometric identity card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Economic inclusion in Mauritania](https://reliefweb.int/attachments/2f094836-9a8d-55f7-ada8-d40d22df0fcd/UNHCR%20Mauritania%20-%20Economic%20Inclusion%20Factsheet.pdf)** — UNHCR, 1 November 2026
+
+Mauritania: refugees cannot get a bank account, mobile money or SIM without a national ID number.
+
+</div>
+
+</div>
 
 ### Digital Payments and Fintech
 
@@ -337,6 +355,20 @@ Mauritania's health ministry launched a human resources information system on 12
 **[تدشين نظام معلومات تسيير الموارد البشرية بوزارة الصحة](https://elhadeth.mr/node/34617)** — El Hadeth, 12 December 2026
 
 Mauritania's health ministry launched a human resources information system on 12 December 2026. It will track public health staff by grade, speciality, qualification and location, and identify what facilities need.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SIGAR data platform of the inland fisheries and aquaculture agency</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تحديث منصة «SIGAR» وتسليم 123 جهازًا لوحيًا لدعم رقمنة قطاع الصيد القاري في موريتانيا](https://ainmauritanie.net/archives/6257)** — عين موريتانيا, 14 December 2026
+
+UNDP supplies 123 tablets; SIGAR platform adds Arabic and French voice assistant and 16-lake satellite watch.
 
 </div>
 
