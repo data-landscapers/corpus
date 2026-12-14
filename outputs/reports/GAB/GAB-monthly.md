@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: GAB
-ledger_rows: 37
+ledger_rows: 38
 not_held: 10
-record: f7f30b59782c
+record: e3adf9cfd32e
 ---
 
 # News, Nov – Dec 2026
@@ -297,6 +297,20 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[Contribution de l’ARCEP Gabon au magazine CTO InfoSphere : Version française](https://www.arcep.ga/pages/detail_actu/139)** — ARCEP Gabon, 8 December 2026
 
 Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital terrestrial television migration with African Union Communications (AUCOM)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TNT : le projet gabonais de télévision numérique toujours confronté au défi du financement](https://www.gabonreview.com/tnt-le-projet-gabonais-de-television-numerique-toujours-confronte-au-defi-du-financement/)** — GabonReview, 11 December 2026
+
+AUCOM's 37-site digital TV plan needs a financing structure and state guarantees; at least 30 months to build.
 
 </div>
 
