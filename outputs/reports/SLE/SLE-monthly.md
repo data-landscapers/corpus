@@ -3,9 +3,9 @@ title: Sierra Leone — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: SLE
-ledger_rows: 41
+ledger_rows: 44
 not_held: 4
-record: a4c14bd40fa3
+record: 23c37a271c56
 ---
 
 # News, Nov – Dec 2026
@@ -398,7 +398,35 @@ Sierra Leone's online business registration system, launched on 10 November 2026
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ArmStriker firearms and ammunition database (Sierra Leone Police)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone Police receive digital equipment to strengthen firearms tracking](https://sierraloaded.sl/news/sierra-leone-police-receive-digital-equipment/)** — Sierraloaded, 12 December 2026
+
+ArmStriker database for firearm and ammunition records; three donated computers, locally made weapons a gap.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Agribusiness enterprise information system (FAO TCP/SIL/4104)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Strengthening Agribusiness Information Systems and Institutional Capacity for Evidence-Based Agribusiness Development in Sierra Leone](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-41301-764604)** — Food and Agriculture Organization (FAO), 1 November 2026
+
+USD 150,000 FAO grant for a digital agribusiness information system in Sierra Leone, committed November 2026.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -451,6 +479,20 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 **[AHPC Launches Digital Platform to Strengthen Healthcare Regulation](https://a-zsl.com/ahpc-launches-digital-platform-to-strengthen-healthcare-regulation/)** — A-Z Multimedia Corporation, 8 December 2026
 
 Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PReSTrack pregnancy registration and tracking app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone reports sharp drop in maternal and child mortality](https://apanews.net/sierra-leone-reports-sharp-drop-in-maternal-and-child-mortality/)** — APAnews, 13 December 2026
+
+Prex app follows pregnancies nationwide; maternal mortality down 32% in 300-day campaign, deputy minister says.
 
 </div>
 
@@ -815,6 +857,14 @@ Sierra Leone's Chief Minister said on 4 December 2026 that the Government had pa
 **[Census 2026: APC Raises Alarm Over 2,551 Unvisited Enumeration Areas](https://sierraloaded.sl/news/apc-census-flag-2551-unvisited-areas/)** — SierraLoaded, 5 December 2026
 
 The opposition All Peoples Congress census technical committee released a monitoring report on 3 December 2026. It says 2,551 enumeration areas in nine districts were unvisited by the close of the first day of enumeration, 2 December, with Tonkolili accounting for 744. It also reports household listing below 30% and tablet, GPS and geo-fence faults. These are the party's claims.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[APC demands recovery plan over undercounting and missing field staff](https://sierraloaded.sl/news/apc-urges-urgent-recovery-plan-census-final/)** — Sierraloaded, 12 December 2026
+
+Nine-point plan cites tablet faults, unsynchronised records and unassigned areas; asks for disaggregated coverage data.
 
 </div>
 
