@@ -1,11 +1,11 @@
 ---
 title: Eswatini — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: SWZ
-ledger_rows: 28
+ledger_rows: 30
 not_held: 3
-record: d1c839c31a93
+record: ab08e15eeeba
 ---
 
 # News, Nov – Dec 2026
@@ -213,10 +213,28 @@ Eswatini launched the World Bank-funded Digital Eswatini Project, worth E1.1 bil
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
+<a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
+
+### Connectivity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State operator's exclusive middle-mile licence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sannah's manifesto for the coming digital revolution](https://swazibridge.com/article/index.php?iywtrre=d1Si)** — Swazi Bridge, 13 December 2026
+
+US$26m of Digital Eswatini's US$65m goes to the state telecoms and post firm, mainly for a pension shortfall.
+
+</div>
+
+</div>
 
 ### Data Storage
 
@@ -509,6 +527,20 @@ Eswatini's ICT activity grew by 55.6% year on year in the second quarter of 2026
 **[Eswatini UniPod to Advance Youth-Led Innovation](https://www.undp.org/eswatini/news/eswatini-unipod-advance-youth-led-innovation)** — United Nations Development Programme, 18 November 2026
 
 UNDP, the University of Eswatini and the communications regulator ESCCOM presented the University Innovation Pod on 18 November 2026. ESCCOM will contribute E2.5 million a year for three years. The Kwaluseni campus building was about two-thirds complete and is due before the end of 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Phocweni technology and industrial park</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Sannah's manifesto for the coming digital revolution](https://swazibridge.com/article/index.php?iywtrre=d1Si)** — Swazi Bridge, 13 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
