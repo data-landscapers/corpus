@@ -1,12 +1,12 @@
 ---
 title: Namibia: status report
-compiled: 2026-12-13
+compiled: 2026-12-14
 place: NAM
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 6
-sources_cited: 240
+sources_cited: 241
 sections_written: 39
 not_established: 2
 acquire_lines: 45
@@ -249,7 +249,7 @@ Of the 32 core public sector digital capabilities the GovTech Maturity Index che
 ### Digitalisation of sub-national government
 <!-- digital.localgov -->
 
-[In September 2025 Cabinet directed that a legal framework be developed for a Windhoek smart city, working with the Ministry of Urban and Rural Development](https://itweb.africa/article/namibia-expedites-data-centre-smart-city-development/KWEBb7yLVARvmRjO). [The Windhoek People-Centred Smart City Strategy runs from 2026 to 2036](https://itweb.africa/article/china-funds-namibia-digital-infrastructure/rW1xL75n1YmMRk6m). In July 2023 the urban and rural development ministry [found the financial systems at most local authorities obsolete](https://murd.gov.na/documents/1179298/2274798/MURD+Strategic+Plan+%28Extended%29+2023-2025+-+July+2023.pdf/2d3fdd76-c431-463e-9d24-302c2ca01eab?t=1697102344828). In July 2025 the City of Windhoek [confirmed billing faults on 387 accounts](https://www.namibiansun.com/social-issues/387-accounts-affected-by-billing-faults-city-admits2025-07-09162710).
+[In September 2025 Cabinet directed that a legal framework be developed for a Windhoek smart city, working with the Ministry of Urban and Rural Development](https://itweb.africa/article/namibia-expedites-data-centre-smart-city-development/KWEBb7yLVARvmRjO). [The Windhoek People-Centred Smart City Strategy runs from 2026 to 2036](https://itweb.africa/article/china-funds-namibia-digital-infrastructure/rW1xL75n1YmMRk6m). In July 2023 the urban and rural development ministry [found the financial systems at most local authorities obsolete](https://murd.gov.na/documents/1179298/2274798/MURD+Strategic+Plan+%28Extended%29+2023-2025+-+July+2023.pdf/2d3fdd76-c431-463e-9d24-302c2ca01eab?t=1697102344828). In July 2025 the City of Windhoek [confirmed billing faults on 387 accounts](https://www.namibiansun.com/social-issues/387-accounts-affected-by-billing-faults-city-admits2025-07-09162710). [At the end of November 2026 Swakopmund launched a municipal CCTV network that reads number plates, built for about N$4.3 million](https://www.namibiansun.com/crime/swakops-new-cameras-face-first-festive-test-nmh023226-1-28715).
 
 [On 4 August 2026 Rodney Cloete of the Independent Patriots for Change argued against accepting a Chinese smart-city grant without enforceable safeguards](https://observer24.com.na/mp-raises-concerns-about-data-control-of-smart-city-grant-from-china/). [He is the party's shadow minister of international relations and trade](https://observer24.com.na/mp-raises-concerns-about-data-control-of-smart-city-grant-from-china/). [He put the grant at N$245 million and noted that no data-protection statute is in force to bind a foreign supplier](https://observer24.com.na/mp-raises-concerns-about-data-control-of-smart-city-grant-from-china/) (2026).
 
