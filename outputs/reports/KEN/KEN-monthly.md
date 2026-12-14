@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: KEN
-ledger_rows: 152
+ledger_rows: 155
 not_held: 5
-record: 285f47306024
+record: 2788cdf544d6
 ---
 
 # News, Nov – Dec 2026
@@ -1168,6 +1168,14 @@ The Everest ransomware group listed Kenya Airways on its leak site on 10 Decembe
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Airways Says No Customer Data Impacted After Detecting Unauthorised Activity](https://www.kenyans.co.ke/news/130213-kenya-airways-says-no-customer-data-affected-after-cyberattack-claims)** — Kenyans.co.ke, 11 December 2026
+
+Airline says activity contained, no customer data impact identified, operations normal; specialists investigating.
+
+</div>
+
 </div>
 
 ## DPI
@@ -1472,6 +1480,20 @@ Safaricom and the Kenyan start-up GoPay have launched an M-PESA fare collection 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenya Power Prepaid Token Advance Facility</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Petition seeks freeze of Kenya Power short-term electricity credit plan](https://nation.africa/kenya/business/petition-freeze-kenya-power-short-term-electricity-credit-plan-11248824)** — Daily Nation, 13 December 2026
+
+Advocate says Sh1bn access requirement would limit prepaid token credit scheme to one provider.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1708,6 +1730,20 @@ Kenya's Directorate of Criminal Investigations said on 10 December 2026 that its
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social Health Authority means-testing instrument</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[State of Human Rights in Kenya: Annual Report December 2025-November 2026](https://www.knchr.org/Portals/0/State%20of%20Human%20Rights%20in%20Kenya%202026%20-%20Digital%20%281%29.pdf)** — Kenya National Commission on Human Rights, 10 December 2026
+
+AI and digital rights chapter: undisclosed state tech agreements; courts void website blocking powers.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -1807,6 +1843,14 @@ The People's Coalition on Electoral Reforms, chaired by David Maraga, spoke on 3
 **[Ethekon on election’s tech tender, criticism and IEBC’s tight timelines](https://nation.africa/kenya/news/politics/ethekon-on-election-s-tech-tender-criticism-and-iebc-s-tight-timelines-11239976)** — Daily Nation, 5 December 2026
 
 Kenya's electoral commission chair, Erastus Ethekon, confirmed that Miru Systems was notified on 30 November 2026 of an intended award for election technology. A 14-day standstill follows. A High Court challenge had produced no order halting the process.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why Smartmatic wants IEBC to cancel Sh1.12bn voter kits tender](https://nation.africa/kenya/news/politics/why-smartmatic-wants-iebc-to-cancel-sh1-12bn-voter-kits-tender-11247126)** — Daily Nation, 12 December 2026
+
+Smartmatic asks review board to annul Miru's Sh1.12bn award, alleging price 58% below its own and bid defects.
 
 </div>
 
@@ -2181,6 +2225,20 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 **[Kenya and Google DeepMind Explore AI Solutions to Strengthen Healthcare Delivery](https://health.go.ke/kenya-and-google-deepmind-explore-ai-solutions-strengthen-healthcare-delivery)** — Ministry of Health (Kenya), 5 December 2026
 
 Kenya's Principal Secretary for Medical Services, Dr Ouma Oluga, met a Google DeepMind delegation on 3 December 2026. They discussed AI-ready digital health infrastructure and a proposed Kenya Health AI Sandbox for testing AI tools.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Judiciary AI Policy</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[State of Human Rights in Kenya: Annual Report December 2025-November 2026](https://www.knchr.org/Portals/0/State%20of%20Human%20Rights%20in%20Kenya%202026%20-%20Digital%20%281%29.pdf)** — Kenya National Commission on Human Rights, 10 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
 
 </div>
 
