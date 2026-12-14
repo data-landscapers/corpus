@@ -1,12 +1,12 @@
 ---
 title: Djibouti: status report
-compiled: 2026-12-10
+compiled: 2026-12-14
 place: DJI
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-01
 intersections_read: 25
-sources_cited: 256
+sources_cited: 257
 sections_written: 39
 not_established: 0
 acquire_lines: 21
@@ -32,7 +32,7 @@ Most of the digital strategy instruments sitting beneath Vision 2035 are at cons
 ### Legislation and regulation
 <!-- gov.legislate -->
 
-[Djibouti adopted its Code du numérique on 30 June 2025 and published it in the Journal Officiel of 18 September 2025](https://www.journalofficiel.dj/texte-juridique/loi-n019-an-23-9eme-l-portant-code-numerique/). [Its eight books and nearly 800 articles cover personal data protection, e-commerce, consumer rights, cybersecurity and cybercrime](https://techafricanews.com/2025/07/02/a-first-for-east-africa-djibouti-enacts-comprehensive-digital-code/).
+[Djibouti adopted its Code du numérique on 30 June 2025 and published it in the Journal Officiel of 18 September 2025](https://www.journalofficiel.dj/texte-juridique/loi-n019-an-23-9eme-l-portant-code-numerique/). [Its eight books and nearly 800 articles cover personal data protection, e-commerce, consumer rights, cybersecurity and cybercrime](https://techafricanews.com/2025/07/02/a-first-for-east-africa-djibouti-enacts-comprehensive-digital-code/). [The state news agency reported on 13 December 2026 that the code's article 640 bans online gambling without an authority's licence, with players liable to up to three years in prison, while betting on the offshore platform 1xBit persists](https://www.adi.dj/public/article/139195).
 
 [The Startup Act, Loi n° 179/AN/25/9ème L, was adopted on 12 November 2025 and published on 15 December 2025](https://www.journalofficiel.dj/texte-juridique/loi-n179-an-25-9eme-l-portant-startup-act-djibouti/). [It creates a Startup Visa: a three-year renewable residence card for founders and staff, with an automatic work permit](https://www.journalofficiel.dj/texte-juridique/loi-n179-an-25-9eme-l-portant-startup-act-djibouti/). [It also provides for a regulatory sandbox under the Haut Conseil Supérieur de l'Économie Numérique et de l'Innovation](https://www.journalofficiel.dj/texte-juridique/loi-n179-an-25-9eme-l-portant-startup-act-djibouti/). [A 2022 law created that council when it founded the delegate ministry for the digital economy](https://www.journalofficiel.dj/texte-juridique/loi-n164-an-22-8eme-l-portant-missions-organisation-et-fonctionnement-du-ministere-delegue-charge-de-leconomie-numerique-et-de-linnovation/).
 

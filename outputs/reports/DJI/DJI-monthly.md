@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: DJI
-ledger_rows: 27
+ledger_rows: 28
 not_held: 10
-record: 311fd72ec44a
+record: bfcf19f0f2d3
 ---
 
 # News, Nov – Dec 2026
@@ -33,10 +33,28 @@ record: 311fd72ec44a
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
 </nav>
+
+### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online gambling ban and authorisation regime (Digital Code, articles 640-643)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[1xBit : la spirale des paris qui engloutit des foyer à Djibouti](https://www.adi.dj/public/article/139195)** — Agence Djiboutienne d'Information (ADI), 13 December 2026
+
+Art. 640 of 2025 Digital Code bans unlicensed online gambling; 1xBit play persists, up to 3 years' prison.
+
+</div>
+
+</div>
 
 ### Regional collaboration
 
