@@ -27,3 +27,11 @@ NER,002,authority,designated,removed,"the HAPDP receives declarations as the dat
 MOZ,003,rule,draft,removed,"the education ministry's coordinating council approved a proposal of guidelines on AI in schools that is still to be refined; it is not shown published, as ailaw read the same draft; 4c 2026-11-26"
 
 ZWE,006,authority,designated,removed,"Stage 4c 2026-11-26: the National Digital Regulatory Committee is set up by the AI strategy, not by a law or decree, which question 3 asks"
+BEN,009,enforced,applied,removed,"Bill's ruling 225, 2026-12-14: question 4 counts only decisions that protect people; arrests for spreading manipulated images are not a decision, and no one protected is named"
+BEN,011,enforced,applied,removed,"Bill's ruling 225, 2026-12-14: question 4 counts only decisions that protect people; an arrest over an AI image of a former president is action over speech about a leader, which never counts"
+GHA,012,enforced,applied,removed,"Bill's ruling 225, 2026-12-14: question 4 counts only decisions that protect people; an arrest is not a decision"
+LBR,003,rule,inforce,removed,"Bill's ruling 225, 2026-12-14, and his rule of 2026-12-03 that a law used against speech is never maturity evidence: the only showing that the Cybercrime Act reaches AI content is a charge over AI images of the Vice President"
+LBR,004,enforced,applied,removed,"Bill's ruling 225, 2026-12-14: question 4 counts only decisions that protect people; a charge over AI images of the Vice President is action over speech about an official, which never counts"
+ZMB,003,enforced,applied,removed,"Bill's ruling 225, 2026-12-14: question 4 counts only decisions that protect people; a detention is not a decision"
+ZMB,004,rule,inforce,removed,"Bill's ruling 225, 2026-12-14, and his rule of 2026-12-03 that a law used against speech is never maturity evidence: a pledge to enforce the Act against fake images of the President; ZMB-001 and ZMB-002 show the rule in force"
+ZMB,005,enforced,applied,removed,"Bill's ruling 225, 2026-12-14: question 4 counts only decisions that protect people; apprehensions over AI images of the President are action over speech about a leader, which never counts"

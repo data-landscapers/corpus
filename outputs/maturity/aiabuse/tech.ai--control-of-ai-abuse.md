@@ -22,9 +22,9 @@ The Continental AI Strategy asks for risk-based regulation, an independent overs
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 6 |
-| 3 Established | 15 |
+| 3 Established | 14 |
 | 2 Nascent | 13 |
-| 1 Absent | 9 |
+| 1 Absent | 10 |
 | Unplaced | 1 |
 | No evidence | 10 |
 
@@ -120,12 +120,6 @@ A 2019 data protection act is reported to regulate automated decisions; an AI Co
 
 - The draft strategy's assessment says the Data Protection Act (2019) regulates automated decision-making; it also says Kenya has no specific AI law ([source, 2019](https://web.archive.org/web/20250223103530/https://ict.go.ke/sites/default/files/2025-01/Kenya%20National%20AI%20Strategy%20(Draft)%20for%20Public%20Validation%20%20%5B14-01-2025%5D.pdf)).
 - The Star reports the Senate ICT Committee recommended the Senate not proceed with the Artificial Intelligence Bill, 2026, which would create an Office of the AI Commissioner with powers to investigate violations, audit and impose sanctions, with fines up to Sh5 million; the article gives no date for the report, so its publication date is used ([source, 2026-10-15](https://www.the-star.co.ke/news/2026-10-15-senate-committee-shoots-down-nyamus-bill-on-ai)).
-
-### Liberia: 3 Established
-
-In September 2026 police said they would charge a suspect over AI-generated content under Liberia's 2025 Cybercrime Act; an AI authority is not known.
-
-- Liberia National Police said they would charge a suspect over allegedly AI-generated images and videos of the Vice President under four sections of the Cybercrime Act of 2025, which the source describes as newly enacted and facing a first test over AI-generated content ([source, 2026-09-23](https://verityonlinenews.com/police-reject-vp-koungs-request-proceed-with-charges-against-cybercrime-suspect-wrato/)).
 
 ### Niger: 3 Established
 
@@ -278,6 +272,12 @@ A 2026 source says nothing addresses harms from AI.
 A 2025 source says nothing addresses harms from AI.
 
 - The Government of Lesotho's press statement, reproduced by DRAA, says Lesotho currently lacks a dedicated cyber law to address AI-generated deepfake videos of the King and the Prime Minister ([source, 2025-08-15](https://digitalrightsalliance.africa/lesotho-government-warns-public-on-deep-fakes-amid-lack-of-cyber-law/)).
+
+### Liberia: 1 Absent
+
+A 2026 source says Liberia lacks guardrails on AI; no draft, rule in force or authority on AI harms is known.
+
+- Oracle News Daily reports Abdullah Kamara's memorandum saying Liberia currently lacks clear guardrails for how AI should be used or governed, and that the Ministry of Post & Telecommunications, the Liberia Telecommunications Authority and the National Security Agency have yet to establish AI-specific frameworks ([source, 2026-03-29](https://oraclenewsdaily.com/2026/03/29/liberia-tech-expert-issues-early-warning-as-ai-threatens-liberias-job-market-security/)).
 
 ### Mali: 1 Absent
 

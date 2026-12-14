@@ -31,7 +31,7 @@ Asked in order. Each is answered with a date and a link.
 | 1 | Is a rule or authority on AI harms being drafted? | A source from the last three years says a bill, draft regulation or draft guideline addressing a harm from AI is published, or a draft provides for an authority over AI |
 | 2 | Is a rule on AI harms in force? | A source from the last three years says a law, decree, regulation or binding directive in force addresses a harm from AI, such as deepfakes, automated decisions or AI in elections |
 | 3 | Is an authority designated? | A source from the last three years says a body is designated by law or decree with a mandate over AI harms or AI systems |
-| 4 | Has it been enforced? | A source from the last three years gives a dated enforcement, audit, takedown, penalty or redress decision about a harm from AI, under a rule or by that body |
+| 4 | Has it been enforced to protect people? | A source from the last three years gives a dated enforcement, audit, takedown, penalty or redress decision, under a rule or by that body, that protects people from a harm from AI. An arrest, charge or takedown over speech about a leader or official never counts, and an arrest or detention is not a decision |
 
 ## 3. The ladders
 
@@ -46,6 +46,8 @@ Asked in order. Each is answered with a date and a link.
 | 5 Enforced | Yes to 4 |
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. `study.json` holds this as three aspects: `rule` (`inforce`, `draft`, `none`) for stage 1 and questions 1 and 2, `authority` (`designated`) for 3 and `enforced` (`applied`) for 4.
+
+**Enforcement counts only where it protects people** *(Bill, 2026-12-14, message 225)*. A deepfake or AI image mocking a leader is speech: an arrest, charge or takedown over it never answers question 4, as the cybercrime law indicator already reads it (housekeeping 121), and a rule shown only by such a case does not answer question 2 *(Bill, 2026-12-03)*. No cell stood on such a decision. Liberia falls 3→1: its rule in force rested only on a charge over AI images of the Vice President, and the March 2026 memorandum that Liberia lacks guardrails on AI stands. The enforcement rows set aside are in `corrections.csv`.
 
 ## 4. The norm
 

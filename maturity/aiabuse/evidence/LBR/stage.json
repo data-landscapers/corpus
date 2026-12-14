@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "aiharm",
-      "stage": "3",
-      "rule": "inforce",
+      "stage": "1",
+      "rule": "none",
       "authority": "",
-      "enforced": "applied",
+      "enforced": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBR-003",
-      "gaps": "No source found since October 2023 says a body is designated with a mandate over AI.",
-      "note": "Fact 2026-12-02: police said on 23 September 2026 they would charge a suspect under four sections of the Cybercrime Act of 2025 over allegedly AI-generated images and videos (LBR-003, LBR-004). The Act is in force and is being applied to AI-generated content, so 3. No body with an AI mandate is named, so not 4.",
-      "as_at": "2026-12-02"
+      "stage_sources": "LBR-002",
+      "gaps": "No source found reports a bill or draft on AI harms, a rule in force or a designated authority. The only use of the Cybercrime Act of 2025 on AI content found is a charge over images of the Vice President, which is speech and does not count.",
+      "note": "A March 2026 memorandum says Liberia lacks guardrails on AI and that three named bodies have set no AI frameworks, the stage 1 claim. A charge over AI images of the Vice President is not evidence of a rule protecting people, so not 3.",
+      "as_at": "2026-12-14"
     }
   ]
 }
