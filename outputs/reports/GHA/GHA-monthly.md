@@ -3,9 +3,9 @@ title: Ghana — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: GHA
-ledger_rows: 102
+ledger_rows: 107
 not_held: 9
-record: 11c942236fae
+record: 87c7c569987a
 ---
 
 # News, Nov – Dec 2026
@@ -714,6 +714,64 @@ Security researcher Eaton Zveare published flaws he found in passport, visa and 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Reported cybercrime losses and incident reports</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Over 5,000 cyber incidents recorded from January to October 2026 - CSA](https://gna.org.gh/2026/12/over-5000-cyber-incidents-recorded-from-january-to-october-2026-csa/)** — Ghana News Agency, 12 December 2026
+
+5,183 cyber incidents January-October 2026; losses about GHS 229.7m, mostly unauthorised access.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Child online protection guidelines for telecommunications operators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana Partners UNICEF to Strengthen Child Online Protection](https://techafricanews.com/2026/12/14/ghana-unicef-child-online-protection-partnership/)** — Tech Africa News, 14 December 2026
+
+Legislative changes expected in force 2027; joint work plan due Q1; telecom operator guidelines early 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana, UNICEF to strengthen child online protection](https://www.connectingafrica.com/digital-inclusion/ghana-unicef-to-strengthen-child-online-protection)** — Connecting Africa, 14 December 2026
+
+Ministry and UNICEF to formalise partnership; joint work plan due Q1 2027, telecom child-safety guidelines early 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Child online protection partnership with UNICEF</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ghana Partners UNICEF to Strengthen Child Online Protection](https://techafricanews.com/2026/12/14/ghana-unicef-child-online-protection-partnership/)** — Tech Africa News, 14 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ghana, UNICEF to strengthen child online protection](https://www.connectingafrica.com/digital-inclusion/ghana-unicef-to-strengthen-child-online-protection)** — Connecting Africa, 14 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -1129,6 +1187,20 @@ CUTS International Accra wants the Bank of Ghana to investigate merchants who su
 **[Selection of a firm/organization to provide a digital business solution to SMEs](https://www.ungm.org/Public/Notice/325313)** — United Nations Global Marketplace (UNCDF), 9 December 2026
 
 UNCDF issued a request for proposals on 9 December 2026 for a firm to help small businesses in Ghana adopt digital tools. The records these generate are to support credit assessment by regulated lenders. Bids close at the end of December.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecel Cash network-neutral e-wallet</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Telecel Ghana eyes stronger 2026 after GH¢1bn profit in 2025 – CEO](https://b2bgh.com/telecel-ghana-eyes-stronger-2026-after-gh%c2%a21bn-profit-in-2025-ceo/)** — B&FT Online, 14 December 2026
+
+About GH¢1bn profit for 2025; 5G rollout due by March 2027; US$200m Huawei network deal from 2027.
 
 </div>
 
@@ -1575,6 +1647,20 @@ Experience AI, a schools programme from the Raspberry Pi Foundation and Google D
 **[From Foundations to Transformation: Building Resilient Digital Learning Systems in Ghana](https://www.worldbank.org/en/news/feature/2026/12/10/building-resilient-digital-learning-systems-in-ghana-mastercard-fdn)** — World Bank, 10 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pentecost University Engineering Village</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Prioritise service over wealth, titles – Apaak tells Pentecost University graduates](https://gna.org.gh/2026/12/prioritise-service-over-wealth-titles-apaak-tells-pentecost-university-graduates/)** — Ghana News Agency, 13 December 2026
+
+Engineering Village for robotics, 3D printing and electric vehicles, KfW-supported, due September 2027.
 
 </div>
 
