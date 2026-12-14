@@ -3,9 +3,9 @@ title: Algeria — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: DZA
-ledger_rows: 44
+ledger_rows: 51
 not_held: 6
-record: e527377b11fe
+record: b17ae11f50ef
 ---
 
 # News, Nov – Dec 2026
@@ -24,6 +24,8 @@ record: e527377b11fe
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
@@ -109,6 +111,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digitalisation law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[فضاء تكنولوجي آمن وموحّد تحت السيادة الوطنية](https://www.ech-chaab.com/new/2026/12/14/%d9%81%d8%b6%d8%a7%d8%a1-%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a-%d8%a2%d9%85%d9%86-%d9%88%d9%85%d9%88%d8%ad%d9%91%d8%af-%d8%aa%d8%ad%d9%80%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%af%d8%a9/)** — Ech-Chaab, 14 December 2026
+
+High Commission for Digitisation: omnibus digitalisation bill in final study at the government General Secretariat.
 
 </div>
 
@@ -282,6 +298,14 @@ DZ Watch reported on 19 November 2026 that a consortium led by China Railway Con
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[L’Algérie bâtît sa souveraineté numérique: Un levier économique majeur à l’horizon](https://lechodalgerie.dz/lalgerie-batit-sa-souverainete-numerique-un-levier-economique-majeur-a-lhorizon/)** — L’Echo d’Algérie, 14 December 2026
+
+Column maps Algeria's data-centre build, from the Mohammadia-Blida hub to a planned Tier IV site at Lakhdaria.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -293,6 +317,20 @@ DZ Watch reported on 19 November 2026 that a consortium led by China Railway Con
 **[Décrets présidentiels n° 26-359, 26-362 et 26-363 : autorité nationale de certification électronique, agence nationale de développement des centres de données, agence nationale de développement des systèmes d'information et des solutions numériques](https://www.joradp.dz/FTP/jo-francais/2026/F2026081.pdf)** — Journal officiel de la République algérienne (Secrétariat général du Gouvernement), 22 November 2026
 
 Algeria published three presidential decrees in Journal officiel no. 81. They create agencies for data centres and for information systems and digital solutions under the digitalisation commission, and reorganise the national electronic certification authority.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobilis Tier IV data centre, Lakhdaria (Bouira)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[L’Algérie bâtît sa souveraineté numérique: Un levier économique majeur à l’horizon](https://lechodalgerie.dz/lalgerie-batit-sa-souverainete-numerique-un-levier-economique-majeur-a-lhorizon/)** — L’Echo d’Algérie, 14 December 2026
+
+Summarised under [Data Storage](#data-storage).
 
 </div>
 
@@ -626,6 +664,20 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic patient record and remote monitoring</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La numérisation du dossier médical, une "nécessité incontournable"](https://news.radioalgerie.dz/fr/node/101366)** — Radio Algérienne, 13 December 2026
+
+Health minister calls digital medical record essential; second national evaluation set for 15 March 2027.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -743,6 +795,8 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-industry">ICT Industry</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
@@ -757,6 +811,22 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Le ministre de l'Enseignement supérieur et de la Recherche scientifique préside la sixième réunion multisectorielle consacrée au suivi de la mise en œuvre de la Stratégie nationale de l'intelligence artificielle](https://www.mesrs.dz/fr/2026/11/le-ministre-de-lenseignement-superieur-et-de-la-recherche-scientifique-preside-la-sixieme-reunion-multisectorielle-consacree-au-suivi-de-la-mise-en-oeuvre-de-la-strategie-nationale-de-l/)** — Ministère de l'Enseignement supérieur et de la Recherche scientifique (Algeria), 3 November 2026
 
 At the sixth follow-up meeting on Algeria's national AI strategy, the higher education minister heard that the data and infrastructure plan starts on 11 November 2026. Some 98% of the tax-law documents for a specialised language model have been collected. Forty-six universities have bid to join the AI doctoral school.
+
+</div>
+
+</div>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Local electronic and biometric chip design project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lancement prochain de cinq programmes de recherche répondant aux priorités nationales](https://news.radioalgerie.dz/fr/node/101269)** — Radio Algérienne, 13 December 2026
+
+Five national research programmes to include cybersecurity and AI; local biometric chip project near 40% done.
 
 </div>
 
@@ -778,10 +848,26 @@ Summarised under [New investments](#new-investments).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital and green entrepreneurship development project (Germany and EU co-financed, with GIZ)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الجزائر تدعم 65 مشروعاً مبتكراً لتعزيز التكنولوجيا الزراعية والمقاولاتية الخضراء](https://www.elbilad.net/national/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA%D8%AF%D8%B9%D9%85-65-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7-%D9%85%D8%A8%D8%AA%D9%83%D8%B1%D8%A7-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1-147074)** — El Bilad, 14 December 2026
+
+Grants for 65 agritech projects, 40 ideas and 25 start-ups, under a German and EU co-financed programme.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
 <a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#research-institutions">Research institutions</a>
 </nav>
 
 ### Training and skills
@@ -803,6 +889,44 @@ The African Development Bank posted contract awards on 17 November 2026 for two 
 **[Contract Awards - Study 2: Development of Hybrid Transversal Skills Modules and Operational Preparation of a Multi-Centre Pilot in Algeria - AHHD](https://www.afdb.org/en/documents/contract-awards-study-2-development-hybrid-98630)** — African Development Bank Group, 17 November 2026
 
 The African Development Bank posted a contract award on 17 November 2026 for a study on hybrid transversal-skills modules for Algeria. The study also prepares the operational framework for a multi-centre digital vocational training pilot. It is the second of two studies, described with the first in the Algeria vocational training entry.
+
+</div>
+
+</div>
+
+### Research institutions
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Five national research programmes on national priorities, among them cybersecurity and AI</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Lancement prochain de cinq programmes de recherche répondant aux priorités nationales](https://news.radioalgerie.dz/fr/node/101269)** — Radio Algérienne, 13 December 2026
+
+Summarised under [ICT Industry](#ict-industry).
+
+</div>
+
+</div>
+
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+</nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Djezzy and NESDA framework agreement on microenterprises' digital inclusion</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Convention-cadre entre Djezzy et Nesda pour promouvoir l'inclusion numérique des microentreprises](https://news.radioalgerie.dz/fr/node/101484)** — Radio Algérienne, 14 December 2026
+
+Djezzy and NESDA framework deal: connectivity, cloud and subcontracting access for microenterprises.
 
 </div>
 
