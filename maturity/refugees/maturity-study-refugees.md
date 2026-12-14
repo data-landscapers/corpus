@@ -2,7 +2,7 @@
 type: task
 reader: cc
 title: maturity-study-refugees.md — registration and digital inclusion of refugees and displaced people, in four questions
-last_reviewed: 2026-10-16
+last_reviewed: 2026-12-14
 status: first pass run 2026-10-16; staged, written and on the soft-launch map; waits for Bill's acceptance
 ---
 
@@ -29,7 +29,7 @@ Asked in order. Each is answered with a date and a link.
 | # | Question | A yes is |
 |---|---|---|
 | 1 | Is registration or digital inclusion under way? | A source from the last three years says the government or UNHCR planned, began or resumed registering or documenting refugees or internally displaced people, or piloted a digital service for them, such as cash transfers by phone |
-| 2 | Are they registered and documented? | A source from the last three years says refugees or internally displaced people have been registered, biometrically or otherwise, and issued identity documents, with a number stated |
+| 2 | Are they registered or documented? | A source from the last three years says refugees or internally displaced people have been registered, biometrically or otherwise, or issued identity documents, with a number stated |
 | 3 | Can they use digital services? | A source from the last three years says refugees or internally displaced people may register SIM cards, open mobile money or bank accounts, or enrol in the national digital ID, by law or in practice |
 | 4 | Is their digital inclusion counted? | A source from the last three years gives the number or share of refugees or displaced people with a registered SIM, a mobile money or bank account, or a national digital ID |
 
@@ -39,13 +39,20 @@ Asked in order. Each is answered with a date and a link.
 
 | Stage | Answers |
 |---|---|
-| 1 Absent | A source from the past three years says refugees or internally displaced people are not registered, hold no documents, are barred from SIM cards, mobile money or digital ID, or that their registration is suspended. |
+| 1 Absent | Yes to neither 1 nor 2, and a source from the past three years says refugees or internally displaced people are not registered, hold no documents, are barred from SIM cards, mobile money or digital ID, or that their registration is suspended. |
 | 2 Under way | Yes to 1 |
 | 3 Registered | Yes to 2 |
 | 4 Digital access | Yes to 3 |
 | 5 Counted | Yes to 4 |
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. `study.json` holds this as three aspects: `registration` (`documented`, `underway`, `none`) for stage 1 and questions 1 and 2, `access` (`open`) for 3 and `counted` (`counted`) for 4.
+
+**How each rung is read** *(rung 3 rewritten 2026-12-14 to Bill's message 135: a registered count is enough)*.
+
+- **Registered**: an individual registration with a number answers question 2 with no document stated, UNHCR's own included; so does a number of documents issued. A count of how many there are, with no registration stated, does not, nor does a plan, a target or an agreement to register.
+- **Digital access**: a law in force, a rule, or a statement that refugees or displaced people do register SIMs, open accounts or enrol in the national digital ID. A bill not yet law, a recommendation, one person's use, what a system's design would allow, a cash transfer paid by phone, or an identity card with no digital ID named does not.
+- **Counted**: a number or share of refugees or displaced people who hold a SIM, an account or the national digital ID. One covering part of them, such as a city, a camp or a scheme, counts; a share that mixes in host communities, or a refugee-only registration number, does not.
+- **Absent**: no procedure to register or recognise refugees, or status withdrawn, says they are not registered. A suspension for new arrivals alone, or a bar on one service, does not set stage 1 where others are shown registered.
 
 ## 4. The norm
 

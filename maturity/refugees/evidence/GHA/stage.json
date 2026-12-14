@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "GHA-008;GHA-009;GHA-007",
       "gaps": "No source found since October 2023 counts refugees or displaced people with a SIM, an account or a digital ID.",
-      "note": "Restaged under messages-for-bill 135 (a registered count is enough): 9,625 displaced Burkinabes were biometrically registered by February 2025 (GHA-008), and refugees may obtain the national ID card and must register SIMs with their refugee ID (GHA-007, GHA-009). No count of refugees with a SIM, account or ID, so not 5.",
-      "as_at": "2026-11-16"
+      "note": "Stage 4: 9,625 displaced Burkinabes were biometrically registered by February 2025 (GHA-008), and refugees may obtain the national ID card and must register SIMs with their refugee ID (GHA-007, GHA-009). No count of refugees with a SIM, account or ID, so not 5.",
+      "as_at": "2026-12-14"
     }
   ]
 }

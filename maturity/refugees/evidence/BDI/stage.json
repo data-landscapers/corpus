@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "BDI-001",
       "gaps": "No source found since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID.",
-      "note": "Restaged under messages-for-bill 135 (a registered count is enough): ONPRA and UNHCR biometrically registered 54,343 Congolese refugees at Busuma by July 2026 (BDI-001). Nothing says refugees may use SIM cards, accounts or digital ID, so not 4.",
-      "as_at": "2026-11-16"
+      "note": "Stage 3: ONPRA and UNHCR biometrically registered 54,343 Congolese refugees at Busuma by July 2026 (BDI-001), an individual registration with a number. Nothing says refugees may use SIM cards, accounts or digital ID, so not 4.",
+      "as_at": "2026-12-14"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Inclusion of refugees and IDPs: refugees and displaced people
 
-*As at 2026-11-15.*
+*As at 2026-12-14.*
 
 ## The norm
 
@@ -10,7 +10,7 @@ The Kampala Convention asks for registers and documents for internally displaced
 
 | Stage | Answers |
 |---|---|
-| 1 Absent | A source from the past three years says refugees or internally displaced people are not registered, hold no documents, are barred from SIM cards, mobile money or digital ID, or that their registration is suspended. |
+| 1 Absent | Yes to neither 1 nor 2, and a source from the past three years says refugees or internally displaced people are not registered, hold no documents, are barred from SIM cards, mobile money or digital ID, or that their registration is suspended. |
 | 2 Under way | Yes to 1 |
 | 3 Registered | Yes to 2 |
 | 4 Digital access | Yes to 3 |
