@@ -51,7 +51,7 @@ Asked in order. Each is answered with a date and a link.
 
 - **Registered**: an individual registration with a number answers question 2 with no document stated, UNHCR's own included; so does a number of documents issued. A count of how many there are, with no registration stated, does not, nor does a plan, a target or an agreement to register.
 - **Digital access**: a law in force, a rule, or a statement that refugees or displaced people do register SIMs, open accounts or enrol in the national digital ID. A bill not yet law, a recommendation, one person's use, what a system's design would allow, a cash transfer paid by phone, or an identity card with no digital ID named does not.
-- **Counted**: a number or share of refugees or displaced people who hold a SIM, an account or the national digital ID. One covering part of them, such as a city, a camp or a scheme, counts; a share that mixes in host communities, or a refugee-only registration number, does not.
+- **Counted**: a number or share of refugees or displaced people who hold a SIM, an account or the national digital ID. One covering part of them, such as a city, a camp or a scheme, counts, with no half-or-more test *(Bill, 2026-12-14, message 227)*; a share that mixes in host communities, or a refugee-only registration number, does not.
 - **Absent**: no procedure to register or recognise refugees, or status withdrawn, says they are not registered. A suspension for new arrivals alone, or a bar on one service, does not set stage 1 where others are shown registered.
 
 ## 4. The norm
