@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: LBR
-ledger_rows: 40
+ledger_rows: 42
 not_held: 6
-record: 9ea113ae9942
+record: edcc5b7db903
 ---
 
 # News, Nov – Dec 2026
@@ -576,6 +576,20 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online arrival health declaration (poe.nphil.gov.lr)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia Introduces Mandatory Health Declaration and Screening for All Arriving Travellers](https://atqnews.com/aviation-west-african-country-liberia-introduces-mandatory-health-declaration-and-screening-for-all-arriving-travellers/)** — ATQ News, 12 December 2026
+
+All arrivals at Roberts International must file online health declaration and show QR code.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -719,6 +733,20 @@ DataReportal published its Digital 2027 report for Liberia on 5 November 2026. I
 **[Liberia: Inside the Road Fund's Bid to Show Liberians Where Their Money Goes](https://frontpageafricaonline.com/liberia-inside-the-road-funds-bid-to-show-liberians-where-their-money-goes/)** — FrontPage Africa, 10 December 2026
 
 Liberia's National Road Fund runs a public Contract Management System listing 206 contracts worth US$250.6 million across all 15 counties. US$173.5 million had been paid by 8 December 2026, and the dataset can be downloaded.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Open Data Inventory score</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia Records World’s Largest Open Data Improvement](https://www.thenewdawnliberia.com/liberia-records-worlds-largest-open-data-improvement/)** — The New Dawn, 14 December 2026
+
+ODIN 2026 score up 28 points to 59, rank 97th, as reported by the statistics institute.
 
 </div>
 
