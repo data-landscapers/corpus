@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: DZA
-ledger_rows: 42
+ledger_rows: 44
 not_held: 6
-record: 6be8a1d19605
+record: 645c76394320
 ---
 
 # News, Nov – Dec 2026
@@ -240,6 +240,20 @@ The Malian and Algerian ministers responsible for telecommunications met in Algi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Medusa submarine cable (Algerian section)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le câble sous-marin « Medusa » entrera en service en 2027](https://www.elkhabar.com/fr/economie/le-cable-sous-marin-medusa-entrera-en-service-en-2027-266037)** — El Khabar, 13 December 2026
+
+Service due end of H1 2027; surveys done, cable manufacture ends January; landings at Algiers and Collo.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -311,6 +325,20 @@ Summarised under [Data Storage](#data-storage).
 **[ONPPE : Installation de la cellule de vigilance cybernétique](https://news.radioalgerie.dz/fr/node/99439)** — Radio Algérienne, 19 November 2026
 
 Aida Mecheri, Algeria's national delegate for child protection, announced on 19 November 2026 that the child-protection body ONPPE had installed a cyber-vigilance cell. The cell monitors online risks to children and coordinates the response. Its legal framework and composition were presented the same day.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National criminal pole for cybercrime (Dar El Beida court)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Police bring 43 suspects before prosecutor over fake official accounts used to defraud citizens](https://algerianow.com/en/police-bring-43-suspects-before-prosecutor-over-fake-official-accounts-mwtl8c69)** — Algeria Now, 23 November 2026
+
+43 suspects, 600+ victims: fake accounts posing as public services, sent to the Dar El Beida cybercrime pole.
 
 </div>
 
