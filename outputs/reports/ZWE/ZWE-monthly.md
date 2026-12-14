@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: ZWE
-ledger_rows: 58
+ledger_rows: 61
 not_held: 5
-record: a544320b5221
+record: 20235dd0d761
 ---
 
 # News, Nov – Dec 2026
@@ -670,6 +670,20 @@ ICT minister Tatenda Mavetera set targets for Zimbabwe's postal operator at its 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Single vehicle compliance disc</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Motorists set for one-stop vehicle compliance disc in major shake-up](https://newshour.co.zw/motorists-set-for-one-stop-vehicle-compliance-disc-in-major-shake-up/)** — News Hour, 13 December 2026
+
+QR disc to merge licence, insurance and radio fee, paid by ZINARA e-wallet; rollout due by March 2027.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -701,6 +715,20 @@ ITU's Bureau for Telecommunication Development director Cosmas Zavazava said ten
 **[Min Mavetera Calls for Affordable Broadband in Every African Household](https://zimbanews.co.zw/min-mavetera-calls-for-affordable-broadband-in-every-african-household/)** — Zimba News, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Econet Group school and university connectivity</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Econet Group connects nearly 800 schools, universities to free Wi-Fi, expanding access to digital learning](https://dailynews.co.zw/econet-group-connects-nearly-800-schools-universities-to-free-wi-fi-expanding-access-to-digital-learning/)** — dailynews.co.zw, 14 December 2026
+
+Liquid reaches 689 schools, InfraCo 100 more; unprompted by government, per the report.
 
 </div>
 
@@ -803,6 +831,20 @@ Summarised under [AI](#ai).
 **[Zim launches AI institute to drive nation’s digital ambitions, accelerate AI adoption](https://dailynews.co.zw/zim-launches-ai-institute-to-drive-nations-digital-ambitions-accelerate-ai-adoption/)** — DailyNews (Zimbabwe), 9 December 2026
 
 Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yamurai maths and science learning platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Masiyiwa wants Yamurai AI platform to teach maths and science in African languages](https://dailynews.co.zw/masiyiwa-wants-yamurai-ai-platform-to-teach-maths-and-science-in-african-languages/)** — dailynews.co.zw, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Free maths and science tutor planned within six months; Shona comprehension put at 95 percent.
 
 </div>
 
