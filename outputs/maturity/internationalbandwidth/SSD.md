@@ -8,4 +8,4 @@
 
 ***Also on file***. [CAR-South Sudan interconnection](<https://africabusinessinsight.com/central-african-republic-seeks-new/>); [South Sudan links via Kenya, Sudan, DRC, Ethiopia, Djibouti](<https://africabusinessinsight.com/central-african-republic-seeks-new/>). [Liquid East African fibre network](<https://www.itweb.africa/article/interview-liquid-targets-africas-data-centre-gap/xA9POvNE2Gxqo4J8>); [Project East 2 West (Bayobab licence)](<https://techafricanews.com/2026/08/27/why-connecting-landlocked-africa-requires-more-than-building-national-fibre-networks/>). [South Sudan-Kenya terrestrial cross-border link](<https://documents.worldbank.org/curated/en/099082026093524598>); [Seacom Nairobi-Kampala route](<https://seacom.co.ke/news/seacom-deploys-a-new-high-capacity-nairobikampala-route-to-strengthen-east-africas-digital-backbone>).
 
-***Not found***. No source found names a second international fibre route in service.
+***Not found***. No source found names a second international fibre route in service. Links from Kenya and Djibouti were only planned in August 2025.

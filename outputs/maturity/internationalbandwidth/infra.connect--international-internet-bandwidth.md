@@ -396,8 +396,9 @@ One submarine cable is Sierra Leone's only fibre route abroad in 2024; a second 
 
 ### South Sudan: 2 Nascent
 
-One fibre route abroad in service by 2023; no second route is known.
+One fibre route abroad, a line from Uganda to Juba, was the only one in 2025; links from Kenya and Djibouti were only planned.
 
+- ITWeb Africa reported on 8 August 2025 that South Sudan currently has only one fibre connection, a 200-kilometre line from Uganda to Juba, with links from Kenya and Djibouti only planned ([source, 2025-08-08](https://itweb.africa/article/south-sudan-to-lay-fibre-from-kenya/lwrKx73Y94lqmg1o)).
 - Africa Business Insight reports that until 2023 South Sudan depended primarily on a single international connectivity route through Uganda, itself without direct submarine cable access, citing a 2023 World Bank diagnostic ([source, 2023](https://africabusinessinsight.com/central-african-republic-seeks-new/)).
 
 ### Eritrea: 1 Absent

@@ -8,4 +8,4 @@
 
 ***Also on file***. [ACE](<https://watra.org/wp-content/uploads/2026/05/EN_WG_ID_Recommendations-on-Submarine-Cable-Resilience-in-West-Africa.pdf>); [SAT-3/WASC](<https://watra.org/wp-content/uploads/2026/05/EN_WG_ID_Recommendations-on-Submarine-Cable-Resilience-in-West-Africa.pdf>); [WACS](<https://watra.org/wp-content/uploads/2026/05/EN_WG_ID_Recommendations-on-Submarine-Cable-Resilience-in-West-Africa.pdf>); [MainOne](<https://watra.org/wp-content/uploads/2026/05/EN_WG_ID_Recommendations-on-Submarine-Cable-Resilience-in-West-Africa.pdf>); [Equiano](<https://watra.org/wp-content/uploads/2026/05/EN_WG_ID_Recommendations-on-Submarine-Cable-Resilience-in-West-Africa.pdf>); [2Africa](<https://watra.org/wp-content/uploads/2026/05/EN_WG_ID_Recommendations-on-Submarine-Cable-Resilience-in-West-Africa.pdf>).
 
-***Not found***. No source found names a second international fibre route in service.
+***Not found***. No source found says Niger's international traffic runs over a second fibre route. The link to Algeria opened in October 2026 is stated to carry traffic between the two countries only, and the links through neighbours that other sources mention are not named.

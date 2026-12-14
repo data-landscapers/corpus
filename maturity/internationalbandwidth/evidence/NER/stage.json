@@ -1,16 +1,17 @@
 {
- "iso3": "NER",
- "cells": [
-  {
-   "sub_indicator": "routes",
-   "stage": "2",
-   "routes": "one",
-   "access": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "NER-001",
-   "gaps": "No source found names a second international fibre route in service.",
-   "note": "Counted from the four questions by study-ladder-internationalbandwidth.py."
-  }
- ]
+  "iso3": "NER",
+  "cells": [
+    {
+      "sub_indicator": "routes",
+      "stage": "2",
+      "routes": "one",
+      "access": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "NER-001",
+      "gaps": "No source found says Niger's international traffic runs over a second fibre route. The fibre link to Algeria, opened on 6 October 2026, is stated to carry traffic between the two countries only, and the links through neighbours that other sources mention are not named.",
+      "note": "Reassessed 2026-12-14 (housekeeping 268): the counter's 3 counts unnamed neighbour links and the Algeria link as second routes; as NER-004 and Mali's MLI-001, a link counts only where a source says the country's traffic runs over it, so one route stands.",
+      "as_at": "2026-12-14"
+    }
+  ]
 }

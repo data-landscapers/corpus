@@ -1,16 +1,17 @@
 {
- "iso3": "SSD",
- "cells": [
-  {
-   "sub_indicator": "routes",
-   "stage": "2",
-   "routes": "one",
-   "access": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "SSD-001",
-   "gaps": "No source found names a second international fibre route in service.",
-   "note": "Counted from the four questions by study-ladder-internationalbandwidth.py."
-  }
- ]
+  "iso3": "SSD",
+  "cells": [
+    {
+      "sub_indicator": "routes",
+      "stage": "2",
+      "routes": "one",
+      "access": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "SSD-003;SSD-001",
+      "gaps": "No source found names a second international fibre route in service. Links from Kenya and Djibouti were only planned in August 2025.",
+      "note": "Reassessed 2026-12-14 (housekeeping 268): the counter's 3 reads SSD-001 (the route through Uganda) and SSD-003 (the Uganda to Juba line) as two routes; they are one route, and SSD-003 says it is the only fibre connection in August 2025.",
+      "as_at": "2026-12-14"
+    }
+  ]
 }

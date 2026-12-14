@@ -181,6 +181,7 @@ CIV,WACS,Cote d'Ivoire,route,submarine cable,,,2025-08-19-civ-cote-d-ivoire-cote
 CIV,MainOne,Cote d'Ivoire,route,submarine cable,MainOne,,2025-08-19-civ-cote-d-ivoire-cote-d-ivoire-s-international-bandwidth-surpasses-1-tbps
 CIV,Maroc Telecom West Africa cable,Cote d'Ivoire,route,submarine cable,Maroc Telecom,,2025-08-19-civ-cote-d-ivoire-cote-d-ivoire-s-international-bandwidth-surpasses-1-tbps
 CIV,2Africa,Cote d'Ivoire,other,submarine cable,Bayobab (MTN),,2024-10-11-civ-telecom-rupture-de-cables-internet-mtn-ci-annonce-l-arrivee-du-cable-s
+CIV,2Africa submarine cable,Côte d'Ivoire,route,,,,2026-05-13-civ-public-first-meta-cote-divoire-digital-economy
 CMR,SAIL,SAIL,route,,Camtel,,2025-12-10-ecofinagency-cameroon-medusa-africa-submarine-cable-mou
 CMR,WACS,WACS,route,,Camtel,,2025-12-10-ecofinagency-cameroon-medusa-africa-submarine-cable-mou
 CMR,SAT-3,SAT-3,route,,Camtel,,2025-12-10-ecofinagency-cameroon-medusa-africa-submarine-cable-mou
@@ -234,6 +235,7 @@ COD,WACS,DR Congo,route,submarine cable,,,2026-05-03-cod-la-rdc-veut-renforcer-s
 COD,2Africa,DR Congo,route,submarine cable,Airtel RDC,,2026-05-03-cod-la-rdc-veut-renforcer-ses-moyens-de-connectivite-internet-internationa
 COD,WACS,West Africa Cable System,route,,,,2026-11-19-cog-wacs-subsea-cable-returns-online
 COD,Paratus Mombasa-Goma route,DR Congo,route,,Paratus,,2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre
+COD,Muanda landing station,COD,route,,,,2026-12-12-cod-socof-ttcl-kalemie-kigoma-fibre
 COG,WACS,WACS,route,,consortium,,2026-01-20-congo-seeks-new-subsea-cable-wacs-failures-connectingafrica
 COG,new unnamed cable,new unnamed cable,other,,ARPCE (planned connection),,2026-01-20-congo-seeks-new-subsea-cable-wacs-failures-connectingafrica
 COG,Dow Africa,Dow Africa,other,,,,2026-01-20-congo-seeks-new-subsea-cable-wacs-failures-connectingafrica
@@ -383,6 +385,7 @@ DZA,Medex,Algeria,route,submarine cable to France,,,2026-06-08-tun-ecofin-algeri
 DZA,Algerie Telecom Europe submarine cables,Algeria,route,submarine cable,Algerie Telecom,,2026-01-01-dza-hichem-andaloussi-p-dg-du-groupe-algerie-telecom-a-alger-16-lalgerie-f
 DZA,SMW4,Algeria,route,,Algerie Telecom,,2024-11-20-dza-evolution-de-linfrastructure-de-transport-ip-dalgerie-telecom
 DZA,El Kala-Tabarka land cable,Algeria,route,,Algerie Telecom,,2024-11-20-dza-evolution-de-linfrastructure-de-transport-ip-dalgerie-telecom
+DZA,"Medusa submarine cable (Algiers and Collo landings, due end of first half 2027)",DZA,other,,Medusa Submarine Cable System,,2026-12-13-dza-medusa-cable-service-h1-2027
 EGY,Red Sea Subsea Festoon Cable System,Red Sea Subsea Festoon Cable System,other,,Telecom Egypt,,2026-09-07-capacity-telecom-egypt-red-sea-festoon-bypass
 EGY,"Sharm El Sheikh-Taba cable (planned, service expected Q4 2027)","Sharm El Sheikh-Taba cable (planned, service expected Q4 2027)",other,,Telecom Egypt / Power Sub Link,,2026-09-07-capacity-telecom-egypt-red-sea-festoon-bypass
 EGY,Sharm El Sheikh-Taba cable (planned Q4 2027),Sharm El Sheikh-Taba cable (planned Q4 2027),other,,Telecom Egypt / Power Sub Link,,2026-09-04-ecofin-egypte-cable-sous-marin-taba
