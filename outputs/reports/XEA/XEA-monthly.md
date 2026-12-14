@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: XEA
 ledger_rows: 31
 not_held: 0
-record: 90387b1c4dc2
+record: ba837664b5b5
 ---
 
 # News, Nov – Dec 2026
@@ -244,7 +244,7 @@ The East African Community reported that legislative drafters and data protectio
 
 **[IGAD Convenes Regional Data Protection Authorities to Advance a Common Framework for Cross-Border Data Transfers](https://igad.int/igad-convenes-regional-data-protection-authorities-to-advance-a-common-framework-for-cross-border-data-transfers/)** — IGAD, 13 December 2026
 
-Seven DPAs to weigh standard contractual clauses for regional data transfers, Nairobi 14–16 December 2026.
+The Intergovernmental Authority on Development will bring together data protection authorities in Nairobi from 14 to 16 December 2026. They will discuss a common mechanism for cross-border data transfers, including standard contract clauses.
 
 </div>
 
@@ -556,7 +556,7 @@ IGAD held its first Digital Agro-Climate Advisory Services Knowledge Fair in Ent
 
 **[IGAD launches digital platform to support farmers with real-time climate data](https://ntv.co.ug/news/national-news/igad-launches-digital-platform-to-support-farmers-with-real-time-climate-data)** — NTV Uganda, 12 December 2026
 
-Regional platform gives farmers and pastoralists weather, crop, pest and price updates across IGAD states.
+The Intergovernmental Authority on Development launched a regional platform giving farmers and pastoralists weather, crop, pest and price updates.
 
 </div>
 

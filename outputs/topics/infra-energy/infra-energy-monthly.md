@@ -1,10 +1,10 @@
 ---
 title: Energy — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: infra.energy
-places: BDI; MDG; MOZ; SLE; ZAF
-record: 054f3641d2a8
+places: BDI; MDG; MOZ; SLE; ZAF; TUN
+record: db5ab2f55e3c
 ---
 
 # News, Nov – Dec 2026
@@ -19,6 +19,8 @@ record: 054f3641d2a8
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tunisia">Tunisia</a>
 </nav>
 
 ## Burundi
@@ -96,6 +98,22 @@ Sierra Leone's ministries of energy and of communication, technology and innovat
 **[SA pitches power surplus to data centre investors](https://thenational.co.za/news/2026-12-05-sa-pitches-power-surplus-to-data-centre-investors/)** — The National (South Africa), 5 December 2026
 
 South Africa's electricity minister, Kgosientsho Ramokgopa, pitched the country's spare power to data-centre investors in December 2026. He said an 8GW deficit had become a 4GW surplus. The Development Bank of Southern Africa forecasts data-centre load rising from 435MW in 2024 to 829MW in 2029.
+
+</div>
+
+</div>
+
+## Tunisia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Utility smart meter deployment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[انقطاعات ظرفية للتيار الكهربائي بعدد من مناطق الكرم من 14 إلى 19 ديسمبر لتركيز عدادات ذكية](https://www.alchourouk.com/article/%D8%A7%D9%86%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B8%D8%B1%D9%81%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A-%D8%A8%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A7%D9%84%D9%83%D8%B1%D9%85-%D9%85%D9%86-14-%D8%A5%D9%84%D9%89-19-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%B2-%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D8%B0%D9%83%D9%8A%D8%A9)** — Al Chourouk, 13 December 2026
+
+Tunisia's electricity and gas company announced temporary power cuts in El Kram districts. They run from 14 to 19 December 2026 while smart meters are installed.
 
 </div>
 

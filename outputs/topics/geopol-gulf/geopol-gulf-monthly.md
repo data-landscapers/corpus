@@ -1,10 +1,10 @@
 ---
 title: Gulf/UAE activities — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: geopol.gulf
 places: BDI; DJI; SEN
-record: be1a1baf30ea
+record: d4a33aada6fd
 ---
 
 # News, Nov – Dec 2026

@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: dpi.registry
 places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; UGA; ZWE
-record: f8844d96025b
+record: 0299ed600306
 ---
 
 # News, Nov – Dec 2026
@@ -953,6 +953,28 @@ The Nigerian Financial Intelligence Unit has launched an online portal for regis
 **[RSG Launches Digital Transport Management System To Enhance Security, Accountability](https://moic.rv.gov.ng/rsg-launches-digital-transport-management-system-to-enhance-security-accountability/)** — Rivers State Ministry of Information & Communications, 10 December 2026
 
 Rivers State launched RIVTRAMIS, a transport management information system that will issue identification codes to commercial vehicles. Enumeration is due to begin in Port Harcourt and Obio/Akpor in February 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Automation of the Nigerian ship registry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Marine Notice: Commencement of Operations on the Nigerian Ship Registry Digital Platform](https://nimasa.gov.ng/wp-content/uploads/2026/12/Public-Notice-Digital-Platform.pdf)** — Nigerian Maritime Administration and Safety Agency, 11 December 2026
+
+Nigeria's maritime agency NIMASA gave notice that its digital ship registry starts on 15 December 2026. New applications must be submitted through the platform from that date.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NIMASA ends manual ship registration, goes digital December 15](https://www.vanguardngr.com/2026/12/nimasa-ends-manual-ship-registration-goes-digital-december-15/)** — Vanguard, 13 December 2026
+
+Nigeria's maritime agency NIMASA will end manual ship registration for new applications on 15 December 2026. Earlier filings will be finished manually and then moved to the digital platform.
 
 </div>
 

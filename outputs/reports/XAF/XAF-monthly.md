@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: XAF
 ledger_rows: 145
 not_held: 3
-record: 51fc1bb3078b
+record: a1613f1360ac
 ---
 
 # News, Nov – Dec 2026
@@ -368,7 +368,7 @@ The African Space Agency and the satellite organisation RASCOM signed a memorand
 
 **[African Parliament Leaders Adopt Landmark Monrovia Declaration](https://von.gov.ng/african-parliament-leaders-adopt-landmark-monrovia-declaration/)** — Voice of Nigeria, 12 December 2026
 
-Speakers of African legislatures commit to laws for e-commerce, data governance, digital payments and digital trade.
+Heads of African legislatures adopted the Monrovia Declaration at their assembly of 9 to 11 December 2026. It commits them to promote laws on e-commerce, data governance, digital payments and cross-border digital trade.
 
 </div>
 
@@ -482,7 +482,7 @@ China's State Administration for Market Regulation reported on a China-Africa st
 
 **[AFRINIC-38 Public Policy Meeting: Minutes of Meeting, 18 November 2026](https://www.afrinic.net/ppm-afrinic-38)** — AFRINIC, 18 November 2026
 
-Rough consensus on compliance dashboard once appendices go; staff, legal and member exchanges recorded.
+AFRINIC held its policy meeting in Cape Town on 18 November 2026. Two of six proposals reached rough consensus and went to last call. One makes IPv6 a criterion for IPv4 allocation. The other is a member compliance dashboard without its appendices.
 
 </div>
 
@@ -520,7 +520,7 @@ Summarised under [Standards](#standards).
 
 **[AfriNIC Policy Compliance Dashboard (AFPUB-2026-GEN-002-DRAFT03)](https://www.afrinic.net/afpub-2026-gen-002-draft03)** — AFRINIC, 23 November 2026
 
-Draft policy text: automated member compliance checks, alerts to staff, and powers up to member closure.
+A third draft of AFRINIC's Policy Compliance Dashboard proposal, submitted on 23 November 2026, removes two appendices. Members would see and be notified of possible breaches. Staff would verify findings before any investigation, which could lead to service withholding, revocation or closure.
 
 </div>
 
@@ -528,7 +528,7 @@ Draft policy text: automated member compliance checks, alerts to staff, and powe
 
 **[AFRINIC dashboard findings need staff check, minutes show](https://newsghana.com.gh/afrinic-dashboard-findings-need-staff-check-minutes-show/)** — News Ghana, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-Draft-03 in last call to 15 December; co-author says findings need staff audit, opponents warn of revocation.
+AFRINIC's proposed compliance dashboard is in a last call closing on 15 December 2026. Its co-author told the November meeting that findings would need a manual staff audit. The Number Resource Society says the text still allows services to be withdrawn.
 
 </div>
 
@@ -1188,7 +1188,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[AfCFTA Seeks Faster Customs Digitalisation To Boost African Trade](https://newnationalstar.com/afcfta-seeks-faster-customs-digitalisation-to-boost-african-trade/)** — New National Star, 11 December 2026
 
-Abuja CPACT: Mene urges interoperable customs; Nigeria, Cameroon and Benin customs chiefs sign a pact.
+The head of the African Continental Free Trade Area secretariat called for faster customs digitalisation at a conference in Abuja. He cited electronic certificates of origin and an integrated transit system among the instruments being put in place.
 
 </div>
 
@@ -1196,7 +1196,7 @@ Abuja CPACT: Mene urges interoperable customs; Nigeria, Cameroon and Benin custo
 
 **[Adeniyi Pushes for Interconnected Border Systems to Boost Intra-African Trade](https://theeconomictimes.com.ng/2026/12/13/adeniyi-pushes-for-interconnected-border-systems-to-boost-intra-african-trade/)** — The Economic Times, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
-Nigeria, Benin and Cameroon to pilot one-stop border posts with connected customs systems at Sèmè-Kraké and Mfum-Ekok.
+Nigeria's customs chief announced that Nigeria, Benin and Cameroon would sign a declaration to pilot one-stop border posts at Sèmè-Kraké and Mfum-Ekok. The plan includes connecting their digital platforms.
 
 </div>
 
@@ -2264,7 +2264,7 @@ The Spix Foundation announced a partnership with AUDA-NEPAD on digital public in
 
 **[AUDA-NEPAD signs MoU with Spix Foundation to Support Member States in Delivering Quality Digital Learning](https://africaneyereport.com/auda-nepad-signs-mou-with-spix-foundation-to-support-member-states-in-delivering-quality-digital-learning/)** — African Eye Report, 13 December 2026
 
-MoU to back the Africa EdTech 2030 plan with an offline-first learning platform and policy support.
+The African Union Development Agency and the Spix Foundation signed an agreement to help member states carry out the continental education technology plan to 2030. It gives particular attention to schools without reliable power or internet.
 
 </div>
 

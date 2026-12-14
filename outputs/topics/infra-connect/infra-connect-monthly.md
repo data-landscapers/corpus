@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 0df09a8ef100
+record: e55dde6ba850
 ---
 
 # News, Nov – Dec 2026
@@ -160,6 +160,20 @@ Algeria's telecommunications minister reported progress on the trans-Saharan fib
 **[Mali–Algérie : la fibre optique au cœur de la coopération numérique](https://fr.apanews.net/technologies/mali-algerie-la-fibre-optique-au-coeur-de-la-cooperation-numerique/)** — APAnews, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
 
 The Malian and Algerian ministers responsible for telecommunications met in Algiers on 9 December 2026 to discuss closer cooperation. Their talks covered infrastructure, including fibre links between North Africa and the Sahel, training and digital use.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Medusa submarine cable (Algerian section)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le câble sous-marin « Medusa » entrera en service en 2027](https://www.elkhabar.com/fr/economie/le-cable-sous-marin-medusa-entrera-en-service-en-2027-266037)** — El Khabar, 13 December 2026
+
+Algeria's telecommunications ministry said the Medusa submarine cable to Europe will enter service at the end of the first half of 2027. Cable manufacture is due to finish in January 2027.
 
 </div>
 
@@ -857,6 +871,22 @@ Canal+ Telecom Gabon said on 4 December 2026 that its fibre network reaches over
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital terrestrial television migration with African Union Communications (AUCOM)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TNT : le projet gabonais de télévision numérique toujours confronté au défi du financement](https://www.gabonreview.com/tnt-le-projet-gabonais-de-television-numerique-toujours-confronte-au-defi-du-financement/)** — GabonReview, 11 December 2026
+
+Gabon's digital terrestrial television project with African Union Communications still lacked financing on 10 December 2026. The plan covers 37 transmission sites and would take at least two and a half years.
+
+</div>
+
+</div>
+
 ## Ghana
 
 <div class="monthly-story" markdown="1">
@@ -1241,6 +1271,20 @@ O3 Group's chairman said the company has invested about US$980 million in three 
 **[القابضة للاتصالات تعلن عن تدشين الكابل البحري الدولي (ميدوسا) رسمياً بمدينة مصراتة](https://lana.gov.ly/post.php?id=371972&lang=ar)** — Libyan News Agency (LANA), 11 December 2026
 
 Libya's Telecommunications Holding Company inaugurated the Medusa international submarine cable at Zreiq in Misrata on 11 December 2026. Prime Minister Abdulhamid Dbeibah and the heads of the telecoms regulator and the Libyan International Telecommunications Company attended.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ghat to Tahala fibre link</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[دخول خط اتصالات جديد الخدمة في غات](https://alwasat.ly/news/488194)** — Alwasat (Bawabat Al-Wasat), 11 December 2026
+
+The municipality of Ghat in Libya announced on 11 December 2026 that a new fibre line was in service. Network teams had rerouted the cable.
 
 </div>
 
@@ -2067,6 +2111,21 @@ Lagos State set a target on 3 December 2026 to double the technology sector's co
 **[2026: The year Africa’s two telecoms giants went shopping](https://techcabal.com/2026/12/08/mtn-and-vodacom-reshaped-telecoms-in-2026)** — TechCabal, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A TechCabal review of 2026 examines acquisitions by MTN and Vodacom. MTN agreed to buy the rest of IHS Towers, a deal still awaiting completion. Vodacom took control of Safaricom, although a court challenge to the Kenyan government's share sale continues on appeal.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Imose Mobile virtual network operator</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Telecoms: Imose Mobile offers subscribers freedom from data expiry](https://www.vanguardngr.com/2026/12/telecoms-imose-mobile-offers-subscribers-freedom-from-data-expiry/)** — Vanguard, 12 December 2026
+
+Imose Mobile, a licensed virtual network operator in Nigeria, plans to launch on 16 December 2026. It says its data bundles will not expire.
 
 </div>
 
@@ -2987,6 +3046,20 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 **[Uganda’s public internet cost slashes by nearly 90% in 12 years](http://ict.go.ug/media/news/ugandas-public-internet-cost-slashes-by-nearly-90-in-12-years)** — Ministry of ICT and National Guidance (Uganda), 11 December 2026
 
 Uganda puts its public internet price at US$35 per Mbps, against US$300 in 2014. A ministry engineer said on 10 December 2026 that 5,373.8 km of government fibre connects 1,740 sites.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Uganda Telecom revival agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Museveni Orders Cancellation of Deal With New UTel Investor](https://nilepost.co.ug/business/394432/museveni-orders-cancellation-of-deal-with-new-utel-investor)** — Nile Post, 11 December 2026
+
+President Museveni directed on 15 November 2026 that Uganda end its agreements with ROWAD and return Uganda Telecom to full state ownership. ROWAD had failed to raise the $225 million it was to invest.
 
 </div>
 

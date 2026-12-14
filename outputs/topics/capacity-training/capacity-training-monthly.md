@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; ZMB; ZWE
-record: 6ab530a1c74e
+record: 3e810ee7316b
 ---
 
 # News, Nov – Dec 2026
@@ -324,6 +324,20 @@ Korea's aid agency KOICA is recruiting an expert to study a proposed youth proje
 **[Côte d’Ivoire-AIP/ Agriculture et numérique : le projet DigiGreen & Agri mise sur la formation des jeunes pour transformer le secteur agricole](https://www.aip.ci/cote-divoire-aip-agriculture-et-numerique-le-projet-digigreen-agri-mise-sur-la-formation-des-jeunes-pour-transformer-le-secteur-agricole/)** — AIP, 10 December 2026
 
 Côte d'Ivoire's DigiGreen & Agri project closed on 9 December 2026 after training about 2,900 people in digital and farming skills. It placed 772 in work against a target of 800 and supported 115 start-ups.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tremplin Digital AI and data training project (GIZ-financed, Simplon)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Projet Tremplin Digital : 107 diplômés, la Côte d'Ivoire un acteur de l'intelligence artificielle](https://www.linfodrome.com/societe/128690-projet-tremplin-digital-107-diplomes-la-cote-d-ivoire-un-acteur-de-l-intelligence-artificielle)** — Linfodrome, 11 December 2026
+
+In Côte d'Ivoire, 107 trainees graduated on 11 December 2026 from the Tremplin Digital project in AI product creation and data development. The German agency GIZ finances the project.
 
 </div>
 

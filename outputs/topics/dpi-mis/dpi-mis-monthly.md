@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: dpi.mis
 places: DZA; BEN; BWA; CMR; TCD; COM; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 5ef934f056ad
+record: 13b236288431
 ---
 
 # News, Nov – Dec 2026
@@ -690,6 +690,20 @@ Kenya's Directorate of Criminal Investigations said on 10 December 2026 that its
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social Health Authority means-testing instrument</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[State of Human Rights in Kenya: Annual Report December 2025-November 2026](https://www.knchr.org/Portals/0/State%20of%20Human%20Rights%20in%20Kenya%202026%20-%20Digital%20%281%29.pdf)** — Kenya National Commission on Human Rights, 10 December 2026
+
+Kenya's National Commission on Human Rights said AI deployment was outpacing enforceable safeguards. Its 2026 annual report cites a May 2026 investigation into the health authority's means test. Only 16 per cent of the poorest households were correctly assessed.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -861,6 +875,14 @@ Mauritania's education ministry opened a workshop in Tekant on 11 November 2026.
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Health ministry human-resources management information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le système d’information RH de la Santé couvrira plus de 11 000 agents avec l’appui de l’UE et d’Enabel](https://lequotidien.mr/le-systeme-dinformation-rh-de-la-sante-couvrira-plus-de-11-000-agents-avec-lappui-de-lunion-europeenne-et-denabel/)** — Le Quotidien de Nouakchott, 12 December 2026
+
+Mauritania's health ministry launched a human resources information system on 12 December 2026 covering more than 11,000 public health workers. The European Union and the Belgian agency Enabel support it.
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1465,6 +1487,20 @@ Tunisia held a national workshop on 30 November 2026 to draft a roadmap for a un
 **[La Douane tunisienne célèbre 70 ans de tunisification et accélère sa transition numérique](https://www.tunisienumerique.com/la-douane-tunisienne-celebre-70-ans-de-tunisification-et-accelere-sa-transition-numerique/)** — Tunisie Numérique, 6 December 2026
 
 Tunisian Customs said on 6 December 2026 that first test phases of its new SINDA 2 information system should begin in January 2027. It aims at paperless procedures through electronic signature. It also plans a unified digital space linking ministries and traders.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Diabetic retinopathy tele-screening project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[زغوان: المؤتمر الـ26 لجمعية الأطباء يبحث توظيف الذكاء الاصطناعي في الطب](https://www.alchourouk.com/article/%D8%B2%D8%BA%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D9%8026-%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B7%D8%A8)** — Al Chourouk, 12 December 2026
+
+A medical congress in Zaghouan, Tunisia, on 12 December 2026 discussed artificial intelligence in medicine. A doctor there said the health ministry is working on a digital hospital project for remote imaging diagnosis.
 
 </div>
 

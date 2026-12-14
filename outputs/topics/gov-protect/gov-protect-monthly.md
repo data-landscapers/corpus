@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: gov.protect
-places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MAR; MOZ; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA
-record: 4357580bfa91
+places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MAR; MOZ; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB
+record: b976d1cd303e
 ---
 
 # News, Nov – Dec 2026
@@ -73,6 +73,8 @@ record: 4357580bfa91
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zambia">Zambia</a>
 </nav>
 
 ## Algeria
@@ -977,6 +979,14 @@ SERAP has sued Nigeria's Data Protection Commission and Independent National Ele
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Court Orders SERAP To Push For Probe Into Suspected AI-Generated Images In INEC Voters’ Register](https://nigerianobservernews.com/2026/12/court-orders-serap-to-push-for-probe-into-suspected-ai-generated-images-in-inec-voters-register/)** — The Nigerian Observer, 13 December 2026
+
+Nigeria's Federal High Court told the rights group SERAP on 9 December 2026 to file its case within seven days. SERAP wants the data protection commission to investigate suspected AI-generated photographs in the preliminary voters' register.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1325,6 +1335,22 @@ A 2026 study by the Women of Uganda Network found 30% of surveyed female univers
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
+
+</div>
+
+</div>
+
+## Zambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Office of the Data Protection Commissioner</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia 2026, Final Report, General Elections 13 August 2026](https://zambianeye.com/wp-content/uploads/2026/11/EU-Election-Observer-Mission-Report-for-Zambia-elections-2026.pdf)** — European Union Election Observation Mission, 1 November 2026
+
+The European Union observer mission reported that rights of assembly and expression were restricted in Zambia's 13 August 2026 elections. It found growing self-censorship on social media under restrictive cyber laws, including the 2025 Cyber Crimes Act.
 
 </div>
 

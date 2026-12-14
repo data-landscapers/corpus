@@ -1,10 +1,10 @@
 ---
 title: Geospatial data — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: data.geospatial
 places: DZA; BEN; BDI; COD; EGY; ETH; KEN; LBR; LBY; MLI; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SSD; TUN
-record: 8a27d44d5293
+record: 1b6b44a31e83
 ---
 
 # News, Nov – Dec 2026

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: BEN
 ledger_rows: 66
 not_held: 5
-record: fb8db752703c
+record: c7195ff433ba
 ---
 
 # News, Nov – Dec 2026
@@ -1132,7 +1132,7 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 **[Bénin : MTN MoMo échange avec ses clients sur la qualité de ses services](https://lenouveaumanager.info/benin-mtn-momo-echange-avec-ses-clients-sur-la-qualite-de-ses-services/economic-post/benin-a-linstant/)** — Le nouveau manager, 11 December 2026
 
-MoMo Dialogues: fraud and data-protection complaints aired; OQSF-Bénin platform tracks claims; 17bn FCFA tax in 2025.
+MTN Mobile Money Bénin held its first customer dialogue in Cotonou on 10 December 2026. Users raised transfers, complaints, scam attempts and account security.
 
 </div>
 

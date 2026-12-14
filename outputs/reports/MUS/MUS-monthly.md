@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: MUS
 ledger_rows: 44
 not_held: 6
-record: ce07685b53ee
+record: c6b09f2ec8a5
 ---
 
 # News, Nov – Dec 2026
@@ -52,7 +52,7 @@ record: ce07685b53ee
 
 **[Highlights of Cabinet Meeting, Friday 11 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20-%20Friday%2011%20December%20%202026.pdf)** — Prime Minister's Office, Republic of Mauritius, 11 December 2026
 
-Digital driving licence valid for enforcement from 1 January 2027; licence photocopies no longer accepted.
+The Mauritius Cabinet agreed on 11 December 2026 to promulgate regulations setting the form of a digital driving licence. They accompany a road traffic amendment taking effect on 1 January 2027.
 
 </div>
 
@@ -140,7 +140,7 @@ Mauritius's ICT minister told the National Assembly that the National Crime Agen
 
 **[«National Crime Agency Bill» : Une agence constitutionnelle pour traquer le crime, sous contrôle judiciaire et parlementaire](https://lexpress.mu/s/une-agence-constitutionnelle-pour-traquer-le-crime-sous-controle-judiciaire-et-parlementaire-565771)** — L'Express (Maurice), 13 December 2026
 
-29 amendments; judge must authorise interception, six-month limit; illegal interception up to Rs 5m and 10 years.
+Mauritius's Attorney General defended the National Crime Agency bills at second reading, with 29 amendments. Interception, access to bank data and intrusive surveillance would need a judge's authorisation.
 
 </div>
 
@@ -168,7 +168,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Conseil des ministres : Permis de conduire : les photocopies refusées dès le 1ᵉʳ janvier](https://lexpress.mu/s/permis-de-conduire-les-photocopies-refusees-des-le-1-janvier-565733)** — L'Express (Maurice), 11 December 2026
 
-Cabinet approves digital licence regulations; photocopies no longer accepted as proof from 1 January 2027.
+Mauritius's Cabinet approved digital driving licence regulations on 11 December 2026. From 1 January 2027, photocopied licences will no longer be accepted as proof.
 
 </div>
 
@@ -890,7 +890,7 @@ Mauritius and India signed a memorandum on 10 December 2026 for a disaster early
 
 **[Situations d’urgence : Des alertes sur téléphone portable bientôt opérationnelles](https://lexpress.mu/s/des-alertes-sur-telephone-portable-bientot-operationnelles-565760)** — L'Express (Maurice), 12 December 2026
 
-Nationwide test alerts in English and French under way before launch; public told to take no action.
+Mauritius is testing a cell broadcast system that sends emergency alerts to all mobile phones in an area. The test messages are in English and French.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: digital.localgov
-places: AGO; BEN; BFA; CMR; TCD; COM; CIV; COD; SWZ; ETH; GAB; KEN; MWI; MLI; MRT; MAR; NGA; SOM; ZAF; SDN; UGA
-record: 78d00cff8b2c
+places: AGO; BEN; BFA; CMR; TCD; COM; CIV; COD; SWZ; ETH; GAB; KEN; MWI; MLI; MRT; MAR; NAM; NGA; SOM; ZAF; SDN; UGA
+record: 1b42d89549af
 ---
 
 # News, Nov – Dec 2026
@@ -41,6 +41,8 @@ record: 78d00cff8b2c
 <a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#namibia">Namibia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -449,6 +451,22 @@ Faults in the Treasury-General's integrated expenditure and revenue management s
 **[Conception du cadre de gouvernance de la transformation digitale territoriale](https://www.ungm.org/Public/Notice/324948)** — United Nations Global Marketplace (UNDP Morocco notice), 7 December 2026
 
 UNDP Morocco is seeking proposals to design a governance framework for digital transformation at territorial level. The notice was published on 7 December 2026, and bids close on 21 December.
+
+</div>
+
+</div>
+
+## Namibia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Swakopmund municipal CCTV network with number-plate recognition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Swakop's new cameras face first festive test](https://www.namibiansun.com/crime/swakops-new-cameras-face-first-festive-test-nmh023226-1-28715)** — Namibian Sun, 11 December 2026
+
+Swakopmund launched a municipal camera network with number plate reading at the end of November 2026. Feeds go to a control room run by the traffic section.
 
 </div>
 

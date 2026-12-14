@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 7eb9ea3869c3
+record: 68fed384a11a
 ---
 
 # News, Nov – Dec 2026
@@ -702,6 +702,34 @@ Quipux Afrique's new transport administration centre opened in Abobo, Abidjan, o
 **[Quipux Afrique renforce l’accès aux services administratifs avec un CGI de nouvelle génération à Cocody Angré](https://www.aip.ci/cote-divoire-aip-transports-routiers-quipux-afrique-renforce-lacces-aux-services-administratifs-avec-un-cgi-de-nouvelle-generation-a-cocody-angre/)** — Agence Ivoirienne de Presse, 12 December 2026
 
 Quipux Afrique opened two transport administration centres in Abidjan, at Abobo on 10 December 2026 and Cocody Angré the next day. Both pair counters with self-service kiosks. The company counted 41 centres nationally and plans to convert ten more from 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital vehicle registration document and transport card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Quipux Afrique inaugure à Abidjan son deuxième centre digital de nouvelle génération](https://www.linfodrome.com/economie/128723-quipux-afrique-inaugure-a-abidjan-son-deuxieme-centre-digital-de-nouvelle-generation)** — Linfodrome, 12 December 2026
+
+Quipux Afrique opened its second digital transport services agency in Abidjan on 11 December 2026. Users start procedures online and then attend by appointment for physical checks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ONEP CONNECT water-supply incident reporting platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L'ONEP célèbre 20 ans d'engagement citoyen avec une nouvelle ambition de modernisation et de proximité](https://www.linfodrome.com/societe/128713-l-onep-celebre-20-ans-d-engagement-citoyen-avec-une-nouvelle-ambition-de-modernisation-et-de-proximite)** — Linfodrome, 12 December 2026
+
+Côte d'Ivoire's drinking water office ONEP announced a reporting platform on 11 December 2026. The public will use ONEP CONNECT to report supply problems.
 
 </div>
 
@@ -1520,6 +1548,14 @@ Kenya's electoral commission chair, Erastus Ethekon, confirmed that Miru Systems
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Why Smartmatic wants IEBC to cancel Sh1.12bn voter kits tender](https://nation.africa/kenya/news/politics/why-smartmatic-wants-iebc-to-cancel-sh1-12bn-voter-kits-tender-11247126)** — Daily Nation, 12 December 2026
+
+Smartmatic has asked Kenya's procurement review board to suspend the award of a voter identification kit tender to South Korea's Miru for 2027. It says Miru's price is abnormally low and was not investigated.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1830,6 +1866,20 @@ Madagascar's Ministry of Economy and Finance launched SIG-DP, an integrated publ
 **[Véhicules neufs: le certificat Modèle n° 1 devient 100 % électronique](https://newsmada.com/2026/12/04/vehicules-neufs-le-certificat-modele-n-1-devient-100-electronique/)** — Newsmada, 4 December 2026
 
 Madagascar's customs directorate began issuing the Modèle n° 1 registration certificate for imported new vehicles online on 3 December 2026. It runs on the GasyNet TradeNet platform, with QR-code verification and no paper or handwritten signature. Customs began issuing the certificate for used vehicles online in September 2023.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BASY EKY violence and trafficking reporting app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BASY EKY : Une application pour faciliter le signalement des VBG](https://midi-madagasikara.mg/basy-eky-une-application-pour-faciliter-le-signalement-des-vbg/)** — Midi Madagasikara, 11 December 2026
+
+Madagascar's Ministry of Population has adopted BASY EKY, a mobile app for reporting gender-based violence and human trafficking. The association Tavandra launched it on 7 December 2026, with Orange as a partner.
 
 </div>
 
@@ -2265,6 +2315,20 @@ The Central Bank of Nigeria began adding 57 federal ministries and agencies to i
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Certified True Copy service on the POSSAP platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Police activates CTC Service on POSSAP platform](https://www.vanguardngr.com/2026/12/police-activates-ctc-service-on-possap-platform/)** — Vanguard, 11 December 2026
+
+Nigeria's police now accept online applications for certified copies of police documents on their POSSAP platform. Each copy carries a digital signature, electronic seal and QR code.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Police Nationwide Transit E-Manifests (NTEM) system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2272,6 +2336,20 @@ The Central Bank of Nigeria began adding 57 federal ministries and agencies to i
 **[Otti Backs Police Digital Transit System, Calls for Strong Data Protection](https://www.thisdaylive.com/2026/12/11/otti-backs-police-digital-transit-system-calls-for-strong-data-protection/)** — ThisDay, 11 December 2026
 
 The Nigeria Police Force launched its Nationwide Transit E-Manifests system in Abuja on 10 December 2026. Abia State Governor Alex Otti backed it and urged strict adherence to data protection law and citizens' privacy rights.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank Supervisory Examination Application</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zenith Bank, CBN Stress Stronger Audit Independence As Digital Risks Reshape Banking](https://www.thisdaylive.com/2026/12/13/zenith-bank-cbn-stress-stronger-audit-independence-as-digital-risks-reshape-banking/)** — ThisDay, 13 December 2026
+
+Zenith Bank's chief executive urged bank audit heads in Nigeria to adopt technology-driven auditing. She said artificial intelligence and cyberattacks were changing banking risks.
 
 </div>
 

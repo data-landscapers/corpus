@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: TUN
 ledger_rows: 63
 not_held: 4
-record: effa0521ff0a
+record: a3a2f7a2efce
 ---
 
 # News, Nov – Dec 2026
@@ -300,7 +300,7 @@ Tunisia had 456,224 5G fixed wireless subscriptions at the end of October 2026, 
 
 **[انقطاعات ظرفية للتيار الكهربائي بعدد من مناطق الكرم من 14 إلى 19 ديسمبر لتركيز عدادات ذكية](https://www.alchourouk.com/article/%D8%A7%D9%86%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B8%D8%B1%D9%81%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A-%D8%A8%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A7%D9%84%D9%83%D8%B1%D9%85-%D9%85%D9%86-14-%D8%A5%D9%84%D9%89-19-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%B2-%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D8%B0%D9%83%D9%8A%D8%A9)** — Al Chourouk, 13 December 2026
 
-Six days of rolling cuts in El Kram, 14-19 December 2026, as STEG swaps existing meters for smart ones.
+Tunisia's electricity and gas company announced temporary power cuts in El Kram districts. They run from 14 to 19 December 2026 while smart meters are installed.
 
 </div>
 
@@ -542,7 +542,7 @@ Tunisian Customs said on 6 December 2026 that first test phases of its new SINDA
 
 **[زغوان: المؤتمر الـ26 لجمعية الأطباء يبحث توظيف الذكاء الاصطناعي في الطب](https://www.alchourouk.com/article/%D8%B2%D8%BA%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D9%8026-%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B7%D8%A8)** — Al Chourouk, 12 December 2026
 
-Ophthalmologist: health ministry developing tele-imaging diagnosis and diabetic retinopathy tele-screening.
+A medical congress in Zaghouan, Tunisia, on 12 December 2026 discussed artificial intelligence in medicine. A doctor there said the health ministry is working on a digital hospital project for remote imaging diagnosis.
 
 </div>
 
@@ -902,7 +902,7 @@ Tunisia's telecom operators and internet providers earned 334.1 million dinars i
 
 **[بورصة تونس تطوّر نظام التداول](https://www.alchourouk.com/article/%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D9%88%D9%86%D8%B3-%D8%AA%D8%B7%D9%88%D9%91%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%84)** — Al Chourouk, 11 December 2026
 
-New Optiq trading system live 14 December 2026; leftover orders purged at 11 December close.
+The Tunis stock exchange announced that a new version of its Optiq electronic trading system starts on 14 December 2026. Trading rules are unchanged.
 
 </div>
 

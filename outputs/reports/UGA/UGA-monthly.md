@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: UGA
 ledger_rows: 77
 not_held: 10
-record: aed015958da4
+record: e9983f160a2b
 ---
 
 # News, Nov – Dec 2026
@@ -408,7 +408,7 @@ Uganda puts its public internet price at US$35 per Mbps, against US$300 in 2014.
 
 **[Museveni Orders Cancellation of Deal With New UTel Investor](https://nilepost.co.ug/business/394432/museveni-orders-cancellation-of-deal-with-new-utel-investor)** — Nile Post, 11 December 2026
 
-Letter of 15 November to the Prime Minister: end ROWAD's 60% deal, capitalise UTel with $100m of state money.
+President Museveni directed on 15 November 2026 that Uganda end its agreements with ROWAD and return Uganda Telecom to full state ownership. ROWAD had failed to raise the $225 million it was to invest.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: CMR
 ledger_rows: 51
 not_held: 4
-record: b2389d779f79
+record: 0fd8fb06d72b
 ---
 
 # News, Nov – Dec 2026
@@ -632,7 +632,7 @@ Cameroon's government plans to connect three public procurement platforms, COLEP
 
 **[Adeniyi Pushes for Interconnected Border Systems to Boost Intra-African Trade](https://theeconomictimes.com.ng/2026/12/13/adeniyi-pushes-for-interconnected-border-systems-to-boost-intra-african-trade/)** — The Economic Times, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Nigeria, Benin and Cameroon to pilot one-stop border posts with connected customs systems at Sèmè-Kraké and Mfum-Ekok.
+Nigeria's customs chief announced that Nigeria, Benin and Cameroon would sign a declaration to pilot one-stop border posts at Sèmè-Kraké and Mfum-Ekok. The plan includes connecting their digital platforms.
 
 </div>
 

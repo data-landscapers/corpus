@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 925f3f211ed1
+record: 3a8fe3ad8aba
 ---
 
 # News, Nov – Dec 2026
@@ -599,6 +599,34 @@ Egyptian MP Bassam El-Sawaf has tabled a 28-article bill on digital education an
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National Charter and Guidelines for Responsible AI for Children</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egyptian National Charter and Guidelines for Responsible Artificial Intelligence for Children](https://www.ai.gov.eg/SynchedFiles/en/Resources/AI_Children_Charter_En.pdf)** — National Council for Artificial Intelligence, Egypt, 5 December 2026
+
+Egypt issued a National Charter and Guidelines for responsible artificial intelligence for children. Its mandatory provisions bind only where an existing law or regulatory instrument supports them; the rest is guidance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Quantum Technology Strategy 2027-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt National Quantum Technology Strategy 2027-2030](https://www.ai.gov.eg/SynchedFiles/en/Resources/Egypt_National_Quantum_Technology_Strategy_En.pdf)** — Ministry of Communications and Information Technology, Egypt, 5 December 2026
+
+Egypt published its National Quantum Technology Strategy for 2027 to 2030, with five pillars and 13 initiatives. It includes a move to post-quantum cryptography, meant to protect encrypted communications from future quantum computers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">AI platform for flagging online risks to children (member's proposal)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -925,6 +953,7 @@ Kenya's Principal Secretary for Medical Services, Dr Ouma Oluga, met a Google De
 </div>
 
 </div>
+
 
 <div class="monthly-story" markdown="1">
 

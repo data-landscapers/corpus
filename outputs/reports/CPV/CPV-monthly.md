@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: CPV
 ledger_rows: 27
 not_held: 21
-record: 6b88df1a02dd
+record: 5d691cf9579d
 ---
 
 # News, Nov – Dec 2026
@@ -404,7 +404,7 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 
 **[Empregadores antecipam saldo de 89 milhões de empregos até 2032; na IA, ganhos e perdas quase se anulam](https://expressodasilhas.cv/eitec/2026/12/13/empregadores-antecipam-saldo-de-89-milhoes-de-empregos-ate-2032-na-ia-ganhos-e-perdas-quase-se-anulam/105837)** — Expresso das Ilhas, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-WEF 2027: AI net 400,000 jobs; Cabo Verde informal sector scored 2.66 of 6 on digital skills.
+The World Economic Forum projects 217 million jobs created and 128 million lost by 2032, Expresso das Ilhas reported. Its survey of large employers expects artificial intelligence to be a major source of both.
 
 </div>
 

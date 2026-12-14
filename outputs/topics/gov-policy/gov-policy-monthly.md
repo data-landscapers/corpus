@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: gov.policy
-places: DZA; AGO; BEN; BWA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; MDG; MWI; MRT; MAR; MOZ; NAM; NER; NGA; SEN; SYC; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: b154a78e19f1
+places: DZA; AGO; BEN; BWA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; SEN; SYC; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 6bfbf3ed440f
 ---
 
 # News, Nov – Dec 2026
@@ -51,6 +51,8 @@ record: b154a78e19f1
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -756,6 +758,22 @@ On 28 November 2026, Mauritania's independence day, the ESCWA Executive Secretar
 **[مشاورات مع القطاع الخاص لإعداد الميثاق الرقمي وتحديد الأولويات الوطنية](https://mtnima.gov.mr/%d9%85%d8%b4%d8%a7%d9%88%d8%b1%d8%a7%d8%aa-%d9%85%d8%b9-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b5-%d9%84%d8%a5%d8%b9%d8%af%d8%a7%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d8%ab%d8%a7/)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 3 December 2026
 
 Mauritania's digital ministry held a private-sector round table in Nouakchott on 3 December 2026. A World Bank mission took part. The aim was to prepare a national digital charter and set AI priorities. Consultations with ministries the day before had listed digital projects and priority services. The minister said the country's UN e-government index score rose from 0.3491 in 2024 to 0.4972 in 2026. That moved it from rank 165 to 153.
+
+</div>
+
+</div>
+
+## Mauritius
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ITU G5 collaborative regulation framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Highlights of Cabinet Meeting, Friday 11 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20-%20Friday%2011%20December%20%202026.pdf)** — Prime Minister's Office, Republic of Mauritius, 11 December 2026
+
+The Mauritius Cabinet agreed on 11 December 2026 to promulgate regulations setting the form of a digital driving licence. They accompany a road traffic amendment taking effect on 1 January 2027.
 
 </div>
 

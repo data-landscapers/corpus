@@ -1,10 +1,10 @@
 ---
 title: Research institutions — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: capacity.research
-places: BFA; CAF; ETH; KEN; MWI; MRT; NER; RWA; ZAF; UGA
-record: 4c9ce33577d6
+places: BFA; CAF; ETH; KEN; MWI; MRT; NER; NGA; RWA; SLE; ZAF; UGA
+record: 9f66e34516fe
 ---
 
 # News, Nov – Dec 2026
@@ -24,7 +24,11 @@ record: 4c9ce33577d6
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#niger">Niger</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#nigeria">Nigeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rwanda">Rwanda</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -143,6 +147,22 @@ Niger's Université Abdou Moumouni launched Edu Niger on 5 December 2026, a nati
 
 </div>
 
+## Nigeria
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Baze University Digital Research Centre (Sierra Leone pledge)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bio pledges digital research centre, endowment fund for Baze University](https://www.vanguardngr.com/2026/12/bio-pledges-digital-research-centre-endowment-fund-for-baze-university/)** — Vanguard, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
+
+Sierra Leone's President Julius Maada Bio visited Baze University in Abuja on 12 December 2026. He pledged a digital research centre and an endowment fund. He also proposed one company registration valid across West African countries.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -154,6 +174,22 @@ Niger's Université Abdou Moumouni launched Edu Niger on 5 December 2026, a nati
 **[Rwanda Space Agency, University of Rwanda and STAR.VISION partner to advance space education and AI research](https://techreviewafrica.com/news/8761/rwanda-space-agency-university-of-rwanda-and-starvision-partner-to-advance-space-education-and-ai-research)** — Tech Review Africa, 10 December 2026
 
 The Rwanda Space Agency, the University of Rwanda and STAR.VISION Aerospace signed an agreement on space education and AI research. Students and researchers are to get Earth observation data, simulation tools and training.
+
+</div>
+
+</div>
+
+## Sierra Leone
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Research Centre at Baze University, Abuja, pledged by the President</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bio pledges digital research centre, endowment fund for Baze University](https://www.vanguardngr.com/2026/12/bio-pledges-digital-research-centre-endowment-fund-for-baze-university/)** — Vanguard, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Sierra Leone's President Julius Maada Bio visited Baze University in Abuja on 12 December 2026. He pledged a digital research centre and an endowment fund. He also proposed one company registration valid across West African countries.
 
 </div>
 

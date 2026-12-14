@@ -1,10 +1,10 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: gov.discourse
 places: BWA; BFA; CAF; TCD; CIV; EGY; ETH; GAB; GMB; GHA; GIN; KEN; MWI; MAR; NGA; RWA; SEN; SSD; TZA; ZMB; ZWE
-record: fae4824e20d0
+record: 33815c263ecb
 ---
 
 # News, Nov – Dec 2026
@@ -149,6 +149,20 @@ Mahmoud Ibrahim Abu al-Dahab, president of Egypt's Council of State, said on 8 N
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prosecutions over online expression, rights-group count</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[التقرير النصف سنوي: أنماط الملاحقة بسبب التعبير الرقمي في مصر خلال النصف الأول من 2026](https://tbian.org/%d8%a7%d9%84%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%a7%d9%84%d9%86%d8%b5%d9%81-%d8%b3%d9%86%d9%88%d9%8a-%d8%a3%d9%86%d9%85%d8%a7%d8%b7-%d8%a7%d9%84%d9%85%d9%84%d8%a7%d8%ad%d9%82%d8%a9-%d8%a8%d8%b3%d8%a8/)** — تبيان, 16 November 2026
+
+The Tibyan Foundation recorded 458 prosecutions over digital expression in Egypt in the first half of 2026. They covered activists, people posting about prices or police abuses, and content creators accused of breaching family values. The foundation asked parliament to narrow the laws used.
+
+</div>
+
+</div>
+
 
 <div class="monthly-story" markdown="1">
 
@@ -272,6 +286,20 @@ Guinea's communications regulator, the HAC, banned all activity and broadcasting
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Culture ministry measures against online harassment between fan communities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dérives entre communautés de fans : « le numérique n’est pas un espace de non-droit », rappelle le ministre de la Culture](https://mediaguinee.com/2026/12/derives-entre-communautes-de-fans-le-numerique-nest-pas-un-espace-de-non-droit-rappelle-le-ministre-de-la-culture/)** — Mediaguinee, 11 December 2026
+
+Guinea's culture ministry announced on 10 December 2026 measures against online insults and harassment between fan communities. Artists who publicly back offenders would be banned from performing, and victims would get help with complaints.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -323,6 +351,14 @@ Malawi launched its 2026-2029 Open Government Partnership National Action Plan i
 **[اعتداء على سائق تطبيق ذكي يوحد المهنيين حول ضرورة التقنين بالمغرب](https://www.hespress.com/%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1-%d8%b9%d9%84%d9%89-%d8%b3%d8%a7%d8%a6%d9%82-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%b0%d9%83%d9%8a-%d9%8a%d9%88%d8%ad%d8%af-%d8%a7%d9%84%d9%85%d9%87%d9%86-1851417.html)** — Hespress, 6 December 2026
 
 A video showed taxi drivers in Casablanca assaulting a ride-hailing driver in his car on 5 December 2026, Hespress reports. Transport unions condemned the attack and called on the authorities to regulate the sector. One union leader said the app companies operate without legal authorisation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[مهنيون وبرلمانيون يطالبون بتقنين "نقل التطبيقات" استعدادا لمونديال 2030](https://www.hespress.com/%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%b3%d8%a7%d8%a6%d9%82%d9%8a-%d8%a7%d9%84%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%aa%d8%b5%d9%84-%d8%a7%d9%84-1854073.html)** — Hespress, 12 December 2026
+
+A Moroccan MP has asked the Interior Minister in writing for a legal framework for transport booked through apps. She cited passenger safety, attacks on drivers and the 2030 World Cup.
 
 </div>
 

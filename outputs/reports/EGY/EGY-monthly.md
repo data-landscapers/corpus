@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: EGY
 ledger_rows: 100
 not_held: 28
-record: 9567da9ad7de
+record: 4e329dcc954d
 ---
 
 # News, Nov – Dec 2026
@@ -296,7 +296,7 @@ A draft law before Egypt's parliament would create a finance ministry unit to ex
 
 **[مشروع قانون أمام «الشيوخ» يوسع تبادل البيانات لمواجهة التهرب الضريبى.. شركات تحويل الأموال والدفع والتصنيف الائتمانى تنضم للبنوك فى تقديم المعلومات وفق ضوابط تحمى السرية.. وتحدد الجهات الملزمة بتقديم البيانات](https://www.youm7.com/story/2026/12/11/%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A3%D9%85%D8%A7%D9%85-%C2%AB%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE%C2%BB-%D9%8A%D9%88%D8%B3%D8%B9-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%AA%D9%87%D8%B1%D8%A8-%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D9%89/7650294)** — Youm7, 11 December 2026
 
-Senate committee has the bill; payment and credit-bureau data reached via central bank or FRA within 21 days.
+Egypt's draft law on exchanging tax information was before a Senate committee by 11 December 2026. It would reach data held by money transfer, payment and credit scoring firms as well as banks, through their regulators.
 
 </div>
 
@@ -460,7 +460,7 @@ Mahmoud Ibrahim Abu al-Dahab, president of Egypt's Council of State, said on 8 N
 
 **[التقرير النصف سنوي: أنماط الملاحقة بسبب التعبير الرقمي في مصر خلال النصف الأول من 2026](https://tbian.org/%d8%a7%d9%84%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%a7%d9%84%d9%86%d8%b5%d9%81-%d8%b3%d9%86%d9%88%d9%8a-%d8%a3%d9%86%d9%85%d8%a7%d8%b7-%d8%a7%d9%84%d9%85%d9%84%d8%a7%d8%ad%d9%82%d8%a9-%d8%a8%d8%b3%d8%a8/)** — تبيان, 16 November 2026
 
-Tibyan counts 458 prosecutions over online expression in H1 2026, invoking cybercrime law 175/2018.
+The Tibyan Foundation recorded 458 prosecutions over digital expression in Egypt in the first half of 2026. They covered activists, people posting about prices or police abuses, and content creators accused of breaching family values. The foundation asked parliament to narrow the laws used.
 
 </div>
 
@@ -1456,7 +1456,7 @@ Egyptian MP Bassam El-Sawaf has tabled a 28-article bill on digital education an
 
 **[Egyptian National Charter and Guidelines for Responsible Artificial Intelligence for Children](https://www.ai.gov.eg/SynchedFiles/en/Resources/AI_Children_Charter_En.pdf)** — National Council for Artificial Intelligence, Egypt, 5 December 2026
 
-Covers AI that affects under-18s, foreign providers included; binding only through law, licences or contracts.
+Egypt issued a National Charter and Guidelines for responsible artificial intelligence for children. Its mandatory provisions bind only where an existing law or regulatory instrument supports them; the rest is guidance.
 
 </div>
 
@@ -1470,7 +1470,7 @@ Covers AI that affects under-18s, foreign providers included; binding only throu
 
 **[Egypt National Quantum Technology Strategy 2027-2030](https://www.ai.gov.eg/SynchedFiles/en/Resources/Egypt_National_Quantum_Technology_Strategy_En.pdf)** — Ministry of Communications and Information Technology, Egypt, 5 December 2026
 
-Five pillars, 13 initiatives; post-quantum migration starts 2027-2030 and extends to 2035.
+Egypt published its National Quantum Technology Strategy for 2027 to 2030, with five pillars and 13 initiatives. It includes a move to post-quantum cryptography, meant to protect encrypted communications from future quantum computers.
 
 </div>
 

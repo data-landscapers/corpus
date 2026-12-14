@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: XWA
 ledger_rows: 44
 not_held: 1
-record: 44dbed48eb00
+record: 74dad05d275f
 ---
 
 # News, Nov – Dec 2026
@@ -472,7 +472,7 @@ ECOWAS Heads of Immigration adopted the Freetown Declaration on 4 November 2026.
 
 **[ECOWAS biometric ID card to become valid travel document from January 2027](https://www.citinewsroom.com/2026/12/ecowas-biometric-id-card-to-become-valid-travel-document-from-january-2027/)** — Citi Newsroom, 13 December 2026
 
-Summit of 13 December 2026: biometric card valid at air, land and sea borders from 1 January 2027.
+West African leaders decided on 13 December 2026 that the regional biometric identity card will be a valid travel document from 1 January 2027. It will apply at air, land and sea borders.
 
 </div>
 
@@ -480,7 +480,7 @@ Summit of 13 December 2026: biometric card valid at air, land and sea borders fr
 
 **[La Cédéao annonce une brigade antiterroriste pour mi-2027 et avance sur son projet de monnaie unique](https://www.rfi.fr/fr/afrique/20261213-la-c%C3%A9d%C3%A9ao-annonce-une-brigade-antiterroriste-pour-mi-2027-et-avance-sur-son-projet-de-monnaie-unique)** — RFI, 13 December 2026
 
-Abuja summit: antiterrorist brigade by July 2027, biometric ID travel, eco roadmap 2027–2030.
+The West African summit in Abuja on 13 December 2026 announced a counter-terrorism brigade, due to start by July 2027. Leaders also reaffirmed the biometric identity card for travel and the single currency project.
 
 </div>
 
@@ -692,7 +692,7 @@ A practitioner's commentary examines the 12 circulars that the West African mone
 
 **[UMOA 2027 : un droit unifié, des systèmes divisés](https://www.financialafrik.com/2026/12/11/umoa-2027-un-droit-unifie-des-systemes-divises/)** — Financial Afrik, 11 December 2026
 
-WAMU banks and fintechs face one rulebook from January 2027 but lack a common incident taxonomy.
+A legal scholar writes that the West African banking law lacks a shared technical language for incidents. The law applies fully from January 2027. A December 2026 circular requires a security officer and reporting of major cyber incidents.
 
 </div>
 

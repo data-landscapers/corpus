@@ -1,10 +1,10 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: gov.regional
 places: BEN; BWA; BFA; BDI; CMR; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: ac6b109c450c
+record: 81d4b644c3fc
 ---
 
 # News, Nov – Dec 2026
@@ -330,6 +330,20 @@ Côte d'Ivoire's data-protection authority ARTCI and Morocco's CNDP discussed in
 **[12ᵉ CIRCAF : Pascal Brou AKA passe le flambeau du RIARC à Halimé Assadya Ali](https://news.abidjan.net/articles/750316/12-circaf-pascal-brou-aka-passe-le-flambeau-du-riarc-a-halime-assadya-ali)** — Abidjan.net, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 African communication regulators ended their 12th conference in N'Djamena, where Chad took over the network's presidency from Côte d'Ivoire. Participants backed a permanent contact committee with digital platforms. They also made recommendations on moderation in African languages, protection of minors and the use of artificial intelligence.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Presidency of the African Regulators' Council (CAR)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécoms : L’Ivoirien Roger Félix Adom élu à la présidence du Conseil des régulateurs africains (CAR)](https://news.abidjan.net/articles/750385/telecoms-livoirien-roger-felix-adom-elu-a-la-presidence-du-conseil-des-regulateurs-africains-car)** — Abidjan.net, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Roger Félix Adom, who chairs the regulatory council of Côte d'Ivoire's telecommunications authority, was elected president of the Council of African Regulators on 11 December 2026. He named AI and low-orbit satellite services among the challenges.
 
 </div>
 
@@ -1137,6 +1151,14 @@ PAPSS deputy chief executive John Sebabi said on 12 November 2026 that transacti
 **[Nigeria Customs pilots joint digital system to boost West African trade](https://guardian.ng/business-services/nigeria-customs-pilots-joint-digital-system-to-boost-west-african-trade/)** — The Guardian Nigeria, 14 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 Nigeria Customs said on 14 November 2026 that it is piloting a joint digital customs system with Benin and Cameroon. A declaration cleared in Nigeria becomes the receiving country's manifest, with AI translation between English and French. The ECOWAS Commission pledged support for a joint border post at Seme-Krake.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Adeniyi Pushes for Interconnected Border Systems to Boost Intra-African Trade](https://theeconomictimes.com.ng/2026/12/13/adeniyi-pushes-for-interconnected-border-systems-to-boost-intra-african-trade/)** — The Economic Times, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Nigeria's customs chief announced that Nigeria, Benin and Cameroon would sign a declaration to pilot one-stop border posts at Sèmè-Kraké and Mfum-Ekok. The plan includes connecting their digital platforms.
 
 </div>
 

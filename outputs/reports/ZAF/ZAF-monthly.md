@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: ZAF
 ledger_rows: 135
 not_held: 14
-record: cf0df4d5ba27
+record: a02b2d41e2ed
 ---
 
 # News, Nov – Dec 2026
@@ -122,7 +122,7 @@ South Africa's Competition Commission announced on 18 November 2026 a settlement
 
 **[Question NW4394 to the Acting Minister of Police](https://pmg.org.za/committee-question/42038/)** — Parliamentary Monitoring Group, 25 November 2026
 
-SAPS: Cybercrimes Act mutual legal assistance sections 48-52 still not in force (Nov 2026).
+South Africa's police told Parliament in November 2026 that 136 people had been arrested and prosecuted by its priority crime unit under the Cybercrimes Act since 2021. The Act's mutual legal assistance sections are still not in force. Police said their cybercrime expertise was not yet sufficient.
 
 </div>
 
@@ -966,7 +966,7 @@ A white paper co-written by Microsoft says South African Copilot queries may be 
 
 **[Rights watchdog mulls subpoenas in data centre inquiry](https://www.timeslive.co.za/news/business/2026-12-12-rights-watchdog-mulls-subpoenas-in-data-centre-inquiry/)** — TimesLIVE (Sunday Times), 12 December 2026
 
-Commission weighs statutory subpoenas as some government stakeholders withhold information; no report date set.
+South Africa's Human Rights Commission is considering subpoenas to get information from government bodies for its inquiry into data centre expansion. It has begun drafting its report.
 
 </div>
 
@@ -1182,7 +1182,7 @@ The web host HostAfrica said an attacker had read certain server credentials, di
 
 **[Editorial: Taking on the clones!](https://sacj.org.za/article/view/31229)** — South African Computer Journal (SACJ), 13 December 2026
 
-Editor says a cloned SACJ site published 14 never-reviewed papers, which OpenAlex then harvested.
+The South African Computer Journal's editor reported that a website had cloned the journal and published fourteen papers it never received or reviewed. They reached OpenAlex under the journal's identifier, and the publisher's society sent a cease-and-desist letter.
 
 </div>
 
@@ -1398,7 +1398,7 @@ Mukuru launched an Account and Card in South Africa in September 2026. It extend
 
 **[Araxi targets global expansion as payments market shifts](https://www.timeslive.co.za/news/business/2026-12-12-araxi-targets-global-expansion-as-payments-market-shifts/)** — TimesLIVE (Sunday Times), 12 December 2026
 
-Terminal sales fell 58% in the half-year to September 2026; Halo Dot and Pay@ to carry expansion abroad.
+South African financial technology group Araxi said it is seeking international markets for its contactless payment product, Halo Dot. Its terminal sales fell 58 per cent in the six months to September 2026.
 
 </div>
 

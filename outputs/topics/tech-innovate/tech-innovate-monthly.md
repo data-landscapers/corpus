@@ -1,10 +1,10 @@
 ---
 title: Innovation ecosystem — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: tech.innovate
 places: BEN; BFA; BDI; CMR; CPV; COM; CIV; COD; EGY; SWZ; ETH; GMB; GHA; KEN; MWI; MRT; MUS; NAM; NGA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA
-record: 949f9b204b93
+record: a7349f06ed63
 ---
 
 # News, Nov – Dec 2026
@@ -653,6 +653,28 @@ Nigeria's iDICE Startup Bridge began its Growth Lab with eight startups, Busines
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">C.R.E.A.M. creator platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Afreximbank’s CANEX Creations Inc. completes a strategic equity investment in Afrobeats star D’Banj’s C.R.E.A.M. Platform](https://www.afreximbank.com/press-news/afreximbank-s-canex-18568)** — Afreximbank, 20 November 2026
+
+Afreximbank said on 20 November 2026 that its subsidiary CANEX Creations had completed an equity investment in C.R.E.A.M., a Nigerian platform for creators to distribute and monetise content. The platform was founded by the musician D'Banj.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Afreximbank’s CANEX Closes Its Equity Stake in D’banj’s CREAM, 17 Months After the Term Sheet](https://techcocoon.org/blog/afreximbanks-canex-closes-its-equity-stake-in-dbanjs-cream-17-months-after-the-term-sheet/)** — TechCocoon, 13 December 2026
+
+CANEX Creations, an Afreximbank investment company, completed an equity investment in the Nigerian creator platform C.R.E.A.M., 17 months after signing a term sheet. The size and price were not disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Ambassador Babagana Kingibe Innovation Hub, Maiduguri</p>
 
 <div class="bulletin-item" markdown="1">
@@ -660,6 +682,48 @@ Nigeria's iDICE Startup Bridge began its Growth Lab with eight startups, Busines
 **[Nigeria Opens Innovation Hub to Boost Digital Skills and Employment in Borno](https://techafricanews.com/2026/11/25/nigeria-innovation-hub-digital-skills-employment-borno/)** — Tech Africa News, 25 November 2026
 
 Nigeria commissioned the Ambassador Babagana Kingibe Innovation Hub in Maiduguri, Borno State, with IHS Towers, as reported on 25 November 2026. It is a base for the state's 3MTT fellows. Under NUCAP, 89 rural towers in Borno are prioritised for about 230,000 unconnected people. Deployment is due from December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GETAccelerated deeptech accelerator (Grooming Endowment Trust)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GET unveils N80m deeptech accelerator to boost Nigerian innovation](https://www.vanguardngr.com/2026/12/get-unveils-n80m-deeptech-accelerator-to-boost-nigerian-innovation/)** — Vanguard, 11 December 2026
+
+Nigeria's Grooming Endowment Trust opened an accelerator for five deeptech startups, with between N75 million and N80 million proposed. Applications close on 17 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">University Innovation Pods (UniPod) network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP, TETFund Move to Strengthen Leadership of University Innovation Hubs](https://www.thisdaylive.com/2026/12/11/undp-tetfund-move-to-strengthen-leadership-of-university-innovation-hubs/)** — ThisDay, 11 December 2026
+
+UNDP and Nigeria's Tertiary Education Trust Fund held a workshop in Abuja from 1 to 4 December 2026 for eight universities' innovation hubs. It aimed to strengthen how they are run and how research is commercialised.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zero Violence Breaker (ZeViB) child-protection app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WarAID introduces digital tool to prevent rape, protect children](https://www.vanguardngr.com/2026/12/waraid-introduces-digital-tool-to-prevent-rape-protect-children/)** — Vanguard, 12 December 2026
+
+The WarAID Foundation introduced a digital platform against rape and child abuse. The launch was in Badagry, Lagos State, on 10 December 2026.
 
 </div>
 
@@ -794,6 +858,20 @@ The Visa Africa Fintech Accelerator's sixth cohort, 21 start-ups from nine count
 **[Call for applications Ventures – develoPPP](https://www.developpp.de/en/application/ventures/)** — develoPPP (BMZ programme), 15 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
 The develoPPP Ventures call runs from 15 November to 31 December 2026 in Egypt, Kenya, Nigeria, Rwanda, South Africa and Tanzania. Egyptian start-ups can apply for the first time, for 100,000 euros in catalytic funding. Applicants need initial revenues and a scalable model with development relevance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">COSTECH and Incheon Innovation Cluster prototype-to-market programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania, South Korea plan joint technology programme for 2027](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-south-korea-plan-joint-technology-programme-for-2027-11249154)** — The Citizen, 13 December 2026
+
+Tanzania's science commission and South Korea's Incheon Innovation Cluster are planning a joint programme for 2027 to turn university research into products. They signed a memorandum in September 2026.
 
 </div>
 

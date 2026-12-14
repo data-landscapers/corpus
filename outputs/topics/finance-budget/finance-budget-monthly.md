@@ -1,10 +1,10 @@
 ---
 title: Domestic budget appropriations and expenditure — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: finance.budget
 places: BEN; CIV; LBR; MLI; MRT; MAR; MOZ; SEN; SYC; SOM; SDN; TUN; ZMB; ZWE
-record: f6da43753cc9
+record: 17d1e57618c2
 ---
 
 # News, Nov – Dec 2026

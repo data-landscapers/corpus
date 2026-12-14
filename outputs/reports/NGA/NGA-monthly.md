@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: NGA
 ledger_rows: 165
 not_held: 7
-record: f81f3a3e22d7
+record: bfa020731dcb
 ---
 
 # News, Nov – Dec 2026
@@ -304,7 +304,7 @@ On 7 December 2026 the head of the Nigeria Customs Service asked the National As
 
 **[Cardoso inaugurates Virtual Asset Office](https://www.vanguardngr.com/2026/12/cardoso-inaugurates-virtual-asset-office/)** — Vanguard, 13 December 2026
 
-Cardoso opens inter-agency office in Abuja on 11 December under July executive order; CBN chairs council.
+Nigeria's central bank governor opened the Virtual Asset Office in Abuja on 11 December 2026. It is the operational base of the council created by a July presidential executive order.
 
 </div>
 
@@ -372,7 +372,7 @@ SERAP has sued Nigeria's Data Protection Commission and Independent National Ele
 
 **[Court Orders SERAP To Push For Probe Into Suspected AI-Generated Images In INEC Voters’ Register](https://nigerianobservernews.com/2026/12/court-orders-serap-to-push-for-probe-into-suspected-ai-generated-images-in-inec-voters-register/)** — The Nigerian Observer, 13 December 2026
 
-Federal High Court gives SERAP 7 days to file review against NDPC and INEC; mention set for 20 January 2027.
+Nigeria's Federal High Court told the rights group SERAP on 9 December 2026 to file its case within seven days. SERAP wants the data protection commission to investigate suspected AI-generated photographs in the preliminary voters' register.
 
 </div>
 
@@ -496,7 +496,7 @@ Nigeria Customs said on 14 November 2026 that it is piloting a joint digital cus
 
 **[Adeniyi Pushes for Interconnected Border Systems to Boost Intra-African Trade](https://theeconomictimes.com.ng/2026/12/13/adeniyi-pushes-for-interconnected-border-systems-to-boost-intra-african-trade/)** — The Economic Times, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Nigeria, Benin and Cameroon to pilot one-stop border posts with connected customs systems at Sèmè-Kraké and Mfum-Ekok.
+Nigeria's customs chief announced that Nigeria, Benin and Cameroon would sign a declaration to pilot one-stop border posts at Sèmè-Kraké and Mfum-Ekok. The plan includes connecting their digital platforms.
 
 </div>
 
@@ -1138,7 +1138,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Telecoms: Imose Mobile offers subscribers freedom from data expiry](https://www.vanguardngr.com/2026/12/telecoms-imose-mobile-offers-subscribers-freedom-from-data-expiry/)** — Vanguard, 12 December 2026
 
-NCC-licensed virtual operator plans 16 December 2026 Lagos launch; prices not yet announced.
+Imose Mobile, a licensed virtual network operator in Nigeria, plans to launch on 16 December 2026. It says its data bundles will not expire.
 
 </div>
 
@@ -1248,7 +1248,7 @@ Speakers at the 2026 Nigeria Internet Governance Forum in Abuja called for inves
 
 **[Nigeria says AI has blocked millions of cyberattacks after passport data breach](https://www.myjoyonline.com/nigeria-says-ai-has-blocked-millions-of-cyberattacks-after-passport-data-breach/)** — MyJoyOnline, 11 December 2026
 
-Minister claims over 72 million attacks repelled since January; operations centre live since March 2026.
+Nigeria's interior minister said an AI-based system had blocked more than 72 million attempted attacks on immigration systems since January 2026. A security researcher said he had exploited flaws in the immigration systems of six countries, including Nigeria.
 
 </div>
 
@@ -1820,7 +1820,7 @@ Rivers State launched RIVTRAMIS, a transport management information system that 
 
 **[Marine Notice: Commencement of Operations on the Nigerian Ship Registry Digital Platform](https://nimasa.gov.ng/wp-content/uploads/2026/12/Public-Notice-Digital-Platform.pdf)** — Nigerian Maritime Administration and Safety Agency, 11 December 2026
 
-Electronic filing mandatory for ship registry applications from 15 December 2026; pending files stay manual.
+Nigeria's maritime agency NIMASA gave notice that its digital ship registry starts on 15 December 2026. New applications must be submitted through the platform from that date.
 
 </div>
 
@@ -1828,7 +1828,7 @@ Electronic filing mandatory for ship registry applications from 15 December 2026
 
 **[NIMASA ends manual ship registration, goes digital December 15](https://www.vanguardngr.com/2026/12/nimasa-ends-manual-ship-registration-goes-digital-december-15/)** — Vanguard, 13 December 2026
 
-Marine Notice ends manual ship registration for new applications from 15 December 2026; earlier filings stay on paper.
+Nigeria's maritime agency NIMASA will end manual ship registration for new applications on 15 December 2026. Earlier filings will be finished manually and then moved to the digital platform.
 
 </div>
 
@@ -2112,7 +2112,7 @@ The Central Bank of Nigeria began adding 57 federal ministries and agencies to i
 
 **[Police activates CTC Service on POSSAP platform](https://www.vanguardngr.com/2026/12/police-activates-ctc-service-on-possap-platform/)** — Vanguard, 11 December 2026
 
-Digitally signed, QR-verifiable police copies; manual police extract process ended 4 December 2026.
+Nigeria's police now accept online applications for certified copies of police documents on their POSSAP platform. Each copy carries a digital signature, electronic seal and QR code.
 
 </div>
 
@@ -2140,7 +2140,7 @@ The Nigeria Police Force launched its Nationwide Transit E-Manifests system in A
 
 **[Zenith Bank, CBN Stress Stronger Audit Independence As Digital Risks Reshape Banking](https://www.thisdaylive.com/2026/12/13/zenith-bank-cbn-stress-stronger-audit-independence-as-digital-risks-reshape-banking/)** — ThisDay, 13 December 2026
 
-Zenith reports deepfake investment-scam videos of its leaders; CBN says it now runs a supervisory examination app.
+Zenith Bank's chief executive urged bank audit heads in Nigeria to adopt technology-driven auditing. She said artificial intelligence and cyberattacks were changing banking risks.
 
 </div>
 
@@ -2374,7 +2374,7 @@ Nigeria's iDICE Startup Bridge began its Growth Lab with eight startups, Busines
 
 **[Afreximbank’s CANEX Creations Inc. completes a strategic equity investment in Afrobeats star D’Banj’s C.R.E.A.M. Platform](https://www.afreximbank.com/press-news/afreximbank-s-canex-18568)** — Afreximbank, 20 November 2026
 
-Afreximbank's IP subsidiary closes equity stake in D'Banj's creator platform; amount undisclosed.
+Afreximbank said on 20 November 2026 that its subsidiary CANEX Creations had completed an equity investment in C.R.E.A.M., a Nigerian platform for creators to distribute and monetise content. The platform was founded by the musician D'Banj.
 
 </div>
 
@@ -2382,7 +2382,7 @@ Afreximbank's IP subsidiary closes equity stake in D'Banj's creator platform; am
 
 **[Afreximbank’s CANEX Closes Its Equity Stake in D’banj’s CREAM, 17 Months After the Term Sheet](https://techcocoon.org/blog/afreximbanks-canex-closes-its-equity-stake-in-dbanjs-cream-17-months-after-the-term-sheet/)** — TechCocoon, 13 December 2026
 
-CANEX Creations closed its CREAM investment, announced 6 November 2026; stake and price undisclosed.
+CANEX Creations, an Afreximbank investment company, completed an equity investment in the Nigerian creator platform C.R.E.A.M., 17 months after signing a term sheet. The size and price were not disclosed.
 
 </div>
 
@@ -2410,7 +2410,7 @@ Nigeria commissioned the Ambassador Babagana Kingibe Innovation Hub in Maiduguri
 
 **[GET unveils N80m deeptech accelerator to boost Nigerian innovation](https://www.vanguardngr.com/2026/12/get-unveils-n80m-deeptech-accelerator-to-boost-nigerian-innovation/)** — Vanguard, 11 December 2026
 
-N55m non-dilutive funding for five deeptech startups; applications close 17 January 2027.
+Nigeria's Grooming Endowment Trust opened an accelerator for five deeptech startups, with between N75 million and N80 million proposed. Applications close on 17 January 2027.
 
 </div>
 
@@ -2424,7 +2424,7 @@ N55m non-dilutive funding for five deeptech startups; applications close 17 Janu
 
 **[UNDP, TETFund Move to Strengthen Leadership of University Innovation Hubs](https://www.thisdaylive.com/2026/12/11/undp-tetfund-move-to-strengthen-leadership-of-university-innovation-hubs/)** — ThisDay, 11 December 2026
 
-Eight universities validate nine UniPod operating frameworks and draft 90-day activation plans.
+UNDP and Nigeria's Tertiary Education Trust Fund held a workshop in Abuja from 1 to 4 December 2026 for eight universities' innovation hubs. It aimed to strengthen how they are run and how research is commercialised.
 
 </div>
 
@@ -2438,7 +2438,7 @@ Eight universities validate nine UniPod operating frameworks and draft 90-day ac
 
 **[WarAID introduces digital tool to prevent rape, protect children](https://www.vanguardngr.com/2026/12/waraid-introduces-digital-tool-to-prevent-rape-protect-children/)** — Vanguard, 12 December 2026
 
-NGO unveils ZeViB app in Badagry, 10 December 2026, aimed at preventing abuse of children.
+The WarAID Foundation introduced a digital platform against rape and child abuse. The launch was in Badagry, Lagos State, on 10 December 2026.
 
 </div>
 
@@ -2710,7 +2710,7 @@ Anambra State in Nigeria has launched the second phase of a digital skills progr
 
 **[Bio pledges digital research centre, endowment fund for Baze University](https://www.vanguardngr.com/2026/12/bio-pledges-digital-research-centre-endowment-fund-for-baze-university/)** — Vanguard, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
 
-Bio pledges Digital Research Centre; proposes one-stop West African business registration platform.
+Sierra Leone's President Julius Maada Bio visited Baze University in Abuja on 12 December 2026. He pledged a digital research centre and an endowment fund. He also proposed one company registration valid across West African countries.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: COD
 ledger_rows: 53
 not_held: 6
-record: b53318f3d9d5
+record: aca178d709ac
 ---
 
 # News, Nov – Dec 2026
@@ -156,7 +156,7 @@ DR Congo's media regulator president defended a list of about 120 X accounts acc
 
 **[Assemblée nationale : le projet de loi relatif aux marchés publics déclaré recevable](https://actualite.cd/2026/12/12/assemblee-nationale-le-projet-de-loi-relatif-aux-marches-publics-declare-recevable)** — ACTUALITE.CD, 12 December 2026
 
-National Assembly admits bill replacing Law 10/010 of 2010 on 11 Dec; sent to committee; procedures to go digital.
+The Democratic Republic of the Congo's National Assembly declared a public procurement bill admissible on 11 December 2026 and sent it to committee. The bill would replace the 2010 law and address the lack of paperless procedures.
 
 </div>
 

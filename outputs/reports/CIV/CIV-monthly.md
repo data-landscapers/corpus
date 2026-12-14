@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: CIV
 ledger_rows: 72
 not_held: 9
-record: 092889dcf2a4
+record: b79de43b1d5f
 ---
 
 # News, Nov – Dec 2026
@@ -204,7 +204,7 @@ African communication regulators ended their 12th conference in N'Djamena, where
 
 **[Télécoms : L’Ivoirien Roger Félix Adom élu à la présidence du Conseil des régulateurs africains (CAR)](https://news.abidjan.net/articles/750385/telecoms-livoirien-roger-felix-adom-elu-a-la-presidence-du-conseil-des-regulateurs-africains-car)** — Abidjan.net, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Adom takes 2026-2028 mandate, naming AI, low-orbit satellites such as Starlink and handset affordability.
+Roger Félix Adom, who chairs the regulatory council of Côte d'Ivoire's telecommunications authority, was elected president of the Council of African Regulators on 11 December 2026. He named AI and low-orbit satellite services among the challenges.
 
 </div>
 
@@ -740,7 +740,7 @@ Quipux Afrique opened two transport administration centres in Abidjan, at Abobo 
 
 **[Quipux Afrique inaugure à Abidjan son deuxième centre digital de nouvelle génération](https://www.linfodrome.com/economie/128723-quipux-afrique-inaugure-a-abidjan-son-deuxieme-centre-digital-de-nouvelle-generation)** — Linfodrome, 12 December 2026
 
-Digital driving licence already verifiable online; vehicle and transport cards to follow.
+Quipux Afrique opened its second digital transport services agency in Abidjan on 11 December 2026. Users start procedures online and then attend by appointment for physical checks.
 
 </div>
 
@@ -754,7 +754,7 @@ Digital driving licence already verifiable online; vehicle and transport cards t
 
 **[L'ONEP célèbre 20 ans d'engagement citoyen avec une nouvelle ambition de modernisation et de proximité](https://www.linfodrome.com/societe/128713-l-onep-celebre-20-ans-d-engagement-citoyen-avec-une-nouvelle-ambition-de-modernisation-et-de-proximite)** — Linfodrome, 12 December 2026
 
-ONEP CONNECT announced for public reporting of water-supply incidents.
+Côte d'Ivoire's drinking water office ONEP announced a reporting platform on 11 December 2026. The public will use ONEP CONNECT to report supply problems.
 
 </div>
 
@@ -854,7 +854,7 @@ Côte d'Ivoire's agricultural research and advisory fund, FIRCA, signed a partne
 
 **[Monétisation des contenus en Côte d'Ivoire : coup d'envoi prévu début 2027](https://www.linfodrome.com/economie/128677-monetisation-des-contenus-en-cote-d-ivoire-coup-d-envoi-prevu-debut-2027)** — Linfodrome, 11 December 2026
 
-Meta creator payments due early 2027, a first in UEMOA; finalisation confirmed at Senate budget hearing.
+Côte d'Ivoire's culture minister said a content monetisation agreement with Meta was being finalised. A launch ceremony is due in early 2027.
 
 </div>
 
@@ -1146,7 +1146,7 @@ Côte d'Ivoire's DigiGreen & Agri project closed on 9 December 2026 after traini
 
 **[Projet Tremplin Digital : 107 diplômés, la Côte d'Ivoire un acteur de l'intelligence artificielle](https://www.linfodrome.com/societe/128690-projet-tremplin-digital-107-diplomes-la-cote-d-ivoire-un-acteur-de-l-intelligence-artificielle)** — Linfodrome, 11 December 2026
 
-GIZ-financed AI and data training certifies 107 young Ivorians, about 40% of them women.
+In Côte d'Ivoire, 107 trainees graduated on 11 December 2026 from the Tremplin Digital project in AI product creation and data development. The German agency GIZ finances the project.
 
 </div>
 
@@ -1220,7 +1220,7 @@ The national universal service agency ANSUT launched Côte d'Ivoire's subsidised
 
 **[Abengourou : L'ONECI licencie des agents pour avoir humilié une vieille dame à la recherche de sa CNI](https://www.linfodrome.com/societe/128647-abengourou-l-oneci-licencie-des-agents-pour-avoir-humilie-une-vieille-dame-a-la-recherche-de-sa-cni)** — Linfodrome, 11 December 2026
 
-Agents dismissed for turning away an elderly ID-card applicant; ONECI says cards take two weeks at most.
+Côte d'Ivoire's identification office ONECI dismissed agents in Abengourou who twice turned away an elderly woman collecting her ID card. The director-general disclosed this on 9 December 2026.
 
 </div>
 

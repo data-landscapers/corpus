@@ -1,16 +1,20 @@
 ---
 title: Literacy — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: capacity.literacy
-places: BFA; CIV; COD; GAB; GMB; GHA; KEN; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; SDN; TGO; UGA; ZMB
-record: a7d58f3decdd
+places: BFA; CPV; COG; CIV; COD; GAB; GMB; GHA; KEN; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; SDN; TGO; UGA; ZMB
+record: 47c49558a376
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cape-verde">Cape Verde</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -58,6 +62,38 @@ record: a7d58f3decdd
 **[Médias : Le Burkina Faso mise sur l’éducation aux médias face aux infox](https://burkina24.com/2026/12/07/medias-le-burkina-faso-mise-sur-leducation-aux-medias-face-aux-infox/)** — Burkina24, 7 December 2026
 
 Burkina Faso's communications regulator and the association EducommuniK opened a workshop in Ouagadougou on 7 December 2026. The European Union supports the three-day event. About 30 participants are to work towards a common media and information literacy strategy. It targets false news and hate speech.
+
+</div>
+
+</div>
+
+## Cape Verde
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National digital competence score</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Empregadores antecipam saldo de 89 milhões de empregos até 2032; na IA, ganhos e perdas quase se anulam](https://expressodasilhas.cv/eitec/2026/12/13/empregadores-antecipam-saldo-de-89-milhoes-de-empregos-ate-2032-na-ia-ganhos-e-perdas-quase-se-anulam/105837)** — Expresso das Ilhas, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+The World Economic Forum projects 217 million jobs created and 128 million lost by 2032, Expresso das Ilhas reported. Its survey of large employers expects artificial intelligence to be a major source of both.
+
+</div>
+
+</div>
+
+## Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">School awareness campaign on digital violence (EF2C)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Genre: les élèves édifiés sur les ''violences numériques''](https://www.adiac-congo.com/content/genre-les-eleves-edifies-sur-les-violences-numeriques-172785)** — Les Depeches de Brazzaville, 12 December 2026
+
+The association EF2C said it had taught more than 420 pupils at two Brazzaville lycées about digital violence. The campaign ran from 25 November to 10 December 2026.
 
 </div>
 

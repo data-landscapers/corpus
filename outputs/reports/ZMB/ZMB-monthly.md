@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: ZMB
 ledger_rows: 54
 not_held: 27
-record: bb9b4fe34d6b
+record: 910c0a75c68d
 ---
 
 # News, Nov – Dec 2026
@@ -158,7 +158,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Zambia 2026, Final Report, General Elections 13 August 2026](https://zambianeye.com/wp-content/uploads/2026/11/EU-Election-Observer-Mission-Report-for-Zambia-elections-2026.pdf)** — European Union Election Observation Mission, 1 November 2026
 
-EU observers: 2025 cyber laws curtailed online speech; Cyber Security Agency's role should be narrowed.
+The European Union observer mission reported that rights of assembly and expression were restricted in Zambia's 13 August 2026 elections. It found growing self-censorship on social media under restrictive cyber laws, including the 2025 Cyber Crimes Act.
 
 </div>
 

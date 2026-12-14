@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: infra.cybersec
 places: DZA; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; KEN; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZMB; ZWE
-record: 6ca06e80aa2f
+record: 4488dc9a91a8
 ---
 
 # News, Nov – Dec 2026
@@ -92,6 +92,20 @@ record: 6ca06e80aa2f
 **[ONPPE : Installation de la cellule de vigilance cybernétique](https://news.radioalgerie.dz/fr/node/99439)** — Radio Algérienne, 19 November 2026
 
 Aida Mecheri, Algeria's national delegate for child protection, announced on 19 November 2026 that the child-protection body ONPPE had installed a cyber-vigilance cell. The cell monitors online risks to children and coordinates the response. Its legal framework and composition were presented the same day.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National criminal pole for cybercrime (Dar El Beida court)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Police bring 43 suspects before prosecutor over fake official accounts used to defraud citizens](https://algerianow.com/en/police-bring-43-suspects-before-prosecutor-over-fake-official-accounts-mwtl8c69)** — Algeria Now, 23 November 2026
+
+Algerian police brought 43 suspects before a cybercrime prosecutor over fake social media accounts posing as public services. Police put the number of victims at more than 600.
 
 </div>
 
@@ -788,6 +802,14 @@ The Everest ransomware group listed Kenya Airways on its leak site on 10 Decembe
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Airways Says No Customer Data Impacted After Detecting Unauthorised Activity](https://www.kenyans.co.ke/news/130213-kenya-airways-says-no-customer-data-affected-after-cyberattack-claims)** — Kenyans.co.ke, 11 December 2026
+
+Kenya Airways said on 11 December 2026 that it had detected and contained unauthorised activity on an internal platform, with no customer data affected. A ransomware group claims to hold 244 GB of the airline's data.
+
+</div>
+
 </div>
 
 ## Libya
@@ -807,6 +829,20 @@ A delegation of the Tripoli government held talks in Washington. They discussed 
 </div>
 
 ## Madagascar
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National police cybercrime service (Service central de lutte contre la cybercriminalite)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Depuis les assises de la police : 3.360 suspects arrêtés](https://newsmada.com/2026/11/30/depuis-les-assises-de-la-police-3-360-suspects-arretes/)** — Newsmada, 30 November 2026
+
+Madagascar's public security minister said police had received 466 cybercrime files since police consultations held from March 2026. He said 170 suspects had been remanded in custody.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1093,6 +1129,20 @@ Speakers at the 2026 Nigeria Internet Governance Forum in Abuja called for inves
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Immigration service Integrated Operations Centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria says AI has blocked millions of cyberattacks after passport data breach](https://www.myjoyonline.com/nigeria-says-ai-has-blocked-millions-of-cyberattacks-after-passport-data-breach/)** — MyJoyOnline, 11 December 2026
+
+Nigeria's interior minister said an AI-based system had blocked more than 72 million attempted attacks on immigration systems since January 2026. A security researcher said he had exploited flaws in the immigration systems of six countries, including Nigeria.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -1294,6 +1344,20 @@ Transnet Port Terminals says its container terminals have resumed operations aft
 **[South Africa: Threat level High](https://mybroadband.co.za/news/security/682213-south-africa-threat-level-high.html)** — MyBroadband, 7 December 2026
 
 The web host HostAfrica said an attacker had read certain server credentials, disrupting its domains until services were restored on 3 December 2026. A security analyst counted at least 146 South African companies hit by ransomware in 2026. The Information Regulator said it was monitoring the rise in reported compromises.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cloned South African Computer Journal website</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Editorial: Taking on the clones!](https://sacj.org.za/article/view/31229)** — South African Computer Journal (SACJ), 13 December 2026
+
+The South African Computer Journal's editor reported that a website had cloned the journal and published fourteen papers it never received or reviewed. They reached OpenAlex under the journal's identifier, and the publisher's society sent a cease-and-desist letter.
 
 </div>
 

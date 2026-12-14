@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: MOZ
 ledger_rows: 54
 not_held: 15
-record: ed6f8f6683b2
+record: fe7978f64dcc
 ---
 
 # News, Nov – Dec 2026
@@ -756,7 +756,7 @@ Mozambique's PROSPERA project, launched on 11 November 2026, connects farmers wi
 
 **[NAMPULA E ZAMBÉZIA: Agricultores ganham 15 dias para antecipar riscos climáticos](https://www.jornalnoticias.co.mz/destaque/nampula-e-zambezia-agricultores-ganham-15-dias-para-antecipar-riscos-climaticos/)** — Jornal Noticias, 11 December 2026
 
-WhatsApp chatbot gives 15-day forecasts; pilot in Ribáuè and Mecubúri, aim just over 500,000 farmers.
+Mozambique's meteorological institute and partners launched a WhatsApp forecasting tool for farmers on 11 December 2026. It gives up to 15 days' notice and is being piloted in two Nampula districts.
 
 </div>
 

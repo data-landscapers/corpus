@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: KEN
 ledger_rows: 155
 not_held: 5
-record: 2788cdf544d6
+record: b075cc0f247b
 ---
 
 # News, Nov – Dec 2026
@@ -1172,7 +1172,7 @@ The Everest ransomware group listed Kenya Airways on its leak site on 10 Decembe
 
 **[Kenya Airways Says No Customer Data Impacted After Detecting Unauthorised Activity](https://www.kenyans.co.ke/news/130213-kenya-airways-says-no-customer-data-affected-after-cyberattack-claims)** — Kenyans.co.ke, 11 December 2026
 
-Airline says activity contained, no customer data impact identified, operations normal; specialists investigating.
+Kenya Airways said on 11 December 2026 that it had detected and contained unauthorised activity on an internal platform, with no customer data affected. A ransomware group claims to hold 244 GB of the airline's data.
 
 </div>
 
@@ -1488,7 +1488,7 @@ Safaricom and the Kenyan start-up GoPay have launched an M-PESA fare collection 
 
 **[Petition seeks freeze of Kenya Power short-term electricity credit plan](https://nation.africa/kenya/business/petition-freeze-kenya-power-short-term-electricity-credit-plan-11248824)** — Daily Nation, 13 December 2026
 
-Advocate says Sh1bn access requirement would limit prepaid token credit scheme to one provider.
+A lawyer has asked Kenya's Competition Authority to freeze Kenya Power's plan to reintroduce short-term electricity credit for prepaid customers. He argues that a KSh1 billion requirement for bidders would leave one provider.
 
 </div>
 
@@ -1738,7 +1738,7 @@ Kenya's Directorate of Criminal Investigations said on 10 December 2026 that its
 
 **[State of Human Rights in Kenya: Annual Report December 2025-November 2026](https://www.knchr.org/Portals/0/State%20of%20Human%20Rights%20in%20Kenya%202026%20-%20Digital%20%281%29.pdf)** — Kenya National Commission on Human Rights, 10 December 2026
 
-AI and digital rights chapter: undisclosed state tech agreements; courts void website blocking powers.
+Kenya's National Commission on Human Rights said AI deployment was outpacing enforceable safeguards. Its 2026 annual report cites a May 2026 investigation into the health authority's means test. Only 16 per cent of the poorest households were correctly assessed.
 
 </div>
 
@@ -1850,7 +1850,7 @@ Kenya's electoral commission chair, Erastus Ethekon, confirmed that Miru Systems
 
 **[Why Smartmatic wants IEBC to cancel Sh1.12bn voter kits tender](https://nation.africa/kenya/news/politics/why-smartmatic-wants-iebc-to-cancel-sh1-12bn-voter-kits-tender-11247126)** — Daily Nation, 12 December 2026
 
-Smartmatic asks review board to annul Miru's Sh1.12bn award, alleging price 58% below its own and bid defects.
+Smartmatic has asked Kenya's procurement review board to suspend the award of a voter identification kit tender to South Korea's Miru for 2027. It says Miru's price is abnormally low and was not investigated.
 
 </div>
 

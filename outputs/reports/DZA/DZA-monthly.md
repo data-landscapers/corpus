@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: DZA
 ledger_rows: 44
 not_held: 6
-record: 645c76394320
+record: e527377b11fe
 ---
 
 # News, Nov – Dec 2026
@@ -248,7 +248,7 @@ The Malian and Algerian ministers responsible for telecommunications met in Algi
 
 **[Le câble sous-marin « Medusa » entrera en service en 2027](https://www.elkhabar.com/fr/economie/le-cable-sous-marin-medusa-entrera-en-service-en-2027-266037)** — El Khabar, 13 December 2026
 
-Service due end of H1 2027; surveys done, cable manufacture ends January; landings at Algiers and Collo.
+Algeria's telecommunications ministry said the Medusa submarine cable to Europe will enter service at the end of the first half of 2027. Cable manufacture is due to finish in January 2027.
 
 </div>
 
@@ -338,7 +338,7 @@ Aida Mecheri, Algeria's national delegate for child protection, announced on 19 
 
 **[Police bring 43 suspects before prosecutor over fake official accounts used to defraud citizens](https://algerianow.com/en/police-bring-43-suspects-before-prosecutor-over-fake-official-accounts-mwtl8c69)** — Algeria Now, 23 November 2026
 
-43 suspects, 600+ victims: fake accounts posing as public services, sent to the Dar El Beida cybercrime pole.
+Algerian police brought 43 suspects before a cybercrime prosecutor over fake social media accounts posing as public services. Police put the number of victims at more than 600.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: GAB
 ledger_rows: 38
 not_held: 10
-record: e3adf9cfd32e
+record: 50c38e30174a
 ---
 
 # News, Nov – Dec 2026
@@ -310,7 +310,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[TNT : le projet gabonais de télévision numérique toujours confronté au défi du financement](https://www.gabonreview.com/tnt-le-projet-gabonais-de-television-numerique-toujours-confronte-au-defi-du-financement/)** — GabonReview, 11 December 2026
 
-AUCOM's 37-site digital TV plan needs a financing structure and state guarantees; at least 30 months to build.
+Gabon's digital terrestrial television project with African Union Communications still lacked financing on 10 December 2026. The plan covers 37 transmission sites and would take at least two and a half years.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: COG
 ledger_rows: 25
 not_held: 6
-record: aae85ee66e6b
+record: be2288e535b4
 ---
 
 # News, Nov – Dec 2026
@@ -454,7 +454,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[Genre: les élèves édifiés sur les ''violences numériques''](https://www.adiac-congo.com/content/genre-les-eleves-edifies-sur-les-violences-numeriques-172785)** — Les Depeches de Brazzaville, 12 December 2026
 
-EF2C reports reaching over 420 lycée pupils in north Brazzaville, 25 Nov to 10 Dec 2026.
+The association EF2C said it had taught more than 420 pupils at two Brazzaville lycées about digital violence. The campaign ran from 25 November to 10 December 2026.
 
 </div>
 

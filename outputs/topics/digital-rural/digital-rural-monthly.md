@@ -1,10 +1,10 @@
 ---
 title: Rural digital data capture — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: digital.rural
 places: BDI; CMR; ETH; GAB; MOZ; NGA; TZA; UGA; ZMB; ZWE
-record: 652bd36d459f
+record: e1ac94b3ac9c
 ---
 
 # News, Nov – Dec 2026
@@ -122,6 +122,20 @@ Gabon's digital economy ministry is hosting an exploratory visit by Zipline, a c
 **[Chapo launches PROSPERA to strengthen households' productive capacity](https://aimnews.org/2026/11/11/chapo-launches-prospera-to-strengthen-households-productive-capacity/)** — Agência de Informação de Moçambique (AIM), 11 November 2026
 
 Mozambique's PROSPERA project, launched on 11 November 2026, connects farmers with extension services, finance and markets. Its 'Olá Produtor' service uses AI, backed by experts, to answer farmers' questions, President Daniel Chapo said. A national seed tracking and labelling system will let producers check seeds by QR code and SMS.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">WhatsApp forecast chatbot for extension workers (INAM, Resiliência Crescente)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NAMPULA E ZAMBÉZIA: Agricultores ganham 15 dias para antecipar riscos climáticos](https://www.jornalnoticias.co.mz/destaque/nampula-e-zambezia-agricultores-ganham-15-dias-para-antecipar-riscos-climaticos/)** — Jornal Noticias, 11 December 2026
+
+Mozambique's meteorological institute and partners launched a WhatsApp forecasting tool for farmers on 11 December 2026. It gives up to 15 days' notice and is being piloted in two Nampula districts.
 
 </div>
 

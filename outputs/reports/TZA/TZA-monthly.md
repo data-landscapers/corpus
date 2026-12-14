@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: TZA
 ledger_rows: 63
 not_held: 4
-record: 8e94b2c2fe59
+record: b1c1834b3aab
 ---
 
 # News, Nov – Dec 2026
@@ -1110,7 +1110,7 @@ The develoPPP Ventures call runs from 15 November to 31 December 2026 in Egypt, 
 
 **[Tanzania, South Korea plan joint technology programme for 2027](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-south-korea-plan-joint-technology-programme-for-2027-11249154)** — The Citizen, 13 December 2026
 
-COSTECH and Incheon cluster plan 2027 prototype-to-market programme under a September 2026 MoU.
+Tanzania's science commission and South Korea's Incheon Innovation Cluster are planning a joint programme for 2027 to turn university research into products. They signed a memorandum in September 2026.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: ICT Industry — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: tech.industry
-places: BEN; BWA; CPV; EGY; GNQ; SWZ; GMB; GIN; KEN; MAR; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
-record: dee0acbbad99
+places: BEN; BWA; CPV; CIV; EGY; GNQ; SWZ; GMB; GIN; KEN; MDG; MAR; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
+record: 57c06f838d50
 ---
 
 # News, Nov – Dec 2026
@@ -15,6 +15,8 @@ record: dee0acbbad99
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -27,6 +29,8 @@ record: dee0acbbad99
 <a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -102,6 +106,22 @@ Botswana Telecommunications Corporation could soon ask shareholders to consider 
 **[Missão do Grupo de Apoio Orçamental a Cabo Verde](https://www.mf.gov.cv/web/mf/-/miss%C3%A3o-do-grupo-de-apoio-or%C3%A7amental-a-cabo-verde-23-30-de-novembro-de-2026)** — Ministerio das Financas (Cabo Verde), 30 November 2026
 
 The Budget Support Group, co-chaired by Cabo Verde and Luxembourg, held a mission in Praia from 23 to 30 November 2026. It welcomed progress under the National AI and Data Strategy. It urged modernisation of the inter-island submarine cables and completion of the Tech-Park operating-model review. It also noted the move of all public bodies onto the e-procurement platform.
+
+</div>
+
+</div>
+
+## Cote d'Ivoire
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Content-monetisation agreement with Meta</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Monétisation des contenus en Côte d'Ivoire : coup d'envoi prévu début 2027](https://www.linfodrome.com/economie/128677-monetisation-des-contenus-en-cote-d-ivoire-coup-d-envoi-prevu-debut-2027)** — Linfodrome, 11 December 2026
+
+Côte d'Ivoire's culture minister said a content monetisation agreement with Meta was being finalised. A launch ceremony is due in early 2027.
 
 </div>
 
@@ -321,6 +341,22 @@ Vodafone's H1 FY27 results say Kenya's Court of Appeal ordered on 13 October 202
 
 </div>
 
+## Madagascar
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile-game account boosting work in Antsirabe</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Infocom – Affaire Delta force à Antsirabe : Les ouvriers du jeu mobile toujours en activité](https://midi-madagasikara.mg/infocom-affaire-delta-force-a-antsirabe-les-ouvriers-du-jeu-mobile-toujours-en-activite/)** — Midi Madagasikara, 12 December 2026
+
+Paid game account boosting has resumed in Antsirabe, Madagascar, Midi Madagasikara reported. Police closed a Chinese entrepreneur's premises on 5 October 2026. Some former workers now play from home.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -467,6 +503,20 @@ Tunisia's BTK Bank announced Kridi'Bclic, a digital credit platform, on 7 Decemb
 **[اتصالات تونس تستعيد صدارة سوق الاتصالات في 2026](https://www.alchourouk.com/article/%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D9%88%D9%86%D8%B3-%D8%AA%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-2026)** — Al Chourouk, 9 December 2026
 
 Tunisia's telecom operators and internet providers earned 334.1 million dinars in October 2026, up 6.3% on a year earlier, according to regulator data. Tunisie Telecom regained first place by revenue during 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tunis stock exchange Optiq trading system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[بورصة تونس تطوّر نظام التداول](https://www.alchourouk.com/article/%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D9%88%D9%86%D8%B3-%D8%AA%D8%B7%D9%88%D9%91%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%84)** — Al Chourouk, 11 December 2026
+
+The Tunis stock exchange announced that a new version of its Optiq electronic trading system starts on 14 December 2026. Trading rules are unchanged.
 
 </div>
 

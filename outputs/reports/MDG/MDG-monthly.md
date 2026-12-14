@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: MDG
 ledger_rows: 38
 not_held: 4
-record: 9d155c4a5c21
+record: b05fae164f37
 ---
 
 # News, Nov – Dec 2026
@@ -310,7 +310,7 @@ Madagascar's government and UNDP opened a workshop to assess the digital readine
 
 **[Depuis les assises de la police : 3.360 suspects arrêtés](https://newsmada.com/2026/11/30/depuis-les-assises-de-la-police-3-360-suspects-arretes/)** — Newsmada, 30 November 2026
 
-Police report 466 cybercrime files and 170 suspects remanded since their 2026 national conference.
+Madagascar's public security minister said police had received 466 cybercrime files since police consultations held from March 2026. He said 170 suspects had been remanded in custody.
 
 </div>
 
@@ -538,7 +538,7 @@ Madagascar's customs directorate began issuing the Modèle n° 1 registration ce
 
 **[BASY EKY : Une application pour faciliter le signalement des VBG](https://midi-madagasikara.mg/basy-eky-une-application-pour-faciliter-le-signalement-des-vbg/)** — Midi Madagasikara, 11 December 2026
 
-App launched 7 Dec 2026 routes victim and witness reports to care services; national roll-out intended.
+Madagascar's Ministry of Population has adopted BASY EKY, a mobile app for reporting gender-based violence and human trafficking. The association Tavandra launched it on 7 December 2026, with Orange as a partner.
 
 </div>
 
@@ -592,7 +592,7 @@ Madagascar's National Assembly passed a bill on 8 December 2026 authorising rati
 
 **[Infocom – Affaire Delta force à Antsirabe : Les ouvriers du jeu mobile toujours en activité](https://midi-madagasikara.mg/infocom-affaire-delta-force-a-antsirabe-les-ouvriers-du-jeu-mobile-toujours-en-activite/)** — Midi Madagasikara, 12 December 2026
 
-Young Malagasy play 12-15 hours a day for Chinese-run account boosting, paid via Binance or Orange Money.
+Paid game account boosting has resumed in Antsirabe, Madagascar, Midi Madagasikara reported. Police closed a Chinese entrepreneur's premises on 5 October 2026. Some former workers now play from home.
 
 </div>
 
@@ -682,7 +682,7 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 
 **[TRANSPARENCE - Un observatoire surveille le secteur extractif](https://www.lexpress.mg/2026/12/transparence-un-observatoire-surveille.html)** — L'Express de Madagascar, 12 December 2026
 
-Civil-society platform miningobs.mg opens to publish mining information and take reports from the field.
+Transparency International's Madagascar chapter and Resource Justice Network Madagascar launched a mining observatory on 11 December 2026. It will collect and publish information on extraction and take reports from the field.
 
 </div>
 
@@ -718,7 +718,7 @@ Madagascar and the United States signed a judicial cooperation agreement against
 
 **[Le ministère de la Justice affirme ne pas avoir engagé de poursuites contre les cinq Africains réclamés par Washington avant la demande d’extradition](https://www.2424.mg/cyberescroquerie-le-ministere-de-la-justice-affirme-navoir-jamais-engage-de-poursuites-contre-les-cinq-africains-recherches-par-washington)** — 2424.mg, 13 November 2026
 
-Justice ministry says five Africans wanted by the US over investment scams faced no prior case in Madagascar.
+Madagascar's Ministry of Justice said on 13 November 2026 that it had brought no proceedings against five Africans wanted by Washington before the extradition request. It said two had never entered the country and three arrived in January 2025. A Malaysian described as the network's leader is in prison there.
 
 </div>
 

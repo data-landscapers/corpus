@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 238865a035b5
+record: eb3f95b9bd31
 ---
 
 # News, Nov – Dec 2026
@@ -1579,6 +1579,20 @@ Safaricom and the Kenyan start-up GoPay have launched an M-PESA fare collection 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenya Power Prepaid Token Advance Facility</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Petition seeks freeze of Kenya Power short-term electricity credit plan](https://nation.africa/kenya/business/petition-freeze-kenya-power-short-term-electricity-credit-plan-11248824)** — Daily Nation, 13 December 2026
+
+A lawyer has asked Kenya's Competition Authority to freeze Kenya Power's plan to reintroduce short-term electricity credit for prepaid customers. He argues that a KSh1 billion requirement for bidders would leave one provider.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -1922,6 +1936,20 @@ UnionPay International and Morocco's Centre Monétique Interbancaire announced o
 **[ضيق هوامش الربح ومخاوف التضريب يكبحان رقمنة معاملات "مول الحانوت"](https://www.hespress.com/%d8%b6%d9%8a%d9%82-%d9%87%d9%88%d8%a7%d9%85%d8%b4-%d8%a7%d9%84%d8%b1%d8%a8%d8%ad-%d9%88%d9%85%d8%ae%d8%a7%d9%88%d9%81-%d8%a7%d9%84%d8%aa%d8%b6%d8%b1%d9%8a%d8%a8-%d9%8a%d9%83%d8%a8%d8%ad%d8%a7%d9%86-1852146.html)** — Hespress, 8 December 2026
 
 Moroccan neighbourhood grocers are resisting electronic payment, Hespress reports. They cite thin margins, service costs and fear of tax scrutiny. Cash outside banks reached MAD 549.59 billion in September 2026, up 17.5% in a year.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax reduction on turnover paid electronically (2027 finance law)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تعديلات ضريبية وجمركية واسعة ترسم ملامح الصيغة النهائية لقانون المالية](https://www.hespress.com/%d8%aa%d8%b9%d8%af%d9%8a%d9%84%d8%a7%d8%aa-%d8%b6%d8%b1%d9%8a%d8%a8%d9%8a%d8%a9-%d9%88%d8%ac%d9%85%d8%b1%d9%83%d9%8a%d8%a9-%d9%88%d8%a7%d8%b3%d8%b9%d8%a9-%d8%aa%d8%b1%d8%b3%d9%85-%d9%85%d9%84%d8%a7-1853201.html)** — Hespress, 11 December 2026
+
+Morocco's House of Representatives passed the 2027 finance bill on second reading. For certain small businesses, it halves the taxable base on the share of turnover paid electronically.
 
 </div>
 
@@ -2598,6 +2626,20 @@ Capitec clients can send money to 26 countries through the Capitec app, on the c
 **[Mukuru Expands Into Everyday Banking With New Account and Card in South Africa](https://techafricanews.com/2026/12/11/mukuru-account-card-everyday-banking-south-africa/)** — Tech Africa News, 11 December 2026
 
 Mukuru launched an Account and Card in South Africa in September 2026. It extends the company's remittance business into everyday banking. Customers reach it through a community agent network, an app, WhatsApp and USSD. Monthly transactions can reach R150,000.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pay@ bill-payment platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Araxi targets global expansion as payments market shifts](https://www.timeslive.co.za/news/business/2026-12-12-araxi-targets-global-expansion-as-payments-market-shifts/)** — TimesLIVE (Sunday Times), 12 December 2026
+
+South African financial technology group Araxi said it is seeking international markets for its contactless payment product, Halo Dot. Its terminal sales fell 58 per cent in the six months to September 2026.
 
 </div>
 

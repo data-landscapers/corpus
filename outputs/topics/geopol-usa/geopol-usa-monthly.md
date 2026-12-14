@@ -1,10 +1,10 @@
 ---
 title: US / hyperscaler activities — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: geopol.usa
 places: GHA; MDG; ZMB
-record: ce23e1118102
+record: 51b08458994b
 ---
 
 # News, Nov – Dec 2026
@@ -44,6 +44,20 @@ The US is backing rivals to Huawei and ZTE in African telecoms, Inside Towers re
 **[CYBERCRIMINALITÉ - Les États-Unis renforcent la coopération judiciaire](https://www.lexpress.mg/2026/11/cybercriminalite-les-etats-unis.html)** — L'Express de Madagascar, 9 November 2026
 
 Madagascar and the United States signed a judicial cooperation agreement against cybercrime on 6 November 2026 in Washington. Madagascar's justice minister signed with Jeanine Pirro, US prosecutor for the District of Columbia. Pirro heads the Scam Center Strike Force. A US Justice Department report credited FBI cooperation with dismantling 13 scam centres in Madagascar.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">US extradition request in the Madagascar NFT scam-centre case</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le ministère de la Justice affirme ne pas avoir engagé de poursuites contre les cinq Africains réclamés par Washington avant la demande d’extradition](https://www.2424.mg/cyberescroquerie-le-ministere-de-la-justice-affirme-navoir-jamais-engage-de-poursuites-contre-les-cinq-africains-recherches-par-washington)** — 2424.mg, 13 November 2026
+
+Madagascar's Ministry of Justice said on 13 November 2026 that it had brought no proceedings against five Africans wanted by Washington before the extradition request. It said two had never entered the country and three arrived in January 2025. A Malaysian described as the network's leader is in prison there.
 
 </div>
 

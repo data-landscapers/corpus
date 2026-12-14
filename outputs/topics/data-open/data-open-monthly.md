@@ -1,10 +1,10 @@
 ---
 title: Open data — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: data.open
-places: BWA; BFA; CAF; TCD; COD; GNB; KEN; LBR; LBY; MWI; MUS; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
-record: 8e0a7338e0a0
+places: BWA; BFA; CAF; TCD; COD; GNB; KEN; LBR; LBY; MDG; MWI; MUS; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
+record: bc38ca4a5c46
 ---
 
 # News, Nov – Dec 2026
@@ -27,6 +27,8 @@ record: 8e0a7338e0a0
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -260,6 +262,22 @@ The terms of Libya's open data platform, run by the General Information Authorit
 **[الهيئة العامة للمعلومات تستعرض دور التحول الرقمي في تعزيز تنافسية الاقتصاد الليبي](https://lana.gov.ly/post.php?id=370037&lang=ar)** — Libyan News Agency (LANA), 14 November 2026
 
 Libya's General Information Authority took part in the second Libyan Permanent Economic Forum in Tripoli on 11 and 12 November 2026. It spoke on data governance, legislation and digital public infrastructure. It cited an open data platform holding 166 datasets.
+
+</div>
+
+</div>
+
+## Madagascar
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Observatoire des Mines de Madagascar (miningobs.mg)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TRANSPARENCE - Un observatoire surveille le secteur extractif](https://www.lexpress.mg/2026/12/transparence-un-observatoire-surveille.html)** — L'Express de Madagascar, 12 December 2026
+
+Transparency International's Madagascar chapter and Resource Justice Network Madagascar launched a mining observatory on 11 December 2026. It will collect and publish information on extraction and take reports from the field.
 
 </div>
 

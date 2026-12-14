@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: TGO
 ledger_rows: 49
 not_held: 12
-record: a60735f9bf59
+record: 7c8ab2064e75
 ---
 
 # News, Nov – Dec 2026
@@ -130,7 +130,7 @@ Togo's media regulator, HARC, has made social media regulation a priority for 20
 
 **[The Shrinking Civic Space in Togo: A Situational Report on Freedom of Expression, Press Freedom and Digital Rights in Togo, September 2025 – September 2026](https://mfwa.org/wp-content/uploads/2026/11/Togo-FoE-Annual-Report_2025-2026-designed-2.pdf)** — Media Foundation for West Africa, 1 November 2026
 
-Year to September 2026: cyber and penal law used against online critics despite press-code protection.
+The Media Foundation for West Africa reviewed free expression in Togo to September 2026. It covers the previous twelve months. Prosecutors treated social media posts as security offences. Some detainees waited ten days to see a judge.
 
 </div>
 

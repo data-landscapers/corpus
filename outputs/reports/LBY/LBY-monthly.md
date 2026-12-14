@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: LBY
 ledger_rows: 32
 not_held: 3
-record: ade9b128ba4a
+record: 0ec529cb29eb
 ---
 
 # News, Nov – Dec 2026
@@ -46,7 +46,7 @@ record: ade9b128ba4a
 
 **[اللجنة المشكلة بقرار رئيس مجلس النواب رقم (115) لسنة 2025، بشأن دراسة وبحث القوانين المتعلقة بالاتصالات والفضاء الرقمي لمناقشة قانون الجرائم الإلكترونية](https://parliament.ly/%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A9-%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-7/)** — مجلس النواب الليبي, 15 November 2026
 
-Libyan House committee on digital-space laws meets on gaps in the cybercrime law, November 2026.
+A committee of Libya's House of Representatives met in Tripoli on 15 November 2026 to discuss gaps in the cybercrime law. Judicial, police and academic representatives gave their views.
 
 </div>
 
@@ -162,7 +162,7 @@ Libya's Telecommunications Holding Company inaugurated the Medusa international 
 
 **[دخول خط اتصالات جديد الخدمة في غات](https://alwasat.ly/news/488194)** — Alwasat (Bawabat Al-Wasat), 11 December 2026
 
-Southwestern town's new line goes live after fibre cable rerouting by Ghat and Ubari telecom offices.
+The municipality of Ghat in Libya announced on 11 December 2026 that a new fibre line was in service. Network teams had rerouted the cable.
 
 </div>
 

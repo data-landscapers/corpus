@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 subject: gov.legislate
-places: DZA; AGO; BEN; BWA; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: bb6bdf68c6c8
+places: DZA; AGO; BEN; BWA; CMR; CPV; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 4048ae46fbf5
 ---
 
 # News, Nov – Dec 2026
@@ -26,6 +26,8 @@ record: bb6bdf68c6c8
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#djibouti">Djibouti</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
@@ -45,6 +47,8 @@ record: bb6bdf68c6c8
 <a href="#guinea-bissau">Guinea-Bissau</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -348,6 +352,22 @@ The National Assembly's economic and finance committee unanimously adopted a ban
 
 </div>
 
+## Djibouti
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online gambling ban and authorisation regime (Digital Code, articles 640-643)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[1xBit : la spirale des paris qui engloutit des foyer à Djibouti](https://www.adi.dj/public/article/139195)** — Agence Djiboutienne d'Information (ADI), 13 December 2026
+
+Djibouti's state news agency reported that betting on 1xBit persists despite the July 2025 Digital Code's ban on unauthorised online gambling. It described household debt and theft linked to the betting.
+
+</div>
+
+</div>
+
 ## DR Congo
 
 <div class="monthly-story" markdown="1">
@@ -410,6 +430,20 @@ A presidential ordinance read on 4 December 2026 named the board of ARPTIC, whic
 **[Christian Bosembe : « Que ce soit des faits ou pas des faits, quand il s'agit de l'armée, la ligne est rouge »](https://actualite.cd/2026/12/07/christian-bosembe-que-ce-soit-des-faits-ou-pas-des-faits-quand-il-sagit-de-larmee-la)** — ACTUALITE.CD, 7 December 2026
 
 DR Congo's media regulator president defended a list of about 120 X accounts accused of apology for terrorism. He announced a second list and said about 2,000 accounts had gone to platforms. He treated criticism of the army as off limits. He conceded the 2011 law mainly targets broadcast and print.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill revising the public procurement law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Assemblée nationale : le projet de loi relatif aux marchés publics déclaré recevable](https://actualite.cd/2026/12/12/assemblee-nationale-le-projet-de-loi-relatif-aux-marches-publics-declare-recevable)** — ACTUALITE.CD, 12 December 2026
+
+The Democratic Republic of the Congo's National Assembly declared a public procurement bill admissible on 11 December 2026 and sent it to committee. The bill would replace the 2010 law and address the lack of paperless procedures.
 
 </div>
 
@@ -583,6 +617,14 @@ Egypt's Senate referred three debate requests to committees on 8 December 2026. 
 **[ننشر مشروع قانون أمام البرلمان لملاحقة التهرب الضريبي عبر الحدود](https://www.youm7.com/story/2026/12/9/%D9%86%D9%86%D8%B4%D8%B1-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D9%84%D9%85%D9%84%D8%A7%D8%AD%D9%82%D8%A9-%D8%A7%D9%84%D8%AA%D9%87%D8%B1%D8%A8-%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D9%8A-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF/7648723)** — Youm7, 9 December 2026
 
 A draft law before Egypt's parliament would create a finance ministry unit to exchange tax information with other states. Banks, payment providers and credit bureaux would have to supply data within 21 days. Disclosure for non-tax purposes would carry at least a year in prison.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[مشروع قانون أمام «الشيوخ» يوسع تبادل البيانات لمواجهة التهرب الضريبى.. شركات تحويل الأموال والدفع والتصنيف الائتمانى تنضم للبنوك فى تقديم المعلومات وفق ضوابط تحمى السرية.. وتحدد الجهات الملزمة بتقديم البيانات](https://www.youm7.com/story/2026/12/11/%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A3%D9%85%D8%A7%D9%85-%C2%AB%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE%C2%BB-%D9%8A%D9%88%D8%B3%D8%B9-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%AA%D9%87%D8%B1%D8%A8-%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D9%89/7650294)** — Youm7, 11 December 2026
+
+Egypt's draft law on exchanging tax information was before a Senate committee by 11 December 2026. It would reach data held by money transfer, payment and credit scoring firms as well as banks, through their regulators.
 
 </div>
 
@@ -930,6 +972,22 @@ The Communications Authority of Kenya is developing a regulatory framework for A
 
 </div>
 
+## Libya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Law No. 5 of 2022 on combating cybercrimes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اللجنة المشكلة بقرار رئيس مجلس النواب رقم (115) لسنة 2025، بشأن دراسة وبحث القوانين المتعلقة بالاتصالات والفضاء الرقمي لمناقشة قانون الجرائم الإلكترونية](https://parliament.ly/%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A9-%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-7/)** — مجلس النواب الليبي, 15 November 2026
+
+A committee of Libya's House of Representatives met in Tripoli on 15 November 2026 to discuss gaps in the cybercrime law. Judicial, police and academic representatives gave their views.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -1122,6 +1180,30 @@ Mauritius's land transport minister told the National Assembly that a ministeria
 Mauritius's ICT minister told the National Assembly that the National Crime Agency bills would create a Cybercrime Division within the agency. He said some 6,264 cyber incidents had been reported between 1 January and 7 December 2026.
 
 </div>
+
+<div class="bulletin-item" markdown="1">
+
+**[«National Crime Agency Bill» : Une agence constitutionnelle pour traquer le crime, sous contrôle judiciaire et parlementaire](https://lexpress.mu/s/une-agence-constitutionnelle-pour-traquer-le-crime-sous-controle-judiciaire-et-parlementaire-565771)** — L'Express (Maurice), 13 December 2026
+
+Mauritius's Attorney General defended the National Crime Agency bills at second reading, with 29 amendments. Interception, access to bank data and intrusive surveillance would need a judge's authorisation.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Road Traffic (Amendment) Act 2026: digital driving licence and online penalties</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conseil des ministres : Permis de conduire : les photocopies refusées dès le 1ᵉʳ janvier](https://lexpress.mu/s/permis-de-conduire-les-photocopies-refusees-des-le-1-janvier-565733)** — L'Express (Maurice), 11 December 2026
+
+Mauritius's Cabinet approved digital driving licence regulations on 11 December 2026. From 1 January 2027, photocopied licences will no longer be accepted as proof.
+
+</div>
+
 
 </div>
 
@@ -1506,6 +1588,20 @@ On 7 December 2026 the head of the Nigeria Customs Service asked the National As
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Presidential Executive Order on Virtual Assets Coordination</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cardoso inaugurates Virtual Asset Office](https://www.vanguardngr.com/2026/12/cardoso-inaugurates-virtual-asset-office/)** — Vanguard, 13 December 2026
+
+Nigeria's central bank governor opened the Virtual Asset Office in Abuja on 11 December 2026. It is the operational base of the council created by a July presidential executive order.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -1710,6 +1806,8 @@ South Africa's Competition Commission announced on 18 November 2026 a settlement
 
 </div>
 
+
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">High Court interim order against a pseudonymous Facebook account (Kubayi)</p>
@@ -1859,6 +1957,21 @@ The Bank of Tanzania is reviewing its National Payment System regulatory framewo
 </div>
 
 ## Togo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity and cybercrime statute and its 2022 amendments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Shrinking Civic Space in Togo: A Situational Report on Freedom of Expression, Press Freedom and Digital Rights in Togo, September 2025 – September 2026](https://mfwa.org/wp-content/uploads/2026/11/Togo-FoE-Annual-Report_2025-2026-designed-2.pdf)** — Media Foundation for West Africa, 1 November 2026
+
+The Media Foundation for West Africa reviewed free expression in Togo to September 2026. It covers the previous twelve months. Prosecutors treated social media posts as security offences. Some detainees waited ten days to see a judge.
+
+</div>
+
+</div>
+
 
 <div class="monthly-story" markdown="1">
 

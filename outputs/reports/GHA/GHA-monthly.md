@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: GHA
 ledger_rows: 102
 not_held: 9
-record: c2e31b577575
+record: 11c942236fae
 ---
 
 # News, Nov – Dec 2026
@@ -1732,7 +1732,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[GSS targets more accurate picture of Ghana’s economy through rebasing](https://www.myjoyonline.com/gss-targets-more-accurate-picture-of-ghanas-economy-through-rebasing/)** — MyJoyOnline, 11 December 2026
 
-GDP base year moves from 2013 to 2025; new series expected mid-2027, partly to capture activity such as fintech.
+The Ghana Statistical Service said it is rebasing gross domestic product from 2013 to 2025. It expects to finish by mid-2027.
 
 </div>
 

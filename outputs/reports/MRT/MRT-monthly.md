@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: MRT
 ledger_rows: 33
 not_held: 3
-record: 5d8af390a35f
+record: ae66dea665f1
 ---
 
 # News, Nov – Dec 2026
@@ -328,7 +328,7 @@ Mauritania's education ministry opened a workshop in Tekant on 11 November 2026.
 
 **[Le système d’information RH de la Santé couvrira plus de 11 000 agents avec l’appui de l’UE et d’Enabel](https://lequotidien.mr/le-systeme-dinformation-rh-de-la-sante-couvrira-plus-de-11-000-agents-avec-lappui-de-lunion-europeenne-et-denabel/)** — Le Quotidien de Nouakchott, 12 December 2026
 
-More than 11,000 public health staff to be covered; EU-financed, platform built and tested with Enabel.
+Mauritania's health ministry launched a human resources information system on 12 December 2026 covering more than 11,000 public health workers. The European Union and the Belgian agency Enabel support it.
 
 </div>
 

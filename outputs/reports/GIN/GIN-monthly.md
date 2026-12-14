@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: GIN
 ledger_rows: 25
 not_held: 2
-record: 7aff4fb3bcfb
+record: df92380c3bb2
 ---
 
 # News, Nov – Dec 2026
@@ -156,7 +156,7 @@ Guinea's communications regulator, the HAC, banned all activity and broadcasting
 
 **[Dérives entre communautés de fans : « le numérique n’est pas un espace de non-droit », rappelle le ministre de la Culture](https://mediaguinee.com/2026/12/derives-entre-communautes-de-fans-le-numerique-nest-pas-un-espace-de-non-droit-rappelle-le-ministre-de-la-culture/)** — Mediaguinee, 11 December 2026
 
-Stage bans for artists backing online abusers; victim support for complaints; communiqué of 10 Dec 2026.
+Guinea's culture ministry announced on 10 December 2026 measures against online insults and harassment between fan communities. Artists who publicly back offenders would be banned from performing, and victims would get help with complaints.
 
 </div>
 

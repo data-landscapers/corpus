@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: DJI
 ledger_rows: 28
 not_held: 10
-record: bfcf19f0f2d3
+record: 0b3fc1d0092e
 ---
 
 # News, Nov – Dec 2026
@@ -50,7 +50,7 @@ record: bfcf19f0f2d3
 
 **[1xBit : la spirale des paris qui engloutit des foyer à Djibouti](https://www.adi.dj/public/article/139195)** — Agence Djiboutienne d'Information (ADI), 13 December 2026
 
-Art. 640 of 2025 Digital Code bans unlicensed online gambling; 1xBit play persists, up to 3 years' prison.
+Djibouti's state news agency reported that betting on 1xBit persists despite the July 2025 Digital Code's ban on unauthorised online gambling. It described household debt and theft linked to the betting.
 
 </div>
 

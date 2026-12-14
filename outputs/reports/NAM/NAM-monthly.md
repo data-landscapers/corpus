@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: NAM
 ledger_rows: 48
 not_held: 8
-record: 29e74d3c8572
+record: 6fdb4ba9156a
 ---
 
 # News, Nov – Dec 2026
@@ -696,7 +696,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Swakop's new cameras face first festive test](https://www.namibiansun.com/crime/swakops-new-cameras-face-first-festive-test-nmh023226-1-28715)** — Namibian Sun, 11 December 2026
 
-Plate-reading CCTV network; about N$4.3m spent, including N$600,000 from Erongo RED.
+Swakopmund launched a municipal camera network with number plate reading at the end of November 2026. Feeds go to a control room run by the traffic section.
 
 </div>
 

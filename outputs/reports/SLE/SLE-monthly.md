@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-14
 place: SLE
 ledger_rows: 41
 not_held: 4
-record: 44ed19659560
+record: a4c14bd40fa3
 ---
 
 # News, Nov – Dec 2026
@@ -694,7 +694,7 @@ Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In
 
 **[Bio pledges digital research centre, endowment fund for Baze University](https://www.vanguardngr.com/2026/12/bio-pledges-digital-research-centre-endowment-fund-for-baze-university/)** — Vanguard, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Bio pledges Digital Research Centre; proposes one-stop West African business registration platform.
+Sierra Leone's President Julius Maada Bio visited Baze University in Abuja on 12 December 2026. He pledged a digital research centre and an endowment fund. He also proposed one company registration valid across West African countries.
 
 </div>
 
