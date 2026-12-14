@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: TCD
-ledger_rows: 30
+ledger_rows: 32
 not_held: 23
-record: e5f0f79eb015
+record: bb7a3e15f911
 ---
 
 # News, Nov – Dec 2026
@@ -171,6 +171,20 @@ Summarised under [Connectivity](#connectivity).
 **[TIC : Le Tchad se connecte à la fibre optique dorsale transsaharienne](https://www.ndjamenaactu.com/2026/12/02/tic-le-tchad-se-connecte-a-la-fibre-optique-dorsale-transsaharienne/)** — N'Djaména Actu, 2 December 2026
 
 Chad provisionally accepted its 559 km section of the Trans-Saharan fibre backbone at Ngouri, in Lac province, on 2 December 2026. The section links Chad to Niger and serves Massaguet, Massakory, Ngouri, Bol, Liwa, Rig-Rig and Daboua. It was financed with EUR 28.907 million from the European Union and the African Development Bank.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fibre axes Ngoura-Ati-Oum-Hadjer and Ati-Mongo, Batha province</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Batha: fibre now links Ngoura, Ati and Oum-Hadjer](https://manara.td/batha-la-fibre-optique-relie-desormais-ngoura-ati-et-oum-hadjer/)** — manara.td, 14 December 2026
+
+405 km Ngoura–Ati–Oum-Hadjer fibre line received in Batha province.
 
 </div>
 
@@ -525,6 +539,20 @@ Summarised under [AI](#ai).
 **[Réfugiés : Les premières cartes biométriques délivrées au Tchad](https://www.atpe.td/refugies-les-premieres-cartes-biometriques-delivrees-au-tchad/)** — Agence Tchadienne de Presse Ecrite (ATPE), 4 December 2026
 
 Chad held a ceremony on 4 December 2026 that the national press agency reports as the first issue of biometric identity cards to refugees. The cards carry a national identification number. The UNHCR-backed project aims to enrol 15,000 refugees by the end of 2026 and 50,000 by its close.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cost of a low-use mobile data basket as a share of monthly income</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Sahel cherche de nouvelles routes internet vers la mer](https://www.latribune.fr/article/afrique/32000289863830/le-sahel-cherche-de-nouvelles-routes-internet-vers-la-mer)** — La Tribune Afrique, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+
+Chad internet use about 13% (2024), data basket 9.84% of monthly GNI per head (2025); Algerian and Libyan routes weighed.
 
 </div>
 
