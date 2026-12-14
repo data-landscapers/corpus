@@ -82,6 +82,8 @@ BFA,Loi n°001-2021/AN,Burkina Faso,general,,,,2026-11-10-global-cyberlaw-tracke
 BFA,Loi N°001-2021/AN du 30 mars 2021,Burkina Faso,general,,,,2025-12-18-worldbank-govtech-dataset-dec2025
 BFA,ARCOD,Burkina Faso,authority,,state,,2026-11-20-bfa-lefaso-arcod-dix-membres-college-conseillers
 BFA,Autorité de régulation de la communication et du traitement des données à caractère personnel (ARCOD),Burkina Faso,authority,,,,2026-12-06-bfa-arcod-oath-5000-follower-threshold
+BFA,Loi n°001-2021/AN portant protection des personnes à l'égard du traitement des données à caractère personnel,Burkina Faso,general,,,,2024-04-12-bfa-decret-2024-0419-conservation-donnees-trafic-localisation
+BFA,Décret n°2024-0419 sur la conservation des données de trafic et de localisation,Burkina Faso,sectoral,,,,2024-04-12-bfa-decret-2024-0419-conservation-donnees-trafic-localisation
 BWA,Data Protection Act No. 18 of 2024,Data Protection Act,general,,,national; public and private controllers,2026-07-28-mmegi-govt-e-payslip-fails-data-protection-compliance-test
 BWA,Information and Data Protection Commission,IDPC,authority,,,national,2026-07-28-mmegi-govt-e-payslip-fails-data-protection-compliance-test
 BWA,Data Protection Act No. 18 of 2024,Data Protection Act,general,,,national,2026-07-18-bwa-idpc-suspends-dpsm-epayslip-portal
@@ -204,6 +206,7 @@ EGY,Personal Data Protection Law No. 151 of 2020,Egypt,general,,,,2026-10-13-egy
 EGY,Personal Data Protection Centre (PDPC),Egypt,authority,,,,2026-04-15-egy-egypt-s-data-watchdog-to-be-fully-operational-by-november-2026
 EGY,Personal Data Protection Law No. 151 of 2020,Egypt,general,,,,2026-11-10-africa-technology-policy-tracker-2026-11-10
 EGY,"Personal Data Protection Law, Law No. 151 of 2020",Egypt,general,,,,2026-11-10-global-cyberlaw-tracker-2026-11-10
+EGY,Personal Data Protection Act (2020),Personal Data Protection Act,general,,,,2026-06-21-egy-egypts-cyber-system-lofty-ambitions-but-capabilities-yet-to-be-built
 ETH,Personal Data Protection Proclamation,Personal Data Protection Proclamation,general,,Federal Democratic Republic of Ethiopia,,2025-11-15-ethiopia-data-protection-law-slow-enforcement
 ETH,Ethiopian Communications Authority,Ethiopian Communications Authority (ECA),authority,,Federal Government of Ethiopia,,2025-11-15-ethiopia-data-protection-law-slow-enforcement
 ETH,ECA data controller and processor registration portal,digital registration portal,authority,,Ethiopian Communications Authority,,2025-11-15-ethiopia-data-protection-law-slow-enforcement
@@ -234,6 +237,7 @@ GAB,Autorité pour la protection des données personnelles et de la vie privée 
 GAB,Autorité pour la protection des données personnelles et de la vie privée,GAB,authority,,,,2026-12-09-gab-zipline-drones-livraison-medicaments
 GAB,APDPVP,Autorité pour la protection des données personnelles et de la vie privée,authority,,Gabon,,2026-12-10-gab-apdpvp-meta-protection-donnees
 GAB,APDPVP,Autorité pour la Protection des Données Personnelles et de la Vie Privée,authority,,,,2026-12-10-gab-mendint-zipline-visite-exploratoire
+GAB,Law 025/2023 amending Law 001/2011 on the protection of personal data,Gabon,general,,,,2026-01-07-gab-cybercriminalite-et-reseaux-sociaux-quand-la-loi-peine-a-contenir-un-f
 GHA,Data Protection Commission,Data Protection Commission (DPC),authority,,"Data Protection Commission, Ghana",national,2026-10-04-gha-gna-dpc-spot-checks-enforcement-act-843
 GHA,Data Protection Commission,Data Protection Commission (DPC),authority,,"Data Protection Commission, Ghana",national head office; regional offices planned in five regions by end 2026,2026-08-21-ghana-news-data-protection-commission-acquires-vehicles-boost
 GHA,Data Protection Commission,Data Protection Commission - Ghana,authority,,"Data Protection Commission, Ghana",,2026-02-27-minister-data-protection-foundation-techreview
@@ -296,6 +300,7 @@ GNB,United Nations Convention against Cybercrime,Convenção das Nações Unidas
 GNB,Política Nacional de Governança e Proteção de Dados,Política Nacional de Governança e Proteção de Dados,policy,,Council of Ministers,,"2025-07-10 Guinea-Bissau Council of Ministers approves three digital decrees (interoperability, data governance, cybersecurity)"
 GNB,Agência Nacional de Cibersegurança e de Proteção de Dados,Agência Nacional de Cibersegurança e de Proteção de Dados,authority,,"Ministry of Transport, Telecommunications and Digital Economy",,"2025-01-22 Guinea-Bissau presents cybersecurity study, plans National Cybersecurity and Data Protection Agency"
 GNB,Personal data protection bill,projet de loi sur la protection des données personnelles,general,,,,2025-02-18-gnb-a-hrc-wg-6-49-gnb-1-rapport-national-de-la-guinee-bissau
+GNB,Lei de Proteção de Dados,Lei de Proteção de Dados,general,,,,2026-05-05-gnb-politica-conselho-de-ministros-marca-recenseamento-geral-da-populacao
 GNQ,"Ley Núm. 1/2016, de Protección de Datos Personales",Ley de Protección de Datos Personales,general,,Government of Equatorial Guinea; sanctioning power with the Minister of Telecommunications and New Technologies,public and private sector files and processing,2016-07-22-guinea-ecuatorial-ley-1-2016-proteccion-datos-personales
 GNQ,Órgano Rector de Protección de Datos Personales,Órgano Rector de Protección de Datos Personales,authority,,to be created by decree; staffed by officials of the General State Administration; funded from the General State Budget,national,2016-07-22-guinea-ecuatorial-ley-1-2016-proteccion-datos-personales
 GNQ,Law No. 1/2016 on the Protection of Personal Data,Equatorial Guinea,general,,,,2022-05-23-data-protection-factsheet-equatorial-guinea
@@ -338,6 +343,7 @@ KEN,Data Protection Act,Kenya,general,,,,2026-11-15-ken-techtrendske-high-court-
 KEN,"Data Protection Act, 2019",Kenya,general,,,,2026-12-08-ken-high-court-nullifies-us-health-data-deal
 KEN,Office of the Data Protection Commissioner (ODPC),Office of the Data Protection Commissioner,authority,,,,2026-12-08-ken-ict-ministry-jamhuri-week-digital-achievements
 KEN,"Data Protection Act, 2019",Kenya,general,,,,2026-12-11-ken-kenya-airways-everest-ransomware-claim
+KEN,Office of the Data Protection Commissioner,Kenya,authority,,,,2026-12-11-xaf-africa-law-tech-festival-2026-nairobi-ai-governance
 LBR,Independent Information Commission,Independent Information Commission,authority,,Government of Liberia,"national; its executive director, Lorpu Page, sat on the ID4Africa 2026 panel","2026-05-16 World Bank, African DPAs outline formula for trusted digital identity, DPI"
 LBR,"Constitution of Liberia, Article 16",Constitution Article 16,constitutional,,Republic of Liberia,national,2025-02-27 Liberia struggles to enforce privacy and data protection laws
 LBR,Policy to implement the ECOWAS Data Protection Act,,policy,,Ministry of Posts and Telecommunications with the LTA,national; being drafted,2025-02-27 Liberia struggles to enforce privacy and data protection laws
@@ -576,6 +582,7 @@ NGA,Nigeria Data Protection Regulation 2019 (NDPR),Nigeria,regulation,,NITDA,,20
 NGA,NDPR Implementation Framework (November 2020),Nigeria,regulation,,NITDA,,2020-11-01-nga-nitda-ndpr-implementation-framework
 NGA,"National Information Technology Development Agency (NITDA), acting as national data protection regulator under the NDPR",Nigeria,authority,,NITDA,,2020-11-01-nga-nitda-ndpr-implementation-framework
 NGA,Nigeria Data Protection Act 2023,Nigeria,general,,,,2026-12-02-nga-voters-data-at-risk-as-inec-state-electoral-commissions-fall-short-on
+NGA,Nigeria Data Protection Act 2023,NGA,general,,,,2026-12-13-nga-court-serap-ndpc-inec-ai-images
 RWA,Data Protection Act,Data Protection Act (introduced 15 October 2021),general,,,,2026-01-26-year-of-accountability-data-controllers-newtimes
 RWA,National Cyber Security Authority (NCSA),National Cyber Security Authority,authority,,NCSA,,2026-01-26-year-of-accountability-data-controllers-newtimes
 RWA,National Cyber Security Authority (NCSA),NCSA,authority,,,,2026-01-26-rwa-what-to-do-after-you-register-with-ncsa

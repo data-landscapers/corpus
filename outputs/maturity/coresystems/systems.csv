@@ -16,6 +16,7 @@ AGO,SIGFE,SIGFE,core,,Ministerio das Financas,,2026-10-30-ago-proposta-de-oge-20
 AGO,ASY5 (Sistema Automatizado de Processamento de Dados Aduaneiros),ASY5,other,UNCTAD,AGT,,2026-06-29-ago-angop-agt-asy5-porto-luanda-ia
 AGO,tax management system,Angola,core,,AGT,,2026-07-06-ago-tax-authorities-identified-15-000-companies-with-irregular-tax-returns
 AGO,facturação electrónica,facturação electrónica,other,,Administração Geral Tributária (AGT),,2026-12-06-ago-facturacao-electronica-desafios-empresas
+AGO,e-invoicing,facturação electrónica (AGT),other,,AGT,,2026-12-11-ago-184-milhoes-facturas-electronicas
 BDI,SIGFP_BI,Burundi,other,"custom-built open-source modules, Microsoft Server 2019 or later","Ministere des Finances, du Budget et de l'Economie Numerique (via PAFEN)","central and deconcentrated administration; tendered, not in use",2026-03-25-pafen-aao-sigfp-systeme-integre-gestion-finances-publiques
 BDI,SIGFP_BI,Burundi,other,Microsoft Server 2019 or later,"Ministere des Finances, du Budget et de l'Economie Numerique","all ministries and constitutional institutions; contract awarded, not in use",2026-04-20-digital-business-africa-burundi-sigfp-bi-gre-a-gre
 BDI,SIGFP,Burundi,other,,"Ministere des Finances, du Budget et de l'Economie Numerique","public administrations; deployment being prepared, not in use",2026-04-08-mfben-burundi-prepare-mise-en-place-sigfp
@@ -277,6 +278,7 @@ GMB,Integrated Tax Administration System (ITAS),Gambia Revenue Authority ITAS,ot
 GMB,Integrated Tax Administration System (ITAS),ITAS,other,,Gambia Revenue Authority,,2026-06-23-gmb-gra-hosts-workshop-on-itas
 GMB,InTouch revenue monitoring and payments platform,Gambia,other,InTouch,Ministry of Finance and Economic Affairs / GRA,,2026-10-31-gmb-senegalese-fintech-intouch-signs-10-year-partnership-with-gambia-to-st
 GMB,GRA Revenue Collection Dashboard (prototype),Gambia,other,,Gambia Revenue Authority,,2026-09-21-gmb-gnnliberia-lra-gra-revenue-dashboard
+GMB,Electronic Invoicing System,Electronic Invoicing System,other,,Gambia Revenue Authority,,2026-12-10-gmb-gra-electronic-invoicing-system-vat
 GNB,National GovCloud for Guinea-Bissau,GNB,other,,MTTED / WARDIP,,2026-03-17-worldbank-wardip-p176932-procurement-plan-guinea-bissau
 GNB,Interoperability and data exchange platforms (WARDIP-F-006-2024),GNB,other,,WARDIP,,2026-03-17-worldbank-wardip-p176932-procurement-plan-guinea-bissau
 GNB,SIGFiP,GNB,core,,Ministério das Finanças,,2025-12-01-mef-guine-bissau-oge-2026
@@ -493,6 +495,7 @@ NGA,IPPIS,Nigeria,core,SoftAlliance and Resources platform,Office of the Account
 NGA,GIFMIS,GIFMIS,core,,Office of the Accountant-General of the Federation,,2025-08-14-nga-2025-budget-ministries-in-dilemma-as-accountant-general-suspends-fund
 NGA,OAGF cash-planning portal,OAGF cash-planning portal,other,,Office of the Accountant-General of the Federation,,2025-08-14-nga-2025-budget-ministries-in-dilemma-as-accountant-general-suspends-fund
 NGA,Nigerian Government Enterprise Architecture (NGEA),NGEA,other,,NITDA,,2026-12-10-nga-nitda-ngea-negif-validation-workshop
+NGA,Nigerian Government Enterprise Architecture (NGEA),NGA,other,,NITDA,,2026-12-10-nga-vanguard-nitda-urges-mdas-integrated-digital-systems-ngea-ne-gif
 RWA,Irembo,Irembo public-services portal,other,,,,2026-08-31-wearetech-gabon-rwanda-digital-transformation
 RWA,Integrated Personnel and Payroll Information System (IPPIS),Rwanda,other,,"Rwanda Standards Board (site menu link, Employee Self-Service Portal)",,2026-03-06-rsb-mutual-recognition-arrangements-aconoq-saz-2026
 RWA,IFMIS,Rwanda,core,,Ministry of Finance and Economic Planning,across government,2018-10-23-wb-rwa-003-rwanda-public-finance-management-reform-project
@@ -501,6 +504,7 @@ RWA,IFMIS,IFMIS,core,,MINECOFIN,,2026-10-06-rwa-minecofin-ifmis-upgraded-modern-
 RWA,IPPIS,IPPIS Rwanda,other,,,,2026-10-16-rwa-ippis-developer-api
 RWA,IPPIS,IPPIS,other,,,,2025-12-31-rwa-mandatory-artificial-intelligence-ai-training-for-all-public-servants
 RWA,Integrated Payroll and Personnel Information System (IPPIS),Rwanda,core,,Ministry of Public Service and Labour (MIFOTRA),,2026-01-01-rwa-mifotra-spiu-ippis
+RWA,IFMIS,Rwanda,core,,,,2026-12-11-rwa-kfw-tender-loda-meis-platform-modernisation
 SDN,Esali (electronic collection and payment system),Sudan,other,,Ministry of Finance,,2026-04-16-sudan-esali-ifmis-undp-briefing
 SDN,Online e-invoicing system,Sudan,other,,Ministry of Finance,,2026-04-16-sudan-esali-ifmis-undp-briefing
 SDN,Treasury Single Account (TSA),Sudan,other,,Ministry of Finance / Central Bank of Sudan,,2026-04-16-sudan-esali-ifmis-undp-briefing
@@ -562,6 +566,7 @@ SLE,IFMIS,Sierra Leone,core,,Ministry of Finance,,2025-10-31-sle-dfmst-and-stake
 SLE,ITAX,Sierra Leone,core,,National Revenue Authority,,2025-10-31-sle-dfmst-and-stakeholders-conclude-two-day-validation-exercise-on-draft-i
 SLE,ITAS,Sierra Leone,other,,National Revenue Authority,,2025-08-22-sle-nra-hits-100-digital-tax-filing-compliance-as-sierra-leone-s-revenue-r
 SLE,Integrated Financial Management Information System (IFMIS),IFMIS,other,,,,2026-11-30-sle-500-firms-join-sierra-leones-e-procurement-drive
+SLE,Integrated Immigration Control System,SLE,other,,Securiport,,2026-12-09-sle-securiport-immigration-control-final-audit-findings
 SOM,SFMIS,Somali Financial Management Information System,core,,Office of the Accountant General,,2026-08-30-somalia-payroll-nira-id-database-link
 SOM,Government payroll system,Government payroll system,core,,Office of the Accountant General,,2026-08-30-somalia-payroll-nira-id-database-link
 SOM,NIRA national identification system,NIRA national identification system,other,,NIRA,,2026-08-30-somalia-payroll-nira-id-database-link
@@ -701,6 +706,7 @@ UGA,E-GP,E-GP,other,,,,2022-01-01-nita-u-national-it-survey-2022
 UGA,UMCS,Unified Messaging and Collaboration System,other,,NITA-U,,2022-01-01-nita-u-national-it-survey-2022
 UGA,IFMS (Oracle and FMSFM),Uganda,other,Oracle,Ministry of Finance,,2024-08-01-uga-accountability-systems-and-compliance
 UGA,Human Capital Management (HCM),Uganda,other,,Ministry of Finance,,2024-08-01-uga-accountability-systems-and-compliance
+UGA,Integrated Financial Management System,Integrated Financial Management System,core,,,,2026-09-01-uga-dpp-ordered-to-disclose-exhibits-in-shs60-billion-payment-fraud-case
 ZAF,Home Affairs revenue administration system,Home Affairs revenue administration system (tender),other,,Department of Home Affairs,275 fixed sites and 230 mobile units,2026-08-31-itweb-co-za-home-affairs-revenue-admin-tender
 ZAF,SITA government network,SITA network,other,,SITA,,2026-10-11-zaf-applesandoranges-agsa-sita-sites-slow-copper
 ZAF,SafetyWeb Banking System,SafetyWeb,other,,"National Treasury, Office of the Accountant-General",,2026-08-24-sa-top-ict-tenders-inmate-telephone-system-itweb
@@ -755,3 +761,4 @@ ZWE,TaRMS,Zimbabwe,core,,Zimbabwe Revenue Authority,,2024-10-10-zwe-public-notic
 ZWE,e-passport system,Zimbabwe,other,,Civil Registry Department,,2026-03-02-zwe-zimbabwe-to-fully-automate-passport-applications-before-year-end
 ZWE,TaRMS,Zimbabwe,core,"open technologies, ZIMRA has source code access",ZIMRA,,2025-08-19-zwe-zimra-commissions-tarms-zimbabwe-s-new-digital-tax-system
 ZWE,eGP / ZEPPS,eGP,other,,PRAZ,,2026-11-23-zwe-praz-to-rebrand-egp-system-as-zepps-in-2027
+ZWE,Integrated Electronic Case Management System,IECMS,other,,Judicial Service Commission,,2026-12-12-zwe-bulawayo-courts-electronic-case-system

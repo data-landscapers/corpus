@@ -42,6 +42,7 @@ BEN,PI-SPI,Benin,other,BCEAO instant payment platform,BCEAO,,2026-08-14-ben-marc
 BEN,PAPSS,Benin,other,,Afreximbank,,2026-11-28-payx-papss-fintechs-wamu
 BEN,PI-SPI,Benin,oversight,,BCEAO,18 participants,2026-09-30-gnb-liste-des-participants-autorises-a-ouvrir-les-services-de-pi-spi-au-pu
 BEN,PI-SPI,Bénin,oversight,instant payment platform,BCEAO,,2026-10-30-ben-transferts-entre-compte-bancaire-et-portefeuille-electronique-ce-qui-c
+BEN,PI-SPI,Bénin,other,,,,2026-12-11-ben-mtn-momo-dialogues-clients-protection
 BFA,PI-SPI,Burkina Faso,oversight,BCEAO,BCEAO,,2025-10-01-uemoa-pi-spi-bceao-operationnel
 BFA,Faso Arzêka,Burkina Faso,other,,Ministry of Economy and Finance (DGTCP),,2025-01-30 Burkina Faso launches Faso Arzeka digital payment platform
 BFA,Arzêka Money,Burkina Faso,other,Faso Arzêka,,,2025-01-30 Burkina Faso launches Faso Arzeka digital payment platform
@@ -199,6 +200,8 @@ EGY,Instant Payment Network (IPN),Egypt,oversight,instant payment network,Centra
 EGY,InstaPay,Egypt,other,app on IPN,Banque Misr / Egyptian Banks Company,,2025-02-02-egy-instant-payment-network-ipn
 EGY,PAPSS,Egypt,other,,Afreximbank,,2026-11-01-papss-payments-network-coverage-november-2026
 EGY,PAPSS,Egypt,other,Pan-African Payment and Settlement System,Afreximbank,,2025-09-09-egy-masrawy-cbe-approves-eight-banks-for-papss
+EGY,PAPSS,Egypt,other,PAPSS,,,2026-12-12-egy-digital-trade-outlook-papss-status-still-not-live
+EGY,Instant Payment Network,Egypt,other,,,,2026-12-12-egy-digital-trade-outlook-papss-status-still-not-live
 ETH,Instant Payment System,Ethiopia,other,,National Bank of Ethiopia,,2025-12-09 Ethiopia launches National Digital Payments Strategy 2026-2030
 ETH,ZooryaPay,Ethiopia,other,ETTA Solutions,ETTA Solutions PLC,PSO licence,2026-10-07-eth-capital-visa-etta-contactless-devices
 ETH,National switch,Ethiopia,other,,,,2026-10-07-eth-capital-visa-etta-contactless-devices

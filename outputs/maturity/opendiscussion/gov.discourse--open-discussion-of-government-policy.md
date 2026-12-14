@@ -23,9 +23,9 @@ The African Commission's Declaration of Principles on Freedom of Expression and 
 | 5 Mature | 0 |
 | 4 Operating | 0 |
 | 3 Established | 0 |
-| 2 Nascent | 29 |
+| 2 Nascent | 30 |
 | 1 Absent | 17 |
-| Unplaced | 6 |
+| Unplaced | 5 |
 | No evidence | 2 |
 
 ## Countries
@@ -153,6 +153,14 @@ Civil-society groups criticised policy before parliament in 2026; a contributor 
 
 - The Civil Society Education Coalition (CSEC) with ActionAid Malawi, Oxfam in Malawi, FAWEMA and Sightsavers told parliamentary committees the government's proposed K1.3 trillion 2026/27 education budget falls short of the 20 percent UNESCO benchmark, and ActionAid criticised the cut to early childhood development funding in it ([source, 2026-03-09](https://csecmalawi.com/2026/03/10/civil-society-coalition-engages-parliamentarians-to-lobby-for-increased-education-financing-in-the-2026-27-national-budget/)).
 - The Maravi Post states that police arrested its contributor Jones Gadama on 5 December 2025 over two documents posted online alleging misconduct by an MBC employee, and he was on fortnightly police bail; the body names no charge ([source, 2025-12-05](https://www.maravipost.com/maravi-post-contributor-jones-gadama-in-court-over-mbc-employee-mwandiras-cooked-cybercrime-claims/)).
+
+### Mauritania: 2 Nascent
+
+Opponents criticised the authorities in public in 2025 and 2026, and people were still arrested or jailed for speech.
+
+- Taqadoum reports that the IRA movement and the two MPs' defence accused the authorities of using the national symbols and cybercrime laws to restrict free expression and criticism, and that IRA leader Biram Dah Abeid renewed his criticism of the symbols law ([source, 2026-05-13](https://www.taqadoum.mr/node/21060)).
+- Rapide Info reports, citing circulating information relayed by the UJPLA, that journalist Hanevi ould Dahah was arrested on 14 October 2026 over a social media post; he said he had not meant to harm the head of state's image, apologised and was released ([source, 2026-10-14](https://rapideinfo.mr/mauritanie-trois-journalistes-interpelles-ujpla/)).
+- Taqadoum reports that the authorities arrested and put on trial two opposition-movement (IRA) members of parliament, Mariem Cheikh and Ghamou Achour, over social media live broadcasts that prosecutors said insulted national symbols, incited hatred and disturbed social peace ([source, 2026-05-13](https://www.taqadoum.mr/node/21060)).
 
 ### Mauritius: 2 Nascent
 
@@ -362,12 +370,6 @@ Not established: No source dated in the last three years says a newspaper, broad
 Two counts list a 2025 internet shutdown without a month, and nothing found shows policy criticised in public, so no stage is set.
 
 Not established: Access Now and ISS Africa list a shutdown in 2025 with no month, so it is not shown inside the twelve months. Nothing found says government policy is criticised in public inside the country.
-
-### Mauritania: Unplaced
-
-Two MPs were arrested in 2026 and a news site closed in 2025; policy criticism and internet cuts not known, so no stage is set.
-
-Not established: No source dated in the last three years says a newspaper, broadcaster, party or group inside the country criticised a government policy in public, and none says the internet was cut in the last twelve months.
 
 ### South Africa: Unplaced
 

@@ -75,6 +75,7 @@ COD,G2M (Goma-to-Mombasa) fibre route,G2M,other,protected terrestrial fibre,Para
 COD,DRC-Burundi fibre-optic interconnection project,Democratic Republic of the Congo,shared,fibre optic,,,2024-05-15-bdi-abp-memorandum-fibre-rdc-burundi
 COD,"KINIX, LUBIX, GOMIX",DR Congo,other,,ISPA-DRC,,2024-02-08-cod-how-ixps-helped-reshape-the-internet-in-the-drc
 COD,Tanzania-DRC national backbone link via Lake Tanganyika,DR Congo,shared,lake fibre cable,,,2026-08-18-tza-naibu-waziri-mkama-akagua-mradi-wa-mkongo-wa-taifa-kuunganisha-tanzani
+COD,Kalemie–Kigoma fibre link via Lake Tanganyika,COD,shared,,SOCOF and TTCL,,2026-12-12-cod-socof-ttcl-kalemie-kigoma-fibre
 COG,Project East2West,East2West,other,terrestrial fibre optic network (dark and active fibre),"Bayobab (MTN GlobalConnect Solutions), majority sponsor; Africa50 co-developer; Smart Africa Alliance technical partner",,2023-01-01-africa50-reg-east2west-fibre-2023-project-east2west-pan-african-terrestrial-fibre-optic
 COG,Central African Backbone (CAB),Central African Backbone project,shared,terrestrial fibre,,,2026-01-01-xalam-congo-republic-data-center-market-briefing
 COG,"Congo river cables, Brazzaville-Kinshasa",Submarine cables across the Congo river,other,fibre cable,,,2026-01-01-xalam-congo-republic-data-center-market-briefing
@@ -252,6 +253,7 @@ MRT,Transafrican terrestrial fibre cable,Maroc Telecom transafrican terrestrial 
 MRT,Dorsale transsaharienne à fibre optique,Mauritania,shared,fibre optic,,,2026-12-10-dza-radio-algerie-dorsale-transsaharienne-cldt
 MRT,câble à fibre optique transsaharien,Mauritania,shared,,,,2026-12-10-dza-transsaharan-backbone-ministerial-six-invited
 MRT,Trans-Saharan Fibre Optic Backbone,Mauritania,shared,cross-border fibre link,"Algeria, Niger, Mali, Mauritania, Nigeria, Chad",,2026-12-11-xna-trans-saharan-fibre-backbone-liaison-committee-zerrouki
+MRT,Trans-Saharan fibre optic backbone,Mauritania,shared,,,,2026-12-10-mrt-trans-saharan-fibre-committee-mauritania
 MUS,AFRINIC,African Network Information Centre (AFRINIC),other,,"AFRINIC Ltd, a Mauritius company under court-appointed Official Receiver",,2026-08-13-btw-media-afrinic-appeal-receiver-permission-statutory-leave
 MUS,AFRINIC,African Network Information Centre (AFRINIC),other,,"AFRINIC Ltd, a Mauritius company under court-appointed Official Receiver",,2026-08-10-btw-media-afrinic-eight-seat-board-election-evidence-gap
 MUS,AFRINIC,African Network Information Centre (AFRINIC),other,,"AFRINIC Ltd, a Mauritius company under court-appointed Official Receiver",,2024-10-15-mauritius-afrinic-v-cloud-innovation-2024-scj-473-judgment
@@ -432,6 +434,7 @@ TZA,Raxio TZ1 data centre,Tanzania,other,,Raxio Group,Tier III,2026-01-01-raxio-
 TZA,Dar-es-Salaam to Mombasa Terrestrial Fibre Link,Tanzania,shared,,ICT Authority (Kenya) and TTCL (Tanzania),,2025-07-21-ken-kenya-and-tanzania-launch-cross-border-fibre-link-to-boost-east-africa
 TZA,Tanzania-DRC national backbone link via Lake Tanganyika,Tanzania,shared,lake fibre cable,TTCL,,2026-08-18-tza-naibu-waziri-mkama-akagua-mradi-wa-mkongo-wa-taifa-kuunganisha-tanzani
 TZA,National ICT Broadband Backbone (NICTBB),Tanzania,shared,fibre backbone,TTCL,,2024-02-26-bdi-la-tanzanie-signe-un-nouvel-accord-de-cinq-ans-avec-le-burundi-pour-lu
+TZA,Kalemie–Kigoma fibre link via Lake Tanganyika,TZA,shared,,SOCOF and TTCL,,2026-12-12-cod-socof-ttcl-kalemie-kigoma-fibre
 UGA,Northern Corridor regional communications and broadcasting satellite,NCRCBSI / NCIP regional satellite,shared,,"Governments of Uganda, Kenya, Rwanda and South Sudan (proposed joint ownership)",national governments,2026-08-24-chimpreports-ncip-partner-state-communications-satellite-study
 UGA,Northern Corridor regional communications and broadcasting satellite,NCRCBSI / NCIP regional satellite,shared,,"Governments of Uganda, Kenya, Rwanda and South Sudan (proposed joint ownership)",national governments,2026-05-04-east-africa-regional-satellite-ncrcbsi
 UGA,Bayobab Mombasa-Kampala fibre network,,other,fibre optic,Bayobab,,2026-05-04-east-africa-regional-satellite-ncrcbsi

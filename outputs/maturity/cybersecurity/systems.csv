@@ -49,6 +49,8 @@ BEN,bjCSIRT,bjCSIRT,response,,ASIN Benin,national,2025-07-31-ben-oju-plateforme-
 BEN,Agence des Systemes d'Information et du Numerique (ASIN),Benin,other,,Government of Benin,,2024-01-12-ben-contribution-a-la-relecture-du-code-du-numerique
 BEN,National Agency for Cybersecurity and Resilience (ANCR),ANCR,response,,government,,2026-11-16-ben-cyber-africa-forum-2026-digital-trust-sovereignty
 BEN,ASIN,Agence des Systemes d'Information et du Numerique (ASIN),other,,,,2026-11-26-ben-benin-s-asin-launches-ciso-guide-to-strengthen-cybersecurity-governance-across-a
+BEN,Agence nationale de la sécurité des systèmes d'information (ANSSI),ANSSI,response,,,,2026-12-13-ben-sextorsion-meta-victimes-temoignent-lanation
+BEN,Office central de répression de la cybercriminalité (OCRC),OCRC,other,,,,2026-12-13-ben-sextorsion-meta-victimes-temoignent-lanation
 BFA,Agence nationale de sécurité des systèmes d'information (ANSSI),ANSSI,response,,State,,2026-02-25-arcep-decision-attribution-oid-anssi
 BFA,Agence nationale de sécurité des systèmes d'information (ANSSI),ANSSI,response,,State,,2026-08-02-100-visages-du-burkina-digital-michael-folane
 BFA,Agence nationale de sécurité des systèmes d'information (ANSSI),ANSSI,response,,State,,2025-12-27-bfa-2026-31-anssi
@@ -279,6 +281,7 @@ EGY,Egyptian Supreme Cybersecurity Council,Egyptian Supreme Cybersecurity Counci
 EGY,Sector CERTs and CSIRTs,Computer Emergency Readiness and Response Teams in critical sectors,other,,,"planned; sector level, building on the ICT sector's experience",2018-11-01-egy-escc-national-cybersecurity-strategy-2017-2021
 EGY,Egyptian Comprehensive Cybersecurity Framework for the Financial and Banking Sector (EG-FinCSF v2.0),الإطار المصري الشامل للأمن السيبراني للقطاع المالي والمصرفي,other,,Central Bank of Egypt,,2026-12-06-egy-youm7-cbe-financial-sector-cybersecurity-framework-v2
 EGY,Egyptian Financial Cybersecurity Framework (EG-FinCSF v2.0),EG-FinCSF v2.0,other,,Central Bank of Egypt,,2026-12-06-egy-cbe-eg-fincsf-v2
+EGY,EG CERT,EG CERT,response,,,,2026-06-21-egy-egypts-cyber-system-lofty-ambitions-but-capabilities-yet-to-be-built
 ETH,Information Network Security Administration (INSA),Information Network Security Administration (INSA),response,,Government of Ethiopia,,2026-09-30-ethiopia-establishes-financial-sector-cybersecurity-forum-to-improve-digital-res
 ETH,Information Network Security Administration (INSA),Information Network Security Administration (INSA),response,,Government of Ethiopia,,2026-08-07-ethiopia-critical-infrastructure-cybersecurity-proclamation-insa
 ETH,National Computer Emergency Response Team (CERT),National CERT,response,,Government of Ethiopia,,2026-08-07-ethiopia-cybersecurity-proclamation-1426-insa
@@ -395,6 +398,7 @@ GHA,Cyber Security Authority,Cyber Security Authority (CSA),response,,,,2026-12-
 GHA,Bank of Ghana emergency response team,round-the-clock emergency response team,other,,Bank of Ghana,,2026-12-09-gha-banks-cyber-overhaul-ai-driven-breach
 GHA,Cyber Security Authority,GHA,response,,,,2026-12-09-gha-we-taught-the-machine-to-think
 GHA,Comité conjoint de cybersécurité (JCC),Ghana,response,,Ghana,,2026-12-11-civ-lutte-contre-la-cybercriminalite-dr-albert-antwi-boasiako-e-crime-bureau-comment-l-afrique-peut-verrouiller-ses-frontieres-numeriques
+GHA,Cyber Security Authority,Cyber Security Authority,response,,,,2026-08-18-gha-cyber-security-authority-fines-ey-ghana-gh360-000-for-providing-cybers
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-09-12-anssi-guinee-alerte-manipulations-par-ia
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-04-18-anssi-atelier-validation-pssie
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2016-01-01-guinea-loi-l2016-037-an-cybersecurite-protection-donnees
@@ -611,6 +615,8 @@ MUS,CERT-MU,Computer Emergency Response Team of Mauritius (CERTMU),response,,"Mi
 MUS,Cyber@86999,Cyber@86999,other,86999 helpline,CERT-MU,,2026-12-11-mus-cybercriminalite-face-au-harcelement-en-ligne-composez-le-86999
 MUS,Cyber@86999,National Cybercrime Reporting and Assistance Platform,response,,"Ministry of Information Technology, Communication and Innovation",,2026-12-11-mus-mitci-cyber86999-launch-release
 MUS,CERT-MU,Computer Emergency Response Team of Mauritius,response,,,,2026-12-11-mus-mitci-cyber86999-launch-release
+MUS,Computer Emergency Response Team,Computer Emergency Response Team,response,,,,2025-07-24-mus-plus-de-3-300-cas-rapportes-depuis-2014
+MUS,Cybercrime Unit,Cybercrime Unit,other,,Mauritius police,,2025-07-24-mus-plus-de-3-300-cas-rapportes-depuis-2014
 MWI,Malawi Computer Emergency Response Team (MwCERT),MwCERT,response,,MACRA,,2026-03-26-world-bank-cybersecurity-data-protection-support-techafricanews
 MWI,Malawi CERT (MCERT),Malawi CERT,response,,Malawi Communications Regulatory Authority,,2016-11-04-malawi-electronic-transactions-and-cyber-security-act
 MWI,Malawi national CIRT,Malawi national CIRT,response,,,,2018-09-13-sadc-media-statement-cybersecurity-workshop-cyber-drill
@@ -618,6 +624,7 @@ MWI,Malawi CERT,Malawi CERT,response,,Malawi Communications Regulatory Authority
 MWI,Cyber Security Emergency Response Team,Macra CSERT,response,,Macra,,2024-08-01-mwi-divisive-war-on-cybercrimes
 MWI,Computer Emergency Response Team,Malawi CERT,response,,,,2026-06-08-mwi-malawi-digital-economy
 MWI,Malawi Computer Emergency Response Team (mwCERT),Malawi,other,,MACRA,,2026-10-27-mwi-national-cyber-drill-and-conference-2026-day-2-conference
+MWI,Malawi Computer Emergency Response Team (MwCERT),Malawi Computer Emergency Response Team (MwCERT),response,,MACRA,,2026-03-24-mwi-mps-trained-on-data-protection-and-cyber-laws
 NAM,NAM-CSIRT,Namibia,response,,Communications Regulatory Authority of Namibia (CRAN),national,2026-10-03-nam-technews-cran-appoints-nam-csirt-executive
 NAM,NAM-CSIRT,Namibia,response,,Communications Regulatory Authority of Namibia (CRAN),national,2026-09-20-nam-namibian-ransomhouse-ndf-hack-cybercrime-bill
 NAM,NAM-CSIRT,Namibia,response,,Communications Regulatory Authority of Namibia (CRAN),national,2026-09-20-nam-technews-defence-ministry-ransomware

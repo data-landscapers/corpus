@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-11-nga-police-possap-certified-true-copy-online",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Police Specialized Services Automation Project (POSSAP)",
+   "country_label": "Nigeria",
+   "class": "public",
+   "platform": "POSSAP",
+   "owner": "Nigeria Police Force",
+   "tiers": ""
+  }
+ ],
+ "note": "Online applications for police extracts and certified copies are a public portal; nothing on stations recording reports or cases digitally."
+}

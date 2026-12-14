@@ -1,3 +1,3 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-MUS,law,standing,coverage,in-force,2026-11-06,MUS-001;MUS-002;MUS-003;MUS-004;MUS-005;MUS-006;MUS-007;MUS-012;MUS-013;MUS-014;MUS-016;MUS-017;MUS-019;MUS-020;MUS-022;MUS-023;MUS-024,MUS-018=bill;MUS-015=bill,
-MUS,law,use,coverage,unnamed,2026-12-07,MUS-008;MUS-009;MUS-010;MUS-011;MUS-021;MUS-025,,
+MUS,law,standing,coverage,in-force,2026-11-06,MUS-001;MUS-002;MUS-003;MUS-004;MUS-005;MUS-006;MUS-007;MUS-012;MUS-013;MUS-014;MUS-016;MUS-017;MUS-019;MUS-020;MUS-022;MUS-023;MUS-024;MUS-026;MUS-028,MUS-018=bill;MUS-015=bill,
+MUS,law,use,coverage,used,2025-11-17,MUS-027;MUS-030;MUS-031,MUS-025=unnamed;MUS-008=unnamed;MUS-009=unnamed;MUS-010=unnamed;MUS-011=unnamed;MUS-021=unnamed;MUS-029=unnamed,

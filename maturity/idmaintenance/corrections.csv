@@ -11,3 +11,4 @@ MRT,002,maintenance,national,removed,"Housekeeping 73: a maintenance outage the 
 SDN,006,maintenance,national,removed,Stage 4c 2026-12-11: officers and specialists restoring records after war damage does not say the authority's own staff maintain and upgrade the system
 CAF,001,operation,supplier,classed other,"Stage 4c 2026-12-11: card production by a foreign company does not say it builds, hosts and runs the system with no national capacity"
 COM,004,operation,national,classed other,Stage 4c 2026-12-11: police issuance on Anjouan alone does not carry the country
+NER,003,operation,national,removed,a police station issuing one card does not say who runs the system (stage 4c 2026-12-14)
