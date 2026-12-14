@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: GHA
-ledger_rows: 101
+ledger_rows: 102
 not_held: 9
-record: 9490b95781eb
+record: c2e31b577575
 ---
 
 # News, Nov – Dec 2026
@@ -1719,6 +1719,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Data Forum urges government to expedite Statistics Bill and National Statistics Fund](https://www.graphic.com.gh/business/business-news/data-forum-urges-government-to-expedite-statistics-bill-and-national-statistics-fund.html)** — Graphic Online, 20 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GDP rebasing to a 2025 base year</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GSS targets more accurate picture of Ghana’s economy through rebasing](https://www.myjoyonline.com/gss-targets-more-accurate-picture-of-ghanas-economy-through-rebasing/)** — MyJoyOnline, 11 December 2026
+
+GDP base year moves from 2013 to 2025; new series expected mid-2027, partly to capture activity such as fintech.
 
 </div>
 
