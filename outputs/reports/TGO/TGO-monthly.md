@@ -3,9 +3,9 @@ title: Togo — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: TGO
-ledger_rows: 49
+ledger_rows: 52
 not_held: 12
-record: 7c8ab2064e75
+record: 6b6d8726da76
 ---
 
 # News, Nov – Dec 2026
@@ -36,6 +36,8 @@ record: 7c8ab2064e75
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#standards">Standards</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
@@ -203,6 +205,22 @@ Togo's data protection authority, the IPDCP, presented certificates to 28 data p
 **[Protection des données personnelles : 28 Correspondants certifiés par l’IPDCP - IPDCP](https://ipdcp.tg/protection-des-donnees-personnelles-28-correspondants-certifies-par-lipdcp/)** — IPDCP, 18 November 2026
 
 Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
+### Standards
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Homologation of electronic-communications equipment and approval of installers (Decision 152/ARCEP/DG/26)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo Issues New Telecom Equipment Homologation Rules](https://globalvalidity.com/togo-arcep-issues-new-rules-for-equipment-homologation-and-installer-approval/)** — globalvalidity.com, 14 December 2026
+
+Decision 152 of 23 Sep 2026: prior approval for terminal and radio kit, five-year validity, 2001 rules repealed.
 
 </div>
 
@@ -700,6 +718,20 @@ Togo has invited start-ups and developers to list locally built software on BoD-
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yas operations and business support systems replacement (Whale Cloud)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
+
+Whale Cloud to replace OSS/BSS platforms in Tanzania, Madagascar, Senegal, Togo and Comoros; no value stated.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -802,6 +834,8 @@ Nine Togolese education technology start-ups entered incubation on 7 December 20
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#open-data">Open data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### Open data
@@ -829,6 +863,22 @@ The terms of use of Togo's open data platform, opendata.gouv.tg, make registrati
 **[Tous les documents](https://togoreformes.gouv.tg/documents)** — SP-PRPF (Secretariat permanent du suivi des politiques de reformes et des programmes financiers), 13 November 2026
 
 Togo's reform and financial programmes secretariat keeps a library of 642 documents on budgets, debt, government financial operations tables and reforms. The newest posting is dated 13 November 2026. The 2027 finance bill and the green and gender budgets were posted between September and November 2026.
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National geospatial information system under the UN Integrated Geospatial Information Framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Togo mise sur l’information géospatiale pour accélérer son développement](https://www.republicoftogo.com/toutes-les-rubriques/developpement/le-togo-mise-sur-l-information-geospatiale-pour-accelerer-son-developpement)** — republicoftogo.com, 14 December 2026
+
+Lomé conference, 15-18 Dec 2026, to set priorities for national geospatial system and inter-agency data sharing.
 
 </div>
 
