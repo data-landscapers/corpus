@@ -51,7 +51,7 @@ TABLES = "Budget tables:"
 GAPS = {
     "5": "All four questions are answered.",
     "4": "No budget execution report, settlement law, audited accounts or fund account from "
-         "the last three years gives what was actually spent.",
+         "2024 or later shows half or more of what was budgeted or available actually spent.",
     "3": "No source from the last three years has the government both saying digital "
          "transformation must be paid for from the country's own resources and acting on it: "
          "no fund, levy or assigned tax is shown created, collecting or paying.",
