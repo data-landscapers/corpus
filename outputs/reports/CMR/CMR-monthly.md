@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: CMR
-ledger_rows: 50
+ledger_rows: 51
 not_held: 4
-record: 9586898d9593
+record: b2389d779f79
 ---
 
 # News, Nov – Dec 2026
@@ -619,6 +619,20 @@ Cameroon's Prime Minister told the National Assembly on 3 December 2026 that aut
 **[Cameroon to Connect Three Public Procurement Platforms in 2027](https://www.businessincameroon.com/public-management/0812-17354-cameroon-to-connect-three-public-procurement-platforms-in-2027)** — Business in Cameroon, 8 December 2026
 
 Cameroon's government plans to connect three public procurement platforms, COLEPS, PROMIS Web and Pridesoft, in 2027. The plan was presented to the National Assembly on 3 December 2026 and states no cost or date for data exchange to begin.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mfum-Ekok Border Modernisation Initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Adeniyi Pushes for Interconnected Border Systems to Boost Intra-African Trade](https://theeconomictimes.com.ng/2026/12/13/adeniyi-pushes-for-interconnected-border-systems-to-boost-intra-african-trade/)** — The Economic Times, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Nigeria, Benin and Cameroon to pilot one-stop border posts with connected customs systems at Sèmè-Kraké and Mfum-Ekok.
 
 </div>
 
