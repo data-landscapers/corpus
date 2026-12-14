@@ -95,3 +95,7 @@ The law indicators (datagovernance, digitalidlaw, paymentslaw) top out at a rule
 - **statisticslaw**, question 4: a decree is not the law applied; moves AGO, CIV, GAB to 4. To Bill (message 223).
 - **taxadmin**, question 4: half or more filed online, or a mandate for all filers; moves CAF, DZA, GNB, MAR, MUS, SEN to 4. To Bill (message 224).
 - **centralbank**, rung 5: a figure for the country's PAPSS traffic. Would move most of 15 to 4. Recorded, not sent: it changes what the indicator measures rather than tightening a reading.
+
+## Rulings, 2026-12-14
+
+Bill answered No to all four wordings (messages 221 to 224), adding that stage 5 needs evidence of volume, and that a doubtful cell goes low. Applied: businesspayments needs half or more of tenders, contracts or spend through the system (BEN, DJI, LBY, SEN, TUN to 3; GHA and eight others to 4; ETH and MUS hold), edcf9bc14a; customs needs transit messages exchanged (the five, plus BDI, RWA and TZA, to 4), 05ce37d7cd; statisticslaw, the three to 4, 61cf610c34; taxadmin, five to 4 and TGO too, MUS holding on its own near-total e-filing figure, 3a019fb716. The centralbank wording stays unsent.

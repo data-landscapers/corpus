@@ -22,7 +22,7 @@ The study redraws `finance.budget--sustainable-domestic-financing-of-digital-tra
 |---|---|---|
 | The state's own money for digital programmes | Sustainable domestic financing of digital transformation: state money for digital programmes | `finance.budget--sustainable-domestic-financing-of-digital-transformation` |
 
-Anything else the evidence names is `other`, noted and never staged: a loan or grant from a donor or lender; a tax break or customs exemption; private investment and an operator's own spending; a fund that invests in start-ups or private firms; a regulator's income from licence fees that no law assigns to digital programmes; a tax on digital services whose yield goes to the general budget; the share of digital spending the state carries, which is `finance.sustain`'s.
+Anything else is `other`, noted and never staged: donor loans and grants; tax breaks; private or operator spending; a fund investing in firms; licence income no law assigns to digital programmes; a digital tax paid into the general budget; and the state's share of digital spending, which is `finance.sustain`'s.
 
 ## 2. The questions
 
@@ -59,19 +59,19 @@ Asked in order. Each is answered with a date and a link.
 - **Where a source gives the digital ministry's budget for both years, that sets question 2**; otherwise the lines the tables hold in both years, added up. A country with no line in both years is not answered.
 - **A fall the source puts down to a mandate moving between budget heads is not a fall where both heads are held and together rose.** *(Added in the run.)*
 - **Only the whole digital ministry's budget for both years sets question 2** *(Bill, 2026-11-03, messages-for-bill 64)*: a rise or fall for one programme, project or agency does not override the budget tables, and nor does a ministry figure with no amount for the year before. AGO, DJI 2→3; KEN 2→5; CIV 5→2; MRT 3→2.
-- **A levy-fed fund seen paying answers question 3 without a statement** *(Bill, 2026-12-14, message 220)*: a fund fed by a levy assigned by law, shown collecting or paying for a project in the last three years, is the commitment and the act at once. Angola stays at 4.
-- **Stage 5 needs evidence of volume** *(Bill, 2026-12-14, message 220)*: a spending figure counts for question 4 only where the same source, or one for the same year, shows it is half or more of what was budgeted or available. A spending total with nothing to set it against does not answer it. Congo (13.5% of the revised programme), Mali (the fund spent 8% of its annual budget by mid-2026) and Kenya (a fund total with no budget beside it) fall 5→4. DR Congo (51.7% of the ministry's voted credit paid in 2025), South Africa (the access fund spent R1,088 million of about R1,740 million available in 2025/26) and Uganda (the access fund spent UGX 68.07 billion against a budget of 66.18 billion in 2024/25) hold at 5.
+- **A levy-fed fund seen paying answers question 3 without a statement** *(Bill, 2026-12-14, message 220)*: a fund fed by a levy assigned by law, shown paying in the last three years, is commitment and act at once. Angola stays at 4.
+- **Stage 5 needs evidence of volume** *(Bill, 2026-12-14, message 220)*: a spending figure answers question 4 only where a source for the same year shows it is half or more of what was budgeted or available. Congo, Mali and Kenya fall 5→4; DR Congo, South Africa and Uganda hold.
 
 `study.json` holds this as two aspects: `budget` (`allocated`, `rose`, `fell`, `spent`, `none`) for questions 1, 2 and 4 and stage 1; `commitment` (`stated`, `acted`, `abolished`) for question 3.
 
 ## 4. The norm
 
-Agenda 2063, Goal 20, asks that Africa take full responsibility for financing its own development. The African Union's Digital Transformation Strategy 2020–2030 proposes a digital sovereignty fund and calls for universal service funds to be put to use. Neither sets a share of the budget for digital programmes. This study does not measure a country against either text.
+Agenda 2063, Goal 20, and the African Union's Digital Transformation Strategy 2020–2030 ask Africa to finance its own development and put universal service funds to use. Neither sets a budget share, and this study measures no country against either.
 
 ## 5. What the run reads
 
 - **Carried, nothing opened**: the budget tables, for questions 1, 2 and 4, by `scripts/study-budget-carry.py`.
-- **Read**: 148 news stories and notices about digital budgets, universal service funds and digital levies that no study had read for this, in 39 countries, and the short documents the current cells cite: 433 listings in all.
+- **Read**: 148 unread news stories and notices on digital budgets, funds and levies in 39 countries, and the short documents the cells cite: 433 listings.
 - **Not read**: long texts, reports, passing mentions and the budget records the tables hold.
 
 ## 6. Token ceiling
