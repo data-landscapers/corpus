@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: SEN
-ledger_rows: 72
+ledger_rows: 77
 not_held: 2
-record: e8bf19694740
+record: ddefc6f19d58
 ---
 
 # News, Nov – Dec 2026
@@ -40,6 +40,8 @@ record: e8bf19694740
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -120,6 +122,20 @@ Senegal published Law No. 2026-20 on digital security in its Journal officiel. I
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Draft General Tax Code (2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[New General Tax Code: digital economy, mobile money and foreign platforms in the tax base](https://www.socialnetlink.org/2026/12/14/nouveau-code-general-des-impots-economie-numerique-mobile-money/)** — SocialNetLink, 14 December 2026
+
+Draft tax code would tax foreign digital firms with a significant presence; no rate or threshold yet published.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -173,6 +189,22 @@ Ousmane Thiongane, president of Senegal's data-protection commission (CDP), gave
 **[SALTIS 2026 : Maram Kairé veut une plateforme IA géospatiale](https://www.socialnetlink.org/2026/12/09/saltis-2026-maram-kaire-plateforme-ia-geospatiale-supercalculateur/)** — Socialnetlink, 9 December 2026
 
 The head of Senegal's space studies agency proposed a national geospatial AI platform at a Dakar conference. It would pool satellite data, the state supercomputer and public cloud. The data protection commission told the conference it had authorised more than 20 AI systems this year.
+
+</div>
+
+</div>
+
+### Regional collaboration
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Saharan Backbone liaison committee membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
+
+AfDB's 2016 appraisal put the Niger-Chad component at 62.26m units of account; commercial operation still pending.
 
 </div>
 
@@ -790,6 +822,20 @@ Summarised under [Registries](#registries).
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Livestock animal-flow digitalisation project (FAO, with Morocco)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Appui à la modernisation des systèmes d'abattage et digitalisation des flux d'animaux dans la filière bétail-viande à travers la coopération Sud-Sud Sénégal–Maroc](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-41301-765881)** — Food and Agriculture Organization (FAO), 1 November 2026
+
+FAO commits USD 400,000 in Senegal to slaughter modernisation and digital tracking of livestock flows, November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Shared patient record (dossier patient partage)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -849,6 +895,20 @@ Senegal's foreign ministry (MIAAESE) and the Caisse des Dépôts et Consignation
 **[Sénégal : le numérique et la Poste au cœur du budget 2027 des Télécommunications](https://fr.apanews.net/technologies/senegal-le-numerique-et-la-poste-au-coeur-du-budget-2027/)** — APAnews, 13 November 2026
 
 Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SODAV online membership and rights-management platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SODAV sets up an advisory council and two digital platforms](https://lequotidien.sn/pour-etre-plus-moderne-et-plus-proche-des-acteurs-culturels-la-sodav-se-dote-dun-conseil-consultatif-et-de-deux-plateformes-numeriques/)** — Le Quotidien, 12 December 2026
+
+Private-copying remuneration platform plus online membership, works declaration, licensing and payment.
 
 </div>
 
@@ -969,6 +1029,20 @@ Sonatel announced on 7 December 2026 that it is taking a 35% stake in the Gambia
 **[Sonatel Group to acquire 35% of Comium Gambia](https://www.connectingafrica.com/investment/sonatel-group-to-acquire-35-of-comium-gambia)** — Connecting Africa, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
 
 Sonatel has agreed with Monty Group to acquire 35% of Comium Gambia for an undisclosed sum. Full ownership is expected later, and approvals are still required. Omdia put Comium third in the mobile market. Its share was 17% at the end of September 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yas operations and business support systems replacement (Whale Cloud)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
+
+Whale Cloud to replace OSS/BSS platforms in Tanzania, Madagascar, Senegal, Togo and Comoros; no value stated.
 
 </div>
 
