@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-CAF,displaced,registration,coverage,underway,2026-06,CAF-001;CAF-002;CAF-003;CAF-004,,
-CAF,displaced,access,coverage,,,,,nothing found
-CAF,displaced,counted,coverage,,,,,nothing found
+CAF,displaced,registration,coverage,documented,2026-06,CAF-001;CAF-009;CAF-010,CAF-002=underway;CAF-005=underway;CAF-003=underway;CAF-004=underway,
+CAF,displaced,access,coverage,open,2022,CAF-006,,nothing dated since 2023-12-14
+CAF,displaced,counted,coverage,counted,2024,CAF-007;CAF-008;CAF-011,,

@@ -9,9 +9,9 @@
       "counted": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "NER-003;NER-004",
-      "gaps": "No source since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID.",
-      "note": "Stage 3: UNHCR says 1,542 refugee certificates and ID cards were distributed in 2025, and Niger has issued 2,700 national identity cards to displaced people since 2019. Nothing says refugees may use SIM cards, accounts or digital ID, so not 4.",
+      "stage_sources": "NER-003;NER-008",
+      "gaps": "No source found since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID. UNHCR's 2025 survey counts 10.3% of refugees and 22.2% of displaced people with an account, which cannot set stage 5 without stage 4.",
+      "note": "Stage 3: UNHCR says 1,542 refugee certificates and ID cards were distributed in 2025, and 3,261 refugee identity cards in Tahoua in early 2025 (NER-003, NER-008). Nothing says refugees may use SIM cards, accounts or digital ID, so not 4.",
       "as_at": "2026-12-14"
     }
   ]

@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-ZMB,displaced,registration,coverage,underway,2025-12-11,ZMB-001;ZMB-002;ZMB-003,,
-ZMB,displaced,access,coverage,,,,,nothing found
-ZMB,displaced,counted,coverage,,,,,nothing found
+ZMB,displaced,registration,coverage,documented,2024,ZMB-003;ZMB-004,ZMB-002=underway;ZMB-001=underway,
+ZMB,displaced,access,coverage,open,2024,ZMB-005;ZMB-007,,
+ZMB,displaced,counted,coverage,counted,2023,ZMB-006,,

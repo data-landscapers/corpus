@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "3",
+      "stage": "5",
       "registration": "documented",
-      "access": "",
-      "counted": "",
+      "access": "open",
+      "counted": "counted",
       "cap": "",
       "flags": "",
-      "stage_sources": "CMR-007;CMR-009",
-      "gaps": "No source since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID; the Minawao kiosks offer Mobile Money in one camp, not a stated right.",
-      "note": "Stage 3: UNHCR says a biometric programme had given 25,000 refugees legal identification by March 2025, and IOM counts documents handed to displaced people in 2024. Mobile Money kiosks at one camp do not show refugees may hold accounts, so not 4.",
+      "stage_sources": "CMR-010;CMR-013;CMR-014",
+      "gaps": "UNHCR's report gives 18,050 refugees as enrolled for the government card in one place and as having received it in another.",
+      "note": "Stage 5: UNHCR registered 426,537 refugees and asylum-seekers individually in 2024, says the government refugee cards gave access to banking and telecommunications, and counts 32.35% of refugees with an account (CMR-014). Every rung is shown.",
       "as_at": "2026-12-14"
     }
   ]

@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-MDG,displaced,registration,coverage,none,2025,MDG-001,,
-MDG,displaced,access,coverage,,,,,nothing held
-MDG,displaced,counted,coverage,,,,,nothing held
+MDG,displaced,registration,coverage,documented,2024,MDG-002,MDG-001=none,
+MDG,displaced,access,coverage,,,,,nothing found
+MDG,displaced,counted,coverage,,,,,nothing found

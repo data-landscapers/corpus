@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "unplaced",
-      "registration": "",
+      "stage": "5",
+      "registration": "documented",
       "access": "open",
-      "counted": "",
+      "counted": "counted",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "A minister said in October 2024 that refugees can register for birth certificates and national identity cards, but nothing since October 2023 says refugees or displaced people are being registered or documented.",
-      "note": "Unplaced: ZWE-001 answers question 3 (access to national ID registration), but every rung must be shown and nothing answers questions 1 or 2. No statement of absence is held either, so not 1.",
+      "stage_sources": "ZWE-002;ZWE-001;ZWE-004",
+      "gaps": "The access rung rests on a minister's 2024 statement that refugees may register for national identity cards; no rule on SIMs or accounts for refugees has been found.",
+      "note": "Stage 5: UNHCR held 16,898 refugees and asylum-seekers in its register at end-2024, a minister said refugees may register for national identity cards, and UNHCR counts 74.66% of refugees with an account in 2024 (ZWE-004). Every rung is shown.",
       "as_at": "2026-12-14"
     }
   ]

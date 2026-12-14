@@ -9,9 +9,9 @@
       "counted": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "EGY-003",
-      "gaps": "No source since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID.",
-      "note": "Stage 3: 691,000 Sudanese registered with UNHCR held its yellow card in April 2025, documents issued with a number. Nothing says refugees may use SIM cards, accounts or digital ID, so not 4.",
+      "stage_sources": "EGY-004;EGY-003",
+      "gaps": "Egypt's telecoms regulator opened SIM purchase to refugees on 17 October 2023, before the three years read to the as-at; no later source says refugees may use SIM cards, mobile money or digital ID.",
+      "note": "Stage 3: UN experts count 1,098,311 refugees and asylum-seekers registered with UNHCR by December 2025 (EGY-004). The October 2023 SIM framework is older than the window and nothing later answers question 3, so not 4.",
       "as_at": "2026-12-14"
     }
   ]

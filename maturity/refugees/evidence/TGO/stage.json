@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "3",
+      "stage": "4",
       "registration": "documented",
-      "access": "",
+      "access": "open",
       "counted": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TGO-003;TGO-004",
-      "gaps": "No source since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID. In 2026 identity card issue in the Savanes was stalled for lack of materials.",
-      "note": "Stage 3: CNAR produced and distributed 10,972 refugee identity cards in the Savanes in 2025, and registration went on in 2026 though card issue stalled. Nothing says refugees may use SIM cards, accounts or digital ID, so not 4.",
+      "stage_sources": "TGO-004;TGO-008",
+      "gaps": "No source found since October 2023 counts refugees or displaced people with a SIM, an account or a digital ID. In 2026 identity card issue in the Savanes was stalled for lack of materials.",
+      "note": "Stage 4: CNAR distributed 10,972 refugee identity cards in the Savanes in 2025, and ANID says refugees and asylum-seekers may enrol in the e-ID (TGO-008). No count of refugees enrolled is held, so not 5.",
       "as_at": "2026-12-14"
     }
   ]

@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "3",
+      "stage": "4",
       "registration": "documented",
-      "access": "",
+      "access": "open",
       "counted": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BDI-001",
-      "gaps": "No source found since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID.",
-      "note": "Stage 3: ONPRA and UNHCR biometrically registered 54,343 Congolese refugees at Busuma by July 2026 (BDI-001), an individual registration with a number. Nothing says refugees may use SIM cards, accounts or digital ID, so not 4.",
+      "stage_sources": "BDI-001;BDI-004",
+      "gaps": "No source found since October 2023 counts refugees or displaced people with a SIM, an account or a digital ID; a 2025 UNHCR strategy reports refugees unable to open bank accounts for lack of identification.",
+      "note": "Stage 4: ONPRA and UNHCR registered 54,343 Congolese refugees at Busuma by July 2026, and the SIM registration begun in June 2026 takes refugees and asylum seekers on their papers (BDI-004). No count of refugees with a SIM, an account or an ID is held, so not 5.",
       "as_at": "2026-12-14"
     }
   ]

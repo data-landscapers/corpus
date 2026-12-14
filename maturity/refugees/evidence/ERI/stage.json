@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "1",
-      "registration": "none",
+      "stage": "3",
+      "registration": "documented",
       "access": "",
       "counted": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ERI-001",
-      "gaps": "No source since October 2023 says registration of refugees is planned or under way. No source since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID.",
-      "note": "Stage 1: UNHCR says in 2026 that Eritrea has no legal framework for refugees and withdrew status from urban refugees, the kind of statement that sets Equatorial Guinea and Madagascar at 1. Nothing says registration is planned, so not 2.",
+      "stage_sources": "ERI-003",
+      "gaps": "No source found since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID. UNHCR says in 2026 that Eritrea has no legal framework for refugees, and a 2019 suspension of new registrations is older than the window.",
+      "note": "Stage 3: the Dutch foreign ministry says UNHCR registered 119 refugees in Eritrea in 2024 (ERI-003), a registration with a number; the absence of a legal framework does not set stage 1 where people are shown registered. Nothing says refugees may use SIM cards, accounts or digital ID, so not 4.",
       "as_at": "2026-12-14"
     }
   ]

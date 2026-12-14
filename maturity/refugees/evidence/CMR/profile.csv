@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-CMR,displaced,registration,coverage,documented,2025-03-26,CMR-007;CMR-009,CMR-001=underway;CMR-002=underway;CMR-003=underway;CMR-004=underway;CMR-005=underway;CMR-008=underway;CMR-006=underway,
-CMR,displaced,access,coverage,,,,,nothing found
-CMR,displaced,counted,coverage,,,,,nothing found
+CMR,displaced,registration,coverage,documented,2025-03-26,CMR-007;CMR-009;CMR-010;CMR-011;CMR-012,CMR-001=underway;CMR-002=underway;CMR-003=underway;CMR-004=underway;CMR-005=underway;CMR-008=underway;CMR-006=underway,
+CMR,displaced,access,coverage,open,2024,CMR-013,,
+CMR,displaced,counted,coverage,counted,2024,CMR-014,,

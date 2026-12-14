@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "1",
-      "registration": "none",
+      "stage": "3",
+      "registration": "documented",
       "access": "",
       "counted": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MDG-001",
-      "gaps": "No source since October 2023 says registration of refugees is planned or under way. No source since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID.",
-      "note": "Stage 1: UNHCR says Madagascar has no working asylum system and refugees receive no legal status. Nothing says registration is planned, so not 2.",
+      "stage_sources": "MDG-002",
+      "gaps": "No source found since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID. UNHCR says in 2025 that the state has no working asylum system, so the 2024 registrations are UNHCR's own.",
+      "note": "Stage 3: UNHCR registered 309 refugees and asylum-seekers individually in 2024 (MDG-002), which answers question 2 under the rung's reading, UNHCR's own included. Nothing says refugees may use SIM cards, accounts or digital ID, so not 4.",
       "as_at": "2026-12-14"
     }
   ]

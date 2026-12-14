@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "4",
+      "stage": "5",
       "registration": "documented",
       "access": "open",
-      "counted": "",
+      "counted": "counted",
       "cap": "",
       "flags": "",
-      "stage_sources": "BFA-001;BFA-004",
-      "gaps": "No source since October 2023 counts refugees or displaced people with a SIM, an account or a digital ID.",
-      "note": "Stage 4: over 121,000 civil-status documents went to displaced people in 2025, and decree 2023-1721 lets refugees buy a SIM with their refugee card. No count of refugees or displaced people with a SIM, an account or an ID is held, so not 5.",
+      "stage_sources": "BFA-011;BFA-013;BFA-014",
+      "gaps": "UNHCR gives two shares of refugees with an account for 2024, 40% from its monitoring survey and 57.68% in its indicator table.",
+      "note": "Stage 5: UNHCR registered 40,411 refugees and asylum-seekers by December 2024, refugee cards are accepted for bank and mobile money accounts, and UNHCR counts 40% of refugees and 67% of displaced people with an account in 2024 (BFA-014, BFA-015). Every rung is shown.",
       "as_at": "2026-12-14"
     }
   ]
