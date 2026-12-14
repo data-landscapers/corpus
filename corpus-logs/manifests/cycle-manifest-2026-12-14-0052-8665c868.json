@@ -1,0 +1,226 @@
+{
+ "schema": 4,
+ "written_utc": "2026-12-14 00:52",
+ "pass": "sweep cycle",
+ "head": "8665c868c5493e3670402caa21bb80133f72c47a",
+ "head_committed_utc": "2026-12-14 00:52",
+ "collection": {
+  "last_admission": "2026-12-14 00:34",
+  "sweep_closed": "2026-12-13 23:10",
+  "ingest_started": "2026-12-13 23:10"
+ },
+ "rotation": {
+  "days": 2,
+  "newest_close": {
+   "day": "1",
+   "jobs": [
+    "SWEEP-NEWSPAPERS",
+    "SWEEP-JOURNALS",
+    "SWEEP-THINKTANKS",
+    "SWEEP-REGIONAL"
+   ],
+   "start": "2026-12-13 22:52",
+   "end": "2026-12-14 00:50",
+   "duration": "1:58",
+   "skipped": false,
+   "in_progress": false
+  },
+  "in_progress": []
+ },
+ "counts": {
+  "items_in": 377,
+  "admitted": 356,
+  "dropped": 22,
+  "screened": 798,
+  "screen_dropped": 643,
+  "pages_over_line": 185,
+  "awaiting_ingest": 0,
+  "raw_sources": 56666
+ },
+ "usage": {
+  "start": {
+   "time_utc": "2026-12-13 22:52",
+   "seven_day": 35.0,
+   "five_hour": null
+  },
+  "sweep": {
+   "time_utc": "2026-12-13 23:10",
+   "seven_day": 36.0,
+   "five_hour": null
+  },
+  "ingest": {
+   "time_utc": "2026-12-14 00:02",
+   "seven_day": 37.0,
+   "five_hour": null
+  },
+  "lint": {
+   "time_utc": "2026-12-14 00:50",
+   "seven_day": 40.0,
+   "five_hour": null
+  },
+  "close": {
+   "time_utc": "2026-12-14 00:51",
+   "seven_day": 40.0,
+   "five_hour": null
+  },
+  "rules": {
+   "time_utc": "2026-12-14 00:51",
+   "seven_day": 40.0,
+   "five_hour": null
+  },
+  "end": {
+   "time_utc": "2026-12-14 00:52",
+   "seven_day": 40.0,
+   "five_hour": null
+  }
+ },
+ "drops": {
+  "night": "2026-12-13",
+  "ingest_coded": true,
+  "sweeps": {
+   "acquire": {
+    "sweep": {},
+    "ingest": {},
+    "admitted": 16,
+    "ingest_drop_rate": 0.0
+   },
+   "citations": {
+    "sweep": {
+     "no-mention-of-data-landscapers": 55,
+     "repost": 2,
+     "no-development": 1
+    },
+    "ingest": {},
+    "admitted": 0,
+    "ingest_drop_rate": null
+   },
+   "daily": {
+    "sweep": {
+     "already-seen": 23,
+     "no-development": 1
+    },
+    "ingest": {},
+    "admitted": 0,
+    "ingest_drop_rate": null
+   },
+   "deal": {
+    "sweep": {},
+    "ingest": {},
+    "admitted": 1,
+    "ingest_drop_rate": 0.0
+   },
+   "drop-audit": {
+    "sweep": {},
+    "ingest": {
+     "already-held": 2
+    },
+    "admitted": 1,
+    "ingest_drop_rate": 0.667
+   },
+   "journals": {
+    "sweep": {
+     "off-place": 7
+    },
+    "ingest": {},
+    "admitted": 9,
+    "ingest_drop_rate": 0.0
+   },
+   "maturity-study-cybersecuritylaw": {
+    "sweep": {},
+    "ingest": {
+     "already-held": 10
+    },
+    "admitted": 204,
+    "ingest_drop_rate": 0.047
+   },
+   "newspapers": {
+    "sweep": {
+     "off-topic": 189,
+     "already-held": 56,
+     "no-development": 54,
+     "off-place": 16,
+     "already-seen": 14,
+     "headline-only-stub": 8,
+     "syndicated-copy": 8,
+     "out-of-window": 1
+    },
+    "ingest": {
+     "already-held": 5,
+     "no-value": 3
+    },
+    "admitted": 82,
+    "ingest_drop_rate": 0.089
+   },
+   "off-list": {
+    "sweep": {
+     "already-held": 22,
+     "off-place": 15,
+     "no-development": 8,
+     "already-seen": 7,
+     "syndicated-copy": 3,
+     "headline-only-stub": 1,
+     "inadmissible-origin": 1
+    },
+    "ingest": {},
+    "admitted": 14,
+    "ingest_drop_rate": 0.0
+   },
+   "reconcile": {
+    "sweep": {},
+    "ingest": {},
+    "admitted": 2,
+    "ingest_drop_rate": 0.0
+   },
+   "regional": {
+    "sweep": {
+     "already-seen": 54,
+     "already-held": 25,
+     "no-development": 13,
+     "inadmissible-origin": 11,
+     "off-topic": 10,
+     "syndicated-copy": 8,
+     "out-of-window": 4,
+     "date-unestablished": 3,
+     "headline-only-stub": 3,
+     "not-this-slice": 1,
+     "off-place": 1,
+     "url-dead": 1
+    },
+    "ingest": {
+     "already-held": 1,
+     "no-value": 1
+    },
+    "admitted": 22,
+    "ingest_drop_rate": 0.083
+   },
+   "thinktanks": {
+    "sweep": {
+     "off-topic": 8,
+     "already-seen": 5,
+     "no-development": 3,
+     "off-place": 1
+    },
+    "ingest": {
+     "already-held": 1
+    },
+    "admitted": 4,
+    "ingest_drop_rate": 0.2
+   }
+  },
+  "admitted": 355,
+  "already_held_share": 0.826
+ },
+ "classify": {
+  "records": 30,
+  "place_agree": 0.967,
+  "subject_agree": 0.733
+ },
+ "hygiene": {
+  "housekeeping_next": 267,
+  "trims_rows": 8433,
+  "housekeeping_registered": 0,
+  "words_trimmed": 0,
+  "pages_rewritten": 0,
+  "since": "2026-12-14 00:51"
+ }
+}
