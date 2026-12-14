@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: CPV
-ledger_rows: 26
+ledger_rows: 27
 not_held: 21
-record: cc0f39d9bb40
+record: 6b88df1a02dd
 ---
 
 # News, Nov – Dec 2026
@@ -389,8 +389,26 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 </nav>
+
+### Literacy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National digital competence score</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Empregadores antecipam saldo de 89 milhões de empregos até 2032; na IA, ganhos e perdas quase se anulam](https://expressodasilhas.cv/eitec/2026/12/13/empregadores-antecipam-saldo-de-89-milhoes-de-empregos-ate-2032-na-ia-ganhos-e-perdas-quase-se-anulam/105837)** — Expresso das Ilhas, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+WEF 2027: AI net 400,000 jobs; Cabo Verde informal sector scored 2.66 of 6 on digital skills.
+
+</div>
+
+</div>
 
 ### Training and skills
 
