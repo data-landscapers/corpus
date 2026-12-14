@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: MAR
-ledger_rows: 71
+ledger_rows: 74
 not_held: 13
-record: 77aa64121c06
+record: fbafd2bba9d3
 ---
 
 # News, Nov – Dec 2026
@@ -297,6 +297,14 @@ Morocco's government is considering digital service points using the networks of
 **[اعتداء على سائق تطبيق ذكي يوحد المهنيين حول ضرورة التقنين بالمغرب](https://www.hespress.com/%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1-%d8%b9%d9%84%d9%89-%d8%b3%d8%a7%d8%a6%d9%82-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%b0%d9%83%d9%8a-%d9%8a%d9%88%d8%ad%d8%af-%d8%a7%d9%84%d9%85%d9%87%d9%86-1851417.html)** — Hespress, 6 December 2026
 
 A video showed taxi drivers in Casablanca assaulting a ride-hailing driver in his car on 5 December 2026, Hespress reports. Transport unions condemned the attack and called on the authorities to regulate the sector. One union leader said the app companies operate without legal authorisation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[مهنيون وبرلمانيون يطالبون بتقنين "نقل التطبيقات" استعدادا لمونديال 2030](https://www.hespress.com/%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%b3%d8%a7%d8%a6%d9%82%d9%8a-%d8%a7%d9%84%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%aa%d8%b5%d9%84-%d8%a7%d9%84-1854073.html)** — Hespress, 12 December 2026
+
+MP asks Interior Minister for app-transport legal framework covering safety, insurance and driver checks before 2030.
 
 </div>
 
@@ -664,6 +672,20 @@ Moroccan neighbourhood grocers are resisting electronic payment, Hespress report
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax reduction on turnover paid electronically (2027 finance law)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تعديلات ضريبية وجمركية واسعة ترسم ملامح الصيغة النهائية لقانون المالية](https://www.hespress.com/%d8%aa%d8%b9%d8%af%d9%8a%d9%84%d8%a7%d8%aa-%d8%b6%d8%b1%d9%8a%d8%a8%d9%8a%d8%a9-%d9%88%d8%ac%d9%85%d8%b1%d9%83%d9%8a%d8%a9-%d9%88%d8%a7%d8%b3%d8%b9%d8%a9-%d8%aa%d8%b1%d8%b3%d9%85-%d9%85%d9%84%d8%a7-1853201.html)** — Hespress, 11 December 2026
+
+Adopted 2027 finance bill halves taxable base share on e-payment turnover for small-regime taxpayers.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -992,6 +1014,8 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-industry">ICT Industry</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
 ### AI
@@ -1101,6 +1125,36 @@ Morocco's Lalla Salma Foundation and the International Agency for Research on Ca
 **[Présentation du projet de budget sectoriel 2027 du ministère de l’Intelligence artificielle, de la Transformation numérique et de la Réforme de l’administration devant la Chambre des conseillers](https://mmsp.gov.ma/fr/actualites/pr%C3%A9sentation-du-projet-de-budget-sectoriel-2027-du-minist%C3%A8re-de-l%E2%80%99intelligence-artificielle-de-la-transformation-num%C3%A9rique-et-de-la-r%C3%A9forme-de-l%E2%80%99administration-devant-la-chambre-des-conseillers)** — Ministère de l'Intelligence artificielle, de la Transformation numérique et de la Réforme de l'Administration, 24 November 2026
 
 On 24 November 2026, Morocco's AI and digital ministry presented its 2027 budget to the House of Councillors. Its 2027 plans include open-source national language models, more Jazari institutes and a 'Cloud First' policy. It put 2025 offshoring export receipts at MAD 27.08 billion, with 167,000 jobs.
+
+</div>
+
+</div>
+
+### Innovation ecosystem
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fonds Catalytique Startups</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[المغرب يعبّئ 2.5 مليار درهم لدعم الشركات الناشئة في مجال التكنولوجيا والذكاء الاصطناعي](https://anfaspress.com/news/voir/184172-2026-12-12-01-00-23)** — Anfas Press, 12 December 2026
+
+Plan targets about MAD 2.5bn for start-ups; two venture funds live, five venture-building bodies operating.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Startup Venture Building offer</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[المغرب يعبّئ 2.5 مليار درهم لدعم الشركات الناشئة في مجال التكنولوجيا والذكاء الاصطناعي](https://anfaspress.com/news/voir/184172-2026-12-12-01-00-23)** — Anfas Press, 12 December 2026
+
+Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 </div>
 
