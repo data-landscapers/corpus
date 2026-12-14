@@ -3,9 +3,9 @@ title: Uganda — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: UGA
-ledger_rows: 77
+ledger_rows: 83
 not_held: 10
-record: e9983f160a2b
+record: 6c590731b0a1
 ---
 
 # News, Nov – Dec 2026
@@ -69,6 +69,20 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 **[National Data Centre nears full capacity as ICT sector faces sh88b funding gap](https://www.newvision.co.ug/category/science/national-data-centre-nears-full-capacity-as-i-NV_245663_122026)** — New Vision, 11 December 2026
 
 Uganda's outgoing ICT permanent secretary reported on 11 December 2026 that the national data centre is at 99% capacity. The ministry's FY2026-27 priorities face a funding gap of about sh88 billion. The UGHub platform links 168 institutions, and the Information and Communications Bill and national AI strategy are unfinished.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Action Plan on Business and Human Rights</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Five Years of Uganda’s NAPBHR: Progress, Lessons and Priorities for Business and Digital Rights](https://cipesa.org/2026/12/five-years-of-ugandas-napbhr-progress-lessons-and-priorities-for-business-and-digital-rights/)** — CIPESA, 14 December 2026
+
+2021-2026 business and human rights plan had no digital rights provisions; evaluation flags data and AI for successor.
 
 </div>
 
@@ -247,6 +261,20 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 **[Multistakeholder Talks Shape East Africa’s AI Governance Agenda](https://www.kictanet.or.ke/east-africa-ai-governance-multistakeholder-igf-2026/)** — KICTANet, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 The 13th East Africa Internet Governance Forum met in Kampala on 2 and 3 December 2026. The Internet Society organised it with the East African Community and Uganda's Ministry of ICT. Officials, judges, regulators and legislators argued that AI rules need joint regional design. Delegates were asked to carry their conclusions to the global IGF in Nairobi. That meeting runs from 14 to 18 December.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">COMESA regional digital infrastructure planning platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[East African ICT Infrastructure Plans Stalled by Implementation, Tax Differences](https://nilepost.co.ug/businesses/394872/east-african-ict-infrastructure-plans-stalled-by-implementation-tax-differences)** — nilepost.co.ug, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Ministry officer: sharing frameworks unimplemented, tax regimes diverge; COMESA building regional planning platform.
 
 </div>
 
@@ -508,6 +536,28 @@ Uganda's parliamentary accounts committee reported in November 2026 on the ident
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Nationwide refugee verification exercise, 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PS Kakooza assesses refugee verification progress in Kiryandongo](https://opm.go.ug/ps-kakooza-assesses-refugee-verification-progress-in-kiryandongo/)** — Office of the Prime Minister, 3 November 2026
+
+Uganda biometric verification of refugees reaches 15.24% coverage at Kiryandongo settlement.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
+
+Sudan FINs and refugee ID cards; Chad biometric registration at 66%; Fayda issuance at Ura site.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National identification number and the taxpayer number</p>
 
 <div class="bulletin-item" markdown="1">
@@ -557,6 +607,20 @@ Internal Affairs Minister Ephraim Kamuntu told Parliament on 18 November 2026 th
 **[Uganda Establishes National Root Certification Authority for Secure Digital Services](https://techafricanews.com/2026/11/19/uganda-establishes-national-root-certification-authority/)** — Tech Africa News, 19 November 2026
 
 Uganda's National Information Technology Authority completed the key-generation and signing ceremony for its national public key infrastructure, reported on 19 November 2026. The ceremony created a National Root Certification Authority and an issuing authority under the UDAP-GovNet project. It is the basis for verifiable electronic signatures. The ceremony date is not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Six-month extension for SIM cards registered on refugee documents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UCC Extends Refugee SIM Card Validity.](https://connectrefugee.kreativecampus.org/ucc-extends-refugee-sim-card-validity/)** — ConnectRefugee, 7 December 2026
+
+UCC gives six-month grace to SIMs registered on refugee IDs; MTN and Airtel barred from cutting them.
 
 </div>
 
@@ -1085,6 +1149,8 @@ Uganda's science ministry launched the Innovate Uganda online platform in Moroto
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
 <a href="#literacy">Literacy</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#research-institutions">Research institutions</a>
 </nav>
 
@@ -1113,6 +1179,22 @@ Bank of Uganda Deputy Governor Augustus Nuwagaba spoke at the Annual Financial I
 **[UNATU Plans To Distribute 10,000 Laptops To Teachers In Digital Education Drive](https://nilepost.co.ug/news/393729/unatu-plans-to-distribute-10000-laptops-to-teachers-in-digital-education-drive)** — Nile Post, 9 December 2026
 
 Uganda's national teachers' union plans to buy an initial 10,000 laptops for members to pay for in subsidised instalments. It has asked the finance ministry to exempt them from tax.
+
+</div>
+
+</div>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Next Creata digital creative skills programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Beyond The Suit And Tie: Why Uganda’s Creative Economy Deserves A Chance](https://nilepost.co.ug/features/394864/beyond-the-suit-and-tie-why-ugandas-creative-economy-deserves-a-chance)** — Nile Post, 14 December 2026
+
+Next Creata targets 9,000+ young women trained by end-2028; C2D2 music-creator programme to launch with UgaTunes.
 
 </div>
 
@@ -1181,6 +1263,20 @@ Uganda's NITA-U invited bids on 9 November 2026 for telecentre infrastructure an
 **[MTN Uganda Teams Up with MOGO to Offer Smartphone Financing Plans](https://www.telecomreviewafrica.com/articles/telecom-operators/29523-mtn-uganda-teams-up-with-mogo-to-offer-smartphone-financing-plans/)** — Africa Telecom Review, 27 November 2026
 
 MTN Uganda and MOGO launched instalment financing for TECNO, Infinix and itel smartphones. Repayment runs up to 52 weeks, with 3GB of monthly data for three months. MOGO says it has financed more than 300,000 smartphones in Uganda since April 2025. It says only 38% of internet-capable devices in Uganda are smartphones.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Refugee Documentation Information Pack for Uganda</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why govt has developed refugees' information pack](https://www.newvision.co.ug/category/news/why-govt-has-developed-refugees-information-p-NV_245066_112026)** — New Vision, 29 November 2026
+
+OPM-IRC guide to refugee papers for bank accounts, SIM cards and work; launched November 2026.
 
 </div>
 
