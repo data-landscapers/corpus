@@ -1,11 +1,11 @@
 ---
 title: Botswana — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: BWA
-ledger_rows: 38
+ledger_rows: 39
 not_held: 4
-record: a10e34fd8896
+record: 3cecb3ee63f7
 ---
 
 # News, Nov – Dec 2026
@@ -269,6 +269,20 @@ BoFiNet's chief executive, Geoffrey Seleka, told Mmegi on 3 December 2026 that t
 **[Paratus Botswana extends uncapped internet beyond Gaborone](https://meatechwatch.com/paratus-botswana-takes-uncapped-internet-to-three-towns-near-gaborone/)** — MEA Tech Watch, 9 December 2026
 
 Paratus Botswana announced in December 2026 that its uncapped home internet now reaches Mankgodi, Mochudi and Kopong, outside Gaborone. It published no speeds, prices or household numbers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Seriteq and DemshiTelco open-access fibre memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Seriteq Business Solutions Partners with DemshiTelco to Expand Fibre Connectivity in Botswana](https://na.co.bw/seriteq-business-solutions-partners-with-demshitelco-to-expand-fibre-connectivity-in-botswana/)** — News&All Botswana, 13 December 2026
+
+Open-access fibre MoU with service levels; first deployments in Francistown and Tlokweng.
 
 </div>
 

@@ -6,7 +6,7 @@ region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-10
 intersections_read: 7
-sources_cited: 243
+sources_cited: 245
 sections_written: 39
 not_established: 2
 acquire_lines: 51
@@ -186,7 +186,7 @@ In 2024 [the civil register was not integrated with other systems](https://www.e
 
 From the start of 2024 [a UNHCR and European Union partnership funded more than 17,400 cards in the Central Equatoria return counties of Morobo, Lainya, Yei and Kajo-Keji](https://citizenshiprightsafrica.org/over-17400-south-sudanese-receive-national-identity-cards-thanks-to-unhcr-and-the-european-union). Under the 2024/25 schedule [a new nationality certificate costs SSP 15,000, and a replacement at least SSP 30,000](https://www.onecitizendaily.com/index.php/2024/12/17/civil-registry-unveils-new-fee-structure-for-documents/). In July 2026 [a national identity card cost more than SSP 50,000 and a passport US$100](https://www.onecitizendaily.com/index.php/2026/07/13/thousand-begin-collecting-national-identity-cards-in-greater-yei/).
 
-[Between January and June 2024 the Commission for Refugee Affairs issued 14,653 refugee cards under the Refugee Act 2012, the national ID being reserved for nationals](https://developmentactionrefugees.org/country-responses/south-sudan/policy-legal-south-sudan). [The nationality certificate is available at any age, the identity card only to adults](https://www.radiotamazuj.org/en/news/article/juba-passport-id-card-issuance-resumes). [In the African Union's 2016 monitoring round the civil register scored under 35% for digitisation](https://apai-crvs.uneca.org/sites/default/files/resourcefiles/report_on_the_status_of_civil_registration_and_vital_statistics_in_africa.pdf). [South Sudan was then the one responding country with no law providing for birth and death registration](https://apai-crvs.uneca.org/sites/default/files/resourcefiles/report_on_the_status_of_civil_registration_and_vital_statistics_in_africa.pdf). [The migration agency biometrically registered about 160,000 displaced people between April and June 2026](https://reliefweb.int/attachments/f69f5563-7a0a-42ba-9885-fa1839a1b4a5/ZM_CFM_2026_SSD_Q2_FINAL.pdf).
+[Between January and June 2024 the Commission for Refugee Affairs issued 14,653 refugee cards under the Refugee Act 2012, the national ID being reserved for nationals](https://developmentactionrefugees.org/country-responses/south-sudan/policy-legal-south-sudan). [Renewal of refugee cards had been on hold since 2023, pending a biometric card](https://reliefweb.int/report/south-sudan/pathways-employment-south-sudan-report-july-2025) (2025). [In April 2026 a UNHCR mobile campaign was registering Sudanese refugees in Western Bahr el Ghazal and Lakes, issuing refugee cards that open bank accounts and SIM registration](https://www.radiotamazuj.org/en/news/article/more-than-700-sudanese-refugees-registered-in-rumbek). [The nationality certificate is available at any age, the identity card only to adults](https://www.radiotamazuj.org/en/news/article/juba-passport-id-card-issuance-resumes). [The migration agency biometrically registered about 160,000 displaced people between April and June 2026](https://reliefweb.int/attachments/f69f5563-7a0a-42ba-9885-fa1839a1b4a5/ZM_CFM_2026_SSD_Q2_FINAL.pdf).
 
 ### Digital Payments and Fintech
 <!-- dpi.pay -->
