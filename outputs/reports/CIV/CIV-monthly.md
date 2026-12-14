@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: CIV
-ledger_rows: 66
+ledger_rows: 72
 not_held: 9
-record: 03967da447c9
+record: 092889dcf2a4
 ---
 
 # News, Nov – Dec 2026
@@ -191,6 +191,20 @@ Côte d'Ivoire's data-protection authority ARTCI and Morocco's CNDP discussed in
 **[12ᵉ CIRCAF : Pascal Brou AKA passe le flambeau du RIARC à Halimé Assadya Ali](https://news.abidjan.net/articles/750316/12-circaf-pascal-brou-aka-passe-le-flambeau-du-riarc-a-halime-assadya-ali)** — Abidjan.net, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 African communication regulators ended their 12th conference in N'Djamena, where Chad took over the network's presidency from Côte d'Ivoire. Participants backed a permanent contact committee with digital platforms. They also made recommendations on moderation in African languages, protection of minors and the use of artificial intelligence.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Presidency of the African Regulators' Council (CAR)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécoms : L’Ivoirien Roger Félix Adom élu à la présidence du Conseil des régulateurs africains (CAR)](https://news.abidjan.net/articles/750385/telecoms-livoirien-roger-felix-adom-elu-a-la-presidence-du-conseil-des-regulateurs-africains-car)** — Abidjan.net, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Adom takes 2026-2028 mandate, naming AI, low-orbit satellites such as Starlink and handset affordability.
 
 </div>
 
@@ -718,6 +732,34 @@ Quipux Afrique opened two transport administration centres in Abidjan, at Abobo 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital vehicle registration document and transport card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Quipux Afrique inaugure à Abidjan son deuxième centre digital de nouvelle génération](https://www.linfodrome.com/economie/128723-quipux-afrique-inaugure-a-abidjan-son-deuxieme-centre-digital-de-nouvelle-generation)** — Linfodrome, 12 December 2026
+
+Digital driving licence already verifiable online; vehicle and transport cards to follow.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ONEP CONNECT water-supply incident reporting platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L'ONEP célèbre 20 ans d'engagement citoyen avec une nouvelle ambition de modernisation et de proximité](https://www.linfodrome.com/societe/128713-l-onep-celebre-20-ans-d-engagement-citoyen-avec-une-nouvelle-ambition-de-modernisation-et-de-proximite)** — Linfodrome, 12 December 2026
+
+ONEP CONNECT announced for public reporting of water-supply incidents.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -744,6 +786,8 @@ Bondoukou's mayor announced on 11 December 2026 a planned municipal app. It woul
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-industry">ICT Industry</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
@@ -795,6 +839,22 @@ Côte d'Ivoire's parks agency signed an agreement in December 2026 with Althoum 
 **[Côte d’Ivoire-AIP/ Le FIRCA et Deloitte signent un partenariat, avec l’IA agricole en première ligne](https://www.aip.ci/cote-divoire-aip-le-firca-et-deloitte-signent-un-partenariat-avec-lia-agricole-en-premiere-ligne/)** — AIP, 8 December 2026
 
 Côte d'Ivoire's agricultural research and advisory fund, FIRCA, signed a partnership with Deloitte on 8 December 2026 on responsible use of AI in farm value chains. It includes training, but no budget or named projects were announced.
+
+</div>
+
+</div>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Content-monetisation agreement with Meta</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Monétisation des contenus en Côte d'Ivoire : coup d'envoi prévu début 2027](https://www.linfodrome.com/economie/128677-monetisation-des-contenus-en-cote-d-ivoire-coup-d-envoi-prevu-debut-2027)** — Linfodrome, 11 December 2026
+
+Meta creator payments due early 2027, a first in UEMOA; finalisation confirmed at Senate budget hearing.
 
 </div>
 
@@ -1078,6 +1138,20 @@ Côte d'Ivoire's DigiGreen & Agri project closed on 9 December 2026 after traini
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tremplin Digital AI and data training project (GIZ-financed, Simplon)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Projet Tremplin Digital : 107 diplômés, la Côte d'Ivoire un acteur de l'intelligence artificielle](https://www.linfodrome.com/societe/128690-projet-tremplin-digital-107-diplomes-la-cote-d-ivoire-un-acteur-de-l-intelligence-artificielle)** — Linfodrome, 11 December 2026
+
+GIZ-financed AI and data training certifies 107 young Ivorians, about 40% of them women.
+
+</div>
+
+</div>
+
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -1133,6 +1207,20 @@ Côte d'Ivoire and the GSMA signed a memorandum of understanding on smartphone a
 **[Ivoire Tech Forum 2026 : l’ANSUT lance un programme pour faciliter l’accès aux smartphones](https://www.linfodrome.com/economie/127653-ivoire-tech-forum-2026-l-ansut-lance-un-programme-pour-faciliter-l-acces-aux-smartphones)** — Linfodrome, 15 November 2026
 
 The national universal service agency ANSUT launched Côte d'Ivoire's subsidised smartphone access programme (PASS) on 12 November 2026, at Ivoire Tech Forum. Its director-general said the aim is to raise smartphone penetration from about 40% to 80% by 2030. No subsidy terms, prices or beneficiary numbers were given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Home identity-card enrolment for people aged 60 and over</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Abengourou : L'ONECI licencie des agents pour avoir humilié une vieille dame à la recherche de sa CNI](https://www.linfodrome.com/societe/128647-abengourou-l-oneci-licencie-des-agents-pour-avoir-humilie-une-vieille-dame-a-la-recherche-de-sa-cni)** — Linfodrome, 11 December 2026
+
+Agents dismissed for turning away an elderly ID-card applicant; ONECI says cards take two weeks at most.
 
 </div>
 
