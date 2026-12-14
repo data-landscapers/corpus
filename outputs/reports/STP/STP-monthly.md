@@ -1,11 +1,11 @@
 ---
 title: Sao Tome and Principe — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: STP
-ledger_rows: 7
+ledger_rows: 9
 not_held: 5
-record: a975a180b2e6
+record: 72865b8d7001
 ---
 
 # News, Nov – Dec 2026
@@ -13,10 +13,36 @@ record: a975a180b2e6
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
+<a href="#ict-infrastructure">ICT Infrastructure</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
+
+## ICT Infrastructure
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
+<a href="#connectivity">Connectivity</a>
+</nav>
+
+### Connectivity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Outages on the CST network (GeoCables measurement)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[São Tomé & Príncipe: 59% of the Companhia Santomense de Telecomunicacoes network went silent for 6 h](https://geocables.com/cable-news/sao-tome-principe-operator-outage-20261212)** — GeoCables, 12 December 2026
+
+GeoCables measurement: 58 of 98 normally online addresses unresponsive from 11:00 UTC; cause not given.
+
+</div>
+
+</div>
 
 ## DPI
 
@@ -99,6 +125,28 @@ São Tomé and Príncipe's foreign ministry launched SYDOC, an electronic docume
 **[상투메프린시페 외교부 디지털장비 지원 기자재 공급](https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888137&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=01)** — Korea International Cooperation Agency (KOICA), 8 December 2026
 
 South Korea's development agency KOICA has tendered for network equipment for the foreign ministry of São Tomé and Príncipe. The budget is about KRW295 million. The notice is a domestic Korean competition, with bids closing on 16 December 2026.
+
+</div>
+
+</div>
+
+## Capacity
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#training-and-skills">Training and skills</a>
+</nav>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Juventude com Futuro youth computing training (CNJ, KOICA through UNDP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CNJ trains 50 young people in computing and entrepreneurship under the Youth with a Future project](https://rstp.st/2026/12/14/cnj-capacita-50-jovens-em-informatica-e-empreendedorismo-no-ambito-do-projeto-juventude-com-futuro/)** — Rádio Somos Todos Primos, 14 December 2026
+
+KOICA-funded project: 30 young people trained in computing, 20 in entrepreneurship.
 
 </div>
 
