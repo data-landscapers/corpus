@@ -3,9 +3,9 @@ title: South Africa — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: ZAF
-ledger_rows: 135
+ledger_rows: 139
 not_held: 14
-record: a02b2d41e2ed
+record: 6069eb3be1a8
 ---
 
 # News, Nov – Dec 2026
@@ -928,6 +928,14 @@ Six schools, residents, a church and the group Foxglove objected on 14 October 2
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Little-known developer wins environmental green light for giant Joburg data centre](https://techcentral.co.za/chartwell-data-centre-environmental-approval/289585/)** — TechCentral, 14 December 2026
+
+Gauteng authorised contested Chartwell campus on 17 September, say developer's planners; filings differ on value, jobs.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1399,6 +1407,20 @@ Mukuru launched an Account and Card in South Africa in September 2026. It extend
 **[Araxi targets global expansion as payments market shifts](https://www.timeslive.co.za/news/business/2026-12-12-araxi-targets-global-expansion-as-payments-market-shifts/)** — TimesLIVE (Sunday Times), 12 December 2026
 
 South African financial technology group Araxi said it is seeking international markets for its contactless payment product, Halo Dot. Its terminal sales fell 58 per cent in the six months to September 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MoneyBadger crypto settlement service for property and vehicle purchases</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africa's MoneyBadger launches a bitcoin settlement service](https://www.wearetech.africa/fr/fils/breves/breves-simple/le-sud-africain-moneybadger-lance-un-service-de-reglement-en-bitcoin)** — wearetech.africa, 14 December 2026
+
+MoneyBadger settles property and vehicle purchases paid in crypto, paying sellers in rand or crypto.
 
 </div>
 
@@ -1976,6 +1998,20 @@ Telkom SA issued a cautionary announcement on 16 November 2026 telling sharehold
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Waltons and Taxi Connect WhatsApp stationery ordering and delivery pilot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Waltons, Taxi Connect pilot WhatsApp stationery delivery in Soweto and Alexandra](https://www.itweb.co.za/article/waltons-taxi-connect-pilot-whatsapp-stationery-delivery-in-soweto-and-alexandra/KzQenqjy1QdMZd2r)** — ITWeb South Africa, 14 December 2026
+
+WhatsApp ordering with minibus-taxi delivery in two townships; pilot runs to 31 January 2027.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -2176,6 +2212,14 @@ South Africa's Ministry of Higher Education and Training announced that Deputy M
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Soweto college opens a centre for practical AI and digital training](https://techacrossafrica.com/2026/12/14/soweto-college-opens-a-centre-for-practical-ai-and-digital-training/)** — Tech Across Africa, 14 December 2026
+
+South Africa's first Google Innovation Centre opens at a Soweto TVET campus; no completion figures yet.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2310,6 +2354,20 @@ South Africa's Parliament launched an online e-Petitions system on 30 November 2
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN and Opera free daily Opera Mini browsing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africans turn smartphones into income-generating tools](https://www.itweb.co.za/article/south-africans-turn-smartphones-into-income-generating-tools/nWJadvbNW4avbjO1)** — ITWeb South Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+South Africa: 26% of Opera respondents earned from content; 38% were paid from abroad.
+
+</div>
+
+</div>
+
 ### Digital divides
 
 <div class="monthly-story" markdown="1">
@@ -2389,6 +2447,20 @@ MzansiData launched a tool on 10 November 2026 covering each of South Africa's 2
 **[Transparency Portal Beta - National Treasury](https://data.etenders.gov.za/home/index)** — National Treasury, 11 November 2026
 
 South Africa's National Treasury runs a beta Transparency Portal of eTender procurement data, last updated on 11 November 2026. It counts 169,559 tenders published, 73,447 awards and 8,366 contracts, a subset of eTender data. Monthly OCDS data from May 2021 is downloadable under a CC BY 4.0 licence, with a REST API.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DataFirst Remote Access Data Enclave (University of Cape Town)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UCT innovation opens new doors for African researchers](https://www.news.uct.ac.za/article/-2026-12-03-uct-innovation-opens-new-doors-for-african-researchers)** — UCT News, 4 December 2026
+
+Free remote enclave for sensitive microdata, with output disclosure checks; UCT calls it Africa's first.
 
 </div>
 
