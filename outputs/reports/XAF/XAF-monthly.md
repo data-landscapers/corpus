@@ -3,9 +3,9 @@ title: Africa — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: XAF
-ledger_rows: 145
+ledger_rows: 148
 not_held: 3
-record: 12abf131f5ad
+record: aaec3d6824f2
 ---
 
 # News, Nov – Dec 2026
@@ -841,6 +841,8 @@ AUDA-NEPAD and the Science for Africa Foundation invited stakeholders, in a noti
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
@@ -1482,6 +1484,36 @@ Absa announced a partnership with TerraPay for cross-border payments, including 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hercle-CrissCross Europe-Africa payouts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hercle, CrissCross target African payments market](https://www.itweb.africa/article/hercle-crisscross-target-african-payments-market/KPNG8v8NAWbM4mwD)** — ITWeb Africa, 14 December 2026
+
+Europe-Africa payments tie-up pairs stablecoin and fiat liquidity with payouts in more than 30 African markets.
+
+</div>
+
+</div>
+
+### Registries
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africa IP Register (WIPO)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Africa moves towards a single intellectual property register as Zanzibar hosts landmark meeting](https://dailynews.co.tz/how-africa-moves-towards-a-single-intellectual-property-register-as-zanzibar-hosts-landmark-meeting/)** — dailynews.co.tz, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+Five offices signed with WIPO, five more in pipeline; January 2027 proposed to onboard the pilot group.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -1981,6 +2013,20 @@ The Association for the Development of Education in Africa has joined the Global
 **[Al Akhawayn mobilise le MIT et UC Berkeley pour la cybersécurité en Afrique](https://www.infomediaire.net/the-global-clinic-africa-al-akhawayn-cybersecurite/)** — Infomediaire, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
 
 Al Akhawayn University launched a cybersecurity clinic initiative for Africa with a consortium co-led by MIT and UC Berkeley. Teams of Moroccan, sub-Saharan and American students are to help African organisations that have limited means to protect themselves.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smart Africa Digital Academy-Kenya School of Government memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Smart Africa Partners Kenya School of Government to Train 500 Public Officials](https://techafricanews.com/2026/12/14/smart-africa-kenya-school-government-train-500-public-officials/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Five-year MoU; 500 officials to be trained in 2027 on digital infrastructure, AI and service design.
 
 </div>
 
