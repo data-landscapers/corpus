@@ -3,9 +3,9 @@ title: Guinea — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: GIN
-ledger_rows: 25
+ledger_rows: 26
 not_held: 2
-record: df92380c3bb2
+record: 2130bc5310ad
 ---
 
 # News, Nov – Dec 2026
@@ -277,6 +277,20 @@ Guinea's central bank began work on its 2027-2030 national payment systems strat
 **[Paiement numérique et inclusion financière : la GuiM accélère avec NimbaPay et fixe le cap vers Simandou 2040](https://www.africaguinee.com/paiement-numerique-et-inclusion-financiere-la-guim-accelere-avec-nimbapay-et-fixe-le-cap-vers-simandou-2040/)** — Africa Guinée, 26 November 2026
 
 Guineenne de Monetique shareholders met on 25 November 2026. They heard that NimbaPay processed over GNF 100 billion in its first four months. The national card switch handled 139,934 transactions in 2025, up from 29,419 in 2024, with seven banks live.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AVIMEG certified mobile-money points of sale</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : l’AVIMEG lance officiellement ses activités pour renforcer la sécurité des transactions électroniques](https://www.influencesnews.com/2026/12/12/guinee-lavimeg-lance-officiellement-ses-activites-pour-renforcer-la-securite-des-transactions-electroniques/)** — Influencesnews, 12 December 2026
+
+New mobile-money agents and users association targets SMS fraud, erroneous transfers and point-of-sale certification.
 
 </div>
 
