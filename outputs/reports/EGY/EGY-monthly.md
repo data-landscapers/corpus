@@ -3,9 +3,9 @@ title: Egypt — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: EGY
-ledger_rows: 100
+ledger_rows: 102
 not_held: 28
-record: 4e329dcc954d
+record: 9ed8aa65fd6f
 ---
 
 # News, Nov – Dec 2026
@@ -327,6 +327,28 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[اشتراط الموافقة المسبقة من العميل.. "الرقابة المالية" تلزم الشركات بتعديل وثائق التأمين التزامًا بقانون حماية البيانات الشخصية](https://fra.gov.eg/fra_news/%d8%a7%d8%b4%d8%aa%d8%b1%d8%a7%d8%b7-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d9%81%d9%82%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d8%a8%d9%82%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%b9%d9%85%d9%8a%d9%84-%d8%a7%d9%84/)** — Financial Regulatory Authority (Egypt), 29 November 2026
 
 Egypt's Financial Regulatory Authority issued Circular No. 11 of 2026, announced on 29 November 2026. It requires insurers to get customers' prior written consent before disclosing insurance data to insurance bodies and credit-rating or credit-inquiry companies. Insurers have six months to amend policies and applications. Consent may not be used for marketing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Predator spyware use against Egyptian opposition figures</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Amnesty exposes US and UK firms fuelling supply chains tied to human rights abuses](https://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/)** — Amnesty International, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+
+Kryptos Logic and Claritas named in Intellexa exploit supply chain; Egyptian and Angolan targets cited.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Spyware Supply Chain: behind Intellexa's zero-day arsenal](https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal)** — Amnesty International Security Lab, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+
+Technical briefing attributes Intellexa's zero-days used in Egypt and Angola to US firm Kryptos Logic.
 
 </div>
 
@@ -1727,6 +1749,20 @@ Egypt's communications ministry joined a UN Population Fund workshop on 3 Decemb
 </nav>
 
 ### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Executive regulations of the foreigners asylum law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt’s new asylum law: will refugees be left in legal limbo?](https://www.developmentaid.org/news-stream/post/214638/egypt-new-asylum-law)** — DevelopmentAid, 11 November 2026
+
+Egypt moves asylum registration from UNHCR to the state under Law 164, with documentation gaps feared.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
