@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: MLI
-ledger_rows: 31
+ledger_rows: 34
 not_held: 1
-record: 71ffaefbbb48
+record: 4fbd4c3373dd
 ---
 
 # News, Nov – Dec 2026
@@ -33,8 +33,58 @@ record: 71ffaefbbb48
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-protection">Data protection</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 </nav>
+
+### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI-specific law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Protection des données personnelles : l’APDP plaide pour une loi spécifique sur l’intelligence artificielle](https://amap.ml/2026/12/14/protection-des-donnees-personnelles-lapdp-plaide-pour-une-loi-specifique-sur-lintelligence-artificielle/)** — AMAP, 14 December 2026
+
+Mali's data authority says the 2013 law falls short on AI and calls for a dedicated AI statute.
+
+</div>
+
+</div>
+
+### Data protection
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data protection authority deliberations 2017-023 and 2017-024 on video surveillance</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Protection des données personnelles : l’APDP plaide pour une loi spécifique sur l’intelligence artificielle](https://amap.ml/2026/12/14/protection-des-donnees-personnelles-lapdp-plaide-pour-une-loi-specifique-sur-lintelligence-artificielle/)** — AMAP, 14 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Draft interministerial order imposing video surveillance in petrol stations</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Protection des données personnelles : l’APDP plaide pour une loi spécifique sur l’intelligence artificielle](https://amap.ml/2026/12/14/protection-des-donnees-personnelles-lapdp-plaide-pour-une-loi-specifique-sur-lintelligence-artificielle/)** — AMAP, 14 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
 
 ### Regional collaboration
 
@@ -223,6 +273,14 @@ Mali's computer incident response centre ML-CERT launched a web platform for rep
 **[Mali : le CNT ratifie à l’unanimité la création de l’agence de cybersécurité](https://beninwebtv.bj/mali-cnt-ratifie-creation-agence-cybersecurite-anssi-119-voix/)** — Bénin Web TV, 21 November 2026
 
 Mali's National Transitional Council voted on 19 November 2026, by 119 votes in favour, to ratify the ordinance creating the national information-systems security agency (ANSSI). The agency is to protect critical digital infrastructure and coordinate the response to cyberattacks. The responsible committee asked for more staff, technical means and funding for it.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Protection des données personnelles : l’APDP plaide pour une loi spécifique sur l’intelligence artificielle](https://amap.ml/2026/12/14/protection-des-donnees-personnelles-lapdp-plaide-pour-une-loi-specifique-sur-lintelligence-artificielle/)** — AMAP, 14 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
