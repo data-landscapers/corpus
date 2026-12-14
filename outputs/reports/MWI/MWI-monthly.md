@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-14
+period: 2026-11-01 to 2026-12-14
 place: MWI
-ledger_rows: 52
+ledger_rows: 53
 not_held: 28
-record: d7084f5464d2
+record: 428c12e54698
 ---
 
 # News, Nov – Dec 2026
@@ -537,6 +537,20 @@ Malawi's Accountant General's office said it had fixed the faults in the new pay
 **[Govt leaves 35% of civil servants waiting for salaries](https://malawi24.com/2026/12/08/govt-leaves-35-of-civil-servants-waiting-for-salaries/)** — Malawi24, 8 December 2026
 
 Over a third of Malawi's civil servants were still without November salaries on 7 December 2026, after the switch to a new payroll system, Malawi24 reports. The ICT ministry blamed institutions' difficulty in adapting to it. Health workers at two hospitals went on strike.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Food Systems Monitoring, Evaluation and Learning Dashboard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Terms of Reference for the Design and Development of the National Food Systems Monitoring, Evaluation and Learning Framework Dashboard](https://www.mwapata.mw/_files/ugd/dd6c2f_1452230023844a45b45730647f005a7b.pdf)** — MwAPATA Institute, 12 December 2026
+
+Terms of reference: open-source dashboard for 61 food-system indicators, district to national, under EUR 6,000.
 
 </div>
 
