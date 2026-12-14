@@ -2,6 +2,13 @@
   "retention_days": 7,
   "editions": [
     {
+      "edition": "2026-12-14",
+      "file": "corpus-bulletin-2026-12-14.pdf",
+      "compiled": "2026-12-14 00:34",
+      "items": 44,
+      "bytes": 327629
+    },
+    {
       "edition": "2026-12-13",
       "file": "corpus-bulletin-2026-12-13.pdf",
       "compiled": "2026-12-12 22:29",
@@ -42,20 +49,6 @@
       "compiled": "2026-12-07 22:09",
       "items": 126,
       "bytes": 506021
-    },
-    {
-      "edition": "2026-12-06-2",
-      "file": "corpus-bulletin-2026-12-06-2.pdf",
-      "compiled": "2026-12-06 21:26",
-      "items": 18,
-      "bytes": 292255
-    },
-    {
-      "edition": "2026-12-06",
-      "file": "corpus-bulletin-2026-12-06.pdf",
-      "compiled": "2026-12-05 22:12",
-      "items": 48,
-      "bytes": 347509
     }
   ]
 }
