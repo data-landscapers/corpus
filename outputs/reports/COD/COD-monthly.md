@@ -3,9 +3,9 @@ title: DR Congo — News, Nov – Dec 2026
 compiled: 2026-12-14
 period: 2026-11-01 to 2026-12-14
 place: COD
-ledger_rows: 53
+ledger_rows: 55
 not_held: 6
-record: aca178d709ac
+record: 7d7896351f88
 ---
 
 # News, Nov – Dec 2026
@@ -302,6 +302,14 @@ The Democratic Republic of the Congo's digital economy minister, Augustin Kibass
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Économie numérique : Augustin Kibassa Maliba encourage les agents en formation à prendre leurs responsabilités dans la gestion du futur Cloud souverain - Augustin Kibassa](https://augustinkibassa.cd/2026/12/12/economie-numerique-augustin-kibassa-maliba-encourage-les-agents-en-formation-a-prendre-leurs-responsabilites-dans-la-gestion-du-futur-cloud-souverain/)** — Augustin Kibassa, 12 December 2026
+
+DR Congo's sovereign cloud is announced for end-December 2026 as state staff train to run it.
+
+</div>
+
 </div>
 
 ### Cybersecurity
@@ -435,6 +443,22 @@ RDC-Pass enrolment agents began registering staff of the DR Congo's environment 
 **[ONIP: le lancement des opérations d’identification nationale confirmé pour décembre 2026, avec Kinshasa comme province pilote](https://actualite.cd/2026/12/04/onip-le-lancement-des-operations-didentification-nationale-confirme-pour-decembre-2026)** — ACTUALITE.CD, 4 December 2026
 
 DR Congo's identification office confirmed that national ID enrolment will open in Kinshasa in December 2026 before moving to other provinces. It cites a partnership contract with Ghana's Margins ID Group signed on 1 June 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Carte d’identité en RDC : ce que l’on sait du PPP de 15 ans avec Margins](https://bankable.africa/fr/actualites/1412-4208-carte-d-identite-en-rdc-ce-que-l-on-sait-du-ppp-de-15-ans-avec-margins)** — Bankable, 14 December 2026
+
+CDF 264bn public investment planned for ONIP; Margins PPP tariffs, revenue split and guarantees undisclosed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[DRC Awards 15-Year National ID Card Production Contract to Margins ID Group](https://techafricanews.com/2026/12/14/drc-awards-15-year-national-id-card-production-contract-to-margins-id-group/)** — Tech Africa News, 14 December 2026
+
+Margins subsidiary ICPS to produce DR Congo's national ID cards under the 15-year PPP with ONIP.
 
 </div>
 
@@ -592,6 +616,14 @@ The Democratic Republic of the Congo's land affairs minister reported to the Cou
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[RDC : 48 000 DOSSIERS FONCIERS NUMÉRISÉS, UN PREMIER PAS VERS LA SOUVERAINETÉ FONCIÈRE ET LA MODERNISATION DU TERRITOIRE](https://expobeton-newsletter.net/rdc-48-000-dossiers-fonciers-numerises-un-premier-pas-vers-la-souverainete-fonciere-et-la-modernisation-du-territoire/)** — Expobeton Newsletter, 14 December 2026
+
+State of the nation figure: 48,000+ land files digitised in 25 of 149 registry districts during 2026.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -661,6 +693,20 @@ The Democratic Republic of the Congo's social security fund, the CNSS, provision
 **[RDC – Climat : la GIZ et le MEDD-NEC lancent la mise en place d’une base de données pour mieux gérer l’eau, l’énergie et les écosystèmes](https://medd.gouv.cd/rdc-climat-la-giz-et-le-medd-nec-lancent-la-mise-en-place-dune-base-de-donnees-pour-mieux-gerer-leau-lenergie-et-les-ecosystemes/)** — Ministère de l’Environnement (MEDD-NEC), 9 December 2026
 
 Germany's GIZ and Congolese ministries held a workshop on 8 December 2026 on the method for building a shared database on water, energy and ecosystems. Maniema is to be the pilot province.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">America First Global Health Strategy memorandum of understanding</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DR Congo–United States: $900 Million Partnership to Accelerate Healthcare System Transformation](https://afiyafrica.com/index.php/en/dr-congo/dr-congo-united-states-900-million-partnership-to-accelerate-healthcare-system-transformation/)** — Afiyafrica, 12 December 2026
+
+Five-year $900m US health MOU: funding tied to indicators, digitised health data a 2030 goal.
 
 </div>
 
@@ -934,6 +980,8 @@ The Kadea training programme reported on 9 November 2026 that 19,073 Congolese w
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
 <a href="#access-to-services">Access to services</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-divides">Digital divides</a>
 </nav>
 
 ### Access to services
@@ -947,6 +995,22 @@ The Kadea training programme reported on 9 November 2026 that 19,073 Congolese w
 **[Inclusion financière, 39 % des adultes congolais ont un compte, loin de la moyenne africaine](https://lepoint.cd/inclusion-financiere-rdc-global-findex-2025-39-pourcent-comptes-mobile-money/)** — Lepoint.cd, 10 December 2026
 
 The World Bank's Global Findex 2025 found that 39.2% of adults in the Democratic Republic of the Congo held an account in 2024. The account was at a financial institution or a mobile money operator. That is 19 points below the Sub-Saharan Africa average. It is under half the Kenyan rate.
+
+</div>
+
+</div>
+
+### Digital divides
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Network of Women for Digital Inclusion (Renafin)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : lancement du Réseau national des femmes pour l'inclusion numérique](https://acp.cd/business/rdc-lancement-du-reseau-national-des-femmes-pour-linclusion-numerique/)** — Agence Congolaise de Presse, 14 December 2026
+
+Women’s digital inclusion network launched; ministry cites 67m mobile subscriptions and 30.5% internet use.
 
 </div>
 
