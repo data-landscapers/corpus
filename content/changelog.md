@@ -1,3 +1,7 @@
+## 15 December 2026
+
+- All finance has a [slides page](/finance/all/slides/): the charts of the finance deck as images and the PowerPoint, redrawn whenever the table changes. A link to any chart keeps working and always shows the latest data, dated in its footer.
+
 ## 14 December 2026
 
 - Stage 5 on eight maturity indicators now needs evidence of volume, such as half or more of tenders processed or returns filed online, not a mandate, a connection or activity alone. Forty-three cells fall, most to 4; an arrest over speech about a leader no longer counts as AI harms enforcement.

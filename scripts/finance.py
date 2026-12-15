@@ -603,6 +603,7 @@ ALL_PAGE = """<!DOCTYPE html>
         <span class="dt-title">Africa &mdash; all finance</span>
         <span class="dt-count">{rows} rows</span>
         <a class="btn btn--sm" href="{csv_name}" download>&darr; CSV</a>
+        <a class="btn btn--sm" href="slides/">Slides</a>
         <a class="btn btn--sm" href="../../datasets/metadata/#all-finance">Metadata</a>
       </div>
       <noscript>

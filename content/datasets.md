@@ -10,7 +10,7 @@ The Institution Hosting blocks have to make two things clear: a row is an instit
 
 Every `dataset-*` block, and `all-finance-dataset`, is not shown on the page. It is the description in the `Dataset` block in the head, which is what a dataset search shows before anyone clicks. It has to stand on its own, and it must stay between 50 and 5,000 characters.
 
-The finance pages' explanation is the ⓘ, from `info.md` → Finance (Bill, 2026-10-22). What stays here for them is their dataset descriptions and the lines a place with nothing held shows: `budget-intro`, `budget-none-counted` and `finance-all-none`.
+The finance pages' explanation is the ⓘ, from `info.md` → Finance (Bill, 2026-10-22). What stays here for them is their dataset descriptions and the lines a place with nothing held shows: `budget-intro`, `budget-none-counted` and `finance-all-none`. `finance-slides-intro` heads `/finance/all/slides/` (`finance-slides.py`).
 
 ## index-intro
 
@@ -89,3 +89,7 @@ No budget line or non-state commitment is yet held for {name}.
 ## dataset-cyber-incidents
 
 Cyber incidents in African countries in 2026 that did harm to the public, government or a business: the organisation affected, what happened, who confirmed it, the effect, any official response, and the sources.
+
+## finance-slides-intro
+
+Charts of the [all finance table](../), redrawn whenever it changes. Each image keeps its address, so a link to one always shows the latest data, and its footer gives the date. Reuse them freely under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Data Landscapers.

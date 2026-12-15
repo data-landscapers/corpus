@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All finance: slides — Data Landscapers</title>
+<meta name="description" content="Charts of all digital finance in Africa, from the Data Landscapers all finance table, redrawn whenever the data changes.">
+<meta name="source-digest" content="a10269cbe724010f">
+<link rel="canonical" href="https://corpus.data-landscapers.io/finance/all/slides/">
+<link rel="stylesheet" href="../../../assets/css/main.css?v=c7777c77">
+<link rel="stylesheet" href="../../../assets/css/corpus.css?v=592d7d90">
+<link rel="stylesheet" href="../../../assets/css/country.css?v=8ad99761">
+<link rel="stylesheet" href="../../../assets/css/maturity.css?v=6387aab7">
+<link rel="icon" href="https://data-landscapers.io/assets/favicon.svg" type="image/svg+xml">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BF3X4N6YML"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BF3X4N6YML');
+</script>
+<style>
+  .fs-intro { max-width: 46rem; }
+  .fs-bar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 1rem 0 1.5rem; }
+  .fs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(22rem, 1fr)); gap: 1.5rem; }
+  .fs-grid figure { margin: 0; }
+  .fs-grid img { display: block; width: 100%; height: auto; border: 1px solid var(--rule, #d8d5cc); }
+  .fs-grid figcaption { display: flex; justify-content: space-between; gap: 1rem; margin-top: .4rem; font-size: .9rem; }
+  .fs-grid figcaption a.dl { white-space: nowrap; font-family: var(--mono); font-size: .8rem; }
+</style>
+</head>
+<body class="mat-movement-page">
+<div class="site-wrap">
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="https://data-landscapers.io/" class="site-logo">
+        <img src="../../../assets/logo.png" alt="Data Landscapers" class="site-logo__img">
+        <span class="site-logo__text">Data Landscapers
+          <span class="site-logo__sub">Mapping Africa&rsquo;s data landscape</span>
+        </span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="https://corpus.data-landscapers.io/" class="active">Corpus</a>
+        <a href="https://data-landscapers.io/writing/">Work in progress</a>
+        <a href="https://data-landscapers.io/portfolio/">Portfolio</a>
+        <a href="https://data-landscapers.io/about/">About</a>
+      </nav>
+      <details class="site-menu" id="site-menu">
+        <summary aria-label="Menu"><span></span><span></span><span></span></summary>
+        <nav class="site-menu__panel" aria-label="Site menu">
+          <ul>
+            <li><a href="https://data-landscapers.io/writing/">Work in progress</a></li>
+            <li><a href="https://data-landscapers.io/portfolio/">Portfolio</a></li>
+            <li><a href="https://data-landscapers.io/about/">About</a></li>
+            <li><a href="https://corpus.data-landscapers.io/">Corpus</a></li>
+            <li><a href="https://corpus.data-landscapers.io/bulletin/">Bulletin</a></li>
+            <li><a href="https://corpus.data-landscapers.io/maturity/">Maturity</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/maturity/">Map</a></li>
+                <li><a href="https://corpus.data-landscapers.io/maturity/movement/">Movement</a></li>
+              </ul>
+            </li>
+            <li><a href="https://corpus.data-landscapers.io/countries/">Countries</a></li>
+            <li><a href="https://corpus.data-landscapers.io/topics/">Topics</a></li>
+            <li><a href="https://corpus.data-landscapers.io/finance/">Finance</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/finance/">Non-state finance</a></li>
+                <li><a href="https://corpus.data-landscapers.io/finance/budgets/">Budgets</a></li>
+                <li><a href="https://corpus.data-landscapers.io/finance/all/">All finance</a></li>
+              </ul>
+            </li>
+            <li><a href="https://corpus.data-landscapers.io/datasets/data-centres/">Datasets</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/datasets/data-centres/">Data Centres</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/institution-hosting/">Institution Hosting</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/cyber-incidents/">Cyber incidents</a></li>
+              </ul>
+            </li>
+            <li><a href="https://corpus.data-landscapers.io/whos-who/">Who&#x27;s Who</a></li>
+            <li><a href="https://corpus.data-landscapers.io/catalogue/">Catalogue</a></li>
+            <li><a href="https://corpus.data-landscapers.io/methodology/">Methodology</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/methodology/document-lifecycle/">Document Lifecycle</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/quality-assurance/">Quality Assurance</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/process-inventory/">Process Inventory</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/lookups/">Process Lookups</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/maturity/">Maturity Assessment</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/statistics/">Statistics</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/changelog/">Change Log</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </details>
+      <script>
+        (function () {
+          var m = document.getElementById('site-menu');
+          document.addEventListener('click', function (e) { if (m.open && !m.contains(e.target)) { m.open = false; } });
+          document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+        })();
+      </script>
+    </div>
+  </header>
+
+  <nav class="corpus-nav" aria-label="Corpus navigation">
+    <div class="corpus-nav__inner">
+      <a href="https://corpus.data-landscapers.io/bulletin/">Bulletin</a>
+      <a href="https://corpus.data-landscapers.io/maturity/">Maturity</a>
+      <a href="https://corpus.data-landscapers.io/countries/">Countries</a>
+      <a href="https://corpus.data-landscapers.io/topics/">Topics</a>
+      <a href="https://corpus.data-landscapers.io/finance/" class="active">Finance</a>
+      <a href="https://corpus.data-landscapers.io/datasets/data-centres/">Datasets</a>
+      <a href="https://corpus.data-landscapers.io/whos-who/">Who's Who</a>
+      <a href="https://corpus.data-landscapers.io/catalogue/">Catalogue</a>
+      <a href="https://corpus.data-landscapers.io/methodology/">Methodology</a>
+    </div>
+  </nav>
+
+  <main id="main">
+  <div class="mat-move-wrap">
+
+    <style>.mat-move-wrap > .byline { margin-top: 0; margin-bottom: .5rem; padding: 0; border: 0; }
+      .mat-move-wrap .mat-tabs { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
+      .ds-kicker { margin: 0 0 -.4rem; padding-top: .25rem; font: 500 .72rem var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--accent); }</style>
+    <div class="report-head mat-move-head" data-dt-above>
+    <p class="ds-kicker">Datasets</p>
+    <div class="mat-head">
+      <div class="mat-titlebar">
+        <h1 class="mat-title">Finance<button type="button" class="info-btn" popovertarget="info-finance" aria-label="About this page">i</button></h1>
+        <nav class="mat-tabs" aria-label="Datasets"><a href="https://corpus.data-landscapers.io/datasets/data-centres/">Data centres</a> <a href="https://corpus.data-landscapers.io/datasets/institution-hosting/">Institution hosting</a> <a href="https://corpus.data-landscapers.io/datasets/cyber-incidents/">Cyber incidents</a></nav>
+      </div>
+      <div class="mat-buttons">
+        <a class="feedback-ask" href="mailto:info@data-landscapers.io?subject=Corpus%20feedback%20%E2%80%94%20Finance&amp;body=Page%3A%20https%3A//corpus.data-landscapers.io/finance/all/slides/%0A%0AWrong%2C%20missing%2C%20or%20useful%20%E2%80%94%20and%20if%20you%20used%20it%2C%20what%20for%3A%0A%0A">Useful? Wrong? Tell us</a>
+      </div>
+    </div>
+    </div>
+    <div class="info-pop" id="info-finance" popover>
+<button type="button" class="info-pop__close" popovertarget="info-finance" popovertargetaction="hide" aria-label="Close">&times;</button>
+<p>Corpus' work on building finance datasets is aimed at overcoming three challenges: </p>
+<ul>
+<li>No one has integrated non-state finance data with national budgets, expenditure and audits.</li>
+<li>No one has joined up the full spectrum of cross-border and domestic, public and private investment.</li>
+<li>With the exception of the World Bank, no investors or governments have attempted to adopt a common modern taxonomy that classifies investments in categories compatible with digital transformation.</li>
+</ul>
+<p>The <strong><em>Non-state Finance</em></strong> dataset documents funds committed to digital transformation from 2015 to the present by financiers other than the state: bilateral and multilateral donors, development finance institutions, foundations, private investors, vendors and operators. Figures are commitments, not money spent, and are recorded in the year they were made (not spread across multi-year contracts). Regions are recipients in their own right, not totals of the countries in them. Pre-commitment memorandums of understanding are also included as are companies' own investments in their facilities (classified as "Self-funded").</p>
+<p>We parse the text accompanying each commitment to arrive at a primary topic categorisation. Some commitments are only partly digital: a rural project that pairs broadband with electrification, for example. The digital part cannot be separated, so <code>commitment_usd_m</code> counts 50% of a commitment whose scope is partial or unclear. The <code>scope_basis</code> column explains why a row was judged that way.</p>
+<p>The <strong><em>Budgets</em></strong> dataset monitors national budgets since 2024. Where available every digital-transformation-related budget line is traced from proposed through appropriated and revised to actual and audited expenditure. These values are recorded in the local currency. The most recent of the values is converted to US dollars for cross-country comparison.</p>
+<p>We have developed our own taxonomy of 30 topics, 174 sub-topics and 21 sectors to create a standard categorisation of all transactions.</p>
+<p>The <strong><em>All Finance</em></strong> dataset combines the above two tables so it is restricted to transactions since 2024. As far as we are aware this is the first time this integrated approach has been attempted in Africa.</p>
+</div>
+
+    <nav class="article-toc" aria-label="Finance views">
+    <a href="../../">Non-state finance</a>
+    <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+    <a href="../../budgets/">Budgets</a>
+    <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+    <a href="../">All finance</a>
+    </nav>
+
+    <div class="byline">Slides &nbsp;·&nbsp; 14 charts &nbsp;·&nbsp; data to 15 December 2026</div>
+
+    <div class="fs-intro">
+<p>Charts of the <a href="../">all finance table</a>, redrawn whenever it changes. Each image keeps its address, so a link to one always shows the latest data, and its footer gives the date. Reuse them freely under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, crediting Data Landscapers.</p>
+    </div>
+
+    <div class="fs-bar">
+      <a class="btn btn--sm" href="../">&larr; All finance</a>
+      <a class="btn btn--sm" href="all-finance-slides.pptx" download>&darr; PowerPoint</a>
+    </div>
+
+    <div class="fs-grid">
+      <figure id="joined-up-finance">
+        <a href="joined-up-finance.png"><img src="joined-up-finance.png?v=a10269cbe724010f" width="1960" height="1103" loading="lazy" alt="Corpus joins up development finance. Until now there has been no joined-up approach to understanding development finance. Corpus is the first integrated dataset of finance for digital transformation in Africa."></a>
+        <figcaption><span>Corpus joins up development finance</span><a class="dl" href="joined-up-finance.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="where-the-data-comes-from">
+        <a href="where-the-data-comes-from.png"><img src="where-the-data-comes-from.png?v=a10269cbe724010f" width="1960" height="1103" loading="lazy" alt="Where the data comes from. 92% of aid commitments are read from datasets such as OECD CRS and IATI. Most other finance is found in press releases, the trade press and the news. Budget lines come from the budget documents themselves.  Number of rows"></a>
+        <figcaption><span>Where the data comes from</span><a class="dl" href="where-the-data-comes-from.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="where-the-money-comes-from">
+        <a href="where-the-money-comes-from.png"><img src="where-the-money-comes-from.png?v=a10269cbe724010f" width="1960" height="1103" loading="lazy" alt="Where the money comes from. All digital finance in Africa, 2024 to 2026, by source and instrument. Self-funded investment and memoranda of understanding make up 54% of African and non-African finance.  US$ millions"></a>
+        <figcaption><span>Where the money comes from</span><a class="dl" href="where-the-money-comes-from.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="who-the-money-comes-from">
+        <a href="who-the-money-comes-from.png"><img src="who-the-money-comes-from.png?v=a10269cbe724010f" width="1960" height="1103" loading="lazy" alt="Who the money comes from. All digital finance in Africa, 2024 to 2026, by source and financier, and national budgets by country. The World Bank alone is 40% of aid and MTN Group 31% of African finance; non-African finance is spread across 89 financiers.  US$ millions"></a>
+        <figcaption><span>Who the money comes from</span><a class="dl" href="who-the-money-comes-from.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="where-the-money-goes">
+        <a href="where-the-money-goes.png"><img src="where-the-money-goes.png?v=a10269cbe724010f" width="1960" height="1103" loading="lazy" alt="Where the money goes. All digital finance in Africa, 2024 to 2026, by chapter and topic. ICT infrastructure takes 55% and digital public infrastructure 27%.  US$ millions"></a>
+        <figcaption><span>Where the money goes</span><a class="dl" href="where-the-money-goes.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="who-pays-for-what">
+        <a href="who-pays-for-what.png"><img src="who-pays-for-what.png?v=a10269cbe724010f" width="1960" height="1103" loading="lazy" alt="Who pays for what in Africa’s digital sector. African and non-African financiers back connectivity, data storage and AI. Identity, statistics, registries and e-government fall mostly to states’ own budgets."></a>
+        <figcaption><span>Who pays for what in Africa’s digital sector</span><a class="dl" href="who-pays-for-what.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="foundations">
+        <a href="foundations.png"><img src="foundations.png?v=a10269cbe724010f" width="1960" height="1103" loading="lazy" alt="The foundations only states and donors pay for. Standards, data protection, regulation, research and public participation get 1% of digital finance. Budgets and aid pay for nearly all of it; private finance put in US$0.3 million of US$27.1 billion."></a>
+        <figcaption><span>The foundations only states and donors pay for</span><a class="dl" href="foundations.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="rise-of-african-finance">
+        <a href="rise-of-african-finance.png"><img src="rise-of-african-finance.png?v=a10269cbe724010f" width="1960" height="1103" loading="lazy" alt="The rise of African finance. African financiers committed nearly eight times as much to the continent’s digital sector in 2026 as in 2024, overtaking what African states budget for it themselves.  US$ millions"></a>
+        <figcaption><span>The rise of African finance</span><a class="dl" href="rise-of-african-finance.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="rise-rests-on-few-deals">
+        <a href="rise-rests-on-few-deals.png"><img src="rise-rests-on-few-deals.png?v=a10269cbe724010f" width="1960" height="1103" loading="lazy" alt="But the rise rests on a few deals. Three financiers account for 59% of African finance since 2024, and continent-wide deals plus two countries take 75%. Most African countries see little or none of it.  US$ millions"></a>
+        <figcaption><span>But the rise rests on a few deals</span><a class="dl" href="rise-rests-on-few-deals.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="where-the-money-lands">
+        <a href="where-the-money-lands.png"><img src="where-the-money-lands.png?v=a10269cbe724010f" width="1960" height="1103" loading="lazy" alt="Where the money lands. Ghana leads on connectivity per square kilometre, Djibouti on all digital finance per head. Algeria, Madagascar, Niger and Somalia are in the lowest fifth on both."></a>
+        <figcaption><span>Where the money lands</span><a class="dl" href="where-the-money-lands.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="states-that-budget-most">
+        <a href="states-that-budget-most.png"><img src="states-that-budget-most.png?v=a10269cbe724010f" width="1960" height="1103" loading="lazy" alt="Which states budget most for digital. South Africa budgets the most, 660 million dollars a year. Among the top fifteen, Botswana spends the most both per head and as a share of its economy."></a>
+        <figcaption><span>Which states budget most for digital</span><a class="dl" href="states-that-budget-most.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="what-states-budget-for">
+        <a href="what-states-budget-for.png"><img src="what-states-budget-for.png?v=a10269cbe724010f" width="1960" height="1103" loading="lazy" alt="What states budget for. E-government, digital identity and connectivity take 57% of what African states budget for digital. Cybersecurity is the riser: 2.5 times its 2024 level by 2026.  US$ millions a year"></a>
+        <figcaption><span>What states budget for</span><a class="dl" href="what-states-budget-for.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="budgets-across-government">
+        <a href="budgets-across-government.png"><img src="budgets-across-government.png?v=a10269cbe724010f" width="1960" height="1103" loading="lazy" alt="Digital budgets sit across government. ICT ministries hold only 31% of what states budget for digital. Home affairs carries 84% of identity spending; finance ministries run the e-government of tax and treasury.  US$ millions"></a>
+        <figcaption><span>Digital budgets sit across government</span><a class="dl" href="budgets-across-government.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="sectors-left-behind">
+        <a href="sectors-left-behind.png"><img src="sectors-left-behind.png?v=a10269cbe724010f" width="1960" height="1103" loading="lazy" alt="The sectors digital finance leaves behind. Social protection, agriculture, local government and the environment together get 1.2% of digital finance. States budget US$15 million for the environment&#x27;s digital needs, across three years and all of Africa."></a>
+        <figcaption><span>The sectors digital finance leaves behind</span><a class="dl" href="sectors-left-behind.png" download>&darr; PNG</a></figcaption>
+      </figure>
+    </div>
+
+  </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__copy"><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> 2026 Data Landscapers Ltd &nbsp;·&nbsp; Registered in the UK · Co. No. 16040544</p>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
