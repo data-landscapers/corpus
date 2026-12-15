@@ -927,7 +927,7 @@ Econet Group companies have connected close to 800 Zimbabwean schools and univer
 
 **[Cyclones, inondations... : Maurice veut prévenir la population directement sur les téléphones](https://www.agenceecofin.com/actualites-numerique/1412-144391-cyclones-inondations--maurice-veut-prevenir-la-population-directement-sur-les-telephones)** — Agence Ecofin, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
 
-Mauritius began testing cell broadcast disaster alerts to mobile phones on 11 December 2026. India is supplying the software free and granting 120 million Mauritian rupees for capital costs. The National Audit Office had reported no progress on the broadcast centre as at mid-2024. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov) and [India activities](#india-activities).*</span>
+Mauritius began testing cell broadcast disaster alerts to mobile phones on 11 December 2026. India is supplying the software free and granting 120 million Mauritian rupees for capital costs. The National Audit Office's 2023-24 report gave no indication that work on the broadcast centre had been carried out by July 2024. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov) and [India activities](#india-activities).*</span>
 
 </div>
 
@@ -1645,7 +1645,7 @@ The Gambia's revenue chief, Yankuba Darboe, credited President Barrow's backing 
 
 **[Angola: Governo Cria Plataforma Digital Para Consulta Gratuita da Legislação](https://www.diarioeconomico.co.mz/2026/12/14/mundo/angola/angola-governo-cria-plataforma-digital-para-consulta-gratuita-da-legislacao/)** — Diário Económico, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
 
-Angola opened free online access to the First Series of its official gazette in December 2026. The Second and Third Series are due in 2027, with the archive from 1975 to follow. A portal for submitting acts electronically is entering a pilot. <span class="bulletin-item__also">*Also under [Open data](#open-data).*</span>
+Angola opened free online access to the First Series of its official gazette in December 2026. The Second and Third Series are due in 2027, with the archive from 1975 to follow. The government is preparing to pilot a portal for submitting acts electronically. <span class="bulletin-item__also">*Also under [Open data](#open-data).*</span>
 
 </div>
 
