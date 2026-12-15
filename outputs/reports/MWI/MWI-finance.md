@@ -1,6 +1,6 @@
 ---
 title: Malawi: finance
-compiled: 2026-12-11
+compiled: 2026-12-15
 place: MWI
 ---
 
@@ -12,9 +12,9 @@ place: MWI
 <tr><th scope="row">Connectivity</th><td class="num">253</td><td class="num">1</td><td class="num zero"></td><td class="num">74</td><td class="num">4</td><td class="num">4</td><td class="num total">337</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">9</td><td class="num">1</td><td class="num">1</td><td class="num">43</td><td class="num">17</td><td class="num">17</td><td class="num total">88</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">6</td><td class="num">15</td><td class="num zero"></td><td class="num">49</td><td class="num">7</td><td class="num">9</td><td class="num total">86</td></tr>
-<tr><th scope="row">Sectoral management information systems</th><td class="num">36</td><td class="num">1</td><td class="num">2</td><td class="num">8</td><td class="num">4</td><td class="num">4</td><td class="num total">56</td></tr>
+<tr><th scope="row">Sectoral management information systems</th><td class="num">36</td><td class="num">1</td><td class="num">2</td><td class="num">8</td><td class="num">7</td><td class="num">4</td><td class="num total">59</td></tr>
 <tr><th scope="row">Digitalisation of sub-national government</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">40</td><td class="num total">40</td></tr>
-<tr><th scope="row">National statistics</th><td class="num">16</td><td class="num">2</td><td class="num">&lt;1</td><td class="num">2</td><td class="num">4</td><td class="num">15</td><td class="num total">38</td></tr>
+<tr><th scope="row">National statistics</th><td class="num">16</td><td class="num">2</td><td class="num">&lt;1</td><td class="num">2</td><td class="num">5</td><td class="num">15</td><td class="num total">39</td></tr>
 <tr><th scope="row">Digital Payments and Fintech</th><td class="num">2</td><td class="num">21</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">23</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">12</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num total">12</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num">7</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num total">8</td></tr>
@@ -28,10 +28,10 @@ place: MWI
 <tr><th scope="row">Data Exchange</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Open data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">344</td><td class="num">41</td><td class="num">5</td><td class="num">178</td><td class="num">37</td><td class="num">90</td><td class="num total">696</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">344</td><td class="num">41</td><td class="num">5</td><td class="num">178</td><td class="num">41</td><td class="num">90</td><td class="num total">699</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/MWI/all-finance.html">Full table &mdash; 680 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/MWI/all-finance.html">Full table &mdash; 682 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/MWI/MWI-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -66,10 +66,10 @@ place: MWI
 <tbody>
 <tr><th scope="row">Connectivity</th><td class="num">253</td><td class="num">1</td><td class="num zero"></td><td class="num">70</td><td class="num zero"></td><td class="num zero"></td><td class="num total">324</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">6</td><td class="num">15</td><td class="num zero"></td><td class="num">40</td><td class="num zero"></td><td class="num">7</td><td class="num total">68</td></tr>
-<tr><th scope="row">Sectoral management information systems</th><td class="num">36</td><td class="num">1</td><td class="num">2</td><td class="num">5</td><td class="num zero"></td><td class="num zero"></td><td class="num total">45</td></tr>
+<tr><th scope="row">Sectoral management information systems</th><td class="num">36</td><td class="num">1</td><td class="num">2</td><td class="num">5</td><td class="num">3</td><td class="num zero"></td><td class="num total">48</td></tr>
 <tr><th scope="row">Digitalisation of sub-national government</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">40</td><td class="num total">40</td></tr>
 <tr><th scope="row">Digital Payments and Fintech</th><td class="num">2</td><td class="num">21</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">23</td></tr>
-<tr><th scope="row">National statistics</th><td class="num">16</td><td class="num">2</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">18</td></tr>
+<tr><th scope="row">National statistics</th><td class="num">16</td><td class="num">2</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num total">18</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">12</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">12</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">9</td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">12</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num">7</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">8</td></tr>
@@ -82,10 +82,10 @@ place: MWI
 <tr><th scope="row">Cybersecurity</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Open data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">344</td><td class="num">41</td><td class="num">5</td><td class="num">118</td><td class="num">&lt;1</td><td class="num">47</td><td class="num total">556</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">344</td><td class="num">41</td><td class="num">5</td><td class="num">118</td><td class="num">4</td><td class="num">47</td><td class="num total">559</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/MWI/finance.html">Full table &mdash; 126 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/MWI/finance.html">Full table &mdash; 128 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/MWI/MWI-nonstate.csv" download>&darr; Download CSV</a>
 </div>

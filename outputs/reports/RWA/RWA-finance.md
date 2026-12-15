@@ -1,6 +1,6 @@
 ---
 title: Rwanda: finance
-compiled: 2026-12-11
+compiled: 2026-12-15
 place: RWA
 ---
 
@@ -13,30 +13,30 @@ place: RWA
 <tr><th scope="row">Connectivity</th><td class="num">300</td><td class="num">1</td><td class="num zero"></td><td class="num">1</td><td class="num">1</td><td class="num zero"></td><td class="num total">303</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">31</td><td class="num">13</td><td class="num">41</td><td class="num">1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num total">86</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num">27</td><td class="num zero"></td><td class="num zero"></td><td class="num">15</td><td class="num">14</td><td class="num">13</td><td class="num total">70</td></tr>
-<tr><th scope="row">Sectoral management information systems</th><td class="num">6</td><td class="num">29</td><td class="num">14</td><td class="num">8</td><td class="num">1</td><td class="num">1</td><td class="num total">60</td></tr>
+<tr><th scope="row">Sectoral management information systems</th><td class="num">6</td><td class="num">29</td><td class="num">14</td><td class="num">8</td><td class="num">9</td><td class="num">1</td><td class="num total">67</td></tr>
 <tr><th scope="row">Innovation ecosystem</th><td class="num">36</td><td class="num zero"></td><td class="num zero"></td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num total">39</td></tr>
 <tr><th scope="row">Literacy</th><td class="num">7</td><td class="num">4</td><td class="num zero"></td><td class="num">6</td><td class="num">9</td><td class="num">12</td><td class="num total">38</td></tr>
+<tr><th scope="row">Digital Payments and Fintech</th><td class="num">8</td><td class="num">18</td><td class="num zero"></td><td class="num">1</td><td class="num">7</td><td class="num">2</td><td class="num total">36</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">11</td><td class="num">11</td><td class="num">11</td><td class="num total">33</td></tr>
-<tr><th scope="row">Digital Payments and Fintech</th><td class="num">8</td><td class="num">18</td><td class="num zero"></td><td class="num">1</td><td class="num">2</td><td class="num">2</td><td class="num total">31</td></tr>
-<tr><th scope="row">National statistics</th><td class="num">12</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">5</td><td class="num">4</td><td class="num">4</td><td class="num total">25</td></tr>
+<tr><th scope="row">National statistics</th><td class="num">12</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">5</td><td class="num">9</td><td class="num">4</td><td class="num total">30</td></tr>
 <tr><th scope="row">ICT Industry</th><td class="num">4</td><td class="num">3</td><td class="num zero"></td><td class="num">1</td><td class="num">1</td><td class="num zero"></td><td class="num total">9</td></tr>
 <tr><th scope="row">Digitalisation of sub-national government</th><td class="num">9</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num total">9</td></tr>
 <tr><th scope="row">Standards</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">8</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num total">9</td></tr>
+<tr><th scope="row">AI</th><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">0</td><td class="num">8</td><td class="num zero"></td><td class="num total">9</td></tr>
 <tr><th scope="row">Cybersecurity</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num">3</td><td class="num">3</td><td class="num">3</td><td class="num total">9</td></tr>
+<tr><th scope="row">Rural digital data capture</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">5</td><td class="num">&lt;1</td><td class="num total">5</td></tr>
 <tr><th scope="row">Open data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">1</td><td class="num">1</td><td class="num total">3</td></tr>
 <tr><th scope="row">Research institutions</th><td class="num">2</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">2</td></tr>
 <tr><th scope="row">Data Exchange</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">1</td></tr>
 <tr><th scope="row">Digital divides</th><td class="num">1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">1</td></tr>
-<tr><th scope="row">AI</th><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">0</td><td class="num zero"></td><td class="num zero"></td><td class="num total">1</td></tr>
 <tr><th scope="row">Data protection</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Registries</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
-<tr><th scope="row">Rural digital data capture</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">454</td><td class="num">345</td><td class="num">59</td><td class="num">72</td><td class="num">49</td><td class="num">63</td><td class="num total">1,043</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">454</td><td class="num">345</td><td class="num">59</td><td class="num">72</td><td class="num">80</td><td class="num">63</td><td class="num total">1,074</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/RWA/all-finance.html">Full table &mdash; 303 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/RWA/all-finance.html">Full table &mdash; 315 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/RWA/RWA-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -80,29 +80,29 @@ place: RWA
 <tr><th scope="row">Training and skills</th><td class="num">10</td><td class="num">276</td><td class="num">3</td><td class="num">11</td><td class="num zero"></td><td class="num">15</td><td class="num total">315</td></tr>
 <tr><th scope="row">Connectivity</th><td class="num">300</td><td class="num">1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">301</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">31</td><td class="num">13</td><td class="num">41</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">84</td></tr>
-<tr><th scope="row">Sectoral management information systems</th><td class="num">6</td><td class="num">29</td><td class="num">14</td><td class="num">7</td><td class="num zero"></td><td class="num zero"></td><td class="num total">56</td></tr>
+<tr><th scope="row">Sectoral management information systems</th><td class="num">6</td><td class="num">29</td><td class="num">14</td><td class="num">7</td><td class="num">8</td><td class="num zero"></td><td class="num total">64</td></tr>
 <tr><th scope="row">Innovation ecosystem</th><td class="num">36</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">36</td></tr>
+<tr><th scope="row">Digital Payments and Fintech</th><td class="num">8</td><td class="num">18</td><td class="num zero"></td><td class="num zero"></td><td class="num">5</td><td class="num zero"></td><td class="num total">31</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num">27</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">27</td></tr>
-<tr><th scope="row">Digital Payments and Fintech</th><td class="num">8</td><td class="num">18</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">26</td></tr>
-<tr><th scope="row">National statistics</th><td class="num">12</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">13</td></tr>
+<tr><th scope="row">National statistics</th><td class="num">12</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">5</td><td class="num zero"></td><td class="num total">17</td></tr>
 <tr><th scope="row">Literacy</th><td class="num">7</td><td class="num">4</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">12</td></tr>
 <tr><th scope="row">ICT Industry</th><td class="num">4</td><td class="num">3</td><td class="num zero"></td><td class="num">1</td><td class="num">1</td><td class="num zero"></td><td class="num total">9</td></tr>
 <tr><th scope="row">Digitalisation of sub-national government</th><td class="num">9</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">9</td></tr>
+<tr><th scope="row">AI</th><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">0</td><td class="num">8</td><td class="num zero"></td><td class="num total">9</td></tr>
 <tr><th scope="row">Standards</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">8</td><td class="num zero"></td><td class="num zero"></td><td class="num total">8</td></tr>
+<tr><th scope="row">Rural digital data capture</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">5</td><td class="num">&lt;1</td><td class="num total">5</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">2</td><td class="num zero"></td><td class="num zero"></td><td class="num total">2</td></tr>
 <tr><th scope="row">Research institutions</th><td class="num">2</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">2</td></tr>
 <tr><th scope="row">Digital divides</th><td class="num">1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">1</td></tr>
-<tr><th scope="row">AI</th><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">0</td><td class="num zero"></td><td class="num zero"></td><td class="num total">1</td></tr>
 <tr><th scope="row">Data Exchange</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Cybersecurity</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
-<tr><th scope="row">Rural digital data capture</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Open data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">454</td><td class="num">345</td><td class="num">59</td><td class="num">30</td><td class="num">1</td><td class="num">15</td><td class="num total">904</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">454</td><td class="num">345</td><td class="num">59</td><td class="num">30</td><td class="num">32</td><td class="num">15</td><td class="num total">935</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/RWA/finance.html">Full table &mdash; 184 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/RWA/finance.html">Full table &mdash; 196 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/RWA/RWA-nonstate.csv" download>&darr; Download CSV</a>
 </div>

@@ -1,6 +1,6 @@
 ---
 title: Equatorial Guinea: finance
-compiled: 2026-12-11
+compiled: 2026-12-15
 place: GNQ
 ---
 
@@ -27,7 +27,7 @@ place: GNQ
 <tfoot><tr><th scope="row">All topics</th><td class="num">475</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">55</td><td class="num">12</td><td class="num">36</td><td class="num total">578</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/GNQ/all-finance.html">Full table &mdash; 248 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/GNQ/all-finance.html">Full table &mdash; 249 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/GNQ/GNQ-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -62,17 +62,17 @@ place: GNQ
 ## Non-state finance
 
 <div class="table-scroll"><table class="pivot">
-<thead><tr><th scope="col">Topic (USDm)</th><th class="num">-2022</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th><th class="num">2026</th><th class="num total">Total</th></tr></thead>
+<thead><tr><th scope="col">Topic (USDm)</th><th class="num">-2022</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026</th><th class="num total">Total</th></tr></thead>
 <tbody>
-<tr><th scope="row">Connectivity</th><td class="num">402</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">402</td></tr>
-<tr><th scope="row">Cybersecurity</th><td class="num">70</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">70</td></tr>
-<tr><th scope="row">National statistics</th><td class="num">2</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">2</td></tr>
-<tr><th scope="row">Other GovTech and e-Gov</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">2</td><td class="num total">2</td></tr>
+<tr><th scope="row">Connectivity</th><td class="num">402</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">402</td></tr>
+<tr><th scope="row">Cybersecurity</th><td class="num">70</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">70</td></tr>
+<tr><th scope="row">National statistics</th><td class="num">2</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">2</td></tr>
+<tr><th scope="row">Other GovTech and e-Gov</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">2</td><td class="num total">2</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">475</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">2</td><td class="num total">476</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">475</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">2</td><td class="num total">476</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/GNQ/finance.html">Full table &mdash; 19 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/GNQ/finance.html">Full table &mdash; 20 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/GNQ/GNQ-nonstate.csv" download>&darr; Download CSV</a>
 </div>

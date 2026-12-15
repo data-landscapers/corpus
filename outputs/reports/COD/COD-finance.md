@@ -1,6 +1,6 @@
 ---
 title: DR Congo: finance
-compiled: 2026-12-11
+compiled: 2026-12-15
 place: COD
 ---
 
@@ -14,11 +14,11 @@ place: COD
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">151</td><td class="num zero"></td><td class="num zero"></td><td class="num">14</td><td class="num">56</td><td class="num">17</td><td class="num">27</td><td class="num total">265</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">53</td><td class="num zero"></td><td class="num">0</td><td class="num">20</td><td class="num">45</td><td class="num">103</td><td class="num">28</td><td class="num total">249</td></tr>
 <tr><th scope="row">Cybersecurity</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">13</td><td class="num">17</td><td class="num">59</td><td class="num">52</td><td class="num total">139</td></tr>
+<tr><th scope="row">Sectoral management information systems</th><td class="num">1</td><td class="num">1</td><td class="num">3</td><td class="num">8</td><td class="num">2</td><td class="num">108</td><td class="num">1</td><td class="num total">124</td></tr>
 <tr><th scope="row">Data Storage</th><td class="num zero"></td><td class="num zero"></td><td class="num">30</td><td class="num">17</td><td class="num">9</td><td class="num">11</td><td class="num">13</td><td class="num total">80</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">8</td><td class="num">5</td><td class="num">10</td><td class="num">15</td><td class="num total">37</td></tr>
-<tr><th scope="row">Digital Payments and Fintech</th><td class="num zero"></td><td class="num">26</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">1</td><td class="num">&lt;1</td><td class="num total">27</td></tr>
+<tr><th scope="row">Digital Payments and Fintech</th><td class="num zero"></td><td class="num">26</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">1</td><td class="num">&lt;1</td><td class="num total">27</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">10</td><td class="num">&lt;1</td><td class="num">8</td><td class="num">2</td><td class="num">&lt;1</td><td class="num">2</td><td class="num">1</td><td class="num total">24</td></tr>
-<tr><th scope="row">Sectoral management information systems</th><td class="num">1</td><td class="num">1</td><td class="num">3</td><td class="num">8</td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num total">15</td></tr>
 <tr><th scope="row">Training and skills</th><td class="num">1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">2</td><td class="num">2</td><td class="num">3</td><td class="num">5</td><td class="num total">13</td></tr>
 <tr><th scope="row">Access to services</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">3</td><td class="num">&lt;1</td><td class="num">1</td><td class="num">&lt;1</td><td class="num total">5</td></tr>
 <tr><th scope="row">Registries</th><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">1</td><td class="num total">2</td></tr>
@@ -27,13 +27,14 @@ place: COD
 <tr><th scope="row">Data Exchange</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Technical Capacity</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Innovation ecosystem</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
+<tr><th scope="row">AI</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Digital divides</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Open data</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">294</td><td class="num">39</td><td class="num">105</td><td class="num">518</td><td class="num">351</td><td class="num">1,889</td><td class="num">210</td><td class="num total">3,405</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">294</td><td class="num">39</td><td class="num">105</td><td class="num">518</td><td class="num">353</td><td class="num">1,996</td><td class="num">210</td><td class="num total">3,514</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/COD/all-finance.html">Full table &mdash; 752 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/COD/all-finance.html">Full table &mdash; 758 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/COD/COD-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -76,22 +77,23 @@ place: COD
 <tr><th scope="row">Connectivity</th><td class="num">61</td><td class="num">12</td><td class="num">64</td><td class="num">1</td><td class="num">40</td><td class="num">1,634</td><td class="num total">1,812</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">17</td><td class="num zero"></td><td class="num zero"></td><td class="num">400</td><td class="num">109</td><td class="num zero"></td><td class="num total">526</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">151</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">40</td><td class="num zero"></td><td class="num total">191</td></tr>
-<tr><th scope="row">National statistics</th><td class="num">53</td><td class="num zero"></td><td class="num">0</td><td class="num zero"></td><td class="num zero"></td><td class="num">80</td><td class="num total">134</td></tr>
+<tr><th scope="row">National statistics</th><td class="num">53</td><td class="num zero"></td><td class="num">0</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">80</td><td class="num total">134</td></tr>
+<tr><th scope="row">Sectoral management information systems</th><td class="num">1</td><td class="num">1</td><td class="num">3</td><td class="num">6</td><td class="num">2</td><td class="num">107</td><td class="num total">119</td></tr>
 <tr><th scope="row">Data Storage</th><td class="num zero"></td><td class="num zero"></td><td class="num">30</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">30</td></tr>
-<tr><th scope="row">Digital Payments and Fintech</th><td class="num zero"></td><td class="num">26</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">1</td><td class="num total">26</td></tr>
-<tr><th scope="row">Geospatial data</th><td class="num">10</td><td class="num">&lt;1</td><td class="num">8</td><td class="num">1</td><td class="num zero"></td><td class="num">2</td><td class="num total">21</td></tr>
-<tr><th scope="row">Sectoral management information systems</th><td class="num">1</td><td class="num">1</td><td class="num">3</td><td class="num">6</td><td class="num zero"></td><td class="num zero"></td><td class="num total">10</td></tr>
+<tr><th scope="row">Digital Payments and Fintech</th><td class="num zero"></td><td class="num">26</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">1</td><td class="num total">26</td></tr>
+<tr><th scope="row">Geospatial data</th><td class="num">10</td><td class="num">&lt;1</td><td class="num">8</td><td class="num">1</td><td class="num">&lt;1</td><td class="num">2</td><td class="num total">21</td></tr>
 <tr><th scope="row">Training and skills</th><td class="num">1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">1</td></tr>
 <tr><th scope="row">Registries</th><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Technical Capacity</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Innovation ecosystem</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
+<tr><th scope="row">AI</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Digital divides</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Literacy</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">294</td><td class="num">39</td><td class="num">105</td><td class="num">408</td><td class="num">189</td><td class="num">1,717</td><td class="num total">2,751</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">294</td><td class="num">39</td><td class="num">105</td><td class="num">408</td><td class="num">191</td><td class="num">1,824</td><td class="num total">2,861</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/COD/finance.html">Full table &mdash; 149 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/COD/finance.html">Full table &mdash; 155 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/COD/COD-nonstate.csv" download>&darr; Download CSV</a>
 </div>

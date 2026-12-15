@@ -1,6 +1,6 @@
 ---
 title: Côte d'Ivoire: finance
-compiled: 2026-12-11
+compiled: 2026-12-15
 place: CIV
 ---
 
@@ -38,7 +38,7 @@ place: CIV
 <tfoot><tr><th scope="row">All topics</th><td class="num">915</td><td class="num">68</td><td class="num">103</td><td class="num">170</td><td class="num">491</td><td class="num">371</td><td class="num total">2,119</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/CIV/all-finance.html">Full table &mdash; 830 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/CIV/all-finance.html">Full table &mdash; 832 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/CIV/CIV-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -87,11 +87,11 @@ place: CIV
 <tr><th scope="row">Sectoral management information systems</th><td class="num">170</td><td class="num">44</td><td class="num">2</td><td class="num">3</td><td class="num zero"></td><td class="num zero"></td><td class="num total">219</td></tr>
 <tr><th scope="row">Data Storage</th><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">66</td><td class="num">104</td><td class="num total">170</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num">86</td><td class="num">22</td><td class="num">47</td><td class="num zero"></td><td class="num total">155</td></tr>
-<tr><th scope="row">Training and skills</th><td class="num">17</td><td class="num">20</td><td class="num">10</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">47</td></tr>
+<tr><th scope="row">Training and skills</th><td class="num">17</td><td class="num">20</td><td class="num">10</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">48</td></tr>
 <tr><th scope="row">Energy</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">12</td><td class="num total">12</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">10</td><td class="num zero"></td><td class="num zero"></td><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">11</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">10</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">11</td></tr>
-<tr><th scope="row">Digital Payments and Fintech</th><td class="num">2</td><td class="num zero"></td><td class="num">1</td><td class="num">3</td><td class="num zero"></td><td class="num zero"></td><td class="num total">6</td></tr>
+<tr><th scope="row">Digital Payments and Fintech</th><td class="num">2</td><td class="num zero"></td><td class="num">1</td><td class="num">3</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">6</td></tr>
 <tr><th scope="row">ICT Industry</th><td class="num zero"></td><td class="num">3</td><td class="num">3</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">6</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">3</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">3</td></tr>
 <tr><th scope="row">Rural digital data capture</th><td class="num zero"></td><td class="num">1</td><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">2</td></tr>
@@ -107,6 +107,6 @@ place: CIV
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/CIV/finance.html">Full table &mdash; 115 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/CIV/finance.html">Full table &mdash; 117 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/CIV/CIV-nonstate.csv" download>&darr; Download CSV</a>
 </div>

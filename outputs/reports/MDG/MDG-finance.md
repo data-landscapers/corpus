@@ -1,6 +1,6 @@
 ---
 title: Madagascar: finance
-compiled: 2026-12-11
+compiled: 2026-12-15
 place: MDG
 ---
 
@@ -11,7 +11,7 @@ place: MDG
 <tbody>
 <tr><th scope="row">Connectivity</th><td class="num">49</td><td class="num">&lt;1</td><td class="num">135</td><td class="num">11</td><td class="num">11</td><td class="num zero"></td><td class="num zero"></td><td class="num total">207</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">143</td><td class="num zero"></td><td class="num zero"></td><td class="num">2</td><td class="num">3</td><td class="num">3</td><td class="num">4</td><td class="num total">155</td></tr>
-<tr><th scope="row">Digital Payments and Fintech</th><td class="num">22</td><td class="num">30</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">53</td></tr>
+<tr><th scope="row">Digital Payments and Fintech</th><td class="num">22</td><td class="num">30</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">53</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">47</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num total">48</td></tr>
 <tr><th scope="row">Sectoral management information systems</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num">2</td><td class="num">3</td><td class="num">1</td><td class="num">5</td><td class="num">7</td><td class="num total">18</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">1</td><td class="num">5</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">1</td><td class="num">2</td><td class="num total">10</td></tr>
@@ -29,7 +29,7 @@ place: MDG
 <tfoot><tr><th scope="row">All topics</th><td class="num">263</td><td class="num">35</td><td class="num">137</td><td class="num">22</td><td class="num">23</td><td class="num">11</td><td class="num">15</td><td class="num total">506</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/MDG/all-finance.html">Full table &mdash; 518 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/MDG/all-finance.html">Full table &mdash; 519 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/MDG/MDG-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -65,7 +65,7 @@ place: MDG
 <tbody>
 <tr><th scope="row">Connectivity</th><td class="num">49</td><td class="num">&lt;1</td><td class="num">135</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">184</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">143</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">143</td></tr>
-<tr><th scope="row">Digital Payments and Fintech</th><td class="num">22</td><td class="num">30</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">53</td></tr>
+<tr><th scope="row">Digital Payments and Fintech</th><td class="num">22</td><td class="num">30</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">53</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">47</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">47</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">1</td><td class="num">5</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">6</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">5</td><td class="num zero"></td><td class="num total">5</td></tr>
@@ -80,6 +80,6 @@ place: MDG
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/MDG/finance.html">Full table &mdash; 76 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/MDG/finance.html">Full table &mdash; 77 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/MDG/MDG-nonstate.csv" download>&darr; Download CSV</a>
 </div>
