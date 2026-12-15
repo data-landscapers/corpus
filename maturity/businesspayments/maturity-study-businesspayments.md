@@ -29,8 +29,8 @@ Asked in order. Each is answered with a date and a link.
 | # | Question | A yes is |
 |---|---|---|
 | 1 | Is e-procurement under way? | A source from the last three years says an e-procurement system is procured, being built or piloted |
-| 2 | Is an e-procurement system in service? | A source from the last three years says government tenders are published or bid online through a system in service |
-| 3 | Does it run end to end across government? | A source from the last three years says e-procurement runs from tender to award or payment, or is required of all public bodies |
+| 2 | Is an e-procurement system in service? | A source from the last three years says government tenders are published or bid online through a system in service; supplier registration or procurement planning alone is not that |
+| 3 | Does it run end to end across government? | A source from the last three years says e-procurement runs from tender to award or payment, or a requirement now in force obliges all public bodies to use it; a later start date or a rollout target is not one |
 | 4 | Does most procurement run through it? | A source from the last three years gives a figure showing half or more of government tenders, contracts or procurement spending run through the e-procurement system |
 
 ## 3. The ladders
@@ -44,6 +44,8 @@ Asked in order. Each is answered with a date and a link.
 | 3 In service | Yes to 2 |
 | 4 End to end | Yes to 3 |
 | 5 Use reported | Yes to 4 |
+
+**What counts at 3 and 4** *(rebuild, 2026-12-14)*. The wording of questions 2 and 3 now states what the 2026-10-23 rebuild and the arrivals reads applied: registration or planning modules alone are not a system in service, and a requirement dated in the future is not yet one.
 
 **Volume, and its own end-to-end yes** *(Bill, 2026-12-14, message 221)*. A usage figure no longer answers question 3: end to end is shown by its own row, as every step is, and `later_yes` is withdrawn. Question 4 needs evidence of volume, a figure showing half or more of tenders, contracts or spending through the system; a count of tenders, awards or value with no share does not answer it, and nor does a count of public bodies or users registered. Benin, Djibouti, Libya, Senegal and Tunisia, with no end-to-end yes in the window, fall 5→3. Cameroon, Ghana (utilisation about 45%), Kenya, Liberia, Malawi, South Africa, Tanzania, Uganda and Zambia, with counts and no share of half or more, fall 5→4; Ghana's 2023 mandate for all public entities, enforced from January 2026, answers question 3. Ethiopia (65% of government procurement electronic in EFY 2016) and Mauritius (4,938 of 8,757 contracts in 2023/24) hold at 5.
 

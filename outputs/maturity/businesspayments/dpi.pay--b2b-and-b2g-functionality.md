@@ -1,6 +1,6 @@
 # B2B and B2G functionality: b2b and b2g functionality
 
-*As at 2026-10-23.*
+*As at 2026-12-14.*
 
 ## The norm
 
@@ -162,6 +162,7 @@ A government e-procurement portal was in service in 2026; no source found says w
 A single government e-procurement platform was in service in 2023; no source found says whether all public bodies must use it.
 
 - The Minister of Finance and Budget's communication to the Council of Ministers states that the SIGOMAP dematerialised procurement application, piloted with seven structures and then extended, is now the sole platform for managing public procurement, and that dematerialisation cut bid-document processing from 9.9 to 6.5 days in 2023 ([source, 2023-12](https://www.marchespublics.ci/uploads/doc/Projet_CCM_March%C3%A9s_2023.pdf)).
+- At a 13 August 2024 working session with a Congolese delegation, Ivory Coast's public procurement directorate (DGMP) presented SIGOMAP, a dematerialised procurement system with separate spaces for economic operators and the administration, and a call centre supporting its use, as the product of work since 2002 ([source, 2024-08-13](https://www.marchespublics.ci/actualite/actualitedetail/cooperation-une-delegation-congolaise-s-inspire-de-l-experience-ivoirienne-en-matiere-de-dematerialisation-des-marches-publics938)).
 
 ### Djibouti: 3 Established
 
@@ -209,6 +210,7 @@ Government tenders were published online in 2026; no source found says whether b
 - Sierraloaded reports the National Public Procurement Authority launched the Procurement Requisition and Bid Publication modules of the Salone e-GP System on 7 July 2026, enabling online publication of procurement opportunities ([source, 2026-07-07](https://sierraloaded.sl/news/nppa-unveils-new-salone-e-gp-modules/)).
 - Sierraloaded reports the National Public Procurement Authority launched an online e-GP Portal for supplier registration and access to tender notices, announced in Public Notice Circular 02-2025 ([source, 2026-01-06](https://sierraloaded.sl/news/nppa-online-portal-modernize-public-procurement/)).
 - NPPA chief executive Fodie Konneh said the Salone e-GP System has had its Procurement Requisition and Bid Publication modules soft-launched, after the User Management, Supplier Registration, Price Norm and Annual Procurement Planning modules were deployed ([source, 2026-07-10](https://sierraloaded.sl/news/nppa-afdb-review-public-procurement-reforms/)).
+- Vice President Jalloh highlighted the official launch on 8 December of the first phase of Sierra Leone's electronic procurement system, which is being rolled out in phases across ministries, departments, agencies and local councils; he said more than 500 firms had registered on the Salone e-GP platform since January 2026 ([source, 2026-12-08](https://sierraleonews.com/2026/12/14/sierra-leone-opens-african-procurement-assembly-reform-agenda/)).
 
 ### Tunisia: 3 Established
 
