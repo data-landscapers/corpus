@@ -368,7 +368,7 @@ Every measure in the World Bank's 2025 index that asks whether Algeria publishes
 ### US / hyperscaler activities
 <!-- geopol.usa -->
 
-[On 3 December 2026 the US chargé d'affaires and the telecoms minister discussed AI, non-geostationary satellite networks and the protection of critical infrastructure](https://www.wearetech.africa/fr/fils/actualites/tech/telecoms-superintelligence-cybersecurite-les-etats-unis-discutent-avec-l-algerie). No agreement was announced, and no US government programme or platform operator had a stated role in Algeria's digital estate as at December 2026.
+[On 3 December 2026 the US chargé d'affaires met the telecoms minister](https://www.wearetech.africa/fr/fils/actualites/tech/telecoms-superintelligence-cybersecurite-les-etats-unis-discutent-avec-l-algerie). [They discussed AI, non-geostationary satellite networks and the protection of critical infrastructure](https://www.wearetech.africa/fr/fils/actualites/tech/telecoms-superintelligence-cybersecurite-les-etats-unis-discutent-avec-l-algerie). No agreement was announced. As at December 2026 no US government programme or platform operator had a stated role in Algeria's digital estate.
 
 ### China activities
 <!-- geopol.china -->
