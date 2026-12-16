@@ -13,7 +13,7 @@ Agenda 2063, Goal 20, and the African Union's Digital Transformation Strategy 20
 | 1 Absent | A dated source says the state budget gives no money to digital programmes, or that they are paid for wholly by donors and lenders |
 | 2 Preparing | Yes to 1: the budget gives money to digital transformation |
 | 3 Establishing | Yes to 1 and 2: and the money rose in the latest budget |
-| 4 Operating | Yes to 1, 2 and 3: and the government said it must be paid for at home, and acted |
+| 4 Operating | Yes to 1, 2 and 3: and a fund or levy was created or is at work, or money followed a stated commitment to pay at home |
 | 5 Mature | Yes to all four: and most of the money was spent |
 
 ## Countries by stage
@@ -40,7 +40,7 @@ The universal service fund signed its first rural subsidies in 2026 and 2025 dig
 
 ### South Africa: 5 Mature
 
-The digital and postal access budget rises for 2026/27 and the universal service fund spent 1.09 billion rand in 2025/26; nothing further is unknown.
+The digital lines held for both years rose 5.2 per cent for 2026/27, and the universal service fund spent 1.09 billion rand in 2025/26.
 
 - The fund's actual expenditure in 2025/26 was R1,087.904 million against R54.987 million DCDT drawdown and R1,685 million rollover funds, leaving about R652.083 million unspent; both collections and spending are given, the spending figure supplied by USAASA ([source, 2026](https://pmg.org.za/committee-question/41023/)).
 - ICASA collected R1,287,583,749 for the Universal Service and Access Fund over 2021/22 to 2025/26, R281,177,935 in 2025/26 and R251,411,657 in 2024/25, per the Minister's oral reply to question 763; USAASA administers the spending ([source, 2026](https://pmg.org.za/committee-question/41023/)).
@@ -144,8 +144,8 @@ Central African Republic's 2026 budget raises digital lines 15 per cent; no sour
 
 Digital lines in the 2026 budget total 541.6 million Comorian francs against 444.3 million in 2025; no fund or levy is known.
 
-- The same service rose from KMF 0 in the 2025 rectificative finance law to KMF 277 128 000 in the 2026 finance law (budget years 2025 and 2026) ([source, 2026-01-16](https://finances.gouv.km/wp-content/uploads/2026/01/Decret-N26-003PR-du-16-jan-2026.pdf)).
-- The 2026 finance law (decree 26-003/PR of 16 January 2026) appropriates KMF 277 128 000 to the Direction Générale de Système d'Information et de Communication (service 08 0825, finance ministry), of which KMF 70 000 000 is investment, funded from domestic revenue ([source, 2026-01-16](https://finances.gouv.km/wp-content/uploads/2026/01/Decret-N26-003PR-du-16-jan-2026.pdf)).
+- Budget tables: the 8 digital line(s) held in both 2025 and 2026 total 541,558,972 KMF for 2026, higher than the same lines for 2025, +21.9 per cent; 15 lines are held for 2026. Dated by the budget document ([source, 2026-01-16](https://finances.gouv.km/wp-content/uploads/2026/01/Decret-N%C2%B026-003PR-du-16-jan-2026-portant-Prom-Loi-25-020AU-portant-Loi-de-Finan.pdf)).
+- Budget tables: the budget for 2026 gives 988,288,332 KMF to 15 digital line(s). Dated by the budget document ([source, 2026-01-16](https://finances.gouv.km/wp-content/uploads/2026/01/Decret-N%C2%B026-003PR-du-16-jan-2026-portant-Prom-Loi-25-020AU-portant-Loi-de-Finan.pdf)).
 
 ### Djibouti: 3 Established
 

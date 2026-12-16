@@ -32,7 +32,7 @@ Asked in order. Each is answered with a date and a link.
 |---|---|---|
 | 1 | Has the state budget given money to digital transformation in the last three years? | A finance law, budget estimate or dated story naming an amount for a digital ministry, a digital agency or a named digital programme or project, in a budget year from 2024 |
 | 2 | Is that money higher in the latest budget than in the one before? | The digital ministry's budget, or the digital lines held for both years taken together, higher in the latest budget year than the year before, in the country's own currency. **Lower or the same is a no** |
-| 3 | Has the government said digital transformation must be paid for from the country's own resources, and acted on it, in the last three years? | A dated statement by the head of state, a minister, a budget speech or a national strategy, **and** an act that follows it: a fund, levy or tax assigned to digital programmes by law, or state money put to the programme the statement named. A law creating such a fund or levy is both at once |
+| 3 | In the last three years, has a fund or levy for digital programmes been at work, or has the government acted on saying they must be paid for at home? | A fund, levy or tax assigned to digital programmes by law that was created, collected money or paid for a project, with or without a statement; **or** a dated statement by the head of state, a minister, a budget speech or a national strategy, followed by state money put to the programme it named |
 | 4 | Was most of the money actually spent? | A budget execution report, settlement law or audited accounts for the digital ministry, agency or programme, or a fund's published account, for a year from 2024, showing half or more of what was budgeted or available was actually spent |
 
 ## 3. The ladders
@@ -44,13 +44,13 @@ Asked in order. Each is answered with a date and a link.
 | 1 Absent | A dated source says the state budget gives no money to digital programmes, or that they are paid for wholly by donors and lenders |
 | 2 Preparing | Yes to 1: the budget gives money to digital transformation |
 | 3 Establishing | Yes to 1 and 2: and the money rose in the latest budget |
-| 4 Operating | Yes to 1, 2 and 3: and the government said it must be paid for at home, and acted |
+| 4 Operating | Yes to 1, 2 and 3: and a fund or levy was created or is at work, or money followed a stated commitment to pay at home |
 | 5 Mature | Yes to all four: and most of the money was spent |
 
 - **Corpus's own budget tables answer three of the four before anything is read**: a digital line from 2024 or later for 52 countries, lines in both of the last two budget years for 44, and an amount spent for 28.
 - **A fall in the latest budget is a no to question 2 and stops the count, whatever comes after.**
 - **Published spending does not answer the questions before it.** Each of questions 2 and 3 is answered on its own evidence. A yes to question 3 answers question 1 and never question 2.
-- **A statement with no act is noted and is not a yes; nor is an act with no statement**, except a law that creates a fund or levy, which is both.
+- **A statement with no act is noted and is not a yes; nor is an act with no statement**, except a fund, levy or tax assigned by law.
 - **A fund in an old law counts as the act only where a dated source from the last three years has it collecting money or paying for a project.** The row as it stands puts South Sudan at stage 4 on its 2012 Act alone.
 - **A fund abolished, or whose law is repealed, is no longer an act from that date.** Cameroon's telecommunications fund was abolished in 2024 and Mauritania's decree repealed in July 2026.
 - **A statement about raising taxes or domestic revenue in general is not a yes.** It has to name digital transformation, the digital sector or a named digital programme.
