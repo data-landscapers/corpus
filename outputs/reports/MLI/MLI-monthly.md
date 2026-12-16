@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: MLI
-ledger_rows: 34
+ledger_rows: 35
 not_held: 1
-record: 46164ad27ea2
+record: 9e1192020422
 ---
 
 # News, Nov – Dec 2026
@@ -441,6 +441,20 @@ Mali's trade directorate, the DGCC, launched the pilot phase of digital import c
 **[Abdoulaye Imrane Toure  sur la modernisation de l'administration domaniale et foncière : "A travers ce portail électronique, notre ambition est de rapprocher davantage l'Administration foncière des citoyens"](https://www.maliweb.net/immobilierdomaines-fonciers/abdoulaye-imrane-toure-sur-la-modernisation-de-ladministration-3121975.html)** — Maliweb (Aujourd'hui-Mali), 28 November 2026
 
 Summarised under [Registries](#registries).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sigui-Dolo driving licence and vehicle registration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Immatriculation des motos et tricycles : La DGT facilite les démarches grâce à une application](https://lessor.ml/posts/immatriculation-des-motos-et-tricycles-la-dgt-facilite-les-demarches-grace-a-une-application-6b21956c5fa93)** — L'Essor, 15 December 2026
+
+Sigi Dolo takes motorbike and tricycle registration files by phone, with tracking and TresorPay payment.
 
 </div>
 
