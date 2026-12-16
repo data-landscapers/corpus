@@ -29,8 +29,9 @@ to fix the claim (RENDER.md). `left out, financier not placed` is the one warnin
 hold: it drops rows, it falsifies nothing. Exit 0 either way; exit 1 only on a real failure.
 
 Needs PowerPoint (COM, via pywin32). It attaches to a running PowerPoint without touching what
-is open there, and quits only an instance it started. **PowerPoint failing to start is a hold,
-not a failure**: the published slides stay and `FINANCE-SLIDES: held` says so.
+is open there, starts it itself when COM cannot (`powerpoint()`), and quits only an instance it
+started. **PowerPoint failing to start is a hold, not a failure**: the published slides stay
+and `FINANCE-SLIDES: held` says so.
 """
 from __future__ import annotations
 import argparse, hashlib, html, os, re, subprocess, sys, tempfile
@@ -115,11 +116,39 @@ def slides(pptx: Path) -> list[tuple[str, str, str]]:
     return out
 
 
+def powerpoint():
+    """The PowerPoint application object. COM's own launch failed with *Server execution failed*
+    on 2026-12-16 where PowerPoint opened by hand worked, so on that failure PowerPoint is started
+    as a click would start it, minimised, and COM attaches to it; it is quit after the export like
+    any instance this script started."""
+    import time, winreg, win32com.client
+    try:
+        return win32com.client.Dispatch("PowerPoint.Application")
+    except Exception:
+        pass
+    with winreg.OpenKey(winreg.HKEY_LOCAL_MACHINE,
+                        r"SOFTWARE\Microsoft\Windows\CurrentVersion\App Paths\powerpnt.exe") as k:
+        exe = winreg.QueryValue(k, None)
+    si = subprocess.STARTUPINFO()
+    si.dwFlags |= subprocess.STARTF_USESHOWWINDOW
+    si.wShowWindow = 7                                 # SW_SHOWMINNOACTIVE: no focus taken
+    subprocess.Popen([exe], startupinfo=si)
+    for _ in range(30):
+        time.sleep(2)
+        try:
+            app = win32com.client.Dispatch("PowerPoint.Application")
+            app.Presentations.Count                    # a half-started instance fails here
+            return app
+        except Exception:
+            continue
+    raise RuntimeError("PowerPoint started but COM could not attach within a minute")
+
+
 def export(pptx: Path, names: list[str], into: Path) -> None:
     """PowerPoint draws each slide named in `names` (blank: skip) to `into/{name}.png`."""
-    import pythoncom, win32com.client
+    import pythoncom
     pythoncom.CoInitialize()
-    app = win32com.client.Dispatch("PowerPoint.Application")
+    app = powerpoint()
     had = app.Presentations.Count                      # Bill's own, if PowerPoint is running
     pres = app.Presentations.Open(str(pptx), True, False, False)   # read-only, untitled, no window
     try:
