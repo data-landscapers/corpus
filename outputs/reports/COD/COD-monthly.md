@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: COD
-ledger_rows: 55
+ledger_rows: 57
 not_held: 6
-record: e864f1721793
+record: 253276d3e4aa
 ---
 
 # News, Nov – Dec 2026
@@ -162,6 +162,20 @@ The Democratic Republic of the Congo's National Assembly declared a public procu
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Enabling law for ordonnances-lois over the 2026-27 recess</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Projet de loi d’habilitation: la réforme de la DGM, de l’ANR et de la cyberdéfense recalée, l’Assemblée nationale habilite le gouvernement à légiférer sur seulement 16 matières, dont la réforme du Code de procédure pénale](https://actualite.cd/2026/12/15/projet-de-loi-dhabilitation-la-reforme-de-la-dgm-de-lanr-et-de-la-cyberdefense-recalee)** — ACTUALITE.CD, 15 December 2026
+
+Cyber defence, DGM and ANR reforms deferred to March 2027; population identification kept among 16 matters.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -213,6 +227,28 @@ DR Congo's digital economy minister, Augustin Kibassa, closed a meeting of state
 **[RDC : adoption de trois projets de loi de ratification d’accords de financement (Conseil des ministres) - ACP](https://acp.cd/nation/rdc-adoption-de-trois-projets-de-loi-de-ratification-daccords-de-financement-conseil-des-ministres/)** — Agence Congolaise de Presse, 21 November 2026
 
 The Democratic Republic of the Congo's Council of Ministers adopted a bill ratifying credit CCD 120503Y from the French Development Agency. The credit is worth EUR 70 million for a project supporting computerised resource mobilisation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Development Bank contribution to the second census</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : le Fonds africain de développement apportera 90 millions de dollars pour le recensement de la population](https://www.afdb.org/fr/news-and-events/press-releases/rdc-fonds-africain-developpement-apportera-90-99349)** — African Development Bank Group, 11 December 2026
+
+Board approved USD 90m ADF loan on 9 December 2026: USD 65m for the census, USD 25m for mining.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : la BAD approuve un financement de 90 millions USD pour le recensement et la gouvernance économique](https://actualite.cd/2026/12/14/rdc-la-bad-approuve-un-financement-de-90-millions-usd-pour-le-recensement-et-la)** — ACTUALITE.CD, 14 December 2026
+
+African Development Fund loan of USD 90m: USD 65m for the census, USD 25m for mining; government adds USD 30m.
 
 </div>
 
@@ -458,7 +494,7 @@ DR Congo's 2027 draft finance law schedules CDF 264.3 billion for its identifica
 
 **[DRC Awards 15-Year National ID Card Production Contract to Margins ID Group](https://techafricanews.com/2026/12/14/drc-awards-15-year-national-id-card-production-contract-to-margins-id-group/)** — Tech Africa News, 14 December 2026
 
-ICPS, a subsidiary of Margins ID Group, is to make the DR Congo's national identity cards under a 15-year public-private partnership with the identification office, ONIP, Tech Africa News reported in December 2026.
+ICPS, a subsidiary of Margins ID Group, is to make the DR Congo's national identity cards, Tech Africa News reported in December 2026. The work falls under a 15-year public-private partnership with the identification office, ONIP.
 
 </div>
 
