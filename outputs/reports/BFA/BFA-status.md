@@ -1,12 +1,12 @@
 ---
 title: Burkina Faso: status report
-compiled: 2026-12-14
+compiled: 2026-12-16
 place: BFA
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-25
 intersections_read: 9
-sources_cited: 256
+sources_cited: 258
 sections_written: 39
 not_established: 0
 acquire_lines: 62
@@ -242,7 +242,7 @@ Five of the seven core systems — financial management, tax, human resources, p
 
 [Automated camera enforcement of the Highway Code went live at midnight on 1 August 2026](https://lefaso.net/spip.php?article148326). The system [in its first month recorded 19,910 offences — seven in ten for no seatbelt, the rest speeding, red lights and phones at the wheel](https://www.agenceecofin.com/actualites-numerique/0709-141342-burkina-faso-260-000-d-amendes-generes-par-la-video-verbalisation-en-un-mois). They were [generating CFA 146.6 million in fines, of which CFA 16.1 million had been collected by 4 September 2026](https://www.agenceecofin.com/actualites-numerique/0709-141342-burkina-faso-260-000-d-amendes-generes-par-la-video-verbalisation-en-un-mois).
 
-[The UN E-Government Development Index put Burkina Faso at 0.2895, 175th of 193 states](https://publicadministration.un.org/egovkb/en-us/Data-Center) (2024). [The national government service portal is informational rather than transactional](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset) (2025). [None of the six portal capabilities the index tracks are in place](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset) (2025). [There is no electronic government procurement system](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset) (2025). [The e-Burkindi platform's procurement-planning module had reached a pilot with ministries by 2025](https://ouaganews.net/burkina-759-des-marches-publics-par-procedures-exceptionnelles-en-2025/). [Direct awards and restricted tenders rose to 75.9% of contract value in 2025, against a 15% ceiling](https://ouaganews.net/burkina-759-des-marches-publics-par-procedures-exceptionnelles-en-2025/).
+[The UN E-Government Development Index put Burkina Faso at 0.2895, 175th of 193 states](https://publicadministration.un.org/egovkb/en-us/Data-Center) (2024). [The national government service portal is informational rather than transactional](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset) (2025). [None of the six portal capabilities the index tracks are in place](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset) (2025). [There is no electronic government procurement system](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset) (2025). [The e-Burkindi platform's procurement-planning module had reached a pilot with ministries by 2025](https://ouaganews.net/burkina-759-des-marches-publics-par-procedures-exceptionnelles-en-2025/). [In July 2026 the platform was 61 per cent deployed, with full operation expected in 2027](https://faso7.com/2026/07/24/burkina-faso-cloture-du-34%E1%B5%89-forum-des-controleurs-financiers-axe-sur-la-dematerialisation/). [By December 2026 its public portal carried the daily procurement bulletin and open tender notices](https://eburkindi.finances.bf/). [Direct awards and restricted tenders rose to 75.9% of contract value in 2025, against a 15% ceiling](https://ouaganews.net/burkina-759-des-marches-publics-par-procedures-exceptionnelles-en-2025/).
 
 [Taxpayers file declarations including VAT through the eSINTAX portal](https://esintax.bf/) and [register, file and pay tax online](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset) (2025). [A national electronic criminal record service runs at ecasier-judiciaire.gov.bf](https://ecasier-judiciaire.gov.bf/) (2025). It was joined in [December 2025 by online criminal complaint and case tracking, a prison visit permit service and an online commercial register service](https://burkina24.com/2025/12/15/justice-et-transformation-numerique-le-burkina-faso-passe-a-la-vitesse-superieure-avec-un-triple-lancement/). [By 31 October 2026 the justice ministry had deployed its prison communication-permit platform in seven courts and prisons](https://www.sidwaya.info/2026/12/06/amendes-penales-5-274-174-993-f-cfa-recouvres-au-31-octobre-2026/). [On 9 December 2026 it launched online auctions of seized assets, online referral to investigating judges and administrative-court filing](https://burkina24.com/2026/12/09/burkina-faso-trois-plateformes-numeriques-lancees-pour-moderniser-la-justice/).
 

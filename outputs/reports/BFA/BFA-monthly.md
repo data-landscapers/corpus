@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: BFA
-ledger_rows: 41
+ledger_rows: 42
 not_held: 6
-record: 6e7de4ab0824
+record: 9a1eab3c59f5
 ---
 
 # News, Nov – Dec 2026
@@ -493,6 +493,20 @@ Burkina Faso's parliament reported on 24 November 2026 that the VENEEM civil-reg
 </div>
 
 ### Other GovTech and e-Gov
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic government procurement system (e-GP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Accueil - eBurkindi](https://eburkindi.finances.bf/)** — eBurkindi, 1 December 2026
+
+Burkina public-procurement portal home: daily bulletin No 175 and open maintenance and catering notices, December 2026.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
