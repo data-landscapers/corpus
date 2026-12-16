@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: MWI
-ledger_rows: 53
+ledger_rows: 54
 not_held: 28
-record: 1c3cc5f611f9
+record: a8245eb22532
 ---
 
 # News, Nov – Dec 2026
@@ -87,6 +87,20 @@ Malawi's regulator MACRA has begun work on a framework against online audiovisua
 **[AI-driven growth could hit 4 percent](https://times.mw/ai-driven-growth-could-hit-4-percent/)** — The Times, 9 December 2026
 
 Malawi's information minister said the government is preparing an AI policy with UNDP support. A legal framework is to follow. At the same summit, TNM's chief executive said AI could raise economic growth by up to 4 per cent by 2030.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Taxi permit rules applied to app-based ride-hailing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sky e-Ride boss fires back](https://malawi24.com/2026/12/15/sky-e-ride-boss-fires-back/)** — Malawi24, 15 December 2026
+
+Malawi impounds an electric ride-hail car over number plates; Sky e-Ride says the law has not caught up.
 
 </div>
 
