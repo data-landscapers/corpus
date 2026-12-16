@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: MOZ
-ledger_rows: 57
+ledger_rows: 59
 not_held: 15
-record: 7bb1065a72a9
+record: ffe0c62f13f8
 ---
 
 # News, Nov – Dec 2026
@@ -208,7 +208,7 @@ Mozambique's parliament approved a bill amending the 2016 telecommunications law
 
 **[INCM ganha poderes para desligar serviços de telefonia e internet em casos de emergências graves](https://opais.co.mz/incm-ganha-poderes-para-desligar-servicos-de-telefonia-e-internet-em-casos-de-emergencias-graves/)** — O País, 14 December 2026
 
-Mozambique's parliament approved a revised telecommunications law on 14 December 2026, reported as a first, general vote by one outlet and as awaiting promulgation by another. It would allow court-ordered suspension of phone or internet services in serious emergencies, and judge-ordered retention of call and location data.
+Mozambique's parliament approved a revised telecommunications law on 14 December 2026. One outlet reported this as a first, general vote; another said the law awaits promulgation. It would allow court-ordered suspension of phone or internet services in serious emergencies. Judges could also order retention of call and location data.
 
 </div>
 
@@ -239,6 +239,20 @@ Mozambique's ICT institute INTIC had registered over 300 electronic service inte
 **[Governo insta jovens a adoptarem cultura de segurança digital](https://aimnews.org/2026/12/07/governo-insta-jovens-a-adoptarem-cultura-de-seguranca-digital/)** — AIM (Agência de Informação de Moçambique), 7 December 2026
 
 Mozambique's communications minister spoke on 7 December 2026 about the Personal Data Protection bill, already lodged in parliament. The minister said it is due for consideration in the current legislature's sixth ordinary session. Public prosecutor data count 39,625 cyber incidents in 2025, 78% of them payment and computer fraud.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Criminal investigation service interception of encrypted calls</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique: SERNIC expert attributes intercepted encrypted call to Mondlane](https://clubofmozambique.com/news/mozambique-sernic-expert-attributes-intercepted-encrypted-call-to-mondlane/)** — Club of Mozambique, 15 December 2026
+
+Police expert tells Supreme Court encrypted calls were intercepted under court order with no set period.
 
 </div>
 
@@ -277,6 +291,14 @@ A Maseru Declaration on child online protection, dated 5 December 2026, lists ni
 **[Children call on Southern African leaders to make the digital world safer at regional children's rights gathering](https://www.unicef.org/esa/press-releases/children-call-southern-african-leaders-make-digital-world-safer-regional-childrens)** — UNICEF Eastern and Southern Africa, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 UNICEF said children from seven Southern African countries presented recommendations in the Maseru Declaration at a regional gathering in Lesotho on 4 and 5 December 2026. They called for stronger safeguards against online harm, ways to report abuse without blame, and a say in policies and technologies that affect them. They also raised the possible misuse of AI.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maseru Declaration: nine SADC countries pledge to protect children online](https://lesothotribune.co.ls/maseru-declaration-sadc-child-online-protection/)** — Lesotho Tribune, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine SADC countries pledge regional child online protection.
 
 </div>
 
@@ -771,6 +793,20 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 **[Presidente da República quer diáspora mais envolvida no desenvolvimento de Moçambique](https://presidencia.gov.mz/?p=3760)** — Presidência da República de Moçambique, 13 December 2026
 
 President Daniel Chapo said Mozambique is testing remote public-service procedures, with a citizen portal due to open in 2027. He said people, including those abroad, would be able to renew identity documents without visiting an office.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Experimental certidão negativa platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chapo destaca digitalização para facilitar empreendedorismo](https://www.jornalnoticias.co.mz/destaque/chapo-destaca-digitalizacao-para-facilitar-empreendedorismo/)** — Jornal Noticias, 14 December 2026
+
+President cites experimental online platform for the certidão negativa to ease business licensing.
 
 </div>
 
