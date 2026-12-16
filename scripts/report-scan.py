@@ -22,6 +22,12 @@ put it in front of every pass until the hold cleared, and it reappears on its ow
     python scripts/report-scan.py --mark NGA a b  # record slugs (and all the ledger cites) as considered
     python scripts/report-scan.py --sections NGA  # status sub-sections owed a whole re-read
     python scripts/report-scan.py --sections-read NGA  # stamp that re-read done today
+    python scripts/report-scan.py --packet NGA --out F # everything stage 4 reads for a unit, one file
+
+**`--packet`** *(housekeeping 261)*: stage 4's writers spent a quarter of their turns gathering
+what this writes in one call — the new slugs with title, topics, hub line and body, then the
+ledger's rows condensed (the first source only), then `gaps.csv`. Bodies are cut at `PACKET_BODY` characters; a record
+needing more is opened at its path, which the packet prints.
 
 **The set difference never looks back, so a count does it** *(strategic review 5, R76)*. A unit's
 sources ingested since its last whole read that touch a status sub-section are counted; past
@@ -70,6 +76,7 @@ REREAD_GAP = 14        # days a whole read stands before another can be owed
 # monthly rotation's to clear: counted from the start, KEN, NGA and ZAF each owed 30-plus
 # sub-sections, which is a unit review run inside the build, not a re-read.
 CLOCK_FLOOR = "2026-09-24"
+PACKET_BODY = 6000     # characters of each new record's body in --packet
 
 
 def units():
@@ -272,6 +279,58 @@ def sections_owed(unit, by_place=None, rows=None):
     return since, len(touched), owed
 
 
+def _body(path):
+    t = io.open(path, encoding="utf-8", errors="replace").read()
+    if t.startswith("---"):
+        end = t.find("\n---", 3)
+        t = t[end + 4:] if end > 0 else t
+    t = t.strip()
+    return t if len(t) <= PACKET_BODY else t[:PACKET_BODY] + f"\n[... cut at {PACKET_BODY} of {len(t)} characters]"
+
+
+def packet(unit, out, by_place):
+    """Write stage 4's reading for `unit` to `out`: new sources, the ledger, the gaps."""
+    import csv
+    want = unconsidered(unit, by_place)
+    recs = {}
+    for r in vault_lib.load_index():
+        d = r.get("d") or {}
+        slug = d.get("slug") or os.path.basename(r["path"])[:-3]
+        if slug in want and d.get("folder") == "raw" and r["path"].endswith(".md"):
+            recs[slug] = r
+    w = []
+    w.append(f"# Stage 4 packet: {unit}, {len(want)} new slug(s)\n")
+    for slug in sorted(want):
+        r = recs.get(slug)
+        if not r:
+            w.append(f"## {slug}\n(not found in the index)\n")
+            continue
+        fm = r.get("fm") or {}
+        w.append(f"## {slug}\npath: {r['path']}\ntitle: {fm.get('title', '')}\n"
+                 f"published: {fm.get('published', '')}  type: {fm.get('type', '')}  "
+                 f"topics: {', '.join(map(str, fm.get('topics') or []))}\n"
+                 f"hub_line: {fm.get('hub_line', '')}\n\n{_body(r['path'])}\n")
+    led = os.path.join(REPORTS, unit, "ledger.csv")
+    w.append("# Ledger: row_id | status | movement | published | name | sources cited (newest first)\n")
+    if os.path.isfile(led):
+        for row in csv.DictReader(io.open(led, encoding="utf-8", newline="")):
+            if vault_lib.blank_csv_row(row):
+                continue
+            src = [x for x in (row.get("sources") or "").replace(";", "|").split("|") if x.strip()]
+            w.append(" | ".join([*(row.get(k, "") or "" for k in
+                                   ("row_id", "status", "movement", "published", "name")),
+                                 f"{len(src)}: {src[0] if src else '-'}"]))
+    gaps = os.path.join(REPORTS, unit, "gaps.csv")
+    w.append("\n# Gaps: row_id | name | what would settle it\n")
+    if os.path.isfile(gaps):
+        for row in csv.DictReader(io.open(gaps, encoding="utf-8", newline="")):
+            if vault_lib.blank_csv_row(row):
+                continue
+            w.append(" | ".join(row.get(k, "") or "" for k in ("row_id", "name", "what_would_settle_it")))
+    io.open(out, "w", encoding="utf-8", newline="\n").write("\n".join(w) + "\n")
+    return len(want)
+
+
 def main():
     sys.stdout.reconfigure(newline="\n")  # --slugs is piped; a Windows \r breaks slugs and paths
     ap = argparse.ArgumentParser()
@@ -287,6 +346,8 @@ def main():
                          f"and {REREAD_GAP} days since the unit's last whole read)")
     ap.add_argument("--sections-read", metavar="UNIT",
                     help="stamp today as the unit's last sub-section re-read")
+    ap.add_argument("--packet", metavar="UNIT", help="write stage 4's reading for a unit to --out")
+    ap.add_argument("--out", metavar="FILE")
     ap.add_argument("--today", default=None)
     a = ap.parse_args()
 
@@ -318,6 +379,12 @@ def main():
         return
     by_place = sources_by_place()
     done = units()
+    if a.packet:
+        if not a.out:
+            ap.error("--packet needs --out FILE")
+        n = packet(a.packet, a.out, by_place)
+        print(f"{a.packet}: packet of {n} new slug(s) written to {a.out}")
+        return
     if a.slugs:
         left = sorted(unconsidered(a.slugs, by_place))
         print("\n".join(left))
