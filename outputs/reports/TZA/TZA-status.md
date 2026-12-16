@@ -1,12 +1,12 @@
 ---
 title: Tanzania: status report
-compiled: 2026-12-14
+compiled: 2026-12-16
 place: TZA
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 12
-sources_cited: 326
+sources_cited: 327
 sections_written: 39
 not_established: 0
 acquire_lines: 45
@@ -55,12 +55,12 @@ The [Personal Data Protection Act No. 11 of 2022](https://www.mawasiliano.go.tz/
 
 [Payments out of Tanzania ran through the East African Payment System and SADC-RTGS, not the instant-payment system](https://web.archive.org/web/20250618091640/https://bot.go.tz/Publications/Regular/Annual%20Report/en/2025032515311662.pdf), in 2025. [A Tanzania–Rwanda instant-payment corridor was still being worked through at a technical meeting in Zanzibar](https://www.thecitizen.co.tz/tanzania/business/eac-advances-tanzania-rwanda-cross-border-digital-payments-integration-5523374) in July 2026. [At the Monetary Affairs Committee's July 2026 meeting the single East African currency target stayed at 2031](https://www.eac.int/documents?controller=download&task=download.file&file=84a90aa8-df68-461c-9541-d0e124507d2f&name=29th%20EAC%20MAC%20Communique.pdf.pdf). [The committee minuted that no partner state, Tanzania included, had met all four primary convergence criteria](https://www.eac.int/documents?controller=download&task=download.file&file=84a90aa8-df68-461c-9541-d0e124507d2f&name=29th%20EAC%20MAC%20Communique.pdf.pdf). [Its remedy is a peer review mechanism for macroeconomic surveillance](https://www.eac.int/documents?controller=download&task=download.file&file=84a90aa8-df68-461c-9541-d0e124507d2f&name=29th%20EAC%20MAC%20Communique.pdf.pdf).
 
-[In February 2026 the Pan African Postal Union's Secretary General named Tanzania's addressing work and its UPU S42 certification a benchmark for the continent](https://ippmedia.com/the-guardian/news/local-news/read/tanzania-registers-12-million-housing-addresses-to-boost-digital-governance-2026-02-09-105732). [He said that without harmonised addressing e-commerce cannot scale](https://ippmedia.com/the-guardian/news/local-news/read/tanzania-registers-12-million-housing-addresses-to-boost-digital-governance-2026-02-09-105732).
+[In February 2026 the Pan African Postal Union's Secretary General named Tanzania's addressing work and its UPU S42 certification a benchmark for the continent](https://ippmedia.com/the-guardian/news/local-news/read/tanzania-registers-12-million-housing-addresses-to-boost-digital-governance-2026-02-09-105732).
 
 [In October 2025 the state operator and the Congolese fibre company officialised a cable from Kigoma to Kalemie under Lake Tanganyika](https://afriqueitnews.com/tech-media/rdc-tanzanie-interconnexion-fibre-optique-pourrait-transformer-region/). [Its Kigoma land works were 5% complete in August 2026, with completion expected in April 2027](https://www.mawasiliano.go.tz/news/naibu-waziri-mkama-akagua-mradi-wa-mkongo-wa-taifa-kuunganisha-tanzania-na-drc).
 
 [East African Community ministers adopted a regional AI strategy and a regional digital transformation strategy on 31 October 2026](https://www.thecitizen.co.tz/tanzania/business/tanzania-eyes-east-africa-s-ai-leadership-as-regional-strategy-takes-shape-11239352). [Both were launched in Dar es Salaam on 7 December 2026, the digital strategy covering 2026–2031](https://www.therespondents.co.tz/2026/12/eac-moves-to-accelerate-digital.html). [The Community is preparing a mechanism to make regional digital projects investment-ready](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3642-east-africa-moves-to-deliver-an-integrated-digital-future-through-innovation,-investment-and-partnerships) (December 2026).
-[In August 2025 officials placed the country's data-governance work inside the African Union Data Policy Framework of 2022](https://www.mwananchi.co.tz/mw/habari/kitaifa/tanzania-yajipanga-ukinara-ulinzi-wa-data-uchumi-wa-kidijitali-afrika-5173946). [At the Geneva Global Dialogue on AI Governance in July 2026, Tanzania called for global AI rules that do not leave developing countries behind](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-calls-for-stronger-global-cooperation-on-ai-governance-5520194). [Tanzania scored 57.2 out of 100 for regional integration in 2023, 15th of 54](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-tz.pdf), up 1.5 points over the decade.
+[In August 2025 officials placed the country's data-governance work inside the African Union Data Policy Framework of 2022](https://www.mwananchi.co.tz/mw/habari/kitaifa/tanzania-yajipanga-ukinara-ulinzi-wa-data-uchumi-wa-kidijitali-afrika-5173946). [At the Geneva Global Dialogue on AI Governance in July 2026, Tanzania called for global AI rules that do not leave developing countries behind](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-calls-for-stronger-global-cooperation-on-ai-governance-5520194). [In December 2026 Tanzania and India launched a UN Group of Friends for Digital Public Infrastructure as its founding co-chairs](https://transcripts.un.org/en/asset/k1l/k1lmov8j6l). [Tanzania scored 57.2 out of 100 for regional integration in 2023, 15th of 54](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-tz.pdf), up 1.5 points over the decade.
 
 ### Standards
 <!-- gov.standards -->
