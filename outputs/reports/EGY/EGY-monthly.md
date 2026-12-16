@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: EGY
-ledger_rows: 102
-not_held: 28
-record: afc11407c793
+ledger_rows: 109
+not_held: 27
+record: e1be06ef831e
 ---
 
 # News, Nov – Dec 2026
@@ -20,6 +20,8 @@ record: afc11407c793
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -302,6 +304,48 @@ Egypt's draft law on exchanging tax information was before a Senate committee by
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill establishing a syndicate of digital content creators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ثورة تشريعية.. 16 مشروع قانون للاقتصاد الرقمي وحماية البيئة أمام النواب](https://www.youm7.com/story/2026/12/15/ثورة-تشريعية-16-مشروع-قانون-للاقتصاد-الرقمي-وحماية-البيئة-أمام/7656094)** — Youm7, 15 December 2026
+
+Member bills on AI in education, online disinformation and content creators go to House committees.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill regulating digital advertising and combating social-media disinformation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ثورة تشريعية.. 16 مشروع قانون للاقتصاد الرقمي وحماية البيئة أمام النواب](https://www.youm7.com/story/2026/12/15/ثورة-تشريعية-16-مشروع-قانون-للاقتصاد-الرقمي-وحماية-البيئة-أمام/7656094)** — Youm7, 15 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill regulating digital education and uses of artificial intelligence</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ثورة تشريعية.. 16 مشروع قانون للاقتصاد الرقمي وحماية البيئة أمام النواب](https://www.youm7.com/story/2026/12/15/ثورة-تشريعية-16-مشروع-قانون-للاقتصاد-الرقمي-وحماية-البيئة-أمام/7656094)** — Youm7, 15 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -340,7 +384,7 @@ Egypt's Financial Regulatory Authority issued Circular No. 11 of 2026, announced
 
 **[Amnesty exposes US and UK firms fuelling supply chains tied to human rights abuses](https://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/)** — Amnesty International, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
 
-Amnesty International reported in December 2026 that US firm Kryptos Logic supplied zero-day exploits to the spyware maker Intellexa between 2021 and 2024. Its forensic analysis indicates they were used against an Egyptian activist, Ahmed Eltantawy, and an Angolan journalist, Teixeira Cândido.
+Amnesty International reported in December 2026 that US firm Kryptos Logic supplied zero-day exploits to the spyware maker Intellexa. The supply ran between 2021 and 2024. Amnesty's forensic analysis indicates they were used against an Egyptian activist, Ahmed Eltantawy. An Angolan journalist, Teixeira Cândido, was also targeted.
 
 </div>
 
@@ -678,6 +722,20 @@ Vodafone Group told President El-Sisi on 10 December 2026 that it plans to inves
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">5G mobile service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ayman Gaber: EGP 18.1 Billion Infrastructure Investment Reinforces Vodafone Egypt's 5G Leadership and Supports AI](https://www.technotime.net/19458)** — Techno Time, 15 December 2026
+
+EGP 18.1bn infrastructure spend in FY2025-26; 5G sites past 4,000; AI-capable Ericsson RAN processor.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -705,6 +763,20 @@ Raya Holding said on 29 November 2026 that Raya Data Center will buy all of GPX 
 **[Raya Holding — acquisition of GPX Egypt, 2026](https://dailynewsegypt.com/2026/11/29/raya-holding-to-acquire-gpx-egypt-in-145m-deal/)** — Raya Holding for Financial Investments, 29 November 2026
 
 Raya Holding, through its Raya Data Center subsidiary, signed definitive agreements to acquire 100 per cent of GPX Egypt in a USD 145m equity transaction, announced on 29 November 2026. Africa50 is a strategic partner, with its contribution not stated. Closing is expected in the first half of 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EFG Holding enterprise agreement with AWS</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EFG Holding signs AWS enterprise agreement to move to cloud and AI](https://dailynewsegypt.com/2026/12/14/efg-holding-signs-aws-enterprise-agreement-to-move-to-cloud-and-ai/)** — Daily News Egypt, 14 December 2026
+
+Cairo financial group takes AWS cloud and AI tools under an enterprise agreement, December 2026.
 
 </div>
 
@@ -955,6 +1027,20 @@ Mastercard has enabled Android issuer wallets for its cardholders in Egypt, in l
 **[محافظ بنك السودان المركزي توقع مذكرة تفاهم مع محافظ البنك المركزي المصري](https://cbos.gov.sd/ar/news/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%AA%D9%88%D9%82%D8%B9-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%85%D8%B9-%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A)** — Central Bank of Sudan, 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a>
 
 The central banks of Sudan and Egypt signed a memorandum of understanding in Cairo on 26 November 2026. It covers settlement of trade payments, exchange of supervisory data and cooperation on payment systems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egypt Post customers' access to InstaPay</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«اقتصادية النواب» تناقش ضم عملاء البريد إلى «إنستا باى».. وتمنح مهلة أسبوع للرد النهائي](https://www.youm7.com/story/2026/12/14/«اقتصادية-النواب»-تناقش-ضم-عملاء-البريد-إلى-«إنستا-باى»-وتمنح/7655386)** — Youm7, 14 December 2026
+
+MPs give central bank and Egypt Post a week to explain why postal savers cannot use InstaPay.
 
 </div>
 
@@ -1271,6 +1357,28 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 **[وزيرا العدل والاتصالات يوقعان بروتوكولين لتطوير الشهر العقاري وإطلاق خدمات إلكترونية جديدة](https://www.youm7.com/story/2026/12/12/%D9%88%D8%B2%D9%8A%D8%B1%D8%A7-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%8A%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D8%A8%D8%B1%D9%88%D8%AA%D9%88%D9%83%D9%88%D9%84%D9%8A%D9%86-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D9%88%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA/7652709)** — Youm7, 12 December 2026
 
 Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+## Digitalisation
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
+<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+</nav>
+
+### Digitalisation of sub-national government
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Local Services Portal and governorate service platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[منال عوض لـ«اليوم السابع»: رسائل SMS لإخطار المواطنين بمراحل إنجاز طلباتهم](https://www.youm7.com/story/2026/12/14/منال-عوض-لـ«اليوم-السابع»-رسائل-SMS-لإخطار-المواطنين-بمراحل-إنجاز/7653531)** — Youm7, 14 December 2026
+
+Minister: 52 local services now fully online through lgs.gov.eg, with fees paid and SMS progress alerts.
 
 </div>
 
