@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: TZA
-ledger_rows: 68
+ledger_rows: 70
 not_held: 4
-record: ff839ba280ba
+record: 9a41fc964f67
 ---
 
 # News, Nov – Dec 2026
@@ -285,6 +285,20 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[East Africa moves to deliver an integrated digital future (EAC Digital Transformation and AI Strategies)](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3642-east-africa-moves-to-deliver-an-integrated-digital-future-through-innovation,-investment-and-partnerships)** — East African Community, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UN Group of Friends for Digital Public Infrastructure co-chair</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Launch of the Group of Friends for Digital Public Infrastructure (DPI)](https://transcripts.un.org/en/asset/k1l/k1lmov8j6l)** — United Nations Transcripts, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+India and Tanzania co-chair new UN member-state DPI forum; Zambia asks for financing, safeguards, interoperability.
 
 </div>
 
@@ -630,7 +644,7 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 
 **[Air Tanzania Deploys SITA Connect Go Across 15 Airports to Strengthen Network Security](https://airlines.africa/air-tanzania-deploys-sita-connect-go-across-15-airports-to-strengthen-network-security/)** — Airlines Africa, 13 December 2026
 
-Air Tanzania is installing SITA Connect Go, a secure software-defined network, at its Dar es Salaam headquarters and across 15 regional airports, according to a December 2026 report.
+Air Tanzania is installing SITA Connect Go, a secure software-defined network, according to a December 2026 report. It covers the Dar es Salaam headquarters and 15 regional airports.
 
 </div>
 
@@ -1024,6 +1038,20 @@ Tanzania has launched JamiiPocket, a phone wallet for documents such as birth ce
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Procurement appeals hearing recording and transcription system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PPAA kupambana na ucheleweshaji wa mashauri kwa teknolojia](https://www.mwananchi.co.tz/mw/habari/kitaifa/ppaa-kupambana-na-ucheleweshaji-wa-mashauri-kwa-teknolojia-11251290)** — Mwananchi, 15 December 2026
+
+Procurement appeals body to record and transcribe hearings electronically from 2027.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1221,6 +1249,14 @@ Summarised under [Connectivity](#connectivity).
 **[Tanzania accelerates digital transformation](https://dailynews.co.tz/tanzania-accelerates-digital-transformation/)** — Daily News Tanzania, 4 November 2026
 
 Tanzania's Universal Communications Service Access Fund (UCSAF) and the Tanzania Institute of Education signed a memorandum of understanding in October 2026. It covers investment in digital educational content and training for teachers. Daily News gives no signing day, terms or sum.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fursa za teknolojia kwenye elimu zikumbatie wasichana](https://www.mwananchi.co.tz/mw/habari/makala/elimu/fursa-za-teknolojia-kwenye-elimu-zikumbatie-wasichana-11250164)** — Mwananchi, 15 December 2026
+
+Mwananchi feature: digital-education programmes will miss girls without devices, power, data and safe use.
 
 </div>
 
