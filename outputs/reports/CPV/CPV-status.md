@@ -1,12 +1,12 @@
 ---
 title: Cape Verde: status report
-compiled: 2026-12-14
+compiled: 2026-12-16
 place: CPV
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 9
-sources_cited: 278
+sources_cited: 281
 sections_written: 39
 not_established: 0
 acquire_lines: 55
@@ -226,9 +226,9 @@ The central bank [is the largest shareholder in SISP, the card and interbank ope
 <!-- derived -->
 The digital capital budget is re-created every year and never spent: CVE 553,090,000 appropriated in 2024 and a printed literal zero executed; nothing appropriated in 2025, CVE 661,584,487 created in-year by virement, and 1.3 per cent of it spent.
 
-[Gov.cv launched in February 2026](https://expressodasilhas.cv/pais/2026/02/24/governo-lanca-portal-govcv-modernizar-os-servicos-publicos/101584) as a [web and app gateway to identity, tax, education, transport and social services](https://www.biometricupdate.com/202603/cabo-verde-central-african-republic-launch-digital-govt-platforms-to-streamline-service-access). [Since December 2024 the Portal de Justiça has issued civil-registry, land, commercial, vehicle and criminal-record certificates online](https://www.governo.cv/primeiro-ministro-preside-acto-de-lancamento-oficial-do-portal-de-justica/). [A fully online company creation portal opened in March 2026](https://www.governo.cv/ministra-da-justica-preside-lancamento-da-plataforma-empresa-online/), [to a pilot group of users](https://peo.gov.cv/). [On 7 December 2026 the finance ministry launched the UNDP-financed Sistema Banco do Tesouro project, to bring the bank accounts of ministries, state bodies and public enterprises under the Treasury](https://www.mf.gov.cv/web/mf/-/minist%C3%A9rio-das-finan%C3%A7as-apresenta-sistema-banco-do-tesouro-para-modernizar-gest%C3%A3o-financeira-do-estado).
+[Gov.cv launched in February 2026](https://expressodasilhas.cv/pais/2026/02/24/governo-lanca-portal-govcv-modernizar-os-servicos-publicos/101584) as a [web and app gateway to identity, tax, education, transport and social services](https://www.biometricupdate.com/202603/cabo-verde-central-african-republic-launch-digital-govt-platforms-to-streamline-service-access). [Since December 2024 the Portal de Justiça has issued civil-registry, land, commercial, vehicle and criminal-record certificates online](https://www.governo.cv/primeiro-ministro-preside-acto-de-lancamento-oficial-do-portal-de-justica/). [A fully online company creation portal opened in March 2026](https://www.governo.cv/ministra-da-justica-preside-lancamento-da-plataforma-empresa-online/), [to a pilot group of users](https://peo.gov.cv/). [Online booking for vehicle inspections became compulsory in December 2026](https://expressodasilhas.cv/pais/2026/12/15/inspecoes-automoveis-passam-a-exigir-agendamento-electronico-obrigatorio/105968). [On 7 December 2026 the finance ministry launched the UNDP-financed Sistema Banco do Tesouro project, to bring the bank accounts of ministries, state bodies and public enterprises under the Treasury](https://www.mf.gov.cv/web/mf/-/minist%C3%A9rio-das-finan%C3%A7as-apresenta-sistema-banco-do-tesouro-para-modernizar-gest%C3%A3o-financeira-do-estado).
 
-[In-house e-procurement attempts between 2008 and 2015, involving NOSi and Oracle solutions, were discontinued for technical inadequacy, cost and maintenance difficulty](https://www.governo.cv/nota-de-esclarecimento-publico-plataforma-eletronica-de-contratacao-publica/). [The national platform has been re-let to ACIN-iCloud Solutions for CVE 70,000,000 over four years](https://www.governo.cv/nota-de-esclarecimento-publico-plataforma-eletronica-de-contratacao-publica/) (March 2026). Cabo Verde publishes neither [service delivery performance and user experience](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset) nor [results and spending on whole-of-government digital transformation](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset).
+[The national e-procurement platform, re-let to ACIN-iCloud Solutions for CVE 70,000,000 over four years](https://www.governo.cv/nota-de-esclarecimento-publico-plataforma-eletronica-de-contratacao-publica/) (March 2026), [was presented on 17 August 2026](https://www.mf.gov.cv/web/mf/-/apresenta%C3%A7%C3%A3o-da-plataforma-eletr%C3%B3nica-de-contrata%C3%A7%C3%A3o-p%C3%BAblica-refor%C3%A7a-transpar%C3%AAncia-e-efici%C3%AAncia-1). [Between 2024 and 2025 the share of ministries using electronic procurement rose from 40 to 63 per cent](https://www.afdb.org/sites/default/files/documents/projects-and-operations/cabo_verde_e-governance_and_public_financial_management_reform_program_phase_iie-pfmrp_ii.pdf). Cabo Verde publishes neither [service delivery performance and user experience](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset) nor [results and spending on whole-of-government digital transformation](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset).
 
 [Decreto-Lei 45/2026 of 8 October placed NOSi under a new Ministry of State Reform, Local Power and Decentralisation](https://faolex.fao.org/docs/pdf/cvi248337.pdf). [Its modernisation directorate leads the state's digital strategy, the Portal Único, the Chave Móvel Digital and open data](https://faolex.fao.org/docs/pdf/cvi248337.pdf).
 
