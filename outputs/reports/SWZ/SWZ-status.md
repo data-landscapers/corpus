@@ -1,12 +1,12 @@
 ---
 title: Eswatini: status report
-compiled: 2026-12-14
+compiled: 2026-12-16
 place: SWZ
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 7
-sources_cited: 266
+sources_cited: 267
 sections_written: 39
 not_established: 1
 acquire_lines: 57
@@ -242,7 +242,7 @@ The [World Bank-financed Digital Eswatini project was approved in 2025](https://
 
 [In May 2026 only 31 of 419 government services were available online](https://independentnews.co.sz/43652/news/critical-state-information-at-risk-in-9-govt-ministries/). [Government in Your Hand launched on 21 May 2025](https://independentnews.co.sz/14361/science-technology/eswatini-launches-new-apps-to-ease-access-to-government-services/). [It lets users track identity and passport applications, register businesses and find education-loan information](https://independentnews.co.sz/14361/science-technology/eswatini-launches-new-apps-to-ease-access-to-government-services/), and [in 2025 vehicle licences became payable in the app by mobile money](https://itweb.africa/article/eswatini-introduces-citizen-centred-digital-solutions/o1Jr5qxP8D2qKdWL). [In 2025 the roadmap behind it scoped the platform at about 200 services](https://www.gov.sz/images/ICT/Digital%20Government%20Implementation%20Roadmap%20Development.pdf). [In 2025 there was no national service portal and no single online front door](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [Tax, social protection and employment portals were each in use and reaching ordinary users](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [A Business One-Stop Shop opened on 21 July 2025 for business registration, tax numbers and work permits](https://eswatiniobserver.com/business-one-stop-shop-opens-on-july-21/).
 
-[In June 2026 the finance ministry's principal secretary told the Public Accounts Committee that electronic procurement is now implemented](https://eswatinipositivenews.online/pac-questions-e41-5-million-under-expenditure-on-key-finance-ministry-projects/). [By June 2026 only E0.5 million of the E18.8 million appropriated for it had been spent](https://eswatinipositivenews.online/pac-questions-e41-5-million-under-expenditure-on-key-finance-ministry-projects/).
+[In June 2026 the finance ministry's principal secretary told the Public Accounts Committee that electronic procurement is now implemented](https://eswatinipositivenews.online/pac-questions-e41-5-million-under-expenditure-on-key-finance-ministry-projects/). [By June 2026 only E0.5 million of the E18.8 million appropriated for it had been spent](https://eswatinipositivenews.online/pac-questions-e41-5-million-under-expenditure-on-key-finance-ministry-projects/). [In December 2026 the procurement regulator's chief executive said the country was still moving towards end-to-end e-procurement, with digital activity largely limited to publishing tender notices and contract awards](https://eswatinipositivenews.online/integrated-systems-key-to-exposing-corruption-and-strengthening-accountability-2/).
 
 [Eswatini scored 0.6081 on the UN E-Government Development Index in 2024, 113th of 193 countries, up from 141st in 2022](https://publicadministration.un.org/egovkb/en-us/Data/Country-Information/id/164-Eswatini). [In 2025 an institution coordinating digital transformation was established, with coordination and audit functions](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [In September 2026 the BIKA platform was introduced for anonymous reports of abuse and bribery on public transport](https://eswatinipositivenews.online/govt-rolls-out-bika-platform-to-combat-corruption-abuse-on-public-transport-in-real-time/). [The Auditor-General's strategic plan for 2026 to 2030, launched in August 2026, names AI and digital transformation as the route to stronger accountability](https://eswatinipositivenews.online/auditors-embrace-ai-to-protect-public-funds/).
 

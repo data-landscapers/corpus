@@ -1,11 +1,11 @@
 ---
 title: Eswatini — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: SWZ
-ledger_rows: 30
+ledger_rows: 33
 not_held: 3
-record: 92d96c050eca
+record: ba7f55df108d
 ---
 
 # News, Nov – Dec 2026
@@ -53,6 +53,20 @@ record: 92d96c050eca
 **[NEW HEALTH PLATFORM TO HELP GOVT ANTICIPATE MEDICINE STOCKOUTS - Eswatini Positive News](https://eswatinipositivenews.online/new-health-platform-to-help-govt-anticipate-medicine-stockouts/)** — Eswatini Positive News, 16 November 2026
 
 Eswatini's Ministry of Health launched a Health Strategic Information Strategy and a National Health Intelligence Platform on 16 November 2026. The platform brings together clinical, epidemiological, supply-chain and community data. The strategy sets rules for governance, data quality and interoperability.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Migration Policy and Plan of Action</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SADC urges stronger migration cooperation](https://theafricandaily.com/322121/migration/sadc-urges-stronger-migration-cooperation/)** — The African Daily, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+SADC migration dialogue raises e-visas, digital ID and border platforms.
 
 </div>
 
@@ -452,6 +466,20 @@ Summarised under [Data Storage](#data-storage).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Eswatini Electronic Government Procurement System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI OFFERS SIGNIFICANT OPPORTUNITIES TO IMPROVE PUBLIC PROCUREMENT – ESPPRA CEO](https://eswatinipositivenews.online/integrated-systems-key-to-exposing-corruption-and-strengthening-accountability-2/)** — Eswatini Positive News, 1 December 2026
+
+ESPPRA chief: fix fragmented procurement data before using AI; e-procurement not yet end to end, December 2026.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -617,6 +645,20 @@ Summarised under [Research institutions](#research-institutions).
 **[Turning raw data into trusted statistics: a new open-source tool for countries](https://www.un.org/en/desa/turning-raw-data-into-trusted-statistics-a-new-open-source-tool-for-countries)** — United Nations Department of Economic and Social Affairs (UN DESA), 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 UN DESA's Statistics Division and Eurostat released TDT, an open-source platform for statistical data processing, on 30 November 2026. Its first implementation covers international merchandise trade statistics. It was prototyped and tested in Eswatini and Guyana, followed by a regional workshop in Tunis in July 2026. Pilots in Papua New Guinea and Saint Lucia used actual country data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Migration Data Hub</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[SADC urges stronger migration cooperation](https://theafricandaily.com/322121/migration/sadc-urges-stronger-migration-cooperation/)** — The African Daily, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
