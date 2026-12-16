@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: UGA
-ledger_rows: 83
+ledger_rows: 85
 not_held: 10
-record: ecd88cb435e0
+record: 810164de2d27
 ---
 
 # News, Nov – Dec 2026
@@ -82,7 +82,7 @@ Uganda's outgoing ICT permanent secretary reported on 11 December 2026 that the 
 
 **[Five Years of Uganda’s NAPBHR: Progress, Lessons and Priorities for Business and Digital Rights](https://cipesa.org/2026/12/five-years-of-ugandas-napbhr-progress-lessons-and-priorities-for-business-and-digital-rights/)** — CIPESA, 14 December 2026
 
-CIPESA reported in December 2026 that Uganda's 2021 to 2026 plan on business and human rights had no digital rights provisions. The plan's final evaluation names digital inclusion, data governance, responsible AI and platform regulation as priorities for its successor.
+CIPESA reported in December 2026 on Uganda's 2021 to 2026 plan on business and human rights. It found the plan had no digital rights provisions. The plan's final evaluation names priorities for its successor. They are digital inclusion, data governance, responsible AI and platform regulation.
 
 </div>
 
@@ -832,6 +832,20 @@ MTN Mobile Money Uganda launched cross-border merchant payments on 8 December 20
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cross-network mobile money inter-switch</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government Moves to Introduce Inter-Switch System to Enable Cross-Network Mobile Money Payments](https://nilepost.co.ug/businesses/394851/government-moves-to-introduce-inter-switch-system-to-enable-cross-network-mobile-money-payments)** — Nile Post, 14 December 2026
+
+Finance Ministry official says procurement is advanced; National ID number to link accounts across networks.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1319,6 +1333,20 @@ The Uganda Communications Commission launched a postal and courier campaign, Saf
 **[Paratus Uganda now connects essential services](https://www.itweb.co.za/article/paratus-uganda-now-connects-essential-services/wbrpO7g2dQmvDLZn)** — ITWeb South Africa, 8 December 2026
 
 Paratus Uganda said it offers a Starlink-based satellite service at preferential prices to qualifying organisations where land networks are limited or absent. Health and education are the main focus, followed by agriculture and non-governmental organisations.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">M-KOPA device financing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Standard Bank deepens M-KOPA financing partnership](https://www.itweb.africa/article/standard-bank-deepens-m-kopa-financing-partnership/xA9PO7NEBXZvo4J8)** — ITWeb Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Expanded financing across four markets, amount undisclosed; M-KOPA cites $2bn credit to June 2026.
 
 </div>
 
