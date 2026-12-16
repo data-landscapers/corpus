@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: XCA
 ledger_rows: 11
 not_held: 0
-record: 547dfb652a56
+record: c5627808e1f3
 ---
 
 # News, Nov – Dec 2026
@@ -248,7 +248,7 @@ The CEMAC Commission held a technical meeting in Djibloho, Equatorial Guinea, fr
 
 **[CEMAC : la bataille de la donnée économique pour mieux anticiper les mutations de la sous-région](https://afrique-infos.africa/%f0%9f%87%a8%f0%9f%87%b2%f0%9f%87%ac%f0%9f%87%a6%f0%9f%87%a8%f0%9f%87%ab%f0%9f%87%ac%f0%9f%87%b6%f0%9f%87%a8%f0%9f%87%ac%f0%9f%87%b9%f0%9f%87%a9cemac-la-bataille-de-la-donnee-economique-pour-mieux-a/)** — Afrique - infos, 14 December 2026
 
-Douala seminar, 14-18 December, validates Q2 and Q3 2026 notes; harmonised sub-annual data system across six states.
+The Central African economic community gathered experts in Douala from 14 to 18 December 2026 to validate quarterly economic reports. The Commission wants comparable data across its six member states to guide regional policy.
 
 </div>
 

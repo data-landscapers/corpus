@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: XWA
 ledger_rows: 47
 not_held: 1
-record: 4afc56c9abc6
+record: a83c7eee203a
 ---
 
 # News, Nov – Dec 2026
@@ -462,7 +462,7 @@ The central securities depository and settlement bank of the West African Econom
 
 **[Health Minister calls for enhanced regional disease surveillance, data sharing in West Africa](https://3news.com/news/health/health-minister-calls-enhanced-regional-disease-surveillance)** — 3News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-Three of 15 states have signed; Ghana proposes six-month deadline, costed regional financing and an Accra Scorecard.
+Ghana's health minister said only Ghana, Liberia and Nigeria had signed the Africa CDC regional data-sharing agreement by 15 December 2026. West Africa has 15 states. He proposed that the rest sign within six months.
 
 </div>
 
@@ -470,7 +470,7 @@ Three of 15 states have signed; Ghana proposes six-month deadline, costed region
 
 **[Sign data-sharing agreement - Akandoh urges West African countries](https://www.graphic.com.gh/news/general-news/sign-data-sharing-agreement-akandoh-urges-west-african-countries.html)** — Graphic Online, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-Three of 15 signed; unified coordination for emergency operations centres and joint simulation exercises proposed.
+Ghana's health minister urged West African states on 15 December 2026 to sign a regional health data-sharing agreement. Only Ghana, Liberia and Nigeria of 15 states had done so. He also proposed closer coordination of public health emergency operations centres.
 
 </div>
 
@@ -686,7 +686,7 @@ At the Next Fintech Forum on 26 November 2026, the BCEAO said PI-SPI had grown f
 
 **[Instruction n° 030-12-2026 relative aux conditions d'exercice de l'activité bancaire islamique dans l'Union Monétaire Ouest Africaine](https://www.bceao.int/fr/reglementations/instruction-ndeg-030-12-2026-relative-aux-conditions-dexercice-de-lactivite)** — BCEAO, 4 December 2026
 
-BCEAO rules for Islamic banking by banks, finance and payment institutions, in force 1 January 2027.
+The central bank of the West African monetary union set conditions for Islamic banking in an instruction dated 4 December 2026. It opens the activity to banks, credit institutions and payment institutions, either exclusively or through a dedicated branch. The instruction takes effect on 1 January 2027.
 
 </div>
 
@@ -694,7 +694,7 @@ BCEAO rules for Islamic banking by banks, finance and payment institutions, in f
 
 **[UMOA : la BCEAO élargit l'accès à la finance islamique dès 2027](https://www.agenceecofin.com/actualites-finance/1512-144458-umoa-la-bceao-elargit-l-acces-a-la-finance-islamique-des-2027)** — Agence Ecofin, 15 December 2026
 
-Payment and credit-finance institutions admitted to Islamic finance in UMOA from 1 January 2027.
+The West African central bank, BCEAO, will let payment institutions and financial credit institutions offer Islamic finance from 1 January 2027. An instruction of 4 December 2026 also sets governance and Sharia compliance rules. It replaces the 2018 framework for the monetary union.
 
 </div>
 
@@ -854,7 +854,7 @@ Summarised under [National statistics](#national-statistics).
 
 **[Des experts de la CEDEAO à Cotonou pour harmoniser les normes statistiques](https://www.24haubenin.info/?Des-experts-de-la-CEDEAO-a-Cotonou-pour-harmoniser-les-normes-statistiques=)** — 24 Heures au Bénin, 15 December 2026
 
-Six ECOWAS workshops in Cotonou on statistical standards and data governance; member scorecard from 2027.
+ECOWAS opened six regional workshops in Cotonou on 15 December 2026 to validate common statistical standards and data governance documents. The workshops run to 20 December. A dashboard of member states' performance is announced from 2027.
 
 </div>
 

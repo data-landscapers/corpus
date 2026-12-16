@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: RWA
 ledger_rows: 41
 not_held: 7
-record: 3386ce853781
+record: 91b6be21c555
 ---
 
 # News, Nov – Dec 2026
@@ -638,7 +638,7 @@ Egypt's communications ministry took part in the eighth Africa AI Academy in Kig
 
 **[AI skilling for policymakers with Google and Smart Africa](https://www.africa.engineering.cmu.edu/news/2026/12/15-ai-academy.html)** — Center for Inclusive Digital Transformation of Africa - Carnegie Mellon University Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Over 40 officials and experts; AU commissioner and Google quoted; partners to explore wider policymaker AI skilling.
+Carnegie Mellon University Africa recently hosted an AI academy in Kigali with Smart Africa and Google, for more than 40 leaders including ministerial advisers and regulators. It ended with a Kigali Outcome Statement. The partners plan to explore wider AI training for policymakers.
 
 </div>
 

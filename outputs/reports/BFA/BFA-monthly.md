@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: BFA
 ledger_rows: 42
 not_held: 6
-record: 9a1eab3c59f5
+record: 047183137ce4
 ---
 
 # News, Nov – Dec 2026
@@ -502,7 +502,7 @@ Burkina Faso's parliament reported on 24 November 2026 that the VENEEM civil-reg
 
 **[Accueil - eBurkindi](https://eburkindi.finances.bf/)** — eBurkindi, 1 December 2026
 
-Burkina public-procurement portal home: daily bulletin No 175 and open maintenance and catering notices, December 2026.
+eBurkindi, a portal of Burkina Faso's finance administration, lists procurement notices, results and dispute decisions online. Its front page showed tender notices issued in December 2026.
 
 </div>
 

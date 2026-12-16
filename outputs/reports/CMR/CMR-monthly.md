@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: CMR
 ledger_rows: 54
 not_held: 4
-record: 00605a829705
+record: 037dfaa0b978
 ---
 
 # News, Nov – Dec 2026
@@ -1160,7 +1160,7 @@ The association Intelligence Artificielle Cameroun launched a national catalogue
 
 **[Port de Douala : INNOVENDI s’allie au vietnamien Viettel pour les équipements du Smart Port](https://leconomie.info/article/port-de-douala-innovendi-sallie-au-vietnamien-viettel-pour-les-equipements-du-smart-port)** — Le quotidien L'Economie, 14 December 2026
 
-Viettel High Tech to equip private 4G/5G at Douala port; CFA 7bn TechBridge financing, payments over 30 months.
+Innovendi signed a protocol with Vietnam's Viettel High Tech on 11 December 2026 for the Port of Douala's smart port project. It covers private 4G and 5G networks and digital infrastructure. Innovendi had arranged CFA 7 billion in financing in May 2026.
 
 </div>
 

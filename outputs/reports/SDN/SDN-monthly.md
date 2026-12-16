@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: SDN
 ledger_rows: 45
 not_held: 5
-record: f2e514cbe591
+record: 99d4283ad94b
 ---
 
 # News, Nov – Dec 2026
@@ -206,7 +206,7 @@ Sudan's state finance minister met the AfDB regional director to seek support fo
 
 **[وزارة المالية وبرنامج UNDP يبحثان دعم الخدمات الصحية والزراعة وبرامج اصلاح المالية العامة](https://www.suna.sd/posts/ozar-almaly-obrnamg-undp-ybhthan-daam-alkhdmat-alshy-oalzraaa-obramg-aslah-almaly-alaaam)** — Sudan News Agency (SUNA), 15 December 2026
 
-Finance state minister presses Treasury Single Account from federal level; UNDP offers 2027 co-financing.
+Sudan's finance ministry wants a Treasury Single Account at federal level, later extended to the states. On 15 December 2026, UNDP said it could co-finance the work in 2027 with the African and Islamic development banks, subject to resources.
 
 </div>
 
@@ -688,7 +688,7 @@ Sudan's state minister of finance briefed finance departments, the tax chamber a
 
 **[د. نوارة تؤكد دعم الدولة لإطلاق خدمات مفوضية العون الإنساني عبر منصة «بلدنا»](https://www.suna.sd/posts/aado-mgls-alsyad-d-noar-abo-mhmd-tokd-daam-aldol-latlak-khdmat-mfody-alaaon-alansany-aabr-mns-bldna)** — Sudan News Agency (SUNA), 15 December 2026
 
-Humanitarian Aid Commission e-services for NGOs due on national platform 'in coming days'; workshop planned.
+Sudan plans to offer Humanitarian Aid Commission services on its Baldna government platform within days. The services are for national and foreign organisations. The digital transformation ministry announced the plan on 15 December 2026.
 
 </div>
 

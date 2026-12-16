@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: KEN
 ledger_rows: 164
 not_held: 5
-record: c1814de1ff5a
+record: 7aa15b4bb659
 ---
 
 # News, Nov – Dec 2026
@@ -554,7 +554,7 @@ The Smart Africa regulators' council met in Nairobi on 10 and 11 December 2026. 
 
 **[IGF 2026 launches its first Government Dialogue](https://dig.watch/updates/igf-2026-first-government-dialogue)** — Digital Watch Observatory, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-First dialogue among governments at the IGF, under its permanent UN mandate; shared but unequal responsibility.
+The Internet Governance Forum held its first Government Dialogue in Nairobi on 14 December 2026. Participants said responsibility for the digital space is shared but not equal. Proposals included government focal points for the forum and links to the UN Global Dialogue on AI Governance.
 
 </div>
 
@@ -562,7 +562,7 @@ First dialogue among governments at the IGF, under its permanent UN mandate; sha
 
 **[IGF 2026 Opens in Nairobi as Permanent Forum](https://www.kictanet.or.ke/igf-2026-nairobi-opens-permanent-forum/)** — KICTANet, 15 December 2026
 
-Opening-day positions of Guterres, UN DESA, Kenya and Estonia; Kenyan groups flag 2027 election shutdown risk.
+At the Nairobi Internet Governance Forum's opening on 15 December 2026, the UN Secretary-General proposed a global fund for AI capacity. Kenya said Africa must decide whether to consume technology or build and govern its own. Sessions run to 18 December.
 
 </div>
 
@@ -570,7 +570,7 @@ Opening-day positions of Guterres, UN DESA, Kenya and Estonia; Kenyan groups fla
 
 **[Internet Governance Forum opens in Nairobi, marking new chapter in global digital cooperation](https://www.un.org/en/desa/internet-governance-forum-opens-in-nairobi-marking-new-chapter-in-global-digital-cooperation)** — UN DESA, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-First IGF as a permanent UN forum: 11,000+ registered from 160+ countries; four implementation priorities.
+The 21st Internet Governance Forum opened in Nairobi on 15 December 2026, on the theme of governing the internet in the age of AI. It is the first annual meeting since the UN General Assembly made the forum permanent.
 
 </div>
 
@@ -1074,7 +1074,7 @@ Summarised under [Data Storage](#data-storage).
 
 **[Deputy Director Hardy Announces New Commitments in Africa](https://ustda.gov/deputy-director-hardy-announces-new-commitments-in-africa/)** — USTDA, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
-USTDA approves Kenya data centre and Angola-DRC transmission line studies, amounts unpublished.
+The US Trade and Development Agency announced funding for studies in four African countries. They include a data centre campus in Kenya and a power line linking Angola and the Democratic Republic of the Congo. Sierra Leone's study concerns a bridge to its main airport.
 
 </div>
 
@@ -1640,7 +1640,7 @@ Constitutional lawyers and analysts warned in December 2026 that Kenya's use of 
 
 **[State targets fake certificates, strips 32 teacher training colleges of autonomy](https://nation.africa/kenya/news/state-targets-fake-certificates-strips-32-teacher-training-colleges-of-autonomy-11248676)** — Daily Nation, 14 December 2026
 
-Amendment law creates a national qualifications database to verify credentials against certificate fraud.
+Kenya has enacted a law creating a National Qualifications Database to help verify academic and professional credentials. Awarding institutions must notify the national qualifications authority of what they award. A second law removes the autonomy of 32 teacher training colleges.
 
 </div>
 
@@ -1838,7 +1838,7 @@ Kenya's National Commission on Human Rights said AI deployment was outpacing enf
 
 **[One student, one funding system: State moves to end multiple bursaries](https://nation.africa/kenya/news/education/one-student-one-funding-system-state-moves-to-end-multiple-bursaries-11248112)** — Daily Nation, 13 December 2026
 
-New Act creates central register of scholarship awards and beneficiaries to stop duplicate funding.
+Kenya's new tertiary education funding law requires a central database of scholarships and their beneficiaries. President Ruto said on 12 December 2026 that bursaries are consolidated under the Jomo Kenyatta Foundation. The aim is to stop students holding multiple awards while others receive none.
 
 </div>
 
@@ -1876,7 +1876,7 @@ Treasury Cabinet Secretary John Mbadi told a partners' meeting with the Institut
 
 **[Alarm as 95pc State entities shun e-procurement system](https://www.businessdailyafrica.com/bd/economy/alarm-as-95pc-state-entities-shun-e-procurement-system-11215870)** — Business Daily, 15 November 2026
 
-Business Daily: more than 95% of Kenyan State entities have shunned e-procurement; 1,546 had embraced it by June.
+More than 95% of Kenyan state entities have not taken up the electronic system for tendering, Business Daily reported. National Treasury data showed 1,546 procuring entities on the platform at the end of June 2026.
 
 </div>
 

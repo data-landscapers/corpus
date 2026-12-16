@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: XNA
 ledger_rows: 9
 not_held: 0
-record: 8c63b2f02a29
+record: 4714afb350d1
 ---
 
 # News, Nov – Dec 2026
@@ -80,7 +80,7 @@ Arab League media experts met in Cairo on 7 December 2026 to discuss two draft g
 
 **[The Arab ICT Organization Holds the 22nd Extraordinary Session of its General Assembly in Tunis, Tunisia](https://www.aicto.org/the-arab-ict-organization-holds-the-22nd-extraordinary-session-of-its-general-assembly-in-tunistunisia-13-december-2026/)** — AICTO, 15 December 2026
 
-Arab ICT Organization weighs 2027–2031 governance roadmap in Tunis.
+The Arab ICT Organization discussed a 2027-2031 roadmap for financial sustainability and governance. The talks took place at an extraordinary General Assembly in Tunis on 13 December 2026.
 
 </div>
 

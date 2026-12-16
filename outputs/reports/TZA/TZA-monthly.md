@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: TZA
 ledger_rows: 70
 not_held: 4
-record: 9a41fc964f67
+record: 7a6309e01a62
 ---
 
 # News, Nov – Dec 2026
@@ -298,7 +298,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Launch of the Group of Friends for Digital Public Infrastructure (DPI)](https://transcripts.un.org/en/asset/k1l/k1lmov8j6l)** — United Nations Transcripts, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-India and Tanzania co-chair new UN member-state DPI forum; Zambia asks for financing, safeguards, interoperability.
+India and Tanzania launched a United Nations Group of Friends for Digital Public Infrastructure, as its first co-chairs. It is informal, voluntary and led by member states. Participation creates no financial or legal obligations.
 
 </div>
 
@@ -1046,7 +1046,7 @@ Tanzania has launched JamiiPocket, a phone wallet for documents such as birth ce
 
 **[PPAA kupambana na ucheleweshaji wa mashauri kwa teknolojia](https://www.mwananchi.co.tz/mw/habari/kitaifa/ppaa-kupambana-na-ucheleweshaji-wa-mashauri-kwa-teknolojia-11251290)** — Mwananchi, 15 December 2026
 
-Procurement appeals body to record and transcribe hearings electronically from 2027.
+Tanzania's Public Procurement Appeals Authority plans to record and transcribe appeal hearings electronically from 2027, replacing largely handwritten records. From January it will also train bidders to file complaints through the NeST e-procurement system.
 
 </div>
 
@@ -1256,7 +1256,7 @@ Tanzania's Universal Communications Service Access Fund (UCSAF) and the Tanzania
 
 **[Fursa za teknolojia kwenye elimu zikumbatie wasichana](https://www.mwananchi.co.tz/mw/habari/makala/elimu/fursa-za-teknolojia-kwenye-elimu-zikumbatie-wasichana-11250164)** — Mwananchi, 15 December 2026
 
-Mwananchi feature: digital-education programmes will miss girls without devices, power, data and safe use.
+A Mwananchi article argues that girls in Tanzania may not benefit equally from technology in schools. It cites shared devices and the cost of equipment, power and data. It calls for fair access to computers, practical training and online safety support.
 
 </div>
 

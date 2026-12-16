@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: GMB
 ledger_rows: 28
 not_held: 2
-record: fc62c8c2db4d
+record: 4dd3e7340997
 ---
 
 # News, Nov – Dec 2026
@@ -296,7 +296,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[MoPS warns of salary and pension suspension for unverified civil servants](https://thepoint.gm/africa/gambia/headlines/mops-warns-of-salary-and-pension-suspension-for-unverified-civil-servants)** — The Point, 14 December 2026
 
-Unverified civil servants and pensioners lose pay from 31 December 2026; ID and TIN required.
+The Gambia will suspend salaries and pensions of civil servants and pensioners still unverified on 31 December 2026. A final verification exercise runs from 16 to 30 December. It requires a national identity card and a tax identification certificate, among other documents.
 
 </div>
 
@@ -324,7 +324,7 @@ Summarised under [Data Exchange](#data-exchange).
 
 **[Gambia Revenue Authority Delegation Visits LRA](https://www.liberianobserver.com/business/gambia-revenue-authority-delegation-visits-lra/article_55715450-abc1-47b7-b2e3-2d9111de751f.html)** — Liberian Observer, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
 
-GRA delegation with PURA and Finance Ministry officials studies Liberia mobile-operator revenue assurance.
+A Gambia Revenue Authority delegation has visited Liberia's revenue authority to study its revenue assurance system for mobile operators. The Gambian system began in May 2026. Liberia has also supported a real-time revenue dashboard for The Gambia.
 
 </div>
 
@@ -332,7 +332,7 @@ GRA delegation with PURA and Finance Ministry officials studies Liberia mobile-o
 
 **[Gambia Revenue Chief Urges Africa To Reduce Reliance On Foreign Loans, Grants](https://frontpageafricaonline.com/gambia-revenue-chief-urges-africa-to-reduce-reliance-on-foreign-loans-grants/)** — FrontPage Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
 
-Gambia studies Liberia telecom revenue assurance; SICPA system in transition, LRA dashboard adopted.
+The Gambia Revenue Authority says its telecom revenue assurance system began in May 2026 and is still in transition. It aims to end reliance on operators' own reporting of VAT and excise. A delegation visited Liberia, whose real-time collection dashboard the authority is adopting.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: MUS
 ledger_rows: 49
 not_held: 6
-record: c8b33f0e5678
+record: dc76f369c3fa
 ---
 
 # News, Nov – Dec 2026
@@ -216,7 +216,7 @@ The Supreme Court of Mauritius on 8 December 2026 dismissed, with costs, Cloud I
 
 **[African Network Information Centre (AfriNIC) Ltd & Anor i.p.o. The Registrar of Companies & Others, 2026 SCJ 511](https://www.afrinic.net/case-list/asset/african-network-information-centre-afrinic-ltd-anor-ipo-registrar-companies-others-2026-scj-511.pdf)** — Supreme Court of Mauritius, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Receiver discharged, September 2025 board election declared valid; appointment was not an insolvency receivership.
+The Supreme Court of Mauritius ended the receivership of AFRINIC, the African internet registry, on 14 December 2026. It declared the directors elected in September 2025 validly appointed. It ordered the receiver to hand over records and property and the board to appoint a chief executive.
 
 </div>
 
@@ -224,7 +224,7 @@ Receiver discharged, September 2025 board election declared valid; appointment w
 
 **[AFRINIC Communiqué: Supreme Court Judgment on the Discharge of the Receiver and Recognition of the Board](https://www.afrinic.net/afrinic-communique-14122026)** — AFRINIC, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Court discharges Receiver with immediate effect, confirms board elected September 2025, orders CEO appointment.
+AFRINIC's board announced that the Supreme Court of Mauritius had discharged the registry's receiver on 14 December 2026. The court confirmed the board elected in September 2025 and directed it to appoint a chief executive.
 
 </div>
 
@@ -232,7 +232,7 @@ Court discharges Receiver with immediate effect, confirms board elected Septembe
 
 **[AFRINIC exits receivership as court finds election results stand](https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562)** — The Register, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Mauritius court ends AFRINIC receivership and upholds the September 2025 board; 40 court cases still open.
+A Mauritius court ended AFRINIC's receivership and found its September 2025 board election legitimate. The Register reports that Mike Silber has been named chief executive from 1 January 2027. The registry still faces unresolved court cases.
 
 </div>
 
@@ -240,7 +240,7 @@ Mauritius court ends AFRINIC receivership and upholds the September 2025 board; 
 
 **[AFRINIC judgment appealed and stayed: what the Supreme Court said](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-receiver-released-what-the-judgment-says-and-what-the-board-left-out)** — BTW Media, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-AFRINIC ruling appealed: Cloud Innovation challenge said to stay the order releasing the Receiver; 484 members voted.
+Cloud Innovation appealed the AFRINIC receivership judgment on 15 December 2026, the day after it was delivered. BTW Media reports that the appeal stays the judgment, so the registry remains in receivership.
 
 </div>
 
@@ -248,7 +248,7 @@ AFRINIC ruling appealed: Cloud Innovation challenge said to stay the order relea
 
 **[AFRINIC board vote drew 484 of over 2,000 members, judgment says](https://newsghana.com.gh/afrinic-board-vote-drew-484-of-over-2000-members-judgment-says/)** — NewsGhana, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-484 of over 2,000 AFRINIC members voted in the board election, the judgment records; appeal now lodged.
+A Mauritius judgment ending AFRINIC's receivership records that 484 members voted in the September 2025 board election. The registry has over 2,000 resource members. Cloud Innovation appealed on 15 December 2026, and the appeal court has not ruled on whether that stays the judgment.
 
 </div>
 
@@ -256,7 +256,7 @@ AFRINIC ruling appealed: Cloud Innovation challenge said to stay the order relea
 
 **[AFRINIC CEO appointment: Mike Silber still needs Board action](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ceo-appointment-17-days)** — BTW Media, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Court left AFRINIC's CEO appointment to the Board: Mike Silber's 1 January 2027 start still needs a formal decision.
+A Mauritius Supreme Court judgment of 14 December 2026 says AFRINIC's board must still formally appoint a chief executive. Mike Silber was named chief executive designate in August, to start on 1 January 2027. BTW Media argues that the designation is not the appointment the constitution requires.
 
 </div>
 
@@ -708,7 +708,7 @@ A survey of 73 Mauritian firms, reported on 11 December 2026, found that 85% use
 
 **[Mauritius’ SIL Partners Link2Grow to Advance AI Transformation](https://techafricanews.com/2026/12/15/mauritius-sil-partners-link2grow-ai-transformation/)** — Tech Africa News, 15 December 2026
 
-State Informatics Limited and Link2Grow sign an AI transformation MoU, with other African markets in view.
+State Informatics Limited of Mauritius has signed an agreement with Link2Grow to help public and private organisations move from AI strategy to implementation. The work includes AI governance and capacity building.
 
 </div>
 

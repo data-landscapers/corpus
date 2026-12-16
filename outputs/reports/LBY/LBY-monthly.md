@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: LBY
 ledger_rows: 41
 not_held: 3
-record: e528eaddba44
+record: cf9ed2d6f1e2
 ---
 
 # News, Nov – Dec 2026
@@ -126,7 +126,7 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 **[Libya accedes to UN Convention on Negotiable Cargo Documents (‘‘Accra Convention’’)](https://libyaherald.com/2026/12/libya-accedes-to-un-convention-on-negotiable-cargo-documents-accra-convention/)** — Libya Herald, 15 December 2026
 
-First State Party, 3 December 2026; treaty covers electronic cargo documents, needs ten states to enter into force.
+Libya acceded on 3 December 2026 to the UN Convention on Negotiable Cargo Documents, becoming its first State Party. The treaty provides for electronic cargo documents. It takes effect 180 days after the tenth ratification or accession.
 
 </div>
 
@@ -296,7 +296,7 @@ Libya's Wahda Bank selected Backbase to build its digital banking platform, repo
 
 **[«المركزي» ومديرو المصارف يبحثون غدًا آلية تنفيذ منظومة أرباب الأسر للعام 2027](https://alwasat.ly/news/488501)** — Alwasat (Bawabat Al-Wasat), 14 December 2026
 
-Bank managers and IT heads called to plan the 2027 household foreign-currency allowance system.
+The Central Bank of Libya called commercial bank managers to discuss the 2027 household foreign currency allowance system. The meeting was to cover implementation and possible difficulties. The system relies on online registration and checks of family data.
 
 </div>
 
@@ -420,7 +420,7 @@ Khalifa Ashour coordinates the Libyan Public Prosecution's digital transformatio
 
 **[Tripoli Ministry of Health signs cooperation agreement with American company IQVIA](https://libyaherald.com/2026/12/tripoli-ministry-of-health-signs-cooperation-agreement-with-american-company-iqvia/)** — Libya Herald, 15 December 2026
 
-Covers e-medical records, drug tracking and price transparency, and a national pharmaceutical market database.
+Libya's health ministry in Tripoli has signed a cooperation agreement with the American company IQVIA, reported on 15 December 2026. It covers electronic medical records, health information systems, drug tracking and a national pharmaceutical market database.
 
 </div>
 
@@ -696,7 +696,7 @@ Libya's Supreme Technical Committee of the National Information System held its 
 
 **[ليبيا تخطو نحو اعتماد التصنيف الدولي الموحد للأنشطة الاقتصادية](https://alwasat.ly/news/488545)** — Alwasat (Bawabat Al-Wasat), 14 December 2026
 
-ECA-backed training under Decision 271 of 2026; trial AI tool to classify activities from Arabised ISIC Rev.4 terms.
+Libya began training on 14 December 2026 to adopt the fifth revision of the international classification of economic activities. The Economic Commission for Africa is supporting it. The course includes a trial artificial intelligence tool for classifying activities.
 
 </div>
 

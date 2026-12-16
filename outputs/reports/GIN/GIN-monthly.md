@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: GIN
 ledger_rows: 27
 not_held: 2
-record: 7701ba2d5b88
+record: 485067eece1b
 ---
 
 # News, Nov – Dec 2026
@@ -360,7 +360,7 @@ Guinea's procurement control directorate, the DGCMP, set 1 January 2027 as a dea
 
 **[Accès aux marchés publics et utilisation de Télémo : l’ARMP forme les adhérents de la CCIAG](https://armpguinee.org/acces-aux-marches-publics-et-utilisation-de-telemo-larmp-forme-les-adherents-de-la-cciag/)** — Autorité de Régulation des Marchés Publics, 5 December 2026
 
-Télémo use mandatory since 21 Sept 2026; regulator trains chamber of commerce members on e-bidding.
+Guinea's procurement regulator and chamber of commerce trained businesses on access to public contracts on 3 December 2026. The session covered Télémo, the electronic bidding platform whose use has been mandatory since 21 September 2026.
 
 </div>
 
@@ -424,7 +424,7 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 **[Régulation des jeux : le Liberia s’inspire du modèle guinéen pour renforcer son dispositif de contrôle](https://mediaguinee.com/2026/12/regulation-des-jeux-le-liberia-sinspire-du-modele-guineen-pour-renforcer-son-dispositif-de-controle/)** — Mediaguinee, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
 
-Liberia eyes Guinea's real-time betting monitor tied to mobile money; player-balance reporting due end-2026.
+A Liberian delegation studied Guinea's digital monitoring of gaming operators on 10 and 11 December 2026. The system combines regulation with payment gateways. The delegation's head said Liberia wants to draw on the model.
 
 </div>
 

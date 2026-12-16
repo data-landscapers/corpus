@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: XAF
 ledger_rows: 158
 not_held: 3
-record: e4965b75238e
+record: d45bc53a80f3
 ---
 
 # News, Nov – Dec 2026
@@ -68,7 +68,7 @@ The Supreme Court of Mauritius on 8 December 2026 dismissed, with costs, Cloud I
 
 **[African Network Information Centre (AfriNIC) Ltd & Anor i.p.o. The Registrar of Companies & Others, 2026 SCJ 511](https://www.afrinic.net/case-list/asset/african-network-information-centre-afrinic-ltd-anor-ipo-registrar-companies-others-2026-scj-511.pdf)** — Supreme Court of Mauritius, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
 
-Receiver discharged, September 2025 board election declared valid; appointment was not an insolvency receivership.
+The Supreme Court of Mauritius ended the receivership of AFRINIC, the African internet registry, on 14 December 2026. It declared the directors elected in September 2025 validly appointed. It ordered the receiver to hand over records and property and the board to appoint a chief executive.
 
 </div>
 
@@ -76,7 +76,7 @@ Receiver discharged, September 2025 board election declared valid; appointment w
 
 **[AFRINIC Communiqué: Supreme Court Judgment on the Discharge of the Receiver and Recognition of the Board](https://www.afrinic.net/afrinic-communique-14122026)** — AFRINIC, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
 
-Court discharges Receiver with immediate effect, confirms board elected September 2025, orders CEO appointment.
+AFRINIC's board announced that the Supreme Court of Mauritius had discharged the registry's receiver on 14 December 2026. The court confirmed the board elected in September 2025 and directed it to appoint a chief executive.
 
 </div>
 
@@ -84,7 +84,7 @@ Court discharges Receiver with immediate effect, confirms board elected Septembe
 
 **[AFRINIC exits receivership as court finds election results stand](https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562)** — The Register, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
 
-Mauritius court ends AFRINIC receivership and upholds the September 2025 board; 40 court cases still open.
+A Mauritius court ended AFRINIC's receivership and found its September 2025 board election legitimate. The Register reports that Mike Silber has been named chief executive from 1 January 2027. The registry still faces unresolved court cases.
 
 </div>
 
@@ -92,7 +92,7 @@ Mauritius court ends AFRINIC receivership and upholds the September 2025 board; 
 
 **[AFRINIC judgment appealed and stayed: what the Supreme Court said](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-receiver-released-what-the-judgment-says-and-what-the-board-left-out)** — BTW Media, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
 
-AFRINIC ruling appealed: Cloud Innovation challenge said to stay the order releasing the Receiver; 484 members voted.
+Cloud Innovation appealed the AFRINIC receivership judgment on 15 December 2026, the day after it was delivered. BTW Media reports that the appeal stays the judgment, so the registry remains in receivership.
 
 </div>
 
@@ -100,7 +100,7 @@ AFRINIC ruling appealed: Cloud Innovation challenge said to stay the order relea
 
 **[AFRINIC board vote drew 484 of over 2,000 members, judgment says](https://newsghana.com.gh/afrinic-board-vote-drew-484-of-over-2000-members-judgment-says/)** — NewsGhana, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-484 of over 2,000 AFRINIC members voted in the board election, the judgment records; appeal now lodged.
+A Mauritius judgment ending AFRINIC's receivership records that 484 members voted in the September 2025 board election. The registry has over 2,000 resource members. Cloud Innovation appealed on 15 December 2026, and the appeal court has not ruled on whether that stays the judgment.
 
 </div>
 
@@ -108,7 +108,7 @@ AFRINIC ruling appealed: Cloud Innovation challenge said to stay the order relea
 
 **[AFRINIC CEO appointment: Mike Silber still needs Board action](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ceo-appointment-17-days)** — BTW Media, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
 
-Court left AFRINIC's CEO appointment to the Board: Mike Silber's 1 January 2027 start still needs a formal decision.
+A Mauritius Supreme Court judgment of 14 December 2026 says AFRINIC's board must still formally appoint a chief executive. Mike Silber was named chief executive designate in August, to start on 1 January 2027. BTW Media argues that the designation is not the appointment the constitution requires.
 
 </div>
 
@@ -396,7 +396,7 @@ The Smart Africa regulators' council met in Nairobi on 10 and 11 December 2026. 
 
 **[DG-BREWAH participates in the 16th Smart Africa Council of African Regulators meeting in Nairobi](https://owlpress-sl.com/dg-brewah-participates-in-the-16th-smart-africa-council-of-african-regulators-meeting-in-nairobi/)** — OWLPRESS, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
 
-Sierra Leone's account of CAR16: 18 resolutions; draft AI guideline comments due 18 December 2026.
+African regulators meeting in Nairobi on 10 and 11 December 2026 approved 18 resolutions on AI, satellites, affordable devices, connectivity and internet governance. Sierra Leone's regulator told the meeting it had not encountered problems with Starlink. Côte d'Ivoire took over the presidency of the Smart Africa regulators' council.
 
 </div>
 
@@ -438,7 +438,7 @@ Heads of African legislatures adopted the Monrovia Declaration at their assembly
 
 **[AFRINIC 2027 Budget: 93% Lower on Paper](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2027-budget-fell-93-percent)** — BTW Media, 15 December 2026
 
-BTW Media argues the 93% fall in AFRINIC’s 2027 operating line reflects a changed boundary, not savings.
+BTW Media disputes a reading that AFRINIC's 2027 budget cuts operating costs by 93%. The US$4,245,831 total includes a US$4 million contribution, leaving US$245,831 once it is excluded. The outlet says the two years are not comparable and asks for a line-by-line reconciliation.
 
 </div>
 
@@ -468,7 +468,7 @@ The African Youth Survey 2026 questioned 4,901 respondents aged 18-24 in 16 coun
 
 **[Data Yetu Communique: Launch Communiqué on the State of Gender and Data Governance in Africa](https://pollicy.org/resource/the-zanzibar-data-communique/)** — Pollicy, 14 December 2026
 
-Zanzibar communiqué launches WiDGNet, demanding binding gender impact assessments before AI deployment.
+African women working in data governance launched a continental network in Zanzibar. Their communiqué calls for binding gender impact assessments before AI systems are deployed. It also seeks voting seats for women's rights organisations in data governance bodies.
 
 </div>
 
@@ -536,7 +536,7 @@ The bureau of the African network of data protection authorities met in Assinie 
 
 **[Sandboxing: what do African data protection teams need to begin?](https://www.thedatasphere.org/news/sandboxing-what-do-african-data-protection-teams-need-to-begin/)** — Datasphere Initiative, 15 December 2026
 
-No sub-Saharan data protection sandbox among 11 mapped by July 2026; what a regulator needs to start one.
+The Datasphere Initiative had mapped 11 data protection sandboxes by July 2026, none of them in Sub-Saharan Africa. At a session on 10 December 2026, speakers said African authorities could start with a clear legal question. A first sandbox need not wait for a platform, a new law or a full budget.
 
 </div>
 
@@ -676,7 +676,7 @@ Guidelines approved by AFRINIC's Board on 4 February 2026 set nine eligibility t
 
 **[2nd ITU IRIS on WRC-27: Regional Groups’ Positions on agenda item 1.17](https://www.itu.int/dms_pub/itu-r/md/23/wrc27iris26/c/R23-WRC27IRIS26-C-0022!A1!PDF-E.pdf)** — ITU, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-ATU backs Method B new allocations for space weather sensors, but none in 608-614 MHz.
+An ITU information session compiled regional positions on receive-only space weather sensors, ahead of the 2027 World Radiocommunication Conference. The African Telecommunications Union's preliminary position backs new primary allocations below 100 MHz. It does not support one in the 608-614 MHz band.
 
 </div>
 
@@ -684,7 +684,7 @@ ATU backs Method B new allocations for space weather sensors, but none in 608-61
 
 **[2nd ITU IRIS on WRC-27: Regional Groups’ Positions on agenda item 1.19](https://www.itu.int/dms_pub/itu-r/md/23/wrc27iris26/c/R23-WRC27IRIS26-C-0024!A1!PDF-E.pdf)** — ITU, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-ATU would back passive satellite allocations only on a no-protection basis, with no new limits on existing services.
+An ITU information session compiled regional positions on new spectrum for satellite measurement of sea surface temperature. The African Telecommunications Union's preliminary position supports the studies. Any allocation, it says, must not claim protection from existing services or constrain them.
 
 </div>
 
@@ -698,7 +698,7 @@ ATU would back passive satellite allocations only on a no-protection basis, with
 
 **[AFRINIC IPv4: 56 Rows Cover Half the Address Space](https://btw.media/en/governance/rir-watchdog/afrinic/story/56-rows-hold-half-of-afrinics-ipv4-space)** — BTW Media, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-56 rows, 1.0% of AFRINIC’s delegated IPv4 file, reach half of 116,153,088 addresses.
+BTW Media sorted the IPv4 records of three internet registries by block size. In AFRINIC's file, 56 of 5,541 rows cover half of all the addresses. The figures describe records, not who holds or controls the blocks.
 
 </div>
 
@@ -706,7 +706,7 @@ ATU would back passive satellite allocations only on a no-protection basis, with
 
 **[AFRINIC Reserved IPv4: 4.5 Million Addresses, 1,618-Row Gap](https://btw.media/en/governance/rir-watchdog/afrinic/story/82734-reserved-rows-and-10-2-million-addresses)** — BTW Media, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-4,537,088 AFRINIC IPv4 addresses marked reserved; published five-registry row breakdown is 1,618 short.
+AFRINIC's delegation file marks 4,537,088 IPv4 addresses as reserved, BTW Media reports. The file does not say why, or when they may be released. A published breakdown across the registries also falls 1,618 rows short of its stated total.
 
 </div>
 
@@ -714,7 +714,7 @@ ATU would back passive satellite allocations only on a no-protection basis, with
 
 **[AFRINIC, ARIN and LACNIC: Non-Granted Registry Rows](https://btw.media/en/governance/rir-watchdog/afrinic/story/half-of-afrinics-file-describes-space-nobody-holds)** — BTW Media, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-49.9% of AFRINIC’s 20,048 delegation-file rows are marked available or reserved, not granted.
+BTW Media counted the rows in three internet registry files marked as available or reserved. In AFRINIC's file they make up 49.9% of 20,048 rows. It says the files show registry status, not the number of holders.
 
 </div>
 
@@ -1664,7 +1664,7 @@ Hercle and CrissCross announced a payments partnership in December 2026. It join
 
 **[Flutterwave expands into Hong Kong to connect Chinese businesses to Africa](https://techcabal.com/2026/12/15/flutterwave-expands-into-hong-kong/)** — TechCabal, 15 December 2026
 
-Nuvion partnership lets Chinese merchants collect through African payment methods; USD 10bn monthly target for mid-2027.
+Flutterwave has entered Hong Kong through a partnership with Nuvion, a banking platform for businesses. Chinese companies will be able to collect payments from African customers by local methods, including bank transfers and cards. Flutterwave's network spans 34 African countries.
 
 </div>
 
@@ -1672,7 +1672,7 @@ Nuvion partnership lets Chinese merchants collect through African payment method
 
 **[Flutterwave Launches in Asia, Targets $10B in China-Africa Trade](https://techmoran.com/2026/12/15/flutterwave-launches-in-asia-with-nuvion-targets-10-billion-in-china-africa-payments/)** — TechMoran, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Hong Kong launch with Nuvion; target of $10bn monthly China-Africa volume by June 2027 from a $3bn Nigeria base.
+Flutterwave announced its launch in Hong Kong with Nuvion on 15 December 2026. The partners are targeting $10 billion in monthly China-Africa payment volume by the end of June 2027.
 
 </div>
 
@@ -2220,7 +2220,7 @@ Smart Africa's Digital Academy and the Kenya School of Government signed a five-
 
 **[New partnership to support cross-border trade for African SMEs](https://iccwbo.org/news-publications/news/new-partnership-to-support-cross-border-trade-for-african-smes/)** — International Chamber of Commerce, 14 December 2026
 
-DCO joins ICC's SME trade programme with digital training; 1,002 firms in 29 countries trained so far.
+The Digital Cooperation Organization joined the International Chamber of Commerce's TradeRoots Africa programme as a technical partner. It will provide digital training and readiness assessments for small firms seeking to trade across African borders.
 
 </div>
 
@@ -2234,7 +2234,7 @@ DCO joins ICC's SME trade programme with digital training; 1,002 firms in 29 cou
 
 **[Digital talent for Africa’s future](https://www.giz.de/en/newsroom/stories/digital-talents-africa-au-fellowship-giz)** — GIZ, 15 December 2026
 
-AU fellowship run with GIZ has placed young digital experts in AU institutions for 12-month terms since 2021.
+GIZ and the African Union run a fellowship that places young African digital specialists in AU institutions for 12 months. It has operated since 2021. Fellows work with AU departments to build data-driven solutions, with Germany funding the support.
 
 </div>
 
@@ -2402,7 +2402,7 @@ An opinion article of December 2026 argues that fraud and weak redress drive wom
 
 **[Kenya: UN Internet Talks Open in Kenya With Most Africans Still Offline](https://allafrica.com/stories/202612150209.html)** — Radio France Internationale (allAfrica), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-ITU: 42% online in its Africa region against 89% coverage; 5GB costs 4.5% of average income.
+More than half of people in sub-Saharan Africa remain offline, as delegates meet in Nairobi for the Internet Governance Forum. The International Telecommunication Union puts internet use in its Africa region at 42%, against 76% worldwide. Data and smartphone costs are among the barriers.
 
 </div>
 
@@ -2554,7 +2554,7 @@ The African Union Development Agency and the Spix Foundation signed an agreement
 
 **[ECA and ICANN sign MoU to advance a secure, stable and inclusive internet in Africa](https://uneca.org/stories/eca-and-icann-sign-mou-advance-secure-stable-and-inclusive-internet-africa)** — UNECA, 14 December 2026
 
-Universal Acceptance, ccTLD DNSSEC training and policy exchange; ICANN commits no funding.
+The Economic Commission for Africa and ICANN signed a memorandum on internet cooperation in Africa. It covers domain names in local languages, security training for country domain operators and policy information. ICANN commits no funding.
 
 </div>
 

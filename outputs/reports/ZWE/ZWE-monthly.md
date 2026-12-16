@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: ZWE
 ledger_rows: 63
 not_held: 5
-record: 318b0d377adc
+record: d3deb0c10049
 ---
 
 # News, Nov – Dec 2026
@@ -330,7 +330,7 @@ Zimbabwe's ICT minister Tatenda Mavetera called on 7 December 2026 in Harare for
 
 **[Mavetera calls for stronger cybersecurity to protect national security](https://news-days.com/mavetera-calls-for-stronger-cybersecurity-to-protect-national-security/)** — NewsDay, 15 December 2026
 
-ICT minister puts internet penetration at about 86% in the second quarter of 2026.
+Zimbabwe's ICT minister, Tatenda Mavetera, has called cybersecurity a national security priority, as reported on 15 December 2026. The minister said government, defence bodies and the private sector must work together to protect critical infrastructure.
 
 </div>
 
@@ -714,7 +714,7 @@ Zimbabwe's road administration, ZINARA, plans one disc with a QR code for vehicl
 
 **[Zimbabwe introduces electronic traffic management system to save lives](https://www.connectingafrica.com/regulation/zimbabwe-introduces-electronic-traffic-management-system-to-save-lives)** — Connecting Africa, 15 December 2026
 
-AI flags violations at under a quarter of targeted Harare sites; humans validate notices.
+Zimbabwe says its AI-supported traffic management system has detected over six million violations since June 2026. It covers under 25% of the targeted points in Harare. A second phase and a linked demerit-point system are planned.
 
 </div>
 
@@ -1044,7 +1044,7 @@ Zimbabwe's ICT minister said mobile data use reached a record in the second quar
 
 **[Southern Africa’s digital expansion collides with high mobile data costs](https://techcabal.com/2026/12/15/zimbabwe-data-price-africa-internet-gap/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Zimbabwe's 1GB basket at USD 5.10 against a USD 0.99 ten-cheapest average, late 2025.
+Zimbabwe's government is investigating why 1GB of mobile data costs $5.10, against a $0.99 average in Africa's ten cheapest markets. A cross-ministerial committee will examine taxes, power and infrastructure charges. Operators cite a 35% tax burden.
 
 </div>
 

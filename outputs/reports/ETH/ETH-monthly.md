@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: ETH
 ledger_rows: 63
 not_held: 5
-record: e089c05e2e43
+record: 338347fb3add
 ---
 
 # News, Nov – Dec 2026
@@ -818,7 +818,7 @@ Ethiopia's Ministry of Revenues is expected to launch its digital excise tax sta
 
 **[Addis Abeba Charges Bidders for E-tender Files](https://addisfortune.news/addis-abeba-charges-bidders-for-e-tender-files)** — Addis Fortune, 1 November 2026
 
-Br200-2,000 fees end free pilot; 60 city institutions on e-GP, 114 targeted this fiscal year, all 217 by 2030.
+Addis Ababa's city administration now charges bidders 200 to 2,000 birr to download tender documents from its electronic procurement platform. The documents were free during a year-long pilot. The platform runs in 60 institutions, and 54 more are expected to join this fiscal year.
 
 </div>
 

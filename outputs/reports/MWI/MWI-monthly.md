@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: MWI
 ledger_rows: 54
 not_held: 28
-record: a8245eb22532
+record: f499a6da3449
 ---
 
 # News, Nov – Dec 2026
@@ -100,7 +100,7 @@ Malawi's information minister said the government is preparing an AI policy with
 
 **[Sky e-Ride boss fires back](https://malawi24.com/2026/12/15/sky-e-ride-boss-fires-back/)** — Malawi24, 15 December 2026
 
-Malawi impounds an electric ride-hail car over number plates; Sky e-Ride says the law has not caught up.
+Malawi's road traffic directorate has impounded a Sky e-Ride electric vehicle for operating as a taxi without commercial registration. The company argues that transport rules do not accommodate ride-hailing platforms or electric vehicles.
 
 </div>
 

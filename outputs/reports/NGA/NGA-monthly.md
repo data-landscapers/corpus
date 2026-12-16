@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: NGA
 ledger_rows: 171
 not_held: 7
-record: 61a983975ae0
+record: dea742843de4
 ---
 
 # News, Nov – Dec 2026
@@ -1310,7 +1310,7 @@ Nigeria's National Single Window will open export processing on 14 December 2026
 
 **[Senate backs Single Window for 1tr dollar economy](https://www.vanguardngr.com/2026/12/senate-backs-single-window-for-1tr-dollar-economy/)** — Vanguard, 14 December 2026
 
-NAFDAC reports over 76,000 licences through the platform; export batch two planned for March 2027.
+The chairman of Nigeria's Senate finance committee pledged legislative support for the National Single Window for trade. The export phase's first batch, covering regulatory approvals, is now live. A second batch is planned for March 2027.
 
 </div>
 
@@ -1318,7 +1318,7 @@ NAFDAC reports over 76,000 licences through the platform; export batch two plann
 
 **[FG Targets 48-hour Export Clearance as Single Window Goes Live](https://www.thisdaylive.com/2026/12/15/fg-targets-48-hour-export-clearance-as-single-window-goes-live/)** — ThisDay, 15 December 2026
 
-Export track live 14 December, first batch; CBN, banks and Customs due Q1 2027; 24-48 hour clearance target.
+Nigeria activated the export track of its National Single Window on 14 December 2026, starting with export permit agencies. Banks, inspection agents and Customs are due to join in the first quarter of 2027. The target is clearance within 24 to 48 hours.
 
 </div>
 
@@ -1374,7 +1374,7 @@ Lagos State's health commissioner said its Smart Health Information Platform has
 
 **[NCDC Launches Digital Public Health Intelligence Platform to Strengthen Disease Surveillance](https://healthandscienceafrica.org/ncdc-launches-digital-public-health-intelligence-platform-to-strengthen-disease-surveillance/)** — Health & Science Africa, 13 December 2026
 
-Assessment found fragmented systems, vendor dependence, undocumented code; five nodes, advisory role only.
+Nigeria's disease control centre set up a community of practice for digital public health intelligence. It aims to make surveillance systems work together and keep them under national ownership. An assessment had found fragmented systems, dependence on vendors and undocumented software code.
 
 </div>
 
@@ -1824,7 +1824,7 @@ Nigeria's electoral commission, INEC, deactivated about 820 permanent voter card
 
 **[2027: INEC Presents Final Voters’ Register of 100.6m to Political Parties, Removes 4m Invalid Names](https://www.thisdaylive.com/2026/12/15/2027-inec-presents-final-voters-register-of-100-6m-to-political-parties-removes-4m-invalid-names/)** — ThisDay, 15 December 2026
 
-100,679,324 voters; 4,026,443 invalid names removed after ABIS and facial-recognition de-duplication.
+Nigeria's electoral commission presented a final register of 100,679,324 voters to political parties on 15 December 2026, for the 2027 election. It said it had removed 4,026,443 invalid names.
 
 </div>
 
@@ -2030,7 +2030,7 @@ A signed article describes reforms at Nigeria's National Blood Service Agency, i
 
 **[Seeing the Economy We Tax: E-Invoicing and Nigeria’s Fiscal Future](https://www.thisdaylive.com/2026/12/14/seeing-the-economy-we-tax-e-invoicing-and-nigerias-fiscal-future/)** — ThisDay, 14 December 2026
 
-NRS director: 1,343 of 8,141 large taxpayers onboarded by 29 Sep 2026; smaller firms mandatory Q2 2027.
+A Nigeria Revenue Service director argues that e-invoicing can widen the tax base and ease audits of compliant firms. As of September 2026, 16.5% of large taxpayers had joined. Adoption becomes mandatory for medium and smaller taxpayers in 2027.
 
 </div>
 
@@ -2228,7 +2228,7 @@ Zenith Bank's chief executive urged bank audit heads in Nigeria to adopt technol
 
 **[Fagbemi Charges NHRC on Accountability As Commission Unveils Digital Rights Abuse Tracking System](https://www.thisdaylive.com/2026/12/14/fagbemi-charges-nhrc-on-accountability-as-commission-unveils-digital-rights-abuse-tracking-system/)** — ThisDay, 14 December 2026
 
-HRATS digitises complaint handling; Swiss seed funding, AWS support, Pixel Solutions as developer.
+Nigeria's National Human Rights Commission launched a system to receive, investigate and track rights complaints on one platform. The Swiss government provided seed funding. The commission's head said sensitive information and personal data must be protected.
 
 </div>
 
@@ -2432,7 +2432,7 @@ Nigeria's courts are piloting AI transcription, and Akwa Ibom's judiciary is one
 
 **[Huawei Unveils Qore AI, Nigeria’s First AI Assistant Cloud for Financial Services](https://www.thisdaylive.com/2026/12/15/huawei-unveils-qore-ai-nigerias-first-ai-assistant-cloud-for-financial-services/)** — ThisDay, 15 December 2026
 
-Unveiled in Lagos 10 December; FCMB completes network migration; 25-plus banks and institutions as partners.
+Huawei unveiled Qore AI in Lagos on 10 December 2026, calling it Nigeria's first AI assistant cloud for financial services. FCMB, a Nigerian bank, said it now runs on Huawei's network after a migration completed in October.
 
 </div>
 
@@ -2554,7 +2554,7 @@ The WarAID Foundation introduced a digital platform against rape and child abuse
 
 **[India Launches Innovation Accelerator to Connect Nigerian, Indian Tech Startups](https://www.thisdaylive.com/2026/12/15/india-launches-innovation-accelerator-to-connect-nigerian-indian-tech-startups/)** — ThisDay, 15 December 2026
 
-High Commissioner announces accelerator for AI, fintech and cybersecurity startups; no funding figure stated.
+India's High Commissioner has announced an India-Nigeria Innovation Accelerator, reported on 15 December 2026. It offers startups mentorship, market access and funding links in fields including AI, fintech and cybersecurity. No funding figure was stated.
 
 </div>
 
@@ -2980,7 +2980,7 @@ The Central Bank of Nigeria is moving its Sub-National Fiscal Survey of the 36 s
 
 **[CBN: Weak States’ Fiscal Data Undermine Inflation Fight](https://www.thisdaylive.com/2026/12/15/cbn-weak-states-fiscal-data-undermine-inflation-fight/)** — ThisDay, 15 December 2026
 
-Digital platform due Q1 2027 replaces manual returns from 36 states and 774 LGAs ahead of inflation targeting.
+The Central Bank of Nigeria expects its digital survey of subnational finances to be operational in the first quarter of 2027. Some preparations are still outstanding. It has engaged all 36 states, the capital territory and 774 local governments and councils.
 
 </div>
 

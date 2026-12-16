@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: TUN
 ledger_rows: 69
 not_held: 4
-record: e76fe2a04e00
+record: 2c94bf2fd719
 ---
 
 # News, Nov – Dec 2026
@@ -98,7 +98,7 @@ Tunisia's social affairs minister said on 4 December 2026 that a draft law on di
 
 **[لإدماج القطاع الموازي..   إجراءات جديدة بداية من غرة جانفي 2027](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1128619-%d9%84%d8%a5%d8%af%d9%85%d8%a7%d8%ac-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b2%d9%8a-%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%ac%d8%af%d9%8a%d8%af%d8%a9/)** — Assabah News, 15 December 2026
 
-Finance law 2027: platform supplier reporting, a 20-dinar phone re-registration duty and duty-free payment terminals.
+Tunisia's 2027 finance law sets digital measures aimed at the informal sector from 1 January 2027. Delivery and platform providers must report suppliers to tax services every six months. Smartphone customs duty falls to 10%, and e-payment terminals are exempt from duty and VAT.
 
 </div>
 
@@ -808,7 +808,7 @@ Thirty-three people, including employment ministry inspectors, trained in Tunis 
 
 **[18 ديسمبر الجاري.. هيئة الصيادلة تعلن عن إطلاق تطبيقة "APOTHICARE"](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1128557-18-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-%d8%a7%d9%84%d8%ac%d8%a7%d8%b1%d9%8a-%d9%87%d9%8a%d8%a6%d8%a9-%d8%a7%d9%84%d8%b5%d9%8a%d8%a7%d8%af%d9%84%d8%a9-%d8%aa%d8%b9%d9%84%d9%86-%d8%b9%d9%86-%d8%a5/)** — Assabah News, 15 December 2026
 
-Pharmacists' council app APOTHICARE, free and covering all 24 governorates, due 18 December.
+Tunisia's order of pharmacists is to launch APOTHICARE, its official free app, on 18 December 2026. It covers all 24 governorates and is intended to ease access to pharmacies.
 
 </div>
 

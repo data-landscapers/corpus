@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: EGY
 ledger_rows: 109
 not_held: 27
-record: e1be06ef831e
+record: 22ae57cc6b85
 ---
 
 # News, Nov – Dec 2026
@@ -312,7 +312,7 @@ Egypt's draft law on exchanging tax information was before a Senate committee by
 
 **[ثورة تشريعية.. 16 مشروع قانون للاقتصاد الرقمي وحماية البيئة أمام النواب](https://www.youm7.com/story/2026/12/15/ثورة-تشريعية-16-مشروع-قانون-للاقتصاد-الرقمي-وحماية-البيئة-أمام/7656094)** — Youm7, 15 December 2026
 
-Member bills on AI in education, online disinformation and content creators go to House committees.
+Egypt's House of Representatives has referred 16 bills from members to committee, as reported on 15 December 2026. They include bills on digital education and AI use, digital advertising and social media disinformation. Another would create a syndicate for digital content creators.
 
 </div>
 
@@ -730,7 +730,7 @@ Vodafone Group told President El-Sisi on 10 December 2026 that it plans to inves
 
 **[Ayman Gaber: EGP 18.1 Billion Infrastructure Investment Reinforces Vodafone Egypt's 5G Leadership and Supports AI](https://www.technotime.net/19458)** — Techno Time, 15 December 2026
 
-EGP 18.1bn infrastructure spend in FY2025-26; 5G sites past 4,000; AI-capable Ericsson RAN processor.
+Vodafone Egypt's sustainability report puts infrastructure investment at EGP 18.1 billion in the 2025-26 financial year. It reports more than 4,000 5G sites and 4G coverage of 98.79% of the population.
 
 </div>
 
@@ -776,7 +776,7 @@ Raya Holding, through its Raya Data Center subsidiary, signed definitive agreeme
 
 **[EFG Holding signs AWS enterprise agreement to move to cloud and AI](https://dailynewsegypt.com/2026/12/14/efg-holding-signs-aws-enterprise-agreement-to-move-to-cloud-and-ai/)** — Daily News Egypt, 14 December 2026
 
-Cairo financial group takes AWS cloud and AI tools under an enterprise agreement, December 2026.
+EFG Holding, the Egyptian financial group, signed an enterprise agreement with Amazon Web Services. It plans to use the company's cloud and artificial intelligence services to automate IT operations and support regional growth.
 
 </div>
 
@@ -1040,7 +1040,7 @@ The central banks of Sudan and Egypt signed a memorandum of understanding in Cai
 
 **[«اقتصادية النواب» تناقش ضم عملاء البريد إلى «إنستا باى».. وتمنح مهلة أسبوع للرد النهائي](https://www.youm7.com/story/2026/12/14/«اقتصادية-النواب»-تناقش-ضم-عملاء-البريد-إلى-«إنستا-باى»-وتمنح/7655386)** — Youm7, 14 December 2026
 
-MPs give central bank and Egypt Post a week to explain why postal savers cannot use InstaPay.
+A committee of Egypt's House of Representatives asked why post office customers are excluded from the InstaPay instant payment system. It gave the central bank and Egypt Post a week to answer. An MP put those affected at about 25 million people.
 
 </div>
 
@@ -1378,7 +1378,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[منال عوض لـ«اليوم السابع»: رسائل SMS لإخطار المواطنين بمراحل إنجاز طلباتهم](https://www.youm7.com/story/2026/12/14/منال-عوض-لـ«اليوم-السابع»-رسائل-SMS-لإخطار-المواطنين-بمراحل-إنجاز/7653531)** — Youm7, 14 December 2026
 
-Minister: 52 local services now fully online through lgs.gov.eg, with fees paid and SMS progress alerts.
+Egypt's local development minister said 52 local government services are fully online through a national portal. Users can upload documents, pay fees and track applications. The services include building and shop licences.
 
 </div>
 

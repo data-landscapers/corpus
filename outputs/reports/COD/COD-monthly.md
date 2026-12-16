@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: COD
 ledger_rows: 57
 not_held: 6
-record: 253276d3e4aa
+record: 450e9e18866b
 ---
 
 # News, Nov – Dec 2026
@@ -170,7 +170,7 @@ The Democratic Republic of the Congo's National Assembly declared a public procu
 
 **[Projet de loi d’habilitation: la réforme de la DGM, de l’ANR et de la cyberdéfense recalée, l’Assemblée nationale habilite le gouvernement à légiférer sur seulement 16 matières, dont la réforme du Code de procédure pénale](https://actualite.cd/2026/12/15/projet-de-loi-dhabilitation-la-reforme-de-la-dgm-de-lanr-et-de-la-cyberdefense-recalee)** — ACTUALITE.CD, 15 December 2026
 
-Cyber defence, DGM and ANR reforms deferred to March 2027; population identification kept among 16 matters.
+DR Congo's National Assembly authorised the government to legislate by ordinance on 16 of 19 proposed matters. It left out cyber defence and reforms of the migration and intelligence agencies. Members deferred those to the March 2027 session.
 
 </div>
 
@@ -240,7 +240,7 @@ The Democratic Republic of the Congo's Council of Ministers adopted a bill ratif
 
 **[RDC : le Fonds africain de développement apportera 90 millions de dollars pour le recensement de la population](https://www.afdb.org/fr/news-and-events/press-releases/rdc-fonds-africain-developpement-apportera-90-99349)** — African Development Bank Group, 11 December 2026
 
-Board approved USD 90m ADF loan on 9 December 2026: USD 65m for the census, USD 25m for mining.
+The African Development Bank Group approved US$90 million for a census and economic governance project in the Democratic Republic of the Congo. Of this, US$65 million goes to census operations and US$25 million to the mining sector. The last census dates from 1984.
 
 </div>
 
@@ -248,7 +248,7 @@ Board approved USD 90m ADF loan on 9 December 2026: USD 65m for the census, USD 
 
 **[RDC : la BAD approuve un financement de 90 millions USD pour le recensement et la gouvernance économique](https://actualite.cd/2026/12/14/rdc-la-bad-approuve-un-financement-de-90-millions-usd-pour-le-recensement-et-la)** — ACTUALITE.CD, 14 December 2026
 
-African Development Fund loan of USD 90m: USD 65m for the census, USD 25m for mining; government adds USD 30m.
+The African Development Bank Group approved US$90 million for a census and economic governance project in the Democratic Republic of the Congo. The Congolese government is to contribute US$30 million. The World Bank and United Nations agencies are financing the project in parallel.
 
 </div>
 

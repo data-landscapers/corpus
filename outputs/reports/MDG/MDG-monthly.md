@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: MDG
 ledger_rows: 43
 not_held: 4
-record: 1e7b560d662e
+record: 2bf91486cfaa
 ---
 
 # News, Nov – Dec 2026
@@ -370,7 +370,7 @@ A cyberattack on the website of Madagascar's finance ministry led the government
 
 **[Cybermenaces : Accès au site de la CENI suspendu par précaution](https://midi-madagasikara.mg/cybermenaces-acces-au-site-de-la-ceni-suspendu-par-precaution/?utm_source=rss&utm_medium=rss&utm_campaign=cybermenaces-acces-au-site-de-la-ceni-suspendu-par-precaution)** — Midi Madagasikara, 15 December 2026
 
-Online voter registration on hold until the electoral commission judges it safe to reopen.
+Madagascar's electoral commission suspended access to its website as a precaution against cyber threats, reported on 15 December 2026. Online registration applications are halted, and no reopening date was given.
 
 </div>
 
@@ -462,7 +462,7 @@ The microfinance institution PAMF and Airtel Money have launched instant transfe
 
 **[Fiscalité : Toutes les échéances du 15 décembre reportées](https://midi-madagasikara.mg/fiscalite-toutes-les-echeances-du-15-decembre-reportees/?utm_source=rss&utm_medium=rss&utm_campaign=fiscalite-toutes-les-echeances-du-15-decembre-reportees)** — Midi Madagasikara, 15 December 2026
 
-e-Hetra and HetraOnline down; filing and payment still possible at tax offices; new date to follow.
+Madagascar's tax directorate postponed all deadlines due on 15 December 2026. Its online filing and payment platforms were unavailable during technical work on the finance ministry's information system. No new date was given.
 
 </div>
 

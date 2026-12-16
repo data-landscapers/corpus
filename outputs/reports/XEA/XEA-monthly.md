@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: XEA
 ledger_rows: 36
 not_held: 0
-record: 0f9ac0c108c9
+record: 7523df925448
 ---
 
 # News, Nov – Dec 2026
@@ -156,7 +156,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Press Release: IGAD Committee of Ambassadors Endorses 2027 Budget and Advances Institutional Reform Agenda](https://igad.int/press-release-igad-committee-of-ambassadors-endorses-2027-budget-and-advances-institutional-reform-agenda/)** — IGAD, 14 December 2026
 
-2027 budget endorsed; digital transformation among five reform priorities; new Treaty in force 16 November 2026.
+IGAD member states endorsed the organisation's 2027 budget at an ambassadors' meeting in Djibouti. The executive secretary noted that the new IGAD Treaty entered into force on 16 November 2026.
 
 </div>
 
@@ -234,7 +234,7 @@ The East African Community's digital transformation strategy for 2026 to 2031 re
 
 **[EAC and Expertise France Sign Cooperation Agreement to Advance Regional Cybersecurity and Digital Governance](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3717-eac-and-expertise-france-sign-cooperation-agreement-to-advance-regional-cybersecurity-and-digital-governance%20)** — East African Community, 15 December 2026
 
-Under EU-EAC DEEP: regional cybersecurity strategy, critical infrastructure policy and a Digital Policy Observatory.
+The East African Community Secretariat and Expertise France have signed a cooperation agreement on cybersecurity and e-governance. It covers a regional cybersecurity strategy, a critical infrastructure protection policy and a digital policy observatory. The EU funds the work.
 
 </div>
 

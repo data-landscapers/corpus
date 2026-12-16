@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: ZMB
 ledger_rows: 59
 not_held: 26
-record: 588f737ff02b
+record: 3011b0a2359c
 ---
 
 # News, Nov – Dec 2026
@@ -204,7 +204,7 @@ UNICEF said children from seven Southern African countries presented recommendat
 
 **[Maseru Declaration: nine SADC countries pledge to protect children online](https://lesothotribune.co.ls/maseru-declaration-sadc-child-online-protection/)** — Lesotho Tribune, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Nine SADC countries pledge regional child online protection.
+Nine southern African countries signed the Maseru Declaration on protecting children online, at a meeting on 4 and 5 December 2026. It calls for stronger laws, accountable technology companies and easier ways for children to report abuse.
 
 </div>
 
@@ -874,7 +874,7 @@ Zambia's Minister of Small and Medium Enterprise Development, Lackson Sichone, s
 
 **[Zambia to invest K8.7 million in UNZA AI hub](https://www.lusakatimes.com/2026/12/15/zambia-to-invest-k8-7-million-in-unza-ai-hub/)** — Lusaka Times, 15 December 2026
 
-Zambia National Service to refurbish the facility under an agreement with UNDP.
+Zambia is to set up an AI innovation hub at the University of Zambia at a cost of K8.7 million. The Zambia National Service and UNDP signed a letter of agreement. The report does not say who funds the work.
 
 </div>
 
@@ -888,7 +888,7 @@ Zambia National Service to refurbish the facility under an agreement with UNDP.
 
 **[INFRATEL challenges local innovators](https://www.lusakatimes.com/2026/12/15/infratel-challenges-local-innovators/)** — Lusaka Times, 15 December 2026
 
-36 innovators shortlisted and 19 reach final demonstrations on four company problems.
+Zambia's INFRATEL says it will incubate promising solutions from its 2026 innovation hackathon. The company shortlisted 36 innovators, and 19 reached the final demonstrations on operational problems it had set.
 
 </div>
 

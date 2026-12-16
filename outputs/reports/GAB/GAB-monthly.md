@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: GAB
 ledger_rows: 41
 not_held: 9
-record: f1c8e245d994
+record: 19ae08c199e2
 ---
 
 # News, Nov – Dec 2026
@@ -506,7 +506,7 @@ The Gabonese Electronic Monitoring Centre presented a national electronic taggin
 
 **[Administration numérique : le Gabon engage les travaux préparatoires de son portail national des services publics](https://www.gabonreview.com/administration-numerique-le-gabon-engage-les-travaux-preparatoires-de-son-portail-national-des-services-publics/)** — GabonReview, 15 December 2026
 
-Emirati consortium Tahaluf-National Pulse starts scoping; interoperability work ahead of 2027 rollout.
+Gabon began preparatory work on a national public services portal with the Emirati consortium Tahaluf – National Pulse Group. Teams are assessing how government information systems can be connected. Deployment is envisaged from 2027.
 
 </div>
 
@@ -696,7 +696,7 @@ Summarised under [Training and skills](#training-and-skills).
 
 **[Cybersécurité et réseaux : 110 jeunes Gabonais certifiés par l’ANINF et Cybastion](https://www.gabonreview.com/cybersecurite-et-reseaux-110-jeunes-gabonais-certifies-par-laninf-et-cybastion/)** — GabonReview, 15 December 2026
 
-First Africa DigiEmpower cohort: 61 network technicians, 12 junior cyber analysts, 37 both; goal is 1,000.
+In Gabon, 110 young people received network and cybersecurity certificates on 15 December 2026. They are the first cohort under a June 2025 pledge by Cybastion and the digital agency ANINF to train 1,000.
 
 </div>
 

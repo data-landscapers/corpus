@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: AGO
 ledger_rows: 35
 not_held: 6
-record: 282b1919fd0d
+record: 5b2fdb8e64c5
 ---
 
 # News, Nov – Dec 2026
@@ -64,7 +64,7 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 **[Spotlight: How Angola Is Building One of Africa's Most Productive Space Programmes](https://spaceinafrica.com/2026/12/15/spotlight-how-angola-is-building-one-of-africas-most-productive-space-programmes/)** — Space in Africa, 15 December 2026
 
-AngoSat-2 C-band sold out, Ku-band open, ANGEO-1 in build at EUR 225.26m: how Angola built its space programme.
+Space in Africa traces Angola's space programme since the loss of its first satellite, AngoSat-1. All C-band capacity on its successor, AngoSat-2, has been sold. An Earth observation satellite, ANGEO-1, is being built in Toulouse.
 
 </div>
 
@@ -94,7 +94,7 @@ Angola's new corporate income tax code, approved by the National Assembly on 27 
 
 **[Cibersegurança: Angola inaugura centro nacional em 2027](https://www.diario94.com/noticia/angola-vai-inaugurar-primeiro-centro-nacional-de-ciberseguranca-em-2027-5b82)** — Diário 94, 15 December 2026
 
-National Cybersecurity Centre now reported due from 2027; same report also says three years out.
+Angola's first National Cybersecurity Centre is due from 2027, Diário 94 reports. The same report also places the opening three years away.
 
 </div>
 
@@ -228,7 +228,7 @@ Angola has opened a data centre for advance passenger information at Luanda's ne
 
 **[Deputy Director Hardy Announces New Commitments in Africa](https://ustda.gov/deputy-director-hardy-announces-new-commitments-in-africa/)** — USTDA, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
-USTDA approves Kenya data centre and Angola-DRC transmission line studies, amounts unpublished.
+The US Trade and Development Agency announced funding for studies in four African countries. They include a data centre campus in Kenya and a power line linking Angola and the Democratic Republic of the Congo. Sierra Leone's study concerns a bridge to its main airport.
 
 </div>
 

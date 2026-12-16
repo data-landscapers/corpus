@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: CPV
 ledger_rows: 30
 not_held: 21
-record: 67fd2db3e29d
+record: 41b49bf70ab3
 ---
 
 # News, Nov – Dec 2026
@@ -82,7 +82,7 @@ Cabo Verde's regulator, ARME, has opened a consultation on identifying and signp
 
 **[Portugal lança linha de crédito de 100 ME para investimento em Cabo Verde](https://expressodasilhas.cv/economia/2026/12/15/portugal-lanca-linha-de-credito-de-100-me-para-investimento-em-cabo-verde/105953)** — Expresso das Ilhas, 15 December 2026
 
-EUR 100m credit line for Cape Verde investment, digital economy among sectors; 70% state guarantee.
+Portugal is launching a €100 million credit line for business investment in Cape Verde, announced in December 2026. The digital economy is among the target sectors. The state guarantees up to 70%, and Banco Português de Fomento operates the line.
 
 </div>
 
@@ -340,7 +340,7 @@ Cabo Verde's finance ministry launched the Treasury Bank System project on 7 Dec
 
 **[Inspeções automóveis passam a exigir agendamento electrónico obrigatório](https://expressodasilhas.cv/pais/2026/12/15/inspecoes-automoveis-passam-a-exigir-agendamento-electronico-obrigatorio/105968)** — Expresso das Ilhas, 15 December 2026
 
-New inspection regime mandates e-booking and online centre information; fixed centres to reach more islands.
+Cape Verde has made electronic booking compulsory for vehicle inspections, under rules published on 14 December 2026. The new regime also provides for digital platforms listing centres' hours, contacts and fees.
 
 </div>
 

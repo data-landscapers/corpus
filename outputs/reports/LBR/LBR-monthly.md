@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: LBR
 ledger_rows: 47
 not_held: 6
-record: 26643cdc28a3
+record: 3281c4709bc8
 ---
 
 # News, Nov – Dec 2026
@@ -126,7 +126,7 @@ Rwanda Cooperation and Liberia's Ministry of Local Government signed a five-year
 
 **[ECOWAS Biometric ID to Become Travel Document January 1; Seven Countries Ready, Liberia Left Behind](https://frontpageafricaonline.com/ecowas-biometric-id-to-become-travel-document-january-1-seven-countries-ready-liberia-left-behind/)** — FrontPage Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Liberia among five states without the card; ID issuance frozen since June 2025, OeSD concession rejected by House.
+The ECOWAS biometric identity card becomes a travel document on 1 January 2027, and Liberia is among five members without it. Liberia suspended national ID issuance on 23 June 2025. In November 2026 its House rejected a concession with OeSD International to restart it.
 
 </div>
 
@@ -140,7 +140,7 @@ Liberia among five states without the card; ID issuance frozen since June 2025, 
 
 **[Gambia Revenue Authority Delegation Visits LRA](https://www.liberianobserver.com/business/gambia-revenue-authority-delegation-visits-lra/article_55715450-abc1-47b7-b2e3-2d9111de751f.html)** — Liberian Observer, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
 
-GRA delegation with PURA and Finance Ministry officials studies Liberia mobile-operator revenue assurance.
+A Gambia Revenue Authority delegation has visited Liberia's revenue authority to study its revenue assurance system for mobile operators. The Gambian system began in May 2026. Liberia has also supported a real-time revenue dashboard for The Gambia.
 
 </div>
 
@@ -148,7 +148,7 @@ GRA delegation with PURA and Finance Ministry officials studies Liberia mobile-o
 
 **[Gambia Revenue Chief Urges Africa To Reduce Reliance On Foreign Loans, Grants](https://frontpageafricaonline.com/gambia-revenue-chief-urges-africa-to-reduce-reliance-on-foreign-loans-grants/)** — FrontPage Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
 
-Gambia studies Liberia telecom revenue assurance; SICPA system in transition, LRA dashboard adopted.
+The Gambia Revenue Authority says its telecom revenue assurance system began in May 2026 and is still in transition. It aims to end reliance on operators' own reporting of VAT and excise. A delegation visited Liberia, whose real-time collection dashboard the authority is adopting.
 
 </div>
 
@@ -506,7 +506,7 @@ Liberia's revenue chief told senators on 7 December 2026 that tax exemptions rea
 
 **[LMHRA Introduces New Regulatory Reforms To Boost Medicines And Health Products In Liberia](https://frontpageafricaonline.com/lmhra-introduces-new-regulatory-reforms-to-boost-medicines-and-health-products-in-liberia/)** — FrontPage Africa, 15 December 2026
 
-Regulator plans IRIMS and LIMS, e-payment and GS1 QR traceability; county offices in all 15 counties by 2030.
+Liberia's medicines regulator has set out plans for integrated regulatory and laboratory information systems. The plans also cover electronic payment and product tracing using GS1 QR codes. They were presented on 10 December 2026.
 
 </div>
 
@@ -592,7 +592,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Liberia: PPCC Boss Bodger Scott Johnson Honored for Procurement Reforms](https://frontpageafricaonline.com/liberia-ppcc-boss-bodger-scott-johnson-honored-for-procurement-reforms/)** — FrontPageAfrica, 27 November 2026
 
-Honour citation puts over US$120m in contracts through Liberia's e-GP system, 18% to women-owned firms.
+Bodger Scott Johnson, who heads Liberia's Public Procurement and Concessions Commission, was honoured for procurement reform. The citation credits a 2026 amendment to the procurement law and an electronic procurement system. It says more than US$120 million in government contracts has been awarded through that system.
 
 </div>
 

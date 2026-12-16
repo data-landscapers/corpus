@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: MOZ
 ledger_rows: 59
 not_held: 15
-record: ffe0c62f13f8
+record: 3e3af7d2ef97
 ---
 
 # News, Nov – Dec 2026
@@ -252,7 +252,7 @@ Mozambique's communications minister spoke on 7 December 2026 about the Personal
 
 **[Mozambique: SERNIC expert attributes intercepted encrypted call to Mondlane](https://clubofmozambique.com/news/mozambique-sernic-expert-attributes-intercepted-encrypted-call-to-mondlane/)** — Club of Mozambique, 15 December 2026
 
-Police expert tells Supreme Court encrypted calls were intercepted under court order with no set period.
+An expert from Mozambique's criminal investigation service told the Supreme Court on 14 December 2026 that investigators had intercepted Venâncio Mondlane's encrypted calls. The court order set no monitoring period. The expert put the chance of misidentifying the target at up to 15%.
 
 </div>
 
@@ -298,7 +298,7 @@ UNICEF said children from seven Southern African countries presented recommendat
 
 **[Maseru Declaration: nine SADC countries pledge to protect children online](https://lesothotribune.co.ls/maseru-declaration-sadc-child-online-protection/)** — Lesotho Tribune, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Nine SADC countries pledge regional child online protection.
+Nine southern African countries signed the Maseru Declaration on protecting children online, at a meeting on 4 and 5 December 2026. It calls for stronger laws, accountable technology companies and easier ways for children to report abuse.
 
 </div>
 
@@ -806,7 +806,7 @@ President Daniel Chapo said Mozambique is testing remote public-service procedur
 
 **[Chapo destaca digitalização para facilitar empreendedorismo](https://www.jornalnoticias.co.mz/destaque/chapo-destaca-digitalizacao-para-facilitar-empreendedorismo/)** — Jornal Noticias, 14 December 2026
 
-President cites experimental online platform for the certidão negativa to ease business licensing.
+Mozambique's President Daniel Chapo said an experimental digital platform now issues a certificate needed in business licensing. He listed it among measures to help young entrepreneurs start businesses.
 
 </div>
 

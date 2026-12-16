@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: DZA
 ledger_rows: 53
 not_held: 6
-record: e6e293898201
+record: 12000c7157d8
 ---
 
 # News, Nov – Dec 2026
@@ -278,7 +278,7 @@ Algeria's telecommunications ministry said the Medusa submarine cable to Europe 
 
 **[Algeria: New Submarine Cable to Open Additional Internet Route to Europe by 2027](https://www.ecofinagency.com/news-digital/1412-61831-algeria-new-submarine-cable-to-open-additional-internet-route-to-europe-by-2027)** — Ecofin Agency, 14 December 2026
 
-ARPCE: bandwidth use up from 5,390 to 7,030 Gbps, Q2 2025 to Q2 2026; Medusa due by mid-2027.
+Algeria expects a new submarine cable link to Europe, through the Medusa system, by the end of June 2027. The telecommunications ministry says marine surveys are complete. The cable will land at Algiers and Collo.
 
 </div>
 
@@ -812,7 +812,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[وزير العمل يكشف حصيلة القطاع.. 434 ألف عملية تنصيب و256 خدمة رقمية](https://www.echoroukonline.com/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d9%8a%d9%83%d8%b4%d9%81-%d8%ad%d8%b5%d9%8a%d9%84%d8%a9-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-434-%d8%a3%d9%84%d9%81-%d8%b9%d9%85%d9%84)** — Echorouk El Yawmi, 14 December 2026
 
-Minister tells Assembly committee of 256 digital services, with AI being built into sector platforms.
+Algeria's labour minister told a parliamentary committee that the sector now offers 256 digital services. He said work is under way to add artificial intelligence to its applications and platforms. He also reported 434,000 job placements.
 
 </div>
 

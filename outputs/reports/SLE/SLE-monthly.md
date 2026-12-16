@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: SLE
 ledger_rows: 45
 not_held: 4
-record: a69b65a164b1
+record: 2ee57beae46b
 ---
 
 # News, Nov – Dec 2026
@@ -508,7 +508,7 @@ Sierra Leone's deputy health minister said hospitals and community health centre
 
 **[NPPA Makes Electronic Procurement Mandatory for 16 Public Institutions](https://sierraloaded.sl/news/nppa-makes-electronic-procurement-mandatory/)** — Sierraloaded, 6 November 2026
 
-Circular 03/2026 requires 16 institutions to procure only through e-GP from 1 November 2026.
+Sierra Leone's National Public Procurement Authority made electronic procurement mandatory for 16 public institutions from 1 November 2026. An institution unable to use the system must ask the authority in writing before buying outside it.
 
 </div>
 

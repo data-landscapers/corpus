@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: BWA
 ledger_rows: 41
 not_held: 4
-record: ad2aa9b85cfd
+record: 4b3d92310e04
 ---
 
 # News, Nov – Dec 2026
@@ -112,7 +112,7 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 
 **[Spying Tech Imports Continue Under UDC Govt](https://www.sundaystandard.info/spying-tech-imports-continue-under-udc-govt/)** — Sunday Standard, 14 December 2026
 
-Trade data show Circles and Cellebrite deliveries to intelligence agency continuing, latest in March 2026.
+Botswana's intelligence agency and police continued to receive surveillance equipment after the 2024 change of government, Sunday Standard reports. Trade data it saw shows deliveries from Circles and Cellebrite, the latest in March 2026.
 
 </div>
 
@@ -574,7 +574,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[BERA, Ministry clash over P29m fuel system](https://www.mmegi.bw/news/bera-ministry-clash-over-p29m-fuel-system/news)** — Mmegi, 14 December 2026
 
-Ministry refuses P28.9m invoices for Aiscorp's National Fuel Management System, citing procurement and budget failings.
+Botswana's minerals ministry is refusing to pay P28.9 million claimed for a national fuel management system. The energy regulator had contracted Aiscorp to build it. The ministry questions the procurement, the budgeting and charges based on fuel volumes.
 
 </div>
 

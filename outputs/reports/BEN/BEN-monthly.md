@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: BEN
 ledger_rows: 71
 not_held: 5
-record: 4ef2b72206dc
+record: 39d469115cff
 ---
 
 # News, Nov – Dec 2026
@@ -484,7 +484,7 @@ NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G up
 
 **[Dématérialisation du transport routier : le Bénin généralise la lettre de voiture électronique](https://lanation.bj/messages/dematerialisation-du-transport-routier-le-benin-generalise-la-lettre-de-voiture-electronique)** — La Nation, 15 December 2026
 
-Electronic waybill generalised from 14 December for national and international road freight.
+Benin extended the electronic waybill to all national and international road freight concerned from 14 December 2026. Its land transport agency says the change modernises an existing requirement. The next task is linking it with neighbouring countries' systems.
 
 </div>
 
@@ -674,7 +674,7 @@ Benin launched Wendiya Faaba on 10 December 2026, a World Bank-supported platfor
 
 **[Journée des AgriTechs du Bénin: Numérique et financement au cœur de la transformation agricole](https://lanation.bj/actualites/journee-des-agritechs-du-benin-numerique-et-financement-au-coeur-de-la-transformation-agricole)** — La Nation, 15 December 2026
 
-AgriTechs Day: AgriDigit farm-services project, data-based agricultural credit and over 10m active mobile-money accounts.
+Benin and the World Bank Group held an agricultural technology day in Cotonou on 14 December 2026. The agriculture ministry described AgriDigit, a project to bring digital advice, financial information and diagnostic tools together for farmers.
 
 </div>
 

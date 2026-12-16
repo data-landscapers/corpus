@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: DJI
 ledger_rows: 30
 not_held: 10
-record: bac3888bb32b
+record: f3c748259f78
 ---
 
 # News, Nov – Dec 2026
@@ -532,7 +532,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[Le RPP et le Parti Communiste Chinois (PCC) veulent donner un cadre formel à leurs relations](https://adi.dj/article/139199)** — Agence Djiboutienne d'Information (ADI), 14 December 2026
 
-Ruling party and CCP plan an MoU on party ties; RPP delegation may visit China ahead of 2027.
+Djibouti's ruling party and the Chinese Communist Party said they plan a memorandum of understanding to formalise their relations. Djibouti's prime minister cited interest in Chinese experience of governance and cadre training.
 
 </div>
 

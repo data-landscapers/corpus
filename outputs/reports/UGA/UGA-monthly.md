@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: UGA
 ledger_rows: 85
 not_held: 10
-record: 810164de2d27
+record: 4c68df14f0bd
 ---
 
 # News, Nov – Dec 2026
@@ -840,7 +840,7 @@ MTN Mobile Money Uganda launched cross-border merchant payments on 8 December 20
 
 **[Government Moves to Introduce Inter-Switch System to Enable Cross-Network Mobile Money Payments](https://nilepost.co.ug/businesses/394851/government-moves-to-introduce-inter-switch-system-to-enable-cross-network-mobile-money-payments)** — Nile Post, 14 December 2026
 
-Finance Ministry official says procurement is advanced; National ID number to link accounts across networks.
+Uganda says it is in advanced stages of procuring a switch to connect mobile money networks. A finance ministry commissioner said the national identification number would serve as a common identifier.
 
 </div>
 
@@ -1346,7 +1346,7 @@ Paratus Uganda said it offers a Starlink-based satellite service at preferential
 
 **[Standard Bank deepens M-KOPA financing partnership](https://www.itweb.africa/article/standard-bank-deepens-m-kopa-financing-partnership/xA9PO7NEBXZvo4J8)** — ITWeb Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-Expanded financing across four markets, amount undisclosed; M-KOPA cites $2bn credit to June 2026.
+Standard Bank has expanded its financing partnership with M-KOPA, as reported on 15 December 2026. It is also the company's sustainability coordinator in Kenya, Uganda, Nigeria and Ghana. No amount was stated.
 
 </div>
 

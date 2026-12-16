@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: TGO
 ledger_rows: 53
 not_held: 12
-record: 721df1cf94c0
+record: 16de697b3473
 ---
 
 # News, Nov – Dec 2026
@@ -312,7 +312,7 @@ Togo's Lomé Data Center is 45% occupied, according to a digital ministry progre
 
 **[Togo’s Incoming International Mobile Call Traffic Drops 45% in One Year](https://www.togofirst.com/en/telecom/1512-20971-togo-s-incoming-international-mobile-call-traffic-drops-45-in-one-year)** — Togo First, 15 December 2026
 
-ARCEP Q3 2026: incoming international mobile minutes down 45% on a year; daily data use per subscriber up 67%.
+Incoming international call traffic on Togo's mobile networks fell 45.4% in the year to the third quarter of 2026, to 34.08 million minutes. Average daily mobile data use per subscriber rose 67% to 142 MB. The figures come from the regulator, ARCEP.
 
 </div>
 

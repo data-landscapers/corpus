@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: COM
 ledger_rows: 18
 not_held: 22
-record: deb4388ec0a3
+record: 3605b1c6fcb9
 ---
 
 # News, Nov – Dec 2026
@@ -110,7 +110,7 @@ Yas Group has signed Whale Cloud to modernise its operations and business suppor
 
 **[Comores telecom La nouvelle équipe annonce I «une baisse des charges» et un investissement de «29%»](https://alwatwan.net/societe/comores-telecom-la-nouvelle-équipe-annonce-i-«une-baisse-des-charges»-et-un-investissement-de-«29».html)** — Al-Watwan, 15 December 2026
 
-Operator claims 90% territory coverage, investment up from 11% to 29%; withholds turnover figures.
+Comores Telecom said on 12 December 2026 that investment reached 29% in 2026, up from 11% in 2025. The operator claimed coverage of 90% of habitable territory. It is also acquiring a third international link.
 
 </div>
 
@@ -132,7 +132,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Une troisième liaison pour «améliorer la bande passante»](https://alwatwan.net/societe/une-troisième-liaison-pour-«améliorer-la-bande-passante».html)** — Al-Watwan, 15 December 2026
 
-Third 10 Gbit/s link to lift international capacity from 20 to 30 Gbit/s after peak-hour saturation.
+Comores Telecom has announced a third 10 Gbit/s international link, taking capacity from 20 to 30 Gbit/s. Technicians had reported saturation at peak hours. The company says all three links will carry traffic at once.
 
 </div>
 
@@ -212,7 +212,7 @@ Comoros extended its postal code system to Mohéli on 2 December 2026, presentin
 
 **[Création d’entreprises : un guichet numérique annoncé pour 2027](https://alwatwan.net/societe/création-d’entreprises-un-guichet-numérique-annoncé-pour-2027.html)** — Al-Watwan, 15 December 2026
 
-Generic platform built; public launch due early 2027 once tax office and commercial court connect.
+Comoros' investment promotion agency presented an online business-registration window on 9 December 2026. Development is complete. Service is expected from early 2027, once partner administrations connect their systems.
 
 </div>
 
@@ -302,7 +302,7 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 
 **[Solutions numériques I Massiwakom, «le pari de services numériques à la comorienne»](https://alwatwan.net/societe/solutions-numériques-i-massiwakom,-«le-pari-de-services-numériques-à-la-comorienne».html)** — Al-Watwan, 15 December 2026
 
-Founder profile: Comorian startup offers delivery, medical booking and tourism tools; 1,000+ users claimed.
+Comorian entrepreneur Tourki Mohamed Ali is building digital services through Massiwakom, including home delivery, medical appointment booking and online tourism services. He estimates that more than 1,000 people use the platform. Adapting to local conditions remains a challenge, he said.
 
 </div>
 

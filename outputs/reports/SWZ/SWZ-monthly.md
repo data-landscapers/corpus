@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: SWZ
 ledger_rows: 33
 not_held: 3
-record: ba7f55df108d
+record: 3fa32caa57d2
 ---
 
 # News, Nov – Dec 2026
@@ -66,7 +66,7 @@ Eswatini's Ministry of Health launched a Health Strategic Information Strategy a
 
 **[SADC urges stronger migration cooperation](https://theafricandaily.com/322121/migration/sadc-urges-stronger-migration-cooperation/)** — The African Daily, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-SADC migration dialogue raises e-visas, digital ID and border platforms.
+A Southern African Development Community dialogue on migration opened in Ezulwini, where e-visas, digital ID and integrated border platforms were raised. Eswatini said it is preparing to launch a National Migration Policy.
 
 </div>
 
@@ -474,7 +474,7 @@ Summarised under [Data Storage](#data-storage).
 
 **[AI OFFERS SIGNIFICANT OPPORTUNITIES TO IMPROVE PUBLIC PROCUREMENT – ESPPRA CEO](https://eswatinipositivenews.online/integrated-systems-key-to-exposing-corruption-and-strengthening-accountability-2/)** — Eswatini Positive News, 1 December 2026
 
-ESPPRA chief: fix fragmented procurement data before using AI; e-procurement not yet end to end, December 2026.
+The head of Eswatini's procurement regulator said artificial intelligence could help detect irregularities and assess suppliers. He said data quality and links between procurement and financial systems need work first. AI, he added, should not decide who wins a contract.
 
 </div>
 

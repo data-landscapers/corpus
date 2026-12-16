@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: CIV
 ledger_rows: 79
 not_held: 9
-record: 53fddbdd058c
+record: 532877a643c9
 ---
 
 # News, Nov – Dec 2026
@@ -218,7 +218,7 @@ Roger Félix Adom, who chairs the regulatory council of Côte d'Ivoire's telecom
 
 **[Fin du passeport obligatoire dans la CEDEAO dès 2027, qui est concerné ?](https://www.linfodrome.com/economie/128778-fin-du-passeport-obligatoire-dans-la-cedeao-des-2027-qui-est-concerne)** — Linfodrome, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Only six states issue the ECOWAS card; Ivorians' national ID will not replace a passport from January 2027.
+West African states will accept the regional biometric identity card as a travel document from 1 January 2027. Côte d'Ivoire's national card does not meet the regional standard. Linfodrome reports that only six member states have finished rolling out the regional card.
 
 </div>
 
@@ -618,7 +618,7 @@ Côte d'Ivoire's national identification office (ONECI) briefed journalists on 9
 
 **[Etat Civil : La plateforme de délivrance d’extrait d’acte de naissance en ligne de l’ONECI présentée](https://www.linfodrome.com/politique/128771-etat-civil-la-plateforme-de-delivrance-d-extrait-d-acte-de-naissance-en-ligne-de-l-oneci-presentee)** — Linfodrome, 14 December 2026
 
-Birth-certificate extracts online after authentication, sealed electronically; CIV Trust app verifies documents.
+Côte d'Ivoire's civil registry and identification office presented an online platform for birth certificate extracts. Users authenticate themselves and receive a document carrying an electronic seal. The office also showed an application that checks such seals.
 
 </div>
 
@@ -1358,7 +1358,7 @@ Côte d'Ivoire's education ministry is training 320 staff in education statistic
 
 **[Finances locales : La Côte d'Ivoire se dote de son premier annuaire statistique des collectivités territoriales](https://www.fratmat.info/article/2647222/politique/finances-locales-la-cote-divoire-se-dote-de-son-premier-annuaire-statistique-des-collectivites-territoriales)** — Fraternite Matin, 14 December 2026
 
-First edition covers 2025 finances of 201 communes and 31 regions; 2026 data due in Q1 2027.
+Côte d'Ivoire launched its first statistical yearbook of local authorities on 14 December 2026. It draws on the approved 2025 accounts of 201 communes and 31 regions. It shows heavy dependence on transfers from the state.
 
 </div>
 

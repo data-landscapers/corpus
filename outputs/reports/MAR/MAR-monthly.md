@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: MAR
 ledger_rows: 83
 not_held: 13
-record: dfe961042412
+record: 0cf88af99af0
 ---
 
 # News, Nov – Dec 2026
@@ -204,7 +204,7 @@ Morocco's Government Council approved Bill 62.26 on 10 December 2026. It makes a
 
 **[المجلس الوزاري يمرّر تعديلات انتخابية](https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%a7%d8%b1%d9%8a-%d9%8a%d9%85%d8%b1%d9%91%d8%b1-%d8%aa%d8%b9%d8%af%d9%8a%d9%84%d8%a7%d8%aa-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d9%8a-1855833.html)** — Hespress, 14 December 2026
 
-Five draft organic laws adopted 14 Dec 2026 would regulate campaign technology and widen digital election handling.
+Morocco's Council of Ministers adopted five draft organic laws on 14 December 2026. They would regulate modern technology in election campaigns and extend digital handling to parts of the voting process.
 
 </div>
 
@@ -218,7 +218,7 @@ Five draft organic laws adopted 14 Dec 2026 would regulate campaign technology a
 
 **["الكاش" والأصول المشفرة و"ريفولوت" .. الجواهري يوضح التحول المالي](https://www.hespress.com/%d8%a7%d9%84%d9%83%d8%a7%d8%b4-%d9%88%d8%a7%d9%84%d8%a3%d8%b5%d9%88%d9%84-%d8%a7%d9%84%d9%85%d8%b4%d9%81%d8%b1%d8%a9-%d9%88%d8%b1%d9%8a%d9%81%d9%88%d9%84%d9%88%d8%aa-%d8%a7%d9%84%d8%ac-1856405.html)** — Hespress, 15 December 2026
 
-Crypto bill due at Government Council 24 Dec 2026; no Revolut licence for now; cash up 15%.
+Morocco's central bank governor said on 15 December 2026 that a crypto-assets bill is due before the Government Council on 24 December. It would then go to Parliament. He also ruled out a licence for Revolut for now.
 
 </div>
 
@@ -276,7 +276,7 @@ Morocco's data protection commission, the CNDP, has published rules on cameras i
 
 **[وزارة التربية الوطنية تحذر من استغلال التلاميذ عبر منصات التواصل الاجتماعي](https://www.hespress.com/%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d8%b1%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d8%aa%d8%ad%d8%b0%d8%b1-%d9%85%d9%86-%d8%a7%d8%b3%d8%aa%d8%ba%d9%84%d8%a7%d9%84-1855865.html)** — Hespress, 14 December 2026
 
-Ministry circular bans filming pupils without consent and commercial use of their images or data, citing Law 09-08.
+Morocco's education ministry told staff to prevent the filming or recording of pupils. Its circular follows cases of classroom videos posted on social media. Hespress reports that it bars commercial use of pupils' images or data, citing the data protection law.
 
 </div>
 
@@ -806,7 +806,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[CEPEJ Evaluation Report: Morocco country profile (2025 data)](https://cepej-report.coe.int/en/morocco1.html)** — Council of Europe, European Commission for the Efficiency of Justice (CEPEJ), 7 December 2026
 
-Morocco court ICT deployment index 0.4 and use index 0.3, against European medians of 4.3 and 3.8.
+The Council of Europe's justice efficiency commission published a profile of Morocco's courts using 2025 data. Judicial spending was €12.6 per inhabitant, well below the European median. Scores for the deployment and use of court technology were 0.4 and 0.3, against medians of 4.3 and 3.8.
 
 </div>
 
@@ -814,7 +814,7 @@ Morocco court ICT deployment index 0.4 and use index 0.3, against European media
 
 **[تقرير أوروبي يكشف اختلالات التمويل والرقمنة بمنظومة العدالة المغربية](https://www.hespress.com/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a-%d9%8a%d9%83%d8%b4%d9%81-%d8%a7%d8%ae%d8%aa%d9%84%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d9%88%d8%a7-1853049.html)** — Hespress, 14 December 2026
 
-CEPEJ 2025 data: Morocco judicial ICT deployment index 0.4 against European median 4.3; use 0.3 against 3.8.
+Hespress reports Council of Europe findings on Morocco's courts for 2025. First-instance courts clear cases faster than European medians, but higher courts are slower. Spending per inhabitant and measures of court technology are far below European levels.
 
 </div>
 
@@ -928,7 +928,7 @@ On 24 November 2026, Morocco's road-safety agency NARSA presented E-ROKHSATI for
 
 **[Restitution publique : programme de supervision LBC/FT, juin 2024 - juin 2026](https://www.acaps.ma/sites/default/files/2026-12/ACAPS_Restitution%20publique%20LBCFT%202026.pdf)** — ACAPS, 1 December 2026
 
-4 insurers, 19 intermediaries disciplined; beneficial-owner data gaps; AMLConnect supervision platform.
+Morocco's insurance supervisor, ACAPS, reported on its anti-money-laundering inspections from June 2024 to June 2026. It found gaps in sanctions screening and beneficial-ownership data, and took disciplinary measures against four insurers and 19 intermediaries.
 
 </div>
 
@@ -936,7 +936,7 @@ On 24 November 2026, Morocco's road-safety agency NARSA presented E-ROKHSATI for
 
 **[عقوبات تأديبية تطال شركات ووسطاء تأمين بسبب ثغرات في أنظمة اليقظة](https://www.hespress.com/%d8%b9%d9%82%d9%88%d8%a8%d8%a7%d8%aa-%d8%aa%d8%a3%d8%af%d9%8a%d8%a8%d9%8a%d8%a9-%d8%aa%d8%b7%d8%a7%d9%84-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%88%d9%88%d8%b3%d8%b7%d8%a7%d8%a1-%d8%aa%d8%a3%d9%85%d9%8a-1855503.html)** — Hespress, 15 December 2026
 
-Screening-alert backlogs; national sanctions list not fully integrated; fined operators unnamed.
+Morocco's insurance supervisor, ACAPS, has sanctioned four insurers and reinsurers and 19 intermediaries over anti-money-laundering failings. Its report found backlogs of sanctions screening alerts and weak identification of customers and beneficial owners. The authority is also building a digital supervision platform, AMLConnect.
 
 </div>
 

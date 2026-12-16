@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: MLI
 ledger_rows: 35
 not_held: 1
-record: 9e1192020422
+record: 9dfa9b7a2aca
 ---
 
 # News, Nov – Dec 2026
@@ -454,7 +454,7 @@ Summarised under [Registries](#registries).
 
 **[Immatriculation des motos et tricycles : La DGT facilite les démarches grâce à une application](https://lessor.ml/posts/immatriculation-des-motos-et-tricycles-la-dgt-facilite-les-demarches-grace-a-une-application-6b21956c5fa93)** — L'Essor, 15 December 2026
 
-Sigi Dolo takes motorbike and tricycle registration files by phone, with tracking and TresorPay payment.
+Mali's Transport Directorate is taking motorbike and tricycle registration applications through its Sigi Dolo phone app, as reported on 15 December 2026. Users can track their files and pay through TrésorPay.
 
 </div>
 

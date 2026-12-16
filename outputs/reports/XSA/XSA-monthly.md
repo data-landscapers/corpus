@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: XSA
 ledger_rows: 8
 not_held: 2
-record: cf93368ee752
+record: 2ab8b1ac6cba
 ---
 
 # News, Nov – Dec 2026
@@ -154,7 +154,7 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 
 **[CRASA and Cenerva sign MoU on specialised training and knowledge exchange](https://x.com/CRASA_ORG/status/2132362568672961023)** — CRASA, 14 December 2026
 
-CRASA and Cenerva sign regional ICT regulation training pact.
+The Communications Regulators' Association of Southern Africa and Cenerva signed a memorandum on 10 December 2026. It covers specialised training and knowledge exchange across the region.
 
 </div>
 

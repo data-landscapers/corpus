@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-16
 place: SEN
 ledger_rows: 82
 not_held: 2
-record: 7dc305034030
+record: 1d77d2448266
 ---
 
 # News, Nov – Dec 2026
@@ -670,7 +670,7 @@ Senegal's renewal of expiring biometric identity cards has led to queues for bir
 
 **[Identité numérique : vers le lancement prochain du projet pilote au Sénégal](https://lesoleil.sn/actualites/technologie/identite-numerique-vers-le-lancement-prochain-du-projet-pilote-au-senegal/)** — Le Soleil, 15 December 2026
 
-Ministry says a digital ID pilot is coming soon, for online access to services, accounts and contracts.
+Senegal's telecoms and digital ministry said on 15 December 2026 that a digital identity pilot will launch soon, without giving a date. The system is eventually meant to let citizens authenticate online for public services, accounts, contracts and purchases.
 
 </div>
 
@@ -752,7 +752,7 @@ PosteFinances Senegal selected PaySky to build a single digital banking app, acc
 
 **[AMADOU MALICK LY RESPONSABLE DES PAIEMENTS DIGITAUX DE CBAO : « Ni compétition frontale, ni simple intégration : avec les acteurs du mobile money, nous sommes en coopétition »](https://www.lejecos.com/AMADOU-MALICK-LY-RESPONSABLE-DES-PAIEMENTS-DIGITAUX-DE-CBAO-Ni-competition-frontale-ni-simple-integration-avec-les_a32021.html)** — Le Journal de l'Economie Sénégalaise, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Bank cites 175 PI-SPI participants and 38m people with access; piloting interoperable QR merchant payments.
+The head of digital payments at CBAO, a Senegalese bank, discussed its strategy with mobile money providers. The bank is testing QR code payments for merchants over PI-SPI, the regional instant payment platform. No card terminal is needed.
 
 </div>
 
@@ -766,7 +766,7 @@ Bank cites 175 PI-SPI participants and 38m people with access; piloting interope
 
 **[Inclusion financière et diaspora : la BNDE lance « Sama BNDE », sa nouvelle plateforme bancaire et wallet tout-en-un](https://www.seneweb.com/fr/news/Video/inclusion-financiere-et-diaspora-la-bnde-lance-sama-bnde-sa-nouvelle-plateforme-bancaire-et-wallet-tout-en-un_n_999006549.html)** — Seneweb, 15 December 2026
 
-Remote account opening and a standalone wallet usable by non-customers, linked to BCEAO instant payments.
+Senegal's state development bank, BNDE, has launched Sama BNDE, a digital banking and wallet platform. It is open to non-customers and the diaspora. It connects to the instant payment system of the West African central bank, BCEAO.
 
 </div>
 
@@ -950,7 +950,7 @@ Summarised under [Domestic budget appropriations and expenditure](#domestic-budg
 
 **[DEMATERIALISATION : Les Armées en ordre de marche](https://arcop.sn/2026/12/04/dematerialisation-les-armees-en-ordre-de-marche/)** — Autorité de Régulation de la Commande Publique (ARCOP), 4 December 2026
 
-231 contracting authorities and 2,600+ suppliers enrolled by 3 Dec 2026; mandatory spread planned from January 2027.
+Senegal trained armed forces staff on APPEL, its electronic public procurement platform, from 25 to 27 November 2026. The regulator reported 231 contracting authorities and more than 2,600 suppliers registered by 3 December. It plans general use from January 2027.
 
 </div>
 
@@ -1092,7 +1092,7 @@ Sonatel has agreed with Monty Group to acquire 35% of Comium Gambia for an undis
 
 **[CHAIRMAN HACHEM URGES DETRACTORS TO KEEP COMIUM OUT OF POLITICS](https://standard.gm/chairman-hachem-urges-detractors-to-keep-comium-out-of-politics/)** — The Standard, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
 
-Comium chairman: 35% sale complete, no Sonatel veto; full buyout application unanswered for a year.
+Comium Gambia's chairman defended Sonatel's purchase of a 35% stake, which the communications ministry says lacked approval. He said the company would obey any binding order but had received none. An application to acquire the remaining shares has awaited a decision for a year.
 
 </div>
 
@@ -1440,7 +1440,7 @@ Summarised under [Geospatial data](#geospatial-data).
 
 **[Projet « Ninki-nanka » : le Sénégal prépare sa future constellation de satellites d’observation de la Terre](https://lesoleil.sn/actualites/sciences/projet-ninki-nanka-le-senegal-prepare-sa-future-constellation-de-satellites-dobservation-de-la-terre/)** — Le Soleil, 15 December 2026
 
-Planned 8 to 14 satellite constellation, 1-5 m imagery, to cut reliance on bought data; cost under study.
+Senegal's satellite programme, SenSat, opened a national workshop on 14 December 2026 on a planned Earth-observation constellation. Ninki-nanka would have 8 to 14 satellites, with imagery at 1 to 5 metres. The cost is still under study.
 
 </div>
 
