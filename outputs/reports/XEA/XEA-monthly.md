@@ -1,11 +1,11 @@
 ---
 title: East Africa — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: XEA
-ledger_rows: 32
+ledger_rows: 36
 not_held: 0
-record: 26a2d977446f
+record: 0f9ac0c108c9
 ---
 
 # News, Nov – Dec 2026
@@ -148,6 +148,20 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IGAD Treaty 2023</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Press Release: IGAD Committee of Ambassadors Endorses 2027 Budget and Advances Institutional Reform Agenda](https://igad.int/press-release-igad-committee-of-ambassadors-endorses-2027-budget-and-advances-institutional-reform-agenda/)** — IGAD, 14 December 2026
+
+2027 budget endorsed; digital transformation among five reform priorities; new Treaty in force 16 November 2026.
+
+</div>
+
+</div>
+
 ## Instruments and harmonisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Instruments and harmonisation">
@@ -207,6 +221,20 @@ The East African Community presented its AI and digital transformation strategie
 **[EAC Regional Digital Transformation Strategy 2026-2031](https://easteco.org/wp-content/uploads/2026/12/EAC-Regional-Digital-Transformation-Strategy_261207_122723.pdf)** — East African Community (EASTECO), 8 December 2026
 
 The East African Community's digital transformation strategy for 2026 to 2031 rests on four pillars. These are law and regulation, connectivity, the digital economy, and skills and innovation. It requires interoperability, including baseline rules for cross-border data transfers. National incident response teams are to cooperate.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EAC Digital Policy Observatory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EAC and Expertise France Sign Cooperation Agreement to Advance Regional Cybersecurity and Digital Governance](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3717-eac-and-expertise-france-sign-cooperation-agreement-to-advance-regional-cybersecurity-and-digital-governance%20)** — East African Community, 15 December 2026
+
+Under EU-EAC DEEP: regional cybersecurity strategy, critical infrastructure policy and a Digital Policy Observatory.
 
 </div>
 
@@ -454,6 +482,34 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EAC Critical Infrastructure Protection Policy</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[EAC and Expertise France Sign Cooperation Agreement to Advance Regional Cybersecurity and Digital Governance](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3717-eac-and-expertise-france-sign-cooperation-agreement-to-advance-regional-cybersecurity-and-digital-governance%20)** — East African Community, 15 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EAC Regional Cybersecurity Strategy</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[EAC and Expertise France Sign Cooperation Agreement to Advance Regional Cybersecurity and Digital Governance](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3717-eac-and-expertise-france-sign-cooperation-agreement-to-advance-regional-cybersecurity-and-digital-governance%20)** — East African Community, 15 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -533,6 +589,14 @@ The EAC Secretariat and Estonia's ESTDEV signed a cooperation agreement under th
 **[East African Community Launches Digital Transformation and AI Strategies to Advance Regional Integration](https://www.ecofinagency.com/news-digital/0812-61624-east-african-community-launches-digital-transformation-and-ai-strategies-to-advance-regional-integration)** — Ecofin Agency, 8 December 2026
 
 The East African Community launched regional strategies on digital transformation and artificial intelligence on 7 December 2026. A €28 million European-backed programme supports part of the work. The aim is digital systems that work together across the eight member states and ease cross-border trade.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[EAC and Expertise France Sign Cooperation Agreement to Advance Regional Cybersecurity and Digital Governance](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3717-eac-and-expertise-france-sign-cooperation-agreement-to-advance-regional-cybersecurity-and-digital-governance%20)** — East African Community, 15 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
