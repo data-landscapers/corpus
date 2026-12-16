@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: MAR
-ledger_rows: 77
+ledger_rows: 83
 not_held: 13
-record: 5aa304f0f335
+record: dfe961042412
 ---
 
 # News, Nov – Dec 2026
@@ -196,6 +196,34 @@ Morocco's Government Council approved Bill 62.26 on 10 December 2026. It makes a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Draft organic laws on councillors' and local elections, local authorities and political parties</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[المجلس الوزاري يمرّر تعديلات انتخابية](https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%a7%d8%b1%d9%8a-%d9%8a%d9%85%d8%b1%d9%91%d8%b1-%d8%aa%d8%b9%d8%af%d9%8a%d9%84%d8%a7%d8%aa-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d9%8a-1855833.html)** — Hespress, 14 December 2026
+
+Five draft organic laws adopted 14 Dec 2026 would regulate campaign technology and widen digital election handling.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Crypto-assets bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**["الكاش" والأصول المشفرة و"ريفولوت" .. الجواهري يوضح التحول المالي](https://www.hespress.com/%d8%a7%d9%84%d9%83%d8%a7%d8%b4-%d9%88%d8%a7%d9%84%d8%a3%d8%b5%d9%88%d9%84-%d8%a7%d9%84%d9%85%d8%b4%d9%81%d8%b1%d8%a9-%d9%88%d8%b1%d9%8a%d9%81%d9%88%d9%84%d9%88%d8%aa-%d8%a7%d9%84%d8%ac-1856405.html)** — Hespress, 15 December 2026
+
+Crypto bill due at Government Council 24 Dec 2026; no Revolut licence for now; cash up 15%.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -235,6 +263,20 @@ Morocco's data protection commission, CNDP, has set conditions for cameras in fu
 **[La CNDP publie une délibération relative aux conditions et modalités d’utilisation des caméras embarquées dans les camions destinés au transport de marchandises sensibles et dangereuses](https://www.cndp.ma/la-cndp-publie-une-deliberation-relative-aux-conditions-et-modalites-dutilisation-des-cameras-embarquees-dans-les-camions-destines-au-transport-de-marchandises-sensibles-et-dangereuses/)** — CNDP, 8 December 2026
 
 Morocco's data protection commission, the CNDP, has published rules on cameras in lorries carrying sensitive or dangerous goods. The deliberation, dated 23 October 2026, covers how footage is recorded, kept and accessed. The commission is preparing another on cameras in public transport.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Education ministry circular on filming pupils and the use of their images and data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة التربية الوطنية تحذر من استغلال التلاميذ عبر منصات التواصل الاجتماعي](https://www.hespress.com/%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d8%b1%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d8%aa%d8%ad%d8%b0%d8%b1-%d9%85%d9%86-%d8%a7%d8%b3%d8%aa%d8%ba%d9%84%d8%a7%d9%84-1855865.html)** — Hespress, 14 December 2026
+
+Ministry circular bans filming pupils without consent and commercial use of their images or data, citing Law 09-08.
 
 </div>
 
@@ -758,6 +800,42 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Judicial ICT deployment and use indices (Council of Europe CEPEJ)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CEPEJ Evaluation Report: Morocco country profile (2025 data)](https://cepej-report.coe.int/en/morocco1.html)** — Council of Europe, European Commission for the Efficiency of Justice (CEPEJ), 7 December 2026
+
+Morocco court ICT deployment index 0.4 and use index 0.3, against European medians of 4.3 and 3.8.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[تقرير أوروبي يكشف اختلالات التمويل والرقمنة بمنظومة العدالة المغربية](https://www.hespress.com/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a-%d9%8a%d9%83%d8%b4%d9%81-%d8%a7%d8%ae%d8%aa%d9%84%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d9%88%d8%a7-1853049.html)** — Hespress, 14 December 2026
+
+CEPEJ 2025 data: Morocco judicial ICT deployment index 0.4 against European median 4.3; use 0.3 against 3.8.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prosecution offices' central platform for complaints of violence against women</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[CEPEJ Evaluation Report: Morocco country profile (2025 data)](https://cepej-report.coe.int/en/morocco1.html)** — Council of Europe, European Commission for the Efficiency of Justice (CEPEJ), 7 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National Fisheries Office information system for wholesale fish auctions</p>
 
 <div class="bulletin-item" markdown="1">
@@ -837,6 +915,28 @@ Morocco's Watiqa portal for civil-status documents was still down on 18 November
 **[Présentation à Rabat de 'E-ROKHSATI', une plateforme de dématérialisation des procédures de renouvellement des permis de conduire](https://maroc.ma/fr/actualites/presentation-rabat-de-e-rokhsati-une-plateforme-de-dematerialisation-des-procedures-de-renouvellement)** — Maroc.ma, 24 November 2026
 
 On 24 November 2026, Morocco's road-safety agency NARSA presented E-ROKHSATI for renewing driving licences online. Applicants verify identity through Mon Identité Numérique and receive a QR-coded provisional receipt. Morocco has over 11 million licences, and registration centres handle over 4,000 certificates a day.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AMLConnect anti-money-laundering supervision platform (insurance supervisor)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Restitution publique : programme de supervision LBC/FT, juin 2024 - juin 2026](https://www.acaps.ma/sites/default/files/2026-12/ACAPS_Restitution%20publique%20LBCFT%202026.pdf)** — ACAPS, 1 December 2026
+
+4 insurers, 19 intermediaries disciplined; beneficial-owner data gaps; AMLConnect supervision platform.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[عقوبات تأديبية تطال شركات ووسطاء تأمين بسبب ثغرات في أنظمة اليقظة](https://www.hespress.com/%d8%b9%d9%82%d9%88%d8%a8%d8%a7%d8%aa-%d8%aa%d8%a3%d8%af%d9%8a%d8%a8%d9%8a%d8%a9-%d8%aa%d8%b7%d8%a7%d9%84-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%88%d9%88%d8%b3%d8%b7%d8%a7%d8%a1-%d8%aa%d8%a3%d9%85%d9%8a-1855503.html)** — Hespress, 15 December 2026
+
+Screening-alert backlogs; national sanctions list not fully integrated; fined operators unnamed.
 
 </div>
 
