@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: KEN
-ledger_rows: 160
+ledger_rows: 164
 not_held: 5
-record: b6db461ab269
+record: c1814de1ff5a
 ---
 
 # News, Nov – Dec 2026
@@ -546,6 +546,36 @@ The Smart Africa regulators' council met in Nairobi on 10 and 11 December 2026. 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Global Internet Governance Forum 2026, hosted in Nairobi</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IGF 2026 launches its first Government Dialogue](https://dig.watch/updates/igf-2026-first-government-dialogue)** — Digital Watch Observatory, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+First dialogue among governments at the IGF, under its permanent UN mandate; shared but unequal responsibility.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IGF 2026 Opens in Nairobi as Permanent Forum](https://www.kictanet.or.ke/igf-2026-nairobi-opens-permanent-forum/)** — KICTANet, 15 December 2026
+
+Opening-day positions of Guterres, UN DESA, Kenya and Estonia; Kenyan groups flag 2027 election shutdown risk.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Internet Governance Forum opens in Nairobi, marking new chapter in global digital cooperation](https://www.un.org/en/desa/internet-governance-forum-opens-in-nairobi-marking-new-chapter-in-global-digital-cooperation)** — UN DESA, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+First IGF as a permanent UN forum: 11,000+ registered from 160+ countries; four implementation priorities.
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -1036,6 +1066,20 @@ Summarised under [Data Storage](#data-storage).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">USTDA-funded feasibility study for an AI-ready data-centre campus</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Deputy Director Hardy Announces New Commitments in Africa](https://ustda.gov/deputy-director-hardy-announces-new-commitments-in-africa/)** — USTDA, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+
+USTDA approves Kenya data centre and Angola-DRC transmission line studies, amounts unpublished.
+
+</div>
+
+</div>
+
 ### Technical Capacity
 
 <div class="monthly-story" markdown="1">
@@ -1516,7 +1560,7 @@ A lawyer has asked Kenya's Competition Authority to freeze Kenya Power's plan to
 
 **[CBK Tightens Digital Payment and AI Verification Rules](https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules)** — The Kenyan Wall Street, 14 December 2026
 
-A December 2026 directive from the Central Bank of Kenya bars payment service providers from taking on customers or merchants on an AI decision alone. It also sets four levels of identity verification and requires incidents to be reported within 24 hours.
+A December 2026 directive from the Central Bank of Kenya applies to payment service providers. It bars them from taking on customers or merchants on an AI decision alone. It also sets four levels of identity verification. Incidents must be reported within 24 hours.
 
 </div>
 
@@ -1583,6 +1627,20 @@ Kenya's electoral commission said in December 2026 that it has a preferred bidde
 **[IEBC warned of legal backlash on Smartmatic system in by-election](https://www.standardmedia.co.ke/politics/article/2001563605/iebc-warned-of-legal-backlash-on-smartmatic-system-in-by-election)** — The Standard, 4 December 2026
 
 Constitutional lawyers and analysts warned in December 2026 that Kenya's use of Smartmatic software for voter registration carries legal risks. The company's intellectual property rights prevent access to servers. A by-election in Migwani on 12 January 2027 is seen as a further test.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National database of qualifications</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[State targets fake certificates, strips 32 teacher training colleges of autonomy](https://nation.africa/kenya/news/state-targets-fake-certificates-strips-32-teacher-training-colleges-of-autonomy-11248676)** — Daily Nation, 14 December 2026
+
+Amendment law creates a national qualifications database to verify credentials against certificate fraud.
 
 </div>
 
@@ -1772,6 +1830,20 @@ Kenya's National Commission on Human Rights said AI deployment was outpacing enf
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central scholarship database, Tertiary Education Funding Authority</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[One student, one funding system: State moves to end multiple bursaries](https://nation.africa/kenya/news/education/one-student-one-funding-system-state-moves-to-end-multiple-bursaries-11248112)** — Daily Nation, 13 December 2026
+
+New Act creates central register of scholarship awards and beneficiaries to stop duplicate funding.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -1797,6 +1869,14 @@ Kenya's Directorate of eCitizen told the National Assembly's Sports and Culture 
 **[IPF and Treasury Review Kenya’s Electronic Government Procurement (e-GP) Progress as Reform enters Second Year - Institute of Public Finance](https://ipfglobal.or.ke/ipf-and-treasury-review-kenyas-electronic-government-procurement-e-gp-progress-as-reform-enters-second-year/)** — Institute of Public Finance Kenya, 4 November 2026
 
 Treasury Cabinet Secretary John Mbadi told a partners' meeting with the Institute of Public Finance on 4 November 2026 that Kenya's eGP system has onboarded over 1,500 procuring entities and 45,000 suppliers. Contracts worth about KSh 18.3 billion have been processed through it. He set four priorities for the next phase of the reform.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Alarm as 95pc State entities shun e-procurement system](https://www.businessdailyafrica.com/bd/economy/alarm-as-95pc-state-entities-shun-e-procurement-system-11215870)** — Business Daily, 15 November 2026
+
+Business Daily: more than 95% of Kenyan State entities have shunned e-procurement; 1,546 had embraced it by June.
 
 </div>
 
