@@ -1,12 +1,12 @@
 ---
 title: Botswana: status report
-compiled: 2026-12-14
+compiled: 2026-12-16
 place: BWA
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-02
 intersections_read: 10
-sources_cited: 246
+sources_cited: 247
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -52,7 +52,7 @@ Most of the digital-governance statute book has been written since 2024, and it 
 
 [A data-sharing agreement under Botswana's health memorandum with the United States gives the United States access to DHIS2 and the National Health Data Warehouse, for up to seven viewer-role users each](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/), on Public Citizen's review of December 2026. [Botswana is not to provide individual-level or personally identifiable data, to the maximum extent practical](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/). [Any secondary use or onward transfer needs Botswana's written approval](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/).
 
-[In November 2025 the minister responsible for communications said he intends to amend the Act to require every business operating in Botswana to store its data in the country](https://www.mmegi.bw/business/govt-moves-to-in-house-local-data/news). [M42's August 2026 announcement of a ten-year health partnership with Botswana states no data-residency condition, governance arrangement or ownership terms for national genomic data](https://m42.ae/media-resources/news/m42-enters-africa-with-10-year-health-systems-partnership-to-strengthen-botswanas-health-sector/). [In the Ibrahim Index for 2023 Botswana scored 84.6 out of 100 for digital freedom, fifth of 54 African states and essentially unchanged over the decade](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bw.pdf).
+[In November 2025 the minister responsible for communications said he intends to amend the Act to require every business operating in Botswana to store its data in the country](https://www.mmegi.bw/business/govt-moves-to-in-house-local-data/news). [Trade data show the intelligence directorate and police receiving Circles and Cellebrite surveillance equipment as late as March 2026](https://www.sundaystandard.info/spying-tech-imports-continue-under-udc-govt/). [In the Ibrahim Index for 2023 Botswana scored 84.6 out of 100 for digital freedom, fifth of 54 African states and essentially unchanged over the decade](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bw.pdf).
 
 ### Regional collaboration
 <!-- gov.regional -->
@@ -263,7 +263,7 @@ The amended regulations had been in force for three and a half months before the
 <!-- derived -->
 That is roughly eight and a half times the entire ICT envelope in the same programme, the envelope carrying the national payment switch.
 
-[The examinations council marked 32 subjects electronically in 2024, feeding its Malepa processing system](https://dailynews.gov.bw/news-detail/85969). [It deployed an in-house mark-capture application in 2024/25](https://www.bec.co.bw/images/2025/annual-report/bec-annual-report-2025-final-09-12-25_.pdf). [The education ministry's EMIS unit runs the annual school census, and published the 2022 census results in June 2024](https://www.statsbots.org.bw/sites/default/files/Secondary%20Schools%20Stats%20Brief%202022.pdf). [An EMIS system was being procured in 2020](https://dailynews.gov.bw/news-detail/54687), and no account of its delivery has been found. In March 2026 the justice ministry [told Parliament the courts' Case Management System was not operational because of system errors](https://www.thegazette.news/news/paper-shortage-crisis-hits-courts/).
+[The examinations council marked 32 subjects electronically in 2024, feeding its Malepa processing system](https://dailynews.gov.bw/news-detail/85969). [It deployed an in-house mark-capture application in 2024/25](https://www.bec.co.bw/images/2025/annual-report/bec-annual-report-2025-final-09-12-25_.pdf). [The education ministry's EMIS unit runs the annual school census, and published the 2022 census results in June 2024](https://www.statsbots.org.bw/sites/default/files/Secondary%20Schools%20Stats%20Brief%202022.pdf). In March 2026 the justice ministry [told Parliament the courts' Case Management System was not operational because of system errors](https://www.thegazette.news/news/paper-shortage-crisis-hits-courts/). [In December 2026 the energy ministry refused P28.9 million of invoices for the regulator's National Fuel Management System, not yet operating](https://www.mmegi.bw/news/bera-ministry-clash-over-p29m-fuel-system/news).
 
 ### Other GovTech and e-Gov
 <!-- dpi.govtech -->
