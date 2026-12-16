@@ -22,7 +22,7 @@ country; `whos-who-orgs.py` and `whos-who-people.py` read them beside the cache.
 - **Wire copy** whose catalogue `publisher` ends *(Xinhua)* is placed at Xinhua.
 - **Repositories and platforms.** A copy on `doi.org`, PubMed Central or the like is placed
   at the journal the catalogue's `publisher` names (`journal`); a post on LinkedIn or Medium
-  gets no default row, since *Author* there reads as staff.
+  or a paper on ACL Anthology gets no default row, since *Author* there reads as staff.
 - **A contributed piece is not staff work** *(Bill, 2026-12-08)*. A *Journalist* default
   row is listed in `contributed.csv`, and the page shows it as *Contributing author*, when the
   piece passes one of three tests: its URL sits in an opinion section (`SECTION`); its last
@@ -79,7 +79,9 @@ REPOSITORIES = {"doi.org", "nih.gov", "researchgate.net", "ssrn.com", "zenodo.or
                 "semanticscholar.org", "hal.science", "osf.io", "figshare.com"}
 # Platforms where anyone posts: *Author* at LinkedIn reads as an employee, so no default row.
 PLATFORMS = {"linkedin.com", "medium.com", "youtube.com", "scribd.com", "x.com", "twitter.com",
-             "facebook.com", "substack.com", "instagram.com", "tiktok.com"}
+             "facebook.com", "substack.com", "instagram.com", "tiktok.com",
+             # A paper archive: its authors work elsewhere (claim audit 2026-12-16, 6f9ad33aee).
+             "aclanthology.org"}
 # A contributed piece: an opinion section in the URL, an opinion desk's tag line, or a closing
 # line describing the author in a post that is not the press's. *Blog*, *analysis* and
 # *features* are left out: news sites file reporting under them.

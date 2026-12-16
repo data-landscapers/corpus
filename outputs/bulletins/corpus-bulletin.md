@@ -499,7 +499,7 @@ The East African Community Secretariat and Expertise France have signed a cooper
 
 **[Dématérialisation du transport routier : le Bénin généralise la lettre de voiture électronique](https://lanation.bj/messages/dematerialisation-du-transport-routier-le-benin-generalise-la-lettre-de-voiture-electronique)** — La Nation, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
-Benin extended the electronic waybill to all national and international road freight concerned from 14 December 2026. Its land transport agency says the change modernises an existing requirement. The next task is linking it with neighbouring countries' systems. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
+Benin extended the electronic waybill to all national and international road freight concerned from 14 December 2026. A transport ministry adviser, Didier Yayi, said the change modernises an existing requirement. The next task is linking it with neighbouring countries' systems. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
 
 </div>
 
