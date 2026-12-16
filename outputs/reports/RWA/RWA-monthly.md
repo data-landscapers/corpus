@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: RWA
-ledger_rows: 40
+ledger_rows: 41
 not_held: 7
-record: adc7d655d5ab
+record: 3386ce853781
 ---
 
 # News, Nov – Dec 2026
@@ -617,6 +617,28 @@ The Korea International Cooperation Agency and the Rwanda TVET Board held a cere
 **[From Investments to Integration: Building a Resilient Digital Learning System in Rwanda](https://www.worldbank.org/en/news/feature/2026/11/24/building-resilient-digital-learning-system-rwanda-mastercard-fdn)** — World Bank, 24 November 2026
 
 The World Bank reported on 24 November 2026 that Rwanda's Basic Education Board upgraded its Moodle e-learning platform. The new version adds a mobile app and serves English training across 16 Teacher Training Colleges. A pilot in six model schools includes AI literacy training for teachers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africa AI Academy for policymakers (CMU-Africa, Smart Africa and Google)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt joins Africa AI Academy 2026 to advance responsible AI governance](https://techreviewafrica.com/news/8675/x)** — Tech Review Africa, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+Egypt's communications ministry took part in the eighth Africa AI Academy in Kigali. It ran from 30 November to 2 December 2026. Smart Africa and Google organised it with Carnegie Mellon University Africa. Egypt described its approach to responsible AI and joined talks on aligning AI governance across Africa.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI skilling for policymakers with Google and Smart Africa](https://www.africa.engineering.cmu.edu/news/2026/12/15-ai-academy.html)** — Center for Inclusive Digital Transformation of Africa - Carnegie Mellon University Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Over 40 officials and experts; AU commissioner and Google quoted; partners to explore wider policymaker AI skilling.
 
 </div>
 
