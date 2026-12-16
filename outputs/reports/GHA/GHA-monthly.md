@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: GHA
-ledger_rows: 107
+ledger_rows: 111
 not_held: 9
-record: 5990740bf4f6
+record: 39a6ad26978b
 ---
 
 # News, Nov – Dec 2026
@@ -294,6 +294,28 @@ Prosecutors and investigators from Ghana and Nigeria trained in Accra from 23 to
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africa CDC West Africa regional Data Sharing Agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Health Minister calls for enhanced regional disease surveillance, data sharing in West Africa](https://3news.com/news/health/health-minister-calls-enhanced-regional-disease-surveillance)** — 3News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Three of 15 states have signed; Ghana proposes six-month deadline, costed regional financing and an Accra Scorecard.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sign data-sharing agreement - Akandoh urges West African countries](https://www.graphic.com.gh/news/general-news/sign-data-sharing-agreement-akandoh-urges-west-african-countries.html)** — Graphic Online, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Three of 15 signed; unified coordination for emergency operations centres and joint simulation exercises proposed.
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -449,6 +471,30 @@ Ghana's communications minister told Parliament that MTN's outage of 9 December 
 **[NCA to inspect MTN data centre and assess network resilience after outage](https://www.myjoyonline.com/nca-to-inspect-mtn-data-centre-and-assess-network-resilience-after-outage/)** — MyJoyOnline, 11 December 2026
 
 Ghana's National Communications Authority will inspect an MTN data centre. It will assess the resilience of critical telecoms infrastructure after the outage of 9 December 2026. The outage affected about 2.8 million customers in Accra. The communications minister told Parliament the regulator must examine MTN's backup arrangements and consider further action.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Minority accuses Sam George of directing MTN to withdraw from communications committee meeting](https://www.myjoyonline.com/minority-accuses-sam-george-of-directing-mtn-to-withdraw-from-communications-committee-meeting/)** — MyJoyOnline, 14 December 2026
+
+Ranking member alleges minister told MTN and NCA to skip committee hearing on network quality.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bagbin faults Sam George over alleged directive to defer parliamentary committee meeting with MTN, NCA](https://www.myjoyonline.com/bagbin-faults-sam-george-over-alleged-directive-to-defer-parliamentary-committee-meeting-with-mtn-nca/)** — MyJoyOnline, 15 December 2026
+
+Speaker rejects alleged ministerial bid to defer MTN and NCA committee meeting; warns of summons and police powers.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN Ghana announces plans to compensate customers affected by December 9 network disruption](https://www.myjoyonline.com/mtn-ghana-announces-plans-to-compensate-customers-affected-by-december-9-network-disruption/)** — MyJoyOnline, 15 December 2026
+
+Operator accepts NCA-directed relief, details pending; blames technical infrastructure fault, not a cyber-attack.
 
 </div>
 
@@ -1180,6 +1226,34 @@ CUTS International Accra wants the Bank of Ghana to investigate merchants who su
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Guidelines for Inward Remittance Disbursement Agents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guidelines for Inward Remittance Disbursement Agents](https://www.bog.gov.gh/wp-content/uploads/2026/12/GUIDELINES-FOR-INWARD-REMITTANCE-DISBURSEMENT-AGENTS.pdf)** — Bank of Ghana, 9 December 2026
+
+Rules for agents of money transfer operators; replaces August 2025 guidelines; effective seven days after publication.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guidelines for Inward Remittance Services by Payment Service Providers</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Guidelines for Inward Remittance Disbursement Agents](https://www.bog.gov.gh/wp-content/uploads/2026/12/GUIDELINES-FOR-INWARD-REMITTANCE-DISBURSEMENT-AGENTS.pdf)** — Bank of Ghana, 9 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">UN capital development fund SME digital-records-to-credit pathway (RFP UNCDF-00734)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1713,6 +1787,20 @@ Ghana's Ministry of Finance opened work on a 2027–2031 financial inclusion str
 **[More than 7,600 Kumasi residents receive flood alerts under TAHMO project | Ghana News Agency](https://gna.org.gh/2026/11/more-than-7600-kumasi-residents-receive-flood-alerts-under-tahmo-project/)** — Ghana News Agency, 23 November 2026
 
 A flood early-warning project led by the Trans-African Hydro-Meteorological Observatory (TAHMO) has enrolled over 7,600 Kumasi residents. Farmerline Ghana sends the alerts by voice message, WhatsApp and interactive voice response. About 5,893 people received messages in 2026, the Ghana News Agency reported on 23 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">M-KOPA device financing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Standard Bank deepens M-KOPA financing partnership](https://www.itweb.africa/article/standard-bank-deepens-m-kopa-financing-partnership/xA9PO7NEBXZvo4J8)** — ITWeb Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Expanded financing across four markets, amount undisclosed; M-KOPA cites $2bn credit to June 2026.
 
 </div>
 
