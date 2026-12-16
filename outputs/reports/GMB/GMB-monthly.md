@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: GMB
-ledger_rows: 25
+ledger_rows: 28
 not_held: 2
-record: 84fcf9a8c412
+record: fc62c8c2db4d
 ---
 
 # News, Nov – Dec 2026
@@ -290,6 +290,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Civil servant and pensioner verification exercise</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MoPS warns of salary and pension suspension for unverified civil servants](https://thepoint.gm/africa/gambia/headlines/mops-warns-of-salary-and-pension-suspension-for-unverified-civil-servants)** — The Point, 14 December 2026
+
+Unverified civil servants and pensioners lose pay from 31 December 2026; ID and TIN required.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Duty Waiver Application System</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -297,6 +311,50 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[GRA Commissioner General Warns Clearing Agents Against Misconduct](https://foroyaa.net/article/gra-commissioner-general-warns-clearing-agents-against-misconduct)** — Foroyaa, 14 December 2026
 
 Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gambia Revenue Authority revenue collection dashboard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gambia Revenue Authority Delegation Visits LRA](https://www.liberianobserver.com/business/gambia-revenue-authority-delegation-visits-lra/article_55715450-abc1-47b7-b2e3-2d9111de751f.html)** — Liberian Observer, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
+
+GRA delegation with PURA and Finance Ministry officials studies Liberia mobile-operator revenue assurance.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gambia Revenue Chief Urges Africa To Reduce Reliance On Foreign Loans, Grants](https://frontpageafricaonline.com/gambia-revenue-chief-urges-africa-to-reduce-reliance-on-foreign-loans-grants/)** — FrontPage Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
+
+Gambia studies Liberia telecom revenue assurance; SICPA system in transition, LRA dashboard adopted.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revenue assurance system for mobile network operators</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Gambia Revenue Authority Delegation Visits LRA](https://www.liberianobserver.com/business/gambia-revenue-authority-delegation-visits-lra/article_55715450-abc1-47b7-b2e3-2d9111de751f.html)** — Liberian Observer, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Gambia Revenue Chief Urges Africa To Reduce Reliance On Foreign Loans, Grants](https://frontpageafricaonline.com/gambia-revenue-chief-urges-africa-to-reduce-reliance-on-foreign-loans-grants/)** — FrontPage Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
