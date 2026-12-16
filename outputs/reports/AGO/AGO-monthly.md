@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: AGO
-ledger_rows: 29
+ledger_rows: 35
 not_held: 6
-record: 3b9162c12c0d
+record: 282b1919fd0d
 ---
 
 # News, Nov – Dec 2026
@@ -35,6 +35,8 @@ record: 3b9162c12c0d
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
@@ -54,6 +56,20 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Angolan Space Agency</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Spotlight: How Angola Is Building One of Africa's Most Productive Space Programmes](https://spaceinafrica.com/2026/12/15/spotlight-how-angola-is-building-one-of-africas-most-productive-space-programmes/)** — Space in Africa, 15 December 2026
+
+AngoSat-2 C-band sold out, Ku-band open, ANGEO-1 in build at EUR 225.26m: how Angola built its space programme.
+
+</div>
+
+</div>
+
 ### Legislation and regulation
 
 <div class="monthly-story" markdown="1">
@@ -65,6 +81,36 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 **[IRPC de "olho" nos negócios digitais e prevê período de adaptação até 2 anos](https://www.expansao.co.ao/angola/detalhe/irpc-de-olho-nos-negocios-digitais-e-preve-periodo-de-adaptacao-ate-2-anos-76590.html)** — Expansão, 11 December 2026
 
 Angola's new corporate income tax code, approved by the National Assembly on 27 November 2026, taxes digital income and digital and technology services. It takes effect on 1 January 2027, with one to two years for adaptation. It was still awaiting promulgation when reported.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National cybersecurity centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cibersegurança: Angola inaugura centro nacional em 2027](https://www.diario94.com/noticia/angola-vai-inaugurar-primeiro-centro-nacional-de-ciberseguranca-em-2027-5b82)** — Diário 94, 15 December 2026
+
+National Cybersecurity Centre now reported due from 2027; same report also says three years out.
+
+</div>
+
+</div>
+
+### Regional collaboration
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SADC Regional Shared Satellite Network Project</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Spotlight: How Angola Is Building One of Africa's Most Productive Space Programmes](https://spaceinafrica.com/2026/12/15/spotlight-how-angola-is-building-one-of-africas-most-productive-space-programmes/)** — Space in Africa, 15 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -92,6 +138,8 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#energy">Energy</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
@@ -165,6 +213,22 @@ Raxio's Luanda data centre now holds Uptime Institute Tier III certification for
 **[Inaugurado Centro de Dados do Sistema Nacional de Informação Antecipada de passageiros](https://rna.ao/rna.ao/2026/12/14/inaugurado-centro-de-dados-do-sistema-nacional-de-informacao-antecipada-de-passageiros/)** — Rádio Nacional de Angola, 14 December 2026
 
 Angola has opened a data centre for advance passenger information at Luanda's new international airport. The Transport Minister put the investment at about USD 10 million.
+
+</div>
+
+</div>
+
+### Energy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">US-funded feasibility study for an Angola-DRC transmission line on the Lobito Corridor</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Deputy Director Hardy Announces New Commitments in Africa](https://ustda.gov/deputy-director-hardy-announces-new-commitments-in-africa/)** — USTDA, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+
+USTDA approves Kenya data centre and Angola-DRC transmission line studies, amounts unpublished.
 
 </div>
 
@@ -552,7 +616,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[Angola: Governo Cria Plataforma Digital Para Consulta Gratuita da Legislação](https://www.diarioeconomico.co.mz/2026/12/14/mundo/angola/angola-governo-cria-plataforma-digital-para-consulta-gratuita-da-legislacao/)** — Diário Económico, 14 December 2026
 
-Angola opened free online access to the First Series of its official gazette in December 2026. The Second and Third Series are due in 2027, with the archive from 1975 to follow. A portal for submitting acts electronically is entering a pilot.
+Angola opened free online access to the First Series of its official gazette in December 2026. The Second and Third Series are due in 2027, with the archive from 1975 to follow. The government is preparing to pilot a portal for submitting acts electronically.
 
 </div>
 
@@ -585,6 +649,34 @@ Ahead of a 15 December 2026 event in Luanda, the telecommunications ministry sai
 **[Novas plataformas tecnológicas reforçam oportunidades na economia digital angolana](https://press.digi.ao/artigo/novas-plataformas-tecnologicas-reforcam-oportunidades-na-economia-digital-angolana/)** — DigiPress, 14 December 2026
 
 Angola's telecommunications ministry and its information society institute, INFOSI, set 15 December 2026 to launch Observa+ Comercial and Angola Cloud. The first is meant to let start-ups, universities and researchers build services on satellite data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Commercial access to the national satellite</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Spotlight: How Angola Is Building One of Africa's Most Productive Space Programmes](https://spaceinafrica.com/2026/12/15/spotlight-how-angola-is-building-one-of-africas-most-productive-space-programmes/)** — Space in Africa, 15 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GEDAE geodata centre</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Spotlight: How Angola Is Building One of Africa's Most Productive Space Programmes](https://spaceinafrica.com/2026/12/15/spotlight-how-angola-is-building-one-of-africas-most-productive-space-programmes/)** — Space in Africa, 15 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
