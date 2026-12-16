@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: DZA
-ledger_rows: 51
+ledger_rows: 53
 not_held: 6
-record: ad9503de4afb
+record: e6e293898201
 ---
 
 # News, Nov – Dec 2026
@@ -124,7 +124,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[فضاء تكنولوجي آمن وموحّد تحت السيادة الوطنية](https://www.ech-chaab.com/new/2026/12/14/%d9%81%d8%b6%d8%a7%d8%a1-%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a-%d8%a2%d9%85%d9%86-%d9%88%d9%85%d9%88%d8%ad%d9%91%d8%af-%d8%aa%d8%ad%d9%80%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%af%d8%a9/)** — Ech-Chaab, 14 December 2026
 
-Algeria's High Commission for Digitisation said on 13 December 2026 that the government's General Secretariat is completing its study of a digitalisation bill. The commission described rules on digital rights, sovereignty and official digital documents, alongside a sovereign data-exchange network.
+Algeria's High Commission for Digitisation spoke on a digitalisation bill on 13 December 2026. It said the government's General Secretariat is completing its study of the bill. The commission described rules on digital rights, sovereignty and official digital documents. It also described a sovereign data-exchange network.
 
 </div>
 
@@ -265,6 +265,20 @@ The Malian and Algerian ministers responsible for telecommunications met in Algi
 **[Le câble sous-marin « Medusa » entrera en service en 2027](https://www.elkhabar.com/fr/economie/le-cable-sous-marin-medusa-entrera-en-service-en-2027-266037)** — El Khabar, 13 December 2026
 
 Algeria's telecommunications ministry said the Medusa submarine cable to Europe will enter service at the end of the first half of 2027. Cable manufacture is due to finish in January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Internet bandwidth consumed</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Algeria: New Submarine Cable to Open Additional Internet Route to Europe by 2027](https://www.ecofinagency.com/news-digital/1412-61831-algeria-new-submarine-cable-to-open-additional-internet-route-to-europe-by-2027)** — Ecofin Agency, 14 December 2026
+
+ARPCE: bandwidth use up from 5,390 to 7,030 Gbps, Q2 2025 to Q2 2026; Medusa due by mid-2027.
 
 </div>
 
@@ -785,6 +799,20 @@ Algeria's public equipment fund, CNED, has issued an international tender for an
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ministry of Labour single portal for social-security services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير العمل يكشف حصيلة القطاع.. 434 ألف عملية تنصيب و256 خدمة رقمية](https://www.echoroukonline.com/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d9%8a%d9%83%d8%b4%d9%81-%d8%ad%d8%b5%d9%8a%d9%84%d8%a9-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-434-%d8%a3%d9%84%d9%81-%d8%b9%d9%85%d9%84)** — Echorouk El Yawmi, 14 December 2026
+
+Minister tells Assembly committee of 256 digital services, with AI being built into sector platforms.
 
 </div>
 
