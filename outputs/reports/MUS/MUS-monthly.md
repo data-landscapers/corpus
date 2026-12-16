@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: MUS
-ledger_rows: 48
+ledger_rows: 49
 not_held: 6
-record: 199924d12d07
+record: c8b33f0e5678
 ---
 
 # News, Nov – Dec 2026
@@ -209,6 +209,54 @@ Cloud Innovation has filed a new suit in the Supreme Court of Mauritius, listed 
 **[Cloud Innovation loses its appeal over AFRINIC’s board election in Mauritius](https://www.afrodig.org/mauritius-cloud-innovation-appeal-afrinic-election-en/)** — AfroDIG, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 The Supreme Court of Mauritius on 8 December 2026 dismissed, with costs, Cloud Innovation's appeal over AFRINIC's board election. The appeal challenged a September 2025 order letting the Electoral Commissioner supervise the vote. The receiver's application for discharge and a winding-up petition are still undecided.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Network Information Centre (AfriNIC) Ltd & Anor i.p.o. The Registrar of Companies & Others, 2026 SCJ 511](https://www.afrinic.net/case-list/asset/african-network-information-centre-afrinic-ltd-anor-ipo-registrar-companies-others-2026-scj-511.pdf)** — Supreme Court of Mauritius, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Receiver discharged, September 2025 board election declared valid; appointment was not an insolvency receivership.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC Communiqué: Supreme Court Judgment on the Discharge of the Receiver and Recognition of the Board](https://www.afrinic.net/afrinic-communique-14122026)** — AFRINIC, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Court discharges Receiver with immediate effect, confirms board elected September 2025, orders CEO appointment.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC exits receivership as court finds election results stand](https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562)** — The Register, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Mauritius court ends AFRINIC receivership and upholds the September 2025 board; 40 court cases still open.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC judgment appealed and stayed: what the Supreme Court said](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-receiver-released-what-the-judgment-says-and-what-the-board-left-out)** — BTW Media, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+AFRINIC ruling appealed: Cloud Innovation challenge said to stay the order releasing the Receiver; 484 members voted.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC board vote drew 484 of over 2,000 members, judgment says](https://newsghana.com.gh/afrinic-board-vote-drew-484-of-over-2000-members-judgment-says/)** — NewsGhana, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+484 of over 2,000 AFRINIC members voted in the board election, the judgment records; appeal now lodged.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC CEO appointment: Mike Silber still needs Board action](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ceo-appointment-17-days)** — BTW Media, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Court left AFRINIC's CEO appointment to the Board: Mike Silber's 1 January 2027 start still needs a formal decision.
 
 </div>
 
@@ -580,7 +628,7 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 **[Cyclones, inondations... : Maurice veut prévenir la population directement sur les téléphones](https://www.agenceecofin.com/actualites-numerique/1412-144391-cyclones-inondations--maurice-veut-prevenir-la-population-directement-sur-les-telephones)** — Agence Ecofin, 14 December 2026
 
-Mauritius began testing cell broadcast disaster alerts to mobile phones on 11 December 2026. India is supplying the software free and granting 120 million Mauritian rupees for capital costs. The National Audit Office had reported no progress on the broadcast centre as at mid-2024.
+Mauritius began testing cell broadcast disaster alerts to mobile phones on 11 December 2026. India is supplying the software free and granting 120 million Mauritian rupees for capital costs. The National Audit Office's 2023-24 report gave no indication that work on the broadcast centre had been carried out by July 2024.
 
 </div>
 
@@ -647,6 +695,20 @@ Emtel's chief executive announced Emtel GPT on 8 December 2026 at the U.S.-Afric
 **[AI Business Barometer : 85% des entreprises sondées utilisent l’IA ou la testent](https://defimedia.info/ai-business-barometer-85-des-entreprises-sondees-utilisent-lia-ou-la-testent)** — Defimedia, 11 December 2026
 
 A survey of 73 Mauritian firms, reported on 11 December 2026, found that 85% use or are testing AI. Only 36% use tools the company has approved, and 30% have formal rules for staff.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State Informatics-Link2Grow AI transformation memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritius’ SIL Partners Link2Grow to Advance AI Transformation](https://techafricanews.com/2026/12/15/mauritius-sil-partners-link2grow-ai-transformation/)** — Tech Africa News, 15 December 2026
+
+State Informatics Limited and Link2Grow sign an AI transformation MoU, with other African markets in view.
 
 </div>
 
