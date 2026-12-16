@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: CMR
-ledger_rows: 53
+ledger_rows: 54
 not_held: 4
-record: 4acb00a23eb4
+record: 00605a829705
 ---
 
 # News, Nov – Dec 2026
@@ -1115,6 +1115,8 @@ Cameroon's cocoa and coffee interprofessional council and the European Forest In
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-industry">ICT Industry</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
@@ -1143,6 +1145,22 @@ LAB 237, an independent AI research lab in Cameroon, has published CamSpoken, a 
 **[Innovation numérique: L’expertise locale valorisée](https://www.cameroon-tribune.cm/article.html/83353/fr.html/innovation-numerique-l-expertise-locale-valorisee)** — Cameroon Tribune, 8 December 2026
 
 The association Intelligence Artificielle Cameroun launched a national catalogue of AI researchers, developers and start-ups in Yaoundé on 3 December 2026. It also opened applications for the Cameroon Artificial Intelligence Awards 2027.
+
+</div>
+
+</div>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Douala smart port digital platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Port de Douala : INNOVENDI s’allie au vietnamien Viettel pour les équipements du Smart Port](https://leconomie.info/article/port-de-douala-innovendi-sallie-au-vietnamien-viettel-pour-les-equipements-du-smart-port)** — Le quotidien L'Economie, 14 December 2026
+
+Viettel High Tech to equip private 4G/5G at Douala port; CFA 7bn TechBridge financing, payments over 30 months.
 
 </div>
 
