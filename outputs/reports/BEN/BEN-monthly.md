@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: BEN
-ledger_rows: 69
+ledger_rows: 71
 not_held: 5
-record: 3271279853c6
+record: 4ef2b72206dc
 ---
 
 # News, Nov – Dec 2026
@@ -461,6 +461,8 @@ NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G up
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
@@ -471,6 +473,22 @@ NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G up
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic waybill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dématérialisation du transport routier : le Bénin généralise la lettre de voiture électronique](https://lanation.bj/messages/dematerialisation-du-transport-routier-le-benin-generalise-la-lettre-de-voiture-electronique)** — La Nation, 15 December 2026
+
+Electronic waybill generalised from 14 December for national and international road freight.
+
+</div>
+
+</div>
 
 ### Digital Identity and CRVS
 
@@ -648,6 +666,20 @@ Benin launched Wendiya Faaba on 10 December 2026, a World Bank-supported platfor
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AgriDigit farm-services platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Journée des AgriTechs du Bénin: Numérique et financement au cœur de la transformation agricole](https://lanation.bj/actualites/journee-des-agritechs-du-benin-numerique-et-financement-au-coeur-de-la-transformation-agricole)** — La Nation, 15 December 2026
+
+AgriTechs Day: AgriDigit farm-services project, data-based agricultural credit and over 10m active mobile-money accounts.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -800,7 +832,7 @@ The World Customs Organization's secretary general visited Benin Customs on 30 N
 
 **[Bénin : dès janvier, les factures des prestataires de l’État traçables en ligne](https://lanouvelletribune.info/2026/12/benin-des-janvier-les-factures-des-prestataires-de-letat-tracables-en-ligne/)** — La Nouvelle Tribune, 14 December 2026
 
-President Romuald Wadagni told Benin's National Assembly on 14 December 2026 that state suppliers will be able to track their invoices online from January. He blamed late payments on slow procedures and said the state has the money to pay.
+President Romuald Wadagni addressed Benin's National Assembly on 14 December 2026. He said state suppliers will be able to track their invoices online from January. He blamed late payments on slow procedures and said the state has the money to pay.
 
 </div>
 
