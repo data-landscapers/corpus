@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: GAB
-ledger_rows: 39
-not_held: 10
-record: 3ccce36680e2
+ledger_rows: 41
+not_held: 9
+record: f1c8e245d994
 ---
 
 # News, Nov – Dec 2026
@@ -498,6 +498,20 @@ The Gabonese Electronic Monitoring Centre presented a national electronic taggin
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National public-services portal (Tahaluf - National Pulse Group)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Administration numérique : le Gabon engage les travaux préparatoires de son portail national des services publics](https://www.gabonreview.com/administration-numerique-le-gabon-engage-les-travaux-preparatoires-de-son-portail-national-des-services-publics/)** — GabonReview, 15 December 2026
+
+Emirati consortium Tahaluf-National Pulse starts scoping; interoperability work ahead of 2027 rollout.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -674,6 +688,20 @@ Summarised under [Training and skills](#training-and-skills).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybastion training commitment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybersécurité et réseaux : 110 jeunes Gabonais certifiés par l’ANINF et Cybastion](https://www.gabonreview.com/cybersecurite-et-reseaux-110-jeunes-gabonais-certifies-par-laninf-et-cybastion/)** — GabonReview, 15 December 2026
+
+First Africa DigiEmpower cohort: 61 network technicians, 12 junior cyber analysts, 37 both; goal is 1,000.
+
+</div>
+
+</div>
+
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -761,6 +789,14 @@ Gabon Infos reported on 9 November 2026 three memoranda between the Gabonese sta
 **[Économie numérique : le Gabon et les Émirats arabes unis préparent la numérisation des services publics - AGP - Agence Gabonaise de Presse](https://agpgabon.ga/economie-numerique-le-gabon-et-les-emirats-arabes-unis-preparent-la-numerisation-des-services-publics/)** — Agence Gabonaise de Presse, 14 December 2026
 
 Gabon's digital economy minister met a United Arab Emirates delegation in December 2026 to prepare the linking of public administrations from 2027. The aim is that people no longer resubmit documents the state already holds.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Administration numérique : le Gabon engage les travaux préparatoires de son portail national des services publics](https://www.gabonreview.com/administration-numerique-le-gabon-engage-les-travaux-preparatoires-de-son-portail-national-des-services-publics/)** — GabonReview, 15 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
