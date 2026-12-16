@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "4",
+      "stage": "3",
       "system": "inservice",
-      "endtoend": "endtoend",
+      "endtoend": "",
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MWI-003;MWI-005;MWI-002",
-      "gaps": "No source found gives a figure showing half or more of government tenders, contracts or procurement spending run through e-procurement. 562 tenders by October 2026 gives no share, and the PPDA director general says use becomes mandatory from January 2027.",
-      "note": "A Treasury circular made MANePS mandatory from April 2026 (MWI-003). Migration was extended to December 2026 and the regulator has also spoken of January 2027 (MWI-016, MWI-013); no share of procurement is given, so not 5.",
+      "stage_sources": "MWI-001;MWI-017;MWI-019",
+      "gaps": "No source found since October 2023 says e-procurement runs end to end or is required of all public bodies. The April 2026 mandate was put off, and the regulator says use becomes mandatory from January 2027.",
+      "note": "Tenders are published and bid on MANePS (MWI-001, MWI-017, MWI-019), so stage 3. The April 2026 mandate was put off: migration was extended to December 2026 with offline procurement allowed (MWI-016), and the regulator says use is mandatory from January 2027 (MWI-013). The PPDA lists registration, planning, requisition and e-tendering, with later features in testing (MWI-006), so neither a mandate in force nor a run to award or payment is shown, and not 4.",
       "as_at": "2026-12-16"
     }
   ]

@@ -188,6 +188,8 @@ Two data centres for hire at Tier III or above in service by 2017.
 A data centre for hire at Tier III or above in service by 2026; no second one held.
 
 - Le Jeune Indépendant says the Mohammadia complex of the Centre national des services numériques, inaugurated 5 July 2026, holds Uptime Institute Tier III Design certification ([source, 2026-07-05](https://www.jeune-independant.net/centre-national-des-services-numeriques-lalgerie-scelle-le-virage-vers-leconomie-2-0/)).
+- Les Enjeux Eco reports the national digital services centre holds an Uptime Tier III certification with 99.982% availability, on two interconnected sites at Mohammadia and Blida, hosting a government cloud and a public cloud for businesses, start-ups and individuals ([source, 2026-07-14](https://lesenjeuxeco.dz/lancement-du-portail-national-des-services-numeriques-la-e-gouvernance-en-marche/)).
+- L'Echo d'Algerie says the Mohammadia data centre, built with Huawei and supervised by the High Commission for Digitalisation, holds the Uptime Institute Tier III Design certification and houses the national cloud ([source, 2026-10-11](https://lechodalgerie.dz/fibre-optique-en-lalgerie-4-millions-de-foyers-raccordes/)).
 
 ### Burkina Faso: 3 Established
 

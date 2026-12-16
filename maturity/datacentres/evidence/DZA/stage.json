@@ -8,10 +8,10 @@
       "cloud": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "DZA-012",
-      "gaps": "No source found names a second data centre for hire at Tier III or above.",
-      "note": "Counted from the four questions by study-ladder-datacentres.py.",
-      "as_at": "2026-10-17"
+      "stage_sources": "DZA-012;DZA-015;DZA-017",
+      "gaps": "No source found names a second data centre for hire at Tier III or above. The national digital services centre's certificate is reported for one centre on two linked sites at Mohammadia and Blida (DZA-015), not as two certified centres.",
+      "note": "The Mohammadia complex of the national digital services centre, in service and hosting clients' servers, holds Uptime Tier III Design certification (DZA-012, DZA-017), so stage 3. Les Enjeux Eco reports one Tier III certification for the centre's two linked sites at Mohammadia and Blida (DZA-015); no evidence row says the Blida site is certified and for hire on its own, so in doubt it is not counted as a second centre and the stage is not 4.",
+      "as_at": "2026-12-16"
     }
   ]
 }

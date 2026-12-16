@@ -421,7 +421,7 @@ Not established: evidence.csv holds no row and instruments.csv names no instrume
 
 ### DR Congo: Unplaced
 
-DR Congo's 2009 telecommunications and ICT sector policy lapsed in 2014; the government validated a successor in August 2026, so no stage is set.
+DR Congo's 2009 telecommunications and ICT sector policy lapsed in 2014; its 2026 digital economy policy is assessed as the national strategy.
 
 *Lapsed; Under the national strategy.*
 

@@ -21,8 +21,8 @@ The AfCFTA Digital Trade Protocol asks states to enable electronic transactions,
 | Stage | Countries |
 |---|---|
 | 5 Mature | 3 |
-| 4 Operating | 13 |
-| 3 Established | 13 |
+| 4 Operating | 11 |
+| 3 Established | 15 |
 | 2 Nascent | 18 |
 | 1 Absent | 0 |
 | Unplaced | 4 |
@@ -86,20 +86,6 @@ Law required government institutions to procure electronically in 2026; no sourc
 - President Boakai mandated use of the e-GP System by all government procuring entities when launching it on 6 February 2025 ([source, 2025-02-06](https://gnnliberia.com/president-boakai-launches-mandatory-e-gp-system-to-boost-transparency-in-public-procurement/)).
 - The PPCC head says with e-GP every stage of procurement, from planning to contract award, is tracked digitally ([source, 2025-10](https://ppcc.gov.lr/media/press-release/ppcc-and-usaid-spotlight-investment-reforms)).
 - FrontPageAfrica reports that the amended Public Procurement and Concessions Act, approved on 12 January 2026, requires government institutions to conduct procurement through an electronic system ([source, 2026-01-12](https://frontpageafricaonline.com/liberia-ppcc-boss-bodger-scott-johnson-honored-for-procurement-reforms/)).
-
-### Malawi: 4 Operating
-
-All ministries had to procure through e-procurement from 2026; no source found gives the share of procurement through it.
-
-- A Treasury circular directs all Procuring and Disposing Entities to use MANePS mandatorily from 1 April 2026 under Section 71 of the 2024 Act ([source, 2026-04-01](https://www.ppda.mw/newsdetail/58)).
-- The Finance Minister told Parliament in the 2026/27 budget that all Government MDAs are required to procure goods and services through MANePS from 1 April 2026 ([source, 2026-04-01](https://www.ppda.mw/newsdetail/57)).
-- The PPDA reports MANePS had 7,417 registered suppliers, 216 of 250 targeted 2026/27 procurement plans published (86 percent), 560 procurement notices and 562 tenders as of 5 October 2026 ([source, 2026-10-05](https://www.ppda.mw/newsdetail/89)).
-
-### Namibia: 4 Operating
-
-All public entities were required to use the e-procurement portal in 2025; no source found reports figures for tenders or value through it.
-
-- The Procurement Policy Unit says all public entities are required to upload their procurement documents to the e-GP Portal; an end-to-end platform is planned as phase two ([source, 2025-05-27](https://appn-racop.org/upidrots/2025/05/Mr.-Phineas-Nsundano-PRESENTATION-on-the-Impact-of-MAPS-AND-E-GP-Namibia.pdf)).
 
 ### South Africa: 4 Operating
 
@@ -199,6 +185,14 @@ Government entities published tenders on an e-procurement platform in 2025; no s
 - The General Information Authority announced the Tripoli government's Attaat tendering and procurement website is operational, with entities publishing tenders through it ([source, 2025-07-31](https://libyaherald.com/2025/08/tripoli-libyan-governments-official-tendering-and-procurement-website-attaat-is-operational)).
 - GIA statistics for July 2025: 189 government entities published tenders, 626 bids were announced and 840 entities were registered on Attaat ([source, 2025-07](https://libyaherald.com/2025/08/tripoli-libyan-governments-official-tendering-and-procurement-website-attaat-is-operational)).
 
+### Malawi: 3 Established
+
+Tenders are published and bid on MANePS; the mandate for all public bodies was put off to January 2027.
+
+- The PPDA reports that 562 tenders have been published on MANePS to date and 560 procurement notices recorded, as of 5 October 2026 ([source, 2026-10-05](https://www.ppda.mw/newsdetail/89)).
+- PPDA's acting director general said there are more than 270 active tenders on MANePS, through which suppliers register, respond to notices and submit tenders ([source, 2026-06-06](https://www.ppda.mw/newsdetail/76)).
+- PPDA says that since its official rollout on 1 April 2026 MANePS has registered about 5,000 suppliers, 184 procuring entities have published annual procurement plans on it, and it records at least eight tender notices a day ([source, 2026-06-04](https://ppda.mw/newsdetail/74)).
+
 ### Mauritania: 3 Established
 
 A government e-procurement system was in service in 2024; no source found reports end-to-end use.
@@ -210,6 +204,13 @@ A government e-procurement system was in service in 2024; no source found report
 Bids went through the Treasury's procurement portal in 2026; whether it covers the whole cycle, and how much passes through it, is not found.
 
 - An Al3omk op-ed says the precautionary suspension of the Treasury's public-procurement portal in late October 2026 forced tender procedures to be rescheduled and bid deadlines postponed ([source, 2026-10](https://al3omk.com/1205193.html)).
+
+### Namibia: 3 Established
+
+Public entities must upload procurement documents to the e-GP Portal, but under 5% used it in 2025 and online bidding was still to come.
+
+- The Procurement Policy Unit says all public entities are required to upload their procurement documents to the e-GP Portal; an end-to-end platform is planned as phase two ([source, 2025-05-27](https://appn-racop.org/upidrots/2025/05/Mr.-Phineas-Nsundano-PRESENTATION-on-the-Impact-of-MAPS-AND-E-GP-Namibia.pdf)).
+- Mishra gave a figure for use: the existing e-procurement portal is used by less than 5% of public entities ([source, 2025-05](https://www.namibian.com.na/world-bank-recommends-end-to-end-e-government-procurement-system/)).
 
 ### Sao Tome and Principe: 3 Established
 

@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source says refugees were issued documents, with a number. The 2018 law's refugee ID cards still await a decree.
+***Not found***. No source gives a number of refugees registered or issued documents; the 2024 figure of 2,322 counts refugees without saying they were registered. The 2018 law's refugee ID cards still await a decree.
