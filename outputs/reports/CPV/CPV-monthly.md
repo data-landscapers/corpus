@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: CPV
-ledger_rows: 28
+ledger_rows: 30
 not_held: 21
-record: 7e3c780bf4fa
+record: 67fd2db3e29d
 ---
 
 # News, Nov – Dec 2026
@@ -14,6 +14,8 @@ record: 7e3c780bf4fa
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -59,6 +61,28 @@ Cabo Verde's interim President promulgated the third amendment to the decree-law
 **[ARME coloca em Consulta Pública proposta de regulamento de identificação e sinalização de estações fixas de radiocomunicações](https://www.arme.cv/index.php/noticia-geral/1442-arme-coloca-em-consulta-publica-proposta-de-regulamento-de-identificacao-e-sinalizacao-de-estacoes-fixas-de-radiocomunicacoes)** — ARME (Cabo Verde), 9 December 2026
 
 Cabo Verde's regulator, ARME, has opened a consultation on identifying and signposting fixed radio stations. The draft sets rules on site identification, safety signs and access control. Comments run from 9 December 2026 to 9 January 2027.
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#new-investments">New investments</a>
+</nav>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Portuguese EUR 100m credit line for investment in Cabo Verde</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Portugal lança linha de crédito de 100 ME para investimento em Cabo Verde](https://expressodasilhas.cv/economia/2026/12/15/portugal-lanca-linha-de-credito-de-100-me-para-investimento-em-cabo-verde/105953)** — Expresso das Ilhas, 15 December 2026
+
+EUR 100m credit line for Cape Verde investment, digital economy among sectors; 70% state guarantee.
 
 </div>
 
@@ -303,6 +327,20 @@ The council of Sao Filipe, on Fogo island in Cabo Verde, scheduled a working ses
 **[Cabo Verde cria Banco do Tesouro para reforçar controlo dos recursos públicos](https://expressodasilhas.cv/economia/2026/12/07/cabo-verde-cria-banco-do-tesouro-para-reforcar-controlo-dos-recursos-publicos/105850)** — Expresso das Ilhas, 7 December 2026
 
 Cabo Verde's finance ministry launched the Treasury Bank System project on 7 December 2026, with financial support from UNDP. The centralised platform is to bring the bank accounts of ministries, state bodies and public enterprises under the Treasury. The Treasury director-general said it does not create a new bank.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Compulsory electronic booking for vehicle inspections</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inspeções automóveis passam a exigir agendamento electrónico obrigatório](https://expressodasilhas.cv/pais/2026/12/15/inspecoes-automoveis-passam-a-exigir-agendamento-electronico-obrigatorio/105968)** — Expresso das Ilhas, 15 December 2026
+
+New inspection regime mandates e-booking and online centre information; fixed centres to reach more islands.
 
 </div>
 
