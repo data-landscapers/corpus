@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: DJI
-ledger_rows: 29
+ledger_rows: 30
 not_held: 10
-record: 954af40235c1
+record: bac3888bb32b
 ---
 
 # News, Nov – Dec 2026
@@ -517,8 +517,26 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 ## Geopolitics
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#china-activities">China activities</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gulfuae-activities">Gulf/UAE activities</a>
 </nav>
+
+### China activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Memorandum of understanding between the ruling RPP and the Chinese Communist Party</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le RPP et le Parti Communiste Chinois (PCC) veulent donner un cadre formel à leurs relations](https://adi.dj/article/139199)** — Agence Djiboutienne d'Information (ADI), 14 December 2026
+
+Ruling party and CCP plan an MoU on party ties; RPP delegation may visit China ahead of 2027.
+
+</div>
+
+</div>
 
 ### Gulf/UAE activities
 
