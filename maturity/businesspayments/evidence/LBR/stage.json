@@ -9,10 +9,10 @@
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBR-008;LBR-010;LBR-015",
-      "gaps": "No source found gives a figure showing half or more of government tenders, contracts or procurement spending run through e-procurement. 56 entities were onboarded by May 2026 and US$12.2 million had been awarded through it.",
-      "note": "The president mandated e-GP for all procuring entities in February 2025, and it tracks procurement from planning to award. Only 56 entities were onboarded by May 2026, so not 5.",
-      "as_at": "2026-12-14"
+      "stage_sources": "LBR-008;LBR-010;LBR-022",
+      "gaps": "No source found gives a figure showing half or more of government tenders, contracts or procurement spending run through e-procurement. 56 entities were transacting in June 2026 and more than US$120 million had been awarded through it by November 2026.",
+      "note": "The president mandated e-GP in February 2025 and an Act approved in January 2026 requires electronic procurement (LBR-022). Counts of entities and value give no share, so not 5.",
+      "as_at": "2026-12-16"
     }
   ]
 }

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "no evidence",
-      "registration": "",
+      "stage": "1",
+      "registration": "none",
       "access": "",
       "counted": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found says whether refugees or displaced people are registered or can use digital services.",
-      "note": "No evidence: the country has no row on refugees or displaced people, so no stage is set.",
-      "as_at": "2026-12-14"
+      "stage_sources": "STP-001",
+      "gaps": "No source found says refugees are registered or that registration is under way.",
+      "note": "Stage 1: the US State Department reports that the government had not set up a system to protect asylum seekers or refugees.",
+      "as_at": "2026-12-16"
     }
   ]
 }

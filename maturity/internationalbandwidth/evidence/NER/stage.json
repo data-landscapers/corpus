@@ -9,9 +9,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "NER-001",
-      "gaps": "No source found says Niger's international traffic runs over a second fibre route. The fibre link to Algeria, opened on 6 October 2026, is stated to carry traffic between the two countries only, and the links through neighbours that other sources mention are not named.",
-      "note": "Reassessed 2026-12-14 (housekeeping 268): the counter's 3 counts unnamed neighbour links and the Algeria link as second routes; as NER-004 and Mali's MLI-001, a link counts only where a source says the country's traffic runs over it, so one route stands.",
-      "as_at": "2026-12-14"
+      "gaps": "No source found says Niger's international traffic runs over a second fibre route. La Tribune Afrique says the Algeria link opened in October 2026 offers an additional route to international networks, but not that traffic runs over it, and the links through neighbours are not named.",
+      "note": "Stage 2: one route carries traffic (NER-001). A December 2026 report that the Algeria link offers a further route (NER-010) does not say it carries Niger's international traffic.",
+      "as_at": "2026-12-16"
     }
   ]
 }

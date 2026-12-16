@@ -76,7 +76,7 @@ SECTOR = {
     "EGY-022": "justice", "EGY-024": "customs", "ETH-019": "customs", "KEN-017": "health",
     "MAR-019": "tax", "MAR-020": "customs", "MAR-021": "tax;customs", "MAR-023": "climate",
     "MDG-010": "customs", "ZAF-010": "tax", "ZAF-012": "tax",
-    "AGO-012": "tax", "AGO-014": "health", "CMR-006": "customs", "CMR-007": "health", "DJI-006": "transport",
+    "AGO-012": "tax", "AGO-014": "health", "AGO-015": "land", "AGO-016": "land", "ZWE-010": "police", "ZWE-011": "police", "CMR-006": "customs", "CMR-007": "health", "DJI-006": "transport",
     "ETH-021": "health", "GHA-014": "health", "GHA-015": "customs", "KEN-019": "tax", "KEN-020": "health",
     "KEN-022": "health", "KEN-025": "health", "KEN-026": "health", "MAR-025": "health", "MDG-012": "customs", "MRT-008": "health",
     "MWI-010": "health", "SWZ-007": "health", "SWZ-008": "health", "TGO-010": "tax", "TZA-010": "health",

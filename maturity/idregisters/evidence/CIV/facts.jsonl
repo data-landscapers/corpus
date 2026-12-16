@@ -67,3 +67,8 @@
 {"n": 316, "slug": "2026-12-11-civ-cote-d-ivoire-25-millions-d-actes-d-etat-civil-a-numeriser-d-ici-2028", "facts": [], "systems": [], "note": "Document states nothing this study asks for Cote d'Ivoire."}
 {"n": 317, "slug": "2026-12-11-civ-cnam-numero-cmu-identifiant-unique-sante", "facts": [], "systems": [], "note": "Uses the CMU number, not the national ID number."}
 {"n": 318, "slug": "2026-12-10-civ-mode-emploi-plateforme-actes-etat-civil", "facts": [], "systems": [], "note": "The NNI is a search key on a portal not yet public; no public register keyed on it is stated."}
+{"n": 320, "slug": "2026-12-11-civ-linfodrome-oneci-agents-licencies-abengourou", "facts": [], "systems": [], "note": "No other register's use of the ID number is mentioned."}
+{"n": 321, "slug": "2026-12-14-civ-oneci-extrait-naissance-en-ligne", "facts": [], "systems": [], "note": "No register is said to use the national ID number."}
+{"n": 322, "slug": "2025-02-25-civ-production-of-biometric-refugee-cards", "facts": [], "systems": [], "note": "Refugees are entered in the ID register itself; no other public register keyed on the number is named."}
+{"n": 323, "slug": "2026-12-14-civ-cedeao-fin-passeport-cartes-enbic", "facts": [], "systems": [], "note": "No register is said to use an ID number."}
+{"n": 324, "slug": "2026-12-15-xwa-ecowas-biometric-id-travel-document-liberia", "facts": [], "systems": [], "note": "No register keyed on an ID number."}

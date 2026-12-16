@@ -386,6 +386,11 @@ DZA,Algerie Telecom Europe submarine cables,Algeria,route,submarine cable,Algeri
 DZA,SMW4,Algeria,route,,Algerie Telecom,,2024-11-20-dza-evolution-de-linfrastructure-de-transport-ip-dalgerie-telecom
 DZA,El Kala-Tabarka land cable,Algeria,route,,Algerie Telecom,,2024-11-20-dza-evolution-de-linfrastructure-de-transport-ip-dalgerie-telecom
 DZA,"Medusa submarine cable (Algiers and Collo landings, due end of first half 2027)",DZA,other,,Medusa Submarine Cable System,,2026-12-13-dza-medusa-cable-service-h1-2027
+DZA,SEA-ME-WE 4,SEA-ME-WE 4,route,submarine cable,,,2026-12-14-algeria-medusa-cable-2027
+DZA,Medex,Medex,route,submarine cable,,,2026-12-14-algeria-medusa-cable-2027
+DZA,Orval/Alval,Orval/Alval,route,submarine cable,,,2026-12-14-algeria-medusa-cable-2027
+DZA,Algiers-Palma link,Algiers-Palma,route,submarine cable,,,2026-12-14-algeria-medusa-cable-2027
+DZA,Medusa,Medusa,other,submarine cable,consortium,,2026-12-14-algeria-medusa-cable-2027
 EGY,Red Sea Subsea Festoon Cable System,Red Sea Subsea Festoon Cable System,other,,Telecom Egypt,,2026-09-07-capacity-telecom-egypt-red-sea-festoon-bypass
 EGY,"Sharm El Sheikh-Taba cable (planned, service expected Q4 2027)","Sharm El Sheikh-Taba cable (planned, service expected Q4 2027)",other,,Telecom Egypt / Power Sub Link,,2026-09-07-capacity-telecom-egypt-red-sea-festoon-bypass
 EGY,Sharm El Sheikh-Taba cable (planned Q4 2027),Sharm El Sheikh-Taba cable (planned Q4 2027),other,,Telecom Egypt / Power Sub Link,,2026-09-04-ecofin-egypte-cable-sous-marin-taba
@@ -729,6 +734,8 @@ LBY,Tripoli-Italy submarine cable,Libya,route,,,,2026-12-10-lby-o3-980m-medusa-b
 LBY,Derna-Crete submarine cable,Libya,route,,,,2026-12-10-lby-o3-980m-medusa-benghazi-data-centre
 LBY,Medusa,Libya,other,,,,2026-12-10-lby-o3-980m-medusa-benghazi-data-centre
 LBY,Medusa,Libya,route,submarine cable,Holding Company for Telecommunications / Libyan International Telecom Company,,2026-12-11-lby-medusa-submarine-cable-inaugurated-misrata
+LBY,Medusa International Submarine Cable System,Libya,other,,AFR-IX Telecom,,2026-12-14-lby-medusa-cable-live-within-15-days
+LBY,Medusa,Libya,other,,,,2026-12-14-sahel-new-internet-routes-to-the-sea
 LSO,WACS,WACS,route,,Vodacom group (part-owner),,2018-02-13-lca-state-of-ict-lesotho-2016
 LSO,EASSy,EASSy,route,,Vodacom group (part-owner); capacity also used by Econet Telecom Lesotho,,2018-02-13-lca-state-of-ict-lesotho-2016
 LSO,SEACOM,SEACOM,route,,,used by Econet Telecom Lesotho,2018-02-13-lca-state-of-ict-lesotho-2016
@@ -903,6 +910,7 @@ NER,"Trans-Saharan Fibre Backbone (DTS/FO), Niger component",Dorsale Transsahari
 NER,National Backbone Fiber Optic Cable Network,,other,,SONITEL,,2014-01-02-eximbank-cn-ner-001-national-backbone-fiber-optic-cable-network
 NER,Algeria-Niger fibre link at Assamaka (Dorsale transsaharienne),Niger,route,,,,2026-12-08-tcd-fibre-optique-au-tchad-face-aux-limites-de-qualite-de-service-chez-camtel-n
 NER,Niger's national fiber-optic network,Niger,route,,Niger Telecoms (helps run it),,2026-12-07-ner-niger-telecoms-turnaround
+NER,Trans-Saharan fibre backbone,Niger,route,,,,2026-12-14-trans-saharan-fibre-backbone-six-new-countries
 NGA,2Africa,2Africa,other,,,,2026-08-18-wiocc-ring-protected-ip-transit
 NGA,Equiano,Equiano,other,,,,2026-08-18-wiocc-ring-protected-ip-transit
 NGA,WACS,WACS,other,,,,2026-08-18-wiocc-ring-protected-ip-transit

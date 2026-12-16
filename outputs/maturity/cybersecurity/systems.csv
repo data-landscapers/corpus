@@ -30,6 +30,7 @@ AGO,Conselho Nacional de Ciberseguranca,Conselho Nacional de Ciberseguranca,othe
 AGO,National Cybersecurity Centre,National Cybersecurity Centre,other,,,,2026-11-10-ago-angola-seeks-stronger-technology-investment-ties-with-qatar
 AGO,Centro Nacional de Cibersegurança (CNC),Centro Nacional de Cibersegurança,response,,State of Angola,,2026-10-08-ago-angola-lei-da-ciberseguranca
 AGO,CERT.ao,CERT.ao,response,,,,2026-10-08-ago-angola-lei-da-ciberseguranca
+AGO,National Cybersecurity Centre (planned),Centro Nacional de Cibersegurança,response,,,,2026-12-15-angola-national-cybersecurity-centre-2027
 BDI,Stratégie nationale de cybersécurité,Burundi,other,,Government of Burundi / SETIC,,2026-10-16-bdi-wearetech-strategie-nationale-cybersecurite
 BEN,bjCSIRT,bjCSIRT (equipe nationale de reponse aux incidents de cybersecurite),response,,ASIN,,2025-06-26-cyber-africa-forum-2025-rapport-vulnerabilites
 BEN,ANSSI,Agence nationale de la Securite des Systemes d'Information,response,,Ministry of Digital Affairs,,2021-10-27-sgg-decret-2021-550-pssie
@@ -172,6 +173,7 @@ CMR,ANTIC,Agence nationale des technologies de l'information et de la communicat
 CMR,ANTIC,national cybersecurity agency ANTIC,other,,,,2026-09-25-cmr-laws-before-regulators-data-protection-in-central-africa-and-cameroon
 CMR,ANTIC,National Agency for Information and Communication Technologies,response,,,,2026-11-02-cmr-cameroon-finds-3-914-fintech-security-vulnerabilities-after-earlier-au
 CMR,ANTIC,ANTIC,response,,Government of Cameroon,,2025-11-13-cmr-agence-de-regulation-des-marches-publics-projet-d-acceleration-de-la-t
+CMR,CIRT-CM,CIRT-CM (ANTIC),response,,ANTIC,,2026-12-13-cmr-hyflock-claim-ministry-of-defence
 COD,Agence nationale de cybersécurité,Agence nationale de cybersécurité,response,,,,2026-07-30-rdc-chaine-responsabilite-visible-cybersecurite
 COD,Conseil national de cybersécurité,Conseil national de cybersécurité,other,,,,2026-07-30-rdc-chaine-responsabilite-visible-cybersecurite
 COD,Agence nationale de cybersécurité,Agence nationale de cybersécurité,response,,,,2026-09-29-cod-depeche-kibassa-bilan-un-an-transformation-numerique
@@ -260,6 +262,7 @@ DZA,CNOSSI,Centre National Opérationnel de Sécurité des Systèmes d'Informati
 DZA,ONPPE cyber-vigilance cell,Algeria,other,,Organe national de protection et de promotion de l'enfance,,2026-11-19-dza-radioalgerie-onppe-cellule-vigilance-cybernetique
 DZA,Agence de securite des systemes d'information,Agency for Information Systems Security,other,,Ministry of National Defence,,2025-06-30-dza-cybersecurity-bill-before-government
 DZA,National information systems security strategy 2025-2029,stratégie nationale de sécurité des systèmes d'information,response,,,,2026-12-07-dza-usa-telecoms-ai-cybersecurity-talks
+DZA,ANSSI,Agence nationale de la sécurité des systèmes d’information,response,,,,2026-12-14-dza-horizons-interoperabilite-reseau-souverain
 EGY,EG-CERT (Egyptian Computer Emergency Readiness Team),Egypt,response,,NTRA,,2024-09-18-tra-egypt-tier1-itu-cybersecurity-index
 EGY,National Cybersecurity Strategy 2023-2027,Egypt,response,,,,2024-09-18-tra-egypt-tier1-itu-cybersecurity-index
 EGY,Supreme Cybersecurity Council,Egypt,response,,Egypt,,2026-09-27-egy-technotime-cybersecurity-digital-sovereignty-arab-security-conference
@@ -399,6 +402,11 @@ GHA,Bank of Ghana emergency response team,round-the-clock emergency response tea
 GHA,Cyber Security Authority,GHA,response,,,,2026-12-09-gha-we-taught-the-machine-to-think
 GHA,Comité conjoint de cybersécurité (JCC),Ghana,response,,Ghana,,2026-12-11-civ-lutte-contre-la-cybercriminalite-dr-albert-antwi-boasiako-e-crime-bureau-comment-l-afrique-peut-verrouiller-ses-frontieres-numeriques
 GHA,Cyber Security Authority,Cyber Security Authority,response,,,,2026-08-18-gha-cyber-security-authority-fines-ey-ghana-gh360-000-for-providing-cybers
+GHA,CERT-GH,"National Computer Emergency Response Team, Cyber Security Authority",response,,Cyber Security Authority,,2026-12-12-gha-csa-5000-cyber-incidents-january-october-2026
+GHA,Cyber Security Authority,Cyber Security Authority,response,,,,2026-10-12-gha-csa-miif-cyber-losses-209m
+GHA,Cyber Security Authority,Cyber Security Authority (CSA),other,,,,2026-12-14-connectingafrica-ghana-unicef-child-online-protection
+GHA,Cyber Security Authority,Cyber Security Authority (CSA),other,,,,2026-12-14-ghana-partners-unicef-to-strengthen-child-online-protection
+GHA,Cyber Security Authority,Cyber Security Authority,response,,Government of Ghana,,2026-12-14-beyond-the-cyberattack-what-ghanas-banking-disruptions-reveal-about-cy
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-09-12-anssi-guinee-alerte-manipulations-par-ia
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-04-18-anssi-atelier-validation-pssie
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2016-01-01-guinea-loi-l2016-037-an-cybersecurite-protection-donnees
@@ -473,6 +481,7 @@ KEN,KE-CIRT/CC,KE-CIRT/CC,response,,Communications Authority of Kenya,,2026-11-2
 KEN,National Cyber Security Agency,NCSA,response,,,,2026-11-23-ken-ca-acdf-push-for-stronger-cybersecurity-skills-and-regional-cooperation-in-
 KEN,National Cybersecurity Agency,National Cybersecurity Agency,response,,Government of Kenya,,2026-12-02-ken-kenya-eu-launch-phase-ii-digital-transformation-center
 KEN,KE-CIRT/CC,National Kenya Computer Incident Response Team Coordination Centre,other,,,,2026-12-10-ken-kictanet-beyond-anecdotes-tfgbv-kenya
+KEN,National KE-CIRT/CC,National KE-CIRT/CC,response,,Communications Authority of Kenya,,2026-12-14-ken-ca-igf-2026-joint-approach-digital-policy
 LBR,computer security incident response team (Cybaston Digital Fast Track),Liberia,response,,"Cybaston Institute of Technology, handover to Ministry of Posts and Telecommunications in September 2029",,2024-09-24-liberia-cybaston-five-year-digital-fast-track-agreement
 LBR,National Cybersecurity Strategy (2024-2029),Liberia,response,,Ministry of Posts and Telecommunications,,2026-03-01-liberia-national-data-governance-policy
 LBR,Liberia National CERT (proposed),Liberia,other,,,,2026-03-01-liberia-national-data-governance-policy
@@ -525,6 +534,7 @@ MAR,Direction générale de la sécurité des systèmes d'information (DGSSI),DG
 MAR,Direction Générale de la Sécurité des Systèmes d'Information (DGSSI),DGSSI,other,,,,2026-12-07-xaf-rabat-african-csirt-training-opening
 MAR,General Directorate of Information Systems Security (DGSSI),DGSSI,other,,,,2026-12-07-xwa-ecowas-women-in-cybersecurity-initiative-rabat
 MAR,Direction générale de la sécurité des systèmes d'information (DGSSI),DGSSI,response,,,,2026-12-10-mar-dgssi-critical-infrastructure-resilience
+MAR,DGSSI,Direction générale de la sécurité des systèmes d’information,response,,,,2026-12-14-mar-dgssi-guide-ai-public-sector
 MDG,CIRT (national Computer Incident Response Team),Madagascar,response,,,,2025-12-19-ecofin-madagascar-cybersecurity-strategy-groundwork
 MDG,CIRT (Computer Incident Response Team),Madagascar,response,,,,2025-12-16-madagascar-launches-drafting-national-cybersecurity-strategy
 MDG,CIRT,Madagascar,response,,,,2025-12-15-cybersecurite-strategie-nationale-midi
@@ -543,6 +553,7 @@ MLI,Agence nationale de la Sécurité des Systèmes d'Information (ANSSI),ANSSI,
 MLI,ML-CERT,Centre national de réponse aux incidents informatiques (ML-CERT),response,web platform for cyber-threat information and incident reporting,AMRTP,,2026-11-04-le-mali-lance-une-plateforme-web-pour-signaler-les-incidents-de-cybersecurite
 MLI,ANSSI,Agence nationale de la sécurité des systèmes d'information (ANSSI),response,,Government of Mali,,2026-11-04-le-mali-lance-une-plateforme-web-pour-signaler-les-incidents-de-cybersecurite
 MLI,ANSSI,Mali,response,,State,,2026-11-21-mli-mali-le-cnt-ratifie-a-lunanimite-la-creation-de-lagence-de-cybersecurite
+MLI,ANSSI,MLI,response,,Government of Mali,,2026-12-14-mli-apdp-ai-specific-law
 MOZ,Rede Nacional de CSIRTs,Rede Nacional de CSIRTs,response,,Government of Mozambique,,2026-10-08-moz-aim-cybersecurity-measures
 MOZ,Equipa Nacional de Resposta a Incidentes de Seguranca Cibernetica,Equipa Nacional de Resposta a Incidentes de Seguranca Cibernetica,response,,INTIC,,2026-08-19-revistatempo-mozambique-intic-finlandia-estrategia-ciberseguranca-2026-2030
 MOZ,Equipa Nacional de Resposta a Incidentes Ciberneticos,Equipa Nacional de Resposta a Incidentes Ciberneticos,response,,INTIC,,2026-07-23-mozambique-intic-cybersecurity-seminar-laws-13-14-2026-csirt
@@ -578,6 +589,7 @@ MRT,CERT Mauritanie,CERT Mauritanie,response,,Agence nationale de cybersécurit�
 MRT,ANCC - Agence de Cybersécurité et de Certification Électronique,ANCC,response,,Government of Mauritania,,2024-11-11-mrt-vers-une-connectivite-universelle-et-significative-pour-la-mauritanie
 MRT,Agence Nationale de Cybersécurité et de Certification Électronique (ANCCE),ANCCE,response,,Government of Mauritania,,2025-10-15-mrt-cybersecurite-en-mauritanie-entre-strategies-sur-papier-et-urgences-op
 MRT,Stratégie nationale de sécurité numérique 2022-2025,Mauritania national digital security strategy 2022-2025,response,,Ministry of Digital Transformation and Administration Modernisation,,2026-11-12-mrt-wearetech-cybastion-mou-cybersecurity-training
+MRT,Gendarmerie cybercrime unit,الفرقة الخاصة بمحاربة الجريمة الإلكترونية,other,,National Gendarmerie,,2025-05-11-mrt-gendarmerie-cybercrime-unit-monthly-complaint-figures
 MUS,National Cybersecurity Committee,Mauritius,response,,Government of Mauritius,,2026-06-30-cii-cyber-laws-framework-itweb
 MUS,National Cybersecurity Committee,Mauritius,response,,Government of Mauritius,,2026-05-22-cybersecurity-critical-infrastructure-regulations-2026-lexpress
 MUS,Mauritius national CIRT,Mauritius national CIRT,response,,,,2018-09-13-sadc-media-statement-cybersecurity-workshop-cyber-drill
@@ -625,6 +637,7 @@ MWI,Cyber Security Emergency Response Team,Macra CSERT,response,,Macra,,2024-08-
 MWI,Computer Emergency Response Team,Malawi CERT,response,,,,2026-06-08-mwi-malawi-digital-economy
 MWI,Malawi Computer Emergency Response Team (mwCERT),Malawi,other,,MACRA,,2026-10-27-mwi-national-cyber-drill-and-conference-2026-day-2-conference
 MWI,Malawi Computer Emergency Response Team (MwCERT),Malawi Computer Emergency Response Team (MwCERT),response,,MACRA,,2026-03-24-mwi-mps-trained-on-data-protection-and-cyber-laws
+MWI,Computer Emergence Response Team,Macra's Computer Emergence Response Team,response,,Malawi Communications Regulatory Authority,,2025-12-08-mwi-harassers-silence-women-online
 NAM,NAM-CSIRT,Namibia,response,,Communications Regulatory Authority of Namibia (CRAN),national,2026-10-03-nam-technews-cran-appoints-nam-csirt-executive
 NAM,NAM-CSIRT,Namibia,response,,Communications Regulatory Authority of Namibia (CRAN),national,2026-09-20-nam-namibian-ransomhouse-ndf-hack-cybercrime-bill
 NAM,NAM-CSIRT,Namibia,response,,Communications Regulatory Authority of Namibia (CRAN),national,2026-09-20-nam-technews-defence-ministry-ransomware
@@ -725,6 +738,8 @@ SDN,Sudan CERT,Sudanese Computer Emergency Response Team,response,,TPRA,,2024-11
 SDN,Sudanese Cybersecurity Authority,Sudanese Cybersecurity Authority,response,,Government of Sudan,,2026-07-20-sdn-sudan-privacy-gap-digital-transformation-data-protection
 SDN,Sudanese Cybersecurity Agency,Sudan Cybersecurity Agency,response,,Ministry of Digital Transformation and Communications,,2026-12-11-sdn-suna-bugbounty-sd-national-vulnerability-reward-platform
 SDN,BugBounty.sd,BugBounty.sd,other,web platform,Sudanese Cybersecurity Agency,,2026-12-11-sdn-suna-bugbounty-sd-national-vulnerability-reward-platform
+SDN,Sudanese Cybersecurity Agency,Sudanese Cybersecurity Agency,response,,,,2026-12-14-sdn-ethical-hacking-platform-design
+SDN,BugBounty.sd,BugBounty.sd,other,,Ministry of Digital Transformation and Communications,,2026-12-14-sdn-ethical-hacking-platform-design
 SEN,Autorité nationale de cybersécurité (provided for by the adopted bill),Autorité nationale de cybersécurité,response,,,national,2026-08-21-dcssi-protection-infrastructures-information-critiques
 SEN,CERT national (provided for by the adopted bill),CERT national,response,,,national,2026-08-21-dcssi-protection-infrastructures-information-critiques
 SEN,Direction générale du Chiffre et de la Sécurité des Systèmes d'Information (DCSSI),DCSSI,other,,,,2026-08-21-dcssi-protection-infrastructures-information-critiques
@@ -754,6 +769,7 @@ SEN,Special cybersecurity division,"Division spéciale de cybersécurité (DSC, 
 SEN,Autorite nationale de cybersecurite,Autorite nationale de cybersecurite,response,,,,2026-11-27-sen-cybersecurite-publication-de-la-loi-n-2026-20-sur-la-securite-numeriqu
 SEN,CERT national,Senegal,response,,,,2026-11-30-sen-promulgation-de-la-loi-sur-la-protection-des-iic-et-la-securite-numeri
 SEN,Autorite nationale de cybersecurite,Senegal,response,,,,2026-11-30-sen-promulgation-de-la-loi-sur-la-protection-des-iic-et-la-securite-numeri
+SEN,loi du 10 septembre 2026 sur la protection des infrastructures d'information critiques et la securite numerique,Senegal,other,,,,2026-12-15-sen-faye-ena-administration-ia
 SLE,National Cyber Security Coordination Centre (NC3),National Cyber Security Coordination Centre,response,,MoCTI,,2026-08-26-sierraloaded-digital-protection-plans-critical-sectors
 SLE,CoCCA domain management system (.sl),Sierra Leone,other,,MoCTI,,2026-10-09-thisdaysl-sierra-leone-cyberattack-44-websites
 SLE,National Cyber Security Coordination Centre,Sierra Leone,response,,,,2026-08-05-government-unveils-multi-agency-strategy-to-tackle-rising-cyber-fraud
@@ -858,6 +874,10 @@ TGO,mFIN-CERT.tg,mFIN-CERT.tg,other,,ANCy and Cyber Defense Africa,,2026-12-09-t
 TGO,Agence Nationale de la Cybersécurité (ANCy),ANCy,other,,,,2026-12-09-tgo-cybersecurite-le-togo-lance-mfin-cert-tg-premier-centre-sectoriel-dedie-a-l
 TGO,CERT.tg,CERT.tg,response,,National Cybersecurity Agency (ANCy),,2026-12-11-tgo-mfin-cert-tg-lance
 TGO,mFIN-CERT.tg,mFIN-CERT.tg,other,,ANCy and Cyber Defense Africa,,2026-12-11-tgo-mfin-cert-tg-lance
+TGO,Agence Nationale de la Cybersécurité (ANCy),ANCy,response,,,,2026-12-14-tgo-ancy-mfin-cert-microfinance
+TGO,mFIN-CERT.tg,mFIN-CERT.tg,other,,ANCy with Cyber Defense Africa,,2026-12-14-tgo-ancy-mfin-cert-microfinance
+TGO,National Cybersecurity Agency (ANCy),ANCy,response,,,,2026-12-15-tgo-mfin-cert-cybersecurity-center-microfinance
+TGO,mFIN-CERT.tg,mFIN-CERT.tg,other,,ANCy and Cyber Defense Africa,,2026-12-15-tgo-mfin-cert-cybersecurity-center-microfinance
 TUN,ANSI,ANSI,response,,,,2026-08-07-tunisia-cyberattacks-ransomware-surge-economiste-maghrebin
 TUN,ANCS,ANCS,response,,,,2026-09-29-tun-challenges-cybersecurite-deux-circulaires
 TUN,ANCS,ANCS,response,,,,2026-09-22-tun-cybersecurite-circulaire-entreprises-publiques
@@ -923,6 +943,8 @@ ZMB,Sectoral cyber incident response teams,Zambia,other,,"sector institutions, o
 ZMB,Zambia Cyber Security Agency,ZCSA,response,,Government of Zambia,,2026-05-08-zmb-zambia24-zcsa-ai-content-advisory
 ZMB,Cyber Security Agency,Zambia Cyber Security Agency,response,,Office of the President,,2025-07-02-zmb-gni-statement-on-zambia-s-new-cyber-laws-a-blow-to-freedom-of-expressi
 ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency,response,,government,,2025-10-07-zmb-zambia-new-laws-to-strengthen-cybersecurity-and-cybercrime-capacities
+ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,,,2026-12-14-zmb-zcsa-castlerat-malware-alert
+ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,,,2026-12-12-zmb-zcsa-statement-immigration-system-security
 ZWE,National CIRT (ITU project 9ZIM17008),Zimbabwe national CIRT at POTRAZ,response,,POTRAZ,,2026-08-08-itu-project-9zim17008-zimbabwe-national-cirt-establishment
 ZWE,National Cybersecurity Authority of Zimbabwe (proposed),National Cybersecurity Authority,response,,Ministry of ICT,,2026-07-02-zimbabwe-cybersecurity-authority-strategy-finalising
 ZWE,"National Cyber Incident Response Team (CIRT), to be operationalised within 12 months",National CIRT,response,,,,2026-07-02-zimbabwe-cybersecurity-authority-strategy-finalising

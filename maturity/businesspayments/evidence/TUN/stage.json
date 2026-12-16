@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "3",
+      "stage": "4",
       "system": "inservice",
-      "endtoend": "",
+      "endtoend": "endtoend",
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TUN-009;TUN-010",
-      "gaps": "The only mandate for all public buyers on record is dated 2019, outside the three-year window; 27,700 bids registered gives no share.",
-      "note": "TUNEPS is in service, with 27,700 bids registered and 1,536 public buyers on it (2023–2024). The mandate for all bodies is dated 2019, outside the window, so not 4.",
-      "as_at": "2026-12-14"
+      "stage_sources": "TUN-014;TUN-009;TUN-015",
+      "gaps": "No source found gives a figure showing half or more of government tenders, contracts or procurement spending run through e-procurement. A 2022 control report found most bodies stop using TUNEPS after bids are opened.",
+      "note": "Sources of 2024 and 2025 say use of TUNEPS is compulsory for public buyers (TUN-014, TUN-016). Counts of bids and users give no share, so not 5.",
+      "as_at": "2026-12-16"
     }
   ]
 }

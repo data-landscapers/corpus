@@ -9,10 +9,10 @@
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "KEN-002;KEN-007;KEN-013",
-      "gaps": "No source found gives a figure showing half or more of government tenders, contracts or procurement spending run through e-procurement. KSh 18.3 billion processed and 402 tenders uploaded give no share.",
-      "note": "All government procurement must go through e-GP from July 2026, a platform covering the whole cycle. KSh 18.3 billion processed gives no share of procurement, so not 5.",
-      "as_at": "2026-12-14"
+      "stage_sources": "KEN-002;KEN-018",
+      "gaps": "No source found gives a figure showing half or more of government tenders, contracts or procurement spending run through e-procurement. 2,604 contracts processed gives no share, and more than 95% of State entities had not taken up e-GP by June 2026.",
+      "note": "Government procurement must go through e-GP, a platform covering the whole cycle (KEN-002, KEN-018). Counts of tenders and contracts give no share of procurement, so not 5.",
+      "as_at": "2026-12-16"
     }
   ]
 }

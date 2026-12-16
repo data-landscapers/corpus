@@ -112,6 +112,8 @@ CIV,CIV trust,CIV,other,application,,,2026-12-10-civ-oneci-etat-civil-cityweb-rn
 CIV,cachet électronique visible (CEV),CIV,other,visible electronic seal on civil-status acts,,,2026-12-10-civ-oneci-etat-civil-cityweb-rnpp
 CIV,MIRKA Lite,Côte d'Ivoire,other,,CNAM,,2026-12-11-civ-cnam-numero-cmu-identifiant-unique-sante
 CIV,CIV Trust,Côte d'Ivoire,other,,,,2026-12-10-civ-mode-emploi-plateforme-actes-etat-civil
+CIV,ONECI online birth certificate extract platform,Plateforme de délivrance d'extraits d'acte de naissance en ligne,other,,ONECI,,2026-12-14-civ-oneci-extrait-naissance-en-ligne
+CIV,CIV Trust,CIV Trust,other,,ONECI,,2026-12-14-civ-oneci-extrait-naissance-en-ligne
 CMR,Family allowance birth-certificate census,Cameroon,other,,Ministry of Finance,,2026-08-10-cameroon-fake-birth-certificates-payroll-fraud-census
 CMR,AILGLES,Cameroon,other,,Government of Cameroon,,2026-08-10-cameroon-fake-birth-certificates-payroll-fraud-census
 CMR,SIGEC,Cameroon,other,,BUNEC with UNDP support,,2026-08-25-undp-bertoua-sigec-digitalisation-etat-civil-est
@@ -123,6 +125,7 @@ CMR,COLEPS,Cameroon,other,,Ministry of Public Contracts,,2024-10-11-cmr-guardian
 CMR,new national ID card system (Augentic),Cameroon,other,Augentic,DGSN / Government of Cameroon,,2025-03-17-cmr-cameroon-opens-new-id-card-production-centre-as-issuance-gains-tractio
 CMR,CNPTI PKI,Cameroon,authentication,Public Key Infrastructure,CNPTI / DGSN,,2025-02-28-cmr-decret-modifiant-et-completant-certaines-dispositions-du-decret-n2016
 CMR,Matricule Unique,Cameroon,other,school card platform (carte scolaire),Ministry of Secondary Education (MINESEC),,2024-08-01-cmr-matricule-unique-nouvelle-etape-de-la-digitalisation-de-l-enseignement
+CMR,COLEPS electronic certificate,Cameroon,authentication,COLEPS,,,2026-03-02-cmr-le-cameroun-impose-une-tolerance-zero-pour-le-procurement
 COD,RDC-Pass,COD,other,RDC-Pass,Government of DRC with Trident Digital Tech DRC Africa SAS,,2026-06-15-drc-launches-rdc-pass-20-year-ppp-trident-biometricupdate
 COD,biometric SIM card registration,COD,other,RDC-Pass,,,2026-06-15-drc-launches-rdc-pass-20-year-ppp-trident-biometricupdate
 COD,automated identity verification for financial institutions,COD,other,RDC-Pass,,,2026-06-15-drc-launches-rdc-pass-20-year-ppp-trident-biometricupdate
@@ -343,6 +346,7 @@ GAB,Systeme national d'identite digitale,GAB,authentication,,Ministere de l'Econ
 GAB,Carte Nationale d'Identité Électronique (CNIE),GAB,authentication,chip card,DGDI,,2024-12-13-gab-gabon-lancement-de-l-etablissement-des-cartes-nationales-d-identite-el
 GAB,RBPP System,Gabon,authentication,,"Gabonese Republic (CNEC, Ministry of NICT)",,2026-07-16-gab-p175987-amendment-letter-loan-agreement-digital-gabon
 GAB,Infrastructure de Gestion de Clés Publiques (PKI),"PKI of ANINF, Autorité de Certification Nationale",authentication,,ANINF,,2024-04-15-gab-cnie-le-president-de-la-republique-obtient-son-numero-d-identification
+GAB,SIGFIP electronic signature,signature électronique,authentication,SIGFIP,Ministry of Economy,,2025-12-22-gab-sigfip-une-revolution-numerique-programmee-pour-janvier-2026
 GHA,SIM registration (Ghana Card linkage),Ghana,other,,"Ministry of Communication, Digital Technology and Innovations; National Communications Authority; mobile network operators",,2026-09-07-ghana-biometric-sim-verification-resolve-unshaken
 GHA,NIA Identity Verification System,Ghana,other,,National Identification Authority,,2026-07-23-graphic-ghana-card-photocopying-november-2-deadline
 GHA,Identity Verification System Platform (IVSP),Ghana,other,NIA biometric verification against the National Identity Register,National Identification Authority,,2026-07-22-ghana-nia-mandatory-biometric-verification-li-2523
@@ -536,6 +540,7 @@ MLI,ecasierjudiciaire.gouv.ml and enationalite.gouv.ml,Mali,other,,Ministry of J
 MLI,NINA,Mali,other,,,,2026-09-16-dpi-map-mali-country-profile
 MLI,Service de Certification et de Signature Electronique,MLI,authentication,,"Ministry of Communication, Digital Economy and Administrative Modernisation",,2023-12-06-mli-certification-et-signature-electronique-la-4eme-session-ordinaire-du-c
 MLI,electronic signature public services,Mali,authentication,,,,2026-08-01-mli-semaine-du-numerique-2026-le-mali-adopte-une-feuille-de-route-ambitieu
+MLI,authentification électronique des données NINA,Mali,authentication,,Government of Mali,,2026-12-14-mli-mali-kura-taasira-government-review
 MOZ,National mobile digital ID and digital signature infrastructure (EDGE),Mozambique,authentication,,ATDI,,2026-09-28-moz-biometricupdate-citizen-portal-digital-id-shortlist
 MOZ,Digital Certification System,Mozambique,authentication,,INTIC,,2026-08-25-mozambique-tablu-tech-digital-trust-biometricupdate
 MOZ,Mobile digital ID and e-signature,Mozambique,authentication,"smartphone app, SIM and eSIM",ATDI,3,2026-05-26-seeks-partner-mobile-digital-id-esignature-biometricupdate
@@ -600,6 +605,8 @@ MUS,Mobile ID - MWA,Mauritius,authentication,,Civil Status Division,,2024-11-01-
 MUS,MAUPASS,Mauritius,authentication,national digital identity platform,Government of Mauritius,,2025-01-01-mus-upcoming-projects
 MUS,KOREK!,Mauritius,other,mobile app,Ministry of ICT,,2026-11-20-permis-de-conduire-numerique-erreurs-sur-l-application-korek-les-usagers
 MUS,Mauritius National Identity Card 3.0,Mauritius,authentication,chip card able to store digital certificates,,,2024-03-15-mus-mauritius-national-identity-card-3-0-ce-que-vous-devez-savoir
+MUS,MAUSIGN,MAUSIGN Digital Signature Certificate,authentication,,,,2025-11-06-mus-early-market-engagement-request-for-information-for-an-electronic-gove
+MUS,Digital signature for e-procurement,digital signature,authentication,e-procurement system,,,2024-10-03-mus-public-procurement-electronic-bidding-system-regulations-2015
 MWI,Biometric SIM registration,Malawi,other,NRB systems integration,Airtel; TNM,,2026-02-01-mwi-undp-idt4m-annual-report-2025
 MWI,Malawi Social Registry (MSR),Malawi,other,NRB integration module,,,2026-02-01-mwi-undp-idt4m-annual-report-2025
 MWI,Biometric KYC pilots,Malawi,other,NRB verification gateway,Standard Bank; First Capital Bank; National Bank; Centenary Bank; Old Mutual,,2026-02-01-mwi-undp-idt4m-annual-report-2025
@@ -838,6 +845,7 @@ SEN,APPEL,Senegal,other,e-procurement platform,ARCOP,,2025-10-17-sen-arcop-appel
 SEN,Seninfogreffe,Seninfogreffe,other,Gainde 2000 architecture,RCCM registry,national,2023-12-22-sen-portail-web-interactif-d-informations-sur-la-vie-des-entreprises-senin
 SEN,e-justice,Sénégal,authentication,court case application with e-signature,Ministry of Justice,,2026-03-24-sen-digitalisation-de-la-justice-des-services-desormais-accessibles-en-lig
 SEN,identité numérique universelle,identité numérique universelle,other,,,,2025-09-24-sen-le-senegal-signe-un-partenariat-strategique-de-10-millions-de-dollars
+SEN,Identité Numérique Nationale (INN / SenIN),Senegal,authentication,,Ministère des Télécommunications et du Numérique,,2026-12-15-sen-identite-numerique-projet-pilote
 SLE,NCRA eKYC platform,Sierra Leone,other,,NCRA,,2026-08-07-ncra-chief-urges-identity-first-approach-to-sierra-leones-digital-public-infrastructure
 SLE,National Biometric Identity Management System,Sierra Leone,other,,NCRA,,2026-08-07-ncra-chief-urges-identity-first-approach-to-sierra-leones-digital-public-infrastructure
 SLE,Telecom and bank connections to national ID,SLE,other,,mobile operators and banks,,2025-12-09 Unlocking opportunity - How digital ID can transform lives in Sierra Leone
@@ -1004,6 +1012,8 @@ TUN,SINDA II,Tunisia,other,Netcompany Intrasoft,Tunisian customs,,2025-03-01-tun
 TUN,SINDA 2 electronic signature,Tunisia,other,SINDA 2,Tunisian Customs,,2026-12-06-tun-la-douane-tunisienne-celebre-70-ans-de-tunisification-et-accelere-sa-transition-numerique
 TUN,identité numérique,identité numérique,other,,,,2026-02-28-tun-passeport-biometrique-identite-numerique-bulletin-n3-pourquoi-certains
 TUN,Mobile ID,Mobile ID,authentication,,,,2026-12-13-tun-rne-regularisation-mobile-id-2027
+TUN,DigiGo,Tunisia,authentication,,,,2025-12-28-tun-tuneps
+TUN,Tuneps PKI authentication,Tunisia,authentication,Tuneps,,,2024-06-05-tun-tunisie-tuneps-ii-met-a-jour-la-passation-des-marches-publics-en-ligne
 TZA,e-KYC against the NIDA database,TZA,other,NIDA database,National Identification Authority (NIDA),,2026-07-28-tanzania-financial-inclusion-expands-usage-gap-next-challenge
 TZA,NIDA institution connections,TZA,other,NIDA,National Identification Authority (NIDA),,2025-04-14-nida-kutoa-namba-watoto-wageni-jamii-namba
 TZA,SIM card registration,Tanzania,other,,TCRA,,2026-09-17-tza-dailynews-unclaimed-ids-law-in-offing
@@ -1075,6 +1085,7 @@ UGA,Public key infrastructure under the Electronic Signatures Act 2011,Uganda,ot
 UGA,Uganda National Root CA RSA G1,Uganda National PKI,authentication,,NITA-U,,2026-11-19-uganda-establishes-national-root-certification-authority-for-secure-digital-services
 UGA,NIRA NIN biometric verification (eKYC via third-party interface),Uganda,authentication,NIRA third-party interface and Partner Management Platform,NIRA,,2026-11-18-uga-new-national-id-verification-glitches-spark-delays-at-banks-agencies-e
 UGA,National Security Information System (NSIS),NIRA NSIS,authentication,,NIRA,,2026-11-18-uga-uganda-new-national-identification-and-registration-authority-nira-sys
+UGA,national data sharing platform,Uganda,authentication,,,,2026-12-14-dial-aligning-incentives-data-sharing
 ZAF,NPR identity verification service (OVS),South Africa,other,National Population Register,Department of Home Affairs,,2025-07-06 Home Affairs on launch of world-class new identity verification service and cost
 ZAF,SASSA grant payments,South Africa,other,,SASSA,,2025-07-06 Home Affairs on launch of world-class new identity verification service and cost
 ZAF,Online Verification System (OVS),South Africa,other,National Population Register,Department of Home Affairs,,2025-06-23-dha-npr-verification-service-pricing-correction

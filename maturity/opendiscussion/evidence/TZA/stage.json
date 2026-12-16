@@ -4,15 +4,15 @@
     {
       "sub_indicator": "discussion",
       "stage": "1",
-      "debate": "",
+      "debate": "criticised",
       "connection": "cut",
       "penalty": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TZA-022;TZA-025;TZA-027",
+      "stage_sources": "TZA-022;TZA-030;TZA-027",
       "gaps": "",
-      "note": "X has been blocked nationwide since 20 May 2025 and was still blocked on 8 December 2026 while the government appealed the High Court ruling against the block, and The EastAfrican reports state throttling in November 2026: cuts inside the twelve months, so stage 1 whatever else is held. The ruling, under appeal, cannot raise a stage while a cut stands.",
-      "as_at": "2026-12-09"
+      "note": "X has been blocked nationwide since 20 May 2025 and was still restricted on 13 December 2026, weeks after the High Court ordered access restored: a cut inside the twelve months, so stage 1 whatever else is held.",
+      "as_at": "2026-12-16"
     }
   ]
 }

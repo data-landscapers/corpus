@@ -195,6 +195,7 @@ COD,"Finance Ministry data centre (Kinshasa, Lubumbashi)",DR Congo,datacentre,,M
 COD,National data centre,national data centre,other,data centre (planned),Ministry of Digital Economy,,2026-11-17-cod-kibassa-investors-data-center-cdn-dot-cd
 COD,"OADC data centre, Kinshasa",Democratic Republic of Congo,datacentre,carrier-neutral facility,Open Access Data Centres,Tier III,2026-04-21-cod-uca-and-oadc-strengthens-digital-sovereignty-across-africa
 COD,OADC Texaf - Kinshasa,"Tier III data centre run with Open Access Data Centres, a WIOCC group company",datacentre,,Open Access Data Centres (WIOCC group),Tier III,2026-01-29-cod-yamify-sassocie-a-oadc-texaf-kinshasa
+COD,Data Center Cloud souverain,RDC,other,,Government,,2026-12-12-cod-kibassa-formation-cloud-souverain
 COG,ST DIGITAL,ST DIGITAL,datacentre,,ST DIGITAL,Tier 3 / TIA-942 (operator statement),2026-03-03-st-digital-iso-27001-certification
 COG,Unnamed telecom-operated commercial data centres,,datacentre,,Telecoms providers,,2026-01-01-xalam-congo-republic-data-center-market-briefing
 COG,Datacentre national (Brazzaville),Datacenter national,other,,State of Congo with AfDB financing; built by Sumec,,2026-01-01-xalam-congo-republic-data-center-market-briefing
@@ -288,6 +289,7 @@ DZA,Mohammadia (Algiers) data centre,Algeria,datacentre,,state (HCN),Tier III,20
 DZA,Blida data centre,Algeria,datacentre,,state (HCN),Tier III,2026-11-15-dza-jeune-independant-hcn-accompaniment-dzair-digital-services
 DZA,Centre national de reprise informatique,Algeria,other,,Haut-Commissariat a la numerisation,,2026-11-21-dza-algerie-eco-290-millions-centre-reprise-informatique
 DZA,Icosnet data centres (Algiers and Oran),datacenters à Alger et Oran,datacentre,,Icosnet,,2026-04-27-dza-icosnet-lance-gpu-as-a-service-l-algerie-entre-dans-l-ere-du-calcul-ha
+DZA,"Centre de données dédié à l'intelligence artificielle, Oran",Algeria,datacentre,,,,2026-12-14-dza-echo-souverainete-numerique-centres-de-donnees
 EGY,Telecom Egypt Regional Data Hub (RDH1),RDH1,datacentre,,Telecom Egypt,,2026-08-28-fintechgate-telecom-egypt-rdh2-data-centre
 EGY,Telecom Egypt Regional Data Hub (RDH2),RDH2,other,,Telecom Egypt,"Uptime Tier III design certificate, Nov 2024; not yet in service",2026-08-28-fintechgate-telecom-egypt-rdh2-data-centre
 EGY,Telecom Egypt Regional Data Center Hub (RDH),RDH,datacentre,,Telecom Egypt,,2026-07-17-telecom-egypt-cancels-helios-data-center-stake-sale
@@ -358,6 +360,7 @@ ETH,National Cloud,ETH,other,"planned, 18-24 months out per the Prime Minister",
 ETH,Raxio ET1,Raxio Ethiopia ET1,datacentre,,Raxio Group,Tier III,2025-04-01-eth-raxio-et1-data-sheet-technical-specifications
 ETH,Telecloud,Ethiopia,datacentre,"192 racks, 8,064 servers",Ethio Telecom (state-owned),,2025-10-09-eth-us-based-cisco-eyes-ethiopia-market-warns-cloud-rules-limit-access
 ETH,National Cloud Data Center,Ethiopia,other,,Ministry of Innovation and Technology,,2026-11-10-ethiopia-presses-public-institutions-to-consolidate-infrastructure-und
+ETH,National Data Center,Ethiopia,other,,,,2026-12-13-eth-ai-institute-language-data-sovereignty
 GAB,"ST Digital Gabon data centre, Nkok",Data Center national et souverain,datacentre,,ST Digital Gabon,,2026-07-08-gabon-sovereign-datacenter-technical-spec
 GAB,Gabon sovereign data centre,GAB,datacentre,,,Tier III,2026-07-08-gabon-sovereign-datacenter-technical-spec
 GAB,ST Digital Nkok data center,"first national data center, Nkok",datacentre,,ST Digital,Tier III,2026-07-07-gabon-datacenter-inauguration-figures
@@ -413,6 +416,7 @@ GHA,"NITA National Data Centre, Kumasi",Ghana,datacentre,Huawei IDS1000 modular 
 GHA,Ghana's first national data centre,Ghana,other,,Government,,2026-10-22-gha-phase-one-of-ghana-s-first-data-centre-to-be-ready-in-24-months-sam-ge
 GHA,G-Cloud,G-Cloud,datacentre,national cloud,government,,2026-11-02-gha-sensitive-data-must-be-hosted-on-secure-infrastructure-sam-george
 GHA,NITA Data Centre Facility,Ghana,other,data centre,NITA (state),,2025-04-10-gha-communication-ministry-saddled-with-debt-strangulating-contracts-minis
+GHA,MTN Ghana data centres,Ghana,other,,MTN Ghana,,2026-12-11-gha-mtn-outage-compensation-package-ussd-anomaly
 GIN,Data Center national,Data Center national Tier III,datacentre,,State; COREX,,2025-09-04-gin-guineenews-data-center-national-tier3
 GIN,"GUILAB data centre, Kipé",Datacenter de GUILAB,datacentre,,GUILAB S.A,,2025-01-01-guilab-datacenter-colocation-kipe
 GIN,Sovereign cloud (proposed),GIN,other,,,,2026-05-23-cloud-souverain-ande-roland-berger-conakry
@@ -528,6 +532,7 @@ KEN,Kenya Power colocation facilities in substations,colocation facilities,other
 KEN,Konza National Data Centre,KEN,datacentre,,Konza Technopolis,III,2026-12-09-ken-konza-technopolis-ceo-smart-cities-opinion
 KEN,Konza Data Centre,KEN,other,,,,2026-09-10-ken-today-undp-kenya-and-the-technopolis-development-authority-signed-a-le
 KEN,Konza Technopolis national data centre,Kenya,other,,,,2026-12-11-ken-le-kenya-renforce-la-cooperation-avec-seoul-pour-developper-ses-villes
+KEN,"National Data Centre, Konza Technopolis",Kenya,datacentre,,government,Tier III,2026-12-15-kenya-un-african-role-global-ai-rules
 LBR,LIBTELCO data centre,LIBTELCO data centre,datacentre,,LIBTELCO,,2013-11-20-fahnbulleh-engineering-failure-of-libtelco
 LBR,CBL data centre (Virginia),,other,,Central Bank of Liberia,,2013-11-20-fahnbulleh-engineering-failure-of-libtelco
 LBR,NASSCorp data centre,,other,,NASSCorp,,2013-11-20-fahnbulleh-engineering-failure-of-libtelco
@@ -543,6 +548,7 @@ LBY,LS Cloud,LS Cloud,datacentre,OpenStack,Libyan Spider,,2022-04-14-libyan-spid
 LBY,Misrata Free Zone data hosting centre,,datacentre,,Misrata Free Zone,,2023-02-06-misrata-free-zone-launches-advanced-data-hosting-centre
 LBY,LITC data centres,Libya,datacentre,,Libyan International Telecommunications Company,Tier III certified,2024-08-09-lby-litc-data-centres-awarded-uptime-tier-iii-certification
 LBY,O3 data centre in Benghazi,Libya,other,,O3 Group,,2026-12-10-lby-o3-980m-medusa-benghazi-data-centre
+LBY,O3 data centre at Benghazi,Libya,other,,O3,,2026-12-14-sahel-new-internet-routes-to-the-sea
 LSO,Vodacom Lesotho data centres (Maseru West and Lekokoaneng),Vodacom data centres,datacentre,,Vodacom Lesotho,,2026-08-29-vodacom-fixed-solutions
 LSO,LCA Disaster Recovery Site,LSO,other,,Lesotho Communications Authority,,2025-08-01-lca-rfp-dr-site-it-equipment
 LSO,national data centre,Lesotho,other,,,,2026-11-01-lso-lesotho-pp-26-policy-statement

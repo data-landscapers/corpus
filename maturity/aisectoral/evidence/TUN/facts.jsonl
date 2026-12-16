@@ -96,3 +96,7 @@
 {"n": 294, "slug": "2026-12-12-tun-zaghouan-medical-congress-ai-digital-hospital", "facts": [], "systems": [], "note": "The health ministry's digital hospital (remote imaging diagnosis) and retinopathy tele-screening projects are not stated to use AI; the AI remarks are general."}
 {"n": 295, "slug": "2026-12-13-tun-expert-sovereign-ai-infrastructure", "facts": [], "systems": [], "note": "Speaks of AI in health, education, security and finance in general terms; names no public sector tool."}
 {"n": 296, "slug": "2026-12-14-tun-cour-des-comptes-plateforme-ia-sanad", "facts": [], "systems": [{"system": "Sanad", "country_label": "TUN", "class": "other", "platform": "Diwan Bot", "owner": "Court of Accounts of Tunisia", "tiers": ""}], "note": "An audit body's own AI platform, its function not described; not shown as a sector system tool."}
+{"n": 297, "slug": "2026-12-15-tun-nafti-gouvernance-ia-souverainete", "facts": [], "systems": [], "note": "No AI tool in a public sector system is stated."}
+{"n": 298, "slug": "2026-12-15-tun-aicto-souverainete-numerique-arabe", "facts": [], "systems": [], "note": "No sectoral AI tool named."}
+{"n": 299, "slug": "2026-12-15-tun-hemissi-souverainete-numerique", "facts": [], "systems": [], "note": "No sectoral AI tool named."}
+{"n": 300, "slug": "2026-12-15-tunisia-hemissi-digital-sovereignty", "facts": [], "systems": [], "note": "No sectoral AI tool named."}

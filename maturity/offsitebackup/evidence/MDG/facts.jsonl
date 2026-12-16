@@ -2,3 +2,4 @@
 {"n": 10, "slug": "2026-07-30-stellarix-triple-iso-certification", "facts": [], "systems": [{"system": "Stellarix hosted environments / SOC", "country_label": "MDG", "class": "other", "platform": "", "owner": "Stellarix (commercial firm)", "tiers": ""}], "note": "Commercial firm Stellarix holds ISO 22301 certification; the document does not state it holds government systems or any backup site, so no fact."}
 {"n": 28, "slug": "2026-04-09-soff-madagascar-soff-investment-phase-annual-narrative-report-2025", "facts": [], "systems": [], "note": "No off-site backup site named."}
 {"n": 38, "slug": "2026-12-10-mdg-finance-ministry-cyberattack", "facts": [], "systems": [], "note": "No backup or disaster-recovery site is mentioned."}
+{"n": 40, "slug": "2026-12-14-mdg-financial-institutions-cyber-alert", "facts": [], "systems": [], "note": "No backup or disaster-recovery site is mentioned."}

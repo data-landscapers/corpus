@@ -138,3 +138,5 @@
 {"n": 230, "slug": "2026-12-12-civ-bondoukou-applicatif-communal", "facts": [], "systems": [{"system": "Commune de Bondoukou", "country_label": "Côte d'Ivoire", "class": "web", "platform": "", "owner": "Mairie de Bondoukou", "tiers": ""}], "note": "An announced app for residents; nothing on the town hall's own connection."}
 {"n": 231, "slug": "2026-12-12-civ-maritimafrica-scope-africa-port-cyber-workshop", "facts": [], "systems": [], "note": "A port cybersecurity workshop; nothing on local government offices."}
 {"n": 232, "slug": "2026-12-12-civ-quipux-cgi-cocody-angre", "facts": [], "systems": [], "note": "A private concessionaire's transport administration centres; nothing on local government offices."}
+{"n": 234, "slug": "2026-12-14-civ-annuaire-statistique-collectivites", "facts": [], "systems": [], "note": "A statistics tool to be presented for DGDDL and local government staff is announced; no office connection is stated."}
+{"n": 235, "slug": "2026-12-14-civ-dgddl-sika-local-recettes-electroniques", "facts": [], "systems": [], "note": "A commune revenue application and e-collection project; no connection at commune offices is stated."}

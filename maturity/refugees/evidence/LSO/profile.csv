@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-LSO,displaced,registration,coverage,documented,2024,LSO-005,LSO-001=none;LSO-003=none,
-LSO,displaced,access,coverage,open,2024-03,LSO-002;LSO-004,,
+LSO,displaced,registration,coverage,documented,2025-12-31,LSO-005;LSO-007;LSO-008,LSO-001=none;LSO-003=none;LSO-009=underway,
+LSO,displaced,access,coverage,open,2026-03-09,LSO-002;LSO-004;LSO-006,,
 LSO,displaced,counted,coverage,,,,,nothing found

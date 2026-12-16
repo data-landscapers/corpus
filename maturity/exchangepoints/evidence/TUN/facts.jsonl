@@ -4,3 +4,5 @@
 {"n": 24, "slug": "2026-11-09-xaf-af-ix-african-ixp-list", "facts": [{"sub_indicator": "exchange", "aspect": "exchange", "value": "service", "fact": "The African IXP Association's undated list of exchange points, retrieved 2026-11-09, names for Tunisia: TunIXP, Tunis.", "as_of": "2026-11-09", "date_precision": "day", "system": "TunIXP", "class": "exchange"}], "systems": [], "note": ""}
 {"n": 31, "slug": "2026-11-19-tun-alchourouk-76m-dinars-white-zones-copper-phase-out-2027", "facts": [], "systems": [], "note": "The document does not mention exchange points."}
 {"n": 33, "slug": "2026-12-07-tun-int-kpi-post-5g-fwa-october-2026", "facts": [], "systems": [], "note": "Fixed-wireless subscription indicators only; no exchange point or international route stated."}
+{"n": 34, "slug": "2026-12-15-tun-hemissi-souverainete-numerique", "facts": [], "systems": [], "note": "Diversifying exchange points is a regional proposal; no exchange point in service named."}
+{"n": 35, "slug": "2026-12-15-tunisia-hemissi-digital-sovereignty", "facts": [], "systems": [], "note": "Exchange points are a regional proposal; none named in service."}

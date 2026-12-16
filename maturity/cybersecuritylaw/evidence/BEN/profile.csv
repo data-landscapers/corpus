@@ -1,3 +1,3 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-BEN,law,standing,coverage,in-force,2026-05-29,BEN-001;BEN-004;BEN-005;BEN-006,,
-BEN,law,use,coverage,used,2025-06-10,BEN-008,BEN-009=unnamed;BEN-002=unnamed;BEN-003=unnamed;BEN-007=speech,
+BEN,law,standing,coverage,in-force,2026-11-13,BEN-001;BEN-004;BEN-005;BEN-006;BEN-010;BEN-013;BEN-014;BEN-015;BEN-016;BEN-017;BEN-018;BEN-019,,
+BEN,law,use,coverage,used,2025-06-10,BEN-008,BEN-011=speech;BEN-012=speech;BEN-009=unnamed;BEN-002=unnamed;BEN-003=unnamed;BEN-007=speech;BEN-020=speech,

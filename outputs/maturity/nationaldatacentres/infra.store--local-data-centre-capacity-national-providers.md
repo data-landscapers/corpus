@@ -155,6 +155,7 @@ A nationally owned data centre for hire at Tier III or above by 2024; no second 
 A nationally owned data centre for hire at Tier III or above by 2023; no second one held.
 
 - The operator's brochure describes the National Data Centre as a Tier-III energy-efficient facility with 99.982% uptime (operator's statement, no certification named); undated, the published date 2023-07 is used ([source, 2023-07](https://rstp.org.sz/wp-content/uploads/2023/07/Data-Center.pdf)).
+- Swazi Bridge reports that a cyber incident at the National Data Centre, housed at the Royal Science and Technology Park, disrupted at least 12 government digital services and platforms in 2026 ([source, 2026](https://swazibridge.com/article/index.php?iywtrre=d1Si)).
 
 ### Ethiopia: 3 Established
 

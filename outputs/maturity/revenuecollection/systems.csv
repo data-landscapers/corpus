@@ -147,6 +147,7 @@ GAB,E-Tax (Mairie de Libreville),E-Tax Libreville,other,web and Taxe Collecte ap
 GAB,SIGFiP single e-payment platform,Gabon,revenue,,Treasury (Ministry of Economy and Finance),,2025-11-10-gab-copil-sigfip-deuxieme-reunion-module-1
 GAB,e-Tax,Gabon,revenue,Moov Money,Direction générale des impôts,small taxpayers,2025-07-11-gab-e-tax-le-gabon-passe-au-paiement-mobile-des-impots
 GAB,B-CASH,Gabon,other,mobile banking,BCEG,,2026-12-03-gab-agp-bceg-launches-b-cash-mobile-banking
+GAB,SIGFIP télépaiement,télépaiement,revenue,SIGFIP,Ministry of Economy,,2025-12-22-gab-sigfip-une-revolution-numerique-programmee-pour-janvier-2026
 GHA,E-VAT,Ghana,other,GRA e-invoicing platform,Ghana Revenue Authority,standalone or integrated with existing invoicing,2026-01-01-gra-e-vat-electronic-invoicing-act-1151
 GHA,Ghana.gov,Ghana,revenue,,Ghana Revenue Authority,,2021-04-21-gha-gra-cashless-policy
 GHA,ITAPS,Ghana,revenue,,Ghana Revenue Authority,,2022-11-11-gha-routledge-digitalisation-revenue-mobilisation
@@ -189,6 +190,7 @@ KEN,eTIMS,eTIMS,other,,Kenya Revenue Authority,,2026-05-07-ken-kra-to-link-real-
 KEN,eCitizen,eCitizen,revenue,,Government of Kenya,,2026-11-27-ken-high-court-orders-banks-agencies-to-preserve-ecitizen-records-in-sh9-4-billion-p
 KEN,eCitizen,KEN,revenue,eCitizen,,,2026-12-04-ken-digital-sovereignty-security-priority-op-ed
 KEN,Revenue Assurance System,Kenya,other,INMOBILES FZCO,Communications Authority of Kenya,,2026-12-10-ken-kisero-revenue-assurance-system-surveillance-opinion
+KEN,eTIMS,Kenya,other,,Kenya Revenue Authority,,2026-12-13-ken-kra-etims-mobile-money-merchant-link
 LBR,DIGIGOV Liberia e-payment solution,Liberia,revenue,,Liberia Revenue Authority,,2026-09-27-african-development-bank-lbr-2026-digigov-completion-report
 LBR,Integrated Orange Mobile Money Platform,Liberia,revenue,LITAS,Liberia Revenue Authority,,2025-07-23-lra-orange-ecobank-integrated-mobile-money-tax-platform
 LBR,LITAS,Liberia,revenue,,Liberia Revenue Authority,,2025-07-23-lra-orange-ecobank-integrated-mobile-money-tax-platform
@@ -238,6 +240,7 @@ MDG,SIGRNF,Madagascar,revenue,mobile banking and mobile money,Ministere de l'Eco
 MDG,SAFI (Système d'Administration FIscale Intégré),Madagascar,revenue,,Ministère de l'Économie et des Finances,,2024-11-08-projet-safi-mef
 MDG,e-Hetra,e-Hetra,revenue,,Ministry of Economy and Finance,,2025-09-01-mdg-interview-with-hon-rindra-rabarinirinarison-minister-of-economy-and-fi
 MDG,e-invoicing (facturation electronique),Madagascar,other,,DGI,,2026-05-01-mdg-unctad-ige-ecde9-madagascar-contribution
+MDG,e-Hetra and HetraOnline,"e-Hetra, HetraOnline",revenue,,Direction générale des impôts,,2026-12-15-mdg-tax-deadlines-platforms-unavailable
 MLI,digital payment at civil registry centres,Mali,revenue,,Ministry of Territorial Administration and Decentralisation,,2026-07-31-mali-collectivites-digitalisation-paiements-etat-civil
 MLI,E-Impôt,Mali,revenue,Sigtas teleservices module,Direction générale des impôts,"large and medium enterprises (DGE, CIME)",2025-11-26-mali-dgi-recettes-electroniques
 MLI,Télépaiement,Mali,revenue,interbank bank-transfer exchange with Treasury and DGI,Direction générale des impôts,taxpayers of computerised centres,2025-11-26-mali-dgi-recettes-electroniques
@@ -442,6 +445,8 @@ ZMB,Zampay,Zampay,revenue,national payments portal,Government of Zambia,,2025-10
 ZMB,SZI talks with MTN MoMo,Zambia,other,,Smart Zambia Institute,,2026-11-16-zmb-ecofin-smart-zambia-mtn-momo-government-payments
 ZMB,electronic invoicing system,Zambia,other,VAT e-invoicing,,,2026-12-08-zmb-five-bills-vat-einvoicing-mobile-money-levy
 ZMB,ZEMA digital service platform,ZEMA digital service platform,revenue,,Zambia Environmental Management Agency,,2026-12-11-zmb-zema-fully-digital-service-platform
+ZMB,eZEMA,eZEMA,revenue,Government Service Bus,Zambia Environmental Management Agency,,2026-12-13-zmb-zema-ezema-revenue-target-2027
 ZWE,TaRMS,Zimbabwe,revenue,,ZIMRA,,2023-10-01-zwe-zimra-tarms-single-account-payments
 ZWE,TaRMS,Zimbabwe Revenue Authority Tax and Revenue Management System,revenue,,Zimbabwe Revenue Authority,,2024-03-01-zwe-zimra-tarms-release-2-live
 ZWE,ZINARA multi-currency e-wallet platform,Zimbabwe,revenue,"iOS, Android, web, USSD",ZINARA,,2026-10-24-zwe-zinara-rolls-out-multi-currency-e-wallet-platform
+ZWE,ZINARA electronic wallet,Zimbabwe,revenue,e-wallet,ZINARA,,2026-12-13-zwe-zinara-one-stop-compliance-disc

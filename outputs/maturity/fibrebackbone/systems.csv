@@ -110,6 +110,7 @@ COD,Monaco-Sat,accord Monaco-Sat,other,satellite,,,2025-06-22-tshisekedi-fractur
 COD,Starlink,Starlink,other,satellite,,,2025-06-22-tshisekedi-fracture-numerique-conseil-ministres-actualite
 COD,Plan National du Numérique Horizon 2025,PNN,other,,Government of DRC,,2025-06-22-tshisekedi-fracture-numerique-conseil-ministres-actualite
 COD,backbone national,Democratic Republic of the Congo,backbone,,Projet de transformation numerique,,2026-06-20-cod-fibre-optique-en-rdc-le-backbone-national-l-ossature-numerique-d-inter
+COD,Kalemie–Kigoma fibre link via Lake Tanganyika,COD,other,,SOCOF and TTCL,,2026-12-12-cod-socof-ttcl-kalemie-kigoma-fibre
 COG,"Central African Backbone (CAB), CAR-Congo interconnection via Bomassa",Dorsale a fibre optique d'Afrique centrale,other,,,,2023-02-08-afdb-inauguration-dorsale-optique-nationale-rca
 COG,Project East2West,Project East2West,other,,"Bayobab (MTN Group), Africa50",,2023-01-01-africa50-reg-east2west-fibre-2023-project-east2west-pan-african-terrestrial-fibre-optic
 COG,Projet de Couverture Nationale,Projet de Couverture Nationale,backbone,,,,2026-01-01-xalam-congo-republic-data-center-market-briefing
@@ -153,6 +154,7 @@ DZA,Algerie Telecom fibre network,Algeria,backbone,fibre,Algerie Telecom,,2026-1
 DZA,Algerie Telecom national fibre backbone,Algeria,backbone,fibre,Algerie Telecom,,2026-01-01-dza-hichem-andaloussi-p-dg-du-groupe-algerie-telecom-a-alger-16-lalgerie-f
 DZA,Algerie Telecom fibre network,Algeria,backbone,,Algerie Telecom,,2024-11-20-dza-linterconnexion-et-ses-enjeux-dans-les-tic-en-algerie
 DZA,Dorsale transsaharienne à fibre optique,DZA,other,,,,2026-12-10-mli-algeria-fibre-cooperation-apa
+DZA,Trans-Saharan Fibre Optic Backbone,Trans-Saharan Fibre Optic Backbone,other,fibre,,,2026-12-14-algeria-medusa-cable-2027
 EGY,FTTR (Fiber-to-the-Room),FTTR,other,Huawei,Telecom Egypt (WE),home,2026-05-24-telecom-egypt-huawei-fttr-launch-ahram
 EGY,Telecom Egypt fibre optic network,Egypt,backbone,,Telecom Egypt,,2024-11-11-egy-telecom-egypt-and-vodafone-egypt-strengthen-strategic-partnership-with
 ERI,EriTel landline and mobile network,EriTel,other,,EriTel (state operator),,2026-05-19 Eritrea substantial investment in communication service expansion
@@ -486,6 +488,7 @@ TCD,PMICE fibre programme (1200 km planned),Projet de modernisation des infrastr
 TCD,"PMICE fibre programme (775.54 km Abeche axis, 1200 to 2000 km planned)",Projet de modernisation des infrastructures de communications electroniques,other,,"Government of Chad, financed by China Eximbank loan",,2020-07-08-magazinedelafrique-tchad-lancement-pmice-financement-chine
 TCD,N'Djamena-Mbere fibre route,Chad,other,fibre,SOTEL and Airtel (MoU suspended),,2026-02-06-tcd-chad-reopens-talks-with-telecom-operators-over-strategic-fiber-link
 TCD,Dorsale transsaharienne (DTS-Tchad),Chad,backbone,fibre,,,2026-12-02-tcd-ndjamenaactu-tcd-fibre-transsaharienne
+TCD,Ngoura-Ati-Oum-Hadjer fibre optic line,Chad,backbone,,,,2026-12-14-tcd-batha-fibre-ngoura-ati-oum-hadjer
 TGO,Yas Togo core and transmission network,Yas Togo,other,Nokia cloud-native,Yas Togo (AXIAN Telecom),,2025-12-19-yas-togo-nokia-partenariat-strategique
 TGO,Togocom backbone,backbone Togocom,backbone,,Togocom,,2023-02-20-togo-specifications-tic-administrations-acces-internet
 TGO,Societe d'Infrastructures Numeriques (SIN) fibre mutualisation,SIN,other,,State (created 2016),,2021-01-15-tgo-rtg-deploiement-systematique-fibre-optique
@@ -546,6 +549,7 @@ TZA,National Communication Backbone,National Communication Backbone,backbone,,,,
 TZA,NICTBB,Tanzania,backbone,optic fibre,TTCL,,2025-11-12-tza-tanzania-imejipanga-kuwa-kitovu-cha-teknolojia-na-mawasiliano-afrika-m
 TZA,NICTBB,National ICT Broadband Backbone,backbone,,TTCL,,2024-02-26-bdi-la-tanzanie-signe-un-nouvel-accord-de-cinq-ans-avec-le-burundi-pour-lu
 TZA,National ICT Backbone,Tanzania,backbone,fibre,Government of Tanzania,,2024-03-01-tza-mawasiliano-completed-projects-nictbb-rcip
+TZA,National ICT Broadband Backbone (NICTBB),TZA,backbone,,,,2026-12-12-cod-socof-ttcl-kalemie-kigoma-fibre
 UGA,National Backbone Infrastructure (NBI),National Backbone Infrastructure,backbone,,Government of Uganda,public institutions,2026-10-09-nilepost-museveni-orders-cancellation-utel-rcc-deal
 UGA,Uganda Telecom revival (RCC agreement),UTel,other,,Government of Uganda / Rowad Capital Commercial,,2026-10-09-nilepost-museveni-orders-cancellation-utel-rcc-deal
 UGA,National Backbone Infrastructure (NBI),National Backbone Infrastructure,backbone,,NITA-U,"MDAs, local governments, schools",2023-12-06-uganda-parliament-hansard-nbi-egi-phase-v-loan
@@ -570,6 +574,7 @@ UGA,UETCL DWDM fibre,Uganda,backbone,fibre on the high-voltage power line,Uganda
 UGA,National Backbone Infrastructure (NBI/EGI),Uganda,backbone,Optical fibre,NITA-U,,2025-07-01-uga-national-backbone-infrastructure-project-nbi-egi
 UGA,NBI/EGI,National Backbone Infrastructure and e-Government Infrastructure,backbone,"optical fibre, China EXIM Bank funded",NITA-U,,2024-11-04-uga-police-probe-nita-over-shs700b-internet-project
 UGA,Kalangala Connect,Uganda,other,"6 km subsea fibre, Bukakkata to Bogoma (Buggala Island)",,,2026-11-20-uga-uganda-launches-first-lake-victoria-submarine-internet-cable
+UGA,National Backbone Infrastructure,UGA,backbone,,government,,2026-12-14-uga-utel-rowad-backbone-control
 ZAF,WIOCC open-access terrestrial fibre footprint,,other,,Wiocc Group,,2026-09-01-wiocc-300m-techcentral
 ZAF,Openserve long-haul fibre network,Openserve,backbone,,Telkom (Openserve),,2026-09-07-openserve-third-fibre-route-south-africa
 ZAF,Comsol national 5G wholesale network,Comsol 5G home broadband network,other,ZTE 5G core and radio,Comsol,wholesale to ISPs and MVNOs,2026-08-20-techcentral-south-africa-comsol-5g-woan

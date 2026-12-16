@@ -7,3 +7,13 @@
 {"n": 27, "slug": "2026-10-20-xwa-benin-ghana-and-rwanda-take-major-step-towards-africas-single-digital", "facts": [], "systems": [], "note": "Nothing stated."}
 {"n": 31, "slug": "2025-12-18-worldbank-govtech-dataset-dec2025", "facts": [], "systems": [], "note": "Database line only; it states no system checking the ID.", "claims": {"gtmi-b6133874ce": "nothing: a database's no"}}
 {"n": 33, "slug": "2026-11-06-dpi-map-2026-11-12", "facts": [], "systems": [], "note": "Database record only; both claims are a no.", "claims": {"dpimap-5d55685f51": "nothing: a database's no", "dpimap-26fc6c8d17": "nothing: a database's no"}}
+{"n": 55, "slug": "2026-08-12-south-sudan-iom-cfm-q2-2026-full-report", "facts": [], "systems": [], "note": "Describes IOM DTM biometric registration cards for displaced people; no check against a national ID is stated."}
+{"n": 56, "slug": "2026-08-10-south-sudan-immigration-digital-reform-handover", "facts": [], "systems": [], "note": "Reports document stocks, registration kits and a civil registration MoU, no other system checking people against the ID."}
+{"n": 57, "slug": "2026-07-26-south-sudan-37000-new-passport-booklets-arrive", "facts": [], "systems": [], "note": "Reports passport and card stocks only, nothing on checking people against the ID."}
+{"n": 58, "slug": "2026-07-13-national-id-cards-collection-greater-yei-onecitizendaily", "facts": [], "systems": [], "note": "Reports ID card collection only, no other system checking people against the ID."}
+{"n": 59, "slug": "2026-04-29-ssd-more-than-700-sudanese-refugees-registered-in-rumbek", "facts": [], "systems": [], "note": "No check against a national ID."}
+{"n": 60, "slug": "2026-01-16 Juba - Passport, ID card issuance resumes", "facts": [], "systems": [], "note": "Says the personal ID card will be required for banking, land and court, but reports no check against the ID in use or being built."}
+{"n": 61, "slug": "2025-01-01 Policy and Legal in South Sudan (civil registry and identity framework)", "facts": [], "systems": [], "note": "Lists legal instruments only, no system checking people against the ID."}
+{"n": 62, "slug": "2024-12-17-civil-registry-unveils-new-fee-structure-for-documents", "facts": [], "systems": [], "note": "A fee schedule for documents, nothing on checking people against the ID."}
+{"n": 63, "slug": "2024-11-21 Over 17,400 South Sudanese receive national identity cards thanks to UNHCR and the EU", "facts": [], "systems": [], "note": "Reports ID card issue only, no other system checking people against the ID."}
+{"n": 64, "slug": "2024-11-21-ssd-unhcr-eu-pledge-continued-support-as-thousands-of-returning-south-suda", "facts": [], "systems": [], "note": "Reports ID card issue only, no other system checking people against the ID."}

@@ -29,6 +29,8 @@ CAF,SIMBA,Central African Republic,other,government financial management system,
 CAF,Patapaye,Central African Republic,g2p,"mobile money (Orange, Telecel)",Government of the Central African Republic,"national, 14 prefectures at least",2024-03-04-caf-bientot-le-paiement-des-salaires-des-fonctionnaires-centrafricains-par
 CAF,Mobile money salary payment,Central African Republic,g2p,,Government,,2024-03-15-caf-cash-vs-digital-how-do-digital-government-to-person-payments-ease-the
 CAF,HOPE,CAF,other,UNICEF Humanitarian Cash Transfer MIS,UNICEF,,2024-08-13-caf-hope-humanitarian-cash-transfer-system-launched-in-car
+CAF,Government salary mobile payment system (Patapaye),CAF,g2p,Mobile money,,,2026-07-30-caf-implementation-status-results-report-car-public-sector-digital-governa
+CAF,Patapaye,Government salary mobile payment system,g2p,mobile money,Government of the Central African Republic,,2025-06-27-caf-implementation-status-results-report-car-public-sector-digital-governa
 CIV,PI-SPI,WAEMU,other,interoperable instant payment platform,BCEAO,,2026-10-08-xwa-bceao-communique-connexion-tresors-publics-pi-spi
 CIV,Programme Filets Sociaux Productifs (PFSP),Cote d'Ivoire,g2p,mobile money,Government of Cote d'Ivoire,,2026-01-27-civ-apif-rapport-inclusion-financiere-2024
 CIV,PI-SPI (Plateforme Interopérable du Système de Paiement Instantané),Côte d'Ivoire,other,,,,2026-11-06-dpi-map-2026-11-12
@@ -324,6 +326,8 @@ ZMB,Social Cash Transfer,Zambia,g2p,mobile money via payment service providers,M
 ZMB,Social Cash Transfer,Zambia,g2p,,Ministry of Community Development and Social Services,,2026-12-11-zmb-manyinga-district-to-conduct-physical-headcount-exercise-of-sct-beneficiaries
 ZMB,Social Cash Transfer,Social Cash Transfer,g2p,mobile money,Government of Zambia,,2026-12-12-zmb-kasempa-digital-payment-literacy-sct
 ZMB,Social Cash Transfer,Zambia,g2p,"Zamtel, Airtel and MTN mobile money",,,2026-12-12-zmb-kalomo-sct-beneficiaries-digital-payment
+ZMB,Social Cash Transfer,Zambia,g2p,,Government of Zambia,,2026-12-15-zmb-sct-digital-literacy-lunte
+ZMB,Social Cash Transfer digital payments,Zambia,g2p,Zambia Integrated Social Protection Information System,government,,2026-12-14-zmb-mafinga-sct-digital-literacy-campaign
 ZWE,NSSA pension payment to mobile money wallet,Zimbabwe,g2p,mobile money wallet,National Social Security Authority of Zimbabwe (NSSA),,2026-05-22-zwe-nssa-mobile-money-pension-payments
 ZWE,Urban Cash Transfer and Movement of Grain Programme,cash to 1.7 million urban beneficiaries by phone number,g2p,NetOne,"Ministry of Public Service, Labour and Social Welfare",urban,2024-10-01-zwe-urban-cash-transfers-to-benefit-1-7m
 ZWE,Harmonised Social Cash Transfer (HSCT),Zimbabwe,g2p,EcoCash,"Ministry of Public Service, Labour and Social Welfare",30 districts,2024-07-02-zwe-cash-transfer-scheme-lacks-transparency

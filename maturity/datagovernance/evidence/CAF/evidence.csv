@@ -1,1 +1,2 @@
 row_id,iso3,sub_indicator,aspect,value,fact,as_of,date_precision,system,class,source_slug,url
+CAF-001,CAF,policy,standing,draft,"The World Bank reports that the national data governance strategy, including a cloud strategy, has been drafted and is being validated by the government.",2026-07-30,day,National data governance strategy,policy,2026-07-30-caf-implementation-status-results-report-car-public-sector-digital-governa,https://documents.worldbank.org/curated/en/099073026144531236/pdf/P174620-384d2eab-b3b2-44a0-956b-889c80155caa.pdf

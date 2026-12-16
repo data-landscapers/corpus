@@ -12,3 +12,4 @@
 {"n": 56, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "claims": {"wdi-0c8c845500": "nothing: fixed broadband subscriptions, a count of subscriptions the study never uses"}, "note": "WDI line gives fixed broadband subscriptions per 100 people, not a share of people using the internet."}
 {"n": 67, "slug": "2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre", "facts": [], "systems": [], "note": "Only a figure for landlocked countries together."}
 {"n": 80, "slug": "2026-12-10-dza-transsaharan-backbone-ministerial-six-invited", "facts": [], "systems": [], "note": "No internet-use figure."}
+{"n": 84, "slug": "2026-12-14-sahel-new-internet-routes-to-the-sea", "facts": [], "systems": [], "note": "No internet use figure for Mali."}

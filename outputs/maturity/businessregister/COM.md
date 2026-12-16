@@ -2,7 +2,7 @@
 
 ## Business register
 
-**Online registration.** [In January 2026 the national investment promotion agency, ANPI, was about to launch the Guichet générique diaspora](<https://www.comoresinfos.net/bientot-depuis-letranger-la-diaspora-pourra-ouvrir-son-entreprise-aux-comores/>). [The platform was built with the French development agency and Expertise France](<https://www.comoresinfos.net/bientot-depuis-letranger-la-diaspora-pourra-ouvrir-son-entreprise-aux-comores/>). It is meant to let Comorians abroad assemble a company file and send documents online. Most of the procedure moves online. The official signing of the deeds and entry in the commercial register still take place in person in the Comoros.
+**Online registration.** Al-Watwan reported that [an online business-registration window, the guichet générique, was presented on 9 December 2026](<https://alwatwan.net/societe/création-d’entreprises-un-guichet-numérique-annoncé-pour-2027.html>). Its technical development is complete. Service is not expected until early 2027, once partner administrations' systems are connected. In January 2026 the national investment promotion agency, ANPI, had been [about to launch the Guichet générique diaspora](<https://www.comoresinfos.net/bientot-depuis-letranger-la-diaspora-pourra-ouvrir-son-entreprise-aux-comores/>) for Comorians abroad. Under that platform, signing the deeds and entry in the commercial register still take place in person.
 
 **Shared number.** No source found says registration gives a firm one number shared with tax or social security. The nearest fact found is [the January 2026 report on the diaspora platform](<https://www.comoresinfos.net/bientot-depuis-letranger-la-diaspora-pourra-ouvrir-son-entreprise-aux-comores/>), which does not mention tax registration.
 
@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found says firms can register fully online. The 2026 platform prepares the file online, but signing and the commercial-register entry stay in person.
+***Not found***. No source found says firms can register online yet. The window presented in December 2026 is expected in early 2027.

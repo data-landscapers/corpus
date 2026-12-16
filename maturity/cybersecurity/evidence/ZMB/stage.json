@@ -3,17 +3,17 @@
   "cells": [
     {
       "sub_indicator": "readiness",
-      "stage": "2",
+      "stage": "3",
       "foundation": "body",
-      "response": "",
+      "response": "responded",
       "cii": "",
       "figures": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZMB-008",
-      "gaps": "No source found says the national body handled an incident or issued a public alert since October 2023.",
-      "note": "Rebuild: ZMB-011 removed as ZMB-007 was, an advisory on misleading and AI-made content, not a cyber incident. The agency exists under the 2025 Act and no response by it to an incident has been found.",
-      "as_at": "2026-12-02"
+      "stage_sources": "ZMB-017;ZMB-018",
+      "gaps": "No source found says the country has designated its critical information infrastructure.",
+      "note": "The Zambia Cyber Security Agency issued a public alert and began investigating a system's security in December 2026, so stage 3. The 2025 Act lets it designate critical infrastructure, but no designation notice is found, so not 4.",
+      "as_at": "2026-12-16"
     }
   ]
 }

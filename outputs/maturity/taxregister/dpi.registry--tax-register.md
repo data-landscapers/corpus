@@ -22,10 +22,10 @@ The TADAT framework asks for every taxpayer to hold one unique identifier in one
 |---|---|
 | 5 Mature | 2 |
 | 4 Operating | 17 |
-| 3 Established | 18 |
+| 3 Established | 19 |
 | 2 Nascent | 2 |
 | 1 Absent | 0 |
-| Unplaced | 9 |
+| Unplaced | 8 |
 | No evidence | 6 |
 
 ## Countries
@@ -249,6 +249,12 @@ Taxpayers registered online in 2025 on a form checking the national ID number; n
 - The Seychelles e-Service Gateway offers an online TIN registration form for companies, covering presumptive tax, VAT, employer, business tax and excise registration ([source, 2025](https://eservice.egov.sc/TinRegistration/pages/RegistrationForCompany.aspx)).
 - The online company TIN registration form requires the contact person's 11-digit National Identity Number as a mandatory field and shows 'NIN not valid' when it fails validation ([source, 2025](https://eservice.egov.sc/TinRegistration/pages/RegistrationForCompany.aspx)).
 
+### Sierra Leone: 3 Established
+
+Taxpayers were registered on computer in 2025; no source found reports a number shared with business registration or customs.
+
+- The National Public Procurement Authority's terms state that the National Revenue Authority uses the Integrated Tax Administration System for electronic tax registration and that bidders' Taxpayer Identification Numbers are verified through it ([source, 2025-12-08](https://egp.nppa.gov.sl/terms-and-conditions)).
+
 ### South Africa: 3 Established
 
 Taxpayers were registered on computer in 2026; no source found reports a number shared with business registration or customs.
@@ -339,12 +345,6 @@ Nothing found since 2023 names a computerised taxpayer register, so no stage is 
 Not established: Nothing found since October 2023 says whether taxpayers are registered on computer.
 
 ### Niger: Unplaced
-
-Nothing found since 2023 names a computerised taxpayer register, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether taxpayers are registered on computer.
-
-### Sierra Leone: Unplaced
 
 Nothing found since 2023 names a computerised taxpayer register, so no stage is set.
 

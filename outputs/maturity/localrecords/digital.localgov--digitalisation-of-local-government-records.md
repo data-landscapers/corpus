@@ -303,13 +303,13 @@ A state platform for local governments' revenue was validated in February 2026; 
 
 ### Cote d'Ivoire: 2 Nascent
 
-A ministry-built register system was in a 22-commune pilot of 201 in December 2025; no source found says whether any commune records in it.
+A ministry-built register system covered 22 of 201 communes, the pilot's number, in December 2026; no wider use is known.
 
-*Register survey; Centrally collected.*
+*Register survey; Centrally collected; Advancing.*
 
-- The DGDDL handed the commune of Assinie-Mafia a USB key with its taxpayer database on 9 December 2025, within the PAMREC pilot project; no count of communes recording is given ([source, 2025-12-09](https://mairieassinie.com/web/ceremonie-de-restitution-des-bases-de-donnees-des-contribuables/)).
-- The SYGIDAN-RECETTES tool was to be proven by 31 December 2024 and, in the PAMREC pilot phase, deployed to 22 communes; the DGDDL director said it would then be distributed to all from January 2025 ([source, 2024-04-25](https://www.aip.ci/cote-divoire-aip-vers-la-digitalisation-des-recettes-fiscales-des-communes/)).
-- The DGDDL director described SYGIDAN-RECETTES as digitalising all of a commune's revenues, with traceability each time a tax is collected, and centralising data from all revenue actors; it was at pre-validation ([source, 2024-04-25](https://www.aip.ci/cote-divoire-aip-vers-la-digitalisation-des-recettes-fiscales-des-communes/)).
+- The DGDDL says SYGIDAN-RECETTES is deployed in 22 communes, where databases of identified taxpayers have been built to follow collection operations and payments are traceable ([source, 2026-12-10](http://dgddl.gouv.ci/affiche_actualite?actu=529)).
+- The DGDDL says SYGIDAN-RECETTES is currently deployed in 22 communes ([source, 2026-12-10](http://dgddl.gouv.ci/affiche_actualite?actu=529)).
+- The AIP describes PAMREC as a pilot project to support communes' own revenue mobilisation, with Assinie-Mafia the commune named ([source, 2025-12-09](https://www.aip.ci/cote-divoire-aip-la-dgddl-lance-la-sensibilisation-des-contribuables-a-assinie-mafia-pour-la-mobilisation-des-revenus-propres-des-communes/)).
 
 ### DR Congo: 2 Nascent
 

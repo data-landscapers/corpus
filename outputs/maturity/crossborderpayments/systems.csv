@@ -90,6 +90,8 @@ CMR,Mobile Money Corporation Ltd,Cameroon,other,,,,2024-01-01-xca-beac-rapport-s
 CMR,PAPSS,Cameroon,other,Afreximbank,Afreximbank,,2026-08-25-cmr-zlecaf-le-deploiement-bancaire-partiel-du-papss-d-afreximbank-en-cemac
 CMR,GIMACPAY,Cameroon,crossborder,interoperable merchant payment,GIMAC,,2026-07-31-cmr-paiement-marchand-interoperable-bgfibank-cameroun-capte-71-des-montant
 CMR,GIMACPAY,CEMAC (Cameroon),crossborder,,GIMAC,,2025-08-25-cmr-africanenda-gimac-building-an-inclusive-payment-ecosystem-in-central-a
+CMR,dLocal and Western Union partnership,International transfers paid into mobile payment accounts in Cameroon,crossborder,dLocal,dLocal; Western Union,,2026-12-14-dlocal-rachete-mint-code-solutions
+CMR,GIMACPAY,GIMACPAY,crossborder,GIMAC,,,2026-12-13-cmr-cash-tax-payment-sovereignty
 COD,"Visa, M-PESA Africa and Onafriq stablecoin pilot",DR Congo,crossborder,stablecoin,"Visa, M-PESA Africa, Onafriq",,2026-07-06-visa-mpesa-onafriq-stablecoin-pilot-drc-techafricanews
 COD,Visa Pay,DR Congo,crossborder,Onafriq API,Visa,,2026-07-02 Visa tests stablecoins in DRC for cross-border payments (The EastAfrican)
 COD,PAPSS,Democratic Republic of the Congo,crossborder,,Afreximbank,,2026-09-22-cod-standard-drc-joins-papss
@@ -385,6 +387,7 @@ NGA,Pan-African Payment and Settlement System (PAPSS),Nigeria,crossborder,,,,202
 NGA,Pesa,Nigeria,crossborder,app and wallet,Pesa,,2026-12-07-pesa-cards-esims-savings-launch
 NGA,Clea,Nigeria,crossborder,stablecoin-powered infrastructure,Clea,,2026-12-09-xaf-clea-canada-msb-registration
 NGA,PAPSS,Nigeria,other,Pan-African Payment and Settlement System,Afreximbank,,2026-12-09-nga-firstbank-brings-papss-to-its-apps
+NGA,Flutterwave Nigeria-China payment corridor,NGA,crossborder,Flutterwave,Flutterwave,,2026-12-15-flutterwave-asia-nuvion-techmoran
 RWA,Licence Passporting Framework,Rwanda,other,,Bank of Ghana and National Bank of Rwanda,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 RWA,CIPS (Cross-Border Interbank Payment System),China,crossborder,RMB clearing and settlement,People's Bank of China oversight,direct and indirect participants,2026-09-22-rwa-ktpress-bank-kigali-cips
 RWA,SWIFT,global,other,payment messaging network,,,2026-09-22-rwa-ktpress-bank-kigali-cips
@@ -415,6 +418,7 @@ SEN,PI-SPI,Sénégal,other,,BCEAO,,2026-11-02-sen-lesoleil-bank-to-wallet-suspen
 SEN,PI-SPI,Senegal,crossborder,UEMOA instant payment platform,BCEAO,,2026-11-09-sen-pi-spi-providers-bceao
 SEN,PI-SPI (Plateforme Interopérable du Système de Paiement Instantané),Senegal,crossborder,,,,2026-11-06-dpi-map-2026-11-12
 SEN,PI-SPI,UEMOA (all eight states),crossborder,"interoperable instant payment platform, 24/7",BCEAO,,2026-01-01-bceao-services-financiers-numeriques-uemoa-2024
+SEN,PI-SPI,Senegal,crossborder,PI-SPI,BCEAO,,2026-12-14-uemoa-cbao-paiements-digitaux-amadou-malick-ly
 SLE,PAPSS,Sierra Leone,crossborder,continental payment rail,Pan-African Payment and Settlement System,,2025-05-19-papss-list-of-live-commercial-banks-sierra-leone
 SLE,Afrimoney,Sierra Leone,crossborder,Afrimoney,Africell,,2026-06-26-gmb-afrimoney-connects-the-gambia-and-sierra-leone-directly-in-historic-fi
 SLE,Tranglo,Sierra Leone,crossborder,Tranglo payment hub,Tranglo,,2025-07-01-tcd-tranglo-grows-footprint-in-africa-with-5-new-countries
@@ -553,6 +557,7 @@ ZMB,SADC-RTGS,Zambia,crossborder,SADC regional RTGS,SADC central banks,commercia
 ZMB,COMESA REPSS,Zambia,crossborder,COMESA regional payment and settlement system,COMESA Clearing House,banks,2025-04-02-zmb-bank-of-zambia-annual-report-2024
 ZMB,Money transfer operators (international remittances),Zambia,other,,,,2025-04-02-zmb-bank-of-zambia-annual-report-2024
 ZMB,Ghana-Rwanda-Zambia digital trade corridor pilot,Zambia,crossborder,PAPSS (integration under way),,,2026-05-01-zmb-le-ghana-le-rwanda-et-la-zambie-testent-un-systeme-interoperable-de-pa
+ZMB,Zanaco and RD Technologies stablecoin trade settlement proposal,term sheet to explore a Zambia-Asia settlement pilot,other,RD Technologies,Zanaco,,2026-12-13-zmb-zanaco-rd-technologies-stablecoin-settlement
 ZWE,PAPSS,Pan-African Payment and Settlement System,crossborder,Afreximbank clearing,Afreximbank,,2026-10-08-zwe-herald-papss-5-8-million-a-month-afreximbank-ceo-roundtable
 ZWE,SADC-RTGS,Zimbabwe,crossborder,RTGS,South African Reserve Bank (operator),,2026-07-29-sadc-rtgs-currencies-centralbanking
 ZWE,PAPSS,Zimbabwe,crossborder,,,,2026-07-24-zimbabwe-digital-payments-surge-but-adoption-lags-topline-survey

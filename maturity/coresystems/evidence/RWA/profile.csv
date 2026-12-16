@@ -1,5 +1,5 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-RWA,core,finance,coverage,inuse,2026-10-06,RWA-003,,
+RWA,core,finance,coverage,inuse,2026-10-06,RWA-003;RWA-007,,
 RWA,core,revenue,coverage,inuse,2025,RWA-006,,
 RWA,core,payroll,coverage,inuse,2026-01,RWA-005,,
 RWA,core,renewed,coverage,live,2026-10-06,RWA-004,,

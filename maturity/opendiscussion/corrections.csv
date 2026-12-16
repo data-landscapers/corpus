@@ -3,18 +3,18 @@ EGY,003,connection,cut,removed,"A standing ban on internet calls, stated for a p
 ETH,001,connection,cut,removed,"The source does not say who cut the lines in Tigray: one account blames the regional authorities, another the federal government, during fighting."
 GNQ,001,connection,cut,removed,"The source does not say who ordered it, and the minister did not answer."
 NGA,012,connection,cut,removed,"The Twitter suspension ended in 2022; the row is dated to the document, not the cut."
-KEN,003,connection,barred,removed,"An interim order in a case not yet heard is not a ruling that a cut was unlawful."
-MOZ,001,connection,barred,removed,"The Constitutional Council struck down a power to suspend services; it ruled on no cut. Noted."
-UGA,018,penalty,repealed,removed,"The source gives no date or case for the rulings; nothing shows them inside the three years."
-ZMB,002,penalty,repealed,removed,"The source gives no date for the repeal; nothing shows it inside the three years."
-ZMB,004,connection,barred,removed,"The consent judgment followed the 2021 block and the source gives it no date; nothing shows it inside the three years."
-ZMB,005,penalty,repealed,removed,"The source gives no date for the repeal beyond since 2021; nothing shows it inside the three years."
+KEN,003,connection,barred,removed,An interim order in a case not yet heard is not a ruling that a cut was unlawful.
+MOZ,001,connection,barred,removed,The Constitutional Council struck down a power to suspend services; it ruled on no cut. Noted.
+UGA,018,penalty,repealed,removed,The source gives no date or case for the rulings; nothing shows them inside the three years.
+ZMB,002,penalty,repealed,removed,The source gives no date for the repeal; nothing shows it inside the three years.
+ZMB,004,connection,barred,removed,The consent judgment followed the 2021 block and the source gives it no date; nothing shows it inside the three years.
+ZMB,005,penalty,repealed,removed,The source gives no date for the repeal beyond since 2021; nothing shows it inside the three years.
 EGY,010,penalty,punished,removed,"Content creators sentenced for harming family values; the source does not say they spoke about the government, an official or public affairs."
 ZWE,010,penalty,punished,removed,A minister's general statement on misinformation arrests and unnamed police convictions; the source names no one and does not say what was said.
 ZMB,018,penalty,repealed,removed,The source gives no date for the repeal of the offence of defaming the president; nothing shows it inside the three years.
 SDN,019,connection,barred,removed,An undated court ruling; nothing places it inside three years.
 DZA,001,connection,cut,removed,"Confined to exam buildings, the rest of the country connected: not a cut (Bill, 2026-10-31, messages-for-bill 52)."
-MUS,005,connection,cut,removed,"Restates the November 2024 suspension MUS-001 and MUS-003 already hold; the story adds nothing dated on the aspect."
+MUS,005,connection,cut,removed,Restates the November 2024 suspension MUS-001 and MUS-003 already hold; the story adds nothing dated on the aspect.
 BEN,019,connection,cut,removed,"CIVICUS says only that authorities suspended digital platforms and social media channels; it names no service, outlet or date, so no dated block is stated."
 DZA,006,connection,cut,removed,"Global Voices says Algeria cuts the internet every year during the baccalaureate; the row was dated to the article, and no cut in 2026 is stated."
 UGA,039,penalty,repealed,removed,"Stage 4c: the provisions struck down in March 2026 are hate speech, unauthorised recording and social media misuse, none of them criminal defamation, false news, sedition or insulting the head of state"
@@ -23,3 +23,4 @@ COD,010,connection,cut,removed,"a cut the source puts down to no one's order pla
 ETH,005,connection,cut,removed,"a cut the source puts down to no one's order places nothing (housekeeping 104, 2026-11-30)"
 ETH,009,connection,cut,removed,"a cut the source puts down to no one's order places nothing (housekeeping 104, 2026-11-30)"
 TCD,009,connection,cut,removed,"The source gives no date for the social media blackouts, so it cannot show a cut inside the twelve months (stage 4c, 2026-12-02)."
+STP,001,debate,criticised,removed,"A radio director's complaint of censorship at state media names no government policy, bill or decision."

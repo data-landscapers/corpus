@@ -9,10 +9,10 @@
       "penalty": "punished",
       "cap": "",
       "flags": "",
-      "stage_sources": "SOM-002;SOM-003",
+      "stage_sources": "SOM-002;SOM-012",
       "gaps": "A person was arrested, charged or jailed, or an outlet suspended or closed, for what was said or published, inside the last twelve months.",
       "note": "Counted from the four questions by study-ladder-opendiscussion.py.",
-      "as_at": "2026-10-17"
+      "as_at": "2026-12-16"
     }
   ]
 }

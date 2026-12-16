@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-UGA,displaced,registration,coverage,documented,2026-03-31,UGA-001;UGA-010;UGA-011,UGA-007=underway;UGA-002=underway;UGA-003=underway;UGA-009=none;UGA-008=underway;UGA-004=none;UGA-005=underway,
-UGA,displaced,access,coverage,,,,,nothing found
+UGA,displaced,registration,coverage,documented,2026-03-31,UGA-001;UGA-010;UGA-011,UGA-013=underway;UGA-012=underway;UGA-007=underway;UGA-016=underway;UGA-002=underway;UGA-003=underway;UGA-009=none;UGA-008=underway;UGA-004=none;UGA-005=underway,
+UGA,displaced,access,coverage,open,2026-12-10,UGA-014;UGA-015;UGA-017,,
 UGA,displaced,counted,coverage,,,,,nothing found

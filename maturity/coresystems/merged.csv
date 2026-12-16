@@ -2,6 +2,7 @@ iso3,source_slug,read,merged_on
 AGO,2021-05-31-decreto-presidencial-135-21-estatuto-organico-do-infosi,,2026-10-19
 AGO,2023-02-16-minttics-infosi-projecto-cloud-nacional-dois-data-centers,,2026-10-19
 AGO,2025-01-01-ago-anuario-estatistico-da-educacao-2022-2023-med,,2026-10-19
+AGO,2025-06-19-ago-angop-sncp-plataforma-contratacao,,2026-12-16
 AGO,2025-09-10 Angola advances technological development for digital transformation,,2026-10-19
 AGO,"2025-11-14 Angola Nears Completion of National Data Center, Set for 2026 Launch",,2026-10-19
 AGO,2025-12-19-ago-oge-2026-dotacao-orcamental-por-orgao-companion,,2026-10-19
@@ -64,16 +65,19 @@ BWA,2025-03-18-bwa-gabs-now-fully-operational-tshere-committee-of-supply,,2026-1
 BWA,2025-11-04-bwa-dailynews-tax-reforms-e-vat-invoicing,,2026-10-24
 BWA,2026-01-01-developing-a-national-ehealth-enterprise-architecture-in-botswana,,2026-10-19
 BWA,2026-11-06-bwa-botswana-tax-agency-issues-public-notice-on-vat-system-improvements-fo,,2026-12-05
+BWA,2026-12-14-bwa-bera-ministry-national-fuel-management-system,,2026-12-16
 CAF,2023-12-12-worldbank-isr-car-digital-governance-cloud-strategy-status,,2026-10-19
 CAF,2024-04-05-afdb-centre-formation-digitale-bangui,,2026-10-19
 CAF,2025-01-31-car-advances-tax-digitalisation-itweb,,2026-10-19
 CAF,2025-03-26-car-plan-e-finances-publiques-note-cadrage,,2026-10-19
 CAF,2025-03-27-caf-centrafrique-malgre-la-mauvaise-connectivite-du-pays-les-autorites-opt,,2026-11-15
 CAF,2025-06-05-caf-le-fmi-annonce-un-nouveau-decaissement-de-33-4-milliards-fcfa-au-profi,,2026-10-27
+CAF,2025-06-27-caf-implementation-status-results-report-car-public-sector-digital-governa,,2026-12-16
 CAF,2025-09-16-caf-tacdcartena-dematerialisation-marches-publics,,2026-10-19
 CAF,2025-10-28-arcep-telecom-monitoring-storage-worldbank,,2026-10-19
 CAF,2026-03-07-iecd-relieef-bootcamp-university-bangui,,2026-10-19
 CAF,2026-07-01-caf-menpt-pgnsp-composante-2,,2026-10-19
+CAF,2026-07-30-caf-implementation-status-results-report-car-public-sector-digital-governa,,2026-12-16
 CAF,2026-09-30-caf-la-cour-penale-speciale-accelere-la-modernisation-de-sa-gestion-docume,,2026-11-15
 CAF,2026-10-08-caf-un-centre-de-donnees-criminelles-pour-renforcer-la-lutte-contre-la-cri,,2026-11-15
 CIV,2014-12-16-marcopolis-sndi-ceo-interview-egovernment-cote-divoire,,2026-10-19
@@ -174,6 +178,7 @@ DZA,2026-09-08-dza-elwatan-dme-deadline-15-november,,2026-10-19
 DZA,2026-10-21-dza-algerie-poste-caci-framework-agreement,,2026-10-24
 DZA,2026-10-29-dza-numerisation-du-secteur-de-la-sante-plus-de-2-355-structures-raccordee,,2026-11-01
 DZA,2026-11-27-dza-numerisation-systemes-d-information-energie-carburants,,2026-12-13
+DZA,2026-12-13-dza-dossier-medical-electronique-evaluation,,2026-12-16
 EGY,2024-01-04-egy-e-payment-collection-services-exceed-egp-8-1trn-in-egypt-finance-minis,,2026-11-15
 EGY,2024-02-07-egy-cabinet-payroll-automation-status,,2026-10-19
 EGY,2024-04-16-egy-imf-eta-mtrs-technical-assistance,,2026-10-19
@@ -222,6 +227,7 @@ ETH,2024-10-08-eth-insa-e-invoice-system,,2026-10-19
 ETH,2024-12-28-eth-atalayar-dt-global-digital-government-strategy,,2026-10-19
 ETH,2025-03-26-eth-mopd-icsmis-integrated-civil-service-hr-information-system,,2026-10-27
 ETH,2025-04-01-eth-mid-year-budget-implementation-review-efy2017-companion,,2026-10-19
+ETH,2025-04-01-eth-strengthening-public-procurement-in-ethiopia-successes-challenges-and,,2026-12-16
 ETH,2025-07-12 How Fayda powers Ethiopia's MESOB one-stop government platform,,2026-10-19
 ETH,2025-10-17-eth-ifmis-q4-budget-vs-expenditure-efy2017-companion,,2026-10-19
 ETH,2025-11-19-eth-ethiopia-and-development-partners-relaunch-public-financial-management,,2026-12-04
@@ -244,6 +250,7 @@ GAB,2025-10-31-gab-gabon-launches-pilot-phase-to-digitize-social-and-fiscal-fund
 GAB,2025-11-10-gab-copil-sigfip-deuxieme-reunion-module-1,,2026-11-12
 GAB,2025-12-04-gab-undp-atelier-digitalisation-actes-judiciaires,,2026-10-19
 GAB,2025-12-22-gab-gabon-finances-publiques-le-projet-sigfip-franchit-une-etape-decisive,,2026-10-27
+GAB,2025-12-22-gab-sigfip-une-revolution-numerique-programmee-pour-janvier-2026,,2026-12-16
 GAB,2026-01-14-gabon-public-finance-egov-initiatives,,2026-10-19
 GAB,2026-01-15-gab-le-gabon-reprend-la-main-sur-sa-souverainete-financiere-et-numerique,,2026-11-12
 GAB,2026-01-17-gabon-lancement-sigfip-finances-publiques,,2026-10-19
@@ -272,6 +279,8 @@ GAB,2026-11-06-gin-a-bakou-le-gabon-et-la-guinee-se-rapprochent-pour-moderniser,
 GAB,2026-11-17-gab-gabon-prestations-familiales-mouila-la-cppf-sensibilise-les-agents-pub,,2026-11-21
 GAB,2026-11-19-gab-gabon-digital-sigrh-midterm-review,,2026-11-23
 GAB,2026-12-10-gab-sigrh-hackathon-fonction-publique,,2026-12-11
+GAB,2026-12-14-gabon-sigrh-systeme-numerique-agents-publics,,2026-12-16
+GAB,2026-12-15-administration-numerique-le-gabon-engage-les-travaux-preparatoires-de,,2026-12-16
 GHA,2022-01-01-ghana-egovernment-interoperability-framework-egif,,2026-10-19
 GHA,2023-11-23-gha-ppa-mandatory-use-ghaneps,,2026-10-19
 GHA,2024-01-01-gha-data-sharing-and-intermediation-of-public-service-delivery-platforms-g,,2026-11-11
@@ -315,6 +324,7 @@ GIN,2026-11-19-xwa-three-country-plan-regional-payment-system,,2026-11-21
 GMB,2016-09-27-wb-gmb-001-gambia-integrated-financial-management-information-system,,2026-10-19
 GMB,2023-06-23-gambia-government-cloud-strategy-2023-2027,,2026-10-19
 GMB,2024-01-03-gmb-gppa-stakeholders-discuss-roadmap-and-strategy,,2026-10-24
+GMB,2024-02-28-gmb-gppa-a-testament-to-our-commitment-to-progress-innovation,,2026-12-16
 GMB,2024-05-20-gmb-gra-signs-agreement-to-improve-efficiency-transparency,,2026-10-27
 GMB,2025-04-25-gmb-kerrfatou-moherst-tita-ai-app,,2026-10-19
 GMB,2025-08-07-gmb-foroyaa-nhrc-court-automation-case-management,,2026-10-19
@@ -336,6 +346,10 @@ GMB,2026-09-21-gmb-gnnliberia-lra-gra-revenue-dashboard,,2026-12-05
 GMB,2026-10-31-gmb-senegalese-fintech-intouch-signs-10-year-partnership-with-gambia-to-st,,2026-12-05
 GMB,2026-11-19-xwa-three-country-plan-regional-payment-system,,2026-11-21
 GMB,2026-12-10-gmb-gra-electronic-invoicing-system-vat,,2026-12-13
+GMB,2026-12-14-gmb-cg-credits-barrow-gra-digital-reforms,,2026-12-16
+GMB,2026-12-14-gmb-gra-commissioner-warns-clearing-agents,,2026-12-16
+GMB,2026-12-14-gmb-mops-civil-servant-pensioner-verification,,2026-12-16
+GMB,2026-12-15-lbr-gambia-revenue-chief-digital-collection-lra-visit,,2026-12-16
 GNB,2024-05-01 Guinea-Bissau - Further Improvements in Tax Compliance (IMF technical assistance),,2026-11-15
 GNB,2024-12-30-gnb-fmi-sauda-a-implementacao-da-plataforma-para-melhorar-gestao-da-folha,,2026-10-27
 GNB,2025-01-01-gnb-guinea-bissau-digital-watch-observatory,,2026-10-28
@@ -368,6 +382,7 @@ KEN,2025-12-01-itax-enhancements-nov-dec-2025,,2026-10-19
 KEN,2026-01-01-itax,,2026-10-19
 KEN,2026-04-23-icms-vat-return-integration,,2026-10-19
 KEN,2026-05-07-ken-kra-to-link-real-time-tax-systems-to-m-pesa-for-easier-compliance,,2026-11-15
+KEN,2026-06-17-ken-treasury-cs-defends-e-gp-rollout-citing-improved-transparency-efficien,,2026-12-16
 KEN,2026-07-27-ca-kenya-kfcb-broadcast-logger-monitoring-training,,2026-10-19
 KEN,2026-07-27-kenya-moh-knphi-erp-addendum-cross-government-integration,,2026-10-19
 KEN,2026-08-14-kenya-cra-county-revenue-automation-standards,,2026-10-19
@@ -389,6 +404,8 @@ KEN,2026-11-04-ken-nyota-agpo-digital-training-for-600000-entrepreneurs,,2026-11
 KEN,2026-11-06-ken-from-paper-files-to-fingertips-vihiga-unleashes-digital-revolution,,2026-11-07
 KEN,2026-11-12-ken-ghost-students-puzzle-of-2-million-primary-school-learners-missing-fro,,2026-11-15
 KEN,2026-12-09-ssd-eac-ai-strategy-south-sudan-digital-readiness,,2026-12-09
+KEN,2026-12-13-ken-kra-etims-mobile-money-merchant-link,,2026-12-16
+KEN,2026-12-14-ken-digital-occurrence-book-reporting-january-2027,,2026-12-16
 LBR,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for,,2026-10-19
 LBR,2023-10-24-lbr-lastmile-ecbis-pilot,,2026-10-19
 LBR,2024-02-05-lbr-newspublictrust-nir-mobile-teams,,2026-10-19
@@ -406,9 +423,12 @@ LBR,2026-04-15-lbr-lra-hosts-first-digital-symposium-to-showcase-technology-driv
 LBR,2026-04-21-lbr-executive-order-no-163-establishing-the-national-digitalization-and-mo,,2026-11-29
 LBR,2026-04-28-liberia-executive-order-163-otdi-national-digitalization,,2026-10-19
 LBR,2026-05-20-mfdp-lra-cbl-joint-press-conference-gac-revenue-collection-audit,,2026-10-19
+LBR,2026-06-15-lbr-world-bank-practice-manager-holds-high-level-meeting-with-ppcc,,2026-12-16
 LBR,2026-07-17-liberia-otdi-terms-of-reference-executive-order-163,,2026-10-19
 LBR,2026-07-19-informer-ngafuan-judiciary-strategic-plan-2026-2030-ecms-budget,,2026-11-15
 LBR,2026-07-30-liberia-lacc-weighs-investigation-into-lta,,2026-10-19
+LBR,2026-08-06-lbr-50-government-institutions-receive-ict-tools-from-ppcc-to-implement-e,,2026-12-16
+LBR,2026-08-12-liberia-sierra-leone-digital-transformation-cooperation,,2026-12-16
 LBR,2026-09-07-lbr-allafrica-nir-oesd-concession-awaits-legislature,,2026-10-24
 LBR,2026-10-07-iati-gb-gov-1-400199-411-cross-regulatory-digital-governance-south-africa,,2026-10-30
 LBR,2026-10-14-lbr-liberianobserver-upgraded-gbvims-launch,,2026-10-19
@@ -422,9 +442,12 @@ LBR,2026-11-11-iati-gb-gov-1-400199-413-ai-institute-and-hubs-support-south-afri
 LBR,2026-11-12-lbr-lacc-anti-corruption-dashboard,,2026-11-15
 LBR,2026-11-17-lbr-moh-sand-technologies-assess-digital-health-progress-ahead-of-december-emr-deployment,,2026-11-21
 LBR,2026-11-19-xwa-three-country-plan-regional-payment-system,,2026-11-21
+LBR,2026-11-27-lbr-liberia-ppcc-boss-bodger-scott-johnson-honored-for-procurement-reforms,,2026-12-16
 LBR,2026-12-01-iati-xm-dac-7-ppr-260001709-ken-business-climate-digital-regulatory-services,,2026-12-11
 LBR,2026-12-08-lbr-lra-tax-exemptions-digital-revenue-systems,,2026-12-09
 LBR,2026-12-10-lbr-unfpa-emr-equipment-careysburg,,2026-12-11
+LBR,2026-12-12-lbr-mandatory-digital-health-declaration-arrivals,,2026-12-16
+LBR,2026-12-15-lbr-gambia-revenue-chief-digital-collection-lra-visit,,2026-12-16
 LBY,2024-04-02-lby-afdb-gpn-si-ifmis,,2026-10-19
 LBY,2025-08-25-lby-libyaherald-asycuda-full-launch,,2026-10-19
 LBY,2025-09-01-lby-gnu-starts-paying-public-sector-wages-through-new-treasury-system,,2026-10-27
@@ -447,6 +470,7 @@ LSO,2025-02-19-lesotho-budget-speech-2025-26,,2026-10-19
 LSO,2025-07-29-lesotho-india-dpi-mou-publiceye,,2026-10-19
 LSO,2025-09-16-lso-thereporter-education-sector-lags-id-integration,,2026-10-19
 LSO,2025-10-01-lso-aapam-lesotho-digital-transformation-case-study,,2026-12-04
+LSO,2025-11-04-lso-selibeng-mofdp-egp-readiness-consultancy-eoi,,2026-12-16
 LSO,2026-02-20 MICSTI AND NUL ADVANCED LESOTHO DIGITAL PUBLIC INFRASTRUCTURE,,2026-10-19
 LSO,2026-02-26-lesotho-micsti-unicef-digital-id-work-plan,,2026-10-19
 LSO,2026-03-03-lesotho-unicef-mosip-national-id-biometricupdate,,2026-10-19
@@ -498,6 +522,7 @@ MLI,2026-06-10-mali-conseil-des-ministres-creation-anssi,,2026-10-19
 MLI,2026-07-01-maliactuel-anssi-agence-cybersecurite-creee,,2026-10-19
 MLI,2026-11-19-xwa-three-country-plan-regional-payment-system,,2026-11-21
 MLI,2026-11-21-mli-mali-le-cnt-ratifie-a-lunanimite-la-creation-de-lagence-de-cybersecurite,,2026-11-23
+MLI,2026-12-14-mli-apdp-ai-specific-law,,2026-12-16
 MOZ,2020-02-21-moz-lancado-o-sistema-de-gestao-autarquico-sga-na-componente-e-sistafe-aut,,2026-10-19
 MOZ,2024-11-26-moz-amilcar-tivane-nas-celebracoes-dos-20-anos-do-e-sistafe,,2026-10-27
 MOZ,2024-12-09-moz-e-sistafe-passa-a-ser-ferramenta-de-auditoria,,2026-11-12
@@ -509,6 +534,7 @@ MOZ,2025-04-29-moz-mocambique-regista-centenas-de-burlas-de-pagamentos-eletronic
 MOZ,2025-10-09-moz-biometric-verification-removes-over-18-000-nonexistent-employees-from,,2026-11-08
 MOZ,2025-11-01-mef-cge-2024-discurso-sespe,,2026-10-19
 MOZ,2025-11-19-moz-governo-aprova-reformas-estruturantes-39-sessao-conselho-de-ministros,,2026-10-27
+MOZ,2025-12-12-moz-o-ministerio-das-financas-realizou-a-reuniao-de-arranque-do-projecto-d,,2026-12-16
 MOZ,2026-02-10-moz-the-government-of-mozambique-selects-epps-for-its-national-eprocuremen,,2026-10-25
 MOZ,2026-04-16-records-173000-cyberattacks-2024-clubofmozambique,,2026-10-19
 MOZ,2026-04-22-moz-pgr-crimes-ciberneticos-em-mocambique-aumentaram-4-4-para-1108-process,,2026-10-28
@@ -519,8 +545,10 @@ MOZ,2026-09-01-moz-cedsif-modulos-e-sistafe,,2026-11-11
 MOZ,2026-09-09-moz-cedsif-seeks-artificial-intelligence-consultancy-in-mozambique,,2026-10-21
 MOZ,2026-09-14-moz-clubofmozambique-correiogov-government-email-restored,,2026-10-19
 MOZ,2026-09-14-moz-mznews-correiogov-restabelecido-apos-intervencao,,2026-10-19
+MOZ,2026-10-08-moz-government-announces-plan-to-pay-its-81-3-billion-meticais-debt-to-sup,,2026-12-16
 MOZ,2026-10-12-moz-clubofmozambique-cybersecurity-strategy-update,,2026-10-19
 MOZ,2026-10-12-moz-consulting-co-mz-ai-public-finance-management-strategy,,2026-10-19
+MOZ,2026-11-26-moz-governo-reforca-compromisso-com-a-boa-gestao-dos-recursos-publicos,,2026-12-16
 MOZ,2026-12-01-moz-cabinet-tax-system-ppp-data-governance-policy,,2026-12-02
 MRT,2021-02-09-mtnima-warcip-dao-station-specifications-datacenter-secours,,2026-10-19
 MRT,2024-09-20-mtnima-riad-reseau-intranet-administratif-haut-debit,,2026-10-19
@@ -534,6 +562,8 @@ MRT,2026-02-10-digital-economy-country-commercial-guide-tradegov,,2026-10-19
 MRT,2026-06-30-apd-reunion-mensuelle-hebergement-donnees-an-etat-homologation-datacenter,,2026-10-19
 MRT,2026-10-05-nga-nigeria-moves-to-break-health-data-silos-joining-an-africa-wide-intero,,2026-11-21
 MRT,2026-10-09-mrt-wardip-csirt-soc-riad-tender,,2026-10-19
+MRT,2026-12-14-mrt-enabel-sigrh-health-workforce-system,,2026-12-16
+MRT,2026-12-15-mauritania-launches-digital-hr-system-to-improve-health-workforce-management,,2026-12-16
 MUS,2024-01-01-mus-cisd-application-development-unit,,2026-10-19
 MUS,2024-05-01-mus-cisd-customer-charter,,2026-10-19
 MUS,2024-11-01-mus-cib-list-of-operational-systems,,2026-11-11
@@ -553,6 +583,7 @@ MUS,2026-03-10-isms-half-day-workshop-public-service,,2026-10-19
 MUS,2026-03-27-goc-scale-out-storage-solution-award,,2026-10-19
 MUS,2026-04-26-mus-maurice-veut-lancer-un-national-sovereign-cloud-pour-proteger-ses-donn,,2026-10-26
 MUS,2026-10-27-mus-dossier-m-dical-num-rique-e-health-plus-de-150-000-patients-d-j-enregi,,2026-11-01
+MUS,2026-12-13-mus-subron-social-security-digitisation,,2026-12-16
 MWI,2016-01-01-eximbank-cn-mwi-001-china-eximbank-provides-rmb-1554-million,,2026-10-19
 MWI,2022-09-22-mwi-councils-operating-on-expired-ifmis,,2026-10-19
 MWI,2024-03-01-mwi-k3-5-billion-needed-for-ifmis-upgrade,,2026-10-27
@@ -624,6 +655,7 @@ NGA,2026-12-11-nga-nitda-calls-for-stronger-governance-of-public-sector-technolo
 NGA,2026-12-11-nga-nitda-launches-automated-gov-ng-portal-to-strengthen-security-of-gover,,2026-12-13
 RWA,2018-10-23-wb-rwa-003-rwanda-public-finance-management-reform-project,,2026-10-19
 RWA,2024-01-01-risa-digital-adoption-implementation-guidelines-2024,,2026-10-19
+RWA,2024-06-03-rwa-strengthening-public-procurement-in-africa-a-conversation-with-joyeuse,,2026-12-16
 RWA,2025-01-14-tcd-rwanda-leads-africa-s-digital-public-finance-transformation,,2026-10-27
 RWA,2025-06-26-rwa-newsletter-vol-3-released-technical-cooperation-project-digital-innova,,2026-11-15
 RWA,2025-12-31-rwa-mandatory-artificial-intelligence-ai-training-for-all-public-servants,,2026-10-26
@@ -683,10 +715,12 @@ SEN,2026-11-06-senum-and-univers-telecom-group-sign-strategic-partnership-to-acc
 SEN,2026-11-10-sen-pidsm-mining-platform,,2026-11-26
 SEN,2026-11-19-xwa-three-country-plan-regional-payment-system,,2026-11-21
 SEN,2026-12-01-sen-digitalisation-des-services-de-sante-une-amelioration-de-la-tracabilit,,2026-12-04
+SEN,2026-12-04-sen-dematerialisation-les-armees-en-ordre-de-marche,,2026-12-16
 SEN,2026-12-08-sen-hopital-matlaboul-fawzeyni-touba-dossier-patient-informatise,,2026-12-09
 SLE,2024-04-11-sle-sierra-leone-putting-digital-id-at-the-center-of-its-digital-transform,,2026-10-24
 SLE,2024-04-17-sierra-leone-mocti-standards-and-compliance,,2026-10-19
 SLE,2024-07-01-sle-undp-annual-report-justice-app,,2026-10-19
+SLE,2024-07-03-sle-prestrack-will-revolutionize-maternal-health-in-sierra-leone-dr-austin,,2026-12-16
 SLE,2024-07-05-sle-interpol-supports-sierra-leone-police-with-100-new-crime-data-workstat,,2026-11-15
 SLE,2024-08-12-sle-digital-criminal-case-management-is-crucial-to-criminal-justice-reform,,2026-11-13
 SLE,2025-01-01 Sierra Leone Government Service Bus prototype - Terms of Reference (World Bank),,2026-10-19
@@ -700,6 +734,7 @@ SLE,2025-10-17-sle-sierraloaded-wangov-guinea-border,,2026-10-19
 SLE,2025-10-31-sierra-leone-mocti-enterprise-architecture-training,,2026-10-19
 SLE,2025-10-31-sle-dfmst-and-stakeholders-conclude-two-day-validation-exercise-on-draft-i,,2026-10-29
 SLE,2025-12-01-nra-moves-to-digital-tax-and-mobile-payments-to-modernise-collection,,2026-10-19
+SLE,2025-12-08-sle-salone-egp-terms-and-conditions-of-use,,2026-12-16
 SLE,2026-01-07-nppa-inspects-e-procurement-data-center-ahead-of-full-system-rollout,,2026-10-19
 SLE,2026-03-24-sierra-leone-nppa-egp-procurement-planning-price-norm-modules,,2026-10-19
 SLE,2026-04-17-natca-hq-national-data-centre,,2026-10-19
@@ -713,6 +748,7 @@ SLE,2026-10-08-sle-blacknews-iprp-dismisses-tiwai-complaint-gwan-glan,,2026-10-1
 SLE,2026-10-12-sle-chief-minister-digitises-ministerial-performance-to-strength,,2026-10-19
 SLE,2026-10-16-sle-mof-dfmst-tier-iii-data-centre-co-location,,2026-10-19
 SLE,2026-11-06-sle-communication-minister-explores-nib-s-new-online-business-re,,2026-11-08
+SLE,2026-11-06-sle-nppa-makes-electronic-procurement-mandatory-for-16-public-institutions,,2026-12-16
 SLE,2026-11-09-sle-eu-wfp-school-feeding-data,,2026-11-12
 SLE,2026-11-11-sle-business-registration-75pct-unregistered,,2026-11-15
 SLE,2026-11-11-sle-online-business-registration-launch,,2026-11-15
@@ -723,6 +759,8 @@ SLE,2026-12-09-sle-e-gp-launch-appn-general-assembly,,2026-12-11
 SLE,2026-12-09-sle-securiport-immigration-control-final-audit-findings,,2026-12-13
 SLE,2026-12-10-sle-sierra-leone-launches-digital-procurement-system-e-gp-to-strengthen-tr,,2026-12-11
 SLE,2026-12-10-sle-sierra-leone-s-chief-minister-david-moinina-sengeh-launches-electronic,,2026-12-11
+SLE,2026-12-13-sle-prex-pregnancy-tracking-mortality,,2026-12-16
+SLE,2026-12-14-sle-appn-assembly-egp-rollout,,2026-12-16
 SOM,2015-07-07-wb-som-004-somalia-second-public-financial-management-capacity,,2026-10-19
 SOM,2021-08-16-som-mobile-taxation-expanded-to-four-districts-of-somalia-after-a-successf,,2026-10-19
 SOM,2024-06-01-somalia-medium-term-revenue-roadmap,,2026-10-19
@@ -758,6 +796,8 @@ SSD,2025-12-06-ssd-canh-sat-viet-nam-thiet-ke-thanh-cong-he-thong-quan-ly-toi-ph
 SSD,2026-01-16-15m-biometric-drive-dpi-ghost-workers-onecitizendaily,,2026-10-19
 SSD,2026-03-13-manual-revenue-collection-banned-mandatory-etax,,2026-10-19
 SSD,2026-03-14-ssd-revenue-authority-orders-e-tax-use-warns-against-manual-payments,,2026-12-04
+SSD,2026-03-25-ssd-ministerial-circular-06-2026-letters-of-no-objection,,2026-12-16
+SSD,2026-05-14-ssd-south-sudan-to-digitize-public-procurement-system,,2026-12-16
 SSD,2026-05-25-gea-consulting-tender-eardip-south-sudan,,2026-10-19
 SSD,2026-06-01-ssd-mictps-eardip-reoi-data-governance-strategy-interoperability-framework,,2026-11-11
 SSD,2026-06-10-ssd-request-for-expression-of-interest-consulting-service-to-design-and-de,,2026-11-29
@@ -794,8 +834,10 @@ SWZ,2026-11-06-swz-home-affairs-goes-digital-to-cut-costs,,2026-11-09
 SWZ,2026-11-14-govt-to-set-up-24-7-cybersecurity-centre-after-attacks,,2026-11-15
 SWZ,2026-11-16-new-health-platform-to-help-govt-anticipate-medicine-stockouts-eswatin,,2026-11-21
 SWZ,2026-11-19-swz-another-govt-online-services-blackout,,2026-11-21
+SWZ,2026-12-01-swz-ai-offers-significant-opportunities-to-improve-public-procurement-espp,,2026-12-16
 SYC,2019-01-01-ict-gov-sc-national-cybersecurity-strategy,,2026-10-19
 SYC,2024-07-01-syc-imf-gfs-psds-mission-summary,,2026-10-19
+SYC,2025-01-01-syc-the-seychelles-home-care-agency-invitation-to-tender-procurement-of-a,,2026-12-16
 SYC,2025-01-22-syc-ntb-land-valuation-system-tender,,2026-10-19
 SYC,2025-03-01-syc-dict-development-of-the-land-valuation-system-lvs,,2026-11-12
 SYC,2025-06-17-national-assembly-dict-egn-visit,,2026-10-19
@@ -908,6 +950,7 @@ ZMB,2025-01-01-zmb-zambia-analysis-of-reproductive-maternal-newborn-child-and-ad
 ZMB,2025-02-12-itweb-zambia-deploys-govt-wan-service-delivery,,2026-10-19
 ZMB,2025-04-01-zambia-digital-health-case-study,,2026-10-22
 ZMB,2025-05-01-zra-smart-invoice,,2026-10-22
+ZMB,2025-06-24-zmb-zppa-enhances-e-gp-system-to-boost-efficiency-and-transparency,,2026-12-16
 ZMB,2025-10-02-zmb-auditor-general-report-2024-companion,,2026-10-19
 ZMB,2026-01-14-zmb-zambia-launches-digital-skills-trainer-program-to-scale-public-sector,,2026-10-26
 ZMB,2026-03-25-kalemba-zambia-cdf-ecouncil-116-councils-gwan,,2026-10-19
@@ -937,6 +980,7 @@ ZWE,2025-09-01-zwe-auditor-general-appropriation-accounts-2023,,2026-10-19
 ZWE,2025-09-23-afdb-zimbabwe-tarms-launch,,2026-10-19
 ZWE,2025-12-01-zimra-public-notice-63-tarms-fdms-integration,,2026-10-19
 ZWE,2026-02-08-zwe-minister-mavetera-defends-zimbabwe-s-ai-drive-addresses-infrastructure,,2026-10-26
+ZWE,2026-02-19-zwe-treasury-freezes-payments-outside-e-gp-system,,2026-12-16
 ZWE,2026-03-01-zwe-psc-govpay-newsflash,,2026-10-19
 ZWE,2026-03-02-zwe-zimbabwe-to-fully-automate-passport-applications-before-year-end,,2026-11-06
 ZWE,2026-05-07-zwe-minister-mavetera-issues-five-landmark-directives-at-inaugural-ict-dir,,2026-10-26

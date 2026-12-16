@@ -33,6 +33,7 @@ BFA,National Open Data Portal,National Open Data Portal on the statistics office
 BFA,Open data du Burkina platform,Burkina Faso (burkinafaso.opendataforafrica.org),open,web portal,INSD,,2025-05-13-bfa-statistiques-le-burkina-faso-occupe-le-premier-rang-en-afrique-de-l-ou
 BFA,Open data portal (ODP),Burkina Faso (burkinafaso.opendataforafrica.org),open,web portal,INSD,,2024-05-06-bfa-odp-une-session-pour-ameliorer-le-score-odin-du-burkina-faso
 BFA,Open Data Platform of Burkina (ODP),Open Data Platform (ODP),open,,INSD,,2024-04-12-bfa-odp-les-donnees-de-lannuaire-2022-accessibles
+BFA,portail de données ouvertes du Burkina Faso,Burkina Faso,open,,INSD,,2026-12-13-bfa-odin-2026-donnees-ouvertes-premier-africain
 BWA,SmartBots Lab (Botswana Digital Innovation Hub),"SmartBots Lab, Botswana Digital Innovation Hub, no web address given",other,sandbox environments with open datasets exposed through secure interfaces,Botswana Digital Innovation Hub,,2026-03-14-bwa-haus-open-data-hackathon-tor-phase2
 BWA,Tourism Statistics Dashboard,"Tourism Statistics Dashboard (Ministry of Environment and Tourism, with JICA)",other,dashboard,Ministry of Environment and Tourism,,2026-04-15-tourism-statistics-dashboard
 BWA,Statistics Botswana microdata portal,Statistics Botswana microdata portal,open,data portal,Statistics Botswana,,2026-08-24-erkkola-data-is-botswanas-new-diamond
@@ -203,6 +204,7 @@ LBR,Liberia Development Dashboard,Liberia MFDP (address not given),open,,Ministr
 LBR,PPCC OCDS Portal,Liberia PPCC https://eprocurement.ppcc.gov.lr/ocds/report/home.action#/recordPackages,open,e-Government Procurement System,Public Procurement and Concessions Commission,,2025-08-01-lbr-liberia-public-procurement-and-concessions-commission-ppcc
 LBR,LACC accountability dashboard,Liberia,other,,Liberia Anti-Corruption Commission,,2026-11-12-lbr-lacc-anti-corruption-dashboard
 LBR,Contract Management System (cms.nrf.systems),"Liberia National Road Fund contract portal, cms.nrf.systems",open,web portal,National Road Fund,,2026-12-10-lbr-liberia-national-road-fund-public-contract-management-portal
+LBR,LISGIS website and data platform,Liberia Institute for Statistics and Geo-Information Services data platform,open,,LISGIS,,2026-12-14-lbr-largest-open-data-improvement-odin
 LBY,Open Data Platform,Open Data Platform,other,,General Information Authority (GIA),national,2026-02-16 Libya's GIA presents Government Data Governance vision at cloud-computing workshop
 LBY,Government Data Governance Policies,Government Data Governance Policies,other,,General Information Authority (GIA),national,2026-02-16 Libya's GIA presents Government Data Governance vision at cloud-computing workshop
 LBY,Open Government Data Platform,Open Government Data Platform (opendata.gia.gov.ly),other,,General Information Authority (GIA),national,2025-11-27-gia-open-government-data-platform-launch
@@ -239,6 +241,7 @@ MDG,OpenData Madagascar,opendata.mg,other,web portal landing page,,,2026-08-09-m
 MDG,INSTAT microdata sharing platform,microdata.instat.mg,other,login-gated microdata platform,Institut National de la Statistique (INSTAT),,2026-08-09-madagascar-instat-microdata-platform
 MDG,jurisprudence.justice.gov.mg,Madagascar court decisions platform,other,web,Ministry of Justice,,2026-10-31-mdg-justice-595-arrets-selectionnes-pour-enrichir-la-jurisprudence
 MDG,INSTAT microdata platform,https://microdata.instat.mg,open,microdata.instat.mg,INSTAT Madagascar,,2025-08-06-mdg-presentation-de-la-plateforme-de-partage-des-microdonnees-issues-du-rg
+MDG,Observatoire des Mines de Madagascar,"Madagascar, www.miningobs.mg",other,,TI-Madagascar and RJNM,,2026-12-12-mdg-observatoire-des-mines-plateforme-transparence
 MLI,INSTAT website and open data portal,INSTAT open data portal / instat-mali.org,open,,Institut National de la Statistique (INSTAT),,2026-08-04-instat-mali-accord-licence-donnees-ouvertes
 MLI,Open Data Portal (ODP) 2.0,"ODP 2.0 (INSTAT migration, UEMOA regional rollout)",other,ODP 2.0,INSTAT,,2026-06-30-instat-mali-atelier-sdmx-migration-odp-2-0
 MLI,Catalogue de données — INSTAT Mali (NADA microdata archive),"INSTAT microdata catalogue, microdata.instat.ml",open,NADA,Institut National de la Statistique (INSTAT),national,2026-08-10-mali-instat-microdata-catalogue

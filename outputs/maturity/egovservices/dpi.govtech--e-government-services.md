@@ -303,8 +303,9 @@ Several agencies took applications or payments online in 2025 and 2026; no sourc
 
 ### Libya: 2 Nascent
 
-Government services were going online in 2024; ten or more online are not on record.
+A trial of the Dawlati services platform began in 2026; ten or more services online are not on record.
 
+- The Government of National Unity launched a trial version of the Dawlati platform, which its communication minister says offers birth and family status certificates, wife and children grant services and the economic number ([source, 2026-12-14](https://alsabaah.ly/%D8%A7%D9%84%D8%AF%D8%A8%D9%8A%D8%A8%D8%A9%D9%84/)).
 - Al Wasat reports the interior ministry of the Government of National Unity announced on 3 March 2024 the launch of a package of government e-services, including the start of an e-government portal project, with the Hawiyati portal still to be launched ([source, 2024-03-03](https://alwasat.ly/news/libya/431469)).
 - Libya's Passports, Nationality and Foreigners Affairs Authority says its e-visa unit received 773 applications in 23-29 October 2026, of which 610 were approved ([source, 2026-10-29](https://lana.gov.ly/post.php?id=368841&lang=ar)).
 

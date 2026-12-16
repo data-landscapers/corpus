@@ -9,10 +9,10 @@
       "half": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GAB-003;GAB-002",
-      "gaps": "No source found since October 2023 says a government digital-skills programme for the public is in service and has trained a stated number of people.",
-      "note": "The digital economy ministry launched the Global Skills Academy with UNESCO in October 2024, and agreed a Smart Africa Digital Academy in March 2026. No count of people trained has been found, so not stage 3.",
-      "as_at": "2026-12-02"
+      "stage_sources": "GAB-011;GAB-006;GAB-003",
+      "gaps": "No source found says a government digital-skills programme has trained a stated number of people in two or more places.",
+      "note": "The state agency ANINF and Cybastion certified 110 young people in December 2026, the first cohort of a programme for 1,000. The sources give one site, in Libreville, and stage 3 needs two or more places.",
+      "as_at": "2026-12-16"
     }
   ]
 }

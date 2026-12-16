@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "socialmis",
-      "stage": "2",
-      "system": "underway",
+      "stage": "4",
+      "system": "inservice",
       "payments": "electronic",
       "integrated": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZMB-001",
-      "gaps": "No source found since October 2023 says a social programme's beneficiaries are enrolled and managed in an information system in service.",
-      "note": "Question 1 met by a programme MIS under procurement (ZMB-001). Social Cash Transfer payments by mobile money or bank in 2026 (ZMB-002, ZMB-003) name no system in service, so question 2 is unanswered and the cell stays at stage 2.",
-      "as_at": "2026-11-15"
+      "stage_sources": "ZMB-007;ZMB-006",
+      "gaps": "No source found since October 2023 says one information system serves several social programmes.",
+      "note": "A district commissioner's speech of December 2026 says Social Cash Transfer payments go out through the Zambia Integrated Social Protection Information System (ZMB-006, ZMB-007). Nothing shows that system serving a second programme.",
+      "as_at": "2026-12-16"
     }
   ]
 }

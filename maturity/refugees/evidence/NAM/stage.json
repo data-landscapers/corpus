@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "3",
+      "stage": "4",
       "registration": "documented",
-      "access": "",
+      "access": "open",
       "counted": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "NAM-002;NAM-001",
-      "gaps": "No source found since October 2023 says refugees or displaced people may register SIM cards, open accounts or enrol in the national ID, or counts those who have.",
-      "note": "The Home Affairs minister said 682 African guest identity cards were issued to refugees in 2025, a number of documents issued, so 3. The UNHCR mobile money cash transfers in Osire are a programme for refugees, not a stated right to hold a SIM or account, so not 4.",
-      "as_at": "2026-12-14"
+      "stage_sources": "NAM-007;NAM-010",
+      "gaps": "No source since October 2023 counts refugees or displaced people with a SIM, an account or a digital ID.",
+      "note": "Stage 4: UNHCR says mobile money registration was open to all refugees at Osire camp, and a bank reports opening account services to the camp's residents.",
+      "as_at": "2026-12-16"
     }
   ]
 }

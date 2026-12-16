@@ -4,7 +4,7 @@
 
 ## The norm
 
-Agenda 2063, Goal 20, asks that Africa take full responsibility for financing its own development. The African Union's Digital Transformation Strategy 2020–2030 proposes a digital sovereignty fund and calls for universal service funds to be put to use. Neither sets a share of the budget for digital programmes. This study does not measure a country against either text.
+Agenda 2063, Goal 20, and the African Union's Digital Transformation Strategy 2020–2030 ask Africa to finance its own development and put universal service funds to use. Neither sets a budget share, and this study measures no country against either.
 
 ## The ladder
 

@@ -93,7 +93,7 @@ A national system registered births and deaths in 2024; no source found says how
 
 ### Burkina Faso: 3 Established
 
-Birth-entry software was deployed in 170 civil registration centres in 2025; the total number of centres, and no source says how many register in it,.
+Birth-entry software was deployed in 170 civil registration centres by 2025; the total number of centres and how many register in it are not known.
 
 *Advancing; Backlog capture.*
 

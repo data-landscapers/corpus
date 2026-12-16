@@ -9,10 +9,10 @@
       "online": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "COD-002;COD-003",
+      "stage_sources": "COD-002;COD-003;COD-009",
       "gaps": "No source found since October 2023 says: is a digital land register in service.",
-      "note": "Archives are being scanned in seven pilot Kinshasa land districts under the December 2025 land law. No digital register is reported in service.",
-      "as_at": "2026-11-11"
+      "note": "Land files are being digitised, more than 48,000 in 25 registry districts during 2026 against a target of 149. No digital register is reported in service.",
+      "as_at": "2026-12-16"
     }
   ]
 }

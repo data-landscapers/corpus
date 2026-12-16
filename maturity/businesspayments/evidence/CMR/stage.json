@@ -9,10 +9,10 @@
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "CMR-002;CMR-006;CMR-011",
-      "gaps": "No source found gives a figure showing half or more of government tenders, contracts or procurement spending run through e-procurement. COLEPS processed 4,669 contracts in the first half of 2026, and exclusive electronic award is compulsory only from 2027.",
-      "note": "COLEPS runs from tender notice to monitoring of execution under the December 2024 order. Its counts (4,669 contracts in early 2026) give no share of procurement, so not 5.",
-      "as_at": "2026-12-14"
+      "stage_sources": "CMR-006;CMR-013;CMR-016",
+      "gaps": "No source found gives a figure showing half or more of government tenders, contracts or procurement spending run through e-procurement. More than 2,800 contracts worth CFA510.5 billion had been published on COLEPS by September 2025, with no share.",
+      "note": "COLEPS runs from tender notice to monitoring of execution, and a February 2026 circular requires all contracting authorities to run procedures on it. The counts published give no share of procurement, so not 5.",
+      "as_at": "2026-12-16"
     }
   ]
 }

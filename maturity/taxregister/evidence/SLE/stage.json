@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "taxpayers",
-      "stage": "unplaced",
-      "register": "",
+      "stage": "3",
+      "register": "inservice",
       "shared": "",
       "nationalid": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says whether taxpayers are registered on computer.",
-      "note": "Rebuild: the one row (SLE-001) is from May 2023, older than three years, and nothing later says how TINs are issued; unplaced stands.",
-      "as_at": "2026-11-13"
+      "stage_sources": "SLE-002",
+      "gaps": "No source found since October 2023 says the taxpayer number is shared with business registration or customs.",
+      "note": "A December 2025 source says the revenue authority registers taxpayers in its computerised tax system and numbers are verified through it, so stage 3. Checking bidders' numbers in procurement is not use at business registration or customs.",
+      "as_at": "2026-12-16"
     }
   ]
 }

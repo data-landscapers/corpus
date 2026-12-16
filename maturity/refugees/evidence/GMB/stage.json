@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "unplaced",
-      "registration": "",
+      "stage": "2",
+      "registration": "underway",
       "access": "",
       "counted": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "The one row says The Gambia joined regional initiatives on digital identity for displaced people; nothing since October 2023 says it plans or runs their registration.",
-      "note": "Unplaced: engagement in regional initiatives is not a plan to register displaced people in The Gambia, so question 1 is unmet. No statement of absence is held either, so not 1.",
-      "as_at": "2026-12-14"
+      "stage_sources": "GMB-002",
+      "gaps": "No source gives a number of refugees registered or documented.",
+      "note": "Stage 2: the Interior Minister said in June 2026 that the refugee commission has strengthened documentation so refugees and asylum seekers hold identity papers, with no number stated.",
+      "as_at": "2026-12-16"
     }
   ]
 }

@@ -6,6 +6,7 @@ AGO,GO4AI,Angola,localai,GPU and NPU marketplace with a Token Factory,Angola Cab
 AGO,Diska AI voice-agent platform,plataforma de agentes de voz,localai,,Diska AI,,2026-08-18-ago-diska-ai-lanca-plataforma-de-agentes-de-voz-baseados-em-inteligencia-a
 AGO,Tech By Tech music AI model,AGO,localai,,Tech By Tech,,2026-05-17-ago-tech-by-tech-lanca-ep-humanos-digitais-e-demonstra-aplicacao-real-de-i
 AGO,nllb-umbundu-pt,NganaNLP,localai,Hugging Face,Robson Paulo,,2026-01-01-ago-nllb-200-fine-tuned-for-portuguese-umbundu-translation
+AGO,TECH-GEST,TECH-GEST,localai,,GGPEN,,2026-12-15-angola-space-programme-spotlight
 BDI,AgriHyphen AI,Burundi,localai,app,Hyphen Tech,,2026-02-27-global-south-world-ai-app-burundian-farmers-crop-diseases
 BDI,Kirundi Open Speech & Text Dataset / nllb-kirundi-multi,Ijwi ry'Ikirundi AI,localai,"GitHub, Hugging Face",Ijwi ry'Ikirundi AI (volunteer community),,2026-09-28-bdi-ijwi-ry-ikirundi-ai-kirundi-dataset
 BEN,Fon voice-to-voice AI model,Benin,localai,NVIDIA A100/H100 GPUs,IIDIA and ASIN,,2025-06-30-techafricanews-benin-fon-voice-ai-lab
@@ -145,6 +146,7 @@ EGY,MOHESR-HPC,Egypt,localai,GPU high-performance computing cluster,Ministry of 
 EGY,Cloud computing platform for universities and research centres,منصة الحوسبة السحابية,localai,cloud computing,Ministry of Higher Education and Scientific Research with the Armed Forces Information Systems Department,,2026-06-27-egy-mohesr-digital-transformation-fy-2025-2026
 EGY,معمل الحواسب فائقة السرعة (Fayoum University high-speed computing lab),EGY,localai,,"Fayoum University, High Energy Physics Center",,2024-04-24-egy-fayoum-university-supercomputing-lab
 EGY,Cassava national AI Factory (Egypt),Egypt,localai,GPU-as-a-Service,Cassava Technologies with Vodafone Business,,2026-12-09-zaf-cassava-interview-live-gpus-ahmed-el-beheiry
+EGY,Ericsson RAN Processor 6672,"AI-capable radio access network processor deployed by Vodafone Egypt, September 2026",other,Ericsson,Vodafone Egypt,,2026-12-15-vodafone-egypt-egp18bn-technotime
 ERI,Dahlak LMs,Eritrea,localai,research.geezlab.com,GeezLab (GLaRe),,2026-01-01-eri-geezlab-glare-eritrean-language-ai-research
 ERI,Tigrigna speech to text,Eritrea,localai,speech recognition model,EIT Mai-Nefhi graduates,,2021-11-06-eri-shabait-tigrigna-speech-to-text-ai
 ERI,DESTA-1B,DESTA-1B,localai,Hugging Face,mewaeltsegay,,2026-01-01-eri-desta-1b-dedicated-eritrean-semitic-text-autoregressor
@@ -453,6 +455,8 @@ SEN,CINERI supercomputer,SEN,localai,GPU,CINERI,,2026-12-09-sen-saltis-2026-ases
 SEN,hub d’intelligence artificielle,hub d’intelligence artificielle,other,,,,2025-09-24-sen-le-senegal-signe-un-partenariat-strategique-de-10-millions-de-dollars
 SEN,Tolbi,Senegal,other,satellite imagery to voice guidance,Tolbi (company),,2026-12-09-gha-google-blog-accra-ai-centre-applied-ai-lab-demo-day
 SEN,Assessing multimodal generative AI models for health form digitization,Senegal,localai,,University of Dakar - CIGASS,,2025-11-25-crs-1601-2025014610-01-2025-assessing-multimodal-generative-ai-models-for-heal
+SEN,Immo IA,Immo IA,localai,,Niani Tech,,2026-12-15-sen-village-genie-digital-fidak
+SEN,Santé IA,Santé IA,localai,,Niani Tech,,2026-12-15-sen-village-genie-digital-fidak
 SLE,"Krio language model, Darli AI and Krio AI Agronomist",Sierra Leone,other,IVR and WhatsApp,Farmerline Group,,2024-07-01-sle-farmerline-mocti-mou-krio-language-model
 SLE,AI-EVA,Sierra Leone,localai,voice assistant,Africell,,2025-06-01-sle-africell-unveils-ai-eva-and-afrogpt-at-summit
 SLE,AfroGPT,Sierra Leone,localai,offline language model,Africell,,2025-06-01-sle-africell-unveils-ai-eva-and-afrogpt-at-summit

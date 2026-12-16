@@ -23,10 +23,10 @@ The African Union's Data Policy Framework, endorsed by the Executive Council in 
 | 5 Mature | 1 |
 | 4 Operating | 4 |
 | 3 Established | 8 |
-| 2 Nascent | 20 |
+| 2 Nascent | 21 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
-| No evidence | 20 |
+| No evidence | 19 |
 
 ## Countries
 
@@ -137,6 +137,12 @@ Burundi's national data governance strategy was validated at a workshop in Novem
 Cabo Verde began work on a data strategy for public administration in April 2026; nothing found says one has been approved.
 
 - TechAfrica News (published 2026-05-04) reports that Cape Verde launched the development of a Data Strategy for Public Administration at a kick-off meeting of senior officials, the Secretary of State for the Digital Economy, external consultants and EU representatives, held 28 April 2026 per the note; no adoption is stated ([source, 2026-04-28](https://techafricanews.com/2026/05/04/cape-verde-launches-national-data-and-ai-strategies-to-modernize-public-administration/)).
+
+### Central African Republic: 2 Nascent
+
+A national data governance strategy was drafted and awaiting validation in July 2026; no adopted policy has been found.
+
+- The World Bank reports that the national data governance strategy, including a cloud strategy, has been drafted and is being validated by the government ([source, 2026-07-30](https://documents.worldbank.org/curated/en/099073026144531236/pdf/P174620-384d2eab-b3b2-44a0-956b-889c80155caa.pdf)).
 
 ### Chad: 2 Nascent
 
@@ -269,12 +275,6 @@ Not established: Nothing found names a national data policy, or says there is no
 ### Cameroon: No evidence
 
 Nothing found says Cameroon has a national data policy, or says it has none, so no stage is set.
-
-Not established: Nothing found names a national data policy, or says there is none.
-
-### Central African Republic: No evidence
-
-Nothing found says Central African Republic has a national data policy, or says it has none, so no stage is set.
 
 Not established: Nothing found names a national data policy, or says there is none.
 

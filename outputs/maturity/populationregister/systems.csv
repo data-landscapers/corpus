@@ -46,6 +46,7 @@ CIV,Registre National des Personnes Physiques (RNPP),Côte d'Ivoire,population,,
 CIV,Registre National des Personnes Physiques (RNPP),Côte d'Ivoire,population,,ONECI,,2024-05-30-civ-id4africa-2024-le-dg-de-l-oneci-parle-de-l-inclusion-des-deplaces-de-f
 CIV,RNPP,Cote d'Ivoire,population,,ONECI,,2026-12-11-civ-cote-d-ivoire-25-millions-d-actes-d-etat-civil-a-numeriser-d-ici-2028
 CIV,Registre national des personnes physiques (RNPP),Côte d'Ivoire,population,,ONECI,,2026-12-10-civ-linfodrome-oneci-modernisation-digitalisation-etat-civil
+CIV,National Register of Physical Persons (RNPP),CIV,population,,ONECI,,2025-02-25-civ-production-of-biometric-refugee-cards
 COD,registre de la population de Kinshasa,RD Congo (Kinshasa province),population,compilation server,"Ville-province de Kinshasa, provincial Interior Ministry",provincial,2025-11-04-radiookapi-debut-digitalisation-registre-population-kinshasa
 COD,Fichier general de la population (FGP),RDC,other,,ONIP,,2024-08-11-cod-acp-etat-civil-communication-onip-fgp
 COD,"Digital population register, commune of Kintambo (pilot)",DR Congo,population,,Commune de Kintambo,commune; Ville-Province de Kinshasa,2024-01-01-crs-2-2024009283-2024-projet-pilote-de-digitalisation-du-registre-de-la
@@ -88,6 +89,7 @@ LBR,NIDCRVS,Liberia,population,,Government of Liberia,,2026-10-16-lbr-liberiapub
 LSO,National Population Database,Lesotho,population,,Ministry of Home Affairs (NICR),,2022-07-20-lso-moha-automated-births-deaths-registration-roma
 LSO,NICR (National Identity and Civil Registry),Lesotho,population,,Ministry of Home Affairs,,2020-08-10-lso-moha-nicr-database-pensions-service-delivery
 LSO,National Population Register,Lesotho,population,,Ministry of Home Affairs,,2026-05-29-lso-the-iec-has-launched-its-civic-and-voter-education-strategy-and-voter
+LSO,National Population Register,Lesotho,population,,Government of Lesotho,,2024-10-01-lso-statement-by-the-honorable-minister-of-local-government-chieftainship
 MAR,National Population Registry (RNP),Morocco,population,,National Register Agency,,2024-12-04 World Bank approves $70M for Morocco's social protection delivery (RNP and Unified Social Registry)
 MAR,national population register,Morocco,population,MOSIP,,,2026-06-17 They're taking DPI to the world - The Times of India
 MAR,National Population Registry (RNP),Morocco,population,,,,2024-12-04-44000-p504398-morocco-second-identity-and-targeting-fo
@@ -119,6 +121,8 @@ MWI,biometric national registry,Malawi,population,,National Registration Bureau,
 NAM,National Population Registration System (NPRS),Namibia,population,,Ministry of Home Affairs,,2026-07-18-namibia-crvs-social-protection-integration-san-outreach
 NAM,National Population Registration System (NPRS / e-NPRS),Namibia,population,,"Ministry of Home Affairs, Immigration, Safety and Security",,2023-11-23-namibia-mhaiss-annual-report-2019-2020-ebirth-nprs
 NAM,National Population Register System,Namibia,population,,Ministry of Home Affairs,,2023-12-15-nam-92-000-birth-certificates-issued-for-2023
+NAM,National Population Register,Namibia,population,,,,2025-12-31-lso-monthly-statistical-report-as-of-31-dec-2025
+NAM,National Population Register,Namibia,population,,,,2025-09-30-mus-monthly-statistical-report-unhcr-samco-south-africa-representation-mul
 NER,Registre National de la Population (RNP),NER,population,,ANEI,,2026-08-20-lesahel-tillaberi-etat-civil-identification
 NER,Registre National de la Population (RNP),NER,population,,ANEI,,2026-08-17-niger-dosso-civil-status-tour-aneri-decrees
 NER,Registre National de la Population (RNP),NER,population,,ANEI,,2026-08-12-niger-tahoua-campagne-identite-legale-rnp

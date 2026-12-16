@@ -27,3 +27,6 @@
 {"n": 130, "slug": "2026-12-10-zwe-cabinet-committee-to-probe-high-data-costs", "facts": [], "systems": [], "note": "No share of people using the internet."}
 {"n": 132, "slug": "2026-12-11-zwe-zimbabwe-to-remove-import-duty-on-mobile-devices", "facts": [], "systems": [], "note": "Only a DataReportal figure, which is noted and never used."}
 {"n": 134, "slug": "2026-12-11-zwe-zimbabweans-used-45m-gb-on-whatsapp", "facts": [], "systems": [], "note": "Data traffic volumes only; no share of people using the internet."}
+{"n": 135, "slug": "2026-12-15-zwe-mavetera-cybersecurity-national-security", "facts": [], "systems": [{"system": "Internet penetration figure", "country_label": "internet penetration about 86%, Q2 2026 (minister)", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "The minister's figure is a penetration rate, not a share of people who use the internet."}
+{"n": 136, "slug": "2026-12-13-xsa-maseru-declaration-child-online-protection", "facts": [], "systems": [], "note": "No share of people using the internet is given."}
+{"n": 137, "slug": "2026-12-12-zwe-regulating-ai-zimbabwe-record-of-law", "facts": [], "systems": [], "note": "Only a POTRAZ mobile internet penetration figure, a subscription count."}

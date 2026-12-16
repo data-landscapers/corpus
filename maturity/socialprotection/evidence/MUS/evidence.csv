@@ -1,0 +1,2 @@
+row_id,iso3,sub_indicator,aspect,value,fact,as_of,date_precision,system,class,source_slug,url
+MUS-001,MUS,socialmis,system,inservice,"The minister reports, per L'Express, that the e-Social Security project is launched and that State Age Pension claims are made through the SAP Online platform, with over 11,000 online applications.",2026-12-13,day,e-Social Security / SAP Online,socialmis,2026-12-13-mus-subron-social-security-digitisation,https://fr.allafrica.com/stories/202612130091.html

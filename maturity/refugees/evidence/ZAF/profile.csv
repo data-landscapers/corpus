@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-ZAF,displaced,registration,coverage,documented,2026-09-03,ZAF-007;ZAF-008;ZAF-010;ZAF-011,ZAF-005=underway;ZAF-004=underway;ZAF-003=underway;ZAF-001=underway;ZAF-002=underway;ZAF-009=underway,
-ZAF,displaced,access,coverage,,,,,nothing found
+ZAF,displaced,registration,coverage,documented,2026-09-03,ZAF-007;ZAF-008;ZAF-010;ZAF-011;ZAF-015;ZAF-016;ZAF-019;ZAF-020,ZAF-012=underway;ZAF-005=underway;ZAF-004=underway;ZAF-018=none;ZAF-003=underway;ZAF-001=underway;ZAF-002=underway;ZAF-017=underway;ZAF-009=underway;ZAF-014=none,
+ZAF,displaced,access,coverage,open,2026-11-19,ZAF-013,,
 ZAF,displaced,counted,coverage,,,,,nothing found

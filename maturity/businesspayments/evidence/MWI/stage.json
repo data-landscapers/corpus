@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "MWI-003;MWI-005;MWI-002",
       "gaps": "No source found gives a figure showing half or more of government tenders, contracts or procurement spending run through e-procurement. 562 tenders by October 2026 gives no share, and the PPDA director general says use becomes mandatory from January 2027.",
-      "note": "All ministries must procure through MANePS from April 2026 under a Treasury circular. Its 562 tenders to October 2026 give no share of procurement, so not 5.",
-      "as_at": "2026-12-14"
+      "note": "A Treasury circular made MANePS mandatory from April 2026 (MWI-003). Migration was extended to December 2026 and the regulator has also spoken of January 2027 (MWI-016, MWI-013); no share of procurement is given, so not 5.",
+      "as_at": "2026-12-16"
     }
   ]
 }

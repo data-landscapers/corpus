@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "3",
+      "stage": "4",
       "system": "inservice",
-      "endtoend": "",
+      "endtoend": "endtoend",
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "CPV-001",
-      "gaps": "No source found since October 2023 says e-procurement runs end to end or is required of all public bodies.",
-      "note": "Rebuild, raised from 2: the government's March 2026 note says Central State Administration procedures run through the official e-procurement portal, in place since 2020 (CPV-001, dated to the note), and a new platform was awarded to extend it (CPV-002). Nothing found says it is required of all bodies.",
-      "as_at": "2026-12-14"
+      "stage_sources": "CPV-001;CPV-007",
+      "gaps": "No source found since October 2023 gives a figure showing half or more of government tenders or procurement spending run through e-procurement.",
+      "note": "The procurement regulator said in September 2026 that use of the public procurement portal is mandatory for contracting bodies under the Public Procurement Code. No share of purchasing through it is published, so not 5.",
+      "as_at": "2026-12-16"
     }
   ]
 }

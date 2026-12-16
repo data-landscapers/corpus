@@ -21,12 +21,12 @@ The African Union's Protocol on Social Protection asks for an integrated social 
 | Stage | Countries |
 |---|---|
 | 5 Mature | 1 |
-| 4 Operating | 14 |
-| 3 Established | 14 |
-| 2 Nascent | 6 |
+| 4 Operating | 15 |
+| 3 Established | 15 |
+| 2 Nascent | 5 |
 | 1 Absent | 1 |
 | Unplaced | 7 |
-| No evidence | 11 |
+| No evidence | 10 |
 
 ## Countries
 
@@ -126,6 +126,13 @@ A social programme's system paid beneficiaries electronically in 2024; no source
 
 - The World Bank says 44.4% of AMEN cash transfers are digitalised, with a convention between the Ministry of Social Affairs and the Tunisian Post for digital payment cards tied to an e-wallet ([source, 2024-04-26](https://www.worldbank.org/en/programs/teri/brief/enhancing-the-social-protection-system-to-better-serve-vulnerable-populations)).
 
+### Zambia: 4 Operating
+
+Social Cash Transfers were paid through a national social protection information system in 2026; no system serving several programmes is known.
+
+- The Mafinga District Commissioner's speech says Social Cash Transfer funds are disbursed by digital payment facilitated through the Zambia Integrated Social Protection Information System ([source, 2026-12-14](https://www.lusakatimes.com/2026/12/14/sct-digital-literacy-campaign-launched-in-mafinga/)).
+- The Mafinga District Commissioner's speech says Social Cash Transfer digital payments are facilitated through the Zambia Integrated Social Protection Information System ([source, 2026-12-14](https://www.lusakatimes.com/2026/12/14/sct-digital-literacy-campaign-launched-in-mafinga/)).
+
 ### Angola: 3 Established
 
 A social programme was run on an information system in 2024; no source found reports electronic payment from it.
@@ -174,6 +181,12 @@ A social programme was run on an information system in 2026; no source found rep
 
 - A World Bank SASPP policy note says Mauritania's Tekavoul national safety-net programme runs on its own information system (the Tekavoul information system), whose limited interoperability with the Social Registry delayed the beneficiary list renewal, while the programme made quarterly cash transfers to nearly 138,000 households in June 2026 ([source, 2026-06](https://documents1.worldbank.org/curated/en/099229507202629093/pdf/IDU-435478dd-a19c-4ed7-ba75-1aa272bee8b2.pdf)).
 - Taazour's delegate general says it has a digital database of over 1.5 million citizens and an advanced digital platform through which it provides social assistance to beneficiaries ([source, 2024-09-09](https://ami.mr/fr/archives/253780)).
+
+### Mauritius: 3 Established
+
+State Age Pension claims were made online as an e-Social Security project launched in 2026; electronic payment through it is not known.
+
+- The minister reports, per L'Express, that the e-Social Security project is launched and that State Age Pension claims are made through the SAP Online platform, with over 11,000 online applications ([source, 2026-12-13](https://fr.allafrica.com/stories/202612130091.html)).
 
 ### Morocco: 3 Established
 
@@ -235,12 +248,6 @@ A social security scheme's management information system was being built and tes
 A cash transfer system was in development in 2023 and payments go by mobile money; no system in service is known.
 
 - The World Bank's ISR says the Baxnaano Management Information System is in development, with the national cash transfer MIS indicator marked 'In Progress' ([source, 2023-11-30](https://documents1.worldbank.org/curated/en/099122123073523097/pdf/P17134614ca3f506019183195856ebad001.pdf)).
-
-### Zambia: 2 Nascent
-
-A programme system was being procured in 2025 and cash transfers were paid by mobile money in 2026; no system in service is known.
-
-- The World Bank project paper says procurement of a GBV management information system, to be integrated with the GBV call center and possibly other programme MISs and the national Social Registry, is on-going under GEWEL 2 ([source, 2025-11-10](https://documents1.worldbank.org/curated/en/099111025101519517/pdf/P181391-34653b79-f98e-4c0c-a842-18e4bab01cb6.pdf)).
 
 ### Zimbabwe: 2 Nascent
 
@@ -345,12 +352,6 @@ Nothing found names a social programme management information system or says the
 Not established: Nothing found says how social programmes are administered.
 
 ### Mali: No evidence
-
-Nothing found names a social programme management information system or says there is none, so no stage is set.
-
-Not established: Nothing found says how social programmes are administered.
-
-### Mauritius: No evidence
 
 Nothing found names a social programme management information system or says there is none, so no stage is set.
 

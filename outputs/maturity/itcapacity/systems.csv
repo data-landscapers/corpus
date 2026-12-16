@@ -57,6 +57,7 @@ BFA,CIM,Circuit integre des missions (CIM),staff,,Ministry of Digital Transition
 BFA,e-agréments,e-agréments,staff,web platform,Ministry of Construction,,2026-12-10-bfa-burkina-trois-nouvelles-plateformes-numeriques-pour-simplifier-les-procedures-dans-le-secteur-de-la-construction
 BFA,e-acte construction,e-acte construction,staff,web platform,Ministry of Construction,,2026-12-10-bfa-burkina-trois-nouvelles-plateformes-numeriques-pour-simplifier-les-procedures-dans-le-secteur-de-la-construction
 BFA,plaintes-dénonciations,plaintes-dénonciations,staff,web platform,Ministry of Construction,,2026-12-10-bfa-burkina-trois-nouvelles-plateformes-numeriques-pour-simplifier-les-procedures-dans-le-secteur-de-la-construction
+BFA,RESINA,Burkina Faso,other,,MDTPCE/ANPTIC,,2026-12-14-bfa-resina-retransmission-souverainete-numerique
 BWA,Digital Delta Data Centre,Botswana,other,,Bofinet,,2025-11-25-govt-moves-to-in-house-local-data
 BWA,Digital Delta Data Centre,Digital Delta Data Centre,other,data centre,,,2026-05-06-digital-delta-data-centre-improve-public-service-delivery
 BWA,1Gov-1Citizen,1Gov-1Citizen,other,e-service portal,Ministry of Communications and Innovation,,2026-03-18-botswana-1gov-1citizen-digital-services-act-techafricanews
@@ -96,6 +97,7 @@ CMR,Pridesoft,Pridesoft (pridesoft.cm),staff,Pridesoft,Agence de Régulation des
 COD,Kinshasa government network (GovNet pilot),Kinshasa government network,other,,,,2025-07-18-worldbank-ptn-rdc-mission-appui-aide-memoire
 COD,LOGIRAD,LOGIRAD,other,,DGRAD,,2026-02-06-cod-remise-officielle-des-codes-sources-du-logiciel-logirad-a-la-dgrad
 COD,Portail numérique du Ministère du Portefeuille,Portail du Ministère du Portefeuille,staff,,MRSIT,,2025-08-05-cod-un-portail-numerique-pour-moderniser-le-ministere-du-portefeuille-linn
+COD,Cloud souverain,RDC,other,,Government,,2026-12-12-cod-kibassa-formation-cloud-souverain
 COG,portail e-douanes,e-douanes,other,,Direction générale des douanes et des droits indirects,,2019-02-08-dsi-douaniers-operateurs-sensibilises-e-douanes-dpi
 COG,Déclaration préalable à l'importation (DPI),DPI,other,,Direction générale des douanes et des droits indirects,,2019-02-08-dsi-douaniers-operateurs-sensibilises-e-douanes-dpi
 COG,gouvernement.cg,Congo,other,,Aden,,2024-12-30-cog-adiac-aden-documents-cadres
@@ -445,6 +447,8 @@ RWA,Gov.rw multi-tenant TYPO3 platform,Gov.rw,staff,TYPO3,RISA,,2024-02-01-rwa-f
 RWA,Low-Code/No-Code platform,Low-Code/No-Code platform,staff,Joget,Rwanda Information Society Authority,,2025-01-23-rwa-low-code-no-code-launched-programming-made-easier
 RWA,KUBAKA,KUBAKA (kubaka.gov.rw),staff,,Ministry of Infrastructure with RISA,,2025-04-29-rwa-kubaka-risa-powers-the-future-of-smart-building-services
 RWA,Joget-based low-code platform,Rwanda,other,Joget,government,,2026-12-11-rwa-kfw-tender-low-code-egovernment-platform
+RWA,Data Sharing Platform,Data Sharing Platform,staff,,RISA,,2026-12-15-good-startup-data-starts-with-clear-rules
+RWA,Umucyo,Umucyo,staff,,Rwanda Public Procurement Authority,,2024-06-03-rwa-strengthening-public-procurement-in-africa-a-conversation-with-joyeuse
 SDN,Electronic container tracking system,Sudan,staff,GPS and SIM-based tracking,Customs Authority,,2025-09-01-sdn-customs-launches-electronic-container-tracking-system-at-southern-port
 SDN,electronic customs valuation database,Sudan,staff,Oracle APEX / Oracle 19c,Sudan Customs,,2025-01-07-sdn-sagiapress-customs-valuation-database-launched
 SEN,PRODAP,PRODAP,other,,Sénégal Numérique S.A.,,2026-09-30-sen-kfw-prodap-progress-review
@@ -614,6 +618,7 @@ UGA,Integrated Foreign Affairs System (IFAS),Integrated Foreign Affairs System (
 UGA,e-Government shared infrastructure,shared infrastructure managed by NITA-U,other,,NITA-U,,2026-12-09-uga-undp-rfp-digital-grievance-platform-trade-disputes
 UGA,Parish Development Management Information System,Parish Development Management Information System,other,,,,2026-12-11-uga-national-data-centre-nears-full-capacity-as-ict-sector-faces-sh88b
 UGA,National Backbone Infrastructure,Uganda,other,,government,,2026-12-11-uga-ugandas-public-internet-cost-slashes-by-nearly-90-in-12-years
+UGA,UGhub Systems Integration Platform,UGhub Systems Integration Platform,other,UGhub,NITA-U,,2026-12-14-uga-cipesa-napbhr-digital-rights
 ZAF,Microsoft Sentinel TDR solution,Road Accident Fund,staff,Microsoft Sentinel,Road Accident Fund,,2026-09-14-top-ict-tenders-sita-activity-surge-itweb
 ZAF,SAPS incident management solution,SAPS,staff,,SAPS,,2026-09-14-top-ict-tenders-sita-activity-surge-itweb
 ZAF,Votaquotes e-procurement,Electoral Commission,other,,Electoral Commission,,2026-09-14-top-ict-tenders-sita-activity-surge-itweb
@@ -702,6 +707,8 @@ ZMB,ZPS E-Learning Platform,ZPS E-Learning Platform,staff,,Zambia Police Service
 ZMB,SMART Zambia Institute,SMART Zambia Institute,other,,Government of Zambia,,2026-12-01-zmb-zambia-climbs-31-places-to-rank-fifth-in-africa-in-un-e-govt-index
 ZMB,Smart Office Management System,Smart Office Management System,staff,shared cloud or on-premises,Smart Zambia Institute,,2026-12-04-zmb-lusakatimes-smart-office-system-caa-commissioned
 ZMB,Government Service Bus,Government Service Bus,staff,,,,2026-12-11-zmb-zema-fully-digital-service-platform
+ZMB,eZEMA,eZEMA,other,Government Service Bus,Zambia Environmental Management Agency,,2026-12-13-zmb-zema-ezema-revenue-target-2027
+ZMB,Zambia Immigration Management System,Zambia Immigration Management System (ZIMS),other,,,,2026-12-12-zmb-zcsa-statement-immigration-system-security
 ZWE,ZRP ICT infrastructure,ZRP ICT infrastructure,staff,,Zimbabwe Republic Police ICT Directorate,,2024-03-14-zwe-zrp-support-sections-ict-directorate
 ZWE,Citizen Engagement and Scoring Platform,Citizen Engagement and Scoring Platform,other,,Ministry of Local Government and Public Works (launched by the President),,2026-06-19-hit-lads-africa-citizen-engagement-platform
 ZWE,Government Internet Service Provider (GISP),GISP,staff,,Government of Zimbabwe,,2026-01-01-zwe-gisp-about

@@ -22,3 +22,4 @@
 {"n": 75, "slug": "2026-12-08-mwi-35pc-civil-servants-unpaid-hcm", "facts": [], "systems": [], "note": "No health information system stated."}
 {"n": 76, "slug": "2026-12-07-mwi-hcm-payroll-delay-december-promise", "facts": [], "systems": [], "note": "Payroll delay story; no health information system stated."}
 {"n": 78, "slug": "2026-12-12-mwi-psrims-public-sector-reform-progress-portal", "facts": [], "systems": [], "note": "Says nothing on health information systems."}
+{"n": 79, "slug": "2026-12-12-mwi-mwapata-food-systems-dashboard-rfp", "facts": [], "systems": [{"system": "DHIS2", "country_label": "Malawi", "class": "other", "platform": "DHIS2", "owner": "", "tiers": ""}], "note": "DHIS2 is named only as an existing government system to import from; nothing on national health reporting through it."}

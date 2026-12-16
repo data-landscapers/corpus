@@ -76,7 +76,7 @@ Statistics from education records were published twice in three years, the lates
 
 ### Cote d'Ivoire: 4 Operating
 
-Civil registration statistics were published in 2025 and again in 2026; no other administrative source is known to be published.
+Civil registration yearbooks appeared in 2025 and 2026, and a first local authority accounts yearbook in 2026; no third source was found.
 
 - The Ministry of the Interior and Security officially presented the Annuaire statistique d'état civil 2024 and its analysis report on 30 June 2025, covering births, adoptions, marriages, divorces and deaths registered in 2024 ([source, 2025-06-30](https://www.fratmat.info/article/2635039/economie/annuaire-statistique-detat-civil-de-lannee-2024-le-taux-denregistrement-des-naissances-dans-les-delais-en-nette-regression)).
 - The 2025 yearbook covers births, adoptions, marriages, divorces and deaths registered in civil status ([source, 2026-07-31](https://www.aip.ci/cote-divoire-aip-le-taux-denregistrement-annuel-des-naissances-progresse-a-576-en-2025-contre-547-en-2022-officiel/)).

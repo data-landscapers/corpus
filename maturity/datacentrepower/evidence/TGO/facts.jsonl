@@ -5,3 +5,4 @@
 {"n": 16, "slug": "2026-11-27-nga-nigeria-and-togo-sign-mou-twinned-data-park", "facts": [], "systems": [], "note": "Planned data park; no data centre in service and no power supply or PUE stated for Togo."}
 {"n": 18, "slug": "2026-11-10-tgo-politique-de-protection-des-donnees", "facts": [], "systems": [{"system": "centre de données national", "country_label": "Togo", "class": "datacentre", "platform": "", "owner": "", "tiers": ""}], "note": "Nothing on the power or water supply of a data centre."}
 {"n": 19, "slug": "2026-12-10-tgo-lome-data-center-occupe-a-45-pour-cent", "facts": [], "systems": [], "note": "No power supply, PUE or water figure for the data centre."}
+{"n": 20, "slug": "2026-12-15-africa-data-centre-talent-gap", "facts": [], "systems": [], "note": "Nothing on data centre power or water."}

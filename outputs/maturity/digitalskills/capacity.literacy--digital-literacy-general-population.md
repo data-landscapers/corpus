@@ -264,10 +264,11 @@ A national digital-skills programme was under way in 2026; how many it trained i
 
 ### Gabon: 2 Nascent
 
-The digital ministry launched free online digital-skills courses in 2024; a count of people trained has not been found.
+A state agency programme certified 110 young people in December 2026; training in two or more places has not been found.
 
+- GabonReview reports that 110 young Gabonese received network and cybersecurity certificates as the first cohort of the Africa DigiEmpower programme run by the state agency ANINF with Cybastion, part of a June 2025 pledge to train 1,000 ([source, 2026-12-15](https://www.gabonreview.com/cybersecurite-et-reseaux-110-jeunes-gabonais-certifies-par-laninf-et-cybastion/)).
+- The national digital infrastructure agency ANINF, with Cybastion, launched the first free certified digital-skills and cybersecurity cohort of 150 young Gabonese in Libreville on 13 April 2026, within a commitment to train 1,000 under DigiEmpower ([source, 2026-04-13](https://agpgabon.ga/gabon-numerique-ouverture-de-formations-gratuites-pour-150-jeunes-gabonais/)).
 - Gabonmediatime reports the Ministry of Digital Economy, with UNESCO and two universities, launched the Global Skills Academy on 15 October 2024, offering 2,000 free certified digital courses to Gabonese learners, young women, vulnerable people and civil servants; no number trained is given ([source, 2024-10-15](https://gabonmediatime.com/gabon-lancement-officiel-de-la-campagne-academie-mondiale-des-competences/)).
-- Under the 2 March 2026 MoU with Smart Africa, the Smart Africa Digital Academy is to be deployed in Gabon with training for young people, professionals and entrepreneurs, coordinated by the Ministry of Digital Economy ([source, 2026-03-02](https://www.gabonreview.com/le-gabon-sallie-a-smart-africa-pour-former-les-talents-du-numerique/)).
 
 ### Gambia: 2 Nascent
 

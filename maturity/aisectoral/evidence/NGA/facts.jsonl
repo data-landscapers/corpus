@@ -234,3 +234,9 @@
 {"n": 1004, "slug": "2026-12-12-nga-nitda-coordinating-digital-cooperation", "facts": [], "systems": [], "note": "No AI tool in a public sector system is stated."}
 {"n": 1005, "slug": "2025-11-19-crs-1601-2025014510-01-2025-nigeria-ai-scaling-hub-implementation", "facts": [], "systems": [{"system": "Nigeria AI Scaling Hub", "country_label": "Nigeria", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "A donor commitment to establish a platform; no AI tool or public body is named."}
 {"n": 1006, "slug": "2025-11-11-crs-1601-2025014349-03-2025-ai-advisory-digital-green-farmer-chat", "facts": [], "systems": [{"system": "Farmer.Chat", "country_label": "Nigeria", "class": "other", "platform": "", "owner": "Digital Green", "tiers": ""}], "note": "A donor commitment to an NGO-delivered advisory service; no public body is named as building or using it."}
+{"n": 1009, "slug": "2026-12-15-africa-data-centre-talent-gap", "facts": [], "systems": [], "note": "No sectoral AI tool stated."}
+{"n": 1010, "slug": "2026-12-15-flutterwave-asia-nuvion-techmoran", "facts": [], "systems": [], "note": "Private company news with no public-sector AI."}
+{"n": 1012, "slug": "2026-12-15-nga-huawei-qore-ai-financial-services-cloud", "facts": [], "systems": [], "note": "A company's product for private finance, with no public body."}
+{"n": 1013, "slug": "2026-12-15-nga-india-innovation-accelerator-ai-fintech", "facts": [], "systems": [], "note": "AI in health and agriculture is only a suggested partnership."}
+{"n": 1014, "slug": "2026-12-15-nga-inec-final-voters-register-removes-invalid-names", "facts": [], "systems": [], "note": "No AI tool in a sector system stated."}
+{"n": 1015, "slug": "2026-12-15-nigeria-shortage-data-protection-lawyers", "facts": [], "systems": [], "note": "No AI tool in a public sector system is stated."}

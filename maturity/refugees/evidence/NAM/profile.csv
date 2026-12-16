@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-NAM,displaced,registration,coverage,documented,2025,NAM-002;NAM-004,NAM-001=underway;NAM-003=underway,
-NAM,displaced,access,coverage,,,,,nothing found
+NAM,displaced,registration,coverage,documented,2026-05,NAM-002;NAM-004;NAM-005;NAM-006;NAM-009;NAM-012,NAM-008=underway;NAM-001=underway;NAM-003=underway;NAM-011=underway,
+NAM,displaced,access,coverage,open,2025-10-09,NAM-007;NAM-010,,
 NAM,displaced,counted,coverage,,,,,nothing found

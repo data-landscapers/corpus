@@ -51,3 +51,14 @@ TZA,016,reported,reported,revalued: system:inservice,"Bill's ruling 221, 2026-12
 UGA,006,reported,reported,revalued: system:inservice,"Bill's ruling 221, 2026-12-14: question 4 needs a figure showing half or more of government tenders, contracts or procurement spending run through the system; the count gives no share of tenders, contracts or spending"
 ZAF,007,reported,reported,revalued: system:inservice,"Bill's ruling 221, 2026-12-14: question 4 needs a figure showing half or more of government tenders, contracts or procurement spending run through the system; the count gives no share of tenders, contracts or spending"
 ZMB,003,reported,reported,revalued: system:inservice,"Bill's ruling 221, 2026-12-14: question 4 needs a figure showing half or more of government tenders, contracts or procurement spending run through the system; the count gives no share of tenders, contracts or spending"
+CAF,003,system,inservice,classed other,"Stage 4c 2026-12-16: a procurement directorate's website offering a few notices for download is not an e-procurement system"
+GIN,007,endtoend,endtoend,revalued: system:inservice,"Stage 4c 2026-12-16: the regulator says use of Telemo is compulsory but not for whom, and accounts of September and November 2026 describe the stages as still to move onto it"
+SLE,017,endtoend,endtoend,revalued: system:inservice,"Stage 4c 2026-12-16: terms of use listing what the platform is for do not say e-procurement runs from tender to award, and only publication modules are launched"
+SSD,003,system,inservice,revalued: system:underway,Stage 4c 2026-12-16: a circular requiring publication on the tender portal does not say tenders are published there
+SSD,004,endtoend,endtoend,revalued: system:underway,"Stage 4c 2026-12-16: a duty to publish plans, tenders and awards on a portal is not e-procurement running to award"
+SSD,005,system,inservice,revalued: system:underway,Stage 4c 2026-12-16: a restated publication requirement does not say tenders are published on the portal
+SSD,006,endtoend,endtoend,revalued: system:underway,Stage 4c 2026-12-16: a duty to publish on the portal is not e-procurement running to award
+SWZ,005,system,inservice,revalued: system:underway,Stage 4c 2026-12-16: digital publishing of notices with no system named is not a system in service
+TGO,003,system,underway,classed other,"Stage 4c 2026-12-16: preparatory consultancies and a project presentation are not a system procured, built or piloted, as for TGO-001 and TGO-002"
+TGO,004,system,underway,classed other,"Stage 4c 2026-12-16: preparatory consultancies and a project presentation are not a system procured, built or piloted, as for TGO-001 and TGO-002"
+TGO,005,system,underway,classed other,"Stage 4c 2026-12-16: preparatory consultancies and a project presentation are not a system procured, built or piloted, as for TGO-001 and TGO-002"

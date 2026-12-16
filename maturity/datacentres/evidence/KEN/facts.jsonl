@@ -251,3 +251,6 @@
 {"n": 587, "slug": "2026-12-10-why-life-saving-cell-broadcast-warnings-still-fail-to-reach-african-ph", "facts": [], "systems": [], "note": "Cell broadcast warning column; states nothing about a data centre for hire or a cloud region."}
 {"n": 590, "slug": "2026-12-11-xea-pisani-op-ed-eac-single-digital-market", "facts": [], "systems": [], "note": "No data centre in the country named."}
 {"n": 594, "slug": "2026-12-13-ken-igf-2026-africa-ai-governance-preview", "facts": [], "systems": [], "note": "Data centres are mentioned only as an African investment theme; none in Kenya is named."}
+{"n": 597, "slug": "2026-12-15-ken-kictanet-igf-2026-opens-nairobi-permanent-forum", "facts": [], "systems": [], "note": "A national data centre at Konza is named but not said to rent to others."}
+{"n": 598, "slug": "2026-12-15-ken-kictanet-igf-2026-youth-summit-ai-governance", "facts": [], "systems": [], "note": "No Kenyan data centre stated."}
+{"n": 600, "slug": "2026-12-15-kenya-un-african-role-global-ai-rules", "facts": [], "systems": [{"system": "National Data Centre, Konza Technopolis", "country_label": "Kenya", "class": "datacentre", "platform": "", "owner": "government", "tiers": "Tier III"}], "note": "A Tier III national data centre is stated but not that it rents to other organisations."}

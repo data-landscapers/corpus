@@ -12,9 +12,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GMB-002",
-      "gaps": "A source found says the tax system is run largely by hand.",
-      "note": "Counted from the four questions by study-ladder-coresystems.py.",
-      "as_at": "2026-12-03"
+      "gaps": "Sources differ on tax: in June 2026 the revenue authority called domestic tax administration largely manual, and in December 2026 it listed ITAS among its digital tools without a start date. No source found says the payroll runs on a computer system.",
+      "note": "The financial management system was in use in 2026, so stage 2. The December 2026 mention of ITAS gives no start date, so tax is still read as manual, and nothing is held on the payroll.",
+      "as_at": "2026-12-16"
     }
   ]
 }

@@ -83,6 +83,7 @@ COD,2026-11-09-cod-wacs-cable-repairs-enter-critical-phase,,2026-11-12
 COD,2026-11-27-xaf-when-essential-services-go-offline-africa-s-digital-vulnerabilities,,2026-11-29
 COD,2026-12-08-cod-margins-id-group-15-year-identity-contract,,2026-12-13
 COD,2026-12-11-cod-conomie-numrique-augustin-kibassa-maliba-visite-le-centre-de-donnes-ra,,2026-12-13
+COD,2026-12-12-cod-kibassa-formation-cloud-souverain,,2026-12-16
 COG,2024-03-02-cog-linkedin-arpce-datacenter-pointe-noire-pca,,2026-10-19
 COG,2026-09-02-mpten-data-center-national,,2026-10-19
 COG,2026-11-08-congo-ins-mtn-digitalise-national-statistics,,2026-11-12
@@ -120,6 +121,7 @@ DZA,2026-10-04-dza-dzwatch-akbou-i-cloud-sovereign-data-center,,2026-11-29
 DZA,2026-10-22-dza-communique-retrait-definitif-de-lautorisation-de-cloud-computing-de-da,,2026-11-29
 DZA,2026-11-19-dza-dzwatch-crcc-huawei-290m-national-data-centre,,2026-11-29
 DZA,2026-11-27-xaf-when-essential-services-go-offline-africa-s-digital-vulnerabilities,,2026-11-29
+DZA,2026-12-14-dza-echo-souverainete-numerique-centres-de-donnees,,2026-12-16
 EGY,2024-04-28-egypt-government-data-cloud-computing-center-p1-inauguration,,2026-10-19
 EGY,2024-12-15-egy-central-bank-of-egypt-completes-the-annual-drill-for-business-continui,,2026-11-12
 EGY,2024-12-21-egy-supreme-cybersecurity-council-approves-key-controls,,2026-11-12
@@ -168,7 +170,9 @@ GHA,2026-11-27-xaf-when-essential-services-go-offline-africa-s-digital-vulnerabi
 GHA,2026-11-30-gha-the-architecture-of-control-how-ghana-can-secure-its-digital-and-finan,,2026-12-13
 GHA,2026-12-04-gha-ghanas-banks-digitised-faster-than-theyre-secured-a-warning,,2026-12-13
 GHA,2026-12-08-cod-margins-id-group-15-year-identity-contract,,2026-12-13
+GHA,2026-12-11-gha-mtn-outage-compensation-package-ussd-anomaly,,2026-12-16
 GHA,2026-12-11-gha-nca-to-inspect-mtn-data-centre-network-resilience-after-outage,,2026-12-13
+GHA,2026-12-14-beyond-the-cyberattack-what-ghanas-banking-disruptions-reveal-about-cy,,2026-12-16
 GIN,2025-08-29-gin-emedia-datacenter-backup,,2026-10-19
 GIN,2026-09-28-gin-avis-d-engagement-precoce-du-marche-projet-de-transformation-numerique,,2026-11-29
 GIN,2026-10-20-gin-la-guinee-a-lheure-de-lia-moderniser-letat-avant-que-la-technologie-ne,,2026-11-12
@@ -233,6 +237,7 @@ MDG,2026-04-09-soff-madagascar-soff-investment-phase-annual-narrative-report-202
 MDG,2026-07-30-stellarix-triple-iso-certification,,2026-10-19
 MDG,2026-08-31-hodi-pra-manage-offsite-backup,,2026-10-19
 MDG,2026-12-10-mdg-finance-ministry-cyberattack,,2026-12-13
+MDG,2026-12-14-mdg-financial-institutions-cyber-alert,,2026-12-16
 MLI,2022-01-01-itu-cadre-icp-gouvernement-mali-centres-de-donnees,,2026-10-19
 MLI,2025-05-21-mli-audit-de-la-conformite-des-plans-de-continuite-et-de-reprise-d-activit,,2026-11-12
 MLI,2025-06-05-mli-acquisition-et-dotation-en-materiels-informatique-ainsi-que-le-recrute,,2026-11-12
@@ -404,6 +409,7 @@ SLE,2025-12-01-sierra-leone-mocti-orange-bo-data-centre-commissioned,,2026-10-19
 SLE,2025-12-02-orange-bo-datacenter-figures-wearetech,,2026-10-19
 SLE,2025-12-02-sle-orange-sierra-leone-launches-bo-data-centre-to-boost-connectivity-and,,2026-11-12
 SLE,2025-12-08 Orange launches backup data center in Sierra Leone (Bo),,2026-10-19
+SLE,2025-12-08-sle-salone-egp-terms-and-conditions-of-use,,2026-12-16
 SLE,2026-01-07-nppa-inspects-e-procurement-data-center-ahead-of-full-system-rollout,,2026-10-19
 SLE,2026-10-16-sle-afcom-data-center-colocation,,2026-10-19
 SLE,2026-10-16-sle-mof-dfmst-tier-iii-data-centre-co-location,,2026-10-19
@@ -477,6 +483,7 @@ TZA,2026-06-19-tza-the-cybercrimes-protection-of-critical-information-infrastruc
 TZA,2026-07-10-tza-eac-intensifies-efforts-towards-a-regional-instant-payment-network-as,,2026-11-12
 TZA,2026-11-17-tza-serikali-yaimarisha-uwezo-wa-kituo-cha-taifa-cha-kuhifadhi-data,,2026-11-29
 TZA,2026-12-11-tza-experts-secure-digital-future,,2026-12-13
+TZA,2026-12-15-tza-mandatory-electronic-payments-order-readiness,,2026-12-16
 UGA,2020-12-14-ventureburn-raxio-uganda-uptime-tier-iii-certification,,2026-10-19
 UGA,2024-07-20-uga-mass-it-outage-crowdstrike-update,,2026-11-12
 UGA,2024-08-12 Liquid Intelligent Technologies launches Azure Stack in Uganda,,2026-10-19
@@ -522,6 +529,8 @@ ZAF,2026-12-07-zaf-itweb-transnet-cyber-incident-supply-chain-backlogs,,2026-12-
 ZAF,2026-12-07-zaf-transnet-begins-restoring-port-operations,,2026-12-13
 ZAF,2026-12-08-zaf-transnet-port-terminals-resumes-container-operations,,2026-12-13
 ZMB,2023-01-01-review-of-operations-and-management-of-smart-zambia-national-assembly,,2026-10-19
+ZMB,2025-06-24-zmb-zppa-enhances-e-gp-system-to-boost-efficiency-and-transparency,,2026-12-16
+ZMB,2025-08-11-zmb-request-for-expression-of-interest-eoi-consultancy-services-for-the-pr,,2026-12-16
 ZMB,2025-08-13-onap-backup-solution-national-coordinating-office-nao,,2026-10-19
 ZMB,2025-10-07-zmb-zambia-new-laws-to-strengthen-cybersecurity-and-cybercrime-capacities,,2026-12-13
 ZMB,2025-11-10-zambia-gewel2-additional-financing-project-paper,,2026-10-19

@@ -78,3 +78,6 @@
 {"n": 350, "slug": "2026-12-11-zwe-zimbabweans-used-45m-gb-on-whatsapp", "facts": [], "systems": [], "note": "No electronic payment of taxes or fees stated."}
 {"n": 351, "slug": "2026-12-12-civ-rapdp-bureau-assinie-plan-action-2026-2029", "facts": [], "systems": [], "note": "Nothing on electronic tax or fee payment."}
 {"n": 352, "slug": "2026-12-13-xaf-adeniyi-interconnected-border-systems-cpact", "facts": [], "systems": [], "note": "Named only for the Beitbridge border post visit; nothing on electronic revenue payment."}
+{"n": 353, "slug": "2026-12-15-zimbabwe-data-price-gap", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes or fees."}
+{"n": 354, "slug": "2026-12-13-zwe-zinara-one-stop-compliance-disc", "facts": [], "systems": [{"system": "ZINARA electronic wallet", "country_label": "Zimbabwe", "class": "revenue", "platform": "e-wallet", "owner": "ZINARA", "tiers": ""}], "note": "ZINARA's e-wallet for vehicle fees is planned for 2027; nothing stated as piloted, contracted or in service."}
+{"n": 355, "slug": "2026-12-12-zwe-regulating-ai-zimbabwe-record-of-law", "facts": [], "systems": [], "note": "No tax or fee payment is mentioned."}

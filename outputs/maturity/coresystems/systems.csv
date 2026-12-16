@@ -40,6 +40,7 @@ BWA,Vehicle Registration and Driver Licensing,Vehicle Registration and Driver Li
 BWA,GABS and FMIS,Government Accounting and Budgeting System; Financial Management Information System,other,,Ministry of Finance,,2025-11-04-bwa-dailynews-tax-reforms-e-vat-invoicing
 BWA,GABS,Botswana,core,,Ministry of Finance,,2024-08-27-bwa-government-commits-to-address-gabs-challenges
 BWA,Lekgetho Live,Lekgetho Live,core,,Botswana Unified Revenue Service,,2026-11-06-bwa-botswana-tax-agency-issues-public-notice-on-vat-system-improvements-fo
+BWA,National Fuel Management System,Botswana,other,,Botswana Energy Regulatory Authority,,2026-12-14-bwa-bera-ministry-national-fuel-management-system
 CAF,Progiciel e-Tax,e-Tax,other,,Ministry of Finance and Budget,Document lists accelerating its implementation as a priority action; does not state it is in use.,2025-03-26-car-plan-e-finances-publiques-note-cadrage
 CAF,SIM_ba,SIM_ba,other,,Ministry of Finance and Budget,,2025-03-26-car-plan-e-finances-publiques-note-cadrage
 CAF,SIGMAP,SIGMAP,other,,Ministry of Finance and Budget,"Procurement management system, to be set up.",2025-03-26-car-plan-e-finances-publiques-note-cadrage
@@ -52,6 +53,8 @@ CAF,e-Tax,RCA,core,,DGID,,2025-06-05-caf-le-fmi-annonce-un-nouveau-decaissement-
 CAF,Centre de traitement des donnees criminelles,"Criminal data processing centre, Bangui",other,,Ministry of Interior and Public Security,,2026-10-08-caf-un-centre-de-donnees-criminelles-pour-renforcer-la-lutte-contre-la-cri
 CAF,e-Tax,Central African Republic,core,,Ministry of Finance and Budget,,2025-03-27-caf-centrafrique-malgre-la-mauvaise-connectivite-du-pays-les-autorites-opt
 CAF,Sim_Ba,Central African Republic,other,,Ministry of Finance and Budget,,2025-03-27-caf-centrafrique-malgre-la-mauvaise-connectivite-du-pays-les-autorites-opt
+CAF,SIMBA,CAF,core,,Ministry of Finance and Budget,,2026-07-30-caf-implementation-status-results-report-car-public-sector-digital-governa
+CAF,SIMBA,SIMBA government financial management system,core,,Ministry of Finance,,2025-06-27-caf-implementation-status-results-report-car-public-sector-digital-governa
 CIV,Système d'information budgétaire (DSIB),Système d'information budgétaire/DSIB,core,,Ministère des Finances et du Budget,national,2023-12-18-civ-2024-322-78011202283
 CIV,SIGFIP (Système Intégré de Gestion des Finances Publiques),SIGFIP,core,,SNDI (Société Nationale de Développement Informatique),national,2014-12-16-marcopolis-sndi-ceo-interview-egovernment-cote-divoire
 CIV,SIGMAP (Système Intégré de Gestion des Marchés Publics),SIGMAP,other,,SNDI (Société Nationale de Développement Informatique),national,2014-12-16-marcopolis-sndi-ceo-interview-egovernment-cote-divoire
@@ -189,6 +192,8 @@ ETH,SIGTAS,Standard Integrated Government Tax Administration System,core,Java,Mi
 ETH,IFMIS,Ethiopia,core,,Ministry of Finance,,2026-01-14-eth-gambella-university-launches-ifmis
 ETH,IFMIS,Ethiopia,core,,Ministry of Finance,,2025-11-19-eth-ethiopia-and-development-partners-relaunch-public-financial-management
 ETH,digital excise tax stamp system,digital excise tax stamp system,other,,Ministry of Revenues,,2026-12-06-eth-mor-set-to-launch-digital-excise-stamp-system-this-month
+ETH,IFMIS,Integrated Financial Management System,core,,,,2025-04-01-eth-strengthening-public-procurement-in-ethiopia-successes-challenges-and
+ETH,Tax System,Tax System,core,,,,2025-04-01-eth-strengthening-public-procurement-in-ethiopia-successes-challenges-and
 GAB,Système Intégré de Gestion des Ressources Humaines (SIGRH),SIGRH,other,,Ministère de la Fonction Publique et du Renforcement des Capacités,central,2026-10-13-gab-fonction-publique-sigrh-preparatifs
 GAB,Solde,Solde (payroll),other,,,,2026-10-13-gab-fonction-publique-sigrh-preparatifs
 GAB,SIGRH,"Système intégré de gestion des ressources humaines et de la paie (SIGRH), being advanced, not stated as in use",other,,,,2026-08-31-wearetech-gabon-rwanda-digital-transformation
@@ -220,6 +225,10 @@ GAB,SIGFIP,Gabon,core,Treasury data centre,Ministry of Budget / ANINF,,2026-01-1
 GAB,eGabon-SIS,Gabon,other,,Ministry of Health,,2026-06-24-gab-egabon-sis-une-reussite-collective-portee-par-l-expertise-technique-na
 GAB,SIGRH,Gabon,other,,Ministry of the Civil Service,,2026-11-19-gab-gabon-digital-sigrh-midterm-review
 GAB,SIGRH,Système Intégré de Gestion des Ressources Humaines (SIGRH),other,,Ministère de la Fonction Publique et du Renforcement des Capacités,,2026-12-10-gab-sigrh-hackathon-fonction-publique
+GAB,SIGFIP (Système d'information intégré de gestion des finances publiques),SIGFIP,other,,Ministry of Economy,,2025-12-22-gab-sigfip-une-revolution-numerique-programmee-pour-janvier-2026
+GAB,système d'information de la Solde,Gabon,core,,,,2026-12-14-gabon-sigrh-systeme-numerique-agents-publics
+GAB,système d'information du Budget,Gabon,core,,,,2026-12-14-gabon-sigrh-systeme-numerique-agents-publics
+GAB,Système intégré de gestion des ressources humaines (SIGRH),"Gabon (planned, operational 2027)",other,,Ministère de la Fonction publique,,2026-12-14-gabon-sigrh-systeme-numerique-agents-publics
 GHA,Integrated Tax Administration System (ITAS),Integrated Tax Administration System (ITAS),core,,Ghana Revenue Authority,,2026-08-20-ghana-news-gra-working-resolve-intermittent-tax-payment
 GHA,Ghana Integrated Tax Management and Information System (GITMIS),Ghana Integrated Tax Management and Information System (GITMIS),core,,Ghana Revenue Authority,,2026-08-20-ghana-news-gra-working-resolve-intermittent-tax-payment
 GHA,Integrated Customs Management System (ICUMS),Integrated Customs Management System (ICUMS),other,,Ghana Revenue Authority,,2026-08-20-ghana-news-gra-working-resolve-intermittent-tax-payment
@@ -279,6 +288,10 @@ GMB,Integrated Tax Administration System (ITAS),ITAS,other,,Gambia Revenue Autho
 GMB,InTouch revenue monitoring and payments platform,Gambia,other,InTouch,Ministry of Finance and Economic Affairs / GRA,,2026-10-31-gmb-senegalese-fintech-intouch-signs-10-year-partnership-with-gambia-to-st
 GMB,GRA Revenue Collection Dashboard (prototype),Gambia,other,,Gambia Revenue Authority,,2026-09-21-gmb-gnnliberia-lra-gra-revenue-dashboard
 GMB,Electronic Invoicing System,Electronic Invoicing System,other,,Gambia Revenue Authority,,2026-12-10-gmb-gra-electronic-invoicing-system-vat
+GMB,Telecom revenue assurance system,revenue assurance initiative (SICPA with Global Voice),other,,Gambia Revenue Authority,,2026-12-15-lbr-gambia-revenue-chief-digital-collection-lra-visit
+GMB,Revenue monitoring dashboard,dashboard adapted from the Liberia Revenue Authority's,other,,Gambia Revenue Authority,,2026-12-15-lbr-gambia-revenue-chief-digital-collection-lra-visit
+GMB,ASYCUDA World,Gambia (customs),other,ASYCUDA,Gambia Revenue Authority,,2026-12-14-gmb-gra-commissioner-warns-clearing-agents
+GMB,ITAS,The Gambia,core,,Gambia Revenue Authority,,2026-12-14-gmb-cg-credits-barrow-gra-digital-reforms
 GNB,National GovCloud for Guinea-Bissau,GNB,other,,MTTED / WARDIP,,2026-03-17-worldbank-wardip-p176932-procurement-plan-guinea-bissau
 GNB,Interoperability and data exchange platforms (WARDIP-F-006-2024),GNB,other,,WARDIP,,2026-03-17-worldbank-wardip-p176932-procurement-plan-guinea-bissau
 GNB,SIGFiP,GNB,core,,Ministério das Finanças,,2025-12-01-mef-guine-bissau-oge-2026
@@ -330,6 +343,10 @@ KEN,IFMIS,Kenya,other,,Government of Kenya,,2026-11-04-ken-nyota-agpo-digital-tr
 KEN,iTax,Kenya,core,,Kenya Revenue Authority,,2024-07-30-ken-stamp-duty-payments-simplified-by-ardhipay
 KEN,IFMIS,Integrated Financial Management Information System,core,Oracle,National Treasury,national; county,2024-01-01-ken-kenya-country-case-digital-pfm
 KEN,iTax,KEN,core,,Kenya Revenue Authority,,2025-11-08-ken-explainer-how-kra-will-use-ai-tools-to-validate-taxes-detect-fraudulen
+KEN,eTIMS,Kenya,core,,Kenya Revenue Authority,,2026-12-13-ken-kra-etims-mobile-money-merchant-link
+KEN,Integrated Financial Management System (IFMIS),Kenya,core,,,,2026-12-13-ken-kra-etims-mobile-money-merchant-link
+KEN,IFMIS,Kenya,core,,,,2026-06-17-ken-treasury-cs-defends-e-gp-rollout-citing-improved-transparency-efficien
+KEN,KRA iTax,Kenya,core,,Kenya Revenue Authority,,2026-06-17-ken-treasury-cs-defends-e-gp-rollout-citing-improved-transparency-efficien
 LBR,IFMIS,IFMIS,core,,Ministry of Finance and Development Planning,,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for
 LBR,integrated tax administration system,integrated tax administration system components (revenue administration systems),other,,,,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for
 LBR,customs management information system,customs management information system,other,,,,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for
@@ -342,6 +359,8 @@ LBR,Telecommunications traffic monitoring platform (TIA concession; NUMTEL propo
 LBR,Liberia Integrated Tax Administration System (LITAS),Liberia,other,,Liberia Revenue Authority,,2025-08-21-lbr-lra-trains-staff-on-new-digital-tax-payment-system
 LBR,Budget Management System (BMS),Liberia,other,vendor RoviaGate Technology,Ministry of Finance and Development Planning,,2024-06-03-lbr-liberia-frontpageafrica-s-latest-investigation-unveils-procurement-bre
 LBR,LITAS,Liberia,other,,Liberia Revenue Authority,,2026-04-15-lbr-lra-hosts-first-digital-symposium-to-showcase-technology-driving-tax-c
+LBR,LRA revenue monitoring dashboard,dashboard integrating Customs and Domestic Taxes,other,,Liberia Revenue Authority,,2026-12-15-lbr-gambia-revenue-chief-digital-collection-lra-visit
+LBR,national E-Procurement platform,Liberia,other,,Public Procurement and Concessions Commission,,2026-08-12-liberia-sierra-leone-digital-transformation-cooperation
 LBY,Libya e-payment system (card/POS),e-payment system,other,,Central Bank of Libya,,2026-05-27-cbl-epayment-system-crash-2m-pos-libyaherald
 LBY,LYPay,LYPay,other,,,,2026-03-03-cbl-record-epayment-qr-launch-alwasat
 LBY,OnePay,OnePay,other,,,,2026-03-03-cbl-record-epayment-qr-launch-alwasat
@@ -369,6 +388,7 @@ LSO,Resource Link,Resource Link,other,,,"old HR system, data to migrate to HRMIS
 LSO,Integrated Revenue Management System (IRMS),Integrated Revenue Management System,other,,,named in acronym list only,2023-12-22-world-bank-lesotho-public-sector-foundations-service-delivery-pad
 LSO,e-Taxation Platform (e-Filing),RSL e-Taxation Platform,core,,Revenue Services Lesotho,central,2025-02-06-lesotho-rsl-e-taxation-platform-guide
 LSO,government financial system,government financial system,core,,Government of Lesotho,,2026-08-02-government-launches-interim-csirt-to-guard-lesothos-digital-systems
+LSO,Electronic Government Procurement (e-GP) System,Lesotho (consultancy tendered),other,,Ministry of Finance and Development Planning,,2025-11-04-lso-selibeng-mofdp-egp-readiness-consultancy-eoi
 MAR,Court of Cassation official website,Morocco,other,,Court of Cassation,,2026-08-07-morocco-court-cassation-website-outage
 MAR,Mahakim digital platform,Morocco,other,,,,2026-08-07-morocco-court-cassation-website-outage
 MAR,National digital identity wallet,Morocco national digital identity wallet,other,,Ministry of Digital Transition and Administrative Reform,,2026-02-13 Morocco signs agreements with iDakto and ShareID for national digital identity wallet
@@ -413,10 +433,14 @@ MOZ,e-SISTAFE,e-SISTAFE,core,,CEDSIF,,2026-09-01-moz-cedsif-modulos-e-sistafe
 MOZ,e-Tributação,e-Tributação,core,,CEDSIF,,2026-09-01-moz-cedsif-modulos-e-sistafe
 MOZ,e-SISTAFE,e-SISTAFE,core,,CEDSIF,,2024-12-09-moz-e-sistafe-passa-a-ser-ferramenta-de-auditoria
 MOZ,Integrated System for Tax Administration,Mozambique,other,,Ministry of Communications and Digital Transformation and Ministry of Finance,,2026-12-01-moz-cabinet-tax-system-ppp-data-governance-policy
+MOZ,e-SISTAFE,Mozambique,core,,,,2026-11-26-moz-governo-reforca-compromisso-com-a-boa-gestao-dos-recursos-publicos
+MOZ,Centralized State Procurement system,Mozambique,other,,,,2026-10-08-moz-government-announces-plan-to-pay-its-81-3-billion-meticais-debt-to-sup
 MRT,RIAD,Réseau Intranet Administratif haut Débit,other,,Ministère de la Transformation Numérique et de la Modernisation de l'Administration,,2024-09-20-mtnima-riad-reseau-intranet-administratif-haut-debit
 MRT,public finance management platform,plateformes pour la gestion des finances publiques,other,,,,2025-02-01-banque-mondiale-diagnostic-economie-numerique-mauritanie
 MRT,tax declaration platform,plateformes pour les déclarations fiscales,other,,,,2025-02-01-banque-mondiale-diagnostic-economie-numerique-mauritanie
 MRT,SIGRH,Système informatisé de gestion des ressources humaines,other,,Ministry of National Education (MENRSE),,2025-02-14-tcd-unesco-outils-gestion-enseignants-sahel
+MRT,SIGRH,Système d'Information de Gestion des Ressources Humaines (Ministry of Health),other,,Ministry of Health,,2026-12-14-mrt-enabel-sigrh-health-workforce-system
+MRT,Human Resource Management Information System (HRMIS),Mauritania (Ministry of Health only),other,,Ministry of Health,,2026-12-15-mauritania-launches-digital-hr-system-to-improve-health-workforce-management
 MUS,Government Online Centre scale-out storage,Government Online Centre scale-out storage,other,,MITCI,,2026-03-27-goc-scale-out-storage-solution-award
 MUS,"Government Online Centre servers, SAN and backup","Government Online Centre servers, SAN and backup",other,,MITCI,,2026-01-01-goc-san-executive-summary-bid-evaluation
 MUS,Government Online Centre scale-out storage,Government Online Centre scale-out storage,other,,MITCI,,2025-10-06-scale-out-storage-solution-goc-tender
@@ -505,6 +529,7 @@ RWA,IPPIS,IPPIS Rwanda,other,,,,2026-10-16-rwa-ippis-developer-api
 RWA,IPPIS,IPPIS,other,,,,2025-12-31-rwa-mandatory-artificial-intelligence-ai-training-for-all-public-servants
 RWA,Integrated Payroll and Personnel Information System (IPPIS),Rwanda,core,,Ministry of Public Service and Labour (MIFOTRA),,2026-01-01-rwa-mifotra-spiu-ippis
 RWA,IFMIS,Rwanda,core,,,,2026-12-11-rwa-kfw-tender-loda-meis-platform-modernisation
+RWA,IFMIS,Rwanda,core,,,,2024-06-03-rwa-strengthening-public-procurement-in-africa-a-conversation-with-joyeuse
 SDN,Esali (electronic collection and payment system),Sudan,other,,Ministry of Finance,,2026-04-16-sudan-esali-ifmis-undp-briefing
 SDN,Online e-invoicing system,Sudan,other,,Ministry of Finance,,2026-04-16-sudan-esali-ifmis-undp-briefing
 SDN,Treasury Single Account (TSA),Sudan,other,,Ministry of Finance / Central Bank of Sudan,,2026-04-16-sudan-esali-ifmis-undp-briefing
@@ -567,6 +592,10 @@ SLE,ITAX,Sierra Leone,core,,National Revenue Authority,,2025-10-31-sle-dfmst-and
 SLE,ITAS,Sierra Leone,other,,National Revenue Authority,,2025-08-22-sle-nra-hits-100-digital-tax-filing-compliance-as-sierra-leone-s-revenue-r
 SLE,Integrated Financial Management Information System (IFMIS),IFMIS,other,,,,2026-11-30-sle-500-firms-join-sierra-leones-e-procurement-drive
 SLE,Integrated Immigration Control System,SLE,other,,Securiport,,2026-12-09-sle-securiport-immigration-control-final-audit-findings
+SLE,Integrated Financial Management Information System,IFMIS,other,,,,2026-12-14-sle-appn-assembly-egp-rollout
+SLE,Salone e-GP,electronic procurement system,other,,National Public Procurement Authority,,2026-12-14-sle-appn-assembly-egp-rollout
+SLE,Integrated Financial Management Information System,IFMIS,core,,Government of Sierra Leone,,2025-12-08-sle-salone-egp-terms-and-conditions-of-use
+SLE,Integrated Tax Administration System,ITAS,core,,National Revenue Authority,,2025-12-08-sle-salone-egp-terms-and-conditions-of-use
 SOM,SFMIS,Somali Financial Management Information System,core,,Office of the Accountant General,,2026-08-30-somalia-payroll-nira-id-database-link
 SOM,Government payroll system,Government payroll system,core,,Office of the Accountant General,,2026-08-30-somalia-payroll-nira-id-database-link
 SOM,NIRA national identification system,NIRA national identification system,other,,NIRA,,2026-08-30-somalia-payroll-nira-id-database-link
@@ -737,6 +766,7 @@ ZMB,PMEC,PMEC,core,"SAP, Oracle database",government,,2026-09-01-zmb-auditor-gen
 ZMB,TaxOnline,Zambia,core,,Zambia Revenue Authority,,2025-05-01-zra-smart-invoice
 ZMB,Smart Invoice,Zambia,other,e-invoicing,Zambia Revenue Authority,,2025-05-01-zra-smart-invoice
 ZMB,IFMIS,Integrated Financial Management Information System,core,,,,2025-01-01-zmb-evaluating-the-usage-of-integrated-financial-management-information-sy
+ZMB,IFMIS,Zambia: e-GP being integrated with it,other,,,,2025-06-24-zmb-zppa-enhances-e-gp-system-to-boost-efficiency-and-transparency
 ZWE,Tax and Revenue Management System (TaRMS),TaRMS,core,,Zimbabwe Revenue Authority,,2024-09-13-zimra-public-notice-69-tarms-release-3
 ZWE,ASYCUDA,ASYCUDA,other,,,,2024-09-13-zimra-public-notice-69-tarms-release-3
 ZWE,FDMS,FDMS,other,,,,2024-09-13-zimra-public-notice-69-tarms-release-3

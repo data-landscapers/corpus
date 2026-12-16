@@ -34,3 +34,4 @@
 {"n": 154, "slug": "2026-12-09-xaf-africas-ai-revolution-deepens-digital-divide-among-young-people-survey", "facts": [], "systems": [], "note": "No training of civil servants stated."}
 {"n": 156, "slug": "2026-12-11-tcd-oum-hadjer-120-jeunes-competences-numeriques", "facts": [], "systems": [], "note": "The training is for 120 young people, not civil servants."}
 {"n": 158, "slug": "2026-12-13-xaf-african-youth-survey-2026-ai-divide", "facts": [], "systems": [], "note": "No training for civil servants is stated."}
+{"n": 161, "slug": "2025-10-03-tcd-tchad-digitalisation-de-ladministration-tchadienne-lancement-de-la-pla", "facts": [], "systems": [{"system": "E-Talent (Gouv-Connect)", "country_label": "Chad", "class": "other", "platform": "Gouv-Connect", "owner": "", "tiers": ""}], "note": "E-Talent tracks public agents' skills and training; no digital-skills training is stated."}

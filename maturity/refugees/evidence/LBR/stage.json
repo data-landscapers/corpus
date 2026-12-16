@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "2",
-      "registration": "underway",
+      "stage": "3",
+      "registration": "documented",
       "access": "",
       "counted": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBR-001;LBR-002",
-      "gaps": "No source since October 2023 says refugees were registered or issued documents, with a number. No source since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID.",
-      "note": "Stage 2: a 2026 agreement has the National Identification Registry enrol eligible refugees and issue biometric refugee ID cards. No issue of cards is held, so not 3.",
-      "as_at": "2026-12-14"
+      "stage_sources": "LBR-006;LBR-008",
+      "gaps": "No source since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID.",
+      "note": "Stage 3: biometric enrolment of former Ivorian refugees began in June 2026 with 46 enrolled, and the refugee commission registered about 100 asylum claims in 2025.",
+      "as_at": "2026-12-16"
     }
   ]
 }

@@ -514,6 +514,7 @@ DZA,dossier medical electronique (DME),Algeria,emr,,,,2026-11-14-dza-des-le-15-n
 DZA,dossier électronique du patient (DEM),Guelma wilaya,emr,,Direction de la Santé et de la Population de Guelma,T3,2023-12-13-dza-guelma-la-numerisation-des-services-de-sante-lancee
 DZA,"radiology network, Chekrouba clinic",Guelma wilaya,single-function,,,,2023-12-13-dza-guelma-la-numerisation-des-services-de-sante-lancee
 DZA,dossier electronique du malade,Oran university hospital electronic patient record,emr,,"Etablissement hospitalier universitaire 1er novembre 1954, Oran",T1,2023-12-11-dza-secteur-de-la-sante-la-totale-numerisation-prevue-fin-2023
+DZA,dossier médical électronique,Algeria,emr,,Ministry of Health,,2026-12-13-dza-dossier-medical-electronique-evaluation
 EGY,Egypt Smart Healthcare Platform,Egypt Smart Healthcare Platform,emr,,Ministry of Health and Population (proposed; discussed with MTS and Inspur),Proposed only: to connect health facilities through a unified network; no tiers stated,2026-09-14-egy-dailynews-unified-platform-patient-records
 EGY,Hospital EMRs,EMR,emr,,,314 hospitals (reports of 2024-2026),2026-03-31 Africa we have a data problem
 EGY,Electronic medical information system at Alexandria primary health care units,,emr,,,Primary health care units in Alexandria (2014),2026-03-31 Africa we have a data problem
@@ -1505,6 +1506,7 @@ SDN,Facility Information System,Sudan,emr,,Ministry of Health with Ministry of C
 SDN,DHIS2,SDN,hmis,DHIS2,Ministry of Health,,2026-12-04-sdn-health-ministry-dhis2-electronic-reporting-north-darfur
 SDN,DHIS2 maternal and perinatal death surveillance and response (MPDSR),نظام المعلومات الصحية الإلكتروني (DHIS2),single-function,DHIS2,,,2026-12-07-sdn-gezira-dhis2-maternal-death-surveillance-training
 SDN,Electronic epidemiological reporting system (النظام الإلكتروني للتبليغ الوبائي),"Gedaref State electronic epidemic reporting, in preparation, WHO-supported",single-function,,Gedaref State Ministry of Health,,2026-12-10-sdn-www-suna-sd-posts-sh-alkdarf-ttgh-llthol-alalktrony-fy-ntham
+SDN,"Early Warning, Alert and Response System (EWARS)",Sudan,single-function,EWARS,WHO and Health Cluster partners,,2026-12-10-sdn-who-electronic-disease-surveillance-ict-equipment
 SEN,dossier patient informatisé,dossier patient informatisé,emr,,,,2026-09-08-sen-leral-abdoulaye-ba-ia-outil-concret-dpg
 SEN,ANACoD3,outil d'analyse de la mortalité et des causes de décès (ANACoD3),single-function,ANACoD3 (WHO),"Ministère de la Santé et de l'Hygiène publique, Direction de la planification, de la recherche et des statistiques (DPRS)",,2026-07-24-lesoleil-anacod3-donnees-mortalite
 SEN,EHR (as named in the Stratégie Nationale de Santé Numérique),,emr,,CSSDOS named as lead unit for the strategy,,2026-07-23-ictworks-african-national-digital-health-strategies-2026
@@ -1580,6 +1582,7 @@ SEN,Dossier patient unique partage,Senegal,emr,,Ministry of Health,,2025-01-14-s
 SEN,Dossier Patient Informatisé (DPI),Dossier Patient Informatisé,emr,,Ministry of Health and Public Hygiene,,2026-12-01-sen-digitalisation-des-services-de-sante-une-amelioration-de-la-tracabilit
 SEN,dossier patient software developed by Senegalese developers,Sénégal,emr,,,,2026-12-06-sen-cisis-health-interoperability-framework
 SEN,dossier patient informatisé (DPI),hôpital de niveau 3,emr,,,,2026-12-08-sen-hopital-matlaboul-fawzeyni-touba-dossier-patient-informatise
+SEN,Dossier patient unique partagé (DPUP),Dossier patient unique partagé,emr,Eyone,Ministry of Health and Public Hygiene,,2026-12-12-sen-eyone-shared-patient-record
 SLE,"Integrated National Digital Mortality Surveillance, Registration and Certification System","Integrated National Digital Mortality Surveillance, Registration and Certification System",single-function,,National Public Health Agency (NPHA),"not stated; planned, suppliers engaged and a prototype dashboard shown (August 2026)",2026-08-07-sierra-leone-npha-digital-mortality-surveillance-system
 SLE,National Health Information Hub,National Health Information Hub,exchange,,,"not stated; launched January 2026, integrates data streams",2026-08-07-sierra-leone-npha-digital-mortality-surveillance-system
 SLE,electronic Integrated Disease Surveillance and Response (eIDSR),eIDSR,single-function,,National Public Health Agency (NPHA),health facilities nationwide,2026-08-07-sierra-leone-npha-digital-mortality-surveillance-system
@@ -1657,6 +1660,8 @@ SLE,LIMS,Laboratory Information Management System (LIMS),single-function,,MoHS,n
 SLE,DHIS2,Health Management Information System (HMIS); DHIS2,hmis,DHIS2,"Ministry of Health and Sanitation (DPPI, HMIS unit)",entered at hospitals by hospital M&E officers and at DHMTs for peripheral health units; received nationally by DPPI,2020-04-01-sle-standard-operating-procedures-for-the-health-management-information-sy
 SLE,LMIS,Logistics Management Information System (LMIS); RR&IV,single-function,RR&IV data integrated into DHIS2 in 2019,Directorate of Drugs and Medical Supplies,keyed at district by the district information officer from health facilities' paper forms,2020-04-01-sle-standard-operating-procedures-for-the-health-management-information-sy
 SLE,IDSR,Integrated Disease Surveillance and Response (IDSR),single-function,,Directorate of Health Security and Emergency,not stated,2020-04-01-sle-standard-operating-procedures-for-the-health-management-information-sy
+SLE,Prex,Sierra Leone,tracker,,"Ministry of Health; Directorate of Science, Technology and Innovation",hospitals; community health centres,2026-12-13-sle-prex-pregnancy-tracking-mortality
+SLE,PReSTrack,Pregnancy Registration and Service Tracking application,tracker,"mobile app, offline capable",DSTI with Ministry of Health and UNFPA support,,2024-07-03-sle-prestrack-will-revolutionize-maternal-health-in-sierra-leone-dr-austin
 SOM,Master Health Facility List (MHFL),Master Health Facility List,exchange,,"Federal Ministry of Health, with WHO technical support","national registry of 1,455 health facilities; no tier of use stated",2026-08-23-who-emro-somalia-health-facility-registry
 SOM,HMIS (DHIS2-based reporting),HMIS,hmis,DHIS2,"Federal Ministry of Health and Human Services, HMIS Section, Department of Digital Health and Innovations; regional HMIS sections such as Banadir's","facility, district, regional and national levels named; implementation uneven",2026-08-21-dovepress-somalia-hmis-data-quality-commentary
 SOM,EMR,electronic medical record,emr,,,"45 Somali public health facilities in a 2026 multicentre study, tier not stated",2026-08-21-dovepress-somalia-hmis-data-quality-commentary
@@ -2142,6 +2147,8 @@ ZAF,Electronic medical record (EMR) system for Primary Health Care,South Africa,
 ZAF,Electronic Medical Record (EMR) system,Electronic Medical Record (EMR) system,emr,,Department of Health,Primary Health Care facilities,2026-05-01-zaf-question-no-3043-to-the-minister-of-health-nw3162e
 ZAF,e-Impilo,e-Impilo,emr,,National Department of Health,T3;T4,2025-11-01-zaf-south-africa-digital-health-case-study
 ZAF,District Health Information System,District Health Information System,hmis,,,,2025-11-01-zaf-south-africa-digital-health-case-study
+ZAF,Health Patient Registration System (HPRS) with EMR TB and HIV module,HPRS,tracker,,,,2025-04-22-crs-1601-2025013028-01-2025-evaluation-of-emr-for-hiv-and-tb-in-south-africa
+ZAF,Health Patient Registration System (HPRS) with EMR TB and HIV module,HPRS,tracker,,,,2025-04-22-crs-1601-2025013028-02-2025-evaluation-of-emr-for-hiv-and-tb-in-south-africa
 ZMB,SmartCare Pro,SmartCare Pro,emr,,Ministry of Health with Smart Zambia Institute,"more than 2,000 facilities (design scope as stated)",2026-07-16-zambia-govlink-private-4g-itweb
 ZMB,SmartCare 2.0,SmartCare 2.0,emr,,Ministry of Health with Smart Zambia Institute,hospital-focused version,2026-07-16-zambia-govlink-private-4g-itweb
 ZMB,GovLink Private 4G,GovLink,enabling,private 4G network,"Smart Zambia Institute, with IHM Southern Africa and the Ministry of Health","first connected: Ndola Teaching Hospital, Kitwe Teaching Hospital, Arthur Davison Children's Hospital",2026-07-16-zambia-govlink-private-4g-itweb

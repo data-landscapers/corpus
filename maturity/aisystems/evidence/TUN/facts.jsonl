@@ -100,3 +100,7 @@
 {"n": 300, "slug": "2026-12-12-tun-zaghouan-medical-congress-ai-digital-hospital", "facts": [], "systems": [], "note": "No AI model, dataset or computing built or hosted in the country is stated."}
 {"n": 301, "slug": "2026-12-13-tun-expert-sovereign-ai-infrastructure", "facts": [], "systems": [], "note": "A specialist calls for national AI infrastructure; no model, dataset or compute is stated as planned, built or in service."}
 {"n": 302, "slug": "2026-12-14-tun-cour-des-comptes-plateforme-ia-sanad", "facts": [], "systems": [{"system": "Sanad", "country_label": "TUN", "class": "other", "platform": "Diwan Bot", "owner": "Court of Accounts of Tunisia", "tiers": ""}], "note": "Sanad is adapted from a Libyan tool and set up by a Libyan team; no Tunisian maker or development is named."}
+{"n": 303, "slug": "2026-12-15-tun-nafti-gouvernance-ia-souverainete", "facts": [], "systems": [], "note": "No AI model, dataset or computing is stated."}
+{"n": 304, "slug": "2026-12-15-tun-aicto-souverainete-numerique-arabe", "facts": [], "systems": [], "note": "No model, dataset or computing in Tunisia named."}
+{"n": 305, "slug": "2026-12-15-tun-hemissi-souverainete-numerique", "facts": [], "systems": [], "note": "Arabic models and shared computing are stated as an Arab ambition; no builder, funder or site for anything in Tunisia."}
+{"n": 306, "slug": "2026-12-15-tunisia-hemissi-digital-sovereignty", "facts": [], "systems": [], "note": "Arabic-language models are a regional ambition with no named builder, funder or site in Tunisia."}

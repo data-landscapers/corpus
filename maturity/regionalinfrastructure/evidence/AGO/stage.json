@@ -10,8 +10,8 @@
       "flags": "",
       "stage_sources": "AGO-006",
       "gaps": "Only one kind of shared infrastructure is on record in service: no shared traffic exchange or data storage. No works have begun on the sea cables agreed in 2026.",
-      "note": "Angola Telecom's executive director says the terrestrial fibre link with Namibia already carries both operators' services in both directions, a link in service under an arrangement both state operators are party to. No second kind is in service, so not 5.",
-      "as_at": "2026-11-10"
+      "note": "Angola Telecom's executive director says the terrestrial fibre link with Namibia already carries both operators' services in both directions, a link in service under an arrangement both state operators are party to. No second kind is in service, so not 5. AngoSat-2 services sold by Telecom Namibia (AGO-010) add no second kind among links, exchange and storage.",
+      "as_at": "2026-12-16"
     }
   ]
 }

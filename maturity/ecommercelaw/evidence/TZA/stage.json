@@ -1,16 +1,17 @@
 {
- "iso3": "TZA",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "3",
-   "standing": "in-force",
-   "reach": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "TZA-001",
-   "gaps": "No source found names a decree, regulation or order made under the law.",
-   "note": "Counted from the four questions by study-ladder-ecommercelaw.py."
-  }
- ]
+  "iso3": "TZA",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "4",
+      "standing": "in-force",
+      "reach": "rules",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "TZA-004;TZA-005;TZA-006",
+      "gaps": "No source found dates an accreditation, licence, registration or penalty under the Act.",
+      "note": "Stage 4: the Mandatory Electronic Payments Order, 2026, in operation from 1 July 2026, is made under section 13(2) of the Electronic Transactions Act (TZA-006). No accreditation, licence, registration or penalty under the Act is reported, so not 5.",
+      "as_at": "2026-12-16"
+    }
+  ]
 }

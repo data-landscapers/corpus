@@ -8,10 +8,10 @@
       "use": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GNB-003",
-      "gaps": "No bill is named, and no source found says a cybercrime or cybersecurity law is in force.",
-      "note": "In November 2026 the minister said cybersecurity and cybercrime laws were being drafted, a bill, so stage 2. No law in force is held, so not stage 3.",
-      "as_at": "2026-12-01"
+      "stage_sources": "GNB-004;GNB-003",
+      "gaps": "No source found says the cybercrime law approved in May 2026 has been promulgated or is in force.",
+      "note": "The Council of Ministers approved a cybercrime law with amendments in May 2026, and in November 2026 the minister said the laws were being drafted. No law in force is held, so stage 2 and not 3.",
+      "as_at": "2026-12-16"
     }
   ]
 }

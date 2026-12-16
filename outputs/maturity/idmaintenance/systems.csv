@@ -59,6 +59,7 @@ COD,ONIP national identification programme,DR Congo,idsystem,,ONIP,,2026-12-05-c
 COD,national identification system,COD,idsystem,,ONIP,,2026-12-08-cod-margins-id-group-15-year-identity-contract
 COD,Fichier général de la population (FGP),COD,idsystem,Margins ID Group (partner),ONIP,,2026-12-09-cod-carte-identite-onip-souverainete-donnees
 COD,Carte d'Identité Nationale,Carte d'Identité Nationale,idsystem,,ONIP,,2025-03-08-cod-vers-une-identite-nationale-legale-et-accessible-pour-tous-les-congola
+COD,National biometric identification infrastructure,DR Congo,idsystem,Margins ID Systems Applications Limited,ONIP,,2026-12-14-cod-carte-identite-ppp-15-ans-margins
 COG,Numéro d'Identification Unique (NIU),Congo,idsystem,,Ministère des Finances,,2025-10-23 Congo relaunches NIU biometric unique-ID card production
 COG,NIU (numero d'identification unique),Congo,idsystem,,,,2025-09-09-campagne-distribution-cni-niu-pointe-noire-ldb
 COG,CNI (carte nationale d'identite),Congo,idsystem,,,,2025-09-09-campagne-distribution-cni-niu-pointe-noire-ldb
@@ -213,6 +214,7 @@ SDN,SUDAPASS,Sudan,idsystem,National Digital Identity Platform,Sudanese Cybersec
 SDN,National number (الرقم الوطني),SDN,idsystem,,,,2026-12-05-sdn-west-kordofan-displaced-registration-programme-khartoum
 SDN,Smart personal ID card (البطاقة الشخصية الذكية),SDN,idsystem,"Muhlbauer (card development project), with CDS representatives",General Directorate of Civil Registry,,2026-11-16-sdn-almasarnews-civil-registry-muhlbauer-smart-id-card
 SDN,National Identification Number,Sudan,idsystem,,General Administration of the Civil Registry,,2026-11-16-sdn-tales-of-return-civil-registry-recovers-its-entire-database-despite-wa
+SDN,national identification number,Sudan,idsystem,,Civil Registry,,2026-01-07-sdn-sudan-exempts-idps-from-fees-for-reissuing-lost-national-numbers
 SEN,Carte d'identite biometrique CEDEAO,SEN,idsystem,Iris (Malaysia) production contract,Ministere de l'Interieur / DAF,,2026-09-29-sen-senegaldirect-cartes-identite-prorogation-exceptionnelle
 SEN,Carte d'identite biometrique CEDEAO,SEN,idsystem,Iris (Malaysia) production contract,Ministere de l'Interieur / DAF,,2026-09-29-sen-senego-projet-loi-carte-identite-retourne-commission
 SEN,DAF national identity card files,Senegal,idsystem,,Direction de l'automatisation des fichiers (Interior Ministry),,2026-09-24-sen-beninwebtv-daf-cyberattack-data-intact
@@ -267,6 +269,7 @@ TGO,data-use hub,Togo,other,,ANID with Ministry of Digital Economy,,2023-12-07-c
 TGO,Togo national electronic identification (EID) platform on MOSIP,Togo,idsystem,MOSIP,ANID,,2025-10-30-sen-senegal-and-togo-strengthen-cooperation-on-digital-identity-systems
 TGO,e-ID Togo (NIU),Agence Nationale d'Identification (ANID),idsystem,MOSIP,ANID,,2025-08-25-tgo-e-id-togo-et-protection-des-donnees-personnelles-le-togo-a-fait-le-cho
 TGO,e-ID (NIU),Togo,idsystem,,ANID,,2026-11-10-tgo-politique-de-protection-des-donnees
+TGO,e-Id Togo,Togo,idsystem,,ANID,,2026-12-14-tgo-identification-biometrique-keran
 TUN,Carte nationale d'identité (chip card),Tunisia,idsystem,,Ministry of the Interior specialized services,,2024-03-11-loi-organique-2024-22-carte-identite-nationale
 TUN,National Health Identifier (INS),Tunisia,other,,Ministry of Health,,2026-07-23-tunisia-finalizes-sahetna-digital-health-portal-national-id
 TUN,Mobile ID,Tunisia,other,,,,2026-06-26-techafricanews-mobile-id-mandatory-investors

@@ -5,3 +5,4 @@
 {"n": 25, "slug": "2025-11-07-zmb-digital-transformation-for-equality-how-gmis-and-e-learning-platform-a", "facts": [], "systems": [], "note": "GMIS is a police gender management system, not a court case system."}
 {"n": 27, "slug": "2026-12-11-zmb-nhima-openimis-integrated-health-insurance-mis", "facts": [], "systems": [], "note": "Nothing on courts."}
 {"n": 28, "slug": "2026-12-11-zmb-verbal-autopsy-case-management-system", "facts": [], "systems": [], "note": "The case management system is for verbal autopsies, not courts."}
+{"n": 30, "slug": "2026-12-14-zmb-public-protector-digitalisation-toll-free", "facts": [], "systems": [{"system": "Public Protector electronic case management system", "country_label": "electronic case management system", "class": "other", "platform": "", "owner": "Office of the Public Protector", "tiers": ""}], "note": "The case system is for the Public Protector's complaints, not a court."}

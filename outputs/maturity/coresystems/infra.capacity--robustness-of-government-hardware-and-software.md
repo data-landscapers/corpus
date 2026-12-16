@@ -223,7 +223,7 @@ The government budgets, pays and collects tax through computer systems by 2026; 
 
 ### Gambia: 2 Nascent
 
-The government budgets and pays through a computer system by 2026; the tax system is run largely by hand.
+Budgets and payments ran on computers by 2026; tax was largely manual in mid-2026, and no launch of the new system is known.
 
 - The Accountant General's Department stated that IFMIS is operational, that Kanifing Municipal Council's IFMIS cashbooks and ledger were updated to August 2026, and that larger ministries, departments and agencies operate with it ([source, 2026-08-13](https://gambiana.com/agd-disputes-bensoudas-claim-over-ifmis-use-at-kmc/)).
 

@@ -10,6 +10,7 @@ AGO,Angola cross-border fibre links to DRC and Namibia,Angola,other,fibre,,,2024
 AGO,SARSSy,Angola,shared,submarine cable,Angola Telecom; Telecom Namibia,,2026-07-01-ago-angola-telecom-preve-operacao-do-cabo-submarino-sarssy-ate-2027
 AGO,Nacala-Lobito cable,Angola,shared,submarine cable,,,2026-06-23-moz-mocambique-e-angola-avancam-com-cabo-nacala-lobito-para-reforcar-corre
 AGO,SADC Shared Satellite Programme,SADC Shared Satellite Programme,other,,SADC,,2026-11-10-ago-angola-seeks-stronger-technology-investment-ties-with-qatar
+AGO,AngoSat-2,AngoSat-2,shared,,GGPEN,,2026-12-15-angola-space-programme-spotlight
 BDI,DRC-Burundi fibre-optic interconnection project,Burundi,shared,fibre optic,,,2024-05-15-bdi-abp-memorandum-fibre-rdc-burundi
 BDI,BDIXP,Burundi Internet Exchange Point,other,,,,2026-08-01-burundi-ixp-tracker-bdixp-isoc-pulse
 BDI,Lake Tanganyika Burundi-Zambia fibre cable,Makamba (Burundi) to Northern province (Zambia) cable,shared,submarine fibre,,,2024-10-07-zmb-burundi-zambia-agree-underwater-fibre-connection
@@ -135,6 +136,8 @@ DZA,Dorsale transsaharienne à fibre optique,DZA,shared,,,,2026-12-10-mli-algeri
 DZA,Trans-Saharan fibre-optic backbone,Algeria,shared,fibre-optic backbone,ministerial liaison committee of eight African states,,2026-12-10-dza-algerie-reunion-ministerielle-fibre-optique-transsaharienne
 DZA,Trans-Saharan Backbone,Trans-Saharan Backbone (TSB),shared,fibre,TSB Liaison Committee,,2026-12-11-xaf-algeria-seeks-to-expand-trans-saharan-fiber-backbone-across-africa
 DZA,Trans-Saharan Fibre Optic Backbone,Algeria,shared,cross-border fibre link,"Algeria, Niger, Mali, Mauritania, Nigeria, Chad",,2026-12-11-xna-trans-saharan-fibre-backbone-liaison-committee-zerrouki
+DZA,Trans-Saharan fibre backbone,Algeria,shared,,,,2026-12-14-trans-saharan-fibre-backbone-six-new-countries
+DZA,Trans-Saharan Fibre Optic Backbone,Trans-Saharan Fibre Optic Backbone,other,fibre,,,2026-12-14-algeria-medusa-cable-2027
 EGY,Heka Data hyperscale data centre and AI zone (proposed),integrated zone for hyperscale data centers and artificial intelligence,other,,Heka Data with a US alliance of data centre developers,,2026-09-03-egypt-sis-heka-data-hyperscale-hub
 EGY,Regional Data Center Hub (RDH),Regional Data Center Hub,other,,"Telecom Egypt, to be a wholly-owned subsidiary",,2026-07-17-telecom-egypt-cancels-helios-data-center-stake-sale
 EGY,2Africa,2Africa,shared,submarine cable with two trans-Egypt terrestrial routes,2Africa consortium; Telecom Egypt a member,,2025-11-19-telecom-egypt-completion-of-2africa
@@ -241,6 +244,8 @@ MLI,câble à fibre optique transsaharien,Mali,shared,,,,2026-12-10-dza-transsah
 MLI,Dorsale transsaharienne à fibre optique,MLI,shared,,,,2026-12-10-mli-algeria-fibre-cooperation-apa
 MLI,Dorsale Transsaharienne à fibre optique,MLI,shared,fibre backbone,,,2026-12-10-mli-algeria-digital-space-cooperation
 MLI,Trans-Saharan Fibre Optic Backbone,Mali,shared,cross-border fibre link,"Algeria, Niger, Mali, Mauritania, Nigeria, Chad",,2026-12-11-xna-trans-saharan-fibre-backbone-liaison-committee-zerrouki
+MLI,Trans-Saharan fibre backbone,Mali,shared,,,,2026-12-14-trans-saharan-fibre-backbone-six-new-countries
+MLI,Trans-Saharan fibre backbone,Mali,other,,,,2026-12-14-sahel-new-internet-routes-to-the-sea
 MOZ,Project East2West,Project East2West,other,terrestrial fibre optic (dark and active fibre),"Bayobab (MTN Group), with Africa50 as co-developer",,2023-01-01-africa50-reg-east2west-fibre-2023-project-east2west-pan-african-terrestrial-fibre-optic
 MOZ,Nacala-Lobito submarine cable,Nacala-Lobito submarine cable project,shared,submarine cable,,,2026-06-22-chapo-pledges-5g-district-capitals-2027-clubofmozambique
 MOZ,Chanida-Cassacatiza cross-border fibre-optic interconnector,Chanida–Cassacatiza interconnector,shared,fibre-optic,Bayobab Zambia and Vodacom (partnership),,2026-02-23 Zambia and Mozambique launch fibre-optic interconnector at Chanida–Cassacatiza border
@@ -254,6 +259,7 @@ MRT,Dorsale transsaharienne à fibre optique,Mauritania,shared,fibre optic,,,202
 MRT,câble à fibre optique transsaharien,Mauritania,shared,,,,2026-12-10-dza-transsaharan-backbone-ministerial-six-invited
 MRT,Trans-Saharan Fibre Optic Backbone,Mauritania,shared,cross-border fibre link,"Algeria, Niger, Mali, Mauritania, Nigeria, Chad",,2026-12-11-xna-trans-saharan-fibre-backbone-liaison-committee-zerrouki
 MRT,Trans-Saharan fibre optic backbone,Mauritania,shared,,,,2026-12-10-mrt-trans-saharan-fibre-committee-mauritania
+MRT,Trans-Saharan fibre backbone,Mauritania,shared,,,,2026-12-14-trans-saharan-fibre-backbone-six-new-countries
 MUS,AFRINIC,African Network Information Centre (AFRINIC),other,,"AFRINIC Ltd, a Mauritius company under court-appointed Official Receiver",,2026-08-13-btw-media-afrinic-appeal-receiver-permission-statutory-leave
 MUS,AFRINIC,African Network Information Centre (AFRINIC),other,,"AFRINIC Ltd, a Mauritius company under court-appointed Official Receiver",,2026-08-10-btw-media-afrinic-eight-seat-board-election-evidence-gap
 MUS,AFRINIC,African Network Information Centre (AFRINIC),other,,"AFRINIC Ltd, a Mauritius company under court-appointed Official Receiver",,2024-10-15-mauritius-afrinic-v-cloud-innovation-2024-scj-473-judgment
@@ -305,6 +311,7 @@ NER,Dorsale transsaharienne à fibre optique,Algeria-Niger and Niger-Chad links,
 NER,câble à fibre optique transsaharien,Niger,shared,,,,2026-12-10-dza-transsaharan-backbone-ministerial-six-invited
 NER,Trans-Saharan Backbone,Trans-Saharan Backbone (TSB),shared,fibre,TSB Liaison Committee,,2026-12-11-xaf-algeria-seeks-to-expand-trans-saharan-fiber-backbone-across-africa
 NER,Trans-Saharan Fibre Optic Backbone,Niger,shared,cross-border fibre link,"Algeria, Niger, Mali, Mauritania, Nigeria, Chad",,2026-12-11-xna-trans-saharan-fibre-backbone-liaison-committee-zerrouki
+NER,Trans-Saharan fibre backbone,Niger,shared,,,,2026-12-14-trans-saharan-fibre-backbone-six-new-countries
 NGA,WIOCC,WIOCC,other,,WIOCC (pan-African operator),,2026-05-19-ecofin-wiocc-european-dfis-chosen-vehicle-data-centre-race
 NGA,2Africa,2Africa,other,,,,2026-05-19-ecofin-wiocc-european-dfis-chosen-vehicle-data-centre-race
 NGA,2Africa,2Africa,other,,consortium including Meta and Vodafone,,2026-02-09-equinix-opens-south-south-data-centre-to-reroute-nigerias-internet
@@ -411,6 +418,7 @@ TCD,Dorsale transsaharienne à fibre optique,Niger-Chad link,shared,fibre optic,
 TCD,câble à fibre optique transsaharien,Chad,shared,,,,2026-12-10-dza-transsaharan-backbone-ministerial-six-invited
 TCD,Trans-Saharan Backbone,Trans-Saharan Backbone (TSB),shared,fibre,TSB Liaison Committee,,2026-12-11-xaf-algeria-seeks-to-expand-trans-saharan-fiber-backbone-across-africa
 TCD,Trans-Saharan Fibre Optic Backbone,Chad,shared,cross-border fibre link,"Algeria, Niger, Mali, Mauritania, Nigeria, Chad",,2026-12-11-xna-trans-saharan-fibre-backbone-liaison-committee-zerrouki
+TCD,Trans-Saharan fibre backbone,Chad,shared,,,,2026-12-14-trans-saharan-fibre-backbone-six-new-countries
 TGO,Lagos-to-Accra terrestrial fibre route,"Lagos-Accra via Ghana, Togo, Benin",shared,terrestrial fibre,"CSquared, Phase3, SBIN",,2025-05-06-gha-csquared-lagos-accra-terrestrial-fibre
 TGO,TGIX,Togo,other,,,,2026-07-01-isoc-pulse-ixp-tracker-tgix-togo
 TGO,Lome Data Centre,Togo,other,,SIN (state-owned),Tier 3,2026-05-28-st-digital-sin-partenariat-lome-data-centre-cloud-prive

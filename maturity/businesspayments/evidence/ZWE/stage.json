@@ -9,10 +9,10 @@
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZWE-005;ZWE-004",
+      "stage_sources": "ZWE-005;ZWE-010",
       "gaps": "Its held counts are of registrations, not tenders, value or share of purchasing.",
-      "note": "PRAZ upgraded eGP in early 2025 to run e-evaluation, e-award and e-contract management (ZWE-005), for all public entities (ZWE-004); no figure for its use has been found.",
-      "as_at": "2026-12-14"
+      "note": "PRAZ upgraded eGP in 2025 to run evaluation, award and contract management (ZWE-005), and in 2026 Treasury required ministries to procure only through it (ZWE-010). No share of purchasing is given, so not 5.",
+      "as_at": "2026-12-16"
     }
   ]
 }

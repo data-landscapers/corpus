@@ -21,8 +21,8 @@ The Malabo Convention's third chapter commits each party to legal measures again
 | Stage | Countries |
 |---|---|
 | 5 Mature | 5 |
-| 4 Operating | 16 |
-| 3 Established | 28 |
+| 4 Operating | 17 |
+| 3 Established | 27 |
 | 2 Nascent | 5 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -126,6 +126,14 @@ A cybercrime law has been in force since 2016; courts used it in 2025 and 2026. 
 - The Dixinn court of first instance tried on 14 October 2025 a man, held since 12 August 2024, for recording and sharing personal data under articles 31 and 32 of the cybercrime law and article 872 of the penal code ([source, 2025-10-14](https://agpguinee.com/guinee-justice-mamady-conde-juge-pour-diffusion-illegale-de-donnees-personnelles/)).
 - The ministry's secretary-general Nouhan Traore says Guinea has put in place the law on cybersecurity and protection of personal data ([source, 2025-10-14](https://lepunch.net/2025/10/14/intelligence-artificielle-la-guinee-sengage-vers-une-strategie-nationale-via-un-atelier-diagnostic/)).
 
+### Libya: 4 Operating
+
+Police arrested suspects for online extortion in 2026 under the 2022 cybercrime law; regular use has not been found.
+
+- Cabinet Decision 358 of 2026 cites Law No. 5 of 2022 on combating cybercrime among its legal bases, and the page lists that law as in force ([source, 2026-07-15](https://lawsociety.ly/legislation/%d9%82%d8%b1%d8%a7%d8%b1-%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d8%b1%d9%82%d9%85-358-%d9%84%d8%b3%d9%86%d8%a9-2026-%d9%85-%d8%a8%d8%b4%d8%a3%d9%86-%d8%a5%d9%86%d8%b4/)).
+- Al Araby Al Jadeed reports that the Ajdabiya security directorate arrested a suspect who demanded money from a neighbour under threat of publishing an indecent video of the neighbour's spouse on social media, and says the authorities' campaigns rest on the 2022 Anti-Cybercrime Law ([source, 2026-03](https://www.alaraby.co.uk/society/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%AC%D8%B1%D8%A7%D8%A6%D9%85-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%B2%D8%A7%D8%B2-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%81%D9%8A-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7)).
+- Al Araby Al Jadeed reports that the Sirte criminal investigation agency arrested a suspect who posted abusive content about citizens and extorted money to delete it, and says the authorities' campaigns rest on the 2022 Anti-Cybercrime Law ([source, 2026-04-28](https://www.alaraby.co.uk/society/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%AC%D8%B1%D8%A7%D8%A6%D9%85-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%B2%D8%A7%D8%B2-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%81%D9%8A-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7)).
+
 ### Madagascar: 4 Operating
 
 A 2014 cybercrime law is in force; a technician was remanded in 2025 for hacking the electoral commission's website.
@@ -157,11 +165,11 @@ The 2021 cybercrime law is in force, and police made arrests under it in 2025; r
 
 ### Sierra Leone: 4 Operating
 
-The 2021 Cyber Security and Crime Act is in force and three stalking and bullying cases were brought under it in 2025 and 2026.
+The 2021 cyber law has been used, including computer fraud charges in 2025; regular use has not been found.
 
+- A-Z Multimedia reports that five Orange Sierra Leone employees appeared in a Freetown magistrate court charged under the Cyber Security and Crime Act of 2021 with unauthorised access, data interception, system interference and computer fraud, over NLe 4,278,662 ([source, 2025-11-06](https://a-zsl.com/orange-sierra-leone-fraud-scandal-five-employees-charged-in-nle-4-2-million-cyber-theft/)).
 - A 28-year-old businesswoman was charged with cyberbullying under Section 44(1)(b) of the Cyber Security and Cyber Crime Act 2021, appeared at Pademba Road Court No. 2 in Freetown and was granted bail of NLe 50,000 ([source, 2026-04-13](https://a-zsl.com/businesswoman-appears-in-court-on-cyberbullying-charge-granted-bail/)).
-- Sierraloaded reports a Freetown councillor charged with cyberstalking and cyberbullying under the Cybersecurity and Crime Act 2021, prosecuted at Pademba Road Court, pleading not guilty on a first appearance with bail granted ([source, 2025-11-25](https://sierraloaded.sl/local/councillor-court-alleged-cyber-charges-mp/)).
-- A businesswoman was prosecuted in Freetown in April 2026 under Section 44(1)(b) of the Cyber Security and Cyber Crime Act 2021 (Act No. 7 of 2021) ([source, 2026-04-13](https://a-zsl.com/businesswoman-appears-in-court-on-cyberbullying-charge-granted-bail/)).
+- Joseph Sesay was arraigned at Pademba Road Court on 5 August 2025 on two counts of cyberstalking under Section 44(1)(a) of the Cyber Security and Crime Act, 2021, and granted bail ([source, 2025-08-05](https://www.premiermedia-sl.com/man-arraigned-for-alleged-cyberbullying-in-freetown/)).
 
 ### Uganda: 4 Operating
 
@@ -274,13 +282,6 @@ A cybercrime law has been in force since 2026; its one use held, against a comme
 - Analyst Ernest Tarpeh writes that President Boakai signed the Cybercrime Act into law in 2026, giving courts the tools to prosecute offenders ([source, 2026](https://frontpageafricaonline.com/trapped-on-a-single-fiber-optic-wire-why-the-ltas-cyber-marathon-leaves-liberias-digital-economy-unprotected/)).
 - The House committees recommended that any alternative ID arrangement comply with Liberia's Cybercrime Act of 2025, treated as an existing law ([source, 2026-11-18](https://frontpageafricaonline.com/liberia-house-committee-seeks-rejection-of-oesd-id-concession-over-40-identified-legal-and-financial-defects/)).
 
-### Libya: 3 Established
-
-Law No. 5 of 2022 on cybercrime is in force; no use of it that protects people or systems is held.
-
-- Cabinet Decision 358 of 2026 cites Law No. 5 of 2022 on combating cybercrime among its legal bases, and the page lists that law as in force ([source, 2026-07-15](https://lawsociety.ly/legislation/%d9%82%d8%b1%d8%a7%d8%b1-%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d8%b1%d9%82%d9%85-358-%d9%84%d8%b3%d9%86%d8%a9-2026-%d9%85-%d8%a8%d8%b4%d8%a3%d9%86-%d8%a5%d9%86%d8%b4/)).
-- The House of Representatives spokesman said a committee reviewing the telecoms and digital space laws surveyed the laws in force in the telecoms sector, listing among them the cybercrime law ([source, 2026-04-23](https://lana.gov.ly/post.php?id=355718&lang=ar)).
-
 ### Mauritania: 3 Established
 
 A cybercrime law has been in force since 2016; its one use held, against two MPs over posts, is not counted.
@@ -386,8 +387,9 @@ Eritrea's 2015 Penal Code holds its computer offences but is not yet in force; n
 
 ### Guinea-Bissau: 2 Nascent
 
-Cybersecurity and cybercrime laws were being drafted in November 2026; whether a bill has reached parliament is not known.
+Ministers approved a cybercrime law with amendments in May 2026; whether it is in force is not known.
 
+- The Council of Ministers approved, with amendments, the Cybercrime Law setting out substantive and procedural criminal provisions, and told an interministerial commission to introduce the changes, the state news agency ANG reports ([source, 2026-05-05](http://angnoticias.blogspot.com/2026/05/politica-conselho-de-ministros-marca.html)).
 - The Minister says laws on cybersecurity and cybercrime are being drafted as part of the legal framework for the digital transition ([source, 2026-11](https://pp.itu.int/2026/en/itu_policy_statements/guinea-bissau/)).
 
 ### Lesotho: 2 Nascent

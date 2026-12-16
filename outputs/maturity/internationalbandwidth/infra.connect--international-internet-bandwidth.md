@@ -377,7 +377,7 @@ One fibre route abroad in service by 2026; no second route is known.
 
 One fibre route abroad in service by 2022; no second route is known.
 
-- Maroc Telecom's 5,700 km transafrican terrestrial cable from Morocco to Niger via Mauritania, Mali and Burkina Faso, recorded as completed in 2022, lets Moov Africa Niger connect to international bandwidth via the Maroc Telecom network (deal record for the e& financing; the record's own 'Connects to submarine cable at CIV and TGO' note is not a Niger landing) ([source, 2022](https://leseco.ma/business/maroc-telecom-plus-de-454-mmdh-investis-en-afrique.html)).
+- Maroc Telecom's 5,700 km transafrican terrestrial cable from Morocco to Niger via Mauritania, Mali and Burkina Faso, recorded as completed in 2022, lets Moov Africa Niger connect to international bandwidth via the Maroc Telecom network ([source, 2022](https://leseco.ma/business/maroc-telecom-plus-de-454-mmdh-investis-en-afrique.html)).
 
 ### Sao Tome and Principe: 2 Nascent
 

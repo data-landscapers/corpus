@@ -282,9 +282,10 @@ A digital business register was under way in 2026; online registration is not on
 
 ### Comoros: 2 Nascent
 
-A digital company-creation platform was about to launch in 2026; no source found reports registering fully online.
+An online business-registration window was presented in December 2026, with service expected in early 2027.
 
 - Comores Infos reports ANPI is about to launch the Guichet générique diaspora platform, built with AFD and Expertise France, to prepare company filings online; signing and commercial-register entry stay in person ([source, 2026-01-28](https://www.comoresinfos.net/bientot-depuis-letranger-la-diaspora-pourra-ouvrir-son-entreprise-aux-comores/)).
+- Al-Watwan reports that the Generic online business-registration window was presented on 9 December 2026, with technical development complete but service not expected until early 2027, once partner administrations' systems are connected ([source, 2026-12-09](https://alwatwan.net/societe/création-d’entreprises-un-guichet-numérique-annoncé-pour-2027.html)).
 
 ### DR Congo: 2 Nascent
 

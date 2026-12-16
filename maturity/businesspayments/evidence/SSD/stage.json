@@ -9,10 +9,10 @@
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SSD-001",
-      "gaps": "No source found since October 2023 says: is an e-procurement system in service.",
-      "note": "Rebuild: the PPDAA tender portal has been prepared, with bid invitations and awards to go through it (SSD-001, February 2025); nothing found says it is in service.",
-      "as_at": "2026-12-14"
+      "stage_sources": "SSD-001;SSD-002",
+      "gaps": "No source found since October 2023 says: is an e-procurement system in service. Circulars requiring publication on the tender portal do not say tenders appear there.",
+      "note": "The authority was moving from basic electronic tools to a full e-procurement system in May 2026 (SSD-002). Publication on the portal is required, but nothing found says it happens, so not 3.",
+      "as_at": "2026-12-16"
     }
   ]
 }

@@ -5,3 +5,4 @@
 {"n": 30, "slug": "2026-10-11-dza-fibre-optique-en-lalgerie-4-millions-de-foyers-raccordes", "facts": [], "systems": [], "note": "Nothing stated on this."}
 {"n": 32, "slug": "2024-11-20-dza-evolution-de-linfrastructure-de-transport-ip-dalgerie-telecom", "facts": [], "systems": [], "note": "Names content caches inside Algerie Telecom's own network and no exchange point."}
 {"n": 39, "slug": "2026-12-08-dza-ipv6-mise-en-service-officielle", "facts": [], "systems": [], "note": "IPv6 commissioning only; no exchange point is mentioned."}
+{"n": 41, "slug": "2026-12-13-dza-medusa-cable-service-h1-2027", "facts": [], "systems": [{"system": "Medusa submarine cable", "country_label": "Medusa", "class": "other", "platform": "submarine cable", "owner": "Medusa Submarine Cable System", "tiers": ""}], "note": "The article concerns a sea cable not yet in service; no exchange point."}

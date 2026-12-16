@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "NGA-002",
       "gaps": "No source found since October 2023 says: is an e-procurement system in service.",
-      "note": "Rebuild: BPP directed MDAs to take bids electronically from March 2026 (NGA-002), but no held fact names a system in service.",
-      "as_at": "2026-12-14"
+      "note": "The Bureau directed ministries to take bids electronically from March 2026 (NGA-002). The federal e-GP platform under contract stalled (NGA-005) and no held fact names a system in service, so not 3.",
+      "as_at": "2026-12-16"
     }
   ]
 }

@@ -1,17 +1,18 @@
 {
- "iso3": "COD",
- "cells": [
-  {
-   "sub_indicator": "census",
-   "stage": "2",
-   "census": "preparing",
-   "results": "",
-   "survey": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "COD-001;COD-005",
-   "gaps": "No source found reports a census counted since October 2016.",
-   "note": "Counted from the four questions by study-ladder-censuses.py."
-  }
- ]
+  "iso3": "COD",
+  "cells": [
+    {
+      "sub_indicator": "census",
+      "stage": "2",
+      "census": "preparing",
+      "results": "",
+      "survey": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "COD-001;COD-005;COD-015",
+      "gaps": "No source found reports a census counted since October 2016.",
+      "note": "The second census is being prepared, with cartography under way and African Development Bank financing approved in December 2026. No census counted since October 2016 is reported, so 2.",
+      "as_at": "2026-12-16"
+    }
+  ]
 }

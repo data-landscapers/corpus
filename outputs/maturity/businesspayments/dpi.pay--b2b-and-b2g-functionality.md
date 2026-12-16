@@ -20,13 +20,13 @@ The AfCFTA Digital Trade Protocol asks states to enable electronic transactions,
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 2 |
-| 4 Operating | 12 |
+| 5 Mature | 3 |
+| 4 Operating | 13 |
 | 3 Established | 13 |
 | 2 Nascent | 18 |
 | 1 Absent | 0 |
-| Unplaced | 5 |
-| No evidence | 4 |
+| Unplaced | 4 |
+| No evidence | 3 |
 
 ## Countries
 
@@ -42,13 +42,27 @@ Figures for government e-procurement were reported in 2024.
 
 - The Procurement Policy Office reports that in 2023/24 public bodies published 7,681 electronic invitations for bids, received 18,599 electronic bid submissions, and awarded 4,938 contracts above Rs 100,000 through the e-PS against 3,819 paper-based ([source, 2024-06](https://ppo.govmu.org/Documents/Annual%20Reports/Annual%20Report%202023-2024.pdf)).
 
+### Rwanda: 5 Mature
+
+About 89% of public tenders ran through the government e-procurement system in 2026.
+
+- Umuryango reports that the new public procurement law requires all public tenders to go through the Umucyo e-Procurement System unless the Rwanda Public Procurement Authority grants a specific exemption ([source, 2026-02-20](https://umuryango.rw/amakuru/mu-rwanda/article/amasoko-ya-leta-angana-na-89-atangirwa-mu-ikoranabuhanga)).
+- The finance ministry, the procurement authority and RISA say the e-procurement system now handles about 89 percent of tenders ([source, 2026-04-02](https://allafrica.com/stories/202604030280.html)).
+
 ### Cameroon: 4 Operating
 
-Government e-procurement ran from tender to contract execution in 2025; no source found gives the share of procurement through it.
+A 2026 circular requires procurement to run on the COLEPS platform; no source found gives the share of purchasing through it.
 
-- The minister said Coleps now has modules for online contract signing and tracking of physical and financial execution, and an arrete of 24 December 2024 sets a calendar for exclusive electronic procurement, with generalisation to all public institutions planned for 2026 ([source, 2025-11](https://ecomatin.net/cameroun-lattribution-des-marches-publics-en-ligne-bondit-de-221-a-1-173-contrats-en-un-an)).
 - The Cameroon Tribune says COLEPS runs the whole public contracts process from tender notice to monitoring of contract execution, and a 27 December 2024 ministerial order makes exclusive electronic award compulsory from the 2027 financial year, regional and local authorities included ([source, 2025-07-24](https://www.cameroon-tribune.cm/article.html/71737/fr.html/dematerialising-public-contracts-procedures-merits-of-e-procurement)).
-- The Ministry of Finance's first-half 2026 budget execution review, as reported by Business in Cameroon, counted 4,669 contracts processed through COLEPS, of which 1,209 (25.9%) had been awarded by 30 June 2026 ([source, 2026-06-30](https://www.businessincameroon.com/public-management/0812-17354-cameroon-to-connect-three-public-procurement-platforms-in-2027)).
+- 4M Legal and Tax reports that Circular No. 000002 of 19 February 2026 obliges all contracting authorities to run entire procurement procedures on COLEPS and financial controllers to reject offline commitments, with a derogation for certain project owners limited to fiscal 2026 ([source, 2026-02-19](https://4mlegaltax.com/fr/tolerance-zero-pour-le-procurement-electronique/)).
+- Cameroon Tribune reports figures presented by the public contracts minister, Ibrahim Talba Malla, showing that more than 2,800 contracts worth CFA510.5 billion have been published on the COLEPS platform, with 156 contracting authorities active and more than 2,000 bidders registered and active ([source, 2025-09-18](https://www.cameroon-tribune.cm/article.html/72761/en.html/marches-publics-dematerialisation-satisfaisante)).
+
+### Cape Verde: 4 Operating
+
+Contracting bodies were required to use the procurement portal in 2026; no source found gives the share of purchasing through it.
+
+- The Government of Cabo Verde states that electronic public procurement has existed since 2020, with Central State Administration procedures progressively carried out through the official public purchasing portal ([source, 2026-03-19](https://www.governo.cv/nota-de-esclarecimento-publico-plataforma-eletronica-de-contratacao-publica/)).
+- The procurement regulator ARAP says the public procurement portal, where 86 contracting bodies had published annual purchase plans in the third quarter of 2026, is mandatory for contracting bodies under the Public Procurement Code ([source, 2026-09](https://arap.cv/images/informacao/boletim_informativo/InfoARAP_Setembro_2026.pdf.pdf)).
 
 ### Ghana: 4 Operating
 
@@ -60,19 +74,18 @@ All public entities had to use government e-procurement from 2023, enforced from
 
 ### Kenya: 4 Operating
 
-All government procurement had to go through e-procurement from 2026; no source found gives the share that does.
+All government procurement had to go through e-procurement in 2026; no source found gives the share that does.
 
 - Treasury Cabinet Secretary John Mbadi said in the 2026/27 Budget Statement that all procurement by government entities will go through e-GP from 1 July 2026, a platform covering the whole cycle from tender advertisement to contract management ([source, 2026-06-11](https://www.the-star.co.ke/news/2026-06-11-all-government-procurement-to-go-through-e-gp-from-july-1)).
-- The Treasury says all ministries, departments, agencies and county governments must onboard the e-GP platform from April 2025 and only procurements processed through it will be sanctioned and paid ([source, 2025-04-07](https://www.treasury.go.ke/launch-electronic-government-procurement-system)).
-- Cabinet Secretary John Mbadi said procurement contracts worth approximately KSh 18.3 billion have been processed through the eGP system ([source, 2026-11-04](https://ipfglobal.or.ke/ipf-and-treasury-review-kenyas-electronic-government-procurement-e-gp-progress-as-reform-enters-second-year/)).
+- Treasury Cabinet Secretary John Mbadi said use of e-GP has been mandatory since 1 July 2025, it automates procurement from bid submission to award, and only procurements processed through it will be sanctioned and paid ([source, 2026-06-17](https://www.kbc.co.ke/treasury-cs-defends-e-gp-rollout-citing-improved-transparency-efficiency-in-procurement/)).
 
 ### Liberia: 4 Operating
 
-Government e-procurement ran from planning to award in 2025, mandated for all; only 56 entities were on it in 2026.
+Law required government institutions to procure electronically in 2026; no source found gives the share of purchasing through e-procurement.
 
 - President Boakai mandated use of the e-GP System by all government procuring entities when launching it on 6 February 2025 ([source, 2025-02-06](https://gnnliberia.com/president-boakai-launches-mandatory-e-gp-system-to-boost-transparency-in-public-procurement/)).
 - The PPCC head says with e-GP every stage of procurement, from planning to contract award, is tracked digitally ([source, 2025-10](https://ppcc.gov.lr/media/press-release/ppcc-and-usaid-spotlight-investment-reforms)).
-- PPCC executive director Bodger Scott Johnson said contracts worth US$12,219,000 had been awarded through the e-GP system, including 27 by the Liberia Revenue Authority, 19 by Public Works, 17 by PPCC, 10 by Finance and 7 by Education ([source, 2025-09-23](https://www.thenewdawnliberia.com/liberian-companies-benefit-contracts-valued-over-us12-million/)).
+- FrontPageAfrica reports that the amended Public Procurement and Concessions Act, approved on 12 January 2026, requires government institutions to conduct procurement through an electronic system ([source, 2026-01-12](https://frontpageafricaonline.com/liberia-ppcc-boss-bodger-scott-johnson-honored-for-procurement-reforms/)).
 
 ### Malawi: 4 Operating
 
@@ -88,12 +101,6 @@ All public entities were required to use the e-procurement portal in 2025; no so
 
 - The Procurement Policy Unit says all public entities are required to upload their procurement documents to the e-GP Portal; an end-to-end platform is planned as phase two ([source, 2025-05-27](https://appn-racop.org/upidrots/2025/05/Mr.-Phineas-Nsundano-PRESENTATION-on-the-Impact-of-MAPS-AND-E-GP-Namibia.pdf)).
 
-### Rwanda: 4 Operating
-
-Government e-procurement ran end to end in 2024; figures for its use are not reported.
-
-- Open Contracting Partnership says Umucyo is used by all national and local government agencies for almost all procurement procedures ([source, 2024-11-13](https://www.open-contracting.org/2024/11/13/rwanda-a-new-open-contracting-portal-to-promote-effective-and-inclusive-procurement/)).
-
 ### South Africa: 4 Operating
 
 Government e-procurement ran from planning to award in 2026; no source found gives the share of procurement through it.
@@ -108,6 +115,14 @@ The law requires all government procurement through e-procurement, which ran to 
 - Under the Public Procurement Act of 2023 and its 2024 regulations procurement must be conducted through NeST, which also prepares and signs contracts electronically and verifies tender securities through connected banks ([source, 2026-10-29](https://www.thecitizen.co.tz/tanzania/news/national/digital-shift-boosts-access-to-sh42-6-trillion-tender-market-5651820)).
 - NeST covers registration, tendering, evaluation, contract management, catalogues, auctions and payments, according to the article, and the Ministry of Finance's 2026/27 budget documentation says MUSE is integrated with NeST so procurement payments feed into financial administration ([source, 2026-08](https://dailynews.co.tz/tanzanias-push-toward-paperless-public-services-hits-heights-in-six-document-heavy-functions/)).
 - PPRA reports NeST has processed 430,643 tenders worth Sh42.6 trillion since September 2023 ([source, 2026-10-29](https://www.thecitizen.co.tz/tanzania/news/national/digital-shift-boosts-access-to-sh42-6-trillion-tender-market-5651820)).
+
+### Tunisia: 4 Operating
+
+Public bodies were required to use government e-procurement in 2024; no source found gives the share of purchasing through it.
+
+- The president of the Tuneps unit, Sonia Ben Salem, says use of Tuneps for e-procurement has gone from optional to mandatory ([source, 2024-06-04](https://kapitalis.com/tunisie/2024/06/05/tunisie-tuneps-ii-met-a-jour-la-passation-des-marches-publics-en-ligne/)).
+- The president of the national public procurement observatory (HAICOP) reports that 1,536 public buyers and 17,835 suppliers were registered on the TUNEPS online purchasing system in 2024 ([source, 2024](https://appn-racop.org/upidrots/2025/03/Tunisie-PPT-RACOP_26-Fevrier-2025_Professionnalisation.pdf)).
+- Assabah News reports that the new version of TUNEPS, which carries public buyers' tenders and consultations, officially entered service on 26 December 2025 ([source, 2025-12-26](https://www.assabahnews.tn/ar/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD/137110-%D9%85%D8%B1%D8%A7%D9%87%D9%86%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9-%D9%88%D8%AA%D8%B7%D9%88/)).
 
 ### Uganda: 4 Operating
 
@@ -130,7 +145,7 @@ All public procurement was directed onto e-procurement in 2024; no source found 
 Government e-procurement ran from tender to award in 2025; no source found reports figures for its use.
 
 - PRAZ upgraded the e-GP system to Phase 1.3 in early 2025, covering e-evaluation, e-award, e-contract management, framework agreements and management information reports, for all public entities ([source, 2025-01](https://www.heraldonline.co.zw/egp-system-upgraded/)).
-- The Herald reports the eGP system, launched by President Mnangagwa in October 2023, became operational on 1 January 2024 and lets all public entities and bidders run procurement electronically ([source, 2024-01-01](https://www.heraldonline.co.zw/egp-system-upgraded/)).
+- Business Times reports that Treasury requires all ministries, departments and agencies to procure exclusively through the e-GP platform and will not process payments for contracts concluded outside it ([source, 2026-02-19](https://businesstimes.co.zw/treasury-freezes-payments-outside-e-gp-system/)).
 
 ### Algeria: 3 Established
 
@@ -151,11 +166,11 @@ A government e-procurement platform was in service in 2023; no source found says
 - ARMP says the SIGMaP web platform for public procurement has run since 2015, and 757 calls to tender were published on it in 2023 ([source, 2023](https://armp.bj/le-benin-franchit-une-nouvelle-etape-dans-la-dematerialisation-de-la-commande-publique/)).
 - A 2024 evaluation cited by ARMP found that of 757 calls published in 2023 on SIGMaP only 21 reached the automatic contract page ([source, 2023](https://armp.bj/le-benin-franchit-une-nouvelle-etape-dans-la-dematerialisation-de-la-commande-publique/)).
 
-### Cape Verde: 3 Established
+### Burkina Faso: 3 Established
 
-A government e-procurement portal was in service in 2026; no source found says whether it is used end to end.
+Procurement notices were published on the eBurkindi portal in December 2026; a platform for every stage is due by 2027.
 
-- The Government of Cabo Verde states that electronic public procurement has existed since 2020, with Central State Administration procedures progressively carried out through the official public purchasing portal ([source, 2026-03-19](https://www.governo.cv/nota-de-esclarecimento-publico-plataforma-eletronica-de-contratacao-publica/)).
+- The eBurkindi public procurement portal of the finance ministry's site publishes a daily bulletin (No 175) and open procurement notices dated December 2026, with provisional results and evaluation listings ([source, 2026-12](https://eburkindi.finances.bf/)).
 
 ### Cote d'Ivoire: 3 Established
 
@@ -170,6 +185,12 @@ A government procurement portal published tenders and awards in 2026; no source 
 
 - The state broadcaster RTD reported that the electronic public procurement portal, launched in May 2023, publishes tenders and results, lets users consult files and gives access to the procurement commission's annual reports ([source, 2026-10-22](https://rtd.dj/le-premier-ministre-par-interim-participe-au-deuxieme-colloque-regional/)).
 - RTD reported that since 2021 the electronic procurement portal lists 1,300 published contracts and 1,227 recorded awards ([source, 2026-10-22](https://rtd.dj/le-premier-ministre-par-interim-participe-au-deuxieme-colloque-regional/)).
+
+### Guinea: 3 Established
+
+Firms could bid on a national e-procurement platform in 2026; no source found says all public bodies must use it.
+
+- The head of the Autorité de Régulation des Marchés Publics says the Télémo platform lets firms consult tender notices free of charge and submit bids electronically ([source, 2026-12-03](https://armpguinee.org/acces-aux-marches-publics-et-utilisation-de-telemo-larmp-forme-les-adherents-de-la-cciag/)).
 
 ### Libya: 3 Established
 
@@ -205,19 +226,12 @@ Government e-procurement took tenders and bids online in 2026; it is not yet req
 
 ### Sierra Leone: 3 Established
 
-Government tenders were published online in 2026; no source found says whether bids are taken online across government.
+Tenders were published online and 16 institutions had to use e-procurement in 2026; it is not yet required of all.
 
 - Sierraloaded reports the National Public Procurement Authority launched the Procurement Requisition and Bid Publication modules of the Salone e-GP System on 7 July 2026, enabling online publication of procurement opportunities ([source, 2026-07-07](https://sierraloaded.sl/news/nppa-unveils-new-salone-e-gp-modules/)).
 - Sierraloaded reports the National Public Procurement Authority launched an online e-GP Portal for supplier registration and access to tender notices, announced in Public Notice Circular 02-2025 ([source, 2026-01-06](https://sierraloaded.sl/news/nppa-online-portal-modernize-public-procurement/)).
-- NPPA chief executive Fodie Konneh said the Salone e-GP System has had its Procurement Requisition and Bid Publication modules soft-launched, after the User Management, Supplier Registration, Price Norm and Annual Procurement Planning modules were deployed ([source, 2026-07-10](https://sierraloaded.sl/news/nppa-afdb-review-public-procurement-reforms/)).
 - Vice President Jalloh highlighted the official launch on 8 December of the first phase of Sierra Leone's electronic procurement system, which is being rolled out in phases across ministries, departments, agencies and local councils; he said more than 500 firms had registered on the Salone e-GP platform since January 2026 ([source, 2026-12-08](https://sierraleonews.com/2026/12/14/sierra-leone-opens-african-procurement-assembly-reform-agenda/)).
-
-### Tunisia: 3 Established
-
-Government e-procurement was in service in 2024; no source found since 2023 says it is required of all public bodies.
-
-- The president of the national public procurement observatory (HAICOP) reports that 1,536 public buyers and 17,835 suppliers were registered on the TUNEPS online purchasing system in 2024 ([source, 2024](https://appn-racop.org/upidrots/2025/03/Tunisie-PPT-RACOP_26-Fevrier-2025_Professionnalisation.pdf)).
-- Government representatives told parliament's administration committee that the public procurement system is online, with more than 27,700 bids registered online and 15,500 suppliers and contractors ([source, 2023-11-03](https://arp.tn/blog/arp-blog-1/post/8172)).
+- Sierraloaded reports that the National Public Procurement Authority requires 16 public institutions to conduct their applicable procurement exclusively through the government's e-GP system from 1 November 2026 ([source, 2026-11-01](https://sierraloaded.sl/news/nppa-makes-electronic-procurement-mandatory/)).
 
 ### Botswana: 2 Nascent
 
@@ -225,18 +239,19 @@ Government e-procurement was under way in 2025; none in service is on record.
 
 - The PPRA said it is working with the Ministry of Finance to develop a national e-procurement system for real-time tracking of tenders ([source, 2025-12-08](https://dailynews.gov.bw/news-detail/89320)).
 
-### Burkina Faso: 2 Nascent
-
-A government e-procurement platform was being piloted in 2025; no source found says whether tenders are published or bid on it.
-
-- OuagaNews, citing the 2025 public-finance report of the economy and finance ministry, says the planning module for the procurement plan was fully configured on the E-Burkindi platform and piloted with ministries and institutions in 2025 ([source, 2025](https://ouaganews.net/burkina-759-des-marches-publics-par-procedures-exceptionnelles-en-2025/)).
-
 ### Burundi: 2 Nascent
 
 Government e-procurement was under way in 2026; none in service is on record.
 
 - PAFEN issued on 23 September 2026 a World Bank-financed request for proposals to design, build and deploy an end-to-end electronic public procurement (e-GP) system for Burundi, proposals due 13 November 2026 ([source, 2026-09-23](https://armp.gov.bi/archives/12100)).
 - The public procurement regulator's director general says at least seven of fourteen planned activities for the e-GP system are done and first tests are expected early 2027 ([source, 2026-02-20](https://ejoheza.bi/fr/at193/Burundi_:_Vers_la_digitalisation_des_march%C3%A9s_publics)).
+
+### Central African Republic: 2 Nascent
+
+Some modules of a government e-procurement portal were in place in 2026; no source found says tenders run through it.
+
+- The World Bank's status report records as achieved, at 1 July 2026, the implementation of select modules of an e-procurement portal, without saying that tenders are published or bid through it ([source, 2026-07-01](https://documents.worldbank.org/curated/en/099073026144531236/pdf/P174620-384d2eab-b3b2-44a0-956b-889c80155caa.pdf)).
+- The World Bank's results report marks as achieved, at 31 May 2025, the implementation of select modules of an e-procurement portal incorporating open contracting principles ([source, 2025-05-31](https://documents.worldbank.org/curated/en/099062725144020258/pdf/P174620-e6ce22eb-9d59-4dac-99f6-65066d3cd182.pdf)).
 
 ### Chad: 2 Nascent
 
@@ -277,9 +292,10 @@ Government e-procurement was under way in 2024; none in service is on record.
 
 ### Eswatini: 2 Nascent
 
-Government e-procurement was under way in 2026; none in service is on record.
+Eswatini was still moving to government e-procurement in 2026; no source found says a national system takes tenders.
 
 - The Auditor General told the Public Accounts Committee that of E18.8 million appropriated for the Eswatini Electronic Government Procurement System only E1.1 million was released and E500 000 spent, while the Finance Principal Secretary said the project is now implemented ([source, 2026-06-08](https://eswatinipositivenews.online/pac-questions-e41-5-million-under-expenditure-on-key-finance-ministry-projects/)).
+- The chief executive of the Eswatini Public Procurement Regulatory Agency says the country is still transitioning towards an end-to-end electronic procurement system, with weak integration with financial management systems a significant challenge ([source, 2026-12-01](https://eswatinipositivenews.online/integrated-systems-key-to-exposing-corruption-and-strengthening-accountability-2/)).
 
 ### Gabon: 2 Nascent
 
@@ -293,18 +309,17 @@ Government e-procurement was being rolled out in 2026; no system taking tenders 
 
 - The Gambia Public Procurement Authority training of 8-10 October 2026 covers the rollout of the Electronic Government Procurement (E-GP) system, which the GPPA Board Vice Chairperson says will digitise the procurement cycle ([source, 2026-10](https://thepoint.gm/africa/gambia/national-news/gppa-trains-procurement-cadre-on-new-act-regulations-and-standard-documents)).
 
-### Guinea: 2 Nascent
-
-Guinea launched a national e-procurement platform in 2025; no source found says whether tenders are published or bid on it.
-
-- Guinea rolled out TELEMO, a national e-procurement platform from a Guinea-Rwanda South-South partnership, officially launched on 17 November 2025 on behalf of the Head of State, per Smart Africa ([source, 2025-11-17](https://smartafrica.org/fr/le-transform-africa-summit-2025-confirme-la-dynamique-continentale-pour-une-afrique-digitale-unie-et-souveraine-depuis-la-guinee)).
-- The ARMP states that the national e-GP platform Telemo entered a new phase of use in September 2026, with companies registering on it and the system described by its Director General as in place and under way ([source, 2026-09](https://armpguinee.org/commande-publique-larmp-la-dgcmp-et-la-banque-mondiale-font-le-point-sur-levolution-telemo/)).
-
 ### Madagascar: 2 Nascent
 
 Government e-procurement was under way in 2026; none in service is on record.
 
 - PREA says on 17 February 2026 that the e-Government Procurement strategy is validated and an implementation firm is about to be deployed, with iteration 1 of the e-GP going live in 2026 ([source, 2026-02-17](https://prea.gov.mg/banque-mondiale/%f0%9d%97%b2-%f0%9d%97%9a%f0%9d%97%bc%f0%9d%98%83%f0%9d%97%b2%f0%9d%97%bf%f0%9d%97%bb%f0%9d%97%ba%f0%9d%97%b2%f0%9d%97%bb%f0%9d%98%81-%f0%9d%97%a3%f0%9d%97%bf%f0%9d%97%bc%f0%9d%97%b0%f0%9d%98%82/)).
+
+### Mali: 2 Nascent
+
+Mali was preparing to move procurement procedures online in 2026; no source found says tenders are published or bid online.
+
+- Mali's Ministry of Economy and Finance, with African Development Bank grant funding, sought a firm on 12 March 2026 to train procurement actors on the dematerialisation of public procurement procedures through SIGMAP ([source, 2026-03-12](https://www.afdb.org/sites/default/files/documents/project-related-procurement/ami_formation_acteurs_passation_marches_dgmp_vf_avec_ano.pdf)).
 
 ### Mozambique: 2 Nascent
 
@@ -321,21 +336,16 @@ Government e-procurement was under way in 2026; none in service is on record.
 
 ### South Sudan: 2 Nascent
 
-Government e-procurement was under way in 2025; none in service is on record.
+South Sudan was moving towards full government e-procurement in 2026; no source found says tenders are published online.
 
 - The PPDAA chairperson says the tender portal ppdaatenderportal.gov.ss has been prepared and that bid invitations, bid awards and provider registration shall be carried out through it ([source, 2025-02-24](https://ppdaa.gov.ss/news/second-dissemination-workshop-public-procurement-and-disposal-assets-act-2018-regulations-2024)).
+- The acting executive director of the Public Procurement and Disposal of Assets Authority said South Sudan is moving from basic electronic tools to a comprehensive e-government procurement system, with World Bank-funded projects supporting the migration ([source, 2026-05-14](https://radioyei.org/access-radio/south-sudan-to-digitize-public-procurement-system/)).
 
 ### Sudan: 2 Nascent
 
 Government e-procurement was under way in 2026; none in service is on record.
 
 - Minister of State at Finance Mohamed Nour Abdel-Daim announced on 17 March 2026 that design of the national electronic procurement system, including a government tender platform, is complete and preparations are underway to launch it ([source, 2026-03-17](https://sudanhorizon.com/government-announces-imminent-launching-of-national-electronic-procurement-system/)).
-
-### Mali: Unplaced
-
-Nothing found since 2023 names a government e-procurement system, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether government e-procurement is under way or in service. Every row is dated 2021 or earlier.
 
 ### Niger: Unplaced
 
@@ -360,12 +370,6 @@ Not established: Nothing found since October 2023 says whether government e-proc
 Togo's procurement regulator sought consultants in 2026 to prepare an e-procurement system; none is known to be built, so no stage is set.
 
 Not established: Nothing found since October 2023 says a Togolese e-procurement system is procured, being built, piloted or in service; in October 2026 ARCOP was still recruiting consultants to prepare one.
-
-### Central African Republic: No evidence
-
-Nothing found names a government e-procurement system or says there is none, so no stage is set.
-
-Not established: Nothing found names a government e-procurement system, or says there is none.
 
 ### Eritrea: No evidence
 

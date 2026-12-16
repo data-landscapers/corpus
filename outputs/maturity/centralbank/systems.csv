@@ -203,6 +203,8 @@ EGY,PAPSS,Egypt,other,,Afreximbank,,2026-11-01-papss-payments-network-coverage-n
 EGY,PAPSS,Egypt,other,Pan-African Payment and Settlement System,Afreximbank,,2025-09-09-egy-masrawy-cbe-approves-eight-banks-for-papss
 EGY,PAPSS,Egypt,other,PAPSS,,,2026-12-12-egy-digital-trade-outlook-papss-status-still-not-live
 EGY,Instant Payment Network,Egypt,other,,,,2026-12-12-egy-digital-trade-outlook-papss-status-still-not-live
+EGY,Automated clearing house (ACH),غرفة المقاصة الآلية (ACH),oversight,,,,2026-12-14-egy-house-economic-committee-post-instapay-exclusion
+EGY,InstaPay,إنستا باي,other,InstaPay,,,2026-12-14-egy-house-economic-committee-post-instapay-exclusion
 ETH,Instant Payment System,Ethiopia,other,,National Bank of Ethiopia,,2025-12-09 Ethiopia launches National Digital Payments Strategy 2026-2030
 ETH,ZooryaPay,Ethiopia,other,ETTA Solutions,ETTA Solutions PLC,PSO licence,2026-10-07-eth-capital-visa-etta-contactless-devices
 ETH,National switch,Ethiopia,other,,,,2026-10-07-eth-capital-visa-etta-contactless-devices
@@ -411,6 +413,7 @@ MAR,PAPSS,Morocco,other,,Afreximbank,,2026-11-01-papss-payments-network-coverage
 MAR,UnionPay contactless and Mobile Pay,Morocco,other,card scheme,UnionPay International,,2026-12-02-mar-unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco
 MAR,Centre Monétique Interbancaire merchant network,Morocco,other,POS network,CMI,,2026-12-02-mar-unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco
 MAR,Switch Al-Maghrib (SWAM),Morocco,oversight,national payment switch,"SWAM, supervised by Bank Al-Maghrib",,2026-01-23-mar-switch-al-maghrib-swam-et-paytic-annoncent-un-partenariat-strategique
+MAR,National switch (المبدّل الوطني),Morocco,other,,,,2026-12-15-mar-jouahri-crypto-bill-revolut
 MDG,Commission de supervision bancaire et financière (CSBF),CSBF,oversight,,BFM,,2026-06-11-bfm-audits-eme-2424-mg
 MDG,Mobile money,Madagascar,other,,commercial,,2026-11-06-dpi-map-2026-11-12
 MDG,Switch National de Paiement,MDG,other,BPC turnkey solution,Banky Foiben'i Madagasikara,,2024-02-19-mdg-ceremonie-de-signature-du-contrat-pour-la-poursuite-des-travaux-de-mis
@@ -468,6 +471,7 @@ MUS,MauCAS,Mauritius,oversight,,Bank of Mauritius,instant payment system,2026-11
 MUS,MauCAS,Mauritius,oversight,national payment switch,Bank of Mauritius,,2026-01-30-mus-speech-by-dr-priscilla-muthoora-thakoor-governor-of-the-bank-of-maurit
 MUS,MauCAS,Mauritius,oversight,,Bank of Mauritius,,2026-12-01-africa-instant-payment-systems-71-4bn-transactions-siips-2026
 MUS,MauCAS,MUS,other,Instant Payment System,,,2024-07-01-mus-nlta-online-mvl-payment-process-ips
+MUS,MauCAS,Mauritius,other,,Bank of Mauritius,,2026-12-15-mus-bom-governor-siips-2026-address
 MWI,National Switch,Malawi,other,,Reserve Bank of Malawi,,2026-04-16-rbm-national-payments-strategy-2026-2030-itweb
 MWI,Malawi Interbank Transfer and Settlement System,Malawi,other,,Reserve Bank of Malawi,,2026-04-16-rbm-national-payments-strategy-2026-2030-itweb
 MWI,Malswitch,Malawi,other,,,,2025-06-17-paychangu-centenary-instant-bank-transfer-malswitch-malawi24
@@ -584,6 +588,7 @@ SEN,PI-SPI,Senegal,oversight,,central bank,,2026-11-06-dpi-map-2026-11-12
 SEN,PI-SPI,Senegal (WAEMU),oversight,,BCEAO,,2026-11-10-sen-afis-2026-la-bceao-presente-ses-initiatives-pour-ameliorer-les-paiemen
 SEN,PI-SPI,Senegal,oversight,,BCEAO,43 participants,2026-09-30-gnb-liste-des-participants-autorises-a-ouvrir-les-services-de-pi-spi-au-pu
 SEN,PI-SPI,Senegal,oversight,instant payment system,BCEAO,,2026-12-07-xwa-pi-spi-securite-fraude-critique
+SEN,PI-SPI,Senegal,oversight,PI-SPI,BCEAO,,2026-12-14-uemoa-cbao-paiements-digitaux-amadou-malick-ly
 SLE,National Payments Strategy,Sierra Leone,oversight,,Bank of Sierra Leone,,2026-07-23-rebuilding-financial-services-fintech-sierra-leone
 SLE,National Instant Payment Switch,Sierra Leone,oversight,,Bank of Sierra Leone,,2025-02-14 Sierra Leone Launches National Instant Payment System
 SLE,Salon Payment Switch,Sierra Leone,oversight,,Bank of Sierra Leone,,2026-01-21-sle-sierra-leone-pushes-cash-lite-economy-as-digital-payments-surge

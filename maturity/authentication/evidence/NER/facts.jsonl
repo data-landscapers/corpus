@@ -37,3 +37,6 @@
 {"n": 222, "slug": "2025-09-24-ner-cybercriminalite-cinq-interpellations-apres-le-demantelement-de-trois", "facts": [], "systems": [], "note": "Police report on fraud arrests; no authentication, e-signature or digital ID service mentioned."}
 {"n": 223, "slug": "2025-07-11-ner-meurtre-cambriolage-et-chantage-numerique-trois-reseaux-criminels-dema", "facts": [], "systems": [], "note": "Crime report; mentions no electronic authentication, e-signature or digital ID service."}
 {"n": 224, "slug": "2026-12-13-xwa-rfi-sommet-cedeao-carte-biometrique-brigade-eco", "facts": [], "systems": [], "note": "Named only as an AES state with which ECOWAS seeks a new relationship; no authentication service stated."}
+{"n": 227, "slug": "2026-12-15-xwa-ecowas-biometric-id-travel-2027", "facts": [], "systems": [], "note": "No authentication service stated."}
+{"n": 228, "slug": "2026-12-15-xwa-ecowas-biometric-id-travel-document-liberia", "facts": [], "systems": [], "note": "AES card launch mentioned, no authentication service."}
+{"n": 229, "slug": "2026-12-14-civ-cedeao-fin-passeport-cartes-enbic", "facts": [], "systems": [], "note": "A biometric card is mentioned, with no electronic identity check."}

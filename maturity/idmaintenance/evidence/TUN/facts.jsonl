@@ -46,3 +46,4 @@
 {"n": 223, "slug": "2026-12-02-xaf-biometricupdate-experts-shared-standards-africa-dpi", "facts": [], "systems": [], "note": "The document states nothing on this for the country."}
 {"n": 229, "slug": "2026-02-28-tun-passeport-biometrique-identite-numerique-bulletin-n3-pourquoi-certains", "facts": [], "systems": [], "note": "Nothing on who runs, maintains or owns the ID system."}
 {"n": 230, "slug": "2025-01-01-tun-interior-national-id-card-campaign-baccalaureate-2026", "facts": [], "systems": [{"system": "national ID card", "country_label": "بطاقة التعريف الوطنية", "class": "idsystem", "platform": "", "owner": "Ministry of Interior", "tiers": ""}], "note": "A card issuance campaign; nothing states who operates, maintains or owns the underlying system."}
+{"n": 231, "slug": "2026-12-13-tun-rne-regularisation-mobile-id-2027", "facts": [], "systems": [], "note": "Nothing on who operates, maintains or owns the ID system."}

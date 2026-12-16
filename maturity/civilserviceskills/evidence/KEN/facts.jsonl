@@ -102,3 +102,7 @@
 {"n": 509, "slug": "2026-12-14-kenya-meta-explore-collaboration-to-drive-digital-economy", "facts": [], "systems": [], "note": "Digital literacy talk concerns young people, not civil servants."}
 {"n": 510, "slug": "2026-12-14-undp-kenyan-partners-showcase-15-home-grown-ai-innovations-at-accelerator-impact", "facts": [], "systems": [], "note": "No digital-skills training for civil servants is stated."}
 {"n": 511, "slug": "2026-12-14-what-it-will-take-to-scale-africas-cloud-adoption", "facts": [], "systems": [], "note": "AWS skills and upskilling remarks say nothing on training civil servants in Kenya."}
+{"n": 517, "slug": "2026-12-15-ken-kictanet-igf-2026-opens-nairobi-permanent-forum", "facts": [], "systems": [], "note": "Nothing on civil servant training."}
+{"n": 518, "slug": "2026-12-15-ken-kna-isaboke-ai-development-agenda-igf", "facts": [], "systems": [], "note": "No civil service training stated."}
+{"n": 519, "slug": "2026-12-15-kenya-ai-community-rights", "facts": [{"sub_indicator": "csskills", "aspect": "training", "value": "underway", "fact": "ITWeb Africa reports, with PS John Tanui's remarks, that government initiatives include AI and digital skills training for public servants.", "as_of": "2026-12-14", "date_precision": "day", "system": "AI and digital skills training", "class": "csskills"}], "systems": [], "note": ""}
+{"n": 520, "slug": "2026-12-15-kenya-un-african-role-global-ai-rules", "facts": [], "systems": [], "note": "Nothing on civil servant training."}

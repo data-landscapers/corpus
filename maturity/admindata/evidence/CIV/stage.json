@@ -5,14 +5,14 @@
       "sub_indicator": "admin",
       "stage": "4",
       "use": "published",
-      "source": "civil-registration",
+      "source": "civil-registration;other",
       "series": "civil-registration",
       "cap": "",
       "flags": "",
       "stage_sources": "CIV-001;CIV-004",
       "gaps": "No source found shows statistics from three administrative sources, each published twice in the last three years.",
-      "note": "The civil-status yearbooks for 2024 and 2025, presented in June 2025 and July 2026, are two editions from one source. No other source is held, so 4.",
-      "as_at": "2026-11-27"
+      "note": "Civil-status yearbooks for 2024 and 2025 are two editions from one source. A first yearbook of local authority accounts appeared in December 2026, one edition of a second source, so 4 and not 5.",
+      "as_at": "2026-12-16"
     }
   ]
 }

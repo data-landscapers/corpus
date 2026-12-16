@@ -16,12 +16,16 @@ CIV,Data Center National,Côte d'Ivoire,backupsite,,Ministère de la Transition 
 CIV,3R Technologie Security Operation Center (SOC),Côte d'Ivoire,other,,3R Technologie (private company),,2026-05-19-cybersecurite-centre-soc-cybermenaces-temps-reel-fratmat
 CIV,"State-owned data center (Cybastion, EXIM-backed)",Cote d'Ivoire,other,"1.73MW IT, 228 racks, 10PB",Government of Cote d'Ivoire,,2026-09-09-dcd-ivory-coast-state-owned-data-center-2027
 CMR,CAMTEL data centre at Zamengoe,Cameroon,backupsite,,CAMTEL,,2022-06-15-minfopra-camtel-convention-partenariat
+CMR,DGI primary and backup data centres (SIGIT),Cameroon,other,,Direction Generale des Impots,,2025-12-04-cmr-avis-d-appel-d-offres-international-ouvert-n00020-aoio-minfi-dgi-cccm
+CMR,DGI backup data centre,Cameroon,other,,Direction générale des impôts,,2026-12-08-cmr-dgi-liaisons-satellitaires-kfw
+CMR,DGI backup interconnection (satellite links),liaisons d'interconnexion de secours,other,satellite,Direction Générale des Impôts,,2026-12-08-cmr-armp-aoir-dgi-liaisons-secours-kfw
 COD,"Data Center National de Santé (ANICNS, PPP, main site Kinshasa plus a site de secours, place not stated)",COD,backupsite,,"ANICNS, Ministry of Public Health",Tier III or equivalent asked of bidders,2026-06-16-anicns-ami-data-center-national-sante
 COD,Data center du Gouvernement (Kinshasa Gombe),COD,other,,Government of the DRC,,2025-07-24-sgptntic-visite-data-center-gouvernement
 COD,OADC Texaf - Kinshasa,Democratic Republic of the Congo,other,commercial data centre,Open Access Data Centres (OADC),,2025-02-03-oadc-texaf-kinshasa-iso-pci-dss-certifications-techafricanews
 COD,Cloud souverain,COD,other,,Ministry of Digital Economy,,2026-07-29-drc-kibassa-launches-strategic-framework-digital-transformation
 COG,Data Center National,Congo,other,,"Ministère des Postes, des Télécommunications et de l'Économie numérique",,2026-09-02-mpten-data-center-national
 COM,PADEC secondary data centre,Comoros,other,,ANADEN,to be built; place not named,2025-06-18-com-avis-general-de-passation-de-marches-projet-d-appui-a-la-digitalisatio
+COM,existing secondary data centre,Comoros,other,,,,2024-01-01-afdb-com-001-comoros---project-to-support-the
 CPV,"Data Center 1 (DC1), Technology Park, Praia",Cabo Verde,other,,Government,,2022-08-30-cpv-ugpe-eias-parque-tecnologico-fase-ii
 CPV,"Data Center 3 (DC3), Technology Park, Sao Vicente (Mindelo)",Cabo Verde,backupsite,,Government (Technology Park project),,2022-08-30-cpv-ugpe-eias-parque-tecnologico-fase-ii
 CPV,"Data Center 1 (DC1), Technology Park, Praia",Cabo Verde,other,,Government,,2022-10-01-cabo-verde-technology-park-phase-ii-appraisal-report
@@ -29,6 +33,10 @@ CPV,"Data Center III (DC3), Technology Park, Sao Vicente (Mindelo)",Cabo Verde,b
 DJI,Horizon Fiber Initiative terrestrial fiber corridor,DJI,other,,"Ethio Telecom, Djibouti Telecom, Sudatel Group",,2026-02-11-dcd-horizon-fiber-agreement
 DZA,Centre national des services numériques,Algeria,other,,Government of Algeria,"Mohammadia (Alger) centre Tier III Design, Uptime Institute; Blida centre tier not stated",2026-07-05-jeune-independant-centre-national-services-numeriques
 DZA,Blida data centre,Algeria,other,,Haut-commissariat a la numerisation,Tier III Design in preparation,2026-02-23-dza-le-mohammadia-datacenter-obtient-la-certification-tier-iii-design-une
+DZA,Mohammadia data centre (national cloud),Algeria,other,national cloud,High Commission for Digitalisation,Tier III Design (Uptime Institute),2026-06-01-digital-leap-fibre-data-centres-feature-elmoudjahid
+DZA,Constantine data centre,Algeria,other,,,,2026-06-01-digital-leap-fibre-data-centres-feature-elmoudjahid
+DZA,disaster recovery center,Algeria,other,,,,2026-11-19-dza-dzwatch-crcc-huawei-290m-national-data-centre
+DZA,Centre national de reprise d'activité informatique,Algeria,other,,Haut-Commissariat à la Numérisation,,2026-12-14-dza-echo-souverainete-numerique-centres-de-donnees
 EGY,Government Data and Cloud Computing Center (P1),Egypt,backupsite,cloud computing,Ministry of Communications and IT,,2024-04-28-egypt-government-data-cloud-computing-center-p1-inauguration
 EGY,New Capital Data Center,Egypt,other,,,,2024-04-28-egypt-government-data-cloud-computing-center-p1-inauguration
 EGY,Central Bank of Egypt Disaster Recovery site,Egypt,other,,Central Bank of Egypt,,2024-12-15-egy-central-bank-of-egypt-completes-the-annual-drill-for-business-continui
@@ -42,6 +50,7 @@ ETH,RFDC1,Ethiopia,other,,RedFox Solutions Group,,2021-03-17-itweb-redfox-breaks
 ETH,Disaster Recovery (DR) expansion,Ethiopia,other,,Ethio telecom (state-owned operator),,2026-07-23-ethiotelecom-annual-business-performance-report-2025-26
 GAB,ST Digital Gabon data centre (site principal et site miroir),Gabon,other,,ST Digital Gabon,,2026-09-04-union-sonapresse-gabon-apdpvp-data-protection-interview
 GAB,Data Center National et souverain du Gabon (Nkok),Gabon,other,,ST Digital (built); ministry in charge of the digital economy (partnership),Tier III,2026-07-03-presidence-gabon-inauguration-data-center-national-nkok
+GAB,FINAM backup site (site de secours),Gabon,other,,FINAM,,2026-12-07-gab-finam-cyberattaque-apdpvp-controle
 GHA,Ghana Link Kumasi Tier IV Data Centre (hosts ICUMS),Ghana,other,,Ghana Link Network Services Ltd,Tier IV,2026-02-24-ghana-link-secures-iso-iec-27001-2022-certification-for-tier-iv-data-centre
 GHA,cloud storage system (eTransform Ghana),Ghana,backupsite,,Ministry of Communications and Digitalisation,,2024-12-23-gh-etransform-ghana-implementation-completion-and-results-report
 GHA,National Data Centre,Ghana,other,,Government of Ghana,,2026-07-30-ghana-10-year-ai-implementation-roadmap
@@ -52,12 +61,14 @@ GHA,GNPC data center,Ghana,other,,Ghana National Petroleum Corporation,,2020-09-
 GHA,"National Data Center (Primary, Accra)",Ghana,other,,"Ministry of Communication, Digital Technology and Innovations",,2026-06-12-ghana-mocdti-national-data-centre-refresh-upgrade-rfb
 GHA,"National Data Center (Secondary, Kumasi)",Ghana,backupsite,,"Ministry of Communication, Digital Technology and Innovations",,2026-06-12-ghana-mocdti-national-data-centre-refresh-upgrade-rfb
 GHA,Government cloud storage system (eTransform Ghana),Ghana,other,,Ministry of Communications and Digitalisation,,2013-10-24-wb-gha-002-etransform-ghana
+GIN,Geo-redundant recovery site,"Possible future geo-redundant site at a distant location, no place named, objective only",other,,,,2026-09-28-gin-avis-d-engagement-precoce-du-marche-projet-de-transformation-numerique
 GNQ,"Centro de Datos principal and sitio de respaldo of the Ministry of Finance (MHPDE), under PAMFP tender; places not stated",GNQ,other,,"Ministerio de Hacienda, Planificación y Desarrollo Económico","TIA-942 standard required, tier not stated",2026-06-16-pamfp-asistencia-tecnica-supervision-centro-datos-sitio-respaldo
 GNQ,Principal and backup server rooms of the Ministry of Finance (tender N.º 002-2026/B/PAMFP/GE),GNQ,backupsite,,"Ministerio de Hacienda, Presupuestos y Planificación Nacional (via PAMFP)",,2026-08-07-pamfp-amplia-plazo-licitacion-sala-servidores
 KEN,AccessKenya Mombasa data centre (secondary site for Nairobi clients),KEN,other,,AccessKenya Group (commercial ISP),,2013-09-13-ceo-weekends-why-we-launched-new-data-center-in-mombasa-accesskenya-techmoran
 KEN,AccessKenya data centre (Nairobi),KEN,other,,AccessKenya Group (commercial ISP),,2012-01-18-accesskenya-completes-kes-30-million-upgrade-on-state-of-the-art-data-centre
 KEN,"National Disaster Recovery Site (project, Phase III construction; place not stated)",KEN,backupsite,,The National Treasury,,2025-12-31-kenya-auditor-general-report-national-government-2024-25
 KEN,PDMO Disaster Recovery site (establishment initiated; place not stated),KEN,backupsite,,"Public Debt Management Office, The National Treasury",,2025-12-31-kenya-auditor-general-report-national-government-2024-25
+KEN,Data embassy in Uganda (proposed),Kenya,other,,Government of Kenya,,2026-12-10-ken-data-centre-partnerships-power-kabogo
 LBR,National Data Center,Liberia,other,,"Ministry of Posts and Telecommunications, hosted at LTC-Mobile",,2026-03-01-liberia-national-data-governance-policy
 LBR,"Tier III+ facility, Buchanan",Liberia,other,,,Tier III+ (under development),2026-03-01-liberia-national-data-governance-policy
 LBR,LITAS,Liberia,other,,Liberia Revenue Authority,,2026-08-20-lra-corporate-strategic-plan-2025-2029
@@ -133,6 +144,7 @@ SLE,Orange Sierra Leone Bo data center,Sierra Leone,other,,Orange Sierra Leone,,
 SLE,Orange Sierra Leone Bo backup datacenter,Sierra Leone,other,,Orange Sierra Leone,,2025-12-02-orange-bo-datacenter-figures-wearetech
 SLE,Orange Sierra Leone Data Centre in Bo,Sierra Leone,other,,Orange Sierra Leone,,2025-12-01-sierra-leone-mocti-orange-bo-data-centre-commissioned
 SLE,Orange Sierra Leone Bo data centre,Sierra Leone,other,,Orange Sierra Leone,,2025-12-01-orange-sle-bo-dc-2025-bo-data-centre
+SLE,ECOWAS Data Embassy Readiness Initiative,Sierra Leone,other,,Government of Sierra Leone with ECOWAS,,2026-11-21-sle-sierra-leones-president-julius-maada-bio-closes-west-africa-integration-and-inve
 SOM,Dalkom Somalia Disaster Recovery - Local And International,Somalia,other,"commercial disaster recovery and backup service, offshore backup in Mombasa and Mogadishu",Dalkom Somalia (commercial telecom/ISP provider),,2026-08-29-dalkom-somalia-disaster-recovery
 STP,Backup data centre / disaster recovery for the national digital-identity system (AFAP tender for servers),STP,backupsite,,AFAP,,2026-05-14-afap-tender-data-center-servidores-identidade-digital
 STP,Centro Nacional de Dados (NDC),STP,other,,INIC,,2025-03-12-stp-bragatv-grupo-erre-resilient-data-centre
@@ -149,6 +161,8 @@ TCD,Centre Data principal de Klemat,Chad,other,,Ministry of Telecommunications a
 TCD,Centre secondaire data de Farcha,Chad,backupsite,,Ministry of Telecommunications and Digital Economy (state),,2023-06-01-atpe-communication-electronique-tchad-modernise-infrastructures
 TGO,Lomé Data Center disaster recovery service,Togo,other,,Lomé Data Centre (operator),Tier III+,2025-09-24-lome-data-centre-home-page-en
 TGO,OTR data centre backup site,Togo,other,,OTR,Tier III minimum (planned),2025-07-21-tgo-appel-a-manifestation-d-interet-recrutement-d-un-cabinet-en-vue-de-l-a
+TGO,Nigeria-Togo Twinned Data Park (Togo site),Togo data park,other,,Joint SPV proposed,,2026-11-27-nga-nigeria-and-togo-sign-mou-twinned-data-park
+TGO,Lomé Data Centre,Togo,other,,SIN (state-owned),Tier III,"2026-06-02 SIN, ST Digital to deploy cloud services at Lomé data center"
 TUN,CNI Data Center,Tunisia,other,,Centre National de l'Informatique,,2026-09-19-tunisie-cni-hosting-services-data-center-etat
 TUN,CNI backup center,Tunisia,backupsite,,Centre National de l'Informatique,,2026-09-19-tunisie-cni-hosting-services-data-center-etat
 TUN,Tunisie Telecom Carthage primary data center,Tunisia,other,,Tunisie Telecom,,2018-10-29-tunisie-telecom-itu-alecso-cloud-offers-data-centers
@@ -174,12 +188,15 @@ UGA,Raxio Data Centre,Uganda,other,"commercial colocation, offers disaster recov
 UGA,"Disaster Recovery site in Jinja (under UDAP), planned with a third National Data Centre, primary at Entebbe",Uganda,backupsite,,NITA-U,,2026-03-17-uga-nita-u-strategic-plan-fy2025-26-2029-30
 UGA,National Data Centre (NDC),Uganda,other,,NITA-U,,2026-03-17-uga-nita-u-strategic-plan-fy2025-26-2029-30
 UGA,Cloud Disaster Recovery and Hybrid Backup solution (URSB/NCONS/2025-2026/00377),Uganda,backupsite,cloud DR and hybrid backup,Uganda Registration Services Bureau,,2026-06-01-ursb-dr-cloud-hybrid-backup-rfq
+UGA,Uganda Computerised Driving Permit data recovery centre,Uganda,other,,Ministry of Works and Transport,,2026-11-12-ministry-records-show-shs3bn-spent-on-driving-permit-data-recovery-project-by-de
 ZAF,Microsoft Azure South Africa West (Cape Town),South Africa,other,Microsoft Azure,Microsoft (commercial provider),,2026-06-03 The system's crashed. Where's the backup
 ZAF,"Rand Water disaster recovery site, Centurion",South Africa,other,,Rand Water (state-owned bulk water utility),,2026-09-04-itweb-rand-water-cyberattack
 ZAF,PSET Integrated Learner Management System (ILMS),South Africa,other,,MICT SETA / Tshwane University of Technology,,2026-08-20-parliament-ilms-intellectual-property-dispute
 ZAF,Dube Tradeport Data Centre,South Africa,other,,Dube Tradeport,,2026-08-20-parliament-ilms-intellectual-property-dispute
 ZAF,"DBSA managed DRaaS (RFP004/2026, tendered)",South Africa,backupsite,"managed DRaaS, about 130 VMs, 80 TiB per catalogue note",Development Bank of Southern Africa,,2026-01-31-dbsa-rfp004-2026-managed-draas
 ZAF,"IDC Disaster Recovery site in Gauteng (main site: Sandton head office, production and backup data centres)",South Africa,other,"HPE, VMware, Veeam, ExaGrid","Industrial Development Corporation of SA Ltd (state-owned company, not a ministry, agency or central bank)",,2025-03-10-idc-rfp-upgrade-it-server-and-storage-infrastructure
+ZAF,Navis terminal operating system,ZAF,other,,Transnet Port Terminals,,2026-12-08-zaf-transnet-port-terminals-resumes-container-operations
+ZAF,Failover Service for SAWS,South Africa,other,Listed under the national supercomputing facility,Centre for High Performance Computing,,2026-04-22-zaf-africa-s-readiness-to-adopt-hpc-cloud-and-quantum
 ZMB,Disaster Recovery Site in Smart Zambia,Zambia,backupsite,,Smart Zambia Institute,,2025-11-10-zambia-gewel2-additional-financing-project-paper
 ZMB,ONAP backup solution (tendered),Zambia,other,Open Network Automation Platform,"National Coordinating Office (NCO), National Authorising Office of the EDF",,2025-08-13-onap-backup-solution-national-coordinating-office-nao
 ZWE,TelOne Bulawayo data center (Hillside),Zimbabwe,other,,TelOne (state-owned telco),Tier 3 designed,2022-05-03-ecofin-telone-bulawayo-data-centre-inaugurated

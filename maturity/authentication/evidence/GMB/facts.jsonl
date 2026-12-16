@@ -45,3 +45,7 @@
 {"n": 208, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "The answer names an Act only; no service named.", "claims": {"unegov-1e92debc64": "nothing: a law, no service"}}
 {"n": 212, "slug": "2026-12-10-gmb-national-id-cards-no-error-correction", "facts": [], "systems": [], "note": "Covers card issuance and error correction only; no electronic authentication service is mentioned."}
 {"n": 213, "slug": "2026-10-21-gmb-the-price-of-being-a-citizen-how-ordinary-citizens-capitalise-on-the-n", "facts": [], "systems": [], "note": "Covers National ID card application fees and queues; states no electronic identity check or e-signature service."}
+{"n": 215, "slug": "2026-12-14-gmb-mops-civil-servant-pensioner-verification", "facts": [], "systems": [], "note": "ID cards are presented at a verification exercise; no electronic identity check is stated."}
+{"n": 216, "slug": "2026-12-15-xwa-ecowas-biometric-id-travel-2027", "facts": [], "systems": [], "note": "Border verification of cards is required from 2027, no service said to exist."}
+{"n": 217, "slug": "2026-12-15-xwa-ecowas-biometric-id-travel-document-liberia", "facts": [], "systems": [], "note": "Card issued, no authentication service stated."}
+{"n": 218, "slug": "2026-12-14-civ-cedeao-fin-passeport-cartes-enbic", "facts": [], "systems": [], "note": "A biometric card used at borders, with no electronic identity check stated."}

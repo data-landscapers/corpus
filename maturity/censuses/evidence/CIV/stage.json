@@ -3,15 +3,16 @@
  "cells": [
   {
    "sub_indicator": "census",
-   "stage": "3",
+   "stage": "5",
    "census": "taken",
-   "results": "",
-   "survey": "",
+   "results": "preliminary",
+   "survey": "published",
    "cap": "",
    "flags": "",
-   "stage_sources": "CIV-001",
-   "gaps": "No source found reports preliminary or final results of the census published.",
-   "note": "Counted from the four questions by study-ladder-censuses.py."
+   "stage_sources": "CIV-002;CIV-006;CIV-001",
+   "gaps": "",
+   "note": "The 2021 census was counted, its commune and region populations were in published use in December 2026, and the statistics institute presented results of a household survey on ICT use in April 2024, so 5.",
+   "as_at": "2026-12-16"
   }
  ]
 }

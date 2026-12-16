@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "3",
+      "stage": "4",
       "registration": "documented",
-      "access": "",
+      "access": "open",
       "counted": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "CIV-001;CIV-003",
-      "gaps": "No source since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID.",
-      "note": "Stage 3: UNHCR and the Government registered 3,619 new arrivals in 2026, who receive refugee attestations or other proof of identity. ONECI's director general said in May 2024 that the register's design lets anyone obtain a national number, which does not show refugees doing so by law or in practice, so not 4.",
-      "as_at": "2026-12-14"
+      "stage_sources": "CIV-001;CIV-007;CIV-008",
+      "gaps": "No source since October 2023 gives a number of refugees or displaced people who hold a national identification number, a SIM card or an account; Semlex counts 1,885 refugees as involved in the enrolment operation, not as holding a number.",
+      "note": "Stage 4: Semlex reports that the identification office ONECI enrolled refugees from December 2024, assigning a national identification number and entering them in the national register (CIV-007, CIV-008). The 1,885 are those involved in the operation, not a stated count of holders, so not 5.",
+      "as_at": "2026-12-16"
     }
   ]
 }

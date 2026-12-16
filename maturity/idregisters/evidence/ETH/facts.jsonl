@@ -96,3 +96,8 @@
 {"n": 490, "slug": "2026-12-07-xaf-pida-digital-infrastructure-ministers-eca-data-centres", "facts": [], "systems": [], "note": "Ethiopia is not named in the body."}
 {"n": 491, "slug": "2026-09-10-eth-amn-fayda-pilots-zambia-mozambique-burundi", "facts": [], "systems": [], "note": "150 institutions integrated with Fayda, but no public register is named as keyed on the number."}
 {"n": 493, "slug": "2026-12-12-eth-informafrica-evisa-flaw-data-protection-accountability", "facts": [{"sub_indicator": "registers", "aspect": "register", "value": "inservice", "fact": "Inform Africa, citing CIPESA's 2026 report, states that Fayda is now required to register for tax.", "as_of": "2026", "date_precision": "year", "system": "Fayda", "class": "register"}], "systems": [], "note": ""}
+{"n": 498, "slug": "2026-09-25-eth-rrs-unhcr-ethiopia-refugees-and-asylum-seekers-august-2026", "facts": [], "systems": [], "note": "No public register keyed on the ID number is named."}
+{"n": 499, "slug": "2025-10-08-eth-somali-regional-state-launches-registration-programme-for-displaced-pe", "facts": [], "systems": [], "note": "Says the ID can be used to access services; no public register keyed on it is named."}
+{"n": 500, "slug": "2025-10-07-eth-ethiopias-idps-still-need-an-easy-fix-id-cards", "facts": [], "systems": [], "note": "No public register keyed on the ID number is named."}
+{"n": 501, "slug": "2026-12-14-dial-aligning-incentives-data-sharing", "facts": [], "systems": [], "note": "No public register keyed on the ID number."}
+{"n": 502, "slug": "2025-04-01-eth-strengthening-public-procurement-in-ethiopia-successes-challenges-and", "facts": [], "systems": [], "note": "ID is used to verify e-GP users; no public register keyed on the number is stated."}

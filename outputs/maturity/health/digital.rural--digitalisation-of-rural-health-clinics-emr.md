@@ -199,7 +199,7 @@ An electronic record system ran in 1,254 health facilities of all types in Augus
 
 ### Algeria: 2 Nascent
 
-In September 2026 the electronic medical record ran in pilot facilities, with all public establishments due by November; how many use it is not known.
+In December 2026 the health minister said electronic medical record work and patient data entry were unfinished; how many facilities use it is unknown.
 
 *Advancing.*
 
@@ -208,6 +208,8 @@ In September 2026 the electronic medical record ran in pilot facilities, with al
 - Interlignes reports the first phase selected over 200 trainers from ten pilot wilayas to pass the system on to health establishments ([source, 2026-07-25](https://interlignes.dz/sante-lancement-du-deploiement-du-dossier-medical-electronique-a-travers-les-69-wilayas/)).
 - El Watan reports the electronic medical record reform launched in 2022 is already under way in several pilot facilities, with a non-extendable 15 November 2026 deadline for all public health establishments ([source, 2026-09-07](https://elwatan.dz/sante-alger-fixe-au-15-novembre-lecheance-finale-pour-la-numerisation-totale-des-hopitaux/)).
 - A training day was held for medical, paramedical and administrative staff of the El Bouni primary-care facility in Annaba ahead of the electronic medical record going live on 15 November 2026, with training running to 13 November ([source, 2026-11](https://algerieconfluences.dz/des-le-15-novembre-annaba-passe-au-dossier-medical-electronique/)).
+- Algeria's health ministry has a national central dashboard that tracks and ranks all health establishments and shows the state of electronic medical record use in each, the health minister said ([source, 2026-12-13](https://news.radioalgerie.dz/fr/node/101366)).
+- The health minister told health establishments to make effective use of the electronic medical record and announced a second evaluation of digitisation for 15 March 2027, saying the work and the entry of patient data still need completing ([source, 2026-12-13](https://news.radioalgerie.dz/fr/node/101366)).
 
 ### Angola: 2 Nascent
 
@@ -471,6 +473,7 @@ The patient record is at few sites, including 1% of the 102 health centres (Octo
 - The health ministry states that the computerised patient record (DPI) has been in use since November 2024 at the Thierno Birahim Ndao regional hospital in Kaffrine, one of the establishments the ministry chose as pilots, and the hospital's director says more than 26,000 patients have been registered on the platform since; the page is undated and does not say as at when the count stood ([source, 2024-11](https://web.archive.org/web/20260521080733/https://www.sante.gouv.sn/Actualites/digitalisation-hospitali%C3%A8re-le-centre-hospitalier-r%C3%A9gional-thierno-biraahim-ndao-de)).
 - The health ministry states that at the Kaffrine regional hospital the patient is created in the system at registration, the doctor enters observations directly into it after the consultation, and prescriptions, reports and test requests are generated from it and kept in the record's history; each patient has a single record that any professional can consult in real time in whichever service of the hospital the patient attends, and retrieval at another facility is not stated. In place since November 2024 ([source, 2024-11](https://web.archive.org/web/20260521080733/https://www.sante.gouv.sn/Actualites/digitalisation-hospitali%C3%A8re-le-centre-hospitalier-r%C3%A9gional-thierno-biraahim-ndao-de)).
 - The ministry reports that the national DPI had registered 834,810 patients, 310,074 medical services and prescriptions and 27,877 digitised appointments as of 30 November 2026, which it calls progress in the rollout ([source, 2026-11-30](https://lesoleil.sn/actualites/sante/digitalisation-des-services-de-sante-une-amelioration-de-la-tracabilite-des-soins-notee-au-senegal/)).
+- SocialNetLink reports that the shared single patient record, which lets a doctor consult a patient's history from any facility, is being deployed nationally by Eyone with the state, with no date set for reaching all public facilities ([source, 2026-12-12](https://www.socialnetlink.org/2026/12/12/eyone-medical-prix-galien-afrique-2026-dossier-patient-unique/)).
 
 ### Seychelles: 2 Nascent
 

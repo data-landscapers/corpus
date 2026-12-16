@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "4",
+      "stage": "5",
       "system": "inservice",
       "endtoend": "endtoend",
-      "reported": "",
+      "reported": "reported",
       "cap": "",
       "flags": "",
-      "stage_sources": "RWA-003",
-      "gaps": "No source found since October 2023 gives a figure for e-procurement.",
-      "note": "Rebuild: Umucyo is used by all national and local agencies for almost all procedures (RWA-003, November 2024); its figures (RWA-006) date from 2021, outside the window.",
-      "as_at": "2026-12-14"
+      "stage_sources": "RWA-012;RWA-010",
+      "gaps": "",
+      "note": "In 2026 the finance ministry and the procurement authority told parliament that about 89% of public tenders run through Umucyo (RWA-010, RWA-013). The law requires its use (RWA-012).",
+      "as_at": "2026-12-16"
     }
   ]
 }

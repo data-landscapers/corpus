@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "no evidence",
-      "system": "",
+      "stage": "2",
+      "system": "underway",
       "endtoend": "",
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found names a government e-procurement system, or says there is none.",
-      "note": "Rebuild: no row has been found.",
-      "as_at": "2026-12-14"
+      "stage_sources": "CAF-001;CAF-002",
+      "gaps": "No source found since October 2023 says: is an e-procurement system in service.",
+      "note": "The World Bank records selected modules of an e-procurement portal as implemented at 1 July 2026, without saying tenders are published or bid through it. The procurement directorate's website offers tender notices for download, which is not shown to be an e-procurement system, so not 3.",
+      "as_at": "2026-12-16"
     }
   ]
 }

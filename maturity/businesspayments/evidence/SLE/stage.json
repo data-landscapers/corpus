@@ -9,10 +9,10 @@
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SLE-002;SLE-004;SLE-005;SLE-013",
+      "stage_sources": "SLE-002;SLE-004;SLE-013;SLE-014",
       "gaps": "Electronic bid submission was still in pilot training in June 2026 (SLE-003). No source found says e-procurement runs to award or is required of all public bodies, and no figure has been found.",
-      "note": "The e-GP portal carries tender notices from January 2026 (SLE-004) and its first phase was officially launched on 8 December 2026 (SLE-013). Online tendering is still being rolled out in phases and is not yet required of all bodies, so not 4.",
-      "as_at": "2026-12-14"
+      "note": "The e-GP portal carries tender notices from January 2026 and its first phase was launched on 8 December 2026. It was made compulsory for 16 public institutions from November 2026 (SLE-014), not for all, so not 4.",
+      "as_at": "2026-12-16"
     }
   ]
 }

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "no evidence",
-      "registration": "",
+      "stage": "3",
+      "registration": "documented",
       "access": "",
       "counted": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found says whether refugees or displaced people are registered or can use digital services.",
-      "note": "No evidence: the country has no row on refugees or displaced people, so no stage is set.",
-      "as_at": "2026-12-14"
+      "stage_sources": "SLE-001",
+      "gaps": "One government statement gives two locally integrated refugees national ID cards; no rule or general practice on digital ID, SIM cards or accounts is held.",
+      "note": "Stage 3: the government told UNHCR in October 2024 that two locally integrated refugees had received national ID cards.",
+      "as_at": "2026-12-16"
     }
   ]
 }

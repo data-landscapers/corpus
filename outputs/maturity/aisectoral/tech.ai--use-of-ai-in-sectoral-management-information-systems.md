@@ -41,7 +41,7 @@ Algeria uses AI in trade checks, customs and university choice, and its trade ch
 
 ### Angola: 5 Mature
 
-Angola's tax authority and a space programme office ran AI in several sectors in 2026; no measured results of the office's platforms have been found.
+Angola's tax authority and a space programme office ran AI in several sectors in 2026, with measured results reported.
 
 - Expansão reports AGT's chair saying the tax authority's machine-learning tools, tested since 2024, cross-checked 2025 corporate income tax filings and flagged irregular filers, who were then sent messages to correct them ([source, 2026-07](https://expansao.co.ao/empresas/detalhe/inteligencia-artificial-da-agt-apanha-15-mil-empresas-suspeitas-de-fuga-ao-fisco-73137.html)).
 - AGT chair Jose Leiria said on 13 April 2026 that the audit of the 2024 tax year used AI mechanisms that automatically flagged deviations and suspect cases, which then triggered prior-hearing notifications ([source, 2026-04-13](https://pti.ao/agt-reforca-combate-a-fraude-com-ia-e-mapeamento-de-processos/)).
@@ -349,7 +349,7 @@ An AI tool for a public sector's system was under way in 2025; none in service i
 
 ### Libya: 2 Nascent
 
-An AI system for education was being developed in 2024; none in service is on record.
+AI tools for education, in 2024, and economic classification, in 2026, were being developed or trialled; none in service is known.
 
 - ICESCO says an initiative with Libya's Ministry of Education launched in Tripoli includes developing a system for integrating AI into the educational process ([source, 2024-07-17](https://icesco.org/en/2024/07/17/launch-of-new-initiative-to-integrate-foresight-and-artificial-intelligence-into-educational-process-in-libya-in-partnership-with-icesco/)).
 

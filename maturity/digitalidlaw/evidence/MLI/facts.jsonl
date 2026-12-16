@@ -16,3 +16,5 @@
 {"n": 49, "slug": "2025-09-16-mli-digitalisation-de-la-sante-l-antim-presente-openclinic-devant-le-comit", "facts": [], "systems": [], "note": "No digital ID law is stated."}
 {"n": 56, "slug": "2026-12-04-mli-securisation-de-l-etat-civil-le-ministre-coulibaly-ouvre-la-premiere-s", "facts": [], "systems": [], "note": "Opening of ANSAEC's first board session; no identity law, bill or rule is mentioned."}
 {"n": 57, "slug": "2026-11-21-mli-mali-le-cnt-ratifie-a-lunanimite-la-creation-de-lagence-de-cybersecurite", "facts": [], "systems": [], "note": "Concerns the cybersecurity agency only; no identity law or bill is mentioned."}
+{"n": 59, "slug": "2026-12-14-mli-apdp-ai-specific-law", "facts": [], "systems": [{"system": "NINA", "country_label": "MLI", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "NINA is mentioned only in a penal provision on data processing, with no identity law stated."}
+{"n": 60, "slug": "2026-12-15-xwa-ecowas-biometric-id-travel-document-liberia", "facts": [], "systems": [], "note": "No identity law named."}

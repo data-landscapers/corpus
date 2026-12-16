@@ -26,10 +26,10 @@
       "clinics": "pilot",
       "cap": "",
       "flags": "advancing",
-      "stage_sources": "DZA-007;DZA-002;DZA-017;DZA-020;DZA-026",
-      "gaps": "No count or share of hospitals or primary clinics using the record has been found. The national deployment plan launched in July 2026 (DZA-016) aims at over 2,500 structures in 69 wilayas, and El Watan (DZA-020, 7 September 2026) has the record under way in several pilot facilities with a 15 November 2026 deadline for all public establishments; the El Moudjahid editorial (DZA-007) says generalisation in hospitals is being finalised, with no count. The value shared rests on a ministerial statement of February 2024 (DZA-010) that does not say where the record is keyed. DZA-004 and DZA-005 are from the excluded source and set nothing. Since then: the Oran university hospital's record (DZA-029) and one Guelma health establishment (DZA-027) in December 2023, and El Bouni primary-care facility in Annaba going live on 15 November 2026 (DZA-026); single facilities, no count.",
-      "note": "Reassessed 2026-11-21: one university hospital, one health establishment in Guelma and one Annaba facility going live in November 2026 are still pilot facilities, stage 2. No count shows most hospitals or primary clinics in some districts, so not 3.",
-      "as_at": "2026-11-21"
+      "stage_sources": "DZA-007;DZA-002;DZA-017;DZA-020;DZA-026;DZA-031;DZA-032",
+      "gaps": "No count or share of hospitals or primary clinics using the record has been found. On 13 December 2026 the minister said the ministry's central dashboard shows the state of use in every establishment, but published no figure, and that the work and patient data entry still need completing, with a second evaluation on 15 March 2027. The 15 November 2026 deadline for all public establishments is not shown met. The value shared rests on a ministerial statement of February 2024 that does not say where the record is keyed. DZA-004 and DZA-005 are from the excluded source and set nothing.",
+      "note": "The evidence shows pilot and single facilities, and on 13 December 2026 the minister said entry of patient data was still incomplete, so 2. No count shows most hospitals or primary clinics in some districts, so not 3.",
+      "as_at": "2026-12-16"
     }
   ]
 }

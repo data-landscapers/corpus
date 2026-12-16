@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-SEN,displaced,registration,coverage,underway,2026-09-03,SEN-001;SEN-002;SEN-003,,
+SEN,displaced,registration,coverage,underway,2026-09-03,SEN-001;SEN-002;SEN-003;SEN-004;SEN-006,SEN-005=none,
 SEN,displaced,access,coverage,,,,,nothing found
 SEN,displaced,counted,coverage,,,,,nothing found

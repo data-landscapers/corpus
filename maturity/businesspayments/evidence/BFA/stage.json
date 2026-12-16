@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "2",
-      "system": "underway",
+      "stage": "3",
+      "system": "inservice",
       "endtoend": "",
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BFA-002",
-      "gaps": "No source found since October 2023 says government tenders are published or bid online on E-Burkindi.",
-      "note": "E-Burkindi's procurement-planning module was configured and piloted with ministries in 2025 (BFA-002), which answers question 1; nothing found says tenders go through it.",
-      "as_at": "2026-12-14"
+      "stage_sources": "BFA-003",
+      "gaps": "No source found since October 2023 says e-procurement runs end to end or is required of all public bodies.",
+      "note": "The finance ministry's eBurkindi portal carried open procurement notices and provisional results in December 2026, which publishes tenders online. The platform covering every stage is still being deployed, due by 2027, so not 4.",
+      "as_at": "2026-12-16"
     }
   ]
 }

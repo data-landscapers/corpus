@@ -2,7 +2,7 @@
 
 ## Refugees and displaced people
 
-**Registration and documents.** UNHCR's 2024 results report covers Mauritius from its South Africa office. It says [79 refugees and asylum-seekers were registered individually in Mauritius in 2024](<https://www.unhcr.org/sites/default/files/2025-06/South%20Africa%20MCO%20ARR%202024.pdf>). The registration was done remotely, not in person. Protection documents were issued to them.
+**Registration and documents.** UNHCR's 2024 results report covers Mauritius from its South Africa office. It says [79 refugees and asylum-seekers were registered individually in Mauritius in 2024](<https://www.unhcr.org/sites/default/files/2025-06/South%20Africa%20MCO%20ARR%202024.pdf>). The registration was done remotely, not in person. Protection documents were issued to them. At 31 December 2025 [24 refugees and 237 asylum seekers were recorded](<https://reliefweb.int/attachments/f222a4e8-6b68-5a0b-b9ef-4231c2a480fb/Monthly%20Protection%20Dashboard%20-%2031%20DEC%202025.pdf>).
 
 **Digital services.** No source found since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID. The nearest fact is UNHCR's 2024 count of [79 refugees and asylum-seekers given protection documents](<https://www.unhcr.org/sites/default/files/2025-06/South%20Africa%20MCO%20ARR%202024.pdf>). It says nothing of SIM cards or accounts.
 

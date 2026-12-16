@@ -39,3 +39,5 @@
 {"n": 229, "slug": "2026-11-10-tgo-politique-de-protection-des-donnees", "facts": [], "systems": [{"system": "Registre social des personnes et des ménages (RSPM)", "country_label": "Togo", "class": "register", "platform": "", "owner": "ANID", "tiers": ""}], "note": "The social registry is described with a household identification number; the document does not say it uses the national identification number."}
 {"n": 230, "slug": "2026-12-10-ner-anei-togo-eid-study-visit", "facts": [], "systems": [], "note": "No public register keyed on the number is named."}
 {"n": 231, "slug": "2026-12-10-tgo-lome-data-center-occupe-a-45-pour-cent", "facts": [], "systems": [], "note": "No register keyed on the ID number is mentioned."}
+{"n": 232, "slug": "2026-12-14-tgo-identification-biometrique-keran", "facts": [], "systems": [], "note": "No register keyed on the ID number is described."}
+{"n": 233, "slug": "2026-12-15-xwa-ecowas-biometric-id-travel-document-liberia", "facts": [], "systems": [], "note": "No register keyed on an ID number."}

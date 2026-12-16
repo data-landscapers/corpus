@@ -73,6 +73,8 @@ CIV,E-Commune (CNTIG),E-Commune / e-Municipality,survey,geospatial database,CNTI
 CIV,DGI cadastral property register (DCAD),Cote d'Ivoire,central,,Directorate General of Taxation,national,2025-02-13-civ-expanding-the-property-tax-base-innovations-in-property-identification
 CIV,CORIF,Abidjan,central,,Directorate General of Taxation,national,2025-02-13-civ-expanding-the-property-tax-base-innovations-in-property-identification
 CIV,PAMREC software,Cote d'Ivoire (Assinie-Mafia),revenue,,DGDDL,commune,2025-12-09-civ-cote-divoire-aip-la-dgddl-lance-la-sensibilisation-des-contribuables-a
+CIV,Commune de Bondoukou,Côte d'Ivoire,revenue,,Mairie de Bondoukou,,2026-12-12-civ-bondoukou-applicatif-communal
+CIV,SYGIDAN-RECETTES,Côte d'Ivoire,revenue,SYGIDAN-CTI,DGDDL,communes,2026-12-14-civ-dgddl-sika-local-recettes-electroniques
 CMR,DIGI-CoR,DIGI-CoR,enabling,,Government of Cameroon,"decentralised local authorities; seeking financing, presented 2 June 2026",2026-06-04-digi-cor-163m-digitize-local-governments-wearetech
 CMR,SIGIT,Système Intégré de Gestion des Impôts et Taxes,,,Direction Générale des Impôts (central),national tax offices including Centres de Fiscalité Locale et des Particuliers,2026-05-13-leconomie-tax-digitalisation-dgi
 CMR,Douala digital land records and possession certificate,cadastre numérique de la Communauté urbaine de Douala,land,,"Communauté urbaine de Douala, with Huawei (agreement signed 28 April 2026)","Douala; about 200,000 land files planned for digitisation",2026-05-07-leconomie-douala-digital-land-registry-possession-certificate
@@ -214,6 +216,7 @@ LBR,eWallie,eWallie,web,Liberian-owned mobile money e-payment and e-commerce app
 LBR,Real Property Tax Expansion Project,Liberia,revenue,digital mapping and billing tools,KWARECOM (implementing firm) with the Liberia Revenue Authority,,2026-06-03-lbr-advancing-fiscal-decentralization-and-local-revenue-in-liberia
 LBR,Ewallie revenue platform,Liberia,revenue,,Monrovia City Corporation,,2026-08-19-lbr-liberia-townships-near-monrovia-say-mcc-owes-them-18-months-of-collect
 LBR,BRIMS,Birth Registration Information Management System,civil,DHIS2,,,2024-12-11-unicef-liberia-children-legal-identity
+LBR,real property tax administration,real property tax administration,central,,Liberia Revenue Authority,,2026-12-08-lbr-lra-tax-exemptions-digital-revenue-systems
 LBY,Local revenues system (منظومة الإيرادات المحلية),منظومة الإيرادات المحلية,,,Ministry of Local Government,"21 municipalities of the second cohort of newly elected mayors given full access permissions and practical training, October 2025",2025-10-01-lby-training-programme-for-second-cohort-of-mayors-and-municipal-council-members
 LBY,Local correspondence system,منظومة المراسلات المحلية,documents,,Ministry of Local Government,municipal mayors,2025-10-01-lby-training-programme-for-second-cohort-of-mayors-and-municipal-council-members
 LBY,Local employment system,منظومة الوظيفة المحلية,accounts,,Ministry of Local Government,municipal mayors,2025-10-01-lby-training-programme-for-second-cohort-of-mayors-and-municipal-council-members

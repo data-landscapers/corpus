@@ -158,3 +158,10 @@
 {"n": 1077, "slug": "2026-12-11-xaf-africa-law-tech-festival-2026-nairobi-ai-governance", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes or fees."}
 {"n": 1078, "slug": "2025-07-15-ken-republic-v-orinda-another-criminal-case-e004-of-2025-2025-kemc-157-klr", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes, duties or fees."}
 {"n": 1079, "slug": "2026-12-13-xea-igad-dpa-cross-border-transfer-workshop", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes, duties or fees."}
+{"n": 1082, "slug": "2026-11-15-ken-alarm-as-95pc-state-entities-shun-e-procurement-system", "facts": [], "systems": [], "note": "Nothing on payment of taxes or fees."}
+{"n": 1083, "slug": "2026-12-14-ken-cbk-psp-identity-verification-directive", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes or fees."}
+{"n": 1085, "slug": "2025-01-01-crs-1601-2024011512-02-2025-digital-financial-services-usage-by-midstream-acto", "facts": [], "systems": [], "note": "No payment of taxes, duties or fees is mentioned."}
+{"n": 1087, "slug": "2026-12-15-ken-kictanet-igf-2026-opens-nairobi-permanent-forum", "facts": [], "systems": [], "note": "Nothing on payment of taxes or fees."}
+{"n": 1089, "slug": "2026-12-14-ken-ca-igf-2026-joint-approach-digital-policy", "facts": [], "systems": [], "note": "No electronic payment of taxes or fees is stated."}
+{"n": 1090, "slug": "2026-12-13-ken-kra-etims-mobile-money-merchant-link", "facts": [], "systems": [{"system": "eTIMS", "country_label": "Kenya", "class": "other", "platform": "", "owner": "Kenya Revenue Authority", "tiers": ""}], "note": "Covers tax invoicing and return filing, not electronic payment of taxes or fees."}
+{"n": 1091, "slug": "2026-11-12-ken-high-court-upholds-refugees-right-to-formal-employment-in-kenya", "facts": [], "systems": [], "note": "No payment of taxes or fees is mentioned."}

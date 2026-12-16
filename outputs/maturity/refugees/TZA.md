@@ -2,12 +2,12 @@
 
 ## Refugees and displaced people
 
-**Registration and documents.** GSMA research in 2026 looked at refugee women's use of mobile phones in Tanzania. [National identity rules lead many to register SIMs through local citizens or intermediaries](<https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/closing-the-digital-divide-for-refugee-women-means-understanding-their-full-experience-of-connectivity/>). [Women are more likely than men to rely on relatives or citizens for SIMs in other people's names](<https://www.biometricupdate.com/202609/digital-inclusion-for-refugee-women-must-go-beyond-connectivity-gsma>), Biometric Update reported.
+**Registration and documents.** In July 2026 [UNHCR and the Ministry of Home Affairs verified 85,876 Congolese refugees and asylum seekers](<https://data.unhcr.org/en/documents/download/123729>) in Nyarugusu Camp, updating household records and removing duplicates. The same month government bodies and UNHCR [prepared to resume continuous birth registration](<https://data.unhcr.org/en/documents/download/123729>) in the camp.
 
-**Digital services.** No source found since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID. The nearest fact is GSMA's finding that [refugee women register SIMs in other people's names](<https://www.biometricupdate.com/202609/digital-inclusion-for-refugee-women-must-go-beyond-connectivity-gsma>).
+**Digital services.** GSMA research in 2026 found that [national identity rules lead many refugee women to register SIM cards through local citizens or intermediaries](<https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/closing-the-digital-divide-for-refugee-women-means-understanding-their-full-experience-of-connectivity/>). Biometric Update reported that [women are more likely than men to rely on others for SIM registration](<https://www.biometricupdate.com/202609/digital-inclusion-for-refugee-women-must-go-beyond-connectivity-gsma>).
 
-**Inclusion counted.** No source found since October 2023 counts refugees or displaced people with a SIM, an account or a digital ID. The nearest fact is [the same GSMA research](<https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/closing-the-digital-divide-for-refugee-women-means-understanding-their-full-experience-of-connectivity/>), which gives no count.
+**Inclusion counted.** No count of refugees or displaced people with a SIM, an account or a digital ID has been found since October 2023. The nearest figure found since then is [the July 2026 camp verification](<https://data.unhcr.org/en/documents/download/123729>).
 
 ***Also on file***. None found.
 
-***Not found***. No source since October 2023 says refugees are being registered or documented in Tanzania.
+***Not found***. No source found since October 2023 says refugees may register SIM cards, open accounts or enrol in the national ID in their own name.

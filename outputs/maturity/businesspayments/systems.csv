@@ -21,10 +21,17 @@ BFA,Faso Arzêka,Burkina Faso,other,,Ministry of Economy and Finance (DGTCP),,20
 BFA,Arzêka Money,Burkina Faso,other,Faso Arzêka,,,2025-01-30-mef-faso-arzeka-plateforme-paiements-numeriques
 BFA,Projet d'Appui à la Dématérialisation des Marchés Publics (e-GP),Burkina Faso,procurement,,Direction Générale du Contrôle des Marchés Publics et des Engagements Financiers,,2022-03-02-bfa-worldbank-e-gp-ppsd-procurement-plan
 BFA,E-Burkindi,Burkina Faso,procurement,,Ministry of Economy and Finance,,2026-10-14-bfa-ouaganews-marches-publics-procedures-exceptionnelles-2025
+BFA,eBurkindi,BFA,procurement,,,,2026-12-01-bfa-accueil-eburkindi
+BFA,e-GP,BFA,procurement,,DGCMEF,,2026-07-23-bfa-burkina-faso-les-controleurs-financiers-abordent-la-dematerialisation
+BFA,eBurkindi,BFA,procurement,,,,2026-07-23-bfa-burkina-faso-les-controleurs-financiers-abordent-la-dematerialisation
 BWA,national payment switch,Botswana,other,,Ministry of Finance,,2025-10-31-bwa-ndp12-finance-ministry-ict-development-proposed
 BWA,e-procurement platform,Botswana,procurement,,Ministry of Finance,,2025-10-31-bwa-ndp12-finance-ministry-ict-development-proposed
 BWA,Integrated Procurement Management System (IPMS),Botswana,procurement,,Public Procurement and Assets Disposal Board,,2016-07-07-bwa-sundaystandard-ppadb-ipms-launch
 CAF,eDouanes,CAF,other,SYDONIA,Webb Fontaine,,2026-07-03-orange-webb-fontaine-paiement-redevance-dpi
+CAF,E-procurement portal,CAF,procurement,,Ministry of Finance and Budget,,2026-07-30-caf-implementation-status-results-report-car-public-sector-digital-governa
+CAF,online tender management platform (planned),Central African Republic,procurement,,,,2026-02-16-caf-rca-atelier-de-redaction-des-textes-dapplication-de-la-loi-portant-cod
+CAF,E-procurement portal,E-procurement portal,procurement,,Government of the Central African Republic,,2025-06-27-caf-implementation-status-results-report-car-public-sector-digital-governa
+CAF,Portail web de la DGMP,CAF,procurement,,Direction Générale des Marchés Publics,,2025-01-01-caf-accueil-direction-generale-des-marches-publics-dgmp
 CIV,SIGOMAP,Cote d'Ivoire,procurement,web application,Ministere du Budget et du Portefeuille de l'Etat / DGMP,,2023-07-25-civ-mbpe-dematerialisation-marches-publics
 CIV,SIGOMAP,SIGOMAP,procurement,,Ministry of Finance and Budget / DGMP,ministries' contracting authorities,2024-01-01-civ-ccm-marches-publics-gestion-2023
 CIV,SIGOMAP,Système Intégré de Gestion des Opérations des Marchés Publics (V2),procurement,,DGMP,,2024-08-14-civ-cooperation-une-delegation-congolaise-s-inspire-de-l-experience-ivoiri
@@ -38,6 +45,10 @@ CMR,Pridesoft,Cameroon,procurement,,ARMP,,2026-11-18-cmr-cameroon-tribune-armp-p
 CMR,COLEPS,COLEPS,procurement,,,,2026-12-08-cmr-connect-three-procurement-platforms
 CMR,PROMIS Web,PROMIS Web,other,,,,2026-12-08-cmr-connect-three-procurement-platforms
 CMR,Pridesoft,Pridesoft,other,,Public Contracts Regulatory Agency (ARMP),,2026-12-08-cmr-connect-three-procurement-platforms
+CMR,Cameroon Online E-Procurement System (COLEPS),Cameroon,procurement,COLEPS,Minister Delegate at the Presidency in charge of Public Contracts,,2026-03-02-cmr-le-cameroun-impose-une-tolerance-zero-pour-le-procurement
+CMR,COLEPS (Cameroon Online e-Procurement System),CMR,procurement,,Ministry of Public Contracts,,2025-05-07-cmr-avis-a-manifestation-dinteret-n000089-ami-minmap-ugp-e-procurement-cip
+CMR,Cameroon Online E-Procurement System (COLEPS),Cameroon,procurement,COLEPS,Minmap,,2025-09-22-cmr-marches-publics-dematerialisation-satisfaisante
+CMR,Cameroon Online E-Procurement System (Coleps),CMR,procurement,,Ministry of Public Contracts (Minmap),,2025-01-14-cmr-marches-publics-plus-de-200-administrations-astreintes-a-la-passation
 COD,FlashApp,DRC,other,,Flash,,2026-07-14-mastercard-flash-digital-financial-inclusion-drc-techafricanews
 COD,SIGMAP (Système Intégré de Gestion des Marchés Publics),DR Congo,procurement,,ARMP,,2026-04-29-cod-armp-operationnalisation-sigmap-vpm-budget
 COD,SIGMAP,DR Congo,procurement,,ARMP / DGCMP,,2026-03-19-cod-armp-dgcmp-concertation-sigmap
@@ -54,6 +65,8 @@ CPV,Plataforma Eletrónica de Contratação Pública,Cabo Verde,procurement,ACIN
 CPV,plataforma eletrónica de contratação Pública,Cabo Verde,procurement,,Government of Cabo Verde,,2024-05-30-cpv-cabo-verde-tem-dado-passos-consistentes-que-demonstram-o-compromisso-d
 CPV,Plataforma de Procedimentos Eletronicos de Contratacao Publica,Cabo Verde,procurement,e-procurement platform,government,,2024-05-28-cpv-ministra-da-administracao-publica-destaca-avancos-do-pais-em-materia-d
 CPV,electronic public procurement platform,Cabo Verde,procurement,,,,2026-11-30-cpv-missao-do-grupo-de-apoio-orcamental-a-cabo-verde
+CPV,Plataforma Eletrónica de Contratação Pública,CPV,procurement,ACIN-iCloud Solutions,Ministério das Finanças,extensible to local administration,2026-08-24-cpv-apresentacao-da-plataforma-eletronica-de-contratacao-publica-reforca-t
+CPV,Portal da Contratação Pública,Cabo Verde,procurement,ecompras,,,2026-09-01-cpv-infoarap-informativo-trimestral-setembro-2026
 DJI,PAPSS,Djibouti,other,Pan-African Payment and Settlement System,PAPSS,"Participant, send and receive",2026-06-01-papss-payments-network-coverage-june-2026
 DJI,portail électronique des Marchés Publics,Djibouti,procurement,,Commission Nationale des Marchés Publics,all contracting authorities,2023-02-14-dji-jo-decret-2023-038-portail-marches-publics
 DJI,Portail électronique des marchés publics,Electronic public procurement portal,procurement,portal,Commission nationale des marchés publics,,2026-10-22-dji-rtd-colloque-commande-publique-dikhil-e-procurement
@@ -71,25 +84,34 @@ ETH,e-GP,electronic government procurement platform,procurement,e-GP,Public Proc
 ETH,e-procurement portal,e-procurement portal,other,,Government of Ethiopia,,2024-09-18-eth-ethiopia-digital-economy
 ETH,Electronic Government Procurement and Sale of Disposable Property system,Ethiopia,procurement,,Public Procurement and Property Administration Agency,federal,2021-08-27-eth-mof-directive-814-2021-federal-electronic-government-procurement
 ETH,electronic government procurement system (e-GP),Ethiopia,procurement,,Public Procurement and Property Authority,federal,2026-12-14-eth-ena-egp-369-institutions
+ETH,federal e-GP platform,Ethiopia,procurement,developed by Perago Information Systems,federal government,federal,2026-11-01-eth-addis-abeba-charges-bidders-for-e-tender-files
+ETH,Addis Abeba e-GP platform,Ethiopia,procurement,developed by Perago Information Systems,Addis Abeba City Administration Finance Bureau,city,2026-11-01-eth-addis-abeba-charges-bidders-for-e-tender-files
+ETH,Electronic government procurement system,ETH,procurement,,Federal Public Procurement and Property Authority,federal; Amhara pilot,2026-08-10-eth-amhara-electronic-government-procurement-rollout
+ETH,e-GP,e-GP system,procurement,,Public Procurement and Property Authority,,2025-04-01-eth-strengthening-public-procurement-in-ethiopia-successes-challenges-and
 GAB,Journal des marchés publics,Gabon,procurement,www.lejmp.ga,Direction générale des marchés publics,,2021-12-28-gab-gabonreview-etat-dematerialise-marches-publics
 GAB,SIGFiP,Gabon,procurement,,Ministry of Economy and Finance,,2026-02-01-gab-dgmp-journal-marches-publics-n9-sigfip
 GAB,SIGFiP (Système Intégré de Gestion des Finances Publiques),Gabon,procurement,,Ministry of Economy and Finance,,2025-11-10-gab-copil-sigfip-deuxieme-reunion-module-1
 GAB,Guichet numérique de l'investissement (GNI),GNI,other,,,,2024-01-25-gab-le-gabon-entend-accelerer-la-digitalisation-de-son-economie
 GAB,B-CASH,Gabon,other,mobile banking,BCEG,,2026-12-03-gab-agp-bceg-launches-b-cash-mobile-banking
+GAB,eFournisseur.gouv.ga,portail eFournisseur,procurement,SIGFIP,Ministry of Economy,,2025-12-22-gab-sigfip-une-revolution-numerique-programmee-pour-janvier-2026
 GHA,GHANEPS,Ghana Electronic Procurement System,procurement,,Public Procurement Authority,,2024-04-26-gha-ppa-clarification-ghaneps-contracts
 GHA,GHANEPS,Ghana Electronic Procurement System,procurement,,Public Procurement Authority,,2023-11-23-gha-ppa-mandatory-use-ghaneps
 GHA,GHANEPS,Ghana,procurement,,Public Procurement Authority,,2025-10-23-gha-icn-finance-ministry-ghaneps-mandatory-from-2026
 GHA,GHANEPS,Ghana Electronic Procurement System,other,,Government of Ghana,,2025-12-11-gha-2026-budget-through-lens-of-communication-digital-transformation
 GHA,GHANEPS,Ghana,procurement,Ghana Electronic Procurement System,Public Procurement Authority,,2025-06-01-gha-ppa-2024-annual-report
+GHA,Ghana Electronic Procurement System (GHANEPS),GHA,procurement,,Public Procurement Authority,,2026-02-25-gha-ppa-targets-90-drop-in-procurement-breaches-with-full-e-procurement-ro
 GIN,Telemo,Guinea,procurement,national e-GP platform,Guinean State,,2026-10-08-gin-armp-dgcmp-banque-mondiale-telemo-maps-ii
 GIN,TELEMO,Guinea,procurement,,Government of Guinea,,"2025-11-19 Transform Africa Summit 2025 (Conakry) - Simandou 2040 Pillar 3, TELEMO, SANIA-SADX and the closing wrap"
 GIN,e-Procurement,e-Procurement,procurement,,,,2025-01-14-tcd-rwanda-leads-africa-s-digital-public-finance-transformation
 GIN,TELEMO,Guinea,procurement,national e-procurement platform,Government of Guinea,,2025-11-17-gin-guinea-at-the-heart-of-africa-s-digital-transformation-smart-africa-an
 GIN,Telemos,Telemos,procurement,,"Ministry of Economy, Finance and Budget",,2026-11-27-gin-guin-e-simandou-fmi-et-r-formes-conomiques-les-priorit-s-annonc-es-par-mariama-c
+GIN,Télémo,GIN,procurement,,,,2026-12-05-gin-acces-aux-marches-publics-et-utilisation-de-telemo-larmp-forme-les-adh
+GIN,Télémo,GIN,procurement,,,,2026-09-23-gin-dematerialisation-de-la-commande-publique-le-personnel-de-larmp-se-for
 GMB,PAPSS,Gambia,other,Pan-African Payment and Settlement System,PAPSS,"Participant, send and receive",2026-06-01-papss-payments-network-coverage-june-2026
 GMB,Electronic Government Procurement (E-GP) system,The Gambia,procurement,,Gambia Public Procurement Authority,,2026-10-08-gmb-thepoint-gppa-procurement-cadre-egp
 GMB,e-procurement portal,The Gambia,procurement,,GPPA,,2025-08-18-gmb-foroyaa-gppa-dg-jaiteh-e-procurement-portal
 GMB,Wazzam,GMB,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
+GMB,Gambia Public Procurement Portal (GPPP),Gambia,procurement,,Gambia Public Procurement Authority,,2024-02-28-gmb-gppa-a-testament-to-our-commitment-to-progress-innovation
 GNB,PAPSS,Guinea-Bissau,other,Pan-African Payment and Settlement System,PAPSS,"Extended Network, inbound only",2026-06-01-papss-payments-network-coverage-june-2026
 GNQ,e-GP (système électronique de passation des marchés),Guinée équatoriale,procurement,,Ministère des Finances et du Budget,,2025-02-10-gnq-tacdcartena-systeme-electronique-passation-marches
 GNQ,GE Compras,GE Compras (Sistema Electrónico de Información de Compras y Contratación Pública),procurement,,government,,2026-01-08-gnq-la-nueva-ley-de-contratos-del-sector-publico-en-guinea-ecuatorial-proc
@@ -105,6 +127,8 @@ KEN,e-GP,Kenya,procurement,,Government of Kenya,,2026-11-04-ken-nyota-agpo-digit
 KEN,IFMIS,Kenya,other,,Government of Kenya,,2026-11-04-ken-nyota-agpo-digital-training-for-600000-entrepreneurs
 KEN,eTIMS,Kenya,other,,Kenya Revenue Authority,,2026-12-13-ken-kra-etims-mobile-money-merchant-link
 KEN,Integrated Financial Management System (IFMIS),Kenya,other,,,,2026-12-13-ken-kra-etims-mobile-money-merchant-link
+KEN,electronic procurement system,KEN,procurement,,National Treasury,,2026-11-15-ken-alarm-as-95pc-state-entities-shun-e-procurement-system
+KEN,Electronic Government Procurement (e-GP) system,Kenya,procurement,,National Treasury,"national, county",2026-06-17-ken-treasury-cs-defends-e-gp-rollout-citing-improved-transparency-efficien
 LBR,e-procurement reform,Liberia,procurement,,Ministry of Finance and Development Planning,,2026-09-28-lbr-bet-on-liberia-payment-switch
 LBR,instant payment system,Liberia,other,,Central Bank of Liberia,,2026-08-16-africanenda-liberia-instant-payment-system-73-days-webinar
 LBR,e-GP,Electronic Government Procurement (e-GP) System,procurement,,Public Procurement and Concessions Commission,,2026-08-07-liberias-e-gp-system-becomes-regional-model
@@ -118,6 +142,9 @@ LBR,e-Government Procurement (e-GP) System,Liberia,procurement,,Public Procureme
 LBR,Electronic Government Procurement (e-GP) System,Liberia,procurement,,Public Procurement and Concessions Commission,pilot in six entities,2025-01-01-lbr-ppcc-summary-annual-report-year-end-report-2024-as-prepared-for-the-so
 LBR,PPCC e-procurement platform,PPCC e-procurement platform,procurement,,PPCC,,2025-08-19-lbr-liberian-ict-firms-warn-of-sovereignty-risk-in-foreign-dominated-contr
 LBR,e-Government Procurement System,e-Government Procurement System (PPCC),procurement,,PPCC,,2025-08-01-lbr-liberia-public-procurement-and-concessions-commission-ppcc
+LBR,Electronic Government Procurement (e-GP) system,Liberia,procurement,e-GP,Public Procurement and Concessions Commission,,2026-08-06-lbr-50-government-institutions-receive-ict-tools-from-ppcc-to-implement-e
+LBR,Electronic Government Procurement (e-GP) system,Liberia,procurement,e-GP,Public Procurement and Concessions Commission,,2026-11-27-lbr-liberia-ppcc-boss-bodger-scott-johnson-honored-for-procurement-reforms
+LBR,Electronic Government Procurement (e-GP) System,Liberia,procurement,e-GP,Public Procurement and Concessions Commission,,2026-06-15-lbr-world-bank-practice-manager-holds-high-level-meeting-with-ppcc
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-cbl-electronic-transactions-865-billion-dinars
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-lby-cbl-governor-banks-moamalat-liquidity-epayment
 LBY,CIPS,Libya,other,China's Cross-Border Interbank Payment System,PBoC,,2026-08-16-chinese-yuan-africa-cips-payment-network
@@ -134,6 +161,7 @@ MAR,portail des marches publics,Maroc,procurement,,,,2023-08-30-mar-lematin-arre
 MAR,Public procurement portal of the Treasury (TGR),Morocco,procurement,web portal,Tresorerie Generale du Royaume,,2026-11-02-mar-al3omk-digital-vulnerabilities-bug-to-economic-social-security-challenge
 MAR,UnionPay contactless and Mobile Pay,Morocco,other,card scheme,UnionPay International,,2026-12-02-mar-unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco
 MAR,Centre Monétique Interbancaire merchant network,Morocco,other,POS network,CMI,,2026-12-02-mar-unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco
+MAR,Portail des marchés publics,MAR,procurement,,Trésorerie Générale du Royaume,,2025-07-29-mar-marches-publics-des-capsules-videos-pour-vulgariser-les-nouvelles-fonc
 MDG,e-GP,Madagascar,procurement,e-procurement,PREA,,2026-02-17-mdg-prea-e-gp-impulsion-banque-mondiale
 MDG,e-GP,Madagascar,procurement,,ARMP,,2022-10-12-mdg-armp-e-gp-operationnel-exercice-2023
 MDG,SIGMP,Madagascar,procurement,,,,2022-10-12-mdg-armp-e-gp-operationnel-exercice-2023
@@ -145,6 +173,7 @@ MDG,e-GP,e-GP,other,,Ministry of Economy and Finance,,2025-09-01-mdg-interview-w
 MLI,Sigtas / E-Impôt / télépaiement,Mali,other,Sigtas,Direction générale des impôts,,2025-11-26-mali-dgi-recettes-electroniques
 MLI,SIGMAP,Mali,procurement,,DGMP-DSP,,2021-10-20-mli-bamada-sigmap-kayes-formation
 MLI,Sigmap,Mali,procurement,Java EE web application hosted at CAISFF,DGMP-DSP / CAISFF,,2015-12-09-mli-malijet-sigmap-lancement
+MLI,SIGMAP,SIGMAP,procurement,,Ministry of Economy and Finance,,2026-03-12-mli-avis-a-manifestation-d-interet-n2026-038-sc-pasg
 MOZ,M-Pesa,MOZ,other,,Vodacom Mozambique,,2026-09-04-techreviewafrica-mpesa-maximo-cedsif-credit-mozambique
 MOZ,Adianta-La,MOZ,other,M-Pesa,Maximo Microbanco,,2026-09-04-techreviewafrica-mpesa-maximo-cedsif-credit-mozambique
 MOZ,e-GP (GEPRES),Mozambique,procurement,,Ministry of Finance,national,2025-04-03-moz-clubofmoz-e-procurement-launch
@@ -155,6 +184,8 @@ MOZ,ePPS,national e-GP system (ePPS),procurement,ePPS,government,,2026-02-10-moz
 MOZ,campaign worker databases for digital payment,Mozambique,other,,Dimagi Inc. (implementer),,2024-12-19-crs-1601-2024012782-09-2024-campaign-worker-databases-to-facilitate-rapid-digi
 MOZ,Portal de Contratação Pública,Portal de Contratação Pública,other,,CEDSIF,,2026-09-01-moz-cedsif-modulos-e-sistafe
 MOZ,plataforma electrónica de Contratação Pública (e-CP),e-CP,procurement,,"CAE, IP",,2026-12-08-moz-atdi-cae-eprocurement-mou
+MOZ,Sistema Electrónico de Contratações Públicas (e-GP),Mozambique,procurement,e-GP,Ministério das Finanças,,2025-12-12-moz-o-ministerio-das-financas-realizou-a-reuniao-de-arranque-do-projecto-d
+MOZ,Contratação Pública Electrónica (e-GP),Mozambique,procurement,e-GP,,,2026-11-26-moz-governo-reforca-compromisso-com-a-boa-gestao-dos-recursos-publicos
 MRT,SIGMAP,Mauritania,procurement,,Ministry of Digital Transformation and Modernisation of the Administration,,2026-07-22-mrt-trustmag-sigmap-digitalisation-marches
 MRT,SIGMAP,Mauritania,procurement,,Ministry of Digital Transformation,,2025-11-24-mrt-mtnima-sigmap-comite-pilotage
 MRT,Portail des marchés publics,Mauritanie,procurement,,ARMP,,2024-12-05-mrt-emergence-portail-marches-publics
@@ -164,6 +195,8 @@ MUS,e-PS,Mauritius,procurement,"commercial off-the-shelf system customised local
 MUS,e-Procurement System (e-PS),Mauritius,procurement,"eproc.publicprocurement.govmu.org, hosted in the Government Data Centre",Procurement Policy Office,205 public bodies; 116 on it in 2023/24,2024-12-20-mus-ppo-annual-report-2023-2024
 MUS,Public Procurement Portal,Mauritius,procurement,publicprocurement.govmu.org,Government of Mauritius,,2025-09-05-mus-request-for-information-rfi-from-qualified-suppliers-for-the-implement
 MUS,electronic procurement system,Mauritius,procurement,,Procurement Policy Office,national,2022-11-01-mus-public-procurement-act-2006-consolidated
+MUS,Government eProcurement System,e-Procurement System,procurement,,Procurement Policy Office,,2025-11-06-mus-early-market-engagement-request-for-information-for-an-electronic-gove
+MUS,e-procurement system,e-procurement system,procurement,,Procurement Policy Office,,2024-10-03-mus-public-procurement-electronic-bidding-system-regulations-2015
 MWI,MANePS,Malawi,procurement,Malawi National Electronic Procurement System,PPDA,,2026-10-07-mwi-ppda-maneps-world-bank
 MWI,MANePS,Malawi,procurement,Malawi National Electronic Procurement System,PPDA,,2026-03-06-govt-issues-circular-on-mandatory-use-of-maneps
 MWI,MANePS,Malawi,procurement,Malawi National Electronic Procurement System,PPDA,,2026-02-28-mwi-maneps-mandatory-procurement
@@ -179,8 +212,14 @@ MWI,Malawi National Electronic Procurement System (Maneps),Malawi,procurement,,P
 MWI,MANePS,Malawi,procurement,,PPDA,,2026-11-02-mwi-ppda-warns-public-institutions-over-maneps-compliance
 MWI,integrated Malawi e-procurement system,Malawi,procurement,portal,government,,2025-05-01-mwi-govt-hails-progress-on-open-governance
 MWI,Electronic Auctioning Platform,Malawi,procurement,,Public Private Partnership Commission,,2026-12-01-mwi-csm-tech-malawi-post-ecommerce-contracts
+MWI,Malawi National Electronic Procurement System (MANePS),MWI,procurement,,PPDA,,2026-06-27-mwi-ppda-again-extends-e-procurement-deadline
+MWI,Malawi National Electronic Procurement System (MANePS),Malawi,procurement,,PPDA,,2026-06-06-mwi-suppliers-trainings-on-maneps-attract-hundreds
+MWI,Malawi National Electronic Procurement System (MANePS),Malawi,procurement,,PPDA,,2026-06-04-mwi-ppda-showcases-maneps-at-2026-ict-expo
+MWI,Malawi National Electronic Procurement System (MANePS),MWI,procurement,,PPDA,,2026-05-04-mwi-33-of-mdas-submite-procurement-plans
 NAM,e-GP Portal,Namibia,procurement,,"Procurement Policy Unit, Ministry of Finance",,2025-05-27-nam-ppu-maps-and-e-gp-presentation
 NAM,E-GP portal,Namibia,procurement,,"Ministry of Finance, Procurement Policy Unit",,2022-10-14-nam-namibiadailynews-e-gp-portal
+NAM,e-procurement,NAM,procurement,,Ministry of Finance,,2025-09-16-nam-public-procurement-amendment-bill-to-be-tabled-in-parliament-soon
+NAM,e-Procurement Portal,NAM,procurement,,"Procurement Policy Unit, Ministry of Finance",,2025-08-01-nam-procurement-tracker-namibia-issue-no-28
 NER,PAPSS,Niger,other,Pan-African Payment and Settlement System,PAPSS,"Extended Network, inbound only",2026-06-01-papss-payments-network-coverage-june-2026
 NER,SIGMAP-Niger,Niger,procurement,sigmap.marchespublics.ne,DGCMP/OB,,2026-02-25-ner-lesahel-digitalisation-marches-publics
 NER,système de dématérialisation des marchés publics et des délégations de service public,Niger,procurement,,"DGCMP/OB, Ministère des Finances",,2022-06-09-ner-marchespublics-dematerialisation-modules
@@ -193,6 +232,7 @@ NGA,e-GP system,Nigeria,procurement,,Bureau of Public Procurement,,2026-10-09-ng
 NGA,PCOMS,Nigeria,procurement,,Bureau of Public Procurement,,2026-10-09-nga-bpp-to-end-physical-bidding-for-govt-contracts
 NGA,e-GP system,Nigeria,procurement,,Bureau of Public Procurement,,2026-09-03-nga-bpp-moves-to-digitalise-procurement-tighten-oversight-of-government-sp
 NGA,NOKOPO (National Online Compliance and Oversight Platform),Nigeria,other,,Bureau of Public Procurement,,2026-09-03-nga-bpp-moves-to-digitalise-procurement-tighten-oversight-of-government-sp
+NGA,National electronic Government Procurement (eGP) system,NGA,procurement,e-PPS,Bureau of Public Procurement,federal,2026-02-23-nga-nigeria-defeats-uks-european-dynamics-in-8-35bn-arbitration-over-e-pro
 RWA,eKash,Rwanda,other,"open-source, AfricaNenda-supported",National Bank of Rwanda via RSwitch,,2026-07-27-rwanda-unifies-digital-payments-national-launch-ekash
 RWA,Umucyo e-Procurement System,Rwanda,procurement,www.umucyo.gov.rw,Rwanda Public Procurement Authority,,2016-09-22-rwa-rppa-e-procurement-call-for-bidders
 RWA,Umucyo,Rwanda,procurement,,RPPA,,2021-11-01-rwa-rppa-umucyo-user-satisfaction-survey
@@ -201,10 +241,15 @@ RWA,e-public procurement system (4th PoC),e-public procurement system,procuremen
 RWA,UMUCYO e-Procurement platform,Rwanda,procurement,,Rwanda Public Procurement Authority,,2025-01-01-rwa-call-for-proposals-ai-powered-commodity-classification-system-for-rwan
 RWA,Umucyo,Rwanda,procurement,,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 RWA,e Procurement systems,Rwanda,procurement,,,,2026-12-11-rwa-kfw-tender-loda-meis-platform-modernisation
+RWA,e-procurement system,RWA,procurement,,,,2026-04-02-rwa-rwanda-lawmakers-demand-swift-overhaul-of-procurement-rules
+RWA,Umucyo e-Procurement System,RWA,procurement,,,,2026-02-20-rwa-amasoko-ya-leta-angana-na-89-atangirwa-mu-ikoranabuhanga
+RWA,Umucyo,Rwanda,procurement,e-GP,Rwanda Public Procurement Authority,,2024-06-03-rwa-strengthening-public-procurement-in-africa-a-conversation-with-joyeuse
 SDN,Bankak,Sudan,other,mobile banking app,Bank of Khartoum,,2026-10-09-sdn-alarabiya-bankak-app-outage-no-access-to-funds
 SDN,National electronic procurement system,Sudan,procurement,,Ministry of Finance,,2026-03-17-sdn-sudanhorizon-e-procurement-design-complete
 SDN,NMSF electronic procurement system,National Medical Supplies Fund,procurement,,National Medical Supplies Fund,,2025-11-20-sdn-first-electronic-tender-for-medical-supplies-since-the-war-draws-67-co
 SDN,government e-procurement system,Sudan,procurement,,Ministry of Finance,,2026-12-01-sdn-suna-state-minister-finance-e-procurement-briefing
+SDN,نزاهة (Nazaha),Sudan,procurement,,Ministry of Finance,,2026-07-08-sdn-state-minister-finance-nazaha-e-procurement-near-launch
+SDN,National Digital System for Government Procurement and Contracting,SDN,procurement,,Ministry of Finance and Economic Planning,,2026-08-07-sdn-mof-state-minister-nazaha-launch-imminent
 SEN,PI-SPI,PI-SPI,other,,BCEAO,,2026-09-23-sen-seneweb-mobile-money-paiement-establishments
 SEN,Orange Money,Orange Money,other,,Orange,,2026-09-23-sen-seneweb-mobile-money-paiement-establishments
 SEN,Wave,Wave,other,,Wave,,2026-09-23-sen-seneweb-mobile-money-paiement-establishments
@@ -217,6 +262,10 @@ SEN,APPEL (Achats Publics en Procedures Electroniques),Senegal,procurement,APPEL
 SEN,APPEL,Senegal,procurement,,ARCOP,,2026-02-06-sen-l-arcop-et-la-banque-mondiale-font-le-point-sur-l-avancee-de-la-demate
 SEN,APPEL,Senegal,procurement,e-procurement platform,ARCOP,,2026-11-24-sen-articulation-entre-planification-des-marches-et-programmation-budgetai
 SEN,SYSBUDGED,Senegal,other,budget information system,Direction generale du Budget,,2026-11-24-sen-articulation-entre-planification-des-marches-et-programmation-budgetai
+SEN,APPEL (Achats publics en procédures électroniques),Senegal,procurement,APPEL,ARCOP,,2026-12-04-sen-dematerialisation-les-armees-en-ordre-de-marche
+SEN,APPEL,SEN,procurement,,ARCOP,,2026-09-15-sen-generalisation-de-appel-en-2027-plus-de-110-ac-enrolees-plus-de-1-000
+SEN,SIGMAP,SEN,procurement,,,,2026-09-15-sen-generalisation-de-appel-en-2027-plus-de-110-ac-enrolees-plus-de-1-000
+SEN,APPEL (Achats Publics en Procédures Électroniques en Ligne),Sénégal,procurement,,ARCOP,,2026-08-06-sen-appel-dix-mois-qui-ont-change-le-visage-de-la-commande-publique
 SLE,Sierra Leone e-procurement system (unnamed),Sierra Leone,procurement,,National Public Procurement Authority (NPPA),,2026-08-07-liberias-e-gp-system-becomes-regional-model
 SLE,Salone e-GP System,Sierra Leone,procurement,,National Public Procurement Authority,,2026-07-07-sle-nppa-launches-new-e-gp-modules-to-enhance-transparency-in-public-procu
 SLE,Salone e-GP,Sierra Leone,procurement,,National Public Procurement Authority,,2026-06-23-sle-nppa-launches-bid-tender-submission-module-training-to-advance-salone
@@ -231,15 +280,22 @@ SLE,Electronic Government Procurement (eGP) Portal,eGP,procurement,,National Pub
 SLE,Electronic Government Procurement System (e-GP),e-GP,procurement,,National Public Procurement Authority,,2026-12-09-sle-e-gp-launch-appn-general-assembly
 SLE,e-GP,e-GP,procurement,,Ministry of Finance,,2026-12-08-sle-salone-pforr-p514789-escp
 SLE,Salone e-GP,Sierra Leone,procurement,,,"ministries, departments, agencies, local councils",2026-12-14-sle-appn-assembly-egp-rollout
+SLE,Electronic Government Procurement (e-GP) System,Sierra Leone,procurement,e-GP,National Public Procurement Authority,,2026-11-06-sle-nppa-makes-electronic-procurement-mandatory-for-16-public-institutions
+SLE,Salone e-GP System,SLE,procurement,,National Public Procurement Authority,MDAs,2026-10-16-sle-from-paper-to-digital-nppa-mobilises-mdas-for-sierra-leones-e-gp-trans
+SLE,Salone EGP Electronic Government Procurement System,Salone EGP,procurement,,Government of Sierra Leone (NPPA and Ministry of Finance),,2025-12-08-sle-salone-egp-terms-and-conditions-of-use
 SOM,SIPS,Somalia,other,ISO 20022,Central Bank of Somalia and 13 commercial banks (Somalia Payment Switch),,2026-07-27-somalia-expand-instant-payment-system-hiiraan
 SOM,SOMQR,Somalia,other,QR code standard,,,2026-07-27-somalia-expand-instant-payment-system-hiiraan
 SOM,PAPSS,Somalia,other,Pan-African Payment and Settlement System,PAPSS,Live soon,2026-06-01-papss-payments-network-coverage-june-2026
 SOM,Government Procurement Portal,Somalia,procurement,CMS-based,"National Public Procurement Directorate, Ministry of Finance",,2021-04-30-som-devex-asi-procurement-portal-eoi
 SOM,Danabeysan,Danabeysan,other,,Ministry of Finance,,2025-08-17-som-somalia-launches-danabeysan-digital-signature-system-to-streamline-gov
 SSD,PPDAA tender portal,South Sudan,procurement,ppdaatenderportal.gov.ss,Public Procurement and Disposal of Assets Authority,,2025-02-24-ssd-ppdaa-dissemination-workshop-tender-portal
+SSD,Electronic Government Procurement (EGP) system,South Sudan,procurement,,PPDAA,,2026-05-14-ssd-south-sudan-to-digitize-public-procurement-system
+SSD,PPDAA Tender Portal,South Sudan,procurement,,PPDAA,,2026-03-31-ssd-ppdaa-executive-director-calls-for-full-compliance-with-ministerial-ci
+SSD,national tender portal,South Sudan,procurement,,PPDAA,,2025-12-18-ssd-government-reaffirms-commitment-to-ppdaa-sustainability-during-aper-ha
 SWZ,Eswatini Electronic Government Procurement System,Eswatini Electronic Government Procurement System,procurement,,Ministry of Finance,,2026-06-08-swz-positivenews-pac-e-gp-under-expenditure
 SWZ,CBE e-procurement system,Eswatini,procurement,,Central Bank of Eswatini,,2025-10-20-swz-insidebiz-cbe-e-procurement-system
 SWZ,e-GP,electronic government procurement system,procurement,,,,2025-08-12-swz-build-supportive-ecosystem-for-entrepreneurship
+SWZ,CBE e-Procurement Platform,SWZ,procurement,,Central Bank of Eswatini,,2026-02-09-swz-public-notice
 SYC,Fuse360,Seychelles,other,,Fusepay,,2026-07-22-fusepay-fuse360-ai-operating-system
 SYC,Fusepay,Seychelles,other,B2B payments platform,Fusepay,,2025-11-27-dabafinance-fusepay-preseed
 SYC,national e-procurement system,Seychelles,procurement,,Government of Seychelles,,2026-09-22-african-development-bank-syc-2026-ergrsp-iii
@@ -254,9 +310,14 @@ TCD,Konoom,Tchad,other,"e-wallet app, web, USSD, WhatsApp",Konoom (private finte
 TCD,Système de virement électronique normalisé,Chad,procurement,,Government of Chad,,2026-08-04-tchad-budget-2027-numerique-finances-publiques
 TCD,FEN (Facturation Electronique Normalisee),FEN,other,,Ministry of Finance,,2026-01-23-tcd-tchad-l-etat-opte-pour-une-gestion-publique-100-numerique-des-2026
 TCD,e-procurement project,Chad,procurement,,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
+TCD,E-Marchés (Gouv-Connect),Chad,procurement,Gouv-Connect,Secrétariat Général du Gouvernement,,2025-10-03-tcd-tchad-digitalisation-de-ladministration-tchadienne-lancement-de-la-pla
 TGO,PI-SPI,Togo,other,instant payment system,BCEAO,,2025-11-18 BCEAO Launches Developer Sandbox for Instant Payments
 TGO,e-GP,Togo,procurement,,ARCOP,,2025-10-14-tgo-arcop-passation-electronique-e-gp-atelier
 TGO,e-GP,Togo,procurement,,ARCOP,,2026-10-26-tgo-togo-4-consultants-recherches-pour-preparer-la-passation-electronique
+TGO,e-GP (e-procurement),Togo,procurement,,Government of Togo,,2025-04-29-tgo-appel-a-manifestation-d-interet-realisation-d-une-etude-de-reingenieri
+TGO,e-GP,Togo,procurement,,ARCOP,,2026-05-20-tgo-arcop-le-togo-accelere-la-digitalisation-de-la-commande-publique-avec
+TGO,PASSE,Togo,procurement,,ARCOP,,2026-05-20-tgo-arcop-le-togo-accelere-la-digitalisation-de-la-commande-publique-avec
+TGO,e-GP,Togo,procurement,,Ministry in charge of public service reform,,2025-05-13-tgo-marches-publics-le-gouvernement-met-le-cap-sur-le-digital
 TUN,PAPSS,Tunisia,other,,,,2025-02-01-tunisian-banks-urged-to-join-pan-african-papss-system
 TUN,PAPSS,Tunisia,other,Pan-African Payment and Settlement System,PAPSS,Live soon,2026-06-01-papss-payments-network-coverage-june-2026
 TUN,TUNEPS,Tunisia,procurement,,,,2018-06-20-tun-wmc-tuneps-obligatoire-septembre-2018
@@ -266,6 +327,9 @@ TUN,TUNEPS,TUNEPS,procurement,,HAICOP,,2025-02-01-tun-la-professionnalisation-de
 TUN,online public procurement system (TUNEPS),Tunisia,procurement,,Presidency of the Government,,2023-11-03-tun-arp-commission-administration-audition-e-administration
 TUN,Electronic invoicing platform,Tunisia,other,,Ministry of Finance,,2026-11-04-tun-ministry-of-finance-1-8-million-invoices-received-through-the-electron
 TUN,TUNEPS,Tunisia,procurement,,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
+TUN,Tuneps II,Tunisia,procurement,Tuneps,Haute autorité des marchés publics (Haicop),,2024-06-05-tun-tunisie-tuneps-ii-met-a-jour-la-passation-des-marches-publics-en-ligne
+TUN,TUNEPS,Tunisia,procurement,TUNEPS,,,2025-12-28-tun-tuneps
+TUN,TUNEPS,TUN,procurement,,,,2024-01-13-tun-tuneps-three-years-shortcomings
 TZA,National e-Procurement System of Tanzania (NeST),Tanzania,procurement,,PPRA,,2025-05-13-tza-citizen-nest-e-procurement-savings
 TZA,NeST,Tanzania,procurement,,Public Procurement Regulatory Authority,,2024-06-12-tza-ppra-procurement-act-effect-nest-mandate
 TZA,NeST,Tanzania,procurement,,PPRA,,2023-10-16-tza-ppra-jail-fine-procure-outside-nest
@@ -278,6 +342,7 @@ TZA,TANePS,Tanzania,procurement,,Government of Tanzania,,2024-03-01-tza-mawasili
 TZA,NeST,Tanzania,procurement,,PPRA,,2026-05-11-tza-from-bureaucracy-to-bytes-digitalization-reshaping-tanzania-s-procurem
 TZA,NeST,Tanzania,procurement,National Electronic Public Procurement System,government,,2026-02-16-tza-govt-accelerates-digital-revolution-in-100-days
 TZA,NeST,Tanzania,procurement,,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
+TZA,NeST,Tanzania,procurement,,,,2026-12-15-tza-ppaa-transcription-procurement-appeals
 UGA,e-GP,Electronic Government Procurement (e-GP),procurement,egpuganda.go.ug,PPDA with Ministry of Finance and NITA-U,central,2026-04-01-uga-ppda-press-statement-e-gp-rollout-july-2026
 UGA,eGP 2.0,Uganda,procurement,,"Ministry of Finance, Planning and Economic Development and PPDA",,2026-08-05-uga-monitor-firms-lose-out-egp-online
 UGA,Electronic Government Procurement (EGP),Uganda,procurement,,PPDA,,2026-04-18-uga-monitor-govt-fully-automate-procurement
@@ -287,6 +352,7 @@ UGA,national central data hub for credit reference bureaus,Uganda,other,,,,2024-
 UGA,e-GP portal (egpuganda.go.ug),Uganda,procurement,,,,2026-11-02-uga-procurement-consultancy-upgrade-of-the-uganda-land-information-managem
 UGA,eGP 2.0,Electronic Government Procurement system,procurement,,"Ministry of Finance, Planning and Economic Development with PPDA",,2026-12-10-uga-egp-phase-out-manual-procurement-january-2027
 UGA,Electronic Government Procurement System (e-gp),Uganda,procurement,,Government of Uganda,,2026-12-14-uga-cipesa-napbhr-digital-rights
+UGA,electronic Government procurement (eGP) system,UGA,procurement,,Ministry of Finance,,2024-01-21-uga-government-to-enroll-420-entities-on-e-procurement-by-2025-26
 ZAF,ZARP,South Africa,other,,,,2026-09-21-techcabal-local-stablecoins-use-case
 ZAF,ZARsc,South Africa,other,,,,2026-09-21-techcabal-local-stablecoins-use-case
 ZAF,MTN MoMo,ZAF,other,,,,2026-09-04-techcabal-mtn-fintech-serigne-dioum-momo-vision
@@ -306,6 +372,8 @@ ZMB,ZamPay,Zambia,other,,Ministry of Finance and National Planning,,2026-07-10-d
 ZMB,Electronic Government Procurement (E-GP),Zambia,procurement,,ZPPA,,2024-11-23-zmb-zambiamonitor-zppa-egp-sanctions-tenders
 ZMB,Zambia Public Procurement Authority e-GP,Zambia,procurement,,Zambia Public Procurement Authority,,2025-07-03-zmb-tender-for-the-provision-of-an-artificial-intelligence-enabled-ai-endp
 ZMB,electronic Government Procurement (e-GP) System,Zambia,procurement,,,,2023-11-09-zmb-zesco-ifb-oib-110-2023-opgw-three-330kv-lines
+ZMB,e-GP system,ZMB,procurement,,Zambia Public Procurement Authority,,2025-08-11-zmb-request-for-expression-of-interest-eoi-consultancy-services-for-the-pr
+ZMB,Electronic Government Procurement (e-GP) platform,Zambia,procurement,,ZPPA,,2025-06-24-zmb-zppa-enhances-e-gp-system-to-boost-efficiency-and-transparency
 ZWE,electronic Government Procurement (eGP) System,eGP,procurement,eGP platform,Procurement Regulatory Authority of Zimbabwe (PRAZ),,2024-04-21-zwe-herald-10000-register-egp-platform
 ZWE,electronic Government Procurement (e-GP),Zimbabwe,procurement,,PRAZ,,2024-01-18-zwe-herald-egp-system-revolutionises-procurement
 ZWE,electronic Government Procurement (e-GP) system,ZWE,procurement,,Procurement Regulatory Authority of Zimbabwe (PRAZ),all public entities,2025-02-04-zwe-egp-system-upgraded
@@ -313,3 +381,4 @@ ZWE,LADS procurement module,Zimbabwe (Mutare),other,,Mutare City Council,city,20
 ZWE,e-GP system,PRAZ electronic Government Procurement system,procurement,,Procurement Regulatory Authority of Zimbabwe,,2026-11-19-zwe-praz-moves-to-integrate-ai-into-e-procurement-system
 ZWE,Electronic Government Procurement (eGP),Zimbabwe,procurement,,Procurement Regulatory Authority of Zimbabwe (PRAZ),,2026-11-20-zwe-praz-pushes-for-unified-technology-driven-procurement-oversi
 ZWE,electronic Government Procurement (eGP) system,eGP / ZEPPS,procurement,,Procurement Regulatory Authority of Zimbabwe,,2026-11-23-zwe-praz-to-rebrand-egp-system-as-zepps-in-2027
+ZWE,electronic Government Procurement (e-GP) platform,Zimbabwe,procurement,e-GP,,,2026-02-19-zwe-treasury-freezes-payments-outside-e-gp-system

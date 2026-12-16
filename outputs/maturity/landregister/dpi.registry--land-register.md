@@ -285,6 +285,7 @@ Digital land registration was under way in 2026; none in service is on record.
 
 - APA reported on 2026-08-11 that the Ministry of Land Affairs launched training for 250 officials, including 50 Land Title Registrars, with INACO, followed by scanning and indexing of archives in seven pilot land districts as the opening phase of the national Land Registry's digital transformation ([source, 2026-08-10](https://apanews.net/dr-congo-land-registry-begins-digitalisation-process/)).
 - The Ministry of Land Affairs said on 2026-06-12 that a dematerialisation pilot is under way with a digitisation unit making progressive digital archiving operational in seven pilot Kinshasa land districts, with full cadastre digitisation and electronic title security among priorities ([source, 2026-06-12](https://www.affairesfoncieres.gouv.cd/actualites/rdc-le-gouvernement-adopte-le-plan-foncier-national-2026-2040-tournant-historique-pour-la-gestion-des-terres)).
+- President Tshisekedi told Parliament that more than 48,000 land files had been digitised in 25 land registry districts during 2026, against a national target of 149 districts ([source, 2026](https://expobeton-newsletter.net/rdc-48-000-dossiers-fonciers-numerises-un-premier-pas-vers-la-souverainete-fonciere-et-la-modernisation-du-territoire/)).
 
 ### Gabon: 2 Nascent
 

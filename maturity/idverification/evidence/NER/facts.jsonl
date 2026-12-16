@@ -23,3 +23,5 @@
 {"n": 74, "slug": "2026-10-05-ner-tillaberi-lancement-officiel-de-lenrolement-pour-la-carte-nationale-di", "facts": [], "systems": [], "note": "No other system is said to check people against the ID."}
 {"n": 75, "slug": "2026-09-07-ner-lancement-officiel-de-la-carte-didentite-nationale-biometrique-aes-a-t", "facts": [], "systems": [], "note": "No other system checking people against the ID is mentioned."}
 {"n": 76, "slug": "2026-12-10-ner-anei-togo-eid-study-visit", "facts": [], "systems": [], "note": "No service checking against an ID stated."}
+{"n": 78, "slug": "2026-09-18-ner-cybercriminalite-au-niger-2-presumes-malfrats-arretes-par-la-police", "facts": [], "systems": [], "note": "Says mobile operators' roving agents re-issue SIM numbers without any identity check; it says nothing about the national ID being used or absent in other systems."}
+{"n": 79, "slug": "2026-12-15-xwa-ecowas-biometric-id-travel-document-liberia", "facts": [], "systems": [], "note": "No system checking against an ID."}

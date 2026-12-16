@@ -6,13 +6,13 @@
       "stage": "3",
       "payment": "inservice",
       "streams": "",
-      "linked": "",
+      "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "GMB-001",
-      "gaps": "No source found since October 2023 shows two or more main government payment streams paid digitally.",
-      "note": "The Nafa cash transfer pays households through Wave (January 2026), so stage 3. No second main stream is shown.",
-      "as_at": "2026-11-05"
+      "gaps": "No source found since October 2023 shows two or more main government payment streams paid digitally. The December 2026 verification exercise checks civil servants and pensioners against their identity cards but does not say how they are paid.",
+      "note": "The Nafa cash transfer pays households through Wave (January 2026), so stage 3. A December 2026 verification of the payroll and pensions against identity cards (GMB-003) does not raise it, as no second main stream is shown paid digitally.",
+      "as_at": "2026-12-16"
     }
   ]
 }

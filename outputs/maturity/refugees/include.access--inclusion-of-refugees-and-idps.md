@@ -21,12 +21,12 @@ The Kampala Convention asks for registers and documents for internally displaced
 | Stage | Countries |
 |---|---|
 | 5 Mature | 9 |
-| 4 Operating | 7 |
-| 3 Established | 26 |
+| 4 Operating | 12 |
+| 3 Established | 24 |
 | 2 Nascent | 3 |
-| 1 Absent | 3 |
-| Unplaced | 2 |
-| No evidence | 4 |
+| 1 Absent | 5 |
+| Unplaced | 1 |
+| No evidence | 0 |
 
 ## Countries
 
@@ -103,6 +103,13 @@ In 2023, 58% of displaced people had mobile money accounts and 3.3% bank account
 - UNHCR's report says refugees in Zambia have the ability to open bank accounts and hold SIM cards with mobile money accounts ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/Zambia%20ARR%202024.pdf)).
 - The Bank of Zambia survey report, citing NFIS II, says that as of 2023 only 3.3 percent of forcibly displaced people in Zambia had bank accounts and 58 percent had mobile money accounts ([source, 2023](https://www.boz.zm/sites/default/files/2026-03/Survey_Report_on_Access_to_Finance_by_Forcibly_Displaced_People_2024.pdf)).
 
+### Botswana: 4 Operating
+
+Refugees received documents in 2026 and re-registered SIM cards in 2025; how many hold a SIM card or account is not known.
+
+- Minister of Labour and Home Affairs Pius Mokgware handed citizenship documents to 64 refugees at the World Refugee Day commemoration at Dukwi, reported by BOPA ([source, 2026-06](https://dailynews.gov.bw/news-detail/91946)).
+- The Botswana Gazette reports that dozens of refugees disconnected for unregistered SIM cards regained mobile access after a re-registration exercise, which UNHCR confirmed it had facilitated with the government, BOCRA and mobile operators, particularly for those at Dukwi camp ([source, 2025-04-17](https://www.thegazette.news/news/refugees-regain-mobile-access-after-sim-card-re-registration/)).
+
 ### Burundi: 4 Operating
 
 54,343 refugees were registered at Busuma by 2026, and SIM registration takes refugees' papers; how many refugees hold a SIM or account is not known.
@@ -117,6 +124,14 @@ Since 2025 refugees in Chad with a refugee ID number can open bank accounts and 
 - UNHCR says that with an NNIR refugees in Chad can now open bank accounts, register SIM cards, receive money transfers from abroad and access healthcare ([source, 2025-05](https://www.unhcr.org/blogs/now-i-belong-refugees-in-chad-receive-national-id-numbers/)).
 - UNHCR says that in a World Bank-funded pilot started in N'Djamena, refugees are registered with biometric verification in Chad's SIGPTS and receive a National Refugee Identification Number, with more than 4,000 of a 7,000 target having received secure documents ([source, 2025-05](https://www.unhcr.org/blogs/now-i-belong-refugees-in-chad-receive-national-id-numbers/)).
 - The World Bank states that, with other actors, 25,000 secure identity documents have been issued to refugees to date, against a target of 80,000 ([source, 2025-09](https://documents1.worldbank.org/curated/en/099735205212519675/pdf/IDU-f63a01b3-734b-45cc-bdf8-323adb04c51d.pdf)).
+
+### Cote d'Ivoire: 4 Operating
+
+Refugees were enrolled for national identification numbers from December 2024; how many hold a number, SIM card or account is not known.
+
+- UNHCR says it and the Government registered 3,619 new arrivals (684 households) in northern Cote d'Ivoire from April to June 2026, and registered new arrivals receive refugee attestations or other documents that provide proof of identity ([source, 2026-06](https://data.unhcr.org/fr/documents/download/123738)).
+- Semlex states that 1,885 refugees were involved in ONECI's biometric enrolment operation, run from December 2024, and will receive biometric refugee cards ([source, 2025-01](https://www.semlex.com/en/2025/02/25/mise-en-production-des-cartes-de-refugie/)).
+- Semlex states that ONECI's enrolment of refugees assigns them a National Identification Number and registers them in the National Register of Physical Persons ([source, 2025-01](https://www.semlex.com/en/2025/02/25/mise-en-production-des-cartes-de-refugie/)).
 
 ### Eswatini: 4 Operating
 
@@ -139,6 +154,13 @@ Over 650,000 refugees held identity cards in 2024 and may register SIMs since 20
 - The Commissioner of Refugee Affairs said 12,750 refugee identity cards lay uncollected at centres including Dadaab (6,099) and Kakuma and Kalobeyei (2,302), among over 650,000 registered refugees and asylum-seekers, reports The Eastleigh Voice ([source, 2024-02-16](https://eastleighvoice.co.ke/news/18991/refugees-given-30-days-to-collect-unclaimed-id-cards)).
 - GSMA reports that on 30 May 2025 the Kenyan government enacted Legal Notice No. 90, formally recognising Refugee Identity Cards for SIM card registration for the first time, opening mobile connectivity and financial services to refugees ([source, 2025-05-30](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma_resources/connecting-refugees-in-kenya-overcoming-policy-barriers-to-accessing-digital-services/)).
 
+### Namibia: 4 Operating
+
+Refugees at Osire camp could register for mobile money in 2025; how many hold accounts was not found.
+
+- UNHCR's External Relations Officer says the registration process for mobile money was open to all refugees at Osire Refugee Camp, though eligibility for cash assistance was later restricted for lack of funding ([source, 2025-10-09](https://informante.web.na/?p=383523)).
+- FNB Namibia says its initiative at Osire Refugee Camp gives residents, home to about 5,000 refugees, access to bank accounts, with deposits and withdrawals through cardless transactions and e-wallet services via Cashplus agents ([source, 2025-09-09](https://www.firstrandnamibia.com.na/media/news-media/banking-the-unbanked-fnb-namibia-ushers-in-a-new-era-of-financial-inclusion-at-osire-refugee-camp.pdf)).
+
 ### South Sudan: 4 Operating
 
 448,243 refugees were registered by 2024 and most in refugee-hosting areas held SIMs in 2026; refugees alone with a SIM are not counted.
@@ -146,12 +168,26 @@ Over 650,000 refugees held identity cards in 2024 and may register SIMs since 20
 - The World Bank project paper states 448,243 refugees and asylum-seekers were registered in South Sudan as of March 2024, in over 21 locations ([source, 2024-03](https://documents1.worldbank.org/curated/en/099082324105031932/pdf/BOSIB1e1f76b710ba19bb915ace2051e7ff.pdf)).
 - A GSMA, REACH and UNHCR survey of 2,135 households in four refugee-hosting locations found about 78% of respondents (refugee and host community together) had SIM cards registered in their own name, though focus groups revealed barriers to registration in certain locations ([source, 2026-02](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/wp-content/uploads/2026/06/GSMA_M4H_Digital-Access-and-Connectivity-in-South-Sudan-Barriers-for-Refugees-and-Host-Communities_06_2026.pdf)).
 
+### Sudan: 4 Operating
+
+Refugee cards were accepted for bank services as of 2024; a source that year said they did not meet SIM registration rules.
+
+- A Central Bank of Sudan circular to all banks says the refugee card, accepted since a February 2019 circular for banking services and transactions, does not extend to bank financing ([source, 2024-09-12](https://cbos.gov.sd/ar/node/24243/)).
+- The Commission for Refugees states the registry approved by UNHCR exceeds 950,000 refugees, and that the Foreign Number system had previously been implemented ([source, 2026-05-24](https://www.fananews.com/language/en/refugees-commission-announces-foreign-number-system-to-strengthen-national-security/)).
+
 ### Togo: 4 Operating
 
 10,972 refugee identity cards were issued in 2025 and refugees may enrol in the e-ID; how many have enrolled is not known.
 
 - CNAR states a decentralised operation from 22 May to 16 July 2025 produced and distributed 10,972 refugee identity cards in the Savanes region, produced by the DGDN ([source, 2025-07-16](https://cnar-togo.tg/2025/08/09/mission-de-delivrance-des-cartes-didentite-de-refugie-dans-la-region-des-savanes-un-pas-decisif-vers-linclusion-et-la-protection-des-burkinabe-refugies-au-togo/)).
 - ANID's e-ID Togo FAQ states that refugees and asylum-seekers residing in Togo are eligible to be enrolled in the e-ID and receive the unique identification number (NIU); the page gives no date, so the 2025-01-01 publication proxy is used ([source, 2025](https://anid.gouv.tg/faq/)).
+
+### Uganda: 4 Operating
+
+Refugees can register SIM cards on refugee documents as of 2026 but cannot get the national ID.
+
+- ConnectRefugee reports a Uganda Communications Commission notice giving a six-month extension to SIM cards registered with Refugee Identification Documents or Attestation Letters issued by the Office of the Prime Minister, which MTN and Airtel must not cut for document expiry alone ([source, 2026-09-01](https://connectrefugee.kreativecampus.org/ucc-extends-refugee-sim-card-validity/)).
+- An op-ed by the head of the Association of Refugees with Disability says a refugee identity card is recognised in Uganda when opening a bank account or registering a SIM card ([source, 2026-12-10](https://ubc.go.ug/2026/12/10/uganda-must-open-economic-empowerment-programmes-to-refugees-with-disabilities/)).
 
 ### Algeria: 3 Established
 
@@ -172,12 +208,6 @@ About 30,400 refugees and asylum-seekers were registered and 2,337 given protect
 
 - UNHCR says that as of 30 June 2026 around 30,400 refugees and asylum-seekers in Benin were individually registered, and that under the World Bank-supported COSO project 8,481 asylum-seekers were registered and 2,337 issued vital protection documents in northern Benin, while 2,450 in the south hold valid documents ([source, 2026-06-30](https://reliefweb.int/attachments/f6250826-c828-52ec-84d0-2c6684a94524/Fact%20Sheet%20-%20UNHCR%20Benin%20-%20January%20-%20June%202026%20-%20FINAL.pdf)).
 
-### Botswana: 3 Established
-
-Refugees or displaced people were registered and documented in 2026; their access to digital services is not on record.
-
-- Minister of Labour and Home Affairs Pius Mokgware handed citizenship documents to 64 refugees at the World Refugee Day commemoration at Dukwi, reported by BOPA ([source, 2026-06](https://dailynews.gov.bw/news-detail/91946)).
-
 ### Central African Republic: 3 Established
 
 42,141 refugees were registered by 2024; whether refugees may use SIM cards, mobile money or digital ID now is not known.
@@ -196,13 +226,6 @@ UNHCR listed 24 registered asylum-seekers and refugees in 2025; no source found 
 Refugees or displaced people were registered and documented in 2026; their access to digital services is not on record.
 
 - On 6 February 2026 the foreign affairs and social affairs ministers handed biometric passports (refugee travel documents) to a group of ten refugees in Brazzaville, according to ACI ([source, 2026-02-06](https://www.aci.cg/congo-diplomatie-remise-des-passeports-biometriques-aux-refugies/)).
-
-### Cote d'Ivoire: 3 Established
-
-Refugees or displaced people were registered and documented in 2026; their access to digital services is not on record.
-
-- UNHCR says it and the Government registered 3,619 new arrivals (684 households) in northern Cote d'Ivoire from April to June 2026, and registered new arrivals receive refugee attestations or other documents that provide proof of identity ([source, 2026-06](https://data.unhcr.org/fr/documents/download/123738)).
-- UNHCR reports 29,233 refugees registered on an individual basis with DAARA in 2024 and 5,014 people assisted with civil status documents ([source, 2024-12](https://data.unhcr.org/en/documents/download/116174)).
 
 ### DR Congo: 3 Established
 
@@ -229,6 +252,13 @@ UNHCR registered 119 refugees in 2024, though Eritrea has no legal framework for
 
 - The report says 14 people were registered as asylum-seekers in Gabon in 2024, eight of them recognised as refugees ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/cameroon_mco_arr_2024.pdf)).
 - UNHCR's Cameroon MCO 2024 results report says the Gabonese government issued 10 biometric passports to refugees in 2024, which it says gave them access to banking and telecommunications ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/cameroon_mco_arr_2024.pdf)).
+
+### Liberia: 3 Established
+
+Biometric enrolment of former Ivorian refugees began in 2026 with 46 enrolled; their access to digital services was not found.
+
+- Knews Liberia reports that the refugee commission and immigration service began biometric enrolment of integrated former Ivorian refugees in Nimba, Grand Gedeh and Maryland counties, with 46 enrolled and issued Ivorian passports at the start ([source, 2026-06-27](https://knewsonline.com/liberia-begins-biometric-registration-for-ivorian-refugees)).
+- Liberia Public Radio reports that the Liberia Refugee Repatriation and Resettlement Commission registered about 100 asylum claims in proGres in 2025 and facilitated 50 work permits and 16 resident permits ([source, 2025](https://liberiapublicradio.com/2026/01/11/amid-challenges-lrrrc-marks-2025-with-major-gains-in-refugee-protection-and-reintegration/)).
 
 ### Libya: 3 Established
 
@@ -273,13 +303,6 @@ Refugees or displaced people were registered and documented in 2025; their acces
 
 - The National Director of Registries and Notaries says more than 145,000 IDPs have been registered since the attacks in the north began, with retroactive birth registration facilitated by the government with UNICEF, IOM and the World Bank ([source, 2025](https://www.child-identity.org/wp-content/uploads/2025/06/Arnaldo-ENglish-Reuniao-de-Lanc%C2%B8amento-Regional-do-Quadro-de-Programa-Estrate%C2%B4gico-para-o-Fortalecimento-do-RCEV-ENGL-1-002-en-GB.pdf)).
 
-### Namibia: 3 Established
-
-Namibia issued 682 identity cards to refugees in 2025; whether refugees may hold SIM cards or accounts in their own name is not known.
-
-- Minister Iipumbu said 682 African guest identity cards were issued to refugees in 2025 to ease access to education, employment and financial services ([source, 2025](http://www.namibiansun.com/nmh-hub/over-117-000-ids-issued-in-2025-nmh006942-1-7902)).
-- UNHCR, with the government of Namibia, launched cash-based interventions delivered through MTC Namibia's mobile money service for refugees and asylum-seekers in Osire settlement, benefiting around 6,000 individuals and over 1,000 households ([source, 2025-02](https://namibia.un.org/en/289948-cash-based-interventions-provide-ray-hope-refugees-namibia-amid-severe-drought-and-funding)).
-
 ### Niger: 3 Established
 
 UNHCR counts 10.3% of refugees with an account in 2025; whether refugees may use SIM cards, accounts or digital ID by rule is not known.
@@ -287,31 +310,30 @@ UNHCR counts 10.3% of refugees with an account in 2025; whether refugees may use
 - UNHCR Niger says 2,237 refugees and IDPs were registered or verified in 2025 and 1,542 refugee certificates and ID cards were distributed, including 641 refugee cards from the Agadez biometric verification of 1,784 people in November-December 2025 ([source, 2025](https://data.unhcr.org/en/documents/download/121330)).
 - UNHCR says that in Tahoua CNE and UNHCR registered 3,828 Nigerian refugees in January 2025, bringing refugees biometrically registered and verified there to 36,096 since October 2024, and that 3,261 refugee identity cards and 2,446 certificates were distributed in the first quarter of 2025 ([source, 2025-03](https://www.unhcr.org/sites/default/files/2025-06/Niger-operational-update-january-march-2025.pdf)).
 
+### Sierra Leone: 3 Established
+
+Two locally integrated refugees received national ID cards by 2024; general access to digital services was not found.
+
+- The Government of Sierra Leone states that in the year under review two locally integrated Malian and Sudanese refugees were provided with National Identity Cards (NIN) ([source, 2024-10](https://www.unhcr.org/sites/default/files/2024-10/59-sierra-leone-general-debate-statement.pdf)).
+
 ### South Africa: 3 Established
 
-57,288 refugees and 80,803 asylum seekers held active permits in 2026; their access to digital services is not on record.
+Home Affairs counted 57,288 refugees with active permits in 2026; no rule in force on SIM or account access was found.
 
 - The Minister of Home Affairs reported 57,288 refugees with active section 24 permits under the Refugees Act and 80,803 asylum seekers with active section 22 permits ([source, 2026-09-03](https://pmg.org.za/committee-question/40200/)).
 - The Minister of Home Affairs' reply lists active permits at 31 December 2024 by country of origin, which sum to 92,657 section 22 asylum seeker permits and 62,649 section 24 refugee permits ([source, 2024-12-31](https://pmg.org.za/committee-question/30659/)).
 
-### Sudan: 3 Established
+### Tanzania: 3 Established
 
-Sudan held a registry of over 950,000 refugees in 2026; no source found says displaced people may hold SIM cards or accounts as a rule.
+Tanzania and UNHCR verified 85,876 refugees in one camp in 2026; identity rules are reported to hinder SIM registration.
 
-- The Commission for Refugees states the registry approved by UNHCR exceeds 950,000 refugees, and that the Foreign Number system had previously been implemented ([source, 2026-05-24](https://www.fananews.com/language/en/refugees-commission-announces-foreign-number-system-to-strengthen-national-security/)).
+- UNHCR reports that from 6 to 31 July 2026 it and the Ministry of Home Affairs verified 85,876 Congolese refugees and asylum seekers (19,194 households) in Nyarugusu Camp, updating household information and removing duplicate records ([source, 2026-07-31](https://data.unhcr.org/en/documents/download/123729)).
 
 ### Tunisia: 3 Established
 
 UNHCR renewed 560 refugee registration cards in 2026, though new registration was suspended in 2024; access to digital services is not known.
 
 - UNHCR says 7,812 refugees and asylum-seekers were registered with it as of 30 September 2025 and it renewed 560 registration cards in January 2026 ([source, 2026-01](https://data.unhcr.org/en/documents/download/121386)).
-
-### Uganda: 3 Established
-
-Refugees or displaced people were registered and documented in 2026; their access to digital services is not on record.
-
-- UNHCR says that by 31 March 2026, 22,474 individuals and 7,746 births were registered through mobile and continuous registration in Uganda ([source, 2026-03-31](https://data.unhcr.org/en/documents/download/123053)).
-- The Office of the Prime Minister says its Department of Refugees receives and documents refugees and issues refugee identity cards, household attestation forms, asylum seeker certificates and conventional travel documents ([source, 2025-12-04](https://opm.go.ug/refugees/)).
 
 ### Zimbabwe: 3 Established
 
@@ -320,24 +342,29 @@ Refugees or displaced people were registered and documented in 2026; their acces
 - UNHCR's Zimbabwe results report says 16,898 refugees and asylum-seekers (72% of 23,444 recorded) were individually registered in proGres at 31 December 2024, and 1,268 were newly registered in 2024 ([source, 2024-12-31](https://www.unhcr.org/sites/default/files/2025-06/Zimbabwe%20ARR%202024.pdf)).
 - The report says a Civil Registry mission supported by UNHCR issued 2,439 national IDs to refugees aged 16 and above, 464 birth certificates and 15 death certificates in Tongogara settlement in 2024 ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/Zimbabwe%20ARR%202024.pdf)).
 
+### Gambia: 2 Nascent
+
+The government said in 2026 that refugee documentation had been strengthened; how many refugees hold documents was not found.
+
+- The Minister of Interior said the Gambia Commission for Refugees has strengthened documentation systems so that refugees and asylum seekers hold valid identity and protection documents, in a country hosting more than 4,767 displaced people ([source, 2026-06-22](https://mansabanko.gm/minister-of-interior-reaffirms-gambias-commitment-to-refugee-protection-on-world-refugee-day-2026/)).
+
 ### Guinea: 2 Nascent
 
 Registration or a digital service for refugees or displaced people was under way in 2026; documents issued are not on record.
 
 - The CNISR Executive Secretary says the commission, under MATD, handles registration of asylum seekers with UNHCR ([source, 2026-07-23](https://matd.gov.gn/cnisr-discours-du-secretaire-executif-a-latelier-dappropriation/)).
 
-### Liberia: 2 Nascent
-
-Registration or a digital service for refugees or displaced people was under way in 2026; documents issued are not on record.
-
-- The RAMCO (formerly LRRRC) Executive Director said the Commission signed an MoU with the National Identification Registry and the Liberia Immigration Service to enhance identity management and legal documentation for persons of concern, especially refugees opting for integration ([source, 2026-06-24](https://lina.micat.gov.lr/lrrrc-rebrands-to-ramco-expands-mandate-to-cover-all-human-mobility/)).
-- Biometric Update reports, citing an LRRRC statement, that the LRRRC, NIR and LIS signed an MoU under which the NIR is to enrol eligible refugees, including integrated Ivorian refugees, in the National Biometric Identification System and issue biometric Refugee Identification cards ([source, 2026-03-04](https://www.biometricupdate.com/202603/liberia-govt-agencies-agree-on-framework-for-refugee-biometric-id)).
-
 ### Senegal: 2 Nascent
 
 Registration or a digital service for refugees or displaced people was under way in 2026; documents issued are not on record.
 
 - UNHCR Senegal states that on lodging an asylum application with the Commission Nationale d'Eligibilite in Dakar, the applicant receives a recepisse valid six months and renewable, which lets them move freely in Senegal pending the decision ([source, 2026-09-03](https://help.unhcr.org/senegal/fr/asile/)).
+
+### Cape Verde: 1 Absent
+
+Cabo Verde had no law or institution for granting refugee status in 2024, so refugees are read as not registered.
+
+- The US State Department says Cabo Verde had no legislation or institution for granting asylum or refugee status in 2024, with asylum seekers referred to UNHCR in Dakar and no applications reported ([source, 2024](https://www.state.gov/wp-content/uploads/2025/07/624521_CABO-VERDE-2024-HUMAN-RIGHTS-REPORT.pdf)).
 
 ### Equatorial Guinea: 1 Absent
 
@@ -352,45 +379,20 @@ Refugee identity cards have been frozen since July 2025, and in 2026 refugees sa
 - The Lesotho Times reports that a government freeze on issuing refugee identity cards and travel documents, begun in July 2025 after corruption allegations against refugee and passport officials, was still in force in its second year, with hundreds of refugees left without valid documents ([source, 2026-08-22](https://lestimes.com/?p=91350)).
 - The chairperson of the Refugees Welfare Committee says refugees cannot access M-Pesa, Mukuru or banking because their documents have lapsed, and some bank accounts have been frozen ([source, 2026-08-22](https://lestimes.com/?p=91350)).
 
-### Tanzania: 1 Absent
+### Sao Tome and Principe: 1 Absent
 
-A 2026 source says refugees or displaced people are not registered or are barred from digital services.
+The government had no system for protecting refugees in 2024, so refugees are read as not registered.
 
-- GSMA research cited by Biometric Update says refugee women in Tanzania are more likely than men to rely on relatives or citizens to register SIM cards in third-party names because of identity documentation requirements ([source, 2026-09-14](https://www.biometricupdate.com/202609/digital-inclusion-for-refugee-women-must-go-beyond-connectivity-gsma)).
-- GSMA states that in Tanzania national identity requirements mean refugee women often rely on local citizens or intermediaries to register SIMs ([source, 2026-09-10](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/closing-the-digital-divide-for-refugee-women-means-understanding-their-full-experience-of-connectivity/)).
+- The US Department of State reports that the government had not established a system to protect asylum seekers or refugees, and that there were no reports of refugee or asylum requests ([source, 2024](https://www.state.gov/wp-content/uploads/2025/07/624521_SAO-TOME-AND-PRINCIPE-2024-HUMAN-RIGHTS-REPORT.pdf)).
 
-### Gambia: Unplaced
+### Seychelles: 1 Absent
 
-Nothing found since 2023 names registration of refugees and displaced people, so no stage is set.
+Seychelles law did not provide for refugee status in 2024, so refugees are read as not registered.
 
-Not established: The one row says The Gambia joined regional initiatives on digital identity for displaced people; nothing since October 2023 says it plans or runs their registration.
+- The US State Department reports that in 2024 Seychelles law did not provide for granting asylum or refugee status and the government had no system for protecting refugees ([source, 2024](https://www.state.gov/wp-content/uploads/2025/07/624521_SEYCHELLES-2024-HUMAN-RIGHTS-REPORT.pdf)).
 
 ### Guinea-Bissau: Unplaced
 
 Nothing found since 2023 names registration of refugees and displaced people, so no stage is set.
 
 Not established: Every row dates from 2017 or 2018, outside the three-year window; nothing since October 2023 says whether refugees are registered or can use digital services.
-
-### Cape Verde: No evidence
-
-Nothing found names registration of refugees and displaced people or says there is none, so no stage is set.
-
-Not established: Nothing found says whether refugees or displaced people are registered or can use digital services.
-
-### Sao Tome and Principe: No evidence
-
-Nothing found names registration of refugees and displaced people or says there is none, so no stage is set.
-
-Not established: Nothing found says whether refugees or displaced people are registered or can use digital services.
-
-### Seychelles: No evidence
-
-Nothing found names registration of refugees and displaced people or says there is none, so no stage is set.
-
-Not established: Nothing found says whether refugees or displaced people are registered or can use digital services.
-
-### Sierra Leone: No evidence
-
-Nothing found names registration of refugees and displaced people or says there is none, so no stage is set.
-
-Not established: Nothing found says whether refugees or displaced people are registered or can use digital services.

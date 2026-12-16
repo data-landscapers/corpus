@@ -51,6 +51,7 @@ COD,sovereign data centre,sovereign data centre (Kinshasa extension zone),sovere
 COD,GovNet,Democratic Republic of the Congo,other,central hub in Kinshasa,UG PTN,,2026-06-02-cod-connectivite-des-batiments-administratifs-de-gouvernorats-et-de-145-te
 COD,Réseau national de diffusion de contenus publics,COD,sovereignty,content delivery network,government,,2026-12-10-cod-comite-pilotage-reseau-diffusion-contenus-publics
 COD,Réseau national de diffusion de contenus publics (CNP-CDN),DR Congo,sovereignty,,Ministère de l'Économie numérique,,2026-12-11-cod-rdc-installation-du-comit-de-pilotage-du-rseau-de-diffusion-des-conten
+COD,Cloud souverain,RDC,sovereignty,Huawei training; BUROTOP IRIS equipment,Government,,2026-12-12-cod-kibassa-formation-cloud-souverain
 COG,Datacenter national,Congo,sovereignty,TIER III+ data centre,"Government of Congo, financed mainly by AfDB",,2026-02-12-congo-datacenter-national-operationnel-mai-2026
 COG,Datacenter national,Congo,sovereignty,"data centre, Bacongo, Brazzaville","Government of Congo, cofinanced by AfDB",,2025-08-06-datacenter-national-inaugure-novembre-ldb
 COG,Datacenter national,Congo,sovereignty,"data centre, Bacongo, Brazzaville","Government of Congo, financed by AfDB",,2025-03-01-adiac-datacenter-national-siege-inaugure-novembre-80pc
@@ -90,6 +91,8 @@ DZA,Centre national algérien des services numériques,Algeria,other,,State,Tier
 DZA,national data governance system (decree 25-320),Algeria,sovereignty,,High Commission for Digitalisation,,2026-02-10-dza-numerisation-un-cadre-juridique-avance-et-une-gouvernance-des-donnees
 DZA,Iries,réseau souverain sécurisé «Iries»,other,,,,2026-12-06-dza-algeria-ai-governance-conference-2027
 DZA,système national de gouvernance des données,système national de gouvernance des données,other,,,,2026-12-06-dza-algeria-ai-governance-conference-2027
+DZA,Draft digitalisation law,DZA,sovereignty,,High Commission for Digitalisation,,2026-12-14-dza-digitalisation-bill-final-study-stage
+DZA,National data governance system,DZA,other,,High Commission for Digitalisation,,2026-12-14-dza-digitalisation-bill-final-study-stage
 EGY,Cloud First Policy,Cloud First Policy (2024),other,,Supreme Council of Digital Society; MCIT,central government,2024-01-01-egypt-cloud-first-policy-data-localisation-dpa
 EGY,Karnak Chat / Karnak LLM,Egypt,sovereignty,Egyptian data centres,"Applied Innovation Center, MCIT",,2026-08-24-ahram-gate-egypt-karnak-chat-llm-digital-sovereignty
 EGY,Digital Egypt,Egypt,other,,,,2026-10-12-egy-technotime-ehab-said-digital-transformation-beyond-services

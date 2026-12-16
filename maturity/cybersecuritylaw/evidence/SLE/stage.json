@@ -1,17 +1,17 @@
 {
- "iso3": "SLE",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "4",
-   "standing": "in-force",
-   "use": "used",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "SLE-014;SLE-008;SLE-013",
-   "gaps": "No source shows the law in regular use to protect people or systems in the last two years.",
-   "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
-   "as_at": "2026-12-12"
-  }
- ]
+  "iso3": "SLE",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "4",
+      "standing": "in-force",
+      "use": "used",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "SLE-018;SLE-014;SLE-010",
+      "gaps": "No source shows the law in regular use to protect people or systems in the last two years.",
+      "note": "Three cases protect people or systems in two years: computer fraud charges against five Orange employees in November 2025 and stalking or bullying charges in August 2025 and April 2026. A councillor's case over accusations against a member of parliament is treated as speech, so use is not regular.",
+      "as_at": "2026-12-16"
+    }
+  ]
 }

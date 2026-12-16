@@ -62,3 +62,4 @@
 {"n": 292, "slug": "2026-12-10-ner-anei-togo-eid-study-visit", "facts": [], "systems": [], "note": "Says nothing on a link between civil registration and the ID in Togo."}
 {"n": 293, "slug": "2026-12-10-tgo-lome-data-center-occupe-a-45-pour-cent", "facts": [], "systems": [], "note": "Nothing on a civil register link to the ID."}
 {"n": 294, "slug": "2026-12-14-tgo-identification-biometrique-keran", "facts": [], "systems": [{"system": "e-Id Togo", "country_label": "Togo", "class": "other", "platform": "", "owner": "ANID", "tiers": ""}], "note": "Biometric enrolment only; no link between the civil register and the ID system is stated."}
+{"n": 297, "slug": "2026-12-15-xwa-ecowas-biometric-id-travel-document-liberia", "facts": [], "systems": [], "note": "Nothing on the civil register."}

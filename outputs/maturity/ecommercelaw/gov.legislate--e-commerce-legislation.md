@@ -21,8 +21,8 @@ Chapter I of the Malabo Convention sets rules for electronic commerce, contracts
 | Stage | Countries |
 |---|---|
 | 5 Mature | 3 |
-| 4 Operating | 17 |
-| 3 Established | 27 |
+| 4 Operating | 18 |
+| 3 Established | 26 |
 | 2 Nascent | 5 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
@@ -160,6 +160,14 @@ Senegal's 2008 law on electronic transactions and its 2008 implementing decree a
 
 - Decree no. 2008-718 of 30 June 2008 on electronic commerce, made to apply law no. 2008-08, sets supplier information duties, contractual liability, electronic advertising and electronic contract rules in Senegal ([source, 2008-06-30](https://www.osiris.sn/Decret-no-2008-718-du-30-juin-2008.html)).
 - Law no. 2008-08 of 25 January 2008 on electronic transactions, adopted by the National Assembly on 30 November 2007, gives electronic records and signatures equivalence with paper and sets rules for electronic commerce, in Senegal ([source, 2008-01-25](https://www.vie-publique.sn/docs/e39e7d8a-b4c7-41f7-b3e5-eb3429a364d6/loi-n-2008-08-du-25-janvier-2008-sur-les-transactions-electroniques-au-senegal.pdf)).
+
+### Tanzania: 4 Operating
+
+Tanzania's Electronic Transactions Act is in force and an electronic payments order was made under it in 2026; its enforcement is not known.
+
+- The Revised Edition 2022 of the Electronic Transactions Act, Cap. 442, published by Government Notice 461 of 24 June 2022, gives legal recognition to electronic signatures, electronic contracts and data messages, sets duties of suppliers to online consumers, and provides for registration of cryptographic and certification service providers ([source, 2022-06-24](https://www.mof.go.tz/uploads/documents/en-1676545044-THE%20ELECTRONIC%20TRANSACTIONS%20ACT,%20CAP%20442%20R.E.%202022.pdf)).
+- An EY Tanzania author in The Citizen states that the Mandatory Electronic Payments Order, 2026, in operation from 1 July 2026, is made under section 13(2) of the Electronic Transactions Act (Cap. 442), as amended by the Finance Act, 2026 ([source, 2026-07-01](https://www.thecitizen.co.tz/tanzania/supplement/the-countdown-has-begun-is-your-organisation-ready-for-tanzania-s-mandatory-electronic-payment-requirements--11251080)).
+- An EY Tanzania author in The Citizen states that the Mandatory Electronic Payments Order, 2026, in operation from 1 July 2026, is made under section 13(2) of the Electronic Transactions Act (Cap. 442) ([source, 2026-07-01](https://www.thecitizen.co.tz/tanzania/supplement/the-countdown-has-begun-is-your-organisation-ready-for-tanzania-s-mandatory-electronic-payment-requirements--11251080)).
 
 ### Togo: 4 Operating
 
@@ -346,12 +354,6 @@ South Africa's 2002 electronic communications and transactions act is in force; 
 Sudan's Electronic Transactions Act of 2007 is the law cited in the May 2026 SudaPass terms; no source found reports rules made under it.
 
 - The SudaPass terms of use (published 2026-05-21; the date is used as the as_of since the terms carry no other date) treat the Electronic Transactions Act of 2007 and its amendments as the governing law, stating that a digital signature meeting its requirements is equivalent to a handwritten signature (Article 8) and that forgery is punishable under Article 28 ([source, 2026-05-21](https://sudapass.gov.sd/terms?lang=en)).
-
-### Tanzania: 3 Established
-
-Tanzania's Electronic Transactions Act is in force and was amended by the Finance Act of June 2026; no source found reports rules made under it.
-
-- Part III of Tanzania's Finance Act, 2026 (published 30 June 2026) amends section 13 of the existing Electronic Transactions Act (Cap. 442), so that Act is in force; the document gives no date for the event beyond its own publication date ([source, 2026-06-30](https://oagmis.oag.go.tz/portal/acts/337/download)).
 
 ### Zambia: 3 Established
 

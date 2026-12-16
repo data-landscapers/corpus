@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "2",
-      "system": "underway",
+      "stage": "3",
+      "system": "inservice",
       "endtoend": "",
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GIN-002;GIN-001",
-      "gaps": "No source found since October 2023 says: is an e-procurement system in service.",
-      "note": "Rebuild, lowered from 3 after the second drafter: Télémo was launched in November 2025 (GIN-002) and companies were registering on it in September 2026 (GIN-001), but no held fact says tenders are published or bid on it, the test applied to Gambia.",
-      "as_at": "2026-12-14"
+      "stage_sources": "GIN-006",
+      "gaps": "No source found since October 2023 says e-procurement runs end to end or is required of all public bodies. The regulator says use of Télémo is compulsory from 21 September 2026 but not for whom.",
+      "note": "The regulator said in December 2026 that firms consult tender notices and bid electronically on Télémo (GIN-006). Its stages were still being brought into use, so not 4.",
+      "as_at": "2026-12-16"
     }
   ]
 }

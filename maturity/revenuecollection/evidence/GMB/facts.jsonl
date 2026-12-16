@@ -54,3 +54,7 @@
 {"n": 218, "slug": "2026-12-08-gmb-gambiaj-sonatel-comium-ministry-not-approved", "facts": [], "systems": [], "note": "Telecom share transfer under regulatory review; nothing on electronic tax or fee payment."}
 {"n": 219, "slug": "2026-12-07-gmb-sonatel-acquiert-35-pourcent-comium-gambia", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes, duties or fees."}
 {"n": 230, "slug": "2026-12-10-gmb-gra-electronic-invoicing-system-vat", "facts": [], "systems": [{"system": "Electronic Invoicing System", "country_label": "Gambia", "class": "other", "platform": "", "owner": "Gambia Revenue Authority", "tiers": ""}], "note": "E-invoicing only; no electronic payment of taxes or fees stated."}
+{"n": 231, "slug": "2026-12-14-gmb-cg-credits-barrow-gra-digital-reforms", "facts": [], "systems": [], "note": "Gives revenue totals and digital tools but nothing on paying taxes or duties electronically."}
+{"n": 232, "slug": "2026-12-14-gmb-sonatel-monty-comium-digital-sovereignty", "facts": [], "systems": [], "note": "Nothing on payment of taxes or fees."}
+{"n": 233, "slug": "2025-11-26-crs-1601-2025014613-01-2025-tazama-poc-the-gambia", "facts": [], "systems": [], "note": "No payment of taxes, duties or fees is mentioned."}
+{"n": 234, "slug": "2025-01-01-crs-1601-2024011340-01-2025-the-gambia-digital-for-development", "facts": [], "systems": [], "note": "No payment of taxes, duties or fees is mentioned."}

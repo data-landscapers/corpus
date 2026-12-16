@@ -134,6 +134,7 @@ MRT,Registre social,Mauritania,other,,,,2026-07-01-mrt-worldbank-saspp-tekavoul-
 MRT,Pension system,Mauritania,socialmis,,CNSS / Ministry of Public Service and Labour,,2025-12-18-worldbank-govtech-dataset-dec2025
 MRT,eCNAM,MRT,socialmis,www.ecnam.mr,Caisse nationale d'assurance maladie (CNAM),,2025-11-28-mrt-les-ministres-de-la-sante-et-de-la-transformation-numerique-supervisen
 MUS,Social Security System,Mauritius,,,"Ministry of Social Integration, Social Security and National Solidarity",,2025-12-18-worldbank-govtech-dataset-dec2025
+MUS,e-Social Security / SAP Online,Mauritius,socialmis,,"Ministry of Social Integration, Social Security and National Solidarity",,2026-12-13-mus-subron-social-security-digitisation
 MWI,Mbwezera MIS,Malawi,socialmis,CORE-MIS,NLGFC,public works programme,2025-03-21-ssrlp-inspire-o-aide-memoire
 MWI,CORE-MIS,Malawi,socialmis,,,foundation for multiple programme MIS,2025-03-21-ssrlp-inspire-o-aide-memoire
 MWI,SCTP MIS,Malawi,socialmis,CORE-MIS,,Social Cash Transfer Programme,2025-03-21-ssrlp-inspire-o-aide-memoire
@@ -220,6 +221,7 @@ ZAF,Social Work Integrated Management System (SWIMS),South Africa (Western Cape)
 ZMB,GBV management information system,Zambia,socialmis,,"GEWEL 2 project, Gender Division",,2025-11-10-zambia-gewel2-additional-financing-project-paper
 ZMB,national Social Registry,Zambia,other,,,,2025-11-10-zambia-gewel2-additional-financing-project-paper
 ZMB,PISMIS,Zambia,socialmis,,Pensions Insurance Authority,,2025-12-18-worldbank-govtech-dataset-dec2025
+ZMB,Zambia Integrated Social Protection Information System,Zambia,socialmis,,government,,2026-12-14-zmb-mafinga-sct-digital-literacy-campaign
 ZWE,Zimbabwe Social Registry (ZISO),Zimbabwe,other,,"Ministry of Public Service, Labour and Social Welfare",,2026-07-20-zbc-government-develops-social-registry
 ZWE,ISPMIS,Zimbabwe,socialmis,,"Ministry of Public Service, Labour and Social Welfare",,2023-08-18-zwe-healthtimes-ispmis-launch
 ZWE,Self Service Portal,Zimbabwe,socialmis,,National Social Security Authority (NSSA),,2025-12-18-worldbank-govtech-dataset-dec2025

@@ -130,6 +130,7 @@ COD,2026-08-10-acp-kasa-vubu-agents-communaux-digitalisation-recensement,,2026-1
 COD,2026-08-31-cod-rdc-16-622-dossiers-fonciers-assainis-en-dix-jours-et-146-bureaux-a-eq,,2026-11-12
 COD,2026-09-16-cod-rdc-l-identification-de-masse-de-la-population-annoncee-pour-mi-decemb,,2026-11-09
 COD,2026-10-01-cod-recensement-identification-et-enrolement-en-rdc-ce-quil-faut,,2026-10-19
+COD,2026-12-14-cod-48000-dossiers-fonciers-numerises,,2026-12-16
 COG,2023-04-04-cog-adiac-biometrie-avant-prochaines-elections,,2026-10-19
 COG,2024-04-17-cog-the-republic-of-the-congo-opts-for-the-use-of-biometrics-in-multi-part,,2026-11-05
 COG,2025-08-07-cog-arrete-n-2818-du-7-aout-2025-portant-revision-des-listes-electorales,,2026-11-04
@@ -384,11 +385,13 @@ MDG,2026-10-17-mdg-refonte-de-la-liste-electorale-plus-de-sept-millions-d-electe
 MDG,2026-10-24-mdg-liste-electorale-biometrique-la-ceni-et-ses-partenaires-preparent-le-t,,2026-11-04
 MDG,2026-11-30-mdg-enregistrement-des-naissances-l-inscription-scolaire-comme-levier,,2026-12-02
 MDG,2026-11-30-mdg-identite-l-etat-civil-numerique-face-au-defi-de-la-coordination,,2026-12-02
+MDG,2026-12-15-mdg-ceni-site-suspended-cyber-threats,,2026-12-16
 MLI,2024-02-20-mli-bamada-mali-recupere-fichiers-ravec,,2026-10-19
 MLI,2024-03-01-mli-ateliers-sur-les-obligations-de-transparence-des-personnes-morales-et,,2026-10-29
 MLI,2025-01-02-mli-loi-electorale-les-articles-52-57-et-70-modifies,,2026-11-04
 MLI,2025-05-01-mli-id4africa-dnec-identite-juridique-progres,,2026-10-19
 MLI,2025-09-19-mali-revision-annuelle-listes-electorales-2025,,2026-10-19
+MLI,2025-10-21-mli-revision-des-listes-electorales-les-personnes-deplacees-face-au-defi-d,,2026-12-16
 MLI,2026-02-04-mali-aige-formation-elector-mobile,,2026-10-19
 MLI,2026-10-06-mli-fichier-electoral-l-heure-du-grand-nettoyage,,2026-11-04
 MOZ,2023-09-01-moz-cip-relatorio-observacao-recenseamento-2023,,2026-10-19
@@ -482,6 +485,8 @@ NGA,2026-12-09-nga-kwankwasiyya-inec-voter-records-ai-photos,,2026-12-09
 NGA,2026-12-13-nga-court-serap-ndpc-inec-ai-images,,2026-12-14
 NGA,2026-12-13-nga-inec-dismisses-18m-dead-voters-claim,,2026-12-14
 NGA,2026-12-13-nga-opposition-parties-inec-register-bvas-irev-concerns,,2026-12-14
+NGA,2026-12-15-nga-inec-final-voters-register-removes-invalid-names,,2026-12-16
+NGA,2026-12-15-nigeria-election-tech-2027,,2026-12-16
 RWA,2018-09-19-rwa-idea-biometric-voter-identification-rwanda,,2026-10-19
 RWA,2023-11-29-organic-law-001-2023-ol-amending-elections-law,,2026-10-19
 RWA,2024-05-18-rwa-rwandainnigeria-diaspora-voter-registration,,2026-10-19
@@ -517,6 +522,7 @@ SLE,2026-02-13-sierra-leone-tscs-ecsl-tripartite-recommendations-voter-registrat
 SLE,2026-03-24-sle-government-concludes-boundary-harmonisation-pilot-sets-stage-for-natio,,2026-11-13
 SLE,2026-05-31-sle-sierraloaded-parliament-obrs-concession,,2026-10-19
 SLE,2026-11-11-sle-business-registration-75pct-unregistered,,2026-11-13
+SLE,2026-12-12-sle-police-armstriker-firearms-database,,2026-12-16
 SOM,2024-06-24-som-moct-eacon-digital-addressing,,2026-10-23
 SOM,2024-12-22-som-cbc-karaar-digital-address-pilots,,2026-10-23
 SOM,2025-03-18 Somalia's Electoral Commission unveils digital voter registration equipment,,2026-10-19
@@ -615,6 +621,7 @@ TUN,2026-10-29-tun-thomas-denfer-un-registre-fiable-permet-de-renforcer-lentrepr
 TUN,2026-11-06-tun-sofiene-hemissi-annonce-la-numerisation-de-plusieurs-services-administ,,2026-11-12
 TUN,2026-11-07-tun-pour-accompagner-les-entrepreneurs-dans-leurs-demarches-le-rne-lance-d,,2026-11-28
 TUN,2026-11-27-tun-rne-cnfcpp-un-accord-pour-renforcer-la-formation-continue-en-tunisie,,2026-11-30
+TUN,2026-12-13-tun-rne-regularisation-mobile-id-2027,,2026-12-16
 TZA,2023-12-13-tza-simplified-birth-registration-implemented-in-all-26-regions-of-mainlan,,2026-10-29
 TZA,2024-06-08-tza-inec-unveils-upgraded-bvr-kits-for-smooth-register-update,,2026-11-04
 TZA,2024-06-29-tza-inec-approves-191-csos-to-conduct-voter-education,,2026-11-04

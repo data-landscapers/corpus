@@ -44,3 +44,5 @@
 {"n": 258, "slug": "2026-04-09-xaf-strathclyde-digital-health-sovereignty-dataset-workbook", "facts": [], "systems": [], "note": "No law stated for the country by name."}
 {"n": 259, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "claims": {"unegov-5dea040793": "nothing: held as ZMB-019"}, "note": "UN E-Government Survey record only restates a law already held in evidence.csv; no new fact."}
 {"n": 262, "slug": "2026-12-10-gha-ghana-linked-cyber-breach-passport-details-visa-systems", "facts": [], "systems": [], "note": "States nothing about a data protection law."}
+{"n": 265, "slug": "2026-12-12-zmb-zcsa-statement-immigration-system-security", "facts": [], "systems": [], "note": "Protection of personal information is mentioned but no data protection law or authority."}
+{"n": 266, "slug": "2026-12-15-zimbabwe-data-price-gap", "facts": [], "systems": [], "note": "Only a general need for predictable data rules; nothing on the law."}

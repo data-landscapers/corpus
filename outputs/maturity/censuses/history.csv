@@ -67,3 +67,5 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-12,CMR,data.statistics--censuses-and-surveys,fact,3,3,CMR-001,"Cameroon's statistics institute published the main results of its fifth household survey (ECAM5) on 30 April 2024. A survey counts only above a published census, whose results are not out, so the stage stays at 3."
 2026-12-14,CAF,data.statistics--censuses-and-surveys,fact,3,4,CAF-011;CAF-010,The statistics institute presented the main results of the fourth census on 10 December 2026.
 2026-12-14,ETH,data.statistics--censuses-and-surveys,fact,unplaced,2,ETH-009,The World Bank approved a statistics project on 11 December 2026 that is intended to support preparations for a census.
+2026-12-16,CIV,data.statistics--censuses-and-surveys,fact,3,5,CIV-002;CIV-006;CIV-001,"The 2021 census population counts were in published use in December 2026, and household survey results on technology use were presented in April 2024."
+2026-12-16,COD,data.statistics--censuses-and-surveys,fact,2,2,COD-001;COD-005;COD-015,"The African Development Bank approved financing for the second census in December 2026. No census has been counted, so the stage holds."

@@ -20,9 +20,9 @@ The African Charter on Statistics (2009) and SHaSA 2 ask each country to produce
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 13 |
+| 5 Mature | 14 |
 | 4 Operating | 13 |
-| 3 Established | 17 |
+| 3 Established | 16 |
 | 2 Nascent | 9 |
 | 1 Absent | 1 |
 | Unplaced | 1 |
@@ -37,6 +37,14 @@ Final results of the RGPH 2024 were published in 2025, and results of the 2023 h
 - INE Angola states it released the definitive results of Census 2024 (RGPH 2024) on 20 November 2025, ten months after the end of mass data collection and six months after the coverage survey ([source, 2025-11-20](https://c2a.portais.gov.ao/uploads/Relatorio_Sintese_CENSO_2024_INE_Nov_2025_c5fba11d70.pdf)).
 - INE states the definitive national results of the RGPH 2024 were published on 20 November 2025, and this Icolo e Bengo provincial report followed ([source, 2025-11-20](https://censo2024.ine.gov.ao/ICOLE%20E%20BENGO.pdf)).
 - The Countdown 2030 Angola synthesis report compares health-facility data with results of the DHS 2023 survey, which it uses for coverage estimates ([source, 2023](https://www.countdown2030.org/wp-content/uploads/2026/09/Angola.pdf)).
+
+### Cote d'Ivoire: 5 Mature
+
+The 2021 census figures were in published use in 2026, and household survey results on technology use were presented in 2024.
+
+- The national statistics institute (INS) said results of its household and enterprise ICT survey, run at the end of 2023 with Expertise France and Afristat under the Datafid project, were presented on 23 April 2024 ([source, 2024-04-23](https://www.fratmat.info/article/239660/economie/institut-national-de-la-statistique/institut-national-de-la-statistique-une-enquete-demontre-une-forte-amelioration-de-lutilisation-des-tic-par-les-menages-et-entreprises-en-cote-divoire)).
+- The 2021 census results are in published use, giving 16,500,081 inhabitants for the 201 communes and 29,646,061 for the 31 regions; the article does not say whether the figures are preliminary or final ([source, 2026-12-14](https://www.fratmat.info/article/2647222/politique/finances-locales-la-cote-divoire-se-dote-de-son-premier-annuaire-statistique-des-collectivites-territoriales)).
+- The report says the clean cooking access figure for Cote d'Ivoire is based on data from the latest RGPH 2021, implying a population and housing census was counted in 2021; no enumeration date or results status is given ([source, 2021](https://www.worldbank.org/content/dam/theworldbankgroupasset/document/2026/m300-energy-compacts/progress-reports/cote-divoire-(en)_mission-300_compact-progress-report-_q12026.pdf)).
 
 ### Gambia: 5 Mature
 
@@ -256,12 +264,6 @@ Congo counted its fifth census in December 2023; no published results of it are 
 - ADIAC says the fifth general population census was conducted in December 2023 ([source, 2023-12](https://www.adiac-congo.com/content/numerique-les-tuyaux-ont-gagne-du-terrain-lusage-cherche-encore-le-sien-171228)).
 - The INS opened a workshop on 27 November 2025 to validate indicators and tables drawn from the fifth national population and housing census (RGPH-5), whose data were already collected and whose preliminary results were on display; the article gives no enumeration date, so the document's publication date is used ([source, 2025-11-29](https://www.adiac-congo.com/content/statistiques-lins-ouvre-latelier-national-de-validation-des-indicateurs-du-rgph-5-168128)).
 
-### Cote d'Ivoire: 3 Established
-
-The RGPH 2021 was counted in 2021; no results of it are known to be out.
-
-- The report says the clean cooking access figure for Cote d'Ivoire is based on data from the latest RGPH 2021, implying a population and housing census was counted in 2021; no enumeration date or results status is given ([source, 2021](https://www.worldbank.org/content/dam/theworldbankgroupasset/document/2026/m300-energy-compacts/progress-reports/cote-divoire-(en)_mission-300_compact-progress-report-_q12026.pdf)).
-
 ### Egypt: 3 Established
 
 A census was counted in 2017 and the next is set for 2028; no release of 2017 results is known.
@@ -336,6 +338,7 @@ A population census was being prepared in 2026; none counted since 2016 is known
 
 - Census-cartography operations for the second census (RGPH-2) were launched on 28 September 2026, with general enumeration planned from July 2027; operations are costed at USD 192 million ([source, 2026-09-28](https://mail.7sur7.cd/index.php/2026/10/01/recensement-identification-et-enrolement-en-rdc-ce-quil-faut-savoir)).
 - Training of 1,868 census cartographic operators began in Kinshasa on 9 September 2026, with fieldwork from 15 September and general enumeration scheduled for July 2027 ([source, 2026-09-09](https://actualite.cd/2026/09/18/rgph-2-le-gouvernement-implique-les-operateurs-de-telecommunication-pour-renforcer-la)).
+- The African Development Bank Group states that on 9 December 2026 it approved USD 90 million in financing, USD 65 million of it for census operations, with a government contribution of USD 30 million, and that the last census dates to 1984 ([source, 2026-12-09](https://www.afdb.org/fr/news-and-events/press-releases/rdc-fonds-africain-developpement-apportera-90-99349)).
 
 ### Equatorial Guinea: 2 Nascent
 

@@ -60,3 +60,4 @@
 {"n": 225, "slug": "2026-04-22-zaf-africa-s-readiness-to-adopt-hpc-cloud-and-quantum", "facts": [], "systems": [], "note": "Use of South Africa's CHPC cluster is not AI capacity built or hosted in Malawi."}
 {"n": 227, "slug": "2026-12-09-gha-aic-h-40m-ai-for-health-in-africa", "facts": [], "systems": [], "note": "No model, dataset or AI computing built or hosted in the country is named; a funder plan only."}
 {"n": 228, "slug": "2026-12-10-mwi-undp-young-women-technology-gender-based-violence", "facts": [], "systems": [{"system": "Homona AI", "country_label": "Malawi", "class": "other", "platform": "", "owner": "Vanessa Zamadunga (co-creator)", "tiers": ""}], "note": "Homona AI is an AI-powered app prototype; no AI model, dataset or computing is stated as built."}
+{"n": 229, "slug": "2026-12-13-xsa-maseru-declaration-child-online-protection", "facts": [], "systems": [], "note": "No AI model, dataset or computing named."}

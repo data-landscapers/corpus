@@ -1,17 +1,18 @@
 {
- "iso3": "CMR",
- "cells": [
-  {
-   "sub_indicator": "private",
-   "stage": "3",
-   "money": "committed",
-   "home": "",
-   "state": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "CMR-001;CMR-002",
-   "gaps": "No source from 2024 on names an amount put in by a bank, pension fund, insurer, investor or company of the country itself, or raised on the country's own market.",
-   "note": "Counted from the four questions by study-ladder-nonstatefinance.py."
-  }
- ]
+  "iso3": "CMR",
+  "cells": [
+    {
+      "sub_indicator": "private",
+      "stage": "3",
+      "money": "committed",
+      "home": "",
+      "state": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "CMR-001;CMR-002",
+      "gaps": "No source from 2024 on names an amount put in by a bank, pension fund, insurer, investor or company of the country itself, or raised on the country's own market.",
+      "note": "Private money was committed in 2024, 2025 and 2026, including CFA 7 billion of financing for the Port of Douala's Smart Port from TechBridge Partners FZCO. No source names an amount from a Cameroonian financier, so not 4.",
+      "as_at": "2026-12-16"
+    }
+  ]
 }

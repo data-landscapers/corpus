@@ -155,3 +155,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-09,ZMB,data.geospatial--agricultural-use-of-satellite-data,fact,3,3,ZMB-002;ZMB-004,A met office bulletin using satellite rainfall observations was read; it does not show a farming service publishing on a schedule.
 2026-12-09,SOM,data.geospatial--agricultural-use-of-satellite-data,fact,2,2,SOM-001;SOM-002,A December 2024 disaster agency drought report was read; it does not say its data come from satellites.
 2026-12-09,UGA,data.geospatial--agricultural-use-of-satellite-data,fact,2,2,UGA-002,The insurance consortium says it monitors farms with satellite data; no government service is shown.
+2026-12-16,AGO,data.geospatial--agricultural-use-of-satellite-data,fact,3,3,AGO-005;AGO-006;AGO-003,"A precision farming service applied on 3,000 hectares gives no count of farmers and no publishing schedule, so the stage holds."

@@ -25,8 +25,8 @@ The African Commission's Declaration of Principles on Freedom of Expression and 
 | 3 Established | 0 |
 | 2 Nascent | 30 |
 | 1 Absent | 17 |
-| Unplaced | 5 |
-| No evidence | 2 |
+| Unplaced | 7 |
+| No evidence | 0 |
 
 ## Countries
 
@@ -189,11 +189,10 @@ In May 2026 a media foundation criticised the government for not bringing the ac
 
 ### Nigeria: 2 Nascent
 
-In 2026 the State Services department prosecuted Omoyele Sowore for criticising the president, then paused the case; other recent arrests are not dated.
+Two journalists were charged with cyberstalking and remanded in November and December 2026; no bar on internet cuts has been found.
 
-- SERAP, a Nigerian rights group, and Sowore's lawyer Adeyinka Olumide-Fusika publicly demanded on 31 August 2026 that the DSS withdraw its charges against Sowore, calling the prosecution an unacceptable use of criminal law against a critic ([source, 2026-08-31](https://punchng.com/sowore-serap-lawyer-demand-dss-withdraw-charges/)).
-- The Southern Africa Litigation Centre says section 24 of Nigeria's Cybercrimes Act is repeatedly used to arrest journalists for their reporting, giving no dates or names ([source, 2026-10-15](https://www.southernafricalitigationcentre.org/oral-statement-under-item-3-the-human-rights-situation-in-africa/)).
-- The Department of State Services is prosecuting activist and presidential candidate Omoyele Sowore under the Cybercrimes Act for describing President Tinubu as a criminal, and its Director-General announced on 30 August 2026 that the prosecution would be suspended until after the 2027 election; the charge date is not given ([source, 2026-08-30](https://punchng.com/sowore-serap-lawyer-demand-dss-withdraw-charges/)).
+- Human rights lawyer Femi Falana and SERAP publicly criticised provisions of Nigeria's Cybercrimes Act and called for their repeal or revision, as reported by Vanguard ([source, 2026-12-14](https://www.vanguardngr.com/2026/12/falana-serap-demand-repeal-of-offending-cybercrimes-act-provisions/)).
+- Journalists Daniel Ojukwu and Fisayo Soyombo were charged with cyberstalking over reports on public spending and remanded at Kuje Correctional Centre, on 10 November and 1 December 2026 respectively, before being granted bail on 8 December ([source, 2026-12-01](https://www.premiumtimesng.com/news/top-news/932444-nba-president-raises-concerns-over-use-of-cybercrimes-act-against-journalists-nigerians.html)).
 
 ### Senegal: 2 Nascent
 
@@ -212,10 +211,10 @@ A journalists' association objected to withdrawn broadcast frequencies in 2025; 
 
 ### Somalia: 2 Nascent
 
-Police shut Risaala Media and arrested five journalists in March 2025; Amnesty reports arrests in 2026; no source found says who was punished since.
+A court sentenced Sacdiyo Macallin Xasan to three years in June 2026 for insulting a public body; no repeal of a speech offence is known.
 
 - Defenders Coalition Somalia, a Somali civil-society group, with DefendDefenders, criticised in a joint UN review submission the Official Information Bill approved by the Council of Ministers in March 2024, for broad confidentiality and national-security exemptions, no independent oversight and drafting in secrecy; the document is dated 28 October 2025 ([source, 2025-10-28](https://defenddefenders.org/federal-republic-of-somalia-joint-submission-to-the-un-universal-periodic-review-52nd-session-of-the-upr-working-group/)).
-- Amnesty International says journalists in Somalia were subjected to arbitrary arrests and prosecution as the government stepped up attempts to censor reporting on insecurity, corruption and forced evictions ([source, 2026-05-02](https://www.amnesty.org/en/latest/news/2026/05/east-and-southern-africa-media-freedom-under-attack-amid-prevailing-impunity/)).
+- Dawan reports that the Banaadir Regional Court sentenced Sacdiyo Macallin Xasan to three years in prison for insulting a political, administrative or judicial body or public institution by telecommunication, under article 269 of the Penal Code, according to her lawyer ([source, 2026-06-25](https://www.dawan.so/news/sacdiyo-bajaaj-oo-lagu-xukumay-saddex-sano-oo-xabsi-ah)).
 
 ### South Sudan: 2 Nascent
 
@@ -334,10 +333,10 @@ In August 2026 a court in El Obeid jailed a pharmacist for six years over a priv
 
 ### Tanzania: 1 Absent
 
-Tanzania has blocked X since May 2025; in December 2026 the government was appealing a High Court ruling that the block was unconstitutional.
+Tanzania has blocked X since May 2025; in December 2026 it was still restricted despite a High Court order to restore access.
 
 - The EastAfrican says Tanzania's internet and communication slowdowns around major political and judicial events, such as the 6 November 2026 sentencing of Chadema leader Tundu Lissu, are part of a recurring pattern of state-managed bandwidth throttling ([source, 2026-11-06](https://www.theeastafrican.co.ke/tea/news/east-africa/digital-freedom-declining-in-east-africa-mo-ibrahim-report-5679002)).
-- The EastAfrican reports Tanzania's government blocked X nationwide from 20 May 2025, after hackers took over the police force's X account ([source, 2025-05-20](https://www.theeastafrican.co.ke/tea/news/east-africa/relief-as-tanzania-court-orders-state-to-lift-x-blockade-5688044)).
+- The Chanzo reports that restrictions on X remained in place nearly two weeks after the High Court ordered access restored, and the government spokesman gave no restoration date ([source, 2026-12-13](https://thechanzo.com/2026/12/13/rioba-asks-for-time-on-x-ruling-as-journalists-challenge-openness-pledge/)).
 - The EastAfrican reports that the nationwide restrictions on X imposed on 20 May 2025 have prevented Tanzanians from directly accessing the platform for about 18 months, and that the government is appealing the ruling ordering access restored ([source, 2026-12-08](https://www.theeastafrican.co.ke/tea/news/east-africa/why-tanzania-won-t-lift-the-ban-on-x-just-yet--11243904)).
 
 ### Tunisia: 1 Absent
@@ -371,6 +370,18 @@ Two counts list a 2025 internet shutdown without a month, and nothing found show
 
 Not established: Access Now and ISS Africa list a shutdown in 2025 with no month, so it is not shown inside the twelve months. Nothing found says government policy is criticised in public inside the country.
 
+### Sao Tome and Principe: Unplaced
+
+A 2024 report records free expression generally respected; no source shows government policy criticised in public, so no stage is set.
+
+Not established: No source dated in the last three years says a newspaper, broadcaster, party or group inside the country criticised a government policy in public, and none says the internet was cut in the last twelve months.
+
+### Seychelles: Unplaced
+
+A 2024 report records free expression generally respected; no source shows government policy criticised in public, so no stage is set.
+
+Not established: No source dated in the last three years says a newspaper, broadcaster, party or group inside the country criticised a government policy in public, and none says the internet was cut in the last twelve months.
+
 ### South Africa: Unplaced
 
 Parliament repealed criminal defamation in 2024, but nothing found shows policy criticised in public in the last three years, so no stage is set.
@@ -382,15 +393,3 @@ Not established: Nothing found says a paper, broadcaster, party or group inside 
 Access Now reports 2025 protest throttling in Togo, but not where, who ordered it or when it ended, so no stage is set.
 
 Not established: No source dated in the last three years says a newspaper, broadcaster, party or group inside the country criticised a government policy in public, and none says the internet was cut in the last twelve months.
-
-### Sao Tome and Principe: No evidence
-
-Nothing found says whether policy is criticised in public, the internet was cut, or anyone was punished for speech, so no stage is set.
-
-Not established: Nothing found says government policy is criticised in public inside the country, that the internet was cut, or that anyone was punished for what they said.
-
-### Seychelles: No evidence
-
-Nothing found says whether policy is criticised in public, the internet was cut, or anyone was punished for speech, so no stage is set.
-
-Not established: Nothing found says government policy is criticised in public inside the country, that the internet was cut, or that anyone was punished for what they said.

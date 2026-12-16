@@ -9,3 +9,4 @@
 {"n": 32, "slug": "2025-12-30-joradp-decret-25-320-gouvernance-donnees", "facts": [], "systems": [], "note": "A data governance decree that does not name AI."}
 {"n": 35, "slug": "2026-11-30-xaf-13-african-nations-secure-seats-at-global-tech-table-as-itu-sets-new-ai-rules", "facts": [], "systems": [], "note": "Document states only an ITU Council election; nothing on AI law."}
 {"n": 38, "slug": "2021-08-26-dza-jo-65-decret-21-323-ecole-nationale-superieure-ia", "facts": [], "systems": [], "note": "The passages hold only the Journal officiel's title and contents page; the decree creates a school and the text shown sets no rule on AI.", "claims": {"unegov-98ab89589a": "nothing: decree creates an AI school, sets no rule on AI"}}
+{"n": 39, "slug": "2026-12-14-dza-digitalisation-bill-final-study-stage", "facts": [], "systems": [], "note": "The draft digitalisation bill covers emerging technologies but AI is not named."}

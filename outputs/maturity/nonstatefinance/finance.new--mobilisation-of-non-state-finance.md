@@ -1,6 +1,6 @@
 # Mobilisation of non-state finance: private money for digital businesses
 
-*As at 2026-11-12.*
+*As at 2026-12-16.*
 
 ## The norm
 

@@ -109,6 +109,8 @@ CIV,ARTCI,Côte d'Ivoire,authority,,,,2026-12-07-xaf-rapdp-nadpa-executive-burea
 CMR,Personal Data Protection Authority,Personal Data Protection Authority,authority,,,,2026-09-25-cmr-laws-before-regulators-data-protection-in-central-africa-and-cameroon
 CMR,Autorite de protection des donnees a caractere personnel (APDP),Cameroon,authority,,,,2026-09-15-cmr-gouvernance-des-donnees-en-afrique-centrale-le-cameroun-sans-apdp-oper
 CMR,Autorité de protection des données à caractère personnel,Cameroon,authority,,,,2026-06-30-cmr-du-regime-de-l-autorisation-inoperant-au-regime-de-l-accountability-ir
+CMR,APDP,APDP,authority,,,,2026-12-13-cmr-cash-tax-payment-sovereignty
+CMR,Personal Data Protection Authority (APDP),Cameroon,authority,,,,2026-12-14-cmr-unhcr-irhis-data-breach
 COD,Code du numérique (Ordonnance-loi n° 23/010),Digital Code,other,,Ministère de l'Économie Numérique,,2026-03-17-drc-launches-data-protection-officers-network-techafricanews
 COD,Data Protection Authority (planned),Autorité nationale de protection des données,authority,,,,2026-03-17-drc-launches-data-protection-officers-network-techafricanews
 COD,Code du numérique (Ordonnance-loi n° 23/010),Code du numérique,other,,Ministère de l'Économie Numérique,,2026-03-16-rdc-reseau-responsables-protection-des-donnees-wearetech
@@ -187,6 +189,7 @@ EGY,Personal Data Protection Centre,Egypt,authority,,Minister of Communications 
 EGY,Personal Data Protection Centre,Egypt,authority,,Government of Egypt,,2026-11-11-egy-prosecution-launches-personal-data-protection-training
 EGY,Personal Data Protection Center,Egypt,authority,,Government of Egypt,,2026-11-12-egy-hyperscalers-want-clear-rules-data-centers
 EGY,Personal Data Protection Centre,Egypt,authority,,Ministry of Communications and Information Technology,,2026-12-01-egy-ministry-trains-data-protection-officers-under-law-151-of-2020
+EGY,Personal Data Protection Center,EGY,authority,,,,2026-12-13-egy-loi-protection-donnees-licences-centre
 ETH,Personal Data Protection Proclamation,Personal Data Protection Proclamation,other,,Federal Democratic Republic of Ethiopia,,2025-11-15-ethiopia-data-protection-law-slow-enforcement
 ETH,Ethiopian Communications Authority,Ethiopian Communications Authority (ECA),authority,,Federal Government of Ethiopia,,2025-11-15-ethiopia-data-protection-law-slow-enforcement
 ETH,ECA data controller and processor registration portal,digital registration portal,authority,,Ethiopian Communications Authority,,2025-11-15-ethiopia-data-protection-law-slow-enforcement
@@ -282,6 +285,7 @@ KEN,Office of the Data Protection Commissioner,Kenya,authority,,Government of Ke
 KEN,Office of the Data Protection Commissioner (ODPC),Office of the Data Protection Commissioner,authority,,,,2026-12-08-ken-ict-ministry-jamhuri-week-digital-achievements
 KEN,Office of the Data Protection Commissioner (ODPC),Kenya,authority,,,,2026-12-11-ken-vellum-constitutional-guardrails-digital-partnerships-health-data-ruling
 KEN,Office of the Data Protection Commissioner,Kenya,authority,,,,2026-12-11-xaf-africa-law-tech-festival-2026-nairobi-ai-governance
+KEN,Data Protection Commissioner,Kenya,authority,,government,,2026-12-15-ken-kictanet-igf-2026-youth-summit-ai-governance
 LBR,"Constitution of Liberia, Article 16",Constitution Article 16,other,,Republic of Liberia,national,2025-02-27 Liberia struggles to enforce privacy and data protection laws
 LBR,Policy to implement the ECOWAS Data Protection Act,,other,,Ministry of Posts and Telecommunications with the LTA,national; being drafted,2025-02-27 Liberia struggles to enforce privacy and data protection laws
 LBR,Independent Information Commissioner,Independent Information Commissioner,authority,,"Government of Liberia, created by the Freedom of Information Act of 2010",national; designated supervisory authority under the Act,2026-03-23-liberia-data-protection-act-printed-act-mopt
@@ -310,6 +314,7 @@ MAR,CNDP,Maroc,authority,,,,2026-11-14-fnh-maroc-intelligence-artificielle-jusqu
 MAR,CNDP,Commission nationale de contrôle de la protection des données à caractère personnel,authority,,,,2026-01-20-mar-la-cnpd-du-cap-vert-et-la-cndp-maroc-signent-une-convention-dadhesion
 MAR,National Commission for the Control of Personal Data Protection (CNDP),MAR,authority,,,,2026-12-06-mar-hespress-algorithm-power-digital-sovereignty-opinion
 MAR,CNDP,Commission Nationale de contrôle de la protection des Données à caractère Personnel,authority,,,,2026-12-08-mar-cndp-dashcam-deliberation-788bis
+MAR,CNDP,Morocco,authority,,,,2026-12-12-mar-dash-cams-data-protection-column
 MDG,Loi n° 2014-038 sur la protection des données à caractère personnel,Loi n° 2014-038,other,,,,2026-03-27-ugd-rapport-annuel-confidentialite-protection-donnees
 MDG,Commission Malagasy de l'Informatique et des Libertés (CMIL),CMIL,authority,,,,2026-03-27-ugd-rapport-annuel-confidentialite-protection-donnees
 MDG,Commission Malagasy de l'Informatique et des Libertés (CMIL),CMIL,authority,,,,2025-08-06-cmil-operationalisation
@@ -346,6 +351,7 @@ MLI,Autorite de protection des donnees a caractere personnel (APDP),Mali,authori
 MLI,APDP,Mali,authority,,,,2024-02-08-mli-mali-l-apdp-examine-le-programme-annuel-de-controle-de-l-institution
 MLI,Autorite de Protection des Donnees a caractere Personnel (APDP),Mali,authority,,,,2026-02-03-mli-protection-des-donnees-l-apdp-ouvre-sa-premiere-session-ordinaire-de-2
 MLI,Autorité de protection des données à caractère personnel (APDP),Mali,authority,,,,2026-11-02-mli-cybercriminalite-l-apdp-plaide-pour-une-majorite-numerique-dans-l-espac
+MLI,APDP,MLI,authority,,,,2026-12-14-mli-apdp-ai-specific-law
 MOZ,Personal Data Protection Law (draft),Personal Data Protection Law,other,,Government of Mozambique,,2025-09-23 Review of Mozambique's Proposed Personal Data Protection Law
 MOZ,National Authority for the Protection of Personal Data (ANPD),ANPD,authority,,Regulatory Authority for ICT (designated by the draft),,2025-09-23 Review of Mozambique's Proposed Personal Data Protection Law
 MOZ,National Council for the Protection of Personal Data (CNPD),CNPD,authority,,Prime Minister (chair),,2025-09-23 Review of Mozambique's Proposed Personal Data Protection Law
@@ -497,6 +503,7 @@ NGA,Nigeria Data Protection Commission (NDPC),Nigeria,other,,,,2026-12-02-nga-vo
 NGA,Nigeria Data Protection Commission,NGA,other,,,,2026-12-10-nga-tgov-brief-national-ai-observatory
 NGA,Nigeria Data Protection Commission,Nigeria,authority,,,,2026-12-11-nga-unilag-ai-lab-privacy-by-design-workshop
 NGA,Nigeria Data Protection Commission (NDPC),NGA,authority,,,,2026-12-13-nga-court-serap-ndpc-inec-ai-images
+NGA,Nigeria Data Protection Commission,Nigeria,authority,,,,2026-12-15-nigeria-shortage-data-protection-lawyers
 RWA,Data Protection Act,Data Protection Act (introduced 15 October 2021),other,,,,2026-01-26-year-of-accountability-data-controllers-newtimes
 RWA,National Cyber Security Authority (NCSA),National Cyber Security Authority,authority,,NCSA,,2026-01-26-year-of-accountability-data-controllers-newtimes
 RWA,National Cyber Security Authority (NCSA),National Cyber Security Authority,authority,,,,2025-07-25-rwa-cloud-storage-under-rwanda-s-data-protection-law-what-you-need-to-know
@@ -638,6 +645,8 @@ UGA,Personal Data Protection Office,Personal Data Protection Office,authority,,N
 UGA,Personal Data Protection Office,Personal Data Protection Office (PDPO),authority,,,,2026-11-26-uga-eight-government-agencies-fail-data-protection-audit
 UGA,Personal Data Protection Office,Uganda,authority,,Government of Uganda,,2026-11-26-uga-eight-government-institutions-fail-data-protection-audit
 UGA,Personal Data Protection Office,Uganda,authority,,,,2025-06-26-uga-over-450-000-share-identical-names-birthdates-says-nira
+UGA,Personal Data Protection Office,Personal Data Protection Office,authority,,,,2026-12-14-uga-cipesa-napbhr-digital-rights
+UGA,Personal Data Protection Office,UGA,authority,,,,2026-12-14-uga-mutabazi-trust-ai-governance-op-ed
 ZAF,Protection of Personal Information Act (POPIA),POPIA,other,,Information Regulator (enforcer),,2026-09-17-itweb-co-za-inforeg-ai-regulatory-complexities
 ZAF,Information Regulator,InfoReg,authority,,Information Regulator,,2026-09-17-itweb-co-za-inforeg-ai-regulatory-complexities
 ZAF,Promotion of Access to Information Act (PAIA),PAIA,other,,Information Regulator (enforcer),,2026-09-17-itweb-co-za-inforeg-ai-regulatory-complexities
@@ -688,6 +697,8 @@ ZAF,Information Regulator,South Africa,authority,,,,2026-12-09-zaf-information-r
 ZAF,Information Regulator,South Africa,authority,,Information Regulator,,2026-12-09-inforeg-ai-threats-data-leaks
 ZAF,Information Regulator,ZAF,authority,,,,2026-12-08-zaf-national-assembly-recommends-advocate-lebogang-stroom-to-chair-information
 ZAF,Information Regulator,South Africa,authority,,Information Regulator,,2026-12-11-zaf-media-statement-information-regulator-and-stats-sa-join-hands-to-advan
+ZAF,Information Regulator,ZAF,authority,,,,2026-12-11-zaf-information-regulator-stats-sa-mou-linkedin
+ZAF,Information Regulator,ZAF,authority,,,,2026-12-14-pick-n-pay-suspends-online-shopping-amid-security-incident-probe
 ZMB,Data Protection Commission of Zambia,Data Protection Commission (DPC),authority,,,,2026-08-10-zambia-dzap-data-protection-compliance-system
 ZMB,Data Protection Act No. 3 of 2021,Data Protection Act No. 3 of 2021,other,,,,2026-08-10-zambia-dzap-data-protection-guidelines-consultancy
 ZMB,Data Protection Commission of Zambia,Data Protection Commission (DPC),authority,,,,2026-08-10-zambia-dzap-data-protection-guidelines-consultancy

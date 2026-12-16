@@ -173,7 +173,7 @@ Taxes could be filed online and paid electronically in 2026; no source found rep
 
 ### Madagascar: 4 Operating
 
-Tax returns could be filed and taxes paid online in 2025; no source found reports mandatory or majority online filing.
+Tax returns could be filed and taxes paid online in 2026; no source found reports mandatory or majority online filing.
 
 - Minister Rindra Rabarinirinarison says the new Integrated Tax Administration System (SAFI) allows 24/7 online tax declarations and payments ([source, 2025-09](https://kaori-media.com/posts/interview-with-hon-rindra-rabarinirinarison-minister-of-economy-and-finance-of-madagascar)).
 - Minister says the e-Hetra online tax declaration and payment system has been expanded nationwide ([source, 2025-09](https://kaori-media.com/posts/interview-with-hon-rindra-rabarinirinarison-minister-of-economy-and-finance-of-madagascar)).

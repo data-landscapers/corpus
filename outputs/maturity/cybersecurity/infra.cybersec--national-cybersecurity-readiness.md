@@ -22,8 +22,8 @@ The Malabo Convention, chapter III, asks each party for a national cybersecurity
 |---|---|
 | 5 Mature | 4 |
 | 4 Operating | 5 |
-| 3 Established | 11 |
-| 2 Nascent | 33 |
+| 3 Established | 12 |
+| 2 Nascent | 32 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
 | No evidence | 0 |
@@ -174,6 +174,13 @@ Tunisia's national cyber body issued alerts and handled incidents in 2025 and 20
 - Managers reports that the national cybersecurity agency ANCS published an alert on 21 October 2026 (bulletin tunCERT/Vuln.2026-657) on two critical PHP vulnerabilities, urging patching ([source, 2026-10-21](https://managers.tn/2026/10/24/tunisie-bct-steg-atct-plusieurs-sites-institutionnels-suspendus-details/)).
 - tunCERT published 336 security advisories and reported 657,540 incidents to national stakeholders in the first half of 2026, per the ANCS ([source, 2026-06](https://www.ancs.tn/fr/statistiques/statistiques-relatives-au-cyberespace-tunisien-1er-semestre-2026)).
 - The Agence nationale de cybersécurité, with the communications ministry, handled an attempted attack on the university data centre, per El Khawarizmi's communiqué ([source, 2025-07-10](https://www.lapresse.tn/2025/07/10/le-centre-el-khawarizmi-bloque-une-cyberattaque-ciblant-les-plateformes-universitaires/)).
+
+### Zambia: 3 Established
+
+The national cyber body responded to an incident or issued an alert in 2026; no critical infrastructure designation is known.
+
+- CAJ News reports that the Zambia Cyber Security Agency issued a public alert on CastleRAT malware infections in public and private organisations, and said it had notified those affected and was helping them secure their systems ([source, 2026-12-12](https://cajnewsafrica.com/2026/12/14/zambia-detects-high-risk-malware-infection/)).
+- The Zambia Cyber Security Agency stated on 11 December 2026 that it had begun investigating security concerns about the Zambia Immigration Management System with the Department of Immigration and Smart Zambia Institute ([source, 2026-12-11](https://breakingnewszambia.com/posts/zambia-investigates-security-concerns-over-immigration-management-system)).
 
 ### Zimbabwe: 3 Established
 
@@ -378,12 +385,6 @@ Tanzania has a cybersecurity strategy and a national response team; an incident 
 
 - The Minister states Tanzania, through TCRA, established TZ-CERT under the Electronic and Postal Communications Act, 2010, and that it monitors, detects and responds to cybersecurity threats ([source, 2026-05-13](https://web.archive.org/web/20260611224424/https://www.tcra.go.tz/uploads/text-editor/files/MINISTERS%20STATEMENT%20WITSD%202026_1779118337.pdf)).
 - The article says Tanzania recently launched a National Cybersecurity Strategy (2023-2028); no launch date is given, so as_of is the document's published date ([source, 2025-04-10](https://www.thecitizen.co.tz/tanzania/news/national/experts-back-tanzania-s-cyber-security-push-amid-growing-digital-threats-4998368)).
-
-### Zambia: 2 Nascent
-
-The country had a national cyber body by 2025; no incident response by a national body is known since 2023.
-
-- The Cyber Security Act, 2025 (Act No. 3 of 2025) establishes the Zambia Cyber Security Agency in the Office of the President (s.3) and has it constitute the Zambia Cyber Incident Response Team (s.6) to handle incidents and issue alerts; the Act commenced on 12 May 2025 ([source, 2025-05-12](https://www.parliament.gov.zm/sites/default/files/documents/acts/Act%20No.%203%20of%202025%2C%20The%20Cyber%20Security_0.pdf)).
 
 ### Eritrea: Unplaced
 
