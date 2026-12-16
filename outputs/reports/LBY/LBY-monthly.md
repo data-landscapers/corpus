@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: LBY
-ledger_rows: 37
+ledger_rows: 41
 not_held: 3
-record: cc1ca3815d05
+record: e528eaddba44
 ---
 
 # News, Nov – Dec 2026
@@ -113,6 +113,20 @@ Libya's communications authority joined senior officials' talks in Tunis before 
 **[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UN Convention on Negotiable Cargo Documents (Accra Convention)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Libya accedes to UN Convention on Negotiable Cargo Documents (‘‘Accra Convention’’)](https://libyaherald.com/2026/12/libya-accedes-to-un-convention-on-negotiable-cargo-documents-accra-convention/)** — Libya Herald, 15 December 2026
+
+First State Party, 3 December 2026; treaty covers electronic cargo documents, needs ten states to enter into force.
 
 </div>
 
@@ -276,6 +290,20 @@ Libya's Wahda Bank selected Backbase to build its digital banking platform, repo
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Central bank family-heads foreign-currency allocation system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«المركزي» ومديرو المصارف يبحثون غدًا آلية تنفيذ منظومة أرباب الأسر للعام 2027](https://alwasat.ly/news/488501)** — Alwasat (Bawabat Al-Wasat), 14 December 2026
+
+Bank managers and IT heads called to plan the 2027 household foreign-currency allowance system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Sadad Libya electronic transaction platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -379,6 +407,20 @@ Libya's Real Estate Registration Authority launched electronic archiving at its 
 **[المحامي العام ورئيس مكتب التفتيش القضائي بمكتب النائب العام الليبي لـ "فيتو": الاشتباه في تزوير 34 ألف قيد بالأحوال المدنية في ليبيا.. وإدراج 1.2 مليون قضية بمنظومة التحول الرقمي](https://www.vetogate.com/5764136)** — فيتو, 4 November 2026
 
 Khalifa Ashour coordinates the Libyan Public Prosecution's digital transformation unit. Ashour told Vetogate on 4 November 2026 that 34,000 civil registry entries are suspected of forgery. Ashour said 1.2 million cases have been entered into the digital system. The remarks came at the third Public Prosecution international book fair in Tripoli.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Health ministry cooperation agreement with IQVIA</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tripoli Ministry of Health signs cooperation agreement with American company IQVIA](https://libyaherald.com/2026/12/tripoli-ministry-of-health-signs-cooperation-agreement-with-american-company-iqvia/)** — Libya Herald, 15 December 2026
+
+Covers e-medical records, drug tracking and price transparency, and a national pharmaceutical market database.
 
 </div>
 
@@ -641,6 +683,20 @@ A seminar in Benghazi on 28 November 2026 discussed digital access for people wi
 **[Supreme Technical Committee of the National Information System Holds Its Ninth Meeting to Review Sectoral Indicators](https://www.gia.gov.ly/en/2026/12/01/supreme-technical-committee-of-the-national-information-system-holds-its-ninth-meeting-to-review-sectoral-indicators/)** — General Information Authority (Libya), 1 December 2026
 
 Libya's Supreme Technical Committee of the National Information System held its ninth meeting on 30 November 2026. It reviewed indicators for the economy and trade, oil and culture sectors. The committee is moving to finalise a 2026 National Indicators Directory for approval in early 2027, and a tenth meeting is tentatively set for 31 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National guide to economic activities and the move to ISIC Revision 5</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ليبيا تخطو نحو اعتماد التصنيف الدولي الموحد للأنشطة الاقتصادية](https://alwasat.ly/news/488545)** — Alwasat (Bawabat Al-Wasat), 14 December 2026
+
+ECA-backed training under Decision 271 of 2026; trial AI tool to classify activities from Arabised ISIC Rev.4 terms.
 
 </div>
 
