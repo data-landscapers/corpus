@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: XWA
-ledger_rows: 44
+ledger_rows: 47
 not_held: 1
-record: 74dad05d275f
+record: 4afc56c9abc6
 ---
 
 # News, Nov – Dec 2026
@@ -454,6 +454,28 @@ The central securities depository and settlement bank of the West African Econom
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africa CDC West Africa regional Data Sharing Agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Health Minister calls for enhanced regional disease surveillance, data sharing in West Africa](https://3news.com/news/health/health-minister-calls-enhanced-regional-disease-surveillance)** — 3News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Three of 15 states have signed; Ghana proposes six-month deadline, costed regional financing and an Accra Scorecard.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sign data-sharing agreement - Akandoh urges West African countries](https://www.graphic.com.gh/news/general-news/sign-data-sharing-agreement-akandoh-urges-west-african-countries.html)** — Graphic Online, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Three of 15 signed; unified coordination for emergency operations centres and joint simulation exercises proposed.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -658,6 +680,28 @@ At the Next Fintech Forum on 26 November 2026, the BCEAO said PI-SPI had grown f
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">BCEAO instruction on Islamic banking activity (030-12-2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Instruction n° 030-12-2026 relative aux conditions d'exercice de l'activité bancaire islamique dans l'Union Monétaire Ouest Africaine](https://www.bceao.int/fr/reglementations/instruction-ndeg-030-12-2026-relative-aux-conditions-dexercice-de-lactivite)** — BCEAO, 4 December 2026
+
+BCEAO rules for Islamic banking by banks, finance and payment institutions, in force 1 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UMOA : la BCEAO élargit l'accès à la finance islamique dès 2027](https://www.agenceecofin.com/actualites-finance/1512-144458-umoa-la-bceao-elargit-l-acces-a-la-finance-islamique-des-2027)** — Agence Ecofin, 15 December 2026
+
+Payment and credit-finance institutions admitted to Islamic finance in UMOA from 1 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">PI-SPI (UEMOA interoperable instant-payment platform)</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -797,6 +841,20 @@ The heads of ECOWAS national statistics offices met in Monrovia and closed on 20
 **[In monrovia, the executive directors of ecowas national statistical institutes commit to accelerating statistical harmonization and strengthening sustainable funding for statistics in west africa](https://www.ecowas.int/in-monrovia-the-executive-directors-of-ecowas-national-statistical-institutes-commit-to-accelerating-statistical-harmonization-and-strengthening-sustainable-funding-for-statistics-in-west-africa/)** — ECOWAS Commission, 24 November 2026
 
 Summarised under [National statistics](#national-statistics).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ECOWAS member-state economic performance dashboard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Des experts de la CEDEAO à Cotonou pour harmoniser les normes statistiques](https://www.24haubenin.info/?Des-experts-de-la-CEDEAO-a-Cotonou-pour-harmoniser-les-normes-statistiques=)** — 24 Heures au Bénin, 15 December 2026
+
+Six ECOWAS workshops in Cotonou on statistical standards and data governance; member scorecard from 2027.
 
 </div>
 
