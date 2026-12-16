@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: ETH
-ledger_rows: 62
+ledger_rows: 63
 not_held: 5
-record: 62fcc012269e
+record: e089c05e2e43
 ---
 
 # News, Nov – Dec 2026
@@ -809,6 +809,20 @@ Ethiopia's Ministry of Revenues is expected to launch its digital excise tax sta
 </div>
 
 ### Other GovTech and e-Gov
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Government Procurement (e-GP) system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Addis Abeba Charges Bidders for E-tender Files](https://addisfortune.news/addis-abeba-charges-bidders-for-e-tender-files)** — Addis Fortune, 1 November 2026
+
+Br200-2,000 fees end free pilot; 60 city institutions on e-GP, 114 targeted this fiscal year, all 217 by 2030.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
