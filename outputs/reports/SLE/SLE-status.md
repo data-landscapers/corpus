@@ -1,12 +1,12 @@
 ---
 title: Sierra Leone: status report
-compiled: 2026-12-14
+compiled: 2026-12-16
 place: SLE
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-20
 intersections_read: 10
-sources_cited: 275
+sources_cited: 276
 sections_written: 39
 not_established: 2
 acquire_lines: 48
@@ -227,7 +227,7 @@ Civil registration is the country's strongest public administration measure in t
 
 [Parliament ratified a 15-year build-operate-transfer concession for an online business registration system in May 2026](https://sierraloaded.sl/news/parliament-online-business-registration/). [The President launched the National Investment Board's platform on 10 November 2026, with 66 services from incorporation to annual returns](https://www.ecofinagency.com/news-digital/1111-60716-sierra-leone-digitizes-business-registration-as-75-of-firms-remain-unregistered). [He pledged that complete applications would be processed within 24 hours, and related services within seven days](https://www.sierraleonemonitor.com/bio-launches-online-business-registration/). [Registration draws on identity data, and the board must report on performance within 90 days](https://www.ecofinagency.com/news-digital/1111-60716-sierra-leone-digitizes-business-registration-as-75-of-firms-remain-unregistered). The Office of the Administrator and Registrar-General offers an [online business-name search on a register that is only partially digitised](https://oarg.gov.sl/business-register/). Passports, work and residence permits, driving licences and vehicle registration are [gated on the identity number](https://ncra.gov.sl/passports-work-resident-permits-now-tied-to-nin/).
 
-[The electronic government procurement platform's supplier registration module was live by January 2026, hosted in the Ministry of Finance data centre](https://sierraloaded.sl/news/nppa-inspects-e-gp-data-center-finance/). [The FY2027 budget said in November 2026 that more than 500 firms had registered](https://awokonewspapersl.com/500-firms-join-sierra-leones-e-procurement-drive/). [Launched on 8 December 2026 after a 15-agency pilot, it is to go nationwide with World Bank funding](https://sierraloaded.sl/local/sierra-leone-digital-procurement-system-e-gp/).
+[The electronic government procurement platform's supplier registration module was live by January 2026, hosted in the Ministry of Finance data centre](https://sierraloaded.sl/news/nppa-inspects-e-gp-data-center-finance/). [The FY2027 budget said in November 2026 that more than 500 firms had registered](https://awokonewspapersl.com/500-firms-join-sierra-leones-e-procurement-drive/). [From 1 November 2026 a procurement authority circular required 16 institutions, among them the finance and health ministries and the central bank, to procure only through it](https://sierraloaded.sl/news/nppa-makes-electronic-procurement-mandatory/). [Launched on 8 December 2026 after a 15-agency pilot, it is to go nationwide with World Bank funding](https://sierraloaded.sl/local/sierra-leone-digital-procurement-system-e-gp/).
 
 [In October 2026 ministries were shown a platform to hold ministerial performance contracts, targets and quarterly progress reports in one reporting system](https://sierraleoneconcordtimes.com/chief-minister-digitises-ministerial-performance-to-strengthen-accountability/). [It awaits validation, testing and implementation](https://sierraleoneconcordtimes.com/chief-minister-digitises-ministerial-performance-to-strengthen-accountability/). Government digital solutions go through a [Digital Service Compliance review](https://mocti.gov.sl/digital-service-compliance/) run by the Ministry of Communication, Technology and Innovation.
 

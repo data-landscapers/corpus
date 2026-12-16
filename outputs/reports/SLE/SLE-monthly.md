@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: SLE
-ledger_rows: 44
+ledger_rows: 45
 not_held: 4
-record: bdd95d3fb59a
+record: a69b65a164b1
 ---
 
 # News, Nov – Dec 2026
@@ -499,6 +499,20 @@ Sierra Leone's deputy health minister said hospitals and community health centre
 </div>
 
 ### Other GovTech and e-Gov
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NPPA Public Notice Circular No. 03 of 2026 mandating e-GP use</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NPPA Makes Electronic Procurement Mandatory for 16 Public Institutions](https://sierraloaded.sl/news/nppa-makes-electronic-procurement-mandatory/)** — Sierraloaded, 6 November 2026
+
+Circular 03/2026 requires 16 institutions to procure only through e-GP from 1 November 2026.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
