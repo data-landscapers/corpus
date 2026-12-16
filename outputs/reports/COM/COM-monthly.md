@@ -1,11 +1,11 @@
 ---
 title: Comoros — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: COM
-ledger_rows: 14
+ledger_rows: 18
 not_held: 22
-record: c94e83c01250
+record: deb4388ec0a3
 ---
 
 # News, Nov – Dec 2026
@@ -102,6 +102,42 @@ Yas Group has signed Whale Cloud to modernise its operations and business suppor
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Comores Telecom network coverage and investment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Comores telecom La nouvelle équipe annonce I «une baisse des charges» et un investissement de «29%»](https://alwatwan.net/societe/comores-telecom-la-nouvelle-équipe-annonce-i-«une-baisse-des-charges»-et-un-investissement-de-«29».html)** — Al-Watwan, 15 December 2026
+
+Operator claims 90% territory coverage, investment up from 11% to 29%; withholds turnover figures.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">International connectivity - cable system, landings and capacity</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Comores telecom La nouvelle équipe annonce I «une baisse des charges» et un investissement de «29%»](https://alwatwan.net/societe/comores-telecom-la-nouvelle-équipe-annonce-i-«une-baisse-des-charges»-et-un-investissement-de-«29».html)** — Al-Watwan, 15 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Une troisième liaison pour «améliorer la bande passante»](https://alwatwan.net/societe/une-troisième-liaison-pour-«améliorer-la-bande-passante».html)** — Al-Watwan, 15 December 2026
+
+Third 10 Gbit/s link to lift international capacity from 20 to 30 Gbit/s after peak-hour saturation.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -163,6 +199,20 @@ The Comoros postal and telecommunications ministry and the Ngazidja governorate 
 **[Codes postaux : Mohéli entre dans une nouvelle ère d’identification territoriale](https://lagazettedescomores.com/société/codes-postaux-mohéli-entre-dans-une-nouvelle-ère-d’identification-territoriale-.html)** — La Gazette des Comores, 7 December 2026
 
 Comoros extended its postal code system to Mohéli on 2 December 2026, presenting the island's code booklet to mayors and prefects. A street and house addressing phase has opened, which the ministry aims to complete nationally by the end of 2027. A census is due in February 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Business registry and investment one-stop shop digitisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Création d’entreprises : un guichet numérique annoncé pour 2027](https://alwatwan.net/societe/création-d’entreprises-un-guichet-numérique-annoncé-pour-2027.html)** — Al-Watwan, 15 December 2026
+
+Generic platform built; public launch due early 2027 once tax office and commercial court connect.
 
 </div>
 
@@ -239,6 +289,20 @@ Comoros's finance ministry began network cabling of its 23 sites across the thre
 **[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Massiwakom digital services platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Solutions numériques I Massiwakom, «le pari de services numériques à la comorienne»](https://alwatwan.net/societe/solutions-numériques-i-massiwakom,-«le-pari-de-services-numériques-à-la-comorienne».html)** — Al-Watwan, 15 December 2026
+
+Founder profile: Comorian startup offers delivery, medical booking and tourism tools; 1,000+ users claimed.
 
 </div>
 
