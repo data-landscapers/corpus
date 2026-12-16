@@ -1,11 +1,11 @@
 ---
 title: Southern Africa — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: XSA
-ledger_rows: 7
+ledger_rows: 8
 not_held: 2
-record: 9118ffae2b6f
+record: cf93368ee752
 ---
 
 # News, Nov – Dec 2026
@@ -139,8 +139,26 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 ## Capacity and inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity and inclusion">
+<a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-divides">Digital divides</a>
 </nav>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CRASA and Cenerva memorandum on specialised training</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CRASA and Cenerva sign MoU on specialised training and knowledge exchange](https://x.com/CRASA_ORG/status/2132362568672961023)** — CRASA, 14 December 2026
+
+CRASA and Cenerva sign regional ICT regulation training pact.
+
+</div>
+
+</div>
 
 ### Digital divides
 
