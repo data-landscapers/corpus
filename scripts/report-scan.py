@@ -273,6 +273,7 @@ def sections_owed(unit, by_place=None, rows=None):
 
 
 def main():
+    sys.stdout.reconfigure(newline="\n")  # --slugs is piped; a Windows \r breaks slugs and paths
     ap = argparse.ArgumentParser()
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--slugs", metavar="UNIT")

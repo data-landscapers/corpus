@@ -1,6 +1,6 @@
 ---
 title: Cameroon: finance
-compiled: 2026-12-15
+compiled: 2026-12-16
 place: CMR
 ---
 
@@ -31,7 +31,7 @@ place: CMR
 <tfoot><tr><th scope="row">All topics</th><td class="num">896</td><td class="num">17</td><td class="num">4</td><td class="num">168</td><td class="num">410</td><td class="num">485</td><td class="num">205</td><td class="num total">2,185</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/CMR/all-finance.html">Full table &mdash; 194 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/CMR/all-finance.html">Full table &mdash; 195 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/CMR/CMR-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -83,6 +83,6 @@ place: CMR
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/CMR/finance.html">Full table &mdash; 127 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/CMR/finance.html">Full table &mdash; 128 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/CMR/CMR-nonstate.csv" download>&darr; Download CSV</a>
 </div>
