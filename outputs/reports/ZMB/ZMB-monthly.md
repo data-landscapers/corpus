@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: ZMB
-ledger_rows: 57
+ledger_rows: 59
 not_held: 26
-record: 82a1e52b21f7
+record: 588f737ff02b
 ---
 
 # News, Nov – Dec 2026
@@ -200,6 +200,14 @@ UNICEF said children from seven Southern African countries presented recommendat
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Maseru Declaration: nine SADC countries pledge to protect children online](https://lesothotribune.co.ls/maseru-declaration-sadc-child-online-protection/)** — Lesotho Tribune, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine SADC countries pledge regional child online protection.
+
+</div>
+
 </div>
 
 ### Standards
@@ -378,7 +386,7 @@ Security researcher Eaton Zveare published flaws he found in passport, visa and 
 
 **[Zambia Investigates Security Concerns over Immigration Management System](https://breakingnewszambia.com/posts/zambia-investigates-security-concerns-over-immigration-management-system)** — breakingnewszambia.com, 12 December 2026
 
-Zambia's Cyber Security Agency said on 11 December 2026 that it was investigating security concerns about the immigration management system. The Department of Immigration and Smart Zambia Institute are involved, and any effect on stored data had not been established.
+Zambia's Cyber Security Agency said on 11 December 2026 that it was investigating security concerns about the immigration management system. The Department of Immigration and Smart Zambia Institute are involved. Any effect on stored data had not been established.
 
 </div>
 
@@ -820,6 +828,8 @@ SES and the ITU's Partner2Connect coalition plan to connect 30 rural schools in 
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-industry">ICT Industry</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
 ### AI
@@ -849,6 +859,36 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 **[Government Backs MSME Digitalisation Drive](https://www.lusakatimes.com/2026/11/25/government-backs-msme-digitalisation-drive/)** — Lusaka Times, 25 November 2026
 
 Zambia's Minister of Small and Medium Enterprise Development, Lackson Sichone, spoke at the 2026 Infratel MSME Digital Open Day, reported on 25 November 2026. Infratel and the fintech Probase presented Startup ERP, a tiered business system. Its invoicing meets Zambia Revenue Authority requirements, with a one-month trial. The minister urged lenders to design finance for digitally run small firms.
+
+</div>
+
+</div>
+
+### Innovation ecosystem
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">University of Zambia AI innovation pod (UNZA AI Unipod)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia to invest K8.7 million in UNZA AI hub](https://www.lusakatimes.com/2026/12/15/zambia-to-invest-k8-7-million-in-unza-ai-hub/)** — Lusaka Times, 15 December 2026
+
+Zambia National Service to refurbish the facility under an agreement with UNDP.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNZA-INFRATEL Innovation Hub (iHub)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[INFRATEL challenges local innovators](https://www.lusakatimes.com/2026/12/15/infratel-challenges-local-innovators/)** — Lusaka Times, 15 December 2026
+
+36 innovators shortlisted and 19 reach final demonstrations on four company problems.
 
 </div>
 
