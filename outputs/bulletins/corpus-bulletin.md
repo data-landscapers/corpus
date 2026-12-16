@@ -1,12 +1,12 @@
 ---
 type: bulletin
 title: Bulletin
-subtitle: Last updated 14-12-2026 at 21:20 — Covering sources published on 14 December 2026
-window_start: 2026-12-14
-window_end: 2026-12-14
-items: 159
-collected_to: 2026-12-14 21:20
-compiled: 2026-12-14 22:12
+subtitle: Last updated 15-12-2026 at 22:32 — Covering sources published on 15 December 2026
+window_start: 2026-12-15
+window_end: 2026-12-16
+items: 161
+collected_to: 2026-12-15 22:32
+compiled: 2026-12-15 23:36
 ---
 
 # Bulletin
@@ -41,15 +41,14 @@ compiled: 2026-12-14 22:12
 <option value="XAF">Africa</option>
 <option value="XEA">East Africa</option>
 <option value="XGL">Global</option>
+<option value="XNA">North Africa</option>
 <option value="XSA">Southern Africa</option>
-<option value="XSS">Sub-Saharan Africa</option>
+<option value="XWA">West Africa</option>
 </optgroup>
 <optgroup label="Countries">
-<option value="DZA">Algeria</option>
 <option value="AGO">Angola</option>
 <option value="BEN">Benin</option>
 <option value="BFA">Burkina Faso</option>
-<option value="CAF">CAR</option>
 <option value="CMR">Cameroon</option>
 <option value="CPV">Cape Verde</option>
 <option value="TCD">Chad</option>
@@ -58,6 +57,7 @@ compiled: 2026-12-14 22:12
 <option value="COD">DRC</option>
 <option value="DJI">Djibouti</option>
 <option value="EGY">Egypt</option>
+<option value="SWZ">Eswatini</option>
 <option value="ETH">Ethiopia</option>
 <option value="GAB">Gabon</option>
 <option value="GMB">Gambia</option>
@@ -67,19 +67,21 @@ compiled: 2026-12-14 22:12
 <option value="LBR">Liberia</option>
 <option value="LBY">Libya</option>
 <option value="MDG">Madagascar</option>
+<option value="MWI">Malawi</option>
 <option value="MLI">Mali</option>
 <option value="MRT">Mauritania</option>
 <option value="MUS">Mauritius</option>
 <option value="MAR">Morocco</option>
 <option value="MOZ">Mozambique</option>
-<option value="NER">Niger</option>
+<option value="NAM">Namibia</option>
 <option value="NGA">Nigeria</option>
 <option value="RWA">Rwanda</option>
 <option value="SEN">Senegal</option>
+<option value="SYC">Seychelles</option>
 <option value="SLE">Sierra Leone</option>
+<option value="SOM">Somalia</option>
 <option value="ZAF">South Africa</option>
 <option value="SDN">Sudan</option>
-<option value="STP">São Tomé</option>
 <option value="TZA">Tanzania</option>
 <option value="TGO">Togo</option>
 <option value="TUN">Tunisia</option>
@@ -95,429 +97,269 @@ compiled: 2026-12-14 22:12
 
 ### Strategies, plans and policies
 
-<div class="bulletin-item" data-places="EGY" markdown="1">
+<div class="bulletin-item" data-places="NGA" markdown="1">
 
-**[من حماية البيانات إلى الرقابة البشرية.. كيف تسعى مصر لحماية الأطفال من مخاطر الذكاء الاصطناعي؟.. إخضاع بيانات الصغار لضمانات حماية مشددة.. 10 متطلبات تنظيمية لتعزيز الرقابة.. وتوفير آليات للإبلاغ عن الأضرار - اليوم السابع](https://www.youm7.com/story/2026/12/14/%D9%85%D9%86-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D9%83%D9%8A%D9%81-%D8%AA%D8%B3%D8%B9%D9%89-%D9%85%D8%B5%D8%B1-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9/7655203)** — Youm7, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+**[Stakeholders call for inclusive, responsible AI adoption at Abuja summit](https://www.vanguardngr.com/2026/12/stakeholders-call-for-inclusive-responsible-ai-adoption-at-abuja-summit/)** — Vanguard, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Youm7 examines the charter on responsible AI for children that Egypt's communications ministry issued in December 2026. The charter sets nine values, requires controls suited to a child's age and bars discrimination between children. The paper asks how those principles can be enforced and who answers when a child is harmed. <span class="bulletin-item__also">*Also under [AI](#ai) and [Data protection](#data-protection).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="DZA" markdown="1">
-
-**[فضاء تكنولوجي آمن وموحّد تحت السيادة الوطنية](https://www.ech-chaab.com/new/2026/12/14/%d9%81%d8%b6%d8%a7%d8%a1-%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a-%d8%a2%d9%85%d9%86-%d9%88%d9%85%d9%88%d8%ad%d9%91%d8%af-%d8%aa%d8%ad%d9%80%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%af%d8%a9/)** — Ech-Chaab, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
-
-Algeria's High Commission for Digitisation spoke on a digitalisation bill on 13 December 2026. It said the government's General Secretariat is completing its study of the bill. The commission described rules on digital rights, sovereignty and official digital documents. It also described a sovereign data-exchange network. <span class="bulletin-item__also">*Also under [Legislation and regulation](#legislation-and-regulation) and [Digital sovereignty](#digital-sovereignty).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="EGY" markdown="1">
-
-**[«الحكومة المصرية» تستهدف إطلاق الاستراتيجية الوطنية لمراكز البيانات خلال الربع الأول من 2027](https://fintechgate.net/260096)** — FintechGate, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Egypt's Cabinet information centre expects a national data-centre strategy in the first quarter of 2027. Its analysis argues that hosting and computing would keep more value in Egypt than carrying transit traffic alone. It names land, building permits and access to telecom infrastructure as remaining barriers. <span class="bulletin-item__also">*Also under [Data Storage](#data-storage).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="COD" markdown="1">
-
-**[Transformation numérique : Félix Tshisekedi promet plus de 11.000 km de fibre optique et confirme l’arrivée de la 5G en RDC](https://numerico.cd/fr/article/transformation-numerique-felix-tshisekedi-promet-plus-de-11-000-km-de-fibre-opti)** — Numerico.cd, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
-
-President Tshisekedi told Parliament that over 11,000 km of fibre is planned. The World Bank and France's development agency support the project. He said commercial 5G is being prepared. <span class="bulletin-item__also">*Also under [Connectivity](#connectivity) and [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="BEN" markdown="1">
-
-**[Simplification administrative : la digitalisation des services publics s’accélère](https://www.lanation.bj/actualites/simplification-administrative-la-digitalisation-des-services-publics-saccelere)** — La Nation, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
-
-President Wadagni told Benin's deputies in December 2026 that an automated platform to track and pay suppliers' invoices is due in January 2027. He also set out a tell-us-once rule. Citizens should not be asked for documents the administration itself issues. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="AGO" markdown="1">
-
-**[Modernização do Estado deve promover a dignidade do cidadão](https://topangola.com/politica/modernizacao-do-estado-deve-promover-a-dignidade-do-cidadao)** — Top Angola, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
-
-Angola presented SILAC 2.0 on 14 December 2026, a system for applying for and tracking commercial licences online. It issues a single licence with no expiry date. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="AGO" markdown="1">
-
-**[MINTTICS reforça aposta na economia digital com lançamento de novas plataformas](https://pti.ao/minttics-reforca-aposta-na-economia-digital-com-lancamento-de-novas-plataformas/)** — Plataforma de Tecnologia e Inovação, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
-
-Ahead of a 15 December 2026 event in Luanda, the telecommunications ministry said Angola Cloud would store and process state data. The programme also included Observa+ Comercial for satellite data and a planned agreement between INFOSI and WiConnect. <span class="bulletin-item__also">*Also under [Data Storage](#data-storage) and [Geospatial data](#geospatial-data).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="SLE" markdown="1">
-
-**[Minister Salima Bah champions creative economy development and global digital opportunities for Sierra Leonean creators](https://salonecompassnews.com/minister-salima-bah-champions-creative-economy-development-and-global-digital-opportunities-for-sierra-leonean-creators/)** — Salone Compass News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
-
-Sierra Leone's communications minister, Salima Bah, said the government is talking to TikTok, Google, YouTube and Meta about wider monetisation for local creators. It is also exploring joint action with other African countries. She called for more training, finance and intellectual property protection. <span class="bulletin-item__also">*Also under [ICT Industry](#ict-industry).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="BEN" markdown="1">
-
-**[Le Bénin mise sur la formation et l’innovation pour préparer l’avenir](https://www.24haubenin.info/?Le-Benin-mise-sur-la-formation-et-l-innovation-pour-preparer-l-avenir=)** — 24 Heures au Bénin, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
-
-Benin's president said in December 2026 that the country now has a ministry for artificial intelligence and an AI technical adviser in each ministry. He also cited a programme for six science-focused secondary schools. <span class="bulletin-item__also">*Also under [Technical Capacity](#technical-capacity) and [AI](#ai).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="KEN" markdown="1">
-
-**[Kenya, Meta explore collaboration to drive digital economy](https://techreviewafrica.com/news/8831/kenya-meta-explore-collaboration-to-drive-digital-economy)** — Tech Review Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Kenya's ICT Cabinet Secretary met a Meta delegation to discuss online safety, content regulation, AI policy and connectivity. Their talks also covered digital literacy and the plan to extend fibre to 100,000 kilometres. <span class="bulletin-item__also">*Also under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="KEN" markdown="1">
-
-**[Kenya, Germany discuss stronger cooperation in digital transformation, AI and cybersecurity](https://techreviewafrica.com/news/8823/kenya-germany-discuss-stronger-cooperation-in-digital-transformation-ai-and-cybersecurity)** — Tech Review Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Kenyan and German officials discussed cooperation on data protection, cybersecurity, AI and the digital economy, Tech Review Africa reported in December 2026. They also covered progress towards mutual data protection adequacy between Kenya and the European Union. <span class="bulletin-item__also">*Also under [Data protection](#data-protection), [Cybersecurity](#cybersecurity) and [AI](#ai).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="KEN" markdown="1">
-
-**[Kenya prepares new AI legislation as draft policy heads for validation](https://techtrendske.co.ke/2026/12/14/kenya-ai-policy/)** — TechTrendsKE, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Kenya's ICT ministry plans to develop an AI and Other Emerging Technologies Bill in January 2027. Its draft policy is being revised after consultation closed on 4 August 2026. The revision goes next to the Attorney-General for validation. <span class="bulletin-item__also">*Also under [Legislation and regulation](#legislation-and-regulation) and [AI](#ai).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="MAR" markdown="1">
-
-**[IA dans le secteur public : la DGSSI appelle à la prudence](https://ecoactu.ma/ia-dans-le-secteur-public-la-dgssi-appelle-prudence/)** — EcoActu, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
-
-Morocco's cybersecurity authority has published a guide to using AI in public administration. It matches types of tool to the sensitivity of data and calls for human approval of sensitive actions. <span class="bulletin-item__also">*Also under [Cybersecurity](#cybersecurity) and [AI](#ai).*</span>
+Participants at an AI for Good pre-summit dialogue in Abuja in December 2026 asked for stronger policy, infrastructure and skills for responsible AI use in Nigeria. GMind AI's chief executive proposed 90-day targets in education, including training 10,000 teachers. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
 
 </div>
 
 <div class="bulletin-item" data-places="ZAF" markdown="1">
 
-**[From access to accountability: What South Africa's emerging AI framework means for fintechs](https://www.cliffedekkerhofmeyr.com/en/news/publications/2026/South-Africa/Banking-Finance-Projects/banking-finance-and-projects-alert-14-december-from-access-to-accountability-what-south-africas-emerging-ai-framework-means-for-fintechs)** — cliffedekkerhofmeyr.com, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+**[South Africa’s AI policy ambitions face a funding question](https://techcabal.com/2026/12/15/sa-ai-policy-march-2027-cabinet-deadline/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-The law firm Cliffe Dekker Hofmeyr explains what a 1 December discussion paper from South Africa's financial regulators could mean for fintechs. The paper sets no requirements, though existing laws already apply to AI. It raises risk-based oversight of uses such as credit assessment and fraud detection. <span class="bulletin-item__also">*Also under [AI](#ai) and [Digital Payments and Fintech](#digital-payments-and-fintech).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="UGA" markdown="1">
-
-**[Five Years of Uganda’s NAPBHR: Progress, Lessons and Priorities for Business and Digital Rights](https://cipesa.org/2026/12/five-years-of-ugandas-napbhr-progress-lessons-and-priorities-for-business-and-digital-rights/)** — CIPESA, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-CIPESA reported in December 2026 on Uganda's 2021 to 2026 plan on business and human rights. It found the plan had no digital rights provisions. The plan's final evaluation names priorities for its successor. They are digital inclusion, data governance, responsible AI and platform regulation. <span class="bulletin-item__also">*Also under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking) and [Data protection](#data-protection).*</span>
+South Africa's redrafted National AI Policy will set out costs, funding and responsibilities, the communications minister said on 10 December 2026. It is due to go to Cabinet in March 2027, with a costed implementation plan. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="TZA" markdown="1">
+<div class="bulletin-item" data-places="ZAF" markdown="1">
 
-**[FCC yataka sera ya taifa biashara mtandaoni](https://habarileo.co.tz/fcc-yataka-sera-ya-taifa-biashara-mtandaoni/)** — habarileo.co.tz, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+**[Sars warns influencers: Declare all income, including free products and gifts](https://www.citizen.co.za/business/sars-warns-influencers-declare-all-income-including-free-products-gifts/)** — The Citizen, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-Tanzania's Fair Competition Commission has proposed a national e-commerce policy, as reported in December 2026. Its research found several bodies regulating online trade, without a policy, operating guidance or adequate coordination. <span class="bulletin-item__also">*Also under [Data protection](#data-protection).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="DZA" markdown="1">
-
-**[Données numériques : Un réseau totalement indépendant d’Internet](https://www.horizons.dz/2026/12/donnees-numeriques-un-reseau-totalement-independant-dinternet/)** — Horizons, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
-
-An official of Algeria's High Commission for Digitalisation said public bodies exchange data over a secure national network that is independent of the internet. She said the data governance system treats data as a sovereign asset of the state. <span class="bulletin-item__also">*Also under [Data Exchange](#data-exchange) and [Digital sovereignty](#digital-sovereignty).*</span>
+The South African Revenue Service has warned social media influencers and content creators to declare all income, including free products and gifts. The warning follows its latest guide for the creator economy.
 
 </div>
 
-<div class="bulletin-item" data-places="DJI" markdown="1">
+<div class="bulletin-item" data-places="COD" markdown="1">
 
-**[Djibouti lance sa feuille de route pour tirer profit du libre-échange africain](https://adi.dj/article/139201)** — Agence Djiboutienne d’Information, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
+**[RDC : fibre optique, 5G, IA… Félix Tshisekedi précise ses ambitions numériques](https://www.wearetech.africa/fr/fils/actualites/tech/rdc-fibre-optique-5g-ia-felix-tshisekedi-precise-ses-ambitions-numeriques)** — wearetech.africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
-Djibouti launched a roadmap for the African Continental Free Trade Area, reported in December 2026. Digitising customs is one of its three priorities. <span class="bulletin-item__also">*Also under [Regional collaboration](#regional-collaboration) and [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
+President Félix Tshisekedi told the Congolese Parliament on 14 December 2026 of new digital plans. They include more than 11,000 km of fibre, commercial 5G and AI applications. A supporting project covers all 26 provinces and is due for completion in December 2029. <span class="bulletin-item__also">*Also under [Connectivity](#connectivity) and [AI](#ai).*</span>
 
 </div>
 
 <div class="bulletin-item" data-places="KEN" markdown="1">
 
-**[CA calls for joint approach to shape digital policies as Kenya hosts IGF 2026](https://www.kbc.co.ke/ca-calls-for-joint-approach-to-shape-digital-policies-as-kenya-hosts-igf-2026/)** — KBC, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+**[Kenya puts community rights into AI](https://www.itweb.africa/article/kenya-puts-community-rights-into-ai/mYZRX79gBJwqOgA8)** — ITWeb Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Kenya's Communications Authority called in December 2026 for government, industry, civil society and technical experts to shape digital policy together. The call came as Nairobi hosted the Internet Governance Forum. <span class="bulletin-item__also">*Also under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="BEN" markdown="1">
-
-**[Bénin : dès janvier, les factures des prestataires de l’État traçables en ligne](https://lanouvelletribune.info/2026/12/benin-des-janvier-les-factures-des-prestataires-de-letat-tracables-en-ligne/)** — La Nouvelle Tribune, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
-
-President Romuald Wadagni addressed Benin's National Assembly on 14 December 2026. He said state suppliers will be able to track their invoices online from January. He blamed late payments on slow procedures and said the state has the money to pay. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
+Kenya plans safeguards in its draft AI policy for indigenous knowledge and community-held data. Its ICT principal secretary spoke on 14 December 2026. The ministry is revising the draft and plans to begin work on an AI bill in January 2027. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="XGL XAF" markdown="1">
+<div class="bulletin-item" data-places="GHA" markdown="1">
 
-**[AI’s Development Dividend Isn’t Automatic, but National Transformation Plans Can Unlock It](https://carnegieendowment.org/research/2026/12/artificial-intelligence-ai-development-dividend-national-transformation-plan)** — Carnegie Endowment for International Peace, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+**[Ghana Targets 2027 for Full Implementation of Key Digital Initiatives](https://techafricanews.com/2026/12/15/ghana-2027-full-implementation-digital-initiatives/)** — Tech Africa News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-A Carnegie Endowment paper argues that few countries have turned their AI strategies into funded, sequenced investments. It proposes government-led national transformation plans, with regional hubs connecting them to technical talent and capital. <span class="bulletin-item__also">*Also under [AI](#ai) and [Digital sovereignty](#digital-sovereignty).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="MAR" markdown="1">
-
-**[AI in Morocco: 5 key risks and 5 opportunities for the future](https://telquel.ma/2026/12/14/ai-in-morocco-5-key-risks-and-5-opportunities-for-the-future_2022582)** — TelQuel, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
-
-A TelQuel feature weighs AI's risks and opportunities for Morocco in jobs, data centres, sovereignty, profitability and public administration. It cites an estimate that AI will affect 4.6 million Moroccan jobs by 2030. <span class="bulletin-item__also">*Also under [AI](#ai) and [Training and skills](#training-and-skills).*</span>
-
-</div>
-
-### Legislation and regulation
-
-<div class="bulletin-item" data-places="TGO" markdown="1">
-
-**[Togo Issues New Telecom Equipment Homologation Rules](https://globalvalidity.com/togo-arcep-issues-new-rules-for-equipment-homologation-and-installer-approval/)** — globalvalidity.com, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
-
-Togo's telecoms regulator, ARCEP, issued new equipment approval rules in September 2026. Terminal and radio equipment needs prior approval, certificates last five years and installers must be approved. The decision applies a UEMOA directive of 2023 and repeals the 2001 rules. <span class="bulletin-item__also">*Also under [Standards](#standards).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="GMB SEN" markdown="1">
-
-**[The Sonatel–Monty–Comium Controversy: Is The Gambia’s Digital Sovereignty At Risk? Investment Is Welcome. Regulatory Bypass Is Not!](https://standard.gm/the-sonatel-monty-comium-controversy-is-the-gambias-digital-sovereignty-at-risk-investment-is-welcome-regulatory-bypass-is-not/)** — The Standard, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
-
-A column in The Standard argues that Sonatel's purchase of 35% of Gambian operator Comium may have transferred management control without regulatory approval. The communications ministry has said no approval was granted. The column asks the regulator, PURA, to publish a reasoned ruling. <span class="bulletin-item__also">*Also under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking), [Digital sovereignty](#digital-sovereignty) and [ICT Industry](#ict-industry).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="MLI" markdown="1">
-
-**[Protection des données personnelles : l’APDP plaide pour une loi spécifique sur l’intelligence artificielle](https://amap.ml/2026/12/14/protection-des-donnees-personnelles-lapdp-plaide-pour-une-loi-specifique-sur-lintelligence-artificielle/)** — AMAP, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
-
-The head of Mali's data protection authority has called for a law specific to artificial intelligence. He said the 2013 personal data law does not cover emerging technologies well enough. <span class="bulletin-item__also">*Also under [Data protection](#data-protection) and [AI](#ai).*</span>
+Ghana's communications ministry said in December 2026 that 2027 will focus on delivering its digital programmes. Its list includes activating the Digital Acceleration Project, sending ten legislative instruments to Parliament, training coders and deploying 5G. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
 
 </div>
 
 <div class="bulletin-item" data-places="SEN" markdown="1">
 
-**[New General Tax Code: digital economy, mobile money and foreign platforms in the tax base](https://www.socialnetlink.org/2026/12/14/nouveau-code-general-des-impots-economie-numerique-mobile-money/)** — SocialNetLink, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+**[ENA : le Président Bassirou Diomaye Faye appelle les nouveaux hauts fonctionnaires à bâtir une administration « agile, accessible, proactive »](https://lesoleil.sn/actualites/ena-le-president-bassirou-diomaye-faye-appelle-les-nouveaux-hauts-fonctionnaires-a-batir-une-administration-agile-accessible-proactive/)** — Le Soleil, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-Senegal's Council of Ministers adopted a draft General Tax Code in December 2026 that extends the tax base to the digital economy and electronic money. It would tax non-resident digital firms with a significant presence. The National Assembly has yet to vote, and no rates were published. <span class="bulletin-item__also">*Also under [Digital Payments and Fintech](#digital-payments-and-fintech) and [ICT Industry](#ict-industry).*</span>
+President Bassirou Diomaye Faye told graduates of Senegal's national administration school on 15 December 2026 to modernise government with AI and digitisation. This must not come at the cost of ethics, he said. He raised cybersecurity and data protection challenges. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="NGA" markdown="1">
+<div class="bulletin-item" data-places="DJI" markdown="1">
 
-**[NBA president raises concerns over use of Cybercrimes Act against journalists, Nigerians](https://www.premiumtimesng.com/news/top-news/932444-nba-president-raises-concerns-over-use-of-cybercrimes-act-against-journalists-nigerians.html)** — Premium Times, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+**[Djibouti lance son Programme pays ZLECAf 2026-2028 pour accompagner les entreprises à l’export](https://lemarche.finance/djibouti-lance-son-programme-pays-zlecaf-2026-2028-pour-accompagner-les-entreprises-a-lexport/)** — Le Marché Finance, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
 
-The head of the Nigerian Bar Association, Oyinkansola Badejo-Okusanya, criticised the use of the Cybercrimes Act against journalists. She cited the prosecution of two Foundation for Investigative Journalism reporters. She asked the Attorney-General and the police chief to review pending cases under the law. <span class="bulletin-item__also">*Also under [Cybersecurity](#cybersecurity) and [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).*</span>
+Djibouti has launched a 2026-2028 AfCFTA country programme to help its firms export, with digital payments among four priorities. AfCFTA Secretary-General Wamkele Mene proposed that the country explore the PAPSS payment system. <span class="bulletin-item__also">*Also under [Digital Payments and Fintech](#digital-payments-and-fintech).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="XAF" markdown="1">
+
+**[Digital talent for Africa’s future](https://www.giz.de/en/newsroom/stories/digital-talents-africa-au-fellowship-giz)** — GIZ, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+GIZ and the African Union run a fellowship that places young African digital specialists in AU institutions for 12 months. It has operated since 2021. Fellows work with AU departments to build data-driven solutions, with Germany funding the support. <span class="bulletin-item__also">*Also under [Training and skills](#training-and-skills).*</span>
+
+</div>
+
+### Legislation and regulation
+
+<div class="bulletin-item" data-places="TUN" markdown="1">
+
+**[لإدماج القطاع الموازي..   إجراءات جديدة بداية من غرة جانفي 2027](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1128619-%d9%84%d8%a5%d8%af%d9%85%d8%a7%d8%ac-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b2%d9%8a-%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%ac%d8%af%d9%8a%d8%af%d8%a9/)** — Assabah News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
+
+Tunisia's 2027 finance law sets digital measures aimed at the informal sector from 1 January 2027. Delivery and platform providers must report suppliers to tax services every six months. Smartphone customs duty falls to 10%, and e-payment terminals are exempt from duty and VAT. <span class="bulletin-item__also">*Also under [Digital Payments and Fintech](#digital-payments-and-fintech).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="EGY" markdown="1">
+
+**[ثورة تشريعية.. 16 مشروع قانون للاقتصاد الرقمي وحماية البيئة أمام النواب](https://www.youm7.com/story/2026/12/15/ثورة-تشريعية-16-مشروع-قانون-للاقتصاد-الرقمي-وحماية-البيئة-أمام/7656094)** — Youm7, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+Egypt's House of Representatives has referred 16 bills from members to committee, as reported on 15 December 2026. They include bills on digital education and AI use, digital advertising and social media disinformation. Another would create a syndicate for digital content creators. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="XWA" markdown="1">
+
+**[UMOA : la BCEAO élargit l'accès à la finance islamique dès 2027](https://www.agenceecofin.com/actualites-finance/1512-144458-umoa-la-bceao-elargit-l-acces-a-la-finance-islamique-des-2027)** — Agence Ecofin, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+The West African central bank, BCEAO, will let payment institutions and financial credit institutions offer Islamic finance from 1 January 2027. An instruction of 4 December 2026 also sets governance and Sharia compliance rules. It replaces the 2018 framework for the monetary union. <span class="bulletin-item__also">*Also under [Digital Payments and Fintech](#digital-payments-and-fintech).*</span>
 
 </div>
 
 <div class="bulletin-item" data-places="TZA" markdown="1">
 
-**[Kiama wauza Wi-Fi mtaani, TCRA yasema...](https://www.mwananchi.co.tz/mw/habari/kitaifa/kiama-wauza-wi-fi-mtaani-tcra-yasema--11249114)** — mwananchi.co.tz, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+**[The countdown has begun: Is your organisation ready for Tanzania’s mandatory electronic payment requirements?](https://www.thecitizen.co.tz/tanzania/supplement/the-countdown-has-begun-is-your-organisation-ready-for-tanzania-s-mandatory-electronic-payment-requirements--11251080)** — The Citizen, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-Tanzania's communications regulator, TCRA, warned on 11 December 2026 that selling internet or Wi-Fi access without a licence is illegal. The warning comes as informal resale of neighbourhood hotspots spreads. <span class="bulletin-item__also">*Also under [Access to services](#access-to-services).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="GIN" markdown="1">
-
-**[Kankan : le parquet hausse le ton face aux dérives numériques](https://laguinee.info/2026/12/14/kankan-le-parquet-hausse-le-ton-face-aux-derives-numeriques/)** — La Guinée info, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a>
-
-The public prosecutor in Kankan, Guinea, warned in December 2026 that posting or sharing defamatory, insulting or non-consensual intimate content can lead to prosecution. Penalties can reach five years in prison and a fine of 300 million Guinean francs. <span class="bulletin-item__also">*Also under [Cybersecurity](#cybersecurity).*</span>
+An EY Tanzania adviser warned in December 2026 that organisations should not treat the electronic payments transition as a delay until January 2027. The Order, in force since 1 July 2026, requires electronic payment for listed transactions. It gave existing recipients six months to set up systems. <span class="bulletin-item__also">*Also under [Digital Payments and Fintech](#digital-payments-and-fintech).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="MOZ" markdown="1">
+<div class="bulletin-item" data-places="MWI" markdown="1">
 
-**[INCM ganha poderes para desligar serviços de telefonia e internet em casos de emergências graves](https://opais.co.mz/incm-ganha-poderes-para-desligar-servicos-de-telefonia-e-internet-em-casos-de-emergencias-graves/)** — O País, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
+**[Sky e-Ride boss fires back](https://malawi24.com/2026/12/15/sky-e-ride-boss-fires-back/)** — Malawi24, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
 
-Mozambique's parliament approved a revised telecommunications law on 14 December 2026. One outlet reported this as a first, general vote; another said the law awaits promulgation. It would allow court-ordered suspension of phone or internet services in serious emergencies. Judges could also order retention of call and location data. <span class="bulletin-item__also">*Also under [Data protection](#data-protection) and [Connectivity](#connectivity).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="GHA" markdown="1">
-
-**[If Nobody Consented to the Experiment, Who Authorised It in Our Name?](https://www.modernghana.com/news/1553526/if-nobody-consented-to-the-experiment-who-authori.html)** — ModernGhana, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-An opinion writer in ModernGhana argues that Ghana has an AI strategy but no AI-specific law in force. Consent to data processing, the author says, is not public consent to automated decisions. People need to be told, to be able to refuse, and to have decisions that can be reversed. <span class="bulletin-item__also">*Also under [AI](#ai) and [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="MOZ" markdown="1">
-
-**[AR aprova revisão da Lei das Telecomunicações](https://mznews.co.mz/ar-aprova-revisao-da-lei-das-telecomunicacoes/)** — MZNews, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
-
-Mozambique's parliament approved a bill amending the 2016 telecommunications law at its general reading in December 2026. It would strengthen the regulator and data protection, and add rules for suspending services on public security grounds. New internet access providers would be exempt from regulatory fees for 12 years. <span class="bulletin-item__also">*Also under [Data protection](#data-protection) and [Connectivity](#connectivity).*</span>
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="DZA" markdown="1">
-
-**[فضاء تكنولوجي آمن وموحّد تحت السيادة الوطنية](https://www.ech-chaab.com/new/2026/12/14/%d9%81%d8%b6%d8%a7%d8%a1-%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a-%d8%a2%d9%85%d9%86-%d9%88%d9%85%d9%88%d8%ad%d9%91%d8%af-%d8%aa%d8%ad%d9%80%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%af%d8%a9/)** — Ech-Chaab, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
-
-**[Kenya prepares new AI legislation as draft policy heads for validation](https://techtrendske.co.ke/2026/12/14/kenya-ai-policy/)** — TechTrendsKE, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-### Data protection
-
-<div class="bulletin-item" data-places="MAR" markdown="1">
-
-**[رئيس CNDP من هاكاثون "DATA VERSE": "لا ابتكار بلا ضمانات والذكاء الاصطناعي لا يعلو على حقوق الأفراد" - ثقتنا](https://ti9atouna.ma/11092.html)** — Ti9atouna, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
-
-Morocco's data authority president said AI use of personal data must follow the law. He spoke at a Khouribga hackathon. Innovation, he argued, needs safeguards for rights and freedoms. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="CMR" markdown="1">
-
-**[UNHCR data breach: what is known for Cameroon](https://obs-cc.org/en/unhcr-data-breach-irhis-refugees-cameroon/)** — Obs-cc, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
-
-UNHCR said on 4 December 2026 that an attacker had accessed its refugee health platform, possibly affecting about 660,000 people in 11 countries, including Cameroon. No country figure has been published. An observatory warns people in Cameroon to beware of fraudulent messages posing as UNHCR. <span class="bulletin-item__also">*Also under [Cybersecurity](#cybersecurity).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="EGY AGO" markdown="1">
-
-**[The Spyware Supply Chain: behind Intellexa's zero-day arsenal](https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal)** — Amnesty International Security Lab, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
-
-Amnesty International's Security Lab reported in December 2026 that the US firm Kryptos Logic supplied hacking exploits to the spyware company Intellexa. It says they were used against targets including the Egyptian activist Ahmed Eltantawy. Kryptos Logic replied that it stopped working with Intellexa after the US Treasury designation of March 2024. <span class="bulletin-item__also">*Also under [Cybersecurity](#cybersecurity) and [US / hyperscaler activities](#us-hyperscaler-activities).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="LBR" markdown="1">
-
-**[Retired IT Expert Challenges NIR-OeSD Deal](https://www.liberianobserver.com/news/retired-it-expert-challenges-nir-oesd-deal/article_6205e14d-9f91-461a-b925-fe602ce83725.html)** — Liberian Observer, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
-
-Ounzuba Kemeh-Gama, who says he led the original design of Liberia's biometric ID system, has asked lawmakers to defer ratifying the NIR-OeSD concession. His letter of 7 December 2026 questions the company's record and its selection without competing bids. <span class="bulletin-item__also">*Also under [Digital Identity and CRVS](#digital-identity-and-crvs) and [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).*</span>
+Malawi's road traffic directorate has impounded a Sky e-Ride electric vehicle for operating as a taxi without commercial registration. The company argues that transport rules do not accommodate ride-hailing platforms or electric vehicles. <span class="bulletin-item__also">*Also under [Innovation ecosystem](#innovation-ecosystem).*</span>
 
 </div>
 
 <div class="bulletin-item" data-places="COD" markdown="1">
 
-**[RDC : le gouvernement instruit de respecter les échéances du processus de recensement (Président Tshisekedi)](https://acp.cd/nation/rdc-le-gouvernement-instruit-de-respecter-les-echeances-du-processus-de-recensement-president-tshisekedi/)** — Agence Congolaise de Presse, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+**[Projet de loi d’habilitation: la réforme de la DGM, de l’ANR et de la cyberdéfense recalée, l’Assemblée nationale habilite le gouvernement à légiférer sur seulement 16 matières, dont la réforme du Code de procédure pénale](https://actualite.cd/2026/12/15/projet-de-loi-dhabilitation-la-reforme-de-la-dgm-de-lanr-et-de-la-cyberdefense-recalee)** — ACTUALITE.CD, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
-President Tshisekedi set July 2027 for the DR Congo census count. He told the government to publish results that year. Identification, civil registration and the census must be coordinated. Their purposes stay separate and personal data protected. <span class="bulletin-item__also">*Also under [Registries](#registries) and [National statistics](#national-statistics).*</span>
+DR Congo's National Assembly authorised the government to legislate by ordinance on 16 of 19 proposed matters. It left out cyber defence and reforms of the migration and intelligence agencies. Members deferred those to the March 2027 session. <span class="bulletin-item__also">*Also under [Cybersecurity](#cybersecurity) and [Digital Identity and CRVS](#digital-identity-and-crvs).*</span>
 
 </div>
 
 <div class="bulletin-item" data-places="ZAF" markdown="1">
 
-**[Pick n Pay suspends online shopping amid security incident probe](https://www.itweb.co.za/article/pick-n-pay-suspends-online-shopping-amid-security-incident-probe/KBpdgvpmV867LEew)** — ITWeb South Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+**[Opt-out registry tweaks won’t delay direct marketing enforcement](https://www.itweb.co.za/article/opt-out-registry-tweaks-wont-delay-direct-marketing-enforcement/P3gQ2qGADrY7nRD1)** — ITWeb South Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-South African retailer Pick n Pay took its asap! app and website offline on 12 December 2026 after an attempted intrusion. An initial investigation found that attackers reached the personal information of 34 customers. The company said it had begun notifying the Information Regulator. <span class="bulletin-item__also">*Also under [Cybersecurity](#cybersecurity).*</span>
+South Africa's National Consumer Commission has given direct marketers until the end of January 2027 to register on its opt-out registry. Enforcement still starts in April 2027, and consumer blocking in May 2027. <span class="bulletin-item__also">*Also under [Data protection](#data-protection).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="LBY" markdown="1">
+
+**[Libya accedes to UN Convention on Negotiable Cargo Documents (‘‘Accra Convention’’)](https://libyaherald.com/2026/12/libya-accedes-to-un-convention-on-negotiable-cargo-documents-accra-convention/)** — Libya Herald, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+
+Libya acceded on 3 December 2026 to the UN Convention on Negotiable Cargo Documents, becoming its first State Party. The treaty provides for electronic cargo documents. It takes effect 180 days after the tenth ratification or accession. <span class="bulletin-item__also">*Also under [Standards](#standards).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="ZAF" markdown="1">
+
+**[ICASA defers start of data bundle rules](https://www.itweb.co.za/article/icasa-defers-start-of-data-bundle-rules/G98YdMLGeo67X2PD)** — ITWeb South Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+South Africa's communications regulator, ICASA, has delayed its amended data rollover rules. They now start 18 months after their 23 January 2026 gazetting, not 12. MTN and Vodacom are challenging one of the regulations in court. <span class="bulletin-item__also">*Also under [Connectivity](#connectivity).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="MLI" markdown="1">
+
+**[Face aux menaces hybrides : Devoir et responsabilité citoyenne](https://lessor.ml/posts/face-aux-menaces-hybrides-devoir-et-responsabilite-citoyenne-6b21222e3ce5c)** — L'Essor, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
+
+A Malian law lecturer, Boubacar Bocoum, argued in a December 2026 article that citizens have a legal duty to defend the country. He counted information manipulation among the threats. He drew on the 2023 Constitution, the 2024 Penal Code and defence legislation. <span class="bulletin-item__also">*Also under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking) and [Cybersecurity](#cybersecurity).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="GMB SEN" markdown="1">
+
+**[CHAIRMAN HACHEM URGES DETRACTORS TO KEEP COMIUM OUT OF POLITICS](https://standard.gm/chairman-hachem-urges-detractors-to-keep-comium-out-of-politics/)** — The Standard, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+Comium Gambia's chairman defended Sonatel's purchase of a 35% stake, which the communications ministry says lacked approval. He said the company would obey any binding order but had received none. An application to acquire the remaining shares has awaited a decision for a year. <span class="bulletin-item__also">*Also under [ICT Industry](#ict-industry).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="MAR" markdown="1">
+
+**["الكاش" والأصول المشفرة و"ريفولوت" .. الجواهري يوضح التحول المالي](https://www.hespress.com/%d8%a7%d9%84%d9%83%d8%a7%d8%b4-%d9%88%d8%a7%d9%84%d8%a3%d8%b5%d9%88%d9%84-%d8%a7%d9%84%d9%85%d8%b4%d9%81%d8%b1%d8%a9-%d9%88%d8%b1%d9%8a%d9%81%d9%88%d9%84%d9%88%d8%aa-%d8%a7%d9%84%d8%ac-1856405.html)** — Hespress, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+Morocco's central bank governor said on 15 December 2026 that a crypto-assets bill is due before the Government Council on 24 December. It would then go to Parliament. He also ruled out a licence for Revolut for now. <span class="bulletin-item__also">*Also under [Digital Payments and Fintech](#digital-payments-and-fintech).*</span>
+
+</div>
+
+### Data protection
+
+<div class="bulletin-item" data-places="ZAF" markdown="1">
+
+**[TikTok boosts teen safety tools](https://www.itweb.co.za/article/tiktok-boosts-teen-safety-tools/wbrpOqg249VMDLZn)** — ITWeb South Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+TikTok announced teen safety measures for South Africa on 9 December 2026. They include changes to Family Pairing, a guide for educators and a renewed schools partnership with Moxii Africa. <span class="bulletin-item__also">*Also under [Literacy](#literacy).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="XAF" markdown="1">
+
+**[The Systems Designed for Inclusion Risk Becoming Instruments of Exclusion and Control](https://cipesa.org/2026/12/the-systems-designed-for-inclusion-risk-becoming-instruments-of-exclusion-and-control/)** — Collaboration on International ICT Policy for East and Southern Africa (CIPESA), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+A CIPESA analysis argues that digital public infrastructure can shut people out of services. It can also widen state surveillance where safeguards are weak. In Ethiopia, requiring the Fayda ID for bank accounts excluded many people. <span class="bulletin-item__also">*Also under [Digital Identity and CRVS](#digital-identity-and-crvs) and [Digital divides](#digital-divides).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="XAF" markdown="1">
+
+**[Sandboxing: what do African data protection teams need to begin?](https://www.thedatasphere.org/news/sandboxing-what-do-african-data-protection-teams-need-to-begin/)** — Datasphere Initiative, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The Datasphere Initiative had mapped 11 data protection sandboxes by July 2026, none of them in Sub-Saharan Africa. At a session on 10 December 2026, speakers said African authorities could start with a clear legal question. A first sandbox need not wait for a platform, a new law or a full budget. <span class="bulletin-item__also">*Also under [Innovation ecosystem](#innovation-ecosystem).*</span>
 
 </div>
 
 <div class="bulletin-item" data-places="NGA" markdown="1">
 
-**[NDPC Seeks Mandatory DPIAs, Ethical Reviews To Curb AI Bias, Data Abuse](https://nationalfocusng.com/2026/12/14/ndpc-seeks-mandatory-dpias-ethical-reviews-to-curb-ai-bias-data-abuse/)** — National Focus NG, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+**[Nigeria faces shortage of lawyers in data protection, AI governance – experts](https://guardian.ng/news/nigeria-faces-shortage-of-lawyers-in-data-protection-ai-governance-experts/)** — The Guardian Nigeria, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-A Nigeria Data Protection Commission officer called for mandatory data protection impact assessments, ethical reviews and technical audits for AI systems. He said the audits should cover training datasets and automated decisions, to address bias and unauthorised data harvesting. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="GHA" markdown="1">
-
-**[Ghana, UNICEF to strengthen child online protection](https://www.connectingafrica.com/digital-inclusion/ghana-unicef-to-strengthen-child-online-protection)** — Connecting Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-Ghana's communications minister and UNICEF agreed on a partnership to protect children online. A joint work plan is expected in early 2027, and child-safety guidelines for telecom operators are due early next year.
+Nigeria has too few lawyers with specialist knowledge of data protection and AI governance, speakers said in Abuja in December 2026. PLPG Legal's five-day course there belongs to a plan to train 100 young lawyers. It covers the country's data protection law and directive. <span class="bulletin-item__also">*Also under [Technical Capacity](#technical-capacity).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="GHA" markdown="1">
+<div class="bulletin-item" data-places="MOZ" markdown="1">
 
-**[Ghana Partners UNICEF to Strengthen Child Online Protection](https://techafricanews.com/2026/12/14/ghana-unicef-child-online-protection-partnership/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+**[Mozambique: SERNIC expert attributes intercepted encrypted call to Mondlane](https://clubofmozambique.com/news/mozambique-sernic-expert-attributes-intercepted-encrypted-call-to-mondlane/)** — Club of Mozambique, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
 
-Ghana's digital ministry and UNICEF agreed in December 2026 to formalise a partnership on child online protection. A joint work plan is due in the first quarter of 2027, and legislative changes are expected to take effect that year.
-
-</div>
-
-<div class="bulletin-item" data-places="XGL" markdown="1">
-
-**[Europe’s cloud sovereignty ambitions are colliding with its data protection rules](https://www.atlanticcouncil.org/dispatches/europes-cloud-sovereignty-ambitions-are-colliding-with-its-data-protection-rules/)** — Atlantic Council, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-Kenneth Propp of the Atlantic Council argues that the EU's proposed Cloud and AI Development Act does not fully conform to its data protection law. The European Data Protection Supervisor identified areas of potential tension in July 2026. <span class="bulletin-item__also">*Also under [EU activities](#eu-activities), [US / hyperscaler activities](#us-hyperscaler-activities) and [Data Storage](#data-storage).*</span>
+An expert from Mozambique's criminal investigation service told the Supreme Court on 14 December 2026 that investigators had intercepted Venâncio Mondlane's encrypted calls. The court order set no monitoring period. The expert put the chance of misidentifying the target at up to 15%. <span class="bulletin-item__also">*Also under [Cybersecurity](#cybersecurity).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="MDG" markdown="1">
+<div class="bulletin-item" data-places="KEN" markdown="1">
 
-**[CYBERSÉCURITÉ – Les institutions publiques et financières malgaches en alerte face à une vague de cyberattaques](https://www.2424.mg/cybersecurite-les-institutions-publiques-et-financieres-malgaches-en-alerte-face-a-une-vague-de-cyberattaques)** — 2424.mg, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a>
+**[Kenya firms face Sh5m fine for using citizens' data to train AI models](https://www.businessdailyafrica.com/bd/corporate/companies/kenya-firms-face-sh5m-fine-for-using-data-to-train-ai-models-11251196)** — Business Daily, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Madagascar's central bank and financial institutions warned on 14 December 2026 of a surge in cyberattacks on public and financial bodies. Some institutions suspended digital services and banks suspended mobile apps; no targets or scale were given. <span class="bulletin-item__also">*Also under [Cybersecurity](#cybersecurity).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="EGY AGO" markdown="1">
-
-**[Amnesty exposes US and UK firms fuelling supply chains tied to human rights abuses](https://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/)** — Amnesty International, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
-
-Amnesty International reported in December 2026 that US firm Kryptos Logic supplied zero-day exploits to the spyware maker Intellexa. The supply ran between 2021 and 2024. Amnesty's forensic analysis indicates they were used against an Egyptian activist, Ahmed Eltantawy. An Angolan journalist, Teixeira Cândido, was also targeted. <span class="bulletin-item__also">*Also under [Cybersecurity](#cybersecurity) and [US / hyperscaler activities](#us-hyperscaler-activities).*</span>
+Kenya's outgoing Data Commissioner warned that training AI on personal data without a lawful basis is risky. Firms face fines of up to Sh5 million or imprisonment. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="EGY" markdown="1">
+<div class="bulletin-item" data-places="KEN" markdown="1">
 
-**[من حماية البيانات إلى الرقابة البشرية.. كيف تسعى مصر لحماية الأطفال من مخاطر الذكاء الاصطناعي؟.. إخضاع بيانات الصغار لضمانات حماية مشددة.. 10 متطلبات تنظيمية لتعزيز الرقابة.. وتوفير آليات للإبلاغ عن الأضرار - اليوم السابع](https://www.youm7.com/story/2026/12/14/%D9%85%D9%86-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D9%83%D9%8A%D9%81-%D8%AA%D8%B3%D8%B9%D9%89-%D9%85%D8%B5%D8%B1-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9/7655203)** — Youm7, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+**[Kenya and Germany put digital economy and outsourcing at the heart of talks](https://www.wearetech.africa/fr/fils/actualites/tech/kenya-allemagne-le-numerique-et-l-externalisation-au-c-ur-des-echanges)** — wearetech.africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="MLI" markdown="1">
-
-**[Protection des données personnelles : l’APDP plaide pour une loi spécifique sur l’intelligence artificielle](https://amap.ml/2026/12/14/protection-des-donnees-personnelles-lapdp-plaide-pour-une-loi-specifique-sur-lintelligence-artificielle/)** — AMAP, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
+Kenyan and German officials met on 14 December 2026 to discuss data transfers, online public services, cybersecurity, AI and outsourcing. Kenya puts its outsourcing earnings at close to $270 million in 2025. <span class="bulletin-item__also">*Also under [ICT Industry](#ict-industry) and [EU activities](#eu-activities).*</span>
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
+<div class="bulletin-item" data-places="RWA" markdown="1">
 
-**[Kenya, Germany discuss stronger cooperation in digital transformation, AI and cybersecurity](https://techreviewafrica.com/news/8823/kenya-germany-discuss-stronger-cooperation-in-digital-transformation-ai-and-cybersecurity)** — Tech Review Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+**[Good startup data starts with clear rules](https://cenfri.org/articles/good-startup-data-starts-with-clear-rules/)** — Cenfri, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="MOZ" markdown="1">
-
-**[INCM ganha poderes para desligar serviços de telefonia e internet em casos de emergências graves](https://opais.co.mz/incm-ganha-poderes-para-desligar-servicos-de-telefonia-e-internet-em-casos-de-emergencias-graves/)** — O País, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
+Cenfri advises Rwanda's start-up support organisations on their duties under data protection law for founders' personal data. It recommends clear access rules and a shared start-up identifier. <span class="bulletin-item__also">*Also under [Standards](#standards).*</span>
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="UGA" markdown="1">
+<div class="bulletin-item" data-places="BFA" markdown="1">
 
-**[Five Years of Uganda’s NAPBHR: Progress, Lessons and Priorities for Business and Digital Rights](https://cipesa.org/2026/12/five-years-of-ugandas-napbhr-progress-lessons-and-priorities-for-business-and-digital-rights/)** — CIPESA, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+**[Burkina/Forum Banque-Justice : La révolution numérique au cœur des enjeux entre banques et institutions judiciaires](https://lefaso.net/Burkina-Forum-Banque-Justice-La-revolution-numerique-au-coeur-des-enjeux-entre)** — leFaso.net, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
 
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="TZA" markdown="1">
-
-**[FCC yataka sera ya taifa biashara mtandaoni](https://habarileo.co.tz/fcc-yataka-sera-ya-taifa-biashara-mtandaoni/)** — habarileo.co.tz, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+Burkina Faso's banks and justice sector opened their fourth joint forum in Ouagadougou on 15 December. The theme covers digitalisation, cybercrime and court-ordered expert examination of accounts. <span class="bulletin-item__also">*Also under [Cybersecurity](#cybersecurity) and [Digital Payments and Fintech](#digital-payments-and-fintech).*</span>
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="MOZ" markdown="1">
+<div class="bulletin-item" data-places="KEN" markdown="1">
 
-**[AR aprova revisão da Lei das Telecomunicações](https://mznews.co.mz/ar-aprova-revisao-da-lei-das-telecomunicacoes/)** — MZNews, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
+**[Bank to pay Sh35.5m for wrongly listing firm as loan defaulter on CRB](https://nation.africa/kenya/news/bank-to-pay-sh35-5m-for-wrongly-listing-firm-as-loan-defaulter-on-crb-11250412)** — Daily Nation, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Kenya's High Court ordered Access Bank to pay Sh35.5 million to a Mombasa clearing firm over inaccurate credit bureau listings. The judgment of 3 December 2026 found negligence and a breach of statutory duty. <span class="bulletin-item__also">*Also under [Digital Payments and Fintech](#digital-payments-and-fintech).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="AGO" markdown="1">
+
+**[Angola reforça capacidade para gerir informação de passageiros no AIAAN](https://opais.ao/economia/angola-reforca-capacidade-para-gerir-informacao-de-passageiros-no-aiaan/)** — OPaís, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+
+Angola has opened a data centre for advance passenger information at Luanda's new international airport. The transport minister pledged that the data would be used only for set purposes and in line with ICAO standards. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov) and [Data Storage](#data-storage).*</span>
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="ZAF" markdown="1">
+
+**[Opt-out registry tweaks won’t delay direct marketing enforcement](https://www.itweb.co.za/article/opt-out-registry-tweaks-wont-delay-direct-marketing-enforcement/P3gQ2qGADrY7nRD1)** — ITWeb South Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
 
@@ -525,561 +367,251 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 ### Regional collaboration
 
-<div class="bulletin-item" data-places="ZAF KEN NGA XSS" markdown="1">
+<div class="bulletin-item" data-places="TUN" markdown="1">
 
-**[What it will take to scale Africa’s cloud adoption](https://www.itweb.co.za/article/what-it-will-take-to-scale-africas-cloud-adoption/lwrKxq3YpGK7mg1o)** — ITWeb South Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
+**[وزير تكنولوجيات الاتصال: السيادة الرقمية مُكوّن من الأمن القومي](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1128609-%d9%88%d8%b2%d9%8a%d8%b1-%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%b1%d9%82-2/)** — Assabah News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
-An Amazon Web Services regional manager said aligned rules could ease cloud adoption. The company now focuses on Kenya, Nigeria and South Africa. It understands their rules better. <span class="bulletin-item__also">*Also under [Data Storage](#data-storage).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="SLE" markdown="1">
-
-**[Sierra Leone opens African Procurement Assembly with reform agenda](https://sierraleonews.com/2026/12/14/sierra-leone-opens-african-procurement-assembly-reform-agenda/)** — Sierraleo News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
-
-Sierra Leone hosted the African Public Procurement Network assembly in December 2026. Vice President Jalloh urged compatible digital procurement platforms. Over 500 firms have registered on the national system since January. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
+Tunisia's communication technologies minister told an Arab forum that digital sovereignty is now part of national security. Sofiene Hemissi proposed common Arab rules on data protection and exchange. He said sovereignty does not mean cutting off from the world. <span class="bulletin-item__also">*Also under [Digital sovereignty](#digital-sovereignty).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="NER" markdown="1">
+<div class="bulletin-item" data-places="TUN" markdown="1">
 
-**[Ouverture du Salon du jeune entrepreneur pour l’emploi 2026 : La souveraineté numérique, l’intégration économique et l’emploi des jeunes au cœur des festivités](https://www.lesahel.org/ouverture-du-salon-du-jeune-entrepreneur-pour-lemploi-2026-la-souverainete-numerique-lintegration-economique-et-lemploi-des-jeunes-au-coeur-des-festivites/)** — Le Sahel (ONEP), 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+**[وزير الخارجية يدعو إلى اعتماد مقاربات وطنية وعربية متوازنة لحوكمة الذكاء الاصطناعي](https://www.alchourouk.com/article/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D9%85%D9%82%D8%A7%D8%B1%D8%A8%D8%A7%D8%AA-%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%88%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%85%D8%AA%D9%88%D8%A7%D8%B2%D9%86%D8%A9-%D9%84%D8%AD%D9%88%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A)** — Al Chourouk, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
-A youth enterprise and employment fair opened in Niamey, running from 12 to 18 December 2026, on AI, digital sovereignty and jobs. A consortium from the Alliance of Sahel States co-organises it, with Morocco as guest of honour. <span class="bulletin-item__also">*Also under [Digital sovereignty](#digital-sovereignty) and [AI](#ai).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="COD" markdown="1">
-
-**[Opérationnalisation de la politique agricole régionale de la SADC : des experts du ministère de l’Agriculture en atelier à Mbanza-Ngungu avec l’appui de la FAO - La Référence Plus](https://www.lareferenceplus.cd/operationnalisation-de-la-politique-agricole-regionale-de-la-sadc-des-experts-du-ministere-de-lagriculture-en-atelier-a-mbanza-ngungu-avec-lappui-de-la-fao/)** — La Référence Plus, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
-
-The DR Congo agriculture ministry opened a workshop in Mbanza-Ngungu on 14 December. The Food and Agriculture Organization backs it. It covers farm information tools and post-harvest losses, to support regional trade. <span class="bulletin-item__also">*Also under [National statistics](#national-statistics) and [Data Exchange](#data-exchange).*</span>
+Tunisia's foreign minister, Mohamed Ali Nafti, called in December 2026 for national and Arab approaches to AI governance that pair innovation with human rights and data protection. He was opening a Tunis colloquium on digital sovereignty. That means, he said, being able to choose and negotiate as an equal, not closing off. <span class="bulletin-item__also">*Also under [Digital sovereignty](#digital-sovereignty) and [AI](#ai).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="KEN" markdown="1">
+<div class="bulletin-item" data-places="TUN" markdown="1">
 
-**[Kenya hosts UN Internet Governance Forum to advance digital opportunities for citizens](https://mfa.go.ke/news/kenya-hosts-un-internet-governance-forum-to-advance-digital-opportunities-for-citizens)** — Ministry of Foreign and Diaspora Affairs, Kenya, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+**[م. ع. المنظمة العربية لتكنولوجيات الاتصال والمعلومات: السيادة الرقمية ليست قطيعة مع العالم](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1128682-%d9%85-%d8%b9-%d8%a7%d9%84%d9%85%d9%86%d8%b8%d9%85%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%84%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%aa%d8%b5-2/)** — Assabah News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
-The 21st UN Internet Governance Forum opened in Nairobi on 14 December 2026 and runs to 18 December. Kenya's foreign ministry said more than 5,000 delegates were expected. <span class="bulletin-item__also">*Also under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="TZA XAF" markdown="1">
-
-**[How Africa moves towards a single intellectual property register as Zanzibar hosts landmark meeting](https://dailynews.co.tz/how-africa-moves-towards-a-single-intellectual-property-register-as-zanzibar-hosts-landmark-meeting/)** — dailynews.co.tz, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-WIPO, the Japan Patent Office and African intellectual property offices met in Zanzibar in late 2026 on a common Africa IP Register. Offices in Botswana, Kenya, Mozambique, Rwanda and Zambia had signed cooperation agreements with WIPO. January 2027 was proposed for bringing on the first group. <span class="bulletin-item__also">*Also under [Data Exchange](#data-exchange) and [Registries](#registries).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="DZA NGA NER TCD MLI MRT CMR BFA BEN SEN SDN CAF" markdown="1">
-
-**[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
-
-Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African Republic, Senegal and Sudan onto the Trans-Saharan fibre committee. Their participation has yet to be confirmed. <span class="bulletin-item__also">*Also under [Connectivity](#connectivity).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="CPV CIV" markdown="1">
-
-**[Enapor testa capacidade de resposta a crises cibernéticas no setor portuário](https://mindelinsite.com/atualidade/enapor-testa-capacidade-de-resposta-a-crises-ciberneticas-no-setor-portuario/)** — Mindel Insite, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
-
-Enapor, Cabo Verde's port company, joined a full-scale cyber-crisis exercise in Abidjan from 8 to 11 December 2026. It was held for the 11 partner ports of the EU-funded SCOPE Africa project. <span class="bulletin-item__also">*Also under [Cybersecurity](#cybersecurity).*</span>
+The head of the Arab ICT Organization said digital sovereignty means the ability to choose. It does not mean a break with the world. Mohamed Ben Amor told a Tunis forum that the region needs a shared strategy on data, infrastructure and AI. <span class="bulletin-item__also">*Also under [Digital sovereignty](#digital-sovereignty).*</span>
 
 </div>
 
 <div class="bulletin-item" data-places="UGA XEA" markdown="1">
 
-**[East African ICT Infrastructure Plans Stalled by Implementation, Tax Differences](https://nilepost.co.ug/businesses/394872/east-african-ict-infrastructure-plans-stalled-by-implementation-tax-differences)** — nilepost.co.ug, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+**[Uganda and COMESA Call for Innovative Financing and Regional Cooperation to Expand Digital Connectivity](https://www.comesa.int/uganda-and-comesa-call-for-innovative-financing-and-regional-cooperation-to-expand-digital-connectivity/)** — COMESA, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-COMESA is developing a regional platform to coordinate shared investment in roads, power, water and fibre, officials told a Kampala ICT meeting in December 2026. A Ugandan ministry officer said regional infrastructure-sharing frameworks remain largely unimplemented. <span class="bulletin-item__also">*Also under [Connectivity](#connectivity).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="XEA XSA" markdown="1">
-
-**[COMESA Urges Innovative Financing for Digital Connectivity Across Eastern and Southern Africa](https://sableafrica.com/comesa-urges-innovative-financing-for-digital-connectivity-across-eastern-and-southern-africa/)** — Sable, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
-
-A COMESA official called for more private investment and new financing models to expand broadband in Eastern and Southern Africa. He also urged governments to share infrastructure and to plan networks alongside energy, transport and water projects. <span class="bulletin-item__also">*Also under [Connectivity](#connectivity).*</span>
+COMESA and Uganda opened a four-day workshop in Kampala on 14 December 2026 on least-cost digital infrastructure planning and financing. Participants are to check connectivity data and identify funding gaps under the World Bank-supported IDEA programme. <span class="bulletin-item__also">*Also under [Connectivity](#connectivity).*</span>
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="DJI" markdown="1">
+<div class="bulletin-item" data-places="XNA" markdown="1">
 
-**[Djibouti lance sa feuille de route pour tirer profit du libre-échange africain](https://adi.dj/article/139201)** — Agence Djiboutienne d’Information, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
+**[The Arab ICT Organization Holds the 22nd Extraordinary Session of its General Assembly in Tunis, Tunisia](https://www.aicto.org/the-arab-ict-organization-holds-the-22nd-extraordinary-session-of-its-general-assembly-in-tunistunisia-13-december-2026/)** — AICTO, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XNA/XNA-monthly.html" title="XNA">North Africa</a>
 
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+The Arab ICT Organization discussed a 2027-2031 roadmap for financial sustainability and governance. The talks took place at an extraordinary General Assembly in Tunis on 13 December 2026.
 
 </div>
 
-### Standards
+<div class="bulletin-item" data-places="GHA XWA" markdown="1">
 
-<div class="bulletin-item" data-places="TGO" markdown="1">
+**[Sign data-sharing agreement - Akandoh urges West African countries](https://www.graphic.com.gh/news/general-news/sign-data-sharing-agreement-akandoh-urges-west-african-countries.html)** — Graphic Online, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-**[Le Togo mise sur l’information géospatiale pour accélérer son développement](https://www.republicoftogo.com/toutes-les-rubriques/developpement/le-togo-mise-sur-l-information-geospatiale-pour-accelerer-son-developpement)** — republicoftogo.com, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
+Ghana's health minister urged West African states on 15 December 2026 to sign a regional health data-sharing agreement. Only Ghana, Liberia and Nigeria of 15 states had done so. He also proposed closer coordination of public health emergency operations centres. <span class="bulletin-item__also">*Also under [Data Exchange](#data-exchange).*</span>
 
-Togo is hosting a UN-backed conference on geospatial information in Lomé from 15 to 18 December 2026. The aim is to set priorities for modernising the national system and sharing data between government bodies. <span class="bulletin-item__also">*Also under [Geospatial data](#geospatial-data).*</span>
+</div>
+
+<div class="bulletin-item" data-places="SWZ XSA" markdown="1">
+
+**[SADC urges stronger migration cooperation](https://theafricandaily.com/322121/migration/sadc-urges-stronger-migration-cooperation/)** — The African Daily, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+A Southern African Development Community dialogue on migration opened in Ezulwini, where e-visas, digital ID and integrated border platforms were raised. Eswatini said it is preparing to launch a National Migration Policy. <span class="bulletin-item__also">*Also under [Digital Identity and CRVS](#digital-identity-and-crvs).*</span>
 
 </div>
 
 <div class="bulletin-item" data-places="XGL" markdown="1">
 
-**[Europe and allies start writing AI rules while the US and China stall](https://thenextweb.com/news/g20-ai-rules-without-us-china)** — The Next Web, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+**[Responsible AI: A Transformation That Belongs to All (PGA opening statement)](https://www.un.org/pga/81/documents/speeches/responsible-ai-opening-statement-15-december-2026/)** — United Nations General Assembly, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Britain opened its G20 presidency by seeking global AI principles, after the United States and China offered little on AI safety at the Miami summit. It proposes a Manchester Compact for the November 2027 summit. <span class="bulletin-item__also">*Also under [US / hyperscaler activities](#us-hyperscaler-activities), [China activities](#china-activities) and [AI](#ai).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="" markdown="1">
-
-**[Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’](https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety)** — The Guardian, 14 December 2026
-
-The British prime minister, Andy Burnham, is seeking G20 support in Miami for global AI safety standards, to be agreed when the UK hosts next year. He acknowledged that bringing in the United States and China will be difficult. His principles include human control of AI and independent evaluation in laboratories. <span class="bulletin-item__also">*Also under [US / hyperscaler activities](#us-hyperscaler-activities), [China activities](#china-activities) and [AI](#ai).*</span>
+Opening a UN General Assembly meeting on responsible AI, its President said low-income countries hold under 0.1% of co-location data-centre capacity. High-income countries hold 77%. He asked delegations for national experience and concrete commitments, and said guardrails must be designed together. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="TGO" markdown="1">
+<div class="bulletin-item" data-places="TZA" markdown="1">
 
-**[Togo Issues New Telecom Equipment Homologation Rules](https://globalvalidity.com/togo-arcep-issues-new-rules-for-equipment-homologation-and-installer-approval/)** — globalvalidity.com, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
+**[Reinventing postal services to drive digital economy](https://dailynews.co.tz/reinventing-postal-services-to-drive-digital-economy/)** — Daily News (Tanzania), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-### Public debate and participation in policymaking
-
-<div class="bulletin-item" data-places="UGA" markdown="1">
-
-**[Who should control Uganda's digital backbone? The unresolved question behind the UTel-Rowad deal](https://publicisteastafrica.com/who-should-control-ugandas-digital-backbone-the-unresolved-question-behind-the-utel-rowad-deal/)** — publicisteastafrica.com, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-A commentary asks who should control Uganda's national fibre backbone. It is central to Rowad Capital's proposed US$225 million UTel investment. Museveni wrote that government should cancel if Rowad failed to invest. <span class="bulletin-item__also">*Also under [Connectivity](#connectivity).*</span>
+Tanzania Posts Corporation is moving beyond letter delivery into logistics, e-commerce and financial agency services, the Daily News reported in December 2026. Its 2026/27-2030/31 corporate plan gives more weight to digital services. <span class="bulletin-item__also">*Also under [ICT Industry](#ict-industry).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="UGA" markdown="1">
+<div class="bulletin-item" data-places="KEN XGL" markdown="1">
 
-**[Trust cannot be installed like software](https://www.newvision.co.ug/category/blogs/trust-cannot-be-installed-like-software-NV_245796_122026)** — newvision.co.ug, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+**[Internet Governance Forum opens in Nairobi, marking new chapter in global digital cooperation](https://www.un.org/en/desa/internet-governance-forum-opens-in-nairobi-marking-new-chapter-in-global-digital-cooperation)** — UN DESA, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-In an opinion column, Godfrey Mutabazi asks Uganda to publish an online ledger of every AI system that government bodies propose or run. He also wants impact assessments before high-risk uses, and a way for people to challenge decisions. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="DZA" markdown="1">
-
-**[L’Algérie bâtît sa souveraineté numérique: Un levier économique majeur à l’horizon](https://lechodalgerie.dz/lalgerie-batit-sa-souverainete-numerique-un-levier-economique-majeur-a-lhorizon/)** — L’Echo d’Algérie, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
-
-A column in L'Echo d'Algérie maps the country's data-centre build, from the government services hub at Mohammadia and Blida to sites in Oran and Bouira. It cites a November 2026 contract of 39.8 billion dinars for a Chinese consortium to build a disaster recovery centre. Mobilis's planned Tier IV site has no commissioning date. <span class="bulletin-item__also">*Also under [Data Storage](#data-storage) and [Digital sovereignty](#digital-sovereignty).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="ZAF" markdown="1">
-
-**[Little-known developer wins environmental green light for giant Joburg data centre](https://techcentral.co.za/chartwell-data-centre-environmental-approval/289585/)** — TechCentral, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-Gauteng's environment department authorised the contested Chartwell data centre campus north of Johannesburg on 17 September 2026. TechCentral reported this in December, citing town planners for the developer, Maccon Investment Holdings. <span class="bulletin-item__also">*Also under [Data Storage](#data-storage) and [Energy](#energy).*</span>
+The 21st Internet Governance Forum opened in Nairobi on 15 December 2026, on the theme of governing the internet in the age of AI. It is the first annual meeting since the UN General Assembly made the forum permanent. <span class="bulletin-item__also">*Also under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).*</span>
 
 </div>
 
 <div class="bulletin-item" data-places="KEN" markdown="1">
 
-**[IGF 2026, Nairobi: Kenya opens Internet Governance Forum 2026 in Nairobi](https://techreviewafrica.com/news/8826/igf-2026-nairobi-kenya-opens-internet-governance-forum-2026-in-nairobi)** — Tech Review Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+**[IGF 2026 Opens in Nairobi as Permanent Forum](https://www.kictanet.or.ke/igf-2026-nairobi-opens-permanent-forum/)** — KICTANet, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Kenya's ICT Cabinet Secretary, William Kabogo, and UN Under-Secretary-General Li Junhua marked the opening of the Internet Governance Forum in Nairobi. This year's theme is governing the internet in the age of intelligence. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="KEN" markdown="1">
-
-**[IGF 2026, Nairobi: Kenya calls for equitable sharing of indigenous knowledge in AI development](https://techreviewafrica.com/news/8836/igf-2026-nairobi-kenya-calls-for-equitable-sharing-of-indigenous-knowledge-in-ai-development)** — Tech Review Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Kenya told the Internet Governance Forum in Nairobi that AI use of indigenous knowledge needs consent. Holders should take part and share benefits. It is drafting an AI policy and reviewing its data rules. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
+At the Nairobi Internet Governance Forum's opening on 15 December 2026, the UN Secretary-General proposed a global fund for AI capacity. Kenya said Africa must decide whether to consume technology or build and govern its own. Sessions run to 18 December. <span class="bulletin-item__also">*Also under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking) and [AI](#ai).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="MLI" markdown="1">
+<div class="bulletin-item" data-places="GHA XWA" markdown="1">
 
-**[Cyber Citoyenneté : La Campagne vers un million de cyber citoyens lancé par Allaye Guindo](https://www.maliweb.net/technologie/cyber-citoyennete-la-campagne-vers-un-million-de-cyber-citoyens-lance-3122652.html)** — Maliweb, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
+**[Health Minister calls for enhanced regional disease surveillance, data sharing in West Africa](https://3news.com/news/health/health-minister-calls-enhanced-regional-disease-surveillance)** — 3News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-A private initiative in Mali began a training module on digital citizenship on 11 December, for users of the Chine Sougouba app. Topics included disinformation, artificial intelligence and digital law. The organiser, Allaye Guindo, wants to reach a million people. <span class="bulletin-item__also">*Also under [Digital divides](#digital-divides).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="MUS" markdown="1">
-
-**[Circulation routière — Permis de conduire digital : Le MLC accueille favorablement le dispositif Zero-Rating](https://www.lemauricien.com/actualites/societe/circulation-routiere-permis-de-conduire-digital-le-mlc-accueille-favorablement-le-dispositif-zero-rating/725631/)** — Le Mauricien, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
-
-The Mauritius Labour Congress has welcomed the zero-rating of the KOREK! app, which carries the digital driving licence. It asks that police accept a certified photocopy of the licence from drivers without smartphones. <span class="bulletin-item__also">*Also under [Access to services](#access-to-services) and [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
+Ghana's health minister said only Ghana, Liberia and Nigeria had signed the Africa CDC regional data-sharing agreement by 15 December 2026. West Africa has 15 states. He proposed that the rest sign within six months. <span class="bulletin-item__also">*Also under [Data Exchange](#data-exchange).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="ZMB" markdown="1">
+<div class="bulletin-item" data-places="XWA" markdown="1">
 
-**[Can Zambia Code Its Way Out of Low Productivity?](https://zambianeconomist.com/can-zambia-code-its-way-out-of-low-productivity/)** — zambianeconomist.com, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+**[Final Communiqué, Seventieth (70th) Ordinary Session of the ECOWAS Authority of Heads of State and Government](https://www.ecowas.int/final-communique-seventieth-70th-ordinary-session-of-the-ecowas-authority-of-heads-of-state-and-government/)** — ECOWAS Commission, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-A Zambian Economist article argues that AI cannot raise productivity without reliable power, affordable internet, roads and finance. It urges government to apply AI to specific problems, build local skills and show what each project has achieved. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="XAF" markdown="1">
-
-**[Beyond the AI Race: What Africa Really Needs to Govern](https://www.linkedin.com/pulse/beyond-ai-race-what-africa-really-needs-govern-kariuki-mppa-cvx1f/)** — LinkedIn, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-In a LinkedIn essay, Magdalene Kariuki argues that African AI governance should be judged by results in health, farming and public institutions. The essay proposes that regional bodies coordinate infrastructure, standards and data arrangements. It defines sovereignty as the ability to set the terms of technological dependence. <span class="bulletin-item__also">*Also under [AI](#ai) and [Digital sovereignty](#digital-sovereignty).*</span>
+ECOWAS leaders recalled that the regional biometric identity card is a valid travel document. They met in Abuja on 13 December. They also called for the West Africa Police Information System to be fully operational and raised concern about cybercrime. <span class="bulletin-item__also">*Also under [Digital Identity and CRVS](#digital-identity-and-crvs) and [Cybersecurity](#cybersecurity).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="LBY" markdown="1">
+<div class="bulletin-item" data-places="XWA" markdown="1">
 
-**[Advancing human development in Libya through digital transformation and sustainability](https://www.undp.org/libya/press-releases/advancing-human-development-libya-through-digital-transformation-and-sustainability)** — UNDP Libya, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+**[ECOWAS leaders confirm biometric ID for regional travel from January 2027](https://www.biometricupdate.com/202612/ecowas-leaders-confirm-biometric-id-for-regional-travel-from-january-2027)** — Biometric Update, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Libya's General Information Authority and UNDP launched the country's seventh human development report on 14 December 2026, focused on digitalisation. It finds that gaps in connectivity and digital skills can limit who benefits from online services. <span class="bulletin-item__also">*Also under [Digital divides](#digital-divides) and [Connectivity](#connectivity).*</span>
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="GMB SEN" markdown="1">
-
-**[The Sonatel–Monty–Comium Controversy: Is The Gambia’s Digital Sovereignty At Risk? Investment Is Welcome. Regulatory Bypass Is Not!](https://standard.gm/the-sonatel-monty-comium-controversy-is-the-gambias-digital-sovereignty-at-risk-investment-is-welcome-regulatory-bypass-is-not/)** — The Standard, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
+ECOWAS leaders have confirmed that the regional biometric identity card will be accepted at all official border crossings from 1 January 2027. Member states' plans for rolling out national cards are due to the Commission by December 2030. <span class="bulletin-item__also">*Also under [Digital Identity and CRVS](#digital-identity-and-crvs).*</span>
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="LBR" markdown="1">
+<div class="bulletin-item" data-places="LBR XWA" markdown="1">
 
-**[Retired IT Expert Challenges NIR-OeSD Deal](https://www.liberianobserver.com/news/retired-it-expert-challenges-nir-oesd-deal/article_6205e14d-9f91-461a-b925-fe602ce83725.html)** — Liberian Observer, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
+**[ECOWAS Biometric ID to Become Travel Document January 1; Seven Countries Ready, Liberia Left Behind](https://frontpageafricaonline.com/ecowas-biometric-id-to-become-travel-document-january-1-seven-countries-ready-liberia-left-behind/)** — FrontPage Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="NGA" markdown="1">
-
-**[NBA president raises concerns over use of Cybercrimes Act against journalists, Nigerians](https://www.premiumtimesng.com/news/top-news/932444-nba-president-raises-concerns-over-use-of-cybercrimes-act-against-journalists-nigerians.html)** — Premium Times, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
+The ECOWAS biometric identity card becomes a travel document on 1 January 2027, and Liberia is among five members without it. Liberia suspended national ID issuance on 23 June 2025. In November 2026 its House rejected a concession with OeSD International to restart it. <span class="bulletin-item__also">*Also under [Digital Identity and CRVS](#digital-identity-and-crvs).*</span>
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
+<div class="bulletin-item" data-places="XEA" markdown="1">
 
-**[Kenya, Meta explore collaboration to drive digital economy](https://techreviewafrica.com/news/8831/kenya-meta-explore-collaboration-to-drive-digital-economy)** — Tech Review Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+**[EAC and Expertise France Sign Cooperation Agreement to Advance Regional Cybersecurity and Digital Governance](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3717-eac-and-expertise-france-sign-cooperation-agreement-to-advance-regional-cybersecurity-and-digital-governance%20)** — East African Community, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
-
-**[Kenya hosts UN Internet Governance Forum to advance digital opportunities for citizens](https://mfa.go.ke/news/kenya-hosts-un-internet-governance-forum-to-advance-digital-opportunities-for-citizens)** — Ministry of Foreign and Diaspora Affairs, Kenya, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Summarised under [Regional collaboration](#regional-collaboration).
+The East African Community Secretariat and Expertise France have signed a cooperation agreement on cybersecurity and e-governance. It covers a regional cybersecurity strategy, a critical infrastructure protection policy and a digital policy observatory. The EU funds the work. <span class="bulletin-item__also">*Also under [Cybersecurity](#cybersecurity), [Other GovTech and e-Gov](#other-govtech-and-e-gov) and [EU activities](#eu-activities).*</span>
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="GHA" markdown="1">
+<div class="bulletin-item" data-places="BEN" markdown="1">
 
-**[If Nobody Consented to the Experiment, Who Authorised It in Our Name?](https://www.modernghana.com/news/1553526/if-nobody-consented-to-the-experiment-who-authori.html)** — ModernGhana, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+**[Dématérialisation du transport routier : le Bénin généralise la lettre de voiture électronique](https://lanation.bj/messages/dematerialisation-du-transport-routier-le-benin-generalise-la-lettre-de-voiture-electronique)** — La Nation, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="UGA" markdown="1">
-
-**[Five Years of Uganda’s NAPBHR: Progress, Lessons and Priorities for Business and Digital Rights](https://cipesa.org/2026/12/five-years-of-ugandas-napbhr-progress-lessons-and-priorities-for-business-and-digital-rights/)** — CIPESA, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+Benin extended the electronic waybill to all national and international road freight concerned from 14 December 2026. Its land transport agency says the change modernises an existing requirement. The next task is linking it with neighbouring countries' systems. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
+<div class="bulletin-item" data-places="SLE XAF" markdown="1">
 
-**[CA calls for joint approach to shape digital policies as Kenya hosts IGF 2026](https://www.kbc.co.ke/ca-calls-for-joint-approach-to-shape-digital-policies-as-kenya-hosts-igf-2026/)** — KBC, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+**[DG-BREWAH participates in the 16th Smart Africa Council of African Regulators meeting in Nairobi](https://owlpress-sl.com/dg-brewah-participates-in-the-16th-smart-africa-council-of-african-regulators-meeting-in-nairobi/)** — OWLPRESS, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-## Finance
-
-### MoUs and other agreements
-
-<div class="bulletin-item" data-places="KEN XAF" markdown="1">
-
-**[Smart Africa Partners Kenya School of Government to Train 500 Public Officials](https://techafricanews.com/2026/12/14/smart-africa-kenya-school-government-train-500-public-officials/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Smart Africa's Digital Academy and the Kenya School of Government signed a five-year agreement in Nairobi in December 2026. They plan to train 500 public officials in 2027, in areas including digital public infrastructure and artificial intelligence. <span class="bulletin-item__also">*Also under [Training and skills](#training-and-skills).*</span>
+African regulators meeting in Nairobi on 10 and 11 December 2026 approved 18 resolutions on AI, satellites, affordable devices, connectivity and internet governance. Sierra Leone's regulator told the meeting it had not encountered problems with Starlink. Côte d'Ivoire took over the presidency of the Smart Africa regulators' council. <span class="bulletin-item__also">*Also under [Connectivity](#connectivity).*</span>
 
 </div>
 
-### New investments
+<div class="bulletin-item" data-places="XWA" markdown="1">
 
-<div class="bulletin-item" data-places="EGY" markdown="1">
+**[Des experts de la CEDEAO à Cotonou pour harmoniser les normes statistiques](https://www.24haubenin.info/?Des-experts-de-la-CEDEAO-a-Cotonou-pour-harmoniser-les-normes-statistiques=)** — 24 Heures au Bénin, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-**[€100,000 to fuel the next stage of growth for Egyptian start-ups: develoPPP Ventures is entering Egypt](https://www.zawya.com/en/press-release/100000-to-fuel-the-next-stage-of-growth-for-egyptian-start-ups-developpp-ventures-is-entering-egypt-2941220)** — ZAWYA (press release), 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Germany's develoPPP Ventures opened in Egypt with Flat6Labs in December 2026. Selected start-ups can receive EUR 100,000 without giving up equity, provided they match it with private investment. Applications close on 31 December 2026. <span class="bulletin-item__also">*Also under [Innovation ecosystem](#innovation-ecosystem).*</span>
+ECOWAS opened six regional workshops in Cotonou on 15 December 2026 to validate common statistical standards and data governance documents. The workshops run to 20 December. A dashboard of member states' performance is announced from 2027. <span class="bulletin-item__also">*Also under [Standards](#standards).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="NGA" markdown="1">
+<div class="bulletin-item" data-places="UGA XEA" markdown="1">
 
-**[With China's Industrial Bank tower deal, FG advances connectivity to millions, says Permanent Secretary](https://extraordinairepeople.com/2026/12/14/with-chinas-industrial-bank-tower-deal-fg-advances-connectivity-to-millions-perm-sec/)** — Extraordinaire People News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+**[COMESA eyes shared infrastructure to cut Internet costs](https://www.monitor.co.ug/uganda/news/national/comesa-eyes-shared-infrastructure-to-cut-internet-costs-11250432)** — Daily Monitor, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Nigeria's communications ministry and China's Industrial Bank have agreed a deal for at least 1,000 rural tower sites under the NUCAP programme, reported in December 2026. No value, terms or signing date were given. <span class="bulletin-item__also">*Also under [Connectivity](#connectivity) and [China activities](#china-activities).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="MAR" markdown="1">
-
-**[Morocco Lines Up $245 Million for Startups as It Eyes Eightfold Jump in Their Count by 2030](https://www.ecofinagency.com/news-finances/1412-61820-morocco-lines-up-245-million-for-startups-as-it-eyes-eightfold-jump-in-their-count-by-2030)** — Ecofin Agency, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
-
-Morocco plans to make nearly 2.5 billion dirhams (US$245 million) available to fund startups under its Digital Morocco 2030 strategy. Two venture capital funds have made first investments, and the government wants 3,000 recognised startups by 2030. <span class="bulletin-item__also">*Also under [Innovation ecosystem](#innovation-ecosystem).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="EGY ETH MOZ ZAF TZA" markdown="1">
-
-**[European Capital for Rural Networks Arrives With Supplier Conditions](https://techafricanews.com/2026/12/14/european-capital-for-rural-networks-arrives-with-supplier-conditions/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-Tech Africa News analyses Vodafone's €433 million European loan and grant package, announced on 1 December, for networks in five African countries. The financed rollout names Ericsson and Nokia as suppliers. The article asks whether that dependence will raise costs over the equipment's life. <span class="bulletin-item__also">*Also under [Connectivity](#connectivity).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="CIV" markdown="1">
-
-**[#AUTONOMIEFINANCIÈRE DES COLLECTIVITÉS | LA DGDDL LANCE LE PROJET SIKA LOCAL](http://dgddl.gouv.ci/affiche_actualite?actu=529)** — DGDDL, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
-
-Côte d'Ivoire's decentralisation directorate launched SIKA LOCAL in December 2026 to raise commune revenue through electronic tax collection. The programme with UNDP covers eight local authorities and carries US$3 million from the UN Joint SDG Fund. <span class="bulletin-item__also">*Also under [Digital Payments and Fintech](#digital-payments-and-fintech) and [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
-
-</div>
-
-## ICT Infrastructure
-
-### Connectivity
-
-<div class="bulletin-item" data-places="TZA MDG SEN TGO COM" markdown="1">
-
-**[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
-
-Yas Group has signed Whale Cloud to modernise its operations and business support systems, as reported in December 2026. The work covers Tanzania, Madagascar, Senegal, Togo and Comoros, as well as Wananchi Group. No contract value was given. <span class="bulletin-item__also">*Also under [ICT Industry](#ict-industry).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="ZAF" markdown="1">
-
-**[WhatsApp wobbles while Meta’s status page shrugs](https://www.itweb.co.za/article/whatsapp-wobbles-while-metas-status-page-shrugs/kYbe97XbBJRqAWpG)** — ITWeb South Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-Outage trackers recorded problems with WhatsApp and other Meta services on 14 December, including reports from South Africa's main cities. Meta's status page listed faults only in some business products.
-
-</div>
-
-<div class="bulletin-item" data-places="XAF" markdown="1">
-
-**[Unlocking catalytic capital: DFC’s strategy for Africa’s value chains and infrastructure](https://platformafrica.com/2026/12/14/unlocking-catalytic-capital-dfcs-strategy-for-africas-value-chains-and-infrastructure/)** — Platform Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Caroline Vik of the US International Development Finance Corporation set out its African priorities: supply chains, strategic sectors and trade infrastructure. Data centres, subsea cables and fibre from trusted vendors are among them. The agency says it has committed more than $14 billion across the continent. <span class="bulletin-item__also">*Also under [US / hyperscaler activities](#us-hyperscaler-activities) and [Data Storage](#data-storage).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="GHA" markdown="1">
-
-**[Telecel Ghana eyes stronger 2026 after GH¢1bn profit in 2025 – CEO](https://b2bgh.com/telecel-ghana-eyes-stronger-2026-after-gh%c2%a21bn-profit-in-2025-ceo/)** — B&FT Online, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-Telecel Ghana's chief executive reported a first annual profit of about GH¢1 billion for 2025. He plans to raise network investment by about 150 per cent in 2026, and the company must roll out 5G by March 2027. <span class="bulletin-item__also">*Also under [ICT Industry](#ict-industry) and [Digital Payments and Fintech](#digital-payments-and-fintech).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="BFA" markdown="1">
-
-**[Retransmission en direct du défilé du 11 décembre 2026 : le RESINA, une illustration de la souveraineté numérique du Burkina Faso](https://www.infomobileduzandoma.net/2026/12/14/retransmission-en-direct-du-defile-du-11-decembre-2026-le-resina-une-illustration-de-la-souverainete-numerique-du-burkina-faso/)** — Info Mobile du Zandoma, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
-
-Burkina Faso's digital ministry says the national broadcaster carried the 11 December parade live over the government's own fibre network, RESINA. The broadcast did not use mobile networks. The ministry presents this as an example of digital sovereignty. <span class="bulletin-item__also">*Also under [Digital sovereignty](#digital-sovereignty).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="NGA" markdown="1">
-
-**[Nigeria’s National Theatre, where the Internet stops](https://techcabal.com/2026/12/14/the-national-theatre-without-internet/)** — TechCabal, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-Lagos's National Theatre reopened in October 2025 after restoration but still lacks dependable internet indoors, TechCabal reports. Engineers argue that the National Building Code should require ducts and space for telecoms equipment.
-
-</div>
-
-<div class="bulletin-item" data-places="DZA LBY TCD MLI NER" markdown="1">
-
-**[Le Sahel cherche de nouvelles routes internet vers la mer](https://www.latribune.fr/article/afrique/32000289863830/le-sahel-cherche-de-nouvelles-routes-internet-vers-la-mer)** — La Tribune Afrique, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
-
-La Tribune Afrique reported in December 2026 on new internet routes from the Sahel to the Mediterranean. Niger and Algeria linked their fibre networks in October 2026, and the Niger to Chad segment passed provisional technical acceptance in December. That segment could give Chadian operators another route once it is in service. <span class="bulletin-item__also">*Also under [Digital sovereignty](#digital-sovereignty).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="ZWE" markdown="1">
-
-**[Econet Group connects nearly 800 schools, universities to free Wi-Fi, expanding access to digital learning](https://dailynews.co.zw/econet-group-connects-nearly-800-schools-universities-to-free-wi-fi-expanding-access-to-digital-learning/)** — dailynews.co.zw, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
-
-Econet Group companies have connected close to 800 Zimbabwean schools and universities to free internet, according to a December 2026 report. Liquid Intelligent Technologies accounts for 689 schools and targets 750 by June 2027. <span class="bulletin-item__also">*Also under [Access to services](#access-to-services).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="MUS" markdown="1">
-
-**[Cyclones, inondations... : Maurice veut prévenir la population directement sur les téléphones](https://www.agenceecofin.com/actualites-numerique/1412-144391-cyclones-inondations--maurice-veut-prevenir-la-population-directement-sur-les-telephones)** — Agence Ecofin, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
-
-Mauritius began testing cell broadcast disaster alerts to mobile phones on 11 December 2026. India is supplying the software free and granting 120 million Mauritian rupees for capital costs. The National Audit Office's 2023-24 report gave no indication that work on the broadcast centre had been carried out by July 2024. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov) and [India activities](#india-activities).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="DZA" markdown="1">
-
-**[Convention-cadre entre Djezzy et Nesda pour promouvoir l'inclusion numérique des microentreprises](https://news.radioalgerie.dz/fr/node/101484)** — Radio Algérienne, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
-
-Algeria's operator Djezzy and the entrepreneurship agency NESDA signed a framework agreement on 14 December 2026. It offers microenterprises connectivity and cloud services, and access to Djezzy's subcontracting. <span class="bulletin-item__also">*Also under [Access to services](#access-to-services).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="TCD" markdown="1">
-
-**[Batha: fibre now links Ngoura, Ati and Oum-Hadjer](https://manara.td/batha-la-fibre-optique-relie-desormais-ngoura-ati-et-oum-hadjer/)** — manara.td, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
-
-Chad took administrative reception of a new fibre line in December 2026. The 405 km line links Ngoura, Ati and Oum-Hadjer in Batha province.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="NGA" markdown="1">
-
-**[With China's Industrial Bank tower deal, FG advances connectivity to millions, says Permanent Secretary](https://extraordinairepeople.com/2026/12/14/with-chinas-industrial-bank-tower-deal-fg-advances-connectivity-to-millions-perm-sec/)** — Extraordinaire People News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-Summarised under [New investments](#new-investments).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="UGA" markdown="1">
-
-**[Who should control Uganda's digital backbone? The unresolved question behind the UTel-Rowad deal](https://publicisteastafrica.com/who-should-control-ugandas-digital-backbone-the-unresolved-question-behind-the-utel-rowad-deal/)** — publicisteastafrica.com, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="COD" markdown="1">
-
-**[Transformation numérique : Félix Tshisekedi promet plus de 11.000 km de fibre optique et confirme l’arrivée de la 5G en RDC](https://numerico.cd/fr/article/transformation-numerique-felix-tshisekedi-promet-plus-de-11-000-km-de-fibre-opti)** — Numerico.cd, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="MOZ" markdown="1">
-
-**[INCM ganha poderes para desligar serviços de telefonia e internet em casos de emergências graves](https://opais.co.mz/incm-ganha-poderes-para-desligar-servicos-de-telefonia-e-internet-em-casos-de-emergencias-graves/)** — O País, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="DZA NGA NER TCD MLI MRT CMR BFA BEN SEN SDN CAF" markdown="1">
-
-**[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
-
-Summarised under [Regional collaboration](#regional-collaboration).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="EGY ETH MOZ ZAF TZA" markdown="1">
-
-**[European Capital for Rural Networks Arrives With Supplier Conditions](https://techafricanews.com/2026/12/14/european-capital-for-rural-networks-arrives-with-supplier-conditions/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-Summarised under [New investments](#new-investments).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="UGA XEA" markdown="1">
-
-**[East African ICT Infrastructure Plans Stalled by Implementation, Tax Differences](https://nilepost.co.ug/businesses/394872/east-african-ict-infrastructure-plans-stalled-by-implementation-tax-differences)** — nilepost.co.ug, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
-
-Summarised under [Regional collaboration](#regional-collaboration).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="XEA XSA" markdown="1">
-
-**[COMESA Urges Innovative Financing for Digital Connectivity Across Eastern and Southern Africa](https://sableafrica.com/comesa-urges-innovative-financing-for-digital-connectivity-across-eastern-and-southern-africa/)** — Sable, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
-
-Summarised under [Regional collaboration](#regional-collaboration).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="MOZ" markdown="1">
-
-**[AR aprova revisão da Lei das Telecomunicações](https://mznews.co.mz/ar-aprova-revisao-da-lei-das-telecomunicacoes/)** — MZNews, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="LBY" markdown="1">
-
-**[Advancing human development in Libya through digital transformation and sustainability](https://www.undp.org/libya/press-releases/advancing-human-development-libya-through-digital-transformation-and-sustainability)** — UNDP Libya, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
-
-Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
-
-</div>
-
-### Data Storage
-
-<div class="bulletin-item" data-places="" markdown="1">
-
-**[What U.S.-Taiwan Export-Control Alignment Means for AI Compute](https://www.justsecurity.org/167262/washington-taiwan-export-control-ai-chips/)** — Just Security, 14 December 2026
-
-A Just Security analysis says US controls now address both where advanced AI chips go and who rents their computing power remotely. Taiwan has committed to align with US rules, but its draft bill covers only shipments. The author argues that it should cover rental too. <span class="bulletin-item__also">*Also under [US / hyperscaler activities](#us-hyperscaler-activities), [China activities](#china-activities) and [AI](#ai).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="MOZ" markdown="1">
-
-**[Vodacom Mozambique launches VodaCloud for local data hosting](https://techreviewafrica.com/news/8835/vodacom-mozambique-launches-vodacloud-for-local-data-hosting)** — Tech Review Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
-
-Vodacom Mozambique has launched VodaCloud, a service that hosts organisations' data inside the country. Huawei is its technology partner.
-
-</div>
-
-<div class="bulletin-item" data-places="AGO" markdown="1">
-
-**[Novas plataformas tecnológicas reforçam oportunidades na economia digital angolana](https://press.digi.ao/artigo/novas-plataformas-tecnologicas-reforcam-oportunidades-na-economia-digital-angolana/)** — DigiPress, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
-
-Angola's telecommunications ministry and its information society institute, INFOSI, set 15 December 2026 to launch Observa+ Comercial and Angola Cloud. The first is meant to let start-ups, universities and researchers build services on satellite data. <span class="bulletin-item__also">*Also under [Geospatial data](#geospatial-data) and [Innovation ecosystem](#innovation-ecosystem).*</span>
+COMESA is building a mapping tool for laying fibre alongside roads, railways and power lines. An official told a Kampala workshop about a US$2.4 billion World Bank fund. Over 15 countries could benefit, subject to eligibility. <span class="bulletin-item__also">*Also under [Connectivity](#connectivity).*</span>
 
 </div>
 
 <div class="bulletin-item" data-places="MUS XAF" markdown="1">
 
-**[Investors have choices: what it will take to draw American and Gulf capital into Africa](https://platformafrica.com/2026/12/14/investors-have-choices-what-it-will-take-to-draw-american-and-gulf-capital-into-africa/)** — Platform Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+**[AFRINIC CEO appointment: Mike Silber still needs Board action](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ceo-appointment-17-days)** — BTW Media, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-A summit panel in Mauritius on 9 December discussed how to draw American and Gulf investment into Africa. Mauritius's junior finance minister pitched the country as a host for AI data and cybersecurity centres serving the continent. Speakers also disagreed on whether stablecoins would ease cross-border payments. <span class="bulletin-item__also">*Also under [AI](#ai) and [Digital Payments and Fintech](#digital-payments-and-fintech).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="AGO" markdown="1">
-
-**[Inaugurado Centro de Dados do Sistema Nacional de Informação Antecipada de passageiros](https://rna.ao/rna.ao/2026/12/14/inaugurado-centro-de-dados-do-sistema-nacional-de-informacao-antecipada-de-passageiros/)** — Rádio Nacional de Angola, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
-
-Angola has opened a data centre for advance passenger information at Luanda's new international airport. The Transport Minister put the investment at about USD 10 million. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
+A Mauritius Supreme Court judgment of 14 December 2026 says AFRINIC's board must still formally appoint a chief executive. Mike Silber was named chief executive designate in August, to start on 1 January 2027. BTW Media argues that the designation is not the appointment the constitution requires.
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="EGY" markdown="1">
+<div class="bulletin-item" data-places="MUS GHA XAF" markdown="1">
 
-**[«الحكومة المصرية» تستهدف إطلاق الاستراتيجية الوطنية لمراكز البيانات خلال الربع الأول من 2027](https://fintechgate.net/260096)** — FintechGate, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+**[AFRINIC board vote drew 484 of over 2,000 members, judgment says](https://newsghana.com.gh/afrinic-board-vote-drew-484-of-over-2000-members-judgment-says/)** — NewsGhana, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+A Mauritius judgment ending AFRINIC's receivership records that 484 members voted in the September 2025 board election. The registry has over 2,000 resource members. Cloud Innovation appealed on 15 December 2026, and the appeal court has not ruled on whether that stays the judgment.
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="ZAF KEN NGA XSS" markdown="1">
+<div class="bulletin-item" data-places="XAF" markdown="1">
 
-**[What it will take to scale Africa’s cloud adoption](https://www.itweb.co.za/article/what-it-will-take-to-scale-africas-cloud-adoption/lwrKxq3YpGK7mg1o)** — ITWeb South Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
+**[AFRINIC 2027 Budget: 93% Lower on Paper](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2027-budget-fell-93-percent)** — BTW Media, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+BTW Media disputes a reading that AFRINIC's 2027 budget cuts operating costs by 93%. The US$4,245,831 total includes a US$4 million contribution, leaving US$245,831 once it is excluded. The outlet says the two years are not comparable and asks for a line-by-line reconciliation. <span class="bulletin-item__also">*Also under [Standards](#standards).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="NGA XAF" markdown="1">
+
+**[African Customs leaders prescribe 8 priorities to expedite cross-border trade](https://africacommoditiesreport.com/2026/12/15/african-customs-leaders-prescribe-8-priorities-to-expedite-cross-border-trade/)** — Africa Commodities Report, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+A customs conference in Abuja closed with eight priorities for trade under the AfCFTA. They include working one-stop border posts, interoperable customs systems and timely exchange of cargo and transit data. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="MUS XAF" markdown="1">
+
+**[Address - AfricaNenda Foundation SIIPS 2026 Report launch](https://www.bis.org/speeches/20261215-address-africanenda-foundation-siips-2026-report-launch)** — Bank for International Settlements, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The Bank of Mauritius Governor said instant payments must next serve users better and connect across borders. The speech was given on 19 November at the SIIPS 2026 report launch. It warned that fragmented rules would recreate market fragmentation in digital form. <span class="bulletin-item__also">*Also under [Digital Payments and Fintech](#digital-payments-and-fintech).*</span>
+
+</div>
+
+### Standards
+
+<div class="bulletin-item" data-places="XGL" markdown="1">
+
+**[Digital Public Goods for Crisis Response](https://content.digitalpublicgoods.net/Digital_Public_Goods_for_Crisis_Response_5ab2090d13.pdf)** — Digital Public Goods Alliance, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+The Digital Public Goods Alliance published a report in December 2026 on using digital public goods in crisis response. It sets out a framework for identifying which tools are suited to that work.
+
+</div>
+
+<div class="bulletin-item" data-places="KEN XGL" markdown="1">
+
+**[Council of Europe at the Internet Governance Forum in Nairobi](https://www.coe.int/de/web/portal/-/council-of-europe-at-the-internet-governance-forum-in-nairobi)** — Council of Europe, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+The Council of Europe said in December 2026 that it is holding sessions at the Internet Governance Forum in Nairobi. They cover its AI convention, its data protection Convention 108 and how to criminalise AI-generated child sexual abuse material. <span class="bulletin-item__also">*Also under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="XGL" markdown="1">
+
+**[A Framework for Digital Public Goods in Crisis Response](https://www.digitalpublicgoods.net/blog/dpgs-4-crisis-response)** — Digital Public Goods Alliance, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+A Digital Public Goods Alliance article of December 2026 proposes a collection of digital public goods for crisis response. Tools would need to pass four tests, starting with the existing open standard and then relevance and readiness for emergencies.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="LBY" markdown="1">
+
+**[Libya accedes to UN Convention on Negotiable Cargo Documents (‘‘Accra Convention’’)](https://libyaherald.com/2026/12/libya-accedes-to-un-convention-on-negotiable-cargo-documents-accra-convention/)** — Libya Herald, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="RWA" markdown="1">
+
+**[Good startup data starts with clear rules](https://cenfri.org/articles/good-startup-data-starts-with-clear-rules/)** — Cenfri, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="XWA" markdown="1">
+
+**[Des experts de la CEDEAO à Cotonou pour harmoniser les normes statistiques](https://www.24haubenin.info/?Des-experts-de-la-CEDEAO-a-Cotonou-pour-harmoniser-les-normes-statistiques=)** — 24 Heures au Bénin, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 Summarised under [Regional collaboration](#regional-collaboration).
 
@@ -1087,7 +619,411 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 <div class="bulletin-item bulletin-item--xref" data-places="XAF" markdown="1">
 
-**[Unlocking catalytic capital: DFC’s strategy for Africa’s value chains and infrastructure](https://platformafrica.com/2026/12/14/unlocking-catalytic-capital-dfcs-strategy-for-africas-value-chains-and-infrastructure/)** — Platform Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+**[AFRINIC 2027 Budget: 93% Lower on Paper](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2027-budget-fell-93-percent)** — BTW Media, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="bulletin-item" data-places="MAR" markdown="1">
+
+**[الذكاء الاصطناعي والشغل .. الصديقي يعدد مخاطر الإقصاء وتركيز الثروة](https://www.hespress.com/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%88%d8%a7%d9%84%d8%b4%d8%ba%d9%84-%d8%a7%d9%84%d8%b5%d8%af%d9%8a%d9%82%d9%8a-%d9%8a%d8%b9%d8%af%d8%af-1856170.html)** — Hespress, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+Abdeslam Seddiki, a former Moroccan employment minister, warned at a December 2026 seminar in Nador that AI could widen economic and social gaps. A small group of institutions controls data, computing and advanced models, he said. He called for lifelong learning. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="EGY" markdown="1">
+
+**[اتصالات النواب: البرلمان نبض الشارع ولن نتهاون مع أى تقصير فى خدمات الاتصالات](https://www.youm7.com/story/2026/12/15/اتصالات-النواب-البرلمان-نبض-الشارع-ولن-نتهاون-مع-أى-تقصير/7656576)** — Youm7, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+Egypt's House ICT committee said it will call the communications minister and telecom companies to account for poor service. It met on 15 December on weak mobile and internet coverage in Beheira and Dakahlia. <span class="bulletin-item__also">*Also under [Connectivity](#connectivity).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="MUS" markdown="1">
+
+**[Mauritius’ Davos Moment](https://www.mauritiustimes.com/mt/mauritius-davos-moment/)** — Mauritius Times, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
+
+A Mauritius Times opinion piece calls the US-Africa Business Summit the country's Davos moment. It points to Google career certificates, work with Meta on online safety and a government plan to host African governments' data. <span class="bulletin-item__also">*Also under [US / hyperscaler activities](#us-hyperscaler-activities) and [Training and skills](#training-and-skills).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="CMR" markdown="1">
+
+**[Marguerite Fonkwen Atanga : « La responsabilité d’une décision bancaire ne saurait être transférée à un algorithme »](https://leconomie.info/article/marguerite-fonkwen-atanga-la-responsabilite-dune-decision-bancaire-ne-saurait-etre-transferee-a-un-algorithme)** — Le quotidien L'Economie, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+Marguerite Fonkwen Atanga, a veteran of Cameroon's banking sector, says boards and senior management must stay answerable for AI-assisted decisions. She says AI strengthens fraud detection and compliance checks but adds cyber and technology-dependence risks. <span class="bulletin-item__also">*Also under [AI](#ai) and [Cybersecurity](#cybersecurity).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="LBY" markdown="1">
+
+**[Libya launches 7th National Human Development Report (Human Development in the Digital Era)](https://libyaherald.com/2026/12/libya-launches-7th-national-human-development-report-human-development-in-the-digital-era/)** — Libya Herald, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+
+Libya's General Information Authority and the UN Development Programme launched the country's seventh National Human Development Report, reported in December 2026. Its theme is human development in the digital era.
+
+</div>
+
+<div class="bulletin-item" data-places="KEN XAF" markdown="1">
+
+**[Kenya: UN Internet Talks Open in Kenya With Most Africans Still Offline](https://allafrica.com/stories/202612150209.html)** — Radio France Internationale (allAfrica), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+More than half of people in sub-Saharan Africa remain offline, as delegates meet in Nairobi for the Internet Governance Forum. The International Telecommunication Union puts internet use in its Africa region at 42%, against 76% worldwide. Data and smartphone costs are among the barriers. <span class="bulletin-item__also">*Also under [Connectivity](#connectivity) and [Digital divides](#digital-divides).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="KEN" markdown="1">
+
+**[Kenya, UN demand bigger African role in shaping global AI rules](https://capitalfm.africa/kenyaun-demand-bigger-african-role-in-shaping-global-ai-rules/)** — Capital FM, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+At the Internet Governance Forum in Nairobi, Kenya's ICT minister William Kabogo and the UN urged African countries to help shape global AI rules. Kabogo said Africans should build, own and regulate the technology rather than only consume it. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="KEN" markdown="1">
+
+**[IGF 2026 Youth Summit Seeks AI Governance Seats](https://www.kictanet.or.ke/igf-2026-youth-summit-ai-governance/)** — KICTANet, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Young delegates at the Internet Governance Forum in Nairobi asked in December 2026 for a share in AI governance decisions, not just consultation on drafts. A regional lawmaker said East African Community states have agreed AI guidelines. None has passed an AI law. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="KEN XGL" markdown="1">
+
+**[IGF 2026 launches its first Government Dialogue](https://dig.watch/updates/igf-2026-first-government-dialogue)** — Digital Watch Observatory, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+The Internet Governance Forum held its first Government Dialogue in Nairobi on 14 December 2026. Participants said responsibility for the digital space is shared but not equal. Proposals included government focal points for the forum and links to the UN Global Dialogue on AI Governance.
+
+</div>
+
+<div class="bulletin-item" data-places="KEN XGL" markdown="1">
+
+**[IGF 2026 Keynote Speech: Multistakeholderism in the Age of Intelligence](https://www.internetsociety.org/news/speeches/2026/igf-2026-keynote-speech-multistakeholderism-in-the-age-of-intelligence/)** — Internet Society, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+The Internet Society's keynote at the Nairobi Internet Governance Forum in December 2026 argued for shared control. No single group should govern alone in the AI era. It said AI depends on a safe, accessible Internet and urged support for the forum's long-term future. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="RWA" markdown="1">
+
+**[How AI could help investigators track down illicit wealth](https://www.newtimes.co.rw/article/41218/news/technology/how-ai-could-help-investigators-track-down-illicit-wealth)** — The New Times, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Rwanda opened a regional meeting in Kigali on 14 December on using AI and digital tools to recover illicit assets. The justice minister urged investment in such tools alongside stronger legal frameworks. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="ZAF" markdown="1">
+
+**[Giant Joburg data centre faces late challenge from residents](https://techcentral.co.za/chartwell-data-centre-late-appeals/289643/)** — TechCentral, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+The Gauteng environment department says authorisation for the Chartwell data centre is suspended while it considers a late appeal. It had granted the authorisation to Maccon Investment Holdings on 17 September 2026. <span class="bulletin-item__also">*Also under [Data Storage](#data-storage).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="KEN" markdown="1">
+
+**[Bright, Bold, and Digital: The Gen Alpha that Is](https://www.kictanet.or.ke/bright-bold-and-digital-the-gen-alpha-that-is/)** — KICTANet, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Children at a technology festival in Nairobi adopted a declaration on AI on 13 December 2026, KICTANet reported. It is due to be taken to the youth track of the Internet Governance Forum. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="GHA" markdown="1">
+
+**[Bagbin faults Sam George over alleged directive to defer parliamentary committee meeting with MTN, NCA](https://www.myjoyonline.com/bagbin-faults-sam-george-over-alleged-directive-to-defer-parliamentary-committee-meeting-with-mtn-nca/)** — MyJoyOnline, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Ghana's Speaker of Parliament said the communications minister has no power to stop agencies answering a committee invitation. His remarks followed an allegation that the minister had deferred a meeting with MTN Ghana and the regulator. <span class="bulletin-item__also">*Also under [Connectivity](#connectivity).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="KEN" markdown="1">
+
+**[AI key to accelerating Kenya’s development agenda, PS Isaboke](https://www.kenyanews.go.ke/ai-key-to-accelerating-kenyas-development-agenda-ps-isaboke/)** — Kenya News Agency, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Stephen Isaboke, a Kenyan principal secretary, called in December 2026 for international cooperation so that AI helps meet development goals. He spoke as the Internet Governance Forum opened in Nairobi. AI benefits depend, he said, on joint action by governments, companies and others. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="KEN XGL" markdown="1">
+
+**[AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi](https://news.un.org/en/story/2026/12/1169005)** — UN News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+UN Secretary-General António Guterres told the Internet Governance Forum in Nairobi that AI is outpacing existing rules. Developing countries, he said, need real representation in shaping guardrails. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="NAM" markdown="1">
+
+**[AI For Me: What If Keeping Up with AI is the Wrong Ambition?](https://www.namibian.com.na/ai-for-me-what-if-keeping-up-with-ai-is-the-wrong-ambition/)** — The Namibian, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a>
+
+A columnist in The Namibian argued in December 2026 that AI users should start from their own goals rather than try to follow every new tool. The writer urged Namibians to use it thoughtfully towards the future they want. <span class="bulletin-item__also">*Also under [AI](#ai) and [Literacy](#literacy).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="NGA" markdown="1">
+
+**[32 days to the polls: Is Nigeria’s election tech ready for 2027?](https://techcabal.com/2026/12/15/is-nigerias-election-tech-ready-for/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Election-analytics firm Mundux alleged that metadata had been stripped from every result sheet uploaded to INEC's portal during the 28 November mock exercise. TechCabal could not verify the claim, and INEC had given no public reason. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="NGA" markdown="1">
+
+**[2027 Polls: Crisis Centre Frets over Spike in Violence, Digital Manipulation, Others](https://www.thisdaylive.com/2026/12/15/2027-polls-crisis-centre-frets-over-spike-in-violence-digital-manipulation-others/)** — ThisDay, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Nigeria's Centre for Crisis Communication flagged 758 false, manipulated or disputed posts from 559 accounts in a review covering 1 to 12 December 2026. It warned that online hostility could turn into violence around the 2027 election.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="KEN XGL" markdown="1">
+
+**[Internet Governance Forum opens in Nairobi, marking new chapter in global digital cooperation](https://www.un.org/en/desa/internet-governance-forum-opens-in-nairobi-marking-new-chapter-in-global-digital-cooperation)** — UN DESA, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
+
+**[IGF 2026 Opens in Nairobi as Permanent Forum](https://www.kictanet.or.ke/igf-2026-nairobi-opens-permanent-forum/)** — KICTANet, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="MLI" markdown="1">
+
+**[Face aux menaces hybrides : Devoir et responsabilité citoyenne](https://lessor.ml/posts/face-aux-menaces-hybrides-devoir-et-responsabilite-citoyenne-6b21222e3ce5c)** — L'Essor, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="KEN XGL" markdown="1">
+
+**[Council of Europe at the Internet Governance Forum in Nairobi](https://www.coe.int/de/web/portal/-/council-of-europe-at-the-internet-governance-forum-in-nairobi)** — Council of Europe, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Summarised under [Standards](#standards).
+
+</div>
+
+## Finance
+
+### New investments
+
+<div class="bulletin-item" data-places="ZMB" markdown="1">
+
+**[Zambia to invest K8.7 million in UNZA AI hub](https://www.lusakatimes.com/2026/12/15/zambia-to-invest-k8-7-million-in-unza-ai-hub/)** — Lusaka Times, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Zambia is to set up an AI innovation hub at the University of Zambia at a cost of K8.7 million. The Zambia National Service and UNDP signed a letter of agreement. The report does not say who funds the work. <span class="bulletin-item__also">*Also under [AI](#ai) and [Innovation ecosystem](#innovation-ecosystem).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="CPV" markdown="1">
+
+**[Portugal lança linha de crédito de 100 ME para investimento em Cabo Verde](https://expressodasilhas.cv/economia/2026/12/15/portugal-lanca-linha-de-credito-de-100-me-para-investimento-em-cabo-verde/105953)** — Expresso das Ilhas, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a>
+
+Portugal is launching a €100 million credit line for business investment in Cape Verde, announced in December 2026. The digital economy is among the target sectors. The state guarantees up to 70%, and Banco Português de Fomento operates the line.
+
+</div>
+
+<div class="bulletin-item" data-places="ETH" markdown="1">
+
+**[L'éthiopienne Yasu Express lève 1,2 million $ pour la logistique urbaine](https://www.wearetech.africa/fr/fils/breves/breves-simple/lethiopienne-yasu-express-leve-1-2-million-pour-la-logistique-urbaine)** — wearetech.africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+
+Ethiopian start-up Yasu Express has raised US$1.2 million for last-mile delivery to online sellers. It starts in Addis Ababa, using electric motorbikes and telebirr payment on delivery. <span class="bulletin-item__also">*Also under [Innovation ecosystem](#innovation-ecosystem) and [Digital Payments and Fintech](#digital-payments-and-fintech).*</span>
+
+</div>
+
+## ICT Infrastructure
+
+### Connectivity
+
+<div class="bulletin-item" data-places="COM" markdown="1">
+
+**[Une troisième liaison pour «améliorer la bande passante»](https://alwatwan.net/societe/une-troisième-liaison-pour-«améliorer-la-bande-passante».html)** — Al-Watwan, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
+
+Comores Telecom has announced a third 10 Gbit/s international link, taking capacity from 20 to 30 Gbit/s. Technicians had reported saturation at peak hours. The company says all three links will carry traffic at once.
+
+</div>
+
+<div class="bulletin-item" data-places="TGO" markdown="1">
+
+**[Togo’s Incoming International Mobile Call Traffic Drops 45% in One Year](https://www.togofirst.com/en/telecom/1512-20971-togo-s-incoming-international-mobile-call-traffic-drops-45-in-one-year)** — Togo First, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
+
+Incoming international call traffic on Togo's mobile networks fell 45.4% in the year to the third quarter of 2026, to 34.08 million minutes. Average daily mobile data use per subscriber rose 67% to 142 MB. The figures come from the regulator, ARCEP.
+
+</div>
+
+<div class="bulletin-item" data-places="GHA" markdown="1">
+
+**[Telecom operators bear cost of relocating fibre affected by road projects – Chamber CEO](https://www.myjoyonline.com/telecom-operators-bear-cost-of-relocating-fibre-affected-by-road-projects-chamber-ceo/)** — MyJoyOnline, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Ghana's telecom operators pay to move fibre displaced by road works and get no compensation for cuts, their chamber's chief executive said. The government has committed only in principle to putting ducts in new roads.
+
+</div>
+
+<div class="bulletin-item" data-places="TCD" markdown="1">
+
+**[Tchad Connexion 2030 : la BAD réaffirme son engagement aux côtés du Tchad pour accélérer le développement numérique](https://portail.td/tchad-connexion-2030-la-bad-reaffirme-son-engagement-aux-cotes-du-tchad-pour-accelerer-le-developpement-numerique/)** — Portail de la Renaissance du Tchad, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+
+Chad's telecoms minister said in December 2026 that 905 km of fibre-optic cable has been built. He credited support from the African Development Bank and the World Bank and said the network must be maintained.
+
+</div>
+
+<div class="bulletin-item" data-places="AGO" markdown="1">
+
+**[Spotlight: How Angola Is Building One of Africa's Most Productive Space Programmes](https://spaceinafrica.com/2026/12/15/spotlight-how-angola-is-building-one-of-africas-most-productive-space-programmes/)** — Space in Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+
+Space in Africa traces Angola's space programme since the loss of its first satellite, AngoSat-1. All C-band capacity on its successor, AngoSat-2, has been sold. An Earth observation satellite, ANGEO-1, is being built in Toulouse. <span class="bulletin-item__also">*Also under [Technical Capacity](#technical-capacity) and [Geospatial data](#geospatial-data).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="ZWE XSA" markdown="1">
+
+**[Southern Africa’s digital expansion collides with high mobile data costs](https://techcabal.com/2026/12/15/zimbabwe-data-price-africa-internet-gap/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Zimbabwe's government is investigating why 1GB of mobile data costs $5.10, against a $0.99 average in Africa's ten cheapest markets. A cross-ministerial committee will examine taxes, power and infrastructure charges. Operators cite a 35% tax burden. <span class="bulletin-item__also">*Also under [Digital divides](#digital-divides).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="GHA" markdown="1">
+
+**[MTN Ghana announces plans to compensate customers affected by December 9 network disruption](https://www.myjoyonline.com/mtn-ghana-announces-plans-to-compensate-customers-affected-by-december-9-network-disruption/)** — MyJoyOnline, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+MTN Ghana said on 14 December 2026 that it will give relief to customers affected by the 9 December network disruption. The telecoms regulator had directed it to do so. Details are not yet final, and the company again ruled out a cyber-attack.
+
+</div>
+
+<div class="bulletin-item" data-places="COM" markdown="1">
+
+**[Comores telecom La nouvelle équipe annonce I «une baisse des charges» et un investissement de «29%»](https://alwatwan.net/societe/comores-telecom-la-nouvelle-équipe-annonce-i-«une-baisse-des-charges»-et-un-investissement-de-«29».html)** — Al-Watwan, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
+
+Comores Telecom said on 12 December 2026 that investment reached 29% in 2026, up from 11% in 2025. The operator claimed coverage of 90% of habitable territory. It is also acquiring a third international link.
+
+</div>
+
+<div class="bulletin-item" data-places="SYC" markdown="1">
+
+**[Beyond the reach of mobile towers: Airtel launches Starlink satellite-to-mobile service in Seychelles](https://www.seychellesnewsagency.com/articles/22819/beyond-the-reach-of-mobile-towers-airtel-launches-starlink-satellite-to-mobile-service-in-seychelles)** — Seychelles News Agency, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a>
+
+Airtel has launched Starlink satellite-to-mobile service in Seychelles at SCR45 a month. Compatible phones can send texts and use selected apps beyond the reach of mobile masts.
+
+</div>
+
+<div class="bulletin-item" data-places="EGY" markdown="1">
+
+**[Ayman Gaber: EGP 18.1 Billion Infrastructure Investment Reinforces Vodafone Egypt's 5G Leadership and Supports AI](https://www.technotime.net/19458)** — Techno Time, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+Vodafone Egypt's sustainability report puts infrastructure investment at EGP 18.1 billion in the 2025-26 financial year. It reports more than 4,000 5G sites and 4G coverage of 98.79% of the population. <span class="bulletin-item__also">*Also under [Data Storage](#data-storage) and [AI](#ai).*</span>
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="EGY" markdown="1">
+
+**[اتصالات النواب: البرلمان نبض الشارع ولن نتهاون مع أى تقصير فى خدمات الاتصالات](https://www.youm7.com/story/2026/12/15/اتصالات-النواب-البرلمان-نبض-الشارع-ولن-نتهاون-مع-أى-تقصير/7656576)** — Youm7, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="UGA XEA" markdown="1">
+
+**[Uganda and COMESA Call for Innovative Financing and Regional Cooperation to Expand Digital Connectivity](https://www.comesa.int/uganda-and-comesa-call-for-innovative-financing-and-regional-cooperation-to-expand-digital-connectivity/)** — COMESA, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="COD" markdown="1">
+
+**[RDC : fibre optique, 5G, IA… Félix Tshisekedi précise ses ambitions numériques](https://www.wearetech.africa/fr/fils/actualites/tech/rdc-fibre-optique-5g-ia-felix-tshisekedi-precise-ses-ambitions-numeriques)** — wearetech.africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="KEN XAF" markdown="1">
+
+**[Kenya: UN Internet Talks Open in Kenya With Most Africans Still Offline](https://allafrica.com/stories/202612150209.html)** — Radio France Internationale (allAfrica), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="ZAF" markdown="1">
+
+**[ICASA defers start of data bundle rules](https://www.itweb.co.za/article/icasa-defers-start-of-data-bundle-rules/G98YdMLGeo67X2PD)** — ITWeb South Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="SLE XAF" markdown="1">
+
+**[DG-BREWAH participates in the 16th Smart Africa Council of African Regulators meeting in Nairobi](https://owlpress-sl.com/dg-brewah-participates-in-the-16th-smart-africa-council-of-african-regulators-meeting-in-nairobi/)** — OWLPRESS, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="UGA XEA" markdown="1">
+
+**[COMESA eyes shared infrastructure to cut Internet costs](https://www.monitor.co.ug/uganda/news/national/comesa-eyes-shared-infrastructure-to-cut-internet-costs-11250432)** — Daily Monitor, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="GHA" markdown="1">
+
+**[Bagbin faults Sam George over alleged directive to defer parliamentary committee meeting with MTN, NCA](https://www.myjoyonline.com/bagbin-faults-sam-george-over-alleged-directive-to-defer-parliamentary-committee-meeting-with-mtn-nca/)** — MyJoyOnline, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+### Data Storage
+
+<div class="bulletin-item" data-places="EGY" markdown="1">
+
+**[فودافون: نستثمر في مراكز بيانات الذكاء الاصطناعي ونجهز شبكتنا لاستيعاب نموه بمصر](https://www.youm7.com/story/2026/12/15/%D9%81%D9%88%D8%AF%D8%A7%D9%81%D9%88%D9%86-%D9%86%D8%B3%D8%AA%D8%AB%D9%85%D8%B1-%D9%81%D9%8A-%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%88%D9%86%D8%AC%D9%87%D8%B2-%D8%B4%D8%A8%D9%83%D8%AA%D9%86%D8%A7-%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D8%B9%D8%A7%D8%A8/7656502)** — Youm7, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+Vodafone's technology vice-president said on 15 December 2026 that the company will take a role in Egypt's AI data centres. It also plans to prepare its network for more AI traffic. He put its customer base at about 57 million. <span class="bulletin-item__also">*Also under [Cybersecurity](#cybersecurity) and [AI](#ai).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="NGA" markdown="1">
+
+**[Nigeria's HoganHost acquires hosting firm TellerHost after ZuumHost](https://www.wearetech.africa/fr/fils/breves/breves-simple/le-nigerian-hoganhost-rachete-lhebergeur-tellerhost-apres-zuumhost)** — wearetech.africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Nigerian web host HoganHost has acquired TellerHost, its second purchase this year after ZuumHost in April. TellerHost keeps its brand. <span class="bulletin-item__also">*Also under [ICT Industry](#ict-industry).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="NGA XAF" markdown="1">
+
+**[Africa is building data centres faster than it can staff them](https://techcabal.com/2026/12/15/african-data-centres-talent-gap/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Operators warned in December 2026 that Africa is building data centres faster than it can train staff to run them. Nigeria's central bank data localisation requirement, due in January 2027, adds to demand. <span class="bulletin-item__also">*Also under [Technical Capacity](#technical-capacity) and [Training and skills](#training-and-skills).*</span>
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="ZAF" markdown="1">
+
+**[Giant Joburg data centre faces late challenge from residents](https://techcentral.co.za/chartwell-data-centre-late-appeals/289643/)** — TechCentral, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="EGY" markdown="1">
+
+**[Ayman Gaber: EGP 18.1 Billion Infrastructure Investment Reinforces Vodafone Egypt's 5G Leadership and Supports AI](https://www.technotime.net/19458)** — Techno Time, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
 Summarised under [Connectivity](#connectivity).
 
@@ -1095,165 +1031,171 @@ Summarised under [Connectivity](#connectivity).
 
 <div class="bulletin-item bulletin-item--xref" data-places="AGO" markdown="1">
 
-**[MINTTICS reforça aposta na economia digital com lançamento de novas plataformas](https://pti.ao/minttics-reforca-aposta-na-economia-digital-com-lancamento-de-novas-plataformas/)** — Plataforma de Tecnologia e Inovação, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="DZA" markdown="1">
-
-**[L’Algérie bâtît sa souveraineté numérique: Un levier économique majeur à l’horizon](https://lechodalgerie.dz/lalgerie-batit-sa-souverainete-numerique-un-levier-economique-majeur-a-lhorizon/)** — L’Echo d’Algérie, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
-
-Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="ZAF" markdown="1">
-
-**[Little-known developer wins environmental green light for giant Joburg data centre](https://techcentral.co.za/chartwell-data-centre-environmental-approval/289585/)** — TechCentral, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="XGL" markdown="1">
-
-**[Europe’s cloud sovereignty ambitions are colliding with its data protection rules](https://www.atlanticcouncil.org/dispatches/europes-cloud-sovereignty-ambitions-are-colliding-with-its-data-protection-rules/)** — Atlantic Council, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+**[Angola reforça capacidade para gerir informação de passageiros no AIAAN](https://opais.ao/economia/angola-reforca-capacidade-para-gerir-informacao-de-passageiros-no-aiaan/)** — OPaís, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
 
 Summarised under [Data protection](#data-protection).
-
-</div>
-
-### Energy
-
-<div class="bulletin-item bulletin-item--xref" data-places="ZAF" markdown="1">
-
-**[Little-known developer wins environmental green light for giant Joburg data centre](https://techcentral.co.za/chartwell-data-centre-environmental-approval/289585/)** — TechCentral, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
 
 </div>
 
 ### Technical Capacity
 
-<div class="bulletin-item bulletin-item--xref" data-places="BEN" markdown="1">
+<div class="bulletin-item" data-places="KEN" markdown="1">
 
-**[Le Bénin mise sur la formation et l’innovation pour préparer l’avenir](https://www.24haubenin.info/?Le-Benin-mise-sur-la-formation-et-l-innovation-pour-preparer-l-avenir=)** — 24 Heures au Bénin, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+**[Government Challenges Youth to Take Leading Role in Strengthening Kenya's Cybersecurity](https://www.ca.go.ke/government-challenges-youth-take-leading-role-strengthening-kenyas-cybersecurity)** — Communications Authority of Kenya, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-### Cybersecurity
-
-<div class="bulletin-item" data-places="ZMB" markdown="1">
-
-**[Zambia detects high-risk malware infection](https://cajnewsafrica.com/2026/12/14/zambia-detects-high-risk-malware-infection/)** — cajnewsafrica.com, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
-
-Zambia's Cyber Security Agency warned in December 2026 of CastleRAT malware infections in public and private organisations, including schools. It said some user accounts and login details may have been accessed.
+Kenya's Communications Authority, the ICT ministry and Kaspersky held a youth cyber challenge alongside the Internet Governance Forum in December 2026. The authority said its monitoring centre detected nearly 2.7 billion threat events from July to September 2026. It warned that AI is aiding fraud. <span class="bulletin-item__also">*Also under [Cybersecurity](#cybersecurity).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="SDN" markdown="1">
+<div class="bulletin-item" data-places="GAB" markdown="1">
 
-**[Sudan launches ethical hacking platform to strengthen cybersecurity](https://africabusinessinsight.com/sudan-launches-ethical-hacking-platform-to-strengthen-cybersecurity/)** — Africa Business Insight, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a>
+**[Cybersécurité et réseaux : 110 jeunes Gabonais certifiés par l’ANINF et Cybastion](https://www.gabonreview.com/cybersecurite-et-reseaux-110-jeunes-gabonais-certifies-par-laninf-et-cybastion/)** — GabonReview, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a>
 
-Sudan's digital ministry introduced BugBounty.sd on 11 December, where researchers can report security flaws to participating organisations in confidence. Cash rewards are expected only later. The national cybersecurity agency can intervene if an organisation misses its deadline to fix a flaw.
-
-</div>
-
-<div class="bulletin-item" data-places="MDG" markdown="1">
-
-**[Cyberattaque: plusieurs sites institutionnels et ministériels temporairement suspendus](https://newsmada.com/2026/12/14/cyberattaque-plusieurs-sites-institutionnels-et-ministeriels-temporairement-suspendus/)** — NewsMada, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a>
-
-A cyberattack on the website of Madagascar's finance ministry led the government to take several public websites offline, as reported in December 2026. The finance ministry is the only body officially identified as attacked; other suspensions are precautionary. No date for restoring all sites has been announced.
+In Gabon, 110 young people received network and cybersecurity certificates on 15 December 2026. They are the first cohort under a June 2025 pledge by Cybastion and the digital agency ANINF to train 1,000. <span class="bulletin-item__also">*Also under [Cybersecurity](#cybersecurity).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="AGO" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="AGO" markdown="1">
 
-**[Cibersegurança: especialista considera Angola despreparada para responder a ciberataques](https://www.menosfios.com/ciberseguranca-especialista-considera-angola-despreparada-para-responder-a-ciberataques/)** — Menos Fios, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+**[Spotlight: How Angola Is Building One of Africa's Most Productive Space Programmes](https://spaceinafrica.com/2026/12/15/spotlight-how-angola-is-building-one-of-africas-most-productive-space-programmes/)** — Space in Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
 
-An academic at Agostinho Neto University says Angola is not ready to respond to cyberattacks. Interpol's 2026 Africa assessment put the country at 38% of botnet detections across 36 African states. He wants more training of national staff and stronger incident response. <span class="bulletin-item__also">*Also under [Training and skills](#training-and-skills).*</span>
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="CMR" markdown="1">
-
-**[UNHCR data breach: what is known for Cameroon](https://obs-cc.org/en/unhcr-data-breach-irhis-refugees-cameroon/)** — Obs-cc, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
-
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="EGY AGO" markdown="1">
-
-**[The Spyware Supply Chain: behind Intellexa's zero-day arsenal](https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal)** — Amnesty International Security Lab, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
-
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="ZAF" markdown="1">
-
-**[Pick n Pay suspends online shopping amid security incident probe](https://www.itweb.co.za/article/pick-n-pay-suspends-online-shopping-amid-security-incident-probe/KBpdgvpmV867LEew)** — ITWeb South Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-Summarised under [Data protection](#data-protection).
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
 <div class="bulletin-item bulletin-item--xref" data-places="NGA" markdown="1">
 
-**[NBA president raises concerns over use of Cybercrimes Act against journalists, Nigerians](https://www.premiumtimesng.com/news/top-news/932444-nba-president-raises-concerns-over-use-of-cybercrimes-act-against-journalists-nigerians.html)** — Premium Times, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
-
-**[Kenya, Germany discuss stronger cooperation in digital transformation, AI and cybersecurity](https://techreviewafrica.com/news/8823/kenya-germany-discuss-stronger-cooperation-in-digital-transformation-ai-and-cybersecurity)** — Tech Review Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="GIN" markdown="1">
-
-**[Kankan : le parquet hausse le ton face aux dérives numériques](https://laguinee.info/2026/12/14/kankan-le-parquet-hausse-le-ton-face-aux-derives-numeriques/)** — La Guinée info, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a>
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="MAR" markdown="1">
-
-**[IA dans le secteur public : la DGSSI appelle à la prudence](https://ecoactu.ma/ia-dans-le-secteur-public-la-dgssi-appelle-prudence/)** — EcoActu, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="CPV CIV" markdown="1">
-
-**[Enapor testa capacidade de resposta a crises cibernéticas no setor portuário](https://mindelinsite.com/atualidade/enapor-testa-capacidade-de-resposta-a-crises-ciberneticas-no-setor-portuario/)** — Mindel Insite, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
-
-Summarised under [Regional collaboration](#regional-collaboration).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="MDG" markdown="1">
-
-**[CYBERSÉCURITÉ – Les institutions publiques et financières malgaches en alerte face à une vague de cyberattaques](https://www.2424.mg/cybersecurite-les-institutions-publiques-et-financieres-malgaches-en-alerte-face-a-une-vague-de-cyberattaques)** — 2424.mg, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a>
+**[Nigeria faces shortage of lawyers in data protection, AI governance – experts](https://guardian.ng/news/nigeria-faces-shortage-of-lawyers-in-data-protection-ai-governance-experts/)** — The Guardian Nigeria, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 Summarised under [Data protection](#data-protection).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="EGY AGO" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="NGA XAF" markdown="1">
 
-**[Amnesty exposes US and UK firms fuelling supply chains tied to human rights abuses](https://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/)** — Amnesty International, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+**[Africa is building data centres faster than it can staff them](https://techcabal.com/2026/12/15/african-data-centres-talent-gap/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Summarised under [Data Storage](#data-storage).
+
+</div>
+
+### Cybersecurity
+
+<div class="bulletin-item" data-places="TGO" markdown="1">
+
+**[Togo Launches Cybersecurity Center for Microfinance Institutions](https://www.togofirst.com/en/economic-governance/1512-20966-togo-launches-cybersecurity-center-for-microfinance-institutions)** — Togo First, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
+
+Togo's cybersecurity agency and Cyber Defense Africa launched mFIN-CERT.tg in Lomé on 10 December 2026, a response team for microfinance institutions. It will issue alerts, help with incidents and train staff. Each institution stays responsible for its own systems.
+
+</div>
+
+<div class="bulletin-item" data-places="ZWE" markdown="1">
+
+**[Mavetera calls for stronger cybersecurity to protect national security](https://news-days.com/mavetera-calls-for-stronger-cybersecurity-to-protect-national-security/)** — NewsDay, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
+
+Zimbabwe's ICT minister, Tatenda Mavetera, has called cybersecurity a national security priority, as reported on 15 December 2026. The minister said government, defence bodies and the private sector must work together to protect critical infrastructure.
+
+</div>
+
+<div class="bulletin-item" data-places="MDG" markdown="1">
+
+**[Cybermenaces : Accès au site de la CENI suspendu par précaution](https://midi-madagasikara.mg/cybermenaces-acces-au-site-de-la-ceni-suspendu-par-precaution/?utm_source=rss&utm_medium=rss&utm_campaign=cybermenaces-acces-au-site-de-la-ceni-suspendu-par-precaution)** — Midi Madagasikara, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a>
+
+Madagascar's electoral commission suspended access to its website as a precaution against cyber threats, reported on 15 December 2026. Online registration applications are halted, and no reopening date was given. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="AGO" markdown="1">
+
+**[Cibersegurança: Angola inaugura centro nacional em 2027](https://www.diario94.com/noticia/angola-vai-inaugurar-primeiro-centro-nacional-de-ciberseguranca-em-2027-5b82)** — Diário 94, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+
+Angola's first National Cybersecurity Centre is due from 2027, Diário 94 reports. The same report also places the opening three years away.
+
+</div>
+
+<div class="bulletin-item" data-places="BEN" markdown="1">
+
+**[Bénin : échos de la Criet](https://fraternite.bj/benin-echos-de-la-criet-3/)** — Fraternite, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+Benin's court for economic crimes and terrorism jailed two defendants for online fraud on 14 December 2026. Freddy Adounvo received seven years and Kèlomey Dolphone five.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="EGY" markdown="1">
+
+**[فودافون: نستثمر في مراكز بيانات الذكاء الاصطناعي ونجهز شبكتنا لاستيعاب نموه بمصر](https://www.youm7.com/story/2026/12/15/%D9%81%D9%88%D8%AF%D8%A7%D9%81%D9%88%D9%86-%D9%86%D8%B3%D8%AA%D8%AB%D9%85%D8%B1-%D9%81%D9%8A-%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%88%D9%86%D8%AC%D9%87%D8%B2-%D8%B4%D8%A8%D9%83%D8%AA%D9%86%D8%A7-%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D8%B9%D8%A7%D8%A8/7656502)** — Youm7, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+Summarised under [Data Storage](#data-storage).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="COD" markdown="1">
+
+**[Projet de loi d’habilitation: la réforme de la DGM, de l’ANR et de la cyberdéfense recalée, l’Assemblée nationale habilite le gouvernement à légiférer sur seulement 16 matières, dont la réforme du Code de procédure pénale](https://actualite.cd/2026/12/15/projet-de-loi-dhabilitation-la-reforme-de-la-dgm-de-lanr-et-de-la-cyberdefense-recalee)** — ACTUALITE.CD, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="MOZ" markdown="1">
+
+**[Mozambique: SERNIC expert attributes intercepted encrypted call to Mondlane](https://clubofmozambique.com/news/mozambique-sernic-expert-attributes-intercepted-encrypted-call-to-mondlane/)** — Club of Mozambique, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="CMR" markdown="1">
+
+**[Marguerite Fonkwen Atanga : « La responsabilité d’une décision bancaire ne saurait être transférée à un algorithme »](https://leconomie.info/article/marguerite-fonkwen-atanga-la-responsabilite-dune-decision-bancaire-ne-saurait-etre-transferee-a-un-algorithme)** — Le quotidien L'Economie, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
+
+**[Government Challenges Youth to Take Leading Role in Strengthening Kenya's Cybersecurity](https://www.ca.go.ke/government-challenges-youth-take-leading-role-strengthening-kenyas-cybersecurity)** — Communications Authority of Kenya, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Summarised under [Technical Capacity](#technical-capacity).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="XWA" markdown="1">
+
+**[Final Communiqué, Seventieth (70th) Ordinary Session of the ECOWAS Authority of Heads of State and Government](https://www.ecowas.int/final-communique-seventieth-70th-ordinary-session-of-the-ecowas-authority-of-heads-of-state-and-government/)** — ECOWAS Commission, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="MLI" markdown="1">
+
+**[Face aux menaces hybrides : Devoir et responsabilité citoyenne](https://lessor.ml/posts/face-aux-menaces-hybrides-devoir-et-responsabilite-citoyenne-6b21222e3ce5c)** — L'Essor, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="XEA" markdown="1">
+
+**[EAC and Expertise France Sign Cooperation Agreement to Advance Regional Cybersecurity and Digital Governance](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3717-eac-and-expertise-france-sign-cooperation-agreement-to-advance-regional-cybersecurity-and-digital-governance%20)** — East African Community, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="GAB" markdown="1">
+
+**[Cybersécurité et réseaux : 110 jeunes Gabonais certifiés par l’ANINF et Cybastion](https://www.gabonreview.com/cybersecurite-et-reseaux-110-jeunes-gabonais-certifies-par-laninf-et-cybastion/)** — GabonReview, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a>
+
+Summarised under [Technical Capacity](#technical-capacity).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="BFA" markdown="1">
+
+**[Burkina/Forum Banque-Justice : La révolution numérique au cœur des enjeux entre banques et institutions judiciaires](https://lefaso.net/Burkina-Forum-Banque-Justice-La-revolution-numerique-au-coeur-des-enjeux-entre)** — leFaso.net, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
 
 Summarised under [Data protection](#data-protection).
 
@@ -1263,493 +1205,565 @@ Summarised under [Data protection](#data-protection).
 
 ### Data Exchange
 
+<div class="bulletin-item" data-places="SDN" markdown="1">
+
+**[د. نوارة تؤكد دعم الدولة لإطلاق خدمات مفوضية العون الإنساني عبر منصة «بلدنا»](https://www.suna.sd/posts/aado-mgls-alsyad-d-noar-abo-mhmd-tokd-daam-aldol-latlak-khdmat-mfody-alaaon-alansany-aabr-mns-bldna)** — Sudan News Agency (SUNA), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a>
+
+Sudan plans to offer Humanitarian Aid Commission services on its Baldna government platform within days. The services are for national and foreign organisations. The digital transformation ministry announced the plan on 15 December 2026. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="NGA" markdown="1">
+
+**[FG Targets 48-hour Export Clearance as Single Window Goes Live](https://www.thisdaylive.com/2026/12/15/fg-targets-48-hour-export-clearance-as-single-window-goes-live/)** — ThisDay, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Nigeria activated the export track of its National Single Window on 14 December 2026, starting with export permit agencies. Banks, inspection agents and Customs are due to join in the first quarter of 2027. The target is clearance within 24 to 48 hours. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
+
+</div>
+
 <div class="bulletin-item" data-places="GAB" markdown="1">
 
-**[Économie numérique : le Gabon et les Émirats arabes unis préparent la numérisation des services publics - AGP - Agence Gabonaise de Presse](https://agpgabon.ga/economie-numerique-le-gabon-et-les-emirats-arabes-unis-preparent-la-numerisation-des-services-publics/)** — Agence Gabonaise de Presse, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a>
+**[Administration numérique : le Gabon engage les travaux préparatoires de son portail national des services publics](https://www.gabonreview.com/administration-numerique-le-gabon-engage-les-travaux-preparatoires-de-son-portail-national-des-services-publics/)** — GabonReview, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a>
 
-Gabon's digital economy minister met a United Arab Emirates delegation in December 2026 to prepare the linking of public administrations from 2027. The aim is that people no longer resubmit documents the state already holds. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov) and [Gulf/UAE activities](#gulfuae-activities).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="TZA" markdown="1">
-
-**[Zanzibar launches digital system to track blue economy projects](https://ippmedia.co.tz/the-guardian/news/local-news/read/zanzibar-launches-digital-system-to-track-blue-economy-projects-2026-12-14-120842)** — ippmedia.co.tz, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-Zanzibar has launched an information system that records blue economy projects, their budgets, funders and milestones in one place. The government plans to add AI later. <span class="bulletin-item__also">*Also under [Sectoral management information systems](#sectoral-management-information-systems).*</span>
+Gabon began preparatory work on a national public services portal with the Emirati consortium Tahaluf – National Pulse Group. Teams are assessing how government information systems can be connected. Deployment is envisaged from 2027. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov) and [Gulf/UAE activities](#gulfuae-activities).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="SEN" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="GHA XWA" markdown="1">
 
-**[MESRI accelerates its digital transformation with new digital solutions](https://www.sunugox.info/mesri-le-ministere-accelere-sa-transformation-numerique-avec-le-deploiement-de-nouvelles-solutions-digitales/)** — Sunugox, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
-
-Senegal's higher education ministry validated the workflows for its planned applications at a workshop in August 2026. It approved its digital roadmap in July and intends to deploy seven interoperable software systems. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="COD" markdown="1">
-
-**[Opérationnalisation de la politique agricole régionale de la SADC : des experts du ministère de l’Agriculture en atelier à Mbanza-Ngungu avec l’appui de la FAO - La Référence Plus](https://www.lareferenceplus.cd/operationnalisation-de-la-politique-agricole-regionale-de-la-sadc-des-experts-du-ministere-de-lagriculture-en-atelier-a-mbanza-ngungu-avec-lappui-de-la-fao/)** — La Référence Plus, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+**[Sign data-sharing agreement - Akandoh urges West African countries](https://www.graphic.com.gh/news/general-news/sign-data-sharing-agreement-akandoh-urges-west-african-countries.html)** — Graphic Online, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="TZA XAF" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="GHA XWA" markdown="1">
 
-**[How Africa moves towards a single intellectual property register as Zanzibar hosts landmark meeting](https://dailynews.co.tz/how-africa-moves-towards-a-single-intellectual-property-register-as-zanzibar-hosts-landmark-meeting/)** — dailynews.co.tz, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+**[Health Minister calls for enhanced regional disease surveillance, data sharing in West Africa](https://3news.com/news/health/health-minister-calls-enhanced-regional-disease-surveillance)** — 3News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 Summarised under [Regional collaboration](#regional-collaboration).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="DZA" markdown="1">
-
-**[Données numériques : Un réseau totalement indépendant d’Internet](https://www.horizons.dz/2026/12/donnees-numeriques-un-reseau-totalement-independant-dinternet/)** — Horizons, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
 ### Digital Identity and CRVS
 
-<div class="bulletin-item" data-places="TGO" markdown="1">
+<div class="bulletin-item" data-places="ZAF" markdown="1">
 
-**[L’opération d’identification biométrique effective dans la Kéran](https://atop.tg/loperation-didentification-biometrique-effective-dans-la-keran)** — atop.tg, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
+**[Top ICT tenders: GPW prepares for biometric e-passports](https://www.itweb.co.za/article/top-ict-tenders-gpw-prepares-for-biometric-e-passports/WnpNgq21D8RMVrGd)** — ITWeb South Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-Mass biometric enrolment began on 14 December 2026 at 114 centres in Togo's Kéran prefecture and is due to last a month. The World Bank-backed e-ID project aims to give every resident a unique identification number.
-
-</div>
-
-<div class="bulletin-item" data-places="COD" markdown="1">
-
-**[DRC Awards 15-Year National ID Card Production Contract to Margins ID Group](https://techafricanews.com/2026/12/14/drc-awards-15-year-national-id-card-production-contract-to-margins-id-group/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
-
-ICPS, a subsidiary of Margins ID Group, is to make the DR Congo's national identity cards, Tech Africa News reported in December 2026. The work falls under a 15-year public-private partnership with the identification office, ONIP.
+South Africa's Government Printing Works is tendering for a new system to produce chip-based electronic travel documents. The work covers chip encoding, public key infrastructure and five years of support. Bids close on 28 January 2027. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
 
 </div>
 
 <div class="bulletin-item" data-places="KEN" markdown="1">
 
-**[CBK Tightens Digital Payment and AI Verification Rules](https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules)** — The Kenyan Wall Street, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+**[Somali national fined Sh100,000, deported over fraudulent identity documents](https://www.standardmedia.co.ke/crime-and-justice/article/2001564302/somali-national-fined-sh100000-deported-over-fraudulent-identity-documents)** — The Standard, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-A December 2026 directive from the Central Bank of Kenya applies to payment service providers. It bars them from taking on customers or merchants on an AI decision alone. It also sets four levels of identity verification. Incidents must be reported within 24 hours. <span class="bulletin-item__also">*Also under [Digital Payments and Fintech](#digital-payments-and-fintech) and [AI](#ai).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="COD" markdown="1">
-
-**[Carte d’identité en RDC : ce que l’on sait du PPP de 15 ans avec Margins](https://bankable.africa/fr/actualites/1412-4208-carte-d-identite-en-rdc-ce-que-l-on-sait-du-ppp-de-15-ans-avec-margins)** — Bankable, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
-
-DR Congo's 2027 draft finance law schedules CDF 264.3 billion for its identification office over 2027 to 2029. The country also has a 15-year partnership with Margins ID Group for biometric identity cards.
+A Milimani court in Kenya fined a Somali national Sh100,000 and ordered his repatriation. He pleaded guilty to holding a Kenyan identity card with false entries and making a false declaration to get a passport.
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="LBR" markdown="1">
+<div class="bulletin-item" data-places="SEN" markdown="1">
 
-**[Retired IT Expert Challenges NIR-OeSD Deal](https://www.liberianobserver.com/news/retired-it-expert-challenges-nir-oesd-deal/article_6205e14d-9f91-461a-b925-fe602ce83725.html)** — Liberian Observer, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
+**[Identité numérique : vers le lancement prochain du projet pilote au Sénégal](https://lesoleil.sn/actualites/technologie/identite-numerique-vers-le-lancement-prochain-du-projet-pilote-au-senegal/)** — Le Soleil, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+Senegal's telecoms and digital ministry said on 15 December 2026 that a digital identity pilot will launch soon, without giving a date. The system is eventually meant to let citizens authenticate online for public services, accounts, contracts and purchases.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="XAF" markdown="1">
+
+**[The Systems Designed for Inclusion Risk Becoming Instruments of Exclusion and Control](https://cipesa.org/2026/12/the-systems-designed-for-inclusion-risk-becoming-instruments-of-exclusion-and-control/)** — Collaboration on International ICT Policy for East and Southern Africa (CIPESA), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Summarised under [Data protection](#data-protection).
 
 </div>
 
-### Digital Payments and Fintech
+<div class="bulletin-item bulletin-item--xref" data-places="SWZ XSA" markdown="1">
 
-<div class="bulletin-item" data-places="SDN" markdown="1">
+**[SADC urges stronger migration cooperation](https://theafricandaily.com/322121/migration/sadc-urges-stronger-migration-cooperation/)** — The African Daily, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-**[State finance minister attends relaunch of MTN MoMo service](https://suna.sd/posts/ozyr-aldol-balmaly-yshark-fy-aaaad-atlak-khdm-momo-momo-mn-shrk-mtn-alsodan-fntk-lldfaa-aabr-almobayl)** — Sudan News Agency (SUNA), 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a>
-
-MTN Sudan's financial technology arm relaunched its MoMo mobile money service in Khartoum on 14 December 2026. It works over USSD, so users need neither internet access nor a smartphone. <span class="bulletin-item__also">*Also under [Access to services](#access-to-services).*</span>
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
-<div class="bulletin-item" data-places="ZAF" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="COD" markdown="1">
 
-**[South Africa's MoneyBadger launches a bitcoin settlement service](https://www.wearetech.africa/fr/fils/breves/breves-simple/le-sud-africain-moneybadger-lance-un-service-de-reglement-en-bitcoin)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-MoneyBadger, a South African firm, has launched a service for buying property and vehicles with bitcoin or other cryptocurrencies. It checks identity and source of funds before paying the seller in rand, crypto or both. <span class="bulletin-item__also">*Also under [ICT Industry](#ict-industry).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="ZMB" markdown="1">
-
-**[SCT Digital Literacy Campaign Launched In Mafinga](https://www.lusakatimes.com/2026/12/14/sct-digital-literacy-campaign-launched-in-mafinga/)** — lusakatimes.com, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
-
-Mafinga District in Zambia has launched a digital literacy campaign for people receiving Social Cash Transfers. It aims to help them use digital payment services safely. <span class="bulletin-item__also">*Also under [Literacy](#literacy).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="XGL" markdown="1">
-
-**[PM Modi pitches G20 initiatives on deregulation, fair credit ratings and faster cross-border payments](https://www.cnbctv18.com/world/pm-modi-pitches-g20-initiatives-on-deregulation-fair-credit-ratings-and-faster-cross-border-payments-20054480.htm)** — CNBC-TV18, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-India's prime minister, Narendra Modi, proposed three G20 initiatives, on deregulation, credit ratings and cross-border transfers. He argued that mistaken views of creditworthiness raise borrowing costs for countries in the Global South. The transfer proposal seeks faster, cheaper and safer remittances. <span class="bulletin-item__also">*Also under [India activities](#india-activities).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="SDN" markdown="1">
-
-**[North Kordofan finance ministry activates Isali electronic revenue collection](https://suna.sd/posts/ozar-almaly-bolay-shmal-krdfan-tfaal-brnamg-aysal-balshrak-maa-albnok)** — Sudan News Agency (SUNA), 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a>
-
-North Kordofan's revenue agency signed with several banks on 14 December 2026 to activate the Isali electronic collection system. The state finance ministry presented it as a resumption of reforms that the war had halted. <span class="bulletin-item__also">*Also under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="XAF" markdown="1">
-
-**[NALA Acquires FCA-Authorised Mon Remit to Expand UK Payments Operations](https://techafricanews.com/2026/12/14/nala-acquires-fca-authorised-mon-remit-to-expand-uk-payments-operations/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Payments company NALA has bought Mon Remit, a London remittance firm authorised by the UK Financial Conduct Authority. The change of ownership was approved in October 2026 and gives NALA its own UK payment institution. <span class="bulletin-item__also">*Also under [ICT Industry](#ict-industry).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="LBY" markdown="1">
-
-**[LPTIC Launches Sadad Libya E-Services Platform at Taqnya 2026](https://libyaherald.com/2026/12/lptic-launches-sadad-libya-e-services-at-taqnya-2026-show)** — Libya Herald, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
-
-Libya's state telecommunications holding company, LPTIC, announced Sadad Libya in December 2026. It is an electronic transaction platform for citizens and institutions.
-
-</div>
-
-<div class="bulletin-item" data-places="XAF" markdown="1">
-
-**[How Accion Ventures thinks about African fintech after 14 years](https://techcabal.com/2026/12/14/how-accion-ventures-thinks-about-africa-i/)** — TechCabal, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Accion Ventures managing partner Amee Parbhoo spoke to TechCabal. Africa has had just under 20% of the fund's investment. Early African bets were digital lenders. Newer ones build tools for other financial firms. <span class="bulletin-item__also">*Also under [ICT Industry](#ict-industry).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="XAF" markdown="1">
-
-**[Hercle, CrissCross target African payments market](https://www.itweb.africa/article/hercle-crisscross-target-african-payments-market/KPNG8v8NAWbM4mwD)** — ITWeb Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Hercle and CrissCross announced a payments partnership in December 2026. It joins Hercle's regulated stablecoin and currency liquidity in Europe with CrissCross's exchange, collection and payout services in over 30 African markets. <span class="bulletin-item__also">*Also under [ICT Industry](#ict-industry).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="CMR" markdown="1">
-
-**[Fintech : dLocal rachète le camerounais Mint Code Solutions dans une opération globale de 13,2 milliards de FCFA](https://www.wearetech.africa/fr/fils/breves/breves-simple/fintech-dlocal-rachete-le-camerounais-mint-code-solutions-dans-une-operation-globale-de-13-2-milliards-de-fcfa)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
-
-Payments company dLocal bought Cameroon's Mint Code Solutions in February 2026, its accounts to September show. The USD 23.7 million deal extinguished debt and also covered assets of AZA Finance. <span class="bulletin-item__also">*Also under [ICT Industry](#ict-industry).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="EGY" markdown="1">
-
-**[Egypt’s Valu Partners ElGameya to Bring Digital Savings Circles to Its App](https://techafricanews.com/2026/12/14/valu-elgameya-digital-savings-circles-egypt/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-The Egyptian fintech companies Valu and ElGameya will offer digital savings circles to eligible customers inside the Valu app. Members of a circle pay in regularly and take turns receiving the pooled sum. ElGameya reports more than one million registered users. <span class="bulletin-item__also">*Also under [Access to services](#access-to-services).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="EGY" markdown="1">
-
-**[Egypt’s banknbox SoftPOS Technology Adopted by 12 Financial Institutions](https://techafricanews.com/2026/12/14/egypt-banknbox-softpos-adopted-12-financial-institutions/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-banknbox says 12 banks and electronic payment companies in Egypt have adopted its SoftPOS technology. It turns compatible smartphones into terminals that take contactless payments. <span class="bulletin-item__also">*Also under [ICT Industry](#ict-industry).*</span>
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="GHA" markdown="1">
-
-**[Telecel Ghana eyes stronger 2026 after GH¢1bn profit in 2025 – CEO](https://b2bgh.com/telecel-ghana-eyes-stronger-2026-after-gh%c2%a21bn-profit-in-2025-ceo/)** — B&FT Online, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="SEN" markdown="1">
-
-**[New General Tax Code: digital economy, mobile money and foreign platforms in the tax base](https://www.socialnetlink.org/2026/12/14/nouveau-code-general-des-impots-economie-numerique-mobile-money/)** — SocialNetLink, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+**[Projet de loi d’habilitation: la réforme de la DGM, de l’ANR et de la cyberdéfense recalée, l’Assemblée nationale habilite le gouvernement à légiférer sur seulement 16 matières, dont la réforme du Code de procédure pénale](https://actualite.cd/2026/12/15/projet-de-loi-dhabilitation-la-reforme-de-la-dgm-de-lanr-et-de-la-cyberdefense-recalee)** — ACTUALITE.CD, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="MUS XAF" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="XWA" markdown="1">
 
-**[Investors have choices: what it will take to draw American and Gulf capital into Africa](https://platformafrica.com/2026/12/14/investors-have-choices-what-it-will-take-to-draw-american-and-gulf-capital-into-africa/)** — Platform Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Summarised under [Data Storage](#data-storage).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="ZAF" markdown="1">
-
-**[From access to accountability: What South Africa's emerging AI framework means for fintechs](https://www.cliffedekkerhofmeyr.com/en/news/publications/2026/South-Africa/Banking-Finance-Projects/banking-finance-and-projects-alert-14-december-from-access-to-accountability-what-south-africas-emerging-ai-framework-means-for-fintechs)** — cliffedekkerhofmeyr.com, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
-
-**[CBK Tightens Digital Payment and AI Verification Rules](https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules)** — The Kenyan Wall Street, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="CIV" markdown="1">
-
-**[#AUTONOMIEFINANCIÈRE DES COLLECTIVITÉS | LA DGDDL LANCE LE PROJET SIKA LOCAL](http://dgddl.gouv.ci/affiche_actualite?actu=529)** — DGDDL, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
-
-Summarised under [New investments](#new-investments).
-
-</div>
-
-### Registries
-
-<div class="bulletin-item" data-places="COD" markdown="1">
-
-**[RDC : 48 000 DOSSIERS FONCIERS NUMÉRISÉS, UN PREMIER PAS VERS LA SOUVERAINETÉ FONCIÈRE ET LA MODERNISATION DU TERRITOIRE](https://expobeton-newsletter.net/rdc-48-000-dossiers-fonciers-numerises-un-premier-pas-vers-la-souverainete-fonciere-et-la-modernisation-du-territoire/)** — Expobeton Newsletter, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
-
-President Tshisekedi told the Congolese Parliament on 14 December 2026 that over 48,000 land files had been digitised during the year. The work covered 25 land registry districts, against a national target of 149.
-
-</div>
-
-<div class="bulletin-item" data-places="NGA XAF" markdown="1">
-
-**[How Blockchain Is Being Used to Fight Counterfeit Drugs in Africa](https://techtrends.africa/how-blockchain-is-being-used-to-fight-counterfeit-drugs-in-africa/)** — TechTrends Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Nigeria's drug regulator will start enforcing its medicine traceability rules on 1 January 2027, beginning with narcotics and controlled substances. The rules require serialised barcodes and leave blockchain optional. <span class="bulletin-item__also">*Also under [Innovation ecosystem](#innovation-ecosystem).*</span>
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="COD" markdown="1">
-
-**[RDC : le gouvernement instruit de respecter les échéances du processus de recensement (Président Tshisekedi)](https://acp.cd/nation/rdc-le-gouvernement-instruit-de-respecter-les-echeances-du-processus-de-recensement-president-tshisekedi/)** — Agence Congolaise de Presse, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
-
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="TZA XAF" markdown="1">
-
-**[How Africa moves towards a single intellectual property register as Zanzibar hosts landmark meeting](https://dailynews.co.tz/how-africa-moves-towards-a-single-intellectual-property-register-as-zanzibar-hosts-landmark-meeting/)** — dailynews.co.tz, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+**[Final Communiqué, Seventieth (70th) Ordinary Session of the ECOWAS Authority of Heads of State and Government](https://www.ecowas.int/final-communique-seventieth-70th-ordinary-session-of-the-ecowas-authority-of-heads-of-state-and-government/)** — ECOWAS Commission, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
-### Sectoral management information systems
+<div class="bulletin-item bulletin-item--xref" data-places="XWA" markdown="1">
 
-<div class="bulletin-item" data-places="MRT" markdown="1">
+**[ECOWAS leaders confirm biometric ID for regional travel from January 2027](https://www.biometricupdate.com/202612/ecowas-leaders-confirm-biometric-id-for-regional-travel-from-january-2027)** — Biometric Update, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-**[تحديث منصة «SIGAR» وتسليم 123 جهازًا لوحيًا لدعم رقمنة قطاع الصيد القاري في موريتانيا](https://ainmauritanie.net/archives/6257)** — عين موريتانيا, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a>
-
-Mauritania's inland fisheries agency presented an upgraded SIGAR data platform on 14 December 2026 and received 123 tablets funded by UNDP. Satellite monitoring widened from seven lakes to 16 during 2026. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
-<div class="bulletin-item" data-places="MRT" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="LBR XWA" markdown="1">
 
-**[SIGRH : la Mauritanie se dote d’un outil national pour gérer ses 11 000 agents de santé](https://open.enabel.be/en/news/sigrh-la-mauritanie-se-dote-d-un-outil-national-pour-gerer-ses-11-000-agents-de-sante)** — Enabel, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a>
+**[ECOWAS Biometric ID to Become Travel Document January 1; Seven Countries Ready, Liberia Left Behind](https://frontpageafricaonline.com/ecowas-biometric-id-to-become-travel-document-january-1-seven-countries-ready-liberia-left-behind/)** — FrontPage Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Mauritania's health ministry launched a human resources system in December 2026 covering more than 11,000 health workers from recruitment to retirement. It uses biometric identification and is hosted in the country. Belgium's Enabel provided technical support under an EU-funded project. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="RWA" markdown="1">
-
-**[Govt bets on satellite data to expand irrigation](https://www.newtimes.co.rw/article/41187/news/rwanda/govt-bets-on-satellite-data-to-expand-irrigation)** — The New Times, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
-
-The Rwanda Space Agency is developing a satellite-based application to show where and when irrigation is needed. An early version is undergoing technical validation before ministries review it for use by agricultural planners. <span class="bulletin-item__also">*Also under [Geospatial data](#geospatial-data).*</span>
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="TZA" markdown="1">
+### Digital Payments and Fintech
 
-**[Zanzibar launches digital system to track blue economy projects](https://ippmedia.co.tz/the-guardian/news/local-news/read/zanzibar-launches-digital-system-to-track-blue-economy-projects-2026-12-14-120842)** — ippmedia.co.tz, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+<div class="bulletin-item" data-places="NGA XAF" markdown="1">
 
-Summarised under [Data Exchange](#data-exchange).
+**[“PAPSS Isn’t a Rival” — How Bootstrapped Fintech Cede Hit $5bn with under 20% in Stablecoins](https://launchbaseafrica.com/2026/12/15/papss-isnt-a-rival-how-bootstrapped-fintech-cede-hit-5bn-with-under-20-in-stablecoins/)** — Launch Base Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-</div>
-
-### Other GovTech and e-Gov
-
-<div class="bulletin-item" data-places="ETH" markdown="1">
-
-**[የመንግሥት ግዥና ንብረት አስተዳደርን በዲጂታል ማዘመን ዘርፉን ከብልሹ አሰራር ለመጠበቅ ከፍተኛ አስተዋጽኦ አበርክቷል](https://www.ena.et/web/amh/w/amh_10088804)** — Ethiopian News Agency, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
-
-Ethiopia's procurement authority reported in December 2026 that 369 federal institutions and branches now buy entirely through the electronic government procurement system. It said digitising public procurement and property management has helped protect public resources from malpractice.
+Dapo Olatinsu, chief operating officer of the fintech Cede, said in an interview published in December 2026 that regulation has been the company's main obstacle. PAPSS, the pan-African payment system, cuts delay and conversion costs but in his view leaves the problem of liquidity. Cede reports $5bn processed without venture capital, with stablecoins under 20%.
 
 </div>
 
-<div class="bulletin-item" data-places="DJI" markdown="1">
+<div class="bulletin-item" data-places="TZA" markdown="1">
 
-**[وزير الإعلام المكلف بالبريد والإتصالات يستعرض مستجدات رقمنة صحيفة «الأمة» وتطوير أرشيفها التاريخي](https://www.alqarn.dj/article/ozyr-alaaalam-almklf-balbryd-oalatsalat-ystaard-mstgdat-rkmn-shyf-alam-ottoyr-arshyfha-altarykhy)** — Al Qarn, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
+**[Tanzanian-founded NALA acquires UK payments firm in reported $2.5 million deal](https://www.thecitizen.co.tz/tanzania/news/national/tanzanian-founded-nala-acquires-uk-payments-firm-in-reported-2-5-million-deal-11250608)** — The Citizen, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-Djibouti's communication minister, Mohamed Abdoulkader Moussa, reviewed the digitisation of the newspaper La Nation, called Al Umma in Arabic. A test version of the platform is running and issues dating back to 1954 have been scanned. He wants the service live in the third quarter; the account gives no year.
-
-</div>
-
-<div class="bulletin-item" data-places="LBY" markdown="1">
-
-**[الدبيبة يعلن إطلاق النسخة التجريبية لمنصة «دولتي» للخدمات الحكومية الإلكترونية](https://alsabaah.ly/%D8%A7%D9%84%D8%AF%D8%A8%D9%8A%D8%A8%D8%A9%D9%84/)** — Al Sabah, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
-
-Libya's Government of National Unity launched a trial version of Dawlati, an online government services platform, in December 2026. It offers civil status certificates, grant services for wives and children, and the economic number. <span class="bulletin-item__also">*Also under [Access to services](#access-to-services).*</span>
+Tanzanian-founded NALA has bought Mon Remit, a UK payment institution, in a deal reportedly worth US$2.5 million. The purchase puts NALA's UK remittance business under its own authorised entity.
 
 </div>
 
-<div class="bulletin-item" data-places="TUN LBY" markdown="1">
+<div class="bulletin-item" data-places="KEN UGA NGA GHA" markdown="1">
 
-**[Tunisie : la Cour des comptes adopte la plateforme d’intelligence artificielle « Sanad »](https://www.tunisienumerique.com/tunisie-la-cour-des-comptes-adopte-la-plateforme-dintelligence-artificielle-sanad/)** — tunisienumerique.com, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+**[Standard Bank deepens M-KOPA financing partnership](https://www.itweb.africa/article/standard-bank-deepens-m-kopa-financing-partnership/xA9PO7NEBXZvo4J8)** — ITWeb Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-Tunisia's Court of Accounts has set up Sanad, an artificial intelligence platform for its audit work. It was adapted from Diwan Bot, a tool built by Libya's audit court, whose technical team installed it in Tunisia. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="KEN" markdown="1">
-
-**[Kenyans to report crimes via digital OB system from January 2027](https://www.kenyanews.go.ke/kenyans-to-report-crimes-via-digital-ob-system-from-january-2027/)** — Kenya News Agency, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Kenya's Interior Cabinet Secretary said in December 2026 that the public will be able to file police Occurrence Book reports by mobile phone from January 2027. A police command and control centre is nearing completion. <span class="bulletin-item__also">*Also under [Access to services](#access-to-services).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="GMB" markdown="1">
-
-**[GRA Commissioner General Warns Clearing Agents Against Misconduct](https://foroyaa.net/article/gra-commissioner-general-warns-clearing-agents-against-misconduct)** — Foroyaa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
-
-The head of the Gambia Revenue Authority warned customs clearing agents in December 2026 that breaches could cost them their licences. He cited five years of customs digitalisation, including ASYCUDA World and a national single window. Alport Banjul said it plans a terminal operating system before March.
+Standard Bank has expanded its financing partnership with M-KOPA, as reported on 15 December 2026. It is also the company's sustainability coordinator in Kenya, Uganda, Nigeria and Ghana. No amount was stated. <span class="bulletin-item__also">*Also under [Access to services](#access-to-services).*</span>
 
 </div>
 
 <div class="bulletin-item" data-places="ZMB" markdown="1">
 
-**[Government Digitalises Public Protector Services](https://www.lusakatimes.com/2026/12/14/government-digitalises-public-protector-services/)** — lusakatimes.com, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+**[SCT digital literacy launched in Lunte](https://www.lusakatimes.com/2026/12/15/sct-digital-literacy-launched-in-lunte/)** — Lusaka Times, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Zambia's Public Protector has received ICT equipment and opened a toll-free complaints line, which so far only Zamtel subscribers can use. The office had resolved 2,560 of 5,020 maladministration complaints by 30 September 2026.
-
-</div>
-
-<div class="bulletin-item" data-places="GAB" markdown="1">
-
-**[Gabon : un système numérique pour moderniser la gestion des agents publics](https://www.wearetech.africa/fr/fils/actualites/gestion-publique/gabon-un-systeme-numerique-pour-moderniser-la-gestion-des-agents-publics)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a>
-
-Gabon plans a single human resources system for public servants, due to be operating in 2027. Ministers met in December 2026 on a planned hackathon to help build it. It is meant to connect with the payroll, budget and national identification systems.
+Zambia has begun digital literacy sensitisation for Social Cash Transfer beneficiaries in Lunte district, which has 10,535 beneficiary households. It aims to protect their electronic payments from theft and fraud. <span class="bulletin-item__also">*Also under [Literacy](#literacy).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="GMB" markdown="1">
+<div class="bulletin-item" data-places="KEN" markdown="1">
 
-**[CG Credits Barrow For Championing GRA’s Digital Reforms](https://standard.gm/cg-credits-barrow-for-championing-gras-digital-reforms/)** — The Standard, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
+**[Milk records could open doors to credit for women dairy farmers](https://www.standardmedia.co.ke/business/article/2001564319/milk-records-could-open-doors-to-credit-for-women-dairy-farmers)** — The Standard, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-The Gambia's revenue chief, Yankuba Darboe, credited President Barrow's backing for the authority's digital reforms despite strong resistance. He said collections reached D25.3 billion in 2025. He also warned clearing agents that breaking customs rules can bring fines or loss of their licence.
-
-</div>
-
-<div class="bulletin-item" data-places="AGO" markdown="1">
-
-**[Angola: Governo Cria Plataforma Digital Para Consulta Gratuita da Legislação](https://www.diarioeconomico.co.mz/2026/12/14/mundo/angola/angola-governo-cria-plataforma-digital-para-consulta-gratuita-da-legislacao/)** — Diário Económico, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
-
-Angola opened free online access to the First Series of its official gazette in December 2026. The Second and Third Series are due in 2027, with the archive from 1975 to follow. The government is preparing to pilot a portal for submitting acts electronically. <span class="bulletin-item__also">*Also under [Open data](#open-data).*</span>
+Absa Bank Kenya and Women's World Banking are testing whether dairy cooperatives' milk and sales records can support credit assessments of women farmers. No figures on loans made had been published as of December 2026. <span class="bulletin-item__also">*Also under [Access to services](#access-to-services).*</span>
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="GAB" markdown="1">
+<div class="bulletin-item" data-places="NGA" markdown="1">
 
-**[Économie numérique : le Gabon et les Émirats arabes unis préparent la numérisation des services publics - AGP - Agence Gabonaise de Presse](https://agpgabon.ga/economie-numerique-le-gabon-et-les-emirats-arabes-unis-preparent-la-numerisation-des-services-publics/)** — Agence Gabonaise de Presse, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a>
+**[Kuda opens Abuja branch as digital-first banks lean into physical touchpoints](https://techcabal.com/2026/12/15/kuda-abuja-branch-physical-banking/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Summarised under [Data Exchange](#data-exchange).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="COD" markdown="1">
-
-**[Transformation numérique : Félix Tshisekedi promet plus de 11.000 km de fibre optique et confirme l’arrivée de la 5G en RDC](https://numerico.cd/fr/article/transformation-numerique-felix-tshisekedi-promet-plus-de-11-000-km-de-fibre-opti)** — Numerico.cd, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+Kuda, a Nigerian digital bank, has opened a branch in Abuja, reported in December 2026. The opening comes almost a year after the central bank made it a national microfinance bank, a licence that requires offices in key locations. <span class="bulletin-item__also">*Also under [ICT Industry](#ict-industry).*</span>
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="BEN" markdown="1">
+<div class="bulletin-item" data-places="BEN" markdown="1">
 
-**[Simplification administrative : la digitalisation des services publics s’accélère](https://www.lanation.bj/actualites/simplification-administrative-la-digitalisation-des-services-publics-saccelere)** — La Nation, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+**[Journée des AgriTechs du Bénin: Numérique et financement au cœur de la transformation agricole](https://lanation.bj/actualites/journee-des-agritechs-du-benin-numerique-et-financement-au-coeur-de-la-transformation-agricole)** — La Nation, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="MRT" markdown="1">
-
-**[SIGRH : la Mauritanie se dote d’un outil national pour gérer ses 11 000 agents de santé](https://open.enabel.be/en/news/sigrh-la-mauritanie-se-dote-d-un-outil-national-pour-gerer-ses-11-000-agents-de-sante)** — Enabel, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a>
-
-Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+Benin and the World Bank Group held an agricultural technology day in Cotonou on 14 December 2026. The agriculture ministry described AgriDigit, a project to bring digital advice, financial information and diagnostic tools together for farmers. <span class="bulletin-item__also">*Also under [Innovation ecosystem](#innovation-ecosystem) and [Sectoral management information systems](#sectoral-management-information-systems).*</span>
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="SLE" markdown="1">
+<div class="bulletin-item" data-places="SEN" markdown="1">
 
-**[Sierra Leone opens African Procurement Assembly with reform agenda](https://sierraleonews.com/2026/12/14/sierra-leone-opens-african-procurement-assembly-reform-agenda/)** — Sierraleo News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
+**[Inclusion financière et diaspora : la BNDE lance « Sama BNDE », sa nouvelle plateforme bancaire et wallet tout-en-un](https://www.seneweb.com/fr/news/Video/inclusion-financiere-et-diaspora-la-bnde-lance-sama-bnde-sa-nouvelle-plateforme-bancaire-et-wallet-tout-en-un_n_999006549.html)** — Seneweb, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-Summarised under [Regional collaboration](#regional-collaboration).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="AGO" markdown="1">
-
-**[Modernização do Estado deve promover a dignidade do cidadão](https://topangola.com/politica/modernizacao-do-estado-deve-promover-a-dignidade-do-cidadao)** — Top Angola, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+Senegal's state development bank, BNDE, has launched Sama BNDE, a digital banking and wallet platform. It is open to non-customers and the diaspora. It connects to the instant payment system of the West African central bank, BCEAO.
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="SEN" markdown="1">
+<div class="bulletin-item" data-places="XAF" markdown="1">
 
-**[MESRI accelerates its digital transformation with new digital solutions](https://www.sunugox.info/mesri-le-ministere-accelere-sa-transformation-numerique-avec-le-deploiement-de-nouvelles-solutions-digitales/)** — Sunugox, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+**[Hercle Partners CrissCross to Streamline Cross-Border Payments Between Europe and Africa](https://techafricanews.com/2026/12/15/hercle-crisscross-cross-border-payments-europe-africa/)** — Tech Africa News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Summarised under [Data Exchange](#data-exchange).
+Hercle and CrissCross announced a partnership, reported in December 2026, for business payments between Europe and Africa. It combines Hercle's stablecoin and fiat liquidity in Europe with CrissCross's collections and payouts in more than 30 African markets.
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="AGO" markdown="1">
+<div class="bulletin-item" data-places="NGA" markdown="1">
 
-**[Inaugurado Centro de Dados do Sistema Nacional de Informação Antecipada de passageiros](https://rna.ao/rna.ao/2026/12/14/inaugurado-centro-de-dados-do-sistema-nacional-de-informacao-antecipada-de-passageiros/)** — Rádio Nacional de Angola, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+**[Grey’s Paycheck hits $1 million one month after launch as it courts foreign salary earners](https://techcabal.com/2026/12/15/greys-paycheck-hits-1-million/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Summarised under [Data Storage](#data-storage).
+Grey, a US-based payments company, says it processed US$1 million through Paycheck within a month of launch. The account lets professionals paid in foreign currencies receive salaries in dollars, pounds and euros.
+
+</div>
+
+<div class="bulletin-item" data-places="NGA XAF" markdown="1">
+
+**[Flutterwave Launches in Asia, Targets $10B in China-Africa Trade](https://techmoran.com/2026/12/15/flutterwave-launches-in-asia-with-nuvion-targets-10-billion-in-china-africa-payments/)** — TechMoran, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Flutterwave announced its launch in Hong Kong with Nuvion on 15 December 2026. The partners are targeting $10 billion in monthly China-Africa payment volume by the end of June 2027. <span class="bulletin-item__also">*Also under [China activities](#china-activities).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="XAF" markdown="1">
+
+**[Flutterwave expands into Hong Kong to connect Chinese businesses to Africa](https://techcabal.com/2026/12/15/flutterwave-expands-into-hong-kong/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Flutterwave has entered Hong Kong through a partnership with Nuvion, a banking platform for businesses. Chinese companies will be able to collect payments from African customers by local methods, including bank transfers and cards. Flutterwave's network spans 34 African countries. <span class="bulletin-item__also">*Also under [China activities](#china-activities).*</span>
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="TUN" markdown="1">
+
+**[لإدماج القطاع الموازي..   إجراءات جديدة بداية من غرة جانفي 2027](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1128619-%d9%84%d8%a5%d8%af%d9%85%d8%a7%d8%ac-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b2%d9%8a-%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%ac%d8%af%d9%8a%d8%af%d8%a9/)** — Assabah News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="XWA" markdown="1">
+
+**[UMOA : la BCEAO élargit l'accès à la finance islamique dès 2027](https://www.agenceecofin.com/actualites-finance/1512-144458-umoa-la-bceao-elargit-l-acces-a-la-finance-islamique-des-2027)** — Agence Ecofin, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="TZA" markdown="1">
+
+**[The countdown has begun: Is your organisation ready for Tanzania’s mandatory electronic payment requirements?](https://www.thecitizen.co.tz/tanzania/supplement/the-countdown-has-begun-is-your-organisation-ready-for-tanzania-s-mandatory-electronic-payment-requirements--11251080)** — The Citizen, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="ETH" markdown="1">
+
+**[L'éthiopienne Yasu Express lève 1,2 million $ pour la logistique urbaine](https://www.wearetech.africa/fr/fils/breves/breves-simple/lethiopienne-yasu-express-leve-1-2-million-pour-la-logistique-urbaine)** — wearetech.africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+
+Summarised under [New investments](#new-investments).
 
 </div>
 
 <div class="bulletin-item bulletin-item--xref" data-places="DJI" markdown="1">
 
-**[Djibouti lance sa feuille de route pour tirer profit du libre-échange africain](https://adi.dj/article/139201)** — Agence Djiboutienne d’Information, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
+**[Djibouti lance son Programme pays ZLECAf 2026-2028 pour accompagner les entreprises à l’export](https://lemarche.finance/djibouti-lance-son-programme-pays-zlecaf-2026-2028-pour-accompagner-les-entreprises-a-lexport/)** — Le Marché Finance, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="MUS" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="BFA" markdown="1">
 
-**[Cyclones, inondations... : Maurice veut prévenir la population directement sur les téléphones](https://www.agenceecofin.com/actualites-numerique/1412-144391-cyclones-inondations--maurice-veut-prevenir-la-population-directement-sur-les-telephones)** — Agence Ecofin, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
+**[Burkina/Forum Banque-Justice : La révolution numérique au cœur des enjeux entre banques et institutions judiciaires](https://lefaso.net/Burkina-Forum-Banque-Justice-La-revolution-numerique-au-coeur-des-enjeux-entre)** — leFaso.net, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
 
-Summarised under [Connectivity](#connectivity).
+Summarised under [Data protection](#data-protection).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="MUS" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
 
-**[Circulation routière — Permis de conduire digital : Le MLC accueille favorablement le dispositif Zero-Rating](https://www.lemauricien.com/actualites/societe/circulation-routiere-permis-de-conduire-digital-le-mlc-accueille-favorablement-le-dispositif-zero-rating/725631/)** — Le Mauricien, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
+**[Bank to pay Sh35.5m for wrongly listing firm as loan defaulter on CRB](https://nation.africa/kenya/news/bank-to-pay-sh35-5m-for-wrongly-listing-firm-as-loan-defaulter-on-crb-11250412)** — Daily Nation, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="MUS XAF" markdown="1">
+
+**[Address - AfricaNenda Foundation SIIPS 2026 Report launch](https://www.bis.org/speeches/20261215-address-africanenda-foundation-siips-2026-report-launch)** — Bank for International Settlements, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="MAR" markdown="1">
+
+**["الكاش" والأصول المشفرة و"ريفولوت" .. الجواهري يوضح التحول المالي](https://www.hespress.com/%d8%a7%d9%84%d9%83%d8%a7%d8%b4-%d9%88%d8%a7%d9%84%d8%a3%d8%b5%d9%88%d9%84-%d8%a7%d9%84%d9%85%d8%b4%d9%81%d8%b1%d8%a9-%d9%88%d8%b1%d9%8a%d9%81%d9%88%d9%84%d9%88%d8%aa-%d8%a7%d9%84%d8%ac-1856405.html)** — Hespress, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+### Registries
+
+<div class="bulletin-item" data-places="MLI" markdown="1">
+
+**[Immatriculation des motos et tricycles : La DGT facilite les démarches grâce à une application](https://lessor.ml/posts/immatriculation-des-motos-et-tricycles-la-dgt-facilite-les-demarches-grace-a-une-application-6b21956c5fa93)** — L'Essor, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
+
+Mali's Transport Directorate is taking motorbike and tricycle registration applications through its Sigi Dolo phone app, as reported on 15 December 2026. Users can track their files and pay through TrésorPay. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="NGA" markdown="1">
+
+**[2027: INEC Presents Final Voters’ Register of 100.6m to Political Parties, Removes 4m Invalid Names](https://www.thisdaylive.com/2026/12/15/2027-inec-presents-final-voters-register-of-100-6m-to-political-parties-removes-4m-invalid-names/)** — ThisDay, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Nigeria's electoral commission presented a final register of 100,679,324 voters to political parties on 15 December 2026, for the 2027 election. It said it had removed 4,026,443 invalid names. <span class="bulletin-item__also">*Also under [National statistics](#national-statistics).*</span>
+
+</div>
+
+### Sectoral management information systems
+
+<div class="bulletin-item" data-places="LBY" markdown="1">
+
+**[Tripoli Ministry of Health signs cooperation agreement with American company IQVIA](https://libyaherald.com/2026/12/tripoli-ministry-of-health-signs-cooperation-agreement-with-american-company-iqvia/)** — Libya Herald, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+
+Libya's health ministry in Tripoli has signed a cooperation agreement with the American company IQVIA, reported on 15 December 2026. It covers electronic medical records, health information systems, drug tracking and a national pharmaceutical market database. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="MRT" markdown="1">
+
+**[Mauritania Launches Digital HR System to Improve Health Workforce Management](https://techafricanews.com/2026/12/15/mauritania-digital-hr-system-health-workforce-management/)** — Tech Africa News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a>
+
+Mauritania's Health Ministry launched a digital human resources system, reported in December 2026, to track public health workers' qualifications, locations and careers. The Belgian Development Agency and the European Union supported it.
+
+</div>
+
+<div class="bulletin-item" data-places="LBR" markdown="1">
+
+**[LMHRA Introduces New Regulatory Reforms To Boost Medicines And Health Products In Liberia](https://frontpageafricaonline.com/lmhra-introduces-new-regulatory-reforms-to-boost-medicines-and-health-products-in-liberia/)** — FrontPage Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
+
+Liberia's medicines regulator has set out plans for integrated regulatory and laboratory information systems. The plans also cover electronic payment and product tracing using GS1 QR codes. They were presented on 10 December 2026. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov).*</span>
 
 </div>
 
 <div class="bulletin-item bulletin-item--xref" data-places="BEN" markdown="1">
 
-**[Bénin : dès janvier, les factures des prestataires de l’État traçables en ligne](https://lanouvelletribune.info/2026/12/benin-des-janvier-les-factures-des-prestataires-de-letat-tracables-en-ligne/)** — La Nouvelle Tribune, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+**[Journée des AgriTechs du Bénin: Numérique et financement au cœur de la transformation agricole](https://lanation.bj/actualites/journee-des-agritechs-du-benin-numerique-et-financement-au-coeur-de-la-transformation-agricole)** — La Nation, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+### Other GovTech and e-Gov
+
+<div class="bulletin-item" data-places="SDN" markdown="1">
+
+**[وزارة المالية وبرنامج UNDP يبحثان دعم الخدمات الصحية والزراعة وبرامج اصلاح المالية العامة](https://www.suna.sd/posts/ozar-almaly-obrnamg-undp-ybhthan-daam-alkhdmat-alshy-oalzraaa-obramg-aslah-almaly-alaaam)** — Sudan News Agency (SUNA), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a>
+
+Sudan's finance ministry wants a Treasury Single Account at federal level, later extended to the states. On 15 December 2026, UNDP said it could co-finance the work in 2027 with the African and Islamic development banks, subject to resources.
+
+</div>
+
+<div class="bulletin-item" data-places="MAR" markdown="1">
+
+**[عقوبات تأديبية تطال شركات ووسطاء تأمين بسبب ثغرات في أنظمة اليقظة](https://www.hespress.com/%d8%b9%d9%82%d9%88%d8%a8%d8%a7%d8%aa-%d8%aa%d8%a3%d8%af%d9%8a%d8%a8%d9%8a%d8%a9-%d8%aa%d8%b7%d8%a7%d9%84-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%88%d9%88%d8%b3%d8%b7%d8%a7%d8%a1-%d8%aa%d8%a3%d9%85%d9%8a-1855503.html)** — Hespress, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+Morocco's insurance supervisor, ACAPS, has sanctioned four insurers and reinsurers and 19 intermediaries over anti-money-laundering failings. Its report found backlogs of sanctions screening alerts and weak identification of customers and beneficial owners. The authority is also building a digital supervision platform, AMLConnect.
+
+</div>
+
+<div class="bulletin-item" data-places="ZWE" markdown="1">
+
+**[Zimbabwe introduces electronic traffic management system to save lives](https://www.connectingafrica.com/regulation/zimbabwe-introduces-electronic-traffic-management-system-to-save-lives)** — Connecting Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
+
+Zimbabwe says its AI-supported traffic management system has detected over six million violations since June 2026. It covers under 25% of the targeted points in Harare. A second phase and a linked demerit-point system are planned. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="UGA" markdown="1">
+
+**[Uganda to host Digital Government Africa Summit in 2027](https://www.newvision.co.ug/category/science/uganda-to-host-digital-government-africa-summ-NV_245854_122026)** — New Vision, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+Uganda's Cabinet has approved hosting the Digital Government Africa Summit in Kampala from 2 to 4 February 2027. The ICT minister announced the decision on 15 December.
+
+</div>
+
+<div class="bulletin-item" data-places="ZAF" markdown="1">
+
+**[Six years after scrapping cigarette tracking tender, Sars tries again](https://www.citizen.co.za/business/six-years-after-scrapping-cigarette-tracking-tender-sars-tries-again/)** — The Citizen, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+The South African Revenue Service plans unique identification markings to trace cigarettes through the supply chain, later extending them to alcohol and fuel. It has not yet set the technology, start date or cost.
+
+</div>
+
+<div class="bulletin-item" data-places="GIN" markdown="1">
+
+**[Recettes fiscales : la Guinée annonce une hausse de 26 % en 2026 et vise plus de 31 872 milliards GNF en 2027](https://mediaguinee.com/2026/12/recettes-fiscales-la-guinee-annonce-une-hausse-de-26-en-2026-et-vise-plus-de-31-872-milliards-gnf-en-2027/)** — Mediaguinee, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a>
+
+Guinea's finance minister listed full digitalisation of the taxpayer journey, through the SAFIG 2 project, among six tax reforms. The tax directorate had collected GNF 23,094 billion by 30 November, 26% more than a year earlier.
+
+</div>
+
+<div class="bulletin-item" data-places="TZA" markdown="1">
+
+**[PPAA kupambana na ucheleweshaji wa mashauri kwa teknolojia](https://www.mwananchi.co.tz/mw/habari/kitaifa/ppaa-kupambana-na-ucheleweshaji-wa-mashauri-kwa-teknolojia-11251290)** — Mwananchi, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+Tanzania's Public Procurement Appeals Authority plans to record and transcribe appeal hearings electronically from 2027, replacing largely handwritten records. From January it will also train bidders to file complaints through the NeST e-procurement system.
+
+</div>
+
+<div class="bulletin-item" data-places="CPV" markdown="1">
+
+**[Inspeções automóveis passam a exigir agendamento electrónico obrigatório](https://expressodasilhas.cv/pais/2026/12/15/inspecoes-automoveis-passam-a-exigir-agendamento-electronico-obrigatorio/105968)** — Expresso das Ilhas, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a>
+
+Cape Verde has made electronic booking compulsory for vehicle inspections, under rules published on 14 December 2026. The new regime also provides for digital platforms listing centres' hours, contacts and fees.
+
+</div>
+
+<div class="bulletin-item" data-places="GMB LBR" markdown="1">
+
+**[Gambia Revenue Chief Urges Africa To Reduce Reliance On Foreign Loans, Grants](https://frontpageafricaonline.com/gambia-revenue-chief-urges-africa-to-reduce-reliance-on-foreign-loans-grants/)** — FrontPage Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
+
+The Gambia Revenue Authority says its telecom revenue assurance system began in May 2026 and is still in transition. It aims to end reliance on operators' own reporting of VAT and excise. A delegation visited Liberia, whose real-time collection dashboard the authority is adopting.
+
+</div>
+
+<div class="bulletin-item" data-places="GMB LBR" markdown="1">
+
+**[Gambia Revenue Authority Delegation Visits LRA](https://www.liberianobserver.com/business/gambia-revenue-authority-delegation-visits-lra/article_55715450-abc1-47b7-b2e3-2d9111de751f.html)** — Liberian Observer, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
+
+A Gambia Revenue Authority delegation has visited Liberia's revenue authority to study its revenue assurance system for mobile operators. The Gambian system began in May 2026. Liberia has also supported a real-time revenue dashboard for The Gambia.
+
+</div>
+
+<div class="bulletin-item" data-places="MDG" markdown="1">
+
+**[Fiscalité : Toutes les échéances du 15 décembre reportées](https://midi-madagasikara.mg/fiscalite-toutes-les-echeances-du-15-decembre-reportees/?utm_source=rss&utm_medium=rss&utm_campaign=fiscalite-toutes-les-echeances-du-15-decembre-reportees)** — Midi Madagasikara, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a>
+
+Madagascar's tax directorate postponed all deadlines due on 15 December 2026. Its online filing and payment platforms were unavailable during technical work on the finance ministry's information system. No new date was given.
+
+</div>
+
+<div class="bulletin-item" data-places="SOM" markdown="1">
+
+**[Evaluating mobile early warning effectiveness in Somali flood-prone communities: Insights from Jowhar District](https://www.tandfonline.com/doi/full/10.1080/20421338.2026.2748602)** — African Journal of Science Technology Innovation and Development (AJSTID), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a>
+
+A survey of 150 households in Somalia's Jowhar District found 72.7% received mobile flood warnings. Many doubted the source or got them too late, though 95.4% of recipients reported taking preparedness action.
+
+</div>
+
+<div class="bulletin-item" data-places="COM" markdown="1">
+
+**[Création d’entreprises : un guichet numérique annoncé pour 2027](https://alwatwan.net/societe/création-d’entreprises-un-guichet-numérique-annoncé-pour-2027.html)** — Al-Watwan, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
+
+Comoros' investment promotion agency presented an online business-registration window on 9 December 2026. Development is complete. Service is expected from early 2027, once partner administrations connect their systems.
+
+</div>
+
+<div class="bulletin-item" data-places="TUN" markdown="1">
+
+**[18 ديسمبر الجاري.. هيئة الصيادلة تعلن عن إطلاق تطبيقة "APOTHICARE"](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1128557-18-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-%d8%a7%d9%84%d8%ac%d8%a7%d8%b1%d9%8a-%d9%87%d9%8a%d8%a6%d8%a9-%d8%a7%d9%84%d8%b5%d9%8a%d8%a7%d8%af%d9%84%d8%a9-%d8%aa%d8%b9%d9%84%d9%86-%d8%b9%d9%86-%d8%a5/)** — Assabah News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
+
+Tunisia's order of pharmacists is to launch APOTHICARE, its official free app, on 18 December 2026. It covers all 24 governorates and is intended to ease access to pharmacies.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="SDN" markdown="1">
+
+**[د. نوارة تؤكد دعم الدولة لإطلاق خدمات مفوضية العون الإنساني عبر منصة «بلدنا»](https://www.suna.sd/posts/aado-mgls-alsyad-d-noar-abo-mhmd-tokd-daam-aldol-latlak-khdmat-mfody-alaaon-alansany-aabr-mns-bldna)** — Sudan News Agency (SUNA), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a>
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="LBY" markdown="1">
+
+**[Tripoli Ministry of Health signs cooperation agreement with American company IQVIA](https://libyaherald.com/2026/12/tripoli-ministry-of-health-signs-cooperation-agreement-with-american-company-iqvia/)** — Libya Herald, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="ZAF" markdown="1">
+
+**[Top ICT tenders: GPW prepares for biometric e-passports](https://www.itweb.co.za/article/top-ict-tenders-gpw-prepares-for-biometric-e-passports/WnpNgq21D8RMVrGd)** — ITWeb South Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="LBR" markdown="1">
+
+**[LMHRA Introduces New Regulatory Reforms To Boost Medicines And Health Products In Liberia](https://frontpageafricaonline.com/lmhra-introduces-new-regulatory-reforms-to-boost-medicines-and-health-products-in-liberia/)** — FrontPage Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="MLI" markdown="1">
+
+**[Immatriculation des motos et tricycles : La DGT facilite les démarches grâce à une application](https://lessor.ml/posts/immatriculation-des-motos-et-tricycles-la-dgt-facilite-les-demarches-grace-a-une-application-6b21956c5fa93)** — L'Essor, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
+
+Summarised under [Registries](#registries).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="GHA" markdown="1">
+
+**[Ghana Targets 2027 for Full Implementation of Key Digital Initiatives](https://techafricanews.com/2026/12/15/ghana-2027-full-implementation-digital-initiatives/)** — Tech Africa News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="CIV" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="NGA" markdown="1">
 
-**[#AUTONOMIEFINANCIÈRE DES COLLECTIVITÉS | LA DGDDL LANCE LE PROJET SIKA LOCAL](http://dgddl.gouv.ci/affiche_actualite?actu=529)** — DGDDL, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+**[FG Targets 48-hour Export Clearance as Single Window Goes Live](https://www.thisdaylive.com/2026/12/15/fg-targets-48-hour-export-clearance-as-single-window-goes-live/)** — ThisDay, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Summarised under [New investments](#new-investments).
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="XEA" markdown="1">
+
+**[EAC and Expertise France Sign Cooperation Agreement to Advance Regional Cybersecurity and Digital Governance](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3717-eac-and-expertise-france-sign-cooperation-agreement-to-advance-regional-cybersecurity-and-digital-governance%20)** — East African Community, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="BEN" markdown="1">
+
+**[Dématérialisation du transport routier : le Bénin généralise la lettre de voiture électronique](https://lanation.bj/messages/dematerialisation-du-transport-routier-le-benin-generalise-la-lettre-de-voiture-electronique)** — La Nation, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="MDG" markdown="1">
+
+**[Cybermenaces : Accès au site de la CENI suspendu par précaution](https://midi-madagasikara.mg/cybermenaces-acces-au-site-de-la-ceni-suspendu-par-precaution/?utm_source=rss&utm_medium=rss&utm_campaign=cybermenaces-acces-au-site-de-la-ceni-suspendu-par-precaution)** — Midi Madagasikara, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a>
+
+Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="AGO" markdown="1">
+
+**[Angola reforça capacidade para gerir informação de passageiros no AIAAN](https://opais.ao/economia/angola-reforca-capacidade-para-gerir-informacao-de-passageiros-no-aiaan/)** — OPaís, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="NGA XAF" markdown="1">
+
+**[African Customs leaders prescribe 8 priorities to expedite cross-border trade](https://africacommoditiesreport.com/2026/12/15/african-customs-leaders-prescribe-8-priorities-to-expedite-cross-border-trade/)** — Africa Commodities Report, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="GAB" markdown="1">
+
+**[Administration numérique : le Gabon engage les travaux préparatoires de son portail national des services publics](https://www.gabonreview.com/administration-numerique-le-gabon-engage-les-travaux-preparatoires-de-son-portail-national-des-services-publics/)** — GabonReview, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a>
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="NGA" markdown="1">
+
+**[32 days to the polls: Is Nigeria’s election tech ready for 2027?](https://techcabal.com/2026/12/15/is-nigerias-election-tech-ready-for/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
 
 </div>
 
@@ -1757,21 +1771,11 @@ Summarised under [New investments](#new-investments).
 
 ### Digitalisation of sub-national government
 
-<div class="bulletin-item bulletin-item--xref" data-places="SDN" markdown="1">
+<div class="bulletin-item" data-places="NGA" markdown="1">
 
-**[North Kordofan finance ministry activates Isali electronic revenue collection](https://suna.sd/posts/ozar-almaly-bolay-shmal-krdfan-tfaal-brnamg-aysal-balshrak-maa-albnok)** — Sudan News Agency (SUNA), 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a>
+**[CBN: Weak States’ Fiscal Data Undermine Inflation Fight](https://www.thisdaylive.com/2026/12/15/cbn-weak-states-fiscal-data-undermine-inflation-fight/)** — ThisDay, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-### Rural digital data capture
-
-<div class="bulletin-item" data-places="NGA XAF" markdown="1">
-
-**[The Market Data Problem: Why African Farmers Still Sell at a Loss](https://techtrends.africa/why-african-farmers-still-sell-at-a-loss/)** — TechTrends Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-An explainer says many African smallholders sell at a loss. They lack timely price and buyer information. Price services help, but farmers also need transport, storage and processing. <span class="bulletin-item__also">*Also under [National statistics](#national-statistics).*</span>
+The Central Bank of Nigeria expects its digital survey of subnational finances to be operational in the first quarter of 2027. Some preparations are still outstanding. It has engaged all 36 states, the capital territory and 774 local governments and councils. <span class="bulletin-item__also">*Also under [National statistics](#national-statistics).*</span>
 
 </div>
 
@@ -1781,215 +1785,95 @@ An explainer says many African smallholders sell at a loss. They lack timely pri
 
 <div class="bulletin-item" data-places="XGL" markdown="1">
 
-**[World Bank Group AI Academy brings together officials from 25 countries to develop local AI solutions](https://techreviewafrica.com/news/8837/world-bank-group-ai-academy-brings-together-officials-from-25-countries-to-develop-local-ai-solutions)** — Tech Review Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+**[الذكاء الاصطناعي: من أمّية استعمال التكنولوجيا إلى أمّية فهم ما وراء التكنولوجيا](https://www.echoroukonline.com/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%85%d9%86-%d8%a3%d9%85%d9%91%d9%8a%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b9%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%aa)** — Echorouk Online, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-More than 100 officials from over 25 countries attended the World Bank Group's AI Academy for Governments in Seoul in October 2026. Over two days, delegations identified what was holding back AI in their countries and designed responses. <span class="bulletin-item__also">*Also under [Training and skills](#training-and-skills).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="KEN" markdown="1">
-
-**[UNDP, Kenyan partners showcase 15 home-grown AI innovations at Accelerator Impact Day](https://techreviewafrica.com/news/8817/undp-kenyan-partners-showcase-15-home-grown-ai-innovations-at-accelerator-impact-day)** — Tech Review Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Kenyan startups, public institutions and universities presented 15 AI innovations on 11 December 2026, aimed at public services and green technology. The accelerator is run by UNDP with the ICT ministry, the Technopolis Development Authority and Pathways Technologies. <span class="bulletin-item__also">*Also under [Innovation ecosystem](#innovation-ecosystem).*</span>
+An opinion essay in Echorouk Online argues that illiteracy is changing. The problem is moving from not using technology to not understanding it. People can use AI tools regularly, it says, without grasping what they do. <span class="bulletin-item__also">*Also under [Literacy](#literacy).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="" markdown="1">
+<div class="bulletin-item" data-places="XGL" markdown="1">
 
-**[The world stops waiting for a US-China AI deal](https://www.politico.com/news/2026/12/14/us-china-ai-g20-florida-01209156)** — POLITICO, 14 December 2026
+**[Trump says he's open to AI guardrail talks but rejects establishing broad global regulation](https://apnews.com/article/trump-g20-energy-production-ai-352bf4ae9f84a5f7ffdd1d71f727cd84)** — Associated Press, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-POLITICO reports that diplomats and safety advocates expect no US-China agreement on AI risks at the G20 summit in Florida. Middle powers are meeting AI company chiefs there and looking to the United Kingdom for leadership. <span class="bulletin-item__also">*Also under [US / hyperscaler activities](#us-hyperscaler-activities) and [China activities](#china-activities).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="ZAF" markdown="1">
-
-**[Soweto college opens a centre for practical AI and digital training](https://techacrossafrica.com/2026/12/14/soweto-college-opens-a-centre-for-practical-ai-and-digital-training/)** — Tech Across Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-South Africa's first Google Innovation Centre opened on 4 December 2026 at a technical college campus in Soweto. It follows a March agreement between Google and the higher education department on AI and digital skills. <span class="bulletin-item__also">*Also under [Training and skills](#training-and-skills).*</span>
+President Trump said on 15 December that he could discuss some international AI guardrails with China. He totally rejected a broad global regulatory regime. Several leaders at the G20 summit near Miami pressed for stronger safeguards. <span class="bulletin-item__also">*Also under [US / hyperscaler activities](#us-hyperscaler-activities) and [China activities](#china-activities).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="NER" markdown="1">
+<div class="bulletin-item" data-places="TUN" markdown="1">
 
-**[Niger : l’intelligence artificielle fait son entrée dans la formation professionnelle](https://www.journalduniger.com/niger-ia-digitalisation-formation-professionnelle-dhy-technologie/)** — Journal du Niger, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+**[Sofiene Hemissi : La Tunisie ambitionne de devenir un partenaire dans la conception des technologies](https://www.lapresse.tn/2026/12/15/sofiene-hemissi-la-tunisie-ambitionne-de-devenir-un-partenaire-dans-la-conception-des-technologies/)** — La Presse de Tunisie, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
-Niger's vocational training ministry signed a three-year, renewable agreement with DHY Technologie on 11 December 2026. It covers bringing digital tools and AI into courses, training instructors and adding internships. <span class="bulletin-item__also">*Also under [Innovation ecosystem](#innovation-ecosystem).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="ZWE XAF" markdown="1">
-
-**[Masiyiwa wants Yamurai AI platform to teach maths and science in African languages](https://dailynews.co.zw/masiyiwa-wants-yamurai-ai-platform-to-teach-maths-and-science-in-african-languages/)** — dailynews.co.zw, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Cassava AI is building its Yamurai platform to teach maths and science free in African languages, starting with Zimbabwe's curriculum in Shona and Ndebele. It was reported as expected within six months. <span class="bulletin-item__also">*Also under [Innovation ecosystem](#innovation-ecosystem).*</span>
+Tunisia wants to help design technology and its rules, its technology minister told an Arab colloquium. Sofiene Hemissi called for common Arab rules on data protection and exchange. He also urged joint investment in data centres and cloud. <span class="bulletin-item__also">*Also under [Digital sovereignty](#digital-sovereignty).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="KEN EGY XGL" markdown="1">
+<div class="bulletin-item" data-places="RWA XAF" markdown="1">
 
-**[Google and UNESCO launch the Super Creators Toolkit at Internet Governance Forum (IGF) to empower content creators in the AI era](https://www.unesco.org/en/articles/google-and-unesco-launch-super-creators-toolkit-internet-governance-forum-igf-empower-content)** — UNESCO, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+**[Rwanda Hosts Regional Meeting on AI Integration in Official Statistics](https://taarifa.rw/2026/12/15/rwanda-hosts-regional-meeting-on-ai-integration-in-official-statistics/)** — Taarifa Rwanda, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-UNESCO and Google launched a free guide for content creators on informed and ethical use of AI, at the Internet Governance Forum. It was piloted in Kenya, Egypt, Brazil and Indonesia and tested by 140 creators. <span class="bulletin-item__also">*Also under [Literacy](#literacy).*</span>
+Rwanda's National Institute of Statistics is hosting African participants in Kigali on the use of AI in official statistics, reported in December 2026. The discussions cover building national capacity to produce reliable data for decisions. <span class="bulletin-item__also">*Also under [National statistics](#national-statistics).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="" markdown="1">
+<div class="bulletin-item" data-places="MUS" markdown="1">
 
-**[G20 leaders press Trump to rein in AI](https://sg.news.yahoo.com/g20-leaders-press-trump-rein-203302378.html)** — AFP via Yahoo News, 14 December 2026
+**[Mauritius’ SIL Partners Link2Grow to Advance AI Transformation](https://techafricanews.com/2026/12/15/mauritius-sil-partners-link2grow-ai-transformation/)** — Tech Africa News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
 
-Several G20 leaders used the Miami summit in December 2026 to urge President Trump to support regulation of AI. Trump prefers to let developers police themselves. <span class="bulletin-item__also">*Also under [US / hyperscaler activities](#us-hyperscaler-activities) and [EU activities](#eu-activities).*</span>
+State Informatics Limited of Mauritius has signed an agreement with Link2Grow to help public and private organisations move from AI strategy to implementation. The work includes AI governance and capacity building.
+
+</div>
+
+<div class="bulletin-item" data-places="KEN XGL" markdown="1">
+
+**[IGF 2026 opens in Nairobi amid growing concerns over global digital and AI divides](https://techreviewafrica.com/news/8841/igf-2026-opens-in-nairobi-amid-growing-concerns-over-global-digital-and-ai-divides)** — Tech Review Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+The Internet Governance Forum opened in Nairobi with discussion of digital and AI divides. UNDP figures cited there put internet use at 93% in high-income countries and 32% in low-income ones. <span class="bulletin-item__also">*Also under [Digital divides](#digital-divides).*</span>
 
 </div>
 
 <div class="bulletin-item" data-places="NGA" markdown="1">
 
-**[FG, Google announce 100,000 AI, tech scholarships under 3MTT from January 2027](https://nairametrics.com/2026/12/14/fg-google-announce-100000-ai-tech-scholarships-under-3mtt-from-january-2027/)** — Nairametrics, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+**[Huawei Unveils Qore AI, Nigeria’s First AI Assistant Cloud for Financial Services](https://www.thisdaylive.com/2026/12/15/huawei-unveils-qore-ai-nigerias-first-ai-assistant-cloud-for-financial-services/)** — ThisDay, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Nigeria's communications ministry and Google announced 100,000 funded Google Career Certificate scholarships under the 3MTT programme. Distribution starts in January 2027. <span class="bulletin-item__also">*Also under [Training and skills](#training-and-skills).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="XGL" markdown="1">
-
-**[Chinese Scholars Urge Beijing to Champion Global South Priorities at Trump’s G20](https://chinaglobalsouth.com/analysis/chinese-scholars-urge-beijing-to-champion-global-south-priorities-at-trumps-g20)** — The China-Global South Project, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-Chinese scholars want Beijing to promote developing countries' priorities at the December 2026 G20 summit, including accessible AI and development finance. They warn that sidelining these issues and excluding South Africa could weaken developing countries' confidence in the G20. <span class="bulletin-item__also">*Also under [China activities](#china-activities) and [US / hyperscaler activities](#us-hyperscaler-activities).*</span>
+Huawei unveiled Qore AI in Lagos on 10 December 2026, calling it Nigeria's first AI assistant cloud for financial services. FCMB, a Nigerian bank, said it now runs on Huawei's network after a migration completed in October. <span class="bulletin-item__also">*Also under [China activities](#china-activities).*</span>
 
 </div>
 
-<div class="bulletin-item" data-places="XGL" markdown="1">
+<div class="bulletin-item" data-places="RWA XAF" markdown="1">
 
-**[AI, the New Extractive Economy, and Geopolitics](https://fpif.org/ai-the-new-extractive-economy-and-geopolitics/)** — Foreign Policy In Focus, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+**[AI skilling for policymakers with Google and Smart Africa](https://www.africa.engineering.cmu.edu/news/2026/12/15-ai-academy.html)** — Center for Inclusive Digital Transformation of Africa - Carnegie Mellon University Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-A Foreign Policy In Focus essay calls the AI economy extractive, both of minerals, energy and water and of people's data. It argues that the leading firms profit mainly from controlling and selling data. <span class="bulletin-item__also">*Also under [US / hyperscaler activities](#us-hyperscaler-activities) and [China activities](#china-activities).*</span>
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="EGY" markdown="1">
-
-**[من حماية البيانات إلى الرقابة البشرية.. كيف تسعى مصر لحماية الأطفال من مخاطر الذكاء الاصطناعي؟.. إخضاع بيانات الصغار لضمانات حماية مشددة.. 10 متطلبات تنظيمية لتعزيز الرقابة.. وتوفير آليات للإبلاغ عن الأضرار - اليوم السابع](https://www.youm7.com/story/2026/12/14/%D9%85%D9%86-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D9%83%D9%8A%D9%81-%D8%AA%D8%B3%D8%B9%D9%89-%D9%85%D8%B5%D8%B1-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9/7655203)** — Youm7, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+Carnegie Mellon University Africa recently hosted an AI academy in Kigali with Smart Africa and Google, for more than 40 leaders including ministerial advisers and regulators. It ended with a Kigali Outcome Statement. The partners plan to explore wider AI training for policymakers. <span class="bulletin-item__also">*Also under [Training and skills](#training-and-skills).*</span>
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="MAR" markdown="1">
+<div class="bulletin-item" data-places="ETH XAF" markdown="1">
 
-**[رئيس CNDP من هاكاثون "DATA VERSE": "لا ابتكار بلا ضمانات والذكاء الاصطناعي لا يعلو على حقوق الأفراد" - ثقتنا](https://ti9atouna.ma/11092.html)** — Ti9atouna, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+**[African Union and Partners Harness Artificial Intelligence to Strengthen Multi-Hazard Early Warning Systems in Africa](https://au.int/en/pressreleases/20261215/african-union-and-partners-harness-artificial-intelligence-strengthen-multi)** — African Union, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="MRT" markdown="1">
-
-**[تحديث منصة «SIGAR» وتسليم 123 جهازًا لوحيًا لدعم رقمنة قطاع الصيد القاري في موريتانيا](https://ainmauritanie.net/archives/6257)** — عين موريتانيا, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a>
-
-Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+The African Union Commission and ANSO, a science alliance for Belt and Road regions, trained forecasters and water specialists in Addis Ababa from 23 to 27 November 2026. The course covered AI and mapping tools for disaster early warning. <span class="bulletin-item__also">*Also under [Training and skills](#training-and-skills) and [China activities](#china-activities).*</span>
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="TUN" markdown="1">
 
-**[What U.S.-Taiwan Export-Control Alignment Means for AI Compute](https://www.justsecurity.org/167262/washington-taiwan-export-control-ai-chips/)** — Just Security, 14 December 2026
-
-Summarised under [Data Storage](#data-storage).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="TUN LBY" markdown="1">
-
-**[Tunisie : la Cour des comptes adopte la plateforme d’intelligence artificielle « Sanad »](https://www.tunisienumerique.com/tunisie-la-cour-des-comptes-adopte-la-plateforme-dintelligence-artificielle-sanad/)** — tunisienumerique.com, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
-
-Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="UGA" markdown="1">
-
-**[Trust cannot be installed like software](https://www.newvision.co.ug/category/blogs/trust-cannot-be-installed-like-software-NV_245796_122026)** — newvision.co.ug, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="MLI" markdown="1">
-
-**[Protection des données personnelles : l’APDP plaide pour une loi spécifique sur l’intelligence artificielle](https://amap.ml/2026/12/14/protection-des-donnees-personnelles-lapdp-plaide-pour-une-loi-specifique-sur-lintelligence-artificielle/)** — AMAP, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="NER" markdown="1">
-
-**[Ouverture du Salon du jeune entrepreneur pour l’emploi 2026 : La souveraineté numérique, l’intégration économique et l’emploi des jeunes au cœur des festivités](https://www.lesahel.org/ouverture-du-salon-du-jeune-entrepreneur-pour-lemploi-2026-la-souverainete-numerique-lintegration-economique-et-lemploi-des-jeunes-au-coeur-des-festivites/)** — Le Sahel (ONEP), 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+**[وزير الخارجية يدعو إلى اعتماد مقاربات وطنية وعربية متوازنة لحوكمة الذكاء الاصطناعي](https://www.alchourouk.com/article/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D9%85%D9%82%D8%A7%D8%B1%D8%A8%D8%A7%D8%AA-%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%88%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%85%D8%AA%D9%88%D8%A7%D8%B2%D9%86%D8%A9-%D9%84%D8%AD%D9%88%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A)** — Al Chourouk, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
 Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="NGA" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="EGY" markdown="1">
 
-**[NDPC Seeks Mandatory DPIAs, Ethical Reviews To Curb AI Bias, Data Abuse](https://nationalfocusng.com/2026/12/14/ndpc-seeks-mandatory-dpias-ethical-reviews-to-curb-ai-bias-data-abuse/)** — National Focus NG, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="BEN" markdown="1">
-
-**[Le Bénin mise sur la formation et l’innovation pour préparer l’avenir](https://www.24haubenin.info/?Le-Benin-mise-sur-la-formation-et-l-innovation-pour-preparer-l-avenir=)** — 24 Heures au Bénin, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
-
-**[Kenya, Germany discuss stronger cooperation in digital transformation, AI and cybersecurity](https://techreviewafrica.com/news/8823/kenya-germany-discuss-stronger-cooperation-in-digital-transformation-ai-and-cybersecurity)** — Tech Review Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
-
-**[Kenya prepares new AI legislation as draft policy heads for validation](https://techtrendske.co.ke/2026/12/14/kenya-ai-policy/)** — TechTrendsKE, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="MUS XAF" markdown="1">
-
-**[Investors have choices: what it will take to draw American and Gulf capital into Africa](https://platformafrica.com/2026/12/14/investors-have-choices-what-it-will-take-to-draw-american-and-gulf-capital-into-africa/)** — Platform Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+**[فودافون: نستثمر في مراكز بيانات الذكاء الاصطناعي ونجهز شبكتنا لاستيعاب نموه بمصر](https://www.youm7.com/story/2026/12/15/%D9%81%D9%88%D8%AF%D8%A7%D9%81%D9%88%D9%86-%D9%86%D8%B3%D8%AA%D8%AB%D9%85%D8%B1-%D9%81%D9%8A-%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%88%D9%86%D8%AC%D9%87%D8%B2-%D8%B4%D8%A8%D9%83%D8%AA%D9%86%D8%A7-%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D8%B9%D8%A7%D8%A8/7656502)** — Youm7, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
 Summarised under [Data Storage](#data-storage).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="EGY" markdown="1">
 
-**[IGF 2026, Nairobi: Kenya opens Internet Governance Forum 2026 in Nairobi](https://techreviewafrica.com/news/8826/igf-2026-nairobi-kenya-opens-internet-governance-forum-2026-in-nairobi)** — Tech Review Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
-
-**[IGF 2026, Nairobi: Kenya calls for equitable sharing of indigenous knowledge in AI development](https://techreviewafrica.com/news/8836/igf-2026-nairobi-kenya-calls-for-equitable-sharing-of-indigenous-knowledge-in-ai-development)** — Tech Review Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="GHA" markdown="1">
-
-**[If Nobody Consented to the Experiment, Who Authorised It in Our Name?](https://www.modernghana.com/news/1553526/if-nobody-consented-to-the-experiment-who-authori.html)** — ModernGhana, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+**[ثورة تشريعية.. 16 مشروع قانون للاقتصاد الرقمي وحماية البيئة أمام النواب](https://www.youm7.com/story/2026/12/15/ثورة-تشريعية-16-مشروع-قانون-للاقتصاد-الرقمي-وحماية-البيئة-أمام/7656094)** — Youm7, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
 
@@ -1997,7 +1881,31 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 <div class="bulletin-item bulletin-item--xref" data-places="MAR" markdown="1">
 
-**[IA dans le secteur public : la DGSSI appelle à la prudence](https://ecoactu.ma/ia-dans-le-secteur-public-la-dgssi-appelle-prudence/)** — EcoActu, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+**[الذكاء الاصطناعي والشغل .. الصديقي يعدد مخاطر الإقصاء وتركيز الثروة](https://www.hespress.com/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%88%d8%a7%d9%84%d8%b4%d8%ba%d9%84-%d8%a7%d9%84%d8%b5%d8%af%d9%8a%d9%82%d9%8a-%d9%8a%d8%b9%d8%af%d8%af-1856170.html)** — Hespress, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="ZWE" markdown="1">
+
+**[Zimbabwe introduces electronic traffic management system to save lives](https://www.connectingafrica.com/regulation/zimbabwe-introduces-electronic-traffic-management-system-to-save-lives)** — Connecting Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="ZMB" markdown="1">
+
+**[Zambia to invest K8.7 million in UNZA AI hub](https://www.lusakatimes.com/2026/12/15/zambia-to-invest-k8-7-million-in-unza-ai-hub/)** — Lusaka Times, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="NGA" markdown="1">
+
+**[Stakeholders call for inclusive, responsible AI adoption at Abuja summit](https://www.vanguardngr.com/2026/12/stakeholders-call-for-inclusive-responsible-ai-adoption-at-abuja-summit/)** — Vanguard, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
@@ -2005,7 +1913,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <div class="bulletin-item bulletin-item--xref" data-places="ZAF" markdown="1">
 
-**[From access to accountability: What South Africa's emerging AI framework means for fintechs](https://www.cliffedekkerhofmeyr.com/en/news/publications/2026/South-Africa/Banking-Finance-Projects/banking-finance-and-projects-alert-14-december-from-access-to-accountability-what-south-africas-emerging-ai-framework-means-for-fintechs)** — cliffedekkerhofmeyr.com, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+**[South Africa’s AI policy ambitions face a funding question](https://techcabal.com/2026/12/15/sa-ai-policy-march-2027-cabinet-deadline/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
@@ -2013,261 +1921,293 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <div class="bulletin-item bulletin-item--xref" data-places="XGL" markdown="1">
 
-**[Europe and allies start writing AI rules while the US and China stall](https://thenextweb.com/news/g20-ai-rules-without-us-china)** — The Next Web, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+**[Responsible AI: A Transformation That Belongs to All (PGA opening statement)](https://www.un.org/pga/81/documents/speeches/responsible-ai-opening-statement-15-december-2026/)** — United Nations General Assembly, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Summarised under [Standards](#standards).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
-
-**[CBK Tightens Digital Payment and AI Verification Rules](https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules)** — The Kenyan Wall Street, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="ZMB" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="COD" markdown="1">
 
-**[Can Zambia Code Its Way Out of Low Productivity?](https://zambianeconomist.com/can-zambia-code-its-way-out-of-low-productivity/)** — zambianeconomist.com, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
-
-Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="" markdown="1">
-
-**[Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’](https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety)** — The Guardian, 14 December 2026
-
-Summarised under [Standards](#standards).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="XAF" markdown="1">
-
-**[Beyond the AI Race: What Africa Really Needs to Govern](https://www.linkedin.com/pulse/beyond-ai-race-what-africa-really-needs-govern-kariuki-mppa-cvx1f/)** — LinkedIn, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="XGL XAF" markdown="1">
-
-**[AI’s Development Dividend Isn’t Automatic, but National Transformation Plans Can Unlock It](https://carnegieendowment.org/research/2026/12/artificial-intelligence-ai-development-dividend-national-transformation-plan)** — Carnegie Endowment for International Peace, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+**[RDC : fibre optique, 5G, IA… Félix Tshisekedi précise ses ambitions numériques](https://www.wearetech.africa/fr/fils/actualites/tech/rdc-fibre-optique-5g-ia-felix-tshisekedi-precise-ses-ambitions-numeriques)** — wearetech.africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="MAR" markdown="1">
-
-**[AI in Morocco: 5 key risks and 5 opportunities for the future](https://telquel.ma/2026/12/14/ai-in-morocco-5-key-risks-and-5-opportunities-for-the-future_2022582)** — TelQuel, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-### ICT Industry
-
-<div class="bulletin-item" data-places="ZAF" markdown="1">
-
-**[Waltons, Taxi Connect pilot WhatsApp stationery delivery in Soweto and Alexandra](https://www.itweb.co.za/article/waltons-taxi-connect-pilot-whatsapp-stationery-delivery-in-soweto-and-alexandra/KzQenqjy1QdMZd2r)** — ITWeb South Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-Waltons and Taxi Connect are testing stationery orders by WhatsApp, delivered by local drivers in Soweto and Alexandra. ITWeb reported in December 2026 that the pilot runs to 31 January 2027. <span class="bulletin-item__also">*Also under [Access to services](#access-to-services).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="GHA" markdown="1">
-
-**[Selasie Awity explores Ashanti heritage through immersive gaming](https://yfmghana.com/selasie-awity-explores-ashanti-heritage-through-immersive-gaming/)** — YFM Ghana, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-Selasie Awity, founder of the Ghanaian studio Dobiison, has unveiled an immersive game about the Ashanti Kingdom and the creation of the Golden Stool. The French Development Agency is reported to have supported it, with no amount stated. <span class="bulletin-item__also">*Also under [Innovation ecosystem](#innovation-ecosystem).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="" markdown="1">
-
-**[Lighting the MATCH: US Export Controls Squeeze Allies](https://cepa.org/article/lighting-the-match-us-export-controls-squeeze-allies/)** — CEPA, 14 December 2026
-
-CEPA examines a US bill that would press the Netherlands and Japan to match new controls on chipmaking tools sold to China. It warns that suppliers face US penalties if they refuse and Chinese retaliation if they comply. The bill was stalled in Congress. <span class="bulletin-item__also">*Also under [US / hyperscaler activities](#us-hyperscaler-activities), [EU activities](#eu-activities) and [China activities](#china-activities).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="" markdown="1">
-
-**[ASML, a company crucial to Nvidia’s AI chips, is caught in an export controls dispute heading to Trump’s G20](https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html)** — CNBC, 14 December 2026
-
-The Netherlands planned to use the December 2026 G20 summit to challenge proposed US chip export controls under the MATCH Act. The bill would restrict sales and services in China by ASML, the Dutch maker of chip manufacturing equipment. <span class="bulletin-item__also">*Also under [US / hyperscaler activities](#us-hyperscaler-activities), [EU activities](#eu-activities) and [China activities](#china-activities).*</span>
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="TZA MDG SEN TGO COM" markdown="1">
-
-**[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="GMB SEN" markdown="1">
-
-**[The Sonatel–Monty–Comium Controversy: Is The Gambia’s Digital Sovereignty At Risk? Investment Is Welcome. Regulatory Bypass Is Not!](https://standard.gm/the-sonatel-monty-comium-controversy-is-the-gambias-digital-sovereignty-at-risk-investment-is-welcome-regulatory-bypass-is-not/)** — The Standard, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="GHA" markdown="1">
-
-**[Telecel Ghana eyes stronger 2026 after GH¢1bn profit in 2025 – CEO](https://b2bgh.com/telecel-ghana-eyes-stronger-2026-after-gh%c2%a21bn-profit-in-2025-ceo/)** — B&FT Online, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="ZAF" markdown="1">
-
-**[South Africa's MoneyBadger launches a bitcoin settlement service](https://www.wearetech.africa/fr/fils/breves/breves-simple/le-sud-africain-moneybadger-lance-un-service-de-reglement-en-bitcoin)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="SEN" markdown="1">
-
-**[New General Tax Code: digital economy, mobile money and foreign platforms in the tax base](https://www.socialnetlink.org/2026/12/14/nouveau-code-general-des-impots-economie-numerique-mobile-money/)** — SocialNetLink, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="XAF" markdown="1">
-
-**[NALA Acquires FCA-Authorised Mon Remit to Expand UK Payments Operations](https://techafricanews.com/2026/12/14/nala-acquires-fca-authorised-mon-remit-to-expand-uk-payments-operations/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="SLE" markdown="1">
-
-**[Minister Salima Bah champions creative economy development and global digital opportunities for Sierra Leonean creators](https://salonecompassnews.com/minister-salima-bah-champions-creative-economy-development-and-global-digital-opportunities-for-sierra-leonean-creators/)** — Salone Compass News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="XAF" markdown="1">
-
-**[How Accion Ventures thinks about African fintech after 14 years](https://techcabal.com/2026/12/14/how-accion-ventures-thinks-about-africa-i/)** — TechCabal, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="XAF" markdown="1">
-
-**[Hercle, CrissCross target African payments market](https://www.itweb.africa/article/hercle-crisscross-target-african-payments-market/KPNG8v8NAWbM4mwD)** — ITWeb Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
 <div class="bulletin-item bulletin-item--xref" data-places="CMR" markdown="1">
 
-**[Fintech : dLocal rachète le camerounais Mint Code Solutions dans une opération globale de 13,2 milliards de FCFA](https://www.wearetech.africa/fr/fils/breves/breves-simple/fintech-dlocal-rachete-le-camerounais-mint-code-solutions-dans-une-operation-globale-de-13-2-milliards-de-fcfa)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+**[Marguerite Fonkwen Atanga : « La responsabilité d’une décision bancaire ne saurait être transférée à un algorithme »](https://leconomie.info/article/marguerite-fonkwen-atanga-la-responsabilite-dune-decision-bancaire-ne-saurait-etre-transferee-a-un-algorithme)** — Le quotidien L'Economie, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="EGY" markdown="1">
-
-**[Egypt’s banknbox SoftPOS Technology Adopted by 12 Financial Institutions](https://techafricanews.com/2026/12/14/egypt-banknbox-softpos-adopted-12-financial-institutions/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-### Innovation ecosystem
-
-<div class="bulletin-item" data-places="DZA" markdown="1">
-
-**[الجزائر تدعم 65 مشروعاً مبتكراً لتعزيز التكنولوجيا الزراعية والمقاولاتية الخضراء](https://www.elbilad.net/national/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA%D8%AF%D8%B9%D9%85-65-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7-%D9%85%D8%A8%D8%AA%D9%83%D8%B1%D8%A7-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1-147074)** — El Bilad, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
-
-Algeria signed grant agreements for 65 agritech projects, 40 at idea stage and 25 from labelled start-ups, as reported in December 2026. Germany and the European Union co-finance the programme, with coaching running to March 2027.
-
-</div>
-
-<div class="bulletin-item" data-places="GHA" markdown="1">
-
-**[Elvis Gyasi Owusu connects farmers without internet and automates marketing](https://www.wearetech.africa/fr/fils/tech-stars/elvis-gyasi-owusu-connecte-les-fermiers-sans-internet-et-automatise-le-marketing)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-A profile describes MechAfrica, a platform led by Ghanaian engineer Elvis Gyasi Owusu that links farmers to mechanisation, crop treatment and transport providers. Farmers can send requests by short code from a basic phone, without internet access. <span class="bulletin-item__also">*Also under [Access to services](#access-to-services).*</span>
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="EGY" markdown="1">
-
-**[€100,000 to fuel the next stage of growth for Egyptian start-ups: develoPPP Ventures is entering Egypt](https://www.zawya.com/en/press-release/100000-to-fuel-the-next-stage-of-growth-for-egyptian-start-ups-developpp-ventures-is-entering-egypt-2941220)** — ZAWYA (press release), 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Summarised under [New investments](#new-investments).
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
 
 </div>
 
 <div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
 
-**[UNDP, Kenyan partners showcase 15 home-grown AI innovations at Accelerator Impact Day](https://techreviewafrica.com/news/8817/undp-kenyan-partners-showcase-15-home-grown-ai-innovations-at-accelerator-impact-day)** — Tech Review Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+**[Kenya, UN demand bigger African role in shaping global AI rules](https://capitalfm.africa/kenyaun-demand-bigger-african-role-in-shaping-global-ai-rules/)** — Capital FM, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Summarised under [AI](#ai).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="GHA" markdown="1">
-
-**[Selasie Awity explores Ashanti heritage through immersive gaming](https://yfmghana.com/selasie-awity-explores-ashanti-heritage-through-immersive-gaming/)** — YFM Ghana, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-Summarised under [ICT Industry](#ict-industry).
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="AGO" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
 
-**[Novas plataformas tecnológicas reforçam oportunidades na economia digital angolana](https://press.digi.ao/artigo/novas-plataformas-tecnologicas-reforcam-oportunidades-na-economia-digital-angolana/)** — DigiPress, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+**[Kenya puts community rights into AI](https://www.itweb.africa/article/kenya-puts-community-rights-into-ai/mYZRX79gBJwqOgA8)** — ITWeb Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
+
+**[Kenya firms face Sh5m fine for using citizens' data to train AI models](https://www.businessdailyafrica.com/bd/corporate/companies/kenya-firms-face-sh5m-fine-for-using-data-to-train-ai-models-11251196)** — Business Daily, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
+
+**[IGF 2026 Youth Summit Seeks AI Governance Seats](https://www.kictanet.or.ke/igf-2026-youth-summit-ai-governance/)** — KICTANet, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
+
+**[IGF 2026 Opens in Nairobi as Permanent Forum](https://www.kictanet.or.ke/igf-2026-nairobi-opens-permanent-forum/)** — KICTANet, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="KEN XGL" markdown="1">
+
+**[IGF 2026 Keynote Speech: Multistakeholderism in the Age of Intelligence](https://www.internetsociety.org/news/speeches/2026/igf-2026-keynote-speech-multistakeholderism-in-the-age-of-intelligence/)** — Internet Society, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="RWA" markdown="1">
+
+**[How AI could help investigators track down illicit wealth](https://www.newtimes.co.rw/article/41218/news/technology/how-ai-could-help-investigators-track-down-illicit-wealth)** — The New Times, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="SEN" markdown="1">
+
+**[ENA : le Président Bassirou Diomaye Faye appelle les nouveaux hauts fonctionnaires à bâtir une administration « agile, accessible, proactive »](https://lesoleil.sn/actualites/ena-le-president-bassirou-diomaye-faye-appelle-les-nouveaux-hauts-fonctionnaires-a-batir-une-administration-agile-accessible-proactive/)** — Le Soleil, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
+
+**[Bright, Bold, and Digital: The Gen Alpha that Is](https://www.kictanet.or.ke/bright-bold-and-digital-the-gen-alpha-that-is/)** — KICTANet, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="EGY" markdown="1">
+
+**[Ayman Gaber: EGP 18.1 Billion Infrastructure Investment Reinforces Vodafone Egypt's 5G Leadership and Supports AI](https://www.technotime.net/19458)** — Techno Time, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
+
+**[AI key to accelerating Kenya’s development agenda, PS Isaboke](https://www.kenyanews.go.ke/ai-key-to-accelerating-kenyas-development-agenda-ps-isaboke/)** — Kenya News Agency, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="KEN XGL" markdown="1">
+
+**[AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi](https://news.un.org/en/story/2026/12/1169005)** — UN News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="NAM" markdown="1">
+
+**[AI For Me: What If Keeping Up with AI is the Wrong Ambition?](https://www.namibian.com.na/ai-for-me-what-if-keeping-up-with-ai-is-the-wrong-ambition/)** — The Namibian, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a>
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+### ICT Industry
+
+<div class="bulletin-item" data-places="XAF" markdown="1">
+
+**[In memoriam: The African startups that couldn’t make it to 2027](https://techcabal.com/2026/12/15/startups-that-shut-down-in-2026/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+TechCabal's year-end list records African start-ups that shut down or entered liquidation in 2026, including KOKO Networks, Chimoney and Klump. Causes include money running out, rising costs and regulatory setbacks. <span class="bulletin-item__also">*Also under [Innovation ecosystem](#innovation-ecosystem).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="CIV" markdown="1">
+
+**[Côte d’Ivoire : Meta ouvre de nouvelles perspectives aux créateurs de contenus](https://www.wearetech.africa/fr/fils/actualites/tech/cote-d-ivoire-meta-ouvre-de-nouvelles-perspectives-aux-createurs-de-contenus)** — wearetech.africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Côte d'Ivoire is finalising an agreement with Meta, expected in early 2027, to let creators earn from Facebook and Instagram posts. Reliable data on how many creators are active is still lacking.
+
+</div>
+
+<div class="bulletin-item" data-places="ZAF" markdown="1">
+
+**[Content piracy costs SA R643m in lost lawful revenue](https://www.itweb.co.za/article/content-piracy-costs-sa-r643m-in-lost-lawful-revenue/VgZeyvJl2V9MdjX9)** — ITWeb South Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+A study estimated that content piracy cost South Africa R643 million in lawful revenue in 2025. It covered audio-visual, recorded music and book publishing. The Bureau of Market Research carried it out for Partners Against Piracy.
+
+</div>
+
+<div class="bulletin-item" data-places="XAF" markdown="1">
+
+**[Africa’s tech dealmaking had a messy 2026](https://techcabal.com/2026/12/15/africas-tech-dealmaking-had-a-messy-2026/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+African tech mergers and acquisitions rose 91% to 62 deals worth US$7.8 billion in the first half of 2026. TechCabal reports that several prominent transactions failed, including Access Bank's bid for Bidvest Bank and OPay's planned US listing.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="TZA" markdown="1">
+
+**[Reinventing postal services to drive digital economy](https://dailynews.co.tz/reinventing-postal-services-to-drive-digital-economy/)** — Daily News (Tanzania), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="NGA" markdown="1">
+
+**[Nigeria's HoganHost acquires hosting firm TellerHost after ZuumHost](https://www.wearetech.africa/fr/fils/breves/breves-simple/le-nigerian-hoganhost-rachete-lhebergeur-tellerhost-apres-zuumhost)** — wearetech.africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 Summarised under [Data Storage](#data-storage).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="NER" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="NGA" markdown="1">
 
-**[Niger : l’intelligence artificielle fait son entrée dans la formation professionnelle](https://www.journalduniger.com/niger-ia-digitalisation-formation-professionnelle-dhy-technologie/)** — Journal du Niger, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+**[Kuda opens Abuja branch as digital-first banks lean into physical touchpoints](https://techcabal.com/2026/12/15/kuda-abuja-branch-physical-banking/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Summarised under [AI](#ai).
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="MAR" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
 
-**[Morocco Lines Up $245 Million for Startups as It Eyes Eightfold Jump in Their Count by 2030](https://www.ecofinagency.com/news-finances/1412-61820-morocco-lines-up-245-million-for-startups-as-it-eyes-eightfold-jump-in-their-count-by-2030)** — Ecofin Agency, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+**[Kenya and Germany put digital economy and outsourcing at the heart of talks](https://www.wearetech.africa/fr/fils/actualites/tech/kenya-allemagne-le-numerique-et-l-externalisation-au-c-ur-des-echanges)** — wearetech.africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="GMB SEN" markdown="1">
+
+**[CHAIRMAN HACHEM URGES DETRACTORS TO KEEP COMIUM OUT OF POLITICS](https://standard.gm/chairman-hachem-urges-detractors-to-keep-comium-out-of-politics/)** — The Standard, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+### Innovation ecosystem
+
+<div class="bulletin-item" data-places="SEN" markdown="1">
+
+**[Village du Génie digital : l’innovation technologique s’invite à la Fidak](https://lesoleil.sn/actualites/technologie/village-du-genie-digital-linnovation-technologique-sinvite-a-la-fidak/)** — Le Soleil, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+The Dakar International Fair has given digital start-ups a dedicated space for the first time, reported in December 2026. Exhibits include Niani Tech's AI assistants for health and property searches, 3D printers and study kits for engineering students.
+
+</div>
+
+<div class="bulletin-item" data-places="COM" markdown="1">
+
+**[Solutions numériques I Massiwakom, «le pari de services numériques à la comorienne»](https://alwatwan.net/societe/solutions-numériques-i-massiwakom,-«le-pari-de-services-numériques-à-la-comorienne».html)** — Al-Watwan, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
+
+Comorian entrepreneur Tourki Mohamed Ali is building digital services through Massiwakom, including home delivery, medical appointment booking and online tourism services. He estimates that more than 1,000 people use the platform. Adapting to local conditions remains a challenge, he said.
+
+</div>
+
+<div class="bulletin-item" data-places="ZMB" markdown="1">
+
+**[INFRATEL challenges local innovators](https://www.lusakatimes.com/2026/12/15/infratel-challenges-local-innovators/)** — Lusaka Times, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Zambia's INFRATEL says it will incubate promising solutions from its 2026 innovation hackathon. The company shortlisted 36 innovators, and 19 reached the final demonstrations on operational problems it had set.
+
+</div>
+
+<div class="bulletin-item" data-places="NGA" markdown="1">
+
+**[India Launches Innovation Accelerator to Connect Nigerian, Indian Tech Startups](https://www.thisdaylive.com/2026/12/15/india-launches-innovation-accelerator-to-connect-nigerian-indian-tech-startups/)** — ThisDay, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+India's High Commissioner has announced an India-Nigeria Innovation Accelerator, reported on 15 December 2026. It offers startups mentorship, market access and funding links in fields including AI, fintech and cybersecurity. No funding figure was stated. <span class="bulletin-item__also">*Also under [India activities](#india-activities).*</span>
+
+</div>
+
+<div class="bulletin-item" data-places="ETH" markdown="1">
+
+**[Drones, cartes et 3D : l’Éthiopien Ousman Belay outille chantiers, fermes et chercheurs](https://www.wearetech.africa/fr/fils/tech-stars/drones-cartes-et-3d-l-ethiopien-ousman-belay-outille-chantiers-fermes-et-chercheurs)** — wearetech.africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+
+Ousman Belay's Ethiopian firm Wulaga Technologies, founded in 2023, uses drones to map sites and build 3D models for construction, farming and research. A profile published in December 2026 says it has mapped flood-exposed areas at Dolo Ado.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="ZMB" markdown="1">
+
+**[Zambia to invest K8.7 million in UNZA AI hub](https://www.lusakatimes.com/2026/12/15/zambia-to-invest-k8-7-million-in-unza-ai-hub/)** — Lusaka Times, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Summarised under [New investments](#new-investments).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="ZWE XAF" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="MWI" markdown="1">
 
-**[Masiyiwa wants Yamurai AI platform to teach maths and science in African languages](https://dailynews.co.zw/masiyiwa-wants-yamurai-ai-platform-to-teach-maths-and-science-in-african-languages/)** — dailynews.co.zw, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+**[Sky e-Ride boss fires back](https://malawi24.com/2026/12/15/sky-e-ride-boss-fires-back/)** — Malawi24, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
 
-Summarised under [AI](#ai).
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="NGA XAF" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="XAF" markdown="1">
 
-**[How Blockchain Is Being Used to Fight Counterfeit Drugs in Africa](https://techtrends.africa/how-blockchain-is-being-used-to-fight-counterfeit-drugs-in-africa/)** — TechTrends Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+**[Sandboxing: what do African data protection teams need to begin?](https://www.thedatasphere.org/news/sandboxing-what-do-african-data-protection-teams-need-to-begin/)** — Datasphere Initiative, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Summarised under [Registries](#registries).
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="ETH" markdown="1">
+
+**[L'éthiopienne Yasu Express lève 1,2 million $ pour la logistique urbaine](https://www.wearetech.africa/fr/fils/breves/breves-simple/lethiopienne-yasu-express-leve-1-2-million-pour-la-logistique-urbaine)** — wearetech.africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="BEN" markdown="1">
+
+**[Journée des AgriTechs du Bénin: Numérique et financement au cœur de la transformation agricole](https://lanation.bj/actualites/journee-des-agritechs-du-benin-numerique-et-financement-au-coeur-de-la-transformation-agricole)** — La Nation, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="XAF" markdown="1">
+
+**[In memoriam: The African startups that couldn’t make it to 2027](https://techcabal.com/2026/12/15/startups-that-shut-down-in-2026/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Summarised under [ICT Industry](#ict-industry).
 
 </div>
 
@@ -2275,51 +2215,17 @@ Summarised under [Registries](#registries).
 
 ### Literacy
 
-<div class="bulletin-item bulletin-item--xref" data-places="ZMB" markdown="1">
+<div class="bulletin-item" data-places="TZA" markdown="1">
 
-**[SCT Digital Literacy Campaign Launched In Mafinga](https://www.lusakatimes.com/2026/12/14/sct-digital-literacy-campaign-launched-in-mafinga/)** — lusakatimes.com, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+**[Fursa za teknolojia kwenye elimu zikumbatie wasichana](https://www.mwananchi.co.tz/mw/habari/makala/elimu/fursa-za-teknolojia-kwenye-elimu-zikumbatie-wasichana-11250164)** — Mwananchi, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="KEN EGY XGL" markdown="1">
-
-**[Google and UNESCO launch the Super Creators Toolkit at Internet Governance Forum (IGF) to empower content creators in the AI era](https://www.unesco.org/en/articles/google-and-unesco-launch-super-creators-toolkit-internet-governance-forum-igf-empower-content)** — UNESCO, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-Summarised under [AI](#ai).
-
-</div>
-
-### Training and skills
-
-<div class="bulletin-item" data-places="NGA" markdown="1">
-
-**[FG distributes 4,000 tablets to Plateau students](https://tribuneonlineng.com/fg-distributes-4000-tablets-to-plateau-students/)** — Tribune Online, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-Nigeria's federal government has given 4,000 tablets to students in Plateau State under its NDSTEP programme. The state governor said the French development agency AFD is financing work on three technical institutions, without giving a sum.
-
-</div>
-
-<div class="bulletin-item" data-places="STP" markdown="1">
-
-**[CNJ trains 50 young people in computing and entrepreneurship under the Youth with a Future project](https://rstp.st/2026/12/14/cnj-capacita-50-jovens-em-informatica-e-empreendedorismo-no-ambito-do-projeto-juventude-com-futuro/)** — Rádio Somos Todos Primos, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a>
-
-São Tomé and Príncipe's National Youth Council has trained 30 young people in computing and 20 in entrepreneurship. KOICA funded the project through UNDP.
-
-</div>
-
-<div class="bulletin-item" data-places="UGA" markdown="1">
-
-**[Beyond The Suit And Tie: Why Uganda’s Creative Economy Deserves A Chance](https://nilepost.co.ug/features/394864/beyond-the-suit-and-tie-why-ugandas-creative-economy-deserves-a-chance)** — Nile Post, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-Uganda's Next Media expects its Next Creata programme to train over 9,000 young women in four cities by the end of 2028. It is adding C2D2, a digital-skills course for music creators, with UgaTunes.
+A Mwananchi article argues that girls in Tanzania may not benefit equally from technology in schools. It cites shared devices and the cost of equipment, power and data. It calls for fair access to computers, practical training and online safety support. <span class="bulletin-item__also">*Also under [Digital divides](#digital-divides).*</span>
 
 </div>
 
 <div class="bulletin-item bulletin-item--xref" data-places="XGL" markdown="1">
 
-**[World Bank Group AI Academy brings together officials from 25 countries to develop local AI solutions](https://techreviewafrica.com/news/8837/world-bank-group-ai-academy-brings-together-officials-from-25-countries-to-develop-local-ai-solutions)** — Tech Review Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+**[الذكاء الاصطناعي: من أمّية استعمال التكنولوجيا إلى أمّية فهم ما وراء التكنولوجيا](https://www.echoroukonline.com/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%85%d9%86-%d8%a3%d9%85%d9%91%d9%8a%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b9%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%aa)** — Echorouk Online, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 Summarised under [AI](#ai).
 
@@ -2327,41 +2233,67 @@ Summarised under [AI](#ai).
 
 <div class="bulletin-item bulletin-item--xref" data-places="ZAF" markdown="1">
 
-**[Soweto college opens a centre for practical AI and digital training](https://techacrossafrica.com/2026/12/14/soweto-college-opens-a-centre-for-practical-ai-and-digital-training/)** — Tech Across Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+**[TikTok boosts teen safety tools](https://www.itweb.co.za/article/tiktok-boosts-teen-safety-tools/wbrpOqg249VMDLZn)** — ITWeb South Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-Summarised under [AI](#ai).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="KEN XAF" markdown="1">
-
-**[Smart Africa Partners Kenya School of Government to Train 500 Public Officials](https://techafricanews.com/2026/12/14/smart-africa-kenya-school-government-train-500-public-officials/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Summarised under [MoUs and other agreements](#mous-and-other-agreements).
+Summarised under [Data protection](#data-protection).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="NGA" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="ZMB" markdown="1">
 
-**[FG, Google announce 100,000 AI, tech scholarships under 3MTT from January 2027](https://nairametrics.com/2026/12/14/fg-google-announce-100000-ai-tech-scholarships-under-3mtt-from-january-2027/)** — Nairametrics, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+**[SCT digital literacy launched in Lunte](https://www.lusakatimes.com/2026/12/15/sct-digital-literacy-launched-in-lunte/)** — Lusaka Times, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Summarised under [AI](#ai).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="AGO" markdown="1">
-
-**[Cibersegurança: especialista considera Angola despreparada para responder a ciberataques](https://www.menosfios.com/ciberseguranca-especialista-considera-angola-despreparada-para-responder-a-ciberataques/)** — Menos Fios, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
-
-Summarised under [Cybersecurity](#cybersecurity).
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="MAR" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="NAM" markdown="1">
 
-**[AI in Morocco: 5 key risks and 5 opportunities for the future](https://telquel.ma/2026/12/14/ai-in-morocco-5-key-risks-and-5-opportunities-for-the-future_2022582)** — TelQuel, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+**[AI For Me: What If Keeping Up with AI is the Wrong Ambition?](https://www.namibian.com.na/ai-for-me-what-if-keeping-up-with-ai-is-the-wrong-ambition/)** — The Namibian, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a>
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+### Training and skills
+
+<div class="bulletin-item bulletin-item--xref" data-places="MUS" markdown="1">
+
+**[Mauritius’ Davos Moment](https://www.mauritiustimes.com/mt/mauritius-davos-moment/)** — Mauritius Times, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="XAF" markdown="1">
+
+**[Digital talent for Africa’s future](https://www.giz.de/en/newsroom/stories/digital-talents-africa-au-fellowship-giz)** — GIZ, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="RWA XAF" markdown="1">
+
+**[AI skilling for policymakers with Google and Smart Africa](https://www.africa.engineering.cmu.edu/news/2026/12/15-ai-academy.html)** — Center for Inclusive Digital Transformation of Africa - Carnegie Mellon University Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Summarised under [AI](#ai).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="ETH XAF" markdown="1">
+
+**[African Union and Partners Harness Artificial Intelligence to Strengthen Multi-Hazard Early Warning Systems in Africa](https://au.int/en/pressreleases/20261215/african-union-and-partners-harness-artificial-intelligence-strengthen-multi)** — African Union, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Summarised under [AI](#ai).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="NGA XAF" markdown="1">
+
+**[Africa is building data centres faster than it can staff them](https://techcabal.com/2026/12/15/african-data-centres-talent-gap/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Summarised under [Data Storage](#data-storage).
 
 </div>
 
@@ -2369,149 +2301,69 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 ### Access to services
 
-<div class="bulletin-item" data-places="ZAF NGA KEN GHA TZA" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="KEN UGA NGA GHA" markdown="1">
 
-**[South Africans turn smartphones into income-generating tools](https://www.itweb.co.za/article/south-africans-turn-smartphones-into-income-generating-tools/nWJadvbNW4avbjO1)** — ITWeb South Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-An Opera survey of its own users found 38% of South African respondents had been paid from abroad for work or business in the past year. Some 26% said they had earned money from content they posted. <span class="bulletin-item__also">*Also under [Digital divides](#digital-divides).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="KEN" markdown="1">
-
-**[From connectivity to meaningful digital inclusion in Kenya: Preliminary findings](https://researchictafrica.net/research/from-connectivity-to-meaningful-digital-inclusion-in-kenya-preliminary-findings/)** — Research ICT Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Preliminary 2026 survey results from Research ICT Africa show 61% of Kenyan adults using the internet, up from about 27% in 2012. Among users, only 21% bank online and 29% access government services. <span class="bulletin-item__also">*Also under [Digital divides](#digital-divides).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="MDG" markdown="1">
-
-**[Ambohitrimanjaka: quand le numérique dessine l’avenir](https://newsmada.com/2026/12/14/ambohitrimanjaka-quand-le-numerique-dessine-lavenir/)** — NewsMada, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a>
-
-Ambohitrimanjaka has opened the first digital library among the communes of Ambohidratrimo district in Madagascar. It has computers and broadband under a five-year partnership with Orange Madagascar.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="LBY" markdown="1">
-
-**[الدبيبة يعلن إطلاق النسخة التجريبية لمنصة «دولتي» للخدمات الحكومية الإلكترونية](https://alsabaah.ly/%D8%A7%D9%84%D8%AF%D8%A8%D9%8A%D8%A8%D8%A9%D9%84/)** — Al Sabah, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
-
-Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="ZAF" markdown="1">
-
-**[Waltons, Taxi Connect pilot WhatsApp stationery delivery in Soweto and Alexandra](https://www.itweb.co.za/article/waltons-taxi-connect-pilot-whatsapp-stationery-delivery-in-soweto-and-alexandra/KzQenqjy1QdMZd2r)** — ITWeb South Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-Summarised under [ICT Industry](#ict-industry).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="SDN" markdown="1">
-
-**[State finance minister attends relaunch of MTN MoMo service](https://suna.sd/posts/ozyr-aldol-balmaly-yshark-fy-aaaad-atlak-khdm-momo-momo-mn-shrk-mtn-alsodan-fntk-lldfaa-aabr-almobayl)** — Sudan News Agency (SUNA), 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a>
+**[Standard Bank deepens M-KOPA financing partnership](https://www.itweb.africa/article/standard-bank-deepens-m-kopa-financing-partnership/xA9PO7NEBXZvo4J8)** — ITWeb Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="TZA" markdown="1">
-
-**[Kiama wauza Wi-Fi mtaani, TCRA yasema...](https://www.mwananchi.co.tz/mw/habari/kitaifa/kiama-wauza-wi-fi-mtaani-tcra-yasema--11249114)** — mwananchi.co.tz, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
 <div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
 
-**[Kenyans to report crimes via digital OB system from January 2027](https://www.kenyanews.go.ke/kenyans-to-report-crimes-via-digital-ob-system-from-january-2027/)** — Kenya News Agency, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="GHA" markdown="1">
-
-**[Elvis Gyasi Owusu connects farmers without internet and automates marketing](https://www.wearetech.africa/fr/fils/tech-stars/elvis-gyasi-owusu-connecte-les-fermiers-sans-internet-et-automatise-le-marketing)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-Summarised under [Innovation ecosystem](#innovation-ecosystem).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="EGY" markdown="1">
-
-**[Egypt’s Valu Partners ElGameya to Bring Digital Savings Circles to Its App](https://techafricanews.com/2026/12/14/valu-elgameya-digital-savings-circles-egypt/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+**[Milk records could open doors to credit for women dairy farmers](https://www.standardmedia.co.ke/business/article/2001564319/milk-records-could-open-doors-to-credit-for-women-dairy-farmers)** — The Standard, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="ZWE" markdown="1">
-
-**[Econet Group connects nearly 800 schools, universities to free Wi-Fi, expanding access to digital learning](https://dailynews.co.zw/econet-group-connects-nearly-800-schools-universities-to-free-wi-fi-expanding-access-to-digital-learning/)** — dailynews.co.zw, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="DZA" markdown="1">
-
-**[Convention-cadre entre Djezzy et Nesda pour promouvoir l'inclusion numérique des microentreprises](https://news.radioalgerie.dz/fr/node/101484)** — Radio Algérienne, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="MUS" markdown="1">
-
-**[Circulation routière — Permis de conduire digital : Le MLC accueille favorablement le dispositif Zero-Rating](https://www.lemauricien.com/actualites/societe/circulation-routiere-permis-de-conduire-digital-le-mlc-accueille-favorablement-le-dispositif-zero-rating/725631/)** — Le Mauricien, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
-
-Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
 
 </div>
 
 ### Digital divides
 
-<div class="bulletin-item" data-places="COD" markdown="1">
+<div class="bulletin-item" data-places="XGL" markdown="1">
 
-**[RDC : lancement du Réseau national des femmes pour l'inclusion numérique](https://acp.cd/business/rdc-lancement-du-reseau-national-des-femmes-pour-linclusion-numerique/)** — Agence Congolaise de Presse, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+**[Narrowing digital gap requires joint action](https://global.chinadaily.com.cn/a/202612/15/WS6b208184e4b03ebf851a2397.html)** — China Daily, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-A National Network of Women for Digital Inclusion was launched in Kinshasa in December 2026. A representative of the digital minister set out four priorities, including connecting all 145 territories and producing data broken down by sex.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="ZAF NGA KEN GHA TZA" markdown="1">
-
-**[South Africans turn smartphones into income-generating tools](https://www.itweb.co.za/article/south-africans-turn-smartphones-into-income-generating-tools/nWJadvbNW4avbjO1)** — ITWeb South Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-Summarised under [Access to services](#access-to-services).
+Analysts quoted by China Daily say deeper digital partnerships among developing countries are needed to narrow the technology gap. The paper puts internet use at 32% in low-income countries against 93% in high-income ones. <span class="bulletin-item__also">*Also under [China activities](#china-activities).*</span>
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="XAF" markdown="1">
 
-**[From connectivity to meaningful digital inclusion in Kenya: Preliminary findings](https://researchictafrica.net/research/from-connectivity-to-meaningful-digital-inclusion-in-kenya-preliminary-findings/)** — Research ICT Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+**[The Systems Designed for Inclusion Risk Becoming Instruments of Exclusion and Control](https://cipesa.org/2026/12/the-systems-designed-for-inclusion-risk-becoming-instruments-of-exclusion-and-control/)** — Collaboration on International ICT Policy for East and Southern Africa (CIPESA), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Summarised under [Access to services](#access-to-services).
+Summarised under [Data protection](#data-protection).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="MLI" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="ZWE XSA" markdown="1">
 
-**[Cyber Citoyenneté : La Campagne vers un million de cyber citoyens lancé par Allaye Guindo](https://www.maliweb.net/technologie/cyber-citoyennete-la-campagne-vers-un-million-de-cyber-citoyens-lance-3122652.html)** — Maliweb, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
+**[Southern Africa’s digital expansion collides with high mobile data costs](https://techcabal.com/2026/12/15/zimbabwe-data-price-africa-internet-gap/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="KEN XAF" markdown="1">
+
+**[Kenya: UN Internet Talks Open in Kenya With Most Africans Still Offline](https://allafrica.com/stories/202612150209.html)** — Radio France Internationale (allAfrica), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="LBY" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="KEN XGL" markdown="1">
 
-**[Advancing human development in Libya through digital transformation and sustainability](https://www.undp.org/libya/press-releases/advancing-human-development-libya-through-digital-transformation-and-sustainability)** — UNDP Libya, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+**[IGF 2026 opens in Nairobi amid growing concerns over global digital and AI divides](https://techreviewafrica.com/news/8841/igf-2026-opens-in-nairobi-amid-growing-concerns-over-global-digital-and-ai-divides)** — Tech Review Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+Summarised under [AI](#ai).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="TZA" markdown="1">
+
+**[Fursa za teknolojia kwenye elimu zikumbatie wasichana](https://www.mwananchi.co.tz/mw/habari/makala/elimu/fursa-za-teknolojia-kwenye-elimu-zikumbatie-wasichana-11250164)** — Mwananchi, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+Summarised under [Literacy](#literacy).
 
 </div>
 
@@ -2519,135 +2371,45 @@ Summarised under [Public debate and participation in policymaking](#public-debat
 
 ### National statistics
 
-<div class="bulletin-item" data-places="NER" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="RWA XAF" markdown="1">
 
-**[Niger : des cartes numériques pour mieux répondre aux besoins des populations](http://nigerdiaspora.net/econonomie/niger-des-cartes-numeriques-pour-mieux-repondre-aux-besoins-des-populations)** — NigerDiaspora, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+**[Rwanda Hosts Regional Meeting on AI Integration in Official Statistics](https://taarifa.rw/2026/12/15/rwanda-hosts-regional-meeting-on-ai-integration-in-official-statistics/)** — Taarifa Rwanda, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Niger's statistics institute showed digital maps from the fifth population census to coordinators of World Bank and African Development Bank projects, as reported in December 2026. It offered the georeferenced data for targeting and monitoring their work. <span class="bulletin-item__also">*Also under [Geospatial data](#geospatial-data).*</span>
-
-</div>
-
-<div class="bulletin-item" data-places="LBR" markdown="1">
-
-**[Liberia Records World’s Largest Open Data Improvement](https://www.thenewdawnliberia.com/liberia-records-worlds-largest-open-data-improvement/)** — The New Dawn, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
-
-Liberia's statistics office says the country made the largest gain among 197 in the 2026 Open Data Inventory. Its score rose from 31 in 2024 to 59, and its rank from 186th to 97th. <span class="bulletin-item__also">*Also under [Open data](#open-data).*</span>
+Summarised under [AI](#ai).
 
 </div>
 
-<div class="bulletin-item" data-places="COM" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="NGA" markdown="1">
 
-**[Enquête pilote RGPH5 : L’INSEED se prépare au recensement pilote à travers une formation](https://www.lagazettedescomores.com/soci%C3%A9t%C3%A9/enqu%C3%AAte-pilote-rgph5-l%E2%80%99inseed-se-pr%C3%A9pare-au-recensement-pilote-%C3%A0-travers-une-formation-.html)** — La Gazette des Comores, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
+**[CBN: Weak States’ Fiscal Data Undermine Inflation Fight](https://www.thisdaylive.com/2026/12/15/cbn-weak-states-fiscal-data-undermine-inflation-fight/)** — ThisDay, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Comoros' statistics institute is training staff for the pilot of its fifth population and housing census, as reported in December 2026. Controllers and enumerators on the islands will train into January 2027, using tablets and data collection applications.
-
-</div>
-
-<div class="bulletin-item" data-places="CIV" markdown="1">
-
-**[Côte d’Ivoire-AIP /Annuaire statistique : le ministère du Commerce appelle à des données fiables pour une meilleure prise de décision](https://www.aip.ci/cote-divoire-aip-annuaire-statistiques-le-directeur-de-cabinet-du-ministere-du-commerce-appelle-a-des-donnees-fiables-pour-une-meilleure-prise-de-decision/)** — Agence Ivoirienne de Presse, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
-
-Côte d'Ivoire's commerce ministry opened a two-day workshop on 14 December 2026. It is to validate the ministry's statistical yearbook for 2020 to 2025. A senior official also called for a statistical information system, a secure database and a dashboard of sector indicators.
+Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
 
 </div>
 
-<div class="bulletin-item" data-places="CPV" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="NGA" markdown="1">
 
-**[Cabo Verde: Governo Cria Observatório Para Monitorizar Direitos Humanos Com 141 Indicadores](https://www.diarioeconomico.co.mz/2026/12/14/mundo/africa/cabo-verde-governo-cria-observatorio-para-monitorizar-direitos-humanos-com-141-indicadores/)** — Diário Económico, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a>
+**[2027: INEC Presents Final Voters’ Register of 100.6m to Political Parties, Removes 4m Invalid Names](https://www.thisdaylive.com/2026/12/15/2027-inec-presents-final-voters-register-of-100-6m-to-political-parties-removes-4m-invalid-names/)** — ThisDay, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Cabo Verde launched a National Human Rights Observatory in December 2026, with 141 indicators on human rights, children and LGBTQIA+ people. The platform also lets citizens file complaints and track them. Partner institutions supply and validate the data, under the National Commission for Human Rights and Citizenship.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="NGA XAF" markdown="1">
-
-**[The Market Data Problem: Why African Farmers Still Sell at a Loss](https://techtrends.africa/why-african-farmers-still-sell-at-a-loss/)** — TechTrends Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Summarised under [Rural digital data capture](#rural-digital-data-capture).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="COD" markdown="1">
-
-**[RDC : le gouvernement instruit de respecter les échéances du processus de recensement (Président Tshisekedi)](https://acp.cd/nation/rdc-le-gouvernement-instruit-de-respecter-les-echeances-du-processus-de-recensement-president-tshisekedi/)** — Agence Congolaise de Presse, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
-
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="COD" markdown="1">
-
-**[Opérationnalisation de la politique agricole régionale de la SADC : des experts du ministère de l’Agriculture en atelier à Mbanza-Ngungu avec l’appui de la FAO - La Référence Plus](https://www.lareferenceplus.cd/operationnalisation-de-la-politique-agricole-regionale-de-la-sadc-des-experts-du-ministere-de-lagriculture-en-atelier-a-mbanza-ngungu-avec-lappui-de-la-fao/)** — La Référence Plus, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
-
-Summarised under [Regional collaboration](#regional-collaboration).
-
-</div>
-
-### Open data
-
-<div class="bulletin-item bulletin-item--xref" data-places="LBR" markdown="1">
-
-**[Liberia Records World’s Largest Open Data Improvement](https://www.thenewdawnliberia.com/liberia-records-worlds-largest-open-data-improvement/)** — The New Dawn, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
-
-Summarised under [National statistics](#national-statistics).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="AGO" markdown="1">
-
-**[Angola: Governo Cria Plataforma Digital Para Consulta Gratuita da Legislação](https://www.diarioeconomico.co.mz/2026/12/14/mundo/angola/angola-governo-cria-plataforma-digital-para-consulta-gratuita-da-legislacao/)** — Diário Económico, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
-
-Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+Summarised under [Registries](#registries).
 
 </div>
 
 ### Geospatial data
 
-<div class="bulletin-item" data-places="RWA" markdown="1">
+<div class="bulletin-item" data-places="SEN" markdown="1">
 
-**[Rwanda Space Agency holds consultations with EU, French agencies on GeoHub Phase II](https://techreviewafrica.com/news/8832/rwanda-space-agency-holds-consultations-with-eu-french-agencies-on-geohub-phase-ii)** — Tech Review Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+**[Projet « Ninki-nanka » : le Sénégal prépare sa future constellation de satellites d’observation de la Terre](https://lesoleil.sn/actualites/sciences/projet-ninki-nanka-le-senegal-prepare-sa-future-constellation-de-satellites-dobservation-de-la-terre/)** — Le Soleil, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-The Rwanda Space Agency discussed a second phase of GeoHub, the national geospatial data platform, with the EU delegation and two French agencies. The first phase deployed tools in agriculture, irrigation and forestry.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="AGO" markdown="1">
-
-**[Novas plataformas tecnológicas reforçam oportunidades na economia digital angolana](https://press.digi.ao/artigo/novas-plataformas-tecnologicas-reforcam-oportunidades-na-economia-digital-angolana/)** — DigiPress, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
-
-Summarised under [Data Storage](#data-storage).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="NER" markdown="1">
-
-**[Niger : des cartes numériques pour mieux répondre aux besoins des populations](http://nigerdiaspora.net/econonomie/niger-des-cartes-numeriques-pour-mieux-repondre-aux-besoins-des-populations)** — NigerDiaspora, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
-
-Summarised under [National statistics](#national-statistics).
+Senegal's satellite programme, SenSat, opened a national workshop on 14 December 2026 on a planned Earth-observation constellation. Ninki-nanka would have 8 to 14 satellites, with imagery at 1 to 5 metres. The cost is still under study.
 
 </div>
 
 <div class="bulletin-item bulletin-item--xref" data-places="AGO" markdown="1">
 
-**[MINTTICS reforça aposta na economia digital com lançamento de novas plataformas](https://pti.ao/minttics-reforca-aposta-na-economia-digital-com-lancamento-de-novas-plataformas/)** — Plataforma de Tecnologia e Inovação, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+**[Spotlight: How Angola Is Building One of Africa's Most Productive Space Programmes](https://spaceinafrica.com/2026/12/15/spotlight-how-angola-is-building-one-of-africas-most-productive-space-programmes/)** — Space in Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
 
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="TGO" markdown="1">
-
-**[Le Togo mise sur l’information géospatiale pour accélérer son développement](https://www.republicoftogo.com/toutes-les-rubriques/developpement/le-togo-mise-sur-l-information-geospatiale-pour-accelerer-son-developpement)** — republicoftogo.com, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
-
-Summarised under [Standards](#standards).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="RWA" markdown="1">
-
-**[Govt bets on satellite data to expand irrigation](https://www.newtimes.co.rw/article/41187/news/rwanda/govt-bets-on-satellite-data-to-expand-irrigation)** — The New Times, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
-
-Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -2655,179 +2417,67 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 ### US / hyperscaler activities
 
-<div class="bulletin-item bulletin-item--xref" data-places="" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="XGL" markdown="1">
 
-**[What U.S.-Taiwan Export-Control Alignment Means for AI Compute](https://www.justsecurity.org/167262/washington-taiwan-export-control-ai-chips/)** — Just Security, 14 December 2026
-
-Summarised under [Data Storage](#data-storage).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="XAF" markdown="1">
-
-**[Unlocking catalytic capital: DFC’s strategy for Africa’s value chains and infrastructure](https://platformafrica.com/2026/12/14/unlocking-catalytic-capital-dfcs-strategy-for-africas-value-chains-and-infrastructure/)** — Platform Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="" markdown="1">
-
-**[The world stops waiting for a US-China AI deal](https://www.politico.com/news/2026/12/14/us-china-ai-g20-florida-01209156)** — POLITICO, 14 December 2026
+**[Trump says he's open to AI guardrail talks but rejects establishing broad global regulation](https://apnews.com/article/trump-g20-energy-production-ai-352bf4ae9f84a5f7ffdd1d71f727cd84)** — Associated Press, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 Summarised under [AI](#ai).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="EGY AGO" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="MUS" markdown="1">
 
-**[The Spyware Supply Chain: behind Intellexa's zero-day arsenal](https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal)** — Amnesty International Security Lab, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+**[Mauritius’ Davos Moment](https://www.mauritiustimes.com/mt/mauritius-davos-moment/)** — Mauritius Times, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
 
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="" markdown="1">
-
-**[Lighting the MATCH: US Export Controls Squeeze Allies](https://cepa.org/article/lighting-the-match-us-export-controls-squeeze-allies/)** — CEPA, 14 December 2026
-
-Summarised under [ICT Industry](#ict-industry).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="" markdown="1">
-
-**[G20 leaders press Trump to rein in AI](https://sg.news.yahoo.com/g20-leaders-press-trump-rein-203302378.html)** — AFP via Yahoo News, 14 December 2026
-
-Summarised under [AI](#ai).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="XGL" markdown="1">
-
-**[Europe’s cloud sovereignty ambitions are colliding with its data protection rules](https://www.atlanticcouncil.org/dispatches/europes-cloud-sovereignty-ambitions-are-colliding-with-its-data-protection-rules/)** — Atlantic Council, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="XGL" markdown="1">
-
-**[Europe and allies start writing AI rules while the US and China stall](https://thenextweb.com/news/g20-ai-rules-without-us-china)** — The Next Web, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-Summarised under [Standards](#standards).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="XGL" markdown="1">
-
-**[Chinese Scholars Urge Beijing to Champion Global South Priorities at Trump’s G20](https://chinaglobalsouth.com/analysis/chinese-scholars-urge-beijing-to-champion-global-south-priorities-at-trumps-g20)** — The China-Global South Project, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-Summarised under [AI](#ai).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="" markdown="1">
-
-**[Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’](https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety)** — The Guardian, 14 December 2026
-
-Summarised under [Standards](#standards).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="" markdown="1">
-
-**[ASML, a company crucial to Nvidia’s AI chips, is caught in an export controls dispute heading to Trump’s G20](https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html)** — CNBC, 14 December 2026
-
-Summarised under [ICT Industry](#ict-industry).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="EGY AGO" markdown="1">
-
-**[Amnesty exposes US and UK firms fuelling supply chains tied to human rights abuses](https://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/)** — Amnesty International, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
-
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="XGL" markdown="1">
-
-**[AI, the New Extractive Economy, and Geopolitics](https://fpif.org/ai-the-new-extractive-economy-and-geopolitics/)** — Foreign Policy In Focus, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-Summarised under [AI](#ai).
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
 
 </div>
 
 ### China activities
 
+<div class="bulletin-item bulletin-item--xref" data-places="XGL" markdown="1">
+
+**[Trump says he's open to AI guardrail talks but rejects establishing broad global regulation](https://apnews.com/article/trump-g20-energy-production-ai-352bf4ae9f84a5f7ffdd1d71f727cd84)** — Associated Press, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Summarised under [AI](#ai).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" data-places="XGL" markdown="1">
+
+**[Narrowing digital gap requires joint action](https://global.chinadaily.com.cn/a/202612/15/WS6b208184e4b03ebf851a2397.html)** — China Daily, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Summarised under [Digital divides](#digital-divides).
+
+</div>
+
 <div class="bulletin-item bulletin-item--xref" data-places="NGA" markdown="1">
 
-**[With China's Industrial Bank tower deal, FG advances connectivity to millions, says Permanent Secretary](https://extraordinairepeople.com/2026/12/14/with-chinas-industrial-bank-tower-deal-fg-advances-connectivity-to-millions-perm-sec/)** — Extraordinaire People News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-Summarised under [New investments](#new-investments).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="" markdown="1">
-
-**[What U.S.-Taiwan Export-Control Alignment Means for AI Compute](https://www.justsecurity.org/167262/washington-taiwan-export-control-ai-chips/)** — Just Security, 14 December 2026
-
-Summarised under [Data Storage](#data-storage).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="" markdown="1">
-
-**[The world stops waiting for a US-China AI deal](https://www.politico.com/news/2026/12/14/us-china-ai-g20-florida-01209156)** — POLITICO, 14 December 2026
+**[Huawei Unveils Qore AI, Nigeria’s First AI Assistant Cloud for Financial Services](https://www.thisdaylive.com/2026/12/15/huawei-unveils-qore-ai-nigerias-first-ai-assistant-cloud-for-financial-services/)** — ThisDay, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 Summarised under [AI](#ai).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="NGA XAF" markdown="1">
 
-**[Lighting the MATCH: US Export Controls Squeeze Allies](https://cepa.org/article/lighting-the-match-us-export-controls-squeeze-allies/)** — CEPA, 14 December 2026
+**[Flutterwave Launches in Asia, Targets $10B in China-Africa Trade](https://techmoran.com/2026/12/15/flutterwave-launches-in-asia-with-nuvion-targets-10-billion-in-china-africa-payments/)** — TechMoran, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Summarised under [ICT Industry](#ict-industry).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="XGL" markdown="1">
-
-**[Europe and allies start writing AI rules while the US and China stall](https://thenextweb.com/news/g20-ai-rules-without-us-china)** — The Next Web, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-Summarised under [Standards](#standards).
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="XGL" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="XAF" markdown="1">
 
-**[Chinese Scholars Urge Beijing to Champion Global South Priorities at Trump’s G20](https://chinaglobalsouth.com/analysis/chinese-scholars-urge-beijing-to-champion-global-south-priorities-at-trumps-g20)** — The China-Global South Project, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+**[Flutterwave expands into Hong Kong to connect Chinese businesses to Africa](https://techcabal.com/2026/12/15/flutterwave-expands-into-hong-kong/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Summarised under [AI](#ai).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="" markdown="1">
-
-**[Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’](https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety)** — The Guardian, 14 December 2026
-
-Summarised under [Standards](#standards).
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="ETH XAF" markdown="1">
 
-**[ASML, a company crucial to Nvidia’s AI chips, is caught in an export controls dispute heading to Trump’s G20](https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html)** — CNBC, 14 December 2026
-
-Summarised under [ICT Industry](#ict-industry).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="XGL" markdown="1">
-
-**[AI, the New Extractive Economy, and Geopolitics](https://fpif.org/ai-the-new-extractive-economy-and-geopolitics/)** — Foreign Policy In Focus, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+**[African Union and Partners Harness Artificial Intelligence to Strengthen Multi-Hazard Early Warning Systems in Africa](https://au.int/en/pressreleases/20261215/african-union-and-partners-harness-artificial-intelligence-strengthen-multi)** — African Union, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Summarised under [AI](#ai).
 
@@ -2835,35 +2485,19 @@ Summarised under [AI](#ai).
 
 ### EU activities
 
-<div class="bulletin-item bulletin-item--xref" data-places="" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="KEN" markdown="1">
 
-**[Lighting the MATCH: US Export Controls Squeeze Allies](https://cepa.org/article/lighting-the-match-us-export-controls-squeeze-allies/)** — CEPA, 14 December 2026
-
-Summarised under [ICT Industry](#ict-industry).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="" markdown="1">
-
-**[G20 leaders press Trump to rein in AI](https://sg.news.yahoo.com/g20-leaders-press-trump-rein-203302378.html)** — AFP via Yahoo News, 14 December 2026
-
-Summarised under [AI](#ai).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="XGL" markdown="1">
-
-**[Europe’s cloud sovereignty ambitions are colliding with its data protection rules](https://www.atlanticcouncil.org/dispatches/europes-cloud-sovereignty-ambitions-are-colliding-with-its-data-protection-rules/)** — Atlantic Council, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+**[Kenya and Germany put digital economy and outsourcing at the heart of talks](https://www.wearetech.africa/fr/fils/actualites/tech/kenya-allemagne-le-numerique-et-l-externalisation-au-c-ur-des-echanges)** — wearetech.africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Summarised under [Data protection](#data-protection).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="XEA" markdown="1">
 
-**[ASML, a company crucial to Nvidia’s AI chips, is caught in an export controls dispute heading to Trump’s G20](https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html)** — CNBC, 14 December 2026
+**[EAC and Expertise France Sign Cooperation Agreement to Advance Regional Cybersecurity and Digital Governance](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3717-eac-and-expertise-france-sign-cooperation-agreement-to-advance-regional-cybersecurity-and-digital-governance%20)** — East African Community, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Summarised under [ICT Industry](#ict-industry).
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -2871,7 +2505,7 @@ Summarised under [ICT Industry](#ict-industry).
 
 <div class="bulletin-item bulletin-item--xref" data-places="GAB" markdown="1">
 
-**[Économie numérique : le Gabon et les Émirats arabes unis préparent la numérisation des services publics - AGP - Agence Gabonaise de Presse](https://agpgabon.ga/economie-numerique-le-gabon-et-les-emirats-arabes-unis-preparent-la-numerisation-des-services-publics/)** — Agence Gabonaise de Presse, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a>
+**[Administration numérique : le Gabon engage les travaux préparatoires de son portail national des services publics](https://www.gabonreview.com/administration-numerique-le-gabon-engage-les-travaux-preparatoires-de-son-portail-national-des-services-publics/)** — GabonReview, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a>
 
 Summarised under [Data Exchange](#data-exchange).
 
@@ -2879,92 +2513,44 @@ Summarised under [Data Exchange](#data-exchange).
 
 ### India activities
 
-<div class="bulletin-item bulletin-item--xref" data-places="XGL" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="NGA" markdown="1">
 
-**[PM Modi pitches G20 initiatives on deregulation, fair credit ratings and faster cross-border payments](https://www.cnbctv18.com/world/pm-modi-pitches-g20-initiatives-on-deregulation-fair-credit-ratings-and-faster-cross-border-payments-20054480.htm)** — CNBC-TV18, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+**[India Launches Innovation Accelerator to Connect Nigerian, Indian Tech Startups](https://www.thisdaylive.com/2026/12/15/india-launches-innovation-accelerator-to-connect-nigerian-indian-tech-startups/)** — ThisDay, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="MUS" markdown="1">
-
-**[Cyclones, inondations... : Maurice veut prévenir la population directement sur les téléphones](https://www.agenceecofin.com/actualites-numerique/1412-144391-cyclones-inondations--maurice-veut-prevenir-la-population-directement-sur-les-telephones)** — Agence Ecofin, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
-
-Summarised under [Connectivity](#connectivity).
+Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 </div>
 
 ### Digital sovereignty
 
-<div class="bulletin-item bulletin-item--xref" data-places="DZA" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="TUN" markdown="1">
 
-**[فضاء تكنولوجي آمن وموحّد تحت السيادة الوطنية](https://www.ech-chaab.com/new/2026/12/14/%d9%81%d8%b6%d8%a7%d8%a1-%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a-%d8%a2%d9%85%d9%86-%d9%88%d9%85%d9%88%d8%ad%d9%91%d8%af-%d8%aa%d8%ad%d9%80%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%af%d8%a9/)** — Ech-Chaab, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="GMB SEN" markdown="1">
-
-**[The Sonatel–Monty–Comium Controversy: Is The Gambia’s Digital Sovereignty At Risk? Investment Is Welcome. Regulatory Bypass Is Not!](https://standard.gm/the-sonatel-monty-comium-controversy-is-the-gambias-digital-sovereignty-at-risk-investment-is-welcome-regulatory-bypass-is-not/)** — The Standard, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="BFA" markdown="1">
-
-**[Retransmission en direct du défilé du 11 décembre 2026 : le RESINA, une illustration de la souveraineté numérique du Burkina Faso](https://www.infomobileduzandoma.net/2026/12/14/retransmission-en-direct-du-defile-du-11-decembre-2026-le-resina-une-illustration-de-la-souverainete-numerique-du-burkina-faso/)** — Info Mobile du Zandoma, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="NER" markdown="1">
-
-**[Ouverture du Salon du jeune entrepreneur pour l’emploi 2026 : La souveraineté numérique, l’intégration économique et l’emploi des jeunes au cœur des festivités](https://www.lesahel.org/ouverture-du-salon-du-jeune-entrepreneur-pour-lemploi-2026-la-souverainete-numerique-lintegration-economique-et-lemploi-des-jeunes-au-coeur-des-festivites/)** — Le Sahel (ONEP), 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+**[وزير تكنولوجيات الاتصال: السيادة الرقمية مُكوّن من الأمن القومي](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1128609-%d9%88%d8%b2%d9%8a%d8%b1-%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%b1%d9%82-2/)** — Assabah News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
 Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="DZA" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="TUN" markdown="1">
 
-**[L’Algérie bâtît sa souveraineté numérique: Un levier économique majeur à l’horizon](https://lechodalgerie.dz/lalgerie-batit-sa-souverainete-numerique-un-levier-economique-majeur-a-lhorizon/)** — L’Echo d’Algérie, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
+**[وزير الخارجية يدعو إلى اعتماد مقاربات وطنية وعربية متوازنة لحوكمة الذكاء الاصطناعي](https://www.alchourouk.com/article/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D9%85%D9%82%D8%A7%D8%B1%D8%A8%D8%A7%D8%AA-%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%88%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%85%D8%AA%D9%88%D8%A7%D8%B2%D9%86%D8%A9-%D9%84%D8%AD%D9%88%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A)** — Al Chourouk, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
-Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="DZA LBY TCD MLI NER" markdown="1">
-
-**[Le Sahel cherche de nouvelles routes internet vers la mer](https://www.latribune.fr/article/afrique/32000289863830/le-sahel-cherche-de-nouvelles-routes-internet-vers-la-mer)** — La Tribune Afrique, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
-
-Summarised under [Connectivity](#connectivity).
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="DZA" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="TUN" markdown="1">
 
-**[Données numériques : Un réseau totalement indépendant d’Internet](https://www.horizons.dz/2026/12/donnees-numeriques-un-reseau-totalement-independant-dinternet/)** — Horizons, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
+**[م. ع. المنظمة العربية لتكنولوجيات الاتصال والمعلومات: السيادة الرقمية ليست قطيعة مع العالم](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1128682-%d9%85-%d8%b9-%d8%a7%d9%84%d9%85%d9%86%d8%b8%d9%85%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%84%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%aa%d8%b5-2/)** — Assabah News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" data-places="XAF" markdown="1">
-
-**[Beyond the AI Race: What Africa Really Needs to Govern](https://www.linkedin.com/pulse/beyond-ai-race-what-africa-really-needs-govern-kariuki-mppa-cvx1f/)** — LinkedIn, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" data-places="XGL XAF" markdown="1">
+<div class="bulletin-item bulletin-item--xref" data-places="TUN" markdown="1">
 
-**[AI’s Development Dividend Isn’t Automatic, but National Transformation Plans Can Unlock It](https://carnegieendowment.org/research/2026/12/artificial-intelligence-ai-development-dividend-national-transformation-plan)** — Carnegie Endowment for International Peace, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+**[Sofiene Hemissi : La Tunisie ambitionne de devenir un partenaire dans la conception des technologies](https://www.lapresse.tn/2026/12/15/sofiene-hemissi-la-tunisie-ambitionne-de-devenir-un-partenaire-dans-la-conception-des-technologies/)** — La Presse de Tunisie, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+Summarised under [AI](#ai).
 
 </div>
