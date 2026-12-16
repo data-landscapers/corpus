@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: ZAF
-ledger_rows: 139
+ledger_rows: 147
 not_held: 14
-record: 8669003b698c
+record: f3e842796abd
 ---
 
 # News, Nov – Dec 2026
@@ -79,6 +79,34 @@ South Africa's regulator ICASA has gazetted a discussion document on how over-th
 **[ICASA publishes discussion document on over-the-top services for public comment](https://www.icasa.org.za/news/2026/icasa-publishes-discussion-document-on-over-the-top-services-for-public-comment)** — ICASA, 8 December 2026
 
 ICASA has invited comment on how over-the-top services affect South Africa's communications, broadcasting and postal licensees. Its media release gives 45 working days, but the gazetted notice gives 60.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AI policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africa’s AI policy ambitions face a funding question](https://techcabal.com/2026/12/15/sa-ai-policy-march-2027-cabinet-deadline/)** — TechCabal, 15 December 2026
+
+Malatsi: costs, funding and roles go to Cabinet in March 2027; public comment draft follows, not final approval.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SARS guide on taxing social media influencers and content creators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sars warns influencers: Declare all income, including free products and gifts](https://www.citizen.co.za/business/sars-warns-influencers-declare-all-income-including-free-products-gifts/)** — The Citizen, 15 December 2026
+
+Cash, free products and gifts all count; SARS guide and webinar treat content creation as a business.
 
 </div>
 
@@ -244,6 +272,28 @@ South Africa's communications regulator, ICASA, published draft compliance proce
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">End-user and Subscriber Service Charter Amendment Regulations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[End-User and Subscriber Service Charter Amendment Regulations, 2026 (Notice 4330, Government Gazette 55922): commencement deferred](https://www.gazettefinder.co.za/gazettes/government-gazette/2026/55922/government-gazette-55922-2026-12-14.pdf)** — Independent Communications Authority of South Africa (Government Gazette), 14 December 2026
+
+Twelve months becomes eighteen for data rollover rules; reasons cite MTN and Vodacom court review.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASA defers start of data bundle rules](https://www.itweb.co.za/article/icasa-defers-start-of-data-bundle-rules/G98YdMLGeo67X2PD)** — ITWeb South Africa, 15 December 2026
+
+Start moves from 12 to 18 months after 23 Jan 2026 gazettal while MTN and Vodacom review of regulation 8A is pending.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -277,6 +327,20 @@ Parliament's justice committee recommended three candidates for the Information 
 **[National Assembly Recommends Advocate Lebogang Stroom to Chair Information Regulator](https://www.parliament.gov.za/press-releases/media-statement-national-assembly-recommends-advocate-lebogang-stroom-chair-information-regulator)** — Parliament of the Republic of South Africa, 8 December 2026
 
 South Africa's National Assembly recommended Lebogang Stroom to chair the Information Regulator on 8 December 2026, with two other members. The President makes the appointments. The previous chair, Pansy Tlakula, ended her second term on 30 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Consumer Protection Act direct-marketing opt-out registry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Opt-out registry tweaks won’t delay direct marketing enforcement](https://www.itweb.co.za/article/opt-out-registry-tweaks-wont-delay-direct-marketing-enforcement/P3gQ2qGADrY7nRD1)** — ITWeb South Africa, 15 December 2026
+
+Registration extended to end-January 2027; enforcement from April, consumer blocks from May; 14c per cleansed entry.
 
 </div>
 
@@ -353,6 +417,14 @@ A Maseru Declaration on child online protection, dated 5 December 2026, lists ni
 **[Children call on Southern African leaders to make the digital world safer at regional children's rights gathering](https://www.unicef.org/esa/press-releases/children-call-southern-african-leaders-make-digital-world-safer-regional-childrens)** — UNICEF Eastern and Southern Africa, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 UNICEF said children from seven Southern African countries presented recommendations in the Maseru Declaration at a regional gathering in Lesotho on 4 and 5 December 2026. They called for stronger safeguards against online harm, ways to report abuse without blame, and a say in policies and technologies that affect them. They also raised the possible misuse of AI.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maseru Declaration: nine SADC countries pledge to protect children online](https://lesothotribune.co.ls/maseru-declaration-sadc-child-online-protection/)** — Lesotho Tribune, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine SADC countries pledge regional child online protection.
 
 </div>
 
@@ -768,6 +840,36 @@ South Africa's communications regulator ICASA announced new universal service ob
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Transfer of control of Globalstar's South African licences to Amazon</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Notice 4315 of 2026: applications for the transfer of control of the I-ECNS, I-ECS and radio frequency spectrum licences held by Globalstar Satellite Services](https://www.gov.za/sites/default/files/gcis_document/202612/55880gen4315.pdf)** — Independent Communications Authority of South Africa, 9 December 2026
+
+Gazette 55880: ICASA invites comment on moving Globalstar's South African licences to Amazon's control.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Globalstar may support Amazon's satcom ambitions in South Africa](https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21275-globalstar-may-support-amazons-satcom-ambitions-in-south-africa.html)** — Developing Telecoms, 14 December 2026
+
+Licence-transfer bid to ICASA; 30% HDP ownership Starlink lacks; spectrum suits messaging, not Leo broadband.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Globalstar Seeks Approval to Transfer South African Licences to Amazon](https://spaceinafrica.com/2026/12/14/globalstar-seeks-approval-to-transfer-south-african-licences-to-amazon/)** — Space in Africa, 14 December 2026
+
+Licence transfer would give Amazon direct South African satellite rights, not Leo broadband authority.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Digital Connectivity Holdings acquisition of WIOCC</p>
 
 <div class="bulletin-item" markdown="1">
@@ -933,6 +1035,14 @@ Six schools, residents, a church and the group Foxglove objected on 14 October 2
 **[Little-known developer wins environmental green light for giant Joburg data centre](https://techcentral.co.za/chartwell-data-centre-environmental-approval/289585/)** — TechCentral, 14 December 2026
 
 Gauteng's environment department authorised the contested Chartwell data centre campus north of Johannesburg on 17 September 2026. TechCentral reported this in December, citing town planners for the developer, Maccon Investment Holdings.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Giant Joburg data centre faces late challenge from residents](https://techcentral.co.za/chartwell-data-centre-late-appeals/289643/)** — TechCentral, 15 December 2026
+
+Late appeals by two Chartwell residents' bodies suspend the data centre's environmental authorisation.
 
 </div>
 
@@ -1298,6 +1408,20 @@ The South African Revenue Service began the next phase of facial biometric ident
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government Printing Works e-passport production system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Top ICT tenders: GPW prepares for biometric e-passports](https://www.itweb.co.za/article/top-ict-tenders-gpw-prepares-for-biometric-e-passports/WnpNgq21D8RMVrGd)** — ITWeb South Africa, 15 December 2026
+
+GPW-2026/27-10 seeks chip-passport production line with PKI and five years' support; closes 28 January 2027.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -1451,6 +1575,22 @@ South Africa's public service minister told Parliament on 10 November 2026 that 
 **[Joint media statement between South African Revenue Service and National Consumer Commission on Track and Trace System](https://www.sars.gov.za/media-release/joint-media-statement-between-south-african-revenue-service-and-national-consumer-commission-on-track-and-trace-system/)** — South African Revenue Service, 12 November 2026
 
 South Africa's revenue service (SARS) and the National Consumer Commission agreed on 12 November 2026 a coordinated approach to legislating for and procuring a Track and Trace system against illicit trade. SARS's request for proposals for a cigarette track-and-trace capability is described as imminent. The two bodies are aligning technical standards and information-sharing.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[SARS advances Track and Trace to enhance modernisation](https://www.sars.gov.za/media-release/sars-advances-track-and-trace-to-enhance-modernisation/)** — South African Revenue Service, 10 December 2026
+
+SARS plans unique markings to trace cigarettes from factory or import to sale; request for proposals to follow.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Six years after scrapping cigarette tracking tender, Sars tries again](https://www.citizen.co.za/business/six-years-after-scrapping-cigarette-tracking-tender-sars-tries-again/)** — The Citizen, 15 December 2026
+
+Unique pack markings planned, later alcohol and fuel; no technology, date or cost yet; 2019 tender was cancelled.
 
 </div>
 
@@ -2012,6 +2152,20 @@ Waltons and Taxi Connect are testing stationery orders by WhatsApp, delivered by
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lawful revenue lost to content piracy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Content piracy costs SA R643m in lost lawful revenue](https://www.itweb.co.za/article/content-piracy-costs-sa-r643m-in-lost-lawful-revenue/VgZeyvJl2V9MdjX9)** — ITWeb South Africa, 15 December 2026
+
+Industry-commissioned study puts 2025 piracy loss at R643m and 845 jobs; audio-visual is 91.8% of GVA hit.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -2045,10 +2199,28 @@ The Visa Africa Fintech Accelerator's sixth cohort, 21 start-ups from nine count
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#research-institutions">Research institutions</a>
 </nav>
+
+### Literacy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Web Rangers schools digital literacy programme (Moxii Africa)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TikTok boosts teen safety tools](https://www.itweb.co.za/article/tiktok-boosts-teen-safety-tools/wbrpOqg249VMDLZn)** — ITWeb South Africa, 15 December 2026
+
+Johannesburg event of 9 Dec 2026: Family Pairing changes, Educator's Guide, renewed Web Rangers schools programme.
+
+</div>
+
+</div>
 
 ### Training and skills
 
