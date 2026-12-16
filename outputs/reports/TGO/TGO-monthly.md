@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: TGO
-ledger_rows: 52
+ledger_rows: 53
 not_held: 12
-record: bb171fe9c412
+record: 721df1cf94c0
 ---
 
 # News, Nov – Dec 2026
@@ -299,6 +299,20 @@ Togo's home fibre subscriptions fell 1.2% in the third quarter of 2026 to 151,59
 **[Togo : le Lomé Data Center occupé à 45 %, le pari de la demande reste à gagner](https://startupmedias.africa/articles/togo-lome-data-center-occupe-45-pour-cent)** — Startup Medias, 10 December 2026
 
 Togo's Lomé Data Center is 45% occupied, according to a digital ministry progress report of 1 December 2026, as relayed on 10 December. The report gives no measurement date or unit.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile data and voice use per subscriber</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo’s Incoming International Mobile Call Traffic Drops 45% in One Year](https://www.togofirst.com/en/telecom/1512-20971-togo-s-incoming-international-mobile-call-traffic-drops-45-in-one-year)** — Togo First, 15 December 2026
+
+ARCEP Q3 2026: incoming international mobile minutes down 45% on a year; daily data use per subscriber up 67%.
 
 </div>
 
