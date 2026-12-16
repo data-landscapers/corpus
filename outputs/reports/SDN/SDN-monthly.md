@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: SDN
-ledger_rows: 44
+ledger_rows: 45
 not_held: 5
-record: ea31720465dc
+record: f2e514cbe591
 ---
 
 # News, Nov – Dec 2026
@@ -199,6 +199,14 @@ The ISO membership page, on file under 9 November 2026, lists the Sudanese Stand
 **[Sudan: State Minister of Finance Discusses AfDB Support for Public Financial Management Reform and TSA Systems Development](https://allafrica.com/stories/202611270628.html)** — Sudan News Agency via allAfrica, 26 November 2026
 
 Sudan's state finance minister met the AfDB regional director to seek support for Treasury Single Account systems. The talks included an IPSAS capacity programme for about 200 staff.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة المالية وبرنامج UNDP يبحثان دعم الخدمات الصحية والزراعة وبرامج اصلاح المالية العامة](https://www.suna.sd/posts/ozar-almaly-obrnamg-undp-ybhthan-daam-alkhdmat-alshy-oalzraaa-obramg-aslah-almaly-alaaam)** — Sudan News Agency (SUNA), 15 December 2026
+
+Finance state minister presses Treasury Single Account from federal level; UNDP offers 2027 co-financing.
 
 </div>
 
@@ -667,6 +675,20 @@ Sudan's Baldna portal is run by the Ministry of Digital Transformation and Commu
 **[وزير الدولة بالمالية يقدم تنويرا لادارات المالية وديوان الضرائب ووزارة الداخلية بنظام الشراء والتعاقد الحكومي الإلكتروني](https://www.suna.sd/posts/ozyr-aldol-balmaly-fy-tnoyrh-badarat-almaly-odyoan-aldrayb-ozar-aldakhly-bntham-alshraaa-oaltaaakd-alhkomy-alalktrony)** — Sudan News Agency (SUNA), 1 December 2026
 
 Sudan's state minister of finance briefed finance departments, the tax chamber and the interior ministry on the government e-procurement system on 1 December 2026. A pilot phase is set for mid-December 2026. Finance, tax and interior are to use the system from 1 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Humanitarian Aid Commission electronic services on Baladna</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[د. نوارة تؤكد دعم الدولة لإطلاق خدمات مفوضية العون الإنساني عبر منصة «بلدنا»](https://www.suna.sd/posts/aado-mgls-alsyad-d-noar-abo-mhmd-tokd-daam-aldol-latlak-khdmat-mfody-alaaon-alansany-aabr-mns-bldna)** — Sudan News Agency (SUNA), 15 December 2026
+
+Humanitarian Aid Commission e-services for NGOs due on national platform 'in coming days'; workshop planned.
 
 </div>
 
