@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: gov.protect
 places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MAR; MOZ; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB
-record: 63c4ddc4bc6e
+record: 99394c911337
 ---
 
 # News, Nov – Dec 2026
@@ -156,6 +156,20 @@ Botswana's parliamentary committee on intelligence and security had not met sinc
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Surveillance technology supplied to the intelligence service and police</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Spying Tech Imports Continue Under UDC Govt](https://www.sundaystandard.info/spying-tech-imports-continue-under-udc-govt/)** — Sunday Standard, 14 December 2026
+
+Botswana's intelligence agency and police continued to receive surveillance equipment after the 2024 change of government, Sunday Standard reports. Trade data it saw shows deliveries from Circles and Cellebrite, the latest in March 2026.
 
 </div>
 
@@ -318,7 +332,7 @@ Egypt's Financial Regulatory Authority issued Circular No. 11 of 2026, announced
 
 **[Amnesty exposes US and UK firms fuelling supply chains tied to human rights abuses](https://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/)** — Amnesty International, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
 
-Amnesty International reported in December 2026 that US firm Kryptos Logic supplied zero-day exploits to the spyware maker Intellexa between 2021 and 2024. Its forensic analysis indicates they were used against an Egyptian activist, Ahmed Eltantawy, and an Angolan journalist, Teixeira Cândido.
+Amnesty International reported in December 2026 that US firm Kryptos Logic supplied zero-day exploits to the spyware maker Intellexa. The supply ran between 2021 and 2024. Amnesty's forensic analysis indicates they were used against an Egyptian activist, Ahmed Eltantawy. An Angolan journalist, Teixeira Cândido, was also targeted.
 
 </div>
 
@@ -899,6 +913,20 @@ Morocco's data protection commission, the CNDP, has published rules on cameras i
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Education ministry circular on filming pupils and the use of their images and data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة التربية الوطنية تحذر من استغلال التلاميذ عبر منصات التواصل الاجتماعي](https://www.hespress.com/%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d8%b1%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d8%aa%d8%ad%d8%b0%d8%b1-%d9%85%d9%86-%d8%a7%d8%b3%d8%aa%d8%ba%d9%84%d8%a7%d9%84-1855865.html)** — Hespress, 14 December 2026
+
+Morocco's education ministry told staff to prevent the filming or recording of pupils. Its circular follows cases of classroom videos posted on social media. Hespress reports that it bars commercial use of pupils' images or data, citing the data protection law.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -924,6 +952,20 @@ Mozambique's ICT institute INTIC had registered over 300 electronic service inte
 **[Governo insta jovens a adoptarem cultura de segurança digital](https://aimnews.org/2026/12/07/governo-insta-jovens-a-adoptarem-cultura-de-seguranca-digital/)** — AIM (Agência de Informação de Moçambique), 7 December 2026
 
 Mozambique's communications minister spoke on 7 December 2026 about the Personal Data Protection bill, already lodged in parliament. The minister said it is due for consideration in the current legislature's sixth ordinary session. Public prosecutor data count 39,625 cyber incidents in 2025, 78% of them payment and computer fraud.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Criminal investigation service interception of encrypted calls</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique: SERNIC expert attributes intercepted encrypted call to Mondlane](https://clubofmozambique.com/news/mozambique-sernic-expert-attributes-intercepted-encrypted-call-to-mondlane/)** — Club of Mozambique, 15 December 2026
+
+An expert from Mozambique's criminal investigation service told the Supreme Court on 14 December 2026 that investigators had intercepted Venâncio Mondlane's encrypted calls. The court order set no monitoring period. The expert put the chance of misidentifying the target at up to 15%.
 
 </div>
 
@@ -1231,6 +1273,20 @@ Parliament's justice committee recommended three candidates for the Information 
 **[National Assembly Recommends Advocate Lebogang Stroom to Chair Information Regulator](https://www.parliament.gov.za/press-releases/media-statement-national-assembly-recommends-advocate-lebogang-stroom-chair-information-regulator)** — Parliament of the Republic of South Africa, 8 December 2026
 
 South Africa's National Assembly recommended Lebogang Stroom to chair the Information Regulator on 8 December 2026, with two other members. The President makes the appointments. The previous chair, Pansy Tlakula, ended her second term on 30 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Consumer Protection Act direct-marketing opt-out registry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Opt-out registry tweaks won’t delay direct marketing enforcement](https://www.itweb.co.za/article/opt-out-registry-tweaks-wont-delay-direct-marketing-enforcement/P3gQ2qGADrY7nRD1)** — ITWeb South Africa, 15 December 2026
+
+South Africa's National Consumer Commission has given direct marketers until the end of January 2027 to register on its opt-out registry. Enforcement still starts in April 2027, and consumer blocking in May 2027.
 
 </div>
 

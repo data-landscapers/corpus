@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: data.statistics
 places: DZA; AGO; BWA; BFA; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: fea40d737f95
+record: fcd3a92a88e5
 ---
 
 # News, Nov – Dec 2026
@@ -295,13 +295,27 @@ Côte d'Ivoire's education ministry is training 320 staff in education statistic
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Statistical yearbook of local authorities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Finances locales : La Côte d'Ivoire se dote de son premier annuaire statistique des collectivités territoriales](https://www.fratmat.info/article/2647222/politique/finances-locales-la-cote-divoire-se-dote-de-son-premier-annuaire-statistique-des-collectivites-territoriales)** — Fraternite Matin, 14 December 2026
+
+Côte d'Ivoire launched its first statistical yearbook of local authorities on 14 December 2026. It draws on the approved 2025 accounts of 201 communes and 31 regions. It shows heavy dependence on transfers from the state.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Trade ministry statistical yearbook 2020-2025</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Côte d’Ivoire-AIP /Annuaire statistique : le ministère du Commerce appelle à des données fiables pour une meilleure prise de décision](https://www.aip.ci/cote-divoire-aip-annuaire-statistiques-le-directeur-de-cabinet-du-ministere-du-commerce-appelle-a-des-donnees-fiables-pour-une-meilleure-prise-de-decision/)** — Agence Ivoirienne de Presse, 14 December 2026
 
-Côte d'Ivoire's commerce ministry opened a two-day workshop on 14 December 2026 to validate its statistical yearbook for 2020 to 2025. A senior official also called for a statistical information system, a secure database and a dashboard of sector indicators.
+Côte d'Ivoire's commerce ministry opened a two-day workshop on 14 December 2026. It is to validate the ministry's statistical yearbook for 2020 to 2025. A senior official also called for a statistical information system, a secure database and a dashboard of sector indicators.
 
 </div>
 
@@ -460,6 +474,20 @@ Guinea opened a workshop on 9 December 2026 to validate an ILO-supported diagnos
 **[Supreme Technical Committee of the National Information System Holds Its Ninth Meeting to Review Sectoral Indicators](https://www.gia.gov.ly/en/2026/12/01/supreme-technical-committee-of-the-national-information-system-holds-its-ninth-meeting-to-review-sectoral-indicators/)** — General Information Authority (Libya), 1 December 2026
 
 Libya's Supreme Technical Committee of the National Information System held its ninth meeting on 30 November 2026. It reviewed indicators for the economy and trade, oil and culture sectors. The committee is moving to finalise a 2026 National Indicators Directory for approval in early 2027, and a tenth meeting is tentatively set for 31 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National guide to economic activities and the move to ISIC Revision 5</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ليبيا تخطو نحو اعتماد التصنيف الدولي الموحد للأنشطة الاقتصادية](https://alwasat.ly/news/488545)** — Alwasat (Bawabat Al-Wasat), 14 December 2026
+
+Libya began training on 14 December 2026 to adopt the fifth revision of the international classification of economic activities. The Economic Commission for Africa is supporting it. The course includes a trial artificial intelligence tool for classifying activities.
 
 </div>
 
@@ -688,6 +716,14 @@ NITDA and the National Bureau of Statistics launched the Nigeria Tech Outlook Re
 **[Nigerian Central Bank Digitalises Fiscal Data Collection - Voice of Nigeria](https://von.gov.ng/nigerian-central-bank-digitalises-fiscal-data-collection/)** — Voice of Nigeria, 10 November 2026
 
 The Central Bank of Nigeria is moving its Sub-National Fiscal Survey of the 36 states, the FCT and 774 local governments from paper to a digital platform. Its Statistics Department said returns will be quarterly instead of twice a year. Training had reached 16 states by 6 November 2026. The remaining states are due by 4 December, and the FCT on 9 and 10 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBN: Weak States’ Fiscal Data Undermine Inflation Fight](https://www.thisdaylive.com/2026/12/15/cbn-weak-states-fiscal-data-undermine-inflation-fight/)** — ThisDay, 15 December 2026
+
+The Central Bank of Nigeria expects its digital survey of subnational finances to be operational in the first quarter of 2027. Some preparations are still outstanding. It has engaged all 36 states, the capital territory and 774 local governments and councils.
 
 </div>
 

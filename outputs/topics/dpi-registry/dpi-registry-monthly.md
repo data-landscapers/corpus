@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: dpi.registry
 places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; TUN; UGA; ZWE
-record: 8cf60db02e6a
+record: c918af330743
 ---
 
 # News, Nov – Dec 2026
@@ -329,6 +329,20 @@ Comoros extended its postal code system to Mohéli on 2 December 2026, presentin
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Business registry and investment one-stop shop digitisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Création d’entreprises : un guichet numérique annoncé pour 2027](https://alwatwan.net/societe/création-d’entreprises-un-guichet-numérique-annoncé-pour-2027.html)** — Al-Watwan, 15 December 2026
+
+Comoros' investment promotion agency presented an online business-registration window on 9 December 2026. Development is complete. Service is expected from early 2027, once partner administrations connect their systems.
+
+</div>
+
+</div>
+
 ## Congo
 
 <div class="monthly-story" markdown="1">
@@ -618,6 +632,20 @@ Kenya's electoral commission said in December 2026 that it has a preferred bidde
 **[IEBC warned of legal backlash on Smartmatic system in by-election](https://www.standardmedia.co.ke/politics/article/2001563605/iebc-warned-of-legal-backlash-on-smartmatic-system-in-by-election)** — The Standard, 4 December 2026
 
 Constitutional lawyers and analysts warned in December 2026 that Kenya's use of Smartmatic software for voter registration carries legal risks. The company's intellectual property rights prevent access to servers. A by-election in Migwani on 12 January 2027 is seen as a further test.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National database of qualifications</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[State targets fake certificates, strips 32 teacher training colleges of autonomy](https://nation.africa/kenya/news/state-targets-fake-certificates-strips-32-teacher-training-colleges-of-autonomy-11248676)** — Daily Nation, 14 December 2026
+
+Kenya has enacted a law creating a National Qualifications Database to help verify academic and professional credentials. Awarding institutions must notify the national qualifications authority of what they award. A second law removes the autonomy of 32 teacher training colleges.
 
 </div>
 
@@ -921,6 +949,14 @@ INEC said on 11 November 2026 that it had flagged 54 registration personnel in 1
 **[INEC to replace stolen PVCs with downloadable version](https://www.vanguardngr.com/2026/12/inec-to-replace-stolen-pvcs-with-downloadable-version/)** — Vanguard, 5 December 2026
 
 Nigeria's electoral commission, INEC, deactivated about 820 permanent voter cards stolen in Bauchi State and will issue affected voters downloadable versions under the Electoral Act 2026. Its chairman announced this on 4 December 2026. He also said more than four million invalid and duplicate entries had been removed from the voters' register.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[2027: INEC Presents Final Voters’ Register of 100.6m to Political Parties, Removes 4m Invalid Names](https://www.thisdaylive.com/2026/12/15/2027-inec-presents-final-voters-register-of-100-6m-to-political-parties-removes-4m-invalid-names/)** — ThisDay, 15 December 2026
+
+Nigeria's electoral commission presented a final register of 100,679,324 voters to political parties on 15 December 2026, for the 2027 election. It said it had removed 4,026,443 invalid names.
 
 </div>
 

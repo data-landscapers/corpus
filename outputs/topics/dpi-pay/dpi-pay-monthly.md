@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 5fa9b5226b96
+record: dbddfa3605a3
 ---
 
 # News, Nov – Dec 2026
@@ -908,6 +908,20 @@ The central banks of Sudan and Egypt signed a memorandum of understanding in Cai
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egypt Post customers' access to InstaPay</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«اقتصادية النواب» تناقش ضم عملاء البريد إلى «إنستا باى».. وتمنح مهلة أسبوع للرد النهائي](https://www.youm7.com/story/2026/12/14/«اقتصادية-النواب»-تناقش-ضم-عملاء-البريد-إلى-«إنستا-باى»-وتمنح/7655386)** — Youm7, 14 December 2026
+
+A committee of Egypt's House of Representatives asked why post office customers are excluded from the InstaPay instant payment system. It gave the central bank and Egypt Post a week to answer. An MP put those affected at about 25 million people.
+
+</div>
+
+</div>
+
 ## Equatorial Guinea
 
 <div class="monthly-story" markdown="1">
@@ -1289,6 +1303,8 @@ CUTS International Accra wants the Bank of Ghana to investigate merchants who su
 
 </div>
 
+
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">UN capital development fund SME digital-records-to-credit pathway (RFP UNCDF-00734)</p>
@@ -1643,7 +1659,7 @@ A lawyer has asked Kenya's Competition Authority to freeze Kenya Power's plan to
 
 **[CBK Tightens Digital Payment and AI Verification Rules](https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules)** — The Kenyan Wall Street, 14 December 2026
 
-A December 2026 directive from the Central Bank of Kenya bars payment service providers from taking on customers or merchants on an AI decision alone. It also sets four levels of identity verification and requires incidents to be reported within 24 hours.
+A December 2026 directive from the Central Bank of Kenya applies to payment service providers. It bars them from taking on customers or merchants on an AI decision alone. It also sets four levels of identity verification. Incidents must be reported within 24 hours.
 
 </div>
 
@@ -1755,6 +1771,20 @@ Libya's Wahda Bank selected Backbase to build its digital banking platform, repo
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Central bank family-heads foreign-currency allocation system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«المركزي» ومديرو المصارف يبحثون غدًا آلية تنفيذ منظومة أرباب الأسر للعام 2027](https://alwasat.ly/news/488501)** — Alwasat (Bawabat Al-Wasat), 14 December 2026
+
+The Central Bank of Libya called commercial bank managers to discuss the 2027 household foreign currency allowance system. The meeting was to cover implementation and possible difficulties. The system relies on online registration and checks of family data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Sadad Libya electronic transaction platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1778,6 +1808,20 @@ Libya's state telecommunications holding company, LPTIC, announced Sadad Libya i
 **[M-BANKING - Les transferts entre comptes bancaires et mobile money accessibles](https://www.lexpress.mg/2026/12/m-banking-les-transferts-entre-comptes.html)** — L'Express de Madagascar, 7 December 2026
 
 The microfinance institution PAMF and Airtel Money have launched instant transfers between bank accounts and mobile wallets in Madagascar, L'Express de Madagascar reported on 7 December 2026. PAMF clients send money to wallets through a chatbot on Messenger or WhatsApp. Airtel Money users pay into PAMF accounts from a USSD menu.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Hetra online tax payment platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fiscalité : Toutes les échéances du 15 décembre reportées](https://midi-madagasikara.mg/fiscalite-toutes-les-echeances-du-15-decembre-reportees/?utm_source=rss&utm_medium=rss&utm_campaign=fiscalite-toutes-les-echeances-du-15-decembre-reportees)** — Midi Madagasikara, 15 December 2026
+
+Madagascar's tax directorate postponed all deadlines due on 15 December 2026. Its online filing and payment platforms were unavailable during technical work on the finance ministry's information system. No new date was given.
 
 </div>
 
@@ -2555,6 +2599,34 @@ PosteFinances Senegal selected PaySky to build a single digital banking app, acc
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CBAO interoperable QR-code merchant payments over PI-SPI</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AMADOU MALICK LY RESPONSABLE DES PAIEMENTS DIGITAUX DE CBAO : « Ni compétition frontale, ni simple intégration : avec les acteurs du mobile money, nous sommes en coopétition »](https://www.lejecos.com/AMADOU-MALICK-LY-RESPONSABLE-DES-PAIEMENTS-DIGITAUX-DE-CBAO-Ni-competition-frontale-ni-simple-integration-avec-les_a32021.html)** — Le Journal de l'Economie Sénégalaise, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+The head of digital payments at CBAO, a Senegalese bank, discussed its strategy with mobile money providers. The bank is testing QR code payments for merchants over PI-SPI, the regional instant payment platform. No card terminal is needed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sama BNDE digital banking and wallet platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inclusion financière et diaspora : la BNDE lance « Sama BNDE », sa nouvelle plateforme bancaire et wallet tout-en-un](https://www.seneweb.com/fr/news/Video/inclusion-financiere-et-diaspora-la-bnde-lance-sama-bnde-sa-nouvelle-plateforme-bancaire-et-wallet-tout-en-un_n_999006549.html)** — Seneweb, 15 December 2026
+
+Senegal's state development bank, BNDE, has launched Sama BNDE, a digital banking and wallet platform. It is open to non-customers and the diaspora. It connects to the instant payment system of the West African central bank, BCEAO.
+
+</div>
+
+</div>
+
 ## Sierra Leone
 
 <div class="monthly-story" markdown="1">
@@ -3122,6 +3194,20 @@ Airtel Uganda's Quick Loan mobile credit service had been disrupted for several 
 **[MTN MoMo Launches Cross-Border Merchant Payments AcrossEA](https://www.galaxyfm.co.ug/2026/12/08/mtn-momo-launches-cross-border-merchant-payments-across-east-africa-and-china/)** — Galaxy FM, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 MTN Mobile Money Uganda launched cross-border merchant payments on 8 December 2026. Its customers can pay participating merchants in Kenya, Tanzania, Rwanda and China from their wallets. TerraPay connects the East African payments, and Alipay is the partner for China.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cross-network mobile money inter-switch</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government Moves to Introduce Inter-Switch System to Enable Cross-Network Mobile Money Payments](https://nilepost.co.ug/businesses/394851/government-moves-to-introduce-inter-switch-system-to-enable-cross-network-mobile-money-payments)** — Nile Post, 14 December 2026
+
+Uganda says it is in advanced stages of procuring a switch to connect mobile money networks. A finance ministry commissioner said the national identification number would serve as a common identifier.
 
 </div>
 

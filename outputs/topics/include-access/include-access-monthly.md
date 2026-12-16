@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: include.access
 places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; ETH; GAB; GHA; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: 747825e86d85
+record: ba6e6c76b43a
 ---
 
 # News, Nov – Dec 2026
@@ -470,6 +470,20 @@ Ghana's Ministry of Finance opened work on a 2027–2031 financial inclusion str
 **[More than 7,600 Kumasi residents receive flood alerts under TAHMO project | Ghana News Agency](https://gna.org.gh/2026/11/more-than-7600-kumasi-residents-receive-flood-alerts-under-tahmo-project/)** — Ghana News Agency, 23 November 2026
 
 A flood early-warning project led by the Trans-African Hydro-Meteorological Observatory (TAHMO) has enrolled over 7,600 Kumasi residents. Farmerline Ghana sends the alerts by voice message, WhatsApp and interactive voice response. About 5,893 people received messages in 2026, the Ghana News Agency reported on 23 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">M-KOPA device financing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Standard Bank deepens M-KOPA financing partnership](https://www.itweb.africa/article/standard-bank-deepens-m-kopa-financing-partnership/xA9PO7NEBXZvo4J8)** — ITWeb Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Standard Bank has expanded its financing partnership with M-KOPA, as reported on 15 December 2026. It is also the company's sustainability coordinator in Kenya, Uganda, Nigeria and Ghana. No amount was stated.
 
 </div>
 
@@ -996,6 +1010,20 @@ Paratus Uganda said it offers a Starlink-based satellite service at preferential
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">M-KOPA device financing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Standard Bank deepens M-KOPA financing partnership](https://www.itweb.africa/article/standard-bank-deepens-m-kopa-financing-partnership/xA9PO7NEBXZvo4J8)** — ITWeb Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Standard Bank has expanded its financing partnership with M-KOPA, as reported on 15 December 2026. It is also the company's sustainability coordinator in Kenya, Uganda, Nigeria and Ghana. No amount was stated.
+
+</div>
+
+</div>
+
 ## Zambia
 
 <div class="monthly-story" markdown="1">
@@ -1047,6 +1075,14 @@ Zimbabweans used more than 45.4 million gigabytes on WhatsApp in the second quar
 **[Government says data is just too expensive. Zimbabweans are using more data than ever, but fewer of us are online](https://www.techzim.co.zw/2026/12/government-says-data-is-just-too-expensive-zimbabweans-are-using-more-data-than-ever-but-fewer-of-us-are-online/)** — Techzim, 8 December 2026
 
 Zimbabwe's ICT minister said mobile data use reached a record in the second quarter of 2026 while active internet subscriptions fell. She blamed the cost of data and smartphones. Techzim's own comparison finds data dearer than in Nigeria, Zambia and South Africa.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Southern Africa’s digital expansion collides with high mobile data costs](https://techcabal.com/2026/12/15/zimbabwe-data-price-africa-internet-gap/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Zimbabwe's government is investigating why 1GB of mobile data costs $5.10, against a $0.99 average in Africa's ten cheapest markets. A cross-ministerial committee will examine taxes, power and infrastructure charges. Operators cite a 35% tax burden.
 
 </div>
 

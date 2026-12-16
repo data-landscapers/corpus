@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 56cd73c9d61e
+record: 9b41bcac885e
 ---
 
 # News, Nov – Dec 2026
@@ -1179,6 +1179,20 @@ A survey of 73 Mauritian firms, reported on 11 December 2026, found that 85% use
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State Informatics-Link2Grow AI transformation memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritius’ SIL Partners Link2Grow to Advance AI Transformation](https://techafricanews.com/2026/12/15/mauritius-sil-partners-link2grow-ai-transformation/)** — Tech Africa News, 15 December 2026
+
+State Informatics Limited of Mauritius has signed an agreement with Link2Grow to help public and private organisations move from AI strategy to implementation. The work includes AI governance and capacity building.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -1397,6 +1411,20 @@ Ubini, a bootstrapped Nigerian company founded in 2024, is building a digital co
 **[AI in Nigerian Courts: Can Technology Speed Up Justice?](https://techtrends.africa/ai-in-nigerian-courts/)** — TechTrends Africa, 11 December 2026
 
 Nigeria's courts are piloting AI transcription, and Akwa Ibom's judiciary is one of six selected by the National Judicial Institute in March 2026. The Court of Appeal had 31,618 pending appeals entering the 2025/2026 legal year, down from 41,952.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Huawei Qore AI assistant cloud for financial services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Huawei Unveils Qore AI, Nigeria’s First AI Assistant Cloud for Financial Services](https://www.thisdaylive.com/2026/12/15/huawei-unveils-qore-ai-nigerias-first-ai-assistant-cloud-for-financial-services/)** — ThisDay, 15 December 2026
+
+Huawei unveiled Qore AI in Lagos on 10 December 2026, calling it Nigeria's first AI assistant cloud for financial services. FCMB, a Nigerian bank, said it now runs on Huawei's network after a migration completed in October.
 
 </div>
 
@@ -2006,6 +2034,7 @@ Zimbabwe's Home Affairs Minister Kazembe Kazembe told the National Assembly that
 Opposition MP Zivai Mhetu asked Parliament to waive fines issued by Harare's AI-powered Smart Traffic Management System, citing errors and more than six million violations since June 2026. Leader of Government Business Ziyambi Ziyambi refused. He said unpaid fines are collected when drivers pass tollgates or renew vehicle licences at ZINARA.
 
 </div>
+
 
 </div>
 

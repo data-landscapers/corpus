@@ -1,10 +1,10 @@
 ---
 title: ICT Industry — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: tech.industry
-places: DZA; BEN; BWA; CPV; CIV; EGY; GNQ; SWZ; GMB; GIN; KEN; MDG; MAR; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
-record: 7e11e1f18cb0
+places: DZA; BEN; BWA; CMR; CPV; CIV; EGY; GNQ; SWZ; GMB; GIN; KEN; MDG; MAR; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
+record: fdf86fc3100e
 ---
 
 # News, Nov – Dec 2026
@@ -15,6 +15,8 @@ record: 7e11e1f18cb0
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -108,6 +110,22 @@ Benin's 2027 finance law allows access to foreign digital platforms to be suspen
 **[BTCL seeks to open shareholding to foreign investors?](https://www.sundaystandard.info/btcl-seeks-to-open-shareholding-to-foreign-investors/)** — Sunday Standard, 7 December 2026
 
 Botswana Telecommunications Corporation could soon ask shareholders to consider removing the rule limiting ownership and trading of its shares to citizens, Sunday Standard reported on 7 December 2026. The change would open the listed stock to foreign investors.
+
+</div>
+
+</div>
+
+## Cameroon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Douala smart port digital platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Port de Douala : INNOVENDI s’allie au vietnamien Viettel pour les équipements du Smart Port](https://leconomie.info/article/port-de-douala-innovendi-sallie-au-vietnamien-viettel-pour-les-equipements-du-smart-port)** — Le quotidien L'Economie, 14 December 2026
+
+Innovendi signed a protocol with Vietnam's Viettel High Tech on 11 December 2026 for the Port of Douala's smart port project. It covers private 4G and 5G networks and digital infrastructure. Innovendi had arranged CFA 7 billion in financing in May 2026.
 
 </div>
 
@@ -427,6 +445,14 @@ Sonatel has agreed with Monty Group to acquire 35% of Comium Gambia for an undis
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[CHAIRMAN HACHEM URGES DETRACTORS TO KEEP COMIUM OUT OF POLITICS](https://standard.gm/chairman-hachem-urges-detractors-to-keep-comium-out-of-politics/)** — The Standard, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
+
+Comium Gambia's chairman defended Sonatel's purchase of a 35% stake, which the communications ministry says lacked approval. He said the company would obey any binding order but had received none. An application to acquire the remaining shares has awaited a decision for a year.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -517,6 +543,20 @@ Telkom SA issued a cautionary announcement on 16 November 2026 telling sharehold
 **[Waltons, Taxi Connect pilot WhatsApp stationery delivery in Soweto and Alexandra](https://www.itweb.co.za/article/waltons-taxi-connect-pilot-whatsapp-stationery-delivery-in-soweto-and-alexandra/KzQenqjy1QdMZd2r)** — ITWeb South Africa, 14 December 2026
 
 Waltons and Taxi Connect are testing stationery orders by WhatsApp, delivered by local drivers in Soweto and Alexandra. ITWeb reported in December 2026 that the pilot runs to 31 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lawful revenue lost to content piracy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Content piracy costs SA R643m in lost lawful revenue](https://www.itweb.co.za/article/content-piracy-costs-sa-r643m-in-lost-lawful-revenue/VgZeyvJl2V9MdjX9)** — ITWeb South Africa, 15 December 2026
+
+A study estimated that content piracy cost South Africa R643 million in lawful revenue in 2025. It covered audio-visual, recorded music and book publishing. The Bureau of Market Research carried it out for Partners Against Piracy.
 
 </div>
 

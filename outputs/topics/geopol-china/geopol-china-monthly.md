@@ -1,15 +1,17 @@
 ---
 title: China activities — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: geopol.china
-places: ETH; GAB; RWA; TGO; ZMB
-record: 776765fcc442
+places: DJI; ETH; GAB; RWA; TGO; ZMB
+record: 4d63d8e8d86b
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#djibouti">Djibouti</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
@@ -20,6 +22,22 @@ record: 776765fcc442
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
 </nav>
+
+## Djibouti
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Memorandum of understanding between the ruling RPP and the Chinese Communist Party</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le RPP et le Parti Communiste Chinois (PCC) veulent donner un cadre formel à leurs relations](https://adi.dj/article/139199)** — Agence Djiboutienne d'Information (ADI), 14 December 2026
+
+Djibouti's ruling party and the Chinese Communist Party said they plan a memorandum of understanding to formalise their relations. Djibouti's prime minister cited interest in Chinese experience of governance and cadre training.
+
+</div>
+
+</div>
 
 ## Ethiopia
 

@@ -1,10 +1,10 @@
 ---
 title: Research institutions — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: capacity.research
 places: BFA; CAF; ETH; KEN; MWI; MRT; NER; NGA; RWA; SLE; ZAF; UGA
-record: 9f66e34516fe
+record: bd41f7e238f6
 ---
 
 # News, Nov – Dec 2026

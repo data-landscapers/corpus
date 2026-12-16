@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 834c315ed50f
+record: 1cc14b938079
 ---
 
 # News, Nov – Dec 2026
@@ -508,6 +508,22 @@ Eswatini's Ministry of ICT handed Udacity scholarships under the UAE-funded Code
 **[Gabon Taps Huawei, ST DIGITAL to Build Digital Skills Training Centre](https://www.wearetech.africa/en/fils-uk/news/tech/gabon-taps-huawei-st-digital-to-build-digital-skills-training-centre)** — We Are Tech, 6 November 2026
 
 ST DIGITAL Gabon and Huawei Technologies Gabon signed a memorandum of understanding in Shanghai on 4 November 2026 to set up a National Talent Training Centre. It will train Gabonese technicians and instructors in networking, cybersecurity, cloud computing, AI, 4G mobile networks and fibre optics. The signing took place during President Oligui Nguema's visit to China.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybastion training commitment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybersécurité et réseaux : 110 jeunes Gabonais certifiés par l’ANINF et Cybastion](https://www.gabonreview.com/cybersecurite-et-reseaux-110-jeunes-gabonais-certifies-par-laninf-et-cybastion/)** — GabonReview, 15 December 2026
+
+In Gabon, 110 young people received network and cybersecurity certificates on 15 December 2026. They are the first cohort under a June 2025 pledge by Cybastion and the digital agency ANINF to train 1,000.
 
 </div>
 
@@ -1241,6 +1257,28 @@ The World Bank reported on 24 November 2026 that Rwanda's Basic Education Board 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Africa AI Academy for policymakers (CMU-Africa, Smart Africa and Google)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt joins Africa AI Academy 2026 to advance responsible AI governance](https://techreviewafrica.com/news/8675/x)** — Tech Review Africa, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+Egypt's communications ministry took part in the eighth Africa AI Academy in Kigali. It ran from 30 November to 2 December 2026. Smart Africa and Google organised it with Carnegie Mellon University Africa. Egypt described its approach to responsible AI and joined talks on aligning AI governance across Africa.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI skilling for policymakers with Google and Smart Africa](https://www.africa.engineering.cmu.edu/news/2026/12/15-ai-academy.html)** — Center for Inclusive Digital Transformation of Africa - Carnegie Mellon University Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Carnegie Mellon University Africa recently hosted an AI academy in Kigali with Smart Africa and Google, for more than 40 leaders including ministerial advisers and regulators. It ended with a Kigali Outcome Statement. The partners plan to explore wider AI training for policymakers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Innovate4DigiJobs youth digital skills programme</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1624,6 +1662,14 @@ Rumbek University of Science and Technology in South Sudan plans programmes in A
 **[Tanzania accelerates digital transformation](https://dailynews.co.tz/tanzania-accelerates-digital-transformation/)** — Daily News Tanzania, 4 November 2026
 
 Tanzania's Universal Communications Service Access Fund (UCSAF) and the Tanzania Institute of Education signed a memorandum of understanding in October 2026. It covers investment in digital educational content and training for teachers. Daily News gives no signing day, terms or sum.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fursa za teknolojia kwenye elimu zikumbatie wasichana](https://www.mwananchi.co.tz/mw/habari/makala/elimu/fursa-za-teknolojia-kwenye-elimu-zikumbatie-wasichana-11250164)** — Mwananchi, 15 December 2026
+
+A Mwananchi article argues that girls in Tanzania may not benefit equally from technology in schools. It cites shared devices and the cost of equipment, power and data. It calls for fair access to computers, practical training and online safety support.
 
 </div>
 

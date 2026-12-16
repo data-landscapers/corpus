@@ -1,10 +1,10 @@
 ---
 title: Open data — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: data.open
 places: AGO; BWA; BFA; CAF; TCD; COD; GNB; KEN; LBR; LBY; MDG; MWI; MUS; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
-record: d52772978384
+record: 2c149f80e168
 ---
 
 # News, Nov – Dec 2026
@@ -62,7 +62,7 @@ record: d52772978384
 
 **[Angola: Governo Cria Plataforma Digital Para Consulta Gratuita da Legislação](https://www.diarioeconomico.co.mz/2026/12/14/mundo/angola/angola-governo-cria-plataforma-digital-para-consulta-gratuita-da-legislacao/)** — Diário Económico, 14 December 2026
 
-Angola opened free online access to the First Series of its official gazette in December 2026. The Second and Third Series are due in 2027, with the archive from 1975 to follow. A portal for submitting acts electronically is entering a pilot.
+Angola opened free online access to the First Series of its official gazette in December 2026. The Second and Third Series are due in 2027, with the archive from 1975 to follow. The government is preparing to pilot a portal for submitting acts electronically.
 
 </div>
 

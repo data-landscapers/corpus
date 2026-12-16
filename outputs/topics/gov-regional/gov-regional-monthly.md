@@ -1,10 +1,10 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: gov.regional
 places: BEN; BWA; BFA; BDI; CMR; CAF; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 86b49cf63774
+record: 50e40d28aa98
 ---
 
 # News, Nov – Dec 2026
@@ -397,6 +397,20 @@ Roger Félix Adom, who chairs the regulatory council of Côte d'Ivoire's telecom
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ECOWAS biometric identity card (ENBIC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fin du passeport obligatoire dans la CEDEAO dès 2027, qui est concerné ?](https://www.linfodrome.com/economie/128778-fin-du-passeport-obligatoire-dans-la-cedeao-des-2027-qui-est-concerne)** — Linfodrome, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+West African states will accept the regional biometric identity card as a travel document from 1 January 2027. Côte d'Ivoire's national card does not meet the regional standard. Linfodrome reports that only six member states have finished rolling out the regional card.
+
+</div>
+
+</div>
+
 ## Djibouti
 
 <div class="monthly-story" markdown="1">
@@ -664,6 +678,28 @@ Prosecutors and investigators from Ghana and Nigeria trained in Accra from 23 to
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africa CDC West Africa regional Data Sharing Agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Health Minister calls for enhanced regional disease surveillance, data sharing in West Africa](https://3news.com/news/health/health-minister-calls-enhanced-regional-disease-surveillance)** — 3News, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Ghana's health minister said only Ghana, Liberia and Nigeria had signed the Africa CDC regional data-sharing agreement by 15 December 2026. West Africa has 15 states. He proposed that the rest sign within six months.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sign data-sharing agreement - Akandoh urges West African countries](https://www.graphic.com.gh/news/general-news/sign-data-sharing-agreement-akandoh-urges-west-african-countries.html)** — Graphic Online, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Ghana's health minister urged West African states on 15 December 2026 to sign a regional health data-sharing agreement. Only Ghana, Liberia and Nigeria of 15 states had done so. He also proposed closer coordination of public health emergency operations centres.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -727,6 +763,36 @@ The 16th Smart Africa Council of African Regulators opened in Nairobi on 10 Dece
 **[Kenya retains Vice-Presidency of Smart Africa Council of African Regulators](https://www.ca.go.ke/kenya-retains-vice-presidency-smart-africa-council-african-regulators)** — Communications Authority of Kenya, 11 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 The Smart Africa regulators' council met in Nairobi on 10 and 11 December 2026. It elected Roger Félix Adom of Côte d'Ivoire's regulator as president and kept Kenya as vice-president. Members reviewed draft harmonised guidelines on AI regulation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Global Internet Governance Forum 2026, hosted in Nairobi</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IGF 2026 launches its first Government Dialogue](https://dig.watch/updates/igf-2026-first-government-dialogue)** — Digital Watch Observatory, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+The Internet Governance Forum held its first Government Dialogue in Nairobi on 14 December 2026. Participants said responsibility for the digital space is shared but not equal. Proposals included government focal points for the forum and links to the UN Global Dialogue on AI Governance.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IGF 2026 Opens in Nairobi as Permanent Forum](https://www.kictanet.or.ke/igf-2026-nairobi-opens-permanent-forum/)** — KICTANet, 15 December 2026
+
+At the Nairobi Internet Governance Forum's opening on 15 December 2026, the UN Secretary-General proposed a global fund for AI capacity. Kenya said Africa must decide whether to consume technology or build and govern its own. Sessions run to 18 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Internet Governance Forum opens in Nairobi, marking new chapter in global digital cooperation](https://www.un.org/en/desa/internet-governance-forum-opens-in-nairobi-marking-new-chapter-in-global-digital-cooperation)** — UN DESA, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+The 21st Internet Governance Forum opened in Nairobi on 15 December 2026, on the theme of governing the internet in the age of AI. It is the first annual meeting since the UN General Assembly made the forum permanent.
 
 </div>
 
@@ -810,6 +876,42 @@ Rwanda Cooperation and Liberia's Ministry of Local Government signed a five-year
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ECOWAS national biometric identity card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ECOWAS Biometric ID to Become Travel Document January 1; Seven Countries Ready, Liberia Left Behind](https://frontpageafricaonline.com/ecowas-biometric-id-to-become-travel-document-january-1-seven-countries-ready-liberia-left-behind/)** — FrontPage Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+The ECOWAS biometric identity card becomes a travel document on 1 January 2027, and Liberia is among five members without it. Liberia suspended national ID issuance on 23 June 2025. In November 2026 its House rejected a concession with OeSD International to restart it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revenue authority assistance to The Gambia on a revenue collection dashboard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gambia Revenue Authority Delegation Visits LRA](https://www.liberianobserver.com/business/gambia-revenue-authority-delegation-visits-lra/article_55715450-abc1-47b7-b2e3-2d9111de751f.html)** — Liberian Observer, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
+
+A Gambia Revenue Authority delegation has visited Liberia's revenue authority to study its revenue assurance system for mobile operators. The Gambian system began in May 2026. Liberia has also supported a real-time revenue dashboard for The Gambia.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gambia Revenue Chief Urges Africa To Reduce Reliance On Foreign Loans, Grants](https://frontpageafricaonline.com/gambia-revenue-chief-urges-africa-to-reduce-reliance-on-foreign-loans-grants/)** — FrontPage Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
+
+The Gambia Revenue Authority says its telecom revenue assurance system began in May 2026 and is still in transition. It aims to end reliance on operators' own reporting of VAT and excise. A delegation visited Liberia, whose real-time collection dashboard the authority is adopting.
+
+</div>
+
+</div>
+
 ## Libya
 
 <div class="monthly-story" markdown="1">
@@ -835,6 +937,20 @@ Libya's communications authority joined senior officials' talks in Tunis before 
 **[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UN Convention on Negotiable Cargo Documents (Accra Convention)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Libya accedes to UN Convention on Negotiable Cargo Documents (‘‘Accra Convention’’)](https://libyaherald.com/2026/12/libya-accedes-to-un-convention-on-negotiable-cargo-documents-accra-convention/)** — Libya Herald, 15 December 2026
+
+Libya acceded on 3 December 2026 to the UN Convention on Negotiable Cargo Documents, becoming its first State Party. The treaty provides for electronic cargo documents. It takes effect 180 days after the tenth ratification or accession.
 
 </div>
 
@@ -970,6 +1086,54 @@ The Supreme Court of Mauritius on 8 December 2026 dismissed, with costs, Cloud I
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[African Network Information Centre (AfriNIC) Ltd & Anor i.p.o. The Registrar of Companies & Others, 2026 SCJ 511](https://www.afrinic.net/case-list/asset/african-network-information-centre-afrinic-ltd-anor-ipo-registrar-companies-others-2026-scj-511.pdf)** — Supreme Court of Mauritius, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The Supreme Court of Mauritius ended the receivership of AFRINIC, the African internet registry, on 14 December 2026. It declared the directors elected in September 2025 validly appointed. It ordered the receiver to hand over records and property and the board to appoint a chief executive.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC Communiqué: Supreme Court Judgment on the Discharge of the Receiver and Recognition of the Board](https://www.afrinic.net/afrinic-communique-14122026)** — AFRINIC, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+AFRINIC's board announced that the Supreme Court of Mauritius had discharged the registry's receiver on 14 December 2026. The court confirmed the board elected in September 2025 and directed it to appoint a chief executive.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC exits receivership as court finds election results stand](https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562)** — The Register, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+A Mauritius court ended AFRINIC's receivership and found its September 2025 board election legitimate. The Register reports that Mike Silber has been named chief executive from 1 January 2027. The registry still faces unresolved court cases.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC judgment appealed and stayed: what the Supreme Court said](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-receiver-released-what-the-judgment-says-and-what-the-board-left-out)** — BTW Media, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Cloud Innovation appealed the AFRINIC receivership judgment on 15 December 2026, the day after it was delivered. BTW Media reports that the appeal stays the judgment, so the registry remains in receivership.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC board vote drew 484 of over 2,000 members, judgment says](https://newsghana.com.gh/afrinic-board-vote-drew-484-of-over-2000-members-judgment-says/)** — NewsGhana, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+A Mauritius judgment ending AFRINIC's receivership records that 484 members voted in the September 2025 board election. The registry has over 2,000 resource members. Cloud Innovation appealed on 15 December 2026, and the appeal court has not ruled on whether that stays the judgment.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC CEO appointment: Mike Silber still needs Board action](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ceo-appointment-17-days)** — BTW Media, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+A Mauritius Supreme Court judgment of 14 December 2026 says AFRINIC's board must still formally appoint a chief executive. Mike Silber was named chief executive designate in August, to start on 1 January 2027. BTW Media argues that the designation is not the appointment the constitution requires.
+
+</div>
+
 </div>
 
 ## Morocco
@@ -1035,6 +1199,14 @@ A Maseru Declaration on child online protection, dated 5 December 2026, lists ni
 **[Children call on Southern African leaders to make the digital world safer at regional children's rights gathering](https://www.unicef.org/esa/press-releases/children-call-southern-african-leaders-make-digital-world-safer-regional-childrens)** — UNICEF Eastern and Southern Africa, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 UNICEF said children from seven Southern African countries presented recommendations in the Maseru Declaration at a regional gathering in Lesotho on 4 and 5 December 2026. They called for stronger safeguards against online harm, ways to report abuse without blame, and a say in policies and technologies that affect them. They also raised the possible misuse of AI.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maseru Declaration: nine SADC countries pledge to protect children online](https://lesothotribune.co.ls/maseru-declaration-sadc-child-online-protection/)** — Lesotho Tribune, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine southern African countries signed the Maseru Declaration on protecting children online, at a meeting on 4 and 5 December 2026. It calls for stronger laws, accountable technology companies and easier ways for children to report abuse.
 
 </div>
 
@@ -1472,6 +1644,14 @@ UNICEF said children from seven Southern African countries presented recommendat
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Maseru Declaration: nine SADC countries pledge to protect children online](https://lesothotribune.co.ls/maseru-declaration-sadc-child-online-protection/)** — Lesotho Tribune, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine southern African countries signed the Maseru Declaration on protecting children online, at a meeting on 4 and 5 December 2026. It calls for stronger laws, accountable technology companies and easier ways for children to report abuse.
+
+</div>
+
 </div>
 
 ## South Sudan
@@ -1567,6 +1747,21 @@ Dr Nkundwe Mwasaga of Tanzania's ICT Commission spoke at a press conference in D
 
 
 
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UN Group of Friends for Digital Public Infrastructure co-chair</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Launch of the Group of Friends for Digital Public Infrastructure (DPI)](https://transcripts.un.org/en/asset/k1l/k1lmov8j6l)** — United Nations Transcripts, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+India and Tanzania launched a United Nations Group of Friends for Digital Public Infrastructure, as its first co-chairs. It is informal, voluntary and led by member states. Participation creates no financial or legal obligations.
+
+</div>
 
 </div>
 
@@ -1707,6 +1902,14 @@ A Maseru Declaration on child online protection, dated 5 December 2026, lists ni
 **[Children call on Southern African leaders to make the digital world safer at regional children's rights gathering](https://www.unicef.org/esa/press-releases/children-call-southern-african-leaders-make-digital-world-safer-regional-childrens)** — UNICEF Eastern and Southern Africa, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 UNICEF said children from seven Southern African countries presented recommendations in the Maseru Declaration at a regional gathering in Lesotho on 4 and 5 December 2026. They called for stronger safeguards against online harm, ways to report abuse without blame, and a say in policies and technologies that affect them. They also raised the possible misuse of AI.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maseru Declaration: nine SADC countries pledge to protect children online](https://lesothotribune.co.ls/maseru-declaration-sadc-child-online-protection/)** — Lesotho Tribune, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine southern African countries signed the Maseru Declaration on protecting children online, at a meeting on 4 and 5 December 2026. It calls for stronger laws, accountable technology companies and easier ways for children to report abuse.
 
 </div>
 

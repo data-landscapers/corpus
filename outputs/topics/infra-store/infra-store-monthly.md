@@ -1,10 +1,10 @@
 ---
 title: Data Storage — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: infra.store
 places: DZA; AGO; BWA; BFA; CMR; COD; EGY; SWZ; ETH; GHA; KEN; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
-record: c4ad6af1f017
+record: 1e002803b01f
 ---
 
 # News, Nov – Dec 2026
@@ -263,6 +263,20 @@ Raya Holding, through its Raya Data Center subsidiary, signed definitive agreeme
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EFG Holding enterprise agreement with AWS</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EFG Holding signs AWS enterprise agreement to move to cloud and AI](https://dailynewsegypt.com/2026/12/14/efg-holding-signs-aws-enterprise-agreement-to-move-to-cloud-and-ai/)** — Daily News Egypt, 14 December 2026
+
+EFG Holding, the Egyptian financial group, signed an enterprise agreement with Amazon Web Services. It plans to use the company's cloud and artificial intelligence services to automate IT operations and support regional growth.
+
+</div>
+
+</div>
+
 ## Eswatini
 
 <div class="monthly-story" markdown="1">
@@ -397,6 +411,21 @@ Kenya's ICT minister told Semafor the country is in advanced talks with East Afr
 
 </div>
 
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">USTDA-funded feasibility study for an AI-ready data-centre campus</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Deputy Director Hardy Announces New Commitments in Africa](https://ustda.gov/deputy-director-hardy-announces-new-commitments-in-africa/)** — USTDA, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+
+The US Trade and Development Agency announced funding for studies in four African countries. They include a data centre campus in Kenya and a power line linking Angola and the Democratic Republic of the Congo. Sierra Leone's study concerns a bridge to its main airport.
+
+</div>
 
 </div>
 
@@ -687,6 +716,14 @@ Six schools, residents, a church and the group Foxglove objected on 14 October 2
 **[Little-known developer wins environmental green light for giant Joburg data centre](https://techcentral.co.za/chartwell-data-centre-environmental-approval/289585/)** — TechCentral, 14 December 2026
 
 Gauteng's environment department authorised the contested Chartwell data centre campus north of Johannesburg on 17 September 2026. TechCentral reported this in December, citing town planners for the developer, Maccon Investment Holdings.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Giant Joburg data centre faces late challenge from residents](https://techcentral.co.za/chartwell-data-centre-late-appeals/289643/)** — TechCentral, 15 December 2026
+
+The Gauteng environment department says authorisation for the Chartwell data centre is suspended while it considers a late appeal. It had granted the authorisation to Maccon Investment Holdings on 17 September 2026.
 
 </div>
 

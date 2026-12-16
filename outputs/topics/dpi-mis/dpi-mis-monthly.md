@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: dpi.mis
 places: DZA; BEN; BWA; CMR; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 4fbedcf4119f
+record: da763c116bc3
 ---
 
 # News, Nov – Dec 2026
@@ -188,6 +188,20 @@ Benin launched Wendiya Faaba on 10 December 2026, a World Bank-supported platfor
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AgriDigit farm-services platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Journée des AgriTechs du Bénin: Numérique et financement au cœur de la transformation agricole](https://lanation.bj/actualites/journee-des-agritechs-du-benin-numerique-et-financement-au-coeur-de-la-transformation-agricole)** — La Nation, 15 December 2026
+
+Benin and the World Bank Group held an agricultural technology day in Cotonou on 14 December 2026. The agriculture ministry described AgriDigit, a project to bring digital advice, financial information and diagnostic tools together for farmers.
+
+</div>
+
+</div>
+
 ## Botswana
 
 <div class="monthly-story" markdown="1">
@@ -207,6 +221,21 @@ On 3 November 2026 the Botswana Unified Revenue Service said an extended VAT 002
 **[Botswana Tax Agency Issues Public Notice on VAT System Improvements for Remote Services, Reverse-Charging](https://news.bloombergtax.com/daily-tax-report-international/botswana-tax-agency-issues-public-notice-on-vat-system-improvements-for-remote-services-reverse-charging)** — Bloomberg Tax, 6 November 2026
 
 Bloomberg Tax reports a public notice from the Botswana Unified Revenue Service dated 3 November 2026. It covers changes to the Lekgetho Live VAT system, in effect from 1 November. Taxpayers can now file and pay VAT on remote services and on reverse-charged supplies. Those who filed for October 2026 have until 28 November to amend.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Fuel Management System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BERA, Ministry clash over P29m fuel system](https://www.mmegi.bw/news/bera-ministry-clash-over-p29m-fuel-system/news)** — Mmegi, 14 December 2026
+
+Botswana's minerals ministry is refusing to pay P28.9 million claimed for a national fuel management system. The energy regulator had contracted Aiscorp to build it. The ministry questions the procurement, the budgeting and charges based on fuel volumes.
 
 </div>
 
@@ -762,6 +791,20 @@ Kenya's National Commission on Human Rights said AI deployment was outpacing enf
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central scholarship database, Tertiary Education Funding Authority</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[One student, one funding system: State moves to end multiple bursaries](https://nation.africa/kenya/news/education/one-student-one-funding-system-state-moves-to-end-multiple-bursaries-11248112)** — Daily Nation, 13 December 2026
+
+Kenya's new tertiary education funding law requires a central database of scholarships and their beneficiaries. President Ruto said on 12 December 2026 that bursaries are consolidated under the Jomo Kenyatta Foundation. The aim is to stop students holding multiple awards while others receive none.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -830,6 +873,20 @@ Liberia's revenue chief told senators on 7 December 2026 that tax exemptions rea
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Medicines regulator regulatory and laboratory information systems</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[LMHRA Introduces New Regulatory Reforms To Boost Medicines And Health Products In Liberia](https://frontpageafricaonline.com/lmhra-introduces-new-regulatory-reforms-to-boost-medicines-and-health-products-in-liberia/)** — FrontPage Africa, 15 December 2026
+
+Liberia's medicines regulator has set out plans for integrated regulatory and laboratory information systems. The plans also cover electronic payment and product tracing using GS1 QR codes. They were presented on 10 December 2026.
+
+</div>
+
+</div>
+
 ## Libya
 
 <div class="monthly-story" markdown="1">
@@ -841,6 +898,20 @@ Liberia's revenue chief told senators on 7 December 2026 that tax exemptions rea
 **[المحامي العام ورئيس مكتب التفتيش القضائي بمكتب النائب العام الليبي لـ "فيتو": الاشتباه في تزوير 34 ألف قيد بالأحوال المدنية في ليبيا.. وإدراج 1.2 مليون قضية بمنظومة التحول الرقمي](https://www.vetogate.com/5764136)** — فيتو, 4 November 2026
 
 Khalifa Ashour coordinates the Libyan Public Prosecution's digital transformation unit. Ashour told Vetogate on 4 November 2026 that 34,000 civil registry entries are suspected of forgery. Ashour said 1.2 million cases have been entered into the digital system. The remarks came at the third Public Prosecution international book fair in Tripoli.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Health ministry cooperation agreement with IQVIA</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tripoli Ministry of Health signs cooperation agreement with American company IQVIA](https://libyaherald.com/2026/12/tripoli-ministry-of-health-signs-cooperation-agreement-with-american-company-iqvia/)** — Libya Herald, 15 December 2026
+
+Libya's health ministry in Tripoli has signed a cooperation agreement with the American company IQVIA, reported on 15 December 2026. It covers electronic medical records, health information systems, drug tracking and a national pharmaceutical market database.
 
 </div>
 
@@ -1031,6 +1102,22 @@ Morocco's justice minister criticised the banks on 4 November 2026 for not respo
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Judicial ICT deployment and use indices (Council of Europe CEPEJ)</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[تقرير أوروبي يكشف اختلالات التمويل والرقمنة بمنظومة العدالة المغربية](https://www.hespress.com/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a-%d9%8a%d9%83%d8%b4%d9%81-%d8%a7%d8%ae%d8%aa%d9%84%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d9%88%d8%a7-1853049.html)** — Hespress, 14 December 2026
+
+Hespress reports Council of Europe findings on Morocco's courts for 2025. First-instance courts clear cases faster than European medians, but higher courts are slower. Spending per inhabitant and measures of court technology are far below European levels.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National Fisheries Office information system for wholesale fish auctions</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1217,6 +1304,20 @@ A signed article describes reforms at Nigeria's National Blood Service Agency, i
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revenue service electronic invoicing (Merchant-Buyer Solution)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Seeing the Economy We Tax: E-Invoicing and Nigeria’s Fiscal Future](https://www.thisdaylive.com/2026/12/14/seeing-the-economy-we-tax-e-invoicing-and-nigerias-fiscal-future/)** — ThisDay, 14 December 2026
+
+A Nigeria Revenue Service director argues that e-invoicing can widen the tax base and ease audits of compliant firms. As of September 2026, 16.5% of large taxpayers had joined. Adoption becomes mandatory for medium and smaller taxpayers in 2027.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -1389,6 +1490,22 @@ South Africa's public service minister told Parliament on 10 November 2026 that 
 **[Joint media statement between South African Revenue Service and National Consumer Commission on Track and Trace System](https://www.sars.gov.za/media-release/joint-media-statement-between-south-african-revenue-service-and-national-consumer-commission-on-track-and-trace-system/)** — South African Revenue Service, 12 November 2026
 
 South Africa's revenue service (SARS) and the National Consumer Commission agreed on 12 November 2026 a coordinated approach to legislating for and procuring a Track and Trace system against illicit trade. SARS's request for proposals for a cigarette track-and-trace capability is described as imminent. The two bodies are aligning technical standards and information-sharing.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[SARS advances Track and Trace to enhance modernisation](https://www.sars.gov.za/media-release/sars-advances-track-and-trace-to-enhance-modernisation/)** — South African Revenue Service, 10 December 2026
+
+The South African Revenue Service plans a track and trace system for excisable goods, starting with cigarettes. Unique markings would record their movement from manufacture or import through distribution. A request for proposals is to follow.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Six years after scrapping cigarette tracking tender, Sars tries again](https://www.citizen.co.za/business/six-years-after-scrapping-cigarette-tracking-tender-sars-tries-again/)** — The Citizen, 15 December 2026
+
+The South African Revenue Service plans unique identification markings to trace cigarettes through the supply chain, later extending them to alcohol and fuel. It has not yet set the technology, start date or cost.
 
 </div>
 

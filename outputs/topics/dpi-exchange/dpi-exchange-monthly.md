@@ -1,16 +1,18 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: dpi.exchange
-places: DZA; BDI; CMR; TCD; CIV; DJI; COD; EGY; ETH; GAB; GMB; GHA; LSO; LBR; LBY; MDG; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
-record: 1db1e01292a7
+places: DZA; BEN; BDI; CMR; TCD; CIV; DJI; COD; EGY; ETH; GAB; GMB; GHA; LSO; LBR; LBY; MDG; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
+record: aa6aa026964f
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -84,6 +86,22 @@ record: 1db1e01292a7
 **[إطلاق منصة رقمية لمتابعة أسعار المواد الاستهلاكية ووفرتها](https://www.echoroukonline.com/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%85%d9%86%d8%b5%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d9%84%d9%85%d8%aa%d8%a7%d8%a8%d8%b9%d8%a9-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%af)** — Echorouk El Yawmi, 5 November 2026
 
 Prime Minister Sifi Ghrieb launched a digital platform on 5 November 2026 to track the daily prices and availability of basic goods in every wilaya. It is meant to trace goods along the national supply chain. He announced it to the walis by videoconference.
+
+</div>
+
+</div>
+
+## Benin
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic waybill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dématérialisation du transport routier : le Bénin généralise la lettre de voiture électronique](https://lanation.bj/messages/dematerialisation-du-transport-routier-le-benin-generalise-la-lettre-de-voiture-electronique)** — La Nation, 15 December 2026
+
+Benin extended the electronic waybill to all national and international road freight concerned from 14 December 2026. Its land transport agency says the change modernises an existing requirement. The next task is linking it with neighbouring countries' systems.
 
 </div>
 
@@ -722,6 +740,22 @@ Nigeria's National Single Window will open export processing on 14 December 2026
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Senate backs Single Window for 1tr dollar economy](https://www.vanguardngr.com/2026/12/senate-backs-single-window-for-1tr-dollar-economy/)** — Vanguard, 14 December 2026
+
+The chairman of Nigeria's Senate finance committee pledged legislative support for the National Single Window for trade. The export phase's first batch, covering regulatory approvals, is now live. A second batch is planned for March 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG Targets 48-hour Export Clearance as Single Window Goes Live](https://www.thisdaylive.com/2026/12/15/fg-targets-48-hour-export-clearance-as-single-window-goes-live/)** — ThisDay, 15 December 2026
+
+Nigeria activated the export track of its National Single Window on 14 December 2026, starting with export permit agencies. Banks, inspection agents and Customs are due to join in the first quarter of 2027. The target is clearance within 24 to 48 hours.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -761,6 +795,20 @@ Nigeria's Ministry of Interior inaugurated a Command-and-Control Centre linking 
 **[Lagos deploys AI, digital health records to track disease and workplace hazards](https://www.vanguardngr.com/2026/12/lagos-deploys-ai-digital-health-records-to-track-disease-and-workplace-hazards/)** — Vanguard, 8 December 2026
 
 Lagos State's health commissioner said its Smart Health Information Platform has digitised almost half of public health facilities. The state intends to use the pooled records for AI-based surveillance of diseases and workplace hazards.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital Public Health Intelligence Community of Practice</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCDC Launches Digital Public Health Intelligence Platform to Strengthen Disease Surveillance](https://healthandscienceafrica.org/ncdc-launches-digital-public-health-intelligence-platform-to-strengthen-disease-surveillance/)** — Health & Science Africa, 13 December 2026
+
+Nigeria's disease control centre set up a community of practice for digital public health intelligence. It aims to make surveillance systems work together and keep them under national ownership. An assessment had found fragmented systems, dependence on vendors and undocumented software code.
 
 </div>
 

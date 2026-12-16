@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: gov.legislate
-places: DZA; AGO; BEN; BWA; CMR; CPV; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 9c5c19ae09c0
+places: DZA; AGO; BEN; BWA; CMR; CPV; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 323379c02bfa
 ---
 
 # News, Nov – Dec 2026
@@ -70,6 +70,8 @@ record: 9c5c19ae09c0
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sao-tome-and-principe">Sao Tome and Principe</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#seychelles">Seychelles</a>
@@ -122,7 +124,7 @@ Al Jazair Al Youm reported, citing sources, that Algerian authorities have draft
 
 **[فضاء تكنولوجي آمن وموحّد تحت السيادة الوطنية](https://www.ech-chaab.com/new/2026/12/14/%d9%81%d8%b6%d8%a7%d8%a1-%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a-%d8%a2%d9%85%d9%86-%d9%88%d9%85%d9%88%d8%ad%d9%91%d8%af-%d8%aa%d8%ad%d9%80%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%af%d8%a9/)** — Ech-Chaab, 14 December 2026
 
-Algeria's High Commission for Digitisation said on 13 December 2026 that the government's General Secretariat is completing its study of a digitalisation bill. The commission described rules on digital rights, sovereignty and official digital documents, alongside a sovereign data-exchange network.
+Algeria's High Commission for Digitisation spoke on a digitalisation bill on 13 December 2026. It said the government's General Secretariat is completing its study of the bill. The commission described rules on digital rights, sovereignty and official digital documents. It also described a sovereign data-exchange network.
 
 </div>
 
@@ -139,6 +141,20 @@ Algeria's High Commission for Digitisation said on 13 December 2026 that the gov
 **[IRPC de "olho" nos negócios digitais e prevê período de adaptação até 2 anos](https://www.expansao.co.ao/angola/detalhe/irpc-de-olho-nos-negocios-digitais-e-preve-periodo-de-adaptacao-ate-2-anos-76590.html)** — Expansão, 11 December 2026
 
 Angola's new corporate income tax code, approved by the National Assembly on 27 November 2026, taxes digital income and digital and technology services. It takes effect on 1 January 2027, with one to two years for adaptation. It was still awaiting promulgation when reported.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National cybersecurity centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cibersegurança: Angola inaugura centro nacional em 2027](https://www.diario94.com/noticia/angola-vai-inaugurar-primeiro-centro-nacional-de-ciberseguranca-em-2027-5b82)** — Diário 94, 15 December 2026
+
+Angola's first National Cybersecurity Centre is due from 2027, Diário 94 reports. The same report also places the opening three years away.
 
 </div>
 
@@ -471,6 +487,20 @@ DR Congo's media regulator president defended a list of about 120 X accounts acc
 **[Assemblée nationale : le projet de loi relatif aux marchés publics déclaré recevable](https://actualite.cd/2026/12/12/assemblee-nationale-le-projet-de-loi-relatif-aux-marches-publics-declare-recevable)** — ACTUALITE.CD, 12 December 2026
 
 The Democratic Republic of the Congo's National Assembly declared a public procurement bill admissible on 11 December 2026 and sent it to committee. The bill would replace the 2010 law and address the lack of paperless procedures.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Enabling law for ordonnances-lois over the 2026-27 recess</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Projet de loi d’habilitation: la réforme de la DGM, de l’ANR et de la cyberdéfense recalée, l’Assemblée nationale habilite le gouvernement à légiférer sur seulement 16 matières, dont la réforme du Code de procédure pénale](https://actualite.cd/2026/12/15/projet-de-loi-dhabilitation-la-reforme-de-la-dgm-de-lanr-et-de-la-cyberdefense-recalee)** — ACTUALITE.CD, 15 December 2026
+
+DR Congo's National Assembly authorised the government to legislate by ordinance on 16 of 19 proposed matters. It left out cyber defence and reforms of the migration and intelligence agencies. Members deferred those to the March 2027 session.
 
 </div>
 
@@ -1165,6 +1195,20 @@ Malawi's information minister said the government is preparing an AI policy with
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Taxi permit rules applied to app-based ride-hailing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sky e-Ride boss fires back](https://malawi24.com/2026/12/15/sky-e-ride-boss-fires-back/)** — Malawi24, 15 December 2026
+
+Malawi's road traffic directorate has impounded a Sky e-Ride electric vehicle for operating as a taxi without commercial registration. The company argues that transport rules do not accommodate ride-hailing platforms or electric vehicles.
+
+</div>
+
+</div>
+
 ## Mali
 
 <div class="monthly-story" markdown="1">
@@ -1344,6 +1388,34 @@ Morocco's Government Council approved Bill 62.26 on 10 December 2026. It makes a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Draft organic laws on councillors' and local elections, local authorities and political parties</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[المجلس الوزاري يمرّر تعديلات انتخابية](https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%a7%d8%b1%d9%8a-%d9%8a%d9%85%d8%b1%d9%91%d8%b1-%d8%aa%d8%b9%d8%af%d9%8a%d9%84%d8%a7%d8%aa-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d9%8a-1855833.html)** — Hespress, 14 December 2026
+
+Morocco's Council of Ministers adopted five draft organic laws on 14 December 2026. They would regulate modern technology in election campaigns and extend digital handling to parts of the voting process.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Crypto-assets bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**["الكاش" والأصول المشفرة و"ريفولوت" .. الجواهري يوضح التحول المالي](https://www.hespress.com/%d8%a7%d9%84%d9%83%d8%a7%d8%b4-%d9%88%d8%a7%d9%84%d8%a3%d8%b5%d9%88%d9%84-%d8%a7%d9%84%d9%85%d8%b4%d9%81%d8%b1%d8%a9-%d9%88%d8%b1%d9%8a%d9%81%d9%88%d9%84%d9%88%d8%aa-%d8%a7%d9%84%d8%ac-1856405.html)** — Hespress, 15 December 2026
+
+Morocco's central bank governor said on 15 December 2026 that a crypto-assets bill is due before the Government Council on 24 December. It would then go to Parliament. He also ruled out a licence for Revolut for now.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -1449,7 +1521,7 @@ Mozambique's parliament approved a bill amending the 2016 telecommunications law
 
 **[INCM ganha poderes para desligar serviços de telefonia e internet em casos de emergências graves](https://opais.co.mz/incm-ganha-poderes-para-desligar-servicos-de-telefonia-e-internet-em-casos-de-emergencias-graves/)** — O País, 14 December 2026
 
-Mozambique's parliament approved a revised telecommunications law on 14 December 2026, reported as a first, general vote by one outlet and as awaiting promulgation by another. It would allow court-ordered suspension of phone or internet services in serious emergencies, and judge-ordered retention of call and location data.
+Mozambique's parliament approved a revised telecommunications law on 14 December 2026. One outlet reported this as a first, general vote; another said the law awaits promulgation. It would allow court-ordered suspension of phone or internet services in serious emergencies. Judges could also order retention of call and location data.
 
 </div>
 
@@ -1722,6 +1794,22 @@ Nigeria's drug regulator will start enforcing its medicine traceability rules on
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
+
+</div>
+
+</div>
+
+## Sao Tome and Principe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic signature decree</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[São Tomé and Príncipe: Ministério dos Negócios Estrangeiros, Cooperação e Comunidades (MNECC) Lança Plataformas Digitais para Modernizar a Gestão Documental e a Emissão de Passaportes Oficiais](https://www.africa-newsroom.com/press/sao-tome-and-principe-ministerio-dos-negocios-estrangeiros-cooperacao-e-comunidades-mnecc-lanca-plataformas-digitais-para-modernizar-a-gestao-documental-e-a-emissao-de-passaportes-oficiais?lang=pt)** — MNECC São Tomé e Príncipe (via APO Group), 6 November 2026
+
+São Tomé and Príncipe's foreign ministry launched SYDOC, an electronic document-management system built by the Agência de Gestão e Administração. It also launched SYDOC-PASS for diplomatic and service passport requests (ministry release, 6 November 2026). The minister said a digital-signature legal framework, digital identity and a Citizen Portal are still to come.
 
 </div>
 
@@ -2033,6 +2121,28 @@ South Africa's communications regulator, ICASA, published draft compliance proce
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">End-user and Subscriber Service Charter Amendment Regulations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[End-User and Subscriber Service Charter Amendment Regulations, 2026 (Notice 4330, Government Gazette 55922): commencement deferred](https://www.gazettefinder.co.za/gazettes/government-gazette/2026/55922/government-gazette-55922-2026-12-14.pdf)** — Independent Communications Authority of South Africa (Government Gazette), 14 December 2026
+
+South Africa's communications regulator deferred the start of amendments to its end-user service charter rules. The implementation period grows from 12 to 18 months. The regulator cited a pending review application and the time licensees need to prepare.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASA defers start of data bundle rules](https://www.itweb.co.za/article/icasa-defers-start-of-data-bundle-rules/G98YdMLGeo67X2PD)** — ITWeb South Africa, 15 December 2026
+
+South Africa's communications regulator, ICASA, has delayed its amended data rollover rules. They now start 18 months after their 23 January 2026 gazetting, not 12. MTN and Vodacom are challenging one of the regulations in court.
+
+</div>
+
+</div>
+
 ## Sudan
 
 <div class="monthly-story" markdown="1">
@@ -2135,6 +2245,20 @@ Togo's media regulator is moving to license online audiovisual media. A communiq
 **[وزير الشؤون الاجتماعية: مشروع قانون جديد لتنظيم علاقات الشغل في 'الاقتصاد الرقمي'](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1126364-%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%b4%d8%a4%d9%88%d9%86-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9%d9%8a%d8%a9-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%ac%d8%af/)** — Assabah News, 4 December 2026
 
 Tunisia's social affairs minister said on 4 December 2026 that a draft law on digital platform work had gone to ministries for comment. It would give labour inspectors access to platform data and limit purely algorithmic hiring and dismissal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Supplier reporting duty on online delivery and platform providers (finance law 2027)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[لإدماج القطاع الموازي..   إجراءات جديدة بداية من غرة جانفي 2027](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1128619-%d9%84%d8%a5%d8%af%d9%85%d8%a7%d8%ac-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b2%d9%8a-%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%ac%d8%af%d9%8a%d8%af%d8%a9/)** — Assabah News, 15 December 2026
+
+Tunisia's 2027 finance law sets digital measures aimed at the informal sector from 1 January 2027. Delivery and platform providers must report suppliers to tax services every six months. Smartphone customs duty falls to 10%, and e-payment terminals are exempt from duty and VAT.
 
 </div>
 

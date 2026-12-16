@@ -1,10 +1,10 @@
 ---
 title: Gulf/UAE activities — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: geopol.gulf
 places: BDI; DJI; GAB; SEN
-record: 1d837411e5cd
+record: 3242897b555f
 ---
 
 # News, Nov – Dec 2026
@@ -64,6 +64,7 @@ Djibouti's telecoms minister discussed a data-centre partnership with Qatar's IC
 Gabon's digital economy minister met a United Arab Emirates delegation in December 2026 to prepare the linking of public administrations from 2027. The aim is that people no longer resubmit documents the state already holds.
 
 </div>
+
 
 </div>
 

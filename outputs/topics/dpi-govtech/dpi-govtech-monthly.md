@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: f42f19ca03d9
+record: 99139121753b
 ---
 
 # News, Nov – Dec 2026
@@ -204,6 +204,21 @@ Algeria's treasury held a regional meeting in Tlemcen on digitising and securing
 **[La CNED obtient un financement de la BAD pour moderniser son système d’information](https://www.tsa-algerie.com/la-cned-obtient-un-financement-de-la-bad-pour-moderniser-son-systeme-dinformation/)** — TSA Algérie, 7 December 2026
 
 Algeria's public equipment fund, CNED, has issued an international tender for an integrated information system. The notice appeared on the African Development Bank's website on 1 December 2026, and Bank financing will contribute to payment.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ministry of Labour single portal for social-security services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير العمل يكشف حصيلة القطاع.. 434 ألف عملية تنصيب و256 خدمة رقمية](https://www.echoroukonline.com/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d9%8a%d9%83%d8%b4%d9%81-%d8%ad%d8%b5%d9%8a%d9%84%d8%a9-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-434-%d8%a3%d9%84%d9%81-%d8%b9%d9%85%d9%84)** — Echorouk El Yawmi, 14 December 2026
+
+Algeria's labour minister told a parliamentary committee that the sector now offers 256 digital services. He said work is under way to add artificial intelligence to its applications and platforms. He also reported 434,000 job placements.
 
 </div>
 
@@ -494,7 +509,7 @@ The World Customs Organization's secretary general visited Benin Customs on 30 N
 
 **[Bénin : dès janvier, les factures des prestataires de l’État traçables en ligne](https://lanouvelletribune.info/2026/12/benin-des-janvier-les-factures-des-prestataires-de-letat-tracables-en-ligne/)** — La Nouvelle Tribune, 14 December 2026
 
-President Romuald Wadagni told Benin's National Assembly on 14 December 2026 that state suppliers will be able to track their invoices online from January. He blamed late payments on slow procedures and said the state has the money to pay.
+President Romuald Wadagni addressed Benin's National Assembly on 14 December 2026. He said state suppliers will be able to track their invoices online from January. He blamed late payments on slow procedures and said the state has the money to pay.
 
 </div>
 
@@ -525,6 +540,20 @@ Botswana's LEA and CEDA agreed a three-year pact and a joint digital one-stop po
 </div>
 
 ## Burkina Faso
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic government procurement system (e-GP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Accueil - eBurkindi](https://eburkindi.finances.bf/)** — eBurkindi, 1 December 2026
+
+eBurkindi, a portal of Burkina Faso's finance administration, lists procurement notices, results and dispute decisions online. Its front page showed tender notices issued in December 2026.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -631,6 +660,20 @@ The Littoral regional centre of Cameroon's public procurement regulator began tr
 **[Cabo Verde cria Banco do Tesouro para reforçar controlo dos recursos públicos](https://expressodasilhas.cv/economia/2026/12/07/cabo-verde-cria-banco-do-tesouro-para-reforcar-controlo-dos-recursos-publicos/105850)** — Expresso das Ilhas, 7 December 2026
 
 Cabo Verde's finance ministry launched the Treasury Bank System project on 7 December 2026, with financial support from UNDP. The centralised platform is to bring the bank accounts of ministries, state bodies and public enterprises under the Treasury. The Treasury director-general said it does not create a new bank.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Compulsory electronic booking for vehicle inspections</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inspeções automóveis passam a exigir agendamento electrónico obrigatório](https://expressodasilhas.cv/pais/2026/12/15/inspecoes-automoveis-passam-a-exigir-agendamento-electronico-obrigatorio/105968)** — Expresso das Ilhas, 15 December 2026
+
+Cape Verde has made electronic booking compulsory for vehicle inspections, under rules published on 14 December 2026. The new regime also provides for digital platforms listing centres' hours, contacts and fees.
 
 </div>
 
@@ -1179,7 +1222,36 @@ Eswatini's Home Affairs Minister Pholile Shakantu told the portfolio committee t
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Eswatini Electronic Government Procurement System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI OFFERS SIGNIFICANT OPPORTUNITIES TO IMPROVE PUBLIC PROCUREMENT – ESPPRA CEO](https://eswatinipositivenews.online/integrated-systems-key-to-exposing-corruption-and-strengthening-accountability-2/)** — Eswatini Positive News, 1 December 2026
+
+The head of Eswatini's procurement regulator said artificial intelligence could help detect irregularities and assess suppliers. He said data quality and links between procurement and financial systems need work first. AI, he added, should not decide who wins a contract.
+
+</div>
+
+</div>
+
 ## Ethiopia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Government Procurement (e-GP) system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Addis Abeba Charges Bidders for E-tender Files](https://addisfortune.news/addis-abeba-charges-bidders-for-e-tender-files)** — Addis Fortune, 1 November 2026
+
+Addis Ababa's city administration now charges bidders 200 to 2,000 birr to download tender documents from its electronic procurement platform. The documents were free during a year-long pilot. The platform runs in 60 institutions, and 54 more are expected to join this fiscal year.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1319,6 +1391,20 @@ The Gabonese Electronic Monitoring Centre presented a national electronic taggin
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National public-services portal (Tahaluf - National Pulse Group)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Administration numérique : le Gabon engage les travaux préparatoires de son portail national des services publics](https://www.gabonreview.com/administration-numerique-le-gabon-engage-les-travaux-preparatoires-de-son-portail-national-des-services-publics/)** — GabonReview, 15 December 2026
+
+Gabon began preparatory work on a national public services portal with the Emirati consortium Tahaluf – National Pulse Group. Teams are assessing how government information systems can be connected. Deployment is envisaged from 2027.
+
+</div>
+
+</div>
+
 ## Gambia
 
 <div class="monthly-story" markdown="1">
@@ -1358,6 +1444,21 @@ The Gambia's GICTA unveiled a prototype Integrated Digital Cabinet Management Sy
 **[IEC: All Logistics in Place for Presidential Election, but Digital Results System Suspended — Askanwi](https://www.askanwi.com/news/iec-all-logistics-in-place-for-presidential-election-but-digital-results-system-suspended)** — Askanwi, 2 December 2026
 
 The Gambia's Independent Electoral Commission announced on 2 December 2026 that its digital results system and geographic information system are suspended for the presidential election of 5 December, because they had not been tested. Results will be collated manually. The Commission chairperson said all logistical arrangements are in place.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Civil servant and pensioner verification exercise</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MoPS warns of salary and pension suspension for unverified civil servants](https://thepoint.gm/africa/gambia/headlines/mops-warns-of-salary-and-pension-suspension-for-unverified-civil-servants)** — The Point, 14 December 2026
+
+The Gambia will suspend salaries and pensions of civil servants and pensioners still unverified on 31 December 2026. A final verification exercise runs from 16 to 30 December. It requires a national identity card and a tax identification certificate, among other documents.
 
 </div>
 
@@ -1463,6 +1564,14 @@ Guinea's procurement control directorate, the DGCMP, set 1 January 2027 as a dea
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Accès aux marchés publics et utilisation de Télémo : l’ARMP forme les adhérents de la CCIAG](https://armpguinee.org/acces-aux-marches-publics-et-utilisation-de-telemo-larmp-forme-les-adherents-de-la-cciag/)** — Autorité de Régulation des Marchés Publics, 5 December 2026
+
+Guinea's procurement regulator and chamber of commerce trained businesses on access to public contracts on 3 December 2026. The session covered Télémo, the electronic bidding platform whose use has been mandatory since 21 September 2026.
+
+</div>
+
 </div>
 
 
@@ -1497,6 +1606,20 @@ Guinea's police have trained officers to handle traffic fines paid electronicall
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gaming regulator's real-time monitoring system (ARSJPA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Régulation des jeux : le Liberia s’inspire du modèle guinéen pour renforcer son dispositif de contrôle](https://mediaguinee.com/2026/12/regulation-des-jeux-le-liberia-sinspire-du-modele-guineen-pour-renforcer-son-dispositif-de-controle/)** — Mediaguinee, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
+
+A Liberian delegation studied Guinea's digital monitoring of gaming operators on 10 and 11 December 2026. The system combines regulation with payment gateways. The delegation's head said Liberia wants to draw on the model.
 
 </div>
 
@@ -1543,6 +1666,14 @@ Kenya's Directorate of eCitizen told the National Assembly's Sports and Culture 
 **[IPF and Treasury Review Kenya’s Electronic Government Procurement (e-GP) Progress as Reform enters Second Year - Institute of Public Finance](https://ipfglobal.or.ke/ipf-and-treasury-review-kenyas-electronic-government-procurement-e-gp-progress-as-reform-enters-second-year/)** — Institute of Public Finance Kenya, 4 November 2026
 
 Treasury Cabinet Secretary John Mbadi told a partners' meeting with the Institute of Public Finance on 4 November 2026 that Kenya's eGP system has onboarded over 1,500 procuring entities and 45,000 suppliers. Contracts worth about KSh 18.3 billion have been processed through it. He set four priorities for the next phase of the reform.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Alarm as 95pc State entities shun e-procurement system](https://www.businessdailyafrica.com/bd/economy/alarm-as-95pc-state-entities-shun-e-procurement-system-11215870)** — Business Daily, 15 November 2026
+
+More than 95% of Kenyan state entities have not taken up the electronic system for tendering, Business Daily reported. National Treasury data showed 1,546 procuring entities on the platform at the end of June 2026.
 
 </div>
 
@@ -1758,6 +1889,20 @@ The Ministry of Mines and Energy says its online mining licence and permit syste
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic government procurement platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia: PPCC Boss Bodger Scott Johnson Honored for Procurement Reforms](https://frontpageafricaonline.com/liberia-ppcc-boss-bodger-scott-johnson-honored-for-procurement-reforms/)** — FrontPageAfrica, 27 November 2026
+
+Bodger Scott Johnson, who heads Liberia's Public Procurement and Concessions Commission, was honoured for procurement reform. The citation credits a 2026 amendment to the procurement law and an electronic procurement system. It says more than US$120 million in government contracts has been awarded through that system.
+
+</div>
+
+</div>
 
 
 
@@ -2059,6 +2204,21 @@ Mali's trade directorate, the DGCC, launched the pilot phase of digital import c
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sigui-Dolo driving licence and vehicle registration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Immatriculation des motos et tricycles : La DGT facilite les démarches grâce à une application](https://lessor.ml/posts/immatriculation-des-motos-et-tricycles-la-dgt-facilite-les-demarches-grace-a-une-application-6b21956c5fa93)** — L'Essor, 15 December 2026
+
+Mali's Transport Directorate is taking motorbike and tricycle registration applications through its Sigi Dolo phone app, as reported on 15 December 2026. Users can track their files and pay through TrésorPay.
+
+</div>
+
+</div>
+
 ## Mauritania
 
 <div class="monthly-story" markdown="1">
@@ -2207,7 +2367,7 @@ Mauritius intends to train 5,000 civil servants in the responsible and secure us
 
 **[Cyclones, inondations... : Maurice veut prévenir la population directement sur les téléphones](https://www.agenceecofin.com/actualites-numerique/1412-144391-cyclones-inondations--maurice-veut-prevenir-la-population-directement-sur-les-telephones)** — Agence Ecofin, 14 December 2026
 
-Mauritius began testing cell broadcast disaster alerts to mobile phones on 11 December 2026. India is supplying the software free and granting 120 million Mauritian rupees for capital costs. The National Audit Office had reported no progress on the broadcast centre as at mid-2024.
+Mauritius began testing cell broadcast disaster alerts to mobile phones on 11 December 2026. India is supplying the software free and granting 120 million Mauritian rupees for capital costs. The National Audit Office's 2023-24 report gave no indication that work on the broadcast centre had been carried out by July 2024.
 
 </div>
 
@@ -2258,6 +2418,28 @@ On 24 November 2026, Morocco's road-safety agency NARSA presented E-ROKHSATI for
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AMLConnect anti-money-laundering supervision platform (insurance supervisor)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Restitution publique : programme de supervision LBC/FT, juin 2024 - juin 2026](https://www.acaps.ma/sites/default/files/2026-12/ACAPS_Restitution%20publique%20LBCFT%202026.pdf)** — ACAPS, 1 December 2026
+
+Morocco's insurance supervisor, ACAPS, reported on its anti-money-laundering inspections from June 2024 to June 2026. It found gaps in sanctions screening and beneficial-ownership data, and took disciplinary measures against four insurers and 19 intermediaries.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[عقوبات تأديبية تطال شركات ووسطاء تأمين بسبب ثغرات في أنظمة اليقظة](https://www.hespress.com/%d8%b9%d9%82%d9%88%d8%a8%d8%a7%d8%aa-%d8%aa%d8%a3%d8%af%d9%8a%d8%a8%d9%8a%d8%a9-%d8%aa%d8%b7%d8%a7%d9%84-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%88%d9%88%d8%b3%d8%b7%d8%a7%d8%a1-%d8%aa%d8%a3%d9%85%d9%8a-1855503.html)** — Hespress, 15 December 2026
+
+Morocco's insurance supervisor, ACAPS, has sanctioned four insurers and reinsurers and 19 intermediaries over anti-money-laundering failings. Its report found backlogs of sanctions screening alerts and weak identification of customers and beneficial owners. The authority is also building a digital supervision platform, AMLConnect.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -2287,6 +2469,20 @@ Mozambique's Asset Management Office launched an e-auction platform for assets s
 **[Presidente da República quer diáspora mais envolvida no desenvolvimento de Moçambique](https://presidencia.gov.mz/?p=3760)** — Presidência da República de Moçambique, 13 December 2026
 
 President Daniel Chapo said Mozambique is testing remote public-service procedures, with a citizen portal due to open in 2027. He said people, including those abroad, would be able to renew identity documents without visiting an office.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Experimental certidão negativa platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chapo destaca digitalização para facilitar empreendedorismo](https://www.jornalnoticias.co.mz/destaque/chapo-destaca-digitalizacao-para-facilitar-empreendedorismo/)** — Jornal Noticias, 14 December 2026
+
+Mozambique's President Daniel Chapo said an experimental digital platform now issues a certificate needed in business licensing. He listed it among measures to help young entrepreneurs start businesses.
 
 </div>
 
@@ -2479,6 +2675,20 @@ Zenith Bank's chief executive urged bank audit heads in Nigeria to adopt technol
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NHRC Human Rights Case Management and Tracking System (HRATS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fagbemi Charges NHRC on Accountability As Commission Unveils Digital Rights Abuse Tracking System](https://www.thisdaylive.com/2026/12/14/fagbemi-charges-nhrc-on-accountability-as-commission-unveils-digital-rights-abuse-tracking-system/)** — ThisDay, 14 December 2026
+
+Nigeria's National Human Rights Commission launched a system to receive, investigate and track rights complaints on one platform. The Swiss government provided seed funding. The commission's head said sensitive information and personal data must be protected.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -2539,19 +2749,6 @@ The president of Sao Tome and Principe's Court of Auditors announced an electron
 
 </div>
 
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SYDOC document management and SYDOC-PASS</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[São Tomé and Príncipe: Ministério dos Negócios Estrangeiros, Cooperação e Comunidades (MNECC) Lança Plataformas Digitais para Modernizar a Gestão Documental e a Emissão de Passaportes Oficiais](https://www.africa-newsroom.com/press/sao-tome-and-principe-ministerio-dos-negocios-estrangeiros-cooperacao-e-comunidades-mnecc-lanca-plataformas-digitais-para-modernizar-a-gestao-documental-e-a-emissao-de-passaportes-oficiais?lang=pt)** — MNECC São Tomé e Príncipe (via APO Group), 6 November 2026
-
-São Tomé and Príncipe's foreign ministry launched SYDOC, an electronic document-management system built by the Agência de Gestão e Administração. It also launched SYDOC-PASS for diplomatic and service passport requests (ministry release, 6 November 2026). The minister said a digital-signature legal framework, digital identity and a Citizen Portal are still to come.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2597,6 +2794,20 @@ Senegal's foreign ministry (MIAAESE) and the Caisse des Dépôts et Consignation
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public procurement platform APPEL</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DEMATERIALISATION : Les Armées en ordre de marche](https://arcop.sn/2026/12/04/dematerialisation-les-armees-en-ordre-de-marche/)** — Autorité de Régulation de la Commande Publique (ARCOP), 4 December 2026
+
+Senegal trained armed forces staff on APPEL, its electronic public procurement platform, from 25 to 27 November 2026. The regulator reported 231 contracting authorities and more than 2,600 suppliers registered by 3 December. It plans general use from January 2027.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2657,6 +2868,20 @@ Seychelles' finance ministry published what it calls the country's first Citizen
 </div>
 
 ## Sierra Leone
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NPPA Public Notice Circular No. 03 of 2026 mandating e-GP use</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NPPA Makes Electronic Procurement Mandatory for 16 Public Institutions](https://sierraloaded.sl/news/nppa-makes-electronic-procurement-mandatory/)** — Sierraloaded, 6 November 2026
+
+Sierra Leone's National Public Procurement Authority made electronic procurement mandatory for 16 public institutions from 1 November 2026. An institution unable to use the system must ask the authority in writing before buying outside it.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2985,6 +3210,20 @@ Sudan's state minister of finance briefed finance departments, the tax chamber a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Humanitarian Aid Commission electronic services on Baladna</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[د. نوارة تؤكد دعم الدولة لإطلاق خدمات مفوضية العون الإنساني عبر منصة «بلدنا»](https://www.suna.sd/posts/aado-mgls-alsyad-d-noar-abo-mhmd-tokd-daam-aldol-latlak-khdmat-mfody-alaaon-alansany-aabr-mns-bldna)** — Sudan News Agency (SUNA), 15 December 2026
+
+Sudan plans to offer Humanitarian Aid Commission services on its Baldna government platform within days. The services are for national and foreign organisations. The digital transformation ministry announced the plan on 15 December 2026.
+
+</div>
+
+</div>
+
 ## Tanzania
 
 <div class="monthly-story" markdown="1">
@@ -3118,6 +3357,20 @@ Tanzania is training 112 internal auditors from 61 public institutions to use it
 **[New digital wallet puts key personal documents on your phone](https://www.thecitizen.co.tz/tanzania/news/national/new-digital-wallet-puts-key-personal-documents-on-your-phone-11243560)** — The Citizen, 8 December 2026
 
 Tanzania has launched JamiiPocket, a phone wallet for documents such as birth certificates, driving licences and national ID cards. It is linked to the national identification authority, NIDA. The launch took place at the East African Community's digital forum in Dar es Salaam.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Procurement appeals hearing recording and transcription system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PPAA kupambana na ucheleweshaji wa mashauri kwa teknolojia](https://www.mwananchi.co.tz/mw/habari/kitaifa/ppaa-kupambana-na-ucheleweshaji-wa-mashauri-kwa-teknolojia-11251290)** — Mwananchi, 15 December 2026
+
+Tanzania's Public Procurement Appeals Authority plans to record and transcribe appeal hearings electronically from 2027, replacing largely handwritten records. From January it will also train bidders to file complaints through the NeST e-procurement system.
 
 </div>
 
@@ -3314,6 +3567,20 @@ Thirty-three people, including employment ministry inspectors, trained in Tunis 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">APOTHICARE pharmacy app (pharmacists' council)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[18 ديسمبر الجاري.. هيئة الصيادلة تعلن عن إطلاق تطبيقة "APOTHICARE"](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1128557-18-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-%d8%a7%d9%84%d8%ac%d8%a7%d8%b1%d9%8a-%d9%87%d9%8a%d8%a6%d8%a9-%d8%a7%d9%84%d8%b5%d9%8a%d8%a7%d8%af%d9%84%d8%a9-%d8%aa%d8%b9%d9%84%d9%86-%d8%b9%d9%86-%d8%a5/)** — Assabah News, 15 December 2026
+
+Tunisia's order of pharmacists is to launch APOTHICARE, its official free app, on 18 December 2026. It covers all 24 governorates and is intended to ease access to pharmacies.
+
+</div>
+
+</div>
+
 ## Uganda
 
 <div class="monthly-story" markdown="1">
@@ -3503,6 +3770,20 @@ Zambia's Public Protector has received ICT equipment and opened a toll-free comp
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Electronic government procurement system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PRAZ to rebrand eGP System as ZEPPS in 2027](https://www.heraldonline.co.zw/praz-to-rebrand-egp-system-as-zepps-in-2027/)** — The Herald (Zimbabwe), 23 November 2026
+
+The Herald reported that the Procurement Regulatory Authority of Zimbabwe plans to rebrand its enhanced electronic procurement system as ZEPPS, effective January 2027. Chief executive Clever Ruswa announced this at a procurement summit in Bulawayo. Change management and co-creation are under way before demonstration tests.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Media commission online accreditation system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -3538,6 +3819,20 @@ ICT minister Tatenda Mavetera set targets for Zimbabwe's postal operator at its 
 **[Motorists set for one-stop vehicle compliance disc in major shake-up](https://newshour.co.zw/motorists-set-for-one-stop-vehicle-compliance-disc-in-major-shake-up/)** — News Hour, 13 December 2026
 
 Zimbabwe's road administration, ZINARA, plans one disc with a QR code for vehicle licence, insurance and radio licence, paid through its own e-wallet. Rollout is expected by March 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Traffic Management System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe introduces electronic traffic management system to save lives](https://www.connectingafrica.com/regulation/zimbabwe-introduces-electronic-traffic-management-system-to-save-lives)** — Connecting Africa, 15 December 2026
+
+Zimbabwe says its AI-supported traffic management system has detected over six million violations since June 2026. It covers under 25% of the targeted points in Harare. A second phase and a linked demerit-point system are planned.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: digital.localgov
-places: AGO; BEN; BFA; CMR; TCD; COM; CIV; COD; SWZ; ETH; GAB; KEN; MWI; MLI; MRT; MAR; NAM; NGA; SOM; ZAF; SDN; UGA
-record: cabf9e45d9d8
+places: AGO; BEN; BFA; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; KEN; MWI; MLI; MRT; MAR; NAM; NGA; SOM; ZAF; SDN; UGA
+record: bf2046c1468b
 ---
 
 # News, Nov – Dec 2026
@@ -25,6 +25,8 @@ record: cabf9e45d9d8
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -214,6 +216,22 @@ On 18 November 2026 Kinshasa governor Daniel Bumba granted motorcycle-taxi rider
 **[Kinshasa : le gouvernement provincial instaure le paiement électronique des impôts et taxes](https://7sur7.cd/2026/12/08/kinshasa-le-gouvernement-provincial-instaure-le-paiement-electronique-des-impots-et)** — 7sur7.cd, 8 December 2026
 
 Kinshasa's provincial government is introducing electronic payment of city taxes and fees by mobile money and bank card. Payment counters are planned at collection sites across the 24 communes. Official electronic receipts carry the same legal value as paper ones.
+
+</div>
+
+</div>
+
+## Egypt
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Local Services Portal and governorate service platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[منال عوض لـ«اليوم السابع»: رسائل SMS لإخطار المواطنين بمراحل إنجاز طلباتهم](https://www.youm7.com/story/2026/12/14/منال-عوض-لـ«اليوم-السابع»-رسائل-SMS-لإخطار-المواطنين-بمراحل-إنجاز/7653531)** — Youm7, 14 December 2026
+
+Egypt's local development minister said 52 local government services are fully online through a national portal. Users can upload documents, pay fees and track applications. The services include building and shop licences.
 
 </div>
 

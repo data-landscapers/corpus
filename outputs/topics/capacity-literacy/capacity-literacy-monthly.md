@@ -1,10 +1,10 @@
 ---
 title: Literacy — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: capacity.literacy
-places: BFA; CPV; COG; CIV; COD; GAB; GMB; GHA; KEN; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; SDN; TGO; UGA; ZMB
-record: c11a8583d2ab
+places: BFA; CPV; COG; CIV; COD; GAB; GMB; GHA; KEN; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; ZAF; SDN; TGO; UGA; ZMB
+record: 5356ebfe7a5f
 ---
 
 # News, Nov – Dec 2026
@@ -41,6 +41,8 @@ record: c11a8583d2ab
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -471,6 +473,22 @@ The Association for the Development of Education in Africa has joined the Global
 **[Sierra Leone Multiple Indicator Cluster Survey 2025-26, Statistical Snapshots of Key Findings](https://www.unicef.org/sierraleone/media/4271/file/MICS-SL-2026-Snapshots%20final%20web.pdf.pdf)** — Statistics Sierra Leone, 1 November 2026
 
 Statistics Sierra Leone published snapshots of its 2025-26 household survey, run with UNICEF. They report that 72% of households own a mobile phone and 8% own a computer. 37% of people aged 15 to 49 had done one of 11 listed computer activities.
+
+</div>
+
+</div>
+
+## South Africa
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Web Rangers schools digital literacy programme (Moxii Africa)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TikTok boosts teen safety tools](https://www.itweb.co.za/article/tiktok-boosts-teen-safety-tools/wbrpOqg249VMDLZn)** — ITWeb South Africa, 15 December 2026
+
+TikTok announced teen safety measures for South Africa on 9 December 2026. They include changes to Family Pairing, a guide for educators and a renewed schools partnership with Moxii Africa.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: India activities — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: geopol.india
 places: MUS
-record: 7280d42c2780
+record: d0122638150e
 ---
 
 # News, Nov – Dec 2026

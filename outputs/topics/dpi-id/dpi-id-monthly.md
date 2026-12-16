@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: dpi.id
 places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA
-record: 37da289786df
+record: e8dc09db5000
 ---
 
 # News, Nov – Dec 2026
@@ -277,6 +277,20 @@ Côte d'Ivoire's national identification office (ONECI) briefed journalists on 9
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CIV Trust document verification app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Etat Civil : La plateforme de délivrance d’extrait d’acte de naissance en ligne de l’ONECI présentée](https://www.linfodrome.com/politique/128771-etat-civil-la-plateforme-de-delivrance-d-extrait-d-acte-de-naissance-en-ligne-de-l-oneci-presentee)** — Linfodrome, 14 December 2026
+
+Côte d'Ivoire's civil registry and identification office presented an online platform for birth certificate extracts. Users authenticate themselves and receive a document carrying an electronic seal. The office also showed an application that checks such seals.
+
+</div>
+
+</div>
+
 ## DR Congo
 
 <div class="monthly-story" markdown="1">
@@ -318,7 +332,7 @@ DR Congo's 2027 draft finance law schedules CDF 264.3 billion for its identifica
 
 **[DRC Awards 15-Year National ID Card Production Contract to Margins ID Group](https://techafricanews.com/2026/12/14/drc-awards-15-year-national-id-card-production-contract-to-margins-id-group/)** — Tech Africa News, 14 December 2026
 
-ICPS, a subsidiary of Margins ID Group, is to make the DR Congo's national identity cards under a 15-year public-private partnership with the identification office, ONIP, Tech Africa News reported in December 2026.
+ICPS, a subsidiary of Margins ID Group, is to make the DR Congo's national identity cards, Tech Africa News reported in December 2026. The work falls under a 15-year public-private partnership with the identification office, ONIP.
 
 </div>
 
@@ -952,6 +966,20 @@ Senegal's renewal of expiring biometric identity cards has led to queues for bir
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Universal digital identity under the technology strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Identité numérique : vers le lancement prochain du projet pilote au Sénégal](https://lesoleil.sn/actualites/technologie/identite-numerique-vers-le-lancement-prochain-du-projet-pilote-au-senegal/)** — Le Soleil, 15 December 2026
+
+Senegal's telecoms and digital ministry said on 15 December 2026 that a digital identity pilot will launch soon, without giving a date. The system is eventually meant to let citizens authenticate online for public services, accounts, contracts and purchases.
+
+</div>
+
+</div>
+
 ## Sierra Leone
 
 <div class="monthly-story" markdown="1">
@@ -1073,6 +1101,20 @@ South Africa's home affairs minister Leon Schreiber said on 6 December 2026 that
 **[Facial Biometric Verification Strengthens Protection of Taxpayer Profiles](https://www.sars.gov.za/latest-news/facial-biometric-verification-strengthens-protection-of-taxpayer-profiles/)** — South African Revenue Service, 7 December 2026
 
 The South African Revenue Service began the next phase of facial biometric identity verification on 7 December 2026. It applies first to taxpayer profiles flagged after digital fraud or possible compromise, with all eFiling users to follow in batches. The check uses a live image and a liveness test on eFiling, the mobile app or branch kiosks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government Printing Works e-passport production system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Top ICT tenders: GPW prepares for biometric e-passports](https://www.itweb.co.za/article/top-ict-tenders-gpw-prepares-for-biometric-e-passports/WnpNgq21D8RMVrGd)** — ITWeb South Africa, 15 December 2026
+
+South Africa's Government Printing Works is tendering for a new system to produce chip-based electronic travel documents. The work covers chip encoding, public key infrastructure and five years of support. Bids close on 28 January 2027.
 
 </div>
 

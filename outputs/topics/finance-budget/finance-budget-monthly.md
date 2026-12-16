@@ -1,10 +1,10 @@
 ---
 title: Domestic budget appropriations and expenditure — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: finance.budget
 places: BEN; CIV; LBR; MLI; MRT; MAR; MOZ; SEN; SYC; SOM; SDN; TUN; ZMB; ZWE
-record: 17d1e57618c2
+record: 9839f5fac2dd
 ---
 
 # News, Nov – Dec 2026
@@ -283,6 +283,14 @@ Somalia's Ministry of Finance published the Appropriation Act for 2027 as submit
 **[Sudan: State Minister of Finance Discusses AfDB Support for Public Financial Management Reform and TSA Systems Development](https://allafrica.com/stories/202611270628.html)** — Sudan News Agency via allAfrica, 26 November 2026
 
 Sudan's state finance minister met the AfDB regional director to seek support for Treasury Single Account systems. The talks included an IPSAS capacity programme for about 200 staff.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة المالية وبرنامج UNDP يبحثان دعم الخدمات الصحية والزراعة وبرامج اصلاح المالية العامة](https://www.suna.sd/posts/ozar-almaly-obrnamg-undp-ybhthan-daam-alkhdmat-alshy-oalzraaa-obramg-aslah-almaly-alaaam)** — Sudan News Agency (SUNA), 15 December 2026
+
+Sudan's finance ministry wants a Treasury Single Account at federal level, later extended to the states. On 15 December 2026, UNDP said it could co-finance the work in 2027 with the African and Islamic development banks, subject to resources.
 
 </div>
 

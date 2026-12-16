@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 7999973ead3d
+record: 22bde8142ba6
 ---
 
 # News, Nov – Dec 2026
@@ -180,6 +180,20 @@ The Malian and Algerian ministers responsible for telecommunications met in Algi
 **[Le câble sous-marin « Medusa » entrera en service en 2027](https://www.elkhabar.com/fr/economie/le-cable-sous-marin-medusa-entrera-en-service-en-2027-266037)** — El Khabar, 13 December 2026
 
 Algeria's telecommunications ministry said the Medusa submarine cable to Europe will enter service at the end of the first half of 2027. Cable manufacture is due to finish in January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Internet bandwidth consumed</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Algeria: New Submarine Cable to Open Additional Internet Route to Europe by 2027](https://www.ecofinagency.com/news-digital/1412-61831-algeria-new-submarine-cable-to-open-additional-internet-route-to-europe-by-2027)** — Ecofin Agency, 14 December 2026
+
+Algeria expects a new submarine cable link to Europe, through the Medusa system, by the end of June 2027. The telecommunications ministry says marine surveys are complete. The cable will land at Algiers and Collo.
 
 </div>
 
@@ -537,7 +551,7 @@ Chad provisionally accepted its 559 km section of the Trans-Saharan fibre backbo
 
 **[Batha: fibre now links Ngoura, Ati and Oum-Hadjer](https://manara.td/batha-la-fibre-optique-relie-desormais-ngoura-ati-et-oum-hadjer/)** — manara.td, 14 December 2026
 
-Chad took administrative reception in December 2026 of a 405 km fibre line linking Ngoura, Ati and Oum-Hadjer in Batha province.
+Chad took administrative reception of a new fibre line in December 2026. The 405 km line links Ngoura, Ati and Oum-Hadjer in Batha province.
 
 </div>
 
@@ -554,6 +568,22 @@ Chad took administrative reception in December 2026 of a 405 km fibre line linki
 **[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
 
 Yas Group has signed Whale Cloud to modernise its operations and business support systems, as reported in December 2026. The work covers Tanzania, Madagascar, Senegal, Togo and Comoros, as well as Wananchi Group. No contract value was given.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">International connectivity - cable system, landings and capacity</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Une troisième liaison pour «améliorer la bande passante»](https://alwatwan.net/societe/une-troisième-liaison-pour-«améliorer-la-bande-passante».html)** — Al-Watwan, 15 December 2026
+
+Comores Telecom has announced a third 10 Gbit/s international link, taking capacity from 20 to 30 Gbit/s. Technicians had reported saturation at peak hours. The company says all three links will carry traffic at once.
 
 </div>
 
@@ -798,6 +828,20 @@ Vodafone Group told President El-Sisi on 10 December 2026 that it plans to inves
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">5G mobile service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ayman Gaber: EGP 18.1 Billion Infrastructure Investment Reinforces Vodafone Egypt's 5G Leadership and Supports AI](https://www.technotime.net/19458)** — Techno Time, 15 December 2026
+
+Vodafone Egypt's sustainability report puts infrastructure investment at EGP 18.1 billion in the 2025-26 financial year. It reports more than 4,000 5G sites and 4G coverage of 98.79% of the population.
+
+</div>
+
+</div>
+
 ## Equatorial Guinea
 
 <div class="monthly-story" markdown="1">
@@ -994,6 +1038,30 @@ Ghana's communications minister told Parliament that MTN's outage of 9 December 
 **[NCA to inspect MTN data centre and assess network resilience after outage](https://www.myjoyonline.com/nca-to-inspect-mtn-data-centre-and-assess-network-resilience-after-outage/)** — MyJoyOnline, 11 December 2026
 
 Ghana's National Communications Authority will inspect an MTN data centre. It will assess the resilience of critical telecoms infrastructure after the outage of 9 December 2026. The outage affected about 2.8 million customers in Accra. The communications minister told Parliament the regulator must examine MTN's backup arrangements and consider further action.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Minority accuses Sam George of directing MTN to withdraw from communications committee meeting](https://www.myjoyonline.com/minority-accuses-sam-george-of-directing-mtn-to-withdraw-from-communications-committee-meeting/)** — MyJoyOnline, 14 December 2026
+
+Ghana's parliamentary minority alleged that the communications minister told the regulator and MTN Ghana not to appear before a committee. The meeting on poor network service was cancelled.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bagbin faults Sam George over alleged directive to defer parliamentary committee meeting with MTN, NCA](https://www.myjoyonline.com/bagbin-faults-sam-george-over-alleged-directive-to-defer-parliamentary-committee-meeting-with-mtn-nca/)** — MyJoyOnline, 15 December 2026
+
+Ghana's Speaker of Parliament said the communications minister has no power to stop agencies answering a committee invitation. His remarks followed an allegation that the minister had deferred a meeting with MTN Ghana and the regulator.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN Ghana announces plans to compensate customers affected by December 9 network disruption](https://www.myjoyonline.com/mtn-ghana-announces-plans-to-compensate-customers-affected-by-december-9-network-disruption/)** — MyJoyOnline, 15 December 2026
+
+MTN Ghana said on 14 December 2026 that it will give relief to customers affected by the 9 December network disruption. The telecoms regulator had directed it to do so. Details are not yet final, and the company again ruled out a cyber-attack.
 
 </div>
 
@@ -2651,6 +2719,36 @@ South Africa's communications regulator ICASA announced new universal service ob
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Transfer of control of Globalstar's South African licences to Amazon</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Notice 4315 of 2026: applications for the transfer of control of the I-ECNS, I-ECS and radio frequency spectrum licences held by Globalstar Satellite Services](https://www.gov.za/sites/default/files/gcis_document/202612/55880gen4315.pdf)** — Independent Communications Authority of South Africa, 9 December 2026
+
+South Africa's communications regulator gazetted Globalstar's application to transfer control of its local licences to Amazon.com. The licences cover network services, communications services and radio spectrum. Interested parties have 14 working days from 9 December 2026 to make representations.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Globalstar may support Amazon's satcom ambitions in South Africa](https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21275-globalstar-may-support-amazons-satcom-ambitions-in-south-africa.html)** — Developing Telecoms, 14 December 2026
+
+Globalstar's South African subsidiary has asked the regulator to transfer control of its licences to Amazon. Developing Telecoms notes that the spectrum serves satellite messaging. Offering broadband from low-orbit satellites would need separate authorisation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Globalstar Seeks Approval to Transfer South African Licences to Amazon](https://spaceinafrica.com/2026/12/14/globalstar-seeks-approval-to-transfer-south-african-licences-to-amazon/)** — Space in Africa, 14 December 2026
+
+Globalstar's South African subsidiary applied to transfer control of its telecommunications and spectrum licences to Amazon. The transfer would not by itself allow Amazon to launch its Leo broadband service. The regulator will weigh competition, consumer interests and equity ownership rules.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Digital Connectivity Holdings acquisition of WIOCC</p>
 
 <div class="bulletin-item" markdown="1">
@@ -3017,6 +3115,20 @@ Togo's Lomé Data Center is 45% occupied, according to a digital ministry progre
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile data and voice use per subscriber</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo’s Incoming International Mobile Call Traffic Drops 45% in One Year](https://www.togofirst.com/en/telecom/1512-20971-togo-s-incoming-international-mobile-call-traffic-drops-45-in-one-year)** — Togo First, 15 December 2026
+
+Incoming international call traffic on Togo's mobile networks fell 45.4% in the year to the third quarter of 2026, to 34.08 million minutes. Average daily mobile data use per subscriber rose 67% to 142 MB. The figures come from the regulator, ARCEP.
+
+</div>
+
+</div>
+
 ## Tunisia
 
 <div class="monthly-story" markdown="1">
@@ -3248,6 +3360,14 @@ Zimbabwe's ICT minister, Tatenda Mavetera, spoke at the ZARNet 2026-2030 strateg
 **[Min Mavetera Calls for Affordable Broadband in Every African Household](https://zimbanews.co.zw/min-mavetera-calls-for-affordable-broadband-in-every-african-household/)** — Zimba News, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Zimbabwe's ICT minister Tatenda Mavetera called on 7 December 2026 in Harare for affordable broadband in every African household. She said 4G reached 96% of Zimbabwe's urban population and 63.5% of its rural population. She also proposed that African states consider a laboratory to test imported AI models before use.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mavetera calls for stronger cybersecurity to protect national security](https://news-days.com/mavetera-calls-for-stronger-cybersecurity-to-protect-national-security/)** — NewsDay, 15 December 2026
+
+Zimbabwe's ICT minister, Tatenda Mavetera, has called cybersecurity a national security priority, as reported on 15 December 2026. The minister said government, defence bodies and the private sector must work together to protect critical infrastructure.
 
 </div>
 

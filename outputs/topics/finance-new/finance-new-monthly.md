@@ -1,10 +1,10 @@
 ---
 title: New investments — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: finance.new
-places: DZA; BEN; BFA; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; SLE; ZAF; SDN; TZA
-record: beae0a33b8a2
+places: DZA; BEN; BFA; CPV; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; SLE; ZAF; SDN; TZA
+record: b744f9fb5829
 ---
 
 # News, Nov – Dec 2026
@@ -15,6 +15,8 @@ record: beae0a33b8a2
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -113,6 +115,22 @@ The World Bank and Burkina Faso are trying to speed up a US$150 million digital 
 
 </div>
 
+## Cape Verde
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Portuguese EUR 100m credit line for investment in Cabo Verde</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Portugal lança linha de crédito de 100 ME para investimento em Cabo Verde](https://expressodasilhas.cv/economia/2026/12/15/portugal-lanca-linha-de-credito-de-100-me-para-investimento-em-cabo-verde/105953)** — Expresso das Ilhas, 15 December 2026
+
+Portugal is launching a €100 million credit line for business investment in Cape Verde, announced in December 2026. The digital economy is among the target sectors. The state guarantees up to 70%, and Banco Português de Fomento operates the line.
+
+</div>
+
+</div>
+
 ## Congo
 
 <div class="monthly-story" markdown="1">
@@ -202,6 +220,28 @@ The EU committed €20 million in Addis Ababa on 25 November 2026 to a four-year
 **[RDC : adoption de trois projets de loi de ratification d’accords de financement (Conseil des ministres) - ACP](https://acp.cd/nation/rdc-adoption-de-trois-projets-de-loi-de-ratification-daccords-de-financement-conseil-des-ministres/)** — Agence Congolaise de Presse, 21 November 2026
 
 The Democratic Republic of the Congo's Council of Ministers adopted a bill ratifying credit CCD 120503Y from the French Development Agency. The credit is worth EUR 70 million for a project supporting computerised resource mobilisation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Development Bank contribution to the second census</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : le Fonds africain de développement apportera 90 millions de dollars pour le recensement de la population](https://www.afdb.org/fr/news-and-events/press-releases/rdc-fonds-africain-developpement-apportera-90-99349)** — African Development Bank Group, 11 December 2026
+
+The African Development Bank Group approved US$90 million for a census and economic governance project in the Democratic Republic of the Congo. Of this, US$65 million goes to census operations and US$25 million to the mining sector. The last census dates from 1984.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : la BAD approuve un financement de 90 millions USD pour le recensement et la gouvernance économique](https://actualite.cd/2026/12/14/rdc-la-bad-approuve-un-financement-de-90-millions-usd-pour-le-recensement-et-la)** — ACTUALITE.CD, 14 December 2026
+
+The African Development Bank Group approved US$90 million for a census and economic governance project in the Democratic Republic of the Congo. The Congolese government is to contribute US$30 million. The World Bank and United Nations agencies are financing the project in parallel.
 
 </div>
 

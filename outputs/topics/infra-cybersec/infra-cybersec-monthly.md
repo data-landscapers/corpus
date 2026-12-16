@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: infra.cybersec
 places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; KEN; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZMB; ZWE
-record: 131835f90594
+record: 75f541e1902d
 ---
 
 # News, Nov – Dec 2026
@@ -960,6 +960,14 @@ A cyberattack on the website of Madagascar's finance ministry led the government
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Cybermenaces : Accès au site de la CENI suspendu par précaution](https://midi-madagasikara.mg/cybermenaces-acces-au-site-de-la-ceni-suspendu-par-precaution/?utm_source=rss&utm_medium=rss&utm_campaign=cybermenaces-acces-au-site-de-la-ceni-suspendu-par-precaution)** — Midi Madagasikara, 15 December 2026
+
+Madagascar's electoral commission suspended access to its website as a precaution against cyber threats, reported on 15 December 2026. Online registration applications are halted, and no reopening date was given.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1567,7 +1575,7 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 
 **[Air Tanzania Deploys SITA Connect Go Across 15 Airports to Strengthen Network Security](https://airlines.africa/air-tanzania-deploys-sita-connect-go-across-15-airports-to-strengthen-network-security/)** — Airlines Africa, 13 December 2026
 
-Air Tanzania is installing SITA Connect Go, a secure software-defined network, at its Dar es Salaam headquarters and across 15 regional airports, according to a December 2026 report.
+Air Tanzania is installing SITA Connect Go, a secure software-defined network, according to a December 2026 report. It covers the Dar es Salaam headquarters and 15 regional airports.
 
 </div>
 
@@ -1645,7 +1653,7 @@ Security researcher Eaton Zveare published flaws he found in passport, visa and 
 
 **[Zambia Investigates Security Concerns over Immigration Management System](https://breakingnewszambia.com/posts/zambia-investigates-security-concerns-over-immigration-management-system)** — breakingnewszambia.com, 12 December 2026
 
-Zambia's Cyber Security Agency said on 11 December 2026 that it was investigating security concerns about the immigration management system. The Department of Immigration and Smart Zambia Institute are involved, and any effect on stored data had not been established.
+Zambia's Cyber Security Agency said on 11 December 2026 that it was investigating security concerns about the immigration management system. The Department of Immigration and Smart Zambia Institute are involved. Any effect on stored data had not been established.
 
 </div>
 

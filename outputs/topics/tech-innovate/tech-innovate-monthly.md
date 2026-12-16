@@ -1,10 +1,10 @@
 ---
 title: Innovation ecosystem — News, November – December 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 subject: tech.innovate
-places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; COM; CIV; COD; EGY; SWZ; ETH; GMB; GHA; KEN; MWI; MRT; MUS; NAM; NER; NGA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA
-record: e3eaa4277734
+places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; COM; CIV; COD; EGY; SWZ; ETH; GMB; GHA; KEN; MWI; MRT; MUS; NAM; NER; NGA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB
+record: 91c3b0e5e71c
 ---
 
 # News, Nov – Dec 2026
@@ -67,6 +67,8 @@ record: e3eaa4277734
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zambia">Zambia</a>
 </nav>
 
 ## Algeria
@@ -192,6 +194,20 @@ Louma Technologies has given 25 December 2026 as the public release date for its
 **[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Massiwakom digital services platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Solutions numériques I Massiwakom, «le pari de services numériques à la comorienne»](https://alwatwan.net/societe/solutions-numériques-i-massiwakom,-«le-pari-de-services-numériques-à-la-comorienne».html)** — Al-Watwan, 15 December 2026
+
+Comorian entrepreneur Tourki Mohamed Ali is building digital services through Massiwakom, including home delivery, medical appointment booking and online tourism services. He estimates that more than 1,000 people use the platform. Adapting to local conditions remains a challenge, he said.
 
 </div>
 
@@ -791,6 +807,20 @@ The WarAID Foundation introduced a digital platform against rape and child abuse
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">India-Nigeria Innovation Accelerator</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[India Launches Innovation Accelerator to Connect Nigerian, Indian Tech Startups](https://www.thisdaylive.com/2026/12/15/india-launches-innovation-accelerator-to-connect-nigerian-indian-tech-startups/)** — ThisDay, 15 December 2026
+
+India's High Commissioner has announced an India-Nigeria Innovation Accelerator, reported on 15 December 2026. It offers startups mentorship, market access and funding links in fields including AI, fintech and cybersecurity. No funding figure was stated.
+
+</div>
+
+</div>
+
 ## Senegal
 
 <div class="monthly-story" markdown="1">
@@ -996,6 +1026,36 @@ The KOICA and ILO IPTIC project in Tunisia aims to create and finance 75 ICT-bas
 **[Uganda launches online platform to identify and support innovations nationwide](https://techreviewafrica.com/news/8792/uganda-launches-online-platform-to-identify-and-support-innovations-nationwide)** — Tech Review Africa, 11 December 2026
 
 Uganda's science ministry launched the Innovate Uganda online platform in Moroto, Karamoja, reported on 11 December 2026. It is to identify, profile, monitor and support innovations across the country.
+
+</div>
+
+</div>
+
+## Zambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">University of Zambia AI innovation pod (UNZA AI Unipod)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia to invest K8.7 million in UNZA AI hub](https://www.lusakatimes.com/2026/12/15/zambia-to-invest-k8-7-million-in-unza-ai-hub/)** — Lusaka Times, 15 December 2026
+
+Zambia is to set up an AI innovation hub at the University of Zambia at a cost of K8.7 million. The Zambia National Service and UNDP signed a letter of agreement. The report does not say who funds the work.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNZA-INFRATEL Innovation Hub (iHub)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[INFRATEL challenges local innovators](https://www.lusakatimes.com/2026/12/15/infratel-challenges-local-innovators/)** — Lusaka Times, 15 December 2026
+
+Zambia's INFRATEL says it will incubate promising solutions from its 2026 innovation hackathon. The company shortlisted 36 innovators, and 19 reached the final demonstrations on operational problems it had set.
 
 </div>
 
