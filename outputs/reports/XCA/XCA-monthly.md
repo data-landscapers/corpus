@@ -1,11 +1,11 @@
 ---
 title: Central Africa — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: XCA
-ledger_rows: 10
+ledger_rows: 11
 not_held: 0
-record: 2f96cb0ba0d3
+record: 547dfb652a56
 ---
 
 # News, Nov – Dec 2026
@@ -235,6 +235,20 @@ Central Africa's Banking Commission, COBAC, is seeking consultancies to draft a 
 **[Djibloho centra el debate regional sobre la modernización de las estadísticas en África Central](https://mofuen.com/2026/11/17/djibloho-centra-el-debate-regional-sobre-la-modernizacion-de-las-estadisticas-en-africa-central/)** — Periodico Digital Mofuen, 17 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNQ/GNQ-monthly.html" title="GNQ">Eq. Guinea</a>
 
 The CEMAC Commission held a technical meeting in Djibloho, Equatorial Guinea, from 16 to 18 November 2026 to review the STAT-CEMAC programme and the HISWACA project. The Commission put the funding gap of statistics programmes at 45.7% for 2021 to 2025, possibly rising to 66.1% by 2030. A subregional statistics fund and national funding mechanisms are under consideration.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CEMAC regional quarterly economic outlook notes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CEMAC : la bataille de la donnée économique pour mieux anticiper les mutations de la sous-région](https://afrique-infos.africa/%f0%9f%87%a8%f0%9f%87%b2%f0%9f%87%ac%f0%9f%87%a6%f0%9f%87%a8%f0%9f%87%ab%f0%9f%87%ac%f0%9f%87%b6%f0%9f%87%a8%f0%9f%87%ac%f0%9f%87%b9%f0%9f%87%a9cemac-la-bataille-de-la-donnee-economique-pour-mieux-a/)** — Afrique - infos, 14 December 2026
+
+Douala seminar, 14-18 December, validates Q2 and Q3 2026 notes; harmonised sub-annual data system across six states.
 
 </div>
 
