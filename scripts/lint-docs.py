@@ -16,7 +16,8 @@ uncapped until it is built.
 frontmatter would show (a public README) or would change what a parser makes of the file (OSINT's
 process files and wiki specs, which carry none). The cap table is read from
 `documentation/global-claude.md`, or from the root `CLAUDE.md` where that file is absent (OSINT). Words are counted outside frontmatter, fenced code and HTML comments.
-`documentation/archived/` is the record and is not read.
+`documentation/archived/` is the record and is not read, nor is a file git ignores: a private
+draft kept out of the repository (`.git/info/exclude`) is not a doc of the tree.
 
 Exit 0 clean (or `--report`), 1 on any breach, 2 when the cap table cannot be read.
 """
@@ -26,7 +27,22 @@ import argparse
 import glob
 import os
 import re
+import subprocess
 import sys
+
+
+def ignored_out(root: str, files: list[str]) -> list[str]:
+    """`files` less those git ignores in `root`; all of them where `root` is not a repository."""
+    rel = [os.path.relpath(p, root).replace(os.sep, "/") for p in files]
+    try:
+        run = subprocess.run(["git", "-C", root, "check-ignore", "-z", "--stdin"],   # bytes: text mode
+                             input="\0".join(rel).encode("utf-8"), capture_output=True)  # sends CRLF
+    except OSError:
+        return files
+    if run.returncode not in (0, 1):
+        return files
+    gone = set(run.stdout.decode("utf-8").split("\0"))
+    return [p for p, r in zip(files, rel) if r not in gone]
 
 ROOT = os.path.dirname(os.path.dirname(os.path.realpath(os.path.abspath(__file__))))
 def caps_for(root: str) -> str:
@@ -151,6 +167,7 @@ def main(argv=None) -> int:
         return 2
     files = sorted({p for g in (a.glob or GLOBS) for p in glob.glob(os.path.join(a.root, g))
                     if os.path.isfile(p) and "archived" not in os.path.relpath(p, a.root).split(os.sep)})
+    files = ignored_out(a.root, files)
     breaches = []
     for p in files:
         breaches += check(p, os.path.relpath(p, a.root).replace(os.sep, "/"), cc, bill)

@@ -1,3 +1,7 @@
+## 16 December 2026
+
+- The finance slides page no longer offers the PowerPoint deck. Its chart images stay free to download and reuse in presentations of your own.
+
 ## 15 December 2026
 
 - All finance has a [slides page](/finance/all/slides/): the charts of the finance deck as images and the PowerPoint, redrawn whenever the table changes. A link to any chart keeps working and always shows the latest data, dated in its footer.

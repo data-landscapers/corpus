@@ -7,8 +7,10 @@ RENDER.md Step 6, straight after `finance.py`. Builds the deck with `finance-cha
 has PowerPoint export each slide as a PNG, and writes the gallery page beside them:
 
     site/finance/all/slides/index.html                  the gallery
-    site/finance/all/slides/all-finance-slides.pptx     the deck
     site/finance/all/slides/{slug}.png                  one per chart slide, 1960 x 1103
+
+**The deck itself is not published** *(Bill, 2026-12-16)*: readers make their own presentations
+from the PNGs, and Bill asks for the `.pptx` when he wants it (`/finance-deck`).
 
 **Undated on purpose, like the budget CSVs before launch** *(Bill, 2026-12-15)*. Readers reuse
 these images; a link to one must keep working and show the latest data, so each file keeps its
@@ -27,7 +29,8 @@ to fix the claim (RENDER.md). `left out, financier not placed` is the one warnin
 hold: it drops rows, it falsifies nothing. Exit 0 either way; exit 1 only on a real failure.
 
 Needs PowerPoint (COM, via pywin32). It attaches to a running PowerPoint without touching what
-is open there, and quits only an instance it started.
+is open there, and quits only an instance it started. **PowerPoint failing to start is a hold,
+not a failure**: the published slides stay and `FINANCE-SLIDES: held` says so.
 """
 from __future__ import annotations
 import argparse, hashlib, html, os, re, subprocess, sys, tempfile
@@ -177,7 +180,6 @@ PAGE = """<!DOCTYPE html>
 
     <div class="fs-bar">
       <a class="btn btn--sm" href="../">&larr; All finance</a>
-      <a class="btn btn--sm" href="{deck}" download>&darr; PowerPoint</a>
     </div>
 
     <div class="fs-grid">
@@ -211,7 +213,7 @@ def page(rows: list[tuple[str, str, str]], dg: str) -> str:
         chrome=chrome("finance", depth=3), foot=foot(depth=3),
         head=title_head("Finance", f"{SITE_BASE}/finance/all/slides/"),
         n=sum(1 for s, _, _ in rows if s), day=f"{today.day} {today:%B %Y}",
-        intro=copy("datasets", "finance-slides-intro"), deck=DECK, figures=figs))
+        intro=copy("datasets", "finance-slides-intro"), figures=figs))
 
 
 def main() -> int:
@@ -249,16 +251,20 @@ def main() -> int:
             return 0
         pngs = tmp / "png"
         pngs.mkdir()
-        export(pptx, [s for s, _, _ in rows], pngs)
+        try:
+            export(pptx, [s for s, _, _ in rows], pngs)
+        except Exception as e:                                 # pywintypes.com_error: PowerPoint did not start
+            print(f"FINANCE-SLIDES: held — PowerPoint could not export the slides ({e}); "
+                  "the published slides stay as they were")
+            return 0
         OUT.mkdir(parents=True, exist_ok=True)
-        keep = {f"{s}.png" for s, _, _ in rows if s} | {DECK, "index.html"}
+        keep = {f"{s}.png" for s, _, _ in rows if s} | {"index.html"}   # the deck is not published
         for old in OUT.iterdir():                                  # a slide dropped from the deck
             if old.is_file() and old.name not in keep:
                 old.unlink()
         for s, _, _ in rows:
             if s:
                 (OUT / f"{s}.png").write_bytes((pngs / f"{s}.png").read_bytes())
-        (OUT / DECK).write_bytes(pptx.read_bytes())
     (OUT / "index.html").write_text(page(rows, dg), encoding="utf-8")
     print(f"FINANCE-SLIDES: built {sum(1 for s, _, _ in rows if s)} slides from {src.name} ({dg}) "
           f"-> site/finance/all/slides/")
