@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: CIV
-ledger_rows: 76
+ledger_rows: 79
 not_held: 9
-record: 0740e24363b0
+record: 53fddbdd058c
 ---
 
 # News, Nov – Dec 2026
@@ -205,6 +205,20 @@ African communication regulators ended their 12th conference in N'Djamena, where
 **[Télécoms : L’Ivoirien Roger Félix Adom élu à la présidence du Conseil des régulateurs africains (CAR)](https://news.abidjan.net/articles/750385/telecoms-livoirien-roger-felix-adom-elu-a-la-presidence-du-conseil-des-regulateurs-africains-car)** — Abidjan.net, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Roger Félix Adom, who chairs the regulatory council of Côte d'Ivoire's telecommunications authority, was elected president of the Council of African Regulators on 11 December 2026. He named AI and low-orbit satellite services among the challenges.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ECOWAS biometric identity card (ENBIC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fin du passeport obligatoire dans la CEDEAO dès 2027, qui est concerné ?](https://www.linfodrome.com/economie/128778-fin-du-passeport-obligatoire-dans-la-cedeao-des-2027-qui-est-concerne)** — Linfodrome, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Only six states issue the ECOWAS card; Ivorians' national ID will not replace a passport from January 2027.
 
 </div>
 
@@ -591,6 +605,20 @@ Cote d'Ivoire's civil registration and identification office, ONECI, now enrols 
 **[Modernisation et digitalisation de l’état civil : L’ONECI attend 5 engagements des professionnels des médias](https://www.linfodrome.com/societe/128631-modernisation-et-digitalisation-de-l-etat-civil-l-oneci-attend-5-engagements-des-professionnels-des-medias)** — Linfodrome, 10 December 2026
 
 Côte d'Ivoire's national identification office (ONECI) briefed journalists on 9 December 2026 on digitising civil registration. Its director general asked the media for five commitments.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CIV Trust document verification app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Etat Civil : La plateforme de délivrance d’extrait d’acte de naissance en ligne de l’ONECI présentée](https://www.linfodrome.com/politique/128771-etat-civil-la-plateforme-de-delivrance-d-extrait-d-acte-de-naissance-en-ligne-de-l-oneci-presentee)** — Linfodrome, 14 December 2026
+
+Birth-certificate extracts online after authentication, sealed electronically; CIV Trust app verifies documents.
 
 </div>
 
@@ -1324,13 +1352,27 @@ Côte d'Ivoire's education ministry is training 320 staff in education statistic
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Statistical yearbook of local authorities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Finances locales : La Côte d'Ivoire se dote de son premier annuaire statistique des collectivités territoriales](https://www.fratmat.info/article/2647222/politique/finances-locales-la-cote-divoire-se-dote-de-son-premier-annuaire-statistique-des-collectivites-territoriales)** — Fraternite Matin, 14 December 2026
+
+First edition covers 2025 finances of 201 communes and 31 regions; 2026 data due in Q1 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Trade ministry statistical yearbook 2020-2025</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Côte d’Ivoire-AIP /Annuaire statistique : le ministère du Commerce appelle à des données fiables pour une meilleure prise de décision](https://www.aip.ci/cote-divoire-aip-annuaire-statistiques-le-directeur-de-cabinet-du-ministere-du-commerce-appelle-a-des-donnees-fiables-pour-une-meilleure-prise-de-decision/)** — Agence Ivoirienne de Presse, 14 December 2026
 
-Côte d'Ivoire's commerce ministry opened a two-day workshop on 14 December 2026 to validate its statistical yearbook for 2020 to 2025. A senior official also called for a statistical information system, a secure database and a dashboard of sector indicators.
+Côte d'Ivoire's commerce ministry opened a two-day workshop on 14 December 2026. It is to validate the ministry's statistical yearbook for 2020 to 2025. A senior official also called for a statistical information system, a secure database and a dashboard of sector indicators.
 
 </div>
 
