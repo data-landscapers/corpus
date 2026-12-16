@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: MDG
-ledger_rows: 42
+ledger_rows: 43
 not_held: 4
-record: aa74f8391781
+record: 1e7b560d662e
 ---
 
 # News, Nov – Dec 2026
@@ -366,6 +366,14 @@ A cyberattack on the website of Madagascar's finance ministry led the government
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Cybermenaces : Accès au site de la CENI suspendu par précaution](https://midi-madagasikara.mg/cybermenaces-acces-au-site-de-la-ceni-suspendu-par-precaution/?utm_source=rss&utm_medium=rss&utm_campaign=cybermenaces-acces-au-site-de-la-ceni-suspendu-par-precaution)** — Midi Madagasikara, 15 December 2026
+
+Online voter registration on hold until the electoral commission judges it safe to reopen.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -441,6 +449,20 @@ Madagascar's interior minister said on national television on 1 November 2026 th
 **[M-BANKING - Les transferts entre comptes bancaires et mobile money accessibles](https://www.lexpress.mg/2026/12/m-banking-les-transferts-entre-comptes.html)** — L'Express de Madagascar, 7 December 2026
 
 The microfinance institution PAMF and Airtel Money have launched instant transfers between bank accounts and mobile wallets in Madagascar, L'Express de Madagascar reported on 7 December 2026. PAMF clients send money to wallets through a chatbot on Messenger or WhatsApp. Airtel Money users pay into PAMF accounts from a USSD menu.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Hetra online tax payment platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fiscalité : Toutes les échéances du 15 décembre reportées](https://midi-madagasikara.mg/fiscalite-toutes-les-echeances-du-15-decembre-reportees/?utm_source=rss&utm_medium=rss&utm_campaign=fiscalite-toutes-les-echeances-du-15-decembre-reportees)** — Midi Madagasikara, 15 December 2026
+
+e-Hetra and HetraOnline down; filing and payment still possible at tax offices; new date to follow.
 
 </div>
 
