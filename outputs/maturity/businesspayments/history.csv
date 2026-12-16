@@ -203,3 +203,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-16,NAM,dpi.pay--b2b-and-b2g-functionality,fact,4,4,NAM-002,In September 2025 the finance ministry said online bidding and evaluation were still to follow. Public entities are already required to upload procurement documents to the portal.
 2026-12-16,NGA,dpi.pay--b2b-and-b2g-functionality,fact,2,2,NGA-002,The federal e-procurement platform under contract stalled after testing. Nothing found names a system in service.
 2026-12-16,ZWE,dpi.pay--b2b-and-b2g-functionality,fact,4,4,ZWE-005;ZWE-010,In February 2026 Treasury required ministries to procure only through the e-procurement platform. No share of purchasing through it is published.
+2026-12-16,NAM,dpi.pay--b2b-and-b2g-functionality,ruling,4,3,NAM-002;NAM-004,"Bill's answer to note 228: a duty to upload procurement documents, with under 5% of entities on the portal, is not rung 4."
