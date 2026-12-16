@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: NGA
-ledger_rows: 166
+ledger_rows: 171
 not_held: 7
-record: 8633aea0828b
+record: 61a983975ae0
 ---
 
 # News, Nov – Dec 2026
@@ -1306,6 +1306,22 @@ Nigeria's National Single Window will open export processing on 14 December 2026
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Senate backs Single Window for 1tr dollar economy](https://www.vanguardngr.com/2026/12/senate-backs-single-window-for-1tr-dollar-economy/)** — Vanguard, 14 December 2026
+
+NAFDAC reports over 76,000 licences through the platform; export batch two planned for March 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG Targets 48-hour Export Clearance as Single Window Goes Live](https://www.thisdaylive.com/2026/12/15/fg-targets-48-hour-export-clearance-as-single-window-goes-live/)** — ThisDay, 15 December 2026
+
+Export track live 14 December, first batch; CBN, banks and Customs due Q1 2027; 24-48 hour clearance target.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1345,6 +1361,20 @@ Nigeria's Ministry of Interior inaugurated a Command-and-Control Centre linking 
 **[Lagos deploys AI, digital health records to track disease and workplace hazards](https://www.vanguardngr.com/2026/12/lagos-deploys-ai-digital-health-records-to-track-disease-and-workplace-hazards/)** — Vanguard, 8 December 2026
 
 Lagos State's health commissioner said its Smart Health Information Platform has digitised almost half of public health facilities. The state intends to use the pooled records for AI-based surveillance of diseases and workplace hazards.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital Public Health Intelligence Community of Practice</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCDC Launches Digital Public Health Intelligence Platform to Strengthen Disease Surveillance](https://healthandscienceafrica.org/ncdc-launches-digital-public-health-intelligence-platform-to-strengthen-disease-surveillance/)** — Health & Science Africa, 13 December 2026
+
+Assessment found fragmented systems, vendor dependence, undocumented code; five nodes, advisory role only.
 
 </div>
 
@@ -1790,6 +1820,14 @@ Nigeria's electoral commission, INEC, deactivated about 820 permanent voter card
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[2027: INEC Presents Final Voters’ Register of 100.6m to Political Parties, Removes 4m Invalid Names](https://www.thisdaylive.com/2026/12/15/2027-inec-presents-final-voters-register-of-100-6m-to-political-parties-removes-4m-invalid-names/)** — ThisDay, 15 December 2026
+
+100,679,324 voters; 4,026,443 invalid names removed after ABIS and facial-recognition de-duplication.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1984,6 +2022,20 @@ A signed article describes reforms at Nigeria's National Blood Service Agency, i
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revenue service electronic invoicing (Merchant-Buyer Solution)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Seeing the Economy We Tax: E-Invoicing and Nigeria’s Fiscal Future](https://www.thisdaylive.com/2026/12/14/seeing-the-economy-we-tax-e-invoicing-and-nigerias-fiscal-future/)** — ThisDay, 14 December 2026
+
+NRS director: 1,343 of 8,141 large taxpayers onboarded by 29 Sep 2026; smaller firms mandatory Q2 2027.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -2163,6 +2215,20 @@ The Nigeria Police Force launched its Nationwide Transit E-Manifests system in A
 **[Zenith Bank, CBN Stress Stronger Audit Independence As Digital Risks Reshape Banking](https://www.thisdaylive.com/2026/12/13/zenith-bank-cbn-stress-stronger-audit-independence-as-digital-risks-reshape-banking/)** — ThisDay, 13 December 2026
 
 Zenith Bank's chief executive urged bank audit heads in Nigeria to adopt technology-driven auditing. She said artificial intelligence and cyberattacks were changing banking risks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NHRC Human Rights Case Management and Tracking System (HRATS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fagbemi Charges NHRC on Accountability As Commission Unveils Digital Rights Abuse Tracking System](https://www.thisdaylive.com/2026/12/14/fagbemi-charges-nhrc-on-accountability-as-commission-unveils-digital-rights-abuse-tracking-system/)** — ThisDay, 14 December 2026
+
+HRATS digitises complaint handling; Swiss seed funding, AWS support, Pixel Solutions as developer.
 
 </div>
 
@@ -2358,6 +2424,20 @@ Nigeria's courts are piloting AI transcription, and Akwa Ibom's judiciary is one
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Huawei Qore AI assistant cloud for financial services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Huawei Unveils Qore AI, Nigeria’s First AI Assistant Cloud for Financial Services](https://www.thisdaylive.com/2026/12/15/huawei-unveils-qore-ai-nigerias-first-ai-assistant-cloud-for-financial-services/)** — ThisDay, 15 December 2026
+
+Unveiled in Lagos 10 December; FCMB completes network migration; 25-plus banks and institutions as partners.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -2461,6 +2541,20 @@ UNDP and Nigeria's Tertiary Education Trust Fund held a workshop in Abuja from 1
 **[WarAID introduces digital tool to prevent rape, protect children](https://www.vanguardngr.com/2026/12/waraid-introduces-digital-tool-to-prevent-rape-protect-children/)** — Vanguard, 12 December 2026
 
 The WarAID Foundation introduced a digital platform against rape and child abuse. The launch was in Badagry, Lagos State, on 10 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">India-Nigeria Innovation Accelerator</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[India Launches Innovation Accelerator to Connect Nigerian, Indian Tech Startups](https://www.thisdaylive.com/2026/12/15/india-launches-innovation-accelerator-to-connect-nigerian-indian-tech-startups/)** — ThisDay, 15 December 2026
+
+High Commissioner announces accelerator for AI, fintech and cybersecurity startups; no funding figure stated.
 
 </div>
 
@@ -2879,6 +2973,14 @@ NITDA and the National Bureau of Statistics launched the Nigeria Tech Outlook Re
 **[Nigerian Central Bank Digitalises Fiscal Data Collection - Voice of Nigeria](https://von.gov.ng/nigerian-central-bank-digitalises-fiscal-data-collection/)** — Voice of Nigeria, 10 November 2026
 
 The Central Bank of Nigeria is moving its Sub-National Fiscal Survey of the 36 states, the FCT and 774 local governments from paper to a digital platform. Its Statistics Department said returns will be quarterly instead of twice a year. Training had reached 16 states by 6 November 2026. The remaining states are due by 4 December, and the FCT on 9 and 10 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBN: Weak States’ Fiscal Data Undermine Inflation Fight](https://www.thisdaylive.com/2026/12/15/cbn-weak-states-fiscal-data-undermine-inflation-fight/)** — ThisDay, 15 December 2026
+
+Digital platform due Q1 2027 replaces manual returns from 36 states and 774 LGAs ahead of inflation targeting.
 
 </div>
 
