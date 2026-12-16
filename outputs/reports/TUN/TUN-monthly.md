@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: TUN
-ledger_rows: 64
+ledger_rows: 69
 not_held: 4
-record: 22ab81670080
+record: e76fe2a04e00
 ---
 
 # News, Nov – Dec 2026
@@ -85,6 +85,20 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 **[وزير الشؤون الاجتماعية: مشروع قانون جديد لتنظيم علاقات الشغل في 'الاقتصاد الرقمي'](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1126364-%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%b4%d8%a4%d9%88%d9%86-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9%d9%8a%d8%a9-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%ac%d8%af/)** — Assabah News, 4 December 2026
 
 Tunisia's social affairs minister said on 4 December 2026 that a draft law on digital platform work had gone to ministries for comment. It would give labour inspectors access to platform data and limit purely algorithmic hiring and dismissal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Supplier reporting duty on online delivery and platform providers (finance law 2027)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[لإدماج القطاع الموازي..   إجراءات جديدة بداية من غرة جانفي 2027](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1128619-%d9%84%d8%a5%d8%af%d9%85%d8%a7%d8%ac-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b2%d9%8a-%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%ac%d8%af%d9%8a%d8%af%d8%a9/)** — Assabah News, 15 December 2026
+
+Finance law 2027: platform supplier reporting, a 20-dinar phone re-registration duty and duty-free payment terminals.
 
 </div>
 
@@ -464,6 +478,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs and VAT exemption for electronic payment terminals (finance law 2027)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[لإدماج القطاع الموازي..   إجراءات جديدة بداية من غرة جانفي 2027](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1128619-%d9%84%d8%a5%d8%af%d9%85%d8%a7%d8%ac-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b2%d9%8a-%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%ac%d8%af%d9%8a%d8%af%d8%a9/)** — Assabah News, 15 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -475,6 +503,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[RNE : comment régulariser sa situation en ligne avec Mobile ID ?](https://www.tunisienumerique.com/rne-regularisation-en-ligne-mobile-id-2027/)** — Tunisie Numérique, 13 December 2026
 
 Tunisia's business register will run its 2027 regularisation amnesty wholly online, from January to June 2027. Its director general urged users to obtain the Mobile ID digital identity first.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sajjelni central register of mobile device identifiers</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[لإدماج القطاع الموازي..   إجراءات جديدة بداية من غرة جانفي 2027](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1128619-%d9%84%d8%a5%d8%af%d9%85%d8%a7%d8%ac-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b2%d9%8a-%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%ac%d8%af%d9%8a%d8%af%d8%a9/)** — Assabah News, 15 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -753,6 +795,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[En Tunisie, le numérique au service du contrôle des établissements privés de placement à l’étranger](https://www.ilo.org/fr/resource/actualites/en-tunisie-le-numerique-au-service-du-controle-des-etablissements-prives-de)** — Organisation internationale du Travail, 8 December 2026
 
 Thirty-three people, including employment ministry inspectors, trained in Tunis in October 2026 on a platform that monitors private overseas recruitment agencies. The ILO-supported workshop also covered protection of job applicants' personal data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">APOTHICARE pharmacy app (pharmacists' council)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[18 ديسمبر الجاري.. هيئة الصيادلة تعلن عن إطلاق تطبيقة "APOTHICARE"](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1128557-18-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-%d8%a7%d9%84%d8%ac%d8%a7%d8%b1%d9%8a-%d9%87%d9%8a%d8%a6%d8%a9-%d8%a7%d9%84%d8%b5%d9%8a%d8%a7%d8%af%d9%84%d8%a9-%d8%aa%d8%b9%d9%84%d9%86-%d8%b9%d9%86-%d8%a5/)** — Assabah News, 15 December 2026
+
+Pharmacists' council app APOTHICARE, free and covering all 24 governorates, due 18 December.
 
 </div>
 
@@ -1043,6 +1099,20 @@ Summarised under [Connectivity](#connectivity).
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs duty on imported smartphones</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[لإدماج القطاع الموازي..   إجراءات جديدة بداية من غرة جانفي 2027](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1128619-%d9%84%d8%a5%d8%af%d9%85%d8%a7%d8%ac-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b2%d9%8a-%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%ac%d8%af%d9%8a%d8%af%d8%a9/)** — Assabah News, 15 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
