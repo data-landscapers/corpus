@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: LBR
-ledger_rows: 42
+ledger_rows: 47
 not_held: 6
-record: c9d9bfd001a9
+record: 26643cdc28a3
 ---
 
 # News, Nov – Dec 2026
@@ -113,6 +113,42 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 **[Liberia and Rwanda Sign Five-Year Deal to Bring Services Closer to Citizens](https://www.cooperation.rw/updates/newsroom-1/news-detail/liberia-and-rwanda-sign-five-year-deal-to-bring-services-closer-to-citizens)** — Rwanda Cooperation, 10 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
 Rwanda Cooperation and Liberia's Ministry of Local Government signed a five-year memorandum of understanding in Kigali on 10 November 2026. Its first area is digitising Liberia's 15 County Service Centers, drawing on Rwanda's Irembo experience; it also covers local revenue administration and tax registries. Focal persons are due within 30 days and a joint implementation plan within 90.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ECOWAS national biometric identity card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ECOWAS Biometric ID to Become Travel Document January 1; Seven Countries Ready, Liberia Left Behind](https://frontpageafricaonline.com/ecowas-biometric-id-to-become-travel-document-january-1-seven-countries-ready-liberia-left-behind/)** — FrontPage Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Liberia among five states without the card; ID issuance frozen since June 2025, OeSD concession rejected by House.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revenue authority assistance to The Gambia on a revenue collection dashboard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gambia Revenue Authority Delegation Visits LRA](https://www.liberianobserver.com/business/gambia-revenue-authority-delegation-visits-lra/article_55715450-abc1-47b7-b2e3-2d9111de751f.html)** — Liberian Observer, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
+
+GRA delegation with PURA and Finance Ministry officials studies Liberia mobile-operator revenue assurance.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gambia Revenue Chief Urges Africa To Reduce Reliance On Foreign Loans, Grants](https://frontpageafricaonline.com/gambia-revenue-chief-urges-africa-to-reduce-reliance-on-foreign-loans-grants/)** — FrontPage Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
+
+Gambia studies Liberia telecom revenue assurance; SICPA system in transition, LRA dashboard adopted.
 
 </div>
 
@@ -462,6 +498,20 @@ Liberia's revenue chief told senators on 7 December 2026 that tax exemptions rea
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Medicines regulator regulatory and laboratory information systems</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[LMHRA Introduces New Regulatory Reforms To Boost Medicines And Health Products In Liberia](https://frontpageafricaonline.com/lmhra-introduces-new-regulatory-reforms-to-boost-medicines-and-health-products-in-liberia/)** — FrontPage Africa, 15 December 2026
+
+Regulator plans IRIMS and LIMS, e-payment and GS1 QR traceability; county offices in all 15 counties by 2030.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -536,6 +586,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Electronic government procurement platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia: PPCC Boss Bodger Scott Johnson Honored for Procurement Reforms](https://frontpageafricaonline.com/liberia-ppcc-boss-bodger-scott-johnson-honored-for-procurement-reforms/)** — FrontPageAfrica, 27 November 2026
+
+Honour citation puts over US$120m in contracts through Liberia's e-GP system, 18% to women-owned firms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">eLiberia national e-portal</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -574,6 +638,22 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Gambia Revenue Authority Delegation Visits LRA](https://www.liberianobserver.com/business/gambia-revenue-authority-delegation-visits-lra/article_55715450-abc1-47b7-b2e3-2d9111de751f.html)** — Liberian Observer, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Gambia Revenue Chief Urges Africa To Reduce Reliance On Foreign Loans, Grants](https://frontpageafricaonline.com/gambia-revenue-chief-urges-africa-to-reduce-reliance-on-foreign-loans-grants/)** — FrontPage Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -585,6 +665,20 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 **[Liberia Introduces Mandatory Health Declaration and Screening for All Arriving Travellers](https://atqnews.com/aviation-west-african-country-liberia-introduces-mandatory-health-declaration-and-screening-for-all-arriving-travellers/)** — ATQ News, 12 December 2026
 
 Liberia's airport authority announced on 9 December 2026 that all arriving travellers must file an online health declaration and show a QR code. The form asks about symptoms and travel, and seeks consent to contact tracing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Medicines regulator GS1 product traceability system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LMHRA Introduces New Regulatory Reforms To Boost Medicines And Health Products In Liberia](https://frontpageafricaonline.com/lmhra-introduces-new-regulatory-reforms-to-boost-medicines-and-health-products-in-liberia/)** — FrontPage Africa, 15 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
 
 </div>
 
