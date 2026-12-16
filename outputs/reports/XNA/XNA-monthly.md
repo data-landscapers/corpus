@@ -1,11 +1,11 @@
 ---
 title: North Africa — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: XNA
-ledger_rows: 8
+ledger_rows: 9
 not_held: 0
-record: 13da0750186c
+record: 8c63b2f02a29
 ---
 
 # News, Nov – Dec 2026
@@ -67,6 +67,20 @@ The tenth North Africa Internet Governance Forum met in Rabat on 12 and 13 Novem
 **[الجامعة العربية تبحث إعداد دليلين لمكافحة الجرائم الرقمية وحماية الناشئين](https://www.wam.ae/ar/article/c3mraih-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D8%AF%D9%84%D9%8A%D9%84%D9%8A%D9%86-%D9%84%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%A6%D9%85)** — Emirates News Agency (WAM), 7 December 2026
 
 Arab League media experts met in Cairo on 7 December 2026 to discuss two draft guides, on digital crime and on young people's safe use of social media. The Council of Arab Information Ministers asked for both on 4 November. The League's media sector said it plans a workshop on carrying out the Arab media and information literacy strategy.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AICTO Financial Sustainability and Institutional Governance Roadmap 2027-2031</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Arab ICT Organization Holds the 22nd Extraordinary Session of its General Assembly in Tunis, Tunisia](https://www.aicto.org/the-arab-ict-organization-holds-the-22nd-extraordinary-session-of-its-general-assembly-in-tunistunisia-13-december-2026/)** — AICTO, 15 December 2026
+
+Arab ICT Organization weighs 2027–2031 governance roadmap in Tunis.
 
 </div>
 
