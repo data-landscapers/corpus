@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: ZWE
-ledger_rows: 61
+ledger_rows: 63
 not_held: 5
-record: 43de26d1ee6f
+record: 318b0d377adc
 ---
 
 # News, Nov – Dec 2026
@@ -323,6 +323,14 @@ Zimbabwe's ICT minister, Tatenda Mavetera, spoke at the ZARNet 2026-2030 strateg
 **[Min Mavetera Calls for Affordable Broadband in Every African Household](https://zimbanews.co.zw/min-mavetera-calls-for-affordable-broadband-in-every-african-household/)** — Zimba News, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Zimbabwe's ICT minister Tatenda Mavetera called on 7 December 2026 in Harare for affordable broadband in every African household. She said 4G reached 96% of Zimbabwe's urban population and 63.5% of its rural population. She also proposed that African states consider a laboratory to test imported AI models before use.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mavetera calls for stronger cybersecurity to protect national security](https://news-days.com/mavetera-calls-for-stronger-cybersecurity-to-protect-national-security/)** — NewsDay, 15 December 2026
+
+ICT minister puts internet penetration at about 86% in the second quarter of 2026.
 
 </div>
 
@@ -644,6 +652,20 @@ Zimbabwe's Judicial Service Commission said on 11 December 2026 that five courts
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Electronic government procurement system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PRAZ to rebrand eGP System as ZEPPS in 2027](https://www.heraldonline.co.zw/praz-to-rebrand-egp-system-as-zepps-in-2027/)** — The Herald (Zimbabwe), 23 November 2026
+
+The Herald reported that the Procurement Regulatory Authority of Zimbabwe plans to rebrand its enhanced electronic procurement system as ZEPPS, effective January 2027. Chief executive Clever Ruswa announced this at a procurement summit in Bulawayo. Change management and co-creation are under way before demonstration tests.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Media commission online accreditation system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -679,6 +701,20 @@ ICT minister Tatenda Mavetera set targets for Zimbabwe's postal operator at its 
 **[Motorists set for one-stop vehicle compliance disc in major shake-up](https://newshour.co.zw/motorists-set-for-one-stop-vehicle-compliance-disc-in-major-shake-up/)** — News Hour, 13 December 2026
 
 Zimbabwe's road administration, ZINARA, plans one disc with a QR code for vehicle licence, insurance and radio licence, paid through its own e-wallet. Rollout is expected by March 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Traffic Management System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe introduces electronic traffic management system to save lives](https://www.connectingafrica.com/regulation/zimbabwe-introduces-electronic-traffic-management-system-to-save-lives)** — Connecting Africa, 15 December 2026
+
+AI flags violations at under a quarter of targeted Harare sites; humans validate notices.
 
 </div>
 
@@ -775,6 +811,14 @@ Zimbabwe's Home Affairs Minister Kazembe Kazembe told the National Assembly that
 **[MP begs Government to waive traffic fines, cites AI system errors](https://www.newzimbabwe.com/mp-begs-government-to-waive-traffic-fines-cites-ai-system-errors/)** — NewZimbabwe, 22 November 2026
 
 Opposition MP Zivai Mhetu asked Parliament to waive fines issued by Harare's AI-powered Smart Traffic Management System, citing errors and more than six million violations since June 2026. Leader of Government Business Ziyambi Ziyambi refused. He said unpaid fines are collected when drivers pass tollgates or renew vehicle licences at ZINARA.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Zimbabwe introduces electronic traffic management system to save lives](https://www.connectingafrica.com/regulation/zimbabwe-introduces-electronic-traffic-management-system-to-save-lives)** — Connecting Africa, 15 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
@@ -993,6 +1037,14 @@ Summarised under [Connectivity](#connectivity).
 **[Government says data is just too expensive. Zimbabweans are using more data than ever, but fewer of us are online](https://www.techzim.co.zw/2026/12/government-says-data-is-just-too-expensive-zimbabweans-are-using-more-data-than-ever-but-fewer-of-us-are-online/)** — Techzim, 8 December 2026
 
 Zimbabwe's ICT minister said mobile data use reached a record in the second quarter of 2026 while active internet subscriptions fell. She blamed the cost of data and smartphones. Techzim's own comparison finds data dearer than in Nigeria, Zambia and South Africa.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Southern Africa’s digital expansion collides with high mobile data costs](https://techcabal.com/2026/12/15/zimbabwe-data-price-africa-internet-gap/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Zimbabwe's 1GB basket at USD 5.10 against a USD 0.99 ten-cheapest average, late 2025.
 
 </div>
 
