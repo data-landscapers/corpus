@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-16
+period: 2026-11-01 to 2026-12-16
 place: TCD
 ledger_rows: 32
 not_held: 23
-record: afe0ea4c9051
+record: 13f9df8e5e16
 ---
 
 # News, Nov – Dec 2026
@@ -184,7 +184,7 @@ Chad provisionally accepted its 559 km section of the Trans-Saharan fibre backbo
 
 **[Batha: fibre now links Ngoura, Ati and Oum-Hadjer](https://manara.td/batha-la-fibre-optique-relie-desormais-ngoura-ati-et-oum-hadjer/)** — manara.td, 14 December 2026
 
-Chad took administrative reception in December 2026 of a 405 km fibre line linking Ngoura, Ati and Oum-Hadjer in Batha province.
+Chad took administrative reception of a new fibre line in December 2026. The 405 km line links Ngoura, Ati and Oum-Hadjer in Batha province.
 
 </div>
 
