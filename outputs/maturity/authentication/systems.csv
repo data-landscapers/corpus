@@ -114,6 +114,7 @@ CIV,MIRKA Lite,Côte d'Ivoire,other,,CNAM,,2026-12-11-civ-cnam-numero-cmu-identi
 CIV,CIV Trust,Côte d'Ivoire,other,,,,2026-12-10-civ-mode-emploi-plateforme-actes-etat-civil
 CIV,ONECI online birth certificate extract platform,Plateforme de délivrance d'extraits d'acte de naissance en ligne,other,,ONECI,,2026-12-14-civ-oneci-extrait-naissance-en-ligne
 CIV,CIV Trust,CIV Trust,other,,ONECI,,2026-12-14-civ-oneci-extrait-naissance-en-ligne
+CIV,ONECI authentication platform and APIs,Cote d'Ivoire,authentication,RNPP,ONECI,,2026-12-16-civ-cote-divoire-loneci-poursuit-la-digitalisation-de-lidentite
 CMR,Family allowance birth-certificate census,Cameroon,other,,Ministry of Finance,,2026-08-10-cameroon-fake-birth-certificates-payroll-fraud-census
 CMR,AILGLES,Cameroon,other,,Government of Cameroon,,2026-08-10-cameroon-fake-birth-certificates-payroll-fraud-census
 CMR,SIGEC,Cameroon,other,,BUNEC with UNDP support,,2026-08-25-undp-bertoua-sigec-digitalisation-etat-civil-est
@@ -416,6 +417,8 @@ GIN,Registre national d'identité (RNPP),Guinea,other,,ONECI,,2026-07-25-mediagu
 GIN,PKI (ANDE),Guinea,authentication,,ANDE,,2026-10-21-gin-signature-electronique-de-letat-la-guinee-accelere-sa-marche-vers-le-zero-papier
 GIN,PKI and secure electronic signature,Guinea,authentication,,ANSSI,,2026-10-23-gin-administration-publique-la-guinee-accelere-le-deploiement-de-la-signature-e
 GIN,ANDE PKI and electronic signature platforms,Guinea,authentication,,ANDE,,2026-11-20-gin-signature-electronique-feuille-de-route-confiance-numerique
+GIN,ANDE PKI and electronic signature,Guinea,authentication,,ANDE,,2026-12-15-gin-ande-chef-service-pki-confiance
+GIN,ANDE PKI and electronic signature,Guinea,authentication,,ANDE,,2026-12-15-gin-ande-ingenieur-pki-cybersecurite
 GMB,eCRVS (electronic Civil Registration and Vital Statistics),Gambia,other,,Ministry of Health,,2024-03-28 A Transformative Journey of Mass Birth Registration and Health Insurance in The Gambia
 GMB,National health insurance cards (NHIA),Gambia,other,,National Health Insurance Authority,,2024-03-28 A Transformative Journey of Mass Birth Registration and Health Insurance in The Gambia
 GMB,eCRVS (HERA),Gambia,other,WCC HERA,Ministry of Health,,2025-01-01-world-bank-gambia-id4d-diagnostic
@@ -484,6 +487,7 @@ LBY,National Digital Identity Project (LY-DNID),Libya,other,,,,2026-03-29-lby-ch
 LBY,Libya digital identity project (digital identity wallet),Libya,authentication,mobile wallet app with central issuance and verification system,"General Information Authority (implementing), NESDB (supervising)",,2025-02-01-lby-executive-summary-digital-identity-project
 LBY,National digital identity,Libya,other,,,,2024-10-01-lby-libya-dpi-map
 LBY,Civil Status Authority link for wife-and-children grant,Libya,other,,Ministry of Social Affairs,,2025-02-10-lby-lana-social-affairs-civil-registry-data-link
+LBY,Dawlati,Libya,other,government services portal,Government of National Unity,,2026-12-15-lby-almada-dawlati-39000-users
 LSO,FinMark Trust Lesotho-South Africa cross-border identity verification pilot,Lesotho,other,,FinMark Trust,,2025-08-25-codevelop-sadc-cross-border-digital-identity-framework
 LSO,SADC cross-border DPI framework / federated eKYC ecosystem,Lesotho,other,,"SADC CCBG, Co-Develop, FinMark Trust",,"2025-08-26 SADC regional DPI initiative supports KYC, digital ID interoperability across 16 countries"
 LSO,Lesotho digital identity card,Lesotho,other,,,,2026-06-18-finmark-trust-cross-border-dpi-sadc
@@ -846,6 +850,7 @@ SEN,Seninfogreffe,Seninfogreffe,other,Gainde 2000 architecture,RCCM registry,nat
 SEN,e-justice,Sénégal,authentication,court case application with e-signature,Ministry of Justice,,2026-03-24-sen-digitalisation-de-la-justice-des-services-desormais-accessibles-en-lig
 SEN,identité numérique universelle,identité numérique universelle,other,,,,2025-09-24-sen-le-senegal-signe-un-partenariat-strategique-de-10-millions-de-dollars
 SEN,Identité Numérique Nationale (INN / SenIN),Senegal,authentication,,Ministère des Télécommunications et du Numérique,,2026-12-15-sen-identite-numerique-projet-pilote
+SEN,SenIN (Identite numerique nationale),Senegal,authentication,,Ministere des Telecommunications et du Numerique,,2026-12-16-sen-relance-identite-numerique-senin
 SLE,NCRA eKYC platform,Sierra Leone,other,,NCRA,,2026-08-07-ncra-chief-urges-identity-first-approach-to-sierra-leones-digital-public-infrastructure
 SLE,National Biometric Identity Management System,Sierra Leone,other,,NCRA,,2026-08-07-ncra-chief-urges-identity-first-approach-to-sierra-leones-digital-public-infrastructure
 SLE,Telecom and bank connections to national ID,SLE,other,,mobile operators and banks,,2025-12-09 Unlocking opportunity - How digital ID can transform lives in Sierra Leone
@@ -917,6 +922,7 @@ STP,National Digital Identity system (MOSIP-based),STP,other,MOSIP,Government of
 STP,ID management system (pilot),Sao Tome and Principe,other,,Government of STP,,2025-04-11-digital-sao-tome-and-principe-p177158-implementation-status-results-report
 STP,identidade digital,São Tomé e Príncipe,authentication,,Direção de Registo e Notariado,,2025-03-03-stp-rdpafrica-sistema-integrado-registo-civil
 STP,e-Authentication and digital signatures,e-Authentication,authentication,MOSIP-based national identity system,DGRN / INIC,,2026-01-01-stp-digitising-a-nation-s-public-service-delivery
+STP,"Electronic Signatures module, Digital Sao Tome and Principe",Sao Tome and Principe,authentication,,Government of Sao Tome and Principe,,2026-12-15-stp-contract-award-technical-assistance-for-implementation-of-di
 SWZ,national e-KYC system,Eswatini,other,national identity verification platform / e-KYC registry,Central Bank of Eswatini,Royal Science and Technology Park provides infrastructure,2025-09-26-eswatini-national-ekyc-system
 SWZ,civil registry access for commercial banks,Eswatini,other,,Ministry of Home Affairs,commercial banks,2024-07-22 Risk of human rights infringement as Eswatini rushes to regulate the ICT sector
 SWZ,SIM card registration,Eswatini,other,,Minister of ICT (Legal Notice No. 26 of 2016),"mobile operators collect names, addresses, identity numbers and facial images; no check against the ID is stated",2024-07-22 Risk of human rights infringement as Eswatini rushes to regulate the ICT sector
