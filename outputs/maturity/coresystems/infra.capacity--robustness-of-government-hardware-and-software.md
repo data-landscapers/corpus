@@ -25,8 +25,8 @@ The African Charter on the Values and Principles of Public Service and Administr
 | 3 Established | 10 |
 | 2 Nascent | 17 |
 | 1 Absent | 0 |
-| Unplaced | 9 |
-| No evidence | 11 |
+| Unplaced | 10 |
+| No evidence | 10 |
 
 ## Countries
 
@@ -287,6 +287,12 @@ No source found from 2023 or later says the government's financial system is in 
 
 Not established: No source found from 2023 or later says the government's financial management system is in use.
 
+### Guinea: Unplaced
+
+Guinea's tax system is in production as of December 2026; nothing found says its financial management system is in use, so no stage is set.
+
+Not established: No source found from 2023 or later says the government's financial management system is in use.
+
 ### Guinea-Bissau: Unplaced
 
 Guinea-Bissau's new civil-service payroll platform went live in 2024; no source found says the financial management system is in use, so no stage is set.
@@ -348,12 +354,6 @@ Nothing found says whether the government's finance, tax or payroll systems are 
 Not established: Nothing found says whether the government's finance, tax or payroll systems are in use.
 
 ### Eritrea: No evidence
-
-Nothing found says whether the government's finance, tax or payroll systems are in use, so no stage is set.
-
-Not established: Nothing found says whether the government's finance, tax or payroll systems are in use.
-
-### Guinea: No evidence
 
 Nothing found says whether the government's finance, tax or payroll systems are in use, so no stage is set.
 

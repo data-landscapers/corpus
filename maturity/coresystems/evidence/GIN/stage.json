@@ -3,18 +3,18 @@
   "cells": [
     {
       "sub_indicator": "core",
-      "stage": "no evidence",
+      "stage": "unplaced",
       "finance": "",
-      "revenue": "",
+      "revenue": "inuse",
       "payroll": "",
       "renewed": "",
       "architecture": "",
       "cap": "",
       "flags": "",
       "stage_sources": "",
-      "gaps": "Nothing found says whether the government's finance, tax or payroll systems are in use.",
-      "note": "Counted from the four questions by study-ladder-coresystems.py.",
-      "as_at": "2026-12-03"
+      "gaps": "No source found from 2023 or later says the government's financial management system is in use.",
+      "note": "Stage 4c 2026-12-17: Guinea's tax directorate said on 14 December 2026 that the SAFIG module and the e-Tax platform are in production (GIN-001), so the tax system is in use. Nothing says the financial management system is in use, so rung 1 is not met and no stage is set.",
+      "as_at": "2026-12-17"
     }
   ]
 }

@@ -274,6 +274,7 @@ GIN,RTGS,RTGS,other,,BCRG,,2026-07-31-guinee-bcrg-projets-reformes-dsmp
 GIN,Depo/X,Depo/X,other,,BCRG,,2026-07-31-guinee-bcrg-projets-reformes-dsmp
 GIN,SWIFT infrastructure (tender),SWIFT infrastructure (tender),other,,BCRG,,2026-07-30-bcrg-appel-offres-moderniser-infrastructure-swift
 GIN,SWIFT infrastructure (tender),SWIFT infrastructure (tender),other,,BCRG,,2026-07-01-bcrg-guinea-avis-appel-offres-infrastructure-swift
+GIN,SAFIG,Guinea,core,e-Tax,Direction Générale des Impôts,,2026-12-14-gin-journees-fiscales-dgi-digitalisation
 GMB,IFMIS,IFMIS,core,,,,2016-09-27-wb-gmb-001-gambia-integrated-financial-management-information-system
 GMB,IFMIS,IFMIS,core,,Accountant General's Department,,2026-08-13-agd-disputes-ifmis-use-at-kmc-gambiana
 GMB,ITAS,Integrated Tax Administration System,other,,Gambia Revenue Authority,,2026-06-17-gra-itas-tax-administration
@@ -435,6 +436,7 @@ MOZ,e-SISTAFE,e-SISTAFE,core,,CEDSIF,,2024-12-09-moz-e-sistafe-passa-a-ser-ferra
 MOZ,Integrated System for Tax Administration,Mozambique,other,,Ministry of Communications and Digital Transformation and Ministry of Finance,,2026-12-01-moz-cabinet-tax-system-ppp-data-governance-policy
 MOZ,e-SISTAFE,Mozambique,core,,,,2026-11-26-moz-governo-reforca-compromisso-com-a-boa-gestao-dos-recursos-publicos
 MOZ,Centralized State Procurement system,Mozambique,other,,,,2026-10-08-moz-government-announces-plan-to-pay-its-81-3-billion-meticais-debt-to-sup
+MOZ,SISTAFE,Sistema de Administração Financeira do Estado,core,,Ministry of Finance,,2026-12-16-moz-council-fprn-sistafe-sigmp-ppp
 MRT,RIAD,Réseau Intranet Administratif haut Débit,other,,Ministère de la Transformation Numérique et de la Modernisation de l'Administration,,2024-09-20-mtnima-riad-reseau-intranet-administratif-haut-debit
 MRT,public finance management platform,plateformes pour la gestion des finances publiques,other,,,,2025-02-01-banque-mondiale-diagnostic-economie-numerique-mauritanie
 MRT,tax declaration platform,plateformes pour les déclarations fiscales,other,,,,2025-02-01-banque-mondiale-diagnostic-economie-numerique-mauritanie
@@ -635,6 +637,9 @@ SOM,ITAS,Somalia,other,,Somali Revenue Authority,,2026-11-13-som-feisal-mohamed-
 SOM,SOMCAS,Somalia,other,,Customs,,2026-11-13-som-feisal-mohamed-hashi-the-vision-behind-somalia-s-revenue-reforms
 SOM,SFMIS,Somalia Financial Management Information System,core,,Ministry of Finance,federal,2026-12-02-som-somalia-parliament-approves-2025-accounts-with-first-ever-clean-audit
 SOM,SFMIS,SOM,core,,Ministry of Finance,,2026-09-01-som-somalia-to-link-government-payroll-to-national-id-system-in-bid-to-tig
+SOM,SFMIS (Financial Management Information System),Somalia,core,,Ministry of Finance,,2026-12-15-som-somalia-moves-to-link-government-payroll-system-with-nationa
+SOM,SFMIS,Somalia,core,,Ministry of Finance,,2026-12-16-som-building-somalias-interconnected-payment-future
+SOM,Integrated Tax Administration System (ITAS),Somalia,other,,,,2026-12-16-som-building-somalias-interconnected-payment-future
 SSD,Government Enterprise Architecture (GEA) and Implementation Plan,Government Enterprise Architecture (GEA),other,,"Ministry of Information, Communication Technology and Postal Services",,2026-05-25-gea-consulting-tender-eardip-south-sudan
 SSD,National e-Tax System,National e-Tax System,core,,South Sudan Revenue Authority,,2026-03-13-manual-revenue-collection-banned-mandatory-etax
 SSD,Government Enterprise Architecture (GEA),GEA,other,,"Ministry of Information, Communication Technology and Postal Services",,2024-06-07-south-sudan-eardip-implementation-support-mission
