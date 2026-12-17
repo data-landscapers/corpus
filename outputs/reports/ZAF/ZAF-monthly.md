@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: ZAF
-ledger_rows: 147
+ledger_rows: 151
 not_held: 14
-record: 90062e0fda62
+record: 2adbc9a16a6f
 ---
 
 # News, Nov – Dec 2026
@@ -960,6 +960,20 @@ MTN South Africa says it invested about R300 million in Free State network infra
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Broadband Infraco fibre leases on Eskom and Transnet routes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Who Gets to Sell Utility Fibre? Kenya and South Africa Take Different Routes](https://techafricanews.com/2026/12/16/who-gets-to-sell-utility-fibre-kenya-and-south-africa-take-different-routes/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Kenya Power sells fibre direct; Eskom's goes through Broadband Infraco, with renewals pending.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -1306,6 +1320,20 @@ The South African Computer Journal's editor reported that a website had cloned t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PSG Financial Services cyber security incident</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PSG Financial Services suspends its websites after 'detecting unusual activity'](https://www.citizen.co.za/business/psg-financial-services-suspends-its-websites-after-detecting-unusual-activity/)** — The Citizen (South Africa), 16 December 2026
+
+Sites offline from 15 December; restoration expected in about 48 hours; no client data said to be affected.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -1545,6 +1573,20 @@ South African financial technology group Araxi said it is seeking international 
 **[South Africa's MoneyBadger launches a bitcoin settlement service](https://www.wearetech.africa/fr/fils/breves/breves-simple/le-sud-africain-moneybadger-lance-un-service-de-reglement-en-bitcoin)** — wearetech.africa, 14 December 2026
 
 MoneyBadger, a South African firm, has launched a service for buying property and vehicles with bitcoin or other cryptocurrencies. It checks identity and source of funds before paying the seller in rand, crypto or both.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pepkor PlusB bank</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pepkor's PlusB bank gets its banking licence](https://www.news24.com/business/companies/pepkors-plusb-bank-gets-its-banking-licence-20261215/)** — News24, 15 December 2026
+
+Conditional Section 17(1) approval; R920m build, launch due in second half of 2027 financial year.
 
 </div>
 
@@ -2497,6 +2539,20 @@ The National R&D Survey for 2024/25 puts South Africa's ICT research spending at
 **[Minister Blade Nzimande: South Africa and the AI opportunity conference](https://www.gov.za/news/speeches/minister-blade-nzimande-south-africa-and-ai-opportunity-conference-19-nov-2026)** — South African Government (Department of Science, Technology and Innovation), 19 November 2026
 
 South Africa's science minister Blade Nzimande tied the country's AI work to the Science, Technology and Innovation Decadal Plan 2022–2032. His closing remarks were posted on 19 November 2026. He named a research programme on sovereign compute and the Centre for Artificial Intelligence Research. He said projects and partnerships should follow within 90 days.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Standard Bank Research Chairs Initiative (SBSARChI)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NRF and Standard Bank commit R100 million to advance research excellence in South Africa](https://www.techreviewafrica.com/news/8853/nrf-and-standard-bank-commit-r100-million-to-advance-research-excellence-in-south-africa)** — Tech Review Africa, 16 December 2026
+
+R100m for up to six research chairs, one in AI practice for Africa; university call due December 2026.
 
 </div>
 
