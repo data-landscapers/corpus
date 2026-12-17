@@ -10,6 +10,12 @@ document type goes on the Statistics page.
     python scripts/claim-audit.py record corpus-logs/claim-audit/DATE-NN.verdicts.csv ...
     python scripts/claim-audit.py rate                                       # by type and language
     python scripts/claim-audit.py brief corpus-logs/claim-audit/DATE-NN.md          # one reader's whole brief
+    python scripts/claim-audit.py sections dpi|all [--url PART] [--n N]      # every linked claim in those report sections
+    python scripts/claim-audit.py packets                                    # a repair packet a country, from unrepaired failures
+    python scripts/claim-audit.py repaired repair/ISO.repairs.csv ...        # what each repair did, into the log
+
+**A section check** is by hand: `sections` draws whole sections, and its log is `claim-audit-sections.csv`, apart from
+the nightly rate. The DPI run of 2026-12-17 judged 5,645 claims, flagged 630 and changed 524.
 
 **A night** (`CYCLE.md` step 4a): `sample` 100, one fresh sub-agent a worksheet given only
 `brief`'s text, `record`, then repair each failure before the render and fill `repaired`.
@@ -160,7 +166,7 @@ def gtmi_file(iso):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     io.open(path, "w", encoding="utf-8", newline="\n").write(
         f"World Bank GovTech Maturity Index 2025, survey answers for {iso}. A sub-question (I-9.4) belongs to the "
-        f"system its parent names (I-9).\n\n" + "\n".join(_GTMI[iso]) + "\n")
+        f"system its parent names (I-9). The survey asks nothing about whether a document, result or report is internal, published or monitored, so it supports no sentence saying so.\n\n" + "\n".join(_GTMI[iso]) + "\n")
     return path
 
 
@@ -359,7 +365,7 @@ def cmd_sections(a):
     for f in glob.glob(os.path.join(OUT, "*.claims.csv")):      # drawn and still out with a reader
         if SECTION_FILE.match(os.path.basename(f)):
             seen |= {(r["where"].split(" p")[0], r["url"], r["claim"]) for r in csv.DictReader(open(f, encoding="utf-8"))}
-    pool = [c for c in pool_status(held) if c["where"].split()[1].split(".")[0] == a.prefix]
+    pool = [c for c in pool_status(held) if (a.prefix == "all" or c["where"].split()[1].split(".")[0] == a.prefix) and a.url in c["url"]]
     cands, keys = [], set()
     for c in pool:
         k = (c["where"].split(" p")[0], c["url"], c["claim"])
@@ -391,7 +397,10 @@ def write_sheets(a, drawn, tag=""):
              "For each claim: read the sentence, then the source text. Answer only from the source text. "
              "`supported` — the source says it. `overstated` — the source says something weaker, narrower or less certain. "
              "`unsupported` — the source does not say it. `wrong figure` — the source gives a different number, date or amount. "
-             "`not judgeable` — the source text is empty or unreadable. A figure written another way (1.35 GW for 1,350 MW) is the same figure. Budget amounts are in whole currency units; the document may print them in thousands or millions. A pronoun (it, he, the agency) refers to what the source is about; judge what the sentence asserts.", ""]
+             "`not judgeable` — the source text is empty or unreadable. A figure written another way (1.35 GW for 1,350 MW) is the same figure. Budget amounts are in whole currency units; the document may print them in thousands or millions. A pronoun (it, he, the agency) refers to what the source is about; judge what the sentence asserts. "
+             "Ibrahim Index (IIAG) profiles: the held text shifts the scorecard's rows, so a figure may print beside the wrong indicator; "
+             "all 17 flags of 2026-12-17 were false. Judge a score only where a sentence or a best-and-worst list states it; otherwise `not judgeable`. "
+             "GovTech survey: `No / Unknown` does not support 'no' stated as a fact, and `exchanges data: 1` means through separate interfaces.", ""]
         for c in part:
             ps, _ = cr.passages(c["text"], c["claim"], k=5, width=700)
             w += [f"## {c['claim_id']}", f"**Claim:** {c['claim']}"]
@@ -515,7 +524,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("sample"); s.add_argument("--n", type=int, default=100); s.add_argument("--seed", default=None)
     s.add_argument("--batch", type=int, default=50); s.add_argument("--date")
-    t = sub.add_parser("sections"); t.add_argument("prefix"); t.add_argument("--n", type=int, default=0)
+    t = sub.add_parser("sections"); t.add_argument("prefix", help="dpi, gov ... or all"); t.add_argument("--url", default="", help="only claims citing a url with this in it"); t.add_argument("--n", type=int, default=0)
     t.add_argument("--seed", default=None); t.add_argument("--batch", type=int, default=50); t.add_argument("--date")
     r = sub.add_parser("record"); r.add_argument("files", nargs="+")
     r.add_argument("--replace", action="store_true", help="re-judged claims replace their line")
