@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: RWA
-ledger_rows: 41
+ledger_rows: 43
 not_held: 7
-record: 91b6be21c555
+record: a3f696bddf23
 ---
 
 # News, Nov – Dec 2026
@@ -452,6 +452,20 @@ The National Bank of Rwanda plans to add Request to Pay and interoperable QR cod
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Six markets, thirty corridors on one Xend integration; wallet-to-wallet sends without agents or app switching.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -736,6 +750,14 @@ The International Organization for Migration launched Umupaka Trade in Kigali on
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Digital tools help women cross-border traders in Rwanda earn more and trade with confidence](https://www.jointsdgfund.org/article/digital-tools-help-women-cross-border-traders-rwanda-earn-more-and-trade-confidence)** — Joint SDG Fund, 14 December 2026
+
+Rwanda border traders with digital records can now use them to apply for Bank of Kigali loans.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -805,6 +827,20 @@ Rwanda's ICT minister, Paula Musoni, met senior Alibaba Group officials on 2 Dec
 **[AI, Women’s Leadership at Centre of New Rwanda-China Media Partnership](https://www.ktpress.rw/2026/12/ai-womens-leadership-at-centre-of-new-rwanda-china-media-partnership/)** — KT Press, 11 December 2026
 
 Rwandan and Chinese journalists' associations signed a memorandum on 11 December 2026 covering training, exchanges and joint reporting, including on AI. A joint working group is proposed to draw up initiatives within six months.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government-Huawei ICT cooperation memorandum of 2017</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[China's Digital Cooperation with Uganda and Rwanda](https://www.megatrends-afrika.de/10.18449/2026MTA-PB57/)** — Megatrends Afrika (SWP), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+Hangwei Li: Uganda's China ties lean to surveillance, Rwanda's to modernisation; US$255.9m Exim loans to Uganda.
 
 </div>
 
