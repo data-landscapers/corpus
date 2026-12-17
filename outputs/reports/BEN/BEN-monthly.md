@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: BEN
-ledger_rows: 71
+ledger_rows: 72
 not_held: 5
-record: 39d469115cff
+record: 63c3c4f1fc8f
 ---
 
 # News, Nov – Dec 2026
@@ -484,7 +484,7 @@ NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G up
 
 **[Dématérialisation du transport routier : le Bénin généralise la lettre de voiture électronique](https://lanation.bj/messages/dematerialisation-du-transport-routier-le-benin-generalise-la-lettre-de-voiture-electronique)** — La Nation, 15 December 2026
 
-Benin extended the electronic waybill to all national and international road freight concerned from 14 December 2026. Its land transport agency says the change modernises an existing requirement. The next task is linking it with neighbouring countries' systems.
+Benin extended the electronic waybill to all national and international road freight concerned from 14 December 2026. A transport ministry adviser, Didier Yayi, said the change modernises an existing requirement. The next task is linking it with neighbouring countries' systems.
 
 </div>
 
@@ -1151,6 +1151,20 @@ The Association for the Development of Education in Africa has joined the Global
 **[Le Bénin mise sur la formation et l’innovation pour préparer l’avenir](https://www.24haubenin.info/?Le-Benin-mise-sur-la-formation-et-l-innovation-pour-preparer-l-avenir=)** — 24 Heures au Bénin, 14 December 2026
 
 Benin's president said in December 2026 that the country now has a ministry for artificial intelligence and an AI technical adviser in each ministry. He also cited a programme for six science-focused secondary schools.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SprintAI generative-AI training pilot for public servants</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin: Cent agents de l’État formés à l’intelligence artificielle](https://www.portailinfo.bj/2026/12/16/benin-cent-agents-de-letat-formes-a-lintelligence-artificielle/)** — PortailInfo, 16 December 2026
+
+100 civil servants in five-day generative AI pilot under UNDP-backed SprintAI; wider rollout to follow review.
 
 </div>
 
