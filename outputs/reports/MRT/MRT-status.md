@@ -1,12 +1,12 @@
 ---
 title: Mauritania: status report
-compiled: 2026-12-16
+compiled: 2026-12-17
 place: MRT
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-20
 intersections_read: 7
-sources_cited: 243
+sources_cited: 244
 sections_written: 39
 not_established: 1
 acquire_lines: 39
@@ -195,7 +195,7 @@ In January 2026 [the regulator issued formal notices to Mattel, Mauritel and Chi
 
 [Houwiyeti reached the public in January 2024](https://tech5.ai/mauritania-digital-id-undp-funding/), letting citizens sign in to government services by facial match against their stored eID over OpenID Connect. [ANRPTS had launched it in December 2023 for requests for identity and civil-status documents](http://anrpts.gov.mr/fr/houwiyeti). [It was built by the Swiss vendor TECH5 with the local firm SmartMS, and funded by UNDP](https://www.undp.org/blog/mauritania-pilots-digital-id-app). [It was designed for low-connectivity areas, with offline verification](https://www.undp.org/blog/mauritania-pilots-digital-id-app).
 
-[No dedicated digital-identity legislation had been enacted by 2024](https://www.undp.org/blog/mauritania-pilots-digital-id-app), and legislation for the digital ID was left to a future phase. [The card is one accepted proof among several for enrolling in public health insurance](https://www.procedures.gov.mr/fr/procedure/1292) (2023), and [since January 2025 the health insurance fund has verified insured persons biometrically against the register at all partner facilities](https://www.issa.int/fr/gp/285752). [It underpins tiered know-your-customer checks at financial institutions without being mandatory to open an account](https://policyaccelerator.uncdf.org/whats-new/mauritania-journey-financial-inclusion) (2022). [Refugees are registered by ANRPTS jointly with the UN refugee agency, and only that registration gives them a National Identification Number](https://reliefweb.int/attachments/27aa7361-d748-5184-88d9-e08e5879f4a2/Operational%20Update%20Q3%20-%20HEC%20-%20Revised.pdf) (2026). [In December 2024 more than 67% of refugees in Mbera camp held a number and 40% of those outside it](https://reliefweb.int/sites/default/files/attachments/09/41/0941f2e9-f87e-5e45-9075-6f5f21ca1819.pdf). [About 3% in the camp and none outside it held an identity card, physical card distribution having been suspended](https://reliefweb.int/sites/default/files/attachments/09/41/0941f2e9-f87e-5e45-9075-6f5f21ca1819.pdf) (May 2025).
+[No dedicated digital-identity legislation had been enacted by 2024](https://www.undp.org/blog/mauritania-pilots-digital-id-app), and legislation for the digital ID was left to a future phase. [The card is one accepted proof among several for enrolling in public health insurance](https://www.procedures.gov.mr/fr/procedure/1292) (2023), and [since January 2025 the health insurance fund has verified insured persons biometrically against the register at all partner facilities](https://www.issa.int/fr/gp/285752). [It underpins tiered know-your-customer checks at financial institutions without being mandatory to open an account](https://policyaccelerator.uncdf.org/whats-new/mauritania-journey-financial-inclusion) (2022). [Refugees are registered by ANRPTS jointly with the UN refugee agency, and only that registration gives them a National Identification Number](https://reliefweb.int/attachments/27aa7361-d748-5184-88d9-e08e5879f4a2/Operational%20Update%20Q3%20-%20HEC%20-%20Revised.pdf) (2026). [By the end of 2025, 125,861 refugees and asylum-seekers held a number; coverage stood at 68% overall and 75% in Mbera camp](https://www.unhcr.org/sites/default/files/2026-06/unhcr-annual-results-report-2025-mauritania.pdf). [About 3% in the camp and none outside it held an identity card, physical card distribution having been suspended](https://reliefweb.int/sites/default/files/attachments/09/41/0941f2e9-f87e-5e45-9075-6f5f21ca1819.pdf) (May 2025).
 
 ### Digital Payments and Fintech
 <!-- dpi.pay -->
