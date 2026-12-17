@@ -49,6 +49,8 @@ topic prefix not yet judged in either log, or a random `--n` of them for a pilot
 log, because a targeted draw would bend the published rate.
 
     python scripts/claim-audit.py sections dpi [--n 300]                 # same worksheets, readers and record
+    python scripts/claim-audit.py packets                                # unrepaired failures, a file a unit
+    python scripts/claim-audit.py repaired corpus-logs/claim-audit/repair/*.repairs.csv   # fill `repaired`
 
 **Failures are repaired the same night and their cause counted** (`cause`, `repaired` in the
 log). The cause vocabulary is `CAUSES` below.
@@ -343,7 +345,8 @@ def cmd_sample(a):
 
 
 def claim_id(c):
-    return hashlib.sha1((c["where"] + c["claim"]).encode()).hexdigest()[:10]
+    # the link is part of the claim: a sentence with two links is two claims, and shared one id until 2026-12-17
+    return hashlib.sha1((c["where"] + c["claim"] + c["url"]).encode()).hexdigest()[:10]
 
 
 def cmd_sections(a):
@@ -423,12 +426,14 @@ def cmd_record(a):
     LOG = SECTION_LOG if kinds == {True} else NIGHT_LOG
     rows = []
     for vf in a.files:
-        claims = {r["claim_id"]: r for r in csv.DictReader(open(vf.replace(".verdicts.csv", ".claims.csv"), encoding="utf-8"))}
+        claims = defaultdict(list)      # before 2026-12-17 a sentence's links shared an id: rows pair up in order
+        for r in csv.DictReader(open(vf.replace(".verdicts.csv", ".claims.csv"), encoding="utf-8")):
+            claims[r["claim_id"]].append(r)
         date = os.path.basename(vf)[:10]
         for v in csv.DictReader(open(vf, encoding="utf-8-sig")):
-            c = claims.get(v["claim_id"])
-            if not c:
+            if v["claim_id"] not in claims:
                 raise SystemExit(f"{vf}: {v['claim_id']} is not in the batch")
+            c = claims[v["claim_id"]].pop(0) if len(claims[v["claim_id"]]) > 1 else claims[v["claim_id"]][0]
             if v["verdict"] not in VERDICTS:
                 raise SystemExit(f"{vf}: {v['claim_id']} verdict {v['verdict']!r}")
             if v.get("cause") and v["cause"] not in CAUSES:
@@ -446,6 +451,47 @@ def cmd_record(a):
         wr.writeheader()
         wr.writerows(old + rows)
     print(f"recorded {len(rows)} claims to {os.path.relpath(LOG, REPO)}")
+
+
+REPAIR = os.path.join(OUT, "repair")
+
+
+def cmd_packets(a):
+    """A unit's section-check failures with no `repaired` yet, each with the held text it was judged on."""
+    src = {}
+    for f in glob.glob(os.path.join(OUT, "*.claims.csv")):
+        if SECTION_FILE.match(os.path.basename(f)):
+            src.update({r["claim_id"]: r for r in csv.DictReader(open(f, encoding="utf-8"))})
+    by = defaultdict(list)
+    for r in csv.DictReader(open(SECTION_LOG, encoding="utf-8")):
+        if r["verdict"] not in ("supported", "not judgeable") and not r["repaired"]:
+            by[r["where"][8:11]].append(r)
+    os.makedirs(REPAIR, exist_ok=True)
+    for unit, rows in sorted(by.items()):
+        w = [f"# {unit}: {len(rows)} flagged sentences", "", f"Report: `outputs/reports/{unit}/{unit}-status.md`", ""]
+        for r in rows:
+            c = src.get(r["claim_id"], {})
+            w += [f"## {r['claim_id']}  {r['where'].split(' ', 1)[1]}  {r['verdict']} ({r['cause']})", f"**Sentence:** {r['claim']}"]
+            if c.get("part"):
+                w.append(f"**The part this link is cited for:** {c['part']}")
+            w += [f"**Link:** {r['url']}", f"**Held text:** `{c.get('src', '')}`", f"**Reader:** {r['reason']}", ""]
+        io.open(os.path.join(REPAIR, unit + ".md"), "w", encoding="utf-8", newline="\n").write("\n".join(w))
+    print("  ".join(f"{u} {len(v)}" for u, v in sorted(by.items())), "| total", sum(map(len, by.values())))
+
+
+def cmd_repaired(a):
+    done = {}
+    for f in a.files:
+        done.update({r["claim_id"]: r["repaired"] for r in csv.DictReader(open(f, encoding="utf-8-sig"))})
+    rows = list(csv.DictReader(open(SECTION_LOG, encoding="utf-8")))
+    n = 0
+    for r in rows:
+        if r["claim_id"] in done and done[r["claim_id"]].strip():
+            r["repaired"] = " ".join(done.pop(r["claim_id"]).split()); n += 1
+    with open(SECTION_LOG, "w", encoding="utf-8", newline="") as fh:
+        wr = csv.DictWriter(fh, fieldnames=FIELDS, lineterminator="\n"); wr.writeheader(); wr.writerows(rows)
+    left = sum(1 for r in rows if r["verdict"] not in ("supported", "not judgeable") and not r["repaired"])
+    print(f"filled {n}; ids not in the log {sorted(done)[:10]}; failures still unrepaired {left}")
 
 
 def cmd_rate(a):
@@ -473,6 +519,8 @@ def main():
     t.add_argument("--seed", default=None); t.add_argument("--batch", type=int, default=50); t.add_argument("--date")
     r = sub.add_parser("record"); r.add_argument("files", nargs="+")
     r.add_argument("--replace", action="store_true", help="re-judged claims replace their line")
+    sub.add_parser("packets")
+    f = sub.add_parser("repaired"); f.add_argument("files", nargs="+")
     sub.add_parser("rate")
     b = sub.add_parser("brief"); b.add_argument("worksheet")
     a = ap.parse_args()
@@ -481,7 +529,7 @@ def main():
         return
     if a.cmd in ("sample", "sections") and a.seed is None:
         a.seed = a.date or dt.date.today().isoformat()
-    {"sample": cmd_sample, "sections": cmd_sections, "record": cmd_record, "rate": cmd_rate}[a.cmd](a)
+    {"sample": cmd_sample, "sections": cmd_sections, "record": cmd_record, "packets": cmd_packets, "repaired": cmd_repaired, "rate": cmd_rate}[a.cmd](a)
 
 
 if __name__ == "__main__":
