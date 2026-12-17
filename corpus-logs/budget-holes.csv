@@ -1,6 +1,7 @@
 iso3,fiscal_year,signal,subject,detail
 AGO,2024,document-uncited,2024-01-01-execucao-trimestral-iv-2024-companion,implementation-report; in the extract log
 AGO,2025,document-uncited,2025-01-01-execucao-trimestral-iv-2025-companion,implementation-report; in the extract log
+AGO,2026,document-uncited,2025-12-30-ago-lei-do-orcamento-geral-do-estado-para-2026,appropriation-act; in the extract log
 BDI,2024,year-thin,,29 lines against 74; by year 29/73/74
 BDI,2026,head-not-every-year,"MINISTERE DE L'ENVIRONNEMENT, DE L'AGRICULTURE ET DE L'ELEVAGE","held in 2024, 2025"
 BDI,2025,document-uncited,2025-07-01-bdi-2025-mfben-facturation-electronique,implementation-report; in the extract log
@@ -22,7 +23,7 @@ BEN,2024,head-not-every-year,037 - MINISTERE DU CADRE DE VIE ET DES TRANSPORTS C
 BEN,2025,head-not-every-year,037 - MINISTERE DU CADRE DE VIE ET DES TRANSPORTS CHARGE DU DEVELOPPEMENT DURABLE,held in 2026
 BEN,2024,head-not-every-year,"038 - MINISTERE DE L'ENERGIE, DE L'EAU ET DES MINES",held in 2026
 BEN,2025,head-not-every-year,"038 - MINISTERE DE L'ENERGIE, DE L'EAU ET DES MINES",held in 2026
-BEN,2024,document-uncited,2023-10-01-ben-dppd-2024-2026-ministere-du-numerique-et-de-la-digitalisation-035,mtef; not in the extract log
+BEN,2024,document-uncited,2023-10-01-ben-dppd-2024-2026-ministere-du-numerique-et-de-la-digitalisation-035,mtef; in the extract log
 BEN,2024,document-uncited,2023-10-04-ben-plf-2024-projet-loi-finances-companion,appropriation-act; in the extract log
 BEN,2024,document-uncited,2023-12-01-ben-dppd-2024-2026-ministere-de-la-sante-019,mtef; in the extract log
 BEN,2024,document-uncited,2023-12-20-ben-2024-apdp-014,budget-estimates; in the extract log
@@ -103,6 +104,8 @@ BEN,2026,document-uncited,2026-06-09-ben-plfr-2026-projet-loi-finances-rectifica
 BEN,2026,document-uncited,2026-06-09-ben-tableau-a-annexe-plfr-2026-companion,appropriation-act; in the extract log
 BEN,2026,document-uncited,2026-06-14-ben-liste-des-programmes-plfr-2026-companion,budget-estimates; in the extract log
 BEN,2026,document-uncited,2026-06-16-ben-rapex-au-31-mars-2026-companion,implementation-report; in the extract log
+BEN,2026,document-uncited,2026-06-24-ben-loi-2026-10-lfr-2026-texte,appropriation-act; in the extract log
+BEN,2026,document-uncited,2026-11-26-ben-rapport-dexecution-au-30-septembre-du-budget-de-letat-gestion-2026-companion,implementation-report; in the extract log
 BFA,2025,head-not-every-year,01 - Présidence du Faso,"held in 2024, 2026"
 BFA,2024,head-not-every-year,06 - Coneil National de Sécurité d'Etat,held in 2026
 BFA,2025,head-not-every-year,06 - Coneil National de Sécurité d'Etat,held in 2026
@@ -401,18 +404,18 @@ CMR,2025,head-not-every-year,07 MINISTERE DE L'ADMINISTRATION TERRITORIALE,held 
 CMR,2026,head-not-every-year,07 MINISTERE DE L'ADMINISTRATION TERRITORIALE,held in 2024
 CMR,2025,head-not-every-year,18 MINISTERE DE L'ENSEIGNEMENT SUPERIEUR,held in 2024
 CMR,2026,head-not-every-year,18 MINISTERE DE L'ENSEIGNEMENT SUPERIEUR,held in 2024
-CMR,2024,head-not-every-year,Plafonnement des taxes affectées aux organismes publics,"held in 2025, 2026"
+CMR,2024,head-not-every-year,Plafonnement des taxes affectées aux organismes publics,"held in 2025, 2026, 2027"
 CMR,2025,head-not-every-year,21 MINISTERE DU COMMERCE,held in 2024
 CMR,2026,head-not-every-year,21 MINISTERE DU COMMERCE,held in 2024
 CMR,2025,head-not-every-year,"22 MINISTERE DE L'ECONOMIE, DE LA PLANIFICATION ET DE L'AMENAGEMENT DU TERRITOIRE",held in 2024
 CMR,2026,head-not-every-year,"22 MINISTERE DE L'ECONOMIE, DE LA PLANIFICATION ET DE L'AMENAGEMENT DU TERRITOIRE",held in 2024
-CMR,2025,head-not-every-year,27 MINISTRE DE LA DECENTRALISATION ET DU DEVELOPPEMENT LOCAL,"held in 2024, 2026"
+CMR,2025,head-not-every-year,27 MINISTRE DE LA DECENTRALISATION ET DU DEVELOPPEMENT LOCAL,"held in 2024, 2026, 2027"
 CMR,2025,head-not-every-year,30 MINISTERE DE L'AGRICULTURE ET DU DEVELOPPEMENT RURAL,held in 2024
 CMR,2026,head-not-every-year,30 MINISTERE DE L'AGRICULTURE ET DU DEVELOPPEMENT RURAL,held in 2024
 CMR,2025,head-not-every-year,"31 MINISTERE DE L'ELEVAGE, DES PECHES ET DES INDUSTRIES ANIMALES",held in 2024
 CMR,2026,head-not-every-year,"31 MINISTERE DE L'ELEVAGE, DES PECHES ET DES INDUSTRIES ANIMALES",held in 2024
-CMR,2024,head-not-every-year,MINISTERE DU TRAVAIL ET DE LA SECURITE SOCIALE,held in 2026
-CMR,2025,head-not-every-year,MINISTERE DU TRAVAIL ET DE LA SECURITE SOCIALE,held in 2026
+CMR,2024,head-not-every-year,MINISTERE DU TRAVAIL ET DE LA SECURITE SOCIALE,"held in 2026, 2027"
+CMR,2025,head-not-every-year,MINISTERE DU TRAVAIL ET DE LA SECURITE SOCIALE,"held in 2026, 2027"
 CMR,2025,head-not-every-year,49 CONSEIL CONSTITUTIONNEL,held in 2024
 CMR,2026,head-not-every-year,49 CONSEIL CONSTITUTIONNEL,held in 2024
 CMR,2025,head-not-every-year,51 ELECTIONS CAMEROON,held in 2024
@@ -459,16 +462,25 @@ CMR,2026,document-uncited,2025-12-18-cmr-lf-2026-annexe-decentralisation-compani
 CMR,2026,document-uncited,2025-12-18-cmr-lf-2026-annexe-evolution-grands-projets-companion,budget-estimates; in the extract log
 CMR,2026,document-uncited,2025-12-18-cmr-lf-2026-depenses-par-section-et-dotation-companion,budget-estimates; in the extract log
 CMR,2026,document-uncited,2025-12-18-cmr-lf-2026-expose-des-motifs-companion,budget-estimates; in the extract log
-COD,2024,head-not-every-year,SÉNAT,"held in 2025, 2026"
-COD,2024,head-not-every-year,POUVOIR JUDICIAIRE,held in 2026
-COD,2025,head-not-every-year,POUVOIR JUDICIAIRE,held in 2026
-COD,2026,head-not-every-year,RECHERCHE SCIENTIFIQUE ET INNOVATION TECHNOLOGIQUE,"held in 2024, 2025"
-COD,2024,head-not-every-year,HYDROCARBURES,"held in 2025, 2026"
-COD,2025,head-not-every-year,AFFAIRES FONCIERES,"held in 2024, 2026"
-COD,2024,head-not-every-year,CULTURE ET ARTS,"held in 2025, 2026"
-COD,2024,head-not-every-year,JEUNESSE,held in 2026
-COD,2025,head-not-every-year,JEUNESSE,held in 2026
+COD,2024,head-not-every-year,ASSEMBLEE NATIONALE,held in 2027
+COD,2025,head-not-every-year,ASSEMBLEE NATIONALE,held in 2027
+COD,2026,head-not-every-year,ASSEMBLEE NATIONALE,held in 2027
+COD,2024,head-not-every-year,SÉNAT,"held in 2025, 2026, 2027"
+COD,2024,head-not-every-year,POUVOIR JUDICIAIRE,"held in 2026, 2027"
+COD,2025,head-not-every-year,POUVOIR JUDICIAIRE,"held in 2026, 2027"
+COD,2024,head-not-every-year,ANCIENS COMBATTANTS,held in 2027
+COD,2025,head-not-every-year,ANCIENS COMBATTANTS,held in 2027
+COD,2026,head-not-every-year,ANCIENS COMBATTANTS,held in 2027
+COD,2026,head-not-every-year,RECHERCHE SCIENTIFIQUE ET INNOVATION TECHNOLOGIQUE,"held in 2024, 2025, 2027"
+COD,2024,head-not-every-year,HYDROCARBURES,"held in 2025, 2026, 2027"
+COD,2025,head-not-every-year,AFFAIRES FONCIERES,"held in 2024, 2026, 2027"
+COD,2024,head-not-every-year,CULTURE ET ARTS,"held in 2025, 2026, 2027"
+COD,2024,head-not-every-year,JEUNESSE,"held in 2026, 2027"
+COD,2025,head-not-every-year,JEUNESSE,"held in 2026, 2027"
 COD,2026,head-not-every-year,PREVOYANCE SOCIALE,"held in 2024, 2025"
+COD,2024,head-not-every-year,COUR DES COMPTES,held in 2027
+COD,2025,head-not-every-year,COUR DES COMPTES,held in 2027
+COD,2026,head-not-every-year,COUR DES COMPTES,held in 2027
 COD,2024,document-uncited,2023-12-10-cod-2024-52,appropriation-act; in the extract log
 COD,2024,document-uncited,2023-12-10-cod-2024-71,appropriation-act; in the extract log
 COD,2024,document-uncited,2023-12-10-cod-lf-2024-vol1-recettes-companion,appropriation-act; in the extract log
@@ -491,19 +503,22 @@ COD,2026,document-uncited,2025-09-01-cod-plf-2026-doc6-developpement-titre-compa
 COD,2026,document-uncited,2025-09-01-cod-plf-2026-doc9-projets-annuels-performance-companion,budget-estimates; in the extract log
 COD,2026,document-uncited,2025-12-29-cod-2026-52,appropriation-act; in the extract log
 COD,2026,document-uncited,2025-12-29-cod-2026-71,appropriation-act; in the extract log
-COG,,country-thin,,10 lines; by year 2/4/4
-COG,2024,head-not-every-year,Comptes spéciaux du trésor,held in 2026
-COG,2025,head-not-every-year,Comptes spéciaux du trésor,held in 2026
+COG,,country-thin,,14 lines; by year 2/4/4
+COG,2024,head-not-every-year,Comptes spéciaux du trésor,"held in 2026, 2027"
+COG,2025,head-not-every-year,Comptes spéciaux du trésor,"held in 2026, 2027"
 COG,2024,head-not-every-year,Comptes spéciaux du trésor,held in 2025
 COG,2026,head-not-every-year,Comptes spéciaux du trésor,held in 2025
 COG,2025,head-not-every-year,Comptes spéciaux du trésor,held in 2024
 COG,2026,head-not-every-year,Comptes spéciaux du trésor,held in 2024
 COG,2024,head-not-every-year,Comptes spéciaux du trésor,held in 2025
 COG,2026,head-not-every-year,Comptes spéciaux du trésor,held in 2025
-COG,2024,head-not-every-year,Comptes spéciaux du trésor,held in 2026
-COG,2025,head-not-every-year,Comptes spéciaux du trésor,held in 2026
+COG,2024,head-not-every-year,"Postes, des télécommunications et de l'économie numérique",held in 2027
+COG,2025,head-not-every-year,"Postes, des télécommunications et de l'économie numérique",held in 2027
+COG,2026,head-not-every-year,"Postes, des télécommunications et de l'économie numérique",held in 2027
+COG,2024,head-not-every-year,Comptes spéciaux du trésor,"held in 2026, 2027"
+COG,2025,head-not-every-year,Comptes spéciaux du trésor,"held in 2026, 2027"
 COG,2024,head-not-every-year,"Postes, télécommunications et économie numérique","held in 2025, 2026"
-COG,2024,head-not-every-year,Comptes spéciaux du trésor,"held in 2025, 2026"
+COG,2024,head-not-every-year,Comptes spéciaux du trésor,"held in 2025, 2026, 2027"
 COG,2025,head-not-every-year,Comptes spéciaux du trésor,held in 2024
 COG,2026,head-not-every-year,Comptes spéciaux du trésor,held in 2024
 COG,2024,document-uncited,2023-12-29-cog-2024-45,appropriation-act; in the extract log
@@ -627,6 +642,7 @@ CPV,2025,document-uncited,2025-06-30-cpv-alteracoes-orcamentais-junho-2025-compa
 CPV,2025,document-uncited,2025-07-31-cpv-alteracoes-orcamentais-julho-2025-companion,ifmis-extract; in the extract log
 CPV,2025,document-uncited,2025-08-31-cpv-alteracoes-orcamentais-agosto-2025-companion,ifmis-extract; in the extract log
 CPV,2025,document-uncited,2025-09-30-cpv-alteracoes-orcamentais-setembro-2025-companion,ifmis-extract; in the extract log
+CPV,2025,document-uncited,2025-09-30-cpv-roe-2026-companion,budget-estimates; in the extract log
 CPV,2025,document-uncited,2025-10-31-cpv-alteracoes-orcamentais-outubro-2025-companion,ifmis-extract; in the extract log
 CPV,2025,document-uncited,2025-11-30-cpv-alteracoes-orcamentais-novembro-2025-companion,ifmis-extract; in the extract log
 CPV,2025,document-uncited,2025-12-31-cpv-alteracoes-orcamentais-dezembro-2025-companion,ifmis-extract; in the extract log
@@ -635,9 +651,20 @@ CPV,2025,document-uncited,2026-02-12-cpv-relatorio-ipsas-demonstrativos-e-notas-
 CPV,2025,document-uncited,2026-02-13-cpv-conta-provisoria-iv-trimestre-2025-companion,implementation-report; in the extract log
 CPV,2025,document-uncited,2026-02-13-cpv-conta-provisoria-iv-trimestre-2025-source,implementation-report; in the extract log
 CPV,2025,document-uncited,2026-02-13-cpv-sintese-informativa-da-execucao-dezembro-2025-companion,implementation-report; in the extract log
-CPV,2025,document-uncited,2026-roe-2026-companion,budget-estimates; in the extract log
+CPV,2026,document-uncited,2025-05-01-cpv-apresentacao-diretrizes-oe-2026-companion,mtef; in the extract log
+CPV,2026,document-uncited,2025-05-01-cpv-directivas-oe-2026-companion,mtef; in the extract log
+CPV,2026,document-uncited,2025-09-27-cpv-oe-2026-mapa1-receitas-classificacao-economica-companion,budget-estimates; in the extract log
+CPV,2026,document-uncited,2025-09-27-cpv-oe-2026-mapa2-despesas-classificacao-economica-companion,budget-estimates; in the extract log
+CPV,2026,document-uncited,2025-09-27-cpv-oe-2026-mapa4-despesas-classificacao-funcional-companion,budget-estimates; in the extract log
+CPV,2026,document-uncited,2025-09-27-cpv-oe-2026-mapa5-16-receita-sfa-total-companion,budget-estimates; in the extract log
+CPV,2026,document-uncited,2025-09-27-cpv-oe-2026-mapa6-16-despesa-sfa-total-companion,budget-estimates; in the extract log
 CPV,2026,document-uncited,2025-09-27-oe-2026-mapa3-despesas-classificacao-organica-companion,budget-estimates; in the extract log
 CPV,2026,document-uncited,2025-09-27-oe-2026-mapa7-despesas-por-programa-companion,budget-estimates; in the extract log
+CPV,2026,document-uncited,2025-09-30-cpv-apresentacao-oe-2026-companion,budget-estimates; in the extract log
+CPV,2026,document-uncited,2025-09-30-cpv-declaracao-riscos-orcamentais-2026-companion,mtef; in the extract log
+CPV,2026,document-uncited,2025-09-30-cpv-justificacao-beneficios-fiscais-2026-companion,budget-estimates; in the extract log
+CPV,2026,document-uncited,2025-09-30-cpv-proposta-lei-oe-2026-companion,budget-estimates; in the extract log
+CPV,2026,document-uncited,2025-09-30-cpv-relatorio-despesas-climaticas-oe-2026-companion,budget-estimates; in the extract log
 CPV,2026,document-uncited,2025-12-31-cpv-2026-ciber-seguranca,appropriation-act; in the extract log
 CPV,2026,document-uncited,2025-12-31-cpv-2026-cv-plataforma-digital-e-inovacao,appropriation-act; in the extract log
 CPV,2026,document-uncited,2025-12-31-cpv-2026-fusi,appropriation-act; in the extract log
@@ -650,29 +677,17 @@ CPV,2026,document-uncited,2025-12-31-cpv-2026-sniac-tre,appropriation-act; in th
 CPV,2026,document-uncited,2025-12-31-cpv-lei-69-x-2025-orcamento-do-estado-2026-source,appropriation-act; in the extract log
 CPV,2026,document-uncited,2026-01-01-cpv-2026-nosi-protocolos,board-budget; in the extract log
 CPV,2026,document-uncited,2026-01-01-cpv-nosi-plano-atividades-orcamento-2026-source,board-budget; in the extract log
+CPV,2026,document-uncited,2026-01-01-cpv-orcamento-cidadao-2026-companion,budget-estimates; in the extract log
+CPV,2026,document-uncited,2026-01-31-cpv-alteracoes-orcamentais-janeiro-2026-companion,ifmis-extract; in the extract log
+CPV,2026,document-uncited,2026-02-28-cpv-alteracoes-orcamentais-fevereiro-2026-companion,ifmis-extract; in the extract log
+CPV,2026,document-uncited,2026-03-31-cpv-alteracoes-orcamentais-marco-2026-companion,ifmis-extract; in the extract log
+CPV,2026,document-uncited,2026-04-30-cpv-alteracoes-orcamentais-abril-2026-companion,ifmis-extract; in the extract log
 CPV,2026,document-uncited,2026-05-15-conta-provisoria-i-trimestre-2026-companion,implementation-report; in the extract log
 CPV,2026,document-uncited,2026-05-15-cpv-conta-provisoria-i-trimestre-2026-source,implementation-report; in the extract log
 CPV,2026,document-uncited,2026-05-15-relatorio-ipsas-i-trimestre-2026-companion,implementation-report; in the extract log
+CPV,2026,document-uncited,2026-05-31-cpv-alteracoes-orcamentais-maio-2026-companion,ifmis-extract; in the extract log
 CPV,2026,document-uncited,2026-05-31-sintese-informativa-execucao-maio-2026-companion,implementation-report; in the extract log
-CPV,2026,document-uncited,2026-alteracoes-orcamentais-abril-2026-companion,ifmis-extract; in the extract log
-CPV,2026,document-uncited,2026-alteracoes-orcamentais-fevereiro-2026-companion,ifmis-extract; in the extract log
-CPV,2026,document-uncited,2026-alteracoes-orcamentais-janeiro-2026-companion,ifmis-extract; in the extract log
-CPV,2026,document-uncited,2026-alteracoes-orcamentais-junho-2026-companion,ifmis-extract; in the extract log
-CPV,2026,document-uncited,2026-alteracoes-orcamentais-maio-2026-companion,ifmis-extract; in the extract log
-CPV,2026,document-uncited,2026-alteracoes-orcamentais-marco-2026-companion,ifmis-extract; in the extract log
-CPV,2026,document-uncited,2026-apresentacao-diretrizes-oe-2026-companion,mtef; in the extract log
-CPV,2026,document-uncited,2026-apresentacao-oe-2026-companion,budget-estimates; in the extract log
-CPV,2026,document-uncited,2026-declaracao-riscos-orcamentais-2026-companion,mtef; in the extract log
-CPV,2026,document-uncited,2026-directivas-oe-2026-companion,mtef; in the extract log
-CPV,2026,document-uncited,2026-justificacao-beneficios-fiscais-2026-companion,budget-estimates; in the extract log
-CPV,2026,document-uncited,2026-oe-2026-mapa1-receitas-classificacao-economica-companion,budget-estimates; in the extract log
-CPV,2026,document-uncited,2026-oe-2026-mapa2-despesas-classificacao-economica-companion,budget-estimates; in the extract log
-CPV,2026,document-uncited,2026-oe-2026-mapa4-despesas-classificacao-funcional-companion,budget-estimates; in the extract log
-CPV,2026,document-uncited,2026-oe-2026-mapa5-16-receita-sfa-total-companion,budget-estimates; in the extract log
-CPV,2026,document-uncited,2026-oe-2026-mapa6-16-despesa-sfa-total-companion,budget-estimates; in the extract log
-CPV,2026,document-uncited,2026-orcamento-cidadao-2026-companion,budget-estimates; in the extract log
-CPV,2026,document-uncited,2026-proposta-lei-oe-2026-companion,budget-estimates; in the extract log
-CPV,2026,document-uncited,2026-relatorio-despesas-climaticas-oe-2026-companion,budget-estimates; in the extract log
+CPV,2026,document-uncited,2026-06-30-cpv-alteracoes-orcamentais-junho-2026-companion,ifmis-extract; in the extract log
 DJI,,country-thin,,5 lines; by year 2/2/1
 DJI,2026,head-not-every-year,Présidence de la République,"held in 2024, 2025"
 DJI,2024,document-uncited,2024-01-30-dji-lfi-2024-loi-64-an-23-companion,appropriation-act; in the extract log
@@ -905,6 +920,7 @@ GHA,2026,document-uncited,2026-01-01-gha-pbb-2026-nmc-companion,budget-estimates
 GHA,2026,document-uncited,2026-01-01-gha-pbb-2026-osp-companion,budget-estimates; in the extract log
 GHA,2026,document-uncited,2026-01-01-gha-pbb-2026-psc-companion,budget-estimates; in the extract log
 GHA,2026,document-uncited,2026-01-01-gha-pbb-2026-rtc-companion,budget-estimates; in the extract log
+GHA,2026,document-uncited,2026-01-14-gha-2026-budget-volume-ministry-026-communication-digital-technology-and-i,budget-estimates; in the extract log
 GHA,2026,document-uncited,2026-07-23-gha-mid-year-fiscal-policy-review-2026-companion,implementation-report; in the extract log
 GIN,2025,head-not-every-year,02 - PRIMATURE,held in 2024
 GIN,2026,head-not-every-year,02 - PRIMATURE,held in 2024
@@ -942,9 +958,9 @@ GIN,2026,document-uncited,2026-03-31-gin-lfi-2026-loi-l-2026-010-cnt-companion,a
 GIN,2026,document-uncited,2026-04-28-gin-circulaire-0705-execution-budget-2026-companion,executive-instrument; in the extract log
 GIN,2026,document-uncited,2026-06-05-gin-reb-t1-2026-companion,implementation-report; in the extract log
 GIN,2026,document-uncited,2026-10-22-gin-rapport-sur-lexecution-du-budget-de-letat-au-titre-premier-semestre-20-companion,implementation-report; in the extract log
-GMB,2024,head-not-every-year,20 - MINISTRY OF BASIC AND SECONDARY EDUCATION,"held in 2025, 2026"
-GMB,2024,head-not-every-year,"35 - MINISTRY OF PUBLIC SERV, ADMIN REFORMS & POLICY",held in 2026
-GMB,2025,head-not-every-year,"35 - MINISTRY OF PUBLIC SERV, ADMIN REFORMS & POLICY",held in 2026
+GMB,2024,head-not-every-year,20 - MINISTRY OF BASIC AND SECONDARY EDUCATION,"held in 2025, 2026, 2027"
+GMB,2024,head-not-every-year,"35 - MINISTRY OF PUBLIC SERV, ADMIN REFORMS & POLICY","held in 2026, 2027"
+GMB,2025,head-not-every-year,"35 - MINISTRY OF PUBLIC SERV, ADMIN REFORMS & POLICY","held in 2026, 2027"
 GMB,2024,document-uncited,2024-06-01-gmb-budget-performance-report-2024-01-companion,implementation-report; in the extract log
 GMB,2024,document-uncited,2024-06-01-gmb-budget-performance-report-2024-02-companion,implementation-report; in the extract log
 GMB,2024,document-uncited,2024-07-01-gmb-budget-performance-report-2024-04-companion,implementation-report; in the extract log
@@ -1064,6 +1080,7 @@ KEN,2024,document-uncited,2025-06-01-ken-2024-vote1024-ecitizen-services,budget-
 KEN,2024,document-uncited,2025-06-01-ken-development-supp-iii-fy2024-25-companion,budget-estimates; in the extract log
 KEN,2024,document-uncited,2025-06-01-ken-pbb-fy2024-25-supplementary-iii-companion,budget-estimates; in the extract log
 KEN,2024,document-uncited,2025-08-01-ken-cob-ng-birr-fy2024-25-companion,implementation-report; in the extract log
+KEN,2024,document-uncited,2025-08-01-ken-county-governments-budget-implementation-review-report-fy-2024-25,implementation-report; in the extract log
 KEN,2024,document-uncited,2026-05-01-ken-oag-summary-report-national-government-fy2024-25-companion,audited-accounts; in the extract log
 KEN,2025,document-uncited,2025-06-01-ken-2025-vote1024-ecitizen,budget-estimates; in the extract log
 KEN,2025,document-uncited,2025-06-01-ken-2025-vote1024-population-management,budget-estimates; in the extract log
@@ -1086,12 +1103,33 @@ KEN,2026,document-uncited,2026-06-01-ken-development-estimates-fy2026-27-vol1-d1
 KEN,2026,document-uncited,2026-06-01-ken-development-estimates-fy2026-27-vol3-d1092-1135-companion,budget-estimates; in the extract log
 KEN,2026,document-uncited,2026-06-01-ken-pbb-fy2026-27-companion,budget-estimates; in the extract log
 LBR,2026,head-not-every-year,107 CIVIL SERVICE AGENCY,"held in 2024, 2025"
+LBR,2024,head-not-every-year,111 MINISTRY OF FOREIGN AFFAIRS,held in 2027
+LBR,2025,head-not-every-year,111 MINISTRY OF FOREIGN AFFAIRS,held in 2027
+LBR,2026,head-not-every-year,111 MINISTRY OF FOREIGN AFFAIRS,held in 2027
+LBR,2024,head-not-every-year,119 CENTER FOR NATIONAL DOCUMENTS AND ARCHIVES,held in 2027
+LBR,2025,head-not-every-year,119 CENTER FOR NATIONAL DOCUMENTS AND ARCHIVES,held in 2027
+LBR,2026,head-not-every-year,119 CENTER FOR NATIONAL DOCUMENTS AND ARCHIVES,held in 2027
+LBR,2024,head-not-every-year,123 LIBERIA ANTI-CORRUPTION COMMISSION,held in 2027
+LBR,2025,head-not-every-year,123 LIBERIA ANTI-CORRUPTION COMMISSION,held in 2027
+LBR,2026,head-not-every-year,123 LIBERIA ANTI-CORRUPTION COMMISSION,held in 2027
 LBR,2024,head-not-every-year,129 - Liberia Land Authority,held in 2026
 LBR,2025,head-not-every-year,129 - Liberia Land Authority,held in 2026
-LBR,2024,head-not-every-year,144 - General Government Expenditure,held in 2026
-LBR,2025,head-not-every-year,144 - General Government Expenditure,held in 2026
+LBR,2024,head-not-every-year,144 - General Government Expenditure,"held in 2026, 2027"
+LBR,2025,head-not-every-year,144 - General Government Expenditure,"held in 2026, 2027"
 LBR,2024,head-not-every-year,201 - Judiciary,held in 2026
 LBR,2025,head-not-every-year,201 - Judiciary,held in 2026
+LBR,2024,head-not-every-year,202 MINISTRY OF JUSTICE,held in 2027
+LBR,2025,head-not-every-year,202 MINISTRY OF JUSTICE,held in 2027
+LBR,2026,head-not-every-year,202 MINISTRY OF JUSTICE,held in 2027
+LBR,2024,head-not-every-year,307 NATIONAL COMMISSION ON HIGHER EDUCATION,held in 2027
+LBR,2025,head-not-every-year,307 NATIONAL COMMISSION ON HIGHER EDUCATION,held in 2027
+LBR,2026,head-not-every-year,307 NATIONAL COMMISSION ON HIGHER EDUCATION,held in 2027
+LBR,2024,head-not-every-year,408 MINISTRY OF LABOUR,held in 2027
+LBR,2025,head-not-every-year,408 MINISTRY OF LABOUR,held in 2027
+LBR,2026,head-not-every-year,408 MINISTRY OF LABOUR,held in 2027
+LBR,2024,head-not-every-year,435 NATIONAL AIDS COMMISSION,held in 2027
+LBR,2025,head-not-every-year,435 NATIONAL AIDS COMMISSION,held in 2027
+LBR,2026,head-not-every-year,435 NATIONAL AIDS COMMISSION,held in 2027
 LBR,2024,document-uncited,2024-03-19-lbr-fy2024-draft-revenue-budget-companion,budget-estimates; in the extract log
 LBR,2024,document-uncited,2024-11-01-lbr-fiscal-outturn-q3-fy2024-companion,implementation-report; in the extract log
 LBR,2024,document-uncited,2025-05-20-lbr-annual-consolidated-financial-report-fy2024-companion,audited-accounts; in the extract log
@@ -1137,6 +1175,7 @@ LSO,2025,document-uncited,2026-05-15-lso-budget-performance-bulletin-2025-26-q4-
 LSO,2026,document-uncited,2025-09-30-lso-budget-strategy-paper-2026-27-companion,mtef; in the extract log
 LSO,2026,document-uncited,2026-03-31-lso-appropriation-act-2026-27-companion,appropriation-act; in the extract log
 LSO,2026,document-uncited,2026-07-31-lso-budget-performance-bulletin-2026-27-q1-companion,implementation-report; in the extract log
+LSO,2026,document-uncited,2026-11-18-lso-2026-2027-2nd-quarter-budget-execution-bulletin-companion,implementation-report; in the extract log
 MAR,2026,year-thin,,4 lines against 163; by year 163/145/4
 MAR,2026,head-not-every-year,CHAMBRE DES REPRESENTANTS,"held in 2024, 2025"
 MAR,2026,head-not-every-year,JURIDICTIONS FINANCIERES,"held in 2024, 2025"
@@ -1156,35 +1195,41 @@ MAR,2026,head-not-every-year,"MINISTERE DE L'INCLUSION ECONOMIQUE, DE LA PETITE 
 MAR,2026,head-not-every-year,HAUT COMMISSARIAT AU PLAN,"held in 2024, 2025"
 MAR,2026,head-not-every-year,"MINISTERE DE L'AMENAGEMENT DU TERRITOIRE NATIONAL, DE L'URBANISME, DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE","held in 2024, 2025"
 MAR,2026,head-not-every-year,"INSTANCE NATIONALE DE LA PROBITÉ, DE LA PRÉVENTION ET DE LA LUTTE CONTRE LA CORRUPTION","held in 2024, 2025"
+MAR,2024,document-uncited,2023-10-01-mar-plf-2024-projet-de-performance-transition-numerique,budget-estimates; in the extract log
+MAR,2024,document-uncited,2023-10-18-mar-plf-2024-rapport-etablissements-entreprises-publics,budget-estimates; in the extract log
 MAR,2024,document-uncited,2023-10-20-mar-plf-2024-rapport-comptes-speciaux-tresor-companion,budget-estimates; in the extract log
 MAR,2024,document-uncited,2025-01-20-mar-note-cloture-finances-publiques-2024-companion,implementation-report; in the extract log
 MAR,2024,document-uncited,2026-02-18-mar-projet-loi-reglement-04-26-lf-2024-companion,implementation-report; in the extract log
 MAR,2024,document-uncited,2026-07-08-mar-cour-des-comptes-rapport-execution-lf-2024-companion,audited-accounts; in the extract log
+MAR,2024,document-uncited,2026-11-01-mar-rapport-citoyen-execution-loi-de-finances-2024-companion,audited-accounts; in the extract log
 MAR,2025,document-uncited,2024-10-18-mar-plf-2025-rapport-comptes-speciaux-tresor-companion,budget-estimates; in the extract log
 MAR,2025,document-uncited,2024-11-19-mar-programmation-budgetaire-triennale-2025-2027-companion,mtef; in the extract log
 MAR,2025,document-uncited,2026-01-29-mar-tgr-rapport-annuel-execution-lf-2025-companion,implementation-report; in the extract log
 MAR,2026,document-uncited,2025-10-19-mar-plf-2026-rapport-comptes-speciaux-tresor-companion,budget-estimates; in the extract log
 MAR,2026,document-uncited,2025-11-10-mar-programmation-budgetaire-triennale-2026-2028-ar-companion,mtef; in the extract log
 MAR,2026,document-uncited,2026-05-12-mar-tgr-bulletin-statistiques-finances-publiques-avril-2026-companion,implementation-report; in the extract log
-MDG,2024,head-not-every-year,10 - MINISTERE CHARGE DE LA REFONDATION,held in 2026
-MDG,2025,head-not-every-year,10 - MINISTERE CHARGE DE LA REFONDATION,held in 2026
-MDG,2024,head-not-every-year,34 - MINISTERE DE L'INDUSTRIALISATION ET DU DEVELOPPEMENT DU SECTEUR PRIVE,held in 2026
-MDG,2025,head-not-every-year,34 - MINISTERE DE L'INDUSTRIALISATION ET DU DEVELOPPEMENT DU SECTEUR PRIVE,held in 2026
-MDG,2024,head-not-every-year,36 - MINISTERE DU COMMERCE ET DE LA CONSOMMATION,held in 2026
-MDG,2025,head-not-every-year,36 - MINISTERE DU COMMERCE ET DE LA CONSOMMATION,held in 2026
+MDG,2024,head-not-every-year,10 - MINISTERE CHARGE DE LA REFONDATION,"held in 2026, 2027"
+MDG,2025,head-not-every-year,10 - MINISTERE CHARGE DE LA REFONDATION,"held in 2026, 2027"
+MDG,2024,head-not-every-year,34 - MINISTERE DE L'INDUSTRIALISATION ET DU DEVELOPPEMENT DU SECTEUR PRIVE,"held in 2026, 2027"
+MDG,2025,head-not-every-year,34 - MINISTERE DE L'INDUSTRIALISATION ET DU DEVELOPPEMENT DU SECTEUR PRIVE,"held in 2026, 2027"
+MDG,2024,head-not-every-year,36 - MINISTERE DU COMMERCE ET DE LA CONSOMMATION,"held in 2026, 2027"
+MDG,2025,head-not-every-year,36 - MINISTERE DU COMMERCE ET DE LA CONSOMMATION,"held in 2026, 2027"
 MDG,2025,head-not-every-year,38 - MINISTERE DE L'ARTISANAT ET DES METIERS,held in 2024
 MDG,2026,head-not-every-year,38 - MINISTERE DE L'ARTISANAT ET DES METIERS,held in 2024
 MDG,2026,head-not-every-year,39 - MINISTERE DE L'INDUSTRIALISATION ET DU COMMERCE,"held in 2024, 2025"
-MDG,2024,head-not-every-year,41 - MINISTERE DE L'AGRICULTURE ET DE LA SOUVERAINETE ALIMENTAIRE,held in 2026
-MDG,2025,head-not-every-year,41 - MINISTERE DE L'AGRICULTURE ET DE LA SOUVERAINETE ALIMENTAIRE,held in 2026
-MDG,2024,head-not-every-year,42 - MINISTERE DE L'ELEVAGE,held in 2026
-MDG,2025,head-not-every-year,42 - MINISTERE DE L'ELEVAGE,held in 2026
+MDG,2024,head-not-every-year,41 - MINISTERE DE L'AGRICULTURE ET DE LA SOUVERAINETE ALIMENTAIRE,"held in 2026, 2027"
+MDG,2025,head-not-every-year,41 - MINISTERE DE L'AGRICULTURE ET DE LA SOUVERAINETE ALIMENTAIRE,"held in 2026, 2027"
+MDG,2024,head-not-every-year,42 - MINISTERE DE L'ELEVAGE,"held in 2026, 2027"
+MDG,2025,head-not-every-year,42 - MINISTERE DE L'ELEVAGE,"held in 2026, 2027"
 MDG,2024,head-not-every-year,45 - SECRÉTARIAT D'ÉTAT AUPRÈS DE LA PRÉSIDENCE DE LA RÉPUBLIQUE EN CHARGE DE LA SOUVERAINETÉ ALIMENTAIRE,held in 2025
 MDG,2026,head-not-every-year,45 - SECRÉTARIAT D'ÉTAT AUPRÈS DE LA PRÉSIDENCE DE LA RÉPUBLIQUE EN CHARGE DE LA SOUVERAINETÉ ALIMENTAIRE,held in 2025
 MDG,2026,head-not-every-year,64 - SECRETARIAT D'ETAT CHARGE DES NOUVELLES VILLES ET DE L'HABITAT AUPRES DE LA PRESIDENCE DE LA REPUBLIQUE,"held in 2024, 2025"
+MDG,2024,head-not-every-year,67 - MINISTERE DES TRANSPORTS ET DE LA METEOROLOGIE,held in 2027
+MDG,2025,head-not-every-year,67 - MINISTERE DES TRANSPORTS ET DE LA METEOROLOGIE,held in 2027
+MDG,2026,head-not-every-year,67 - MINISTERE DES TRANSPORTS ET DE LA METEOROLOGIE,held in 2027
 MDG,2026,head-not-every-year,68 - Ministère de l'Aménagement du Territoire et des Services Fonciers,"held in 2024, 2025"
-MDG,2024,head-not-every-year,69 - MINISTERE DE L'AMENAGEMENT DU TERRITOIRE ET DES SERVICES FONCIERS,held in 2026
-MDG,2025,head-not-every-year,69 - MINISTERE DE L'AMENAGEMENT DU TERRITOIRE ET DES SERVICES FONCIERS,held in 2026
+MDG,2024,head-not-every-year,69 - MINISTERE DE L'AMENAGEMENT DU TERRITOIRE ET DES SERVICES FONCIERS,"held in 2026, 2027"
+MDG,2025,head-not-every-year,69 - MINISTERE DE L'AMENAGEMENT DU TERRITOIRE ET DES SERVICES FONCIERS,"held in 2026, 2027"
 MDG,2024,document-uncited,2023-03-31-mdg-circulaire-n055-mef-portant-preparation-cdmt-2024-2026-decret-n2023-25-companion,executive-instrument; in the extract log
 MDG,2024,document-uncited,2023-12-01-mdg-lfi-2024-tome-1-livre-1-companion,budget-estimates; in the extract log
 MDG,2024,document-uncited,2023-12-01-mdg-lfi-2024-tome-1-livre-2-companion,budget-estimates; in the extract log
@@ -1216,28 +1261,31 @@ MDG,2026,document-uncited,2026-07-16-mdg-lfr-2026-tome-2-livre-2-companion,appro
 MDG,2026,document-uncited,2026-07-28-mdg-ceb-lfr-2026-companion,executive-instrument; in the extract log
 MLI,2024,year-thin,,36 lines against 103; by year 36/36/103
 MLI,2025,year-thin,,36 lines against 103; by year 36/36/103
-MLI,2024,head-not-every-year,180 - MINISTERE DES AFFAIRES ETRANGERES ET DE LA COOPERATION INTERNATIONALE,held in 2026
-MLI,2025,head-not-every-year,180 - MINISTERE DES AFFAIRES ETRANGERES ET DE LA COOPERATION INTERNATIONALE,held in 2026
-MLI,2024,head-not-every-year,185 - MINISTERE DES MALIENS ETABLIS A L'EXTERIEUR ET DE L'INTEGRATION AFRICAINE,"held in 2025, 2026"
-MLI,2024,head-not-every-year,190 - BUREAU DU VERIFICATEUR GENERAL,held in 2026
-MLI,2025,head-not-every-year,190 - BUREAU DU VERIFICATEUR GENERAL,held in 2026
+MLI,2024,head-not-every-year,180 - MINISTERE DES AFFAIRES ETRANGERES ET DE LA COOPERATION INTERNATIONALE,"held in 2026, 2027"
+MLI,2025,head-not-every-year,180 - MINISTERE DES AFFAIRES ETRANGERES ET DE LA COOPERATION INTERNATIONALE,"held in 2026, 2027"
+MLI,2024,head-not-every-year,185 - MINISTERE DES MALIENS ETABLIS A L'EXTERIEUR ET DE L'INTEGRATION AFRICAINE,"held in 2025, 2026, 2027"
+MLI,2024,head-not-every-year,190 - BUREAU DU VERIFICATEUR GENERAL,"held in 2026, 2027"
+MLI,2025,head-not-every-year,190 - BUREAU DU VERIFICATEUR GENERAL,"held in 2026, 2027"
 MLI,2024,head-not-every-year,223 - OFFICE CENTRAL DE LUTTE CONTRE L'ENRICHISSEMENT ILLICITE,held in 2026
 MLI,2025,head-not-every-year,223 - OFFICE CENTRAL DE LUTTE CONTRE L'ENRICHISSEMENT ILLICITE,held in 2026
 MLI,2024,head-not-every-year,"320 - MINISTERE DU TRAVAIL, DE LA FONCTION PUBLIQUE ET DU DIALOGUE SOCIAL",held in 2026
 MLI,2025,head-not-every-year,"320 - MINISTERE DU TRAVAIL, DE LA FONCTION PUBLIQUE ET DU DIALOGUE SOCIAL",held in 2026
-MLI,2024,head-not-every-year,"323 - MINISTERE DE L'ENTREPRENARIAT NATIONAL, DE L'EMPLOI ET DE LA FORMATION PROFESSIONNELLE",held in 2026
-MLI,2025,head-not-every-year,"323 - MINISTERE DE L'ENTREPRENARIAT NATIONAL, DE L'EMPLOI ET DE LA FORMATION PROFESSIONNELLE",held in 2026
-MLI,2024,head-not-every-year,346 - AUTORITE DE GESTION DES REPARATIONS EN FAVEUR DES VICTIMES DES CRISES AU MALI,held in 2026
-MLI,2025,head-not-every-year,346 - AUTORITE DE GESTION DES REPARATIONS EN FAVEUR DES VICTIMES DES CRISES AU MALI,held in 2026
-MLI,2024,head-not-every-year,380 - MINISTERE DE L'INDUSTRIE ET DU COMMERCE,held in 2026
-MLI,2025,head-not-every-year,380 - MINISTERE DE L'INDUSTRIE ET DU COMMERCE,held in 2026
+MLI,2024,head-not-every-year,"323 - MINISTERE DE L'ENTREPRENARIAT NATIONAL, DE L'EMPLOI ET DE LA FORMATION PROFESSIONNELLE","held in 2026, 2027"
+MLI,2025,head-not-every-year,"323 - MINISTERE DE L'ENTREPRENARIAT NATIONAL, DE L'EMPLOI ET DE LA FORMATION PROFESSIONNELLE","held in 2026, 2027"
+MLI,2024,head-not-every-year,328 - MINISTERE DE LA REFONDATION DE L'ETAT,held in 2027
+MLI,2025,head-not-every-year,328 - MINISTERE DE LA REFONDATION DE L'ETAT,held in 2027
+MLI,2026,head-not-every-year,328 - MINISTERE DE LA REFONDATION DE L'ETAT,held in 2027
+MLI,2024,head-not-every-year,346 - AUTORITE DE GESTION DES REPARATIONS EN FAVEUR DES VICTIMES DES CRISES AU MALI,"held in 2026, 2027"
+MLI,2025,head-not-every-year,346 - AUTORITE DE GESTION DES REPARATIONS EN FAVEUR DES VICTIMES DES CRISES AU MALI,"held in 2026, 2027"
+MLI,2024,head-not-every-year,380 - MINISTERE DE L'INDUSTRIE ET DU COMMERCE,"held in 2026, 2027"
+MLI,2025,head-not-every-year,380 - MINISTERE DE L'INDUSTRIE ET DU COMMERCE,"held in 2026, 2027"
 MLI,2026,head-not-every-year,412 - MINISTERE DE L'ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE SCIENTIFIQUE,"held in 2024, 2025"
-MLI,2024,head-not-every-year,"510 - MINISTERE DE L'ARTISANAT, DE LA CULTURE, DE L'INDUSTRIE HOTELIERERE ET DU TOURISME",held in 2026
-MLI,2025,head-not-every-year,"510 - MINISTERE DE L'ARTISANAT, DE LA CULTURE, DE L'INDUSTRIE HOTELIERERE ET DU TOURISME",held in 2026
+MLI,2024,head-not-every-year,"510 - MINISTERE DE L'ARTISANAT, DE LA CULTURE, DE L'INDUSTRIE HOTELIERERE ET DU TOURISME","held in 2026, 2027"
+MLI,2025,head-not-every-year,"510 - MINISTERE DE L'ARTISANAT, DE LA CULTURE, DE L'INDUSTRIE HOTELIERERE ET DU TOURISME","held in 2026, 2027"
 MLI,2024,head-not-every-year,614 - HAUT CONSEIL NAT. LUTTE CONTRE LE SIDA,held in 2026
 MLI,2025,head-not-every-year,614 - HAUT CONSEIL NAT. LUTTE CONTRE LE SIDA,held in 2026
-MLI,2024,head-not-every-year,640 - MINISTERE DE LA PROMOTION DE LA FEMME DE L'ENFANT ET DE LA FAMILLE,held in 2026
-MLI,2025,head-not-every-year,640 - MINISTERE DE LA PROMOTION DE LA FEMME DE L'ENFANT ET DE LA FAMILLE,held in 2026
+MLI,2024,head-not-every-year,640 - MINISTERE DE LA PROMOTION DE LA FEMME DE L'ENFANT ET DE LA FAMILLE,"held in 2026, 2027"
+MLI,2025,head-not-every-year,640 - MINISTERE DE LA PROMOTION DE LA FEMME DE L'ENFANT ET DE LA FAMILLE,"held in 2026, 2027"
 MLI,2025,head-not-every-year,"714 - MINISTERE DE L'ENVIRONNEMENT, DE L'ASSAINISSEMENT ET DU DEVELOPPEMENT DURABLE",held in 2024
 MLI,2026,head-not-every-year,"714 - MINISTERE DE L'ENVIRONNEMENT, DE L'ASSAINISSEMENT ET DU DEVELOPPEMENT DURABLE",held in 2024
 MLI,2024,document-uncited,2023-10-03-mli-plf-2024-annexe-dppd-pap-companion,budget-estimates; in the extract log
@@ -1325,18 +1373,21 @@ MOZ,2026,document-uncited,2026-07-01-moz-boletim-divida-publica-ii-trimestre-202
 MOZ,2026,document-uncited,2026-08-19-moz-bdpesoe-2026-i-semestre-companion,implementation-report; in the extract log
 MOZ,2026,document-uncited,2026-08-20-moz-mapa-i-receita-do-estado-1o-semestre-2026-companion,implementation-report; in the extract log
 MOZ,2026,document-uncited,2026-08-20-moz-mapa-iv-operacoes-financeiras-2026-1o-semestre-companion,implementation-report; in the extract log
-MRT,2024,head-not-every-year,"20 - MINISTÈRE DES DOMAINES, DU PATRIMOINE DE L'ETAT ET DE LA REFORME FONCIERE","held in 2025, 2026"
-MRT,2024,head-not-every-year,21 - MINISTÈRE DE L'ÉQUIPEMENT ET DES TRANSPORTS,"held in 2025, 2026"
+MRT,2024,head-not-every-year,"20 - MINISTÈRE DES DOMAINES, DU PATRIMOINE DE L'ETAT ET DE LA REFORME FONCIERE","held in 2025, 2026, 2027"
+MRT,2024,head-not-every-year,21 - MINISTÈRE DE L'ÉQUIPEMENT ET DES TRANSPORTS,"held in 2025, 2026, 2027"
 MRT,2025,head-not-every-year,23 - COMMISSION ÉLECTORALE NATIONALE INDÉPENDANTE,held in 2024
 MRT,2026,head-not-every-year,23 - COMMISSION ÉLECTORALE NATIONALE INDÉPENDANTE,held in 2024
 MRT,2025,head-not-every-year,"28 - MINISTÈRE DE L'EMPLOI, ET DE LA FORMATION PROFESSIONNELLE",held in 2024
 MRT,2026,head-not-every-year,"28 - MINISTÈRE DE L'EMPLOI, ET DE LA FORMATION PROFESSIONNELLE",held in 2024
 MRT,2025,head-not-every-year,32 - COUR SUPRÊME,held in 2024
 MRT,2026,head-not-every-year,32 - COUR SUPRÊME,held in 2024
-MRT,2024,head-not-every-year,"77 - MINISTÈRE DE L'ACTION SOCIALE, DE L'ENFANCE ET DE LA FAMILLE",held in 2026
-MRT,2025,head-not-every-year,"77 - MINISTÈRE DE L'ACTION SOCIALE, DE L'ENFANCE ET DE LA FAMILLE",held in 2026
+MRT,2024,head-not-every-year,"77 - MINISTÈRE DE L'ACTION SOCIALE, DE L'ENFANCE ET DE LA FAMILLE","held in 2026, 2027"
+MRT,2025,head-not-every-year,"77 - MINISTÈRE DE L'ACTION SOCIALE, DE L'ENFANCE ET DE LA FAMILLE","held in 2026, 2027"
 MRT,2024,head-not-every-year,78 - MINISTÈRE DE L'ENVIRONNEMENT ET DEVELOPPEMENT DURBLE,held in 2025
 MRT,2026,head-not-every-year,78 - MINISTÈRE DE L'ENVIRONNEMENT ET DEVELOPPEMENT DURBLE,held in 2025
+MRT,2024,head-not-every-year,95 - Autorité de Régulation de la Commande Publique(ARCOP),held in 2027
+MRT,2025,head-not-every-year,95 - Autorité de Régulation de la Commande Publique(ARCOP),held in 2027
+MRT,2026,head-not-every-year,95 - Autorité de Régulation de la Commande Publique(ARCOP),held in 2027
 MRT,2024,document-uncited,2023-08-01-mrt-dpbmt-2024-2026-companion,mtef; in the extract log
 MRT,2024,document-uncited,2023-10-01-mrt-bci-2024-companion,budget-estimates; in the extract log
 MRT,2024,document-uncited,2023-10-01-mrt-plfi-2024-companion,budget-estimates; in the extract log
@@ -1471,6 +1522,8 @@ MUS,2024,head-not-every-year,Statistics Mauritius,"held in 2025, 2026"
 MUS,2024,head-not-every-year,"Ministry of Tertiary Education, Science and Research","held in 2025, 2026"
 MUS,2024,head-not-every-year,Ministry of Tourism,"held in 2025, 2026"
 MUS,2024,head-not-every-year,Treasury,"held in 2025, 2026"
+MUS,2024,document-uncited,2024-06-01-mus-pbb-2024-25-vote-18-1-health-and-wellness,budget-estimates; in the extract log
+MUS,2024,document-uncited,2024-06-01-mus-pbb-2024-25-vote-9-social-integration-social-security,budget-estimates; in the extract log
 MUS,2024,document-uncited,2024-06-07-mus-psip-2024-25-to-2026-27-companion,mtef; in the extract log
 MUS,2024,document-uncited,2024-06-26-mus-appropriation-act-2024-25-companion,appropriation-act; in the extract log
 MUS,2024,document-uncited,2025-04-24-mus-supplementary-appropriation-2024-25-act-2025-companion,appropriation-act; in the extract log
@@ -1625,6 +1678,7 @@ RWA,2024,document-uncited,2025-08-01-rwa-budget-execution-programme-subprogramme
 RWA,2024,document-uncited,2026-01-01-rwa-oag-annual-audit-report-2025-companion,audited-accounts; in the extract log
 RWA,2025,document-uncited,2025-01-01-rwa-annex-ii-2-2025-2026-budget-by-institution-program-and-sub-program-companion,budget-estimates; in the extract log
 RWA,2025,document-uncited,2025-01-01-rwa-annex-ii-3-2025-2026-development-budget-by-agency-project-and-funding-type-companion,budget-estimates; in the extract log
+RWA,2025,document-uncited,2025-04-01-rwa-budget-framework-paper-2025-2026-2027-2028,mtef; in the extract log
 RWA,2025,document-uncited,2025-06-30-rwa-2025-01-19,appropriation-act; in the extract log
 RWA,2025,document-uncited,2025-06-30-rwa-2025-01-fp,appropriation-act; in the extract log
 RWA,2025,document-uncited,2025-06-30-rwa-2025-01-fq,appropriation-act; in the extract log
@@ -1654,7 +1708,6 @@ RWA,2026,document-uncited,2026-07-01-rwa-law-025-2026-state-finances-2026-27-com
 SDN,,no-country,,no budget file
 SEN,2024,year-thin,,2 lines against 25; by year 2/1/25
 SEN,2025,year-thin,,1 lines against 25; by year 2/1/25
-SEN,,country-thin,,28 lines; by year 2/1/25
 SEN,2024,head-not-every-year,"31 - Ministère de l'Intégration Africaine, des Affaires étrangères et des Sénégalais de l'Extérieur",held in 2026
 SEN,2025,head-not-every-year,"31 - Ministère de l'Intégration Africaine, des Affaires étrangères et des Sénégalais de l'Extérieur",held in 2026
 SEN,2025,head-not-every-year,33 Ministère de l'Intérieur et de la Sécurité publique,"held in 2024, 2026"
@@ -1727,8 +1780,8 @@ SLE,2025,head-not-every-year,105 - Ministry of Public Administration and Politic
 SLE,2026,head-not-every-year,105 - Ministry of Public Administration and Political Affairs,held in 2024
 SLE,2025,head-not-every-year,110 - Office Of The President,held in 2024
 SLE,2026,head-not-every-year,110 - Office Of The President,held in 2024
-SLE,2025,head-not-every-year,117 - Cabinet Secretariat,held in 2024
-SLE,2026,head-not-every-year,117 - Cabinet Secretariat,held in 2024
+SLE,2025,head-not-every-year,117 - Cabinet Secretariat,"held in 2024, 2027"
+SLE,2026,head-not-every-year,117 - Cabinet Secretariat,"held in 2024, 2027"
 SLE,2024,head-not-every-year,128 - Ministry Of Foreign Affairs And International,held in 2025
 SLE,2026,head-not-every-year,128 - Ministry Of Foreign Affairs And International,held in 2025
 SLE,2024,head-not-every-year,133 - Ministry of Information and Civic Education,held in 2025
@@ -1747,10 +1800,13 @@ SLE,2024,head-not-every-year,311 - Health Service Commission,held in 2025
 SLE,2026,head-not-every-year,311 - Health Service Commission,held in 2025
 SLE,2025,head-not-every-year,318 - Ministry of Environment and Climate Change,held in 2024
 SLE,2026,head-not-every-year,318 - Ministry of Environment and Climate Change,held in 2024
+SLE,2024,head-not-every-year,321 - Student's Loan Scheme Secretariat,held in 2027
+SLE,2025,head-not-every-year,321 - Student's Loan Scheme Secretariat,held in 2027
+SLE,2026,head-not-every-year,321 - Student's Loan Scheme Secretariat,held in 2027
 SLE,2025,head-not-every-year,402 - Ministry of Fisheries and Marine Resources,held in 2024
 SLE,2026,head-not-every-year,402 - Ministry of Fisheries and Marine Resources,held in 2024
-SLE,2024,head-not-every-year,"407 - Ministry of Employment, Labour and Social Security",held in 2025
-SLE,2026,head-not-every-year,"407 - Ministry of Employment, Labour and Social Security",held in 2025
+SLE,2024,head-not-every-year,"407 - Ministry of Employment, Labour and Social Security","held in 2025, 2027"
+SLE,2026,head-not-every-year,"407 - Ministry of Employment, Labour and Social Security","held in 2025, 2027"
 SLE,2025,head-not-every-year,408 - Ministry Of Works And Public Assets,held in 2024
 SLE,2026,head-not-every-year,408 - Ministry Of Works And Public Assets,held in 2024
 SLE,2026,head-not-every-year,409 - Ministry Of Trade And Industry,"held in 2024, 2025"
@@ -1779,14 +1835,15 @@ SLE,2026,document-uncited,2026-07-01-sle-supplementary-budget-speech-fy2026-comp
 SLE,2026,document-uncited,2026-08-01-sle-q2-2026-quarterly-fiscal-report-companion,implementation-report; in the extract log
 SOM,2024,year-thin,,4 lines against 13; by year 4/5/13
 SOM,2025,year-thin,,5 lines against 13; by year 4/5/13
-SOM,,country-thin,,22 lines; by year 4/5/13
 SOM,2024,document-uncited,2024-09-07-som-midyear-budget-performance-report-2024-companion,implementation-report; in the extract log
 SOM,2024,document-uncited,2025-11-15-som-oag-audited-annual-financial-statements-2024-companion,audited-accounts; in the extract log
 SOM,2024,document-uncited,2026-01-01-som-oag-compliance-audit-summary-2024-companion,audited-accounts; in the extract log
 SOM,2025,document-uncited,2025-09-06-som-mid-year-budget-performance-report-2025-companion,implementation-report; in the extract log
+SOM,2025,document-uncited,2025-11-01-som-warbixinta-fulinta-miisaaniyadda-bisha-september-2025,implementation-report; in the extract log
 SOM,2025,document-uncited,2026-03-31-som-end-year-budget-performance-report-2025-companion,implementation-report; in the extract log
 SOM,2025,document-uncited,2026-09-10-som-oag-summary-compliance-audit-report-2025-companion,audited-accounts; in the extract log
 SOM,2025,document-uncited,2026-09-15-som-oag-audited-annual-financial-statements-2025-companion,audited-accounts; in the extract log
+SOM,2026,document-uncited,2025-07-01-som-budget-strategy-for-fiscal-year-2026,mtef; in the extract log
 SOM,2026,document-uncited,2025-11-15-som-xeerka-qoondaha-miisaaniyadda-2026-bill-companion,budget-estimates; in the extract log
 SOM,2026,document-uncited,2026-07-30-som-mid-year-budget-performance-report-2026-companion,implementation-report; in the extract log
 SSD,2026,year-missing,,lines by year 20/16/0
@@ -1821,8 +1878,11 @@ SWZ,2024,document-uncited,2024-11-13-swz-mid-term-budget-review-2024-25-companio
 SWZ,2024,document-uncited,2025-04-01-swz-ministry-of-finance-annual-performance-report-2024-25-companion,implementation-report; in the extract log
 SYC,2025,head-not-every-year,010A000 : Seychelles Intelligence Service,held in 2024
 SYC,2026,head-not-every-year,010A000 : Seychelles Intelligence Service,held in 2024
-SYC,2025,head-not-every-year,031X000 : The Judiciary,held in 2024
-SYC,2026,head-not-every-year,031X000 : The Judiciary,held in 2024
+SYC,2024,head-not-every-year,020B000 : Seychelles Broadcasting Corporation,held in 2027
+SYC,2025,head-not-every-year,020B000 : Seychelles Broadcasting Corporation,held in 2027
+SYC,2026,head-not-every-year,020B000 : Seychelles Broadcasting Corporation,held in 2027
+SYC,2025,head-not-every-year,031X000 : The Judiciary,"held in 2024, 2027"
+SYC,2026,head-not-every-year,031X000 : The Judiciary,"held in 2024, 2027"
 SYC,2024,head-not-every-year,035X000 : Office of the Ombudsman,held in 2025
 SYC,2026,head-not-every-year,035X000 : Office of the Ombudsman,held in 2025
 SYC,2024,head-not-every-year,036X000 : Office of the Public Service Appeals Board,held in 2025
@@ -1834,23 +1894,38 @@ SYC,2026,head-not-every-year,040L000 : Financial Intelligence Unit,held in 2024
 SYC,2026,head-not-every-year,041X000 : Department of Finance,"held in 2024, 2025"
 SYC,2024,head-not-every-year,"061X000 : Department of Internal Security, Public Safety and Homeland Coordination",held in 2026
 SYC,2025,head-not-every-year,"061X000 : Department of Internal Security, Public Safety and Homeland Coordination",held in 2026
-SYC,2024,head-not-every-year,080X000 : Ministry of Education and Human Resource Development,held in 2026
-SYC,2025,head-not-every-year,080X000 : Ministry of Education and Human Resource Development,held in 2026
+SYC,2024,head-not-every-year,080X000 : Ministry of Education and Human Resource Development,"held in 2026, 2027"
+SYC,2025,head-not-every-year,080X000 : Ministry of Education and Human Resource Development,"held in 2026, 2027"
 SYC,2024,head-not-every-year,090A000 : Seychelles Infrastructure Agency,held in 2026
 SYC,2025,head-not-every-year,090A000 : Seychelles Infrastructure Agency,held in 2026
+SYC,2024,head-not-every-year,100X000 : Ministry of Local Government and Inner Islands,held in 2027
+SYC,2025,head-not-every-year,100X000 : Ministry of Local Government and Inner Islands,held in 2027
+SYC,2026,head-not-every-year,100X000 : Ministry of Local Government and Inner Islands,held in 2027
 SYC,2024,head-not-every-year,110A000 : Health Care Agency,held in 2025
 SYC,2026,head-not-every-year,110A000 : Health Care Agency,held in 2025
 SYC,2024,head-not-every-year,110D000 : Health Professionals Council,held in 2026
 SYC,2025,head-not-every-year,110D000 : Health Professionals Council,held in 2026
 SYC,2024,head-not-every-year,170C000 : Agency for Social Protection,held in 2026
 SYC,2025,head-not-every-year,170C000 : Agency for Social Protection,held in 2026
+SYC,2024,head-not-every-year,171X000 : Ministry of Employment and Human Resource Planning,held in 2027
+SYC,2025,head-not-every-year,171X000 : Ministry of Employment and Human Resource Planning,held in 2027
+SYC,2026,head-not-every-year,171X000 : Ministry of Employment and Human Resource Planning,held in 2027
 SYC,2024,head-not-every-year,180A000 : Enterprise Seychelles Agency,held in 2025
 SYC,2026,head-not-every-year,180A000 : Enterprise Seychelles Agency,held in 2025
 SYC,2025,head-not-every-year,180D000 : Seychelles Investment Board,held in 2024
 SYC,2026,head-not-every-year,180D000 : Seychelles Investment Board,held in 2024
-SYC,2024,head-not-every-year,180E000 : Seychelles Licensing Authority,"held in 2025, 2026"
+SYC,2024,head-not-every-year,180E000 : Seychelles Licensing Authority,"held in 2025, 2026, 2027"
 SYC,2025,head-not-every-year,"180X000 : Ministry of Investment, Entrepreneurship and Industry",held in 2024
 SYC,2026,head-not-every-year,"180X000 : Ministry of Investment, Entrepreneurship and Industry",held in 2024
+SYC,2024,head-not-every-year,Schedule head 42 : Postal Regulatory Agency,held in 2027
+SYC,2025,head-not-every-year,Schedule head 42 : Postal Regulatory Agency,held in 2027
+SYC,2026,head-not-every-year,Schedule head 42 : Postal Regulatory Agency,held in 2027
+SYC,2024,head-not-every-year,Schedule head 66 : Seychelles Tourism Board,held in 2027
+SYC,2025,head-not-every-year,Schedule head 66 : Seychelles Tourism Board,held in 2027
+SYC,2026,head-not-every-year,Schedule head 66 : Seychelles Tourism Board,held in 2027
+SYC,2024,head-not-every-year,Schedule head 74 : Careers and Further Education Agency,held in 2027
+SYC,2025,head-not-every-year,Schedule head 74 : Careers and Further Education Agency,held in 2027
+SYC,2026,head-not-every-year,Schedule head 74 : Careers and Further Education Agency,held in 2027
 SYC,2024,document-uncited,2023-11-03-syc-budget-assumptions-objectives-2024-part-1-companion,mtef; in the extract log
 SYC,2024,document-uncited,2023-12-06-syc-appropriation-act-2024-companion,appropriation-act; in the extract log
 SYC,2024,document-uncited,2024-08-01-syc-myefo-2024-companion,implementation-report; in the extract log
@@ -1960,6 +2035,7 @@ TZA,2025,document-uncited,2026-01-05-tza-ber-q1-2025-26-companion,implementation
 TZA,2025,document-uncited,2026-03-01-tza-mid-year-budget-review-2025-26-companion,implementation-report; in the extract log
 TZA,2025,document-uncited,2026-03-31-tza-ber-q2-2025-26-companion,implementation-report; in the extract log
 TZA,2025,document-uncited,2026-06-17-tza-ber-q3-2025-26-companion,implementation-report; in the extract log
+TZA,2025,document-uncited,2026-11-17-tza-17-nov-2026-the-budget-execution-report-for-the-financial-year-2025-26-companion,implementation-report; in the extract log
 TZA,2026,document-uncited,2026-05-01-tza-plan-budget-guideline-2026-27-2028-29-companion,mtef; in the extract log
 TZA,2026,document-uncited,2026-06-30-tza-appropriation-act-2026,appropriation-act; in the extract log
 TZA,2026,document-uncited,2026-07-30-tza-vol-i-revenue-estimates-2026-27-as-passed-companion,budget-estimates; in the extract log
@@ -2014,7 +2090,9 @@ UGA,2024,document-uncited,2024-07-05-uga-appropriation-act-2024-companion,approp
 UGA,2024,document-uncited,2025-02-01-uga-semi-annual-budget-performance-report-2024-25-companion,implementation-report; in the extract log
 UGA,2024,document-uncited,2025-10-21-uga-annual-budget-performance-report-2024-25-companion,implementation-report; in the extract log
 UGA,2024,document-uncited,2026-01-29-uga-oag-annual-report-fy2024-25-consolidated-findings-companion,audited-accounts; in the extract log
+UGA,2025,document-uncited,2024-01-01-uga-vote-budget-framework-paper-fy2025-26-vote-020-ministry-of-ict-and-nat,mtef; in the extract log
 UGA,2025,document-uncited,2026-02-27-uga-semi-annual-budget-performance-report-2025-26-companion,implementation-report; in the extract log
+UGA,2026,document-uncited,2025-01-01-uga-vote-budget-framework-paper-fy2026-27-vote-020-ministry-of-ict-and-nat,mtef; in the extract log
 ZAF,2024,head-not-every-year,Vote 18: Health,held in 2026
 ZAF,2025,head-not-every-year,Vote 18: Health,held in 2026
 ZAF,2024,head-not-every-year,Vote 19: Social Development,held in 2026
@@ -2047,6 +2125,7 @@ ZAF,2024,document-uncited,2025-10-01-zaf-dcdt-annual-report-2024-25-companion,au
 ZAF,2024,document-uncited,2025-10-07-zaf-portfolio-committee-report-dcdt-budget-performance-companion,implementation-report; in the extract log
 ZAF,2024,document-uncited,2026-01-30-zaf-consolidated-financial-information-for-the-year-ended-31-march-2025-companion,audited-accounts; in the extract log
 ZAF,2024,document-uncited,2026-01-30-zaf-rdp-annual-financial-statements-for-the-year-ended-31-march-2025-companion,audited-accounts; in the extract log
+ZAF,2025,document-uncited,2024-10-30-zaf-national-treasury-mtbps-2024,mtef; in the extract log
 ZAF,2025,document-uncited,2025-05-21-zaf-2025-vote-11-dpsa-egovernment,budget-estimates; in the extract log
 ZAF,2025,document-uncited,2025-05-21-zaf-2025-vote-14-statssa-business-modernisation,budget-estimates; in the extract log
 ZAF,2025,document-uncited,2025-05-21-zaf-2025-vote-14-statssa-ict,budget-estimates; in the extract log
@@ -2092,11 +2171,21 @@ ZAF,2026,document-uncited,2026-02-25-zaf-2026-vote-5-dha-identification-services
 ZAF,2026,document-uncited,2026-02-25-zaf-2026-vote-5-dha-transversal-it,budget-estimates; in the extract log
 ZAF,2026,document-uncited,2026-02-25-zaf-appropriation-bill-b4-2026-companion,appropriation-act; in the extract log
 ZAF,2026,document-uncited,2026-07-16-zaf-appropriation-act-10-2026-companion,appropriation-act; in the extract log
+ZAF,2026,document-uncited,2026-10-21-zaf-aene-2026-full-volume-companion,budget-estimates; in the extract log
 ZAF,2026,document-uncited,2026-10-21-zaf-national-treasury-mtbps-2026,mtef; in the extract log
-ZMB,2024,head-not-every-year,08 - Cabinet Office - Office of the President,held in 2026
-ZMB,2025,head-not-every-year,08 - Cabinet Office - Office of the President,held in 2026
-ZMB,2024,head-not-every-year,90 - Office of the President-lusaka Province,"held in 2025, 2026"
-ZMB,2024,head-not-every-year,93 - Office of the President-northern Province,"held in 2025, 2026"
+ZMB,2024,head-not-every-year,08 - Cabinet Office - Office of the President,"held in 2026, 2027"
+ZMB,2025,head-not-every-year,08 - Cabinet Office - Office of the President,"held in 2026, 2027"
+ZMB,2024,head-not-every-year,22 - Zambia Cyber Security Agency,held in 2027
+ZMB,2025,head-not-every-year,22 - Zambia Cyber Security Agency,held in 2027
+ZMB,2026,head-not-every-year,22 - Zambia Cyber Security Agency,held in 2027
+ZMB,2024,head-not-every-year,85 - Ministry of Lands,held in 2027
+ZMB,2025,head-not-every-year,85 - Ministry of Lands,held in 2027
+ZMB,2026,head-not-every-year,85 - Ministry of Lands,held in 2027
+ZMB,2024,head-not-every-year,89 - Ministry of Agriculture,held in 2027
+ZMB,2025,head-not-every-year,89 - Ministry of Agriculture,held in 2027
+ZMB,2026,head-not-every-year,89 - Ministry of Agriculture,held in 2027
+ZMB,2024,head-not-every-year,90 - Office of the President-lusaka Province,"held in 2025, 2026, 2027"
+ZMB,2024,head-not-every-year,93 - Office of the President-northern Province,"held in 2025, 2026, 2027"
 ZMB,2024,document-uncited,2023-12-22-zmb-appropriation-act-2023-act-29-companion,appropriation-act; in the extract log
 ZMB,2024,document-uncited,2024-01-01-zmb-mtbp-white-paper-2024-2026-companion,mtef; in the extract log
 ZMB,2024,document-uncited,2024-08-16-zmb-supplementary-appropriation-2024-act-9-companion,appropriation-act; in the extract log
