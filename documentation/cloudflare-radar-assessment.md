@@ -56,7 +56,7 @@ Three things a fetcher must do: store `meta.confidenceInfo.level` and drop anyth
 
 **Not from Radar alone.** In order:
 
-1. **Outages and shutdowns**, one row an event, built from our own sources. Radar is a finding aid, beside Access Now and Internet Society Pulse, and each row cites the report behind it.
+1. **Outages and shutdowns**, one row an event, built from our own sources and Access Now's yearly sheet. Radar is a finding aid, and each row cites the report behind it. `shutdown-data-sources.md` compares the publishers.
 2. **Connection quality by country and month**, from Measurement Lab's Monthly Stats: CC0, since 2009, downloadable. African sample sizes are unchecked.
 3. **Network shares**, only if Cloudflare agrees to CC BY.
 
