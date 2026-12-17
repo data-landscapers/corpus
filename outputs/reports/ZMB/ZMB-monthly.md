@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: ZMB
-ledger_rows: 59
+ledger_rows: 61
 not_held: 26
-record: 3011b0a2359c
+record: c7205381c64a
 ---
 
 # News, Nov – Dec 2026
@@ -598,6 +598,20 @@ Zambia's Zanaco and Hong Kong's RD Technologies signed a term sheet to explore s
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Six markets, thirty corridors on one Xend integration; wallet-to-wallet sends without agents or app switching.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -848,6 +862,20 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNESCO AI Readiness Assessment (RAM 2.0)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia Validates AI Readiness Report to Guide Next National Strategy](https://www.ecofinagency.com/news-digital/1612-61925-zambia-validates-ai-readiness-report-to-guide-next-national-strategy)** — Ecofin Agency, 16 December 2026
+
+UNESCO assessment across 11 policy areas; no binding AI law, National AI Council not yet set up.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -869,6 +897,14 @@ Zambia's Minister of Small and Medium Enterprise Development, Lackson Sichone, s
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">University of Zambia AI innovation pod (UNZA AI Unipod)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[timbuktoo Brings One of Africa's Three AI UniPods to Zambia](https://www.undp.org/zambia/news/timbuktoo-brings-one-africas-three-ai-unipods-zambia)** — UNDP Zambia, 15 December 2026
+
+UNDP places GPU computing at UNZA; Zambia National Service contracted for works; one of three AI UniPods in Africa.
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
