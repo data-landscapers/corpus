@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: CPV
-ledger_rows: 30
+ledger_rows: 31
 not_held: 21
-record: 41b49bf70ab3
+record: c22a105de74d
 ---
 
 # News, Nov – Dec 2026
@@ -327,6 +327,20 @@ The council of Sao Filipe, on Fogo island in Cabo Verde, scheduled a working ses
 **[Cabo Verde cria Banco do Tesouro para reforçar controlo dos recursos públicos](https://expressodasilhas.cv/economia/2026/12/07/cabo-verde-cria-banco-do-tesouro-para-reforcar-controlo-dos-recursos-publicos/105850)** — Expresso das Ilhas, 7 December 2026
 
 Cabo Verde's finance ministry launched the Treasury Bank System project on 7 December 2026, with financial support from UNDP. The centralised platform is to bring the bank accounts of ministries, state bodies and public enterprises under the Treasury. The Treasury director-general said it does not create a new bank.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Travessia justice-modernisation programme, Cabo Verde pilot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Brasil vai compartilhar experiências de modernização da Justiça com países de língua portuguesa](https://www.cnj.jus.br/brasil-vai-compartilhar-experiencias-de-modernizacao-da-justica-com-paises-de-lingua-portuguesa/)** — Conselho Nacional de Justiça (CNJ), 14 December 2026
+
+Travessia programme, 2027-2030: digital justice tools, AI and data protection; Cabo Verde is first pilot.
 
 </div>
 
