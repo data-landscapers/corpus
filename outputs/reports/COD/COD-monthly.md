@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: COD
-ledger_rows: 57
+ledger_rows: 59
 not_held: 6
-record: 450e9e18866b
+record: 0e55193a145b
 ---
 
 # News, Nov – Dec 2026
@@ -319,6 +319,20 @@ The Democratic Republic of the Congo's digital economy minister sought financing
 **[Économie numérique : Augustin Kibassa Maliba lance les travaux du Comité national de pilotage du réseau de diffusion de contenus publics (CNP-CDN)](https://www.economienumerique.gouv.cd/news-en-details/eyJpdiI6ImdLVjZrWnZ3OHhUL3ZOSmFJMEhSL3c9PSIsInZhbHVlIjoibHZJUmxKL2ppeFU0b3piTWN4UFlnQT09IiwibWFjIjoiNmZmNDIyMWQ0ZmM1ZjNiNmEyNGNiYzEyZTVmMDU0YzRiZmQ3NDU2ZTRhZWI5M2IxYjNkZjc5MDQ0N2UyZGY5MCIsInRhZyI6IiJ9)** — Ministère de l’Économie numérique (RDC), 10 December 2026
 
 DR Congo's digital economy minister installed a steering committee for a national public content delivery network on 10 December 2026. Working groups are to produce an infrastructure audit, a governance scheme, a budget estimate and a roadmap.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Djoliba terrestrial fibre network extension</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Orange multiplie par six la capacité de son réseau terrestre Djoliba pour renforcer la connectivité en Afrique de l'Ouest](https://newsroom.orange.com/orange-multiplie-par-six-la-capacite-de-son-reseau-terrestre-djoliba-pour-renforcer-la-connectivite-en-afrique-de-louest/?lang=fra)** — Orange, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Orange adds 2 Tbit/s to its Djoliba terrestrial fibre network; Guinea-Bissau, Sierra Leone and DRC due in 2027.
 
 </div>
 
@@ -817,6 +831,28 @@ At a tax reform round table in Kinshasa on 1 December 2026, the DR Congo finance
 **[RDC : Les mesures du gouvernement pour la réforme du système fiscal](https://www.deskeco.com/2026/12/04/rdc-les-mesures-du-gouvernement-pour-la-reforme-du-systeme-fiscal)** — DeskEco, 4 December 2026
 
 Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Assembly digitisation programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Assemblée nationale : Aimé Boji engage l’Assemblée nationale sur la voie du « zéro papier » à l’horizon 2030](https://actualite.cd/2026/12/16/assemblee-nationale-aime-boji-engage-lassemblee-nationale-sur-la-voie-du-zero-papier)** — Actualite.cd, 16 December 2026
+
+Paperless by 2030; 780 of 1,000 laptops handed to MPs; Plenum platform demo; World Bank and AFD co-finance.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : l’Assemblée nationale reçoit 780 ordinateurs pour accélérer sa transformation numérique à l’horizon 2030](https://acp.cd/nation/rdc-lassemblee-nationale-recoit-780-ordinateurs-pour-accelerer-sa-transformation-numerique-a-lhorizon-2030/)** — Agence Congolaise de Presse (ACP), 16 December 2026
+
+National Assembly gets 780 of 1,000 computers and Plenum platform; paperless target set for 2030.
 
 </div>
 
