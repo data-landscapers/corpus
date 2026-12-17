@@ -1,11 +1,11 @@
 ---
 title: Seychelles — News, Nov – Dec 2026
-compiled: 2026-12-12
-period: 2026-11-01 to 2026-12-12
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: SYC
-ledger_rows: 17
+ledger_rows: 18
 not_held: 6
-record: cd7aa497b1e9
+record: 2734c839f7d2
 ---
 
 # News, Nov – Dec 2026
@@ -329,8 +329,26 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Annual and quarterly national accounts (statistics bureau)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EOI - Seychelles - Resident Advisor in National Accounts - Governance Project](https://www.afdb.org/en/documents/eoi-seychelles-resident-advisor-national-accounts-99448)** — African Development Bank, 16 December 2026
+
+AfDB seeks a resident national accounts adviser for Seychelles to build in-house GDP compilation capacity.
+
+</div>
+
+</div>
 
 ### Geospatial data
 
