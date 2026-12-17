@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: MAR
-ledger_rows: 83
+ledger_rows: 92
 not_held: 13
-record: 0cf88af99af0
+record: c0170cbd0082
 ---
 
 # News, Nov – Dec 2026
@@ -111,6 +111,28 @@ Morocco's Court of Accounts recommended completing the telecommunications strate
 **[اختلالات نظم المعلومات في مؤسسات عمومية تحت "رادار قضاة الحسابات"](https://www.hespress.com/%d8%a7%d8%ae%d8%aa%d9%84%d8%a7%d9%84%d8%a7%d8%aa-%d9%86%d8%b8%d9%85-%d8%a7%d9%84%d9%85%d8%b9%d9%84%d9%88%d9%85%d8%a7%d8%aa-%d9%81%d9%8a-%d9%85%d8%a4%d8%b3%d8%b3%d8%a7%d8%aa-%d8%b9%d9%85%d9%88%d9%85-1853381.html)** — Hespress, 10 December 2026
 
 Morocco's Court of Audit reported material gaps in information-system governance and security at six public bodies in its 2025-2026 annual report. They included no designated security officers and no recovery plans.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Consultation on AI and digital jobs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Monsieur Ahmed Rahhou a pris part à l’édition 2026 de « Innovate with Data »](https://mmsp.gov.ma/fr/actualites/monsieur-ahmed-rahhou-pris-part-%C3%A0-l%E2%80%99%C3%A9dition-2026-de-%C2%AB-innovate-data-%C2%BB-le-rendez-vous-annuel-organis%C3%A9-par-dell-technologies-maroc)** — Ministère de la Transition numérique (mmsp.gov.ma), 15 December 2026
+
+Minister Rahhou tells 350 decision-makers Morocco means to design and produce AI, not only adopt it.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الذكاء الاصطناعي والسيادة الرقمية والأمن السيبراني في صلب ملتقى «Innovate with Data» بالدار البيضاء](https://tamghrabit360.com/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%88%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d9%88%d8%a7/)** — Tamghrabit360, 15 December 2026
+
+Casablanca Dell forum: AI and digital-jobs consultation due end-March 2027; fraud and phishing risks flagged.
 
 </div>
 
@@ -458,6 +480,20 @@ Assabah reported on 7 December 2026 that Morocco's National Social Support Agenc
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EBRD financing to Attawfiq Microfinance for women- and youth-led businesses</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EBRD boosts finance for entrepreneurs in Morocco](https://www.ebrd.com/home/news-and-events/news/2026/ebrd-boosts-finance-for-entrepreneurs-in-morocco.html)** — EBRD, 16 December 2026
+
+Up to EUR 40m in two facilities for women-led and youth-led firms, with EU-backed digitalisation grants.
+
+</div>
+
+</div>
+
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
@@ -577,6 +613,20 @@ Construction began on an AI computing campus at Nouaceur on 25 November 2026. Th
 **[Nexus Core Systems and Aleria Announce Strategic AI Partnership and Minimum 80 MW Offtake Plan in Morocco](https://presswire.com/release/nexus-core-systems-and-aleria-announce-strategic-ai-partnership-and-minimum-80-mw-offtake-plan-in-morocco/)** — Nexus Core Systems (PRESSWIRE), 9 December 2026
 
 Aleria has agreed to take at least 80 MW at Nexus Core Systems' planned AI facility in Nouaceur, near Casablanca. The companies announced the deal on 9 December 2026. The campus is planned at 160 MW, with grid connection agreements signed for 90 MW.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Offre Maroc Data Centers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Réunion du Comité stratégique dans le cadre de la mise en œuvre du Programme « Igoudar Numérique de Dakhla»](https://mmsp.gov.ma/fr/actualites/r%C3%A9union-du-comit%C3%A9-strat%C3%A9gique-dans-le-cadre-de-la-mise-en-%C5%93uvre-du-programme-%C2%AB-igoudar-num%C3%A9rique-de-dakhla%C2%BB-tigmia)** — Ministère de la Transition numérique (Maroc), 15 December 2026
+
+Strategy committee reviews 500 MW green data-centre study for Dakhla; a national Data Centres Offer to follow.
 
 </div>
 
@@ -723,6 +773,20 @@ Moroccan neighbourhood grocers are resisting electronic payment, Hespress report
 **[تعديلات ضريبية وجمركية واسعة ترسم ملامح الصيغة النهائية لقانون المالية](https://www.hespress.com/%d8%aa%d8%b9%d8%af%d9%8a%d9%84%d8%a7%d8%aa-%d8%b6%d8%b1%d9%8a%d8%a8%d9%8a%d8%a9-%d9%88%d8%ac%d9%85%d8%b1%d9%83%d9%8a%d8%a9-%d9%88%d8%a7%d8%b3%d8%b9%d8%a9-%d8%aa%d8%b1%d8%b3%d9%85-%d9%85%d9%84%d8%a7-1853201.html)** — Hespress, 11 December 2026
 
 Morocco's House of Representatives passed the 2027 finance bill on second reading. For certain small businesses, it halves the taxable base on the share of turnover paid electronically.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Saham Bank-Mastercard payments partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Partenariat stratégique : Saham Bank et Mastercard s’allient pour accélérer l’innovation dans les paiements](https://aujourdhui.ma/economie/partenariat-strategique-saham-bank-et-mastercard-sallient-pour-accelerer-linnovation-dans-les-paiements)** — Aujourd’hui Le Maroc, 15 December 2026
+
+Casablanca pact on new payment services, AI-assisted customer journeys and transaction security; no sum stated.
 
 </div>
 
@@ -1044,6 +1108,20 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MATAS air traffic-rights authorisation platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lancement de MATAS, une plateforme numérique dédiée à la dématérialisation des autorisations de droits de trafic aérien](https://maroc.ma/fr/actualites/lancement-de-matas-une-plateforme-num%C3%A9rique-dediee-la-dematerialisation-des-autorisations-de-droits-de)** — Maroc.ma, 14 December 2026
+
+MATAS, live since 1 Dec 2026, puts air traffic-rights applications, approvals and archiving online.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1296,6 +1374,20 @@ Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital ministry-Al Mada Foundation start-up partnership convention</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Monsieur Ahmed Rahhou a pris part à l’inauguration d’IMPACT M by Fondation Al Mada](https://mmsp.gov.ma/fr/actualites/monsieur-ahmed-rahhou-pris-part-%C3%A0-l%E2%80%99inauguration-d%E2%80%99impact-m-fondation-al-mada-une-nouvelle-plateforme-d%C3%A9di%C3%A9e-%C3%A0-l%E2%80%99accompagnement-et-%C3%A0-l%E2%80%99acc%C3%A9l%C3%A9ration-des-startups-marocaines)** — Ministère de la Transition numérique (mmsp.gov.ma), 15 December 2026
+
+Digital ministry and Al Mada Foundation sign startup-support agreement at IMPACT M launch in Casablanca.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -1402,6 +1494,20 @@ Al Akhawayn University launched a cybersecurity clinic initiative for Africa wit
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Morocco Luban Workshop (OFPPT and Tianjin College of Commerce)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cooperation fosters skills development](https://www.chinadaily.com.cn/a/202612/15/WS6b209026e4b03ebf851a23dc.html)** — China Daily, 15 December 2026
+
+Tianjin-OFPPT Luban Workshop made open-ended in Feb 2026; 46 Moroccans on degree track since 2023.
+
+</div>
+
+</div>
+
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -1475,10 +1581,42 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#open-data">Open data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistical system reform programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Allocution d’ouverture du Haut-Commissaire au Plan au Forum Data-Territoires](https://www.hcp.ma/Allocution-d-ouverture-de-Monsieur-le-Haut-Commissaire-au-Plan-a-l-occasion-du-Forum-Data-Territoires-La-donnee-au-coeur_a4383.html)** — Haut-Commissariat au Plan, 15 December 2026
+
+HCP chief sets 2026-2030 roadmap for regional statistics; data sharing and interoperability named as gaps.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Well-being measurement project (planning commission)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Allocution d’ouverture du Haut-Commissaire au Plan au Forum Data-Territoires](https://www.hcp.ma/Allocution-d-ouverture-de-Monsieur-le-Haut-Commissaire-au-Plan-a-l-occasion-du-Forum-Data-Territoires-La-donnee-au-coeur_a4383.html)** — Haut-Commissariat au Plan, 15 December 2026
+
+Summarised under [National statistics](#national-statistics).
+
+</div>
+
+</div>
 
 ### Open data
 
