@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: SLE
-ledger_rows: 45
+ledger_rows: 50
 not_held: 4
-record: 2ee57beae46b
+record: a8a93e99e9e9
 ---
 
 # News, Nov – Dec 2026
@@ -35,12 +35,30 @@ record: 2ee57beae46b
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 </nav>
+
+### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Investment Policy Review on investment in the digital economy (UNCTAD and the National Investment Board)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NIB and UNCTAD Advance Sierra Leone’s Digital Investment Agenda Through Policy Review and Capacity Building](https://nib.gov.sl/nib-and-unctad-advance-sierra-leones-digital-investment-agenda-through-policy-review-and-capacity-building/)** — National Investment Board, 15 December 2026
+
+Freetown workshops of 24–26 November 2026 under a 2026–2029 UN Development Account project.
+
+</div>
+
+</div>
 
 ### Legislation and regulation
 
@@ -229,6 +247,20 @@ The West Africa Integration and Investment Summit closed in Sierra Leone on 18 N
 **[Telecom Operators Seek NatCA’s Intervention Amid Rising Operational Costs](https://truthmedia.sl/telecom-operators-seek-natcas-intervention-amid-rising-operational-costs/)** — Truth Media, 8 December 2026
 
 Sierra Leone's telecom operators reportedly asked the regulator, NatCA, for a tariff adjustment more than four months ago and await a position. Rising costs include diesel, up from NLe25 a litre in February 2026 to NLe45.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Extension of the Orange Djoliba terrestrial fibre network to Sierra Leone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Orange multiplie par six la capacité de son réseau terrestre Djoliba pour renforcer la connectivité en Afrique de l'Ouest](https://newsroom.orange.com/orange-multiplie-par-six-la-capacite-de-son-reseau-terrestre-djoliba-pour-renforcer-la-connectivite-en-afrique-de-louest/?lang=fra)** — Orange, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Orange adds 2 Tbit/s to its Djoliba terrestrial fibre network; Guinea-Bissau, Sierra Leone and DRC due in 2027.
 
 </div>
 
@@ -622,6 +654,28 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online passport application service (Immigration Department)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africell, Immigration Department Partner to Decentralise Passport Services Across Sierra Leone](https://sierraloaded.sl/news/africell-immigration-department-partner-to/)** — Sierra Loaded, 16 December 2026
+
+Free internet at six to seven Africell sites for online immigration services; fully digital passports due 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone Immigration to Fully Digitalise Passport Applications by January 2027](https://sierraloaded.sl/news/sierra-leone-immigration-department-targets/)** — Sierra Loaded, 16 December 2026
+
+Deadline of 1 January 2027; biometric centres in Freetown, Bo, Kenema, Makeni and Port Loko.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -693,6 +747,20 @@ A FinTech Innovation Lab has been set up at Sierra Leone's University Innovation
 **[SALPOST and Felei TechCity Present Investment Proposals at WAIIS 2026 Pre-Summit](https://mocti.gov.sl/salpost-and-felei-techcity-present-investment-proposals-at-waiis-2026-pre-summit/)** — Sierra Leone Ministry of Communication, Technology and Innovation, 26 November 2026
 
 Sierra Leone's communications ministry presented two investment proposals at WAIIS on 15 November 2026. Felei TechCity Phase I seeks US$30 million for a 130-acre site in Bo. SALPOST seeks US$6.8 million for a 25-site network.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Young Africa Innovates 2.0, Sierra Leone component (UNDP, Mastercard Foundation)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP Sierra Leone reviews Young Africa Innovates 2.0 project to support 500 youth-led enterprises](https://www.techreviewafrica.com/news/8876/undp-sierra-leone-reviews-young-africa-innovates-2-0-project-to-support-500-youth-led-enterprises)** — Tech Review Africa, 16 December 2026
+
+Mastercard Foundation-funded; first-year targets 13,400 young people, 500 enterprises, 80% young women.
 
 </div>
 
@@ -792,6 +860,20 @@ Sierra Leone's science and innovation directorate launched Leh Wi Tok, a free si
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africell free connectivity and premises for online immigration services</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Africell, Immigration Department Partner to Decentralise Passport Services Across Sierra Leone](https://sierraloaded.sl/news/africell-immigration-department-partner-to/)** — Sierra Loaded, 16 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
@@ -879,6 +961,14 @@ The opposition All Peoples Congress census technical committee released a monito
 **[APC demands recovery plan over undercounting and missing field staff](https://sierraloaded.sl/news/apc-urges-urgent-recovery-plan-census-final/)** — Sierraloaded, 12 December 2026
 
 Sierra Leone's opposition APC has asked Statistics Sierra Leone for a funded plan to close gaps in the digital census, due to end on 18 December 2026. The party cites incomplete listing, faulty tablets and weak connectivity.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Statistics SL Chief Reports 97% Listing and 89% Enumeration Coverage as 2026 Census Enters Final Stretch](https://moice.gov.sl/statistics-sl-chief-reports-97-listing-and-89-enumeration-coverage-as-2026-census-enters-final-stretch/)** — Ministry of Information and Civic Education, 16 December 2026
+
+Offline tablet enumeration; US$19m funding gap reported; preliminary results due March 2027.
 
 </div>
 
