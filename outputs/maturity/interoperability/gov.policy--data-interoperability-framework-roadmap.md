@@ -23,9 +23,9 @@ The African Union's Digital Transformation Strategy asks for a framework, with i
 | 5 Mature | 1 |
 | 4 Operating | 3 |
 | 3 Established | 18 |
-| 2 Nascent | 18 |
+| 2 Nascent | 19 |
 | 1 Absent | 1 |
-| Unplaced | 5 |
+| Unplaced | 4 |
 | No evidence | 8 |
 
 ## Countries
@@ -222,6 +222,14 @@ The Gambia said in April 2026 that a national enterprise architecture framework 
 
 - The Ministry of Communications and Digital Economy told the UN CSTD that a national enterprise architecture framework led by GICTA is ensuring interoperability across government systems through open standards, shared services and national governance; the statement gives no adoption date, so the date is the document's published date (2026-04) ([source, 2026-04](https://unctad.org/system/files/non-official-document/ecn162026_s08_ai_gambia_en.pdf)).
 
+### Guinea: 2 Nascent
+
+Guinea's digital agency publishes interoperability rules and is hiring staff to apply a national framework; none is shown adopted.
+
+- ANDE's job call says the post will contribute to the national interoperability framework; the document does not say it is adopted ([source, 2026-12-15](https://ande.gov.gn/appel-a-candidatures-n-002-ande-drh-2026-chef-de-service-interoperabilite-h-f/)).
+- ANDE's job call says the post will apply the national interoperability framework; it does not say when or by whom it was adopted ([source, 2026-12-15](https://ande.gov.gn/appel-a-candidatures-n-008-ande-drh-2026-ingenieur-interoperabilite-et-x-road-h-f/)).
+- The national digital agency ANDE's Cadre et Référentiels page lists as one of four published state-information-system referentials the 'Normes Procédures Règles d'Interopérabilité des SI' at version 0.2.2, with no adopting decree cited; the page carries no date, so 2026 is taken from its copyright footer ([source, 2026](https://ande.gov.gn/cadre-et-referentiels/)).
+
 ### Lesotho: 2 Nascent
 
 Lesotho's finance minister in February 2025 and a consultancy in March 2026 said a government interoperability framework is being developed; adoption is not known.
@@ -304,12 +312,6 @@ Not established: No framework or draft is on record, and no source dated in the 
 ### Eritrea: Unplaced
 
 A 2022 index recorded no government interoperability framework in Eritrea; nothing dated since says whether one exists, so no stage is set.
-
-Not established: No framework or draft is on record, and no source dated in the last three years says the government has neither.
-
-### Guinea: Unplaced
-
-Guinea's digital agency lists interoperability rules at version 0.2.2, with no date and no adopting act, so no stage is set.
 
 Not established: No framework or draft is on record, and no source dated in the last three years says the government has neither.
 
