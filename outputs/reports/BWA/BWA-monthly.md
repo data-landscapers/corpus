@@ -1,11 +1,11 @@
 ---
 title: Botswana — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: BWA
-ledger_rows: 41
+ledger_rows: 44
 not_held: 4
-record: 4b3d92310e04
+record: 395f3a22ee2a
 ---
 
 # News, Nov – Dec 2026
@@ -302,6 +302,20 @@ Seriteq Business Solutions of Botswana has signed an agreement with Namibia's De
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Towns and villages connected to the national fibre backbone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Connecting Every Community: Bridging Botswana’s Digital Divide](https://www.thegazette.news/business-2/connecting-every-community-bridging-botswanas-digital-divide/)** — Botswana Gazette, 16 December 2026
+
+BoFiNet chief: 227 of 503 towns and villages on backbone; fibre footprint now nearly 14,000 km.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -512,6 +526,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google Pay on FNB Botswana cards</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FNB Launches Google Pay](https://www.thegazette.news/business-2/fnb-launches-google-pay/)** — Botswana Gazette, 16 December 2026
+
+Launched 23 November 2026 for FNB Botswana Visa debit, credit and business cards; no extra wallet fee.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -591,6 +619,20 @@ Botswana's minerals ministry is refusing to pay P28.9 million claimed for a nati
 **[LEA, CEDA launch single digital portal to unlock 10,000 jobs for struggling SMMEs](https://www.sundaystandard.info/lea-ceda-launch-single-digital-portal-to-unlock-10000-jobs-for-struggling-smmes/)** — Sunday Standard, 30 November 2026
 
 Botswana's LEA and CEDA agreed a three-year pact and a joint digital one-stop portal for citizen-owned small, medium and micro enterprises, reported on 30 November 2026. One shared digital profile is to replace separate applications. The target is 10,000 jobs by 2029.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Water Utilities Corporation SCADA control of the North-South Carrier</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Botswana’s Tech-Driven Water Command Network Draws Regional Interest - Agribusiness Botswana](https://agribusinessbotswana.com/botswanas-tech-driven-water-command-network-draws-regional-interest/)** — Agribusiness Botswana, 15 December 2026
+
+SCADA control of 450 km North-South Carrier; closed fibre network; 20m+ litres lost per isolation incident.
 
 </div>
 
