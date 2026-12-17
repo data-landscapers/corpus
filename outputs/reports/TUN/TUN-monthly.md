@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: TUN
-ledger_rows: 69
+ledger_rows: 72
 not_held: 4
-record: 2c94bf2fd719
+record: e15cabc278b6
 ---
 
 # News, Nov – Dec 2026
@@ -164,6 +164,20 @@ Libya's communications authority joined senior officials' talks in Tunis before 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Carthage Charter on digital health (AICTO)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[م.ع المنظّمة العربيّة لتكنولوجيّات الاتصال والمعلومات: ضرورة اعتماد إطار لحماية البيانات العربية](https://www.radionationale.tn/article/6b2265eeda2f5e5f98c4f6be/%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%A5%D8%B7%D8%A7%D8%B1-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D9%82%D9%85%D8%A9-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%81%D9%8A_%D9%85%D8%A7%D8%B1%D8%B3_%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84)** — Radio Nationale Tunisienne, 16 December 2026
+
+AICTO chief seeks Arab data-protection framework; Tunis to host March 2027 digital health summit and Carthage charter.
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -299,6 +313,20 @@ Tunisia had 456,224 fixed-wireless access subscriptions in October 2026, against
 **[Les abonnements à l'internet fixe 5G en hausse de 183,4 %](https://www.mosaiquefm.net/fr/national-tunisie/1539586/les-abonnements-a-l-internet-fixe-5g-en-hausse-de-183-4)** — Mosaique FM, 7 December 2026
 
 Tunisia had 456,224 5G fixed wireless subscriptions at the end of October 2026, up 183.4% from 160,967 a year earlier, according to the regulator, INT. The total was 9,425 in February 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecommunications sector observatory series</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مدير قواعد البيانات بهيئة الاتصالات: 93 % نسبة النفاذ إلى الأنترنات الجوالة](https://www.radionationale.tn/article/6b1fa13cda2f5e5f98425eb1/%D9%85%D8%AF%D9%8A%D8%B1-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A8%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-93--%D9%86%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D9%86%D9%81%D8%A7%D8%B0-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%86%D8%AA%D8%B1%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D9%84%D8%A9-%D9%88526-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A9)** — Radio Nationale Tunisienne, 14 December 2026
+
+93% mobile and 52.6% fixed internet penetration; 2026 survey puts use at 85.9%; 5G users average 361 GB a month.
 
 </div>
 
@@ -1069,6 +1097,20 @@ The World Bank's Global Findex series shows that 26.6% of Tunisian women aged 15
 **[Bancarisation en Tunisie : moins de comptes, plus d'agences, quel cap ?](https://www.challenges.tn/economie/bancarisation-en-tunisie-moins-de-comptes-plus-dagences-quel-cap/)** — Challenges TN, 11 November 2026
 
 The Central Bank of Tunisia's banking supervision report shows bank accounts fell 1.8% in 2025 to 10.5 million, Challenges TN reported on 11 November 2026. The branch network grew by 17, from 2,064 to 2,081. Special savings accounts fell 5.9% and current accounts rose 1.2%; the Global Findex puts adult account ownership at 37.8% in 2024.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator's complaints website on internet service quality (intt-info-conso.tn)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[مدير قواعد البيانات بهيئة الاتصالات: 93 % نسبة النفاذ إلى الأنترنات الجوالة](https://www.radionationale.tn/article/6b1fa13cda2f5e5f98425eb1/%D9%85%D8%AF%D9%8A%D8%B1-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A8%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-93--%D9%86%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D9%86%D9%81%D8%A7%D8%B0-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%86%D8%AA%D8%B1%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D9%84%D8%A9-%D9%88526-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A9)** — Radio Nationale Tunisienne, 14 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
