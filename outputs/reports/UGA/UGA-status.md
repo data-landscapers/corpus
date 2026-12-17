@@ -1,12 +1,12 @@
 ---
 title: Uganda: status report
-compiled: 2026-12-14
+compiled: 2026-12-17
 place: UGA
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 13
-sources_cited: 323
+sources_cited: 324
 sections_written: 39
 not_established: 0
 acquire_lines: 55
@@ -419,7 +419,7 @@ Across every external digital commitment on Uganda's record, the U.S. Department
 <!-- derived -->
 Chinese state finance accounts for three of the 250 external digital commitments on record (December 2026) and about US$179 million: two China Eximbank concessional loans for the backbone and a Ministry of Commerce grant for customs modernisation.
 
-That grant agreement, [signed in June 2017, covered non-intrusive scanners, customs risk-management and supervision systems and border infrastructure for the Uganda Revenue Authority](https://africabusinesscommunities.com/news/china-offers-uganda-$30m-grant-to-support-customs-modernization/). Chinese vendors have since moved past state contracts into the commercial core. [Centenary Bank signed an AI and cloud digital-banking partnership with Huawei in May 2026](https://www.newvision.co.ug/category/business/huawei-partnership-pushes-centenary-into-digi-NV_234176_062026). The Ministry of ICT [signed a memorandum in April 2026 with the UN Health Industry Foundation and the Prince Kimbugwe Foundation](https://www.newvision.co.ug/category/business/ministry-of-ict-signs-partnership-to-boost-yo-NV_231014_062026). [It covers AI labs, youth skills training and exchange programmes with China on smart agriculture](https://www.newvision.co.ug/category/business/ministry-of-ict-signs-partnership-to-boost-yo-NV_231014_062026). A [Vodacom Tanzania tie-up with Thunes now routes M-Pesa payments to Ugandan merchants through MTN MoMo](https://www.connectingafrica.com/mobile-money/vodacom-tanzania-thunes-roll-out-m-pesa-links-to-uganda-and-china) (May 2026). [It routes payments to Chinese merchants through Alipay](https://www.connectingafrica.com/mobile-money/vodacom-tanzania-thunes-roll-out-m-pesa-links-to-uganda-and-china). The head of a regional digital-rights organisation [wrote in October 2026 that a Huawei-supported safe-city programme launched in 2018 now covers all major towns and municipalities](https://www.independent.co.ug/when-smart-cities-turn-menacing/).
+That grant agreement, [signed in June 2017, covered non-intrusive scanners, customs risk-management and supervision systems and border infrastructure for the Uganda Revenue Authority](https://africabusinesscommunities.com/news/china-offers-uganda-$30m-grant-to-support-customs-modernization/). Chinese vendors have since moved past state contracts into the commercial core. [Centenary Bank signed an AI and cloud digital-banking partnership with Huawei in May 2026](https://www.newvision.co.ug/category/business/huawei-partnership-pushes-centenary-into-digi-NV_234176_062026). The Ministry of ICT [signed a memorandum in April 2026 with the UN Health Industry Foundation and the Prince Kimbugwe Foundation](https://www.newvision.co.ug/category/business/ministry-of-ict-signs-partnership-to-boost-yo-NV_231014_062026). [It covers AI labs, youth skills training and exchange programmes with China on smart agriculture](https://www.newvision.co.ug/category/business/ministry-of-ict-signs-partnership-to-boost-yo-NV_231014_062026). A [Vodacom Tanzania tie-up with Thunes now routes M-Pesa payments to Ugandan merchants through MTN MoMo](https://www.connectingafrica.com/mobile-money/vodacom-tanzania-thunes-roll-out-m-pesa-links-to-uganda-and-china) (May 2026). [It routes payments to Chinese merchants through Alipay](https://www.connectingafrica.com/mobile-money/vodacom-tanzania-thunes-roll-out-m-pesa-links-to-uganda-and-china). [In 2018 the government signed a US$126 million safe-city contract with Huawei for CCTV and facial-recognition systems, financed in part by a Standard Chartered loan](https://www.megatrends-afrika.de/10.18449/2026MTA-PB57/). [The police reported 5,709 cameras at 2,027 locations by March 2022](https://www.megatrends-afrika.de/10.18449/2026MTA-PB57/). The head of a regional digital-rights organisation [wrote in October 2026 that the programme now covers all major towns and municipalities](https://www.independent.co.ug/when-smart-cities-turn-menacing/).
 
 ### EU activities
 <!-- geopol.eu -->
