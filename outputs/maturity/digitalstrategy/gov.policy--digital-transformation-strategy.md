@@ -129,7 +129,7 @@ Mauritius launched a national digital transformation blueprint for 2025 to 2029 
 
 ### Mozambique: 3 Established
 
-In 2019 Mozambique approved a national information society plan running to 2028, but no source found reports its delivery plan and published results.
+Mozambique approved a new digital strategy for 2027-2036 in December 2026; its text and delivery plan are unknown, and the 2019-2028 plan stands.
 
 *Advancing.*
 
