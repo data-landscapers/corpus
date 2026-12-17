@@ -1,11 +1,11 @@
 ---
 title: Sao Tome and Principe — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: STP
-ledger_rows: 10
+ledger_rows: 12
 not_held: 5
-record: 8b62f884999e
+record: 44b8b7d9c6ea
 ---
 
 # News, Nov – Dec 2026
@@ -27,8 +27,26 @@ record: 8b62f884999e
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 </nav>
+
+### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Programme of the Américo Ramos government, 2026-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Energia no topo das prioridades do novo Governo de São Tomé e Príncipe](https://jornaleconomico.sapo.pt/noticias/energia-no-topo-das-prioridades-do-novo-governo-de-sao-tome-e-principe/)** — Jornal Económico, 14 December 2026
+
+Programme for 2026-2030 targets 60% of public services digital and 65% fewer power cuts by 2030.
+
+</div>
+
+</div>
 
 ### Legislation and regulation
 
@@ -149,6 +167,28 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[상투메프린시페 외교부 디지털장비 지원 기자재 공급](https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888137&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=01)** — Korea International Cooperation Agency (KOICA), 8 December 2026
 
 South Korea's development agency KOICA has tendered for network equipment for the foreign ministry of São Tomé and Príncipe. The budget is about KRW295 million. The notice is a domestic Korean competition, with bids closing on 16 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[\[물품 개찰결과\] 상투메프린시페 외교부 디지털장비 지원 기자재 공급](https://bidnara.com/bids/v/award/9102028/%EC%83%81%ED%88%AC%EB%A9%94%ED%94%84%EB%A6%B0%EC%8B%9C%ED%8E%98-%EC%99%B8%EA%B5%90%EB%B6%80-%EB%94%94%EC%A7%80%ED%84%B8%EC%9E%A5%EB%B9%84-%EC%A7%80%EC%9B%90-%EA%B8%B0%EC%9E%90%EC%9E%AC-%EA%B3%B5%EA%B8%89)** — Bidnara (KOICA tender result), 16 December 2026
+
+151 bidders; Korea Office Computer first at KRW 226,036,500, award not yet signed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ooru Digital technical assistance on the DPI modules (Digital STP contract 48/C/DSTP/2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Contract Award: Technical Assistance for Implementation of Digital Public Infrastructure (DPI) Modules (OP00487631)](https://projects.bancomundial.org/es/projects-operations/procurement-detail/OP00487631)** — World Bank, 15 December 2026
+
+Ooru Digital, US$504,000 for portals, interoperability and e-signature modules under Digital STP.
 
 </div>
 
