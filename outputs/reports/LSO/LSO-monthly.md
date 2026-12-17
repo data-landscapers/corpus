@@ -1,11 +1,11 @@
 ---
 title: Lesotho — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: LSO
-ledger_rows: 14
+ledger_rows: 15
 not_held: 4
-record: 2426cd66b35b
+record: bbd9e0438ef3
 ---
 
 # News, Nov – Dec 2026
@@ -154,6 +154,8 @@ UNICEF said children from seven Southern African countries presented recommendat
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-storage">Data Storage</a>
 </nav>
 
 ### Connectivity
@@ -181,6 +183,22 @@ Paratus Group launched Paratus Lesotho, a joint venture with Real Image Lesotho,
 **[Lesotho Mobile Data Cost](https://datamatrix.co.ls/research/data-cost/)** — Data Matrix, 6 November 2026
 
 Data Matrix reported on 6 November 2026 that one gigabyte of mobile data in Lesotho cost M32.75 on average across the flagship 30-day bundles of Vodacom and Econet. Vodacom charged M660 for 20 GB and Econet M650. Per gigabyte, the smallest bundle costs 24% more than the largest. The site has tracked prices since 13 October 2023.
+
+</div>
+
+</div>
+
+### Data Storage
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electoral commission disaster-recovery site</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP and European Union Hand Over ICT Equipment to IEC Lesotho](https://www.undp.org/lesotho/news/undp-and-european-union-hand-over-ict-equipment-iec-lesotho)** — UNDP Lesotho, 15 December 2026
+
+Kit handed over 20 Nov 2026: disaster-recovery site equipment and voter ID card printers for Lesotho's IEC.
 
 </div>
 
