@@ -15,7 +15,8 @@ document type goes on the Statistics page.
     python scripts/claim-audit.py repaired repair/ISO.repairs.csv ...        # what each repair did, into the log
 
 **A section check** is by hand: `sections` draws whole sections, and its log is `claim-audit-sections.csv`, apart from
-the nightly rate. The DPI run of 2026-12-17 judged 5,645 claims, flagged 630 and changed 524.
+the nightly rate. The DPI run of 2026-12-17 judged 5,645 claims, flagged 630
+and changed 524; the gov run of the same day judged 4,990 and flagged 369.
 
 **A night** (`CYCLE.md` step 4a): `sample` 100, one fresh sub-agent a worksheet given only
 `brief`'s text, `record`, then repair each failure before the render and fill `repaired`.
@@ -401,8 +402,6 @@ def write_sheets(a, drawn, tag=""):
              "`supported` — the source says it. `overstated` — the source says something weaker, narrower or less certain. "
              "`unsupported` — the source does not say it. `wrong figure` — the source gives a different number, date or amount. "
              "`not judgeable` — the source text is empty or unreadable. A figure written another way (1.35 GW for 1,350 MW) is the same figure. Budget amounts are in whole currency units; the document may print them in thousands or millions. A pronoun (it, he, the agency) refers to what the source is about; judge what the sentence asserts. "
-             "Ibrahim Index (IIAG) profiles: the held text shifts the scorecard's rows, so a figure may print beside the wrong indicator; "
-             "all 17 flags of 2026-12-17 were false. Judge a score only where a sentence or a best-and-worst list states it; otherwise `not judgeable`. "
              "GovTech survey: `No / Unknown` counts as no, as the index scores it; `exchanges data: 1` means through separate interfaces; what is published or how a system is governed was asked in 2022 only.", ""]
         for c in part:
             ps, _ = cr.passages(c["text"], c["claim"], k=5, width=700)
