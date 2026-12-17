@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: MLI
-ledger_rows: 35
+ledger_rows: 36
 not_held: 1
-record: 9dfa9b7a2aca
+record: 7bf26a33f9dc
 ---
 
 # News, Nov – Dec 2026
@@ -295,6 +295,8 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
@@ -402,6 +404,22 @@ Mali's minister of territorial administration opened the first board session of 
 
 </div>
 
+### Sectoral management information systems
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Judicial case management software</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mali : la délivrance numérique du casier judiciaire et du certificat de nationalité annoncée](https://amap.ml/2026/12/15/mali-la-delivrance-numerique-du-casier-judiciaire-et-du-certificat-de-nationalite-annoncee/)** — AMAP, 15 December 2026
+
+Justice minister says software ready for digital criminal record and nationality certificate; 2027 delivery planned.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -413,6 +431,14 @@ Mali's minister of territorial administration opened the first board session of 
 **[Modernisation de la justice, renforcement de l’État de droit : Le PNUD offre des équipements et des codes au département de la Justice](https://www.maliweb.net/economie/developpement/modernisation-de-la-justice-renforcement-de-letat-de-droit-le-pnud-3121305.html)** — Le Challenger via Maliweb, 9 November 2026
 
 Summarised under [New investments](#new-investments).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Mali : la délivrance numérique du casier judiciaire et du certificat de nationalité annoncée](https://amap.ml/2026/12/15/mali-la-delivrance-numerique-du-casier-judiciaire-et-du-certificat-de-nationalite-annoncee/)** — AMAP, 15 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
 
 </div>
 
