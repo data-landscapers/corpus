@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "ZWE-002",
-      "gaps": "No source found since October 2023 says a body is designated with a mandate over AI.",
-      "note": "Police say the Cyber and Data Protection Act criminalises deepfake and AI-generated false content, a rule in force that meets question 2. A June 2026 source says the AI strategy has no legal force, and no body is designated over AI.",
-      "as_at": "2026-11-24"
+      "gaps": "No source found since October 2023 says a body is designated by law or decree with a mandate over AI harms. The National Digital Regulatory Committee, appointed from 1 December 2026, is tasked with guiding the approach to AI governance, with no enforcement mandate stated.",
+      "note": "Police say the Cyber and Data Protection Act criminalises deepfake and AI-generated false content, a rule in force that meets question 2. A new committee of 12 was appointed on 1 December 2026 to guide AI governance, but no designation over AI harms is shown, so it stays at stage 3.",
+      "as_at": "2026-12-17"
     }
   ]
 }
