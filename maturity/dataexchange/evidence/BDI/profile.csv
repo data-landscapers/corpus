@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-BDI,exchange,platform,coverage,underway,2026-11-17,BDI-002;BDI-003,BDI-001=none,
+BDI,exchange,platform,coverage,underway,2026-11,BDI-002;BDI-003;BDI-004,BDI-001=none,
 BDI,exchange,reach,coverage,,,,,nothing found
 BDI,exchange,usage,coverage,,,,,nothing found

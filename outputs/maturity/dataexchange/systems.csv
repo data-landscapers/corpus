@@ -19,6 +19,7 @@ BDI,Data Exchange System,Burundi,exchange,,Public,,2026-11-06-dpi-map-2026-11-12
 BDI,Government Interoperability Platform (GIP),Burundi,exchange,X-Road,SETIC,,2026-11-18-bdi-wb-op00482177-pafen-gip-pki-rfp
 BDI,e-KORI,Burundi,other,,OBR,,2026-08-10-burundi-ekori-tax-registration-data-exchange
 BDI,"OpenFn workflows (SIDAInfo, IBIPIMO, DHIS2)",Burundi,other,OpenFn,Ministry of Public Health,,2026-06-18-bdi-automating-hiv-data-exchange-in-burundi
+BDI,government interoperability platform,Burundi,other,,SETIC,,2026-12-16-bdi-setic-local-government-websites
 BEN,Xroad-BJ,Benin,exchange,,ASIN,,2026-07-28-lanation-interoperabilite-regles-acces-xroad-bj
 BEN,UXP,Benin,exchange,UXP,Government of Benin,,2026-07-11 UXP Directory
 BEN,XROAD BJ national interoperability platform,Benin,exchange,,ASIN,,2020-03-18-benin-cadre-interoperabilite-xroad-bj
@@ -189,6 +190,7 @@ GAB,government interoperability platform,Gabon,exchange,,CN-TIPPEE (Digital Gabo
 GAB,plateforme d'interopérabilité de l'État,plateforme d'interopérabilité de l'État,other,,Gabon Digital programme,,2026-10-17-gab-identite-numerique-quand-pourra-t-on-faire-une-demarche-sans-redonner-ses-papier
 GAB,Interoperability Platform (IoP),Gabon,exchange,,Gabonese Republic,,2026-07-16-gab-p175987-amendment-letter-loan-agreement-digital-gabon
 GAB,NEXUS,Gabon,other,INTERPOL,INTERPOL,,2026-12-02-gab-moukoumbi-interpol-audience-nexus-platform
+GAB,plateforme d'interopérabilité,plateforme d'interopérabilité (with portail unique des services publics),exchange,,Government of Gabon; contractor consortium Tahaluf and National Pulse,,2026-12-16-gab-tribune-conseil-des-ministres-aveu-echec
 GHA,eGIF national data-exchange hub,Ghana,exchange,,Ministry of Communications and Digitalisation,,2024-01-01 Ghana national data exchange case study (Digital Impact Alliance)
 GHA,Ghana.gov,Ghana,other,,,,2024-01-01 Ghana national data exchange case study (Digital Impact Alliance)
 GHA,Smart Africa Data Exchange (SADX),Ghana,other,,Smart Africa,,2025-12-19-smart-africa-ascend-sadx-pilot
@@ -218,6 +220,8 @@ GIN,e-Services,Guinea,other,,ANDE,,2026-05-07-ande-deploiement-plateforme-nation
 GIN,GovStack,Guinea,other,,,,2026-04-08-techreviewafrica-govstack-workshop-wardip
 GIN,X-Road,Guinea,other,X-Road,ANDE,,2026-04-07-gin-wardip-atelier-eservices-interoperabilite
 GIN,Plateforme nationale d'interopérabilité (X-Road),Plateforme Nationale d'Interopérabilité (X-Road),exchange,X-Road,,,2026-09-28-gin-avis-d-engagement-precoce-du-marche-projet-de-transformation-numerique
+GIN,X-Road national interoperability platform,Guinea,exchange,X-Road,ANDE,,2026-12-15-gin-ande-ingenieur-interoperabilite-xroad
+GIN,PNI/X-Road,Guinea,exchange,X-Road,ANDE,,2026-12-15-gin-ande-chef-service-interoperabilite
 GMB,Education Management Information System (EMIS),Gambia,other,,Ministry of Basic and Secondary Education,,2026-07-01-mobse-health-ministry-data-systems
 GMB,Health Management Information System (HMIS),Gambia,other,,Ministry of Health,,2026-07-01-mobse-health-ministry-data-systems
 GMB,GamSR,The Gambia,other,,,,2025-11-29-worldbank-gambia-rise-project-isr05520
@@ -285,6 +289,7 @@ MDG,Maritime Single Window (INTEGRATE - Madagascar),Madagascar,other,,APMF,,2026
 MDG,DGU interoperability platform,Madagascar,exchange,,DGU,,2023-12-21-mdg-implementation-status-and-results-report-digital-governance-and-identi
 MDG,Rahaka,Madagascar,exchange,X-Road,,,2026-11-06-dpi-map-2026-11-12
 MDG,RAHAKA,Madagascar,exchange,,UGD (Unite de gouvernance digitale),,2026-11-23-mdg-andry-rabarisoa-et-johanna-randrianasolo-conseil-detat-simplifier-pour
+MDG,"Port community system (PCS), port of Toamasina",MDG,other,,SPAT,,2026-12-13-mdg-spat-toamasina-port-community-system
 MLI,PKI nationale,Mali,other,,,,2026-08-03-mali-semaine-du-numerique-recommandations-souverainete
 MLI,Intranet gouvernemental,Mali,other,private secured government network,AGETIC,,2025-12-30-lessor-agetic-intranet-point-ml
 MLI,Single-window portal of digitalised public services,Mali,other,,AGETIC,,2025-12-30-lessor-agetic-intranet-point-ml
@@ -342,6 +347,7 @@ MWI,Bomalathu Platform,Malawi,exchange,,,,2025-12-18-worldbank-govtech-dataset-d
 MWI,Data Exchange System,Malawi,exchange,ESB,Ministry of Information and Digitalization,,2026-11-06-dpi-map-2026-11-12
 MWI,Data Sharing App for the Malawi Social Registry,Malawi,other,app,Ministry of Finance,,2026-05-20-mwi-malawi-launches-data-sharing-app-for-social-registry
 MWI,Enterprise Service Bus (ESB),Malawi,exchange,Digital Malawi Project,,,2025-01-01-mwi-promotion-of-digital-literacy-rights-and-inclusion-mw0018
+MWI,Government Service Bus,Government Service Bus,other,,Government of Malawi,,2026-12-14-mwi-wfp-early-warning-social-protection-interoperability
 NAM,Nam-X,Namibia,exchange,Cybernetica Unified eXchange Platform (UXP),"Office of the Prime Minister, Department of Public Service e-Government Management",,2024-01-01-namibia-governmental-interoperability-framework-nam-x
 NAM,National Data Exchange Service Bus,Namibia,exchange,,,,2020-01-24 Namibia Case Study Highlights Importance of Data Policy Alignment for SDG 16.9
 NAM,National Population Registration System (NPRS),Namibia,other,,,,2020-01-24 Namibia Case Study Highlights Importance of Data Policy Alignment for SDG 16.9
@@ -386,6 +392,7 @@ NGA,Nigeria Data Exchange (NGDX),Nigeria,exchange,,NITDA,,2025-09-18-nga-fg-to-b
 NGA,NGEA (Nigeria Government Enterprise Architecture),Nigeria,exchange,API Gateway,NGEA Governing Committee,,2026-11-06-dpi-map-2026-11-12
 NGA,Centralised Interior Management and Authentication System (CIMAS),Nigeria,other,home-grown,Ministry of Interior,,2026-12-01-nga-fg-deploys-digital-security-net-links-interior-agencies-in-historic
 NGA,Lagos State Smart Health Information Platform (SHIP),Nigeria,other,SHIP,Lagos State government,state,2026-12-08-nga-lagos-ai-digital-health-records-ship
+NGA,National Single Window,National Single Window,other,,,,2026-12-15-nga-national-single-window-export-phase-launch
 RWA,National Data Sharing Platform (DSP),Rwanda,exchange,"to be built on APIs, metadata structures and standard data formats; cloud or hybrid infrastructure",Ministry of ICT and Innovation; implemented by RISA,,2025-09-27-data-sharing-platform-2026-newtimes
 RWA,Data Sharing Platform,Rwanda,exchange,,RISA oversees infrastructure and platforms used for data sharing,,2026-10-02-africa-needs-to-take-charge-of-its-digital-health-systems-says-minister
 RWA,Shared Government Data Hub,Rwanda,exchange,,RISA,,2026-10-02-africa-needs-to-take-charge-of-its-digital-health-systems-says-minister
@@ -401,6 +408,7 @@ RWA,Government Enterprise Service Bus (GESB),Rwanda,exchange,,,,2025-12-18-world
 RWA,RGEA,Rwanda,exchange,ESB,RISA,,2026-11-06-dpi-map-2026-11-12
 RWA,Government enterprise service bus,Government enterprise service bus,exchange,,,,2025-03-18-rwa-leveraging-interoperability-for-social-impact-in-rwanda
 RWA,Centralized Data Sharing Platform,Rwanda,other,,Ministry of ICT and Innovation,,2026-02-23-rwa-why-rwanda-s-ai-innovators-are-struggling-to-scale
+RWA,Data Sharing Platform,RWA,exchange,Data Sharing Platform,RISA,,2026-12-15-good-startup-data-starts-with-clear-rules
 SDN,Baladna,Sudan,exchange,Baladna,Ministry of Digital Transformation and Communications,,2026-09-03-sudan-baladna-investor-service-g2g-data-exchange
 SDN,Electronic One-Stop Platform,Sudan,other,,National Investment Authority,,2026-09-01-investment-authority-launches-service-to-activate-requiremen
 SDN,Electronic capital flows system,Sudan,other,,Central Bank of Sudan,,2026-08-27-sudan-cbos-electronic-capital-flows
@@ -415,6 +423,7 @@ SDN,Baladna unified national platform,Sudan,other,,Ministry of Digital Transform
 SDN,Baladna platform,Sudan,exchange,,Digital Transformation Authority,,2026-10-14-sdn-digital-transformation-authority-first-federal-state-council-meetings
 SDN,Baldna,Sudan,exchange,web platform,Ministry of Digital Transformation and Communications,federal and Khartoum state,2026-11-11-sdn-baldna-portal-home-and-login-national-id-sudapass
 SDN,Baladna,Sudan,other,national unified platform for government data exchange and transactions,Ministry of Digital Transformation and Telecommunications,,2026-10-30-sdn-from-paper-files-to-platforms-can-sudan-build-a-digital-government
+SDN,Baldna (بلدنا),SDN,other,Baldna,Ministry of Digital Transformation and Communications,,2026-12-15-sdn-baldna-platform-humanitarian-aid-commission-services
 SEN,Data exchange interoperability platform,Senegal,exchange,,MCTN,,2025-09-19-techafricanews-interoperability-update
 SEN,Interministerial interoperable data exchange platform,Senegal,exchange,,MCTN,,2025-04-22-lesoleil-interoperability-platform
 SEN,PINS (Plateforme d'Interopérabilité Nationale du Sénégal),Senegal,exchange,,MCTN,,2026-09-24-sen-guindima-pins-interoperability-tender
@@ -475,6 +484,7 @@ STP,SIGA,STP,other,,DGRN,,2025-09-01-prese-nota-imprensa-recenseamento-eleitoral
 STP,Bilhete de Identidade,STP,other,,DGRN,,2025-09-01-prese-nota-imprensa-recenseamento-eleitoral-automatico-interoperabilidade
 STP,Plataforma de Interoperabilidade,STP,exchange,,INIC (strategy proponent),,2021-08-09-sao-tome-resolucao-35-2020-estrategia-governacao-digital
 STP,Data Exchange Layer,Data Exchange Layer,exchange,,INIC,,2026-01-01-stp-digitising-a-nation-s-public-service-delivery
+STP,"Interoperability module, Digital Sao Tome and Principe",Sao Tome and Principe,exchange,,Government of Sao Tome and Principe,,2026-12-15-stp-contract-award-technical-assistance-for-implementation-of-di
 SWZ,Mchumanisi,Eswatini,exchange,,"Ministry of Information, Communications and Technology (draft National Data Governance Policy 2027-2031)",,2026-07-22-mchumanisi-data-exchange-platform
 SWZ,CMIS-eLMIS integration,Eswatini,other,,Ministry of Health,,2026-06-12-hmis-eswatini-cmis-elmis-integration
 SWZ,Health Information Exchange,Eswatini,other,HL7/FHIR,Ministry of Health,,2026-05-21-critical-state-information-at-risk-in-9-govt-ministries
@@ -549,6 +559,7 @@ UGA,UGhub,UGhub,exchange,UGhub,NITA-U,,2024-04-11-uga-trusted-data-exchange-is-k
 UGA,Ughub,Uganda,exchange,,NITA-U,,2025-12-18-worldbank-govtech-dataset-dec2025
 UGA,UG Hub Systems Integration Platform,UGA,exchange,WSO2,National Information Technology Authority - Uganda,,2026-11-06-dpi-map-2026-11-12
 UGA,UGHub,Government Integration Platform,exchange,UGHub,Ministry of ICT and National Guidance,,2026-12-11-uga-national-data-centre-nears-full-capacity-as-ict-sector-faces-sh88b
+UGA,national data sharing platform,Uganda,exchange,,,,2026-12-14-dial-aligning-incentives-data-sharing
 ZAF,MzansiXchange,South Africa,exchange,X-Road,National Treasury,,2025-11-05-govt-data-exchange-estonia-xroad
 ZAF,MzansiXchange,South Africa,exchange,X-Road,National Treasury,,2025-11-04-ggf-south-africa-government-data-exchange-pilot
 ZAF,X-Road data exchange,South Africa,exchange,X-Road,"Digital Services Unit, Presidency; hosted by SITA",,2026-09-23-dailymaverick-zaf-govtech2026-dpi-estonia-2026
@@ -605,6 +616,9 @@ ZMB,Government Service Bus,Government Service Bus,exchange,,Government of Zambia
 ZMB,Government Enterprise Service Bus and Unified Payment Gateway,Zambia,exchange,,,,2025-12-18-worldbank-govtech-dataset-dec2025
 ZMB,Data Exchange System,ZMB,exchange,,SMART Zambia Institute in Office of the President,,2026-11-06-dpi-map-2026-11-12
 ZMB,Government Service Bus,Government Service Bus,exchange,,,,2026-12-11-zmb-zema-fully-digital-service-platform
+ZMB,Government Service Bus,Government Service Bus,exchange,,,,2026-12-13-zmb-zema-ezema-revenue-target-2027
+ZMB,Government Service Bus,Zambia: e-GP being integrated with it,other,,,,2025-06-24-zmb-zppa-enhances-e-gp-system-to-boost-efficiency-and-transparency
+ZMB,Government Service Bus,Zambia,exchange,,Government of Zambia,,2026-12-14-zema-goes-100-percent-digital-ahead-of-minister-s-deadline
 ZWE,Government Service Bus,Zimbabwe,exchange,,"Ministry of ICT, Postal and Courier Services",,2026-05-08-zwe-mavetera-enterprise-architecture-linkedin
 ZWE,Ndarama Enterprise Resource Planning system,Zimbabwe,other,,"Ministry of ICT, Postal and Courier Services",,2026-07-30-zimbabwe-ndarama-launch-ai-sovereignty-digital-gold
 ZWE,Government Service Bus,Government Service Bus,other,,"Ministry of ICT, Postal and Courier Services",,2026-05-11-zwe-government-orders-ministries-to-integrate-ict-systems
