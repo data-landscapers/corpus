@@ -1,12 +1,12 @@
 ---
 title: Burkina Faso: status report
-compiled: 2026-12-16
+compiled: 2026-12-17
 place: BFA
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-25
 intersections_read: 9
-sources_cited: 258
+sources_cited: 260
 sections_written: 39
 not_established: 0
 acquire_lines: 62
@@ -273,7 +273,7 @@ The government ICT agency's cloud at cloud.gov.bf [runs on eight cloud nodes acr
 ### AI
 <!-- tech.ai -->
 
-[In June 2026 Burkina Faso validated a national artificial-intelligence roadmap for 2026–2030](https://techafricanews.com/2026/06/17/burkina-faso-validates-national-ai-roadmap-2026-2030-to-accelerate-digital-transformation/). [On 23 October 2026 the digital ministry presented it with a projected budget of FCFA 30bn, 23 pilot AI solutions and 5,000 specialised jobs by 2030](https://lefaso.net/?id_article=150234&page=impression). [Its official publication was still awaited](https://lefaso.net/?id_article=150234&page=impression). [In July 2026 the UEMOA Commission counted the country among four union members holding a national strategy](https://lefaso.net/spip.php?article147847). [A ministry workshop in March 2026 set out to build language-model corpora in Mooré, Dioula, Fulfuldé and Gulmancema](https://itweb.africa/article/burkina-faso-leads-the-way-in-culturally-inspired-ai/kLgB1MezwnJq59N4).
+[In June 2026 Burkina Faso validated a national artificial-intelligence roadmap for 2026–2030](https://techafricanews.com/2026/06/17/burkina-faso-validates-national-ai-roadmap-2026-2030-to-accelerate-digital-transformation/). [On 23 October 2026 the digital ministry presented it with a projected budget of FCFA 30bn, 23 pilot AI solutions and 5,000 specialised jobs by 2030](https://lefaso.net/?id_article=150234&page=impression). [Its official publication was still awaited](https://lefaso.net/?id_article=150234&page=impression). [In July 2026 the UEMOA Commission counted the country among four union members holding a national strategy](https://lefaso.net/spip.php?article147847). [A ministry workshop in March 2026 set out to build language-model corpora in Mooré, Dioula, Fulfuldé and Gulmancema](https://itweb.africa/article/burkina-faso-leads-the-way-in-culturally-inspired-ai/kLgB1MezwnJq59N4). [On 14 December 2026 the digital ministry named a task force of 40 experts, chosen from 152 applications, to build a national language model](https://www.wakatsera.com/burkina-40-experts-mobilises-pour-concevoir-une-intelligence-artificielle-nationale/). [It is to adapt existing open-weight models with local data, not train one from scratch](https://www.wearetech.africa/fr/fils/actualites/tech/burkina-faso-une-approche-frugale-pour-developper-un-modele-d-ia-locale).
 
 [No dedicated artificial-intelligence law had been adopted by August 2026](https://www.sidwaya.info/surete-aerienne-et-protection-des-donnees-a-caractere-personnel-lassemblee-legislative-du-peuple-adopte-les-projets-de-lois/). [The personal-data law adopted on 3 August 2026 bars transferring sensitive personal data abroad](https://www.sidwaya.info/surete-aerienne-et-protection-des-donnees-a-caractere-personnel-lassemblee-legislative-du-peuple-adopte-les-projets-de-lois/). [The new communications regulator was given its own rule-making power, which the government said would let it keep pace with technologies such as AI](https://www.lobspaalga.com/2026/08/03/87181/).
 
