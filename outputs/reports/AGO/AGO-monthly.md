@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: AGO
-ledger_rows: 35
+ledger_rows: 38
 not_held: 6
-record: 5b2fdb8e64c5
+record: 72167c968942
 ---
 
 # News, Nov – Dec 2026
@@ -26,6 +26,8 @@ record: 5b2fdb8e64c5
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
@@ -323,6 +325,42 @@ A MIRA Audiencias study published on 24 November 2026 covers Luanda, Benguela, H
 **[Exclusive: Africell plans financial services push across Africa](https://www.semafor.com/article/11/30/2026/africell-plans-financial-services-push-across-africa)** — Semafor, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
 Africell's chief executive told Semafor on 30 November 2026 that the company plans a financial services business called Wazzam. It would be a digital wallet in The Gambia, Sierra Leone, Angola and DR Congo by end-2027. Lending and credit scoring are planned later.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KIMA mobile-wallet microcredit</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Access Bank e Africell lançam serviço de microcrédito digital](https://opais.ao/economia/access-bank-e-africell-lancam-servico-de-microcredito-digital/)** — O País, 15 December 2026
+
+KIMA micro-loans in Afrimoney wallet: 900 to 80,000 kwanzas by USSD, no collateral.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Instant payment scheme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Carteira digital prevê levar pagamentos aos centros do comércio informal](https://www.giranoticias.com/economia/2026/12/33195-carteira-digital-preve-levar-pagamentos-aos-centros-do-comercio-informal.html)** — GiraNotícias, 16 December 2026
+
+KWiK QR codes for 150 Cidade da China shops in Luanda, to reach the informal supply chain.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[KWiK supera 17,7 milhões de operações em Novembro com mais consultas do que transferências](https://fintechs.ao/kwik-supera-177-milhoes-de-operacoes-em-novembro-com-mais-consultas-do-que-transferencias/)** — FinTechs.ao, 16 December 2026
+
+13-month EMIS series: 5.09m KWiK transfers in November 2026, down 3.1% on October; directory lookups dominate.
 
 </div>
 
@@ -652,6 +690,14 @@ Angola's telecommunications ministry and its information society institute, INFO
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[GGPEN apresenta Observa+ Comercial e novas oportunidades de negócio para startups](https://pti.ao/ggpen-apresenta-observa-comercial-e-novas-oportunidades-de-negocio-para-startups/)** — PTI, 16 December 2026
+
+Observa+ Comercial launched 15 December; InfosiDrive, Ping and over 130 ANGOSAT-2 kits for start-ups.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -677,6 +723,28 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Spotlight: How Angola Is Building One of Africa's Most Productive Space Programmes](https://spaceinafrica.com/2026/12/15/spotlight-how-angola-is-building-one-of-africas-most-productive-space-programmes/)** — Space in Africa, 15 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+## Geopolitics
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#china-activities">China activities</a>
+</nav>
+
+### China activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Science, technology and innovation memorandum with China</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L'Angola et la Chine ont signé un accord de coopération destiné à soutenir la recherche, le transfert de technologies et la formation de compétences](https://ecomnewsafrique.com/2026/12/15/langola-et-la-chine-ont-signe-un-accord-de-cooperation-destine-a-soutenir-la-recherche-le-transfert-de-technologies-et-la-formation-de-competences/)** — Ecomnews Afrique (Agence Ecofin), 15 December 2026
+
+Wuhan memorandum of November 2026 covers research funding, technology transfer and training; no amount stated.
 
 </div>
 
