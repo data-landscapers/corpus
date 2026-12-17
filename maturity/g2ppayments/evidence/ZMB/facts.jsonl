@@ -112,3 +112,7 @@
 {"n": 453, "slug": "2026-12-13-zmb-zanaco-rd-technologies-stablecoin-settlement", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
 {"n": 454, "slug": "2026-12-13-zmb-zema-ezema-revenue-target-2027", "facts": [], "systems": [], "note": "No government payment to people is stated."}
 {"n": 455, "slug": "2026-12-15-zimbabwe-data-price-gap", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
+{"n": 460, "slug": "2026-12-16-airtel-money-and-terrapay-launch-cross-border-transfers-across-six-african-marke", "facts": [], "systems": [], "note": "Document states nothing the study asks for this country."}
+{"n": 461, "slug": "2026-12-16-sct-beneficiary-campaigns-intensifies-in-chisamba", "facts": [{"sub_indicator": "g2p", "aspect": "payment", "value": "inservice", "fact": "Zambia's Social Cash Transfer has moved from physical to electronic payments, with beneficiaries receiving and withdrawing funds by mobile money, per Chisamba officials.", "as_of": "2026-12-16", "date_precision": "day", "system": "Social Cash Transfer", "class": "g2p"}], "systems": [], "note": ""}
+{"n": 462, "slug": "2026-12-14-zema-goes-100-percent-digital-ahead-of-minister-s-deadline", "facts": [], "systems": [], "note": "No government payment to people stated."}
+{"n": 463, "slug": "2026-12-16-xss-world-bank-findex-digital-payments-young-farmers", "facts": [], "systems": [], "note": "Zambia is cited only for research on formal credit, not government payments."}
