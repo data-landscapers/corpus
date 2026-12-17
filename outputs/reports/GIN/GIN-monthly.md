@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: GIN
-ledger_rows: 27
+ledger_rows: 31
 not_held: 2
-record: 485067eece1b
+record: b7dc2a180bbb
 ---
 
 # News, Nov – Dec 2026
@@ -84,6 +84,20 @@ Guinea's digital economy ministry closed validation of 11 postal reform delivera
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecommunications policy, strategy and action plan 2026-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conakry/Télécommunications : le ministre Fana Soumah lance la validation de la politique et la stratégique nationales du secteur](https://agpguinee.com/conakry-telecommunications-le-ministre-fana-soumah-lance-la-validation-de-la-politique-et-la-strategique-nationales-du-secteur/)** — Agence Guineenne de Presse, 16 December 2026
+
+Guinea opens validation of a national telecoms policy, strategy and action plan.
+
+</div>
+
+</div>
+
 ### Legislation and regulation
 
 <div class="monthly-story" markdown="1">
@@ -95,6 +109,20 @@ Guinea's digital economy ministry closed validation of 11 postal reform delivera
 **[Confiance numérique en Guinée : après quatre jours de travaux, une feuille de route élaborée pour l’opérationnalisation de la signature électronique](https://mediaguinee.com/2026/11/confiance-numerique-en-guinee-apres-quatre-jours-de-travaux-une-feuille-de-route-elaboree-pour-loperationnalisation-de-la-signature-electronique/)** — Mediaguinee, 20 November 2026
 
 Guinea's digital agency ANDE closed a four-day review of the national digital-trust framework on 20 November 2026. It announced a two-month mission to draft a three-year roadmap and a 100-day action plan on electronic signature, time-stamping and archiving. The facilitator reported no major flaws in the PKI and e-signature platforms and recommended a pilot.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic signature implementing decree</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Décret D/2026/256/PRG/SGG du 19 août 2026, fixant les modalités d'application des dispositions de l'article 1003 du code civil, relatif à la signature électronique](https://journal-officiel.sgg.gov.gn/JO/2026/guinee-jo-2026-15-sp.pdf)** — Journal officiel de la République de Guinée (SGG), 3 December 2026
+
+Guinea's implementing decree on electronic signature, naming ANDE to license certification providers.
 
 </div>
 
@@ -240,6 +268,20 @@ Guinea's regulator ARPT recorded 205 of 3,785 neighbourhoods and districts witho
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Djoliba West African fibre network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Orange multiplie par six la capacité de son réseau terrestre Djoliba pour renforcer la connectivité en Afrique de l'Ouest](https://newsroom.orange.com/orange-multiplie-par-six-la-capacite-de-son-reseau-terrestre-djoliba-pour-renforcer-la-connectivite-en-afrique-de-louest/?lang=fra)** — Orange, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Orange adds 2 Tbit/s to its Djoliba terrestrial fibre network; Guinea-Bissau, Sierra Leone and DRC due in 2027.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -337,6 +379,20 @@ Guinea's road-safety agency AGUISER trained police, gendarmes, civil-protection 
 **[Gestion numérique du casier judiciaire : les acteurs judiciaires en formation à Kindia](https://www.lerevelateur224.com/2026/12/04/gestion-numerique-du-casier-judiciaire-les-acteurs-judiciaires-en-formation-a-kindia/)** — Le Révélateur 224, 4 December 2026
 
 Guinea's Ministry of Justice opened a training workshop in Kindia on 3 December 2026 for public prosecutors and court registry heads. It teaches them to use the national platform for the digital management of criminal records. The ministry says the platform will shorten the time taken to issue record extracts, which were handled on paper.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SAFIG tax administration system and the e-Tax portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Journées fiscales à Conakry : la DGI affiche une hausse de 72 % de ses recettes liquides (2024-2026) et accélère sa digitalisation](https://flammeguinee.com/index.php/journees-fiscales-a-conakry-la-dgi-affiche-une-hausse-de-72-de-ses-recettes-liquides-2024-2026-et-accelere-sa-digitalisation/)** — Flammeguinee, 14 December 2026
+
+SAFIG makes e-Tax validation of exemption papers mandatory; 2027 target GNF 31,000bn at 15% tax pressure.
 
 </div>
 
