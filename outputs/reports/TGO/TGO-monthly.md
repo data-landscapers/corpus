@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: TGO
-ledger_rows: 53
+ledger_rows: 57
 not_held: 12
-record: 16de697b3473
+record: 0e3a6b2ab1d7
 ---
 
 # News, Nov – Dec 2026
@@ -18,6 +18,8 @@ record: 16de697b3473
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -205,6 +207,20 @@ Togo's data protection authority, the IPDCP, presented certificates to 28 data p
 **[Protection des données personnelles : 28 Correspondants certifiés par l’IPDCP - IPDCP](https://ipdcp.tg/protection-des-donnees-personnelles-28-correspondants-certifies-par-lipdcp/)** — IPDCP, 18 November 2026
 
 Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data protection authority's practical guides for media, health and civil registration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[État civil : l'IPDCP soumet son guide pratique de protection des données à caractère personnel à la validation des acteurs](https://ipdcp.tg/etat-civil-lipdcp-soumet-son-guide-pratique-de-protection-des-donnees-a-caractere-personnel-a-la-validation-des-acteurs/)** — Instance de Protection des Données à Caractère Personnel, 15 December 2026
+
+Three-day Blitta workshop from 15 Dec 2026 validates a data protection guide for civil-registry offices.
 
 </div>
 
@@ -676,6 +692,42 @@ Togo's social security, health insurance and pension funds showed their online s
 
 </div>
 
+## Digitalisation
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
+<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+</nav>
+
+### Digitalisation of sub-national government
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Agoe-Nyive 5 municipal web portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Décentralisation : Golfe 2 digitalise ses services municipaux pour faciliter les démarches administratives](https://www.togofirst.com/fr/tic/1612-20986-decentralisation-golfe-2-digitalise-ses-services-municipaux-pour-faciliter-les-demarches-administratives)** — Togo First, 16 December 2026
+
+Commune portal live 15 Dec 2026: online authorisation requests, information and flood alerts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Golfe 2 municipal web portal</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Décentralisation : Golfe 2 digitalise ses services municipaux pour faciliter les démarches administratives](https://www.togofirst.com/fr/tic/1612-20986-decentralisation-golfe-2-digitalise-ses-services-municipaux-pour-faciliter-les-demarches-administratives)** — Togo First, 16 December 2026
+
+Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -839,6 +891,20 @@ Summarised under [Data protection](#data-protection).
 **[Togo selects nine startups for second phase of Gov-EdTech Innovation Challenge](https://techreviewafrica.com/news/8780/togo-selects-nine-startups-for-second-phase-of-gov-edtech-innovation-challenge)** — Tech Review Africa, 11 December 2026
 
 Nine Togolese education technology start-ups entered incubation on 7 December 2026 under a government innovation challenge. They are designing training content for a programme to give 20,000 public officials basic digital skills.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Agence Togo Digital data science and IT support certification in Kara</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo certifies 112 digital skills trainees in Data Science and IT Support](https://www.techreviewafrica.com/news/8864/togo-certifies-112-digital-skills-trainees-in-data-science-and-it-support)** — Tech Review Africa, 16 December 2026
+
+112 trainees certified at Kara: 82 in data science, 30 in IT support; partner institutions get kits to run new cohorts.
 
 </div>
 
