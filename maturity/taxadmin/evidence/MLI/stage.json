@@ -9,10 +9,10 @@
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MLI-003",
-      "gaps": "No source found since October 2023 says online filing is mandatory or used for half or more of returns.",
-      "note": "Rebuild 2026-11-13: E-Impot telefiling covers all taxpayers and telepayment by bank transfer runs in the computerised centres (MLI-002, MLI-003, 2025); coverage is not a mandate or a share, so 4 holds.",
-      "as_at": "2026-11-13"
+      "stage_sources": "MLI-001;MLI-002;MLI-003;MLI-005;MLI-006",
+      "gaps": "No source found since October 2023 says half or more of all returns are filed online, or that online filing is mandatory for all filers of a core tax. Telefiling is available to all taxpayers and taxes (MLI-002) but is not stated to be mandatory or used by most; telepayment is by bank transfer for computerised-centre taxpayers.",
+      "note": "E-Impot telefiling and bank-transfer telepayment are in service (MLI-002, MLI-003). Availability is not a mandate or a share of returns, so 4.",
+      "as_at": "2026-12-17"
     }
   ]
 }

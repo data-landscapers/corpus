@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "CAF-016;CAF-011;CAF-010",
-      "gaps": "No share of returns filed online, and no mandate covering all filers, has been found; the August 2025 mandate covers large taxpayers, more than half of whom the minister said still did not use e-Tax.",
-      "note": "Ruling, message 224 (Bill, 2026-12-14): the August 2025 mandate covers large taxpayers only (CAF-017), which no longer answers question 4. Filing and payment on e-Tax since 2025 (CAF-016, CAF-011) hold stage 4.",
-      "as_at": "2026-12-14"
+      "gaps": "No share of all returns filed online and no mandate covering all filers has been found; the August 2025 mandate covers large taxpayers, more than half of whom still did not use e-Tax.",
+      "note": "Filing and payment on e-Tax hold stage 4 (CAF-016, CAF-011, CAF-010). The large-taxpayer mandate (CAF-017) is not a mandate for all filers, so not 5.",
+      "as_at": "2026-12-17"
     }
   ]
 }

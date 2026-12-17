@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "SSD-003;SSD-004",
-      "gaps": "No source found since October 2023 says: can tax returns be filed online.",
-      "note": "Rebuild 2026-11-13: SSRA is rolling out e-Tax and directs that taxes be paid through it (SSD-001, SSD-003, 2026); no source says returns are filed online, and each rung must be shown, so 2 holds.",
-      "as_at": "2026-11-13"
+      "gaps": "No source says returns can be filed online; filing is only described as being automated.",
+      "note": "Rebuild 2026-12-17: SSRA is rolling out e-Tax (SSD-003, SSD-004) and directs payment through it (SSD-001, SSD-005), but no source shows returns filed online, and each rung must be met, so 2 holds.",
+      "as_at": "2026-12-17"
     }
   ]
 }

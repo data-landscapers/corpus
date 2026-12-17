@@ -9,10 +9,10 @@
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GIN-004;GIN-003",
-      "gaps": "No source found since October 2023 says online filing is mandatory for some taxpayers or used for half or more of returns.",
-      "note": "We Are Tech reported in May 2026 that the eTax platform the government launched serves online filing and online payment of taxes. Nothing says filing online is mandatory or used for most returns, so not 5.",
-      "as_at": "2026-11-04"
+      "stage_sources": "GIN-003;GIN-004;GIN-005;GIN-006",
+      "gaps": "No source gives a share of all returns filed online, or a mandate for all filers of a core tax. eTax opened to large then medium enterprises.",
+      "note": "eTax takes online filing and payment (GIN-003, GIN-004, GIN-005, GIN-006). GIN-007 sets an exemption-document rule, not a filing mandate or share, so not 5.",
+      "as_at": "2026-12-17"
     }
   ]
 }

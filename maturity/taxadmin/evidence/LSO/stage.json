@@ -9,10 +9,10 @@
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LSO-004;LSO-002",
-      "gaps": "No source found since October 2023 says online filing is mandatory or used for half or more of returns.",
-      "note": "Rebuild 2026-11-13: RSL's e-Taxation platform takes returns for six taxes and payment by mobile money and EFT (LSO-001, LSO-004, LSO-008, 2025); nothing makes online filing mandatory, so 4 holds.",
-      "as_at": "2026-11-13"
+      "stage_sources": "LSO-001;LSO-002;LSO-004;LSO-006;LSO-009;LSO-010;LSO-011",
+      "gaps": "No source found since October 2023 says half or more of all returns are filed online, or that online filing is mandatory for all filers of a core tax.",
+      "note": "e-Filing of CIT, IIT, VAT and PAYE and e-Payments by mobile money and bank are in service (LSO-001, LSO-002). No share of returns or all-filer mandate is stated, so 4.",
+      "as_at": "2026-12-17"
     }
   ]
 }

@@ -9,10 +9,10 @@
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "EGY-002",
-      "gaps": "No source found since October 2023 says online filing is mandatory or used for half or more of returns.",
-      "note": "Rebuild 2026-11-13: The ETA takes returns electronically (EGY-001, EGY-003) and real estate transactions tax is paid by card online (EGY-002, 2026); the 2020 mandatory rule for large firms is older than three years, so 4 holds.",
-      "as_at": "2026-11-13"
+      "stage_sources": "EGY-001;EGY-002;EGY-003",
+      "gaps": "No source found since October 2023 gives a share of all returns filed online or a mandate for all filers of a core tax; the 2020 rule for large firms is older than three years, and the 2026 real-estate registration is voluntary.",
+      "note": "Rebuild 2026-12-17: The ETA takes returns electronically (EGY-001, EGY-003) and real estate transactions tax is paid by card online (EGY-002), so 4 holds. No share or all-filer mandate, so not 5.",
+      "as_at": "2026-12-17"
     }
   ]
 }

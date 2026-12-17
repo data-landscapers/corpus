@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-005",
-      "gaps": "No source found since October 2023 says online filing is mandatory or used for half or more of returns.",
-      "note": "Rebuild 2026-11-13: TaxPro Max takes returns and all payments must originate from its assessments (NGA-004, NGA-005, 2025); the 2021 rule making it the filing channel is older than three years, so 4 holds.",
-      "as_at": "2026-11-13"
+      "gaps": "No source from the last three years gives a share of all returns filed online or a mandate for all filers of a core tax.",
+      "note": "Ladder reworded 2026-12-17: TaxPro Max takes returns and all payments originate from its assessments (NGA-004, NGA-005, 2025), so 4. The 2021 channel rule (NGA-003) is outside three years and gives no share, so not 5.",
+      "as_at": "2026-12-17"
     }
   ]
 }

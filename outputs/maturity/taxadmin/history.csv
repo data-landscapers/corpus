@@ -101,3 +101,57 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-14,SEN,dpi.mis--tax,ruling,5,4,SEN-004;SEN-005,"Online filing mandatory for named large and medium taxpayer centres alone no longer counts as filing mostly online; no share of all returns filed online has been found, so stage 4."
 2026-12-14,TGO,dpi.mis--tax,ruling,5,4,TGO-004;TGO-005;TGO-001;TGO-002,"Filing mostly online is read across all returns: the 2025 shares are 100% at the large and medium directorates and 26% elsewhere, with no overall share, so stage 4."
 2026-12-14,MUS,dpi.mis--tax,ruling,5,5,MUS-007;MUS-012;MUS-015,"The mandate for foreign digital suppliers no longer counts; the revenue authority's report of almost all returns filed online in 2022/23, and mandates for individuals and every company, keep stage 5."
+2026-12-17,AGO,dpi.mis--tax,ladder,2,2,AGO-001;AGO-002,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,BDI,dpi.mis--tax,ladder,4,4,BDI-002;BDI-003,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,BEN,dpi.mis--tax,ladder,4,4,BEN-001;BEN-002;BEN-005;BEN-007,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,BFA,dpi.mis--tax,ladder,4,4,BFA-004;BFA-005,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,BWA,dpi.mis--tax,ladder,3,3,BWA-001;BWA-004;BWA-006,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,CAF,dpi.mis--tax,ladder,4,4,CAF-016;CAF-011;CAF-010,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,CIV,dpi.mis--tax,ladder,unplaced,unplaced,,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,CMR,dpi.mis--tax,ladder,4,4,CMR-005;CMR-004,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,COD,dpi.mis--tax,ladder,3,3,COD-001;COD-003,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,COG,dpi.mis--tax,ladder,4,4,COG-002;COG-005;COG-011,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,COM,dpi.mis--tax,ladder,2,2,COM-001;COM-002,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,CPV,dpi.mis--tax,ladder,3,3,CPV-001,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,DJI,dpi.mis--tax,ladder,2,2,DJI-001;DJI-002,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,DZA,dpi.mis--tax,ladder,4,4,DZA-004;DZA-005;DZA-001,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,EGY,dpi.mis--tax,ladder,4,4,EGY-001;EGY-002;EGY-003,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,ERI,dpi.mis--tax,ladder,2,2,ERI-002,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,ETH,dpi.mis--tax,ladder,3,3,ETH-003;ETH-004,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,GAB,dpi.mis--tax,ladder,4,4,GAB-001;GAB-002,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,GHA,dpi.mis--tax,ladder,4,4,GHA-002;GHA-003;GHA-007,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,GIN,dpi.mis--tax,ladder,4,4,GIN-003;GIN-004;GIN-005;GIN-006,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,GMB,dpi.mis--tax,ladder,2,2,GMB-001;GMB-003,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,GNB,dpi.mis--tax,ladder,4,4,GNB-001;GNB-002;GNB-004,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,GNQ,dpi.mis--tax,ladder,no evidence,no evidence,,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,KEN,dpi.mis--tax,ladder,4,4,KEN-001;KEN-002;KEN-008,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,LBR,dpi.mis--tax,ladder,4,4,LBR-003;LBR-005;LBR-006;LBR-007;LBR-008;LBR-010,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,LBY,dpi.mis--tax,ladder,2,2,LBY-001,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,LSO,dpi.mis--tax,ladder,4,4,LSO-001;LSO-002;LSO-004;LSO-006;LSO-009;LSO-010;LSO-011,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,MAR,dpi.mis--tax,ladder,4,4,MAR-002;MAR-008;MAR-009,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,MDG,dpi.mis--tax,ladder,4,4,MDG-002;MDG-003;MDG-004;MDG-005;MDG-006,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,MLI,dpi.mis--tax,ladder,4,4,MLI-001;MLI-002;MLI-003;MLI-005;MLI-006,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,MOZ,dpi.mis--tax,ladder,3,3,MOZ-002;MOZ-003,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,MRT,dpi.mis--tax,ladder,4,4,MRT-001;MRT-002,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,MUS,dpi.mis--tax,ladder,5,5,MUS-007;MUS-012;MUS-015,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,MWI,dpi.mis--tax,ladder,3,3,MWI-002,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,NAM,dpi.mis--tax,ladder,3,3,NAM-002;NAM-001,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,NER,dpi.mis--tax,ladder,unplaced,unplaced,,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,NGA,dpi.mis--tax,ladder,4,4,NGA-005,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,RWA,dpi.mis--tax,ladder,5,5,RWA-004,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,SDN,dpi.mis--tax,ladder,no evidence,no evidence,,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,SEN,dpi.mis--tax,ladder,4,4,SEN-004;SEN-005,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,SLE,dpi.mis--tax,ladder,5,5,SLE-006;SLE-004;SLE-002,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,SOM,dpi.mis--tax,ladder,2,2,SOM-001,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,SSD,dpi.mis--tax,ladder,2,2,SSD-003;SSD-004,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,STP,dpi.mis--tax,ladder,unplaced,unplaced,,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,SWZ,dpi.mis--tax,ladder,4,4,SWZ-001;SWZ-003,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,SYC,dpi.mis--tax,ladder,2,2,SYC-001,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,TCD,dpi.mis--tax,ladder,4,4,TCD-004;TCD-005;TCD-007,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,TGO,dpi.mis--tax,ladder,4,4,TGO-001;TGO-002;TGO-004;TGO-005,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,TUN,dpi.mis--tax,ladder,3,3,TUN-003,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,TZA,dpi.mis--tax,ladder,3,3,TZA-003,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,UGA,dpi.mis--tax,ladder,3,3,UGA-003,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,ZAF,dpi.mis--tax,ladder,3,3,ZAF-002;ZAF-001,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,ZMB,dpi.mis--tax,ladder,unplaced,unplaced,,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.
+2026-12-17,ZWE,dpi.mis--tax,ladder,3,3,ZWE-001,Ladder rewritten 2026-12-17: question 4 now says a share of all returns or a mandate for all filers of a core tax; restaged on it.

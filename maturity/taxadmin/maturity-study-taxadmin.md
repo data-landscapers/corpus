@@ -2,7 +2,7 @@
 type: task
 reader: cc
 title: maturity-study-taxadmin.md — taxes filed and paid online, in four questions
-last_reviewed: 2026-10-16
+last_reviewed: 2026-12-17
 status: first pass run 2026-10-16; staged, written and on the soft-launch map; waits for Bill's acceptance
 ---
 
@@ -31,7 +31,7 @@ Asked in order. Each is answered with a date and a link.
 | 1 | Is an electronic tax system under way? | A source from the last three years says an integrated tax administration or e-filing system is procured, piloted or being built |
 | 2 | Can tax returns be filed online? | A source from the last three years says taxpayers can file returns online for at least one core tax |
 | 3 | Can taxes be paid electronically? | A source from the last three years says taxes can be paid online, by bank transfer or by mobile money, through the tax authority's system |
-| 4 | Is online filing used by most? | A source from the last three years puts the share of returns filed online at half or more, or says online filing is mandatory for all filers. A mandate for large firms, named tax centres or foreign digital suppliers alone is not a yes |
+| 4 | Is online filing used by most? | A source from the last three years puts the share of all returns filed online at half or more, or says online filing is mandatory for all filers of a core tax. A mandate for large or named taxpayers, centres or foreign digital suppliers alone is not a yes, and nor is a share known only for a sub-group of taxpayers |
 
 ## 3. The ladders
 
@@ -45,7 +45,7 @@ Asked in order. Each is answered with a date and a link.
 | 4 Electronic payment | Yes to 3 |
 | 5 Mostly online | Yes to 4 |
 
-**A mandate for some taxpayers is not a yes to question 4** *(Bill, 2026-12-14, message 224)*: half or more of returns filed online, or a mandate covering all filers, is. The Central African Republic, Algeria, Guinea-Bissau, Morocco and Senegal fall to 4, and Togo with them, its 2025 shares covering only the large and medium directorates; Mauritius stays on its share and its mandates for individuals and every company. Restaged `--kind ruling`.
+**What counts at 5** *(Bill, 2026-12-14, message 224; reworded in the rebuild of 2026-12-17)*. Question 4 is answered by a share of all returns filed online of half or more, or by a mandate for all filers of a core tax. A mandate for large, medium or named taxpayers alone, or for foreign digital suppliers, is not a yes; a share known only for a sub-group (the large and medium directorates, say) is not a share of all returns. The Central African Republic, Algeria, Guinea-Bissau, Morocco, Senegal and Togo are at 4 on that reading; Mauritius stays at 5 on its share and its mandates for individuals and every company.
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. `study.json` holds this as three aspects: `filing` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `payment` (`electronic`) for 3 and `uptake` (`most`) for 4.
 

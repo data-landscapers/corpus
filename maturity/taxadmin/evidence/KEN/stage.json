@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "KEN-001;KEN-002;KEN-008",
-      "gaps": "No source found since October 2023 says online filing is mandatory or used for half or more of returns.",
-      "note": "Returns are filed on iTax (2026), and capital gains tax is paid through iTax (July 2024), so taxes are paid through the authority's system. Nothing says online filing is mandatory or most used, so not 5.",
-      "as_at": "2026-11-12"
+      "gaps": "No source gives a share of all returns filed online, or a mandate for all filers of a core tax.",
+      "note": "Returns are filed on iTax and capital gains tax is paid through it (KEN-001, KEN-002, KEN-008). No share or all-filer mandate, so not 5.",
+      "as_at": "2026-12-17"
     }
   ]
 }

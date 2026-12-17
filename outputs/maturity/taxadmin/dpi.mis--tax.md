@@ -1,6 +1,6 @@
 # Tax: tax
 
-*As at 2026-12-14.*
+*As at 2026-12-17.*
 
 ## The norm
 
@@ -64,7 +64,10 @@ Since 2026 taxes are filed and paid online and larger taxpayers must file online
 
 Taxes could be filed online and paid electronically in 2024; no source found reports mandatory or majority online filing.
 
+- The Direction générale des impôts says its e-services portal, launched 23 May 2024 in Cotonou for small businesses and individuals, lets taxpayers declare income online ([source, 2024-05-23](https://www.digitalbusiness.africa/le-benin-permet-desormais-aux-contribuables-et-aux-particuliers-de-declarer-et-de-payer-leurs-impots-en-ligne/)).
 - The Direction générale des impôts describes the e-services portal as a portal for online declaration and payment (télépaiement) of taxes, with land taxes payable online, since 23 May 2024 ([source, 2024-05-23](https://www.digitalbusiness.africa/le-benin-permet-desormais-aux-contribuables-et-aux-particuliers-de-declarer-et-de-payer-leurs-impots-en-ligne/)).
+- Africaho reports that a DGI circular of 16 September 2025 states that payment and affixing of tax stamps and registration of deeds are done exclusively online through the e-services.impots.bj platform, with an electronic stamp carrying a QR code verifiable on the platform ([source, 2025-09-16](https://africaho.bj/article/benin-la-dgi-dematerialise-les-timbres-fiscaux-et-lenregistrement-des-actes/)).
+- ICTD says taxpayers in Benin pay online through SIGIBé, mostly by mobile money, and the DGI reports electronic payments above 96% for most taxes ([source, 2025](https://ictd.ac/general/benins-e-tax-rollout-small-businesses-digital-public-infrastructure/)).
 
 ### Burkina Faso: 4 Operating
 
@@ -99,6 +102,7 @@ Since 2025 taxes are filed and paid online and large taxpayers must file online;
 
 Taxes could be filed online and paid electronically in 2025; no source found reports mandatory or majority online filing.
 
+- The Director General of Taxes said that through E-Tax, launched in 2022, taxpayers can declare their taxes online ([source, 2025-08-29](https://tchadinfos.com/2025/08/29/la-direction-generale-des-impots-lance-une-campagne-nationale-de-sensibilisation-sur-le-civisme-fiscal-et-la-plateforme-e-tax/)).
 - The Director General of Taxes said that through E-Tax taxpayers can pay their taxes online, with banks and mobile operators facilitating electronic payments ([source, 2025-08-29](https://tchadinfos.com/2025/08/29/la-direction-generale-des-impots-lance-une-campagne-nationale-de-sensibilisation-sur-le-civisme-fiscal-et-la-plateforme-e-tax/)).
 - The DGI says E-Tax allows taxpayers to pay online all taxes they owe, and it is interconnected with eight banks ([source, 2024-03-20](https://tchadinfos.com/2024/03/20/vulgarisation-de-e-tax-la-direction-des-impots-echange-avec-les-experts-comptables-et-les-conseillers-fiscaux/)).
 
@@ -108,17 +112,21 @@ Taxes could be filed online and paid electronically in 2026; no source found rep
 
 - L'Economie reports that since 3 August 2026 taxpayers pay taxes and levies online through the Fouta national switch after declaring on E-Tax, with an electronic Treasury receipt, rollout to all taxpayers by end of 2026 ([source, 2026-08-03](https://leconomie.info/congo-le-paiement-des-impots-et-taxes-bascule-en-ligne/)).
 - The Ministry of Finance says taxes are paid online through FOUTA after declaration on E-Tax, by mobile money or bank transfer validated by OTP, with a signed electronic receipt, and a live payment demonstration was given on 3 July 2026 (pilot phase) ([source, 2026-07-03](https://www.finances.gouv.cg/fr/articles/pr%C3%A9sentation-du-switch-mon%C3%A9tique-national-onec-c_030726)).
+- The ministry says taxes are paid online through e-Tax, with 94 billion FCFA collected via Fouta by 16 November 2026 ([source, 2026-11-16](https://ecomatin.net/congo-107-milliards-fcfa-de-recettes-publiques-collectes-par-la-nouvelle-plateforme-de-paiement)).
 
 ### Egypt: 4 Operating
 
 Taxes could be filed online and paid electronically in 2026; no source found reports mandatory or majority online filing.
 
+- Egyptian Tax Authority head Rasha Abdel Aal said taxpayers have responded to the electronic systems and the mobile app and have already started creating accounts and submitting returns electronically ([source, 2026-08-29](https://www.fintechgate.net/250244)).
 - Finance minister Ahmed Kouchouk said real estate transactions tax can be paid electronically by bank cards or direct-debit cards, with a final clearance issued online in five steps ([source, 2026-08-29](https://www.fintechgate.net/250244)).
+- The Egyptian Tax Authority head says employers compute wage tax on its unified platform, by payroll integration, Excel upload or manual entry, and the authority launched an employee portal issuing payslips ([source, 2025-10-08](https://eta.gov.eg/ar/news/mnzwmt-twhyd-ass-wmayyr-ahtsab-drybt-alajwr-walmrtbat-ysahm-fy-thqyq-aldalt-aldrybyt)).
 
 ### Eswatini: 4 Operating
 
 Taxes could be filed online and paid electronically in 2024; no source found reports mandatory or majority online filing.
 
+- Finance Minister Neal Rijkenberg said that by 12 September 2024 taxpayers had filed 54,842 returns (38,900 PAYE, 11,466 VAT, 368 corporate income tax, 3,108 personal income tax) on the ERS TaxEase platform, introduced in March 2024 to replace the legacy eTax system ([source, 2024-09-12](https://swazidailynews.com/2024/09/19/ers-collects-e-e6-02-billion-13-increase-minister-neal-launches-2024-tax-filing-season-and-introduces-taxease/)).
 - Eswatini Positive News reports Tax Ease provides integrated payments and simplified payment referencing for taxpayers ([source, 2024-03-04](https://web.archive.org/web/20240229123735/https://eswatinipositivenews.com/ers-launches-tax-portal/)).
 
 ### Gabon: 4 Operating
@@ -132,6 +140,7 @@ Taxes could be filed online and paid electronically in 2025; no source found rep
 
 Taxes could be filed online and paid electronically in 2026; no source found reports mandatory or majority online filing.
 
+- MyJoyOnline reports the ITAS pilot currently covers filing of PAYE, VAT, VAT Withholding and Withholding VAT for selected taxpayers ([source, 2026-08-19](https://www.myjoyonline.com/understanding-ghanas-new-integrated-tax-administration-system-itas/)).
 - MyJoyOnline reports the ITAS pilot currently covers payment of PAYE, VAT, VAT Withholding and Withholding VAT, with taxpayers able to pay electronically through portals and mobile channels ([source, 2026-08-19](https://www.myjoyonline.com/understanding-ghanas-new-integrated-tax-administration-system-itas/)).
 - The GRA says tax payments initiated through ITAS and GITMIS are processed on the Ghana.gov payment platform and were hit by intermittent faults from 14 August 2026 ([source, 2026-08-14](https://gna.org.gh/2026/08/gra-working-to-resolve-intermittent-tax-payment-challenges-on-ghana-gov-platform/)).
 
@@ -139,8 +148,10 @@ Taxes could be filed online and paid electronically in 2026; no source found rep
 
 Taxes could be filed and paid online through the eTax platform in 2026; how many returns are filed online is not known.
 
-- The eTax platform also allows online payment (télépaiement) of taxes, according to We are Tech ([source, 2026-05](https://www.wearetech.africa/fr/fils/actualites/tech/la-guinee-lance-neuf-chantiers-numeriques-pour-moderniser-l-administration)).
 - The government has launched the eTax platform for online tax declaration (télédéclaration), according to We are Tech ([source, 2026-05](https://www.wearetech.africa/fr/fils/actualites/tech/la-guinee-lance-neuf-chantiers-numeriques-pour-moderniser-l-administration)).
+- The eTax platform also allows online payment (télépaiement) of taxes, according to We are Tech ([source, 2026-05](https://www.wearetech.africa/fr/fils/actualites/tech/la-guinee-lance-neuf-chantiers-numeriques-pour-moderniser-l-administration)).
+- The Direction Generale des Impots' June 2025 user guide presents the eTax Guinee portal of tax teleprocedures, where enrolled taxpayers declare their taxes online (teledeclarer), opened in September 2020 to large-enterprise taxpayers and from January 2021 to medium enterprises ([source, 2025-06](https://etax.gov.gn/_espaces/ETAX/domain/engine/application/guides/guide-utilisateur-adhesion-et-connexion.pdf)).
+- The Direction Generale des Impots' June 2025 user guide says taxpayers enrolled on the eTax Guinee portal pay taxes online (telepayer), the tax administration aiming to ease payment procedures ([source, 2025-06](https://etax.gov.gn/_espaces/ETAX/domain/engine/application/guides/guide-utilisateur-adhesion-et-connexion.pdf)).
 
 ### Guinea-Bissau: 4 Operating
 
@@ -162,14 +173,24 @@ Tax returns were filed online and taxes paid through the tax system in 2026; whe
 
 Taxes could be filed online and paid electronically in 2025; no source found reports mandatory or majority online filing.
 
-- Revenue Services Lesotho says taxes can be paid through its e-Payments platform by mobile money and by bank electronic transfer ([source, 2025-06](https://web.archive.org/web/20250712033828/http://www.rsl.org.ls/sites/default/files/2025-06/Guide%20on%20Tax%20Registration.pdf)).
+- Revenue Services Lesotho's guide says taxpayers can complete and submit CIT, IIT, RIIT, T&E, VAT and PAYE returns online through its e-Taxation platform (e-Filing) ([source, 2025-02-06](https://www.rsl.org.ls/sites/default/files/2025-02/Guide%20on%20E-Taxation%20Platform%20%28E-Filing%29.pdf)).
 - Revenue Services Lesotho's guide says tax payments can be made through its e-Payments platform using mobile money (EcoCash and M-Pesa) and by bank EFT, with Standard Lesotho Bank payments via the Unayo app reflected immediately in the RSL system ([source, 2025-02-06](https://www.rsl.org.ls/sites/default/files/2025-02/Guide%20on%20E-Taxation%20Platform%20%28E-Filing%29.pdf)).
+- Revenue Services Lesotho says taxes can be paid through its e-Payments platform by mobile money and by bank electronic transfer ([source, 2025-06](https://web.archive.org/web/20250712033828/http://www.rsl.org.ls/sites/default/files/2025-06/Guide%20on%20Tax%20Registration.pdf)).
+- Revenue Service Lesotho said its e-Taxation system was fully implemented after a pilot in the previous filing season, so clients can register and file online ([source, 2024-04-30](https://newsdayonline.co.ls/rsl-implements-e-taxation-system/)).
+- The AfDB implementation report of September 2025 says the project developed VAT, PAYE and CIT e-filing, and that all clients were trained on filing all tax types on the e-filing platforms ([source, 2025-09-16](https://www.afdb.org/sites/default/files/documents/projects-and-operations/lesotho_-_lesotho_tax_modernisation_project_-_supplementary_financing_-_ipr_september_2025.pdf)).
+- The AfDB implementation report of September 2025 lists e-payment integration with a payment gateway among the e-taxation solutions the project developed ([source, 2025-09-16](https://www.afdb.org/sites/default/files/documents/projects-and-operations/lesotho_-_lesotho_tax_modernisation_project_-_supplementary_financing_-_ipr_september_2025.pdf)).
+- Revenue Services Lesotho says taxes can be paid online through its e-Payments platform by mobile money and bank channels, with payments reflected instantly in the RSL system ([source, 2026-09](https://www.rsl.org.ls/sites/default/files/2026-09/Guide%20on%20e-Payments-_3.pdf)).
 
 ### Liberia: 4 Operating
 
 Taxes could be filed online and paid electronically in 2026; no source found reports mandatory or majority online filing.
 
 - The plan says a growing number of taxpayers use direct transfer and mobile money to pay taxes, and lists e-payments among the LRA's strengths ([source, 2026-08-20](https://revenue.lra.gov.lr/wp-content/uploads/2026/04/LRA-CSP-2025-Final.pdf)).
+- LITAS handles taxpayer online filing, assessments and payments, enhanced with mobile payment features, per the Liberia Revenue Authority ([source, 2025-08-21](https://revenue.lra.gov.lr/lra-trains-staff-on-new-digital-tax-payment-system/)).
+- Taxes are paid through LITAS by mobile money and by seven of nine commercial banks connected, with electronic receipts, per the Liberia Revenue Authority ([source, 2025-08-21](https://revenue.lra.gov.lr/lra-trains-staff-on-new-digital-tax-payment-system/)).
+- The LRA's Assistant Commissioner for MIS says LITAS lets taxpayers register, file returns, generate payment slips and pay in real time ([source, 2026-04-15](https://revenue.lra.gov.lr/lra-hosts-first-digital-symposium-to-showcase-technology-driving-tax-compliance-and-payment-systems/)).
+- The LRA's Assistant Commissioner for MIS says LITAS lets taxpayers register, file returns, generate payment slips and pay in real time ([source, 2026-04-15](https://revenue.lra.gov.lr/lra-hosts-first-digital-symposium-to-showcase-technology-driving-tax-compliance-and-payment-systems/)).
+- The Liberia Revenue Authority's Commissioner General listed improvements to electronic payments and the integration of LRA systems with commercial banks ([source, 2026-12-07](https://frontpageafricaonline.com/lra-commissioner-general-reveals-liberia-loses-us1-3b-to-tax-exemptions-announces-lifestyle-audits-for-staff-in-key-positions/)).
 
 ### Madagascar: 4 Operating
 
@@ -178,23 +199,31 @@ Tax returns could be filed and taxes paid online in 2026; no source found report
 - Minister Rindra Rabarinirinarison says the new Integrated Tax Administration System (SAFI) allows 24/7 online tax declarations and payments ([source, 2025-09](https://kaori-media.com/posts/interview-with-hon-rindra-rabarinirinarison-minister-of-economy-and-finance-of-madagascar)).
 - Minister says the e-Hetra online tax declaration and payment system has been expanded nationwide ([source, 2025-09](https://kaori-media.com/posts/interview-with-hon-rindra-rabarinirinarison-minister-of-economy-and-finance-of-madagascar)).
 - Madagascar's tax administration (DGI), relayed by Cabinet Fenitra on 16 October 2025, confirmed the integrated tax administration system SAFI went into production after a steering committee on 18 September 2025, with existing tax services migrating from end-September 2025 ([source, 2025-09-18](https://cabinet-fenitra.mg/actualites/safi-cap-sur-le-deploiement-effectif-a-madagascar/)).
+- Midi Madagasikara reports that taxpayers file returns online through the tax directorate's e-Hetra and HetraOnline platforms, temporarily unavailable on 15 December 2026 during technical work on the finance ministry's information system ([source, 2026-12-15](https://midi-madagasikara.mg/fiscalite-toutes-les-echeances-du-15-decembre-reportees/?utm_source=rss&utm_medium=rss&utm_campaign=fiscalite-toutes-les-echeances-du-15-decembre-reportees)).
+- Midi Madagasikara reports that the tax directorate's e-Hetra and HetraOnline platforms provide online tax payment as well as filing, temporarily unavailable on 15 December 2026, with payment still possible at tax offices ([source, 2026-12-15](https://midi-madagasikara.mg/fiscalite-toutes-les-echeances-du-15-decembre-reportees/?utm_source=rss&utm_medium=rss&utm_campaign=fiscalite-toutes-les-echeances-du-15-decembre-reportees)).
 
 ### Mali: 4 Operating
 
 Taxes could be filed online and paid electronically in 2025; no source found reports mandatory or majority online filing.
 
+- A DGI communiqué of 22 April 2026 says taxpayers can file IS and IBIC returns online through the E-Impôt platform, entering the balance sheet and profit-and-loss account and attaching financial statements, or upload statements through E-Liasse ([source, 2026-04-22](https://bamada.net/mali-la-direction-generale-des-impots-ouvre-trois-options-pour-la-declaration-fiscale-et-le-depot-des-etats-financiers)).
+- The DGI director-general says telefiling through the E-Impôt module, launched January 2019, now covers all taxpayers and all taxes except a few spontaneous ones such as registration duties and vignettes ([source, 2025-11-26](https://www.maliweb.net/interview/hamadou-fall-dianka-dg-des-impots-le-montant-des-recettes-electroniques-a-atteint-300-milliards-de-fcfa-en-2024-3111560.html)).
 - The DGI director-general says telepayment, launched December 2021, is operational for all taxpayers of the computerised centres, who can pay taxes by bank transfer, with no mobile money or card payment yet ([source, 2025-11-26](https://www.maliweb.net/interview/hamadou-fall-dianka-dg-des-impots-le-montant-des-recettes-electroniques-a-atteint-300-milliards-de-fcfa-en-2024-3111560.html)).
+- Finance Minister Alousséni Sanou says the tax administration has tele-declaration in place, as reported by ORTM ([source, 2025-03-18](https://www.ortm.ml/digitalisation-de-ladministration-deux-nouvelles-plateformes-de-modernisation-lancees)).
+- Finance Minister Alousséni Sanou says tele-payment is in place for taxes, as reported by ORTM ([source, 2025-03-18](https://www.ortm.ml/digitalisation-de-ladministration-deux-nouvelles-plateformes-de-modernisation-lancees)).
 
 ### Mauritania: 4 Operating
 
 Taxes could be filed online and paid electronically in 2026; no source found reports mandatory or majority online filing.
 
+- The Direction Générale des Impôts says its STT system (stt.e-tax.impots.gov.mr) lets taxpayers declare their taxes online ([source, 2026-09-16](https://impots.gov.mr/DGI/teleservices.html)).
 - The Direction Générale des Impôts says its STT system lets taxpayers pay their taxes online and add their means of payment ([source, 2026-09-16](https://impots.gov.mr/DGI/teleservices.html)).
 
 ### Morocco: 4 Operating
 
 In 2025 taxpayers filed 5,031,004 returns online and paid 91.4% of tax revenue electronically; the share of all returns filed online is not known.
 
+- The DGI says Simpl lets taxpayers pay taxes online (telepaiements), with payment methods including direct debit and multichannel ([source, 2024-09](https://aujourdhui.ma/economie/e-services-la-dgi-etoffe-son-systeme-simpl)).
 - The DGI says SIMPL lets taxpayers file returns online, with 5,031,004 e-filed returns in 2025 ([source, 2025](https://fr.le360.ma/economie/impots-914-des-recettes-fiscales-encaissees-par-telepaiement-en-2025_UYH2TYM6ENA5HCQIPRGMWZML44/)).
 - The DGI says SIMPL lets taxpayers pay taxes electronically, with 91.4% of tax revenue tele-paid in 2025 ([source, 2025](https://fr.le360.ma/economie/impots-914-des-recettes-fiscales-encaissees-par-telepaiement-en-2025_UYH2TYM6ENA5HCQIPRGMWZML44/)).
 
@@ -215,10 +244,10 @@ Since 2026 large and Dakar medium firms must file and pay taxes online; the shar
 
 In 2025 large and medium firms filed all VAT returns online and other firms 26%; the share of all returns filed online is not known.
 
-- The OTR launched the e-TPU platform on 17 September 2026 for online declaration and assessment of the Taxe Professionnelle Unique by micro and small enterprises, per Togo-Presse ([source, 2026-09-17](https://togopresse.tg/faciliter-lacces-aux-services-administratifs-et-le-paiement-en-ligne-la-plateforme-e-tpu-de-lotr-lancee/)).
-- The OTR's e-TPU platform, launched 17 September 2026, lets taxpayers pay the Taxe Professionnelle Unique online from a phone, tablet or computer, per the OTR commissioner general quoted by Togo-Presse ([source, 2026-09-17](https://togopresse.tg/faciliter-lacces-aux-services-administratifs-et-le-paiement-en-ligne-la-plateforme-e-tpu-de-lotr-lancee/)).
 - The OTR statistics page of 20 February 2026 reports VAT returns filed electronically (teledeclaration) at 100% for the DGE and DME directorates and 26% for DCIG/DOFAN/DOFR in 2025 ([source, 2025](https://web.archive.org/web/20260210160443/https://otr.tg/index.php/fr/impots/statistiques-performances/teledeclaration-et-telepaiement.html)).
 - The OTR statistics page of 20 February 2026 reports VAT paid electronically (telepaiement) at 100% for the DGE and DME directorates and 24% for DCIG/DOFAN/DOFR in 2025 ([source, 2025](https://web.archive.org/web/20260210160443/https://otr.tg/index.php/fr/impots/statistiques-performances/teledeclaration-et-telepaiement.html)).
+- The OTR launched the e-TPU platform on 17 September 2026 for online declaration and assessment of the Taxe Professionnelle Unique by micro and small enterprises, per Togo-Presse ([source, 2026-09-17](https://togopresse.tg/faciliter-lacces-aux-services-administratifs-et-le-paiement-en-ligne-la-plateforme-e-tpu-de-lotr-lancee/)).
+- The OTR's e-TPU platform, launched 17 September 2026, lets taxpayers pay the Taxe Professionnelle Unique online from a phone, tablet or computer, per the OTR commissioner general quoted by Togo-Presse ([source, 2026-09-17](https://togopresse.tg/faciliter-lacces-aux-services-administratifs-et-le-paiement-en-ligne-la-plateforme-e-tpu-de-lotr-lancee/)).
 
 ### Botswana: 3 Established
 
@@ -226,6 +255,7 @@ Most individual tax returns were filed online in 2024; no source found reports e
 
 - BURS board chairperson Lesedi Senatla encouraged taxpayers to file 2025 individual returns through BURS' e-services portal and Mtax mobile app, with the filing season running 1 July to 30 September 2025 ([source, 2025-07-08](https://dailynews.gov.bw/news-detail/87418)).
 - BURS Commissioner General Janet Makgolo said individual tax returns are filed online, with 77% of 38,000 filings submitted online ([source, 2024-07-02](https://www.gabzfm.com/post/burs-encourages-online-filing-after-falling-short-of-tax-return-target)).
+- A Botswana Unified Revenue Service notice of 3 November 2026 says taxpayers can file VAT returns on remote services and reverse-charged supplies on the Lekgetho Live system, effective 1 November ([source, 2026-11-01](https://news.bloombergtax.com/daily-tax-report-international/botswana-tax-agency-issues-public-notice-on-vat-system-improvements-for-remote-services-reverse-charging)).
 
 ### Cape Verde: 3 Established
 

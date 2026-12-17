@@ -9,10 +9,10 @@
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBR-003",
-      "gaps": "No source found since October 2023 says online filing is mandatory or used for half or more of returns.",
-      "note": "Rebuild 2026-11-13: LITAS takes online filing and payment by mobile money and bank (LBR-005, LBR-006, 2025) and e-payment is in growing use (LBR-003, 2026); nothing makes online filing mandatory, so 4 holds.",
-      "as_at": "2026-11-13"
+      "stage_sources": "LBR-003;LBR-005;LBR-006;LBR-007;LBR-008;LBR-010",
+      "gaps": "No source found since October 2023 says half or more of all returns are filed online, or that online filing is mandatory for all filers of a core tax.",
+      "note": "LITAS takes online filing and payment by mobile money and banks (LBR-005, LBR-006, LBR-007). No share of returns or all-filer mandate is given, so 5 is not met.",
+      "as_at": "2026-12-17"
     }
   ]
 }

@@ -9,10 +9,10 @@
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MAR-008;MAR-009",
-      "gaps": "No share of returns filed online has been found: the DGI counts 5,031,004 e-filed returns in 2025 without a total; the 2017 mandate for firms is older than three years and the 2025 decree covers non-resident digital suppliers only.",
-      "note": "Ruling, message 224 (Bill, 2026-12-14): the 2025 decree covers non-resident digital suppliers only (MAR-007), which no longer answers question 4. SIMPL filing and payment in 2025 (MAR-008, MAR-009) hold stage 4.",
-      "as_at": "2026-12-14"
+      "stage_sources": "MAR-002;MAR-008;MAR-009",
+      "gaps": "No source found since October 2023 says half or more of all returns are filed online, or that online filing is mandatory for all filers of a core tax. The 2017 mandate for firms (MAR-005) is outside the three years and excludes flat-rate filers; the 2025 decree covers foreign digital suppliers only; 5,031,004 e-filed returns (MAR-008) has no denominator.",
+      "note": "SIMPL takes online filing and payment, with 91.4% of tax revenue tele-paid in 2025 (MAR-009). That is a share of revenue, not of returns, and the mandates are for firms or foreign suppliers, so 4.",
+      "as_at": "2026-12-17"
     }
   ]
 }

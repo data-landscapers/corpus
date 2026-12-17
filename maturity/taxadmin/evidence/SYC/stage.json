@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "SYC-001",
-      "gaps": "No source found since October 2023 says: can tax returns be filed online.",
-      "note": "Rebuild 2026-11-13: In March 2024 the SRC was migrating to a new online platform while returns were lodged on paper (SYC-001, SYC-002); nothing shows the new portal live, so 2 holds.",
-      "as_at": "2026-11-13"
+      "gaps": "SYC-001 (migration to a new portal, not yet live) and SYC-002 (paper returns, e-service closed from January 2024) are the same date and both stand; nothing shows online filing live.",
+      "note": "Rebuild 2026-12-17: In March 2024 the SRC had started migrating to a new online platform while returns were lodged on paper, so 2 holds. Online filing is not shown, so not 3.",
+      "as_at": "2026-12-17"
     }
   ]
 }

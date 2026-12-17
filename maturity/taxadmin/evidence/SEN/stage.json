@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "SEN-004;SEN-005",
       "gaps": "No share of returns filed online, and no mandate covering all filers, has been found; the 2026 SENTAX mandate covers large-enterprise, Dakar medium-enterprise and regulated-profession taxpayers.",
-      "note": "Ruling, message 224 (Bill, 2026-12-14): the SENTAX mandates cover named taxpayer centres only (SEN-003, SEN-006), which no longer answers question 4. Filing and payment on SENTAX (SEN-004, SEN-005) hold stage 4.",
-      "as_at": "2026-12-14"
+      "note": "Ladder reworded 2026-12-17: filing and payment on SENTAX (SEN-004, SEN-005) hold 4; the mandates cover large-enterprise, Dakar medium-enterprise and regulated-profession centres only (SEN-003, SEN-006), and the 80 percent figure (SEN-013) is a 2018 sub-group share, so not 5.",
+      "as_at": "2026-12-17"
     }
   ]
 }

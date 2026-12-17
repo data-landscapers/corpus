@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "SLE-006;SLE-004;SLE-002",
-      "gaps": "No legal mandate is held; the all-digital claim covers income tax and GST filers.",
-      "note": "In August 2025 the NRA Commissioner General said all income tax and GST filers file digitally on ITAS and there is no more manual filing (SLE-006, SLE-004), so half or more of returns are filed online. Payment through ITAS by mobile money (SLE-002) meets the rung below.",
-      "as_at": "2026-11-15"
+      "gaps": "No legal mandate or share statistic is held; the claim is an official statement for income tax and GST filers.",
+      "note": "Ladder reworded 2026-12-17: the NRA Commissioner General says everyone filing income tax and GST files on ITAS with no manual filing (SLE-006, SLE-004), which covers all filers of two core taxes, so 5. Payment by mobile money through ITAS (SLE-002) meets the rung below.",
+      "as_at": "2026-12-17"
     }
   ]
 }

@@ -9,10 +9,10 @@
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MRT-002",
+      "stage_sources": "MRT-001;MRT-002",
       "gaps": "No source found since October 2023 says online filing is mandatory or used for half or more of returns.",
       "note": "Rebuild 2026-11-13: The DGI's STT system takes online declaration and payment (MRT-001, MRT-002, September 2026); nothing makes online filing mandatory, so 4 holds.",
-      "as_at": "2026-11-13"
+      "as_at": "2026-12-17"
     }
   ]
 }

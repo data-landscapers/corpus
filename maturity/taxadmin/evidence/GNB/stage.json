@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GNB-001;GNB-002;GNB-004",
-      "gaps": "No share of returns filed online, and no mandate covering all filers, has been found; the March 2022 mandate covers large and medium taxpayers.",
-      "note": "Ruling, message 224 (Bill, 2026-12-14): the mandate for large and medium taxpayers (GNB-005) no longer answers question 4. Filing and payment on Kontaktu (GNB-001, GNB-002) hold stage 4.",
-      "as_at": "2026-12-14"
+      "gaps": "No share of all returns filed online, and no mandate for all filers; the March 2022 mandate covers large and medium taxpayers only (GNB-003, GNB-005).",
+      "note": "Kontaktu takes online filing and payment (GNB-001, GNB-002, GNB-004). The large and medium mandate is a sub-group, so not 5.",
+      "as_at": "2026-12-17"
     }
   ]
 }

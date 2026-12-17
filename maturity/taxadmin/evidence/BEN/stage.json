@@ -9,10 +9,10 @@
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BEN-002",
-      "gaps": "No source found since October 2023 says online filing is mandatory or used for half or more of returns.",
-      "note": "Rebuild 2026-11-13: The DGI e-services portal takes income returns online from May 2024 (BEN-001) and payment online (BEN-002, BEN-005); no source in the window makes online filing mandatory or puts its share, so 4 holds.",
-      "as_at": "2026-11-13"
+      "stage_sources": "BEN-001;BEN-002;BEN-005;BEN-007",
+      "gaps": "No source says online filing is mandatory for all filers of a core tax, or gives a share of all returns filed online; the 96% is a share of electronic payments.",
+      "note": "The e-services portal takes returns (BEN-001, BEN-006) and payments (BEN-002, BEN-007) online; no share of returns or universal mandate, so not 5.",
+      "as_at": "2026-12-17"
     }
   ]
 }

@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "BFA-004;BFA-005",
-      "gaps": "No source found since October 2023 says online filing is mandatory for some taxpayers or used for half or more of returns.",
-      "note": "In November 2026 the eSINTAX JAVA portal let taxpayers file and pay taxes remotely. The 2019 obligation for large enterprises to file online is older than three years, so not stage 5.",
-      "as_at": "2026-11-06"
+      "gaps": "No dated source in the window says online filing is mandatory for all filers or gives a share of all returns; the 2019 mandate for large enterprises (BFA-003) is old and covers one group.",
+      "note": "eSINTAX JAVA lets taxpayers file and pay remotely (BFA-004, BFA-005). A large-enterprise mandate from 2019 is neither in the window nor all filers, so not 5.",
+      "as_at": "2026-12-17"
     }
   ]
 }

@@ -9,10 +9,10 @@
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SWZ-003",
-      "gaps": "No source found since October 2023 says online filing is mandatory or used for half or more of returns.",
-      "note": "Rebuild 2026-11-13: ERS's TaxEase took 54,842 returns by September 2024 and provides integrated payments (SWZ-001, SWZ-003); no mandate or share of returns is given, so 4 holds.",
-      "as_at": "2026-11-13"
+      "stage_sources": "SWZ-001;SWZ-003",
+      "gaps": "No source found since October 2023 gives a share of all returns filed online of half or more, or a mandate for all filers of a core tax. The 54,842 returns by September 2024 have no denominator.",
+      "note": "Rebuild 2026-12-17: ERS TaxEase takes returns online (SWZ-001, SWZ-002) with integrated payments (SWZ-003). No share of all returns or mandate is given, so 5 is not met.",
+      "as_at": "2026-12-17"
     }
   ]
 }

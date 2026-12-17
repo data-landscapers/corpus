@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "MUS-007;MUS-012;MUS-015",
       "gaps": "The share of returns filed online, almost all in 2022/23, is from a report that leaves the three-year window at the end of 2026.",
-      "note": "Ruling, message 224 (Bill, 2026-12-14): the foreign digital-supplier mandate (MUS-003) no longer answers question 4, but the MRA reports e-filing in almost all cases in 2022/23 (MUS-007) and requires individuals and every company to file electronically (MUS-012, MUS-015), so 5 holds.",
-      "as_at": "2026-12-14"
+      "note": "Individuals must file and pay electronically (MUS-012) and every company must file electronically (MUS-015), a mandate for all filers of two core taxes, with almost all returns e-filed in 2022/23 (MUS-007); the foreign digital-supplier mandate (MUS-003) is not counted. 5 holds.",
+      "as_at": "2026-12-17"
     }
   ]
 }

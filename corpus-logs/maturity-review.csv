@@ -12,7 +12,7 @@ aisystems,localai,tech.ai--development-of-national-regional-ai-systems,2026-12-0
 authentication,authentication,dpi.id--authentication,2026-10-22,20,4.7,180,85,0
 birthidlink,link,dpi.id--interoperability-of-birth-registration-and-digital-id,2026-10-22,13,4.4,116,90,0
 broadbandstrategy,plan,gov.policy--broadband-strategy,2026-10-23,20,61,149,90,0
-businesspayments,business,dpi.pay--b2b-and-b2g-functionality,2026-12-15,13,96.1,198,100,0
+businesspayments,business,dpi.pay--b2b-and-b2g-functionality,2026-12-15,13,96.1,198,100,1
 businessregister,business,dpi.registry--business-register,2026-10-23,23,58.2,225,100,0
 censuses,census,data.statistics--censuses-and-surveys,2026-10-24,22,92.5,293,100,0
 centralbank,centralbank,dpi.pay--governance-role-of-central-bank,2026-11-29,13,51,103,100,0
@@ -40,7 +40,7 @@ digitalskills,publicskills,capacity.literacy--digital-literacy-general-populatio
 digitalsovereignty,sovereignty,geopol.sovereignty--digital-sovereignty,2026-11-28,10,32,52,100,0
 digitalstrategy,national,gov.policy--digital-transformation-strategy,2026-11-01,14,52.6,90,95,0
 disabilityaccess,accessibility,include.access--inclusion-of-persons-with-disabilities,2026-11-01,14,52.6,110,,1
-domesticfinancing,financing,finance.budget--sustainable-domestic-financing-of-digital-transformation,2026-12-16,10,72,120,80,0
+domesticfinancing,financing,finance.budget--sustainable-domestic-financing-of-digital-transformation,2026-12-16,10,72,120,90,0
 ecommercelaw,law,gov.legislate--e-commerce-legislation,2026-11-02,12,29,82,100,0
 educationexchange,exchange,dpi.exchange--interoperability-of-education-systems,2026-11-02,12,29,51,95,0
 educationmis,emis,dpi.mis--education,2026-11-02,12,29,50,100,0
@@ -112,6 +112,6 @@ startups,startuppolicy,tech.innovate--tech-startup-ecosystem,2026-11-13,89,6.3,1
 statisticslaw,law,gov.legislate--statistics-legislation,2026-11-13,100,5.3,181,100,3
 statisticsstrategy,strategy,data.statistics--national-strategy-for-development-of-statistics,2026-11-13,100,5.3,134,90,0
 stemgraduates,graduates,capacity.training--dt-related-university-facilities-and-qualifications,2026-11-13,45,5.8,104,100,0
-taxadmin,taxsystem,dpi.mis--tax,2026-11-13,50,6.6,166,95,7
+taxadmin,taxsystem,dpi.mis--tax,2026-12-17,60,17.3,104,80,0
 taxregister,taxpayers,dpi.registry--tax-register,2026-11-13,50,6.2,126,95,0
 techhubs,hub,tech.innovate--technology-hubs,2026-11-13,50,7.2,288,100,0

@@ -9,10 +9,10 @@
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TGO-004;TGO-005;TGO-001;TGO-002",
-      "gaps": "No share of all returns filed online has been found: the OTR puts VAT returns filed online at 100% at the DGE and DME and 26% at the other directorates in 2025.",
-      "note": "Ruling, message 224 (Bill, 2026-12-14): half or more is read across all returns, and the OTR's 2025 shares cover the large and medium directorates (100%) beside 26% elsewhere (TGO-003), so question 4 is not met; staged low. Online filing and payment (TGO-001, TGO-002, e-TPU in 2026) hold stage 4.",
-      "as_at": "2026-12-14"
+      "stage_sources": "TGO-001;TGO-002;TGO-004;TGO-005",
+      "gaps": "The OTR's 2025 VAT share is 100% for the DGE and DME and 26% elsewhere; no share of all returns, and no mandate for all filers of a core tax.",
+      "note": "Rebuild 2026-12-17: Online filing and payment hold (TGO-001, TGO-002, TGO-004, TGO-005). The 100% share covers only the large and medium directorates (TGO-003), so 5 is not met.",
+      "as_at": "2026-12-17"
     }
   ]
 }

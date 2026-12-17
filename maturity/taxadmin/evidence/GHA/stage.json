@@ -9,10 +9,10 @@
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GHA-003;GHA-007",
-      "gaps": "No source found since October 2023 says online filing is mandatory or used for half or more of returns.",
-      "note": "Rebuild 2026-11-13: The ITAS pilot takes filing and payment of PAYE and VAT for selected taxpayers in 2026 (GHA-002, GHA-003, GHA-007); nothing makes online filing mandatory, so 4 holds.",
-      "as_at": "2026-11-13"
+      "stage_sources": "GHA-002;GHA-003;GHA-007",
+      "gaps": "No source gives a share of all returns filed online, or a mandate for all filers of a core tax. ITAS is a pilot for selected taxpayers.",
+      "note": "Filing and payment of PAYE and VAT run on the ITAS pilot (GHA-002, GHA-003, GHA-007). No share or all-filer mandate, so not 5.",
+      "as_at": "2026-12-17"
     }
   ]
 }

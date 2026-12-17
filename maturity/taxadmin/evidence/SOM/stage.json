@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "SOM-001",
       "gaps": "No source found since October 2023 says: can tax returns be filed online.",
-      "note": "Rebuild 2026-11-13: The World Bank ISR has the ITAS contract signed in late 2025 and online filing by large taxpayers at 0% (SOM-001), so 2 holds.",
-      "as_at": "2026-11-13"
+      "note": "Ladder reworded 2026-12-17: the ITAS contract is signed and online filing by large taxpayers is at 0% (SOM-001); rollout is due from end 2026 (SOM-002, intent only), so 2.",
+      "as_at": "2026-12-17"
     }
   ]
 }

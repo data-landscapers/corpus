@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "CMR-005;CMR-004",
-      "gaps": "No source found since October 2023 says online filing is mandatory for some taxpayers or used for half or more of returns.",
-      "note": "LeFisk reported in August 2026 that returns are filed through ATOM and that registration duties are assessed and paid online on the tax directorate's platform, by mobile money. Nothing says filing online is mandatory or used for most returns, so not 5.",
-      "as_at": "2026-11-04"
+      "gaps": "No source found since October 2023 says half or more of all returns are filed online, or that online filing is mandatory for all filers of a core tax.",
+      "note": "LeFisk (August 2026) reports returns filed through ATOM and registration duties paid online by mobile money (CMR-004, CMR-005). The only mandate or coverage facts are for large taxpayers and centres, so not 5.",
+      "as_at": "2026-12-17"
     }
   ]
 }

@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "",
       "gaps": "Nothing found since October 2023 says whether tax returns can be filed online.",
-      "note": "Rebuild 2026-11-13: Every fact on e-impots dates from 2017 or 2018, older than three years, so none can set a rung. The cell stays unplaced.",
-      "as_at": "2026-11-13"
+      "note": "Every fact (CIV-001 to CIV-005) dates from 2017 or 2018, older than three years, so none can set a rung. The cell stays unplaced; the 2018 mandate for large firms would not reach 5 anyway.",
+      "as_at": "2026-12-17"
     }
   ]
 }

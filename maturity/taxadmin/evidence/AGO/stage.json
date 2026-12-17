@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "AGO-001;AGO-002",
-      "gaps": "No source found since October 2023 says taxpayers can file returns online; AGT's July 2026 rule makes payment electronic through the Portal do Contribuinte.",
-      "note": "AGT ruled in July 2026 that taxes are paid electronically through the Portal do Contribuinte (AGO-004), but no source says returns can be filed online, and each rung must be met, so 2 holds on the SIGT/SIIAT project (AGO-001, AGO-002).",
-      "as_at": "2026-11-15"
+      "gaps": "No source says returns can be filed online; AGT's July 2026 rule makes payment electronic through the Portal do Contribuinte.",
+      "note": "Online filing is not shown (AGO-001, AGO-002 are a funded project and an aim), and each rung must be met, so 2 holds despite electronic payment (AGO-004).",
+      "as_at": "2026-12-17"
     }
   ]
 }

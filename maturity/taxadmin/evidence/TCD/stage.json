@@ -9,10 +9,10 @@
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TCD-005;TCD-007",
-      "gaps": "No source found since October 2023 says online filing is mandatory or used for half or more of returns.",
-      "note": "Rebuild 2026-11-13: The DGI's E-Tax takes online filing and payment through eight banks and mobile operators (TCD-005, TCD-007, 2024-2025); the finance-law provision was removed, so 4 holds.",
-      "as_at": "2026-11-13"
+      "stage_sources": "TCD-004;TCD-005;TCD-007",
+      "gaps": "No source found since October 2023 gives a share of all returns filed online of half or more, or a mandate for all filers of a core tax. TCD-009 says all taxpayers can file online, which is availability, not a mandate or share.",
+      "note": "Rebuild 2026-12-17: E-Tax takes online filing (TCD-004, TCD-006) and payment through banks and mobile operators (TCD-005, TCD-007). No share of all returns or mandate is given, so 5 is not met.",
+      "as_at": "2026-12-17"
     }
   ]
 }

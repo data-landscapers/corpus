@@ -9,10 +9,10 @@
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "COG-002;COG-005",
-      "gaps": "No source found since October 2023 says online filing is mandatory or used for half or more of returns.",
-      "note": "Rebuild 2026-11-13: Taxpayers declare on E-Tax and, since the July and August 2026 pilot, pay through FOUTA with a Treasury receipt (COG-002, COG-005); nothing makes online filing mandatory, so 4 holds.",
-      "as_at": "2026-11-13"
+      "stage_sources": "COG-002;COG-005;COG-011",
+      "gaps": "No source found since October 2023 says half or more of all returns are filed online, or that online filing is mandatory for all filers of a core tax.",
+      "note": "Taxpayers declare on E-Tax and pay through FOUTA with a Treasury receipt (COG-002, COG-005, COG-011). Rollout to all taxpayers is a plan and no share or all-filer mandate is given, so not 5.",
+      "as_at": "2026-12-17"
     }
   ]
 }
