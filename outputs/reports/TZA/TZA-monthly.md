@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: TZA
-ledger_rows: 70
+ledger_rows: 77
 not_held: 4
-record: 7a6309e01a62
+record: f4297d9da41b
 ---
 
 # News, Nov – Dec 2026
@@ -582,6 +582,20 @@ Yas Group has signed Whale Cloud to modernise its operations and business suppor
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zanzibar rural communications project, phase 10</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Wizara ya Mawasiliano, Teknolojia ya Habari na Ubunifu yatembelea utekelezaji wa Mradi wa Mawasiliano Vijijini Awamu ya Kumi](https://www.zanzinews.co.tz/2026/12/wizara-ya-mawasiliano-teknolojia-ya.html)** — Zanzinews, 16 December 2026
+
+Ministry inspects Phase 10 rural coverage works: 21 towers across Unguja and Pemba.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -788,6 +802,28 @@ Eight Tanzanian clearing and forwarding firms have gone to the High Court over a
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">MSMEs using digital payments, FinScope MSME survey</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The businesses behind Tanzania's livelihoods: FinScope Tanzania MSME 2026 survey brief](https://www.fsdt.or.tz/wp-content/uploads/2026/12/FinScope-Tanzania-MSME-2026_Summary.pdf)** — Financial Sector Deepening Tanzania, 7 December 2026
+
+7,823-owner survey: 5.76m owners, 7.2m MSMEs; 77% use mobile money but 12% receive digital payments.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania MSMEs turn to social media but digital adoption lags](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-msmes-turn-to-social-media-but-digital-adoption-lags-11251664)** — The Citizen, 16 December 2026
+
+Only 12% of MSMEs take digital payments and 26% have internet access; smartphone penetration 47.88%.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Airtel Kamilisha Wakala agent float financing</p>
 
 <div class="bulletin-item" markdown="1">
@@ -795,6 +831,20 @@ Eight Tanzanian clearing and forwarding firms have gone to the High Court over a
 **[Airtel Tanzania Launches Financing Scheme for Airtel Money Agents](https://techafricanews.com/2026/12/08/airtel-tanzania-launches-financing-scheme-airtel-money-agents/)** — Tech Africa News, 8 December 2026
 
 Airtel Tanzania has launched financing for Airtel Money agents who run short of float. One facility lends up to TZS 5 million without paperwork or collateral. Mwanga Hakika and Yabx are partners.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Six markets, thirty corridors on one Xend integration; wallet-to-wallet sends without agents or app switching.
 
 </div>
 
@@ -881,6 +931,34 @@ Tanzania's fingerprint identification system for HIV care has grown from five pi
 **[Zanzibar launches digital system to track blue economy projects](https://ippmedia.co.tz/the-guardian/news/local-news/read/zanzibar-launches-digital-system-to-track-blue-economy-projects-2026-12-14-120842)** — ippmedia.co.tz, 14 December 2026
 
 Zanzibar has launched an information system that records blue economy projects, their budgets, funders and milestones in one place. The government plans to add AI later.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Criminal Justice Single Window System (Haki Jinai Integrated Justice System, HAJIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GCLA strengthens criminal justice system through digital reforms and faster investigations](https://www.therespondents.co.tz/2026/12/gcla-strengthens-criminal-justice.html)** — The Respondent, 15 December 2026
+
+HAJIS links justice agencies' systems to track exhibits: 3,425 handled by 2 December 2026; experts testify virtually.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government Chemist Laboratory Information Management System (LIMS)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[GCLA strengthens criminal justice system through digital reforms and faster investigations](https://www.therespondents.co.tz/2026/12/gcla-strengthens-criminal-justice.html)** — The Respondent, 15 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
 
 </div>
 
@@ -1033,6 +1111,20 @@ Tanzania is training 112 internal auditors from 61 public institutions to use it
 **[New digital wallet puts key personal documents on your phone](https://www.thecitizen.co.tz/tanzania/news/national/new-digital-wallet-puts-key-personal-documents-on-your-phone-11243560)** — The Citizen, 8 December 2026
 
 Tanzania has launched JamiiPocket, a phone wallet for documents such as birth certificates, driving licences and national ID cards. It is linked to the national identification authority, NIDA. The launch took place at the East African Community's digital forum in Dar es Salaam.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Workers' compensation Claim Appeal Management Information System (CAMIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fidia kwa wafanyakazi sasa mtandaoni, Rufaa kushughulikiwa kidigitali](https://www.kazi.go.tz/news/fidia-kwa-wafanyakazi-sasa-mtandaoni-rufaa-kushughulikiwa-kidigitali)** — Ofisi ya Waziri Mkuu - Kazi, Ajira na Mahusiano, 14 December 2026
+
+Online system for workers' compensation appeals (CAMIS) built; minister wants it launched early 2027.
 
 </div>
 
@@ -1220,6 +1312,8 @@ Tanzania's science commission and South Korea's Incheon Innovation Cluster are p
 <a href="#literacy">Literacy</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#research-institutions">Research institutions</a>
 </nav>
 
 ### Literacy
@@ -1271,6 +1365,22 @@ A Mwananchi article argues that girls in Tanzania may not benefit equally from t
 **[Sustainability Plan and 2030 Vision](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-7-PPR-260002019)** — Ministry of Foreign Affairs of the Netherlands, 12 November 2026
 
 The Dutch foreign ministry reports a EUR 20,000 grant to train IT professionals through Tech Knowledge Hub Tanzania. It runs from 2026 to 2027. The hub aims to graduate 75 professionals a year without needing further grants.
+
+</div>
+
+</div>
+
+### Research institutions
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IIT Madras Zanzibar SAAIL Lab in Google.org's CultureSEEDS AI-evaluation cohort</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Helping AI understand people in their own languages and cultures](https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/)** — Google, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+US$1m to ten institutions, including Bayero Kano and IIT Madras Zanzibar; open datasets due by mid-2027.
 
 </div>
 
