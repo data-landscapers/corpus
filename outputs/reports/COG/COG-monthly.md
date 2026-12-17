@@ -1,11 +1,11 @@
 ---
 title: Congo — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: COG
-ledger_rows: 25
+ledger_rows: 26
 not_held: 6
-record: be2288e535b4
+record: c83ee1503562
 ---
 
 # News, Nov – Dec 2026
@@ -51,6 +51,20 @@ record: be2288e535b4
 **[Congo PATN: appel à manifestations d'intérêt N°09/MPTEN/PATN-UCP/SC/SFQC/2026, cabinet d'assistance technique pour la Delivery Unit](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485458)** — Ministère des Postes, des Télécommunications et de l'Économie numérique (Congo); World Bank procurement notice, 3 December 2026
 
 Congo's digital economy ministry is seeking expressions of interest from firms to advise the Delivery Unit of its World Bank-financed digital transformation project. The work covers project financing, public-private partnerships and legal advice across digital reforms. Submissions close on 15 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National anti-corruption strategy 2027-2031</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Congo/Corruption : La digitalisation au cœur de la future stratégie 2027-2031](https://www.aci.cg/la-digitalisation-de-ladministration-au-coeur-de-la-future-strategie-2027-2031/)** — Agence Congolaise d’Information (ACI), 14 December 2026
+
+Draft 2027-2031 anti-corruption strategy backs digitising administration to cut face-to-face contact.
 
 </div>
 
