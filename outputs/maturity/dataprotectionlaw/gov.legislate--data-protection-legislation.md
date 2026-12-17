@@ -534,10 +534,12 @@ Libya's government was drafting a data protection law as of July 2026, with adop
 
 ### Mozambique: 2 Nascent
 
-Mozambique has no data protection law; its bill was on parliament's agenda in October 2026, and no source found says when it will pass.
+Mozambique has no data protection law yet; parliament approved the bill in principle on 15 December 2026, and the final vote is still to come.
 
 *Advancing.*
 
+- INTIC reports that Mozambique's Assembly of the Republic approved in generality, by consensus, on 15 December 2026 the Council of Ministers' 59-article Personal Data Protection bill covering public and private processing; it is not yet enacted ([source, 2026-12-15](https://intic.gov.mz/parlamento-aprova-na-generalidade-proposta-de-lei-de-proteccao-de-dados-pessoais/)).
+- The FRELIMO parliamentary group says the Assembly of the Republic debated the Personal Data Protection bill and approved it in general (na generalidade), not yet in final form ([source, 2026-12-15](https://bpfrelimo.org.mz/2026/12/15/deputados-da-bancada-parlamentar-da-frelimo-defendem-reforco-dos-mecanismos-de-proteccao-de-dados-pessoais/)).
 - The Assembly of the Republic's Standing Commission (CPAR) decided on 2026-10-01 to place a draft law on Personal Data Protection on the initial 35-item agenda of the 4th Ordinary Session opening 2026-10-28 ([source, 2026-10-01](https://clubofmozambique.com/news/mozambique-parliament-convenes-extraordinary-and-ordinary-sessions-for-october/)).
 - The statement says the Government approved a proposed Personal Data Protection Law and submitted it to the Assembly of the Republic for consideration ([source, 2026-04-20](https://unctad.org/system/files/non-official-document/ecn162026_s08_mr_mozambique_miquidade_en.pdf)).
 
