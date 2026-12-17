@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: GHA
-ledger_rows: 111
+ledger_rows: 114
 not_held: 9
-record: 2eb6f8de99bd
+record: 902e4953165a
 ---
 
 # News, Nov – Dec 2026
@@ -355,6 +355,28 @@ Ghana Health Service validated the new strategy and guidelines on 24 November 20
 **[Sam George calls for stronger African control over data and digital infrastructure](https://www.adomonline.com/sam-george-calls-for-stronger-african-control-over-data-and-digital-infrastructure/)** — Adom Online, 1 December 2026
 
 Ghana's Minister for Communication, Digital Technology and Innovations, Samuel Nartey George, spoke at the 8th Privacy Symposium Africa in Accra, reported on 1 December 2026. He called on African countries to invest in their own digital infrastructure so they can process and commercialise their data. He said Ghana is pursuing about US$300 million in computing infrastructure investment.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government Digital Presence Governance Framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gov't websites must be updated every four weeks – Sam George](https://channelonenewsonline.com/2026/12/16/govt-websites-must-be-updated-every-four-weeks-sam-george/)** — ChannelOne News, 16 December 2026
+
+Government Digital Presence framework: notices reviewed four-weekly, contacts and disclosure logs quarterly.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sam George orders all government websites to migrate to .gov.gh by Dec 31](https://www.citinewsroom.com/2026/12/sam-george-orders-all-government-websites-to-migrate-to-gov-gh-by-dec-31/)** — Citi Newsroom, 16 December 2026
+
+All state websites on .gov.gh by 31 December 2026; domains in the institution's name, enforcement from January 2027.
 
 </div>
 
@@ -813,6 +835,20 @@ Summarised under [Cybersecurity](#cybersecurity).
 **[Ghana, UNICEF to strengthen child online protection](https://www.connectingafrica.com/digital-inclusion/ghana-unicef-to-strengthen-child-online-protection)** — Connecting Africa, 14 December 2026
 
 Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Presidential Cybersecurity Commission</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[President Mahama Directs Public Institutions to Embrace AI and Digital Transformation](https://www.isd.gov.gh/president-mahama-directs-public-institutions-to-embrace-ai-and-digital-transformation/)** — Information Services Department, 15 December 2026
+
+Public bodies told to simplify, adopt AI and have the CSA test systems; Presidential Cybersecurity Commission formed.
 
 </div>
 
@@ -1735,6 +1771,28 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Prioritise service over wealth, titles – Apaak tells Pentecost University graduates](https://gna.org.gh/2026/12/prioritise-service-over-wealth-titles-apaak-tells-pentecost-university-graduates/)** — Ghana News Agency, 13 December 2026
 
 Pentecost University in Ghana is developing an Engineering Village with support from Germany's KfW, for training in robotics, automation, 3D printing and electric vehicles. It is expected to open in September 2027, and no funding figure was given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KOICA Digital Basic Education Capacity-Building Programme 2026-2032</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[가나 디지털 기초교육 역량강화 프로그램 STEM 학습을 위한 앱개발 용역(PC)](https://g2b.dima.tools/order-plan/R26DD20973286)** — DimaTools (KOICA procurement-plan listing), 15 December 2026
+
+KRW 2.76bn STEM learning-app service for Ghana, planned for December 2026 tender; not yet advertised.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[가나 디지털 기초교육 역량강화 프로그램 STEM 학습을 위한 앱 개발 용역(PC) 제안요청서](https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316373&fileType=BFDTL&fileSeq=2)** — Korea International Cooperation Agency (KOICA), 16 December 2026
+
+RFP and bid schedule: USD 2m ceiling, 12-month JHS1 maths and science learning app with 500 game activities.
 
 </div>
 
