@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: GAB
-ledger_rows: 41
+ledger_rows: 45
 not_held: 9
-record: 19ae08c199e2
+record: f86dd671ec8c
 ---
 
 # News, Nov – Dec 2026
@@ -71,6 +71,20 @@ Gabon's digital economy ministry and UNDP held a working session on 27 November 
 **[CAP SUR 2027 : CINQ PRIORITÉS POUR ACCÉLÉRER LA TRANSFORMATION NUMÉRIQUE DU GABON](https://economie-numerique.gouv.ga/cap-sur-2027-cinq-priorites-pour-accelerer-la-transformation-numerique-du-gabon/)** — Ministère de l'Économie numérique, de la Digitalisation, de l'Innovation et des Nouvelles Technologies (Gabon), 4 December 2026
 
 Gabon's digital economy ministry reported that its technical committee met on 2 December 2026. The committee reviewed five priorities for 2027, set by the president in a mission letter. They cover digital public administration and 4G, 5G and fibre coverage. They also cover national data centres and cybersecurity, startups, and a national digital-skills hub.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digitalisation and Innovation Strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué final du Conseil des ministres du 15 décembre 2026](https://agpgabon.ga/wp-content/uploads/2026/12/Communique-final-du-15-decembre-2026-JAL-.pdf)** — Présidence de la République gabonaise, 15 December 2026
+
+Council adopts Tresorpay/GADIWA decree and digital strategy bill; clears direct PPP talks with Tahaluf consortium.
 
 </div>
 
@@ -346,6 +360,20 @@ Gabon's Interior Minister, Edgard Moukoumbi, met INTERPOL's president in Hong Ko
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government interoperability platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Communiqué final du Conseil des ministres du 15 décembre 2026](https://agpgabon.ga/wp-content/uploads/2026/12/Communique-final-du-15-decembre-2026-JAL-.pdf)** — Présidence de la République gabonaise, 15 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -381,6 +409,20 @@ The Gabonese bank BCEG launched a mobile banking platform, B-CASH, on 3 December
 **[Gabon : le mobile banking pour formaliser une économie confrontée à la fracture numérique](https://www.wearetech.africa/fr/fils/actualites/finance/gabon-le-mobile-banking-pour-formaliser-une-economie-confrontee-a-la-fracture-numerique)** — We Are Tech Africa, 4 December 2026
 
 The Banque pour le commerce et l'entrepreneuriat du Gabon launched B-CASH, a mobile banking platform, on 3 December 2026. It offers payments, deposits, withdrawals, savings and credit. It works on basic phones through USSD, without an internet connection. The digital economy minister said digital payments can widen the tax base. The bank aims the service at informal-sector traders and small businesses.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tresorpay public revenue and payment platform and GADIWA citizen wallet</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Communiqué final du Conseil des ministres du 15 décembre 2026](https://agpgabon.ga/wp-content/uploads/2026/12/Communique-final-du-15-decembre-2026-JAL-.pdf)** — Présidence de la République gabonaise, 15 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -510,6 +552,14 @@ Gabon began preparatory work on a national public services portal with the Emira
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Communiqué final du Conseil des ministres du 15 décembre 2026](https://agpgabon.ga/wp-content/uploads/2026/12/Communique-final-du-15-decembre-2026-JAL-.pdf)** — Présidence de la République gabonaise, 15 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
 </div>
 
 ## Digitalisation
@@ -586,6 +636,8 @@ Gabon's digital economy ministry is hosting an exploratory visit by Zipline, a c
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
 ### AI
@@ -607,6 +659,22 @@ Gabon presented OBONE AI at an OIF workshop on language models in November 2026.
 **[Gabon's Melba Orlie Nzang Meyo Develops AI Interpreter for Fang Language Speakers](https://www.wearetech.africa/en/fils-uk/tech-stars/gabons-melba-orlie-nzang-meyo-develops-ai-interpreter-for-fang-language-speakers)** — We are Tech, 18 November 2026
 
 Gabonese start-up ZAIA offers Obone AI, which translates between French, English and Fang in text and speech. Melba Orlie Nzang Meyo founded the company. The tool, launched in 2025, is meant to help Fang speakers reach health, education and government information.
+
+</div>
+
+</div>
+
+### Innovation ecosystem
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kimba Connect</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KIMBA CONNECT : une première signature commerciale concrétise les ambitions du programme pour les startups gabonaises – Ministère de l’Économie Numérique, de la Digitalisation, de l’Innovation et des Nouvelles Technologies](https://economie-numerique.gouv.ga/kimba-connect-une-premiere-signature-commerciale-concretise-les-ambitions-du-programme-pour-les-startups-gabonaises/)** — Ministère de l’Économie Numérique (Gabon), 14 December 2026
+
+Ministry's own account of the first KIMBA Connect contract: HEXA COMPUTE builds Financia's website.
 
 </div>
 
@@ -797,6 +865,14 @@ Gabon's digital economy minister met a United Arab Emirates delegation in Decemb
 **[Administration numérique : le Gabon engage les travaux préparatoires de son portail national des services publics](https://www.gabonreview.com/administration-numerique-le-gabon-engage-les-travaux-preparatoires-de-son-portail-national-des-services-publics/)** — GabonReview, 15 December 2026
 
 Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Communiqué final du Conseil des ministres du 15 décembre 2026](https://agpgabon.ga/wp-content/uploads/2026/12/Communique-final-du-15-decembre-2026-JAL-.pdf)** — Présidence de la République gabonaise, 15 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
