@@ -161,6 +161,7 @@ G = "](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)
 for want, text in ((True, "[In 2025 its governance was kept internal and unpublished" + G + "."),
                    (True, "[In 2025 nothing was published on requests received" + G + "."),
                    (False, "[In 2022 the survey recorded its progress report as internal" + G + "."),
+                   (False, "[In 2025 the government did not regularly publish citizen-engagement statistics" + G + "."),
                    (False, "[In 2025 the portal did not publish tender notices to the open standard" + G + "."),
                    (False, "[In 2025 its governance was kept internal and unpublished](https://example.org/a).")):
     check(f"survey: {text[:60]}", "survey" in fails(text), want)

@@ -1,5 +1,6 @@
 ## 17 December 2026
 
+- Every sourced sentence on digital public infrastructure in the 54 country status reports was checked against its source, and about 520 were corrected, relinked, narrowed or cut. Statements that a government keeps records "internal" or "unpublished", drawn from a misreading of the World Bank's 2025 GovTech survey, are withdrawn from some 30 reports.
 - [Data centres](/datasets/data-centres/) now shows when each facility was last updated and whether it is new or revised, with the latest updates first. Open a row to read what the last revision changed, and for hyperscaler presence and Chinese involvement, which moved there and can still be filtered.
 - [Shutdowns & Outages](/datasets/internet-shutdowns/) is a new dataset of internet shutdowns, social media blocks and network outages in 2026. Each can be searched and downloaded, with its cause, its length and who ordered it where that is known.
 
