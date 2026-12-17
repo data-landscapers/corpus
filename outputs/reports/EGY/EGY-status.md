@@ -1,12 +1,12 @@
 ---
 title: Egypt: status report
-compiled: 2026-12-16
+compiled: 2026-12-17
 place: EGY
 region: XNA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 10
-sources_cited: 300
+sources_cited: 301
 sections_written: 39
 not_established: 0
 acquire_lines: 60
@@ -110,7 +110,7 @@ The domestic-state share of the digital lines read was 99.98% at the appropriate
 
 [In February 2026 Egypt signed a US$3.5bn spectrum agreement with Telecom Egypt, Vodafone Egypt, Orange Egypt and e& Egypt](https://www.connectingafrica.com/investment/egypt-seals-3-5b-spectrum-deal-with-telcos). [It released an additional 410 MHz, roughly doubling operators' holdings](https://www.connectingafrica.com/investment/egypt-seals-3-5b-spectrum-deal-with-telcos). [The operators pay the sum to the state for the spectrum](https://www.connectingafrica.com/investment/egypt-seals-3-5b-spectrum-deal-with-telcos).
 
-In June 2026 the point-of-sale consumer lender Blnk [closed a raise of equity led by Algebra Ventures, with SANAD Fund for MSME and Endeavor Catalyst](https://techcabal.com/2026/06/08/egypts-blnk-raises-37-million-to-expand-lending/). [It added local-currency debt from National Bank of Egypt, Suez Canal Bank and Bank Al Baraka Egypt](https://techcabal.com/2026/06/08/egypts-blnk-raises-37-million-to-expand-lending/). [In July 2026 the AI commerce startup Fincart took a seed round co-led by Launch Africa Ventures and Antler MENAP](https://techcabal.com/2026/07/28/egyptian-startup-fincart-raises-2-8-million-to-expand-ai-commerce-platform/). [In September 2026 Synapse Analytics, which builds credit and risk software for financial institutions, raised a US$13m Series A led by Partech](https://www.globenewswire.com/news-release/2026/09/14/3360726/0/en/synapse-analytics-secures-us-13m-led-by-partech-to-drive-ai-powered-decisioning-for-financial-institutions.html). [In August 2026 the payments-infrastructure operator eFinance agreed to buy the non-bank lender Tamweely for cash and new shares](https://www.zawya.com/en/press-release/companies-news/efg-hermes-advises-efinance-on-strategic-acquisition-of-tamweely-financial-services-430407).
+In June 2026 the point-of-sale consumer lender Blnk [closed a raise of equity led by Algebra Ventures, with SANAD Fund for MSME and Endeavor Catalyst](https://techcabal.com/2026/06/08/egypts-blnk-raises-37-million-to-expand-lending/). [It added local-currency debt from National Bank of Egypt, Suez Canal Bank and Bank Al Baraka Egypt](https://techcabal.com/2026/06/08/egypts-blnk-raises-37-million-to-expand-lending/). [In July 2026 the AI commerce startup Fincart took a seed round co-led by Launch Africa Ventures and Antler MENAP](https://techcabal.com/2026/07/28/egyptian-startup-fincart-raises-2-8-million-to-expand-ai-commerce-platform/). [In September 2026 Synapse Analytics, which builds credit and risk software for financial institutions, raised a US$13m Series A led by Partech](https://www.globenewswire.com/news-release/2026/09/14/3360726/0/en/synapse-analytics-secures-us-13m-led-by-partech-to-drive-ai-powered-decisioning-for-financial-institutions.html). [In December 2026 the EBRD took US$12m of equity in the mobile-wallet company Axis, leading rounds that raised US$34.5m](https://www.ebrd.com/home/news-and-events/news/2026/ebrd-invests-us--12-million-in-egyptian-fintech-axis.html). [In August 2026 the payments-infrastructure operator eFinance agreed to buy the non-bank lender Tamweely for cash and new shares](https://www.zawya.com/en/press-release/companies-news/efg-hermes-advises-efinance-on-strategic-acquisition-of-tamweely-financial-services-430407).
 
 [In 2023 the AIIB gave a US$200m partial guarantee on a Chinese-market bond whose proceeds go to digital infrastructure and green transport](https://www.aiib.org/en/projects/details/2026/_download/Egypt/PIMR_SBF-Guarantee-on-Bond_P000692_Egypt-Sustainable-Transport-and-Digital-Infrastructure-Guarantee_November-2025_Final.pdf). The source does not split out the digital share. [In April 2026 the EBRD lent up to EGP 250m to Fawry's small-business finance arm under a youth credit line](https://www.ebrd.com/home/news-and-events/news/2026/ebrd--eu-and-fawry-support-young-entrepreneurs-in-egypt.html). [XDR 376,350.87 of the African Development Bank's XDR 1,890,224.56 court-automation grant had been disbursed against a project window that closed in 2022](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=46002-G-EG-KZ0-ZZZ-001). [The grant was for an automated case management system for the Court of Cassation and for legislative drafting and open rule-making in the Ministry of Justice](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=46002-G-EG-KZ0-ZZZ-001).
 
