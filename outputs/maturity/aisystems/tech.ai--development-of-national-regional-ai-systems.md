@@ -154,7 +154,7 @@ AI computing was in service in the country in 2026; no source found reports its 
 
 ### Angola: 3 Established
 
-A music AI model built in Angola was in use in 2026; AI computing in the country is not known.
+A music AI model built in Angola was in use in 2026; no source found reports AI computing in the country.
 
 - Tech By Tech says it developed its own AI model, customised in Angola and trained on traits of Angolan music, and used it to make the four-track EP "Humanos & Digitais", which it has released ([source, 2026-05](https://pti.ao/tech-by-tech-lanca-ep-humanos-digitais-e-demonstra-aplicacao-real-de-ia-na-industria-musical-angolana/)).
 
