@@ -10,6 +10,7 @@ AGO,SADC-RTGS,Angola,other,,South African Reserve Bank (operator),,2025-05-21-ag
 AGO,TCIB,Angola,other,,SADC,,2025-05-21-ago-aviso-n-o-03-2025-sistema-de-pagamentos-de-angola-participacao-no-sadc
 AGO,Sistema de Transferencias Instantaneas (STI),Angola,other,,,,2025-05-21-ago-aviso-n-o-03-2025-sistema-de-pagamentos-de-angola-participacao-no-sadc
 AGO,Wazzam,AGO,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
+AGO,KWiK,Angola,other,,EMIS,,2026-12-16-ago-kwik-supera-17-7-milhoes-de-operacoes-em-novembro-com-mais-c
 BDI,Automated Transfer System (ATS),Burundi,oversight,ISO 20022,Bank of the Republic of Burundi,,2026-02-05-burundi-upgrades-payment-system-iso-20022
 BDI,BurundiPay,Burundi,other,,,,2026-10-10-bdi-burunditimes-eapss-paiements
 BDI,East African Payment System,Burundi,other,,,,2026-10-10-bdi-burunditimes-eapss-paiements
@@ -370,6 +371,7 @@ LBR,instant payment system,Liberia,oversight,,Central Bank of Liberia,,2026-12-0
 LBR,National Switch,Liberia,other,,,,2026-12-07-lbr-freeport-congestion-customs-digital-payments
 LBR,Pay Na-Na,national instant payment system (pilot launch about a year earlier),other,,,,2026-12-09-lbr-saamoi-local-expertise-digital-payments-mojaloop
 LBR,Pay Na-Na,Liberia,oversight,Mojaloop,Central Bank of Liberia,,2026-12-11-lbr-liberia-cbl-mojaloop-hackathon-local-payment-innovations
+LBR,PAY-NA-NA (Inclusive Instant Payment System),Liberia,oversight,,Central Bank of Liberia,,2026-12-16-lbr-cbl-pay-na-na-bank-participation
 LBY,LYPay,Libya,other,instant payment service,,,2026-03-03-cbl-record-epayment-qr-launch-alwasat
 LBY,OnePay,Libya,other,instant payment service,,,2026-03-03-cbl-record-epayment-qr-launch-alwasat
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-cbl-electronic-transactions-865-billion-dinars
@@ -568,6 +570,7 @@ SDN,National Instant Payment System,Sudan,other,,Central Bank of Sudan,,2026-11-
 SDN,licensed financial transaction switches,Sudan,other,,licensed fintech operators,,2026-07-01-sdn-cbos-clarifying-statement-on-regulation-of-electronic-payment-systems
 SDN,National Instant Payment System (NIPS),Sudan,oversight,,Central Bank of Sudan,,2026-11-28-sdn-nips-a-new-payments-infrastructure-and-a-test-of-sudan-s-digital-trans
 SDN,EBS (Electronic Banking Services),Sudan,oversight,national clearing house and payment switch,"Electronic Banking Services company, under Central Bank of Sudan authority",,2026-10-06-sdn-understanding-ebs-how-it-powers-wallet-top-ups-for-cashi-users-in-suda
+SDN,National Instant Payment System (NIPS),Sudan,oversight,,Central Bank of Sudan,,2026-12-15-sdn-the-national-instant-payment-system-nips-a-step-towards-rebu
 SEN,PI-SPI,Senegal,oversight,instant payment,BCEAO,,2026-10-01-sen-agenceecofin-wave-rejoint-pi-spi
 SEN,PI-SPI,PI-SPI,other,,BCEAO,,2026-09-23-sen-seneweb-mobile-money-paiement-establishments
 SEN,Orange Money,Orange Money,other,,Orange,,2026-09-23-sen-seneweb-mobile-money-paiement-establishments
@@ -622,6 +625,7 @@ SOM,PAPSS,Somalia,other,,Afreximbank,,2026-11-01-papss-payments-network-coverage
 SOM,Somalia Payment Switch (SPS),Somalia,other,,Central Bank of Somalia,,2026-05-01-som-publications
 SOM,Somali Payment Switch / Somali Instant Payment System,Somalia,other,,Central Bank of Somalia,,2026-05-15-som-soomaaliya-ma-u-diyaarsan-tahay-nolol-aan-lacag-caddaan-ah-lahayn
 SOM,Somalia Instant Payment System,SIPS,oversight,,Central Bank of Somalia,,2025-04-02-som-somalia-capacity-advancement-livelihoods-and-entrepreneurship-through
+SOM,Somalia Instant Payment System (SIPS),Somalia,oversight,Somalia Payment Switch,Central Bank of Somalia and 13 commercial banks,,2026-12-16-som-building-somalias-interconnected-payment-future
 SSD,National Instant Payment System,South Sudan,oversight,,Bank of South Sudan,,2025-02-05-africanenda-boss-nips-announcement
 SSD,Interbank Payment and Settlement System,South Sudan,other,,Bank of South Sudan,,2026-10-12-ssd-ramdiet-digital-payments-everyday-use
 SSD,Interbank Payment and Settlement System,South Sudan,oversight,,Bank of South Sudan,,2025-10-10-boss-launches-first-electronic-interbank-payment-system
@@ -746,6 +750,7 @@ ZAF,PayInc,South Africa,other,National Payments Utility,SARB 50%,,2026-01-01-zaf
 ZAF,PayShap,South Africa,oversight,BankservAfrica,Payments Association of South Africa and BankservAfrica,,2024-05-03-zaf-q-a-with-bradwin-roper-inside-mtns-deal-with-payshap
 ZAF,Payments Ecosystem Modernisation (PEM) programme,South Africa,other,,South African Reserve Bank,,2026-12-09-araxi-job-cuts-sarb-payments-modernisation-limbo
 ZAF,National payment system,South Africa,other,,,,2026-12-14-zaf-cdh-ai-framework-fintechs
+ZAF,PayShap,South Africa,other,instant payment,PayInc,,2026-12-15-black-friday-and-cyber-monday-essentials-dominate-as-new-ways-to-pay-gain-ground
 ZMB,National Financial Switch,Zambia,oversight,,,,2026-07-27-zambia-from-rails-to-routine-national-financial-switch
 ZMB,CIPS,Cross-Border Interbank Payment System,other,,China,,2026-09-23-zmb-rmb-payment-system-china-cips
 ZMB,ZIPSS,ZIPSS,other,RTGS,Bank of Zambia,,2026-01-01-zmb-boz-nps-annual-report-2024
