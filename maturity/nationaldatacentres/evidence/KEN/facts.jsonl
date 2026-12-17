@@ -142,3 +142,6 @@
 {"n": 610, "slug": "2026-12-15-ken-kictanet-igf-2026-opens-nairobi-permanent-forum", "facts": [], "systems": [], "note": "A national data centre at Konza is named but not said to be for hire or to host state data."}
 {"n": 611, "slug": "2026-12-15-ken-kictanet-igf-2026-youth-summit-ai-governance", "facts": [], "systems": [], "note": "No Kenyan data centre stated."}
 {"n": 613, "slug": "2026-12-15-kenya-un-african-role-global-ai-rules", "facts": [], "systems": [{"system": "National Data Centre, Konza Technopolis", "country_label": "Kenya", "class": "datacentre", "platform": "", "owner": "government", "tiers": "Tier III"}], "note": "A Tier III national data centre is stated but not that it is for hire or hosts state data."}
+{"n": 622, "slug": "2026-12-16-ken-mfa-un-chief-inclusive-ai-governance", "facts": [], "systems": [], "note": "No nationally owned data centre stated."}
+{"n": 623, "slug": "2026-12-16-who-gets-to-sell-utility-fibre-kenya-and-south-africa-take-different-routes", "facts": [], "systems": [], "note": "No data centre stated."}
+{"n": 624, "slug": "2026-12-15-ken-kbc-kabogo-ai-investment-exclusion-gap", "facts": [], "systems": [], "note": "No nationally owned data centre is stated."}

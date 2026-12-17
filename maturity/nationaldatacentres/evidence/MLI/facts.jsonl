@@ -11,3 +11,4 @@
 {"n": 97, "slug": "2026-04-09-xaf-strathclyde-digital-health-sovereignty-dataset-workbook", "facts": [], "systems": [], "note": "No data centre or its ownership stated."}
 {"n": 99, "slug": "2026-12-07-xwa-pi-spi-securite-fraude-critique", "facts": [], "systems": [], "note": "No data centre for hire."}
 {"n": 103, "slug": "2026-12-14-sahel-new-internet-routes-to-the-sea", "facts": [], "systems": [], "note": "No data centre is mentioned."}
+{"n": 105, "slug": "2026-12-16-mli-kura-taasira-digital-sovereignty-data-centre", "facts": [], "systems": [{"system": "Bamako data centre (Tier III)", "country_label": "data center de Bamako", "class": "datacentre", "platform": "", "owner": "State", "tiers": "Tier III"}], "note": "Centre is presented as meant to host state data, but ownership, for-hire service and state data actually hosted are not stated."}

@@ -69,3 +69,4 @@
 {"n": 265, "slug": "2026-11-27-civ-intelligence-artificielle-sous-exploite-depuis-2018-le-supercalculateu", "facts": [], "systems": [], "note": "No nationally owned data centre for hire is stated."}
 {"n": 266, "slug": "2026-12-10-why-life-saving-cell-broadcast-warnings-still-fail-to-reach-african-ph", "facts": [], "systems": [], "note": "States nothing about a nationally owned data centre or state hosting."}
 {"n": 269, "slug": "2026-05-13-civ-public-first-meta-cote-divoire-digital-economy", "facts": [], "systems": [], "note": "No nationally owned data centre or state hosting is stated."}
+{"n": 273, "slug": "2026-12-16-xwa-dw-centres-de-donnees", "facts": [], "systems": [{"system": "datacenter national d'Abidjan", "country_label": "Abidjan national datacentre", "class": "other", "platform": "", "owner": "State", "tiers": ""}], "note": "The state's Abidjan national datacentre is described as a project (20,000 m2, about CFA 36bn), not in service."}

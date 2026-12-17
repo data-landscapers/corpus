@@ -119,6 +119,7 @@ CIV,Data center national (Abidjan-Marcory),Cote d'Ivoire,other,,"State, with Cyb
 CIV,national sovereign data centre,Cote d'Ivoire,other,,state,,2025-05-21-civ-la-cote-d-ivoire-prepare-le-lancement-de-son-datacenter-national-souve
 CIV,SNDI data centre,Cote d'Ivoire,datacentre,,SNDI (state company),,2026-07-16-civ-stockage-de-donnees-les-10-datacenters-en-cote-d-ivoire-pour-un-debut
 CIV,Datacenter National Tier III de l'Etat,National Datacenter Tier III,datacentre,,State,Tier III,2026-07-02-civ-forum-club-sante-2026-la-disd-fixe-le-cap-de-l-intelligence-artificiel
+CIV,datacenter national d'Abidjan,Abidjan national datacentre,other,,State,,2026-12-16-xwa-dw-centres-de-donnees
 CMR,Zamengoe Data Centre,Data Center de Zamengoe,datacentre,,CAMTEL,,2026-08-14-cameroon-camtel-zamengoe-data-centre
 CMR,Zamengoe Data Centre,Data Center de Zamengoe,datacentre,,CAMTEL,,2026-08-14-camtel-showcases-zamengoe-data-center-to-plan-international-cameroon
 CMR,Zamengoe Data Centre,Zamengoe Data Centre,datacentre,,CAMTEL,,2026-06-12-camtel-zamengoe-data-centre-sovereignty-sago-techreviewafrica
@@ -290,6 +291,7 @@ DZA,Blida data centre,Algeria,datacentre,,state (HCN),Tier III,2026-11-15-dza-je
 DZA,Centre national de reprise informatique,Algeria,other,,Haut-Commissariat a la numerisation,,2026-11-21-dza-algerie-eco-290-millions-centre-reprise-informatique
 DZA,Icosnet data centres (Algiers and Oran),datacenters à Alger et Oran,datacentre,,Icosnet,,2026-04-27-dza-icosnet-lance-gpu-as-a-service-l-algerie-entre-dans-l-ere-du-calcul-ha
 DZA,"Centre de données dédié à l'intelligence artificielle, Oran",Algeria,datacentre,,,,2026-12-14-dza-echo-souverainete-numerique-centres-de-donnees
+DZA,Algerian National Center for Digital Services,Algeria,other,,government,,2026-12-15-dza-benmouloud-apn-digital-transformation
 EGY,Telecom Egypt Regional Data Hub (RDH1),RDH1,datacentre,,Telecom Egypt,,2026-08-28-fintechgate-telecom-egypt-rdh2-data-centre
 EGY,Telecom Egypt Regional Data Hub (RDH2),RDH2,other,,Telecom Egypt,"Uptime Tier III design certificate, Nov 2024; not yet in service",2026-08-28-fintechgate-telecom-egypt-rdh2-data-centre
 EGY,Telecom Egypt Regional Data Center Hub (RDH),RDH,datacentre,,Telecom Egypt,,2026-07-17-telecom-egypt-cancels-helios-data-center-stake-sale
@@ -602,6 +604,7 @@ MLI,SMTD data centre,Centre de données de la SMTD,datacentre,,Société malienn
 MLI,AGETIC data centre,Centres de données de l'AGETIC,other,,AGETIC,,2022-01-01-itu-cadre-icp-gouvernement-mali-centres-de-donnees
 MLI,"Centre national de données (Tier III, since January)",Mali,other,,State,III,2026-10-23-mli-intelligence-artificielle-et-souverainete-numerique-le-mali-face-aux-d
 MLI,SMTD-SA data centre,Mali,other,OpenStack/Ceph cloud planned,SMTD-SA,,2025-06-17-mli-deploiement-dune-infrastructure-de-cloud-public
+MLI,Bamako data centre (Tier III),data center de Bamako,datacentre,,State,Tier III,2026-12-16-mli-kura-taasira-digital-sovereignty-data-centre
 MOZ,Raxio MZ1,Raxio Mozambique (MZ1),datacentre,,Raxio Group,,2026-08-08-raxio-mozambique-mz1-data-centre-specification
 MOZ,Raxio Mozambique data centre,Raxio (Mozambique),datacentre,,Raxio Group,Tier III (operator-stated),2026-07-15 Raxio data-centre capital tops $380m on investor boost
 MOZ,Raxio Mozambique data centre,Raxio,datacentre,,Raxio Group,Tier III (stated),2026-07-14 Raxio raises data centre funding

@@ -72,3 +72,4 @@
 {"n": 316, "slug": "2026-12-11-gha-mtn-outage-technical-malfunction-not-cyberattack-sam-george", "facts": [], "systems": [], "note": "No hire or ownership of a data centre for hire stated."}
 {"n": 317, "slug": "2026-12-11-xaf-5g-vision-2030-100mbs-target-huawei", "facts": [], "systems": [], "note": "No data centre or its ownership is stated."}
 {"n": 319, "slug": "2026-12-11-gha-mtn-outage-compensation-package-ussd-anomaly", "facts": [], "systems": [{"system": "MTN Ghana data centres", "country_label": "Ghana", "class": "other", "platform": "", "owner": "MTN Ghana", "tiers": ""}], "note": "No data centre for hire is stated; MTN's data centres are for its own network."}
+{"n": 325, "slug": "2026-12-16-xwa-dw-centres-de-donnees", "facts": [], "systems": [], "note": "No nationally owned data centre stated."}

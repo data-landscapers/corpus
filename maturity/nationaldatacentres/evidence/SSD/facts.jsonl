@@ -10,3 +10,4 @@
 {"n": 84, "slug": "2026-06-10-ssd-request-for-expression-of-interest-consulting-service-to-design-and-de", "facts": [], "systems": [], "note": "Notice states nothing on data centres."}
 {"n": 88, "slug": "2026-12-08-ken-igad-advances-regional-digital-integration", "facts": [], "systems": [], "note": "No data centre in the country stated."}
 {"n": 91, "slug": "2026-12-09-ssd-one-nation-one-digital-classroom-south-sudan-expands-access-to-educati", "facts": [], "systems": [{"system": "Digitel South Sudan local hosting and data centre services", "country_label": "South Sudan", "class": "datacentre", "platform": "", "owner": "Digitel South Sudan", "tiers": ""}], "note": "Digitel hosting is prospective; no data centre in service or its ownership is stated."}
+{"n": 97, "slug": "2026-12-16-south-sudan-concludes-consultative-workshop-on-internet-exchange-points-and-data", "facts": [], "systems": [], "note": "No data centre or owner stated."}
