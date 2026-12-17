@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "taxsystem",
-      "stage": "unplaced",
-      "filing": "",
-      "payment": "",
+      "stage": "4",
+      "filing": "inservice",
+      "payment": "electronic",
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says whether tax returns can be filed online.",
-      "note": "Restaged 2026-12-17: Every TaxOnline fact dates from 2013 to 2017, older than three years, so none can set a rung. The cell stays unplaced.",
+      "stage_sources": "ZMB-005;ZMB-006",
+      "gaps": "No source found since October 2023 puts online filing at half or more of all returns, or makes it mandatory for all filers of a core tax.",
+      "note": "Stage 4: the government told the 2025 GovTech survey that the tax portal offers registration, filing and payment and other services (I-20.2 = 3). No share of all returns and no mandate for all filers is shown, so not 5.",
       "as_at": "2026-12-17"
     }
   ]

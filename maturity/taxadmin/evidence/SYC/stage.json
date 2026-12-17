@@ -11,7 +11,7 @@
       "flags": "",
       "stage_sources": "SYC-001",
       "gaps": "SYC-001 (migration to a new portal, not yet live) and SYC-002 (paper returns, e-service closed from January 2024) are the same date and both stand; nothing shows online filing live.",
-      "note": "Rebuild 2026-12-17: In March 2024 the SRC had started migrating to a new online platform while returns were lodged on paper, so 2 holds. Online filing is not shown, so not 3.",
+      "note": "Rebuild 2026-12-17: In March 2024 the SRC had started migrating to a new online platform while returns were lodged on paper, so 2 holds. Online filing is not shown, so not 3. The 2025 GovTech survey answers that the e-service portal takes returns and payments, but it names the portal the SRC closed to returns in January 2024, so the survey answer is not counted (housekeeping 280).",
       "as_at": "2026-12-17"
     }
   ]

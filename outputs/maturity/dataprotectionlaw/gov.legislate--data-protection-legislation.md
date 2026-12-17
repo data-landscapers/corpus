@@ -287,7 +287,7 @@ Algeria's 2018 data protection law has been in force since 2023 and its authorit
 
 ### Burkina Faso: 3 Established
 
-Burkina Faso has a 2021 data protection law and a new regulator in office since December 2026; no sanction under the law has been found.
+Burkina Faso promulgated a new data protection law in September 2026 to replace that of 2021; no sanction under either is known.
 
 *Under revision; Advancing.*
 
@@ -300,6 +300,7 @@ Burkina Faso has a 2021 data protection law and a new regulator in office since 
 - By communiqué of 24 December 2024 the CIL warned that repeated posting of people's images on social media without consent violates law n°001-2021/AN and the penal code; the report adds that the CIL did not make a report public in 2024 ([source, 2024-12-24](https://burkina24.com/2025/02/11/droits-numeriques-au-burkina-faso-le-centre-national-de-presse-norbert-zongo-presente-son-rapport-2024/)).
 - Burkina Faso's Council of Ministers on 19 November 2026 named the ten councillors of ARCOD's first college under organic law 038-2026/ALP of 3 August 2026, after its president was appointed by decree on 16 October 2026 (leFaso.net) ([source, 2026-11-19](https://lefaso.net/spip.php?article150924=)).
 - ARCOD, the merged communication and personal data authority, had its members appointed and sworn in before the Constitutional Council on 4 December 2026 and they entered office, Burkina24 reports ([source, 2026-12-04](https://burkina24.com/2026/12/04/arcod-les-nouveaux-membres-pretent-serment-et-sappretent-a-entrer-en-fonction/)).
+- Decree 2026-1034/PF promulgates law 037-2026/ALP of 3 August 2026 on the protection of persons in the processing of personal data; the annexed law gives controllers six months from its entry into force to comply and repeals law 001-2021/AN. The decree does not state the date of entry into force ([source, 2026-09-22](https://legiburkina.gov.bf/documents/01a1537f-ab52-7355-a6fc-fe0adcb78dc4/download)).
 
 ### Burundi: 3 Established
 
@@ -363,9 +364,10 @@ The 2023 Digital Code, in force, covers personal data; a data protection officer
 
 ### Djibouti: 3 Established
 
-Djibouti enacted a data protection law in June 2025; when it took effect, and any decision under it, are unknown.
+Djibouti's Digital Code, in force since July 2025, sets its data protection rules; no decision under them is known.
 
-- TechHive Advisory states that Djibouti's 156-article data-protection regime was enacted in June 2025 as part of the Digital Code; it gives no promulgation or commencement date ([source, 2025-06](https://www.techhiveadvisory.africa/insights/review-of-djiboutis-data-protection-law)).
+- Djibouti's Journal Officiel carries law 019/AN/23 adopting the Digital Code, promulgated by the President on 6 July 2025 and posted on 18 September 2025 ([source, 2025-07-06](https://www.journalofficiel.dj/texte-juridique/loi-n019-an-23-9eme-l-portant-code-numerique/)).
+- The state news agency ADI reports the first judicial proceeding under the Digital Code, which it says was promulgated on 6 July 2025 and came into force in July 2025; the case is a cybercrime arrest, not a data protection matter ([source, 2025-09-24](https://www.adi.dj/article/13486)).
 
 ### Equatorial Guinea: 3 Established
 

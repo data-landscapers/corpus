@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "taxsystem",
-      "stage": "3",
+      "stage": "4",
       "filing": "inservice",
-      "payment": "",
+      "payment": "electronic",
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZWE-001",
-      "gaps": "No source found since October 2023 says taxes can be paid electronically through the tax authority's system.",
-      "note": "Restaged 2026-12-17: ZIMRA's E-Taxes platform takes returns for selected tax heads online (ZWE-001, 2025); no payment through ZIMRA's system is shown, so 3 holds.",
+      "stage_sources": "ZWE-001;ZWE-002",
+      "gaps": "No source found since October 2023 puts online filing at half or more of all returns, or makes it mandatory for all filers of a core tax.",
+      "note": "Stage 4: the government told the 2025 GovTech survey that the tax portal offers registration, filing and payment and other services (I-20.2 = 3). No share of all returns and no mandate for all filers is shown, so not 5.",
       "as_at": "2026-12-17"
     }
   ]

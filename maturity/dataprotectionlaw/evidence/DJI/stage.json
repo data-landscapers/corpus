@@ -5,16 +5,16 @@
       "sub_indicator": "general",
       "stage": "3",
       "authority": "provided",
-      "standing": "enacted",
+      "standing": "in-force",
       "regulations": "",
       "application": "",
       "last12": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "DJI-001",
-      "gaps": "Sources disagree on standing: Jones Day (2025-06-30) says passed, not yet promulgated; TechHive (2025-11-05) says enacted in June 2025 but gives no promulgation or commencement date. No regulations, application or last-twelve-months event held; the CNDP is not stated to be constituted.",
-      "note": "Enacted is the strongest standing stated, and enactment alone places no higher than 3. Stage 4 needs in-force standing and a dated decision under the law, none found.",
-      "as_at": "2026-10-29"
+      "stage_sources": "DJI-007;DJI-008",
+      "gaps": "No regulation under the Code's data protection regime, no decision under it and no appointment to the CNDP has been found.",
+      "note": "The Code was promulgated on 6 July 2025 and ADI says it came into force that month, so the law is in force. No dated decision under its data protection regime is on record, so stage 4 is not reached.",
+      "as_at": "2026-12-17"
     }
   ]
 }

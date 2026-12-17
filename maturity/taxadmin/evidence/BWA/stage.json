@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "taxsystem",
-      "stage": "3",
+      "stage": "4",
       "filing": "inservice",
-      "payment": "",
+      "payment": "electronic",
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BWA-001;BWA-004;BWA-006",
-      "gaps": "No source says taxes can be paid electronically through BURS's system. The 77% online share (BWA-005) is for individual returns only, a sub-group; the Lekgetho Live online mandate (BWA-003) is for employer schedules from 2020.",
-      "note": "Returns are filed online (BWA-001, BWA-004, BWA-006), but no payment through BURS's system is shown, and each rung must be met, so 3. The 77% is individual returns only, not all returns.",
+      "stage_sources": "BWA-001;BWA-004;BWA-006;BWA-007",
+      "gaps": "No source found since October 2023 puts online filing at half or more of all returns, or makes it mandatory for all filers of a core tax.",
+      "note": "Stage 4: the government told the 2025 GovTech survey that the tax portal offers registration, filing and payment (I-20.2 = 2). No share of all returns and no mandate for all filers is shown, so not 5.",
       "as_at": "2026-12-17"
     }
   ]

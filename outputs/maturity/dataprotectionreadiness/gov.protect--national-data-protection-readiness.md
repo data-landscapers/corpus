@@ -23,8 +23,8 @@ The African Union's Data Policy Framework, endorsed by the Executive Council in 
 | 5 Mature | 13 |
 | 4 Operating | 17 |
 | 3 Established | 10 |
-| 2 Nascent | 3 |
-| 1 Absent | 11 |
+| 2 Nascent | 4 |
+| 1 Absent | 10 |
 | Unplaced | 0 |
 | No evidence | 0 |
 
@@ -372,6 +372,13 @@ A data protection law is in force, but no authority is appointed, so none has ru
 - Data Protection Africa (ALT Advisory) states in its factsheet that the Central African Republic has a data protection law in place ([source, 2026-01-28](https://dataprotection.africa/central-african-republic)).
 - Jurist Zengue writes the law is promulgated and applied, with a compliance period running and no suspension of its execution ([source, 2025-09-16](https://www.village-justice.com/articles/%EF%81%9Bcentrafrique%EF%81%9D-les-huit-forces-loi-relative-protection-des-donnees,54519.html)).
 
+### Djibouti: 2 Nascent
+
+Djibouti's data protection law has been in force since July 2025; no authority is appointed or has ruled against an organisation.
+
+- Djibouti's Journal Officiel carries law 019/AN/23 adopting the Digital Code, promulgated by the President on 6 July 2025 and posted on 18 September 2025 ([source, 2025-07-06](https://www.journalofficiel.dj/texte-juridique/loi-n019-an-23-9eme-l-portant-code-numerique/)).
+- The state news agency ADI reports the first judicial proceeding under the Digital Code, which it says was promulgated on 6 July 2025 and came into force in July 2025; the case is a cybercrime arrest, not a data protection matter ([source, 2025-09-24](https://www.adi.dj/article/13486)).
+
 ### Equatorial Guinea: 2 Nascent
 
 A law has been in force since 2016, but its authority was not appointed as of 2022 and no ruling is known.
@@ -392,14 +399,6 @@ Comoros passed a data protection law in 2021; no source found says it is in forc
 
 - TechHive Advisory states the Union of Comoros enacted its Protection of Personal Data Law on 29 June 2021 as a comprehensive framework; it does not say whether the law has commenced ([source, 2021-06-29](https://www.techhiveadvisory.africa/insights/review-of-the-comoros-data-protection-law)).
 - Loi n°14-029/AU on protection of personal data (68 articles) was deliberated and adopted by the Assembly in plenary session on 26 June 2014; the text carries no promulgation date or decree ([source, 2014-06-26](https://anaden.org/uploads/media/63076edf43d1e/loi-portant-sur-la-protection-des-donnees-a-caractere-personnel-de-lunion-des-comores.pdf)).
-
-### Djibouti: 1 Absent
-
-A data protection law was passed in 2025 but is not in force; no authority is appointed or has ruled against an organisation.
-
-- TechHive Advisory states that Djibouti's 156-article data-protection regime was enacted in June 2025 as part of the Digital Code; it gives no promulgation or commencement date ([source, 2025-06](https://www.techhiveadvisory.africa/insights/review-of-djiboutis-data-protection-law)).
-- Jones Day reports that the National Assembly passed Djibouti's first Digital Code, with an embedded data-protection regime, on 30 June 2025, still to be promulgated by the President and published in the Journal Officiel ([source, 2025-06-30](https://www.jonesday.com/en/insights/2025/07/national-assembly-of-the-republic-of-djibouti-approves-digital-code)).
-- Loi n°18/AN/23/9ème L, adopted by the National Assembly on 9 November 2023, ratifies the African Union Convention on cybersecurity and personal data protection ([source, 2023-11-09](https://www.journalofficiel.dj/texte-juridique/loi-n-18-an-23-9eme-ll-portant-ratification-de-la-convention-de-lunion-africaine-sur-la-cybersecurite-et-la-protection-de-donnees-a-caractere-personnel/)).
 
 ### Eritrea: 1 Absent
 

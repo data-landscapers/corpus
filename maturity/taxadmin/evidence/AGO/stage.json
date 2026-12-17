@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "taxsystem",
-      "stage": "2",
-      "filing": "underway",
+      "stage": "4",
+      "filing": "inservice",
       "payment": "electronic",
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "AGO-001;AGO-002",
-      "gaps": "No source says returns can be filed online; AGT's July 2026 rule makes payment electronic through the Portal do Contribuinte.",
-      "note": "Online filing is not shown (AGO-001, AGO-002 are a funded project and an aim), and each rung must be met, so 2 holds despite electronic payment (AGO-004).",
+      "stage_sources": "AGO-001;AGO-002;AGO-005;AGO-006",
+      "gaps": "No source found since October 2023 puts online filing at half or more of all returns, or makes it mandatory for all filers of a core tax.",
+      "note": "Stage 4: the government told the 2025 GovTech survey that the tax portal offers registration, filing and payment (I-20.2 = 2). No share of all returns and no mandate for all filers is shown, so not 5.",
       "as_at": "2026-12-17"
     }
   ]

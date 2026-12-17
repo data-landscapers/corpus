@@ -3,17 +3,17 @@
   "cells": [
     {
       "sub_indicator": "system",
-      "stage": "1",
-      "law": "not-yet",
-      "treaty": "ratified",
+      "stage": "2",
+      "law": "in-force",
+      "treaty": "signed",
       "authority": "none",
       "practice": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "DJI-001;DJI-003;DJI-006",
-      "gaps": "The country has ratified the Malabo Convention and has no data protection law in force.",
-      "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py.",
-      "as_at": "2026-11-01"
+      "stage_sources": "DJI-007;DJI-008",
+      "gaps": "The country's ratification of the Malabo Convention is not on the African Union's list, and no source found says an authority has been appointed.",
+      "note": "The Digital Code was promulgated on 6 July 2025 and in force that month (housekeeping 280). The Assembly adopted a ratification law in November 2023, but the African Union's list of 2 February 2026 shows signature only, so question 2 is not met.",
+      "as_at": "2026-12-17"
     }
   ]
 }

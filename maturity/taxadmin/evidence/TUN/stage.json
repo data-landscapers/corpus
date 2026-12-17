@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "taxsystem",
-      "stage": "3",
+      "stage": "4",
       "filing": "inservice",
-      "payment": "",
+      "payment": "electronic",
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TUN-003",
-      "gaps": "No source found since October 2023 says taxes can be paid electronically through the tax administration, or gives the share of returns filed online.",
-      "note": "More than 85,000 taxpayers filed the employer's declaration on the TEJ platform by July 2026, a core return filed online. The 2023 tele-payment guide is older than three years, so stage 4 is not reached.",
+      "stage_sources": "TUN-003;TUN-004",
+      "gaps": "No source found since October 2023 puts online filing at half or more of all returns, or makes it mandatory for all filers of a core tax.",
+      "note": "Stage 4: the government told the 2025 GovTech survey that the tax portal offers registration, filing and payment and other services (I-20.2 = 3). No share of all returns and no mandate for all filers is shown, so not 5.",
       "as_at": "2026-12-17"
     }
   ]
