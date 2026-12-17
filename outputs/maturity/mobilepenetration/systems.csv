@@ -2,30 +2,41 @@ iso3,system,country_label,class,platform,owner,tiers,sources
 AGO,mobile penetration,"about 75% mobile penetration (April 2026, basis not stated)",other,,,,2026-04-29-ago-angola-launches-national-data-center-to-support-digital-strategy
 AGO,"mobile penetration rate, ministry statement",approximately 75 percent,other,,Ministry of Telecommunications,,2026-04-28-ago-new-government-data-center-reinforces-the-country-s-digital-sovereignt
 BEN,Mobile penetration rate as stated by ACPB chair,"Above 80% (hedged, unsourced, 2026)",other,,,,2026-05-06-ben-benin-dr-josias-sohinto-expose-les-enjeux-de-la-digitalisation-des-cli
+BEN,"Mobile penetration, unique subscribers","78.1% of the population, about 10.3 million unique subscribers, end 2025",other,,,,2026-11-24-ben-mtn-benin-s-215-million-plan-is-running-into-a-good-problem-with-customers
 BFA,"Regulator subscription count, 120.44% mobile penetration, March 2026",120.44,other,,,,2026-07-14-bfa-burkina-faso-to-extend-telecom-access-to-1-52-million-people
 BFA,"ITU mobile phone penetration, 2023","55.9% (ITU, 2023; not stated as ownership by people aged 10+)",other,,ITU,,2026-01-02-bfa-burkina-faso-to-step-up-justice-system-digitalisation-this-year
 BWA,FinScope Consumer Survey Botswana 2024 mobile phone ownership,"94% (adults, 2024)",other,,FinMark Trust (as cited by TechCabal),,2026-09-16-techcabal-botswana-mukuru-companion-card-financial-inclusion
+CAF,RGPH-4 household mobile phone figure,44.4% of households have a working mobile phone (RGPH-4),other,,ICASEES,,2026-12-12-caf-rgph4-resultats-6-millions-icasees
 CIV,INS household and enterprise ICT survey (Datafid),households owning a mobile phone 89% (2023),other,,INS,,2024-05-17-civ-institut-national-de-la-statistique-une-enquete-demontre-une-forte-ame
 CIV,"Mobile telephony penetration rate, ARTCI",172.2%,other,,ARTCI,,2024-10-14-civ-la-guinee-et-la-cote-d-ivoire-signent-un-accord-d-interconnexion-par-f
+CMR,Active mobile subscriptions,"39.9 million active mobile subscriptions in 2025, up from 20.7 million in 2021 (ART)",other,,ART,,2026-11-30-cmr-art-plan-strategique-2026-2030-420-milliards
 COD,Mobile-cellular subscriptions per 100 inhabitants,"50 per 100 inhabitants, 2022 (ITU)",other,,ITU,,2023-12-01-itu-drc-digital-development-dashboard
 COD,Active mobile-broadband subscriptions per 100 inhabitants,"26 per 100 inhabitants, 2022 (ITU)",other,,ITU,,2023-12-01-itu-drc-digital-development-dashboard
 COD,Population covered by a mobile-cellular network,"75%, 2022 (ITU)",other,,ITU,,2023-12-01-itu-drc-digital-development-dashboard
 COD,ARPTC mobile-market observatory,"68.6% mobile penetration, Q2 2026 (77 million active subscriptions)",other,,ARPTC,,2026-11-04-cod-telecoms-kinshasa-concentre-plus-de-19-millions-dabonnements-mobiles-a
+COD,mobile penetration estimate,40% mobile penetration (cites 2016 and 2020 sources),other,,,,2026-02-02-cod-autorisation-de-starlink-en-rdc-une-mesure-entre-la-souverainete-numer
 COG,Arpce mobile telephony penetration rate,94%,other,,Arpce,,2026-10-17-cog-aci-arpce-livre-blanc-indicateurs-marche
 COG,Mobile subscriptions,"103% of population in subscriptions, October 2023 (5.8 million)",other,,ARPCE,,2024-08-30-cog-le-secteur-du-numerique-au-congo-brazzaville
+COG,Mobile telephony penetration,"95.2% mobile telephony penetration, 2025 (subscriptions)",other,,ARPCE,,2026-09-24-cog-les-politiques-numeriques-de-la-republique-du-congo-face-aux-dimension
+COG,Mobile subscriptions,95 subscriptions per 100 people (estimate),other,,,,2026-12-09-cog-nze-soc-and-national-cert-plan
 CPV,ARME mobile SIM penetration,"SIM penetration 114% (589,431 active SIM cards, June 2026, ARME)",other,,ARME,,2026-10-22-cpv-assinaturas-de-internet-fixa-aumentam-14-7-num-ano
 DZA,Global Findex Data 2025: adults owning a mobile phone,98% of adults,other,,World Bank,,2025-12-01-dza-selon-global-findex-2025-le-numerique-ouvre-de-nouvelles-perspectives
+EGY,Vodafone Egypt 4G coverage,"4G population coverage 98.79%, FY2025-26",other,,Vodafone Egypt,,2026-12-15-vodafone-egypt-egp18bn-technotime
 ERI,Mobile-cellular network population coverage (ITU 2023 country profile),85% of population covered by a mobile-cellular network (ITU 2023),other,,,,2025-01-01-eritrea-digital-watch-country-profile
 ERI,Mobile-cellular subscriptions per 100 inhabitants,50 per 100 (2021),other,,ITU,,2023-12-01-itu-digital-development-dashboard-eritrea
 ETH,"Unique mobile subscribers, 33 percent of the population in 2024 (26 percent in 2020)","unique mobile subscribers 33% of population, 2024",other,,World Bank (project results),,2025-06-30-wb-empowering-ethiopians-digital-foundations
 ETH,Safaricom Ethiopia,15.4 million three-month active customers,other,,Safaricom,,2026-11-05-safaricom-h1-profit-jumps-36-to-448m
+GAB,Mobile penetration rate,about 143% (SIM-based penetration),other,,,,2024-05-01-gab-mobile-money-au-gabon-tr3-arcep-gabon
+GAB,ARCEP Gabon Observatoire des marchés,"3,227,209 mobile lines, 179.02% penetration, Q2 2026",other,,ARCEP Gabon,,2026-12-08-gab-arcep-contribution-cto-5g-ia-confiance
 GHA,Adult mobile ownership (context statistic),"mobile ownership >90% of adults (adults only; year not given, 2026-07-27 brief)",other,,Research ICT Africa,,2026-07-27-bridging-gender-digital-divide-ghana-research-ict-africa
 GHA,"Smartphone ownership by sex, After Access 2022 survey","63% of men and 46% of women owned a smartphone, 2022; overall phone-ownership gender gap 13 points (2018) to 7 points (2022)",other,,Research ICT Africa,,2026-07-27-bridging-gender-digital-divide-ghana-research-ict-africa
 GHA,Mobile penetration (subscriptions),over 135% mobile penetration (2024-09-20 guide; year of figure not given),other,,US Commercial Service (trade.gov),,2024-09-20 Ghana Digital Economy (US Country Commercial Guide)
 GIN,"Mobile subscribers, ARPT Q4 2023",14.1 million,other,,ARPT,,2024-10-14-civ-la-guinee-et-la-cote-d-ivoire-signent-un-accord-d-interconnexion-par-f
 GIN,ITU mobile penetration rate 2024,"82.2% (ITU, 2024; ARPT subscriptions 89.1%, June 2025)",other,,,,2026-07-09-gin-guinee-orange-appele-a-ameliorer-la-qualite-de-service-et-la-couvertur
+GIN,"ARPT Observatoire des marchés, Q2 2026 mobile coverage","95% of 3,785 neighbourhoods and districts covered by mobile telephony; 205 not covered",other,,ARPT,,2026-12-06-gin-couverture-internet-205-quartiers-hors-reseau
 GMB,Mobile penetration (Ministry figure),"over 112% mobile penetration, stated 4 November 2025 by the Ministry of Communications and Digital Economy's director of Post and Telecommunications; 15.7% annual growth since 2019; population base and age range not given",other,,Ministry of Communications and Digital Economy,,2025-11-05-thepoint-pura-ex-ante-telecom-regulation-validation-workshop
 GMB,Global Findex 2025 mobile phone ownership series (adults 15+),"Gambia 2024 fieldwork (World Bank Development Research Group, survey GMB_2024_FINDEX_v02_M); catalogue record only, adults 15 or older, no ownership figure stated",other,,World Bank Development Research Group,,2025-10-01-world-bank-gambia-global-findex-2025-connectivity-microdata
+GMB,mobile penetration rate exceeding 150 percent,150%,other,,,,2024-06-12-gmb-pura-hosts-watra-meeting-to-boost-digital-transformation-in-w-africa
 KEN,Kenya Housing Survey 2023/24: mobile phone usage by individuals,"64.9% national, 2023/24",other,,Kenya National Bureau of Statistics,,2025-08-01-fact-sheet-on-ict-analytical-report-based-on-kenya-housing-survey-2023-2024
 KEN,Kenya Housing Survey 2023/24: mobile ownership by households,"93.8% national, 2023/24 (rural 91.4%, urban 97.6%)",other,,Kenya National Bureau of Statistics,,2025-08-01-fact-sheet-on-ict-analytical-report-based-on-kenya-housing-survey-2023-2024
 KEN,Kenya Housing Survey 2023/24: mobile phone ownership among youths aged 18-34,"81.5% national, 2023/24 (male 82.4%, female 80.7%)",other,,Kenya National Bureau of Statistics,,2025-08-01-fact-sheet-on-ict-analytical-report-based-on-kenya-housing-survey-2023-2024
@@ -36,29 +47,47 @@ LSO,Mobile subscriptions per 100 (ITU 2016),"100.94 subscriptions per 100, 2016"
 LSO,Smart device access among mobile phone owners,"45% of phone owners (32.72% of population), 2016",other,,,,2018-02-13-lca-state-of-ict-lesotho-2016
 LSO,"LCA/BoS ICT access and use survey, individuals owning a mobile phone","individuals owning a mobile phone: 78.7% (2016), 81.7% (2019), 83.1% (2023); age range not stated",other,,Lesotho Communications Authority with Bureau of Statistics,,2025-01-01-lca-ict-access-use-households-comparative-2016-2023
 LSO,Smartphone ownership,"individuals owning a smartphone, 2023 figures by urban and rural; national figure unclear in text",other,,,,2025-01-01-lca-ict-access-use-households-comparative-2016-2023
+MAR,"ANRT end-Sept 2026: 61.66 million mobile subscriptions, 165.5% penetration","ANRT end-Sept 2026: 61.66 million mobile subscriptions, 165.5% penetration",other,,ANRT,,2026-11-20-mar-hespress-anrt-mobile-internet-subscriptions-sept-2026
 MLI,EMOP 2025 (INSTAT) household phone ownership,"88.1% of households own a mobile phone, 2025 (66.7% in 2011)",other,,INSTAT,,2026-06-25-instat-mali-rapport-annuel-emop-2025
 MLI,ITU mobile-cellular subscriptions,"114 mobile-cellular subscriptions per 100 inhabitants, 2022",other,,ITU,,2023-12-01-itu-digital-development-dashboard-mali
 MLI,ITU mobile network coverage,"100% population covered by mobile-cellular network, 70% 3G, 53% 4G, 2022",other,,ITU,,2023-12-01-itu-digital-development-dashboard-mali
 MOZ,Mobile telephony penetration (ITU),78.2% in 2023,other,,ITU,,2025-10-21-moz-mozambique-expands-rural-telecom-network-to-bridge-digital-divide
 MRT,Mobile-cellular subscriptions per 100 inhabitants,"113 per 100 inhabitants (2022), ITU Digital Development Dashboard",other,,ITU,,2023-12-01-itu-digital-development-dashboard-mauritania-infrastructure-access
+MRT,mobile connections,"6.14 million connections, about 117 percent of the population, early 2025",other,,,,2026-02-10-mrt-mauritania-fintech
 MWI,Airtel Malawi population coverage,"87% population coverage (company, Nov 2026)",other,,Airtel Malawi,,2026-11-06-mwi-airtel-malawi-invests-mwk81-billion-in-network-expansion
 NAM,"Global Findex Database 2025 (Namibia, 2024 fieldwork)","Adult (15+) mobile phone ownership series, no figure given in this catalogue page; survey of adults aged 15 or older, 2024",other,,World Bank Development Research Group (fieldwork by Gallup),,2026-01-05-namibia-global-findex-2025-connectivity-financial-inclusion
 NAM,Budget estimates mobile subscribers,71.35 subscribers per 100 people (2023),other,,Ministry of Finance,,2026-03-17-nam-cybercrime-bill-heads-to-parliament
+NAM,Mobile connections,"87.1% penetration, 2.67 million connections",other,,,,2025-12-31-nam-banking-and-non-bank-institutions-adapt-to-psma-2023-bank-windhoek-lea
+NAM,MTC mobile network,"Broadband coverage 89% of population, voice coverage 98.5% (FY to 30 September 2026)",other,,Mobile Telecommunications Limited (MTC),,2026-12-07-nam-mtc-shift-to-enterprise-technology
 NER,ARCEP mobile penetration rate,59.73% at end-March 2025,other,,ARCEP,,2025-10-14-ner-le-niger-intensifie-ses-efforts-pour-generaliser-l-acces-aux-services
 NGA,GSMA Mobile Gender Gap Report 2024: phone ownership by sex,93% of men and 88% of women have phones (2024 report; survey year not stated),other,,GSMA,,2024-05-17-two-in-three-nigerian-women-missing-mobile-internet
 NGA,GSMA Mobile Gender Gap Report 2024: smartphone ownership by sex,32% of women and 51% of men own smartphones (2024 report; survey year not stated),other,,GSMA,,2024-05-17-two-in-three-nigerian-women-missing-mobile-internet
 NGA,Mobile internet subscriptions,"163.89 million mobile internet subscriptions, March 2024",other,,,,2024-05-17-two-in-three-nigerian-women-missing-mobile-internet
 NGA,Adult mobile phone penetration,"84% of adults (World Bank Global Findex, per EBANX)",other,,,,2026-10-26-ebanx-integrates-opay-direct-debit-for-global-subscription-p
+NGA,Active mobile subscribers (NCC),"202.96 million active subscribers, October 2026",other,,NCC,,2026-12-02-nga-techcabal-nigeria-broadband-penetration-hits-60
+NGA,4G network coverage,slightly more than 80 per cent of the population,other,,,,2026-12-05-nga-ncc-scraps-70-spectrum-sale-tax-ahead-of-year-end-deadline-easing-path
+NGA,5G network coverage,approximately 13 per cent as of April 2026,other,,,,2026-12-05-nga-ncc-scraps-70-spectrum-sale-tax-ahead-of-year-end-deadline-easing-path
+NGA,"Phone ownership, survey of forcibly displaced persons and host residents","IDPs 91%, local residents 89%, refugees 73% (May 2024)",other,,EFInA,,2024-07-01-nga-financial-exclusion-of-forcibly-displaced-persons-in-nigeria
 RWA,Mobile-cellular subscriptions per 100 inhabitants,"80 per 100 inhabitants (2022), ITU",other,,ITU,,2024-01-01-digital-development-dashboard-rwanda
 RWA,Population covered by a mobile-cellular network,"99% (2022), ITU",other,,ITU,,2024-01-01-digital-development-dashboard-rwanda
 SDN,handset access (IFC),"77% of Sudanese have access to a handset, per IFC",other,,,,2024-02-07-sdn-digital-money-apps-become-a-lifeline-for-war-affected-sudanese
+SEN,ARTP active mobile lines,"Nearly 23.9 million active mobile lines, end December 2025 (ARTP)",other,,ARTP,,2026-11-26-sen-senegal-s-artp-pushes-integration-of-geospatial-and-mobile-data
 SLE,"Adults owning a mobile phone of any type, UNCDF National Digital and Financial Literacy Baseline Survey (adult population only; 48.7%)","48.7% of adults, survey published 2025-10-08 (survey year not stated)",other,,UNCDF,,2025-10-08-sierra-leone-uncdf-national-digital-financial-literacy-baseline-survey
+SOM,Jowhar District household survey of mobile phone ownership,98% ownership among 150 surveyed households in Jowhar District,other,,,,2026-12-15-som-mobile-early-warning-effectiveness-jowhar-floods
 SSD,Households with a mobile phone,"44% of households, MICS 2025",other,,National Bureau of Statistics,,2026-04-21-ssd-eyeradio-mics-2025-survey-gaps-women-children
 SSD,mobile phone penetration 22 percent (2.3 million people),"22 percent, 2.3 million people",other,,,,2024-09-19-ssd-nation-cashless-pay-civil-servants
 STP,mobile phone penetration,71%,other,,,,2026-01-01-stp-digitising-a-nation-s-public-service-delivery
 STP,BCSTP financial inclusion survey 2025,"78% of people own a mobile phone (2025 demand-side survey; age range not given, the survey reports on adults)",other,,Banco Central de São Tomé e Príncipe,,2026-09-23-stp-financial-inclusion-in-sao-tome-and-principe
 TCD,Mobile telephony penetration rate (ARCEP Observatoire du marche des telecommunications 2020),"taux de penetration de la telephonie mobile 53.5% in 2020; sector customers 8.7 million in 2020 (+13.3% on 2019); derived from subscriber counts, not a survey of people owning a phone",other,,ARCEP Tchad,,2021-12-06-arcep-rend-public-observatoire-marche-telecommunications-tchad
+TCD,Mobile subscriptions,"nearly 15 million subscriptions, 79 per cent penetration, end-2025 (minister's statement)",other,,,,2026-11-11-tcd-chad-pp-26-policy-statement
+TCD,Mobile subscriptions,"about 15 million subscriptions, 79%, end-2025",other,,,,2026-11-01-tcd-declaration-du-ministre-des-telecommunications-du-tchad-conference-de
+TCD,Mobile phone penetration rate 2024,"79.3% mobile phone penetration rate, 14 million telecom subscribers (2024)",other,,,,2026-10-27-tcd-digital-rights-chad
+TUN,5G fixed wireless access subscriptions,"456,224 subscriptions at end-October 2026 (INT)",other,5G,,,2026-12-07-tun-fixed-5g-subscriptions-up-183-percent
+TUN,Fixed-wireless access (FWA) subscriptions,"456,224 FWA subscriptions, October 2026",other,,Instance Nationale des Télécommunications,,2026-12-07-tun-int-kpi-post-5g-fwa-october-2026
+TUN,mobile internet penetration,93%,other,,Instance Nationale des Telecommunications,,2026-12-14-tun-int-mobile-internet-penetration-93-percent
 TZA,Ayre Index youth phone ownership,58.4% of people aged 15 to 29,other,,Ayre Think Tank,,2026-11-05-tza-tanzania-ranks-25th-of-56-in-commonwealth-youth-ai-readiness-new-index
+TZA,AXIAN Telecom revenue-generating subscribers,"22.9 million subscribers, nine months to September 2026 (AXIAN)",other,,AXIAN Telecom,,2026-11-26-xaf-axian-telecom-revenue-rises-23-to-1-5-billion-in-nine-months
+TZA,TCRA device penetration statistics,"smartphones 47.9% of population, Sept 2026; feature phones 83.76%",other,,TCRA,,2026-11-30-smart-devices-drive-automation-in-tanzania
 UGA,FinScope 2023 mobile phone ownership,72% overall mobile phone ownership (2023),other,,,,2024-08-05-uga-navigating-the-pitfalls-3-consumer-challenges-in-uganda-s-financial-co
 UGA,Mobile broadband subscriptions,"18.5 million, December 2025",other,,,,2026-04-24-uga-kampala-hosts-itu-workshop-to-strengthen-national-broadband-mapping
 UGA,Internet penetration,67% in FY 2023/24,other,,Ministry of ICT and National Guidance,,2024-11-01-uga-manifesto-week-ict-ministry-reveals-key-achievements-as-internet-penet
@@ -66,3 +95,6 @@ UGA,UCC Q3 market report devices,"39.1 million devices on the network, March 202
 UGA,Global Findex 2025 mobile phone ownership,79% of adults own a mobile phone (adults only),other,,"World Bank Global Findex, quoted by FSD Uganda",,2026-05-14-uga-connected-but-not-included-is-owning-a-mobile-phone-enough-to-enter-th
 ZWE,mobile penetration reported to Parliament,"97.5% (2024, Portfolio Committee on ICT; a penetration rate, not a share of people owning a phone)",other,,,,2025-01-01-zwe-zimbabwe-s-data-protection-regime
 ZWE,mobile penetration 103 per cent (subscriptions),103%,other,,,,2026-01-20-zwe-ict-ministry-readies-national-ai-strategy-launch-as-investment-grows-o
+ZWE,mobile penetration,"over 90% mobile penetration (Permanent Secretary, ICT Ministry)",other,,,,2025-08-13-zwe-tech-experts-and-ministries-unite-to-shape-zimbabwe-s-ai-powered-futur
+ZWE,Budget Statement mobile penetration 108.5%,"108.5% penetration, a subscription rate",other,,,,2026-11-19-zwe-ict-ministry-gets-zig1-billion-in-2027-budget
+ZWE,Smartphone ownership among mobile users (PoTRAZ),"72% of mobile phone users owned a smartphone, July 2026",other,,PoTRAZ,,2026-11-20-zimbabwe-scraps-mobile-customs-duty

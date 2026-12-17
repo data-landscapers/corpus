@@ -1,6 +1,6 @@
 # Mobile penetration: people who own a mobile phone
 
-*As at 2026-09-30.*
+*As at 2026-12-17.*
 
 ## The norm
 
@@ -20,8 +20,8 @@ The African Union's Digital Transformation Strategy 2020–2030 asks that every 
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 3 |
-| 4 Operating | 11 |
+| 5 Mature | 4 |
+| 4 Operating | 10 |
 | 3 Established | 17 |
 | 2 Nascent | 12 |
 | 1 Absent | 8 |
@@ -29,6 +29,13 @@ The African Union's Digital Transformation Strategy 2020–2030 asks that every 
 | No evidence | 1 |
 
 ## Countries
+
+### Algeria: 5 Mature
+
+A 2025 survey, as cited by an Algerian economist, found 98 per cent of people owned a mobile phone.
+
+- Economist Nazim Sini, citing Global Findex 2025, said 98% of Algerians have a mobile phone ([source, 2025](https://algerie-eco.com/2026/12/16/inclusion-financiere-en-algerie-pres-de-deux-tiers-de-lepargne-echappent-au-circuit-bancaire/)).
+- 92.7 per cent of people aged 10 and over in Algeria owned a mobile phone in 2024, an estimate by the International Telecommunication Union ([source, 2024](https://unstats.un.org/sdgs/dataportal)).
 
 ### Egypt: 5 Mature
 
@@ -47,12 +54,6 @@ In 2024, 97 per cent of people aged 10 and over owned a mobile phone, by a natio
 In 2024, 95 per cent of people aged 10 and over owned a mobile phone, by an international estimate.
 
 - 95 per cent of people aged 10 and over in Seychelles owned a mobile phone in 2024, an estimate by the International Telecommunication Union ([source, 2024](https://unstats.un.org/sdgs/dataportal)).
-
-### Algeria: 4 Operating
-
-In 2024, 92.7 per cent of people aged 10 and over owned a mobile phone, by an international estimate.
-
-- 92.7 per cent of people aged 10 and over in Algeria owned a mobile phone in 2024, an estimate by the International Telecommunication Union ([source, 2024](https://unstats.un.org/sdgs/dataportal)).
 
 ### Eswatini: 4 Operating
 

@@ -1,15 +1,16 @@
 {
- "iso3": "DZA",
- "cells": [
-  {
-   "sub_indicator": "ownership",
-   "stage": "4",
-   "owners": "estimate:92.7",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "DZA-004",
-   "gaps": "The latest figure, 92.7 per cent for 2024, is below 95 per cent.",
-   "note": "Counted from the four questions by study-ladder-mobilepenetration.py."
-  }
- ]
+  "iso3": "DZA",
+  "cells": [
+    {
+      "sub_indicator": "ownership",
+      "stage": "5",
+      "owners": "survey:98",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "DZA-006;DZA-004",
+      "gaps": "",
+      "note": "An economist citing the Global Findex 2025 survey says 98 per cent of Algerians have a mobile phone, a survey figure for 2025 that replaces the International Telecommunication Union estimate of 92.7 per cent for 2024, so above the 95 per cent line and stage 5.",
+      "as_at": "2026-12-17"
+    }
+  ]
 }
