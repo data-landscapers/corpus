@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: EGY
-ledger_rows: 109
+ledger_rows: 116
 not_held: 27
-record: 22ae57cc6b85
+record: 96373171a081
 ---
 
 # News, Nov – Dec 2026
@@ -299,6 +299,14 @@ A draft law before Egypt's parliament would create a finance ministry unit to ex
 **[مشروع قانون أمام «الشيوخ» يوسع تبادل البيانات لمواجهة التهرب الضريبى.. شركات تحويل الأموال والدفع والتصنيف الائتمانى تنضم للبنوك فى تقديم المعلومات وفق ضوابط تحمى السرية.. وتحدد الجهات الملزمة بتقديم البيانات](https://www.youm7.com/story/2026/12/11/%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A3%D9%85%D8%A7%D9%85-%C2%AB%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE%C2%BB-%D9%8A%D9%88%D8%B3%D8%B9-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%AA%D9%87%D8%B1%D8%A8-%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D9%89/7650294)** — Youm7, 11 December 2026
 
 Egypt's draft law on exchanging tax information was before a Senate committee by 11 December 2026. It would reach data held by money transfer, payment and credit scoring firms as well as banks, through their regulators.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[برئاسة أبو هشيمة.. «اقتصادية الشيوخ» توافق على مشروع قانون تنظيم تبادل المعلومات الضريبية على المستوى الدولي بعد إجراء تعديلات على مواده](https://www.youm7.com/story/2026/12/14/%D8%A8%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A3%D8%A8%D9%88-%D9%87%D8%B4%D9%8A%D9%85%D8%A9-%C2%AB%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE%C2%BB-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D9%86%D8%B8%D9%8A%D9%85/7655510)** — Youm7, 14 December 2026
+
+Senate committee passes amended bill; aim is to join the multilateral tax mutual-assistance convention.
 
 </div>
 
@@ -628,6 +636,42 @@ The Egyptian Electricity Transmission Company has signed a memorandum with a Has
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Axis Series A round, EBRD-led</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EBRD — Axis Pay equity investment, 2026](https://www.ebrd.com/home/news-and-events/news/2026/ebrd-invests-us--12-million-in-egyptian-fintech-axis.html)** — EBRD, 16 December 2026
+
+US$12m equity to Egyptian fintech Axis, 16 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egyptian fintech Axis raises $34.5 million to expand its digital payments business](https://techcabal.com/2026/12/16/egypts-axis-raises-34-5-million/)** — TechCabal, 16 December 2026
+
+USD 34.5m Series A led by EBRD; near one million registered customers by October 2026; merchant acceptance due Q1 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bokra pre-Series A round</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egyptian fintech Bokra raises $7.4 million, eyes Nigerian expansion](https://techcabal.com/2026/12/16/bokra-raises-7-4-million-eyes-nigeria/)** — TechCabal, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+USD 7.4m Pre-Series A led by Sawari Ventures, pending FRA approval; Nigeria launch targeted for first half of 2027.
+
+</div>
+
+</div>
+
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
@@ -777,6 +821,20 @@ Raya Holding, through its Raya Data Center subsidiary, signed definitive agreeme
 **[EFG Holding signs AWS enterprise agreement to move to cloud and AI](https://dailynewsegypt.com/2026/12/14/efg-holding-signs-aws-enterprise-agreement-to-move-to-cloud-and-ai/)** — Daily News Egypt, 14 December 2026
 
 EFG Holding, the Egyptian financial group, signed an enterprise agreement with Amazon Web Services. It plans to use the company's cloud and artificial intelligence services to automate IT operations and support regional growth.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Bank of Egypt and Moro Hub cloud and hosting memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Moro Hub signs MoU with National Bank of Egypt to collaborate on digital transformation at GITEX 2026](https://www.zawya.com/en/press-release/events-conferences/moro-hub-signs-mou-with-national-bank-of-egypt-to-collaborate-on-digital-transformation-at-gitex-2026-2941747)** — Zawya, 14 December 2026
+
+Exploratory MoU covering cloud, secure hosting, cybersecurity and disaster recovery for the bank.
 
 </div>
 
@@ -1384,6 +1442,20 @@ Egypt's local development minister said 52 local government services are fully o
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Qalyubia unified electronic services platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[محافظ القليوبية يبحث إنشاء منصة إلكترونية موحدة للخدمات الحكومية بالمحافظة](https://www.maspero.eg/radio/2026/12/16/1014751/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D9%86%D8%B5%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%85%D9%88%D8%AD%D8%AF%D8%A9-%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9)** — Maspero, 16 December 2026
+
+Governor Hossam Abdel Fattah chairs meeting on one e-platform for governorate and service directorates.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -1718,6 +1790,20 @@ Egypt's information technology development agency ITIDA launched the fifth round
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Fintech Connect Program (Netherlands Enterprise Agency and Plug and Play Egypt)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fintech Connect Program](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=NL-KVK-27378529-PKB26EG01)** — Netherlands Enterprise Agency (RVO), 13 November 2026
+
+EUR 495,100 RVO grant to Plug & Play Egypt for 20 fintech start-ups, committed 2026-11-13.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">develoPPP Ventures</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1761,8 +1847,26 @@ The two ministries opened a hackathon on 25 November 2026. Startups have three w
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 </nav>
+
+### Literacy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Empower Yourself national awareness initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt’s ICT Ministry Advances National AI Ecosystem Through Local Models, Skills Development and Infrastructure](https://www.technotime.net/19445)** — Techno Time, 14 December 2026
+
+Ministry's AI portfolio: Karnak models, Belmasry translating 50 languages, AI Ambassadors and Empower Yourself training.
+
+</div>
+
+</div>
 
 ### Training and skills
 
@@ -1845,6 +1949,20 @@ Egypt's ICT ministry has signed a memorandum with the Elsewedy Technical Academy
 **[الاتصالات: تدريب الكوادر المعنية على مواجهة العنف الإلكتروني ضد النساء والفتيات](https://www.youm7.com/story/2026/12/9/%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D9%83%D9%88%D8%A7%D8%AF%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D9%86%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B9%D9%86%D9%81-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%B6%D8%AF-%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1/7649374)** — Youm7, 9 December 2026
 
 Egypt's communications ministry joined a UN Population Fund workshop on 3 December 2026. It adopted adapted training guides on technology-facilitated violence against women and girls. They are meant for service providers, including women's support units and clinics.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Egypt Pioneers Initiative</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Egypt’s ICT Ministry Advances National AI Ecosystem Through Local Models, Skills Development and Infrastructure](https://www.technotime.net/19445)** — Techno Time, 14 December 2026
+
+Summarised under [Literacy](#literacy).
 
 </div>
 
