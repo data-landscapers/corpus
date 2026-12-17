@@ -1,0 +1,1405 @@
+iso3,code,question,answer
+AGO,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+AGO,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+AGO,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",Yes (published)
+AGO,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+AGO,I-14.7,"Publishing of PIMS project database, results?",No
+AGO,I-17.7,Publishing of use cases on DT applications?,No
+AGO,I-19.7,Publishing of online service delivery performance/user experience?,No
+AGO,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+AGO,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+AGO,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+AGO,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,Yes (published)
+AGO,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",Yes (published)
+AGO,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+AGO,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+AGO,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+AGO,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+AGO,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+AGO,I-45.7,Publishing of the results/progress in DS programs?,Yes (published)
+AGO,I-46.5,Publishing of the results/progress in PSI programs?,No
+AGO,I-47.6,Publishing the PSI institution annual performance/results?,No
+AGO,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+AGO,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+AGO,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+AGO,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+AGO,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+AGO,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+BDI,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+BDI,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+BDI,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+BDI,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+BDI,I-14.7,"Publishing of PIMS project database, results?",No
+BDI,I-17.7,Publishing of use cases on DT applications?,No
+BDI,I-19.7,Publishing of online service delivery performance/user experience?,No
+BDI,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+BDI,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+BDI,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+BDI,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+BDI,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+BDI,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+BDI,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+BDI,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+BDI,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+BDI,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+BDI,I-45.7,Publishing of the results/progress in DS programs?,No
+BDI,I-46.5,Publishing of the results/progress in PSI programs?,No
+BDI,I-47.6,Publishing the PSI institution annual performance/results?,No
+BDI,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+BDI,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+BDI,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+BDI,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+BDI,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+BDI,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+BEN,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+BEN,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+BEN,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+BEN,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+BEN,I-14.7,"Publishing of PIMS project database, results?",Yes (published)
+BEN,I-17.7,Publishing of use cases on DT applications?,No
+BEN,I-19.7,Publishing of online service delivery performance/user experience?,No
+BEN,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+BEN,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",Yes (published)
+BEN,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+BEN,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+BEN,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+BEN,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+BEN,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+BEN,I-39.4,Publishing of the Data Protection Authority performance/results?,Yes (published)
+BEN,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",Yes (published)
+BEN,I-42.6,Publishing of the Digital Signature issuance/utilization?,Yes (published)
+BEN,I-45.7,Publishing of the results/progress in DS programs?,No
+BEN,I-46.5,Publishing of the results/progress in PSI programs?,No
+BEN,I-47.6,Publishing the PSI institution annual performance/results?,No
+BEN,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+BEN,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+BEN,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+BEN,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+BEN,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+BEN,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+BFA,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?","Yes (internal, not published)"
+BFA,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",Yes (published)
+BFA,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",Yes (published)
+BFA,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",Yes (published)
+BFA,I-14.7,"Publishing of PIMS project database, results?",No
+BFA,I-17.7,Publishing of use cases on DT applications?,No
+BFA,I-19.7,Publishing of online service delivery performance/user experience?,Yes (published)
+BFA,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+BFA,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+BFA,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,Yes (published)
+BFA,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+BFA,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",Yes (published)
+BFA,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+BFA,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+BFA,I-39.4,Publishing of the Data Protection Authority performance/results?,Yes (published)
+BFA,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+BFA,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+BFA,I-45.7,Publishing of the results/progress in DS programs?,No
+BFA,I-46.5,Publishing of the results/progress in PSI programs?,No
+BFA,I-47.6,Publishing the PSI institution annual performance/results?,No
+BFA,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+BFA,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+BFA,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+BFA,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+BFA,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+BFA,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",Yes (published)
+BWA,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+BWA,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+BWA,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+BWA,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+BWA,I-14.7,"Publishing of PIMS project database, results?",No
+BWA,I-17.7,Publishing of use cases on DT applications?,No
+BWA,I-19.7,Publishing of online service delivery performance/user experience?,No
+BWA,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+BWA,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+BWA,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+BWA,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+BWA,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+BWA,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+BWA,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+BWA,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+BWA,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+BWA,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+BWA,I-45.7,Publishing of the results/progress in DS programs?,No
+BWA,I-46.5,Publishing of the results/progress in PSI programs?,No
+BWA,I-47.6,Publishing the PSI institution annual performance/results?,No
+BWA,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+BWA,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+BWA,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+BWA,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+BWA,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+BWA,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+CAF,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+CAF,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+CAF,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+CAF,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+CAF,I-14.7,"Publishing of PIMS project database, results?",No
+CAF,I-17.7,Publishing of use cases on DT applications?,No
+CAF,I-19.7,Publishing of online service delivery performance/user experience?,No
+CAF,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+CAF,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+CAF,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+CAF,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+CAF,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+CAF,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+CAF,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+CAF,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+CAF,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+CAF,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+CAF,I-45.7,Publishing of the results/progress in DS programs?,No
+CAF,I-46.5,Publishing of the results/progress in PSI programs?,No
+CAF,I-47.6,Publishing the PSI institution annual performance/results?,No
+CAF,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+CAF,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+CAF,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+CAF,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+CAF,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+CAF,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+CIV,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+CIV,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+CIV,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+CIV,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+CIV,I-14.7,"Publishing of PIMS project database, results?",No
+CIV,I-17.7,Publishing of use cases on DT applications?,No
+CIV,I-19.7,Publishing of online service delivery performance/user experience?,No
+CIV,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+CIV,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+CIV,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+CIV,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+CIV,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+CIV,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+CIV,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+CIV,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+CIV,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+CIV,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+CIV,I-45.7,Publishing of the results/progress in DS programs?,No
+CIV,I-46.5,Publishing of the results/progress in PSI programs?,No
+CIV,I-47.6,Publishing the PSI institution annual performance/results?,No
+CIV,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+CIV,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+CIV,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+CIV,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+CIV,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+CIV,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+CMR,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+CMR,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+CMR,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+CMR,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+CMR,I-14.7,"Publishing of PIMS project database, results?",No
+CMR,I-17.7,Publishing of use cases on DT applications?,No
+CMR,I-19.7,Publishing of online service delivery performance/user experience?,No
+CMR,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+CMR,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+CMR,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+CMR,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+CMR,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+CMR,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+CMR,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+CMR,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+CMR,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+CMR,I-42.6,Publishing of the Digital Signature issuance/utilization?,Yes (published)
+CMR,I-45.7,Publishing of the results/progress in DS programs?,No
+CMR,I-46.5,Publishing of the results/progress in PSI programs?,No
+CMR,I-47.6,Publishing the PSI institution annual performance/results?,No
+CMR,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+CMR,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+CMR,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+CMR,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+CMR,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+CMR,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+COD,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+COD,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+COD,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+COD,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+COD,I-14.7,"Publishing of PIMS project database, results?",No
+COD,I-17.7,Publishing of use cases on DT applications?,No
+COD,I-19.7,Publishing of online service delivery performance/user experience?,No
+COD,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+COD,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+COD,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+COD,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+COD,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+COD,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+COD,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+COD,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+COD,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+COD,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+COD,I-45.7,Publishing of the results/progress in DS programs?,No
+COD,I-46.5,Publishing of the results/progress in PSI programs?,No
+COD,I-47.6,Publishing the PSI institution annual performance/results?,No
+COD,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+COD,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+COD,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+COD,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+COD,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+COD,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+COG,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+COG,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+COG,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+COG,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+COG,I-14.7,"Publishing of PIMS project database, results?",No
+COG,I-17.7,Publishing of use cases on DT applications?,No
+COG,I-19.7,Publishing of online service delivery performance/user experience?,No
+COG,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+COG,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+COG,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+COG,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+COG,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+COG,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+COG,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+COG,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+COG,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+COG,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+COG,I-45.7,Publishing of the results/progress in DS programs?,No
+COG,I-46.5,Publishing of the results/progress in PSI programs?,No
+COG,I-47.6,Publishing the PSI institution annual performance/results?,No
+COG,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+COG,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+COG,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+COG,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+COG,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+COG,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+COM,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+COM,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+COM,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+COM,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+COM,I-14.7,"Publishing of PIMS project database, results?",No
+COM,I-17.7,Publishing of use cases on DT applications?,No
+COM,I-19.7,Publishing of online service delivery performance/user experience?,No
+COM,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+COM,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+COM,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+COM,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+COM,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+COM,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+COM,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+COM,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+COM,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+COM,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+COM,I-45.7,Publishing of the results/progress in DS programs?,No
+COM,I-46.5,Publishing of the results/progress in PSI programs?,No
+COM,I-47.6,Publishing the PSI institution annual performance/results?,No
+COM,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+COM,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+COM,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+COM,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+COM,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+COM,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+CPV,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+CPV,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",Yes (published)
+CPV,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",Yes (published)
+CPV,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",Yes (published)
+CPV,I-14.7,"Publishing of PIMS project database, results?",Yes (published)
+CPV,I-17.7,Publishing of use cases on DT applications?,Yes (published)
+CPV,I-19.7,Publishing of online service delivery performance/user experience?,Yes (published)
+CPV,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",Yes (published)
+CPV,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",Yes (published)
+CPV,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+CPV,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,Yes (published)
+CPV,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+CPV,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+CPV,I-38.5,Publishing of the data protection/privacy complaints and feedback?,Yes (published)
+CPV,I-39.4,Publishing of the Data Protection Authority performance/results?,Yes (published)
+CPV,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",Yes (published)
+CPV,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+CPV,I-45.7,Publishing of the results/progress in DS programs?,Yes (published)
+CPV,I-46.5,Publishing of the results/progress in PSI programs?,Yes (published)
+CPV,I-47.6,Publishing the PSI institution annual performance/results?,No
+CPV,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,Yes (published)
+CPV,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+CPV,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",Yes (published)
+CPV,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+CPV,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+CPV,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",Yes (published)
+DJI,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+DJI,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+DJI,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+DJI,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+DJI,I-14.7,"Publishing of PIMS project database, results?",No
+DJI,I-17.7,Publishing of use cases on DT applications?,No
+DJI,I-19.7,Publishing of online service delivery performance/user experience?,No
+DJI,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+DJI,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+DJI,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+DJI,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+DJI,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+DJI,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+DJI,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+DJI,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+DJI,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+DJI,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+DJI,I-45.7,Publishing of the results/progress in DS programs?,No
+DJI,I-46.5,Publishing of the results/progress in PSI programs?,No
+DJI,I-47.6,Publishing the PSI institution annual performance/results?,No
+DJI,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+DJI,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+DJI,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+DJI,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+DJI,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+DJI,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+DZA,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+DZA,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+DZA,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+DZA,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+DZA,I-14.7,"Publishing of PIMS project database, results?",No
+DZA,I-17.7,Publishing of use cases on DT applications?,No
+DZA,I-19.7,Publishing of online service delivery performance/user experience?,No
+DZA,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+DZA,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+DZA,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+DZA,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+DZA,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+DZA,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+DZA,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+DZA,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+DZA,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+DZA,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+DZA,I-45.7,Publishing of the results/progress in DS programs?,No
+DZA,I-46.5,Publishing of the results/progress in PSI programs?,No
+DZA,I-47.6,Publishing the PSI institution annual performance/results?,"Yes (internal, not published)"
+DZA,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+DZA,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+DZA,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+DZA,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+DZA,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+DZA,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+EGY,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?","Yes (internal, not published)"
+EGY,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+EGY,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+EGY,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",Yes (published)
+EGY,I-14.7,"Publishing of PIMS project database, results?",No
+EGY,I-17.7,Publishing of use cases on DT applications?,Yes (published)
+EGY,I-19.7,Publishing of online service delivery performance/user experience?,"Yes (internal, not published)"
+EGY,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?","Yes (internal, not published)"
+EGY,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?","Yes (internal, not published)"
+EGY,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,"Yes (internal, not published)"
+EGY,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+EGY,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?","Yes (internal, not published)"
+EGY,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+EGY,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+EGY,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+EGY,I-4.6,"Monitoring & publishing of GSB usage, security, savings?","Yes (internal, not published)"
+EGY,I-42.6,Publishing of the Digital Signature issuance/utilization?,"Yes (internal, not published)"
+EGY,I-45.7,Publishing of the results/progress in DS programs?,"Yes (internal, not published)"
+EGY,I-46.5,Publishing of the results/progress in PSI programs?,Yes (published)
+EGY,I-47.6,Publishing the PSI institution annual performance/results?,"Yes (internal, not published)"
+EGY,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,Yes (published)
+EGY,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+EGY,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+EGY,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+EGY,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+EGY,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+ERI,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+ERI,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+ERI,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+ERI,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+ERI,I-14.7,"Publishing of PIMS project database, results?",No
+ERI,I-17.7,Publishing of use cases on DT applications?,No
+ERI,I-19.7,Publishing of online service delivery performance/user experience?,No
+ERI,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+ERI,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+ERI,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+ERI,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+ERI,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+ERI,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+ERI,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+ERI,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+ERI,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+ERI,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+ERI,I-45.7,Publishing of the results/progress in DS programs?,No
+ERI,I-46.5,Publishing of the results/progress in PSI programs?,No
+ERI,I-47.6,Publishing the PSI institution annual performance/results?,No
+ERI,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+ERI,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+ERI,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+ERI,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+ERI,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+ERI,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+ETH,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+ETH,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+ETH,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+ETH,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+ETH,I-14.7,"Publishing of PIMS project database, results?",No
+ETH,I-17.7,Publishing of use cases on DT applications?,"Yes (internal, not published)"
+ETH,I-19.7,Publishing of online service delivery performance/user experience?,"Yes (internal, not published)"
+ETH,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",Yes (published)
+ETH,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?","Yes (internal, not published)"
+ETH,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,"Yes (internal, not published)"
+ETH,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+ETH,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+ETH,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+ETH,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+ETH,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+ETH,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+ETH,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+ETH,I-45.7,Publishing of the results/progress in DS programs?,No
+ETH,I-46.5,Publishing of the results/progress in PSI programs?,No
+ETH,I-47.6,Publishing the PSI institution annual performance/results?,No
+ETH,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+ETH,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+ETH,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+ETH,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+ETH,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+ETH,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+GAB,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+GAB,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+GAB,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+GAB,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+GAB,I-14.7,"Publishing of PIMS project database, results?",No
+GAB,I-17.7,Publishing of use cases on DT applications?,No
+GAB,I-19.7,Publishing of online service delivery performance/user experience?,No
+GAB,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+GAB,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+GAB,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+GAB,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+GAB,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+GAB,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+GAB,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+GAB,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+GAB,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+GAB,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+GAB,I-45.7,Publishing of the results/progress in DS programs?,No
+GAB,I-46.5,Publishing of the results/progress in PSI programs?,No
+GAB,I-47.6,Publishing the PSI institution annual performance/results?,No
+GAB,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+GAB,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+GAB,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+GAB,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+GAB,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+GAB,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+GHA,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+GHA,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+GHA,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",Yes (published)
+GHA,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+GHA,I-14.7,"Publishing of PIMS project database, results?",No
+GHA,I-17.7,Publishing of use cases on DT applications?,No
+GHA,I-19.7,Publishing of online service delivery performance/user experience?,No
+GHA,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",Yes (published)
+GHA,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",Yes (published)
+GHA,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+GHA,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+GHA,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+GHA,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+GHA,I-38.5,Publishing of the data protection/privacy complaints and feedback?,Yes (published)
+GHA,I-39.4,Publishing of the Data Protection Authority performance/results?,Yes (published)
+GHA,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+GHA,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+GHA,I-45.7,Publishing of the results/progress in DS programs?,No
+GHA,I-46.5,Publishing of the results/progress in PSI programs?,No
+GHA,I-47.6,Publishing the PSI institution annual performance/results?,No
+GHA,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+GHA,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+GHA,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+GHA,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+GHA,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+GHA,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+GIN,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+GIN,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+GIN,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+GIN,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+GIN,I-14.7,"Publishing of PIMS project database, results?",No
+GIN,I-17.7,Publishing of use cases on DT applications?,No
+GIN,I-19.7,Publishing of online service delivery performance/user experience?,No
+GIN,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+GIN,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+GIN,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+GIN,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+GIN,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+GIN,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+GIN,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+GIN,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+GIN,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+GIN,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+GIN,I-45.7,Publishing of the results/progress in DS programs?,No
+GIN,I-46.5,Publishing of the results/progress in PSI programs?,No
+GIN,I-47.6,Publishing the PSI institution annual performance/results?,No
+GIN,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+GIN,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+GIN,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+GIN,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+GIN,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+GIN,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+GMB,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+GMB,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+GMB,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+GMB,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+GMB,I-14.7,"Publishing of PIMS project database, results?",No
+GMB,I-17.7,Publishing of use cases on DT applications?,No
+GMB,I-19.7,Publishing of online service delivery performance/user experience?,No
+GMB,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+GMB,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+GMB,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+GMB,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+GMB,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+GMB,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+GMB,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+GMB,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+GMB,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+GMB,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+GMB,I-45.7,Publishing of the results/progress in DS programs?,No
+GMB,I-46.5,Publishing of the results/progress in PSI programs?,No
+GMB,I-47.6,Publishing the PSI institution annual performance/results?,No
+GMB,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+GMB,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+GMB,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+GMB,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+GMB,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+GMB,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+GNB,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+GNB,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+GNB,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+GNB,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+GNB,I-14.7,"Publishing of PIMS project database, results?",No
+GNB,I-17.7,Publishing of use cases on DT applications?,No
+GNB,I-19.7,Publishing of online service delivery performance/user experience?,No
+GNB,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+GNB,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+GNB,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+GNB,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+GNB,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+GNB,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+GNB,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+GNB,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+GNB,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+GNB,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+GNB,I-45.7,Publishing of the results/progress in DS programs?,No
+GNB,I-46.5,Publishing of the results/progress in PSI programs?,No
+GNB,I-47.6,Publishing the PSI institution annual performance/results?,No
+GNB,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+GNB,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+GNB,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+GNB,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+GNB,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+GNB,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+GNQ,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+GNQ,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+GNQ,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+GNQ,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+GNQ,I-14.7,"Publishing of PIMS project database, results?",No
+GNQ,I-17.7,Publishing of use cases on DT applications?,No
+GNQ,I-19.7,Publishing of online service delivery performance/user experience?,No
+GNQ,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+GNQ,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+GNQ,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+GNQ,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+GNQ,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+GNQ,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+GNQ,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+GNQ,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+GNQ,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+GNQ,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+GNQ,I-45.7,Publishing of the results/progress in DS programs?,No
+GNQ,I-46.5,Publishing of the results/progress in PSI programs?,No
+GNQ,I-47.6,Publishing the PSI institution annual performance/results?,No
+GNQ,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+GNQ,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+GNQ,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+GNQ,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+GNQ,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+GNQ,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+KEN,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+KEN,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+KEN,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",Yes (published)
+KEN,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",Yes (published)
+KEN,I-14.7,"Publishing of PIMS project database, results?","Yes (internal, not published)"
+KEN,I-17.7,Publishing of use cases on DT applications?,No
+KEN,I-19.7,Publishing of online service delivery performance/user experience?,No
+KEN,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?","Yes (internal, not published)"
+KEN,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?","Yes (internal, not published)"
+KEN,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+KEN,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+KEN,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+KEN,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+KEN,I-38.5,Publishing of the data protection/privacy complaints and feedback?,Yes (published)
+KEN,I-39.4,Publishing of the Data Protection Authority performance/results?,Yes (published)
+KEN,I-4.6,"Monitoring & publishing of GSB usage, security, savings?","Yes (internal, not published)"
+KEN,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+KEN,I-45.7,Publishing of the results/progress in DS programs?,No
+KEN,I-46.5,Publishing of the results/progress in PSI programs?,No
+KEN,I-47.6,Publishing the PSI institution annual performance/results?,No
+KEN,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+KEN,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+KEN,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+KEN,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+KEN,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+KEN,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+LBR,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+LBR,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+LBR,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+LBR,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+LBR,I-14.7,"Publishing of PIMS project database, results?",No
+LBR,I-17.7,Publishing of use cases on DT applications?,No
+LBR,I-19.7,Publishing of online service delivery performance/user experience?,No
+LBR,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+LBR,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+LBR,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+LBR,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+LBR,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+LBR,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+LBR,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+LBR,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+LBR,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+LBR,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+LBR,I-45.7,Publishing of the results/progress in DS programs?,No
+LBR,I-46.5,Publishing of the results/progress in PSI programs?,No
+LBR,I-47.6,Publishing the PSI institution annual performance/results?,No
+LBR,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+LBR,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+LBR,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+LBR,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+LBR,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+LBR,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+LBY,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+LBY,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+LBY,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+LBY,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+LBY,I-14.7,"Publishing of PIMS project database, results?",No
+LBY,I-17.7,Publishing of use cases on DT applications?,No
+LBY,I-19.7,Publishing of online service delivery performance/user experience?,No
+LBY,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+LBY,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+LBY,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+LBY,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+LBY,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+LBY,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+LBY,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+LBY,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+LBY,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+LBY,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+LBY,I-45.7,Publishing of the results/progress in DS programs?,No
+LBY,I-46.5,Publishing of the results/progress in PSI programs?,No
+LBY,I-47.6,Publishing the PSI institution annual performance/results?,No
+LBY,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+LBY,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+LBY,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+LBY,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+LBY,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+LBY,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+LSO,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+LSO,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",Yes (published)
+LSO,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+LSO,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+LSO,I-14.7,"Publishing of PIMS project database, results?",No
+LSO,I-17.7,Publishing of use cases on DT applications?,No
+LSO,I-19.7,Publishing of online service delivery performance/user experience?,No
+LSO,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+LSO,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+LSO,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+LSO,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+LSO,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+LSO,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+LSO,I-38.5,Publishing of the data protection/privacy complaints and feedback?,Yes (published)
+LSO,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+LSO,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+LSO,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+LSO,I-45.7,Publishing of the results/progress in DS programs?,No
+LSO,I-46.5,Publishing of the results/progress in PSI programs?,No
+LSO,I-47.6,Publishing the PSI institution annual performance/results?,No
+LSO,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+LSO,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+LSO,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+LSO,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+LSO,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+LSO,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",Yes (published)
+MAR,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+MAR,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+MAR,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+MAR,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+MAR,I-14.7,"Publishing of PIMS project database, results?",No
+MAR,I-17.7,Publishing of use cases on DT applications?,No
+MAR,I-19.7,Publishing of online service delivery performance/user experience?,No
+MAR,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+MAR,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+MAR,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+MAR,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+MAR,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+MAR,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",Yes (published)
+MAR,I-38.5,Publishing of the data protection/privacy complaints and feedback?,Yes (published)
+MAR,I-39.4,Publishing of the Data Protection Authority performance/results?,Yes (published)
+MAR,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+MAR,I-42.6,Publishing of the Digital Signature issuance/utilization?,Yes (published)
+MAR,I-45.7,Publishing of the results/progress in DS programs?,No
+MAR,I-46.5,Publishing of the results/progress in PSI programs?,No
+MAR,I-47.6,Publishing the PSI institution annual performance/results?,No
+MAR,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+MAR,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+MAR,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+MAR,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+MAR,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+MAR,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+MDG,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+MDG,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+MDG,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+MDG,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+MDG,I-14.7,"Publishing of PIMS project database, results?",No
+MDG,I-17.7,Publishing of use cases on DT applications?,No
+MDG,I-19.7,Publishing of online service delivery performance/user experience?,Yes (published)
+MDG,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+MDG,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+MDG,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+MDG,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+MDG,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+MDG,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+MDG,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+MDG,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+MDG,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+MDG,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+MDG,I-45.7,Publishing of the results/progress in DS programs?,No
+MDG,I-46.5,Publishing of the results/progress in PSI programs?,No
+MDG,I-47.6,Publishing the PSI institution annual performance/results?,No
+MDG,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+MDG,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+MDG,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+MDG,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+MDG,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+MDG,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+MLI,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+MLI,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+MLI,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",Yes (published)
+MLI,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+MLI,I-14.7,"Publishing of PIMS project database, results?","Yes (internal, not published)"
+MLI,I-17.7,Publishing of use cases on DT applications?,No
+MLI,I-19.7,Publishing of online service delivery performance/user experience?,No
+MLI,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+MLI,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+MLI,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+MLI,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+MLI,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+MLI,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+MLI,I-38.5,Publishing of the data protection/privacy complaints and feedback?,Yes (published)
+MLI,I-39.4,Publishing of the Data Protection Authority performance/results?,Yes (published)
+MLI,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+MLI,I-42.6,Publishing of the Digital Signature issuance/utilization?,Yes (published)
+MLI,I-45.7,Publishing of the results/progress in DS programs?,No
+MLI,I-46.5,Publishing of the results/progress in PSI programs?,No
+MLI,I-47.6,Publishing the PSI institution annual performance/results?,No
+MLI,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+MLI,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+MLI,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",Yes (published)
+MLI,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+MLI,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+MLI,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+MOZ,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+MOZ,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+MOZ,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+MOZ,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+MOZ,I-14.7,"Publishing of PIMS project database, results?",No
+MOZ,I-17.7,Publishing of use cases on DT applications?,No
+MOZ,I-19.7,Publishing of online service delivery performance/user experience?,No
+MOZ,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+MOZ,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+MOZ,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+MOZ,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+MOZ,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+MOZ,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+MOZ,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+MOZ,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+MOZ,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+MOZ,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+MOZ,I-45.7,Publishing of the results/progress in DS programs?,No
+MOZ,I-46.5,Publishing of the results/progress in PSI programs?,No
+MOZ,I-47.6,Publishing the PSI institution annual performance/results?,No
+MOZ,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+MOZ,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+MOZ,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+MOZ,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+MOZ,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+MOZ,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+MRT,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+MRT,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+MRT,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+MRT,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+MRT,I-14.7,"Publishing of PIMS project database, results?",No
+MRT,I-17.7,Publishing of use cases on DT applications?,No
+MRT,I-19.7,Publishing of online service delivery performance/user experience?,No
+MRT,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+MRT,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+MRT,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+MRT,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+MRT,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+MRT,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+MRT,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+MRT,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+MRT,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+MRT,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+MRT,I-45.7,Publishing of the results/progress in DS programs?,No
+MRT,I-46.5,Publishing of the results/progress in PSI programs?,No
+MRT,I-47.6,Publishing the PSI institution annual performance/results?,No
+MRT,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+MRT,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+MRT,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+MRT,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+MRT,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+MRT,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+MUS,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",Yes (published)
+MUS,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",Yes (published)
+MUS,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",Yes (published)
+MUS,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",Yes (published)
+MUS,I-14.7,"Publishing of PIMS project database, results?",No
+MUS,I-17.7,Publishing of use cases on DT applications?,No
+MUS,I-19.7,Publishing of online service delivery performance/user experience?,No
+MUS,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+MUS,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",Yes (published)
+MUS,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,Yes (published)
+MUS,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,Yes (published)
+MUS,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",Yes (published)
+MUS,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+MUS,I-38.5,Publishing of the data protection/privacy complaints and feedback?,Yes (published)
+MUS,I-39.4,Publishing of the Data Protection Authority performance/results?,Yes (published)
+MUS,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",Yes (published)
+MUS,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+MUS,I-45.7,Publishing of the results/progress in DS programs?,No
+MUS,I-46.5,Publishing of the results/progress in PSI programs?,No
+MUS,I-47.6,Publishing the PSI institution annual performance/results?,Yes (published)
+MUS,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,Yes (published)
+MUS,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+MUS,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",Yes (published)
+MUS,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+MUS,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+MUS,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",Yes (published)
+MWI,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+MWI,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+MWI,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+MWI,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+MWI,I-14.7,"Publishing of PIMS project database, results?",No
+MWI,I-17.7,Publishing of use cases on DT applications?,No
+MWI,I-19.7,Publishing of online service delivery performance/user experience?,No
+MWI,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+MWI,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+MWI,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+MWI,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+MWI,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+MWI,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+MWI,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+MWI,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+MWI,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+MWI,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+MWI,I-45.7,Publishing of the results/progress in DS programs?,No
+MWI,I-46.5,Publishing of the results/progress in PSI programs?,No
+MWI,I-47.6,Publishing the PSI institution annual performance/results?,No
+MWI,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+MWI,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+MWI,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+MWI,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+MWI,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+MWI,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+NAM,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+NAM,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+NAM,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+NAM,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+NAM,I-14.7,"Publishing of PIMS project database, results?",No
+NAM,I-17.7,Publishing of use cases on DT applications?,No
+NAM,I-19.7,Publishing of online service delivery performance/user experience?,Yes (published)
+NAM,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+NAM,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+NAM,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,Yes (published)
+NAM,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+NAM,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+NAM,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+NAM,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+NAM,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+NAM,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+NAM,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+NAM,I-45.7,Publishing of the results/progress in DS programs?,No
+NAM,I-46.5,Publishing of the results/progress in PSI programs?,"Yes (internal, not published)"
+NAM,I-47.6,Publishing the PSI institution annual performance/results?,No
+NAM,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+NAM,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+NAM,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+NAM,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+NAM,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+NAM,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+NER,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+NER,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+NER,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+NER,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",Yes (published)
+NER,I-14.7,"Publishing of PIMS project database, results?",No
+NER,I-17.7,Publishing of use cases on DT applications?,No
+NER,I-19.7,Publishing of online service delivery performance/user experience?,No
+NER,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+NER,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+NER,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+NER,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+NER,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+NER,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+NER,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+NER,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+NER,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+NER,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+NER,I-45.7,Publishing of the results/progress in DS programs?,No
+NER,I-46.5,Publishing of the results/progress in PSI programs?,No
+NER,I-47.6,Publishing the PSI institution annual performance/results?,No
+NER,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+NER,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+NER,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+NER,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+NER,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+NER,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+NGA,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+NGA,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+NGA,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+NGA,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+NGA,I-14.7,"Publishing of PIMS project database, results?",No
+NGA,I-17.7,Publishing of use cases on DT applications?,No
+NGA,I-19.7,Publishing of online service delivery performance/user experience?,Yes (published)
+NGA,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?","Yes (internal, not published)"
+NGA,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?","Yes (internal, not published)"
+NGA,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+NGA,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+NGA,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+NGA,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+NGA,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+NGA,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+NGA,I-4.6,"Monitoring & publishing of GSB usage, security, savings?","Yes (internal, not published)"
+NGA,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+NGA,I-45.7,Publishing of the results/progress in DS programs?,No
+NGA,I-46.5,Publishing of the results/progress in PSI programs?,No
+NGA,I-47.6,Publishing the PSI institution annual performance/results?,No
+NGA,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+NGA,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+NGA,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+NGA,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+NGA,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+NGA,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+RWA,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+RWA,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",Yes (published)
+RWA,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",Yes (published)
+RWA,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",Yes (published)
+RWA,I-14.7,"Publishing of PIMS project database, results?",No
+RWA,I-17.7,Publishing of use cases on DT applications?,Yes (published)
+RWA,I-19.7,Publishing of online service delivery performance/user experience?,Yes (published)
+RWA,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?","Yes (internal, not published)"
+RWA,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",Yes (published)
+RWA,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,Yes (published)
+RWA,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,Yes (published)
+RWA,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",Yes (published)
+RWA,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",Yes (published)
+RWA,I-38.5,Publishing of the data protection/privacy complaints and feedback?,Yes (published)
+RWA,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+RWA,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+RWA,I-42.6,Publishing of the Digital Signature issuance/utilization?,Yes (published)
+RWA,I-45.7,Publishing of the results/progress in DS programs?,Yes (published)
+RWA,I-46.5,Publishing of the results/progress in PSI programs?,No
+RWA,I-47.6,Publishing the PSI institution annual performance/results?,No
+RWA,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+RWA,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+RWA,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",Yes (published)
+RWA,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+RWA,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+RWA,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+SDN,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+SDN,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+SDN,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+SDN,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+SDN,I-14.7,"Publishing of PIMS project database, results?",No
+SDN,I-17.7,Publishing of use cases on DT applications?,No
+SDN,I-19.7,Publishing of online service delivery performance/user experience?,No
+SDN,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+SDN,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+SDN,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+SDN,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+SDN,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+SDN,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+SDN,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+SDN,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+SDN,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+SDN,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+SDN,I-45.7,Publishing of the results/progress in DS programs?,No
+SDN,I-46.5,Publishing of the results/progress in PSI programs?,No
+SDN,I-47.6,Publishing the PSI institution annual performance/results?,No
+SDN,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+SDN,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+SDN,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+SDN,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+SDN,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+SDN,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+SEN,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+SEN,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+SEN,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+SEN,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+SEN,I-14.7,"Publishing of PIMS project database, results?",No
+SEN,I-17.7,Publishing of use cases on DT applications?,No
+SEN,I-19.7,Publishing of online service delivery performance/user experience?,No
+SEN,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+SEN,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+SEN,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+SEN,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+SEN,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+SEN,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+SEN,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+SEN,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+SEN,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+SEN,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+SEN,I-45.7,Publishing of the results/progress in DS programs?,No
+SEN,I-46.5,Publishing of the results/progress in PSI programs?,No
+SEN,I-47.6,Publishing the PSI institution annual performance/results?,No
+SEN,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+SEN,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+SEN,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+SEN,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+SEN,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+SEN,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+SLE,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+SLE,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",Yes (published)
+SLE,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+SLE,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+SLE,I-14.7,"Publishing of PIMS project database, results?",No
+SLE,I-17.7,Publishing of use cases on DT applications?,Yes (published)
+SLE,I-19.7,Publishing of online service delivery performance/user experience?,No
+SLE,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+SLE,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+SLE,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+SLE,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+SLE,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+SLE,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",Yes (published)
+SLE,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+SLE,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+SLE,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+SLE,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+SLE,I-45.7,Publishing of the results/progress in DS programs?,No
+SLE,I-46.5,Publishing of the results/progress in PSI programs?,No
+SLE,I-47.6,Publishing the PSI institution annual performance/results?,No
+SLE,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+SLE,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+SLE,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",Yes (published)
+SLE,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+SLE,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+SLE,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+SOM,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+SOM,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+SOM,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+SOM,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+SOM,I-14.7,"Publishing of PIMS project database, results?",No
+SOM,I-17.7,Publishing of use cases on DT applications?,No
+SOM,I-19.7,Publishing of online service delivery performance/user experience?,No
+SOM,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+SOM,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+SOM,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+SOM,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+SOM,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+SOM,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+SOM,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+SOM,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+SOM,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+SOM,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+SOM,I-45.7,Publishing of the results/progress in DS programs?,No
+SOM,I-46.5,Publishing of the results/progress in PSI programs?,No
+SOM,I-47.6,Publishing the PSI institution annual performance/results?,"Yes (internal, not published)"
+SOM,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+SOM,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+SOM,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",Yes (published)
+SOM,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+SOM,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+SOM,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+SSD,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+SSD,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+SSD,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+SSD,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+SSD,I-14.7,"Publishing of PIMS project database, results?",No
+SSD,I-17.7,Publishing of use cases on DT applications?,No
+SSD,I-19.7,Publishing of online service delivery performance/user experience?,No
+SSD,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+SSD,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+SSD,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+SSD,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+SSD,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+SSD,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+SSD,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+SSD,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+SSD,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+SSD,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+SSD,I-45.7,Publishing of the results/progress in DS programs?,No
+SSD,I-46.5,Publishing of the results/progress in PSI programs?,No
+SSD,I-47.6,Publishing the PSI institution annual performance/results?,No
+SSD,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+SSD,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+SSD,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+SSD,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+SSD,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+SSD,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+STP,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+STP,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+STP,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+STP,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+STP,I-14.7,"Publishing of PIMS project database, results?",No
+STP,I-17.7,Publishing of use cases on DT applications?,No
+STP,I-19.7,Publishing of online service delivery performance/user experience?,No
+STP,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+STP,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+STP,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+STP,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+STP,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+STP,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+STP,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+STP,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+STP,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+STP,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+STP,I-45.7,Publishing of the results/progress in DS programs?,No
+STP,I-46.5,Publishing of the results/progress in PSI programs?,No
+STP,I-47.6,Publishing the PSI institution annual performance/results?,No
+STP,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+STP,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+STP,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+STP,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+STP,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+STP,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+SWZ,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+SWZ,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+SWZ,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+SWZ,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",Yes (published)
+SWZ,I-14.7,"Publishing of PIMS project database, results?",No
+SWZ,I-17.7,Publishing of use cases on DT applications?,No
+SWZ,I-19.7,Publishing of online service delivery performance/user experience?,No
+SWZ,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+SWZ,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+SWZ,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+SWZ,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+SWZ,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+SWZ,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+SWZ,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+SWZ,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+SWZ,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+SWZ,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+SWZ,I-45.7,Publishing of the results/progress in DS programs?,No
+SWZ,I-46.5,Publishing of the results/progress in PSI programs?,No
+SWZ,I-47.6,Publishing the PSI institution annual performance/results?,No
+SWZ,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+SWZ,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+SWZ,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",Yes (published)
+SWZ,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+SWZ,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+SWZ,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+SYC,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+SYC,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+SYC,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",Yes (published)
+SYC,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+SYC,I-14.7,"Publishing of PIMS project database, results?",No
+SYC,I-17.7,Publishing of use cases on DT applications?,No
+SYC,I-19.7,Publishing of online service delivery performance/user experience?,No
+SYC,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+SYC,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+SYC,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+SYC,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+SYC,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+SYC,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",Yes (published)
+SYC,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+SYC,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+SYC,I-4.6,"Monitoring & publishing of GSB usage, security, savings?","Yes (internal, not published)"
+SYC,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+SYC,I-45.7,Publishing of the results/progress in DS programs?,No
+SYC,I-46.5,Publishing of the results/progress in PSI programs?,No
+SYC,I-47.6,Publishing the PSI institution annual performance/results?,No
+SYC,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+SYC,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+SYC,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+SYC,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+SYC,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+SYC,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+TCD,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+TCD,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+TCD,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+TCD,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+TCD,I-14.7,"Publishing of PIMS project database, results?",No
+TCD,I-17.7,Publishing of use cases on DT applications?,No
+TCD,I-19.7,Publishing of online service delivery performance/user experience?,No
+TCD,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+TCD,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+TCD,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+TCD,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+TCD,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+TCD,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+TCD,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+TCD,I-39.4,Publishing of the Data Protection Authority performance/results?,Yes (published)
+TCD,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+TCD,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+TCD,I-45.7,Publishing of the results/progress in DS programs?,No
+TCD,I-46.5,Publishing of the results/progress in PSI programs?,No
+TCD,I-47.6,Publishing the PSI institution annual performance/results?,No
+TCD,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+TCD,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+TCD,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+TCD,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+TCD,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+TCD,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+TGO,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+TGO,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+TGO,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+TGO,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+TGO,I-14.7,"Publishing of PIMS project database, results?",No
+TGO,I-17.7,Publishing of use cases on DT applications?,No
+TGO,I-19.7,Publishing of online service delivery performance/user experience?,No
+TGO,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+TGO,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+TGO,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+TGO,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,"Yes (internal, not published)"
+TGO,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+TGO,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+TGO,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+TGO,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+TGO,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+TGO,I-42.6,Publishing of the Digital Signature issuance/utilization?,Yes (published)
+TGO,I-45.7,Publishing of the results/progress in DS programs?,No
+TGO,I-46.5,Publishing of the results/progress in PSI programs?,No
+TGO,I-47.6,Publishing the PSI institution annual performance/results?,No
+TGO,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+TGO,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+TGO,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",Yes (published)
+TGO,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+TGO,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+TGO,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+TUN,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+TUN,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",Yes (published)
+TUN,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",Yes (published)
+TUN,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",Yes (published)
+TUN,I-14.7,"Publishing of PIMS project database, results?","Yes (internal, not published)"
+TUN,I-17.7,Publishing of use cases on DT applications?,No
+TUN,I-19.7,Publishing of online service delivery performance/user experience?,No
+TUN,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+TUN,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+TUN,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,Yes (published)
+TUN,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+TUN,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+TUN,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",Yes (published)
+TUN,I-38.5,Publishing of the data protection/privacy complaints and feedback?,Yes (published)
+TUN,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+TUN,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+TUN,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+TUN,I-45.7,Publishing of the results/progress in DS programs?,No
+TUN,I-46.5,Publishing of the results/progress in PSI programs?,No
+TUN,I-47.6,Publishing the PSI institution annual performance/results?,No
+TUN,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+TUN,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+TUN,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",Yes (published)
+TUN,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+TUN,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+TUN,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+TZA,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",Yes (published)
+TZA,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+TZA,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",Yes (published)
+TZA,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",Yes (published)
+TZA,I-14.7,"Publishing of PIMS project database, results?","Yes (internal, not published)"
+TZA,I-17.7,Publishing of use cases on DT applications?,No
+TZA,I-19.7,Publishing of online service delivery performance/user experience?,"Yes (internal, not published)"
+TZA,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",Yes (published)
+TZA,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",Yes (published)
+TZA,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,Yes (published)
+TZA,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,Yes (published)
+TZA,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",Yes (published)
+TZA,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",Yes (published)
+TZA,I-38.5,Publishing of the data protection/privacy complaints and feedback?,Yes (published)
+TZA,I-39.4,Publishing of the Data Protection Authority performance/results?,Yes (published)
+TZA,I-4.6,"Monitoring & publishing of GSB usage, security, savings?","Yes (internal, not published)"
+TZA,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+TZA,I-45.7,Publishing of the results/progress in DS programs?,Yes (published)
+TZA,I-46.5,Publishing of the results/progress in PSI programs?,No
+TZA,I-47.6,Publishing the PSI institution annual performance/results?,Yes (published)
+TZA,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,Yes (published)
+TZA,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+TZA,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+TZA,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+TZA,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+TZA,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+UGA,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?","Yes (internal, not published)"
+UGA,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",Yes (published)
+UGA,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",Yes (published)
+UGA,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",Yes (published)
+UGA,I-14.7,"Publishing of PIMS project database, results?",Yes (published)
+UGA,I-17.7,Publishing of use cases on DT applications?,Yes (published)
+UGA,I-19.7,Publishing of online service delivery performance/user experience?,Yes (published)
+UGA,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",Yes (published)
+UGA,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",Yes (published)
+UGA,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,"Yes (internal, not published)"
+UGA,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+UGA,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?","Yes (internal, not published)"
+UGA,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+UGA,I-38.5,Publishing of the data protection/privacy complaints and feedback?,Yes (published)
+UGA,I-39.4,Publishing of the Data Protection Authority performance/results?,Yes (published)
+UGA,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",Yes (published)
+UGA,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+UGA,I-45.7,Publishing of the results/progress in DS programs?,No
+UGA,I-46.5,Publishing of the results/progress in PSI programs?,No
+UGA,I-47.6,Publishing the PSI institution annual performance/results?,No
+UGA,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,Yes (published)
+UGA,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+UGA,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",Yes (published)
+UGA,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+UGA,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+UGA,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+ZAF,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?",No
+ZAF,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",No
+ZAF,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+ZAF,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",No
+ZAF,I-14.7,"Publishing of PIMS project database, results?",No
+ZAF,I-17.7,Publishing of use cases on DT applications?,No
+ZAF,I-19.7,Publishing of online service delivery performance/user experience?,No
+ZAF,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+ZAF,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+ZAF,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,No
+ZAF,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+ZAF,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+ZAF,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+ZAF,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+ZAF,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+ZAF,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+ZAF,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+ZAF,I-45.7,Publishing of the results/progress in DS programs?,No
+ZAF,I-46.5,Publishing of the results/progress in PSI programs?,No
+ZAF,I-47.6,Publishing the PSI institution annual performance/results?,No
+ZAF,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+ZAF,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",No
+ZAF,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+ZAF,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+ZAF,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+ZAF,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No
+ZMB,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?","Yes (internal, not published)"
+ZMB,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+ZMB,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+ZMB,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+ZMB,I-14.7,"Publishing of PIMS project database, results?",No
+ZMB,I-17.7,Publishing of use cases on DT applications?,No
+ZMB,I-19.7,Publishing of online service delivery performance/user experience?,No
+ZMB,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?","Yes (internal, not published)"
+ZMB,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+ZMB,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,Yes (published)
+ZMB,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,No
+ZMB,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",No
+ZMB,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",No
+ZMB,I-38.5,Publishing of the data protection/privacy complaints and feedback?,No
+ZMB,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+ZMB,I-4.6,"Monitoring & publishing of GSB usage, security, savings?","Yes (internal, not published)"
+ZMB,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+ZMB,I-45.7,Publishing of the results/progress in DS programs?,No
+ZMB,I-46.5,Publishing of the results/progress in PSI programs?,No
+ZMB,I-47.6,Publishing the PSI institution annual performance/results?,No
+ZMB,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,No
+ZMB,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+ZMB,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+ZMB,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+ZMB,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",Yes (published)
+ZMB,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+ZWE,I-1.9,"Monitoring & publishing of cloud usage, security, savings, etc.?","Yes (internal, not published)"
+ZWE,I-10.6,"Governance of Payroll System operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+ZWE,I-11.15,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",No
+ZWE,I-12.8,"Governance of eProcurement operations (registers, security, audit trails, etc.)?","Yes (internal, not published)"
+ZWE,I-14.7,"Publishing of PIMS project database, results?","Yes (internal, not published)"
+ZWE,I-17.7,Publishing of use cases on DT applications?,No
+ZWE,I-19.7,Publishing of online service delivery performance/user experience?,"Yes (internal, not published)"
+ZWE,I-2.8,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",No
+ZWE,I-3.9,"Monitoring & publishing of GIF usage, compliance, benefits?",No
+ZWE,I-33.10,Publishing of the GovTech institution's annual progress report (results / spending)?,"Yes (internal, not published)"
+ZWE,I-34.7,Publishing of the Data Governance institution's progress report (results/spending)?,Yes (published)
+ZWE,I-36.4,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",Yes (published)
+ZWE,I-37.4,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",Yes (published)
+ZWE,I-38.5,Publishing of the data protection/privacy complaints and feedback?,Yes (published)
+ZWE,I-39.4,Publishing of the Data Protection Authority performance/results?,No
+ZWE,I-4.6,"Monitoring & publishing of GSB usage, security, savings?",No
+ZWE,I-42.6,Publishing of the Digital Signature issuance/utilization?,No
+ZWE,I-45.7,Publishing of the results/progress in DS programs?,Yes (published)
+ZWE,I-46.5,Publishing of the results/progress in PSI programs?,Yes (published)
+ZWE,I-47.6,Publishing the PSI institution annual performance/results?,Yes (published)
+ZWE,I-48.7,Publishing of the results/progress in supporting startups/SMEs for innovation?,Yes (published)
+ZWE,I-5.14,"Governance of FMIS operations (compliance, security, audit trails, etc.)?","Yes (internal, not published)"
+ZWE,I-6.8,"Governance of TSA operations (compliance, security, audit trails, etc.)?",No
+ZWE,I-7.8,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",No
+ZWE,I-8.9,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",No
+ZWE,I-9.9,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",No

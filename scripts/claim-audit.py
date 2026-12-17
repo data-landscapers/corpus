@@ -166,7 +166,10 @@ def gtmi_file(iso):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     io.open(path, "w", encoding="utf-8", newline="\n").write(
         f"World Bank GovTech Maturity Index 2025, survey answers for {iso}. A sub-question (I-9.4) belongs to the "
-        f"system its parent names (I-9). The survey asks nothing about whether a document, result or report is internal, published or monitored, so it supports no sentence saying so.\n\n" + "\n".join(_GTMI[iso]) + "\n")
+        f"system its parent names (I-9). The 2025 round asks nothing about whether a result or report is published, or how a system is governed; the 2022 round did, and its answers are at the end. A sentence resting on them is right only if it says 2022.\n\n" + "\n".join(_GTMI[iso]) + "\n\n## Asked in 2022 only\n\n" + "\n".join(
+            f"- 2022 | {r['code']} | {r['question']} | {r['answer']}"
+            for r in csv.DictReader(open(os.path.join(REPO, "lookups", "gtmi-2022-changed.csv"), encoding="utf-8"))
+            if r["iso3"] == iso) + "\n")
     return path
 
 
@@ -400,7 +403,7 @@ def write_sheets(a, drawn, tag=""):
              "`not judgeable` — the source text is empty or unreadable. A figure written another way (1.35 GW for 1,350 MW) is the same figure. Budget amounts are in whole currency units; the document may print them in thousands or millions. A pronoun (it, he, the agency) refers to what the source is about; judge what the sentence asserts. "
              "Ibrahim Index (IIAG) profiles: the held text shifts the scorecard's rows, so a figure may print beside the wrong indicator; "
              "all 17 flags of 2026-12-17 were false. Judge a score only where a sentence or a best-and-worst list states it; otherwise `not judgeable`. "
-             "GovTech survey: `No / Unknown` does not support 'no' stated as a fact, and `exchanges data: 1` means through separate interfaces.", ""]
+             "GovTech survey: `No / Unknown` counts as no, as the index scores it; `exchanges data: 1` means through separate interfaces; what is published or how a system is governed was asked in 2022 only.", ""]
         for c in part:
             ps, _ = cr.passages(c["text"], c["claim"], k=5, width=700)
             w += [f"## {c['claim_id']}", f"**Claim:** {c['claim']}"]
@@ -493,14 +496,14 @@ def cmd_repaired(a):
     for f in a.files:
         done.update({r["claim_id"]: r["repaired"] for r in csv.DictReader(open(f, encoding="utf-8-sig"))})
     rows = list(csv.DictReader(open(SECTION_LOG, encoding="utf-8")))
-    n = 0
-    for r in rows:
-        if r["claim_id"] in done and done[r["claim_id"]].strip():
-            r["repaired"] = " ".join(done.pop(r["claim_id"]).split()); n += 1
+    n, known = 0, {r["claim_id"] for r in rows}
+    for r in rows:                      # an id can sit on two rows: a sentence judged once for each source it cites
+        if r["verdict"] not in ("supported", "not judgeable") and done.get(r["claim_id"], "").strip():
+            r["repaired"] = " ".join(done[r["claim_id"]].split()); n += 1
     with open(SECTION_LOG, "w", encoding="utf-8", newline="") as fh:
         wr = csv.DictWriter(fh, fieldnames=FIELDS, lineterminator="\n"); wr.writeheader(); wr.writerows(rows)
     left = sum(1 for r in rows if r["verdict"] not in ("supported", "not judgeable") and not r["repaired"])
-    print(f"filled {n}; ids not in the log {sorted(done)[:10]}; failures still unrepaired {left}")
+    print(f"filled {n}; ids not in the log {sorted(set(done) - known)[:10]}; failures still unrepaired {left}")
 
 
 def cmd_rate(a):

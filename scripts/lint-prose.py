@@ -38,6 +38,10 @@ read by a person, at the unit review, and has no check here.
              *the stage rests on*, *sets the stage*, *in this first pass* (housekeeping 81).
 - `mood`     the sheet's mood words and set-ups: *plainly*, *quietly*, *finally*, *strikingly*,
              *alarming*, *from opposite ends*.
+- `survey`   a sentence linked to the World Bank's GovTech dataset that says a result or report is
+             internal or not published, and does not say 2022. Only the 2022 round asked that; its
+             labels read onto the 2025 numbers put about fifty false sentences in 21 reports
+             (2026-12-17, `gtmi-answers.py`).
 
 Words inside quotation marks are the source speaking and are not charged; link labels are the
 drafter's paraphrase and are. Sentences split on `.`, `?` and `!`, never on `;` and never inside a
@@ -129,6 +133,9 @@ MOOD = [re.compile(p, re.I) for p in (
     r"\bplainly\b", r"\bquietly\b", r"\bfinally\b", r"\bstrikingly\b", r"\balarming(?:ly)?\b",
     r"\bfrom opposite ends\b")]
 CONTRAST = re.compile(r"\brather than\b", re.I)
+SURVEY = re.compile(r"\[([^\]]*)\]\(<?https://datacatalog\.worldbank\.org/search/dataset/0037889")
+UNPUBLISHED = re.compile(r"(?i)\b(?:kept|held|stay\w*|is|are|was|were|and|its|exists?) (?:\w+ )?internal(?:ly)?\b|\bunpublished\b"
+                         r"|\b(?:not|never|neither|no\w*)\b[^.;]{0,80}\bpublish(?:ed|es)?\b(?! (?:tender|to the Open|in line))")
 
 
 # --- text ---------------------------------------------------------------------------------------
@@ -214,6 +221,8 @@ def check(paragraphs: list[str], kind: str) -> dict:
         fails.append("words")
     if mood_hits:
         fails.append("mood")
+    if any(UNPUBLISHED.search(t) and "2022" not in t for p in paragraphs for t in SURVEY.findall(p)):
+        fails.append("survey")
     if kind == "paragraph" and not BAND[0] <= words <= BAND[1]:
         fails.append("band")
     return {"words": words, "sentences": len(lens), "longest": max(lens, default=0),

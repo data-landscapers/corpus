@@ -20,6 +20,7 @@ One line a file, read by `scripts/inventory.py` as the file's purpose (R168). A 
 - `finance-subtopics.csv`: the finance sub-topics, their topics, definitions and inclusion tests.
 - `gtmi-2025-answers.csv`: each African state's 2025 GovTech survey answers, sub-questions included; read by the claim audit.
 - `gtmi-2025-questions.csv`: the questions and answer options those codes stand for.
+- `gtmi-2022-changed.csv`: the 2022 answers under codes that 2025 gave to other questions, mostly on what is published.
 - `iiag-profiles.csv`: each country's Ibrahim Index profile document and where it is held.
 - `indicator-implication-exceptions.csv`: indicator pairs whose implication rule is broken on purpose, skipped by `lint-maturity.py` (bill-notes 200).
 - `indicators.csv`: the indicator frame that Maturity, Status, Methodology and the topic pages read.
