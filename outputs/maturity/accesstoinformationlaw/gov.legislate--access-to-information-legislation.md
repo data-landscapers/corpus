@@ -384,9 +384,9 @@ Eritrea has no freedom of information law and no draft, by a UNESCO statement of
 
 ### Gabon: 1 Absent
 
-Gabon has no access to information law and no draft, by a UNESCO statement of December 2025.
+Gabon has no access to information law; a bill announced in 2023 was still an unsubmitted draft in May 2025.
 
-- UNESCO's contribution to the 42nd Universal Periodic Review states that Gabon has no access to information law and encourages it to adopt one; no draft is named. The document gives no event date, so its published date is used ([source, 2025-12-01](https://upr-info.org/sites/default/files/country-document/2025-12/UNESCO_org_UPR42_GAB_F_Main.pdf)).
+- Journalist Herton-Sena Omoungou writes in a Convergence Afrique op-ed that no law sets out access to administrative documents in Gabon, and a bill announced in 2023 remains a rough draft not yet submitted to Parliament ([source, 2025-05-05](https://convergenceafrique.net/2025/05/05/tribune-liberte-de-la-presse-lacces-aux-sources-publiques-dinformations-un-veritable-defi-pour-les-journalistes-au-gabon/)).
 
 ### Mauritius: 1 Absent
 
