@@ -1,8 +1,8 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-GIN,sector,governance,qualifier,body:mandated,2010,GIN-003,GIN-012=body:mandated,nothing dated since 2023-12-13
-GIN,sector,standing,coverage,adopted,2010,GIN-002;GIN-006;GIN-011;GIN-015,GIN-008=drafting;GIN-016=drafting;GIN-001=announced;GIN-010=announced,
+GIN,sector,governance,qualifier,body:mandated,2026-12-16,GIN-019,GIN-003=body:mandated;GIN-012=body:mandated,not stated: finance
+GIN,sector,standing,coverage,adopted,2010,GIN-002;GIN-006;GIN-011;GIN-015,GIN-018=drafting;GIN-008=drafting;GIN-016=drafting;GIN-001=announced;GIN-010=announced,
 GIN,sector,text,coverage,,,,,nothing found
 GIN,sector,period,coverage,to:2030,2026-07-09,GIN-009;GIN-017,GIN-005=to:2004;GIN-014=to:2004,
-GIN,sector,plan,coverage,actions,2010,GIN-004;GIN-013,,nothing dated since 2023-12-13
+GIN,sector,plan,coverage,actions,2010,GIN-004;GIN-013,,nothing dated since 2023-12-17
 GIN,sector,reporting,coverage,,,,,nothing found
 GIN,sector,last12,qualifier,,,,,nothing found

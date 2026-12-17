@@ -237,7 +237,7 @@ The Gambia has an ICT for development policy statement adopted for 2018 to 2028;
 
 ### Guinea: 2 Nascent
 
-Drafting of a telecommunications policy for 2026-2030 began in July 2026; no adopted sector policy is in force.
+The telecommunications policy and strategy for 2026-2030 reached a validation workshop in December 2026; none is adopted yet.
 
 *Lapsed; Advancing.*
 

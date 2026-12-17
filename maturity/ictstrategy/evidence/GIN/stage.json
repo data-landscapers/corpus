@@ -4,7 +4,7 @@
     {
       "sub_indicator": "sector",
       "stage": "2",
-      "governance": "",
+      "governance": "body:mandated",
       "standing": "drafting",
       "text": "",
       "period": "to:2030",
@@ -14,9 +14,9 @@
       "cap": "",
       "flags": "lapsed;advancing",
       "stage_sources": "GIN-008;GIN-009;GIN-001",
-      "gaps": "No text, delivery plan or report is held for the telecommunications policy, strategy and action plan 2026-2030 whose drafting began on 9 July 2026, nor for the digital sector policy letter announced in the 2024 national strategy. The 2010 Politique et stratégie nationales de développement des TIC (GIN-002, GIN-006) is lapsed from 2016, when the national 2016-2020 document replaced it. No governance row falls inside the 36 months.",
-      "note": "Politique, stratégie et plan d'action des télécommunications 2026-2030: the ministry launched its drafting on 9 July 2026, a sector policy in preparation, which is stage 2 and advancing. Stage 3 needs an adopted sector policy with a public text and a period not ended.",
-      "as_at": "2026-11-08"
+      "gaps": "No text, delivery plan or report is held for the telecommunications policy, strategy and action plan 2026-2030 whose drafting began on 9 July 2026; its deliverables went to a validation workshop on 16 December 2026 and are not yet adopted (GIN-018). The ministry's national posts and telecommunications directorate coordinated it (GIN-019). Nor is one held for the digital sector policy letter announced in the 2024 national strategy. The 2010 Politique et strategie nationales de developpement des TIC (GIN-002, GIN-006) is lapsed from 2016, when the national 2016-2020 document replaced it.",
+      "note": "Politique, strategie et plan d'action des telecommunications 2026-2030: drafting began on 9 July 2026 and the deliverables went to a validation workshop on 16 December 2026, a sector policy not yet adopted, which is stage 2 and advancing. Stage 3 needs an adopted sector policy with a public text and a period not ended.",
+      "as_at": "2026-12-17"
     }
   ]
 }
