@@ -77,3 +77,9 @@
 {"n": 122, "slug": "2026-12-09-lby-commercial-registry-48598-electronic-transactions", "facts": [], "systems": [], "note": "Document concerns commercial registry offices, not civil registration offices."}
 {"n": 123, "slug": "2023-12-18-lby-dbeibah-orders-e-passport-e-id-card-system", "facts": [], "systems": [], "note": "Says nothing about civil registration offices entering births or deaths."}
 {"n": 124, "slug": "2026-12-11-lby-abusalim-civil-registry-employee-held-forged-records", "facts": [], "systems": [], "note": "Says nothing about whether the office enters births or deaths digitally."}
+{"n": 125, "slug": "2026-12-16-lby-dawlati-831-economic-registration-numbers", "facts": [], "systems": [], "note": "Nothing on civil registration offices."}
+{"n": 126, "slug": "2026-12-16-lby-alwasat-dawlati-user-experience", "facts": [], "systems": [], "note": "Nothing stated about digital entry of events at registry offices."}
+{"n": 127, "slug": "2026-12-16-lby-dawlati-302000-services-48-hours", "facts": [], "systems": [{"system": "Dawlati", "country_label": "Dawlati portal civil certificates", "class": "certificate", "platform": "", "owner": "Civil Registry Authority", "tiers": ""}], "note": "Civil certificates issued online are the certificate class; no statement on offices entering births or deaths."}
+{"n": 128, "slug": "2026-12-16-lby-dawlati-98000-civil-certificates", "facts": [], "systems": [], "note": "Nothing stated about digital entry of events at registry offices."}
+{"n": 129, "slug": "2026-12-15-lby-almada-dawlati-39000-users", "facts": [], "systems": [], "note": "Birth certificates issued online; no office-level digital registration stated."}
+{"n": 130, "slug": "2026-12-14-lby-lana-dabaiba-dawlati-platform", "facts": [], "systems": [], "note": "Civil status is named as a Dawlati service but no digital registration at local offices is stated."}

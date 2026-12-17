@@ -151,3 +151,4 @@
 {"n": 237, "slug": "2026-12-14-civ-oneci-extrait-naissance-en-ligne", "facts": [], "systems": [{"system": "CityWeb", "country_label": "CityWeb, logiciel national de gestion des faits d'état civil", "class": "civil", "platform": "", "owner": "", "tiers": ""}], "note": "CityWeb and the register digitisation programme are named, with nothing on whether local offices enter births or deaths digitally."}
 {"n": 238, "slug": "2025-02-25-civ-production-of-biometric-refugee-cards", "facts": [], "systems": [], "note": "Nothing on how local civil registration offices record births or deaths."}
 {"n": 239, "slug": "2026-12-14-civ-cedeao-fin-passeport-cartes-enbic", "facts": [], "systems": [], "note": "Nothing on how local offices register births or deaths."}
+{"n": 243, "slug": "2026-12-16-civ-cote-divoire-loneci-poursuit-la-digitalisation-de-lidentite", "facts": [], "systems": [], "note": "No local office digital entry of births or deaths is stated."}
