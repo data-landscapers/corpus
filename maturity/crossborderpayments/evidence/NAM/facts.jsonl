@@ -63,3 +63,5 @@
 {"n": 231, "slug": "2026-05-19-nam-no-refugee-status-for-angolan-street-kids", "facts": [], "systems": [], "note": "Nothing on cross-border digital payments."}
 {"n": 232, "slug": "2025-10-09-nam-unhcr-cites-limited-funding-for-reduced-financial-aid-at-osire-refugee", "facts": [], "systems": [], "note": "No cross-border payment channel is mentioned."}
 {"n": 233, "slug": "2025-09-09-nam-banking-the-unbanked-fnb-namibia-ushers-in-a-new-era-of-financial-incl", "facts": [], "systems": [], "note": "No cross-border payment channel is mentioned."}
+{"n": 236, "slug": "2026-12-15-nam-bank-windhoek-bank-of-china-cips-indirect-participant", "facts": [], "systems": [{"system": "CIPS (indirect participation via Bank of China)", "country_label": "Namibia", "class": "other", "platform": "interbank yuan clearing", "owner": "Bank Windhoek", "tiers": ""}], "note": "One bank's own trade-payment link to China's CIPS; not mobile money or digital remittances, and one firm's facility."}
+{"n": 237, "slug": "2026-12-15-nam-cran-festive-season-online-scams", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
