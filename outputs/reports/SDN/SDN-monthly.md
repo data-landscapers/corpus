@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: SDN
-ledger_rows: 45
+ledger_rows: 46
 not_held: 5
-record: 99d4283ad94b
+record: 8162e531b1db
 ---
 
 # News, Nov – Dec 2026
@@ -623,6 +623,20 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 **[صحة القضارف تتجه للتحول الإلكتروني في نظام التبليغ الوبائي بمراكز الترصد بالولاية](https://www.suna.sd/posts/sh-alkdarf-ttgh-llthol-alalktrony-fy-ntham-altblygh-alobayy-bmrakz-altrsd-balolay)** — Sudan News Agency (SUNA), 10 December 2026
 
 Sudan's Gedaref State has begun moving epidemic reporting from paper to an electronic system. Staff from 132 reporting centres are receiving WHO-supported training, along with computers and tablets.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Education Management Information System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[التربية تدشن ورشة تطوير نظام المعلومات التربوية بالتعاون مع اليونسكو](https://www.suna.sd/posts/altrby-tdshn-orsh-ttoyr-ntham-almaalomat-altrboy-baltaaaon-maa-alyonsko)** — Sudan News Agency (SUNA), 16 December 2026
+
+Roadmap due 20 January 2027; pilot states targeted to run by end-2027; national ID link for pupils proposed.
 
 </div>
 
