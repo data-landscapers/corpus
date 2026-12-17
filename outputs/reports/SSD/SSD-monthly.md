@@ -1,11 +1,11 @@
 ---
 title: South Sudan — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: SSD
-ledger_rows: 21
+ledger_rows: 24
 not_held: 9
-record: 0cced066fda0
+record: 2396b4d8cb06
 ---
 
 # News, Nov – Dec 2026
@@ -31,10 +31,28 @@ record: 0cced066fda0
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
+
+### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Emergency Telecommunication Plan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government moves to strengthen emergency communication and disaster preparedness](https://eyeradio.org/government-moves-to-strengthen-emergency-communication-and-disaster-preparedness/)** — Eye Radio, 15 December 2026
+
+Draft National Emergency Telecommunication Plan under validation with ITU; ties to Early Warning for All.
+
+</div>
+
+</div>
 
 ### Regional collaboration
 
@@ -173,6 +191,20 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 **[China promises to provide Ministry of Justice with well-equipped cybercrimes lab](https://ssbc.gov.ss/news-detail.php?cat=news&id=1119)** — South Sudan Broadcasting Corporation, 8 December 2026
 
 China's ambassador to South Sudan has pledged a cybercrime laboratory to the Ministry of Justice and offered training in China. He asked the ministry to set out its requirements in writing. No value or timetable was given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Cybersecurity Strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCA holds workshop to validate national cybersecurity strategy](https://eyeradio.org/nca-holds-workshop-to-validate-national-cybersecurity-strategy/)** — Eye Radio, 15 December 2026
+
+Juba workshop reviews six-pillar draft strategy and costed five-year implementation plan.
 
 </div>
 
@@ -373,6 +405,20 @@ Rumbek University of Science and Technology in South Sudan plans programmes in A
 **[South Sudan faces digital readiness test as EAC launches regional AI strategy](https://informereastafrica.com/index.php/east-africa/south-sudan-faces-digital-readiness-test-as-eac-launches-regional-ai-strategy)** — Informer East Africa, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zero-rated access to UNICEF's Internet of Good Things (MTN)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN South Sudan Renews Partnership with UNICEF to Expand Digital Inclusion](https://techafricanews.com/2026/12/16/mtn-south-sudan-renews-unicef-partnership-digital-inclusion/)** — Tech Africa News, 16 December 2026
+
+Zero-rated access to the Internet of Good Things and free SMS for public information continue.
 
 </div>
 
