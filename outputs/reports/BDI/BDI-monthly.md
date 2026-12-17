@@ -1,11 +1,11 @@
 ---
 title: Burundi — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: BDI
-ledger_rows: 22
+ledger_rows: 24
 not_held: 6
-record: af03ae6ebde9
+record: e51813e22776
 ---
 
 # News, Nov – Dec 2026
@@ -190,6 +190,8 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
 ### Data Exchange
@@ -298,11 +300,53 @@ Summarised under [Technical Capacity](#technical-capacity).
 
 </div>
 
+### Other GovTech and e-Gov
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Government Development Index position</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burundi : 38 administrations locales dotées d’outils numériques](https://www.wearetech.africa/fr/fils/actualites/tech/burundi-38-administrations-locales-dotees-d-outils-numeriques)** — wearetech.africa, 16 December 2026
+
+38 local administrations get websites; context on portal and interoperability tenders and 2026 EGDI rank 169.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
+<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rural-digital-data-capture">Rural digital data capture</a>
 </nav>
+
+### Digitalisation of sub-national government
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Official provincial and commune websites and e-mail addresses</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PRÉSENTATION ET FORMATION SUR L'ADMINISTRATION DES SITES WEB ET ADRESSES PROFESSIONNELLES OFFICIELS DES PROVINCES ET COMMUNES](https://setic.gov.bi/actualites/vq5dsavcrgh3tglhq3gfv63t)** — SETIC Burundi, 14 December 2026
+
+Official websites and e-mail for 4 provinces and 34 communes; Gitega training 14-18 December 2026.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Burundi : 38 administrations locales dotées d’outils numériques](https://www.wearetech.africa/fr/fils/actualites/tech/burundi-38-administrations-locales-dotees-d-outils-numeriques)** — wearetech.africa, 16 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
 
 ### Rural digital data capture
 
