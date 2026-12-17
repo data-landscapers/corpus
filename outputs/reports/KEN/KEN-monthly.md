@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: KEN
-ledger_rows: 164
+ledger_rows: 171
 not_held: 5
-record: 7aa15b4bb659
+record: 25af981b72d4
 ---
 
 # News, Nov – Dec 2026
@@ -576,6 +576,20 @@ The 21st Internet Governance Forum opened in Nairobi on 15 December 2026, on the
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Summit on Responsible AI in the Military Domain, Nairobi 2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UN Chief Calls for Inclusive AI Governance as Nairobi Hosts Global Internet Forum](https://mfa.go.ke/news/un-chief-calls-for-inclusive-ai-governance-as-nairobi-hosts-global-internet-forum)** — Ministry of Foreign and Diaspora Affairs (Kenya), 16 December 2026
+
+Kenya to host military-AI summit in April 2027; Guterres seeks a multilateral AI risk framework.
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -732,6 +746,34 @@ Circle and the Nairobi Securities Exchange signed a memorandum of understanding 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Kenya Water and Health Asset Reliability grant (RVO)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Water & Health Asset Reliability](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=NL-KVK-27378529-CIC26KES13)** — Netherlands Enterprise Agency (RVO), 18 November 2026
+
+EUR 439,773 RVO grant to Impacto for data-driven water and WASH asset management in Kenya, committed 2026-11-18.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sea Freight Horti Hub Kenya grant (RVO)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sea Freight Horti Hub Kenya](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=NL-KVK-27378529-CIC26KES08)** — Netherlands Enterprise Agency (RVO), 23 November 2026
+
+EUR 408,674 RVO grant to Flowerwatch for data-driven cold-chain monitoring in Kenya, committed 2026-11-23.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Africa Forward digital investment programme (AFD)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -856,6 +898,14 @@ Kenya Power is inviting more internet service providers to lease capacity on its
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Who Gets to Sell Utility Fibre? Kenya and South Africa Take Different Routes](https://techafricanews.com/2026/12/16/who-gets-to-sell-utility-fibre-kenya-and-south-africa-take-different-routes/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Kenya Power sells fibre direct; Eskom's goes through Broadband Infraco, with renewals pending.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -881,6 +931,14 @@ Wananchi Group, which owns Kenyan internet provider Zuku, reported a $2 million 
 **[Kenya Government and Private Sector Agree on Actions to Advance Digital Economy](https://techafricanews.com/2026/11/30/kenya-government-private-sector-actions-advance-digital-economy/)** — Tech Africa News, 30 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Who Gets to Sell Utility Fibre? Kenya and South Africa Take Different Routes](https://techafricanews.com/2026/12/16/who-gets-to-sell-utility-fibre-kenya-and-south-africa-take-different-routes/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -911,6 +969,22 @@ Cabinet Secretary Davis Chirchir set out Kenya's infrastructure plans on 7 Decem
 **[Kenya Steps Up Digital Infrastructure Drive to Unlock Youth Jobs and Innovation](https://www.ca.go.ke/kenya-steps-digital-infrastructure-drive-unlock-youth-jobs-and-innovation)** — Communications Authority of Kenya, 9 December 2026
 
 Kenya has added 40,798 km of fibre since 2022, against a target of 100,000 km, broadcasting and telecommunications principal secretary Stephen Isaboke said. He also reported 26,847 public services fully or partly digitised, up from 353 in 2022.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya calls for enhanced AI investment to bridge exclusion gap](https://www.kbc.co.ke/kenya-calls-for-enhanced-ai-investment-to-bridge-exclusion-gap/)** — Kenya Broadcasting Corporation, 15 December 2026
+
+Kabogo at IGF: 25,000 services online, 6,000 Wi-Fi hotspots, 496 hubs; Kenya in children-and-AI coalition.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UN Chief Calls for Inclusive AI Governance as Nairobi Hosts Global Internet Forum](https://mfa.go.ke/news/un-chief-calls-for-inclusive-ai-governance-as-nairobi-hosts-global-internet-forum)** — Ministry of Foreign and Diaspora Affairs (Kenya), 16 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -1231,6 +1305,20 @@ The Everest ransomware group listed Kenya Airways on its leak site on 10 Decembe
 **[Kenya Airways Says No Customer Data Impacted After Detecting Unauthorised Activity](https://www.kenyans.co.ke/news/130213-kenya-airways-says-no-customer-data-affected-after-cyberattack-claims)** — Kenyans.co.ke, 11 December 2026
 
 Kenya Airways said on 11 December 2026 that it had detected and contained unauthorised activity on an internal platform, with no customer data affected. A ransomware group claims to hold 244 GB of the airline's data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Posta Kenya Cyber Resilience Action Plan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UPU conducts cyber resilience workshop for Posta Kenya](https://www.techreviewafrica.com/news/8851/upu-conducts-cyber-resilience-workshop-for-posta-kenya)** — Tech Review Africa, 16 December 2026
+
+Posta Kenya begins work toward a cyber resilience action plan with the UPU.
 
 </div>
 
@@ -1561,6 +1649,20 @@ A lawyer has asked Kenya's Competition Authority to freeze Kenya Power's plan to
 **[CBK Tightens Digital Payment and AI Verification Rules](https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules)** — The Kenyan Wall Street, 14 December 2026
 
 A December 2026 directive from the Central Bank of Kenya applies to payment service providers. It bars them from taking on customers or merchants on an AI decision alone. It also sets four levels of identity verification. Incidents must be reported within 24 hours.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Six markets, thirty corridors on one Xend integration; wallet-to-wallet sends without agents or app switching.
 
 </div>
 
@@ -2120,6 +2222,34 @@ Kenya's Interior Cabinet Secretary said in December 2026 that the public will be
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Hubs Programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UN Chief Calls for Inclusive AI Governance as Nairobi Hosts Global Internet Forum](https://mfa.go.ke/news/un-chief-calls-for-inclusive-ai-governance-as-nairobi-hosts-global-internet-forum)** — Ministry of Foreign and Diaspora Affairs (Kenya), 16 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public service Single Window single-login platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government plans one login for multiple systems: How it will work](https://peopledaily.digital/news/government-plans-one-login-for-multiple-systems-how-it-will-work)** — People Daily, 16 December 2026
+
+One login for ministry systems planned; no timeline given.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -2611,6 +2741,14 @@ Kenya's Defence Principal Secretary, Patrick Mariru, argues in an opinion articl
 **[Kenya Steps Up Digital Infrastructure Drive to Unlock Youth Jobs and Innovation](https://www.ca.go.ke/kenya-steps-digital-infrastructure-drive-unlock-youth-jobs-and-innovation)** — Communications Authority of Kenya, 9 December 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenyan Govt Launches Ajira 2.0 to Train One Million Youth for Global Digital Jobs](https://www.tuko.co.ke/business-economy/649858-kenyan-govt-launches-ajira-20-train-million-youth-global-digital-jobs/)** — TUKO.co.ke, 15 December 2026
+
+Kenya launches Ajira 2.0, targeting one million young people in digital work, backed by Mastercard Foundation.
 
 </div>
 
