@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: CIV
-ledger_rows: 79
+ledger_rows: 83
 not_held: 9
-record: 532877a643c9
+record: 18db27735e25
 ---
 
 # News, Nov – Dec 2026
@@ -624,6 +624,20 @@ Côte d'Ivoire's civil registry and identification office presented an online pl
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identity verification terminal and authentication APIs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : L’ONECI poursuit la digitalisation de l’identité ivoirienne à l’ère du tout numérique](https://www.linfodrome.com/politique/128873-cote-d-ivoire-l-oneci-fait-entrer-l-identite-ivoirienne-dans-l-ere-du-numerique)** — Linfodrome, 16 December 2026
+
+ONECI offers identity-check APIs and a verification terminal; online birth extracts, CIV Trust app.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -687,6 +701,28 @@ Côte d'Ivoire's ONECI announced a target of digitising 25 million civil-registr
 **[La CNAM annonce une phase expérimentale du numéro CMU comme identifiant unique de santé de chaque patient à partir de janvier 2027](https://www.aip.ci/cote-divoire-aip-la-cnam-annonce-une-phase-experimentale-du-numero-cmu-comme-identifiant-unique-de-sante-de-chaque-patient-a-partir-de-janvier-2027/)** — Agence Ivoirienne de Presse, 11 December 2026
 
 Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online civil-status certificate request platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Etat Civil : La plateforme de délivrance d’extrait d’acte de naissance en ligne de l’ONECI présentée](https://www.linfodrome.com/politique/128771-etat-civil-la-plateforme-de-delivrance-d-extrait-d-acte-de-naissance-en-ligne-de-l-oneci-presentee)** — Linfodrome, 14 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Côte d’Ivoire : L’ONECI poursuit la digitalisation de l’identité ivoirienne à l’ère du tout numérique](https://www.linfodrome.com/politique/128873-cote-d-ivoire-l-oneci-fait-entrer-l-identite-ivoirienne-dans-l-ere-du-numerique)** — Linfodrome, 16 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
@@ -1048,6 +1084,20 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bantoo World app suite</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Avec Bantoo World, l’Ivoirien Inoussa Ouedraogo unifie finance, médias et services pro](https://www.wearetech.africa/fr/fils/tech-stars/avec-bantoo-world-l-ivoirien-inoussa-ouedraogo-unifie-finance-medias-et-services-pro)** — wearetech.africa, 16 December 2026
+
+Ivorian suite spanning wallet, chat, commerce and government tools; top-up across 900 operators.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -1133,6 +1183,28 @@ Côte d'Ivoire's universal service agency, ANSUT, handed over digital innovation
 **[Côte d’Ivoire-AIP/Un centre d’innovation de la culture numérique mis à la disposition des élèves à Ferkessédougou](https://www.aip.ci/cote-divoire-aip-un-centre-dinnovation-de-la-culture-numerique-mis-a-la-disposition-des-eleves-a-ferkessedougou/)** — Agence Ivoirienne de Presse, 13 December 2026
 
 Côte d'Ivoire's digital transition minister and ANSUT, the universal service agency, handed a digital innovation centre to the Lycée moderne of Ferkessédougou in December 2026. It has 24 computers with internet access. The press agency AIP counts it as ANSUT's ninth such centre.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ANSUT opens Community Digital Centre at Lycée Moderne 1 in Odienné, Côte d’Ivoire](https://www.techreviewafrica.com/news/8866/ansut-opens-community-digital-centre-at-lycee-moderne-1-in-odienne-cote-divoire)** — Tech Review Africa, 16 December 2026
+
+Handover 14 December 2026; computers and online resources for students in Kabadougou region.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange Foundation Maisons digitales</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guiglo : Une 28e maison digitale ouvre ses portes pour renforcer l'autonomie des femmes.](https://inforelayeur.net/article/3439-guiglo-une-28e-maison-digitale-ouvre-ses-portes-pour-renforcerlautonomie-des-femmes)** — InfoRelayeur, 16 December 2026
+
+Guiglo gets Côte d'Ivoire's 28th Maison digitale, with 21 tablets and five computers for women's training.
 
 </div>
 
