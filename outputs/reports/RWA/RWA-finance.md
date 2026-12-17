@@ -1,6 +1,6 @@
 ---
 title: Rwanda: finance
-compiled: 2026-12-15
+compiled: 2026-12-17
 place: RWA
 ---
 
@@ -36,7 +36,7 @@ place: RWA
 <tfoot><tr><th scope="row">All topics</th><td class="num">454</td><td class="num">345</td><td class="num">59</td><td class="num">72</td><td class="num">80</td><td class="num">63</td><td class="num total">1,074</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/RWA/all-finance.html">Full table &mdash; 315 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/RWA/all-finance.html">Full table &mdash; 316 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/RWA/RWA-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -80,7 +80,7 @@ place: RWA
 <tr><th scope="row">Training and skills</th><td class="num">10</td><td class="num">276</td><td class="num">3</td><td class="num">11</td><td class="num zero"></td><td class="num">15</td><td class="num total">315</td></tr>
 <tr><th scope="row">Connectivity</th><td class="num">300</td><td class="num">1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">301</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">31</td><td class="num">13</td><td class="num">41</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">84</td></tr>
-<tr><th scope="row">Sectoral management information systems</th><td class="num">6</td><td class="num">29</td><td class="num">14</td><td class="num">7</td><td class="num">8</td><td class="num zero"></td><td class="num total">64</td></tr>
+<tr><th scope="row">Sectoral management information systems</th><td class="num">6</td><td class="num">29</td><td class="num">14</td><td class="num">7</td><td class="num">8</td><td class="num">&lt;1</td><td class="num total">64</td></tr>
 <tr><th scope="row">Innovation ecosystem</th><td class="num">36</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">36</td></tr>
 <tr><th scope="row">Digital Payments and Fintech</th><td class="num">8</td><td class="num">18</td><td class="num zero"></td><td class="num zero"></td><td class="num">5</td><td class="num zero"></td><td class="num total">31</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num">27</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">27</td></tr>
@@ -103,6 +103,6 @@ place: RWA
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/RWA/finance.html">Full table &mdash; 196 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/RWA/finance.html">Full table &mdash; 197 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/RWA/RWA-nonstate.csv" download>&darr; Download CSV</a>
 </div>
