@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: BFA
-ledger_rows: 42
+ledger_rows: 44
 not_held: 6
-record: 047183137ce4
+record: 35a09432c532
 ---
 
 # News, Nov – Dec 2026
@@ -618,6 +618,28 @@ Sahal Tech Innovation Labs of Burkina Faso signed an agreement with Old Rock Gro
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AI language model</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : une approche frugale pour développer un modèle d’IA locale](https://www.wearetech.africa/fr/fils/actualites/tech/burkina-faso-une-approche-frugale-pour-developper-un-modele-d-ia-locale)** — wearetech.africa, 16 December 2026
+
+National AI model to adapt open-weight models; roadmap budget CFA 30bn; 40-expert task force.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina: 40 experts mobilisés pour concevoir une intelligence artificielle nationale](https://www.wakatsera.com/burkina-40-experts-mobilises-pour-concevoir-une-intelligence-artificielle-nationale/)** — Wakat Séra, 16 December 2026
+
+Five teams for the national language model, steered through the innovation and technology-watch secretariat.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -629,6 +651,20 @@ Sahal Tech Innovation Labs of Burkina Faso signed an agreement with Old Rock Gro
 **[Burkina Faso : avec son app, Kolita propose des services de livraison de colis](https://www.wearetech.africa/fr/fils/solutions/burkina-faso-avec-son-app-kolita-propose-des-services-de-livraison-de-colis)** — wearetech.africa, 8 December 2026
 
 Kolita, a Burkinabè start-up launched in Ouagadougou in May 2026, runs an app connecting senders with parcel couriers. Users can accept a calculated price or compare couriers' bids. The app tracks deliveries by GPS and confirms handover with a PIN.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gũundi anti-scam app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybercriminalité au Burkina Faso : Gũundi, l’application qui veut protéger les internautes contre les arnaques en ligne](https://lefaso.net/Cybercriminalite-au-Burkina-Faso-Guundi-l-application-qui-veut-proteger-les)** — leFaso.net, 16 December 2026
+
+Founders of anti-scam app Gũundi: over 300 active users, servers in Burkina Faso, bank message certification planned.
 
 </div>
 
