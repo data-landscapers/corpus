@@ -27,7 +27,7 @@ def swap(text: str, old: str, new: str) -> str:
     return text.replace(old, new)
 
 
-def month_chart(rows: list[dict], today: date) -> str:
+def month_chart(rows: list[dict], today: date, caption: str = "Incidents per month") -> str:
     """Incidents a month for the twelve months ending with this one. Plain HTML, one series, the
     count above each bar; the current month is paler because it is not over."""
     months = []
@@ -52,7 +52,7 @@ def month_chart(rows: list[dict], today: date) -> str:
             f'<div style="font:11px var(--mono);color:var(--ink-faint);line-height:1.5;margin-top:4px">{name}<br>{year}</div></li>')
     head = ['    <style>.mat-movement-page .mat-move-wrap > .dl-datatable { margin-top: .5rem; }</style>',
             '    <figure style="margin:.5rem 0 0;padding-bottom:.5rem;border-bottom:2px solid var(--accent)">',
-            '      <figcaption style="font-weight:700;margin-bottom:0">Incidents per month</figcaption>',
+            f'      <figcaption style="font-weight:700;margin-bottom:0">{caption}</figcaption>',
             '      <ol style="display:flex;gap:2px;list-style:none;margin:0;padding:0">']
     foot = ['      </ol>',
             '    </figure>']
@@ -82,7 +82,7 @@ def template() -> str:
 
 
 def publish(name: str, title: str, key: str, head: str, cols: tuple, filters: tuple, detail: tuple,
-            page_template: str, keywords: tuple) -> None:
+            page_template: str, keywords: tuple, caption: str = "Incidents per month") -> None:
     """Check, cut and write one incident dataset. `key` is the column that names a row in the
     change log and `head` its heading there. dataset-shutdowns.py publishes through this too."""
     rows = d.dl.read(name)
@@ -121,7 +121,7 @@ def publish(name: str, title: str, key: str, head: str, cols: tuple, filters: tu
         feedback=d.feedback(title, url), base=d.SITE_BASE, main=d.MAIN_SITE, chrome=d.CHROME,
         foot=d.foot(depth=2), styles=d.styles(2, "country.css", "datatable.css", "maturity.css"), ga=d.ga(),
         datatable=d.script("report-head.js", 2) + "\n" + d.script("datatable.js", 2), artefacts=d.editions.artefact_meta(name, edition, d.editions.digest(body)),
-        jsonld=jsonld, status="", head=d.title_head(title, url), chart=month_chart(rows, date.today()),
+        jsonld=jsonld, status="", head=d.title_head(title, url), chart=month_chart(rows, date.today(), caption),
         csv_name=csv_path.name, metadata=f"{name}-metadata.csv", cols=", ".join(cols), filters=", ".join(filters),
         numeric="", detail=", ".join(detail), badges=d.attr({}),
         labels=d.attr({"country": {c: countries.get(c, c) for c in used}}), tips=d.tips(d.dl.metadata(name)),

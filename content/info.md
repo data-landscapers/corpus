@@ -141,9 +141,9 @@ Click a row to see the full record. Sort on any column, shift-click another to s
 
 ## Internet shutdowns and outages
 
-One row per loss of internet or phone service in an African country that began in 2026: deliberate shutdowns, social media blocks, and outages from damaged cables, power cuts and faults. **This is a first version.** It rests only on the public sources CORPUS holds, so it is not a full count. Specialist trackers such as Access Now, the Internet Society's Pulse and IODA record more.
+One row per loss of internet or phone service in an African country in 2026, including cuts that began earlier and were still in force in January: deliberate shutdowns, social media blocks, and outages from damaged cables, power cuts and faults. **This is a first version.** It rests only on the public sources CORPUS holds, so it is not a full count. Specialist trackers such as Access Now, the Internet Society's Pulse and IODA record more.
 
-Cuts that began before 2026 have no row, even if still in force. Examples are Tanzania's block on X and the blackout on Annobón in Equatorial Guinea. Blocks on single websites are left out too. "None found" does not prove that officials did nothing.
+An earlier cut has a row only where a 2026 source shows it still in force. Blocks on single websites are left out. "None found" does not prove that officials did nothing.
 
 Click a row to see the full record and its sources. Sort on any column, filter with the dropdowns, and search across every field.
 

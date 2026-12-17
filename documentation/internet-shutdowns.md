@@ -3,7 +3,7 @@ type: design-note
 reader: cc
 title: internet-shutdowns.md — the internet shutdowns and outages dataset
 last_reviewed: 2026-12-17
-status: first version built 2026-12-17, unlinked and noindex; updated nightly (DATASET-UPDATE.md)
+status: in the dataset navigation since 2026-12-17 as Shutdowns & Outages; updated nightly (DATASET-UPDATE.md), fed by the incidents sweep (OSINT SWEEP-INCIDENTS.md)
 ---
 
 # Internet shutdowns and outages
@@ -18,14 +18,14 @@ A row needs all four.
 
 1. **A loss of service:** internet, phone or satellite service, or named social media or messaging platforms, cut off or badly degraded.
 2. **A place:** a country, region, town, or one operator's customers.
-3. **A start from 1 January 2026,** known, estimated or reported.
+3. **In force at some point since 1 January 2026.** A cut that began earlier needs a 2026 source showing it still in force *(Bill, 2026-12-17)*. A tracker that merely lists it as open is not enough: Pulse leaves ended blocks open.
 4. **A record in `raw/`** that says so and that has been opened.
 
 Deliberate cuts and accidental outages are both in, told apart by `incident_type` and `ordered_by`.
 
 ## Exclusions
 
-- Cuts that began before 2026, even if still in force: Facebook in Uganda, X in Tanzania, Annobón in Equatorial Guinea, Lac province in Chad. The info panel tells readers.
+- Earlier cuts not shown in force in 2026, checked 2026-12-17: Togo's block on Facebook and Telegram (Access Now ends it on 25 September 2025), Amhara (347 days from August 2023, Freedom House), WhatsApp calls in Sudan (July 2025), Zamfara North in Nigeria (2025), and Somalia's 2023 bans. A 2026 source would bring any of them in.
 - Blocks on single websites, news outlets or types of content.
 - Cable faults and maintenance where the source says users lost nothing, as on Congo's WACS link in October.
 - One organisation's own connection or systems, and cloud-provider failures (Microsoft, November).

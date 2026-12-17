@@ -158,7 +158,7 @@ python scripts/finance.py         # -> site/finance/index.html + all-nonstate-{e
 python scripts/finance-slides.py  # -> site/finance/all/slides/ (needs PowerPoint)
 python scripts/datasets.py        # -> site/datasets/ + data-centres-{edition}.csv, institution-hosting-{edition}.csv
 python scripts/dataset-cyber.py   # -> site/datasets/cyber-incidents/
-python scripts/dataset-shutdowns.py   # -> site/datasets/internet-shutdowns/ (unlinked, noindex)
+python scripts/dataset-shutdowns.py   # -> site/datasets/internet-shutdowns/
 ```
 
 **`FINANCE-SLIDES: held`** is a housekeeping job.

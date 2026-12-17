@@ -32,6 +32,10 @@ Where ministries, regulators, security services, banks and payment systems host 
 
 Cyber incidents that harmed the public, governments or businesses in African countries in 2026.
 
+## index-internet-shutdowns
+
+Internet and phone shutdowns, social media blocks and network outages in African countries in 2026: where, when, why and who ordered them.
+
 ## index-catalogue
 
 A searchable index of all sources stored in the repository. While the full text of these sources cannot be shared for copyright reasons, they can all be accessed using the links provided.
@@ -92,7 +96,7 @@ Cyber incidents in African countries in 2026 that did harm to the public, govern
 
 ## dataset-internet-shutdowns
 
-Internet and phone shutdowns, social media blocks and network outages in African countries from January 2026: where and when service was lost, for how long, the cause or occasion, who ordered it where that is known, the effect, what officials said or did, and the sources.
+Internet and phone shutdowns, social media blocks and network outages in force in African countries at any time since January 2026: where and when service was lost, for how long, the cause or occasion, who ordered it where that is known, the effect, what officials said or did, and the sources.
 
 ## finance-slides-intro
 

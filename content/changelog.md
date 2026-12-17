@@ -1,3 +1,7 @@
+## 17 December 2026
+
+- [Shutdowns & Outages](/datasets/internet-shutdowns/) is a new dataset of internet shutdowns, social media blocks and network outages in 2026. Each can be searched and downloaded, with its cause, its length and who ordered it where that is known.
+
 ## 16 December 2026
 
 - The finance slides page no longer offers the PowerPoint deck. Its chart images stay free to download and reuse in presentations of your own.

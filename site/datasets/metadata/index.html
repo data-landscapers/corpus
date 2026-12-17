@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Datasets — metadata — Data Landscapers</title>
-<meta name="description" content="What each column in the Data Landscapers datasets means: data centres, institution hosting, cyber incidents, non-state finance, national budgets and the catalogue.">
+<meta name="description" content="What each column in the Data Landscapers datasets means: data centres, institution hosting, cyber incidents, internet shutdowns, non-state finance, national budgets and the catalogue.">
 <link rel="canonical" href="https://corpus.data-landscapers.io/datasets/metadata/">
 <link rel="stylesheet" href="../../assets/css/main.css?v=c7777c77">
 <link rel="stylesheet" href="../../assets/css/corpus.css?v=592d7d90">
@@ -64,6 +64,7 @@
                 <li><a href="https://corpus.data-landscapers.io/datasets/data-centres/">Data Centres</a></li>
                 <li><a href="https://corpus.data-landscapers.io/datasets/institution-hosting/">Institution Hosting</a></li>
                 <li><a href="https://corpus.data-landscapers.io/datasets/cyber-incidents/">Cyber incidents</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/internet-shutdowns/">Shutdowns &amp; Outages</a></li>
               </ul>
             </li>
             <li><a href="https://corpus.data-landscapers.io/whos-who/">Who&#x27;s Who</a></li>
@@ -155,6 +156,8 @@
       <a href="#institution-hosting">Institution hosting</a>
       <span class="article-toc__sep" aria-hidden="true">&middot;</span>
       <a href="#cyber-incidents">Cyber incidents</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="#internet-shutdowns-and-outages">Internet shutdowns and outages</a>
       <span class="article-toc__sep" aria-hidden="true">&middot;</span>
       <a href="#non-state-finance">Non-state finance</a>
       <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -777,6 +780,153 @@
       <td>Response checked</td>
       <td>YYYY-MM-DD</td>
       <td>When a response was last searched for.</td>
+      </tr>
+      <tr>
+      <td>source_urls</td>
+      <td>Sources</td>
+      <td>URLs</td>
+      <td>Documents supporting the row.</td>
+      </tr>
+      <tr>
+      <td>raw_slugs</td>
+      <td>Catalogue records</td>
+      <td>slugs</td>
+      <td>Sources held in the catalogue.</td>
+      </tr>
+      <tr>
+      <td>last_updated</td>
+      <td>Updated</td>
+      <td>YYYY-MM-DD</td>
+      <td>When the row last changed.</td>
+      </tr>
+      </tbody>
+      </table>
+      <h2 id="internet-shutdowns-and-outages">Internet shutdowns and outages</h2>
+      <p class="lookup-csv"><a class="btn btn--sm" href="../../metadata/internet-shutdowns-metadata.csv" download>&darr; CSV</a></p>
+
+      <table>
+      <thead>
+      <tr>
+      <th>column</th>
+      <th>label</th>
+      <th>values</th>
+      <th>definition</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>incident_id</td>
+      <td>ID</td>
+      <td>ISO3-NNN</td>
+      <td>Permanent identifier.</td>
+      </tr>
+      <tr>
+      <td>country</td>
+      <td>ISO3</td>
+      <td>ISO3 from lookups/countries.csv</td>
+      <td>Country where service was lost.</td>
+      </tr>
+      <tr>
+      <td>country_name</td>
+      <td>Country</td>
+      <td></td>
+      <td>Country name.</td>
+      </tr>
+      <tr>
+      <td>place</td>
+      <td>Where</td>
+      <td></td>
+      <td>The area or network affected.</td>
+      </tr>
+      <tr>
+      <td>extent</td>
+      <td>Extent</td>
+      <td>National; Several regions; Local; Not stated</td>
+      <td>How much of the country was affected.</td>
+      </tr>
+      <tr>
+      <td>date</td>
+      <td>Start</td>
+      <td>YYYY-MM-DD or YYYY-MM</td>
+      <td>When service was lost, or the nearest known date.</td>
+      </tr>
+      <tr>
+      <td>date_basis</td>
+      <td>Start date is</td>
+      <td>Known; Approximate; Date reported</td>
+      <td>How firm the start date is.</td>
+      </tr>
+      <tr>
+      <td>end_date</td>
+      <td>End</td>
+      <td>YYYY-MM-DD</td>
+      <td>When service returned. Blank if no source held says.</td>
+      </tr>
+      <tr>
+      <td>status</td>
+      <td>Status</td>
+      <td>Ended; Ongoing; End not reported</td>
+      <td>Whether service has returned, on the latest source held.</td>
+      </tr>
+      <tr>
+      <td>duration</td>
+      <td>Duration</td>
+      <td></td>
+      <td>How long it lasted.</td>
+      </tr>
+      <tr>
+      <td>incident_type</td>
+      <td>Type</td>
+      <td>Shutdown; Platforms cut off; Outage</td>
+      <td>What kind of loss.</td>
+      </tr>
+      <tr>
+      <td>cause</td>
+      <td>Cause or occasion</td>
+      <td>Election; Exams; Conflict; Online content; Cable or fibre damage; Power or fuel; Equipment failure or fire; Cyberattack; Not established</td>
+      <td>What caused it or, for a deliberate cut, what it coincided with.</td>
+      </tr>
+      <tr>
+      <td>ordered_by</td>
+      <td>Ordered by</td>
+      <td>Government, announced; Government, reported; Armed group; Disputed or not known; Not ordered</td>
+      <td>Who ordered it.</td>
+      </tr>
+      <tr>
+      <td>services</td>
+      <td>Services lost</td>
+      <td>Internet; Calls and SMS; Social media and messaging; Satellite internet; Mobile money</td>
+      <td>What stopped working or was badly degraded.</td>
+      </tr>
+      <tr>
+      <td>summary</td>
+      <td>What happened</td>
+      <td></td>
+      <td>Plain-English account, at most 40 words.</td>
+      </tr>
+      <tr>
+      <td>confirmed_by</td>
+      <td>Confirmed by</td>
+      <td>Government; Regulator; Operator; Network measurement; Press or civil society</td>
+      <td>The strongest confirmation held.</td>
+      </tr>
+      <tr>
+      <td>effect</td>
+      <td>Effect</td>
+      <td></td>
+      <td>Who was affected and how, at most 40 words.</td>
+      </tr>
+      <tr>
+      <td>response_type</td>
+      <td>Official response</td>
+      <td>Court ruling; Regulatory action; Investigation; Public statement; None found</td>
+      <td>The furthest step by a government body, regulator or court.</td>
+      </tr>
+      <tr>
+      <td>official_response</td>
+      <td>What officials said or did</td>
+      <td></td>
+      <td>What was said or done, by whom. If nothing, say None found.</td>
       </tr>
       <tr>
       <td>source_urls</td>

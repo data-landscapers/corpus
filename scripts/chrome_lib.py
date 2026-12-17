@@ -336,7 +336,8 @@ def chrome(active: str | None = None, depth: int = 1, *,
 # The datasets, in the order their heads list them (Bill, 2026-12-03). The page's own is its title.
 DATASET_TABS = (("finance/", "Finance"), ("datasets/data-centres/", "Data centres"),
                 ("datasets/institution-hosting/", "Institution hosting"),
-                ("datasets/cyber-incidents/", "Cyber incidents"))
+                ("datasets/cyber-incidents/", "Cyber incidents"),
+                ("datasets/internet-shutdowns/", "Shutdowns &amp; Outages"))
 
 
 def title_head(title: str, url: str, buttons: str = "") -> str:
@@ -344,7 +345,7 @@ def title_head(title: str, url: str, buttons: str = "") -> str:
     ⓘ with the other datasets beside it, and feedback and any buttons on the right."""
     about, panel = info(title)
     tabs = " ".join(f'<a href="{SITE_BASE}/{path}">{label}</a>'
-                    for path, label in DATASET_TABS if label != title)
+                    for path, label in DATASET_TABS if label != title and f"{SITE_BASE}/{path}" != url)
     return f"""    <style>.mat-move-wrap > .byline {{ margin-top: 0; margin-bottom: .5rem; padding: 0; border: 0; }}
       .mat-move-wrap .mat-tabs {{ display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }}
       .ds-kicker {{ margin: 0 0 -.4rem; padding-top: .25rem; font: 500 .72rem var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--accent); }}</style>

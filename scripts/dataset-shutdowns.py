@@ -6,10 +6,7 @@
                                              and site/metadata/internet-shutdowns-metadata.csv
 
 The Cyber incidents page with this dataset's columns, through dataset-cyber.py's `publish()`.
-**Not yet in navigation**: nothing links to it and it carries `noindex`, which keeps it out of the
-sitemap, as Cyber incidents' first version did. To launch: drop the robots line, point METADATA
-back at `../metadata/#internet-shutdowns`, and add it where cyber-incidents is named in
-chrome_lib.py, datasets.py, home.py, site-menu.yml, content/datasets.md and datasets-metadata.md.
+In the dataset navigation since 2026-12-17 as *Shutdowns & Outages* (Bill); not on the home page.
 """
 import importlib.util, pathlib
 
@@ -23,7 +20,7 @@ COLS = ("country", "date", "place", "incident_type", "cause", "summary", "durati
 FILTERS = ("country", "incident_type", "cause", "ordered_by", "extent", "status")
 DETAIL = ("extent", "date_basis", "end_date", "status", "services", "confirmed_by", "effect", "response_type",
           "official_response", "source_urls", "last_updated", "incident_id")
-METADATA = f"../../metadata/{NAME}-metadata.csv"
+METADATA = "../metadata/#internet-shutdowns-and-outages"
 
 
 def template() -> str:
@@ -31,7 +28,7 @@ def template() -> str:
     start, end = t.index('<meta name="description"'), t.index('<link rel="canonical"')
     t = t[:start] + ('<meta name="description" content="Internet and phone shutdowns, social media blocks and network '
                      'outages in African countries in 2026: where, when, why and who ordered them. Searchable and '
-                     'downloadable.">\n<meta name="robots" content="noindex">\n') + t[end:]
+                     'downloadable.">\n') + t[end:]
     for old, new in (
         ("<title>Cyber incidents in Africa", f"<title>{TITLE} in Africa"),
         ("/datasets/cyber-incidents/", f"/datasets/{NAME}/"),
@@ -43,8 +40,10 @@ def template() -> str:
 
 
 def main() -> None:
+    earlier = sum(r["date"] < "2026" for r in c.d.dl.read(NAME))
     c.publish(NAME, TITLE, "place", "Where", COLS, FILTERS, DETAIL, template(),
-              ("Internet shutdowns", "Network outages", "Social media blocking"))
+              ("Internet shutdowns", "Network outages", "Social media blocking"),
+              f"Incidents starting each month ({earlier} more began before 2026)")
 
 
 if __name__ == "__main__":
