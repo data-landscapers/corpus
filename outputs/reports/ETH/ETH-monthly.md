@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: ETH
-ledger_rows: 63
+ledger_rows: 67
 not_held: 5
-record: 338347fb3add
+record: 05985179c16c
 ---
 
 # News, Nov – Dec 2026
@@ -762,6 +762,34 @@ Summarised under [Data Exchange](#data-exchange).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital wage payments in horticulture (ILO)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ILO advances digital wages for decent work in Ethiopia’s horticulture sector](https://www.ilo.org/resource/news/ilo-advances-digital-wages-decent-work-ethiopia%E2%80%99s-horticulture-sector)** — International Labour Organization, 14 December 2026
+
+ILO and EHPEA target 60 horticulture farms for digital wages; advisory support for 10 to 15.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telebirr mobile money</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dashen Bank, Ethio Telecom SC and Mastercard advance digital payments through virtual prepaid cards and Pay Local](https://dashenbanksc.com/dashen-bank-ethio-telecom-sc-and-mastercard-advance-digital-payments-through-virtual-prepaid-cards-and-eemeas-first-pay-local-merchant-acceptance-solution-in-ethiopia/)** — Dashen Bank, 15 December 2026
+
+telebirr Mastercard virtual prepaid card and Pay Local launched; Dashen is BIN sponsor; telebirr at 63.5m customers.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -994,6 +1022,28 @@ Ethiopia's Artificial Intelligence Institute said on 13 December 2026 that it is
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNDP AI Landscape Assessment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia Artificial Intelligence Landscape Assessment](https://www.undp.org/ethiopia/publications/ethiopia-artificial-intelligence-landscape-assessment)** — UNDP Ethiopia, 15 December 2026
+
+Ethiopia scored 2.7 of 5 on AI readiness; gaps in compute, data access, talent and governance.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia Artificial Intelligence Landscape Assessment (AILA), full report](https://www.undp.org/sites/g/files/zskgke326/files/2026-12/ethiopia_artificial_intelligence_landscape_assessment_report_undp_dec_14_2026_0.pdf)** — United Nations Development Programme, 15 December 2026
+
+UNDP full report: Ethiopia scores 2.7 of 5 on AI readiness, with roadmap and risks.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -1177,6 +1227,20 @@ The World Bank's board approved a US$50 million IDA credit for Ethiopia's statis
 **[Ethiopia: World Bank approves modernisation of official statistics](https://bifinances.com/en/actualites/ethiopia-world-bank-statistics-modernisation-december-2026)** — BiFinances, 13 December 2026
 
 The World Bank approved a US$50 million IDA credit on 11 December 2026 to modernise Ethiopia's official statistics. The Ethiopian Statistical Service will implement the project, which closes at the end of 2031.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Agricultural census</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) "ዳታ ሸምቶ የፖሊሲ ሉዓላዊነትን ማረጋገጥ አይቻልም" ሲሉ ምን ማለታቸው ነው?](https://www.ebc.et/Home/NewsDetails?NewsId=10454)** — EBC, 14 December 2026
+
+State broadcaster commentary: GDP rebasing as data sovereignty; lists surveys and censuses run domestically.
 
 </div>
 
