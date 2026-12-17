@@ -1,12 +1,12 @@
 ---
 title: Congo: status report
-compiled: 2026-12-16
+compiled: 2026-12-17
 place: COG
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 4
-sources_cited: 228
+sources_cited: 229
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -324,7 +324,7 @@ In 2024 [55.6 percent of adults held an account, but only 14.7 percent one at a 
 
 In 2025 the GovTech assessment found [no citizen-facing portal, no government mobile application, no complaints channel and no accessibility support for users with disabilities](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [Healthcare under the universal health insurance fund requires a fingerprint match at the point of service](https://www.innovatrics.com/wp-content/uploads/2025/09/CS_Multi-Tenant-Biometric-ID-Platform-Transforms-Healthcare-in-Congo_Innovatrics.pdf). In 2023 [equal access to public services was among Congo's ten worst-scoring governance indicators](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-cg.pdf).
 
-In 2024 a UNHCR verification exercise [brought the refugee population registered individually in its ProGres system to 71,680, 49% from the Central African Republic and 45% from the DRC](https://www.unhcr.org/sites/default/files/2025-06/congo_arr_2024.pdf). [Of 37,000 refugees without identity documents in 2023, over 8,000 received identity cards in 2023 and 2024, and UNHCR put a further 29,000 cards as needed in 2025](https://www.unhcr.org/sites/default/files/2025-06/congo_arr_2024.pdf). Since 2022 Congo [has extended the Lisungi safety net to refugee-hosting areas, with 2,162 refugee households receiving conditional cash transfers in 2023](https://reliefweb.int/attachments/f8a421ee-42c9-4fcc-8c90-b6a65a91b9ce/UNHCR%20Congo%20Solutions%20for%20refugees%20and%20host%20communities%20Feb%202024.pdf). In August 2024 the national safety net's [initial phase targeted 70,000 households and individuals](https://affaires-sociales.gouv.cg/2024/08/16/lancement-du-programme-national-de-filets-sociaux/).
+In 2024 a UNHCR verification exercise [brought the refugee population registered individually in its ProGres system to 71,680, 49% from the Central African Republic and 45% from the DRC](https://www.unhcr.org/sites/default/files/2025-06/congo_arr_2024.pdf). [Of 37,000 refugees without identity documents in 2023, over 8,000 received identity cards in 2023 and 2024](https://www.unhcr.org/sites/default/files/2025-06/congo_arr_2024.pdf). [In 2025 the refugee assistance committee issued 6,051 documents, among them 5,090 refugee cards and 30 biometric passports](https://www.unhcr.org/sites/default/files/2026-06/unhcr-annual-results-report-2025-cameroon-multi-country-office.pdf). [Only 1,097 people were newly registered that year, and more than 15,000 refugees and asylum seekers remained without individual documents](https://www.unhcr.org/us/sites/en-us/files/2026-06/unhcr-annual-results-report-2025-republic-of-congo.pdf). Since 2022 Congo [has extended the Lisungi safety net to refugee-hosting areas, with 2,162 refugee households receiving conditional cash transfers in 2023](https://reliefweb.int/attachments/f8a421ee-42c9-4fcc-8c90-b6a65a91b9ce/UNHCR%20Congo%20Solutions%20for%20refugees%20and%20host%20communities%20Feb%202024.pdf).
 
 ### Digital divides
 <!-- include.divides -->
