@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: UGA
-ledger_rows: 85
+ledger_rows: 90
 not_held: 10
-record: 4c68df14f0bd
+record: 852a91696553
 ---
 
 # News, Nov – Dec 2026
@@ -14,6 +14,8 @@ record: 4c68df14f0bd
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -28,6 +30,8 @@ record: 4c68df14f0bd
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
@@ -135,6 +139,20 @@ A Ugandan parliamentary committee reported that about 1,500 of an estimated 4,00
 **[National Data Centre nears full capacity as ICT sector faces sh88b funding gap](https://www.newvision.co.ug/category/science/national-data-centre-nears-full-capacity-as-i-NV_245663_122026)** — New Vision, 11 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulation of Interception of Communications Act, 2010</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[China's Digital Cooperation with Uganda and Rwanda](https://www.megatrends-afrika.de/10.18449/2026MTA-PB57/)** — Megatrends Afrika (SWP), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Hangwei Li: Uganda's China ties lean to surveillance, Rwanda's to modernisation; US$255.9m Exim loans to Uganda.
 
 </div>
 
@@ -313,6 +331,28 @@ Uganda's Insurance Training College has received ISO/IEC 27001:2022 certificatio
 **[Uganda Trains District IT Officers to Improve Government Website Security](https://techafricanews.com/2026/11/30/uganda-trains-district-it-officers-government-website-security/)** — Tech Africa News, 30 November 2026
 
 NITA-U concluded a four-day workshop in November 2026 that trained district IT officers to run and secure government websites. The officers were also onboarded to its Regulatory Compliance Platform.
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#new-investments">New investments</a>
+</nav>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Land Facility scoping for land-boundary spatial data (FCDO)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Buy-in for Land Facility - Uganda 26/27](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=GB-GOV-1-300555-425)** — UK Foreign, Commonwealth & Development Office (FCDO), 12 November 2026
+
+GBP 50,000 from UK FCDO for spatial data on land boundaries at Uganda's water ministry, committed 2026-11-12.
 
 </div>
 
@@ -846,6 +886,20 @@ Uganda says it is in advanced stages of procuring a switch to connect mobile mon
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay Xend</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Six markets, thirty corridors on one Xend integration; wallet-to-wallet sends without agents or app switching.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1214,6 +1268,20 @@ Uganda's Next Media expects its Next Creata programme to train over 9,000 young 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public Service Digital Learning Framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government develops digital learning framework to overhaul civil servant training](https://www.monitor.co.ug/uganda/news/national/government-develops-digital-learning-framework-to-overhaul-civil-servant-training-11251366)** — Daily Monitor, 15 December 2026
+
+Draft concept would coordinate e-learning platforms and content across ministries and local governments.
+
+</div>
+
+</div>
+
 ### Research institutions
 
 <div class="monthly-story" markdown="1">
@@ -1443,6 +1511,28 @@ The Uganda Bureau of Statistics offers price indices and quarterly GDP and trade
 **[Tayebwa Seeks China’s Help to Build Nationwide Disaster Early Warning System](https://nilepost.co.ug/news/392546/tayebwa-seeks-chinas-help-to-build-nationwide-disaster-early-warning-system)** — Nile Post, 3 December 2026
 
 Summarised under [Research institutions](#research-institutions).
+
+</div>
+
+</div>
+
+## Geopolitics
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#china-activities">China activities</a>
+</nav>
+
+### China activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Huawei-supported safe-city surveillance programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[China's Digital Cooperation with Uganda and Rwanda](https://www.megatrends-afrika.de/10.18449/2026MTA-PB57/)** — Megatrends Afrika (SWP), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
