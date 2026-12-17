@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-16-sdn-emis-unesco-workshop-civil-registry-link",
+ "facts": [],
+ "systems": [
+  {
+   "system": "EMIS",
+   "country_label": "Sudan education information system",
+   "class": "emis",
+   "platform": "",
+   "owner": "ministry",
+   "tiers": ""
+  }
+ ],
+ "note": "Workshop to assess and redevelop the EMIS with a roadmap due 20 January 2027 and operation targeted by end-2027 is a plan, not a system built, piloted or in service."
+}

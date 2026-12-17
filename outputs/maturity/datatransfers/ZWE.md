@@ -2,9 +2,9 @@
 
 ## Rule on sending data abroad
 
-**Protected when sent abroad.** Yes. [POTRAZ guideline CDPG 5 of 2024](<https://www.veritaszim.net/sites/veritas_d/files/05%20Guideline%20on%20cross%20border%20transfer.pdf>), issued on 13 November 2024, bars controllers from sending personal data abroad unless they notify the Authority. They must also run an impact assessment and show consent, adequate protection and a data-sharing agreement.
+**Protected when sent abroad.** Yes. [POTRAZ guideline CDPG 5 of 2024](<https://www.veritaszim.net/sites/veritas_d/files/05%20Guideline%20on%20cross%20border%20transfer.pdf>), issued on 13 November 2024, bars controllers from sending personal data abroad unless they notify the Authority. They must also run an impact assessment and show consent, adequate protection and a data-sharing agreement. On 15 December 2026 the Financial Gazette wrote that [the Data Protection Act lets personal data go abroad only to countries with adequate protection, or with specific safeguards in place](<https://fingaz.co.zw/2026/12/15/the-data-protection-gaps-hiding-in-your-ai-hosting-agreement/>).
 
-**Open without permission each time.** Not answered. The [guideline](<https://www.veritaszim.net/sites/veritas_d/files/05%20Guideline%20on%20cross%20border%20transfer.pdf>) includes a letter requesting prior authorisation. It does not say which transfers need authorisation and which need only notification.
+**Open without permission each time.** Not answered. The [guideline](<https://www.veritaszim.net/sites/veritas_d/files/05%20Guideline%20on%20cross%20border%20transfer.pdf>) includes a letter requesting prior authorisation. It does not say which transfers need authorisation and which need only notification. [The Financial Gazette's December 2026 article](<https://fingaz.co.zw/2026/12/15/the-data-protection-gaps-hiding-in-your-ai-hosting-agreement/>) names the two routes and says nothing of the authority's permission for each transfer.
 
 **Published way to send data without asking.** None found. The nearest fact found is [POTRAZ's report of 26 December 2025](<https://www.connectingafrica.com/cybersecurity/zimbabwe-to-guide-southern-africa-in-data-protection-capacity-building>) that 24 transfers have been authorised. No list of countries or model terms is on file.
 

@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-14-mwi-wfp-early-warning-social-protection-interoperability",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Malawi Social Registry (MSR)",
+   "country_label": "MSR",
+   "class": "other",
+   "platform": "",
+   "owner": "Government of Malawi",
+   "tiers": ""
+  }
+ ],
+ "note": "A WFP consultancy is only advertised to build a link between early warning and social protection; it is not contracted or built, and no exchange in service is stated."
+}
