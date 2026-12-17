@@ -23,8 +23,8 @@ The African Charter on Democracy, Elections and Governance and the AU's election
 | 5 Mature | 12 |
 | 4 Operating | 18 |
 | 3 Established | 9 |
-| 2 Nascent | 3 |
-| 1 Absent | 2 |
+| 2 Nascent | 4 |
+| 1 Absent | 1 |
 | Unplaced | 6 |
 | No evidence | 4 |
 
@@ -319,17 +319,17 @@ A digital voters' roll was under way in 2025; none in service is on record.
 
 - Somalia's National Electoral Commission chair Abdikarim Ahmed Hassan unveiled new digital voter registration equipment in Mogadishu, to be tested at the 30 June 2025 local government elections, with public voter registration as the first phase ([source, 2025-03-18](https://nation.africa/africa/news/somalia-s-electoral-commission-unveils-digital-voter-registration-equipment-ahead-of-local-polls-4970512)).
 
+### South Sudan: 2 Nascent
+
+Registration is manual, but computers for processing voter data were donated in December 2026, so a digital roll is under way.
+
+- The African Union donated computers to South Sudan's National Elections Commission on 15 December 2026, which the NEC chairperson said will help process, verify and securely store voter registration data ahead of the 11 February 2027 elections ([source, 2026-12-15](https://nec.gov.ss/en/news/african-union-donates-computers-to-three-key-south-sudanese-institutions-ahead-of-2027-polls)).
+
 ### Congo: 1 Absent
 
 The 2025 revision of the voters' roll was done by hand; voters could check the lists at town halls.
 
 - L'Horizon Africain's Jean-Clotaire Diatou writes that the September-October 2025 revision of the electoral lists is done manually, without the biometrics the government had promised for the 2026 presidential election ([source, 2025-09-01](https://www.lhorizonafricain.com/wp-content/uploads/2025/09/302.pdf)).
-
-### South Sudan: 1 Absent
-
-A 2026 source says the voters' roll is compiled by hand for each poll.
-
-- South Sudan's National Elections Commission chairperson said on 2 September 2026 that voter registration will be manual, ruling out biometrics, with records later transferred to computers and the originals kept in state offices ([source, 2026-09-02](https://www.sudanspost.com/nec-rejects-biometrics-cites-low-literacy-in-voter-registration/)).
 
 ### Burkina Faso: Unplaced
 

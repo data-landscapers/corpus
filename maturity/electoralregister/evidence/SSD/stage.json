@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "electoral",
-      "stage": "1",
-      "roll": "none",
+      "stage": "2",
+      "roll": "underway",
       "checked": "",
       "linked": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SSD-001",
-      "gaps": "No source says a digital roll is under way; records are to be typed into computers later.",
-      "note": "Reassessed 2026-11-03: the election commission said in 2026 that registration will be manual, ruling out biometrics. Typing the records into computers later is a plan, not a digital roll.",
-      "as_at": "2026-11-03"
+      "stage_sources": "SSD-003",
+      "gaps": "Registration itself is announced as manual on paper (SSD-001, SSD-002); no source says the roll is held digitally or open for checking.",
+      "note": "On 15 December 2026 the African Union donated computers to the Commission to process and store voter registration data, which counts as equipment for a digital roll received, so under way. Registration stays manual and no digital roll is shown, so not 3.",
+      "as_at": "2026-12-17"
     }
   ]
 }
