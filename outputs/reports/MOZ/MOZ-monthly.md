@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: MOZ
-ledger_rows: 59
+ledger_rows: 62
 not_held: 15
-record: 3e3af7d2ef97
+record: 0b5a150db9ac
 ---
 
 # News, Nov – Dec 2026
@@ -91,6 +91,28 @@ The head of Mozambique's information technology institute, INTIC, presented the 
 **[Mozambique: Cabinet approves PPP concession for the Integrated System for Tax Administration](https://clubofmozambique.com/news/mozambique-cabinet-approves-ppp-concession-for-the-integrated-system-for-tax-administration/)** — Club of Mozambique, 1 December 2026
 
 Mozambique's Council of Ministers approved the terms of a public-private partnership concession for the Integrated System for Tax Administration. It did so at its 35th ordinary session on 1 December 2026. It also approved regulations for the e-government interoperability framework. It also approved a Data Governance Policy with an implementation strategy.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital Transformation Strategy 2027-2036</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Governo aprova a Estratégia de Transformação Digital 2027-2036](https://intic.gov.mz/governo-aprova-a-estrategia-de-transformacao-digital-2027-2036/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 16 December 2026
+
+Council of Ministers resolution of 15 Dec 2026: citizen-centred, digital-by-default services and digital sovereignty.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Governo revê competências do Fundo da Paz e Reconciliação Nacional](https://portaldogoverno.gov.mz/governo-reve-competencias-do-fundo-da-paz-e-reconciliacao-nacional/)** — Portal do Governo de Moçambique, 16 December 2026
+
+Ministers take up 2027-2036 digital strategy; PPP tender due for agriculture, environment and fisheries system.
 
 </div>
 
@@ -212,6 +234,14 @@ Mozambique's parliament approved a revised telecommunications law on 14 December
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[INCM transforma-se em Autoridade Reguladora das Comunicações (ARECOM)](https://www.incm.gov.mz/2026/12/15/incm-transforma-se-em-autoridade-reguladora-das-comunicacoes-arecom/)** — Instituto Nacional das Comunicações de Moçambique, 15 December 2026
+
+Final approval renames INCM to ARECOM; judge needed for interception or shutdowns; breach notice mandatory.
+
+</div>
+
 </div>
 
 ### Data protection
@@ -239,6 +269,22 @@ Mozambique's ICT institute INTIC had registered over 300 electronic service inte
 **[Governo insta jovens a adoptarem cultura de segurança digital](https://aimnews.org/2026/12/07/governo-insta-jovens-a-adoptarem-cultura-de-seguranca-digital/)** — AIM (Agência de Informação de Moçambique), 7 December 2026
 
 Mozambique's communications minister spoke on 7 December 2026 about the Personal Data Protection bill, already lodged in parliament. The minister said it is due for consideration in the current legislature's sixth ordinary session. Public prosecutor data count 39,625 cyber incidents in 2025, 78% of them payment and computer fraud.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Deputados da Bancada Parlamentar da FRELIMO defendem reforço dos mecanismos de protecção de dados pessoais](https://bpfrelimo.org.mz/2026/12/15/deputados-da-bancada-parlamentar-da-frelimo-defendem-reforco-dos-mecanismos-de-proteccao-de-dados-pessoais/)** — Bancada Parlamentar da FRELIMO, 15 December 2026
+
+FRELIMO deputies want an independent data protection authority, free consent and erasure rights in the bill.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Parlamento aprova, na generalidade, Proposta de Lei de Protecção de Dados Pessoais](https://intic.gov.mz/parlamento-aprova-na-generalidade-proposta-de-lei-de-proteccao-de-dados-pessoais/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 16 December 2026
+
+Assembly passes 59-article personal data protection bill in generality, by consensus, on 15 December.
 
 </div>
 
@@ -807,6 +853,42 @@ President Daniel Chapo said Mozambique is testing remote public-service procedur
 **[Chapo destaca digitalização para facilitar empreendedorismo](https://www.jornalnoticias.co.mz/destaque/chapo-destaca-digitalizacao-para-facilitar-empreendedorismo/)** — Jornal Noticias, 14 December 2026
 
 Mozambique's President Daniel Chapo said an experimental digital platform now issues a certificate needed in business licensing. He listed it among measures to help young entrepreneurs start businesses.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Centro Pronto integrated document centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conheça Centro Pronto, plataforma que te permite tratar BI, carta de condução, passaporte e DIRE a partir de casa](https://mznews.co.mz/conheca-centro-pronto-plataforma-que-te-permite-tratar-bi-carta-de-conducao-passaporte-e-dire-a-partir-de-casa/)** — MZNews, 15 December 2026
+
+Centro Pronto takes ID, licence, passport and DIRE requests in Maputo, Pretoria and Cape Town.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated Management System for Agriculture, Environment and Fisheries (SIGMP)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Governo aprova a Estratégia de Transformação Digital 2027-2036](https://intic.gov.mz/governo-aprova-a-estrategia-de-transformacao-digital-2027-2036/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 16 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Governo revê competências do Fundo da Paz e Reconciliação Nacional](https://portaldogoverno.gov.mz/governo-reve-competencias-do-fundo-da-paz-e-reconciliacao-nacional/)** — Portal do Governo de Moçambique, 16 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
