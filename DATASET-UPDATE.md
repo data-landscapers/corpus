@@ -37,3 +37,10 @@ python scripts/cyber-scan.py --packet   # prep/cyber-scan/packet.md
 4. Write `prep/cyber-scan/decisions.json` (format: the script's docstring), then `--apply --dry-run` until clean, then `--apply`.
 
 Commit the master, `considered.txt` and the log.
+
+## Internet shutdowns
+
+`documentation/internet-shutdowns.md` holds the rules; every night, after Cyber incidents. The same steps with `scripts/shutdown-scan.py` and `prep/shutdown-scan/`, and two differences:
+
+- **Evidence is the records held**: no web search, and no row from a tracker's own database without a record in `raw/`.
+- The packet lists the rows with no end reported. A new record saying service returned, or is still off, updates its row.

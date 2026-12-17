@@ -81,52 +81,60 @@ def template() -> str:
     return t
 
 
-def main() -> None:
-    rows = d.dl.read(NAME)
-    problems = d.dl.check(NAME, rows)
+def publish(name: str, title: str, key: str, head: str, cols: tuple, filters: tuple, detail: tuple,
+            page_template: str, keywords: tuple) -> None:
+    """Check, cut and write one incident dataset. `key` is the column that names a row in the
+    change log and `head` its heading there. dataset-shutdowns.py publishes through this too."""
+    rows = d.dl.read(name)
+    problems = d.dl.check(name, rows)
     if problems:
         raise SystemExit("\n".join(problems))
-    out = d.OUT / NAME
+    out = d.OUT / name
     out.mkdir(parents=True, exist_ok=True)
-    d.publish_metadata(NAME)
-    body = d.dl.master_path(NAME).read_bytes().replace(b"\r\n", b"\n")
+    d.publish_metadata(name)
+    body = d.dl.master_path(name).read_bytes().replace(b"\r\n", b"\n")
     page = out / "index.html"
-    csv_path, _ = d.editions.publish(body, out, NAME, ".csv", page=page)
+    csv_path, _ = d.editions.publish(body, out, name, ".csv", page=page)
     edition = d.editions.edition_of(csv_path.stem) or ""
 
-    changes = d.all_changes(NAME)
-    names = {r["incident_id"]: r["organisation"] for r in list(d.dl.retired(NAME)) + rows}
+    changes = d.all_changes(name)
+    names = {r["incident_id"]: r[key] for r in list(d.dl.retired(name)) + rows}
     buf = io.StringIO()
     w = csv.writer(buf, lineterminator="\n")
-    w.writerow(["date", "incident_id", "organisation", "change", "summary", "sources"])
+    w.writerow(["date", "incident_id", key, "change", "summary", "sources"])
     for r in changes:
         w.writerow([r["date"], r["record"], "All records" if r["record"] == "ALL" else names.get(r["record"], ""),
                     d.ACTION_WORDS.get(r["action"], r["action"]), d.said(r), r["sources"]])
-    c_path = out / f"{NAME}-changes.csv"
+    c_path = out / f"{name}-changes.csv"
     c_path.write_bytes(d.with_bom(buf.getvalue().encode("utf-8")))
-    table = d.changes_html(changes, names).replace("<th>Facility</th>", "<th>Organisation</th>")
+    table = d.changes_html(changes, names).replace("<th>Facility</th>", f"<th>{head}</th>")
 
     used = sorted({r["country"] for r in rows})
     countries = d.country_names()
-    url = f"{d.SITE_BASE}/datasets/{NAME}/"
+    url = f"{d.SITE_BASE}/datasets/{name}/"
     jsonld = d.structured_data.dataset(
-        name="Data Landscapers cyber incidents — Africa", description=d.copy_md("datasets", "dataset-cyber-incidents"),
+        name=f"Data Landscapers {title[0].lower() + title[1:]} — Africa", description=d.copy_md("datasets", f"dataset-{name}"),
         url=url, csv_url=url + csv_path.name, csv_bytes=d.structured_data.bytes_of(out / csv_path.name),
-        records=len(rows), fields=d.fields(NAME), entity={"@type": "Place", "name": "Africa"},
-        modified=edition or None, version=edition or None, extra_keywords=("Cyber security", "Data breaches"))
-    page.write_text(d.table_page(page.parent, template().format(
-        feedback=d.feedback("Cyber incidents", url), base=d.SITE_BASE, main=d.MAIN_SITE, chrome=d.CHROME,
+        records=len(rows), fields=d.fields(name), entity={"@type": "Place", "name": "Africa"},
+        modified=edition or None, version=edition or None, extra_keywords=keywords)
+    page.write_text(d.table_page(page.parent, page_template.format(
+        feedback=d.feedback(title, url), base=d.SITE_BASE, main=d.MAIN_SITE, chrome=d.CHROME,
         foot=d.foot(depth=2), styles=d.styles(2, "country.css", "datatable.css", "maturity.css"), ga=d.ga(),
-        datatable=d.script("report-head.js", 2) + "\n" + d.script("datatable.js", 2), artefacts=d.editions.artefact_meta(NAME, edition, d.editions.digest(body)),
-        jsonld=jsonld, status="", head=d.title_head("Cyber incidents", url), chart=month_chart(rows, date.today()),
-        csv_name=csv_path.name, metadata=f"{NAME}-metadata.csv", cols=", ".join(COLS), filters=", ".join(FILTERS),
-        numeric="", detail=", ".join(DETAIL), badges=d.attr({}),
-        labels=d.attr({"country": {c: countries.get(c, c) for c in used}}), tips=d.tips(d.dl.metadata(NAME)),
+        datatable=d.script("report-head.js", 2) + "\n" + d.script("datatable.js", 2), artefacts=d.editions.artefact_meta(name, edition, d.editions.digest(body)),
+        jsonld=jsonld, status="", head=d.title_head(title, url), chart=month_chart(rows, date.today()),
+        csv_name=csv_path.name, metadata=f"{name}-metadata.csv", cols=", ".join(cols), filters=", ".join(filters),
+        numeric="", detail=", ".join(detail), badges=d.attr({}),
+        labels=d.attr({"country": {c: countries.get(c, c) for c in used}}), tips=d.tips(d.dl.metadata(name)),
         changes=d.indent(table), changes_csv=c_path.name, recent=min(d.RECENT, len(changes)),
         n_changes=f"{len(changes):,}", changes_s="" if len(changes) == 1 else "s",
         built=date.today().isoformat(), edition=edition, records=f"{len(rows):,}", countries=len(used))),
         encoding="utf-8")
-    print(f"datasets: {NAME} {len(rows)} rows, edition {edition} -> site/datasets/{NAME}/")
+    print(f"datasets: {name} {len(rows)} rows, edition {edition} -> site/datasets/{name}/")
+
+
+def main() -> None:
+    publish(NAME, "Cyber incidents", "organisation", "Organisation", COLS, FILTERS, DETAIL, template(),
+            ("Cyber security", "Data breaches"))
 
 
 if __name__ == "__main__":

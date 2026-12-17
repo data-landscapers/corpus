@@ -90,6 +90,10 @@ No budget line or non-state commitment is yet held for {name}.
 
 Cyber incidents in African countries in 2026 that did harm to the public, government or a business: the organisation affected, what happened, who confirmed it, the effect, any official response, and the sources.
 
+## dataset-internet-shutdowns
+
+Internet and phone shutdowns, social media blocks and network outages in African countries from January 2026: where and when service was lost, for how long, the cause or occasion, who ordered it where that is known, the effect, what officials said or did, and the sources.
+
 ## finance-slides-intro
 
 Charts of the [all finance table](../), redrawn whenever it changes. Each image keeps its address, so a link to one always shows the latest data, and its footer gives the date. Reuse them freely under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Data Landscapers.

@@ -30,9 +30,12 @@ import datasets_lib as dl  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 NAME = "cyber-incidents"
+TITLE = "Cyber incidents"
+LABEL = "organisation"      # the column that names a row; shutdown-scan.py reuses this file with its own
 KEY = "incident_id"
 WORK = dl.ROOT / "prep" / "cyber-scan"
 SEEN = dl.DATASETS / NAME / "considered.txt"
+DUE = "Official response due"
 TRIGGER = re.compile(r"ransomware|cyber[- ]?(attack|incident|intrusion|heist|breach)|data (breach|leak|theft)|"
                      r"\bhack|defac|ddos|unauthori[sz]ed access|malware|cyberattaque|piratage|fuite de données|"
                      r"ataque cibern", re.I)
@@ -100,17 +103,18 @@ def packet():
     c, rows = pending(), dl.read(NAME)
     d = due(rows, datetime.date.today())
     WORK.mkdir(parents=True, exist_ok=True)
-    out = ["# Cyber incidents packet", "", "## Held rows", ""]
-    out += [f"- {r[KEY]} | {r['organisation']} | {r['date']} | {r['summary']}" for r in rows]
-    out += ["", f"## Official response due ({len(d)})", ""]
-    out += [f"- {r[KEY]} | {r['organisation']} | now: {r['official_response']}" for r in d]
+    out = [f"# {TITLE} packet", "", "## Held rows", ""]
+    out += [f"- {r[KEY]} | {r[LABEL]} | {r['date']} | {r.get('status', '')} | {r['summary']}".replace(" |  | ", " | ")
+            for r in rows]
+    out += ["", f"## {DUE} ({len(d)})", ""]
+    out += [f"- {r[KEY]} | {r[LABEL]} | now: {r['official_response']}" for r in d]
     out += ["", f"## New records ({len(c)}): slug, then title, summary and file", ""]
     for s, r in c.items():
         fm = r["fm"]
         out += [f"- {s}", f"  {fm.get('title', '')} — {str(fm.get('hub_line') or '')[:300]}", f"  {r['path']}"]
     p = WORK / "packet.md"
     p.write_text("\n".join(out), encoding="utf-8")
-    print(f"{p.relative_to(dl.ROOT)}: {len(c)} record(s), {len(d)} response(s) due")
+    print(f"{p.relative_to(dl.ROOT)}: {len(c)} record(s), {len(d)} {DUE.lower()}")
 
 
 def apply(dry):
@@ -131,14 +135,15 @@ def apply(dry):
     for n in dec.get("new", []):
         fl = {k: str(v).strip() for k, v in n["fields"].items() if k not in fixed}
         if set(fl) - set(cols) or fl.get("country") not in names or not str(n.get("summary", "")).strip():
-            problems.append(f"new row {fl.get('organisation')}: unknown column, bad country or no summary")
+            problems.append(f"new row {fl.get(LABEL)}: unknown column, bad country or no summary")
             continue
-        if any(r["country"] == fl["country"] and r["organisation"].lower() == fl.get("organisation", "").lower()
+        if any(r["country"] == fl["country"] and r[LABEL].lower() == fl.get(LABEL, "").lower()
                for r in rows):
-            print(f"POSSIBLE DUPLICATE {fl['country']} {fl.get('organisation')}")
+            print(f"POSSIBLE DUPLICATE {fl['country']} {fl.get(LABEL)}")
         r = {c: fl.get(c, "") for c in cols}
         r[KEY] = dl.next_id(rows, r["country"], id_col=KEY, name=NAME)
-        r["response_checked"] = today
+        if "response_checked" in cols:
+            r["response_checked"] = today
         rows.append(r)
         by[r[KEY]] = r
         touched.append(r)
@@ -159,7 +164,7 @@ def apply(dry):
         r["raw_slugs"] = " | ".join(dict.fromkeys(slug_of[norm(x)] for x in urls if norm(x) in slug_of))
         r["country_name"], r["last_updated"] = names.get(r["country"], ""), today
     for i in dec.get("checked", []):
-        if i in by:
+        if i in by and "response_checked" in cols:
             by[i]["response_checked"] = today
         else:
             problems.append(f"checked {i}: no such row")
@@ -194,7 +199,7 @@ def main():
         print(f"{mark(candidates())} slug(s) marked considered")
     else:
         print(f"{NAME}: {len(pending())} unconsidered record(s), "
-              f"{len(due(dl.read(NAME), datetime.date.today()))} response(s) due")
+              f"{len(due(dl.read(NAME), datetime.date.today()))} {DUE.lower()}")
 
 
 if __name__ == "__main__":

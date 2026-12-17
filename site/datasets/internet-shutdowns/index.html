@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Internet shutdowns and outages in Africa — Data Landscapers</title>
+<meta name="description" content="Internet and phone shutdowns, social media blocks and network outages in African countries in 2026: where, when, why and who ordered them. Searchable and downloadable.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://corpus.data-landscapers.io/datasets/internet-shutdowns/">
+<meta name="dl-artefact" content="internet-shutdowns|2026-12-17|0c315081e6ee">
+<link rel="stylesheet" href="../../assets/css/main.css?v=c7777c77">
+<link rel="stylesheet" href="../../assets/css/corpus.css?v=592d7d90">
+<link rel="stylesheet" href="../../assets/css/country.css?v=8ad99761">
+<link rel="stylesheet" href="../../assets/css/datatable.css?v=284d32e1">
+<link rel="stylesheet" href="../../assets/css/maturity.css?v=6387aab7">
+<link rel="icon" href="https://data-landscapers.io/assets/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "@id": "https://corpus.data-landscapers.io/datasets/internet-shutdowns/#dataset",
+  "name": "Data Landscapers internet shutdowns and outages — Africa",
+  "description": "Internet and phone shutdowns, social media blocks and network outages in African countries from January 2026: where and when service was lost, for how long, the cause or occasion, who ordered it where that is known, the effect, what officials said or did, and the sources.",
+  "url": "https://corpus.data-landscapers.io/datasets/internet-shutdowns/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "creator": {
+    "@type": "Organization",
+    "name": "Data Landscapers",
+    "url": "https://data-landscapers.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://data-landscapers.io/assets/logo.png"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Data Landscapers",
+    "url": "https://data-landscapers.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://data-landscapers.io/assets/logo.png"
+    }
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "name": "Data Landscapers Corpus",
+    "url": "https://corpus.data-landscapers.io/"
+  },
+  "inLanguage": "en",
+  "keywords": [
+    "Digital transformation",
+    "Digital public infrastructure",
+    "Data governance",
+    "Internet shutdowns",
+    "Network outages",
+    "Social media blocking",
+    "Africa"
+  ],
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Africa"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "incident_id",
+      "description": "Permanent identifier."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "country",
+      "description": "Country where service was lost."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "country_name",
+      "description": "Country name."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "place",
+      "description": "The area or network affected."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "extent",
+      "description": "How much of the country was affected."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "date",
+      "description": "When service was lost, or the nearest known date."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "date_basis",
+      "description": "How firm the start date is."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "end_date",
+      "description": "When service returned. Blank if no source held says."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "status",
+      "description": "Whether service has returned, on the latest source held."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "duration",
+      "description": "How long it lasted."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "incident_type",
+      "description": "What kind of loss."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "cause",
+      "description": "What caused it or, for a deliberate cut, what it coincided with."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "ordered_by",
+      "description": "Who ordered it."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "services",
+      "description": "What stopped working or was badly degraded."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "summary",
+      "description": "Plain-English account, at most 40 words."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "confirmed_by",
+      "description": "The strongest confirmation held."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "effect",
+      "description": "Who was affected and how, at most 40 words."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "response_type",
+      "description": "The furthest step by a government body, regulator or court."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "official_response",
+      "description": "What was said or done, by whom. If nothing, say None found."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "source_urls",
+      "description": "Documents supporting the row."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "raw_slugs",
+      "description": "Sources held in the catalogue."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "last_updated",
+      "description": "When the row last changed."
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://corpus.data-landscapers.io/datasets/internet-shutdowns/internet-shutdowns-2026-12-17.csv",
+      "contentSize": "32 KB"
+    }
+  ],
+  "size": {
+    "@type": "QuantitativeValue",
+    "unitText": "records",
+    "value": 38
+  },
+  "dateModified": "2026-12-17",
+  "version": "2026-12-17",
+  "datePublished": "2026-12-17"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BF3X4N6YML"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BF3X4N6YML');
+</script>
+</head>
+<body class="mat-movement-page">
+<div class="site-wrap">
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="https://data-landscapers.io/" class="site-logo">
+        <img src="../../assets/logo.png" alt="Data Landscapers" class="site-logo__img">
+        <span class="site-logo__text">Data Landscapers
+          <span class="site-logo__sub">Mapping Africa&rsquo;s data landscape</span>
+        </span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="https://corpus.data-landscapers.io/" class="active">Corpus</a>
+        <a href="https://data-landscapers.io/writing/">Work in progress</a>
+        <a href="https://data-landscapers.io/portfolio/">Portfolio</a>
+        <a href="https://data-landscapers.io/about/">About</a>
+      </nav>
+      <details class="site-menu" id="site-menu">
+        <summary aria-label="Menu"><span></span><span></span><span></span></summary>
+        <nav class="site-menu__panel" aria-label="Site menu">
+          <ul>
+            <li><a href="https://data-landscapers.io/writing/">Work in progress</a></li>
+            <li><a href="https://data-landscapers.io/portfolio/">Portfolio</a></li>
+            <li><a href="https://data-landscapers.io/about/">About</a></li>
+            <li><a href="https://corpus.data-landscapers.io/">Corpus</a></li>
+            <li><a href="https://corpus.data-landscapers.io/bulletin/">Bulletin</a></li>
+            <li><a href="https://corpus.data-landscapers.io/maturity/">Maturity</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/maturity/">Map</a></li>
+                <li><a href="https://corpus.data-landscapers.io/maturity/movement/">Movement</a></li>
+              </ul>
+            </li>
+            <li><a href="https://corpus.data-landscapers.io/countries/">Countries</a></li>
+            <li><a href="https://corpus.data-landscapers.io/topics/">Topics</a></li>
+            <li><a href="https://corpus.data-landscapers.io/finance/">Finance</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/finance/">Non-state finance</a></li>
+                <li><a href="https://corpus.data-landscapers.io/finance/budgets/">Budgets</a></li>
+                <li><a href="https://corpus.data-landscapers.io/finance/all/">All finance</a></li>
+              </ul>
+            </li>
+            <li><a href="https://corpus.data-landscapers.io/datasets/data-centres/">Datasets</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/datasets/data-centres/">Data Centres</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/institution-hosting/">Institution Hosting</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/cyber-incidents/">Cyber incidents</a></li>
+              </ul>
+            </li>
+            <li><a href="https://corpus.data-landscapers.io/whos-who/">Who&#x27;s Who</a></li>
+            <li><a href="https://corpus.data-landscapers.io/catalogue/">Catalogue</a></li>
+            <li><a href="https://corpus.data-landscapers.io/methodology/">Methodology</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/methodology/document-lifecycle/">Document Lifecycle</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/quality-assurance/">Quality Assurance</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/process-inventory/">Process Inventory</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/lookups/">Process Lookups</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/maturity/">Maturity Assessment</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/statistics/">Statistics</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/changelog/">Change Log</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </details>
+      <script>
+        (function () {
+          var m = document.getElementById('site-menu');
+          document.addEventListener('click', function (e) { if (m.open && !m.contains(e.target)) { m.open = false; } });
+          document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+        })();
+      </script>
+    </div>
+  </header>
+
+  <nav class="corpus-nav" aria-label="Corpus navigation">
+    <div class="corpus-nav__inner">
+      <a href="https://corpus.data-landscapers.io/bulletin/">Bulletin</a>
+      <a href="https://corpus.data-landscapers.io/maturity/">Maturity</a>
+      <a href="https://corpus.data-landscapers.io/countries/">Countries</a>
+      <a href="https://corpus.data-landscapers.io/topics/">Topics</a>
+      <a href="https://corpus.data-landscapers.io/finance/">Finance</a>
+      <a href="https://corpus.data-landscapers.io/datasets/data-centres/" class="active">Datasets</a>
+      <a href="https://corpus.data-landscapers.io/whos-who/">Who's Who</a>
+      <a href="https://corpus.data-landscapers.io/catalogue/">Catalogue</a>
+      <a href="https://corpus.data-landscapers.io/methodology/">Methodology</a>
+    </div>
+  </nav>
+
+  <main id="main">
+  <div class="mat-move-wrap">
+
+    <style>.mat-move-wrap > .byline { margin-top: 0; margin-bottom: .5rem; padding: 0; border: 0; }
+      .mat-move-wrap .mat-tabs { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
+      .ds-kicker { margin: 0 0 -.4rem; padding-top: .25rem; font: 500 .72rem var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--accent); }</style>
+    <div class="report-head mat-move-head" data-dt-above>
+    <p class="ds-kicker">Datasets</p>
+    <div class="mat-head">
+      <div class="mat-titlebar">
+        <h1 class="mat-title">Internet shutdowns and outages<button type="button" class="info-btn" popovertarget="info-internet-shutdowns-and-outages" aria-label="About this page">i</button></h1>
+        <nav class="mat-tabs" aria-label="Datasets"><a href="https://corpus.data-landscapers.io/finance/">Finance</a> <a href="https://corpus.data-landscapers.io/datasets/data-centres/">Data centres</a> <a href="https://corpus.data-landscapers.io/datasets/institution-hosting/">Institution hosting</a> <a href="https://corpus.data-landscapers.io/datasets/cyber-incidents/">Cyber incidents</a></nav>
+      </div>
+      <div class="mat-buttons">
+        <a class="feedback-ask" href="mailto:info@data-landscapers.io?subject=Corpus%20feedback%20%E2%80%94%20Internet%20shutdowns%20and%20outages&amp;body=Page%3A%20https%3A//corpus.data-landscapers.io/datasets/internet-shutdowns/%0A%0AWrong%2C%20missing%2C%20or%20useful%20%E2%80%94%20and%20if%20you%20used%20it%2C%20what%20for%3A%0A%0A">Useful? Wrong? Tell us</a>
+      </div>
+    </div>
+    </div>
+    <div class="info-pop" id="info-internet-shutdowns-and-outages" popover>
+<button type="button" class="info-pop__close" popovertarget="info-internet-shutdowns-and-outages" popovertargetaction="hide" aria-label="Close">&times;</button>
+<p>One row per loss of internet or phone service in an African country that began in 2026: deliberate shutdowns, social media blocks, and outages from damaged cables, power cuts and faults. <strong>This is a first version.</strong> It rests only on the public sources CORPUS holds, so it is not a full count. Specialist trackers such as Access Now, the Internet Society's Pulse and IODA record more.</p>
+<p>Cuts that began before 2026 have no row, even if still in force. Examples are Tanzania's block on X and the blackout on Annobón in Equatorial Guinea. Blocks on single websites are left out too. "None found" does not prove that officials did nothing.</p>
+<p>Click a row to see the full record and its sources. Sort on any column, filter with the dropdowns, and search across every field.</p>
+</div>
+
+
+
+    <div class="byline">38 incidents &nbsp;·&nbsp; 18 countries &nbsp;·&nbsp; 2026</div>
+
+    <style>.mat-movement-page .mat-move-wrap > .dl-datatable { margin-top: .5rem; }</style>
+    <figure style="margin:.5rem 0 0;padding-bottom:.5rem;border-bottom:2px solid var(--accent)">
+      <figcaption style="font-weight:700;margin-bottom:0">Incidents per month</figcaption>
+      <ol style="display:flex;gap:2px;list-style:none;margin:0;padding:0">
+        <li title="January 2026: 5 incidents" aria-label="January 2026: 5 incidents" style="flex:1;min-width:0;text-align:center"><div style="height:165px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid var(--rule)"><span style="font:12px var(--mono);color:var(--ink-light)">5</span><div style="height:121px;margin:2px auto 0;width:70%;max-width:42px;background:var(--accent);opacity:1;border-radius:4px 4px 0 0"></div></div><div style="font:11px var(--mono);color:var(--ink-faint);line-height:1.5;margin-top:4px">Jan<br>2026</div></li>
+        <li title="February 2026: 2 incidents" aria-label="February 2026: 2 incidents" style="flex:1;min-width:0;text-align:center"><div style="height:165px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid var(--rule)"><span style="font:12px var(--mono);color:var(--ink-light)">2</span><div style="height:48px;margin:2px auto 0;width:70%;max-width:42px;background:var(--accent);opacity:1;border-radius:4px 4px 0 0"></div></div><div style="font:11px var(--mono);color:var(--ink-faint);line-height:1.5;margin-top:4px">Feb<br>&nbsp;</div></li>
+        <li title="March 2026: 2 incidents" aria-label="March 2026: 2 incidents" style="flex:1;min-width:0;text-align:center"><div style="height:165px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid var(--rule)"><span style="font:12px var(--mono);color:var(--ink-light)">2</span><div style="height:48px;margin:2px auto 0;width:70%;max-width:42px;background:var(--accent);opacity:1;border-radius:4px 4px 0 0"></div></div><div style="font:11px var(--mono);color:var(--ink-faint);line-height:1.5;margin-top:4px">Mar<br>&nbsp;</div></li>
+        <li title="April 2026: 1 incident" aria-label="April 2026: 1 incident" style="flex:1;min-width:0;text-align:center"><div style="height:165px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid var(--rule)"><span style="font:12px var(--mono);color:var(--ink-light)">1</span><div style="height:24px;margin:2px auto 0;width:70%;max-width:42px;background:var(--accent);opacity:1;border-radius:4px 4px 0 0"></div></div><div style="font:11px var(--mono);color:var(--ink-faint);line-height:1.5;margin-top:4px">Apr<br>&nbsp;</div></li>
+        <li title="May 2026: 2 incidents" aria-label="May 2026: 2 incidents" style="flex:1;min-width:0;text-align:center"><div style="height:165px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid var(--rule)"><span style="font:12px var(--mono);color:var(--ink-light)">2</span><div style="height:48px;margin:2px auto 0;width:70%;max-width:42px;background:var(--accent);opacity:1;border-radius:4px 4px 0 0"></div></div><div style="font:11px var(--mono);color:var(--ink-faint);line-height:1.5;margin-top:4px">May<br>&nbsp;</div></li>
+        <li title="June 2026: 2 incidents" aria-label="June 2026: 2 incidents" style="flex:1;min-width:0;text-align:center"><div style="height:165px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid var(--rule)"><span style="font:12px var(--mono);color:var(--ink-light)">2</span><div style="height:48px;margin:2px auto 0;width:70%;max-width:42px;background:var(--accent);opacity:1;border-radius:4px 4px 0 0"></div></div><div style="font:11px var(--mono);color:var(--ink-faint);line-height:1.5;margin-top:4px">Jun<br>&nbsp;</div></li>
+        <li title="July 2026: 6 incidents" aria-label="July 2026: 6 incidents" style="flex:1;min-width:0;text-align:center"><div style="height:165px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid var(--rule)"><span style="font:12px var(--mono);color:var(--ink-light)">6</span><div style="height:145px;margin:2px auto 0;width:70%;max-width:42px;background:var(--accent);opacity:1;border-radius:4px 4px 0 0"></div></div><div style="font:11px var(--mono);color:var(--ink-faint);line-height:1.5;margin-top:4px">Jul<br>&nbsp;</div></li>
+        <li title="August 2026: 4 incidents" aria-label="August 2026: 4 incidents" style="flex:1;min-width:0;text-align:center"><div style="height:165px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid var(--rule)"><span style="font:12px var(--mono);color:var(--ink-light)">4</span><div style="height:97px;margin:2px auto 0;width:70%;max-width:42px;background:var(--accent);opacity:1;border-radius:4px 4px 0 0"></div></div><div style="font:11px var(--mono);color:var(--ink-faint);line-height:1.5;margin-top:4px">Aug<br>&nbsp;</div></li>
+        <li title="September 2026: 5 incidents" aria-label="September 2026: 5 incidents" style="flex:1;min-width:0;text-align:center"><div style="height:165px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid var(--rule)"><span style="font:12px var(--mono);color:var(--ink-light)">5</span><div style="height:121px;margin:2px auto 0;width:70%;max-width:42px;background:var(--accent);opacity:1;border-radius:4px 4px 0 0"></div></div><div style="font:11px var(--mono);color:var(--ink-faint);line-height:1.5;margin-top:4px">Sep<br>&nbsp;</div></li>
+        <li title="October 2026: 3 incidents" aria-label="October 2026: 3 incidents" style="flex:1;min-width:0;text-align:center"><div style="height:165px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid var(--rule)"><span style="font:12px var(--mono);color:var(--ink-light)">3</span><div style="height:72px;margin:2px auto 0;width:70%;max-width:42px;background:var(--accent);opacity:1;border-radius:4px 4px 0 0"></div></div><div style="font:11px var(--mono);color:var(--ink-faint);line-height:1.5;margin-top:4px">Oct<br>&nbsp;</div></li>
+        <li title="November 2026: 1 incident" aria-label="November 2026: 1 incident" style="flex:1;min-width:0;text-align:center"><div style="height:165px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid var(--rule)"><span style="font:12px var(--mono);color:var(--ink-light)">1</span><div style="height:24px;margin:2px auto 0;width:70%;max-width:42px;background:var(--accent);opacity:1;border-radius:4px 4px 0 0"></div></div><div style="font:11px var(--mono);color:var(--ink-faint);line-height:1.5;margin-top:4px">Nov<br>&nbsp;</div></li>
+        <li title="December 2026: 5 incidents so far" aria-label="December 2026: 5 incidents so far" style="flex:1;min-width:0;text-align:center"><div style="height:165px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid var(--rule)"><span style="font:12px var(--mono);color:var(--ink-light)">5</span><div style="height:121px;margin:2px auto 0;width:70%;max-width:42px;background:var(--accent);opacity:.45;border-radius:4px 4px 0 0"></div></div><div style="font:11px var(--mono);color:var(--ink-faint);line-height:1.5;margin-top:4px">Dec<br>&nbsp;</div></li>
+      </ol>
+    </figure>
+    <div class="dl-datatable"
+      data-src="internet-shutdowns-2026-12-17.csv"
+      data-cols="country, date, place, incident_type, cause, summary, duration, ordered_by"
+      data-filters="country, incident_type, cause, ordered_by, extent, status"
+      data-numeric=""
+      data-labels="{&quot;country&quot;: {&quot;AGO&quot;: &quot;Angola&quot;, &quot;CAF&quot;: &quot;Central African Republic&quot;, &quot;COD&quot;: &quot;DR Congo&quot;, &quot;COG&quot;: &quot;Congo&quot;, &quot;CPV&quot;: &quot;Cape Verde&quot;, &quot;ETH&quot;: &quot;Ethiopia&quot;, &quot;GAB&quot;: &quot;Gabon&quot;, &quot;GHA&quot;: &quot;Ghana&quot;, &quot;GIN&quot;: &quot;Guinea&quot;, &quot;GMB&quot;: &quot;Gambia&quot;, &quot;GNQ&quot;: &quot;Equatorial Guinea&quot;, &quot;LBY&quot;: &quot;Libya&quot;, &quot;MAR&quot;: &quot;Morocco&quot;, &quot;NGA&quot;: &quot;Nigeria&quot;, &quot;SDN&quot;: &quot;Sudan&quot;, &quot;STP&quot;: &quot;Sao Tome and Principe&quot;, &quot;TUN&quot;: &quot;Tunisia&quot;, &quot;UGA&quot;: &quot;Uganda&quot;}}"
+      data-tips="{&quot;incident_id&quot;: &quot;Permanent identifier.&quot;, &quot;country&quot;: &quot;Country where service was lost.&quot;, &quot;country_name&quot;: &quot;Country name.&quot;, &quot;place&quot;: &quot;The area or network affected.&quot;, &quot;extent&quot;: &quot;How much of the country was affected.&quot;, &quot;date&quot;: &quot;When service was lost, or the nearest known date.&quot;, &quot;date_basis&quot;: &quot;How firm the start date is.&quot;, &quot;end_date&quot;: &quot;When service returned. Blank if no source held says.&quot;, &quot;status&quot;: &quot;Whether service has returned, on the latest source held.&quot;, &quot;duration&quot;: &quot;How long it lasted.&quot;, &quot;incident_type&quot;: &quot;What kind of loss.&quot;, &quot;cause&quot;: &quot;What caused it or, for a deliberate cut, what it coincided with.&quot;, &quot;ordered_by&quot;: &quot;Who ordered it.&quot;, &quot;services&quot;: &quot;What stopped working or was badly degraded.&quot;, &quot;summary&quot;: &quot;Plain-English account, at most 40 words.&quot;, &quot;confirmed_by&quot;: &quot;The strongest confirmation held.&quot;, &quot;effect&quot;: &quot;Who was affected and how, at most 40 words.&quot;, &quot;response_type&quot;: &quot;The furthest step by a government body, regulator or court.&quot;, &quot;official_response&quot;: &quot;What was said or done, by whom. If nothing, say None found.&quot;, &quot;source_urls&quot;: &quot;Documents supporting the row.&quot;, &quot;raw_slugs&quot;: &quot;Sources held in the catalogue.&quot;, &quot;last_updated&quot;: &quot;When the row last changed.&quot;}"
+      data-badges="{}"
+      data-detail="extent, date_basis, end_date, status, services, confirmed_by, effect, response_type, official_response, source_urls, last_updated, incident_id"
+      data-sort="date:desc"
+      data-empty="No incident matches those filters.">
+      <div class="dt-controls">
+        <span class="dt-title">Africa &mdash; internet shutdowns and outages</span>
+        <span class="dt-count">38 rows</span>
+        <a class="btn btn--sm" href="internet-shutdowns-2026-12-17.csv" download>&darr; CSV</a>
+        <a class="btn btn--sm" href="../../metadata/internet-shutdowns-metadata.csv">Metadata</a>
+      </div>
+      <noscript>
+        <p>Sorting and filters need JavaScript. <a href="internet-shutdowns-2026-12-17.csv">Download the CSV</a> for every row and field.</p>
+      </noscript>
+      <div class="dt-baked"><table class="data-table" style="width:1343px"><colgroup><col style="width:96px"><col style="width:96px"><col style="width:207px"><col style="width:91px"><col style="width:103px"><col style="width:498px"><col style="width:149px"><col style="width:103px"></colgroup><thead><tr><th>country</th><th class="sort-desc">date</th><th>place</th><th>incident_​type</th><th>cause</th><th>summary</th><th>duration</th><th>ordered_​by</th></tr></thead>
+<tbody>
+<tr><td><span class="dt-cell">Sao Tome and Principe</span></td><td><span class="dt-cell">2026-12-12</span></td><td><span class="dt-cell">CST network customers</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Not established</span></td><td><span class="dt-cell">Part of the network of the operator CST stopped responding from 11:00 UTC. No cause was given.</span></td><td><span class="dt-cell">Six hours</span></td><td><span class="dt-cell">Disputed or not known</span></td></tr>
+<tr><td><span class="dt-cell">Ghana</span></td><td><span class="dt-cell">2026-12-09</span></td><td><span class="dt-cell">Accra, MTN customers</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Equipment failure or fire</span></td><td><span class="dt-cell">Cooling failed at an MTN data centre in Accra and a switch was shut down to protect it, from 6:15pm to 10:14pm.</span></td><td><span class="dt-cell">About four hours</span></td><td><span class="dt-cell">Not ordered</span></td></tr>
+<tr><td><span class="dt-cell">Cape Verde</span></td><td><span class="dt-cell">2026-12-08</span></td><td><span class="dt-cell">São Nicolau island</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Not established</span></td><td><span class="dt-cell">The island lost mobile and internet service from about 9am to 7pm. No cause was given.</span></td><td><span class="dt-cell">About ten hours</span></td><td><span class="dt-cell">Disputed or not known</span></td></tr>
+<tr><td><span class="dt-cell">Sudan</span></td><td><span class="dt-cell">2026-12-08</span></td><td><span class="dt-cell">Wide areas, Sudani customers</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Power or fuel</span></td><td><span class="dt-cell">Phone and internet services of the operator Sudani went down across wide areas because there was no fuel to run its masts.</span></td><td><span class="dt-cell">Not stated</span></td><td><span class="dt-cell">Not ordered</span></td></tr>
+<tr><td><span class="dt-cell">Nigeria</span></td><td><span class="dt-cell">2026-12-05</span></td><td><span class="dt-cell">South-west and north-central, MTN customers</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Cable or fibre damage</span></td><td><span class="dt-cell">Road works cut four MTN fibre routes and a power failure hit a fifth, all within 90 minutes, leaving no spare route.</span></td><td><span class="dt-cell">Over three hours on the slowest route reported</span></td><td><span class="dt-cell">Not ordered</span></td></tr>
+<tr><td><span class="dt-cell">Cape Verde</span></td><td><span class="dt-cell">2026-11-10</span></td><td><span class="dt-cell">Fogo, Brava, Santo Antão, São Vicente, Sal and Boa Vista</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Equipment failure or fire</span></td><td><span class="dt-cell">A fire at CV Telecom's Mindelo station cut service to several islands. Fogo, Brava, Sal and Boa Vista were back the next day, while other services were still being repaired.</span></td><td><span class="dt-cell">Less than a day on Fogo, Brava, Sal and Boa Vista</span></td><td><span class="dt-cell">Not ordered</span></td></tr>
+<tr><td><span class="dt-cell">Congo</span></td><td><span class="dt-cell">2026-10-27</span></td><td><span class="dt-cell">All or part of the country</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Power or fuel</span></td><td><span class="dt-cell">A diesel shortage left mobile masts without generator fuel. Grid power averaged nine hours a day and batteries covered six more.</span></td><td><span class="dt-cell">Several days by 27 October</span></td><td><span class="dt-cell">Not ordered</span></td></tr>
+<tr><td><span class="dt-cell">Ghana</span></td><td><span class="dt-cell">2026-10-03</span></td><td><span class="dt-cell">Central Region and the Kasoa–Weija area, Telecel customers</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Cable or fibre damage</span></td><td><span class="dt-cell">Road construction cut Telecel's fibre between Accra and Winneba and between Winneba and Cape Coast.</span></td><td><span class="dt-cell">Not stated</span></td><td><span class="dt-cell">Not ordered</span></td></tr>
+<tr><td><span class="dt-cell">DR Congo</span></td><td><span class="dt-cell">2026-10</span></td><td><span class="dt-cell">Aba, Haut-Uélé, Vodacom customers</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Not established</span></td><td><span class="dt-cell">The Vodacom network, the only one in the trading centre of Aba, went down in early October and was still off three weeks later.</span></td><td><span class="dt-cell">Three weeks by 26 October</span></td><td><span class="dt-cell">Disputed or not known</span></td></tr>
+<tr><td><span class="dt-cell">Ethiopia</span></td><td><span class="dt-cell">2026-09-26</span></td><td><span class="dt-cell">Tigray</span></td><td><span class="dt-cell">Shutdown</span></td><td><span class="dt-cell">Conflict</span></td><td><span class="dt-cell">Phone and internet services were cut after fighting resumed between Tigrayan and federal forces. Ethio Telecom was completely down; Safaricom reportedly worked in part.</span></td><td><span class="dt-cell">Not stated</span></td><td><span class="dt-cell">Disputed or not known</span></td></tr>
+<tr><td><span class="dt-cell">Ghana</span></td><td><span class="dt-cell">2026-09-26</span></td><td><span class="dt-cell">Five northern regions and parts of Oti</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Cable or fibre damage</span></td><td><span class="dt-cell">Three fibre routes run by MTN, Telecel and the state IT agency were cut at around the same time.</span></td><td><span class="dt-cell">Not stated</span></td><td><span class="dt-cell">Not ordered</span></td></tr>
+<tr><td><span class="dt-cell">Nigeria</span></td><td><span class="dt-cell">2026-09-14</span></td><td><span class="dt-cell">Kaduna, Kano, Kebbi and Sokoto states</span></td><td><span class="dt-cell">Platforms cut off</span></td><td><span class="dt-cell">Not established</span></td><td><span class="dt-cell">TikTok stopped working normally on mobile data in northern states while other apps worked. Civil society groups could not establish whether it was a fault or a restriction.</span></td><td><span class="dt-cell">More than five weeks by 21 October</span></td><td><span class="dt-cell">Disputed or not known</span></td></tr>
+<tr><td><span class="dt-cell">Morocco</span></td><td><span class="dt-cell">2026-09-03</span></td><td><span class="dt-cell">Parts of Marrakech, Inwi fibre customers</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Not established</span></td><td><span class="dt-cell">Inwi's fibre internet failed in several neighbourhoods in the night of 3 to 4 September and was still off when reported on 13 September.</span></td><td><span class="dt-cell">More than ten days by 13 September</span></td><td><span class="dt-cell">Disputed or not known</span></td></tr>
+<tr><td><span class="dt-cell">Equatorial Guinea</span></td><td><span class="dt-cell">2026-09-02</span></td><td><span class="dt-cell">Nationwide</span></td><td><span class="dt-cell">Platforms cut off</span></td><td><span class="dt-cell">Online content</span></td><td><span class="dt-cell">Facebook and TikTok were blocked and internet speeds cut after a viral video accused the vice-president of corruption. Direct access returned on 30 November.</span></td><td><span class="dt-cell">Nearly three months</span></td><td><span class="dt-cell">Government, reported</span></td></tr>
+<tr><td><span class="dt-cell">Sudan</span></td><td><span class="dt-cell">2026-08-26</span></td><td><span class="dt-cell">En Nahud, West Kordofan</span></td><td><span class="dt-cell">Shutdown</span></td><td><span class="dt-cell">Conflict</span></td><td><span class="dt-cell">The Rapid Support Forces ordered Starlink services in the town shut off indefinitely, together with all public markets.</span></td><td><span class="dt-cell">Not stated</span></td><td><span class="dt-cell">Armed group</span></td></tr>
+<tr><td><span class="dt-cell">Gabon</span></td><td><span class="dt-cell">2026-08-24</span></td><td><span class="dt-cell">Ogooué-Ivindo, Woleu-Ntem, Ogooué-Lolo and Haut-Ogooué provinces</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Cable or fibre damage</span></td><td><span class="dt-cell">The national fibre cable was cut in several places near Lopé on the morning of 24 August. The operator, Axione Gabon, described the cuts as suspicious.</span></td><td><span class="dt-cell">Not stated</span></td><td><span class="dt-cell">Not ordered</span></td></tr>
+<tr><td><span class="dt-cell">Guinea</span></td><td><span class="dt-cell">2026-08-07</span></td><td><span class="dt-cell">Nationwide</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Not established</span></td><td><span class="dt-cell">Mobile and fixed internet went down completely from 4pm to 6pm, during the wider block on social media. No cause was given.</span></td><td><span class="dt-cell">Two hours</span></td><td><span class="dt-cell">Disputed or not known</span></td></tr>
+<tr><td><span class="dt-cell">Central African Republic</span></td><td><span class="dt-cell">2026-08</span></td><td><span class="dt-cell">Nationwide</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Cable or fibre damage</span></td><td><span class="dt-cell">A fibre cut in Cameroon, the country's main route to submarine cables, disrupted internet service in the last week of August.</span></td><td><span class="dt-cell">Not stated</span></td><td><span class="dt-cell">Not ordered</span></td></tr>
+<tr><td><span class="dt-cell">Angola</span></td><td><span class="dt-cell">2026-07-28</span></td><td><span class="dt-cell">Nationwide, Unitel customers</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Cyberattack</span></td><td><span class="dt-cell">A cyberattack took down the mobile network of Unitel, Angola's largest operator. Voice and data began returning on 29 July and core services were fully restored on 5 August.</span></td><td><span class="dt-cell">Eight days</span></td><td><span class="dt-cell">Not ordered</span></td></tr>
+<tr><td><span class="dt-cell">Guinea</span></td><td><span class="dt-cell">2026-07-27</span></td><td><span class="dt-cell">Nationwide</span></td><td><span class="dt-cell">Platforms cut off</span></td><td><span class="dt-cell">Not established</span></td><td><span class="dt-cell">Facebook, TikTok and YouTube could not be reached without a VPN. Tests by the bloggers' association, ABLOGUI, across the country found a targeted block.</span></td><td><span class="dt-cell">About 20 days</span></td><td><span class="dt-cell">Government, reported</span></td></tr>
+<tr><td><span class="dt-cell">DR Congo</span></td><td><span class="dt-cell">2026-07-03</span></td><td><span class="dt-cell">Fizi territory and the city of Baraka, South Kivu</span></td><td><span class="dt-cell">Shutdown</span></td><td><span class="dt-cell">Conflict</span></td><td><span class="dt-cell">Phone and internet networks were cut as fighting intensified with the Twirwaneho rebels. In early November they were still unstable, despite brief attempts at partial restoration.</span></td><td><span class="dt-cell">Four months by 3 November</span></td><td><span class="dt-cell">Government, reported</span></td></tr>
+<tr><td><span class="dt-cell">Central African Republic</span></td><td><span class="dt-cell">2026-07</span></td><td><span class="dt-cell">Batangafo, Orange customers</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Not established</span></td><td><span class="dt-cell">The Orange network went down in the town of Batangafo, in Ouham-Fafa prefecture, and was still off nearly a month later.</span></td><td><span class="dt-cell">Nearly a month by 28 July</span></td><td><span class="dt-cell">Disputed or not known</span></td></tr>
+<tr><td><span class="dt-cell">DR Congo</span></td><td><span class="dt-cell">2026-07</span></td><td><span class="dt-cell">Kayuyu, Maniema, Vodacom customers</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Not established</span></td><td><span class="dt-cell">Residents reported in mid-August that the Vodacom network had been missing for a month.</span></td><td><span class="dt-cell">A month</span></td><td><span class="dt-cell">Disputed or not known</span></td></tr>
+<tr><td><span class="dt-cell">Uganda</span></td><td><span class="dt-cell">2026-07</span></td><td><span class="dt-cell">MTN customers</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Power or fuel</span></td><td><span class="dt-cell">A power surge at an MTN data centre disrupted the network in July.</span></td><td><span class="dt-cell">Not stated</span></td><td><span class="dt-cell">Not ordered</span></td></tr>
+<tr><td><span class="dt-cell">Gambia</span></td><td><span class="dt-cell">2026-06-04</span></td><td><span class="dt-cell">Nationwide</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Power or fuel</span></td><td><span class="dt-cell">Internet service failed across the country in the early hours. A source told The Point that the ACE submarine cable station had run out of power after weeks of electricity cuts.</span></td><td><span class="dt-cell">Not stated</span></td><td><span class="dt-cell">Not ordered</span></td></tr>
+<tr><td><span class="dt-cell">Tunisia</span></td><td><span class="dt-cell">2026-06-03</span></td><td><span class="dt-cell">Several regions</span></td><td><span class="dt-cell">Platforms cut off</span></td><td><span class="dt-cell">Exams</span></td><td><span class="dt-cell">WhatsApp and Messenger were disrupted on mobile networks during both rounds of the baccalaureate exams, while authorities jammed signals around exam centres.</span></td><td><span class="dt-cell">Exam days, 3 to 10 June and 29 June to 2 July</span></td><td><span class="dt-cell">Government, reported</span></td></tr>
+<tr><td><span class="dt-cell">Gabon</span></td><td><span class="dt-cell">2026-05-27</span></td><td><span class="dt-cell">Nationwide</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Cable or fibre damage</span></td><td><span class="dt-cell">A fault on the land section of the ACE submarine cable system degraded internet service from the night of 27 to 28 May. Full service returned on 4 June.</span></td><td><span class="dt-cell">About a week</span></td><td><span class="dt-cell">Not ordered</span></td></tr>
+<tr><td><span class="dt-cell">Libya</span></td><td><span class="dt-cell">2026-05-27</span></td><td><span class="dt-cell">Ghat and Tahala</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Cable or fibre damage</span></td><td><span class="dt-cell">Floods after heavy rain cut the fibre cable between Ghat and Tahala, in the south-west. By 30 May most mobile sites were running on a satellite backup.</span></td><td><span class="dt-cell">At least three days</span></td><td><span class="dt-cell">Not ordered</span></td></tr>
+<tr><td><span class="dt-cell">Sudan</span></td><td><span class="dt-cell">2026-04-13</span></td><td><span class="dt-cell">Nationwide</span></td><td><span class="dt-cell">Shutdown</span></td><td><span class="dt-cell">Exams</span></td><td><span class="dt-cell">The government ordered ten internet cuts during secondary school exams, each from 1:45pm to 5:15pm. MTN Sudan told its customers in advance.</span></td><td><span class="dt-cell">Three and a half hours a day, ten times</span></td><td><span class="dt-cell">Government, reported</span></td></tr>
+<tr><td><span class="dt-cell">Congo</span></td><td><span class="dt-cell">2026-03-15</span></td><td><span class="dt-cell">Nationwide</span></td><td><span class="dt-cell">Shutdown</span></td><td><span class="dt-cell">Election</span></td><td><span class="dt-cell">Internet access failed across the country on the day of the presidential election. The monitoring group NetBlocks described it as an election-day shutdown.</span></td><td><span class="dt-cell">Not stated</span></td><td><span class="dt-cell">Government, reported</span></td></tr>
+<tr><td><span class="dt-cell">Central African Republic</span></td><td><span class="dt-cell">2026-03-13</span></td><td><span class="dt-cell">Bangui–Boali and Carnot–Berbérati routes</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Cable or fibre damage</span></td><td><span class="dt-cell">The national fibre cable was dug up and burned between Bangui and Boali, and cut with machetes between Carnot and Berbérati.</span></td><td><span class="dt-cell">Not stated</span></td><td><span class="dt-cell">Not ordered</span></td></tr>
+<tr><td><span class="dt-cell">DR Congo</span></td><td><span class="dt-cell">2026-02-24</span></td><td><span class="dt-cell">Rubaya, North Kivu</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Conflict</span></td><td><span class="dt-cell">Bombardment during fighting between the army and the AFC/M23 rebels damaged the Vodacom, Orange and Airtel masts in this mining town.</span></td><td><span class="dt-cell">At least 24 hours</span></td><td><span class="dt-cell">Not ordered</span></td></tr>
+<tr><td><span class="dt-cell">Gabon</span></td><td><span class="dt-cell">2026-02-17</span></td><td><span class="dt-cell">Nationwide</span></td><td><span class="dt-cell">Platforms cut off</span></td><td><span class="dt-cell">Online content</span></td><td><span class="dt-cell">The media regulator, HAC, suspended social networks including Facebook, Instagram, TikTok and YouTube, citing national security and harmful content. It lifted the suspension on 24 October.</span></td><td><span class="dt-cell">Eight months</span></td><td><span class="dt-cell">Government, announced</span></td></tr>
+<tr><td><span class="dt-cell">DR Congo</span></td><td><span class="dt-cell">2026-01-19</span></td><td><span class="dt-cell">Rutshuru and Masisi territories, North Kivu</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Not established</span></td><td><span class="dt-cell">The Airtel and Orange networks went off in several towns held by the AFC/M23 rebels. Signal returned in the night of 16 to 17 February. No source held gives the cause.</span></td><td><span class="dt-cell">Four weeks</span></td><td><span class="dt-cell">Disputed or not known</span></td></tr>
+<tr><td><span class="dt-cell">Uganda</span></td><td><span class="dt-cell">2026-01-18</span></td><td><span class="dt-cell">Nationwide</span></td><td><span class="dt-cell">Platforms cut off</span></td><td><span class="dt-cell">Election</span></td><td><span class="dt-cell">When general internet access returned after the election, social media and messaging apps stayed blocked. The regulator, UCC, lifted the restrictions on 26 January.</span></td><td><span class="dt-cell">Eight days</span></td><td><span class="dt-cell">Government, announced</span></td></tr>
+<tr><td><span class="dt-cell">DR Congo</span></td><td><span class="dt-cell">2026-01-16</span></td><td><span class="dt-cell">Nationwide</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Cable or fibre damage</span></td><td><span class="dt-cell">A failure on the WACS submarine cable, one of two serving the country, disrupted internet access in January.</span></td><td><span class="dt-cell">Not stated</span></td><td><span class="dt-cell">Not ordered</span></td></tr>
+<tr><td><span class="dt-cell">Uganda</span></td><td><span class="dt-cell">2026-01-13</span></td><td><span class="dt-cell">Nationwide</span></td><td><span class="dt-cell">Shutdown</span></td><td><span class="dt-cell">Election</span></td><td><span class="dt-cell">The regulator, UCC, ordered operators to suspend public internet access from 6pm, two days before the general election. Hospitals, banks and government systems were exempt.</span></td><td><span class="dt-cell">Just over four days</span></td><td><span class="dt-cell">Government, announced</span></td></tr>
+<tr><td><span class="dt-cell">Congo</span></td><td><span class="dt-cell">2026-01-02</span></td><td><span class="dt-cell">Nationwide</span></td><td><span class="dt-cell">Outage</span></td><td><span class="dt-cell">Cable or fibre damage</span></td><td><span class="dt-cell">The WACS submarine cable, then the country's main international link, broke about 70 km off Pointe-Noire. Repairs finished on 12 February.</span></td><td><span class="dt-cell">Six weeks</span></td><td><span class="dt-cell">Not ordered</span></td></tr>
+</tbody></table></div>
+    </div>
+
+    <div class="colophon">
+      <strong>About this table</strong>
+      <dl>
+        <dt>Built</dt><dd class="mono">2026-12-17</dd>
+        <dt>Edition</dt><dd class="mono">2026-12-17</dd>
+        <dt>This file</dt><dd><a href="internet-shutdowns-2026-12-17.csv">internet-shutdowns-2026-12-17.csv</a> &mdash; a dated edition, kept as published and never revised</dd>
+        <dt>Fields</dt><dd><a href="../../metadata/internet-shutdowns-metadata.csv">What each column means</a> and its allowed values &mdash; also as <a href="../../metadata/internet-shutdowns-metadata.csv">internet-shutdowns-metadata.csv</a></dd>
+        <dt>Changes</dt><dd>Every addition and correction is logged, with its sources. The latest are below; all of them are in <a href="internet-shutdowns-changes.csv">internet-shutdowns-changes.csv</a></dd>
+        <dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></dd>
+      </dl>
+    </div>
+
+    <h2 class="section-heading" id="changes">Recent changes</h2>
+    <p class="table-note">The latest 1 of 1 change. <a class="btn btn--sm" href="internet-shutdowns-changes.csv" download>&darr; All changes (CSV)</a></p>
+
+    <div class="table-scroll"><table class="data-table">
+      <thead><tr><th>Date</th><th>Where</th><th>Change</th><th>What changed</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">2026-12-17</td><td>All records</td><td>Imported</td><td>First version, with 38 incidents.</td></tr>
+      </tbody>
+    </table></div>
+
+  </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__copy"><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> 2026 Data Landscapers Ltd &nbsp;·&nbsp; Registered in the UK · Co. No. 16040544</p>
+    </div>
+  </footer>
+
+</div>
+<script src="../../assets/js/report-head.js?v=0441905f"></script>
+<script src="../../assets/js/datatable.js?v=3bb4a6e8"></script>
+<script>
+/* The table is drawn after load and is tens of thousands of pixels tall, so a jump to an anchor
+   below it (#changes) lands before the table exists and is then pushed off screen. Re-seat the
+   anchor as the table grows, until the reader scrolls for themselves or five seconds pass. */
+(function () {
+  var t = document.querySelector('.dl-datatable');
+  if (!t || !window.ResizeObserver) return;
+  var ro = new ResizeObserver(function () {
+    var h = location.hash && document.getElementById(location.hash.slice(1));
+    if (h && (t.compareDocumentPosition(h) & Node.DOCUMENT_POSITION_FOLLOWING)) h.scrollIntoView();
+  });
+  ro.observe(t);
+  function stop() { ro.disconnect(); }
+  ['wheel', 'touchstart', 'keydown'].forEach(function (e) { addEventListener(e, stop, { once: true, passive: true }); });
+  addEventListener('hashchange', function () { var h = document.getElementById(location.hash.slice(1)); if (h) h.scrollIntoView(); });
+  setTimeout(stop, 5000);
+})();
+</script>
+</body>
+</html>

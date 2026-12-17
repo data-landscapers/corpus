@@ -1,0 +1,23 @@
+﻿column,v2_name,label,type,values,derived,definition,guidance
+incident_id,,ID,id,ISO3-NNN,,Permanent identifier.,Country code and the next free number. Never reissued.
+country,,ISO3,code,ISO3 from lookups/countries.csv,,Country where service was lost.,One row per country where a source establishes separate loss.
+country_name,,Country,text,,from country,Country name.,From lookups/countries.csv.
+place,,Where,text,,,The area or network affected.,Nationwide if national. Name the operator where only its customers were hit.
+extent,,Extent,category,National; Several regions; Local; Not stated,,How much of the country was affected.,Local is one region or smaller. One operator's national network is National.
+date,,Start,date,YYYY-MM-DD or YYYY-MM,,"When service was lost, or the nearest known date.",Month only where no source gives a day.
+date_basis,,Start date is,category,Known; Approximate; Date reported,,How firm the start date is.,Approximate: worked out from a source such as 'three weeks ago'. Date reported: no source says when it began.
+end_date,,End,date,YYYY-MM-DD,,When service returned. Blank if no source held says.,The last day of a run of cuts.
+status,,Status,category,Ended; Ongoing; End not reported,,"Whether service has returned, on the latest source held.",Ongoing: still off in a source at least a week after the start.
+duration,,Duration,text,,,How long it lasted.,As a source gives it or as the dates give it.
+incident_type,,Type,category,Shutdown; Platforms cut off; Outage,,What kind of loss.,"Shutdown: internet or phone service cut on purpose. Platforms cut off: named social media or messaging apps unreachable while the rest of the internet works, whether or not the cause is known. Outage: service failed, or no source shows it was deliberate."
+cause,,Cause or occasion,category,Election; Exams; Conflict; Online content; Cable or fibre damage; Power or fuel; Equipment failure or fire; Cyberattack; Not established,,"What caused it or, for a deliberate cut, what it coincided with.",The occasion is not a finding on motive.
+ordered_by,,Ordered by,category,"Government, announced; Government, reported; Armed group; Disputed or not known; Not ordered",,Who ordered it.,"Announced: a state body said so. Reported: a source says so and the state has not. Not ordered: an accident, attack or fault."
+services,,Services lost,list,Internet; Calls and SMS; Social media and messaging; Satellite internet; Mobile money,,What stopped working or was badly degraded.,Separate several with |.
+summary,,What happened,text,,,"Plain-English account, at most 40 words.",No jargon.
+confirmed_by,,Confirmed by,category,Government; Regulator; Operator; Network measurement; Press or civil society,,The strongest confirmation held.,"Strength: Regulator, Government, Operator, Network measurement, Press or civil society."
+effect,,Effect,text,,,"Who was affected and how, at most 40 words.",Give numbers only where a source does.
+response_type,,Official response,category,Court ruling; Regulatory action; Investigation; Public statement; None found,,"The furthest step by a government body, regulator or court.",An operator speaking for itself does not count.
+official_response,,What officials said or did,text,,,"What was said or done, by whom. If nothing, say None found.",None found means none in the records held.
+source_urls,,Sources,list,URLs,,Documents supporting the row.,Separate with |. Every claim in the row must rest on one.
+raw_slugs,,Catalogue records,list,slugs,from source_urls,Sources held in the catalogue.,
+last_updated,,Updated,date,YYYY-MM-DD,,When the row last changed.,

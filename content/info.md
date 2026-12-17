@@ -139,6 +139,15 @@ One row per facility, whether operational, under construction or planned. For ea
 Click a row to see the full record. Sort on any column, shift-click another to sort within it, filter with the dropdowns, and search across every field.
 
 
+## Internet shutdowns and outages
+
+One row per loss of internet or phone service in an African country that began in 2026: deliberate shutdowns, social media blocks, and outages from damaged cables, power cuts and faults. **This is a first version.** It rests only on the public sources CORPUS holds, so it is not a full count. Specialist trackers such as Access Now, the Internet Society's Pulse and IODA record more.
+
+Cuts that began before 2026 have no row, even if still in force. Examples are Tanzania's block on X and the blackout on Annobón in Equatorial Guinea. Blocks on single websites are left out too. "None found" does not prove that officials did nothing.
+
+Click a row to see the full record and its sources. Sort on any column, filter with the dropdowns, and search across every field.
+
+
 ## Institution hosting
 
 This dataset shows who hosts the public internet services of Africa's strategic institutions, and how much of that hosting is with US cloud companies. It covers the presidency, ministries, regulators, security services, the largest banks and the payment systems in 54 countries, one row per institution. Each row splits the institution's working addresses between US cloud (Amazon, Microsoft, Google, Oracle), US online services such as Microsoft 365, shields such as Cloudflare that hide the real host, government or the institution's own systems, African data centres, telecoms networks and other foreign hosts. **The shares add up to 100 and are as of the scan date.** The scan sees websites, mail and name servers only, not where databases, payroll or core banking systems run.
