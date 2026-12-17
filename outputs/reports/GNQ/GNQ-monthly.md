@@ -1,11 +1,11 @@
 ---
 title: Equatorial Guinea — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: GNQ
-ledger_rows: 21
+ledger_rows: 22
 not_held: 6
-record: 1c9607701230
+record: 6ccb3e1da538
 ---
 
 # News, Nov – Dec 2026
@@ -231,6 +231,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[S.E. Obiang Nguema Mbasogo preside el quinto Consejo de Ministros de 2026](https://www.guineaecuatorialpress.com/noticias/se_obiang_nguema_mbasogo_preside_el_quinto_consejo_de_ministros_de_2026)** — Oficina de Información y Prensa de Guinea Ecuatorial, 4 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Credit information bureau (Creditinfo Central Africa)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La sede del BEAC acoge la inauguración oficial de la Oficina de Información Crediticia de Guinea Ecuatorial](https://www.guineaecuatorialpress.com/noticias/la_sede_del_beac_acoge_la_inauguracion_oficial_de_la_oficina_de_informacion_crediticia_de_guinea_ecuatorial)** — Oficina de Informacion y Prensa de Guinea Ecuatorial, 16 December 2026
+
+Creditinfo Central Africa's credit information office opens in Equatorial Guinea under BEAC authorisation.
 
 </div>
 
