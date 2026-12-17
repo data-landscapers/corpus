@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: LBR
-ledger_rows: 47
+ledger_rows: 51
 not_held: 6
-record: 3281c4709bc8
+record: b48b1a21bc36
 ---
 
 # News, Nov – Dec 2026
@@ -416,6 +416,14 @@ The Central Bank of Liberia said on 2 December 2026 that its instant payment sys
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[CBL Moves to Integrate Commercial Banks Into PAY-NA-NA](https://www.thenewdawnliberia.com/cbl-moves-to-integrate-commercial-banks-into-pay-na-na/)** — The New Dawn, 16 December 2026
+
+Banks next to join PAY-NA-NA; 7.9 million transactions worth US$46 million so far.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -441,6 +449,34 @@ Liberia's Customs Commissioner says digital customs payments through the Nationa
 **[Nat’l Transit Authority to Introduce Cashless Payment](https://elbcnews.com/2026/12/08/natl-transit-authority-to-introduce-cashless-payment/)** — Liberia Broadcasting System, 8 December 2026
 
 Liberia's National Transit Authority announced cashless fares paid with transit cards linked to each registered user's personal information. It has begun recruiting vendors to sell the cards at bus stations and terminals.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Electronic Payment Switch</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[CBL Moves to Integrate Commercial Banks Into PAY-NA-NA](https://www.thenewdawnliberia.com/cbl-moves-to-integrate-commercial-banks-into-pay-na-na/)** — The New Dawn, 16 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Shared Core Banking System</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[CBL Moves to Integrate Commercial Banks Into PAY-NA-NA](https://www.thenewdawnliberia.com/cbl-moves-to-integrate-commercial-banks-into-pay-na-na/)** — The New Dawn, 16 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
@@ -679,6 +715,34 @@ Liberia's airport authority announced on 9 December 2026 that all arriving trave
 **[LMHRA Introduces New Regulatory Reforms To Boost Medicines And Health Products In Liberia](https://frontpageafricaonline.com/lmhra-introduces-new-regulatory-reforms-to-boost-medicines-and-health-products-in-liberia/)** — FrontPage Africa, 15 December 2026
 
 Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Commerce ministry ERP system and digital import permit declarations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia, The Gambia Explore Digital Reforms to Boost Revenue Mobilization, Trade](https://www.liberianobserver.com/business/liberia-the-gambia-explore-digital-reforms-to-boost-revenue-mobilization-trade/article_f20c645f-c199-4101-a667-d0988144523b.html)** — Liberian Observer, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
+
+Commerce ministry lists single window, permit digitisation and revenue-assurance plans.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Elections Commission website</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NEC Launches New Website to Strengthen Electoral Transparency and Public Trust](https://www.undp.org/liberia/press-releases/nec-launches-new-website-strengthen-electoral-transparency-and-public-trust)** — UNDP Liberia, 16 December 2026
+
+Elections commission replaces vulnerable website and takes over its upkeep.
 
 </div>
 
