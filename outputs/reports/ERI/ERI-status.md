@@ -1,12 +1,12 @@
 ---
 title: Eritrea: status report
-compiled: 2026-12-14
+compiled: 2026-12-17
 place: ERI
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-20
 intersections_read: 24
-sources_cited: 134
+sources_cited: 135
 sections_written: 39
 not_established: 3
 acquire_lines: 19
@@ -109,7 +109,7 @@ Eritrea's external development finance for digital and data systems is thin (Dec
 
 Eritrea was [still the only one of Africa's coastal states with no submarine cable landing in April 2026](https://russellsouthwood.substack.com/p/the-long-view-what-ict4d-did-for). By June 2024 it had [rebuffed approaches from submarine-cable firms seeking to use its waters](https://www.middleeasteye.net/news/cable-firms-eye-eritrea-yemen-houthi-attacks-threaten-internet-traffic), even at a price. [Houthi attacks had left cables in Yemeni waters unrepaired and new ones unlaid, and Eritrea's waters lie at a depth the industry regards as optimal](https://www.middleeasteye.net/news/cable-firms-eye-eritrea-yemen-houthi-attacks-threaten-internet-traffic). In June 2021 the World Bank found that [the regional submarine and festoon cable projects planned for the Horn of Africa, and the 2Africa cable, carry no commitment to serve the region as a whole](https://doi.org/10.1596/36458). [It named Asmara among the places left out](https://doi.org/10.1596/36458).
 
-There is [no active internet exchange point in the country](https://pulse.internetsociety.org/en/ixp-tracker/country/ER/) (2026). In 2021 [the ITU recorded no part of the population covered by a 4G network](https://www.itu.int/en/ITU-D/Statistics/Documents/DDD/ddd_ERI.pdf). The newest international bandwidth figure the ITU holds, [8 kbit/s per internet user](https://www.itu.int/en/ITU-D/Statistics/Documents/DDD/ddd_ERI.pdf), is from 2017, the last year Eritrea filed telecommunications data at all. In July 2026 Starlink had [no planned launch date for Eritrea, one of seven African states with no announced timeline](https://mybroadband.co.za/news/broadband/658586-starlink-launches-in-27th-african-country-before-south-africa.html).
+There is [no active internet exchange point in the country](https://pulse.internetsociety.org/en/ixp-tracker/country/ER/) (2026). In 2021 [the ITU recorded no part of the population covered by a 4G network](https://www.itu.int/en/ITU-D/Statistics/Documents/DDD/ddd_ERI.pdf). The newest international bandwidth figure the ITU holds, [8 kbit/s per internet user](https://www.itu.int/en/ITU-D/Statistics/Documents/DDD/ddd_ERI.pdf), is from 2017, the last year Eritrea filed telecommunications data at all. In July 2026 Starlink had [no planned launch date for Eritrea, one of seven African states with no announced timeline](https://mybroadband.co.za/news/broadband/658586-starlink-launches-in-27th-african-country-before-south-africa.html). [By late November 2026 Cloudflare measured Starlink carrying 43 per cent of Eritrea's human web traffic](https://blog.cloudflare.com/radar-2026-year-in-review/), a share of traffic and not of customers. No licence application or refusal has been found.
 
 The [internet and computers score reached 23.5 out of 100 in 2023, 40th of 54 African states and up 22.4 points over a decade](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-er.pdf). The [mobile communications score, at 32.6, ranks 51st of 54](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-er.pdf), from a 2014 base of zero. [DataReportal put internet users at 741,000 at the end of 2026, 20.0 per cent of the population](https://datareportal.com/reports/digital-2027-eritrea).
 
