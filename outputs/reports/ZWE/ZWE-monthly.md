@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: ZWE
-ledger_rows: 63
+ledger_rows: 65
 not_held: 5
-record: d3deb0c10049
+record: d2be4d9ddc0d
 ---
 
 # News, Nov – Dec 2026
@@ -95,6 +95,20 @@ Zimbabwe's Ministry of ICT, Postal and Courier Services and UNESCO held a master
 **[Zimbabwe moves to regulate AI as Cabinet approves National AI Charter](https://www.heraldonline.co.zw/zimbabwe-moves-to-regulate-ai-as-cabinet-approves-national-ai-charter/)** — The Herald (Zimbabwe), 3 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National digital regulatory committee</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[President Mnangagwa appoints inaugural National Digital Regulatory Committee, Zimpost, ZARNet boards](https://www.heraldonline.co.zw/president-mnangagwa-appoints-inaugural-national-digital-regulatory-committee-zimpost-zarnet-boards/)** — The Herald, 16 December 2026
+
+Tendai Masunda Zengeni chairs 12-member body; Zimpost and ZARNet get new boards.
 
 </div>
 
@@ -399,6 +413,20 @@ Summarised under [Domestic budget appropriations and expenditure](#domestic-budg
 **[The 2027 National Budget Statement — "Accelerating Economic Transformation and Building Resilience to Climate and Global Shocks" (Zimbabwe)](https://t3n9sm.c2.acecdn.net/wp-content/uploads/2026/11/2027-National-Budget.pdf)** — Ministry of Finance, Economic Development and Investment Promotion (Zimbabwe), 19 November 2026
 
 Finance Minister Mthuli Ncube presented Zimbabwe's 2027 National Budget to Parliament on 19 November 2026. It sets an expenditure ceiling of ZiG358.3 billion and allocates ZiG1.03 billion to the ICT ministry. It cuts customs duty on cellular phones from 25% to zero and provides for ZIMRA's e-TRACE system for the digital services withholding tax.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Security Operations Centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybersecurity now national security priority](https://www.heraldonline.co.zw/cybersecurity-now-national-security-priority/)** — The Herald, 15 December 2026
+
+Mobile money fraud put above US$30m a year; cyber strategy 2026-2030 awaiting Cabinet approval.
 
 </div>
 
