@@ -23,10 +23,10 @@ The African Union's Continental AI Strategy, adopted in 2024, asks member states
 | 5 Mature | 0 |
 | 4 Operating | 0 |
 | 3 Established | 8 |
-| 2 Nascent | 14 |
+| 2 Nascent | 15 |
 | 1 Absent | 23 |
 | Unplaced | 0 |
-| No evidence | 9 |
+| No evidence | 8 |
 
 ## Countries
 
@@ -173,6 +173,13 @@ The Council of Ministers approved a draft data and AI bill in November 2026; no 
 A draft data protection law including AI use was before a committee in February 2026; no rule on AI is known in force.
 
 - Organic law proposal 095/2025 on personal data protection, 132 articles in 6 chapters and including regulation of AI use, was heard before the Assembly's Rights and Freedoms Committee on 17 February 2026 ([source, 2026-02-17](https://www.tunisienumerique.com/protection-des-donnees-en-tunisie-vers-une-reforme-majeure-face-aux-defis-numeriques/)).
+
+### Zambia: 2 Nascent
+
+Cabinet approved in principle a bill to replace the Data Protection Act and cover AI; no AI-specific law is in force.
+
+- Zambia's cabinet approved in principle in April 2025 a bill to repeal and replace the Data Protection Act that would extend the regulatory framework to artificial intelligence, machine learning, data analytics and non-personal data, not yet law at the time of the November 2026 assessment, Ecofin Agency reports ([source, 2025-04](https://www.ecofinagency.com/news-digital/1612-61925-zambia-validates-ai-readiness-report-to-guide-next-national-strategy)).
+- An AI Regulation Map assessment of November 2026 found Zambia had no binding AI-specific legislation, AI-related activities being governed by broader laws including the Data Protection Act of 2021 and the Cyber Security Act of 2025 ([source, 2026-11](https://www.ecofinagency.com/news-digital/1612-61925-zambia-validates-ai-readiness-report-to-guide-next-national-strategy)).
 
 ### Benin: 1 Absent
 
@@ -360,12 +367,6 @@ Nothing found names a law or binding rule on AI, or a draft of one, or says ther
 Not established: Nothing found names a law or binding rule on AI, or a draft of one, or says there is none.
 
 ### Togo: No evidence
-
-Nothing found names a law or binding rule on AI, or a draft of one, or says there is none, so no stage is set.
-
-Not established: Nothing found names a law or binding rule on AI, or a draft of one, or says there is none.
-
-### Zambia: No evidence
 
 Nothing found names a law or binding rule on AI, or a draft of one, or says there is none, so no stage is set.
 
