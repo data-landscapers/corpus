@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: LBY
-ledger_rows: 41
+ledger_rows: 43
 not_held: 3
-record: cf9ed2d6f1e2
+record: 914caacc7c3e
 ---
 
 # News, Nov – Dec 2026
@@ -51,6 +51,20 @@ record: cf9ed2d6f1e2
 **[NESDB Partners with African Development Bank on Libya Business Reform](https://libyaherald.com/2026/12/national-economic-social-development-board-discusses-with-african-development-bank-business-environment-reform/)** — Libya Herald, 13 December 2026
 
 Libya's National Economic and Social Development Board said it has agreed to work with the African Development Bank on business-environment reform. The programme covers business procedures, government services, digital transformation and governance. No funding figure was given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecommunications and digital economy vision 2027-2030 (communications authority)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الباعور يستعرض رؤية مستقبل قطاع الاتصالات والاقتصاد الرقمي في ليبيا](https://lana.gov.ly/post.php?id=372294&lang=ar)** — Libyan News Agency (LANA), 15 December 2026
+
+Telecom regulator's 2027-2030 vision: four infrastructure and service layers, open access, digital sovereignty.
 
 </div>
 
@@ -396,6 +410,28 @@ Libya's Real Estate Registration Authority launched electronic archiving at its 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unified Economic Number</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Libya Issues 831 Economic Registration Numbers via Dawlati Platform](https://libyaherald.com/2026/12/new-dawlati-e-government-site-issues-831-economic-registration-numbers-in-24-hrs-replacing-13-documents/)** — Libya Herald, 16 December 2026
+
+831 economic registration numbers issued via Dawlati in 24 hours, replacing 13 documents per transaction.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[منصة دولتي تسجل أكثر من 302 ألف خدمة واستعلام خلال أول 48 ساعة من إطلاقها التجريبي](https://ar.libyaobserver.ly/article/39868)** — Libya Observer, 16 December 2026
+
+Dawlati's first 48 hours: 130,968 accounts, 200,178 civil certificates, 1,428 temporary economic numbers.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -535,6 +571,22 @@ The education ministry of Libya's Government of National Unity launched a pilot 
 **[الدبيبة يعلن إطلاق النسخة التجريبية لمنصة «دولتي» للخدمات الحكومية الإلكترونية](https://alsabaah.ly/%D8%A7%D9%84%D8%AF%D8%A8%D9%8A%D8%A8%D8%A9%D9%84/)** — Al Sabah, 14 December 2026
 
 Libya's Government of National Unity launched a trial version of Dawlati, an online government services platform, in December 2026. It offers civil status certificates, grant services for wives and children, and the economic number.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ما تجارب المستخدمين لمنصة «دولتي» للخدمات الحكومية؟](https://alwasat.ly/news/488788)** — Al Wasat, 16 December 2026
+
+Dawlati users complain printed certificates still need civil-registry stamps and databases are not linked.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[منصة دولتي تسجل أكثر من 302 ألف خدمة واستعلام خلال أول 48 ساعة من إطلاقها التجريبي](https://ar.libyaobserver.ly/article/39868)** — Libya Observer, 16 December 2026
+
+Summarised under [Registries](#registries).
 
 </div>
 
