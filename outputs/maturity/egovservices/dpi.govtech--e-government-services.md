@@ -303,11 +303,13 @@ Several agencies took applications or payments online in 2025 and 2026; no sourc
 
 ### Libya: 2 Nascent
 
-A trial of the Dawlati services platform began in 2026; ten or more services online are not on record.
+The Dawlati services platform launched in December 2026 with four first services and published use; ten or more services online are not on record.
 
-- The Government of National Unity launched a trial version of the Dawlati platform, which its communication minister says offers birth and family status certificates, wife and children grant services and the economic number ([source, 2026-12-14](https://alsabaah.ly/%D8%A7%D9%84%D8%AF%D8%A8%D9%8A%D8%A8%D8%A9%D9%84/)).
-- Al Wasat reports the interior ministry of the Government of National Unity announced on 3 March 2024 the launch of a package of government e-services, including the start of an e-government portal project, with the Hawiyati portal still to be launched ([source, 2024-03-03](https://alwasat.ly/news/libya/431469)).
-- Libya's Passports, Nationality and Foreigners Affairs Authority says its e-visa unit received 773 applications in 23-29 October 2026, of which 610 were approved ([source, 2026-10-29](https://lana.gov.ly/post.php?id=368841&lang=ar)).
+- LANA reports that Prime Minister Dbeibah launched the Dawlati government services platform on 14 December 2026, giving citizens access to several institutions' services through one unified electronic account, with a first phase of civil status, economic number, spouse-and-children grant inquiry and the Ifa card, to expand gradually ([source, 2026-12-14](https://lana.gov.ly/post.php?id=372215&lang=ar)).
+- Libya's state minister for communication, chairing the e-government projects committee, reviewed the Dawlati platform after its trial launch, which logged more than 302,000 services and inquiries in its first 48 hours (civil certificates, child grant and Eifa card inquiries, temporary economic numbers) ([source, 2026-12-16](https://ar.libyaobserver.ly/article/39868)).
+- The government reported 130,968 activated accounts, 200,178 civil certificates issued, 100,371 inquiries and 1,428 temporary economic numbers through Dawlati in its first 48 hours, over 302,000 services and inquiries in all ([source, 2026-12-16](https://ar.libyaobserver.ly/article/39868)).
+- The Libya Herald reports the Dawlati e-government platform was launched by the Tripoli prime minister on 14 December 2026 and issued about 98,000 civil certificates electronically in 24 hours ([source, 2026-12-14](https://libyaherald.com/2026/12/new-dawlati-e-government-site-issues-98000-e-civil-certificates-to-51000-citizens-part-of-digital-transformation)).
+- Libya Herald reports that the Dawlati one-stop e-government services portal was launched on 14 December 2026 and the Ministry of Economy and Trade issued 831 unified Economic Registration Numbers through it in the first 24 hours ([source, 2026-12-14](https://libyaherald.com/2026/12/new-dawlati-e-government-site-issues-831-economic-registration-numbers-in-24-hrs-replacing-13-documents/)).
 
 ### Madagascar: 2 Nascent
 

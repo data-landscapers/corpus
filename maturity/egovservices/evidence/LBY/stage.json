@@ -6,13 +6,13 @@
       "stage": "2",
       "services": "underway",
       "gateway": "",
-      "usage": "",
+      "usage": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBY-006;LBY-001;LBY-002",
-      "gaps": "No source found since October 2023 says ten or more government services can be completed online. No source found says one national portal carries several ministries' services with one sign-in. No source found gives users, applications or transactions through a national portal.",
-      "note": "A trial of the Dawlati platform began in December 2026 with a handful of services (LBY-006), a yes to question 1. No count of ten or more services is found and a trial is no single gateway, so it stops at 2.",
-      "as_at": "2026-12-16"
+      "stage_sources": "LBY-013;LBY-009;LBY-010;LBY-011;LBY-014",
+      "gaps": "No source says ten or more distinct services can be completed online: the first phase names four (civil status, economic number, grant inquiry, Ifa card). A single account across institutions is announced for a platform in its first days, with no count of ministries in service.",
+      "note": "Dawlati was launched on 14 December 2026 with a first phase of four services, and its use is published: 302,000 services and inquiries in 48 hours (LBY-009, LBY-010). Ten or more services and a single gateway in service are not shown, so it stops at 2.",
+      "as_at": "2026-12-17"
     }
   ]
 }
