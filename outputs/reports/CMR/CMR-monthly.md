@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: CMR
-ledger_rows: 54
+ledger_rows: 56
 not_held: 4
-record: 037dfaa0b978
+record: 0a36dd20337b
 ---
 
 # News, Nov – Dec 2026
@@ -281,6 +281,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Priorities Will Focus On Reducing Social Inequalities, Accelerating Major Projects (Government's Economic, Financial, Social and Cultural Programme for 2027)](https://www.cameroon-tribune.cm/article.html/83289/en.html/priorities-will-focus-on-reducing-social-inequalities-accelerating-major-projects)** — Cameroon Tribune, 7 December 2026
 
 Cameroon's Prime Minister presented the government's 2027 programme to the National Assembly on 3 December 2026. Reviewing 2026, he said the Unified Social Registry had reached 181 councils. He also cited an August 2026 order on the electronic management of public contracts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital submission of accounting records by large taxpayers (2027 finance law)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroon Needs 13.6% More Tax Revenue in 2027, but New Measures Cover Less Than 5% of the Increase](https://www.businessincameroon.com/public-management/1512-17393-cameroon-needs-13-6-more-tax-revenue-in-2027-but-new-measures-cover-less-than-5-of-the-increase)** — Business in Cameroon, 15 December 2026
+
+DGI needs CFA431.4bn more in 2027; plans IT links to banks, mobile money and utilities and an account registry.
 
 </div>
 
@@ -1065,6 +1079,20 @@ The Littoral regional centre of Cameroon's public procurement regulator began tr
 **[Cameroon to Connect Three Public Procurement Platforms in 2027](https://www.businessincameroon.com/public-management/0812-17354-cameroon-to-connect-three-public-procurement-platforms-in-2027)** — Business in Cameroon, 8 December 2026
 
 Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Chartered accountants' QR-code document verification (myONECCA DF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Experts-comptables: La digitalisation contre la fraude](https://cameroon-tribune.cm/article.html/83561/en.html/details_2)** — Cameroon Tribune, 14 December 2026
+
+Cameroon's accountants order puts QR codes on accountants' documents so recipients can verify them.
 
 </div>
 
