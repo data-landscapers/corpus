@@ -1,11 +1,11 @@
 ---
 title: Eswatini — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: SWZ
-ledger_rows: 33
+ledger_rows: 34
 not_held: 3
-record: 3fa32caa57d2
+record: 9c97158fd2d0
 ---
 
 # News, Nov – Dec 2026
@@ -219,6 +219,20 @@ Eswatini launched the Digital Eswatini Project on 11 December 2026, financed by 
 **[E1.1BN TO BRING GOVT SERVICES CLOSER](https://eswatinipositivenews.online/e1-1bn-to-bring-govt-services-closer/)** — Eswatini Positive News, 12 December 2026
 
 Eswatini launched the World Bank-funded Digital Eswatini Project, worth E1.1 billion. It is to widen connectivity, put more public services online and train 200,000 people in digital skills. It also provides for cybersecurity and data protection.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E455 million loan to the posts and telecommunications corporation (EPTC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EPTC’s Big Transformation: Post Offices to Become One Stop Government Service Centres](https://swazibridge.com/article/index.php?iywtrre=d1Sj)** — The Bridge (Swazi Bridge), 15 December 2026
+
+MD plans one-stop service centres, DHL courier access and cloud; E455m loan is for pensions only.
 
 </div>
 
