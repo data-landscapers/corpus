@@ -1,6 +1,6 @@
 ---
 title: Djibouti: status report
-compiled: 2026-12-16
+compiled: 2026-12-17
 place: DJI
 region: XEA
 built_by: STATUS-INIT
@@ -67,7 +67,7 @@ Most of the digital strategy instruments sitting beneath Vision 2035 are at cons
 <!-- derived -->
 Djibouti hosted two regional digital-policy convenings on its own territory within three months, an IGAD cyber-resilience workshop at Arta in October 2025 and the African Union's 16th Private Sector Forum in December 2025.
 
-[The government's secretariat-general is to host the second African Forum of Official Journals in Djibouti on 16-17 December 2026](https://www.adi.dj/article/139127). [The forum is to sign a cooperation charter, adopt a Djibouti Declaration and set up a permanent secretariat](https://www.adi.dj/article/139127). [Its agenda includes common publication standards and interoperability between national gazette platforms](https://www.adi.dj/article/139127).
+[On 16 December 2026 the government's secretariat-general opened the second African Forum of Official Journals in Djibouti](https://www.adi.dj/article/139213). [Delegations were presented a draft cooperation charter, a Djibouti Declaration and a proposed permanent African secretariat](https://www.adi.dj/article/139213). [A 2027-2029 roadmap on common publication standards, interoperability of national platforms and a shared gazette database is to follow](https://www.adi.dj/article/139213).
 
 [In December 2026 IGAD ministers meeting in Djibouti adopted four regional instruments on spectrum, licensing, cybersecurity law and threat information-sharing](https://www.adi.dj/article/139181). [Each member state is to transpose them into national law under a 2027-2029 roadmap](https://www.adi.dj/article/139181). [Djibouti launched its national AfCFTA roadmap in December 2026, with digitising customs among its three priorities](https://adi.dj/article/139201).
 
