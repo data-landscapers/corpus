@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: DZA
-ledger_rows: 53
+ledger_rows: 54
 not_held: 6
-record: 12000c7157d8
+record: 9ad6979c7f29
 ---
 
 # News, Nov – Dec 2026
@@ -885,6 +885,20 @@ Summarised under [New investments](#new-investments).
 **[الجزائر تدعم 65 مشروعاً مبتكراً لتعزيز التكنولوجيا الزراعية والمقاولاتية الخضراء](https://www.elbilad.net/national/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA%D8%AF%D8%B9%D9%85-65-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7-%D9%85%D8%A8%D8%AA%D9%83%D8%B1%D8%A7-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1-147074)** — El Bilad, 14 December 2026
 
 Algeria signed grant agreements for 65 agritech projects, 40 at idea stage and 25 from labelled start-ups, as reported in December 2026. Germany and the European Union co-finance the programme, with coaching running to March 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Huawei OpenLab for local partners</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Huawei Algérie et le GAAN signent une convention de partenariat](https://algerie54.dz/huawei-algerie-et-le-gaan-signent-une-convention-de-partenariat)** — Algérie 54, 15 December 2026
+
+Huawei joins digital-actors grouping GAAN on skills transfer; an OpenLab for local partners announced.
 
 </div>
 
