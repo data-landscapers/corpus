@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: TCD
-ledger_rows: 32
+ledger_rows: 33
 not_held: 23
-record: 13f9df8e5e16
+record: bb7afd15f943
 ---
 
 # News, Nov – Dec 2026
@@ -412,6 +412,14 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : le ministère des Télécommunications équipe la DGCMP en matériel informatique](https://traceinfos.com/tchad-le-ministere-des-telecommunications-equipe-la-dgcmp-en-materiel-informatique/)** — TraceInfos, 15 December 2026
+
+DGCMP gets IT kit under PATN and says the e-procurement framework is final; system not yet operating.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -503,8 +511,26 @@ Chad's telecoms minister, Haliki Choua Mahamat, sought ITU support under its GEN
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#research-institutions">Research institutions</a>
 </nav>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Africa Foundation multimedia learning room at the Digital University of Chad</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Africa Foundation Supports Digital Learning Facility at Chad University](https://techafricanews.com/2026/12/16/airtel-africa-foundation-digital-learning-facility-chad-university/)** — Tech Africa News, 16 December 2026
+
+Foundation agreement for a multimedia learning room at the Digital University of Chad; no sum disclosed.
+
+</div>
+
+</div>
 
 ### Research institutions
 
