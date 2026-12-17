@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: BDI
 ledger_rows: 24
 not_held: 6
-record: e51813e22776
+record: 723e558b128a
 ---
 
 # News, Nov – Dec 2026
@@ -310,7 +310,7 @@ Summarised under [Technical Capacity](#technical-capacity).
 
 **[Burundi : 38 administrations locales dotées d’outils numériques](https://www.wearetech.africa/fr/fils/actualites/tech/burundi-38-administrations-locales-dotees-d-outils-numeriques)** — wearetech.africa, 16 December 2026
 
-38 local administrations get websites; context on portal and interoperability tenders and 2026 EGDI rank 169.
+Burundi's SETIC has given 38 local administrations websites. The item also gives context on tenders for a government portal and interoperability, and Burundi's 2026 e-government ranking of 169.
 
 </div>
 
@@ -334,7 +334,7 @@ Summarised under [Technical Capacity](#technical-capacity).
 
 **[PRÉSENTATION ET FORMATION SUR L'ADMINISTRATION DES SITES WEB ET ADRESSES PROFESSIONNELLES OFFICIELS DES PROVINCES ET COMMUNES](https://setic.gov.bi/actualites/vq5dsavcrgh3tglhq3gfv63t)** — SETIC Burundi, 14 December 2026
 
-Official websites and e-mail for 4 provinces and 34 communes; Gitega training 14-18 December 2026.
+Burundi's SETIC gave four provinces and 34 communes official websites and professional e-mail addresses on 14 December 2026. Staff training on managing them began in Gitega and runs to 18 December.
 
 </div>
 

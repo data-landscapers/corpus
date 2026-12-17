@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: ERI
 ledger_rows: 4
 not_held: 20
-record: dd85bffb46ae
+record: 55dbfedd6d66
 ---
 
 # News, Nov – Dec 2026
@@ -36,7 +36,7 @@ record: dd85bffb46ae
 
 **[A year in milliseconds: 2026 Radar Year in Review](https://blog.cloudflare.com/radar-2026-year-in-review/)** — Cloudflare Blog, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Starlink at 46% of Central African Republic traffic, 43% in Eritrea; Namibia's three operators level.
+Cloudflare's annual Radar review reports that Starlink carried 46% of traffic in the Central African Republic and 43% in Eritrea. It also finds Starlink among the five largest internet providers in 114 countries and territories. Bots made more requests than humans across 2026.
 
 </div>
 

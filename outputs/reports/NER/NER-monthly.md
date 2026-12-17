@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: NER
 ledger_rows: 25
 not_held: 1
-record: 0c473c70d061
+record: 61832995729f
 ---
 
 # News, Nov – Dec 2026
@@ -220,7 +220,7 @@ Chad provisionally accepted 559 km of Trans-Saharan fibre on 2 December 2026, op
 
 **[Trans-Saharan backbone: Chad takes another step towards regional interconnection](https://www.afdb.org/pt/noticias-e-eventos/rede-dorsal-transaariana-chade-passo-rumo-99391)** — African Development Bank Group, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
 
-Financier's account: 559 km, 8 transmission sites, 7 solar stations; final acceptance and concession still due.
+Chad took provisional technical delivery of 559 kilometres of optical fibre on its Trans-Saharan backbone project on 2 December 2026. The African Development Bank reported the ceremony, held at Ngouri, on 14 December 2026.
 
 </div>
 
@@ -328,7 +328,7 @@ Niger's Minister of Communication, Hamani Kargné, made his first official visit
 
 **[Niger : Sako simplifie les transferts d’argent entre la diaspora et l’Afrique](https://www.wearetech.africa/fr/fils/solutions/niger-sako-simplifie-les-transferts-d-argent-entre-la-diaspora-et-l-afrique)** — We Are Tech, 16 December 2026
 
-Niger's Sako app sends diaspora money into mobile wallets; 5,000-plus downloads, virtual card planned.
+Sako is a Nigerien fintech founded in 2025. Its app lets people abroad send money to mobile money and other payout channels in Niger, and it reports more than 5,000 downloads from the Play Store.
 
 </div>
 

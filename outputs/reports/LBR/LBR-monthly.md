@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: LBR
 ledger_rows: 51
 not_held: 6
-record: b48b1a21bc36
+record: d9aa23032455
 ---
 
 # News, Nov – Dec 2026
@@ -420,7 +420,7 @@ The Central Bank of Liberia said on 2 December 2026 that its instant payment sys
 
 **[CBL Moves to Integrate Commercial Banks Into PAY-NA-NA](https://www.thenewdawnliberia.com/cbl-moves-to-integrate-commercial-banks-into-pay-na-na/)** — The New Dawn, 16 December 2026
 
-Banks next to join PAY-NA-NA; 7.9 million transactions worth US$46 million so far.
+The Central Bank of Liberia is to sign an agreement bringing commercial banks into the PAY-NA-NA instant payment system. It says the system has processed about 7.9 million transactions worth US$46 million since launching in December 2025.
 
 </div>
 
@@ -728,7 +728,7 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 **[Liberia, The Gambia Explore Digital Reforms to Boost Revenue Mobilization, Trade](https://www.liberianobserver.com/business/liberia-the-gambia-explore-digital-reforms-to-boost-revenue-mobilization-trade/article_f20c645f-c199-4101-a667-d0988144523b.html)** — Liberian Observer, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
 
-Commerce ministry lists single window, permit digitisation and revenue-assurance plans.
+Liberia's Commerce Ministry said it is developing a National Single Window, an ERP system, digital import permit declarations and IMEI tracking of telecoms revenue. It spoke during a visit by a Gambia Revenue Authority delegation. The delegation shared its customs technology.
 
 </div>
 
@@ -742,7 +742,7 @@ Commerce ministry lists single window, permit digitisation and revenue-assurance
 
 **[NEC Launches New Website to Strengthen Electoral Transparency and Public Trust](https://www.undp.org/liberia/press-releases/nec-launches-new-website-strengthen-electoral-transparency-and-public-trust)** — UNDP Liberia, 16 December 2026
 
-Elections commission replaces vulnerable website and takes over its upkeep.
+Liberia's National Elections Commission launched a new website on 15 December 2026. It was built with UNDP support and funded by the EU, Irish Aid and Sweden. The site has cybersecurity and backup features. It replaces a vulnerable site, ahead of the 2029 elections.
 
 </div>
 

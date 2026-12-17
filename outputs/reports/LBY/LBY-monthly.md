@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: LBY
 ledger_rows: 43
 not_held: 3
-record: 914caacc7c3e
+record: 62a92fb50f36
 ---
 
 # News, Nov – Dec 2026
@@ -64,7 +64,7 @@ Libya's National Economic and Social Development Board said it has agreed to wor
 
 **[الباعور يستعرض رؤية مستقبل قطاع الاتصالات والاقتصاد الرقمي في ليبيا](https://lana.gov.ly/post.php?id=372294&lang=ar)** — Libyan News Agency (LANA), 15 December 2026
 
-Telecom regulator's 2027-2030 vision: four infrastructure and service layers, open access, digital sovereignty.
+Libya's telecom regulator set out a 2027-2030 vision for the sector at a summit in Tripoli on 15 December 2026. It covers telecom, digital and AI infrastructure and digital services, with cybersecurity and digital sovereignty as foundations.
 
 </div>
 
@@ -418,7 +418,7 @@ Libya's Real Estate Registration Authority launched electronic archiving at its 
 
 **[Libya Issues 831 Economic Registration Numbers via Dawlati Platform](https://libyaherald.com/2026/12/new-dawlati-e-government-site-issues-831-economic-registration-numbers-in-24-hrs-replacing-13-documents/)** — Libya Herald, 16 December 2026
 
-831 economic registration numbers issued via Dawlati in 24 hours, replacing 13 documents per transaction.
+Libya's Ministry of Economy and Trade issued 831 unified Economic Registration Numbers through the Dawlati platform in its first 24 hours. The ministry says the single number replaces 13 documents per transaction. Figures for the first 48 hours are in the companion item.
 
 </div>
 
@@ -426,7 +426,7 @@ Libya's Real Estate Registration Authority launched electronic archiving at its 
 
 **[منصة دولتي تسجل أكثر من 302 ألف خدمة واستعلام خلال أول 48 ساعة من إطلاقها التجريبي](https://ar.libyaobserver.ly/article/39868)** — Libya Observer, 16 December 2026
 
-Dawlati's first 48 hours: 130,968 accounts, 200,178 civil certificates, 1,428 temporary economic numbers.
+Libya's Dawlati portal recorded 130,968 activated accounts and 200,178 civil certificates in its first 48 hours, with more than 302,000 services and inquiries in all. Users complained that printed documents still need stamping at civil-registry offices.
 
 </div>
 
@@ -578,7 +578,7 @@ Libya's Government of National Unity launched a trial version of Dawlati, an onl
 
 **[ما تجارب المستخدمين لمنصة «دولتي» للخدمات الحكومية؟](https://alwasat.ly/news/488788)** — Al Wasat, 16 December 2026
 
-Dawlati users complain printed certificates still need civil-registry stamps and databases are not linked.
+Users of Libya's Dawlati government services platform are divided after its trial launch. Some welcome it; others complain that printed certificates still need civil-registry stamps and that databases are not linked. Launch figures are in the companion item.
 
 </div>
 

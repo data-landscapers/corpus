@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 9b41bcac885e
+record: ad52b41e553e
 ---
 
 # News, Nov – Dec 2026
@@ -233,6 +233,28 @@ Amini released Soma-1X Lite, an open-weight model with two billion parameters th
 **[Burkina Faso’s Sahal Tech Partners with Old Rock Group to Develop African Language AI](https://techafricanews.com/2026/11/06/burkina-fasos-sahal-tech-partners-with-old-rock-group-to-develop-african-language-ai/)** — Tech Africa News, 6 November 2026
 
 Sahal Tech Innovation Labs of Burkina Faso signed an agreement with Old Rock Group in Ouagadougou on 2 November 2026 to build the Sahal African Language Data Platform. It starts with datasets and AI for Mooré, Dioula, Fulfuldé and Bambara. Old Rock is to support project structuring, infrastructure and training.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AI language model</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : une approche frugale pour développer un modèle d’IA locale](https://www.wearetech.africa/fr/fils/actualites/tech/burkina-faso-une-approche-frugale-pour-developper-un-modele-d-ia-locale)** — wearetech.africa, 16 December 2026
+
+Burkina Faso announced on 14 December 2026 a task force of 40 experts. It is to build a national AI model by adapting open-weight models. The work sits under a national AI roadmap budgeted at CFA 30 billion. That is about US$51.1 million as converted on 16 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina: 40 experts mobilisés pour concevoir une intelligence artificielle nationale](https://www.wakatsera.com/burkina-40-experts-mobilises-pour-concevoir-une-intelligence-artificielle-nationale/)** — Wakat Séra, 16 December 2026
+
+A second account of Burkina Faso's AI task force says the 40 experts work in five teams on a national language model. The work is steered through the innovation and technology-watch secretariat.
 
 </div>
 
@@ -680,6 +702,28 @@ Ethiopia's Addis AI, founded in 2023, builds speech and text models for seven Af
 **[Ethiopia Pushes AI Innovation, Calls for Africa-Wide Technology Collaboration](https://www.ena.et/web/eng/w/eng_10085791)** — Ethiopian News Agency, 13 December 2026
 
 Ethiopia's Artificial Intelligence Institute said on 13 December 2026 that it is building datasets in five local languages. It also said the country is setting up a National Data Center.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNDP AI Landscape Assessment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia Artificial Intelligence Landscape Assessment](https://www.undp.org/ethiopia/publications/ethiopia-artificial-intelligence-landscape-assessment)** — UNDP Ethiopia, 15 December 2026
+
+A UNDP assessment, commissioned with the Ethiopian AI Institute, scores Ethiopia 2.7 out of 5 on AI readiness. It points to gaps in computing infrastructure, data access, AI talent and governance. UNDP Ethiopia published it on 15 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia Artificial Intelligence Landscape Assessment (AILA), full report](https://www.undp.org/sites/g/files/zskgke326/files/2026-12/ethiopia_artificial_intelligence_landscape_assessment_report_undp_dec_14_2026_0.pdf)** — United Nations Development Programme, 15 December 2026
+
+This is the full report of the UNDP assessment of Ethiopia's artificial intelligence landscape, commissioned by UNDP and dated 2026. Its summary is given under the shorter publication of the same assessment.
 
 </div>
 
@@ -1418,6 +1462,20 @@ Nigeria's courts are piloting AI transcription, and Akwa Ibom's judiciary is one
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Hausa AI evaluations under CultureSEEDS</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Helping AI understand people in their own languages and cultures](https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/)** — Google, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Google.org announced US$1 million for CultureSEEDS on 15 December 2026, a cohort of ten institutions building AI evaluations grounded in local languages and cultures. Members include Bayero University Kano for Hausa and IIT Madras Zanzibar for Swahili and Amharic. Work runs to mid-2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Huawei Qore AI assistant cloud for financial services</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1994,6 +2052,20 @@ Somalia, Uganda and Sierra Leone endorsed the COP31 presidency's voluntary pledg
 **[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNESCO AI Readiness Assessment (RAM 2.0)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia Validates AI Readiness Report to Guide Next National Strategy](https://www.ecofinagency.com/news-digital/1612-61925-zambia-validates-ai-readiness-report-to-guide-next-national-strategy)** — Ecofin Agency, 16 December 2026
+
+Zambia validated UNESCO's assessment of its AI readiness at a Lusaka workshop on 15 December 2026. It will inform the successor to the national AI strategy, which runs to 2026. The assessment covers 11 policy areas, and notes that there is no binding AI law yet.
 
 </div>
 

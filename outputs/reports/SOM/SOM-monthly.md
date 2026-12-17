@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: SOM
 ledger_rows: 30
 not_held: 1
-record: 40e81416a89d
+record: 36ff3d76c934
 ---
 
 # News, Nov – Dec 2026
@@ -64,7 +64,7 @@ Somaliland's ICT ministry has opened consultation on a draft digital innovation 
 
 **[Building Somalia’s Interconnected Payment Future](https://cbpn.currencyresearch.com/blog/2026/12/16/building-somalias-interconnected-payment-future)** — Central Bank Payments News, 16 December 2026
 
-Governor's account: mobile money not yet on the instant switch; US$13.37bn mobile money value in 2025.
+Somalia's central bank governor wrote in December 2026 that the bank is linking tax and customs systems to the national payment system. It is also working to bring mobile money into the instant payment switch.
 
 </div>
 
@@ -370,7 +370,7 @@ The fourth Somali Banking Association conference met in Mogadishu on 2 December 
 
 **[Opinion: Digital Receipts, Real Revenue: How E-Invoicing Is Transforming Indirect Tax Compliance in the Horn of Africa](https://www.horndiplomat.com/opinion-digital-receipts-real-revenue-how-e-invoicing-is-transforming-indirect-tax-compliance-in-the-horn-of-africa/)** — Horn Diplomat, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Opinion: e-invoicing tied to mobile money could widen the tax base in Somaliland, Kenya and Ethiopia.
+An opinion piece argues that e-invoicing and real-time reporting are changing indirect tax compliance in the Horn of Africa. It contrasts paper receipts and periodic audits with digital systems in cash-heavy retail markets. It is the author's view, not an official position.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Geospatial data — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: data.geospatial
 places: DZA; AGO; BEN; BDI; COD; EGY; ETH; KEN; LBR; LBY; MLI; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SSD; TGO; TUN
-record: 71240b622508
+record: 7b97f6c272f4
 ---
 
 # News, Nov – Dec 2026
@@ -90,6 +90,14 @@ Ahead of a 15 December 2026 event in Luanda, the telecommunications ministry sai
 **[Novas plataformas tecnológicas reforçam oportunidades na economia digital angolana](https://press.digi.ao/artigo/novas-plataformas-tecnologicas-reforcam-oportunidades-na-economia-digital-angolana/)** — DigiPress, 14 December 2026
 
 Angola's telecommunications ministry and its information society institute, INFOSI, set 15 December 2026 to launch Observa+ Comercial and Angola Cloud. The first is meant to let start-ups, universities and researchers build services on satellite data.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[GGPEN apresenta Observa+ Comercial e novas oportunidades de negócio para startups](https://pti.ao/ggpen-apresenta-observa-comercial-e-novas-oportunidades-de-negocio-para-startups/)** — PTI, 16 December 2026
+
+Angola's space programme office, GGPEN, launched Observa+ Comercial on 15 December 2026. It is a satellite-imagery and geospatial-analysis platform with a marketplace, developed with Airbus, GEOSAT and INFOSI. GGPEN also presented InfosiDrive and Ping on Angola Cloud, and over 130 ANGOSAT-2 kits for start-ups.
 
 </div>
 
@@ -392,6 +400,20 @@ Nigeria's space agency NASRDA said it would support ECOSAT-1, a planned ECOWAS E
 **[NiMet signs MoU with GeoSphere Austria to strengthen hydrometeorological cooperation in Africa](https://techreviewafrica.com/news/8754/nimet-signs-mou-with-geosphere-austria-to-strengthen-hydrometeorological-cooperation-in-africa)** — Tech Review Africa, 10 December 2026
 
 The Nigerian Meteorological Agency and GeoSphere Austria signed a cooperation memorandum in Vienna in December 2026. It covers early warning services, technical exchange and training.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">North East Development Commission GIS lab</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EOI - Nigeria - Expression of Interest to establish a GIS lab for NEDC - IBSDLEIP](https://www.afdb.org/fr/documents/eoi-nigeria-expression-interest-establish-gis-lab-99389)** — African Development Bank Group, 14 December 2026
+
+Nigeria's North East Development Commission is seeking consultants to establish a GIS laboratory under an AfDB-listed programme. The lab would help target and monitor projects in the North-East. The notice of 14 December 2026 states no amount.
 
 </div>
 

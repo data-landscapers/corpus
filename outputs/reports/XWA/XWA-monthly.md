@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: XWA
 ledger_rows: 49
 not_held: 1
-record: b6b08beaefe8
+record: 5b4421dbb642
 ---
 
 # News, Nov – Dec 2026
@@ -342,7 +342,7 @@ Algeria's minister reported on progress at the second ministerial meeting of the
 
 **[Orange multiplie par six la capacité de son réseau terrestre Djoliba pour renforcer la connectivité en Afrique de l'Ouest](https://newsroom.orange.com/orange-multiplie-par-six-la-capacite-de-son-reseau-terrestre-djoliba-pour-renforcer-la-connectivite-en-afrique-de-louest/?lang=fra)** — Orange, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a>
 
-Orange adds 2 Tbit/s to its Djoliba terrestrial fibre network; Guinea-Bissau, Sierra Leone and DRC due in 2027.
+Orange announced a sixfold increase in capacity on its Djoliba terrestrial fibre network, adding 2 Tbit/s to carry traffic when submarine cables fail. Extensions to Guinea-Bissau, Sierra Leone and the DRC are due in service in 2027.
 
 </div>
 
@@ -356,7 +356,7 @@ Orange adds 2 Tbit/s to its Djoliba terrestrial fibre network; Guinea-Bissau, Si
 
 **[UPU and WAPCO launch West Africa Integrated Air and Digital Logistics Corridor Project](https://www.techreviewafrica.com/news/8859/upu-and-wapco-launch-west-africa-integrated-air-and-digital-logistics-corridor-project)** — Tech Review Africa, 16 December 2026
 
-WAI-LOG launched in Abuja to cut postal transit times and join air and digital links across West Africa.
+The Universal Postal Union and the West African Postal Conference launched the West Africa Integrated Air and Digital Logistics Corridor, known as WAI-LOG. The launch took place at the conference's Council of Administration in Abuja.
 
 </div>
 

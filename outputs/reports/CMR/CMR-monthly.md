@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: CMR
 ledger_rows: 56
 not_held: 4
-record: 0a36dd20337b
+record: 9e2ada158695
 ---
 
 # News, Nov – Dec 2026
@@ -294,7 +294,7 @@ Cameroon's Prime Minister presented the government's 2027 programme to the Natio
 
 **[Cameroon Needs 13.6% More Tax Revenue in 2027, but New Measures Cover Less Than 5% of the Increase](https://www.businessincameroon.com/public-management/1512-17393-cameroon-needs-13-6-more-tax-revenue-in-2027-but-new-measures-cover-less-than-5-of-the-increase)** — Business in Cameroon, 15 December 2026
 
-DGI needs CFA431.4bn more in 2027; plans IT links to banks, mobile money and utilities and an account registry.
+Cameroon's tax directorate must collect CFA 431.4 billion more in 2027. That meets a CFA 3.6 trillion target, a rise of 13.6% on expected 2026 revenue. New measures would add a net CFA 20.3 billion. The directorate plans to link its systems to banks, mobile money operators and utilities.
 
 </div>
 
@@ -1092,7 +1092,7 @@ Summarised under [Data Exchange](#data-exchange).
 
 **[Experts-comptables: La digitalisation contre la fraude](https://cameroon-tribune.cm/article.html/83561/en.html/details_2)** — Cameroon Tribune, 14 December 2026
 
-Cameroon's accountants order puts QR codes on accountants' documents so recipients can verify them.
+Cameroon's order of chartered accountants presented a verification tool in Douala on 9 December 2026. Documents produced on its myONECCA DF platform carry a QR code that recipients can scan to check who issued them.
 
 </div>
 

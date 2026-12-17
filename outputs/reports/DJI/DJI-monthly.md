@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: DJI
 ledger_rows: 30
 not_held: 10
-record: f25df7ead96a
+record: 91251daa4f52
 ---
 
 # News, Nov – Dec 2026
@@ -74,7 +74,7 @@ Djibouti will host the second African Forum of Official Gazettes on 16 and 17 De
 
 **[2e édition du Forum africain des journaux officiels : Djibouti au cœur d’une révolution numérique du droit africain](https://www.lanation.dj/2e-edition-du-forum-africain-des-journaux-officiels-djibouti-au-coeur-dune-revolution-numerique-du-droit-africain/)** — La Nation, 16 December 2026
 
-Nine panels; draft charter, permanent secretariat, 2027-2029 plan for interoperable gazette platforms.
+Djibouti's president opened the second African Official Gazettes Forum on 16 December 2026, on the theme of gazettes in the age of artificial intelligence. The forum has nine panels. Details of the proposed charter and secretariat are in the companion item.
 
 </div>
 
@@ -82,7 +82,7 @@ Nine panels; draft charter, permanent secretariat, 2027-2029 plan for interopera
 
 **[Journaux officiels : Djibouti appelle l’Afrique à reprendre la main sur sa mémoire juridique face à l’IA](https://www.adi.dj/article/139213)** — Agence Djiboutienne d’Information (ADI), 16 December 2026
 
-PM urges Africa to build its own data against AI; charter, secretariat and 2027-2029 roadmap on the table.
+Djibouti opened the second African Official Gazettes Forum on 16 December 2026. Delegations were given a draft cooperation charter, a Djibouti Declaration and a proposed permanent African secretariat. A 2027-2029 roadmap on publication standards, interoperability and a shared gazette database is to follow.
 
 </div>
 

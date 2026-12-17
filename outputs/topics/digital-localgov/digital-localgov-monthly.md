@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: digital.localgov
-places: AGO; BEN; BFA; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; KEN; MWI; MLI; MRT; MAR; NAM; NGA; SOM; ZAF; SDN; UGA
-record: bf2046c1468b
+places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; KEN; MWI; MLI; MRT; MAR; NAM; NGA; SOM; ZAF; SDN; UGA
+record: e92e15029ea2
 ---
 
 # News, Nov – Dec 2026
@@ -15,6 +15,8 @@ record: bf2046c1468b
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -102,6 +104,23 @@ Benin's association of communes, ANCB, counted 35 software applications from 27 
 Burkina Faso's minister for digital transition, Aminata Zerbo/Sabané, announced on 25 November 2026 a first phase of 50 Zama Tche citizen houses in 50 communes. She spoke at the 2027 budget hearing before the finance committee of the National Assembly. The houses are meant to turn post offices into access points for digital public and financial services. Agence Ecofin cites the GSM Association: 416 million people used mobile internet in Africa in 2024, 28% of the population.
 
 </div>
+
+</div>
+
+## Burundi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Official provincial and commune websites and e-mail addresses</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PRÉSENTATION ET FORMATION SUR L'ADMINISTRATION DES SITES WEB ET ADRESSES PROFESSIONNELLES OFFICIELS DES PROVINCES ET COMMUNES](https://setic.gov.bi/actualites/vq5dsavcrgh3tglhq3gfv63t)** — SETIC Burundi, 14 December 2026
+
+Burundi's SETIC gave four provinces and 34 communes official websites and professional e-mail addresses on 14 December 2026. Staff training on managing them began in Gitega and runs to 18 December.
+
+</div>
+
 
 </div>
 
@@ -232,6 +251,20 @@ Kinshasa's provincial government is introducing electronic payment of city taxes
 **[منال عوض لـ«اليوم السابع»: رسائل SMS لإخطار المواطنين بمراحل إنجاز طلباتهم](https://www.youm7.com/story/2026/12/14/منال-عوض-لـ«اليوم-السابع»-رسائل-SMS-لإخطار-المواطنين-بمراحل-إنجاز/7653531)** — Youm7, 14 December 2026
 
 Egypt's local development minister said 52 local government services are fully online through a national portal. Users can upload documents, pay fees and track applications. The services include building and shop licences.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Qalyubia unified electronic services platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[محافظ القليوبية يبحث إنشاء منصة إلكترونية موحدة للخدمات الحكومية بالمحافظة](https://www.maspero.eg/radio/2026/12/16/1014751/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D9%86%D8%B5%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%85%D9%88%D8%AD%D8%AF%D8%A9-%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9)** — Maspero, 16 December 2026
+
+The governor of Qalyubia in Egypt chaired a meeting on 16 December 2026 on building and running one electronic platform for government services. It would cover the governorate and its service directorates.
 
 </div>
 

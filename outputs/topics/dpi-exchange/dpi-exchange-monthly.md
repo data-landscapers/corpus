@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: dpi.exchange
-places: DZA; BEN; BDI; CMR; TCD; CIV; DJI; COD; EGY; ETH; GAB; GMB; GHA; LSO; LBR; LBY; MDG; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
-record: aa6aa026964f
+places: DZA; BEN; BDI; CMR; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
+record: c9bbce42241f
 ---
 
 # News, Nov – Dec 2026
@@ -28,6 +28,8 @@ record: aa6aa026964f
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#equatorial-guinea">Equatorial Guinea</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
@@ -43,6 +45,8 @@ record: aa6aa026964f
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -101,7 +105,7 @@ Prime Minister Sifi Ghrieb launched a digital platform on 5 November 2026 to tra
 
 **[Dématérialisation du transport routier : le Bénin généralise la lettre de voiture électronique](https://lanation.bj/messages/dematerialisation-du-transport-routier-le-benin-generalise-la-lettre-de-voiture-electronique)** — La Nation, 15 December 2026
 
-Benin extended the electronic waybill to all national and international road freight concerned from 14 December 2026. Its land transport agency says the change modernises an existing requirement. The next task is linking it with neighbouring countries' systems.
+Benin extended the electronic waybill to all national and international road freight concerned from 14 December 2026. A transport ministry adviser, Didier Yayi, said the change modernises an existing requirement. The next task is linking it with neighbouring countries' systems.
 
 </div>
 
@@ -439,6 +443,22 @@ The DR Congo and Egypt signed two memoranda on maritime transport and ports in K
 
 </div>
 
+## Equatorial Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Credit information bureau (Creditinfo Central Africa)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La sede del BEAC acoge la inauguración oficial de la Oficina de Información Crediticia de Guinea Ecuatorial](https://www.guineaecuatorialpress.com/noticias/la_sede_del_beac_acoge_la_inauguracion_oficial_de_la_oficina_de_informacion_crediticia_de_guinea_ecuatorial)** — Oficina de Informacion y Prensa de Guinea Ecuatorial, 16 December 2026
+
+Equatorial Guinea opened a Credit Information Office, run by Creditinfo Central Africa, at a ceremony at the BEAC headquarters in Malabo. BEAC authorised the operator for the CEMAC zone on 25 November 2025. Banks and finance officials attended.
+
+</div>
+
+</div>
+
 ## Ethiopia
 
 <div class="monthly-story" markdown="1">
@@ -628,6 +648,22 @@ Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a l
 **[PORT DE TOAMASINA – La SPAT lance le projet de digitalisation des opérations portuaires](https://www.2424.mg/port-de-toamasina-la-spat-lance-le-projet-de-digitalisation-des-operations-portuaires)** — 2424.mg, 13 December 2026
 
 Madagascar's Toamasina port authority has hired Atsatel for about three months to prepare a port community system. The work covers design, governance, financing and the tender for an integrator. First modules are envisaged from June 2027, subject to conditions.
+
+</div>
+
+</div>
+
+## Malawi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Interoperability framework linking early warnings to social protection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Early Warning and Social Protection Systems Interoperability Expert - CST II](https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Early-Warning-and-Social-Protection-Systems-Interoperability-Expert--CST-II_JR129199)** — World Food Programme, 14 December 2026
+
+The World Food Programme advertised a consultancy on 14 December 2026 to link Malawi's hazard early warnings with social protection payments. The work includes a draft data-sharing agreement and testing on two drought and flood cases. Applications close on 27 December 2026.
 
 </div>
 

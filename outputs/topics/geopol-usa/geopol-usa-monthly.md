@@ -1,10 +1,10 @@
 ---
 title: US / hyperscaler activities — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: geopol.usa
 places: GHA; MDG; ZMB
-record: 9b7632c11502
+record: 791f94943433
 ---
 
 # News, Nov – Dec 2026

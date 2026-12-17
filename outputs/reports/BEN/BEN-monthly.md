@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: BEN
 ledger_rows: 72
 not_held: 5
-record: 63c3c4f1fc8f
+record: 58805839812b
 ---
 
 # News, Nov – Dec 2026
@@ -1164,7 +1164,7 @@ Benin's president said in December 2026 that the country now has a ministry for 
 
 **[Bénin: Cent agents de l’État formés à l’intelligence artificielle](https://www.portailinfo.bj/2026/12/16/benin-cent-agents-de-letat-formes-a-lintelligence-artificielle/)** — PortailInfo, 16 December 2026
 
-100 civil servants in five-day generative AI pilot under UNDP-backed SprintAI; wider rollout to follow review.
+Benin's digital ministry began a five-day pilot training in generative AI for 100 public servants in Cotonou on 14 December 2026. UNDP supports it under the SprintAI programme, and a wider rollout is to follow a review.
 
 </div>
 

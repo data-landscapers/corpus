@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: data.statistics
-places: DZA; AGO; BWA; BFA; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: fcd3a92a88e5
+places: DZA; AGO; BWA; BFA; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
+record: 098dc0626cc1
 ---
 
 # News, Nov – Dec 2026
@@ -65,6 +65,8 @@ record: fcd3a92a88e5
 <a href="#sao-tome-and-principe">Sao Tome and Principe</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#seychelles">Seychelles</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -410,6 +412,20 @@ The World Bank's board approved a US$50 million IDA credit for Ethiopia's statis
 **[Ethiopia: World Bank approves modernisation of official statistics](https://bifinances.com/en/actualites/ethiopia-world-bank-statistics-modernisation-december-2026)** — BiFinances, 13 December 2026
 
 The World Bank approved a US$50 million IDA credit on 11 December 2026 to modernise Ethiopia's official statistics. The Ethiopian Statistical Service will implement the project, which closes at the end of 2031.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Agricultural census</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) "ዳታ ሸምቶ የፖሊሲ ሉዓላዊነትን ማረጋገጥ አይቻልም" ሲሉ ምን ማለታቸው ነው?](https://www.ebc.et/Home/NewsDetails?NewsId=10454)** — EBC, 14 December 2026
+
+Ethiopia's state broadcaster published a commentary in Amharic. It follows a statement by the prime minister that policy sovereignty cannot be secured by buying data. The piece argues that citizens' and institutions' data should be governed only under domestic law and security frameworks.
 
 </div>
 
@@ -775,6 +791,22 @@ Senegal's first cashew production survey in more than a decade has reached a pro
 
 </div>
 
+## Seychelles
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Annual and quarterly national accounts (statistics bureau)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EOI - Seychelles - Resident Advisor in National Accounts - Governance Project](https://www.afdb.org/en/documents/eoi-seychelles-resident-advisor-national-accounts-99448)** — African Development Bank, 16 December 2026
+
+The African Development Bank invited expressions of interest for a resident adviser on national accounts in Seychelles, under a governance project. The adviser would help the National Accounts Unit compile, revise and publish annual and quarterly accounts without outside help. No amount is stated.
+
+</div>
+
+</div>
+
 ## Sierra Leone
 
 <div class="monthly-story" markdown="1">
@@ -818,6 +850,14 @@ The opposition All Peoples Congress census technical committee released a monito
 **[APC demands recovery plan over undercounting and missing field staff](https://sierraloaded.sl/news/apc-urges-urgent-recovery-plan-census-final/)** — Sierraloaded, 12 December 2026
 
 Sierra Leone's opposition APC has asked Statistics Sierra Leone for a funded plan to close gaps in the digital census, due to end on 18 December 2026. The party cites incomplete listing, faulty tablets and weak connectivity.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Statistics SL Chief Reports 97% Listing and 89% Enumeration Coverage as 2026 Census Enters Final Stretch](https://moice.gov.sl/statistics-sl-chief-reports-97-listing-and-89-enumeration-coverage-as-2026-census-enters-final-stretch/)** — Ministry of Information and Civic Education, 16 December 2026
+
+Statistics Sierra Leone said its digital census had reached 97% of structure and household listing and 89% of person enumeration by 15 December 2026. It reported a funding gap of US$19 million. Preliminary results are due in March 2027.
 
 </div>
 

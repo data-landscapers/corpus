@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: TZA
 ledger_rows: 77
 not_held: 4
-record: f4297d9da41b
+record: eafc2b64e86c
 ---
 
 # News, Nov – Dec 2026
@@ -590,7 +590,7 @@ Yas Group has signed Whale Cloud to modernise its operations and business suppor
 
 **[Wizara ya Mawasiliano, Teknolojia ya Habari na Ubunifu yatembelea utekelezaji wa Mradi wa Mawasiliano Vijijini Awamu ya Kumi](https://www.zanzinews.co.tz/2026/12/wizara-ya-mawasiliano-teknolojia-ya.html)** — Zanzinews, 16 December 2026
 
-Ministry inspects Phase 10 rural coverage works: 21 towers across Unguja and Pemba.
+Zanzibar's communications ministry inspected four of the 21 towers being built under Phase 10 of its rural communications project. The towers are on Unguja and Pemba and are meant to bring mobile coverage to areas without it.
 
 </div>
 
@@ -808,7 +808,7 @@ Eight Tanzanian clearing and forwarding firms have gone to the High Court over a
 
 **[The businesses behind Tanzania's livelihoods: FinScope Tanzania MSME 2026 survey brief](https://www.fsdt.or.tz/wp-content/uploads/2026/12/FinScope-Tanzania-MSME-2026_Summary.pdf)** — Financial Sector Deepening Tanzania, 7 December 2026
 
-7,823-owner survey: 5.76m owners, 7.2m MSMEs; 77% use mobile money but 12% receive digital payments.
+The FinScope Tanzania MSME 2026 survey was launched on 7 December 2026. It estimates 5.76 million business owners, of whom 77% use mobile money, while only 12% receive digital payments from customers.
 
 </div>
 
@@ -816,7 +816,7 @@ Eight Tanzanian clearing and forwarding firms have gone to the High Court over a
 
 **[Tanzania MSMEs turn to social media but digital adoption lags](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-msmes-turn-to-social-media-but-digital-adoption-lags-11251664)** — The Citizen, 16 December 2026
 
-Only 12% of MSMEs take digital payments and 26% have internet access; smartphone penetration 47.88%.
+The FinScope Tanzania MSME 2026 report, launched on 7 December, found that 79 percent of small businesses selling online use WhatsApp. Only 26 percent have internet access and 12 percent receive customer payments digitally. The regulator puts smartphone penetration at 47.88 percent.
 
 </div>
 
@@ -844,7 +844,7 @@ Airtel Tanzania has launched financing for Airtel Money agents who run short of 
 
 **[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Six markets, thirty corridors on one Xend integration; wallet-to-wallet sends without agents or app switching.
+Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
 
 </div>
 
@@ -944,7 +944,7 @@ Zanzibar has launched an information system that records blue economy projects, 
 
 **[GCLA strengthens criminal justice system through digital reforms and faster investigations](https://www.therespondents.co.tz/2026/12/gcla-strengthens-criminal-justice.html)** — The Respondent, 15 December 2026
 
-HAJIS links justice agencies' systems to track exhibits: 3,425 handled by 2 December 2026; experts testify virtually.
+Tanzania's Government Chemist Laboratory Authority reports that its integrated justice system, HAJIS, had carried 1,373 examination requests covering 3,425 exhibits by 2 December 2026. Its experts gave virtual testimony in 72 cases during 2026.
 
 </div>
 
@@ -1124,7 +1124,7 @@ Tanzania has launched JamiiPocket, a phone wallet for documents such as birth ce
 
 **[Fidia kwa wafanyakazi sasa mtandaoni, Rufaa kushughulikiwa kidigitali](https://www.kazi.go.tz/news/fidia-kwa-wafanyakazi-sasa-mtandaoni-rufaa-kushughulikiwa-kidigitali)** — Ofisi ya Waziri Mkuu - Kazi, Ajira na Mahusiano, 14 December 2026
 
-Online system for workers' compensation appeals (CAMIS) built; minister wants it launched early 2027.
+Tanzania has built an electronic system, CAMIS, for appeals against workers' compensation decisions. The minister responsible for labour wants it launched early in 2027, according to a report of 14 December 2026.
 
 </div>
 
@@ -1380,7 +1380,7 @@ The Dutch foreign ministry reports a EUR 20,000 grant to train IT professionals 
 
 **[Helping AI understand people in their own languages and cultures](https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/)** — Google, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-US$1m to ten institutions, including Bayero Kano and IIT Madras Zanzibar; open datasets due by mid-2027.
+Google.org announced US$1 million for CultureSEEDS on 15 December 2026, a cohort of ten institutions building AI evaluations grounded in local languages and cultures. Members include Bayero University Kano for Hausa and IIT Madras Zanzibar for Swahili and Amharic. Work runs to mid-2027.
 
 </div>
 

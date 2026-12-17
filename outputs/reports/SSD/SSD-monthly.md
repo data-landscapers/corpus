@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: SSD
 ledger_rows: 24
 not_held: 9
-record: 2396b4d8cb06
+record: b21b3213bb0a
 ---
 
 # News, Nov – Dec 2026
@@ -48,7 +48,7 @@ record: 2396b4d8cb06
 
 **[Government moves to strengthen emergency communication and disaster preparedness](https://eyeradio.org/government-moves-to-strengthen-emergency-communication-and-disaster-preparedness/)** — Eye Radio, 15 December 2026
 
-Draft National Emergency Telecommunication Plan under validation with ITU; ties to Early Warning for All.
+South Sudan is developing a National Emergency Telecommunication Plan with support from the ITU. A workshop reviewed and validated the draft, which is to be tied to the Early Warning for All initiative and the Common Alerting Protocol.
 
 </div>
 
@@ -204,7 +204,7 @@ China's ambassador to South Sudan has pledged a cybercrime laboratory to the Min
 
 **[NCA holds workshop to validate national cybersecurity strategy](https://eyeradio.org/nca-holds-workshop-to-validate-national-cybersecurity-strategy/)** — Eye Radio, 15 December 2026
 
-Juba workshop reviews six-pillar draft strategy and costed five-year implementation plan.
+South Sudan's National Communication Authority opened a two-day workshop in Juba on 14 December 2026 to validate the draft National Cybersecurity Strategy. The draft has six strategic pillars and a costed five-year implementation plan.
 
 </div>
 
@@ -418,7 +418,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[MTN South Sudan Renews Partnership with UNICEF to Expand Digital Inclusion](https://techafricanews.com/2026/12/16/mtn-south-sudan-renews-unicef-partnership-digital-inclusion/)** — Tech Africa News, 16 December 2026
 
-Zero-rated access to the Internet of Good Things and free SMS for public information continue.
+MTN South Sudan renewed its in-kind partnership with UNICEF. The arrangement continues zero-rated access to the Internet of Good Things platform and free SMS messages carrying public information.
 
 </div>
 

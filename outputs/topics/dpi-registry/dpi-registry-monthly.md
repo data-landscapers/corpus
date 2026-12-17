@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: dpi.registry
 places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; TUN; UGA; ZWE
-record: c918af330743
+record: d8635bda2896
 ---
 
 # News, Nov – Dec 2026
@@ -742,6 +742,28 @@ Tripoli's security directorate opened upgraded licensing offices on 10 December 
 **[اطلاق منظومة الأرشفة الإلكترونية بمصلحة التسجيل العقاري سرت](https://lana.gov.ly/post.php?id=371930&lang=ar)** — Libyan News Agency (LANA), 11 December 2026
 
 Libya's Real Estate Registration Authority launched electronic archiving at its Sirte branch, reported on 11 December 2026. Entering all the city's property files is expected to take a year, and paper records will be kept.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unified Economic Number</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Libya Issues 831 Economic Registration Numbers via Dawlati Platform](https://libyaherald.com/2026/12/new-dawlati-e-government-site-issues-831-economic-registration-numbers-in-24-hrs-replacing-13-documents/)** — Libya Herald, 16 December 2026
+
+Libya's Ministry of Economy and Trade issued 831 unified Economic Registration Numbers through the Dawlati platform in its first 24 hours. The ministry says the single number replaces 13 documents per transaction. Figures for the first 48 hours are in the companion item.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[منصة دولتي تسجل أكثر من 302 ألف خدمة واستعلام خلال أول 48 ساعة من إطلاقها التجريبي](https://ar.libyaobserver.ly/article/39868)** — Libya Observer, 16 December 2026
+
+Libya's Dawlati portal recorded 130,968 activated accounts and 200,178 civil certificates in its first 48 hours, with more than 302,000 services and inquiries in all. Users complained that printed documents still need stamping at civil-registry offices.
 
 </div>
 

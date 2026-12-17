@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: CIV
 ledger_rows: 83
 not_held: 9
-record: 18db27735e25
+record: f5bcbc90061f
 ---
 
 # News, Nov – Dec 2026
@@ -632,7 +632,7 @@ Côte d'Ivoire's civil registry and identification office presented an online pl
 
 **[Côte d’Ivoire : L’ONECI poursuit la digitalisation de l’identité ivoirienne à l’ère du tout numérique](https://www.linfodrome.com/politique/128873-cote-d-ivoire-l-oneci-fait-entrer-l-identite-ivoirienne-dans-l-ere-du-numerique)** — Linfodrome, 16 December 2026
 
-ONECI offers identity-check APIs and a verification terminal; online birth extracts, CIV Trust app.
+At a media workshop, Côte d'Ivoire's national identity office, ONECI, described identity-check APIs and a verification terminal for third parties. It also described online birth extracts and the CIV Trust app.
 
 </div>
 
@@ -1092,7 +1092,7 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 
 **[Avec Bantoo World, l’Ivoirien Inoussa Ouedraogo unifie finance, médias et services pro](https://www.wearetech.africa/fr/fils/tech-stars/avec-bantoo-world-l-ivoirien-inoussa-ouedraogo-unifie-finance-medias-et-services-pro)** — wearetech.africa, 16 December 2026
 
-Ivorian suite spanning wallet, chat, commerce and government tools; top-up across 900 operators.
+A profile of the Ivorian company Bantoo World and its founder, Inoussa Ouedraogo, describes a suite of services spanning a wallet, chat, commerce and government tools. It says airtime top-up works across 900 operators.
 
 </div>
 
@@ -1190,7 +1190,7 @@ Côte d'Ivoire's digital transition minister and ANSUT, the universal service ag
 
 **[ANSUT opens Community Digital Centre at Lycée Moderne 1 in Odienné, Côte d’Ivoire](https://www.techreviewafrica.com/news/8866/ansut-opens-community-digital-centre-at-lycee-moderne-1-in-odienne-cote-divoire)** — Tech Review Africa, 16 December 2026
 
-Handover 14 December 2026; computers and online resources for students in Kabadougou region.
+ANSUT handed over a Community Digital Centre at Lycée Moderne 1 in Odienné, Côte d'Ivoire, on 14 December 2026. It gives students computers and online learning resources in the Kabadougou region.
 
 </div>
 
@@ -1204,7 +1204,7 @@ Handover 14 December 2026; computers and online resources for students in Kabado
 
 **[Guiglo : Une 28e maison digitale ouvre ses portes pour renforcer l'autonomie des femmes.](https://inforelayeur.net/article/3439-guiglo-une-28e-maison-digitale-ouvre-ses-portes-pour-renforcerlautonomie-des-femmes)** — InfoRelayeur, 16 December 2026
 
-Guiglo gets Côte d'Ivoire's 28th Maison digitale, with 21 tablets and five computers for women's training.
+Côte d'Ivoire's 28th Maison digitale opened in Guiglo on 15 December 2026. The Fondation Orange space offers women digital literacy and financial education, with 21 tablets and five computers. It is part of the DigiGreen et Agri project, backed by the EU and BMZ and implemented by GIZ.
 
 </div>
 

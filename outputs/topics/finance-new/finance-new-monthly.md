@@ -1,10 +1,10 @@
 ---
 title: New investments — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: finance.new
-places: DZA; BEN; BFA; CPV; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; SLE; ZAF; SDN; TZA
-record: b744f9fb5829
+places: DZA; BEN; BFA; CPV; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; SLE; ZAF; SDN; TZA; UGA
+record: cbbfea13d3e0
 ---
 
 # News, Nov – Dec 2026
@@ -57,6 +57,8 @@ record: b744f9fb5829
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#uganda">Uganda</a>
 </nav>
 
 ## Algeria
@@ -277,6 +279,42 @@ The Egyptian Electricity Transmission Company has signed a memorandum with a Has
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Axis Series A round, EBRD-led</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EBRD — Axis Pay equity investment, 2026](https://www.ebrd.com/home/news-and-events/news/2026/ebrd-invests-us--12-million-in-egyptian-fintech-axis.html)** — EBRD, 16 December 2026
+
+The EBRD is investing US$12 million in equity in Axis Pay. Axis Pay is an Egyptian fintech offering digital wallets and payment services to consumers and small businesses. The record is dated 16 December 2026. The investment forms part of Axis's wider funding round.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egyptian fintech Axis raises $34.5 million to expand its digital payments business](https://techcabal.com/2026/12/16/egypts-axis-raises-34-5-million/)** — TechCabal, 16 December 2026
+
+Egyptian fintech Axis closed a US$34.5 million Series A led by the EBRD, co-led by Al Mada Ventures and the SANAD Fund for MSME. The company reports nearly one million registered customers by October 2026. Merchant acceptance is due in the first quarter of 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bokra pre-Series A round</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egyptian fintech Bokra raises $7.4 million, eyes Nigerian expansion](https://techcabal.com/2026/12/16/bokra-raises-7-4-million-eyes-nigeria/)** — TechCabal, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Egypt's Bokra raised a US$7.4 million pre-Series A round led by Sawari Ventures, subject to final approval by the Financial Regulatory Authority. It plans to launch its asset-backed savings products in Nigeria in the first half of 2027.
+
+</div>
+
+</div>
+
 ## Eswatini
 
 <div class="monthly-story" markdown="1">
@@ -296,6 +334,20 @@ Eswatini launched the Digital Eswatini Project on 11 December 2026, financed by 
 **[E1.1BN TO BRING GOVT SERVICES CLOSER](https://eswatinipositivenews.online/e1-1bn-to-bring-govt-services-closer/)** — Eswatini Positive News, 12 December 2026
 
 Eswatini launched the World Bank-funded Digital Eswatini Project, worth E1.1 billion. It is to widen connectivity, put more public services online and train 200,000 people in digital skills. It also provides for cybersecurity and data protection.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E455 million loan to the posts and telecommunications corporation (EPTC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EPTC’s Big Transformation: Post Offices to Become One Stop Government Service Centres](https://swazibridge.com/article/index.php?iywtrre=d1Sj)** — The Bridge (Swazi Bridge), 15 December 2026
+
+Eswatini's state post and telecoms company plans to turn post offices into one-stop centres. They would offer government, financial and digital services. Its managing director says the E455 million loan associated with the World Bank is only for a pension liability, not for modernisation.
 
 </div>
 
@@ -400,6 +452,34 @@ The African Development Bank posted an expression of interest on 6 November 2026
 </div>
 
 ## Kenya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenya Water and Health Asset Reliability grant (RVO)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Water & Health Asset Reliability](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=NL-KVK-27378529-CIC26KES13)** — Netherlands Enterprise Agency (RVO), 18 November 2026
+
+The Netherlands Enterprise Agency has granted EUR 439,773 to a consortium led by Impacto B.V. in Kenya. The project applies data-driven asset management to water systems and health-facility sanitation at sites in Homa Bay, Kisumu and near Mombasa.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sea Freight Horti Hub Kenya grant (RVO)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sea Freight Horti Hub Kenya](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=NL-KVK-27378529-CIC26KES08)** — Netherlands Enterprise Agency (RVO), 23 November 2026
+
+The Netherlands Enterprise Agency has committed EUR 408,674 to a Dutch-Kenyan cluster working on sea freight for Kenyan flowers and avocados. It combines cold-chain monitoring with traceability and residue-compliance data for European Union buyers.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -520,6 +600,20 @@ The World Bank published a procurement plan for Morocco's National Social Suppor
 **[صفقات “غري أغري” بوكالة الدعم الاجتماعي](https://assabah.ma/968531.html)** — Assabah, 7 December 2026
 
 Assabah reported on 7 December 2026 that Morocco's National Social Support Agency had programmed MAD 40.1 million in purchases under a World Bank-published plan. A call centre awarded by direct contracting accounts for MAD 20.3 million. The plan also covers security monitoring, data-loss prevention, a security operations centre and cloud hosting.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EBRD financing to Attawfiq Microfinance for women- and youth-led businesses</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EBRD boosts finance for entrepreneurs in Morocco](https://www.ebrd.com/home/news-and-events/news/2026/ebrd-boosts-finance-for-entrepreneurs-in-morocco.html)** — EBRD, 16 December 2026
+
+The EBRD is lending up to EUR 40 million to Attawfiq Microfinance in Morocco, in two facilities for women-led and youth-led businesses. EU incentive grants cover up to 10 per cent of eligible women-led firms' digital investments.
 
 </div>
 
@@ -768,5 +862,21 @@ AfriqueMatin sets out the European Investment Bank's country loans within the EU
 
 </div>
 
+
+</div>
+
+## Uganda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Land Facility scoping for land-boundary spatial data (FCDO)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Buy-in for Land Facility - Uganda 26/27](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=GB-GOV-1-300555-425)** — UK Foreign, Commonwealth & Development Office (FCDO), 12 November 2026
+
+The UK Foreign, Commonwealth and Development Office has committed GBP 50,000 to Uganda's Ministry of Water and Environment. The money funds scoping work on spatial data for land boundaries, to support planning and natural-resource management.
+
+</div>
 
 </div>

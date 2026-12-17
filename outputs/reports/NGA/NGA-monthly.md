@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: NGA
 ledger_rows: 181
 not_held: 7
-record: 0b3f4db9833d
+record: 1a8e910791b7
 ---
 
 # News, Nov – Dec 2026
@@ -332,7 +332,7 @@ Nigeria's drug regulator will start enforcing its medicine traceability rules on
 
 **[Draft SoP Framework for the Protection of Fibre Infrastructure in Nigeria](https://ncc.gov.ng/sites/default/files/2026-12/Draft-SoP-Framework-for-the-Protection-of-Fibre-Infrastructure-in-Nigeria.pdf)** — Nigerian Communications Commission, 15 December 2026
 
-Diggers would have to give operators 30 days' notice before working near buried fibre.
+Nigeria's telecoms regulator has published a draft framework to stop construction work cutting fibre. Anyone excavating near telecoms fibre would have to notify affected operators at least 30 days beforehand and arrange joint site inspections. Comments close on 8 January 2027.
 
 </div>
 
@@ -340,7 +340,7 @@ Diggers would have to give operators 30 days' notice before working near buried 
 
 **[NCC Seeks Stakeholder Input on Framework to Protect Fibre Infrastructure in Nigeria](https://techafricanews.com/2026/12/16/ncc-stakeholder-input-fibre-infrastructure-protection-framework/)** — Tech Africa News, 16 December 2026
 
-Stakeholders have until 8 January 2027 to comment, with a virtual forum on 14 January.
+Nigeria's telecoms regulator has published a draft framework on protecting fibre infrastructure, mainly from damage during building and road works. Written comments are due by 8 January 2027. A virtual stakeholder forum follows on 14 January 2027.
 
 </div>
 
@@ -1196,7 +1196,7 @@ Imose Mobile, a licensed virtual network operator in Nigeria, plans to launch on
 
 **[Nigeria’s telco regulator to consider “cost-reflective tariffs” as economy stabilises](https://techcabal.com/2026/12/16/ncc-eyes-cost-reflective-tariffs/)** — TechCabal, 16 December 2026
 
-NCC defers a new tariff rise while saying operators must eventually charge what service costs.
+Nigeria's telecoms regulator said at an Abuja briefing on 15 December 2026 that another tariff rise must eventually come, but not yet. Its chief tied any revision to economic stability. He also said 4G spectrum is exhausted, so 5G expansion is necessary.
 
 </div>
 
@@ -1276,7 +1276,7 @@ The Central Bank of Nigeria said in December 2026 that its 1 January 2027 data l
 
 **[National Digital Cloud Policy: Nigeria picks Egbin Power for first National Data Park to power cloud, AI ambitions](https://technologytimes.ng/national-cloud-policy-nigeria-picks-egbin-power/)** — Technology Times, 15 December 2026
 
-Cloud policy names Egbin (1,320 MW, 500+ ha) for Tier III/IV data park; PPP and technology free-zone proposed.
+Nigeria's National Digital Cloud Policy designates the Egbin site for a national data park. The text describes Tier III and IV facilities, a public-private partnership structure and a proposed technology trade-free zone. Investment, capacity and timetable are not disclosed.
 
 </div>
 
@@ -1602,7 +1602,7 @@ Nigeria's National Identity Management Commission says it has gained certificati
 
 **[Beyond the fix: Nigeria’s immigration breach leaves unanswered questions](https://techcabal.com/2026/12/16/nigeria-immigration-breach-accountability/)** — TechCabal, 16 December 2026
 
-Patched flaws leave open whether records were read or altered and whether anyone was notified.
+A researcher presented flaws in the passport, visa and border systems of six countries at Black Hat Europe on 10 December 2026. Nigeria had the largest exposure. This article asks whether anyone viewed or altered the records. It asks whether affected people were told and whether the data protection regulator was notified. The interior ministry had not replied to the publisher.
 
 </div>
 
@@ -1854,7 +1854,7 @@ SEC Nigeria granted full registration to three digital asset exchanges on 10 Dec
 
 **[At Moonshot, Moniepoint shared what it learned from its users](https://techcabal.com/2026/12/16/moonshot-technical-workshop-stage/)** — TechCabal, 16 December 2026
 
-OPay on beating a shutdown hoax; Moniepoint on why users thought its app slow.
+An OPay executive said at TechCabal's Moonshot in Lagos on 29 October 2026 that the company answered a fake shutdown notice through agents, markets, WhatsApp and local-language radio. Moniepoint also explained why some users thought its app was slow.
 
 </div>
 
@@ -2306,7 +2306,7 @@ Zenith Bank's chief executive urged bank audit heads in Nigeria to adopt technol
 
 **[2026 BFA Performance Report](https://pebec.gov.ng/reports)** — Presidential Enabling Business Environment Council (PEBEC), 14 December 2026
 
-PEBEC's scorecard of Nigerian agencies on service delivery, SLA compliance, transparency and mystery shopping.
+The 2026 report on Nigeria's Business Facilitation Act assesses ministries, departments and agencies against scoring indicators. Its contents list includes a ranking of the top ten performing bodies, with its methodology and scoring weights set out.
 
 </div>
 
@@ -2314,7 +2314,7 @@ PEBEC's scorecard of Nigerian agencies on service delivery, SLA compliance, tran
 
 **[FG uncovers digital service failures in 14 agencies](https://www.thesun.ng/fg-uncovers-digital-service-failures-in-14-agencies/)** — The Sun Nigeria, 16 December 2026
 
-Fourteen of 55 federal agencies scored below 50 per cent when tested as ordinary service users.
+A 2026 report under Nigeria's Business Facilitation Act, released on 14 December, tested 55 public agencies as ordinary service users. Fourteen scored below 50 per cent, and the 55 averaged 60.2 per cent. Timeliness averaged 36.4 per cent, and the Nigeria Data Protection Commission ranked 48th.
 
 </div>
 
@@ -2342,7 +2342,7 @@ Nigeria's National Human Rights Commission launched a system to receive, investi
 
 **[CBN unveils “One View” system to unify, digitalise FAAC management](https://nannews.ng/cbn-unveils-one-view-system-to-unify-digitalise-faac-management/)** — News Agency of Nigeria, 15 December 2026
 
-CBN launches One View to digitise Federation Account reporting, reconciliation and FAAC statements.
+The Central Bank of Nigeria inaugurated a Federation Account system called One View on 15 December 2026. It digitises the processes of the Federation Account Allocation Committee. The first phase covers authorisation of revenue reporting and the central bank's component statement.
 
 </div>
 
@@ -2356,7 +2356,7 @@ CBN launches One View to digitise Federation Account reporting, reconciliation a
 
 **[NITDA Engages IT Companies On Redesigned Registration Portal, Seeks Improved Digital Regulatory Service](https://www.cyberera.com.ng/nitda-engages-it-companies-on-redesigned-registration-portal-seeks-improved-digital-regulatory-service/)** — Cyber Era, 15 December 2026
 
-NITDA asks local IT firms to test its redesigned company registration portal and review guidelines.
+NITDA consulted Nigerian IT firms on a redesigned portal for its IT company registration service and on the registration guidelines. It asked the firms to test the portal and review the guidelines.
 
 </div>
 
@@ -2560,7 +2560,7 @@ Nigeria's courts are piloting AI transcription, and Akwa Ibom's judiciary is one
 
 **[Helping AI understand people in their own languages and cultures](https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/)** — Google, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-US$1m to ten institutions, including Bayero Kano and IIT Madras Zanzibar; open datasets due by mid-2027.
+Google.org announced US$1 million for CultureSEEDS on 15 December 2026, a cohort of ten institutions building AI evaluations grounded in local languages and cultures. Members include Bayero University Kano for Hausa and IIT Madras Zanzibar for Swahili and Amharic. Work runs to mid-2027.
 
 </div>
 
@@ -3224,7 +3224,7 @@ The Nigerian Meteorological Agency and GeoSphere Austria signed a cooperation me
 
 **[EOI - Nigeria - Expression of Interest to establish a GIS lab for NEDC - IBSDLEIP](https://www.afdb.org/fr/documents/eoi-nigeria-expression-interest-establish-gis-lab-99389)** — African Development Bank Group, 14 December 2026
 
-AfDB-posted call for interest: a GIS lab for Nigeria's North East Development Commission.
+Nigeria's North East Development Commission is seeking consultants to establish a GIS laboratory under an AfDB-listed programme. The lab would help target and monitor projects in the North-East. The notice of 14 December 2026 states no amount.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: gov.protect
 places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MAR; MOZ; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB
-record: 99394c911337
+record: 95c0a4ba0f76
 ---
 
 # News, Nov – Dec 2026
@@ -955,6 +955,22 @@ Mozambique's communications minister spoke on 7 December 2026 about the Personal
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Deputados da Bancada Parlamentar da FRELIMO defendem reforço dos mecanismos de protecção de dados pessoais](https://bpfrelimo.org.mz/2026/12/15/deputados-da-bancada-parlamentar-da-frelimo-defendem-reforco-dos-mecanismos-de-proteccao-de-dados-pessoais/)** — Bancada Parlamentar da FRELIMO, 15 December 2026
+
+Deputies from the ruling FRELIMO party spoke in the first-reading debate on Mozambique's data protection bill. They asked for an independent data protection authority, free consent and a right to erasure.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Parlamento aprova, na generalidade, Proposta de Lei de Protecção de Dados Pessoais](https://intic.gov.mz/parlamento-aprova-na-generalidade-proposta-de-lei-de-proteccao-de-dados-pessoais/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 16 December 2026
+
+Mozambique's Assembly passed the Personal Data Protection Bill in generality, by consensus, on 15 December 2026. The 59-article government bill covers public and private processing of physical and electronic records.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1319,6 +1335,22 @@ Tanzania's Personal Data Protection Commission reports that by October 2026 more
 **[Politique de protection des données](https://anid.gouv.tg/politique-protection-donnees/)** — Agence nationale d'identification (ANID), 10 November 2026
 
 Togo's identification agency, ANID, published a data protection policy in force from 10 November 2026. Identity and biometric data are hosted in Togo and kept for the person's lifetime. Banks, telecoms operators and other approved bodies may be charged for identity checks made with the person's consent.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data protection authority's practical guides for media, health and civil registration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[État civil : l'IPDCP soumet son guide pratique de protection des données à caractère personnel à la validation des acteurs](https://ipdcp.tg/etat-civil-lipdcp-soumet-son-guide-pratique-de-protection-des-donnees-a-caractere-personnel-a-la-validation-des-acteurs/)** — Instance de Protection des Données à Caractère Personnel, 15 December 2026
+
+Togo's data protection authority, the IPDCP, opened a three-day workshop in Blitta-Gare on 15 December 2026. The workshop is to validate a data protection guide for civil registry offices. The draft sets out Law 2019-014 and good practice. Adoption and nationwide distribution follow.
 
 </div>
 

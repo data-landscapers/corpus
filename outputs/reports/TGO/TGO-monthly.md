@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: TGO
 ledger_rows: 57
 not_held: 12
-record: 0e3a6b2ab1d7
+record: c9be052e86a9
 ---
 
 # News, Nov – Dec 2026
@@ -220,7 +220,7 @@ Summarised under [Data protection](#data-protection).
 
 **[État civil : l'IPDCP soumet son guide pratique de protection des données à caractère personnel à la validation des acteurs](https://ipdcp.tg/etat-civil-lipdcp-soumet-son-guide-pratique-de-protection-des-donnees-a-caractere-personnel-a-la-validation-des-acteurs/)** — Instance de Protection des Données à Caractère Personnel, 15 December 2026
 
-Three-day Blitta workshop from 15 Dec 2026 validates a data protection guide for civil-registry offices.
+Togo's data protection authority, the IPDCP, opened a three-day workshop in Blitta-Gare on 15 December 2026. The workshop is to validate a data protection guide for civil registry offices. The draft sets out Law 2019-014 and good practice. Adoption and nationwide distribution follow.
 
 </div>
 
@@ -708,7 +708,7 @@ Togo's social security, health insurance and pension funds showed their online s
 
 **[Décentralisation : Golfe 2 digitalise ses services municipaux pour faciliter les démarches administratives](https://www.togofirst.com/fr/tic/1612-20986-decentralisation-golfe-2-digitalise-ses-services-municipaux-pour-faciliter-les-demarches-administratives)** — Togo First, 16 December 2026
 
-Commune portal live 15 Dec 2026: online authorisation requests, information and flood alerts.
+Golfe 2, a commune in Greater Lomé, Togo, launched its official web portal on 15 December 2026. Residents can request authorisations online, read administrative information and receive flood alerts. The mayor says this will cut return trips to the town hall.
 
 </div>
 
@@ -904,7 +904,7 @@ Nine Togolese education technology start-ups entered incubation on 7 December 20
 
 **[Togo certifies 112 digital skills trainees in Data Science and IT Support](https://www.techreviewafrica.com/news/8864/togo-certifies-112-digital-skills-trainees-in-data-science-and-it-support)** — Tech Review Africa, 16 December 2026
 
-112 trainees certified at Kara: 82 in data science, 30 in IT support; partner institutions get kits to run new cohorts.
+The University of Kara and the Institut Superieur Mgr Bakpessi certified 112 digital-skills trainees in Togo. Of these, 82 certifications were in data science and 30 in IT support.
 
 </div>
 

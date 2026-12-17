@@ -1,10 +1,10 @@
 ---
 title: Digital divides — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: include.divides
-places: AGO; BFA; CPV; CIV; COD; ERI; ETH; GHA; KEN; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; SDN; TZA; ZWE
-record: ff2608d985e5
+places: AGO; BFA; CPV; CAF; CIV; COD; ERI; ETH; GHA; KEN; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; SDN; TZA; ZWE
+record: 95c53a2e6106
 ---
 
 # News, Nov – Dec 2026
@@ -15,6 +15,8 @@ record: ff2608d985e5
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -94,6 +96,22 @@ Orange Burkina Faso announced that it is doubling the speed of its entry fibre p
 **[Projecto Bendi Max aposta na inclusão digital e no crescimento dos negócios das rabidantes](https://inforpress.cv/pt/article-12658)** — Inforpress, 3 December 2026
 
 By 3 December 2026 the first 100 market traders had graduated from Cabo Verde's Bendi Max digital-inclusion project on Santiago island. The African Development Bank funds the project. The first phase covers 250 women. They are on Santiago, Maio, Fogo and São Vicente.
+
+</div>
+
+</div>
+
+## Central African Republic
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulated wholesale and retail telecommunications tariffs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Centrafrique : l’ARCEP annonce une baisse des tarifs des communications de 30 à 50 %](https://www.radiondekeluka.org/109858-centrafrique-larcep-annonce-une-baisse-des-tarifs-des-communications-de-30-a-50)** — Radio Ndeke Luka, 15 December 2026
+
+The Central African Republic's regulator ARCEP said on 15 December 2026 that retail call and internet prices have fallen 30 to 50% since late November. A decision of 8 December sets a retail floor. It is 8 FCFA a minute from January 2027.
 
 </div>
 

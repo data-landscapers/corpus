@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: SDN
 ledger_rows: 46
 not_held: 5
-record: 8162e531b1db
+record: cef3b27b79ee
 ---
 
 # News, Nov – Dec 2026
@@ -636,7 +636,7 @@ Sudan's Gedaref State has begun moving epidemic reporting from paper to an elect
 
 **[التربية تدشن ورشة تطوير نظام المعلومات التربوية بالتعاون مع اليونسكو](https://www.suna.sd/posts/altrby-tdshn-orsh-ttoyr-ntham-almaalomat-altrboy-baltaaaon-maa-alyonsko)** — Sudan News Agency (SUNA), 16 December 2026
 
-Roadmap due 20 January 2027; pilot states targeted to run by end-2027; national ID link for pupils proposed.
+Sudan's education ministry and UNESCO opened a workshop on 16 December 2026 to redevelop the education management information system. A roadmap is due by 20 January 2027. The system is meant to be running in Red Sea, Gezira and Khartoum states by the end of 2027.
 
 </div>
 

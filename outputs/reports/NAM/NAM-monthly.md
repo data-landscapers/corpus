@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: NAM
 ledger_rows: 56
 not_held: 8
-record: 59899d71be2a
+record: 8028021ae2d9
 ---
 
 # News, Nov – Dec 2026
@@ -364,7 +364,7 @@ Oryx Fibre Infrastructure launched a wholesale, open-access fibre route in Namib
 
 **[A year in milliseconds: 2026 Radar Year in Review](https://blog.cloudflare.com/radar-2026-year-in-review/)** — Cloudflare Blog, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Starlink at 46% of Central African Republic traffic, 43% in Eritrea; Namibia's three operators level.
+Cloudflare's annual Radar review reports that Starlink carried 46% of traffic in the Central African Republic and 43% in Eritrea. It also finds Starlink among the five largest internet providers in 114 countries and territories. Bots made more requests than humans across 2026.
 
 </div>
 
@@ -378,7 +378,7 @@ Starlink at 46% of Central African Republic traffic, 43% in Eritrea; Namibia's t
 
 **[Quarterly Statistics Bulletin, July 2026 - September 2026](https://www.cran.na/wp-content/uploads/2026/12/QUARTERLY-STATISTICS-BULLETIN-Q3-FESTIVE-EDITION-2026.pdf)** — Communications Regulatory Authority of Namibia, 16 December 2026
 
-CRAN's Q3 2026 figures on mobile data use, subscriptions, revenue, investment, cyber threats and post.
+The Communications Regulatory Authority of Namibia published its quarterly statistics bulletin for July to September 2026. It reports a 2% rise in SIM card subscribers, a 2% fall in fixed-line subscriptions and a 10% rise in mobile data use. It also covers revenue, investment, cyber threats and postal services.
 
 </div>
 
@@ -698,7 +698,7 @@ Namibia's Roads Authority has limited cash payments to N$5,000 at 11 vehicle and
 
 **[Zero Tariffs Put China Within Reach of Namibian Business](https://www.bankwindhoek.com.na/Pages/Newsroom/News/Articles/zero-tariffs-put-china-within-reach-of-namibian-business.aspx)** — Bank Windhoek, 15 December 2026
 
-Bank joins CIPS indirectly via Bank of China; no cross-border fees on yuan payments with mainland until January 2028.
+Bank Windhoek said on 15 December 2026 that it has become an indirect participant in China's Cross-Border Interbank Payment System through Bank of China. Namibian customers can settle directly in yuan. There are no cross-border fees on yuan payments to and from mainland China until January 2028.
 
 </div>
 
@@ -772,7 +772,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Ngurare calls for online government job applications](https://futuremedianews.com.na/2026/12/15/ngurare-calls-for-online-government-job-applications/)** — Future Media News, 15 December 2026
 
-Prime Minister asks executive directors for online public-sector job applications, developed by young ICT graduates.
+Namibia's Prime Minister, Elijah Ngurare, asked government executive directors to work towards an online application system for public-sector vacancies. He said young ICT graduates should develop it.
 
 </div>
 

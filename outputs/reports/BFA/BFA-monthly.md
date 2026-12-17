@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: BFA
 ledger_rows: 44
 not_held: 6
-record: 35a09432c532
+record: 8946c8ae6b95
 ---
 
 # News, Nov – Dec 2026
@@ -626,7 +626,7 @@ Sahal Tech Innovation Labs of Burkina Faso signed an agreement with Old Rock Gro
 
 **[Burkina Faso : une approche frugale pour développer un modèle d’IA locale](https://www.wearetech.africa/fr/fils/actualites/tech/burkina-faso-une-approche-frugale-pour-developper-un-modele-d-ia-locale)** — wearetech.africa, 16 December 2026
 
-National AI model to adapt open-weight models; roadmap budget CFA 30bn; 40-expert task force.
+Burkina Faso announced on 14 December 2026 a task force of 40 experts. It is to build a national AI model by adapting open-weight models. The work sits under a national AI roadmap budgeted at CFA 30 billion. That is about US$51.1 million as converted on 16 December 2026.
 
 </div>
 
@@ -634,7 +634,7 @@ National AI model to adapt open-weight models; roadmap budget CFA 30bn; 40-exper
 
 **[Burkina: 40 experts mobilisés pour concevoir une intelligence artificielle nationale](https://www.wakatsera.com/burkina-40-experts-mobilises-pour-concevoir-une-intelligence-artificielle-nationale/)** — Wakat Séra, 16 December 2026
 
-Five teams for the national language model, steered through the innovation and technology-watch secretariat.
+A second account of Burkina Faso's AI task force says the 40 experts work in five teams on a national language model. The work is steered through the innovation and technology-watch secretariat.
 
 </div>
 
@@ -664,7 +664,7 @@ Kolita, a Burkinabè start-up launched in Ouagadougou in May 2026, runs an app c
 
 **[Cybercriminalité au Burkina Faso : Gũundi, l’application qui veut protéger les internautes contre les arnaques en ligne](https://lefaso.net/Cybercriminalite-au-Burkina-Faso-Guundi-l-application-qui-veut-proteger-les)** — leFaso.net, 16 December 2026
 
-Founders of anti-scam app Gũundi: over 300 active users, servers in Burkina Faso, bank message certification planned.
+Two founders of Gũundi gave an interview to leFaso.net. Gũundi is a Burkina Faso app that detects fraudulent links and malicious apps. They report more than 300 active users and servers in Burkina Faso. They say they plan to certify bank messages.
 
 </div>
 

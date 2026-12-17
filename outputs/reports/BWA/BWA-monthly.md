@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: BWA
 ledger_rows: 44
 not_held: 4
-record: 395f3a22ee2a
+record: 3341e9d2d0d1
 ---
 
 # News, Nov – Dec 2026
@@ -310,7 +310,7 @@ Seriteq Business Solutions of Botswana has signed an agreement with Namibia's De
 
 **[Connecting Every Community: Bridging Botswana’s Digital Divide](https://www.thegazette.news/business-2/connecting-every-community-bridging-botswanas-digital-divide/)** — Botswana Gazette, 16 December 2026
 
-BoFiNet chief: 227 of 503 towns and villages on backbone; fibre footprint now nearly 14,000 km.
+In an opinion piece, the head of BoFiNet says 227 of Botswana's 503 towns and villages are on the national backbone. The fibre footprint is now nearly 14,000 km.
 
 </div>
 
@@ -534,7 +534,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[FNB Launches Google Pay](https://www.thegazette.news/business-2/fnb-launches-google-pay/)** — Botswana Gazette, 16 December 2026
 
-Launched 23 November 2026 for FNB Botswana Visa debit, credit and business cards; no extra wallet fee.
+FNB Botswana introduced Google Pay on 23 November 2026. Eligible Visa debit, credit and business card holders can tap to pay with Android devices, with no extra wallet fee.
 
 </div>
 
@@ -632,7 +632,7 @@ Botswana's LEA and CEDA agreed a three-year pact and a joint digital one-stop po
 
 **[Botswana’s Tech-Driven Water Command Network Draws Regional Interest - Agribusiness Botswana](https://agribusinessbotswana.com/botswanas-tech-driven-water-command-network-draws-regional-interest/)** — Agribusiness Botswana, 15 December 2026
 
-SCADA control of 450 km North-South Carrier; closed fibre network; 20m+ litres lost per isolation incident.
+Botswana operates a SCADA control centre at the Mmamashia plant near Gaborone for its 450-kilometre North-South Carrier water pipeline. The system, built by Khato Civils, has drawn study delegations from the Southern African Development Community.
 
 </div>
 

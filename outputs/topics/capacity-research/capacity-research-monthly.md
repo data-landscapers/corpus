@@ -1,10 +1,10 @@
 ---
 title: Research institutions — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: capacity.research
-places: BFA; CAF; ETH; KEN; MWI; MRT; NER; NGA; RWA; SLE; ZAF; UGA
-record: bd41f7e238f6
+places: BFA; CAF; ETH; KEN; MWI; MRT; NER; NGA; RWA; SLE; ZAF; TZA; UGA
+record: 102d8b248f53
 ---
 
 # News, Nov – Dec 2026
@@ -31,6 +31,8 @@ record: bd41f7e238f6
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
 </nav>
@@ -220,6 +222,36 @@ The National R&D Survey for 2024/25 puts South Africa's ICT research spending at
 **[Minister Blade Nzimande: South Africa and the AI opportunity conference](https://www.gov.za/news/speeches/minister-blade-nzimande-south-africa-and-ai-opportunity-conference-19-nov-2026)** — South African Government (Department of Science, Technology and Innovation), 19 November 2026
 
 South Africa's science minister Blade Nzimande tied the country's AI work to the Science, Technology and Innovation Decadal Plan 2022–2032. His closing remarks were posted on 19 November 2026. He named a research programme on sovereign compute and the Centre for Artificial Intelligence Research. He said projects and partnerships should follow within 90 days.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Standard Bank Research Chairs Initiative (SBSARChI)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NRF and Standard Bank commit R100 million to advance research excellence in South Africa](https://www.techreviewafrica.com/news/8853/nrf-and-standard-bank-commit-r100-million-to-advance-research-excellence-in-south-africa)** — Tech Review Africa, 16 December 2026
+
+South Africa's National Research Foundation and Standard Bank committed R100 million to up to six research chairs. One of the four themes is artificial intelligence practice for Africa.
+
+</div>
+
+</div>
+
+## Tanzania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IIT Madras Zanzibar SAAIL Lab in Google.org's CultureSEEDS AI-evaluation cohort</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Helping AI understand people in their own languages and cultures](https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/)** — Google, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Google.org announced US$1 million for CultureSEEDS on 15 December 2026, a cohort of ten institutions building AI evaluations grounded in local languages and cultures. Members include Bayero University Kano for Hausa and IIT Madras Zanzibar for Swahili and Amharic. Work runs to mid-2027.
 
 </div>
 

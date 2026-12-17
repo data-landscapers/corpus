@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: dpi.govtech
-places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 99139121753b
+places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 879a1bff5eb9
 ---
 
 # News, Nov – Dec 2026
@@ -19,6 +19,8 @@ record: 99139121753b
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -539,6 +541,20 @@ Botswana's LEA and CEDA agreed a three-year pact and a joint digital one-stop po
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Water Utilities Corporation SCADA control of the North-South Carrier</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Botswana’s Tech-Driven Water Command Network Draws Regional Interest - Agribusiness Botswana](https://agribusinessbotswana.com/botswanas-tech-driven-water-command-network-draws-regional-interest/)** — Agribusiness Botswana, 15 December 2026
+
+Botswana operates a SCADA control centre at the Mmamashia plant near Gaborone for its 450-kilometre North-South Carrier water pipeline. The system, built by Khato Civils, has drawn study delegations from the Southern African Development Community.
+
+</div>
+
+</div>
+
 ## Burkina Faso
 
 <div class="monthly-story" markdown="1">
@@ -619,6 +635,22 @@ Burkina Faso's Ministry of Construction de la Patrie launched three online platf
 
 </div>
 
+## Burundi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Government Development Index position</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burundi : 38 administrations locales dotées d’outils numériques](https://www.wearetech.africa/fr/fils/actualites/tech/burundi-38-administrations-locales-dotees-d-outils-numeriques)** — wearetech.africa, 16 December 2026
+
+Burundi's SETIC has given 38 local administrations websites. The item also gives context on tenders for a government portal and interoperability, and Burundi's 2026 e-government ranking of 169.
+
+</div>
+
+</div>
+
 ## Cameroon
 
 <div class="monthly-story" markdown="1">
@@ -649,6 +681,21 @@ The Littoral regional centre of Cameroon's public procurement regulator began tr
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Chartered accountants' QR-code document verification (myONECCA DF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Experts-comptables: La digitalisation contre la fraude](https://cameroon-tribune.cm/article.html/83561/en.html/details_2)** — Cameroon Tribune, 14 December 2026
+
+Cameroon's order of chartered accountants presented a verification tool in Douala on 9 December 2026. Documents produced on its myONECCA DF platform carry a QR code that recipients can scan to check who issued them.
+
+</div>
+
+</div>
+
 ## Cape Verde
 
 <div class="monthly-story" markdown="1">
@@ -660,6 +707,20 @@ The Littoral regional centre of Cameroon's public procurement regulator began tr
 **[Cabo Verde cria Banco do Tesouro para reforçar controlo dos recursos públicos](https://expressodasilhas.cv/economia/2026/12/07/cabo-verde-cria-banco-do-tesouro-para-reforcar-controlo-dos-recursos-publicos/105850)** — Expresso das Ilhas, 7 December 2026
 
 Cabo Verde's finance ministry launched the Treasury Bank System project on 7 December 2026, with financial support from UNDP. The centralised platform is to bring the bank accounts of ministries, state bodies and public enterprises under the Treasury. The Treasury director-general said it does not create a new bank.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Travessia justice-modernisation programme, Cabo Verde pilot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Brasil vai compartilhar experiências de modernização da Justiça com países de língua portuguesa](https://www.cnj.jus.br/brasil-vai-compartilhar-experiencias-de-modernizacao-da-justica-com-paises-de-lingua-portuguesa/)** — Conselho Nacional de Justiça (CNJ), 14 December 2026
+
+Brazil's National Council of Justice, its cooperation agency and UNDP signed the Travessia justice-modernisation programme on 14 December 2026. Cabo Verde hosts the first pilot, and the programme runs from January 2027 to December 2030, prioritising Portuguese-speaking African states.
 
 </div>
 
@@ -690,6 +751,21 @@ Cape Verde has made electronic booking compulsory for vehicle inspections, under
 **[Éducation et Santé : la SONEMIC offre du matériel informatique](https://tchadinfos.com/2026/11/17/education-et-sante-la-sonemic-offre-du-materiel-informatique/)** — Tchadinfos, 17 November 2026
 
 Chad's state mining company SONEMIC handed servers, interconnection equipment and security infrastructure to the education ministry and the national digital health programme on 17 November 2026. SONEMIC paid for the equipment itself. It is meant to host platforms including Td-connect, E-Santé, E-éducation and Td-scolar, built with engineers from the ICT agency ADETIC.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic public procurement</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : le ministère des Télécommunications équipe la DGCMP en matériel informatique](https://traceinfos.com/tchad-le-ministere-des-telecommunications-equipe-la-dgcmp-en-materiel-informatique/)** — TraceInfos, 15 December 2026
+
+Chad's telecoms ministry handed IT equipment to the public procurement control directorate on 15 December 2026, under the World Bank-financed PATN project. The directorate says the institutional framework for electronic procurement is final. Equipment, platform interconnection and training remain before the system operates.
 
 </div>
 
@@ -945,6 +1021,28 @@ At a tax reform round table in Kinshasa on 1 December 2026, the DR Congo finance
 
 </div>
 
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Assembly digitisation programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Assemblée nationale : Aimé Boji engage l’Assemblée nationale sur la voie du « zéro papier » à l’horizon 2030](https://actualite.cd/2026/12/16/assemblee-nationale-aime-boji-engage-lassemblee-nationale-sur-la-voie-du-zero-papier)** — Actualite.cd, 16 December 2026
+
+The Assembly's president launched the "Horizon 2030" paperless programme on 15 December 2026. It has four strands: digital procedures, administration, training for members and staff, and cybersecurity. See the companion item on the 780 computers delivered.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : l’Assemblée nationale reçoit 780 ordinateurs pour accélérer sa transformation numérique à l’horizon 2030](https://acp.cd/nation/rdc-lassemblee-nationale-recoit-780-ordinateurs-pour-accelerer-sa-transformation-numerique-a-lhorizon-2030/)** — Agence Congolaise de Presse (ACP), 16 December 2026
+
+The National Assembly of the DR Congo launched a digitisation programme on 15 December 2026, aiming to work without paper by 2030. It received 780 of 1,000 planned computers and saw a demonstration of the Plenum sitting platform.
+
+</div>
 
 </div>
 
@@ -1403,6 +1501,7 @@ Gabon began preparatory work on a national public services portal with the Emira
 
 </div>
 
+
 </div>
 
 ## Gambia
@@ -1831,6 +1930,21 @@ Kenya's Interior Cabinet Secretary said in December 2026 that the public will be
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public service Single Window single-login platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government plans one login for multiple systems: How it will work](https://peopledaily.digital/news/government-plans-one-login-for-multiple-systems-how-it-will-work)** — People Daily, 16 December 2026
+
+Kenya is building a locally developed Single Window platform that gives civil servants one login to several government systems. The Head of Public Service gave no completion date.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -1916,6 +2030,35 @@ Bodger Scott Johnson, who heads Liberia's Public Procurement and Concessions Com
 **[Liberia Introduces Mandatory Health Declaration and Screening for All Arriving Travellers](https://atqnews.com/aviation-west-african-country-liberia-introduces-mandatory-health-declaration-and-screening-for-all-arriving-travellers/)** — ATQ News, 12 December 2026
 
 Liberia's airport authority announced on 9 December 2026 that all arriving travellers must file an online health declaration and show a QR code. The form asks about symptoms and travel, and seeks consent to contact tracing.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Commerce ministry ERP system and digital import permit declarations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia, The Gambia Explore Digital Reforms to Boost Revenue Mobilization, Trade](https://www.liberianobserver.com/business/liberia-the-gambia-explore-digital-reforms-to-boost-revenue-mobilization-trade/article_f20c645f-c199-4101-a667-d0988144523b.html)** — Liberian Observer, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
+
+Liberia's Commerce Ministry said it is developing a National Single Window, an ERP system, digital import permit declarations and IMEI tracking of telecoms revenue. It spoke during a visit by a Gambia Revenue Authority delegation. The delegation shared its customs technology.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Elections Commission website</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NEC Launches New Website to Strengthen Electoral Transparency and Public Trust](https://www.undp.org/liberia/press-releases/nec-launches-new-website-strengthen-electoral-transparency-and-public-trust)** — UNDP Liberia, 16 December 2026
+
+Liberia's National Elections Commission launched a new website on 15 December 2026. It was built with UNDP support and funded by the EU, Irish Aid and Sweden. The site has cybersecurity and backup features. It replaces a vulnerable site, ahead of the 2029 elections.
 
 </div>
 
@@ -2032,6 +2175,15 @@ The education ministry of Libya's Government of National Unity launched a pilot 
 Libya's Government of National Unity launched a trial version of Dawlati, an online government services platform, in December 2026. It offers civil status certificates, grant services for wives and children, and the economic number.
 
 </div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ما تجارب المستخدمين لمنصة «دولتي» للخدمات الحكومية؟](https://alwasat.ly/news/488788)** — Al Wasat, 16 December 2026
+
+Users of Libya's Dawlati government services platform are divided after its trial launch. Some welcome it; others complain that printed certificates still need civil-registry stamps and that databases are not linked. Launch figures are in the companion item.
+
+</div>
+
 
 </div>
 
@@ -2440,6 +2592,25 @@ Morocco's insurance supervisor, ACAPS, has sanctioned four insurers and reinsure
 
 </div>
 
+
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MATAS air traffic-rights authorisation platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lancement de MATAS, une plateforme numérique dédiée à la dématérialisation des autorisations de droits de trafic aérien](https://maroc.ma/fr/actualites/lancement-de-matas-une-plateforme-num%C3%A9rique-dediee-la-dematerialisation-des-autorisations-de-droits-de)** — Maroc.ma, 14 December 2026
+
+Morocco's transport ministry announced MATAS on 14 December 2026, an online platform for air traffic-rights authorisations. It was built with the Digital Development Agency and has been in service since 1 December 2026.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -2488,6 +2659,20 @@ Mozambique's President Daniel Chapo said an experimental digital platform now is
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Centro Pronto integrated document centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conheça Centro Pronto, plataforma que te permite tratar BI, carta de condução, passaporte e DIRE a partir de casa](https://mznews.co.mz/conheca-centro-pronto-plataforma-que-te-permite-tratar-bi-carta-de-conducao-passaporte-e-dire-a-partir-de-casa/)** — MZNews, 15 December 2026
+
+Mozambique's Centro Pronto document service, run by the digital agency ATDI, takes requests for identity cards, passports, driving licences and foreign residence documents. It lists service points in Pretoria and Cape Town as well as Maputo.
+
+</div>
+
+</div>
+
 ## Namibia
 
 <div class="monthly-story" markdown="1">
@@ -2513,6 +2698,21 @@ Namibia's National Planning Commission told Prime Minister Elijah Ngurare on 13 
 **[Minister Challenges New Gambling Board to Strengthen Regulation and Accountability](https://www.namibian.com.na/minister-challenges-new-gambling-board-to-strengthen-regulation-and-accountability/)** — The Namibian, 3 December 2026
 
 Namibia's tourism minister asked the new Gambling Board on 1 December 2026 to prioritise an online licensing platform and digital monitoring. The minister also called for stronger age and identity checks as online betting grows.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online job application system for public-service vacancies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ngurare calls for online government job applications](https://futuremedianews.com.na/2026/12/15/ngurare-calls-for-online-government-job-applications/)** — Future Media News, 15 December 2026
+
+Namibia's Prime Minister, Elijah Ngurare, asked government executive directors to work towards an online application system for public-sector vacancies. He said young ICT graduates should develop it.
 
 </div>
 
@@ -2677,6 +2877,28 @@ Zenith Bank's chief executive urged bank audit heads in Nigeria to adopt technol
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Agency compliance with the Business Facilitation Act</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2026 BFA Performance Report](https://pebec.gov.ng/reports)** — Presidential Enabling Business Environment Council (PEBEC), 14 December 2026
+
+The 2026 report on Nigeria's Business Facilitation Act assesses ministries, departments and agencies against scoring indicators. Its contents list includes a ranking of the top ten performing bodies, with its methodology and scoring weights set out.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG uncovers digital service failures in 14 agencies](https://www.thesun.ng/fg-uncovers-digital-service-failures-in-14-agencies/)** — The Sun Nigeria, 16 December 2026
+
+A 2026 report under Nigeria's Business Facilitation Act, released on 14 December, tested 55 public agencies as ordinary service users. Fourteen scored below 50 per cent, and the 55 averaged 60.2 per cent. Timeliness averaged 36.4 per cent, and the Nigeria Data Protection Commission ranked 48th.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">NHRC Human Rights Case Management and Tracking System (HRATS)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2684,6 +2906,34 @@ Zenith Bank's chief executive urged bank audit heads in Nigeria to adopt technol
 **[Fagbemi Charges NHRC on Accountability As Commission Unveils Digital Rights Abuse Tracking System](https://www.thisdaylive.com/2026/12/14/fagbemi-charges-nhrc-on-accountability-as-commission-unveils-digital-rights-abuse-tracking-system/)** — ThisDay, 14 December 2026
 
 Nigeria's National Human Rights Commission launched a system to receive, investigate and track rights complaints on one platform. The Swiss government provided seed funding. The commission's head said sensitive information and personal data must be protected.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Federation Account One View system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBN unveils “One View” system to unify, digitalise FAAC management](https://nannews.ng/cbn-unveils-one-view-system-to-unify-digitalise-faac-management/)** — News Agency of Nigeria, 15 December 2026
+
+The Central Bank of Nigeria inaugurated a Federation Account system called One View on 15 December 2026. It digitises the processes of the Federation Account Allocation Committee. The first phase covers authorisation of revenue reporting and the central bank's component statement.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NITDA IT Company Registration Service portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NITDA Engages IT Companies On Redesigned Registration Portal, Seeks Improved Digital Regulatory Service](https://www.cyberera.com.ng/nitda-engages-it-companies-on-redesigned-registration-portal-seeks-improved-digital-regulatory-service/)** — Cyber Era, 15 December 2026
+
+NITDA consulted Nigerian IT firms on a redesigned portal for its IT company registration service and on the registration guidelines. It asked the firms to test the portal and review the guidelines.
 
 </div>
 
@@ -2759,6 +3009,28 @@ The president of Sao Tome and Principe's Court of Auditors announced an electron
 **[상투메프린시페 외교부 디지털장비 지원 기자재 공급](https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888137&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=01)** — Korea International Cooperation Agency (KOICA), 8 December 2026
 
 South Korea's development agency KOICA has tendered for network equipment for the foreign ministry of São Tomé and Príncipe. The budget is about KRW295 million. The notice is a domestic Korean competition, with bids closing on 16 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[\[물품 개찰결과\] 상투메프린시페 외교부 디지털장비 지원 기자재 공급](https://bidnara.com/bids/v/award/9102028/%EC%83%81%ED%88%AC%EB%A9%94%ED%94%84%EB%A6%B0%EC%8B%9C%ED%8E%98-%EC%99%B8%EA%B5%90%EB%B6%80-%EB%94%94%EC%A7%80%ED%84%B8%EC%9E%A5%EB%B9%84-%EC%A7%80%EC%9B%90-%EA%B8%B0%EC%9E%90%EC%9E%AC-%EA%B3%B5%EA%B8%89)** — Bidnara (KOICA tender result), 16 December 2026
+
+KOICA opened bids on 16 December 2026 for digital equipment for the foreign ministry of Sao Tome and Principe. There were 151 bidders, and Korea Office Computer ranked first at KRW 226,036,500. This is a bid ranking and not yet a signed award.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ooru Digital technical assistance on the DPI modules (Digital STP contract 48/C/DSTP/2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Contract Award: Technical Assistance for Implementation of Digital Public Infrastructure (DPI) Modules (OP00487631)](https://projects.bancomundial.org/es/projects-operations/procurement-detail/OP00487631)** — World Bank, 15 December 2026
+
+Ooru Digital of India won a US$504,000, 24-month contract for technical assistance on São Tomé and Príncipe's digital public infrastructure. The work covers citizen and entity portals, a government dashboard, interoperability and electronic signatures, under a World Bank project. The award was notified on 19 November 2026.
 
 </div>
 
@@ -2951,6 +3223,30 @@ Sierra Leone launched an electronic government procurement portal in Freetown, a
 **[Govt. Moves to Cut Business Red Tape](https://awokonewspapersl.com/govt-moves-to-cut-business-red-tape/)** — Awoko Newspaper, 7 December 2026
 
 Sierra Leone's 2027 budget commits to full operation of the Online Business Registration System. The system is to link to the revenue and civil registration authorities. The budget also provides for a business registration bill. The National Investment Board is to get a fully digital one-stop shop.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online passport application service (Immigration Department)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africell, Immigration Department Partner to Decentralise Passport Services Across Sierra Leone](https://sierraloaded.sl/news/africell-immigration-department-partner-to/)** — Sierra Loaded, 16 December 2026
+
+Africell Sierra Leone and the Immigration Department signed an agreement giving free connectivity and business premises for online immigration services. A pilot in six to seven locations comes first. A fully digital passport application process is planned for 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone Immigration to Fully Digitalise Passport Applications by January 2027](https://sierraloaded.sl/news/sierra-leone-immigration-department-targets/)** — Sierra Loaded, 16 December 2026
+
+Sierra Leone's Immigration Department set 1 January 2027 to finish digitalising ordinary passport services. Online application, payment and biometric booking are already in place. Residence permits and e-visas have also moved online.
 
 </div>
 
@@ -3357,6 +3653,20 @@ Tanzania is training 112 internal auditors from 61 public institutions to use it
 **[New digital wallet puts key personal documents on your phone](https://www.thecitizen.co.tz/tanzania/news/national/new-digital-wallet-puts-key-personal-documents-on-your-phone-11243560)** — The Citizen, 8 December 2026
 
 Tanzania has launched JamiiPocket, a phone wallet for documents such as birth certificates, driving licences and national ID cards. It is linked to the national identification authority, NIDA. The launch took place at the East African Community's digital forum in Dar es Salaam.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Workers' compensation Claim Appeal Management Information System (CAMIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fidia kwa wafanyakazi sasa mtandaoni, Rufaa kushughulikiwa kidigitali](https://www.kazi.go.tz/news/fidia-kwa-wafanyakazi-sasa-mtandaoni-rufaa-kushughulikiwa-kidigitali)** — Ofisi ya Waziri Mkuu - Kazi, Ajira na Mahusiano, 14 December 2026
+
+Tanzania has built an electronic system, CAMIS, for appeals against workers' compensation decisions. The minister responsible for labour wants it launched early in 2027, according to a report of 14 December 2026.
 
 </div>
 

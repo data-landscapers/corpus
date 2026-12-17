@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: LSO
 ledger_rows: 15
 not_held: 4
-record: bbd9e0438ef3
+record: 0168f05f6088
 ---
 
 # News, Nov – Dec 2026
@@ -198,7 +198,7 @@ Data Matrix reported on 6 November 2026 that one gigabyte of mobile data in Leso
 
 **[UNDP and European Union Hand Over ICT Equipment to IEC Lesotho](https://www.undp.org/lesotho/news/undp-and-european-union-hand-over-ict-equipment-iec-lesotho)** — UNDP Lesotho, 15 December 2026
 
-Kit handed over 20 Nov 2026: disaster-recovery site equipment and voter ID card printers for Lesotho's IEC.
+UNDP and the European Union handed ICT equipment to Lesotho's Independent Electoral Commission in Maseru on 20 November 2026. It includes equipment for a disaster-recovery site and voter ID card printers.
 
 </div>
 

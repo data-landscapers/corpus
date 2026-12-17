@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: COG
 ledger_rows: 26
 not_held: 6
-record: c83ee1503562
+record: e65b119a2c62
 ---
 
 # News, Nov – Dec 2026
@@ -64,7 +64,7 @@ Congo's digital economy ministry is seeking expressions of interest from firms t
 
 **[Congo/Corruption : La digitalisation au cœur de la future stratégie 2027-2031](https://www.aci.cg/la-digitalisation-de-ladministration-au-coeur-de-la-future-strategie-2027-2031/)** — Agence Congolaise d’Information (ACI), 14 December 2026
 
-Draft 2027-2031 anti-corruption strategy backs digitising administration to cut face-to-face contact.
+A workshop in Brazzaville from 9 to 12 December 2026 pre-validated recommendations for the Republic of the Congo's 2027-2031 anti-corruption strategy. They include digitising the administration to reduce contact with users and make operations more transparent.
 
 </div>
 

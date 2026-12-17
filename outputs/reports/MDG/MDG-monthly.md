@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: MDG
 ledger_rows: 44
 not_held: 4
-record: b57d9936161c
+record: dbce80294333
 ---
 
 # News, Nov – Dec 2026
@@ -462,7 +462,7 @@ The microfinance institution PAMF and Airtel Money have launched instant transfe
 
 **[Les banques se mobilisent, BNI suspend ses services digitaux](https://www.madagascar-tribune.com/Cyberattaques-les-banques-se-mobilisent-BNI-suspend-ses-services-digitaux.html)** — Madagascar-Tribune.com, 15 December 2026
 
-BNI Madagascar halts its mobile app while checking its systems; branches stay open and no restart date is given.
+BNI Madagascar has suspended its digital services, including its mobile app, while it checks its systems after a run of cyberattacks. Branches stay open and no restart date has been given. The central bank and other lenders issued a joint security statement on 14 December 2026.
 
 </div>
 
@@ -470,7 +470,7 @@ BNI Madagascar halts its mobile app while checking its systems; branches stay op
 
 **[Madagascar: Numérique - Les institutions se protègent contre les cyberattaques](https://fr.allafrica.com/stories/202612160575.html)** — L'Express de Madagascar (allAfrica), 16 December 2026
 
-BNI app suspended; finance ministry pulls platforms and staff shift to an intranet amid attack wave.
+BNI Madagascar suspended its digital services, including its app, as a precaution after cyberattacks. Ministries are reported to be using an intranet after the finance ministry took public platforms offline. The central bank and banks warned of more attacks on 14 December.
 
 </div>
 

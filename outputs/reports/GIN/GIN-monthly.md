@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: GIN
 ledger_rows: 31
 not_held: 2
-record: b7dc2a180bbb
+record: a25c4910bb82
 ---
 
 # News, Nov – Dec 2026
@@ -92,7 +92,7 @@ Guinea's digital economy ministry closed validation of 11 postal reform delivera
 
 **[Conakry/Télécommunications : le ministre Fana Soumah lance la validation de la politique et la stratégique nationales du secteur](https://agpguinee.com/conakry-telecommunications-le-ministre-fana-soumah-lance-la-validation-de-la-politique-et-la-strategique-nationales-du-secteur/)** — Agence Guineenne de Presse, 16 December 2026
 
-Guinea opens validation of a national telecoms policy, strategy and action plan.
+Guinea's communications and digital economy minister opened a workshop on 16 December 2026 to validate a national telecommunications policy, strategy and action plan. The deliverables were developed with the telecoms regulator and sector actors, with WARDIP-Guinea experts attending.
 
 </div>
 
@@ -122,7 +122,7 @@ Guinea's digital agency ANDE closed a four-day review of the national digital-tr
 
 **[Décret D/2026/256/PRG/SGG du 19 août 2026, fixant les modalités d'application des dispositions de l'article 1003 du code civil, relatif à la signature électronique](https://journal-officiel.sgg.gov.gn/JO/2026/guinee-jo-2026-15-sp.pdf)** — Journal officiel de la République de Guinée (SGG), 3 December 2026
 
-Guinea's implementing decree on electronic signature, naming ANDE to license certification providers.
+A decree of 19 August 2026 sets the rules for applying the civil code's article on electronic signatures. It was published in Guinea's official gazette. It covers exchanges within the public administration, between companies and between individuals, and took effect on signature.
 
 </div>
 
@@ -276,7 +276,7 @@ Guinea's regulator ARPT recorded 205 of 3,785 neighbourhoods and districts witho
 
 **[Orange multiplie par six la capacité de son réseau terrestre Djoliba pour renforcer la connectivité en Afrique de l'Ouest](https://newsroom.orange.com/orange-multiplie-par-six-la-capacite-de-son-reseau-terrestre-djoliba-pour-renforcer-la-connectivite-en-afrique-de-louest/?lang=fra)** — Orange, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Orange adds 2 Tbit/s to its Djoliba terrestrial fibre network; Guinea-Bissau, Sierra Leone and DRC due in 2027.
+Orange announced a sixfold increase in capacity on its Djoliba terrestrial fibre network, adding 2 Tbit/s to carry traffic when submarine cables fail. Extensions to Guinea-Bissau, Sierra Leone and the DRC are due in service in 2027.
 
 </div>
 
@@ -392,7 +392,7 @@ Guinea's Ministry of Justice opened a training workshop in Kindia on 3 December 
 
 **[Journées fiscales à Conakry : la DGI affiche une hausse de 72 % de ses recettes liquides (2024-2026) et accélère sa digitalisation](https://flammeguinee.com/index.php/journees-fiscales-a-conakry-la-dgi-affiche-une-hausse-de-72-de-ses-recettes-liquides-2024-2026-et-accelere-sa-digitalisation/)** — Flammeguinee, 14 December 2026
 
-SAFIG makes e-Tax validation of exemption papers mandatory; 2027 target GNF 31,000bn at 15% tax pressure.
+Guinea's tax directorate reported a 72% rise in cash receipts over 2024-2026. It spoke at its tax days in Conakry. Exemption documents must now be uploaded and validated in e-Tax through the SAFIG module before non-taxable returns are filed.
 
 </div>
 

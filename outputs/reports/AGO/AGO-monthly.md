@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: AGO
 ledger_rows: 38
 not_held: 6
-record: 72167c968942
+record: 9ef8b106006a
 ---
 
 # News, Nov – Dec 2026
@@ -338,7 +338,7 @@ Africell's chief executive told Semafor on 30 November 2026 that the company pla
 
 **[Access Bank e Africell lançam serviço de microcrédito digital](https://opais.ao/economia/access-bank-e-africell-lancam-servico-de-microcredito-digital/)** — O País, 15 December 2026
 
-KIMA micro-loans in Afrimoney wallet: 900 to 80,000 kwanzas by USSD, no collateral.
+Access Bank Angola and Africell Mobile Money launched KIMA on 15 December 2026, a small-loan service inside the Afrimoney wallet. It lends 900 to 80,000 kwanzas over seven, 14 or 30 days through USSD, without collateral.
 
 </div>
 
@@ -352,7 +352,7 @@ KIMA micro-loans in Afrimoney wallet: 900 to 80,000 kwanzas by USSD, no collater
 
 **[Carteira digital prevê levar pagamentos aos centros do comércio informal](https://www.giranoticias.com/economia/2026/12/33195-carteira-digital-preve-levar-pagamentos-aos-centros-do-comercio-informal.html)** — GiraNotícias, 16 December 2026
 
-KWiK QR codes for 150 Cidade da China shops in Luanda, to reach the informal supply chain.
+PayPay Africa presented a project on 14 December 2026 to put KWiK QR payment codes in 150 shops. The shops are at Luanda's Cidade da China. The rollout would take four weeks. The codes are free to merchants and aim to reach the informal supply chain.
 
 </div>
 
@@ -360,7 +360,7 @@ KWiK QR codes for 150 Cidade da China shops in Luanda, to reach the informal sup
 
 **[KWiK supera 17,7 milhões de operações em Novembro com mais consultas do que transferências](https://fintechs.ao/kwik-supera-177-milhoes-de-operacoes-em-novembro-com-mais-consultas-do-que-transferencias/)** — FinTechs.ao, 16 December 2026
 
-13-month EMIS series: 5.09m KWiK transfers in November 2026, down 3.1% on October; directory lookups dominate.
+Angola's KWiK instant-payment system cleared 5.09 million transfers in November 2026, worth 139.24 billion kwanzas. The figures come from EMIS, published on 14 December. The value was 18.0% lower than in November 2025. The count was 3.1% lower than in October.
 
 </div>
 
@@ -694,7 +694,7 @@ Angola's telecommunications ministry and its information society institute, INFO
 
 **[GGPEN apresenta Observa+ Comercial e novas oportunidades de negócio para startups](https://pti.ao/ggpen-apresenta-observa-comercial-e-novas-oportunidades-de-negocio-para-startups/)** — PTI, 16 December 2026
 
-Observa+ Comercial launched 15 December; InfosiDrive, Ping and over 130 ANGOSAT-2 kits for start-ups.
+Angola's space programme office, GGPEN, launched Observa+ Comercial on 15 December 2026. It is a satellite-imagery and geospatial-analysis platform with a marketplace, developed with Airbus, GEOSAT and INFOSI. GGPEN also presented InfosiDrive and Ping on Angola Cloud, and over 130 ANGOSAT-2 kits for start-ups.
 
 </div>
 
@@ -744,7 +744,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[L'Angola et la Chine ont signé un accord de coopération destiné à soutenir la recherche, le transfert de technologies et la formation de compétences](https://ecomnewsafrique.com/2026/12/15/langola-et-la-chine-ont-signe-un-accord-de-cooperation-destine-a-soutenir-la-recherche-le-transfert-de-technologies-et-la-formation-de-competences/)** — Ecomnews Afrique (Agence Ecofin), 15 December 2026
 
-Wuhan memorandum of November 2026 covers research funding, technology transfer and training; no amount stated.
+Angola and China signed a memorandum on research, technology transfer and skills training at the China-Africa science forum in Wuhan, held 10 to 12 November 2026. No amount is stated.
 
 </div>
 

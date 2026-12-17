@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: RWA
 ledger_rows: 43
 not_held: 7
-record: a3f696bddf23
+record: 0b0f9e492a83
 ---
 
 # News, Nov – Dec 2026
@@ -460,7 +460,7 @@ The National Bank of Rwanda plans to add Request to Pay and interoperable QR cod
 
 **[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Six markets, thirty corridors on one Xend integration; wallet-to-wallet sends without agents or app switching.
+Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
 
 </div>
 
@@ -754,7 +754,7 @@ The International Organization for Migration launched Umupaka Trade in Kigali on
 
 **[Digital tools help women cross-border traders in Rwanda earn more and trade with confidence](https://www.jointsdgfund.org/article/digital-tools-help-women-cross-border-traders-rwanda-earn-more-and-trade-confidence)** — Joint SDG Fund, 14 December 2026
 
-Rwanda border traders with digital records can now use them to apply for Bank of Kigali loans.
+Rwanda's digital information platform for small cross-border traders has passed 1,000 registered users, the Joint SDG Fund reported on 14 December 2026. Bank of Kigali now accepts traders' digital transaction records for loan applications. 89 traders hold digital credit profiles.
 
 </div>
 
@@ -840,7 +840,7 @@ Rwandan and Chinese journalists' associations signed a memorandum on 11 December
 
 **[China's Digital Cooperation with Uganda and Rwanda](https://www.megatrends-afrika.de/10.18449/2026MTA-PB57/)** — Megatrends Afrika (SWP), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
-Hangwei Li: Uganda's China ties lean to surveillance, Rwanda's to modernisation; US$255.9m Exim loans to Uganda.
+A Megatrends Afrika brief from December 2026 argues that China exports no single model of digital authoritarianism. It says Chinese cooperation serves surveillance and policing in Uganda and state-led modernisation in Rwanda. China Eximbank lent about US$255.9 million to Uganda for its backbone and e-government between 2007 and 2023.
 
 </div>
 

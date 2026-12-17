@@ -1,10 +1,10 @@
 ---
 title: Open data — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: data.open
 places: AGO; BWA; BFA; CAF; TCD; COD; GNB; KEN; LBR; LBY; MDG; MWI; MUS; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
-record: 2c149f80e168
+record: f057725b9ef5
 ---
 
 # News, Nov – Dec 2026

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: MAR
 ledger_rows: 92
 not_held: 13
-record: c0170cbd0082
+record: ed81867d3daf
 ---
 
 # News, Nov – Dec 2026
@@ -124,7 +124,7 @@ Morocco's Court of Audit reported material gaps in information-system governance
 
 **[Monsieur Ahmed Rahhou a pris part à l’édition 2026 de « Innovate with Data »](https://mmsp.gov.ma/fr/actualites/monsieur-ahmed-rahhou-pris-part-%C3%A0-l%E2%80%99%C3%A9dition-2026-de-%C2%AB-innovate-data-%C2%BB-le-rendez-vous-annuel-organis%C3%A9-par-dell-technologies-maroc)** — Ministère de la Transition numérique (mmsp.gov.ma), 15 December 2026
 
-Minister Rahhou tells 350 decision-makers Morocco means to design and produce AI, not only adopt it.
+Morocco's digital minister spoke to about 350 decision-makers on 15 December 2026. He said the country wants to help design and produce AI, not only adopt it. A consultation on AI and digital jobs was announced for the end of March 2027.
 
 </div>
 
@@ -132,7 +132,7 @@ Minister Rahhou tells 350 decision-makers Morocco means to design and produce AI
 
 **[الذكاء الاصطناعي والسيادة الرقمية والأمن السيبراني في صلب ملتقى «Innovate with Data» بالدار البيضاء](https://tamghrabit360.com/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%88%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d9%88%d8%a7/)** — Tamghrabit360, 15 December 2026
 
-Casablanca Dell forum: AI and digital-jobs consultation due end-March 2027; fraud and phishing risks flagged.
+A Casablanca forum run by Dell on 15 December 2026 announced a consultation on AI and digital jobs, due by the end of March 2027. Speakers also flagged fraud and phishing risks. The minister's remarks are summarised under the Rahhou item.
 
 </div>
 
@@ -488,7 +488,7 @@ Assabah reported on 7 December 2026 that Morocco's National Social Support Agenc
 
 **[EBRD boosts finance for entrepreneurs in Morocco](https://www.ebrd.com/home/news-and-events/news/2026/ebrd-boosts-finance-for-entrepreneurs-in-morocco.html)** — EBRD, 16 December 2026
 
-Up to EUR 40m in two facilities for women-led and youth-led firms, with EU-backed digitalisation grants.
+The EBRD is lending up to EUR 40 million to Attawfiq Microfinance in Morocco, in two facilities for women-led and youth-led businesses. EU incentive grants cover up to 10 per cent of eligible women-led firms' digital investments.
 
 </div>
 
@@ -626,7 +626,7 @@ Aleria has agreed to take at least 80 MW at Nexus Core Systems' planned AI facil
 
 **[Réunion du Comité stratégique dans le cadre de la mise en œuvre du Programme « Igoudar Numérique de Dakhla»](https://mmsp.gov.ma/fr/actualites/r%C3%A9union-du-comit%C3%A9-strat%C3%A9gique-dans-le-cadre-de-la-mise-en-%C5%93uvre-du-programme-%C2%AB-igoudar-num%C3%A9rique-de-dakhla%C2%BB-tigmia)** — Ministère de la Transition numérique (Maroc), 15 December 2026
 
-Strategy committee reviews 500 MW green data-centre study for Dakhla; a national Data Centres Offer to follow.
+Morocco's strategic committee for the Igoudar Numérique programme met on 15 December 2026. It reviewed a study of a green data-centre campus at Dakhla, with a 500 MW target. It called for a national data-centre offer to be drawn up alongside.
 
 </div>
 
@@ -786,7 +786,7 @@ Morocco's House of Representatives passed the 2027 finance bill on second readin
 
 **[Partenariat stratégique : Saham Bank et Mastercard s’allient pour accélérer l’innovation dans les paiements](https://aujourdhui.ma/economie/partenariat-strategique-saham-bank-et-mastercard-sallient-pour-accelerer-linnovation-dans-les-paiements)** — Aujourd’hui Le Maroc, 15 December 2026
 
-Casablanca pact on new payment services, AI-assisted customer journeys and transaction security; no sum stated.
+Saham Bank and Mastercard signed a strategic partnership in Casablanca on 11 December 2026. It covers new payment services, the use of data and AI in customer journeys, and transaction security. No sum or timetable was stated.
 
 </div>
 
@@ -1116,7 +1116,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[Lancement de MATAS, une plateforme numérique dédiée à la dématérialisation des autorisations de droits de trafic aérien](https://maroc.ma/fr/actualites/lancement-de-matas-une-plateforme-num%C3%A9rique-dediee-la-dematerialisation-des-autorisations-de-droits-de)** — Maroc.ma, 14 December 2026
 
-MATAS, live since 1 Dec 2026, puts air traffic-rights applications, approvals and archiving online.
+Morocco's transport ministry announced MATAS on 14 December 2026, an online platform for air traffic-rights authorisations. It was built with the Digital Development Agency and has been in service since 1 December 2026.
 
 </div>
 
@@ -1382,7 +1382,7 @@ Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 **[Monsieur Ahmed Rahhou a pris part à l’inauguration d’IMPACT M by Fondation Al Mada](https://mmsp.gov.ma/fr/actualites/monsieur-ahmed-rahhou-pris-part-%C3%A0-l%E2%80%99inauguration-d%E2%80%99impact-m-fondation-al-mada-une-nouvelle-plateforme-d%C3%A9di%C3%A9e-%C3%A0-l%E2%80%99accompagnement-et-%C3%A0-l%E2%80%99acc%C3%A9l%C3%A9ration-des-startups-marocaines)** — Ministère de la Transition numérique (mmsp.gov.ma), 15 December 2026
 
-Digital ministry and Al Mada Foundation sign startup-support agreement at IMPACT M launch in Casablanca.
+Morocco's digital transition ministry signed a partnership agreement with the Al Mada Foundation on 15 December 2026. It was signed at the Casablanca launch of the IMPACT M startup platform and aims to widen startups' access to markets.
 
 </div>
 
@@ -1502,7 +1502,7 @@ Al Akhawayn University launched a cybersecurity clinic initiative for Africa wit
 
 **[Cooperation fosters skills development](https://www.chinadaily.com.cn/a/202612/15/WS6b209026e4b03ebf851a23dc.html)** — China Daily, 15 December 2026
 
-Tianjin-OFPPT Luban Workshop made open-ended in Feb 2026; 46 Moroccans on degree track since 2023.
+Morocco's vocational training office OFPPT and Tianjin College of Commerce made their cross-border e-commerce Luban Workshop partnership open-ended in February 2026. China Daily reported this after a Moroccan delegation visited on 8 November 2026.
 
 </div>
 
@@ -1598,7 +1598,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Allocution d’ouverture du Haut-Commissaire au Plan au Forum Data-Territoires](https://www.hcp.ma/Allocution-d-ouverture-de-Monsieur-le-Haut-Commissaire-au-Plan-a-l-occasion-du-Forum-Data-Territoires-La-donnee-au-coeur_a4383.html)** — Haut-Commissariat au Plan, 15 December 2026
 
-HCP chief sets 2026-2030 roadmap for regional statistics; data sharing and interoperability named as gaps.
+Morocco's High Commissioner for Planning opened the first Data-Territoires Forum in Tangier on 15 December 2026. He set out a 2026-2030 roadmap for regional statistical production under two laws promulgated in July 2026.
 
 </div>
 

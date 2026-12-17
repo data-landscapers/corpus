@@ -1,15 +1,17 @@
 ---
 title: China activities — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: geopol.china
-places: DJI; ETH; GAB; RWA; TGO; ZMB
-record: 4d63d8e8d86b
+places: AGO; DJI; ETH; GAB; RWA; TGO; ZMB
+record: 3e9c01652f84
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#angola">Angola</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#djibouti">Djibouti</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
@@ -22,6 +24,22 @@ record: 4d63d8e8d86b
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
 </nav>
+
+## Angola
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Science, technology and innovation memorandum with China</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L'Angola et la Chine ont signé un accord de coopération destiné à soutenir la recherche, le transfert de technologies et la formation de compétences](https://ecomnewsafrique.com/2026/12/15/langola-et-la-chine-ont-signe-un-accord-de-cooperation-destine-a-soutenir-la-recherche-le-transfert-de-technologies-et-la-formation-de-competences/)** — Ecomnews Afrique (Agence Ecofin), 15 December 2026
+
+Angola and China signed a memorandum on research, technology transfer and skills training at the China-Africa science forum in Wuhan, held 10 to 12 November 2026. No amount is stated.
+
+</div>
+
+</div>
 
 ## Djibouti
 
@@ -112,6 +130,20 @@ Rwanda's ICT minister, Paula Musoni, met senior Alibaba Group officials on 2 Dec
 **[AI, Women’s Leadership at Centre of New Rwanda-China Media Partnership](https://www.ktpress.rw/2026/12/ai-womens-leadership-at-centre-of-new-rwanda-china-media-partnership/)** — KT Press, 11 December 2026
 
 Rwandan and Chinese journalists' associations signed a memorandum on 11 December 2026 covering training, exchanges and joint reporting, including on AI. A joint working group is proposed to draw up initiatives within six months.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government-Huawei ICT cooperation memorandum of 2017</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[China's Digital Cooperation with Uganda and Rwanda](https://www.megatrends-afrika.de/10.18449/2026MTA-PB57/)** — Megatrends Afrika (SWP), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+A Megatrends Afrika brief from December 2026 argues that China exports no single model of digital authoritarianism. It says Chinese cooperation serves surveillance and policing in Uganda and state-led modernisation in Rwanda. China Eximbank lent about US$255.9 million to Uganda for its backbone and e-government between 2007 and 2023.
 
 </div>
 

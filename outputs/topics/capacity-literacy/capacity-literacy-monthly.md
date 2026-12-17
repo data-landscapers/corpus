@@ -1,10 +1,10 @@
 ---
 title: Literacy — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: capacity.literacy
-places: BFA; CPV; COG; CIV; COD; GAB; GMB; GHA; KEN; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; ZAF; SDN; TGO; UGA; ZMB
-record: 5356ebfe7a5f
+places: BFA; CPV; COG; CIV; COD; EGY; GAB; GMB; GHA; KEN; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; ZAF; SDN; TGO; UGA; ZMB
+record: 330415ffe98c
 ---
 
 # News, Nov – Dec 2026
@@ -19,6 +19,8 @@ record: 5356ebfe7a5f
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -174,6 +176,28 @@ Côte d'Ivoire's digital transition minister and ANSUT, the universal service ag
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[ANSUT opens Community Digital Centre at Lycée Moderne 1 in Odienné, Côte d’Ivoire](https://www.techreviewafrica.com/news/8866/ansut-opens-community-digital-centre-at-lycee-moderne-1-in-odienne-cote-divoire)** — Tech Review Africa, 16 December 2026
+
+ANSUT handed over a Community Digital Centre at Lycée Moderne 1 in Odienné, Côte d'Ivoire, on 14 December 2026. It gives students computers and online learning resources in the Kabadougou region.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange Foundation Maisons digitales</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guiglo : Une 28e maison digitale ouvre ses portes pour renforcer l'autonomie des femmes.](https://inforelayeur.net/article/3439-guiglo-une-28e-maison-digitale-ouvre-ses-portes-pour-renforcerlautonomie-des-femmes)** — InfoRelayeur, 16 December 2026
+
+Côte d'Ivoire's 28th Maison digitale opened in Guiglo on 15 December 2026. The Fondation Orange space offers women digital literacy and financial education, with 21 tablets and five computers. It is part of the DigiGreen et Agri project, backed by the EU and BMZ and implemented by GIZ.
+
+</div>
+
 </div>
 
 ## DR Congo
@@ -187,6 +211,22 @@ Côte d'Ivoire's digital transition minister and ANSUT, the universal service ag
 **[Haut-Katanga : une classe mobile pour rapprocher les jeunes des métiers d’avenir](https://open.enabel.be/en/update/id/3814)** — Enabel (Open.Enabel), 11 November 2026
 
 Enabel, GIZ and the Centre de Ressources du Haut-Katanga presented a mobile digital classroom, Njia ya Ujuzi, to provincial authorities in Lubumbashi, Enabel reported on 11 November 2026. The truck carries computers and an internet connection under the Edubase project. It will travel the Lobito corridor offering digital-skills training, ICB certification preparation and solar-technology courses.
+
+</div>
+
+</div>
+
+## Egypt
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Empower Yourself national awareness initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt’s ICT Ministry Advances National AI Ecosystem Through Local Models, Skills Development and Infrastructure](https://www.technotime.net/19445)** — Techno Time, 14 December 2026
+
+Egypt's communications and IT ministry describes its programme for a national AI ecosystem. Its priorities are locally developed models and applications, skills, innovation, infrastructure and governance of AI use. The item reports no new dated step.
 
 </div>
 

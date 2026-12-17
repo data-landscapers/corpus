@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: CAF
 ledger_rows: 18
 not_held: 5
-record: b902eabc02dc
+record: 2ca6b2f9dcbc
 ---
 
 # News, Nov – Dec 2026
@@ -112,7 +112,7 @@ The Central African Republic plans to digitise its mining, land, agricultural an
 
 **[A year in milliseconds: 2026 Radar Year in Review](https://blog.cloudflare.com/radar-2026-year-in-review/)** — Cloudflare Blog, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Starlink at 46% of Central African Republic traffic, 43% in Eritrea; Namibia's three operators level.
+Cloudflare's annual Radar review reports that Starlink carried 46% of traffic in the Central African Republic and 43% in Eritrea. It also finds Starlink among the five largest internet providers in 114 countries and territories. Bots made more requests than humans across 2026.
 
 </div>
 
@@ -304,7 +304,7 @@ UNHCR's October 2026 update says Sudan began issuing refugee identity cards in W
 
 **[Centrafrique : l’ARCEP annonce une baisse des tarifs des communications de 30 à 50 %](https://www.radiondekeluka.org/109858-centrafrique-larcep-annonce-une-baisse-des-tarifs-des-communications-de-30-a-50)** — Radio Ndeke Luka, 15 December 2026
 
-Retail prices down 30-50%; interconnection 12 to 4 FCFA; 8 FCFA minute floor from January 2027.
+The Central African Republic's regulator ARCEP said on 15 December 2026 that retail call and internet prices have fallen 30 to 50% since late November. A decision of 8 December sets a retail floor. It is 8 FCFA a minute from January 2027.
 
 </div>
 

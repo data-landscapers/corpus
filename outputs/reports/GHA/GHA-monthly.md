@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: GHA
 ledger_rows: 114
 not_held: 9
-record: 902e4953165a
+record: 378649b94932
 ---
 
 # News, Nov – Dec 2026
@@ -368,7 +368,7 @@ Ghana's Minister for Communication, Digital Technology and Innovations, Samuel N
 
 **[Gov't websites must be updated every four weeks – Sam George](https://channelonenewsonline.com/2026/12/16/govt-websites-must-be-updated-every-four-weeks-sam-george/)** — ChannelOne News, 16 December 2026
 
-Government Digital Presence framework: notices reviewed four-weekly, contacts and disclosure logs quarterly.
+Ghana launched a Government Digital Presence Governance Framework on 16 December 2026. Institutions must move websites to .gov.gh by 31 December, with enforcement from 1 January 2027. Notices are to be reviewed every four weeks and disclosure logs published quarterly.
 
 </div>
 
@@ -376,7 +376,7 @@ Government Digital Presence framework: notices reviewed four-weekly, contacts an
 
 **[Sam George orders all government websites to migrate to .gov.gh by Dec 31](https://www.citinewsroom.com/2026/12/sam-george-orders-all-government-websites-to-migrate-to-gov-gh-by-dec-31/)** — Citi Newsroom, 16 December 2026
 
-All state websites on .gov.gh by 31 December 2026; domains in the institution's name, enforcement from January 2027.
+Ghana's communications minister gave government institutions until 31 December 2026 to move official websites to .gov.gh, with a crackdown from 1 January 2027. Addresses must be registered through the National Information Technology Agency. See the companion item on update timelines.
 
 </div>
 
@@ -848,7 +848,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[President Mahama Directs Public Institutions to Embrace AI and Digital Transformation](https://www.isd.gov.gh/president-mahama-directs-public-institutions-to-embrace-ai-and-digital-transformation/)** — Information Services Department, 15 December 2026
 
-Public bodies told to simplify, adopt AI and have the CSA test systems; Presidential Cybersecurity Commission formed.
+President Mahama directed Ghana's public institutions on 15 December 2026 to adopt AI and digital services. He asked the Cyber Security Authority to test their systems. He said a Presidential Cybersecurity Commission has been set up to investigate recent incidents.
 
 </div>
 
@@ -1784,7 +1784,7 @@ Pentecost University in Ghana is developing an Engineering Village with support 
 
 **[가나 디지털 기초교육 역량강화 프로그램 STEM 학습을 위한 앱개발 용역(PC)](https://g2b.dima.tools/order-plan/R26DD20973286)** — DimaTools (KOICA procurement-plan listing), 15 December 2026
 
-KRW 2.76bn STEM learning-app service for Ghana, planned for December 2026 tender; not yet advertised.
+KOICA's procurement plan of 15 December 2026 lists a KRW 2.76 billion app-development service for STEM learning in Ghana. It belongs to a digital basic-education programme and is planned for December 2026. No tender has been issued yet.
 
 </div>
 
@@ -1792,7 +1792,7 @@ KRW 2.76bn STEM learning-app service for Ghana, planned for December 2026 tender
 
 **[가나 디지털 기초교육 역량강화 프로그램 STEM 학습을 위한 앱 개발 용역(PC) 제안요청서](https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316373&fileType=BFDTL&fileSeq=2)** — Korea International Cooperation Agency (KOICA), 16 December 2026
 
-RFP and bid schedule: USD 2m ceiling, 12-month JHS1 maths and science learning app with 500 game activities.
+A KOICA request for proposals invites bids to develop a learning app. The app is for mathematics and science in the first year of Ghana's junior high school. The ceiling is US$2 million. The contract runs 12 months. The app is to carry 500 game activities.
 
 </div>
 

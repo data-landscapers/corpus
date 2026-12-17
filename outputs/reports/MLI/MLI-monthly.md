@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: MLI
 ledger_rows: 36
 not_held: 1
-record: 7bf26a33f9dc
+record: 5573be17c6ad
 ---
 
 # News, Nov – Dec 2026
@@ -414,7 +414,7 @@ Mali's minister of territorial administration opened the first board session of 
 
 **[Mali : la délivrance numérique du casier judiciaire et du certificat de nationalité annoncée](https://amap.ml/2026/12/15/mali-la-delivrance-numerique-du-casier-judiciaire-et-du-certificat-de-nationalite-annoncee/)** — AMAP, 15 December 2026
 
-Justice minister says software ready for digital criminal record and nationality certificate; 2027 delivery planned.
+Mali's Justice Minister said on 14 December 2026 that digital delivery of criminal records and nationality certificates will start soon. This is the first of two phases, with digital handling of court files to follow. Online delivery of judicial documents is listed among the 2027 prospects.
 
 </div>
 

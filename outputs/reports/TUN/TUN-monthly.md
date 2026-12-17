@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: TUN
 ledger_rows: 72
 not_held: 4
-record: e15cabc278b6
+record: 9ab13a01b318
 ---
 
 # News, Nov – Dec 2026
@@ -172,7 +172,7 @@ Libya's communications authority joined senior officials' talks in Tunis before 
 
 **[م.ع المنظّمة العربيّة لتكنولوجيّات الاتصال والمعلومات: ضرورة اعتماد إطار لحماية البيانات العربية](https://www.radionationale.tn/article/6b2265eeda2f5e5f98c4f6be/%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%A5%D8%B7%D8%A7%D8%B1-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D9%82%D9%85%D8%A9-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%81%D9%8A_%D9%85%D8%A7%D8%B1%D8%B3_%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84)** — Radio Nationale Tunisienne, 16 December 2026
 
-AICTO chief seeks Arab data-protection framework; Tunis to host March 2027 digital health summit and Carthage charter.
+The head of the Arab ICT Organisation said on Tunisian radio on 16 December 2026 that the Arab states need a data protection framework. He said Tunis will host a digital health summit in March 2027. A Carthage charter on digital health is to be announced there.
 
 </div>
 
@@ -326,7 +326,7 @@ Tunisia had 456,224 5G fixed wireless subscriptions at the end of October 2026, 
 
 **[مدير قواعد البيانات بهيئة الاتصالات: 93 % نسبة النفاذ إلى الأنترنات الجوالة](https://www.radionationale.tn/article/6b1fa13cda2f5e5f98425eb1/%D9%85%D8%AF%D9%8A%D8%B1-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A8%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-93--%D9%86%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D9%86%D9%81%D8%A7%D8%B0-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%86%D8%AA%D8%B1%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D9%84%D8%A9-%D9%88526-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A9)** — Radio Nationale Tunisienne, 14 December 2026
 
-93% mobile and 52.6% fixed internet penetration; 2026 survey puts use at 85.9%; 5G users average 361 GB a month.
+Tunisia's telecom authority put mobile internet penetration at 93% and fixed at 52.6% on 14 December 2026, with about 11.33 million mobile internet subscriptions. A national survey of April and May 2026 found 85.9% of Tunisians use the internet.
 
 </div>
 

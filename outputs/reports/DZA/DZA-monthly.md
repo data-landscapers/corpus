@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: DZA
 ledger_rows: 54
 not_held: 6
-record: 9ad6979c7f29
+record: e46c969c4459
 ---
 
 # News, Nov – Dec 2026
@@ -898,7 +898,7 @@ Algeria signed grant agreements for 65 agritech projects, 40 at idea stage and 2
 
 **[Huawei Algérie et le GAAN signent une convention de partenariat](https://algerie54.dz/huawei-algerie-et-le-gaan-signent-une-convention-de-partenariat)** — Algérie 54, 15 December 2026
 
-Huawei joins digital-actors grouping GAAN on skills transfer; an OpenLab for local partners announced.
+Huawei Algeria and the GAAN, a grouping of Algerian digital companies, signed a partnership agreement in Algiers. It covers skills transfer and digital transformation, and Huawei Algeria also joined the GAAN as a member.
 
 </div>
 

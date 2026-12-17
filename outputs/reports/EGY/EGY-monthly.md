@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: EGY
 ledger_rows: 116
 not_held: 27
-record: 96373171a081
+record: d9532fc31bcc
 ---
 
 # News, Nov – Dec 2026
@@ -306,7 +306,7 @@ Egypt's draft law on exchanging tax information was before a Senate committee by
 
 **[برئاسة أبو هشيمة.. «اقتصادية الشيوخ» توافق على مشروع قانون تنظيم تبادل المعلومات الضريبية على المستوى الدولي بعد إجراء تعديلات على مواده](https://www.youm7.com/story/2026/12/14/%D8%A8%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A3%D8%A8%D9%88-%D9%87%D8%B4%D9%8A%D9%85%D8%A9-%C2%AB%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE%C2%BB-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D9%86%D8%B8%D9%8A%D9%85/7655510)** — Youm7, 14 December 2026
 
-Senate committee passes amended bill; aim is to join the multilateral tax mutual-assistance convention.
+The Senate's economic and finance committee approved, with amendments, the government's bill on international exchange of tax information, as reported on 14 December 2026. The Tax Authority links the bill to Egypt joining the multilateral mutual-assistance convention.
 
 </div>
 
@@ -644,7 +644,7 @@ The Egyptian Electricity Transmission Company has signed a memorandum with a Has
 
 **[EBRD — Axis Pay equity investment, 2026](https://www.ebrd.com/home/news-and-events/news/2026/ebrd-invests-us--12-million-in-egyptian-fintech-axis.html)** — EBRD, 16 December 2026
 
-US$12m equity to Egyptian fintech Axis, 16 December 2026.
+The EBRD is investing US$12 million in equity in Axis Pay. Axis Pay is an Egyptian fintech offering digital wallets and payment services to consumers and small businesses. The record is dated 16 December 2026. The investment forms part of Axis's wider funding round.
 
 </div>
 
@@ -652,7 +652,7 @@ US$12m equity to Egyptian fintech Axis, 16 December 2026.
 
 **[Egyptian fintech Axis raises $34.5 million to expand its digital payments business](https://techcabal.com/2026/12/16/egypts-axis-raises-34-5-million/)** — TechCabal, 16 December 2026
 
-USD 34.5m Series A led by EBRD; near one million registered customers by October 2026; merchant acceptance due Q1 2027.
+Egyptian fintech Axis closed a US$34.5 million Series A led by the EBRD, co-led by Al Mada Ventures and the SANAD Fund for MSME. The company reports nearly one million registered customers by October 2026. Merchant acceptance is due in the first quarter of 2027.
 
 </div>
 
@@ -666,7 +666,7 @@ USD 34.5m Series A led by EBRD; near one million registered customers by October
 
 **[Egyptian fintech Bokra raises $7.4 million, eyes Nigerian expansion](https://techcabal.com/2026/12/16/bokra-raises-7-4-million-eyes-nigeria/)** — TechCabal, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-USD 7.4m Pre-Series A led by Sawari Ventures, pending FRA approval; Nigeria launch targeted for first half of 2027.
+Egypt's Bokra raised a US$7.4 million pre-Series A round led by Sawari Ventures, subject to final approval by the Financial Regulatory Authority. It plans to launch its asset-backed savings products in Nigeria in the first half of 2027.
 
 </div>
 
@@ -834,7 +834,7 @@ EFG Holding, the Egyptian financial group, signed an enterprise agreement with A
 
 **[Moro Hub signs MoU with National Bank of Egypt to collaborate on digital transformation at GITEX 2026](https://www.zawya.com/en/press-release/events-conferences/moro-hub-signs-mou-with-national-bank-of-egypt-to-collaborate-on-digital-transformation-at-gitex-2026-2941747)** — Zawya, 14 December 2026
 
-Exploratory MoU covering cloud, secure hosting, cybersecurity and disaster recovery for the bank.
+National Bank of Egypt signed an MoU with Moro Hub, a subsidiary of Digital DEWA, at GITEX Global. The two will explore cloud, secure hosting, managed services, cybersecurity and disaster recovery. The release was published on 14 December 2026.
 
 </div>
 
@@ -1450,7 +1450,7 @@ Egypt's local development minister said 52 local government services are fully o
 
 **[محافظ القليوبية يبحث إنشاء منصة إلكترونية موحدة للخدمات الحكومية بالمحافظة](https://www.maspero.eg/radio/2026/12/16/1014751/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D9%86%D8%B5%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%85%D9%88%D8%AD%D8%AF%D8%A9-%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9)** — Maspero, 16 December 2026
 
-Governor Hossam Abdel Fattah chairs meeting on one e-platform for governorate and service directorates.
+The governor of Qalyubia in Egypt chaired a meeting on 16 December 2026 on building and running one electronic platform for government services. It would cover the governorate and its service directorates.
 
 </div>
 
@@ -1796,7 +1796,7 @@ Egypt's information technology development agency ITIDA launched the fifth round
 
 **[Fintech Connect Program](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=NL-KVK-27378529-PKB26EG01)** — Netherlands Enterprise Agency (RVO), 13 November 2026
 
-EUR 495,100 RVO grant to Plug & Play Egypt for 20 fintech start-ups, committed 2026-11-13.
+The Netherlands Enterprise Agency has granted EUR 495,100 to Plug & Play Egypt for a programme running to 2028. It supports 20 Egyptian fintech start-ups, ten early-stage and ten growth-stage, with mentoring and investment preparation.
 
 </div>
 
@@ -1862,7 +1862,7 @@ The two ministries opened a hackathon on 25 November 2026. Startups have three w
 
 **[Egypt’s ICT Ministry Advances National AI Ecosystem Through Local Models, Skills Development and Infrastructure](https://www.technotime.net/19445)** — Techno Time, 14 December 2026
 
-Ministry's AI portfolio: Karnak models, Belmasry translating 50 languages, AI Ambassadors and Empower Yourself training.
+Egypt's communications and IT ministry describes its programme for a national AI ecosystem. Its priorities are locally developed models and applications, skills, innovation, infrastructure and governance of AI use. The item reports no new dated step.
 
 </div>
 

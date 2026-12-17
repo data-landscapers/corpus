@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: CPV
 ledger_rows: 31
 not_held: 21
-record: c22a105de74d
+record: 8c0773da1e1a
 ---
 
 # News, Nov – Dec 2026
@@ -340,7 +340,7 @@ Cabo Verde's finance ministry launched the Treasury Bank System project on 7 Dec
 
 **[Brasil vai compartilhar experiências de modernização da Justiça com países de língua portuguesa](https://www.cnj.jus.br/brasil-vai-compartilhar-experiencias-de-modernizacao-da-justica-com-paises-de-lingua-portuguesa/)** — Conselho Nacional de Justiça (CNJ), 14 December 2026
 
-Travessia programme, 2027-2030: digital justice tools, AI and data protection; Cabo Verde is first pilot.
+Brazil's National Council of Justice, its cooperation agency and UNDP signed the Travessia justice-modernisation programme on 14 December 2026. Cabo Verde hosts the first pilot, and the programme runs from January 2027 to December 2030, prioritising Portuguese-speaking African states.
 
 </div>
 

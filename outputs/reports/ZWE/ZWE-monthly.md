@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: ZWE
 ledger_rows: 65
 not_held: 5
-record: d2be4d9ddc0d
+record: 7a770dba9ec5
 ---
 
 # News, Nov – Dec 2026
@@ -108,7 +108,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[President Mnangagwa appoints inaugural National Digital Regulatory Committee, Zimpost, ZARNet boards](https://www.heraldonline.co.zw/president-mnangagwa-appoints-inaugural-national-digital-regulatory-committee-zimpost-zarnet-boards/)** — The Herald, 16 December 2026
 
-Tendai Masunda Zengeni chairs 12-member body; Zimpost and ZARNet get new boards.
+Zimbabwe's president appointed the first National Digital Regulatory Committee, with 12 experts to guide the country's approach to AI governance. New boards for Zimpost and ZARNet were named too. All appointments took effect on 1 December 2026 and were announced on 15 December.
 
 </div>
 
@@ -426,7 +426,7 @@ Finance Minister Mthuli Ncube presented Zimbabwe's 2027 National Budget to Parli
 
 **[Cybersecurity now national security priority](https://www.heraldonline.co.zw/cybersecurity-now-national-security-priority/)** — The Herald, 15 December 2026
 
-Mobile money fraud put above US$30m a year; cyber strategy 2026-2030 awaiting Cabinet approval.
+Zimbabwe's ICT minister told a National Defence University course that cybersecurity is a national security priority. She said internet penetration reached about 86% in the second quarter of 2026. She added that mobile money fraud costs the country more than US$30 million a year.
 
 </div>
 

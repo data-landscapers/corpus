@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: dbddfa3605a3
+record: ff67c59b50e7
 ---
 
 # News, Nov – Dec 2026
@@ -269,6 +269,42 @@ Africell's chief executive told Semafor on 30 November 2026 that the company pla
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KIMA mobile-wallet microcredit</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Access Bank e Africell lançam serviço de microcrédito digital](https://opais.ao/economia/access-bank-e-africell-lancam-servico-de-microcredito-digital/)** — O País, 15 December 2026
+
+Access Bank Angola and Africell Mobile Money launched KIMA on 15 December 2026, a small-loan service inside the Afrimoney wallet. It lends 900 to 80,000 kwanzas over seven, 14 or 30 days through USSD, without collateral.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Instant payment scheme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Carteira digital prevê levar pagamentos aos centros do comércio informal](https://www.giranoticias.com/economia/2026/12/33195-carteira-digital-preve-levar-pagamentos-aos-centros-do-comercio-informal.html)** — GiraNotícias, 16 December 2026
+
+PayPay Africa presented a project on 14 December 2026 to put KWiK QR payment codes in 150 shops. The shops are at Luanda's Cidade da China. The rollout would take four weeks. The codes are free to merchants and aim to reach the informal supply chain.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[KWiK supera 17,7 milhões de operações em Novembro com mais consultas do que transferências](https://fintechs.ao/kwik-supera-177-milhoes-de-operacoes-em-novembro-com-mais-consultas-do-que-transferencias/)** — FinTechs.ao, 16 December 2026
+
+Angola's KWiK instant-payment system cleared 5.09 million transfers in November 2026, worth 139.24 billion kwanzas. The figures come from EMIS, published on 14 December. The value was 18.0% lower than in November 2025. The count was 3.1% lower than in October.
+
+</div>
+
+</div>
+
 ## Benin
 
 <div class="monthly-story" markdown="1">
@@ -383,6 +419,20 @@ Botswana Telecommunications Corporation will pay no interim dividend despite a P
 
 </div>
 
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google Pay on FNB Botswana cards</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FNB Launches Google Pay](https://www.thegazette.news/business-2/fnb-launches-google-pay/)** — Botswana Gazette, 16 December 2026
+
+FNB Botswana introduced Google Pay on 23 November 2026. Eligible Visa debit, credit and business card holders can tap to pay with Android devices, with no extra wallet fee.
+
+</div>
 
 </div>
 
@@ -1028,6 +1078,43 @@ Abay Bank of Ethiopia launched four digital services on 5 December 2026. They ar
 
 </div>
 
+
+
+
+
+
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital wage payments in horticulture (ILO)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ILO advances digital wages for decent work in Ethiopia’s horticulture sector](https://www.ilo.org/resource/news/ilo-advances-digital-wages-decent-work-ethiopia%E2%80%99s-horticulture-sector)** — International Labour Organization, 14 December 2026
+
+The ILO and the Ethiopian Horticulture Producer Exporters Association aim to move horticulture farms to digital wage payments. Training would reach about 60 farms and advisory support 10 to 15, the ILO said on 14 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telebirr mobile money</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dashen Bank, Ethio Telecom SC and Mastercard advance digital payments through virtual prepaid cards and Pay Local](https://dashenbanksc.com/dashen-bank-ethio-telecom-sc-and-mastercard-advance-digital-payments-through-virtual-prepaid-cards-and-eemeas-first-pay-local-merchant-acceptance-solution-in-ethiopia/)** — Dashen Bank, 15 December 2026
+
+Dashen Bank, Ethio Telecom and Mastercard launched a virtual prepaid card inside the telebirr SuperApp for international payments, plus Mastercard Pay Local for visitors. Dashen Bank said on 15 December 2026 that telebirr has more than 63.5 million customers.
+
+</div>
+
+</div>
+
 ## Gabon
 
 <div class="monthly-story" markdown="1">
@@ -1665,6 +1752,20 @@ A December 2026 directive from the Central Bank of Kenya applies to payment serv
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -1722,6 +1823,7 @@ A consultant to the ECOWAS regional payment initiative has proposed that Nigeria
 The Central Bank of Liberia said on 2 December 2026 that its instant payment system has processed over LRD 5.2 billion and US$40.4 million. That is in more than seven million transactions since launching in December 2025. Payment Systems Director Miatta Kuteh named a next step. It is tax payment by mobile phone, with the Ministry of Finance and the Liberia Revenue Authority.
 
 </div>
+
 
 </div>
 
@@ -1808,6 +1910,28 @@ Libya's state telecommunications holding company, LPTIC, announced Sadad Libya i
 **[M-BANKING - Les transferts entre comptes bancaires et mobile money accessibles](https://www.lexpress.mg/2026/12/m-banking-les-transferts-entre-comptes.html)** — L'Express de Madagascar, 7 December 2026
 
 The microfinance institution PAMF and Airtel Money have launched instant transfers between bank accounts and mobile wallets in Madagascar, L'Express de Madagascar reported on 7 December 2026. PAMF clients send money to wallets through a chatbot on Messenger or WhatsApp. Airtel Money users pay into PAMF accounts from a USSD menu.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BNI Madagascar digital banking services (BNI App)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les banques se mobilisent, BNI suspend ses services digitaux](https://www.madagascar-tribune.com/Cyberattaques-les-banques-se-mobilisent-BNI-suspend-ses-services-digitaux.html)** — Madagascar-Tribune.com, 15 December 2026
+
+BNI Madagascar has suspended its digital services, including its mobile app, while it checks its systems after a run of cyberattacks. Branches stay open and no restart date has been given. The central bank and other lenders issued a joint security statement on 14 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Madagascar: Numérique - Les institutions se protègent contre les cyberattaques](https://fr.allafrica.com/stories/202612160575.html)** — L'Express de Madagascar (allAfrica), 16 December 2026
+
+BNI Madagascar suspended its digital services, including its app, as a precaution after cyberattacks. Ministries are reported to be using an intranet after the finance ministry took public platforms offline. The central bank and banks warned of more attacks on 14 December.
 
 </div>
 
@@ -1930,6 +2054,20 @@ The Reserve Bank of Malawi's upgraded interbank transfer and settlement system, 
 **[Going cashless a good idea, but…](https://mwnation.com/going-cashless-a-good-idea-but/)** — Nation Online (Malawi), 28 November 2026
 
 An opinion column of 28 November 2026 reports figures the Reserve Bank of Malawi gave at its payments conference in Lilongwe. Registered mobile money wallets rose from 19.9 million in 2025 to 22.8 million, while the share active within 30 days fell from 44.8 to about 41.7 per cent. The merchant share of transactions fell from 7.7 to 7.2 per cent. The author doubts that providers can cut fees given their foreign-currency and diesel costs.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
 
 </div>
 
@@ -2069,6 +2207,20 @@ Morocco's House of Representatives passed the 2027 finance bill on second readin
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Saham Bank-Mastercard payments partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Partenariat stratégique : Saham Bank et Mastercard s’allient pour accélérer l’innovation dans les paiements](https://aujourdhui.ma/economie/partenariat-strategique-saham-bank-et-mastercard-sallient-pour-accelerer-linnovation-dans-les-paiements)** — Aujourd’hui Le Maroc, 15 December 2026
+
+Saham Bank and Mastercard signed a strategic partnership in Casablanca on 11 December 2026. It covers new payment services, the use of data and AI in customer journeys, and transaction security. No sum or timetable was stated.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -2180,6 +2332,20 @@ Namibia's Roads Authority has limited cash payments to N$5,000 at 11 vehicle and
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bank Windhoek indirect participation in China's cross-border yuan payment system (CIPS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zero Tariffs Put China Within Reach of Namibian Business](https://www.bankwindhoek.com.na/Pages/Newsroom/News/Articles/zero-tariffs-put-china-within-reach-of-namibian-business.aspx)** — Bank Windhoek, 15 December 2026
+
+Bank Windhoek said on 15 December 2026 that it has become an indirect participant in China's Cross-Border Interbank Payment System through Bank of China. Namibian customers can settle directly in yuan. There are no cross-border fees on yuan payments to and from mainland China until January 2028.
+
+</div>
+
+</div>
+
 ## Niger
 
 <div class="monthly-story" markdown="1">
@@ -2219,6 +2385,20 @@ Niger's SONILOGA signed a convention with Amana Transfert d'Argent on 12 Novembe
 **[Modernisation postale et souveraineté numérique : Le Ministre Hamani Kargné effectue sa première visite officielle à Niger Poste](https://mcnti.gouv.ne/modernisation-postale-et-souverainete-numerique-le-ministre-hamani-kargne-effectue-sa-premiere-visite-officielle-a-niger-poste/)** — Ministère de la Communication et des Nouvelles Technologies de l'Information (Niger), 3 December 2026
 
 Niger's Minister of Communication, Hamani Kargné, made his first official visit to the national postal operator, Niger Poste, on 2 December 2026. Managers told him of progress on mobile postal-account services, merchant payments and hosting data in-house.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sako diaspora money-transfer app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Niger : Sako simplifie les transferts d’argent entre la diaspora et l’Afrique](https://www.wearetech.africa/fr/fils/solutions/niger-sako-simplifie-les-transferts-d-argent-entre-la-diaspora-et-l-afrique)** — We Are Tech, 16 December 2026
+
+Sako is a Nigerien fintech founded in 2025. Its app lets people abroad send money to mobile money and other payout channels in Niger, and it reports more than 5,000 downloads from the Play Store.
 
 </div>
 
@@ -2449,6 +2629,20 @@ SEC Nigeria granted full registration to three digital asset exchanges on 10 Dec
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">OPay daily active users</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[At Moonshot, Moniepoint shared what it learned from its users](https://techcabal.com/2026/12/16/moonshot-technical-workshop-stage/)** — TechCabal, 16 December 2026
+
+An OPay executive said at TechCabal's Moonshot in Lagos on 29 October 2026 that the company answered a fake shutdown notice through agents, markets, WhatsApp and local-language radio. Moniepoint also explained why some users thought its app was slow.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -2526,6 +2720,20 @@ The National Bank of Rwanda said on 6 December 2026 that it had told Mobile Mone
 **[Govt plans eKash upgrade for merchant, bill payments](https://www.newtimes.co.rw/article/40992/news/economy/govt-plans-ekash-upgrade-for-merchant-bill-payments)** — The New Times, 6 December 2026
 
 The National Bank of Rwanda plans to add Request to Pay and interoperable QR code payments to eKash, its national payment system. The services, covering merchant, government and bill payments, are to be rolled out progressively. The bank reported 8.88 million eKash users by 2 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
 
 </div>
 
@@ -2687,6 +2895,20 @@ The fourth Somali Banking Association conference met in Mogadishu on 2 December 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Somaliland electronic GST collection linked to digital payments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Opinion: Digital Receipts, Real Revenue: How E-Invoicing Is Transforming Indirect Tax Compliance in the Horn of Africa](https://www.horndiplomat.com/opinion-digital-receipts-real-revenue-how-e-invoicing-is-transforming-indirect-tax-compliance-in-the-horn-of-africa/)** — Horn Diplomat, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+An opinion piece argues that e-invoicing and real-time reporting are changing indirect tax compliance in the Horn of Africa. It contrasts paper receipts and periodic audits with digital systems in cash-heavy retail markets. It is the author's view, not an official position.
+
+</div>
+
+</div>
+
 ## South Africa
 
 <div class="monthly-story" markdown="1">
@@ -2810,6 +3032,20 @@ South African financial technology group Araxi said it is seeking international 
 **[South Africa's MoneyBadger launches a bitcoin settlement service](https://www.wearetech.africa/fr/fils/breves/breves-simple/le-sud-africain-moneybadger-lance-un-service-de-reglement-en-bitcoin)** — wearetech.africa, 14 December 2026
 
 MoneyBadger, a South African firm, has launched a service for buying property and vehicles with bitcoin or other cryptocurrencies. It checks identity and source of funds before paying the seller in rand, crypto or both.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pepkor PlusB bank</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pepkor's PlusB bank gets its banking licence](https://www.news24.com/business/companies/pepkors-plusb-bank-gets-its-banking-licence-20261215/)** — News24, 15 December 2026
+
+South Africa's Prudential Authority gave Pepkor conditional approval under Section 17(1) to establish a new bank, announced on 15 December 2026. The PlusB banking platform is due in the second half of Pepkor's 2027 financial year. The build budget is R920 million.
 
 </div>
 
@@ -2973,6 +3209,28 @@ Eight Tanzanian clearing and forwarding firms have gone to the High Court over a
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">MSMEs using digital payments, FinScope MSME survey</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The businesses behind Tanzania's livelihoods: FinScope Tanzania MSME 2026 survey brief](https://www.fsdt.or.tz/wp-content/uploads/2026/12/FinScope-Tanzania-MSME-2026_Summary.pdf)** — Financial Sector Deepening Tanzania, 7 December 2026
+
+The FinScope Tanzania MSME 2026 survey was launched on 7 December 2026. It estimates 5.76 million business owners, of whom 77% use mobile money, while only 12% receive digital payments from customers.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania MSMEs turn to social media but digital adoption lags](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-msmes-turn-to-social-media-but-digital-adoption-lags-11251664)** — The Citizen, 16 December 2026
+
+The FinScope Tanzania MSME 2026 report, launched on 7 December, found that 79 percent of small businesses selling online use WhatsApp. Only 26 percent have internet access and 12 percent receive customer payments digitally. The regulator puts smartphone penetration at 47.88 percent.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Airtel Kamilisha Wakala agent float financing</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2980,6 +3238,20 @@ Eight Tanzanian clearing and forwarding firms have gone to the High Court over a
 **[Airtel Tanzania Launches Financing Scheme for Airtel Money Agents](https://techafricanews.com/2026/12/08/airtel-tanzania-launches-financing-scheme-airtel-money-agents/)** — Tech Africa News, 8 December 2026
 
 Airtel Tanzania has launched financing for Airtel Money agents who run short of float. One facility lends up to TZS 5 million without paperwork or collateral. Mwanga Hakika and Yabx are partners.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
 
 </div>
 
@@ -3213,6 +3485,20 @@ Uganda says it is in advanced stages of procuring a switch to connect mobile mon
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay Xend</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
+
+</div>
+
+</div>
+
 ## Zambia
 
 <div class="monthly-story" markdown="1">
@@ -3322,6 +3608,20 @@ The Bankers Association of Zambia urged businesses and traders in December 2026 
 **[Zanaco and RD Technologies Sign Term Sheet to Explore More Efficient Zambia-Asia Trade Settlement](https://www.prnewswire.com/news-releases/zanaco-and-rd-technologies-sign-term-sheet-to-explore-more-efficient-zambiaasia-trade-settlement-302961615.html)** — PR Newswire, 13 December 2026
 
 Zambia's Zanaco and Hong Kong's RD Technologies signed a term sheet to explore stablecoin-supported settlement of business payments to Asian suppliers. Technical validation, talks with regulators and a controlled pilot are still to come.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
 
 </div>
 

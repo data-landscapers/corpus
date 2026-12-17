@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: MOZ
 ledger_rows: 62
 not_held: 15
-record: 0b5a150db9ac
+record: 190355a97a4c
 ---
 
 # News, Nov – Dec 2026
@@ -104,7 +104,7 @@ Mozambique's Council of Ministers approved the terms of a public-private partner
 
 **[Governo aprova a Estratégia de Transformação Digital 2027-2036](https://intic.gov.mz/governo-aprova-a-estrategia-de-transformacao-digital-2027-2036/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 16 December 2026
 
-Council of Ministers resolution of 15 Dec 2026: citizen-centred, digital-by-default services and digital sovereignty.
+Mozambique's Council of Ministers approved a Digital Transformation Strategy for 2027 to 2036 on 15 December 2026. It rests on digital services by default, citizen-centred design, security and trust, and digital sovereignty. The government also announced a public-private partnership tender for an integrated agriculture, environment and fisheries management system.
 
 </div>
 
@@ -112,7 +112,7 @@ Council of Ministers resolution of 15 Dec 2026: citizen-centred, digital-by-defa
 
 **[Governo revê competências do Fundo da Paz e Reconciliação Nacional](https://portaldogoverno.gov.mz/governo-reve-competencias-do-fundo-da-paz-e-reconciliacao-nacional/)** — Portal do Governo de Moçambique, 16 December 2026
 
-Ministers take up 2027-2036 digital strategy; PPP tender due for agriculture, environment and fisheries system.
+Mozambique's Council of Ministers met for its 37th ordinary session. It approved a decree revising the functions of the Peace and National Reconciliation Fund. Ministers also took up the 2027-2036 digital strategy. They also took up a planned public-private partnership tender for an agriculture, environment and fisheries system.
 
 </div>
 
@@ -238,7 +238,7 @@ Mozambique's parliament approved a revised telecommunications law on 14 December
 
 **[INCM transforma-se em Autoridade Reguladora das Comunicações (ARECOM)](https://www.incm.gov.mz/2026/12/15/incm-transforma-se-em-autoridade-reguladora-das-comunicacoes-arecom/)** — Instituto Nacional das Comunicações de Moçambique, 15 December 2026
 
-Final approval renames INCM to ARECOM; judge needed for interception or shutdowns; breach notice mandatory.
+Mozambique's Assembly gave final approval on 15 December 2026 to a telecom law that turns INCM into the Communications Regulatory Authority, ARECOM. Interception and service suspension would need a judge, and operators must report cyberattacks on user data. New internet providers are exempt from the regulatory fee for two years.
 
 </div>
 
@@ -276,7 +276,7 @@ Mozambique's communications minister spoke on 7 December 2026 about the Personal
 
 **[Deputados da Bancada Parlamentar da FRELIMO defendem reforço dos mecanismos de protecção de dados pessoais](https://bpfrelimo.org.mz/2026/12/15/deputados-da-bancada-parlamentar-da-frelimo-defendem-reforco-dos-mecanismos-de-proteccao-de-dados-pessoais/)** — Bancada Parlamentar da FRELIMO, 15 December 2026
 
-FRELIMO deputies want an independent data protection authority, free consent and erasure rights in the bill.
+Deputies from the ruling FRELIMO party spoke in the first-reading debate on Mozambique's data protection bill. They asked for an independent data protection authority, free consent and a right to erasure.
 
 </div>
 
@@ -284,7 +284,7 @@ FRELIMO deputies want an independent data protection authority, free consent and
 
 **[Parlamento aprova, na generalidade, Proposta de Lei de Protecção de Dados Pessoais](https://intic.gov.mz/parlamento-aprova-na-generalidade-proposta-de-lei-de-proteccao-de-dados-pessoais/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 16 December 2026
 
-Assembly passes 59-article personal data protection bill in generality, by consensus, on 15 December.
+Mozambique's Assembly passed the Personal Data Protection Bill in generality, by consensus, on 15 December 2026. The 59-article government bill covers public and private processing of physical and electronic records.
 
 </div>
 
@@ -866,7 +866,7 @@ Mozambique's President Daniel Chapo said an experimental digital platform now is
 
 **[Conheça Centro Pronto, plataforma que te permite tratar BI, carta de condução, passaporte e DIRE a partir de casa](https://mznews.co.mz/conheca-centro-pronto-plataforma-que-te-permite-tratar-bi-carta-de-conducao-passaporte-e-dire-a-partir-de-casa/)** — MZNews, 15 December 2026
 
-Centro Pronto takes ID, licence, passport and DIRE requests in Maputo, Pretoria and Cape Town.
+Mozambique's Centro Pronto document service, run by the digital agency ATDI, takes requests for identity cards, passports, driving licences and foreign residence documents. It lists service points in Pretoria and Cape Town as well as Maputo.
 
 </div>
 

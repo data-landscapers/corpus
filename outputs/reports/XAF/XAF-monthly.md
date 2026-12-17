@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: XAF
 ledger_rows: 162
 not_held: 3
-record: 23a1095a5585
+record: 1e83e59f4861
 ---
 
 # News, Nov – Dec 2026
@@ -452,7 +452,7 @@ BTW Media disputes a reading that AFRINIC's 2027 budget cuts operating costs by 
 
 **[Zambia’s Kezias Mwale to Take Over as ATU Secretary-General in January 2027](https://techafricanews.com/2026/12/16/zambia-kezias-mwale-atu-secretary-general-january-2027/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Four-year term from 1 January 2027; Mwale proposes direct-to-device satellite links and an African LEO system.
+Zambia's Kezias Mwale received the instruments of office as Secretary-General-elect of the African Telecommunications Union. He takes up a four-year term on 1 January 2027.
 
 </div>
 
@@ -2012,7 +2012,7 @@ The Visa Africa Fintech Accelerator's sixth cohort, 21 start-ups from nine count
 
 **[Science Diplomacy: Africa Must Move from Participation to Influence](https://thekenyatimes.com/sci-tech/science-diplomacy-africa-must-move-from-participation-to-influence/)** — The Kenya Times, 14 December 2026
 
-Kenya science principal secretary: Africa must govern its own data and shape AI and technology rules.
+An opinion piece argues that African states take part in global decisions on AI, climate, health and data but have limited influence over the rules. It presents science diplomacy as a way to change that. It reports no action by an actor.
 
 </div>
 
@@ -2488,7 +2488,7 @@ An amendment to France's 2027 finance bill, tabled on 10 December 2026, would de
 
 **[Eight Lessons on Building a Digital Future People Can Trust](https://accountabilitylab.org/library/eight-lessons-on-building-a-digital-future-people-can-trust/)** — Accountability Lab, 15 December 2026
 
-Unspent universal service funds, uneven data-law enforcement and shutdowns, drawn from AfriSIG and AfIGF.
+Accountability Lab East and Southern Africa published eight lessons. They draw on the Africa School on Internet Governance and the 15th Africa Internet Governance Forum in Accra. The lessons cover connectivity without inclusion, unspent universal service funds, uneven data-law enforcement and internet shutdowns.
 
 </div>
 
@@ -2824,7 +2824,7 @@ Summarised under [New investments](#new-investments).
 
 **[EBRD invests up to US$ 75 million in Helios Investors V](https://www.ebrd.com/home/news-and-events/news/2026/ebrd-invests-up-to-us-usd-75-million-in-helios-investors-v.html)** — EBRD, 14 December 2026
 
-Up to US$75m equity into a fund targeting US$750m; digital infrastructure and fintech among four sectors.
+The EBRD has committed up to US$75 million in equity to Helios Investors V, a pan-African private equity fund. The fund targets US$750 million and lists digital infrastructure and fintech among four core sectors. The EBRD approved the investment on 8 July 2026.
 
 </div>
 
@@ -2832,7 +2832,7 @@ Up to US$75m equity into a fund targeting US$750m; digital infrastructure and fi
 
 **[EBRD Commits Up to $75 Million to Helios’ $750 Million Pan-African Private Equity Fund](https://empowerafrica.com/ebrd-commits-up-to-75-million-to-helios-750-million-pan-african-private-equity-fund/)** — Empower Africa, 16 December 2026
 
-Adds DEG's US$25m; four development financiers together up to US$225m, 30% of target.
+The EBRD has committed up to US$75 million to Helios Investors V, a pan-African private equity fund targeting US$750 million. Helios will favour consumer goods, digital infrastructure, financial services and technology. The report adds a US$25 million commitment from DEG.
 
 </div>
 
@@ -2840,7 +2840,7 @@ Adds DEG's US$25m; four development financiers together up to US$225m, 30% of ta
 
 **[European Development Bank Pledges Up to $75 Million to Helios Fund for African Businesses](https://www.ecofinagency.com/news-finances/1612-61911-european-development-bank-pledges-up-to-75-million-to-helios-fund-for-african-businesses)** — Ecofin Agency, 16 December 2026
 
-Approved 8 July; estimated US$500m committed by end-September 2026; EIB, IFC and JICA already in.
+The EBRD has pledged up to US$75 million to the Helios Investors V fund, which aims to raise US$750 million for about ten mid-sized and large African companies. The bank approved the commitment on 8 July. Other development lenders are already in the fund.
 
 </div>
 

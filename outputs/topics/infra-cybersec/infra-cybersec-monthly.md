@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: infra.cybersec
 places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; KEN; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZMB; ZWE
-record: 75f541e1902d
+record: f77974b37858
 ---
 
 # News, Nov – Dec 2026
@@ -740,6 +740,22 @@ Ghana's Cyber Security Authority recorded 5,183 cyber incidents from January to 
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Presidential Cybersecurity Commission</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[President Mahama Directs Public Institutions to Embrace AI and Digital Transformation](https://www.isd.gov.gh/president-mahama-directs-public-institutions-to-embrace-ai-and-digital-transformation/)** — Information Services Department, 15 December 2026
+
+President Mahama directed Ghana's public institutions on 15 December 2026 to adopt AI and digital services. He asked the Cyber Security Authority to test their systems. He said a Presidential Cybersecurity Commission has been set up to investigate recent incidents.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -875,6 +891,20 @@ The Everest ransomware group listed Kenya Airways on its leak site on 10 Decembe
 **[Kenya Airways Says No Customer Data Impacted After Detecting Unauthorised Activity](https://www.kenyans.co.ke/news/130213-kenya-airways-says-no-customer-data-affected-after-cyberattack-claims)** — Kenyans.co.ke, 11 December 2026
 
 Kenya Airways said on 11 December 2026 that it had detected and contained unauthorised activity on an internal platform, with no customer data affected. A ransomware group claims to hold 244 GB of the airline's data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Posta Kenya Cyber Resilience Action Plan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UPU conducts cyber resilience workshop for Posta Kenya](https://www.techreviewafrica.com/news/8851/upu-conducts-cyber-resilience-workshop-for-posta-kenya)** — Tech Review Africa, 16 December 2026
+
+The Universal Postal Union ran a cyber resilience workshop with Posta Kenya in Nairobi. It drew 35 participants from 13 departmental groupings. A Cyber Resilience Action Plan is the expected outcome.
 
 </div>
 
@@ -1462,6 +1492,20 @@ The South African Computer Journal's editor reported that a website had cloned t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PSG Financial Services cyber security incident</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PSG Financial Services suspends its websites after 'detecting unusual activity'](https://www.citizen.co.za/business/psg-financial-services-suspends-its-websites-after-detecting-unusual-activity/)** — The Citizen (South Africa), 16 December 2026
+
+PSG Financial Services took its websites offline on 15 December 2026 after detecting unusual activity. The South African firm said it had told regulators and that no client information or assets were affected.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -1501,6 +1545,20 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 **[China promises to provide Ministry of Justice with well-equipped cybercrimes lab](https://ssbc.gov.ss/news-detail.php?cat=news&id=1119)** — South Sudan Broadcasting Corporation, 8 December 2026
 
 China's ambassador to South Sudan has pledged a cybercrime laboratory to the Ministry of Justice and offered training in China. He asked the ministry to set out its requirements in writing. No value or timetable was given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Cybersecurity Strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCA holds workshop to validate national cybersecurity strategy](https://eyeradio.org/nca-holds-workshop-to-validate-national-cybersecurity-strategy/)** — Eye Radio, 15 December 2026
+
+South Sudan's National Communication Authority opened a two-day workshop in Juba on 14 December 2026 to validate the draft National Cybersecurity Strategy. The draft has six strategic pillars and a costed five-year implementation plan.
 
 </div>
 
@@ -1685,6 +1743,20 @@ Zambia's Cyber Security Agency warned in December 2026 of CastleRAT malware infe
 **[The 2027 National Budget Statement — "Accelerating Economic Transformation and Building Resilience to Climate and Global Shocks" (Zimbabwe)](https://t3n9sm.c2.acecdn.net/wp-content/uploads/2026/11/2027-National-Budget.pdf)** — Ministry of Finance, Economic Development and Investment Promotion (Zimbabwe), 19 November 2026
 
 Finance Minister Mthuli Ncube presented Zimbabwe's 2027 National Budget to Parliament on 19 November 2026. It sets an expenditure ceiling of ZiG358.3 billion and allocates ZiG1.03 billion to the ICT ministry. It cuts customs duty on cellular phones from 25% to zero and provides for ZIMRA's e-TRACE system for the digital services withholding tax.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Security Operations Centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybersecurity now national security priority](https://www.heraldonline.co.zw/cybersecurity-now-national-security-priority/)** — The Herald, 15 December 2026
+
+Zimbabwe's ICT minister told a National Defence University course that cybersecurity is a national security priority. She said internet penetration reached about 86% in the second quarter of 2026. She added that mobile money fraud costs the country more than US$30 million a year.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: gov.regional
 places: BEN; BWA; BFA; BDI; CMR; CAF; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 50e40d28aa98
+record: a53f2cd0d1eb
 ---
 
 # News, Nov – Dec 2026
@@ -425,6 +425,22 @@ Djibouti will host the second African Forum of Official Gazettes on 16 and 17 De
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[2e édition du Forum africain des journaux officiels : Djibouti au cœur d’une révolution numérique du droit africain](https://www.lanation.dj/2e-edition-du-forum-africain-des-journaux-officiels-djibouti-au-coeur-dune-revolution-numerique-du-droit-africain/)** — La Nation, 16 December 2026
+
+Djibouti's president opened the second African Official Gazettes Forum on 16 December 2026, on the theme of gazettes in the age of artificial intelligence. The forum has nine panels. Details of the proposed charter and secretariat are in the companion item.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Journaux officiels : Djibouti appelle l’Afrique à reprendre la main sur sa mémoire juridique face à l’IA](https://www.adi.dj/article/139213)** — Agence Djiboutienne d’Information (ADI), 16 December 2026
+
+Djibouti opened the second African Official Gazettes Forum on 16 December 2026. Delegations were given a draft cooperation charter, a Djibouti Declaration and a proposed permanent African secretariat. A 2027-2029 roadmap on publication standards, interoperability and a shared gazette database is to follow.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -793,6 +809,20 @@ At the Nairobi Internet Governance Forum's opening on 15 December 2026, the UN S
 **[Internet Governance Forum opens in Nairobi, marking new chapter in global digital cooperation](https://www.un.org/en/desa/internet-governance-forum-opens-in-nairobi-marking-new-chapter-in-global-digital-cooperation)** — UN DESA, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The 21st Internet Governance Forum opened in Nairobi on 15 December 2026, on the theme of governing the internet in the age of AI. It is the first annual meeting since the UN General Assembly made the forum permanent.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Summit on Responsible AI in the Military Domain, Nairobi 2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UN Chief Calls for Inclusive AI Governance as Nairobi Hosts Global Internet Forum](https://mfa.go.ke/news/un-chief-calls-for-inclusive-ai-governance-as-nairobi-hosts-global-internet-forum)** — Ministry of Foreign and Diaspora Affairs (Kenya), 16 December 2026
+
+Kenya will host a Summit on Responsible AI in the Military Domain in Nairobi on 14 and 15 April 2027. Its ICT Cabinet Secretary said so at the Internet Governance Forum opening. The UN Secretary-General also called there for inclusive AI governance.
 
 </div>
 
@@ -1776,6 +1806,20 @@ India and Tanzania launched a United Nations Group of Friends for Digital Public
 **[هيئة الاتصالات تشارك في الاجتماعات التحضيرية للجنة العليا الليبية التونسية المشتركة](https://lana.gov.ly/post.php?id=370104&lang=ar)** — وكالة الأنباء الليبية, 15 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
 
 Libya's communications authority joined senior officials' talks in Tunis before the 23rd Libyan-Tunisian Joint Higher Committee. The two sides agreed three draft memoranda of understanding. They cover telecommunications, radiocommunications and broadcasting, for signature at the committee.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Carthage Charter on digital health (AICTO)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[م.ع المنظّمة العربيّة لتكنولوجيّات الاتصال والمعلومات: ضرورة اعتماد إطار لحماية البيانات العربية](https://www.radionationale.tn/article/6b2265eeda2f5e5f98c4f6be/%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%A5%D8%B7%D8%A7%D8%B1-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D9%82%D9%85%D8%A9-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%81%D9%8A_%D9%85%D8%A7%D8%B1%D8%B3_%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84)** — Radio Nationale Tunisienne, 16 December 2026
+
+The head of the Arab ICT Organisation said on Tunisian radio on 16 December 2026 that the Arab states need a data protection framework. He said Tunis will host a digital health summit in March 2027. A Carthage charter on digital health is to be announced there.
 
 </div>
 

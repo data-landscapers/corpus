@@ -1,10 +1,10 @@
 ---
 title: Innovation ecosystem — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: tech.innovate
-places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; COM; CIV; COD; EGY; SWZ; ETH; GMB; GHA; KEN; MWI; MRT; MUS; NAM; NER; NGA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB
-record: 91c3b0e5e71c
+places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; COM; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; MWI; MRT; MUS; MAR; NAM; NER; NGA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB
+record: 2b2c1dfe22c9
 ---
 
 # News, Nov – Dec 2026
@@ -36,6 +36,8 @@ record: 91c3b0e5e71c
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gabon">Gabon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
@@ -47,6 +49,8 @@ record: 91c3b0e5e71c
 <a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#namibia">Namibia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -87,6 +91,20 @@ Algeria signed grant agreements for 65 agritech projects, 40 at idea stage and 2
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Huawei OpenLab for local partners</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Huawei Algérie et le GAAN signent une convention de partenariat](https://algerie54.dz/huawei-algerie-et-le-gaan-signent-une-convention-de-partenariat)** — Algérie 54, 15 December 2026
+
+Huawei Algeria and the GAAN, a grouping of Algerian digital companies, signed a partnership agreement in Algiers. It covers skills transfer and digital transformation, and Huawei Algeria also joined the GAAN as a member.
+
+</div>
+
+</div>
+
 ## Benin
 
 <div class="monthly-story" markdown="1">
@@ -114,6 +132,20 @@ Benin's Council of Ministers approved on 4 November 2026 a pilot to build two di
 **[Burkina Faso : avec son app, Kolita propose des services de livraison de colis](https://www.wearetech.africa/fr/fils/solutions/burkina-faso-avec-son-app-kolita-propose-des-services-de-livraison-de-colis)** — wearetech.africa, 8 December 2026
 
 Kolita, a Burkinabè start-up launched in Ouagadougou in May 2026, runs an app connecting senders with parcel couriers. Users can accept a calculated price or compare couriers' bids. The app tracks deliveries by GPS and confirms handover with a PIN.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gũundi anti-scam app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybercriminalité au Burkina Faso : Gũundi, l’application qui veut protéger les internautes contre les arnaques en ligne](https://lefaso.net/Cybercriminalite-au-Burkina-Faso-Guundi-l-application-qui-veut-proteger-les)** — leFaso.net, 16 December 2026
+
+Two founders of Gũundi gave an interview to leFaso.net. Gũundi is a Burkina Faso app that detects fraudulent links and malicious apps. They report more than 300 active users and servers in Burkina Faso. They say they plan to certify bank messages.
 
 </div>
 
@@ -323,6 +355,20 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bantoo World app suite</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Avec Bantoo World, l’Ivoirien Inoussa Ouedraogo unifie finance, médias et services pro](https://www.wearetech.africa/fr/fils/tech-stars/avec-bantoo-world-l-ivoirien-inoussa-ouedraogo-unifie-finance-medias-et-services-pro)** — wearetech.africa, 16 December 2026
+
+A profile of the Ivorian company Bantoo World and its founder, Inoussa Ouedraogo, describes a suite of services spanning a wallet, chat, commerce and government tools. It says airtime top-up works across 900 operators.
+
+</div>
+
+</div>
+
 ## DR Congo
 
 <div class="monthly-story" markdown="1">
@@ -378,6 +424,20 @@ The DR Congo's digital development agency presented RDC Connect, a national plat
 **[«كرياتيفا» تطلق الدورة الخامسة لاحتضان الشركات الناشئة بتمويل 10.8 مليون جنيه](https://www.masrtimes.com/775446)** — Masr Times, 9 November 2026
 
 Egypt's information technology development agency ITIDA launched the fifth round of its Creativa incubation programme with total funding of EGP 10.8 million. Each pre-seed startup can receive up to EGP 360,000 over one year, half in cash and half as training, mentoring and advice. The programme covers sectors including education technology, renewable energy, agritech and health.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fintech Connect Program (Netherlands Enterprise Agency and Plug and Play Egypt)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fintech Connect Program](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=NL-KVK-27378529-PKB26EG01)** — Netherlands Enterprise Agency (RVO), 13 November 2026
+
+The Netherlands Enterprise Agency has granted EUR 495,100 to Plug & Play Egypt for a programme running to 2028. It supports 20 Egyptian fintech start-ups, ten early-stage and ten growth-stage, with mentoring and investment preparation.
 
 </div>
 
@@ -466,6 +526,22 @@ The National Bank of Ethiopia issued a regulatory sandbox directive, in force fr
 **[EIH to invest $10 million in startups that solve problems at state enterprises](https://www.ethiopianbusinessreview.net/eih-to-invest-10-million-in-startups-that-solve-problems-at-state-enterprises/)** — Ethiopian Business Review, 26 November 2026
 
 Ethiopian Investment Holdings launched KAMA with ALX Africa on 26 November 2026. Startups can respond to challenge briefs from eight state-owned enterprises, with US$10 million of equity for those that succeed. Applications close on 7 January 2027.
+
+</div>
+
+</div>
+
+## Gabon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kimba Connect</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KIMBA CONNECT : une première signature commerciale concrétise les ambitions du programme pour les startups gabonaises – Ministère de l’Économie Numérique, de la Digitalisation, de l’Innovation et des Nouvelles Technologies](https://economie-numerique.gouv.ga/kimba-connect-une-premiere-signature-commerciale-concretise-les-ambitions-du-programme-pour-les-startups-gabonaises/)** — Ministère de l’Économie Numérique (Gabon), 14 December 2026
+
+Under Gabon's KIMBA Connect programme, the start-up Hexa Compute signed a commercial contract with Financia Assets Management. The economy and digital ministry presents it as the programme's first signed deal between a start-up and a local company.
 
 </div>
 
@@ -654,6 +730,22 @@ The Central Bank of Mauritania closed its fintech hackathon in Nouakchott on 20 
 **[La Turbine Innovation Challenge 2026: Seven Start-ups Present Their Solutions](https://platformafrica.com/2026/11/04/la-turbine-innovation-challenge-2026-seven-start-ups-present-their-solutions/)** — Platform Africa, 4 November 2026
 
 La Turbine, the incubator of ER Group in Mauritius, ran its 2026 Innovation Challenge on artificial intelligence and sustainable innovation from 17 September. Seven startups were to pitch to a jury at a final event on 12 November 2026. The two-month programme gave them mentoring and support.
+
+</div>
+
+</div>
+
+## Morocco
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital ministry-Al Mada Foundation start-up partnership convention</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Monsieur Ahmed Rahhou a pris part à l’inauguration d’IMPACT M by Fondation Al Mada](https://mmsp.gov.ma/fr/actualites/monsieur-ahmed-rahhou-pris-part-%C3%A0-l%E2%80%99inauguration-d%E2%80%99impact-m-fondation-al-mada-une-nouvelle-plateforme-d%C3%A9di%C3%A9e-%C3%A0-l%E2%80%99accompagnement-et-%C3%A0-l%E2%80%99acc%C3%A9l%C3%A9ration-des-startups-marocaines)** — Ministère de la Transition numérique (mmsp.gov.ma), 15 December 2026
+
+Morocco's digital transition ministry signed a partnership agreement with the Al Mada Foundation on 15 December 2026. It was signed at the Casablanca launch of the IMPACT M startup platform and aims to widen startups' access to markets.
 
 </div>
 
@@ -909,6 +1001,20 @@ Sierra Leone's communications ministry presented two investment proposals at WAI
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Young Africa Innovates 2.0, Sierra Leone component (UNDP, Mastercard Foundation)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP Sierra Leone reviews Young Africa Innovates 2.0 project to support 500 youth-led enterprises](https://www.techreviewafrica.com/news/8876/undp-sierra-leone-reviews-young-africa-innovates-2-0-project-to-support-500-youth-led-enterprises)** — Tech Review Africa, 16 December 2026
+
+A UNDP appraisal committee recommended on 14 December 2026 that Sierra Leone's part of Young Africa Innovates 2.0 be approved, subject to feedback. The Mastercard Foundation funds it. In its first year it targets 500 youth-led enterprises and 13,400 young people.
+
+</div>
+
+</div>
+
 ## South Africa
 
 <div class="monthly-story" markdown="1">
@@ -1036,6 +1142,14 @@ Uganda's science ministry launched the Innovate Uganda online platform in Moroto
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">University of Zambia AI innovation pod (UNZA AI Unipod)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[timbuktoo Brings One of Africa's Three AI UniPods to Zambia](https://www.undp.org/zambia/news/timbuktoo-brings-one-africas-three-ai-unipods-zambia)** — UNDP Zambia, 15 December 2026
+
+UNDP is placing GPU computing at the University of Zambia, and Zambia National Service has been contracted for the refurbishment works. The site is one of three AI UniPods in Africa.
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 

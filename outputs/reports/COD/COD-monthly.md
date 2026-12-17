@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: COD
 ledger_rows: 59
 not_held: 6
-record: 0e55193a145b
+record: 2f23388ef89b
 ---
 
 # News, Nov – Dec 2026
@@ -332,7 +332,7 @@ DR Congo's digital economy minister installed a steering committee for a nationa
 
 **[Orange multiplie par six la capacité de son réseau terrestre Djoliba pour renforcer la connectivité en Afrique de l'Ouest](https://newsroom.orange.com/orange-multiplie-par-six-la-capacite-de-son-reseau-terrestre-djoliba-pour-renforcer-la-connectivite-en-afrique-de-louest/?lang=fra)** — Orange, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Orange adds 2 Tbit/s to its Djoliba terrestrial fibre network; Guinea-Bissau, Sierra Leone and DRC due in 2027.
+Orange announced a sixfold increase in capacity on its Djoliba terrestrial fibre network, adding 2 Tbit/s to carry traffic when submarine cables fail. Extensions to Guinea-Bissau, Sierra Leone and the DRC are due in service in 2027.
 
 </div>
 
@@ -844,7 +844,7 @@ Summarised under [Data Exchange](#data-exchange).
 
 **[Assemblée nationale : Aimé Boji engage l’Assemblée nationale sur la voie du « zéro papier » à l’horizon 2030](https://actualite.cd/2026/12/16/assemblee-nationale-aime-boji-engage-lassemblee-nationale-sur-la-voie-du-zero-papier)** — Actualite.cd, 16 December 2026
 
-Paperless by 2030; 780 of 1,000 laptops handed to MPs; Plenum platform demo; World Bank and AFD co-finance.
+The Assembly's president launched the "Horizon 2030" paperless programme on 15 December 2026. It has four strands: digital procedures, administration, training for members and staff, and cybersecurity. See the companion item on the 780 computers delivered.
 
 </div>
 
@@ -852,7 +852,7 @@ Paperless by 2030; 780 of 1,000 laptops handed to MPs; Plenum platform demo; Wor
 
 **[RDC : l’Assemblée nationale reçoit 780 ordinateurs pour accélérer sa transformation numérique à l’horizon 2030](https://acp.cd/nation/rdc-lassemblee-nationale-recoit-780-ordinateurs-pour-accelerer-sa-transformation-numerique-a-lhorizon-2030/)** — Agence Congolaise de Presse (ACP), 16 December 2026
 
-National Assembly gets 780 of 1,000 computers and Plenum platform; paperless target set for 2030.
+The National Assembly of the DR Congo launched a digitisation programme on 15 December 2026, aiming to work without paper by 2030. It received 780 of 1,000 planned computers and saw a demonstration of the Plenum sitting platform.
 
 </div>
 

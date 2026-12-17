@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: SWZ
 ledger_rows: 34
 not_held: 3
-record: 9c97158fd2d0
+record: 1cea7ca4575f
 ---
 
 # News, Nov – Dec 2026
@@ -232,7 +232,7 @@ Eswatini launched the World Bank-funded Digital Eswatini Project, worth E1.1 bil
 
 **[EPTC’s Big Transformation: Post Offices to Become One Stop Government Service Centres](https://swazibridge.com/article/index.php?iywtrre=d1Sj)** — The Bridge (Swazi Bridge), 15 December 2026
 
-MD plans one-stop service centres, DHL courier access and cloud; E455m loan is for pensions only.
+Eswatini's state post and telecoms company plans to turn post offices into one-stop centres. They would offer government, financial and digital services. Its managing director says the E455 million loan associated with the World Bank is only for a pension liability, not for modernisation.
 
 </div>
 

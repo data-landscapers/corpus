@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: ETH
 ledger_rows: 67
 not_held: 5
-record: 05985179c16c
+record: 59b1854c35bb
 ---
 
 # News, Nov – Dec 2026
@@ -770,7 +770,7 @@ Summarised under [Data Exchange](#data-exchange).
 
 **[ILO advances digital wages for decent work in Ethiopia’s horticulture sector](https://www.ilo.org/resource/news/ilo-advances-digital-wages-decent-work-ethiopia%E2%80%99s-horticulture-sector)** — International Labour Organization, 14 December 2026
 
-ILO and EHPEA target 60 horticulture farms for digital wages; advisory support for 10 to 15.
+The ILO and the Ethiopian Horticulture Producer Exporters Association aim to move horticulture farms to digital wage payments. Training would reach about 60 farms and advisory support 10 to 15, the ILO said on 14 December 2026.
 
 </div>
 
@@ -784,7 +784,7 @@ ILO and EHPEA target 60 horticulture farms for digital wages; advisory support f
 
 **[Dashen Bank, Ethio Telecom SC and Mastercard advance digital payments through virtual prepaid cards and Pay Local](https://dashenbanksc.com/dashen-bank-ethio-telecom-sc-and-mastercard-advance-digital-payments-through-virtual-prepaid-cards-and-eemeas-first-pay-local-merchant-acceptance-solution-in-ethiopia/)** — Dashen Bank, 15 December 2026
 
-telebirr Mastercard virtual prepaid card and Pay Local launched; Dashen is BIN sponsor; telebirr at 63.5m customers.
+Dashen Bank, Ethio Telecom and Mastercard launched a virtual prepaid card inside the telebirr SuperApp for international payments, plus Mastercard Pay Local for visitors. Dashen Bank said on 15 December 2026 that telebirr has more than 63.5 million customers.
 
 </div>
 
@@ -1030,7 +1030,7 @@ Ethiopia's Artificial Intelligence Institute said on 13 December 2026 that it is
 
 **[Ethiopia Artificial Intelligence Landscape Assessment](https://www.undp.org/ethiopia/publications/ethiopia-artificial-intelligence-landscape-assessment)** — UNDP Ethiopia, 15 December 2026
 
-Ethiopia scored 2.7 of 5 on AI readiness; gaps in compute, data access, talent and governance.
+A UNDP assessment, commissioned with the Ethiopian AI Institute, scores Ethiopia 2.7 out of 5 on AI readiness. It points to gaps in computing infrastructure, data access, AI talent and governance. UNDP Ethiopia published it on 15 December 2026.
 
 </div>
 
@@ -1038,7 +1038,7 @@ Ethiopia scored 2.7 of 5 on AI readiness; gaps in compute, data access, talent a
 
 **[Ethiopia Artificial Intelligence Landscape Assessment (AILA), full report](https://www.undp.org/sites/g/files/zskgke326/files/2026-12/ethiopia_artificial_intelligence_landscape_assessment_report_undp_dec_14_2026_0.pdf)** — United Nations Development Programme, 15 December 2026
 
-UNDP full report: Ethiopia scores 2.7 of 5 on AI readiness, with roadmap and risks.
+This is the full report of the UNDP assessment of Ethiopia's artificial intelligence landscape, commissioned by UNDP and dated 2026. Its summary is given under the shorter publication of the same assessment.
 
 </div>
 
@@ -1240,7 +1240,7 @@ The World Bank approved a US$50 million IDA credit on 11 December 2026 to modern
 
 **[ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) "ዳታ ሸምቶ የፖሊሲ ሉዓላዊነትን ማረጋገጥ አይቻልም" ሲሉ ምን ማለታቸው ነው?](https://www.ebc.et/Home/NewsDetails?NewsId=10454)** — EBC, 14 December 2026
 
-State broadcaster commentary: GDP rebasing as data sovereignty; lists surveys and censuses run domestically.
+Ethiopia's state broadcaster published a commentary in Amharic. It follows a statement by the prime minister that policy sovereignty cannot be secured by buying data. The piece argues that citizens' and institutions' data should be governed only under domestic law and security frameworks.
 
 </div>
 

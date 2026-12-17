@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: include.access
-places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; ETH; GAB; GHA; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: ba6e6c76b43a
+places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; ETH; GAB; GHA; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; SSD; TZA; TUN; UGA; ZMB; ZWE
+record: cb7edc0f2373
 ---
 
 # News, Nov – Dec 2026
@@ -67,6 +67,8 @@ record: ba6e6c76b43a
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-sudan">South Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -791,6 +793,14 @@ The International Organization for Migration launched Umupaka Trade in Kigali on
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Digital tools help women cross-border traders in Rwanda earn more and trade with confidence](https://www.jointsdgfund.org/article/digital-tools-help-women-cross-border-traders-rwanda-earn-more-and-trade-confidence)** — Joint SDG Fund, 14 December 2026
+
+Rwanda's digital information platform for small cross-border traders has passed 1,000 registered users, the Joint SDG Fund reported on 14 December 2026. Bank of Kigali now accepts traders' digital transaction records for loan applications. 89 traders hold digital credit profiles.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -879,6 +889,22 @@ South Africa's Parliament launched an online e-Petitions system on 30 November 2
 **[South Africans turn smartphones into income-generating tools](https://www.itweb.co.za/article/south-africans-turn-smartphones-into-income-generating-tools/nWJadvbNW4avbjO1)** — ITWeb South Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
 An Opera survey of its own users found 38% of South African respondents had been paid from abroad for work or business in the past year. Some 26% said they had earned money from content they posted.
+
+</div>
+
+</div>
+
+## South Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zero-rated access to UNICEF's Internet of Good Things (MTN)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN South Sudan Renews Partnership with UNICEF to Expand Digital Inclusion](https://techafricanews.com/2026/12/16/mtn-south-sudan-renews-unicef-partnership-digital-inclusion/)** — Tech Africa News, 16 December 2026
+
+MTN South Sudan renewed its in-kind partnership with UNICEF. The arrangement continues zero-rated access to the Internet of Good Things platform and free SMS messages carrying public information.
 
 </div>
 

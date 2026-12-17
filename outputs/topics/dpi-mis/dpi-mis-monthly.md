@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: dpi.mis
-places: DZA; BEN; BWA; CMR; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: da763c116bc3
+places: DZA; BEN; BWA; CMR; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
+record: 1f1a091e8c60
 ---
 
 # News, Nov – Dec 2026
@@ -55,6 +55,8 @@ record: da763c116bc3
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -672,6 +674,20 @@ Guinea's Ministry of Justice opened a training workshop in Kindia on 3 December 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SAFIG tax administration system and the e-Tax portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Journées fiscales à Conakry : la DGI affiche une hausse de 72 % de ses recettes liquides (2024-2026) et accélère sa digitalisation](https://flammeguinee.com/index.php/journees-fiscales-a-conakry-la-dgi-affiche-une-hausse-de-72-de-ses-recettes-liquides-2024-2026-et-accelere-sa-digitalisation/)** — Flammeguinee, 14 December 2026
+
+Guinea's tax directorate reported a 72% rise in cash receipts over 2024-2026. It spoke at its tax days in Conakry. Exemption documents must now be uploaded and validated in e-Tax through the SAFIG module before non-taxable returns are filed.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -980,6 +996,22 @@ Malawi is seeking a supplier for an open-source dashboard to monitor its food sy
 **[PSRIMS Public Portal | Malawi Public Sector Reform Progress](https://reforms.gov.mw/)** — Public Sector Reform Management Department, Malawi, 12 December 2026
 
 Malawi publishes ministries' reform results on a public portal. As updated on 12 December 2026, only one of 93 had a published figure for the third quarter of 2026, and 24 for any of the first three quarters.
+
+</div>
+
+</div>
+
+## Mali
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Judicial case management software</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mali : la délivrance numérique du casier judiciaire et du certificat de nationalité annoncée](https://amap.ml/2026/12/15/mali-la-delivrance-numerique-du-casier-judiciaire-et-du-certificat-de-nationalite-annoncee/)** — AMAP, 15 December 2026
+
+Mali's Justice Minister said on 14 December 2026 that digital delivery of criminal records and nationality certificates will start soon. This is the first of two phases, with digital handling of court files to follow. Online delivery of judicial documents is listed among the 2027 prospects.
 
 </div>
 
@@ -1591,6 +1623,20 @@ Sudan's Taxation Chamber ended paper invoices on 15 November 2026, after a three
 **[صحة القضارف تتجه للتحول الإلكتروني في نظام التبليغ الوبائي بمراكز الترصد بالولاية](https://www.suna.sd/posts/sh-alkdarf-ttgh-llthol-alalktrony-fy-ntham-altblygh-alobayy-bmrakz-altrsd-balolay)** — Sudan News Agency (SUNA), 10 December 2026
 
 Sudan's Gedaref State has begun moving epidemic reporting from paper to an electronic system. Staff from 132 reporting centres are receiving WHO-supported training, along with computers and tablets.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Education Management Information System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[التربية تدشن ورشة تطوير نظام المعلومات التربوية بالتعاون مع اليونسكو](https://www.suna.sd/posts/altrby-tdshn-orsh-ttoyr-ntham-almaalomat-altrboy-baltaaaon-maa-alyonsko)** — Sudan News Agency (SUNA), 16 December 2026
+
+Sudan's education ministry and UNESCO opened a workshop on 16 December 2026 to redevelop the education management information system. A roadmap is due by 20 January 2027. The system is meant to be running in Red Sea, Gezira and Khartoum states by the end of 2027.
 
 </div>
 

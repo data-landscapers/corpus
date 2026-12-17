@@ -1,10 +1,10 @@
 ---
 title: Data Storage — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: infra.store
-places: DZA; AGO; BWA; BFA; CMR; COD; EGY; SWZ; ETH; GHA; KEN; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
-record: 1e002803b01f
+places: DZA; AGO; BWA; BFA; CMR; COD; EGY; SWZ; ETH; GHA; KEN; LSO; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
+record: 07f56dee0ea5
 ---
 
 # News, Nov – Dec 2026
@@ -31,6 +31,8 @@ record: 1e002803b01f
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#lesotho">Lesotho</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -277,6 +279,20 @@ EFG Holding, the Egyptian financial group, signed an enterprise agreement with A
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Bank of Egypt and Moro Hub cloud and hosting memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Moro Hub signs MoU with National Bank of Egypt to collaborate on digital transformation at GITEX 2026](https://www.zawya.com/en/press-release/events-conferences/moro-hub-signs-mou-with-national-bank-of-egypt-to-collaborate-on-digital-transformation-at-gitex-2026-2941747)** — Zawya, 14 December 2026
+
+National Bank of Egypt signed an MoU with Moro Hub, a subsidiary of Digital DEWA, at GITEX Global. The two will explore cloud, secure hosting, managed services, cybersecurity and disaster recovery. The release was published on 14 December 2026.
+
+</div>
+
+</div>
+
 ## Eswatini
 
 <div class="monthly-story" markdown="1">
@@ -429,6 +445,22 @@ The US Trade and Development Agency announced funding for studies in four Africa
 
 </div>
 
+## Lesotho
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electoral commission disaster-recovery site</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP and European Union Hand Over ICT Equipment to IEC Lesotho](https://www.undp.org/lesotho/news/undp-and-european-union-hand-over-ict-equipment-iec-lesotho)** — UNDP Lesotho, 15 December 2026
+
+UNDP and the European Union handed ICT equipment to Lesotho's Independent Electoral Commission in Maseru on 20 November 2026. It includes equipment for a disaster-recovery site and voter ID card printers.
+
+</div>
+
+</div>
+
 ## Mauritius
 
 <div class="monthly-story" markdown="1">
@@ -472,6 +504,20 @@ Construction began on an AI computing campus at Nouaceur on 25 November 2026. Th
 **[Nexus Core Systems and Aleria Announce Strategic AI Partnership and Minimum 80 MW Offtake Plan in Morocco](https://presswire.com/release/nexus-core-systems-and-aleria-announce-strategic-ai-partnership-and-minimum-80-mw-offtake-plan-in-morocco/)** — Nexus Core Systems (PRESSWIRE), 9 December 2026
 
 Aleria has agreed to take at least 80 MW at Nexus Core Systems' planned AI facility in Nouaceur, near Casablanca. The companies announced the deal on 9 December 2026. The campus is planned at 160 MW, with grid connection agreements signed for 90 MW.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Offre Maroc Data Centers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Réunion du Comité stratégique dans le cadre de la mise en œuvre du Programme « Igoudar Numérique de Dakhla»](https://mmsp.gov.ma/fr/actualites/r%C3%A9union-du-comit%C3%A9-strat%C3%A9gique-dans-le-cadre-de-la-mise-en-%C5%93uvre-du-programme-%C2%AB-igoudar-num%C3%A9rique-de-dakhla%C2%BB-tigmia)** — Ministère de la Transition numérique (Maroc), 15 December 2026
+
+Morocco's strategic committee for the Igoudar Numérique programme met on 15 December 2026. It reviewed a study of a green data-centre campus at Dakhla, with a 500 MW target. It called for a national data-centre offer to be drawn up alongside.
 
 </div>
 
@@ -568,6 +614,20 @@ INFRAGORA Global Capital named Lagos Free Zone as the first site for its AFRIDAT
 **[CBN to banks, Fintechs: Data localisation's Jan. 1 deadline sacrosanct](https://dailytrust.com/cbn-to-banks-fintechs-data-localisations-jan-1-deadline-sacrosanct/)** — Daily Trust, 9 December 2026
 
 The Central Bank of Nigeria said in December 2026 that its 1 January 2027 data localisation deadline will not be extended, and warned of sanctions. It said over 85 per cent of the country's IT workload is hosted on public cloud abroad. Microsoft had cautioned against blanket localisation rules.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Data Park and Compute Infrastructure, Egbin</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[National Digital Cloud Policy: Nigeria picks Egbin Power for first National Data Park to power cloud, AI ambitions](https://technologytimes.ng/national-cloud-policy-nigeria-picks-egbin-power/)** — Technology Times, 15 December 2026
+
+Nigeria's National Digital Cloud Policy designates the Egbin site for a national data park. The text describes Tier III and IV facilities, a public-private partnership structure and a proposed technology trade-free zone. Investment, capacity and timetable are not disclosed.
 
 </div>
 

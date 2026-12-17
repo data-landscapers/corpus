@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: capacity.training
-places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 1cc14b938079
+places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 8090e08348d8
 ---
 
 # News, Nov – Dec 2026
@@ -23,6 +23,8 @@ record: 1cc14b938079
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -183,6 +185,20 @@ Benin's president said in December 2026 that the country now has a ministry for 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SprintAI generative-AI training pilot for public servants</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin: Cent agents de l’État formés à l’intelligence artificielle](https://www.portailinfo.bj/2026/12/16/benin-cent-agents-de-letat-formes-a-lintelligence-artificielle/)** — PortailInfo, 16 December 2026
+
+Benin's digital ministry began a five-day pilot training in generative AI for 100 public servants in Cotonou on 14 December 2026. UNDP supports it under the SprintAI programme, and a wider rollout is to follow a review.
+
+</div>
+
+</div>
+
 ## Burkina Faso
 
 <div class="monthly-story" markdown="1">
@@ -242,6 +258,22 @@ At a MINFOPRA steering committee on 1 December 2026, works on the Cameroon-Korea
 **[Ministério da Educação anuncia Programa Nacional de Educação para Cidadania e Segurança Digital](https://radioeducativa.gov.cv/noticias/401)** — Rádio Educativa (Cabo Verde), 27 November 2026
 
 Cabo Verde's education ministry announced a national programme of citizenship and digital-safety education in schools for 2027-2031. It was announced at the launch of a national cybersecurity campaign, reported on 27 November 2026. Its five priorities include digital literacy, responsible AI use, preventing cyberbullying and fraud, teacher training and reporting mechanisms. Each school is encouraged to draw up its own digital-safety plan.
+
+</div>
+
+</div>
+
+## Chad
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Africa Foundation multimedia learning room at the Digital University of Chad</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Africa Foundation Supports Digital Learning Facility at Chad University](https://techafricanews.com/2026/12/16/airtel-africa-foundation-digital-learning-facility-chad-university/)** — Tech Africa News, 16 December 2026
+
+The Airtel Africa Foundation reported a new agreement to support a multimedia learning room at the Digital University of Chad. No amount or signature date was stated.
 
 </div>
 
@@ -646,6 +678,28 @@ Pentecost University in Ghana is developing an Engineering Village with support 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KOICA Digital Basic Education Capacity-Building Programme 2026-2032</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[가나 디지털 기초교육 역량강화 프로그램 STEM 학습을 위한 앱개발 용역(PC)](https://g2b.dima.tools/order-plan/R26DD20973286)** — DimaTools (KOICA procurement-plan listing), 15 December 2026
+
+KOICA's procurement plan of 15 December 2026 lists a KRW 2.76 billion app-development service for STEM learning in Ghana. It belongs to a digital basic-education programme and is planned for December 2026. No tender has been issued yet.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[가나 디지털 기초교육 역량강화 프로그램 STEM 학습을 위한 앱 개발 용역(PC) 제안요청서](https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316373&fileType=BFDTL&fileSeq=2)** — Korea International Cooperation Agency (KOICA), 16 December 2026
+
+A KOICA request for proposals invites bids to develop a learning app. The app is for mathematics and science in the first year of Ghana's junior high school. The ceiling is US$2 million. The contract runs 12 months. The app is to carry 500 game activities.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -691,6 +745,20 @@ Kenya's Defence Principal Secretary, Patrick Mariru, argues in an opinion articl
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ajira Digital Programme</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenyan Govt Launches Ajira 2.0 to Train One Million Youth for Global Digital Jobs](https://www.tuko.co.ke/business-economy/649858-kenyan-govt-launches-ajira-20-train-million-youth-global-digital-jobs/)** — TUKO.co.ke, 15 December 2026
+
+Kenya launched the second phase of the Ajira Digital Programme, reported on 15 December 2026. It targets one million young people for digital work. 80% of training places are reserved for young women. eMobilis implements it with Mastercard Foundation backing.
+
+</div>
+
+</div>
 
 
 <div class="monthly-story" markdown="1">
@@ -925,6 +993,20 @@ A study of 588 Moroccan teachers found university staff more willing than second
 **[Al Akhawayn mobilise le MIT et UC Berkeley pour la cybersécurité en Afrique](https://www.infomediaire.net/the-global-clinic-africa-al-akhawayn-cybersecurite/)** — Infomediaire, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Al Akhawayn University launched a cybersecurity clinic initiative for Africa with a consortium co-led by MIT and UC Berkeley. Teams of Moroccan, sub-Saharan and American students are to help African organisations that have limited means to protect themselves.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Morocco Luban Workshop (OFPPT and Tianjin College of Commerce)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cooperation fosters skills development](https://www.chinadaily.com.cn/a/202612/15/WS6b209026e4b03ebf851a23dc.html)** — China Daily, 15 December 2026
+
+Morocco's vocational training office OFPPT and Tianjin College of Commerce made their cross-border e-commerce Luban Workshop partnership open-ended in February 2026. China Daily reported this after a Moroccan delegation visited on 8 November 2026.
 
 </div>
 
@@ -1720,6 +1802,20 @@ Nine Togolese education technology start-ups entered incubation on 7 December 20
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Agence Togo Digital data science and IT support certification in Kara</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo certifies 112 digital skills trainees in Data Science and IT Support](https://www.techreviewafrica.com/news/8864/togo-certifies-112-digital-skills-trainees-in-data-science-and-it-support)** — Tech Review Africa, 16 December 2026
+
+The University of Kara and the Institut Superieur Mgr Bakpessi certified 112 digital-skills trainees in Togo. Of these, 82 certifications were in data science and 30 in IT support.
+
+</div>
+
+</div>
+
 ## Tunisia
 
 <div class="monthly-story" markdown="1">
@@ -1755,6 +1851,20 @@ Sixteen Tunisian specialists in e-commerce for services received certification o
 **[Beyond The Suit And Tie: Why Uganda’s Creative Economy Deserves A Chance](https://nilepost.co.ug/features/394864/beyond-the-suit-and-tie-why-ugandas-creative-economy-deserves-a-chance)** — Nile Post, 14 December 2026
 
 Uganda's Next Media expects its Next Creata programme to train over 9,000 young women in four cities by the end of 2028. It is adding C2D2, a digital-skills course for music creators, with UgaTunes.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public Service Digital Learning Framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government develops digital learning framework to overhaul civil servant training](https://www.monitor.co.ug/uganda/news/national/government-develops-digital-learning-framework-to-overhaul-civil-servant-training-11251366)** — Daily Monitor, 15 December 2026
+
+Uganda's Ministry of Public Service is drafting a Public Service Digital Learning Framework for civil servants. It would replace separate e-learning systems and costly face-to-face training. A consultation in Kampala reviewed it on 12 December 2026.
 
 </div>
 

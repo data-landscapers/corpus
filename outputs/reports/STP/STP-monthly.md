@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: STP
 ledger_rows: 12
 not_held: 5
-record: 44b8b7d9c6ea
+record: 61e1b7e2aa54
 ---
 
 # News, Nov – Dec 2026
@@ -42,7 +42,7 @@ record: 44b8b7d9c6ea
 
 **[Energia no topo das prioridades do novo Governo de São Tomé e Príncipe](https://jornaleconomico.sapo.pt/noticias/energia-no-topo-das-prioridades-do-novo-governo-de-sao-tome-e-principe/)** — Jornal Económico, 14 December 2026
 
-Programme for 2026-2030 targets 60% of public services digital and 65% fewer power cuts by 2030.
+São Tomé and Príncipe's new government programme, approved on 10 December 2026, aims to put 60% of public services online by 2030. The 2026-2030 plan also targets a 65% cut in electricity interruptions.
 
 </div>
 
@@ -174,7 +174,7 @@ South Korea's development agency KOICA has tendered for network equipment for th
 
 **[\[물품 개찰결과\] 상투메프린시페 외교부 디지털장비 지원 기자재 공급](https://bidnara.com/bids/v/award/9102028/%EC%83%81%ED%88%AC%EB%A9%94%ED%94%84%EB%A6%B0%EC%8B%9C%ED%8E%98-%EC%99%B8%EA%B5%90%EB%B6%80-%EB%94%94%EC%A7%80%ED%84%B8%EC%9E%A5%EB%B9%84-%EC%A7%80%EC%9B%90-%EA%B8%B0%EC%9E%90%EC%9E%AC-%EA%B3%B5%EA%B8%89)** — Bidnara (KOICA tender result), 16 December 2026
 
-151 bidders; Korea Office Computer first at KRW 226,036,500, award not yet signed.
+KOICA opened bids on 16 December 2026 for digital equipment for the foreign ministry of Sao Tome and Principe. There were 151 bidders, and Korea Office Computer ranked first at KRW 226,036,500. This is a bid ranking and not yet a signed award.
 
 </div>
 
@@ -188,7 +188,7 @@ South Korea's development agency KOICA has tendered for network equipment for th
 
 **[Contract Award: Technical Assistance for Implementation of Digital Public Infrastructure (DPI) Modules (OP00487631)](https://projects.bancomundial.org/es/projects-operations/procurement-detail/OP00487631)** — World Bank, 15 December 2026
 
-Ooru Digital, US$504,000 for portals, interoperability and e-signature modules under Digital STP.
+Ooru Digital of India won a US$504,000, 24-month contract for technical assistance on São Tomé and Príncipe's digital public infrastructure. The work covers citizen and entity portals, a government dashboard, interoperability and electronic signatures, under a World Bank project. The award was notified on 19 November 2026.
 
 </div>
 

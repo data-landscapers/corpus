@@ -1,10 +1,10 @@
 ---
 title: Standards — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: gov.standards
 places: DZA; BEN; BWA; CMR; TCD; CIV; DJI; EGY; SWZ; GHA; KEN; LBR; MRT; MAR; NGA; RWA; SEN; ZAF; SDN; TGO; TUN; UGA; ZMB
-record: a5de07b1cc07
+record: ac366baa8bfd
 ---
 
 # News, Nov – Dec 2026
@@ -312,6 +312,28 @@ Ghana Health Service validated the new strategy and guidelines on 24 November 20
 **[Sam George calls for stronger African control over data and digital infrastructure](https://www.adomonline.com/sam-george-calls-for-stronger-african-control-over-data-and-digital-infrastructure/)** — Adom Online, 1 December 2026
 
 Ghana's Minister for Communication, Digital Technology and Innovations, Samuel Nartey George, spoke at the 8th Privacy Symposium Africa in Accra, reported on 1 December 2026. He called on African countries to invest in their own digital infrastructure so they can process and commercialise their data. He said Ghana is pursuing about US$300 million in computing infrastructure investment.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government Digital Presence Governance Framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gov't websites must be updated every four weeks – Sam George](https://channelonenewsonline.com/2026/12/16/govt-websites-must-be-updated-every-four-weeks-sam-george/)** — ChannelOne News, 16 December 2026
+
+Ghana launched a Government Digital Presence Governance Framework on 16 December 2026. Institutions must move websites to .gov.gh by 31 December, with enforcement from 1 January 2027. Notices are to be reviewed every four weeks and disclosure logs published quarterly.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sam George orders all government websites to migrate to .gov.gh by Dec 31](https://www.citinewsroom.com/2026/12/sam-george-orders-all-government-websites-to-migrate-to-gov-gh-by-dec-31/)** — Citi Newsroom, 16 December 2026
+
+Ghana's communications minister gave government institutions until 31 December 2026 to move official websites to .gov.gh, with a crackdown from 1 January 2027. Addresses must be registered through the National Information Technology Agency. See the companion item on update timelines.
 
 </div>
 

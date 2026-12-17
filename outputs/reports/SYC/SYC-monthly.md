@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: SYC
 ledger_rows: 18
 not_held: 6
-record: 2734c839f7d2
+record: d736b45135b9
 ---
 
 # News, Nov – Dec 2026
@@ -344,7 +344,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[EOI - Seychelles - Resident Advisor in National Accounts - Governance Project](https://www.afdb.org/en/documents/eoi-seychelles-resident-advisor-national-accounts-99448)** — African Development Bank, 16 December 2026
 
-AfDB seeks a resident national accounts adviser for Seychelles to build in-house GDP compilation capacity.
+The African Development Bank invited expressions of interest for a resident adviser on national accounts in Seychelles, under a governance project. The adviser would help the National Accounts Unit compile, revise and publish annual and quarterly accounts without outside help. No amount is stated.
 
 </div>
 

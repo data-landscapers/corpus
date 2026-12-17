@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: KEN
 ledger_rows: 171
 not_held: 5
-record: 25af981b72d4
+record: cd1f161bc1fd
 ---
 
 # News, Nov – Dec 2026
@@ -584,7 +584,7 @@ The 21st Internet Governance Forum opened in Nairobi on 15 December 2026, on the
 
 **[UN Chief Calls for Inclusive AI Governance as Nairobi Hosts Global Internet Forum](https://mfa.go.ke/news/un-chief-calls-for-inclusive-ai-governance-as-nairobi-hosts-global-internet-forum)** — Ministry of Foreign and Diaspora Affairs (Kenya), 16 December 2026
 
-Kenya to host military-AI summit in April 2027; Guterres seeks a multilateral AI risk framework.
+Kenya will host a Summit on Responsible AI in the Military Domain in Nairobi on 14 and 15 April 2027. Its ICT Cabinet Secretary said so at the Internet Governance Forum opening. The UN Secretary-General also called there for inclusive AI governance.
 
 </div>
 
@@ -752,7 +752,7 @@ Circle and the Nairobi Securities Exchange signed a memorandum of understanding 
 
 **[Kenya Water & Health Asset Reliability](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=NL-KVK-27378529-CIC26KES13)** — Netherlands Enterprise Agency (RVO), 18 November 2026
 
-EUR 439,773 RVO grant to Impacto for data-driven water and WASH asset management in Kenya, committed 2026-11-18.
+The Netherlands Enterprise Agency has granted EUR 439,773 to a consortium led by Impacto B.V. in Kenya. The project applies data-driven asset management to water systems and health-facility sanitation at sites in Homa Bay, Kisumu and near Mombasa.
 
 </div>
 
@@ -766,7 +766,7 @@ EUR 439,773 RVO grant to Impacto for data-driven water and WASH asset management
 
 **[Sea Freight Horti Hub Kenya](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=NL-KVK-27378529-CIC26KES08)** — Netherlands Enterprise Agency (RVO), 23 November 2026
 
-EUR 408,674 RVO grant to Flowerwatch for data-driven cold-chain monitoring in Kenya, committed 2026-11-23.
+The Netherlands Enterprise Agency has committed EUR 408,674 to a Dutch-Kenyan cluster working on sea freight for Kenyan flowers and avocados. It combines cold-chain monitoring with traceability and residue-compliance data for European Union buyers.
 
 </div>
 
@@ -902,7 +902,7 @@ Kenya Power is inviting more internet service providers to lease capacity on its
 
 **[Who Gets to Sell Utility Fibre? Kenya and South Africa Take Different Routes](https://techafricanews.com/2026/12/16/who-gets-to-sell-utility-fibre-kenya-and-south-africa-take-different-routes/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-Kenya Power sells fibre direct; Eskom's goes through Broadband Infraco, with renewals pending.
+This explainer compares how power utilities in Kenya and South Africa sell fibre. Kenya Power sells direct, and its fibre lease revenue fell 14.8% to KSh 797.1 million in the year to June 2026. Eskom sells through the state firm Broadband Infraco, whose lease agreements are still being renewed.
 
 </div>
 
@@ -976,7 +976,7 @@ Kenya has added 40,798 km of fibre since 2022, against a target of 100,000 km, b
 
 **[Kenya calls for enhanced AI investment to bridge exclusion gap](https://www.kbc.co.ke/kenya-calls-for-enhanced-ai-investment-to-bridge-exclusion-gap/)** — Kenya Broadcasting Corporation, 15 December 2026
 
-Kabogo at IGF: 25,000 services online, 6,000 Wi-Fi hotspots, 496 hubs; Kenya in children-and-AI coalition.
+Kenya's ICT cabinet secretary, William Kabogo, spoke at the 21st UN Internet Governance Forum. He said investment is needed to bring the 2.6 billion people still offline into the AI economy. He cited 63,000 kilometres of national fibre and 25,000 digitalised government services.
 
 </div>
 
@@ -1318,7 +1318,7 @@ Kenya Airways said on 11 December 2026 that it had detected and contained unauth
 
 **[UPU conducts cyber resilience workshop for Posta Kenya](https://www.techreviewafrica.com/news/8851/upu-conducts-cyber-resilience-workshop-for-posta-kenya)** — Tech Review Africa, 16 December 2026
 
-Posta Kenya begins work toward a cyber resilience action plan with the UPU.
+The Universal Postal Union ran a cyber resilience workshop with Posta Kenya in Nairobi. It drew 35 participants from 13 departmental groupings. A Cyber Resilience Action Plan is the expected outcome.
 
 </div>
 
@@ -1662,7 +1662,7 @@ A December 2026 directive from the Central Bank of Kenya applies to payment serv
 
 **[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-Six markets, thirty corridors on one Xend integration; wallet-to-wallet sends without agents or app switching.
+Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
 
 </div>
 
@@ -2244,7 +2244,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Government plans one login for multiple systems: How it will work](https://peopledaily.digital/news/government-plans-one-login-for-multiple-systems-how-it-will-work)** — People Daily, 16 December 2026
 
-One login for ministry systems planned; no timeline given.
+Kenya is building a locally developed Single Window platform that gives civil servants one login to several government systems. The Head of Public Service gave no completion date.
 
 </div>
 
@@ -2748,7 +2748,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Kenyan Govt Launches Ajira 2.0 to Train One Million Youth for Global Digital Jobs](https://www.tuko.co.ke/business-economy/649858-kenyan-govt-launches-ajira-20-train-million-youth-global-digital-jobs/)** — TUKO.co.ke, 15 December 2026
 
-Kenya launches Ajira 2.0, targeting one million young people in digital work, backed by Mastercard Foundation.
+Kenya launched the second phase of the Ajira Digital Programme, reported on 15 December 2026. It targets one million young people for digital work. 80% of training places are reserved for young women. eMobilis implements it with Mastercard Foundation backing.
 
 </div>
 

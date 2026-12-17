@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: dpi.id
 places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA
-record: e8dc09db5000
+record: 2f793390293a
 ---
 
 # News, Nov – Dec 2026
@@ -286,6 +286,20 @@ Côte d'Ivoire's national identification office (ONECI) briefed journalists on 9
 **[Etat Civil : La plateforme de délivrance d’extrait d’acte de naissance en ligne de l’ONECI présentée](https://www.linfodrome.com/politique/128771-etat-civil-la-plateforme-de-delivrance-d-extrait-d-acte-de-naissance-en-ligne-de-l-oneci-presentee)** — Linfodrome, 14 December 2026
 
 Côte d'Ivoire's civil registry and identification office presented an online platform for birth certificate extracts. Users authenticate themselves and receive a document carrying an electronic seal. The office also showed an application that checks such seals.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identity verification terminal and authentication APIs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : L’ONECI poursuit la digitalisation de l’identité ivoirienne à l’ère du tout numérique](https://www.linfodrome.com/politique/128873-cote-d-ivoire-l-oneci-fait-entrer-l-identite-ivoirienne-dans-l-ere-du-numerique)** — Linfodrome, 16 December 2026
+
+At a media workshop, Côte d'Ivoire's national identity office, ONECI, described identity-check APIs and a verification terminal for third parties. It also described online birth extracts and the CIV Trust app.
 
 </div>
 
@@ -873,6 +887,20 @@ Nigeria's identity commission, NIMC, said its public key infrastructure will be 
 **[NIMC Secures Triple ISO Certification, Strengthens Nigeria's Digital ID System](https://nationalperiscope.com/2026/12/09/nimc-secures-triple-iso-certification-strengthens-nigerias-digital-id-system/)** — National Periscope, 9 December 2026
 
 Nigeria's National Identity Management Commission says it has gained certification to three ISO standards. They cover information security, business continuity and privacy management. It says it is the first organisation in the country certified for all three as one integrated system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Border Management Information System (BMIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Beyond the fix: Nigeria’s immigration breach leaves unanswered questions](https://techcabal.com/2026/12/16/nigeria-immigration-breach-accountability/)** — TechCabal, 16 December 2026
+
+A researcher presented flaws in the passport, visa and border systems of six countries at Black Hat Europe on 10 December 2026. Nigeria had the largest exposure. This article asks whether anyone viewed or altered the records. It asks whether affected people were told and whether the data protection regulator was notified. The interior ministry had not replied to the publisher.
 
 </div>
 

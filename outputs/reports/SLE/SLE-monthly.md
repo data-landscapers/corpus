@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: SLE
 ledger_rows: 50
 not_held: 4
-record: a8a93e99e9e9
+record: c5174df21975
 ---
 
 # News, Nov – Dec 2026
@@ -54,7 +54,7 @@ record: a8a93e99e9e9
 
 **[NIB and UNCTAD Advance Sierra Leone’s Digital Investment Agenda Through Policy Review and Capacity Building](https://nib.gov.sl/nib-and-unctad-advance-sierra-leones-digital-investment-agenda-through-policy-review-and-capacity-building/)** — National Investment Board, 15 December 2026
 
-Freetown workshops of 24–26 November 2026 under a 2026–2029 UN Development Account project.
+Sierra Leone's National Investment Board and UNCTAD validated an Investment Policy Review focused on the digital economy. Workshops took place in Freetown on 24 to 26 November 2026. They fall under a four-year UN Development Account project running from 2026 to 2029.
 
 </div>
 
@@ -260,7 +260,7 @@ Sierra Leone's telecom operators reportedly asked the regulator, NatCA, for a ta
 
 **[Orange multiplie par six la capacité de son réseau terrestre Djoliba pour renforcer la connectivité en Afrique de l'Ouest](https://newsroom.orange.com/orange-multiplie-par-six-la-capacite-de-son-reseau-terrestre-djoliba-pour-renforcer-la-connectivite-en-afrique-de-louest/?lang=fra)** — Orange, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Orange adds 2 Tbit/s to its Djoliba terrestrial fibre network; Guinea-Bissau, Sierra Leone and DRC due in 2027.
+Orange announced a sixfold increase in capacity on its Djoliba terrestrial fibre network, adding 2 Tbit/s to carry traffic when submarine cables fail. Extensions to Guinea-Bissau, Sierra Leone and the DRC are due in service in 2027.
 
 </div>
 
@@ -662,7 +662,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[Africell, Immigration Department Partner to Decentralise Passport Services Across Sierra Leone](https://sierraloaded.sl/news/africell-immigration-department-partner-to/)** — Sierra Loaded, 16 December 2026
 
-Free internet at six to seven Africell sites for online immigration services; fully digital passports due 2027.
+Africell Sierra Leone and the Immigration Department signed an agreement giving free connectivity and business premises for online immigration services. A pilot in six to seven locations comes first. A fully digital passport application process is planned for 2027.
 
 </div>
 
@@ -670,7 +670,7 @@ Free internet at six to seven Africell sites for online immigration services; fu
 
 **[Sierra Leone Immigration to Fully Digitalise Passport Applications by January 2027](https://sierraloaded.sl/news/sierra-leone-immigration-department-targets/)** — Sierra Loaded, 16 December 2026
 
-Deadline of 1 January 2027; biometric centres in Freetown, Bo, Kenema, Makeni and Port Loko.
+Sierra Leone's Immigration Department set 1 January 2027 to finish digitalising ordinary passport services. Online application, payment and biometric booking are already in place. Residence permits and e-visas have also moved online.
 
 </div>
 
@@ -760,7 +760,7 @@ Sierra Leone's communications ministry presented two investment proposals at WAI
 
 **[UNDP Sierra Leone reviews Young Africa Innovates 2.0 project to support 500 youth-led enterprises](https://www.techreviewafrica.com/news/8876/undp-sierra-leone-reviews-young-africa-innovates-2-0-project-to-support-500-youth-led-enterprises)** — Tech Review Africa, 16 December 2026
 
-Mastercard Foundation-funded; first-year targets 13,400 young people, 500 enterprises, 80% young women.
+A UNDP appraisal committee recommended on 14 December 2026 that Sierra Leone's part of Young Africa Innovates 2.0 be approved, subject to feedback. The Mastercard Foundation funds it. In its first year it targets 500 youth-led enterprises and 13,400 young people.
 
 </div>
 
@@ -968,7 +968,7 @@ Sierra Leone's opposition APC has asked Statistics Sierra Leone for a funded pla
 
 **[Statistics SL Chief Reports 97% Listing and 89% Enumeration Coverage as 2026 Census Enters Final Stretch](https://moice.gov.sl/statistics-sl-chief-reports-97-listing-and-89-enumeration-coverage-as-2026-census-enters-final-stretch/)** — Ministry of Information and Civic Education, 16 December 2026
 
-Offline tablet enumeration; US$19m funding gap reported; preliminary results due March 2027.
+Statistics Sierra Leone said its digital census had reached 97% of structure and household listing and 89% of person enumeration by 15 December 2026. It reported a funding gap of US$19 million. Preliminary results are due in March 2027.
 
 </div>
 

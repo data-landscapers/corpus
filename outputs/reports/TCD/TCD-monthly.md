@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: TCD
 ledger_rows: 33
 not_held: 23
-record: bb7afd15f943
+record: 4127b397289d
 ---
 
 # News, Nov – Dec 2026
@@ -416,7 +416,7 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 **[Tchad : le ministère des Télécommunications équipe la DGCMP en matériel informatique](https://traceinfos.com/tchad-le-ministere-des-telecommunications-equipe-la-dgcmp-en-materiel-informatique/)** — TraceInfos, 15 December 2026
 
-DGCMP gets IT kit under PATN and says the e-procurement framework is final; system not yet operating.
+Chad's telecoms ministry handed IT equipment to the public procurement control directorate on 15 December 2026, under the World Bank-financed PATN project. The directorate says the institutional framework for electronic procurement is final. Equipment, platform interconnection and training remain before the system operates.
 
 </div>
 
@@ -526,7 +526,7 @@ Chad's telecoms minister, Haliki Choua Mahamat, sought ITU support under its GEN
 
 **[Airtel Africa Foundation Supports Digital Learning Facility at Chad University](https://techafricanews.com/2026/12/16/airtel-africa-foundation-digital-learning-facility-chad-university/)** — Tech Africa News, 16 December 2026
 
-Foundation agreement for a multimedia learning room at the Digital University of Chad; no sum disclosed.
+The Airtel Africa Foundation reported a new agreement to support a multimedia learning room at the Digital University of Chad. No amount or signature date was stated.
 
 </div>
 

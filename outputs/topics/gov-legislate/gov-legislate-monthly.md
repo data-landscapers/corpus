@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: gov.legislate
 places: DZA; AGO; BEN; BWA; CMR; CPV; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 323379c02bfa
+record: deaebbda0e70
 ---
 
 # News, Nov – Dec 2026
@@ -314,6 +314,20 @@ L'Economie reported on 3 December 2026 on Cameroon's draft 2027 finance law. It 
 **[Priorities Will Focus On Reducing Social Inequalities, Accelerating Major Projects (Government's Economic, Financial, Social and Cultural Programme for 2027)](https://www.cameroon-tribune.cm/article.html/83289/en.html/priorities-will-focus-on-reducing-social-inequalities-accelerating-major-projects)** — Cameroon Tribune, 7 December 2026
 
 Cameroon's Prime Minister presented the government's 2027 programme to the National Assembly on 3 December 2026. Reviewing 2026, he said the Unified Social Registry had reached 181 councils. He also cited an August 2026 order on the electronic management of public contracts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital submission of accounting records by large taxpayers (2027 finance law)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroon Needs 13.6% More Tax Revenue in 2027, but New Measures Cover Less Than 5% of the Increase](https://www.businessincameroon.com/public-management/1512-17393-cameroon-needs-13-6-more-tax-revenue-in-2027-but-new-measures-cover-less-than-5-of-the-increase)** — Business in Cameroon, 15 December 2026
+
+Cameroon's tax directorate must collect CFA 431.4 billion more in 2027. That meets a CFA 3.6 trillion target, a rise of 13.6% on expected 2026 revenue. New measures would add a net CFA 20.3 billion. The directorate plans to link its systems to banks, mobile money operators and utilities.
 
 </div>
 
@@ -685,6 +699,14 @@ Egypt's draft law on exchanging tax information was before a Senate committee by
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[برئاسة أبو هشيمة.. «اقتصادية الشيوخ» توافق على مشروع قانون تنظيم تبادل المعلومات الضريبية على المستوى الدولي بعد إجراء تعديلات على مواده](https://www.youm7.com/story/2026/12/14/%D8%A8%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A3%D8%A8%D9%88-%D9%87%D8%B4%D9%8A%D9%85%D8%A9-%C2%AB%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE%C2%BB-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D9%86%D8%B8%D9%8A%D9%85/7655510)** — Youm7, 14 December 2026
+
+The Senate's economic and finance committee approved, with amendments, the government's bill on international exchange of tax information, as reported on 14 December 2026. The Tax Authority links the bill to Egypt joining the multilateral mutual-assistance convention.
+
+</div>
+
 </div>
 
 ## Equatorial Guinea
@@ -853,6 +875,20 @@ Ghana's Communications Ministry presented 15 proposed digital-ecosystem bills to
 **[Confiance numérique en Guinée : après quatre jours de travaux, une feuille de route élaborée pour l’opérationnalisation de la signature électronique](https://mediaguinee.com/2026/11/confiance-numerique-en-guinee-apres-quatre-jours-de-travaux-une-feuille-de-route-elaboree-pour-loperationnalisation-de-la-signature-electronique/)** — Mediaguinee, 20 November 2026
 
 Guinea's digital agency ANDE closed a four-day review of the national digital-trust framework on 20 November 2026. It announced a two-month mission to draft a three-year roadmap and a 100-day action plan on electronic signature, time-stamping and archiving. The facilitator reported no major flaws in the PKI and e-signature platforms and recommended a pilot.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic signature implementing decree</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Décret D/2026/256/PRG/SGG du 19 août 2026, fixant les modalités d'application des dispositions de l'article 1003 du code civil, relatif à la signature électronique](https://journal-officiel.sgg.gov.gn/JO/2026/guinee-jo-2026-15-sp.pdf)** — Journal officiel de la République de Guinée (SGG), 3 December 2026
+
+A decree of 19 August 2026 sets the rules for applying the civil code's article on electronic signatures. It was published in Guinea's official gazette. It covers exchanges within the public administration, between companies and between individuals, and took effect on signature.
 
 </div>
 
@@ -1525,6 +1561,14 @@ Mozambique's parliament approved a revised telecommunications law on 14 December
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[INCM transforma-se em Autoridade Reguladora das Comunicações (ARECOM)](https://www.incm.gov.mz/2026/12/15/incm-transforma-se-em-autoridade-reguladora-das-comunicacoes-arecom/)** — Instituto Nacional das Comunicações de Moçambique, 15 December 2026
+
+Mozambique's Assembly gave final approval on 15 December 2026 to a telecom law that turns INCM into the Communications Regulatory Authority, ARECOM. Interception and service suspension would need a judge, and operators must report cyberattacks on user data. New internet providers are exempt from the regulatory fee for two years.
+
+</div>
+
 </div>
 
 ## Namibia
@@ -1778,6 +1822,28 @@ Nigeria's central bank governor opened the Virtual Asset Office in Abuja on 11 D
 **[How Blockchain Is Being Used to Fight Counterfeit Drugs in Africa](https://techtrends.africa/how-blockchain-is-being-used-to-fight-counterfeit-drugs-in-africa/)** — TechTrends Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Nigeria's drug regulator will start enforcing its medicine traceability rules on 1 January 2027, beginning with narcotics and controlled substances. The rules require serialised barcodes and leave blockchain optional.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Framework on Protection of Fibre Infrastructure 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Draft SoP Framework for the Protection of Fibre Infrastructure in Nigeria](https://ncc.gov.ng/sites/default/files/2026-12/Draft-SoP-Framework-for-the-Protection-of-Fibre-Infrastructure-in-Nigeria.pdf)** — Nigerian Communications Commission, 15 December 2026
+
+Nigeria's telecoms regulator has published a draft framework to stop construction work cutting fibre. Anyone excavating near telecoms fibre would have to notify affected operators at least 30 days beforehand and arrange joint site inspections. Comments close on 8 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCC Seeks Stakeholder Input on Framework to Protect Fibre Infrastructure in Nigeria](https://techafricanews.com/2026/12/16/ncc-stakeholder-input-fibre-infrastructure-protection-framework/)** — Tech Africa News, 16 December 2026
+
+Nigeria's telecoms regulator has published a draft framework on protecting fibre infrastructure, mainly from damage during building and road works. Written comments are due by 8 January 2027. A virtual stakeholder forum follows on 14 January 2027.
 
 </div>
 
@@ -2297,6 +2363,21 @@ Over 4,500 public Wi-Fi operators have sought community internet licences or age
 **[1,500 Wi-Fi hotspot operators agree to pay extra taxes](https://www.independent.co.ug/1500-wi-fi-hotspot-operators-agree-to-pay-extra-taxes/)** — The Independent, 6 December 2026
 
 A Ugandan parliamentary committee reported that about 1,500 of an estimated 4,000 public Wi-Fi hotspot operators had registered with the communications regulator. It recommended tiered licensing for small resellers and an independent check of a claimed Shs148 billion in lost tax. The ICT minister extended the amnesty to 12 December 2026.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulation of Interception of Communications Act, 2010</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[China's Digital Cooperation with Uganda and Rwanda](https://www.megatrends-afrika.de/10.18449/2026MTA-PB57/)** — Megatrends Afrika (SWP), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+A Megatrends Afrika brief from December 2026 argues that China exports no single model of digital authoritarianism. It says Chinese cooperation serves surveillance and policing in Uganda and state-led modernisation in Rwanda. China Eximbank lent about US$255.9 million to Uganda for its backbone and e-government between 2007 and 2023.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 subject: infra.connect
-places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 22bde8142ba6
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 2c6e349a4800
 ---
 
 # News, Nov – Dec 2026
@@ -24,6 +24,8 @@ record: 22bde8142ba6
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#central-african-republic">Central African Republic</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#comoros">Comoros</a>
@@ -39,6 +41,8 @@ record: 22bde8142ba6
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#equatorial-guinea">Equatorial Guinea</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#eritrea">Eritrea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -339,6 +343,20 @@ Seriteq Business Solutions of Botswana has signed an agreement with Namibia's De
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Towns and villages connected to the national fibre backbone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Connecting Every Community: Bridging Botswana’s Digital Divide](https://www.thegazette.news/business-2/connecting-every-community-bridging-botswanas-digital-divide/)** — Botswana Gazette, 16 December 2026
+
+In an opinion piece, the head of BoFiNet says 227 of Botswana's 503 towns and villages are on the national backbone. The fibre footprint is now nearly 14,000 km.
+
+</div>
+
+</div>
+
 ## Burkina Faso
 
 <div class="monthly-story" markdown="1">
@@ -507,6 +525,22 @@ In an interview printed on 28 October 2026, outgoing CVTelecom chief executive J
 **[Fogo: Ilha sem serviço de telecomunicações e de internet desde a noite de terça-feira](https://www.inforpress.cv/en/article-12372)** — Inforpress (Cabo Verde), 11 November 2026
 
 Fogo island in Cabo Verde lost telephone and internet services overnight on 10 November 2026, Inforpress reported. A CVTelecom source blamed a fire at its São Vicente station, which also cut Brava and Santo Antão. Since March, Fogo has used a backup submarine cable after a fault on the Santiago–Fogo link, due for repair in late November.
+
+</div>
+
+</div>
+
+## Central African Republic
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Satellite broadband service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[A year in milliseconds: 2026 Radar Year in Review](https://blog.cloudflare.com/radar-2026-year-in-review/)** — Cloudflare Blog, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Cloudflare's annual Radar review reports that Starlink carried 46% of traffic in the Central African Republic and 43% in Eritrea. It also finds Starlink among the five largest internet providers in 114 countries and territories. Bots made more requests than humans across 2026.
 
 </div>
 
@@ -748,6 +782,20 @@ DR Congo's digital economy minister installed a steering committee for a nationa
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Djoliba terrestrial fibre network extension</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Orange multiplie par six la capacité de son réseau terrestre Djoliba pour renforcer la connectivité en Afrique de l'Ouest](https://newsroom.orange.com/orange-multiplie-par-six-la-capacite-de-son-reseau-terrestre-djoliba-pour-renforcer-la-connectivite-en-afrique-de-louest/?lang=fra)** — Orange, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Orange announced a sixfold increase in capacity on its Djoliba terrestrial fibre network, adding 2 Tbit/s to carry traffic when submarine cables fail. Extensions to Guinea-Bissau, Sierra Leone and the DRC are due in service in 2027.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -868,6 +916,22 @@ Equatorial Guinea's Vice-President Nguema Obiang Mangue gave GETESA until Februa
 **[Equatorial Guinea Restores Access to Facebook, TikTok After Nearly Three-Month Ban](https://newspotng.com/equatorial-guinea-restores-access-to-facebook-tiktok-after-nearly-three-month-ban/)** — Newspot Nigeria (AFP), 30 November 2026
 
 Equatorial Guinea restored direct access to Facebook and TikTok on 30 November 2026. Authorities had throttled speeds and blocked both platforms since 2 September. Users in Malabo and Bata still reported intermittent outages. AFP reported that the ban followed a viral video accusing the vice president of corruption. Authorities gave no explanation for the restoration.
+
+</div>
+
+</div>
+
+## Eritrea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Starlink satellite internet service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[A year in milliseconds: 2026 Radar Year in Review](https://blog.cloudflare.com/radar-2026-year-in-review/)** — Cloudflare Blog, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Cloudflare's annual Radar review reports that Starlink carried 46% of traffic in the Central African Republic and 43% in Eritrea. It also finds Starlink among the five largest internet providers in 114 countries and territories. Bots made more requests than humans across 2026.
 
 </div>
 
@@ -1113,6 +1177,20 @@ Guinea's regulator ARPT recorded 205 of 3,785 neighbourhoods and districts witho
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Djoliba West African fibre network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Orange multiplie par six la capacité de son réseau terrestre Djoliba pour renforcer la connectivité en Afrique de l'Ouest](https://newsroom.orange.com/orange-multiplie-par-six-la-capacite-de-son-reseau-terrestre-djoliba-pour-renforcer-la-connectivite-en-afrique-de-louest/?lang=fra)** — Orange, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Orange announced a sixfold increase in capacity on its Djoliba terrestrial fibre network, adding 2 Tbit/s to carry traffic when submarine cables fail. Extensions to Guinea-Bissau, Sierra Leone and the DRC are due in service in 2027.
+
+</div>
+
+</div>
+
 ## Guinea-Bissau
 
 <div class="monthly-story" markdown="1">
@@ -1138,6 +1216,20 @@ Guinea-Bissau's telecommunications minister gave a policy statement at the ITU P
 **[PPP for the Design, Construction, Operation and Maintenance of the National Fiber-Optic Backbone Network of the Republic of Guinea-Bissau (Invitation for Initial Selection)](https://projects.bancomundial.org/es/projects-operations/procurement-detail/OP00484310)** — World Bank Group (WARDIP Guinea-Bissau PCU), 30 November 2026
 
 Guinea-Bissau invited initial applications in November 2026 for a public-private partnership to build and run its national fibre-optic backbone. The World Bank's regional digital programme supports it through an IDA grant. Applications are due on 3 March 2027, and a request for proposals is expected that month.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Djoliba cross-border terrestrial fibre extension to Guinea-Bissau</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Orange multiplie par six la capacité de son réseau terrestre Djoliba pour renforcer la connectivité en Afrique de l'Ouest](https://newsroom.orange.com/orange-multiplie-par-six-la-capacite-de-son-reseau-terrestre-djoliba-pour-renforcer-la-connectivite-en-afrique-de-louest/?lang=fra)** — Orange, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Orange announced a sixfold increase in capacity on its Djoliba terrestrial fibre network, adding 2 Tbit/s to carry traffic when submarine cables fail. Extensions to Guinea-Bissau, Sierra Leone and the DRC are due in service in 2027.
 
 </div>
 
@@ -1243,6 +1335,7 @@ Kenya Power is inviting more internet service providers to lease capacity on its
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1287,6 +1380,15 @@ Cabinet Secretary Davis Chirchir set out Kenya's infrastructure plans on 7 Decem
 Kenya has added 40,798 km of fibre since 2022, against a target of 100,000 km, broadcasting and telecommunications principal secretary Stephen Isaboke said. He also reported 26,847 public services fully or partly digitised, up from 353 in 2022.
 
 </div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya calls for enhanced AI investment to bridge exclusion gap](https://www.kbc.co.ke/kenya-calls-for-enhanced-ai-investment-to-bridge-exclusion-gap/)** — Kenya Broadcasting Corporation, 15 December 2026
+
+Kenya's ICT cabinet secretary, William Kabogo, spoke at the 21st UN Internet Governance Forum. He said investment is needed to bring the 2.6 billion people still offline into the AI economy. He cited 63,000 kilometres of national fibre and 25,000 digitalised government services.
+
+</div>
+
 
 </div>
 
@@ -1946,6 +2048,20 @@ Oryx Fibre Infrastructure launched a wholesale, open-access fibre route in Namib
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Operator shares of internet traffic</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[A year in milliseconds: 2026 Radar Year in Review](https://blog.cloudflare.com/radar-2026-year-in-review/)** — Cloudflare Blog, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Cloudflare's annual Radar review reports that Starlink carried 46% of traffic in the Central African Republic and 43% in Eritrea. It also finds Starlink among the five largest internet providers in 114 countries and territories. Bots made more requests than humans across 2026.
+
+</div>
+
+</div>
+
 ## Niger
 
 <div class="monthly-story" markdown="1">
@@ -1979,6 +2095,14 @@ Niger's government has asked the state operator Niger Telecoms for detailed proj
 **[Fibre optique au Tchad : Face aux limites de qualité de service chez Camtel, N’Djamena se tourne vers le Niger](https://leconomie.info/article/fibre-optique-au-tchad-face-aux-limites-de-qualite-de-service-chez-camtel-ndjamena-se-tourne-vers-le-niger)** — L’Economie, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
 
 Chad provisionally accepted 559 km of Trans-Saharan fibre on 2 December 2026, opening the prospect of an internet route through Niger. It would reduce reliance on transit through Cameroon. L'Economie notes that service is not yet assured and six provinces remained unconnected in September.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Trans-Saharan backbone: Chad takes another step towards regional interconnection](https://www.afdb.org/pt/noticias-e-eventos/rede-dorsal-transaariana-chade-passo-rumo-99391)** — African Development Bank Group, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+
+Chad took provisional technical delivery of 559 kilometres of optical fibre on its Trans-Saharan backbone project on 2 December 2026. The African Development Bank reported the ceremony, held at Ngouri, on 14 December 2026.
 
 </div>
 
@@ -2287,6 +2411,20 @@ Imose Mobile, a licensed virtual network operator in Nigeria, plans to launch on
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulated wholesale access framework for fibre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s telco regulator to consider “cost-reflective tariffs” as economy stabilises](https://techcabal.com/2026/12/16/ncc-eyes-cost-reflective-tariffs/)** — TechCabal, 16 December 2026
+
+Nigeria's telecoms regulator said at an Abuja briefing on 15 December 2026 that another tariff rise must eventually come, but not yet. Its chief tied any revision to economic stability. He also said 4G spectrum is exhausted, so 5G expansion is necessary.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -2457,6 +2595,20 @@ The West Africa Integration and Investment Summit closed in Sierra Leone on 18 N
 **[Telecom Operators Seek NatCA’s Intervention Amid Rising Operational Costs](https://truthmedia.sl/telecom-operators-seek-natcas-intervention-amid-rising-operational-costs/)** — Truth Media, 8 December 2026
 
 Sierra Leone's telecom operators reportedly asked the regulator, NatCA, for a tariff adjustment more than four months ago and await a position. Rising costs include diesel, up from NLe25 a litre in February 2026 to NLe45.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Extension of the Orange Djoliba terrestrial fibre network to Sierra Leone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Orange multiplie par six la capacité de son réseau terrestre Djoliba pour renforcer la connectivité en Afrique de l'Ouest](https://newsroom.orange.com/orange-multiplie-par-six-la-capacite-de-son-reseau-terrestre-djoliba-pour-renforcer-la-connectivite-en-afrique-de-louest/?lang=fra)** — Orange, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Orange announced a sixfold increase in capacity on its Djoliba terrestrial fibre network, adding 2 Tbit/s to carry traffic when submarine cables fail. Extensions to Guinea-Bissau, Sierra Leone and the DRC are due in service in 2027.
 
 </div>
 
@@ -2839,6 +2991,20 @@ MTN South Africa says it invested about R300 million in Free State network infra
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Broadband Infraco fibre leases on Eskom and Transnet routes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Who Gets to Sell Utility Fibre? Kenya and South Africa Take Different Routes](https://techafricanews.com/2026/12/16/who-gets-to-sell-utility-fibre-kenya-and-south-africa-take-different-routes/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+This explainer compares how power utilities in Kenya and South Africa sell fibre. Kenya Power sells direct, and its fibre lease revenue fell 14.8% to KSh 797.1 million in the year to June 2026. Eskom sells through the state firm Broadband Infraco, whose lease agreements are still being renewed.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -3063,6 +3229,20 @@ Yas Group has signed Whale Cloud to modernise its operations and business suppor
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zanzibar rural communications project, phase 10</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Wizara ya Mawasiliano, Teknolojia ya Habari na Ubunifu yatembelea utekelezaji wa Mradi wa Mawasiliano Vijijini Awamu ya Kumi](https://www.zanzinews.co.tz/2026/12/wizara-ya-mawasiliano-teknolojia-ya.html)** — Zanzinews, 16 December 2026
+
+Zanzibar's communications ministry inspected four of the 21 towers being built under Phase 10 of its rural communications project. The towers are on Unguja and Pemba and are meant to bring mobile coverage to areas without it.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -3176,6 +3356,20 @@ Tunisia had 456,224 fixed-wireless access subscriptions in October 2026, against
 **[Les abonnements à l'internet fixe 5G en hausse de 183,4 %](https://www.mosaiquefm.net/fr/national-tunisie/1539586/les-abonnements-a-l-internet-fixe-5g-en-hausse-de-183-4)** — Mosaique FM, 7 December 2026
 
 Tunisia had 456,224 5G fixed wireless subscriptions at the end of October 2026, up 183.4% from 160,967 a year earlier, according to the regulator, INT. The total was 9,425 in February 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecommunications sector observatory series</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مدير قواعد البيانات بهيئة الاتصالات: 93 % نسبة النفاذ إلى الأنترنات الجوالة](https://www.radionationale.tn/article/6b1fa13cda2f5e5f98425eb1/%D9%85%D8%AF%D9%8A%D8%B1-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A8%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-93--%D9%86%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D9%86%D9%81%D8%A7%D8%B0-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%86%D8%AA%D8%B1%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D9%84%D8%A9-%D9%88526-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A9)** — Radio Nationale Tunisienne, 14 December 2026
+
+Tunisia's telecom authority put mobile internet penetration at 93% and fixed at 52.6% on 14 December 2026, with about 11.33 million mobile internet subscriptions. A national survey of April and May 2026 found 85.9% of Tunisians use the internet.
 
 </div>
 

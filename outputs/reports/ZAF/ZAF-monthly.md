@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: ZAF
 ledger_rows: 151
 not_held: 14
-record: 2adbc9a16a6f
+record: bfd4f39068c6
 ---
 
 # News, Nov – Dec 2026
@@ -968,7 +968,7 @@ MTN South Africa says it invested about R300 million in Free State network infra
 
 **[Who Gets to Sell Utility Fibre? Kenya and South Africa Take Different Routes](https://techafricanews.com/2026/12/16/who-gets-to-sell-utility-fibre-kenya-and-south-africa-take-different-routes/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Kenya Power sells fibre direct; Eskom's goes through Broadband Infraco, with renewals pending.
+This explainer compares how power utilities in Kenya and South Africa sell fibre. Kenya Power sells direct, and its fibre lease revenue fell 14.8% to KSh 797.1 million in the year to June 2026. Eskom sells through the state firm Broadband Infraco, whose lease agreements are still being renewed.
 
 </div>
 
@@ -1328,7 +1328,7 @@ The South African Computer Journal's editor reported that a website had cloned t
 
 **[PSG Financial Services suspends its websites after 'detecting unusual activity'](https://www.citizen.co.za/business/psg-financial-services-suspends-its-websites-after-detecting-unusual-activity/)** — The Citizen (South Africa), 16 December 2026
 
-Sites offline from 15 December; restoration expected in about 48 hours; no client data said to be affected.
+PSG Financial Services took its websites offline on 15 December 2026 after detecting unusual activity. The South African firm said it had told regulators and that no client information or assets were affected.
 
 </div>
 
@@ -1586,7 +1586,7 @@ MoneyBadger, a South African firm, has launched a service for buying property an
 
 **[Pepkor's PlusB bank gets its banking licence](https://www.news24.com/business/companies/pepkors-plusb-bank-gets-its-banking-licence-20261215/)** — News24, 15 December 2026
 
-Conditional Section 17(1) approval; R920m build, launch due in second half of 2027 financial year.
+South Africa's Prudential Authority gave Pepkor conditional approval under Section 17(1) to establish a new bank, announced on 15 December 2026. The PlusB banking platform is due in the second half of Pepkor's 2027 financial year. The build budget is R920 million.
 
 </div>
 
@@ -2552,7 +2552,7 @@ South Africa's science minister Blade Nzimande tied the country's AI work to the
 
 **[NRF and Standard Bank commit R100 million to advance research excellence in South Africa](https://www.techreviewafrica.com/news/8853/nrf-and-standard-bank-commit-r100-million-to-advance-research-excellence-in-south-africa)** — Tech Review Africa, 16 December 2026
 
-R100m for up to six research chairs, one in AI practice for Africa; university call due December 2026.
+South Africa's National Research Foundation and Standard Bank committed R100 million to up to six research chairs. One of the four themes is artificial intelligence practice for Africa.
 
 </div>
 

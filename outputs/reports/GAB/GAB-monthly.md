@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: GAB
 ledger_rows: 45
 not_held: 9
-record: f86dd671ec8c
+record: 5ba2485f7327
 ---
 
 # News, Nov – Dec 2026
@@ -84,7 +84,7 @@ Gabon's digital economy ministry reported that its technical committee met on 2 
 
 **[Communiqué final du Conseil des ministres du 15 décembre 2026](https://agpgabon.ga/wp-content/uploads/2026/12/Communique-final-du-15-decembre-2026-JAL-.pdf)** — Présidence de la République gabonaise, 15 December 2026
 
-Council adopts Tresorpay/GADIWA decree and digital strategy bill; clears direct PPP talks with Tahaluf consortium.
+Gabon's Council of Ministers of 15 December 2026 adopted a decree on the Trésorpay revenue-and-payments platform with the GADIWA citizen wallet. It examined a bill approving a national digitalisation strategy. It also authorised direct negotiation of a public-private partnership for an interoperability platform and single services portal.
 
 </div>
 
@@ -674,7 +674,7 @@ Gabonese start-up ZAIA offers Obone AI, which translates between French, English
 
 **[KIMBA CONNECT : une première signature commerciale concrétise les ambitions du programme pour les startups gabonaises – Ministère de l’Économie Numérique, de la Digitalisation, de l’Innovation et des Nouvelles Technologies](https://economie-numerique.gouv.ga/kimba-connect-une-premiere-signature-commerciale-concretise-les-ambitions-du-programme-pour-les-startups-gabonaises/)** — Ministère de l’Économie Numérique (Gabon), 14 December 2026
 
-Ministry's own account of the first KIMBA Connect contract: HEXA COMPUTE builds Financia's website.
+Under Gabon's KIMBA Connect programme, the start-up Hexa Compute signed a commercial contract with Financia Assets Management. The economy and digital ministry presents it as the programme's first signed deal between a start-up and a local company.
 
 </div>
 

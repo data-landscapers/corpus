@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-17
 place: UGA
 ledger_rows: 90
 not_held: 10
-record: 852a91696553
+record: 3de95774617e
 ---
 
 # News, Nov – Dec 2026
@@ -152,7 +152,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[China's Digital Cooperation with Uganda and Rwanda](https://www.megatrends-afrika.de/10.18449/2026MTA-PB57/)** — Megatrends Afrika (SWP), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-Hangwei Li: Uganda's China ties lean to surveillance, Rwanda's to modernisation; US$255.9m Exim loans to Uganda.
+A Megatrends Afrika brief from December 2026 argues that China exports no single model of digital authoritarianism. It says Chinese cooperation serves surveillance and policing in Uganda and state-led modernisation in Rwanda. China Eximbank lent about US$255.9 million to Uganda for its backbone and e-government between 2007 and 2023.
 
 </div>
 
@@ -352,7 +352,7 @@ NITA-U concluded a four-day workshop in November 2026 that trained district IT o
 
 **[Buy-in for Land Facility - Uganda 26/27](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=GB-GOV-1-300555-425)** — UK Foreign, Commonwealth & Development Office (FCDO), 12 November 2026
 
-GBP 50,000 from UK FCDO for spatial data on land boundaries at Uganda's water ministry, committed 2026-11-12.
+The UK Foreign, Commonwealth and Development Office has committed GBP 50,000 to Uganda's Ministry of Water and Environment. The money funds scoping work on spatial data for land boundaries, to support planning and natural-resource management.
 
 </div>
 
@@ -894,7 +894,7 @@ Uganda says it is in advanced stages of procuring a switch to connect mobile mon
 
 **[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Six markets, thirty corridors on one Xend integration; wallet-to-wallet sends without agents or app switching.
+Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
 
 </div>
 
@@ -1276,7 +1276,7 @@ Uganda's Next Media expects its Next Creata programme to train over 9,000 young 
 
 **[Government develops digital learning framework to overhaul civil servant training](https://www.monitor.co.ug/uganda/news/national/government-develops-digital-learning-framework-to-overhaul-civil-servant-training-11251366)** — Daily Monitor, 15 December 2026
 
-Draft concept would coordinate e-learning platforms and content across ministries and local governments.
+Uganda's Ministry of Public Service is drafting a Public Service Digital Learning Framework for civil servants. It would replace separate e-learning systems and costly face-to-face training. A consultation in Kampala reviewed it on 12 December 2026.
 
 </div>
 
