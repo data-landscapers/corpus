@@ -1,12 +1,12 @@
 ---
 title: Sao Tome and Principe: status report
-compiled: 2026-12-16
+compiled: 2026-12-17
 place: STP
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-19
 intersections_read: 8
-sources_cited: 229
+sources_cited: 231
 sections_written: 39
 not_established: 0
 acquire_lines: 33
@@ -15,6 +15,8 @@ acquire_lines: 33
 
 ### Strategies, plans and policies
 <!-- gov.policy -->
+
+The government programme for 2026-2030, approved on 10 December 2026, [sets a target of 60% of public services available in digital form by 2030](https://jornaleconomico.sapo.pt/noticias/energia-no-topo-das-prioridades-do-novo-governo-de-sao-tome-e-principe/). [It pairs that target with cuts to spending the government considers unnecessary](https://jornaleconomico.sapo.pt/noticias/energia-no-topo-das-prioridades-do-novo-governo-de-sao-tome-e-principe/). [The government says delivery depends on external financing, international cooperation and the capacity of national institutions](https://jornaleconomico.sapo.pt/noticias/energia-no-topo-das-prioridades-do-novo-governo-de-sao-tome-e-principe/).
 
 In July 2025 INIC published [version 1 of a national data strategy and implementation roadmap](https://inic.gov.st/viewdoc.php?id=27). [It sets objectives for responsible and ethical data use and for decisions based on data](https://inic.gov.st/viewdoc.php?id=27). [It treats artificial intelligence as an opportunity to explore with public data, not as anything already in operation](https://inic.gov.st/viewdoc.php?id=27). On 9-10 July 2026 the country [held a national workshop on adopting the African Union Data Policy Framework, run by the D4D Hub with GIZ, AUDA-NEPAD and KICTANet](https://www.linkedin.com/posts/d4dhub_d4datagov-datagovernance-africa-activity-7482375055130279936-Fj_f/).
 
@@ -179,7 +181,7 @@ In April 2026 [automatic and permanent voter registration was inaugurated](https
 
 [In 2024 institutional access to civil registry data ran through the Leginon platform over a secure VPN, for basic queries only](https://documents1.worldbank.org/curated/en/099032824212523838/pdf/P171592-effa7cbb-e47a-4467-bd3c-4bf28f84f93f.pdf). [The registry's own page describes Leginon as the route for machine-to-machine exchange with accredited public systems](https://leginon.dgrn.gov.st/), and names no system that uses it. [Identity enrolment reuses SIGA data by QR code or name search, with no automatic update and no unique number joining the two](https://documents1.worldbank.org/curated/en/099032824212523838/pdf/P171592-effa7cbb-e47a-4467-bd3c-4bf28f84f93f.pdf). [The Unified Social Registry is linked to the health ministry's DHIS2 tracker for case management](https://mptf.undp.org/sites/default/files/documents/2023-05/sao_tome_and_principe_final_report.pdf) (2023). [The retail payment system is not linked to any government-wide exchange for payments to people or businesses](https://documents1.worldbank.org/curated/en/099041125035024996/pdf/P177158-11847402-82b3-4460-9bf4-0fe106ed4291.pdf) (2025).
 
-[Resolução n. 35/2020 approves the digital governance strategy and creates a digital governance committee](https://inic.gov.st/docs/DRn60_2021_Resolu35-2020CM_Aprova%20Estrategia%20de%20GovernaDigitaleCGD.pdf). [It names an interoperability platform as the layer that integrates public services](https://inic.gov.st/docs/DRn60_2021_Resolu35-2020CM_Aprova%20Estrategia%20de%20GovernaDigitaleCGD.pdf). [Single sign-on and a state certification infrastructure sit beside it](https://inic.gov.st/docs/DRn60_2021_Resolu35-2020CM_Aprova%20Estrategia%20de%20GovernaDigitaleCGD.pdf). In September 2025 a World Bank mission was shown [working prototypes of a verifiable credentials service, a data-exchange layer, a citizen portal and app and an electronic signature service](https://documents1.worldbank.org/curated/en/099102025185177863/pdf/P177158-d0ebd79d-6646-4e92-b9ae-1183b632c15a.pdf). [Their documented scope includes digital forms, but no analytics or fraud detection](https://documents1.worldbank.org/curated/en/099102025185177863/pdf/P177158-d0ebd79d-6646-4e92-b9ae-1183b632c15a.pdf). In January 2026 [a port and external-trade single window was in preparation](https://www.telanon.info/economia/2026/01/25/51525/stp-prepara-salto-tecnologico-no-comercio-externo-com-novas-plataformas-apoiadas-pela-onu/). [It is to serve the ports and airports authorities, the central bank, the Treasury and the investment agency](https://www.telanon.info/economia/2026/01/25/51525/stp-prepara-salto-tecnologico-no-comercio-externo-com-novas-plataformas-apoiadas-pela-onu/).
+[Resolução n. 35/2020 approves the digital governance strategy and creates a digital governance committee](https://inic.gov.st/docs/DRn60_2021_Resolu35-2020CM_Aprova%20Estrategia%20de%20GovernaDigitaleCGD.pdf). [It names an interoperability platform as the layer that integrates public services](https://inic.gov.st/docs/DRn60_2021_Resolu35-2020CM_Aprova%20Estrategia%20de%20GovernaDigitaleCGD.pdf). [Single sign-on and a state certification infrastructure sit beside it](https://inic.gov.st/docs/DRn60_2021_Resolu35-2020CM_Aprova%20Estrategia%20de%20GovernaDigitaleCGD.pdf). In September 2025 a World Bank mission was shown [working prototypes of a verifiable credentials service, a data-exchange layer, a citizen portal and app and an electronic signature service](https://documents1.worldbank.org/curated/en/099102025185177863/pdf/P177158-d0ebd79d-6646-4e92-b9ae-1183b632c15a.pdf). [Their documented scope includes digital forms, but no analytics or fraud detection](https://documents1.worldbank.org/curated/en/099102025185177863/pdf/P177158-d0ebd79d-6646-4e92-b9ae-1183b632c15a.pdf). In January 2026 [a port and external-trade single window was in preparation](https://www.telanon.info/economia/2026/01/25/51525/stp-prepara-salto-tecnologico-no-comercio-externo-com-novas-plataformas-apoiadas-pela-onu/). [It is to serve the ports and airports authorities, the central bank, the Treasury and the investment agency](https://www.telanon.info/economia/2026/01/25/51525/stp-prepara-salto-tecnologico-no-comercio-externo-com-novas-plataformas-apoiadas-pela-onu/). In November 2026 the project [awarded Ooru Digital a US$504,000, 24-month contract to develop the citizen and entity portals, a government dashboard, interoperability and electronic signatures](https://projects.bancomundial.org/es/projects-operations/procurement-detail/OP00487631).
 
 ### Digital Identity and CRVS
 <!-- dpi.id -->
