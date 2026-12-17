@@ -43,6 +43,13 @@ is blind. `verdict` is one of the four answers, or `not judgeable` where the hel
 unreadable, or the figure is one Corpus derived (a share, a sum), which is counted apart and
 never in a rate.
 
+**A whole-section check** (first run 2026-12-17, DPI) is `sections`: every held Status claim under a
+topic prefix not yet judged in either log, or a random `--n` of them for a pilot. Its files are named
+`DATE-PREFIX-NN` and its verdicts go to `corpus-logs/claim-audit-sections.csv`, never to the nightly
+log, because a targeted draw would bend the published rate.
+
+    python scripts/claim-audit.py sections dpi [--n 300]                 # same worksheets, readers and record
+
 **Failures are repaired the same night and their cause counted** (`cause`, `repaired` in the
 log). The cause vocabulary is `CAUSES` below.
 """
@@ -61,7 +68,9 @@ _spec = importlib.util.spec_from_file_location("cite_reread", os.path.join(HERE,
 cr = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(cr)
 
 OUT = os.path.join(REPO, "corpus-logs", "claim-audit")
-LOG = os.path.join(REPO, "corpus-logs", "claim-audit.csv")
+LOG = NIGHT_LOG = os.path.join(REPO, "corpus-logs", "claim-audit.csv")
+SECTION_LOG = os.path.join(REPO, "corpus-logs", "claim-audit-sections.csv")
+SECTION_FILE = re.compile(r"\d{4}-\d\d-\d\d-[a-z]+-\d+\.")
 ARCHIVE = os.path.join(MIRROR, "budget-archive")
 TYPES = ("status", "maturity", "bulletin", "finance", "whoswho", "budget")
 VERDICTS = ("supported", "overstated", "unsupported", "wrong figure", "not judgeable")
@@ -128,6 +137,37 @@ class Held:
         return self.cache[path]
 
 
+_GTMI = {}
+
+
+def gtmi_file(iso):
+    """A country's GovTech answers with their sub-questions, as a text file a reader can open. The held
+    record renders the top questions only, so a sentence on a system's software or identifier read as
+    unsupported when it was right (2026-12-17). Built by `gtmi-answers.py`."""
+    if not _GTMI:
+        table = lambda n: csv.DictReader(open(os.path.join(REPO, "lookups", n), encoding="utf-8"))
+        q = {r["code"]: r for r in table("gtmi-2025-questions.csv")}
+        for r in table("gtmi-2025-answers.csv"):
+            k = q.get(r["code"], {"question": "?", "options": ""})
+            opts = dict(re.findall(r"(\d+)\s*=\s*([^=]+?)(?=,\s*\d+\s*=|$)", k["options"]))
+            _GTMI.setdefault(r["iso3"], []).append(
+                f"- 2025 | {r['code']} | {k['question']} | {r['answer']} {opts.get(r['answer'], '')}".rstrip())
+    if iso not in _GTMI:
+        return None
+    path = os.path.join(OUT, "gtmi", iso + ".md")
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    io.open(path, "w", encoding="utf-8", newline="\n").write(
+        f"World Bank GovTech Maturity Index 2025, survey answers for {iso}. A sub-question (I-9.4) belongs to the "
+        f"system its parent names (I-9).\n\n" + "\n".join(_GTMI[iso]) + "\n")
+    return path
+
+
+def gtmi_src(c, iso):
+    if c["src"] and "worldbank-govtech-dataset-dec2025" in c["src"]:
+        c["src"] = gtmi_file(iso) or c["src"]
+    return c
+
+
 def _linked(text, where, doc_type, held, out):
     for si, sent in enumerate(cr.sentences(text), 1):
         for m in cr.LINK.finditer(sent):
@@ -148,6 +188,8 @@ def pool_status(held):
                 if para.startswith("<!--"):
                     continue
                 _linked(para, f"reports/{unit}/{unit}-status.md {slug} p{pi}", "status", held, out)
+    for c in out:
+        gtmi_src(c, c["where"][8:11])
     return out
 
 
@@ -157,7 +199,10 @@ def pool_maturity(held):
         study = os.path.basename(os.path.dirname(p))
         with open(p, encoding="utf-8-sig", newline="") as fh:
             for r in csv.DictReader(fh):
+                n = len(out)
                 _linked(r["paragraph"], f"maturity/{study} {r['iso3']} {r['indicator_id']}", "maturity", held, out)
+                for c in out[n:]:
+                    gtmi_src(c, r["iso3"])
     return out
 
 
@@ -294,11 +339,49 @@ def cmd_sample(a):
         for k, v in by.items():
             drawn += v[: take[k]]
     rnd.shuffle(drawn)
+    write_sheets(a, drawn)
+
+
+def claim_id(c):
+    return hashlib.sha1((c["where"] + c["claim"]).encode()).hexdigest()[:10]
+
+
+def cmd_sections(a):
+    """Every held, unjudged Status claim under a topic prefix, in unit order so a repair pass is a unit's."""
+    held = Held()
+    seen = set()
+    for log in (LOG, SECTION_LOG):
+        if os.path.exists(log):
+            seen |= {(r["where"].split(" p")[0], r["url"], r["claim"]) for r in csv.DictReader(open(log, encoding="utf-8"))}
+    for f in glob.glob(os.path.join(OUT, "*.claims.csv")):      # drawn and still out with a reader
+        if SECTION_FILE.match(os.path.basename(f)):
+            seen |= {(r["where"].split(" p")[0], r["url"], r["claim"]) for r in csv.DictReader(open(f, encoding="utf-8"))}
+    pool = [c for c in pool_status(held) if c["where"].split()[1].split(".")[0] == a.prefix]
+    cands, keys = [], set()
+    for c in pool:
+        k = (c["where"].split(" p")[0], c["url"], c["claim"])
+        if c["src"] and k not in seen and k not in keys:
+            keys.add(k); cands.append(c)
+    print(f"{a.prefix}: {len(pool)} linked claims, {sum(1 for c in pool if c['src'])} held, {len(cands)} not yet judged")
+    if a.n:
+        random.Random(a.seed).shuffle(cands)
+        cands = cands[:a.n]
+        cands.sort(key=lambda c: c["where"])
+    drawn = []
+    for c in cands:
+        c["text"] = source_text(c, held)
+        if len(c["text"].split()) >= 20:
+            c["language"] = language(c["text"]); drawn.append(c)
+    write_sheets(a, drawn, "-" + a.prefix)
+
+
+def write_sheets(a, drawn, tag=""):
     today = a.date or dt.date.today().isoformat()
     os.makedirs(OUT, exist_ok=True)
     for c in drawn:
-        c["claim_id"] = hashlib.sha1((c["where"] + c["claim"]).encode()).hexdigest()[:10]
+        c["claim_id"] = claim_id(c)
     nb = math.ceil(len(drawn) / a.batch)
+    first = len(glob.glob(os.path.join(OUT, f"{today}{tag}-*.claims.csv"))) if tag else 0
     for b in range(nb):
         part = drawn[b * a.batch:(b + 1) * a.batch]
         w = [f"# Claim audit {today}, batch {b + 1:02d} of {nb:02d}", "",
@@ -309,6 +392,8 @@ def cmd_sample(a):
         for c in part:
             ps, _ = cr.passages(c["text"], c["claim"], k=5, width=700)
             w += [f"## {c['claim_id']}", f"**Claim:** {c['claim']}"]
+            if c["doc_type"] in ("status", "maturity"):     # a sentence says "it"; the reader needs to know of whom
+                w.append(f"**Said of:** {re.sub(r'^(reports/[^/]+/|maturity/)', '', c['where'])}")
             if c.get("part"):
                 w.append(f"**Judge only the part this source is cited for:** {c['part']}")
             w.append(f"**Cites:** {c['url']}")
@@ -323,8 +408,8 @@ def cmd_sample(a):
                 for p in ps:
                     w.append(f"> {p}")
             w.append("")
-        io.open(os.path.join(OUT, f"{today}-{b + 1:02d}.md"), "w", encoding="utf-8", newline="\n").write("\n".join(w) + "\n")
-        with open(os.path.join(OUT, f"{today}-{b + 1:02d}.claims.csv"), "w", encoding="utf-8", newline="") as fh:
+        io.open(os.path.join(OUT, f"{today}{tag}-{first + b + 1:02d}.md"), "w", encoding="utf-8", newline="\n").write("\n".join(w) + "\n")
+        with open(os.path.join(OUT, f"{today}{tag}-{first + b + 1:02d}.claims.csv"), "w", encoding="utf-8", newline="") as fh:
             wr = csv.DictWriter(fh, fieldnames=["claim_id", "doc_type", "language", "where", "url", "claim", "part", "src"], lineterminator="\n", extrasaction="ignore")
             wr.writeheader(); wr.writerows(part)
     print(f"drawn {len(drawn)}:", dict(Counter(c["doc_type"] for c in drawn)), dict(Counter(c["language"] for c in drawn)))
@@ -332,6 +417,10 @@ def cmd_sample(a):
 
 
 def cmd_record(a):
+    kinds = {bool(SECTION_FILE.match(os.path.basename(f))) for f in a.files}
+    if len(kinds) > 1:
+        raise SystemExit("record a nightly sample and a section check separately: they go to different logs")
+    LOG = SECTION_LOG if kinds == {True} else NIGHT_LOG
     rows = []
     for vf in a.files:
         claims = {r["claim_id"]: r for r in csv.DictReader(open(vf.replace(".verdicts.csv", ".claims.csv"), encoding="utf-8"))}
@@ -380,6 +469,8 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("sample"); s.add_argument("--n", type=int, default=100); s.add_argument("--seed", default=None)
     s.add_argument("--batch", type=int, default=50); s.add_argument("--date")
+    t = sub.add_parser("sections"); t.add_argument("prefix"); t.add_argument("--n", type=int, default=0)
+    t.add_argument("--seed", default=None); t.add_argument("--batch", type=int, default=50); t.add_argument("--date")
     r = sub.add_parser("record"); r.add_argument("files", nargs="+")
     r.add_argument("--replace", action="store_true", help="re-judged claims replace their line")
     sub.add_parser("rate")
@@ -388,9 +479,9 @@ def main():
     if a.cmd == "brief":
         print(BRIEF.format(ws=os.path.abspath(a.worksheet), out=os.path.abspath(a.worksheet)[:-3] + ".verdicts.csv"))
         return
-    if a.cmd == "sample" and a.seed is None:
+    if a.cmd in ("sample", "sections") and a.seed is None:
         a.seed = a.date or dt.date.today().isoformat()
-    {"sample": cmd_sample, "record": cmd_record, "rate": cmd_rate}[a.cmd](a)
+    {"sample": cmd_sample, "sections": cmd_sections, "record": cmd_record, "rate": cmd_rate}[a.cmd](a)
 
 
 if __name__ == "__main__":

@@ -313,8 +313,10 @@
       // widths stay in the right order of magnitude rather than collapsing.
       return function (s) { return String(s || '').length * size * 0.52; };
     }
-    ctx.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
-    return function (s) { return ctx.measureText(String(s || '')).width; };
+    var font = ctx.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
+    var measure = function (s) { return ctx.measureText(String(s || '')).width; };
+    measure.font = font;                                // what must be loaded for this to be true
+    return measure;
   }
 
   function padOf(el) {
@@ -851,36 +853,53 @@
         headRow.insertBefore(caretTh, headRow.firstChild);
 
         /* ── widths ──────────────────────────────────────────────────────── */
-        tbody.innerHTML = '<tr><td>&nbsp;</td></tr>';       // a cell to measure against
-        var probeTd = tbody.querySelector('td');
-        var mText = measurer(probeTd), mHead = measurer(headRow.cells[1] || caretTh);
-        var pad = padOf(probeTd);
-        /* A numeric cell is set in the mono face, which is wider a digit than the
-           text face the probe measures. Measured as text, `10,170,313` came out a
-           few pixels short and wrapped its last digit *(2026-10-01)*. */
-        probeTd.className = 'num';
-        var mNum = measurer(probeTd);
-        probeTd.className = '';
         var CARET_W = 26;
+        function sizeColumns() {
+          var probeTr = document.createElement('tr');         // a cell to measure against
+          probeTr.innerHTML = '<td>&nbsp;</td>';
+          tbody.appendChild(probeTr);
+          var probeTd = probeTr.firstChild;
+          var mText = measurer(probeTd), mHead = measurer(headRow.cells[1] || caretTh);
+          var pad = padOf(probeTd);
+          /* A numeric cell is set in the mono face, which is wider a digit than the
+             text face the probe measures. Measured as text, `10,170,313` came out a
+             few pixels short and wrapped its last digit *(2026-10-01)*. */
+          probeTd.className = 'num';
+          var mNum = measurer(probeTd);
+          tbody.removeChild(probeTr);
 
-        // A character of running text, spaces included, which is what "50 a line" means.
-        var PANGRAM = 'The quick brown fox jumps over the lazy dog';
-        var charW = mText(PANGRAM) / PANGRAM.length;
-        var widths = cols.map(function (ci) {
-          if (colChars[headers[ci]]) return Math.round(colChars[headers[ci]] * charW) + pad;
-          var w = columnWidth(headers[ci], rows.map(function (r) { return display(ci, r[ci]); }),
-                              numeric[ci] ? mNum : mText, mHead, pad, !!linkCols[ci]);
-          return minColW ? Math.max(w, minColW) : w;      // data-min-col-width is a floor
-        });
-        var total = widths.reduce(function (a, b) { return a + b; }, CARET_W);
+          // A character of running text, spaces included, which is what "50 a line" means.
+          var PANGRAM = 'The quick brown fox jumps over the lazy dog';
+          var charW = mText(PANGRAM) / PANGRAM.length;
+          var widths = cols.map(function (ci) {
+            if (colChars[headers[ci]]) return Math.round(colChars[headers[ci]] * charW) + pad;
+            var w = columnWidth(headers[ci], rows.map(function (r) { return display(ci, r[ci]); }),
+                                numeric[ci] ? mNum : mText, mHead, pad, !!linkCols[ci]);
+            return minColW ? Math.max(w, minColW) : w;      // data-min-col-width is a floor
+          });
+          var total = widths.reduce(function (a, b) { return a + b; }, CARET_W);
 
-        [headTable, bodyTable].forEach(function (t) {
-          var cg = t.querySelector('colgroup');
-          cg.innerHTML = '<col style="width:' + CARET_W + 'px">'
-            + widths.map(function (w) { return '<col style="width:' + w + 'px">'; }).join('');
-          t.style.width = total + 'px';
-        });
-        scrollTopInner.style.width = total + 'px';
+          [headTable, bodyTable].forEach(function (t) {
+            var cg = t.querySelector('colgroup');
+            cg.innerHTML = '<col style="width:' + CARET_W + 'px">'
+              + widths.map(function (w) { return '<col style="width:' + w + 'px">'; }).join('');
+            t.style.width = total + 'px';
+          });
+          scrollTopInner.style.width = total + 'px';
+          return [mText, mNum, mHead].map(function (m) { return m.font; }).filter(Boolean);
+        }
+
+        /* On a first visit the web font is still on its way when the CSV lands, so the
+           text is measured in the fallback face and dates break across lines once the
+           real one is drawn. Sized at once so the table shows, then again when the faces
+           it was measured in have arrived *(2026-12-17)*. `load` rather than `ready`:
+           `ready` can resolve before the table has asked for its faces. */
+        var faces = sizeColumns();
+        if (document.fonts && document.fonts.load
+            && !faces.every(function (f) { return document.fonts.check(f); })) {
+          Promise.all(faces.map(function (f) { return document.fonts.load(f); }))
+            .then(sizeColumns, function () { /* font refused: the fallback's widths are right */ });
+        }
 
         /* ── rows ────────────────────────────────────────────────────────── */
         function cellHtml(ci, v) {

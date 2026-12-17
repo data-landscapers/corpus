@@ -11,6 +11,7 @@ One line a file or folder, read by `scripts/inventory.py` as its purpose (R168).
 - `cite-reread-progress.csv`: per unit, how far the citation reread has gone and what it repaired.
 - `claim-audit/`: each night's claim-audit sample, its worksheet and its verdicts.
 - `claim-audit.csv`: one row per audited claim, with its verdict, cause and repair.
+- `claim-audit-sections.csv`: the same for whole-section checks, kept apart so they do not bend the nightly rate.
 - `concordance.csv`: linked sentences with a figure or date not found in the cited source (R183), rewritten each cycle.
 - `dataset-updates.csv`: every change to a curated dataset, record by record.
 - `deleted-editions.csv`: every edition pruned, with what superseded it.

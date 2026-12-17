@@ -1,0 +1,429 @@
+code,question,options
+I-1,Is there a shared cloud platform available for all government entities?,"0= No, 1= Only cloud strategy/policy (no platform yet), 2= Yes (platform in use)"
+I-1.1,Name of the Government Cloud platform,Text
+I-1.2,Cloud platform / strategy URL,URL
+I-1.3,Government Cloud was launched / will be launched in (year),YYYY
+I-1.4,Type of cloud platform established,"0= Unknown, 1= Public (Commercial), 2= Private (Government), 3= Hybrid"
+I-1.5,Official name of the entity operating the Government Cloud platform,Text
+I-1.6,Government Cloud data hosting policy?,"0= No policy / Unknown, 1= Keeping data inside the country, 2= Keeping data outside the country, 3= Hybrid (inside + outside)"
+I-1.6.1,If Yes (there is a cloud hosting policy) > Supporting document (report / URL),Enter URL (public link) or Attach relevant report
+I-1.7,Cloud services provided,"0= Unknown, 1= SaaS, 2= PaaS, 3= IaaS, 4= XaaS"
+I-1.8,Is there one shared Government Cloud platform or several?,"0= Unknown, 1= Several cloud platforms (Central/Local levels), 2= One shared cloud platform"
+I-1.9,Are government agencies actively using the cloud platform?,"0= No / Unknown, 1= Yes"
+I-1.9.1,If Yes > How would you rate the extent of cloud platform utilization?,"1= Minimal, 2= Moderate, 3= Significant, 4= Extensive"
+I-1.9.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-2,Is there a government enterprise architecture framework?,"0= No, 1= In draft / Planned, 2= Yes"
+I-2.1,Name of the GEA framework,Text
+I-2.2,GEA framework / draft URL,URL
+I-2.3,GEA was introduced / will be introduced in (year),YYYY
+I-2.4,GEA operational status,"0= Unknown, 1= Partially used, 2= Extensively used"
+I-2.5,GEA scope > Is there a shared GEA?,"0= Unknown, 1= Fragmented (Separate Central/Local), 2= Shared Central+Local (WoG)"
+I-2.6,Which entity is maintaining/extending GEA?,"0= Unknown, 1= Ministry level Chief Information Officer 2= Government CIO, 3= Other"
+I-2.7,Which entity is monitoring compliance with GEA?,"0= Unknown, 1= Ministry level Chief Information Officer 2= Government CIO, 3= Other"
+I-2.8,Are government entities actively using the GEA framework?,"0= No / Unknown, 1= Yes"
+I-2.8.1,If Yes > How would you rate the maturity and adoption of the GEA framework?,"1= Initial, 2= Developing, 3= Advanced, 4= Comprehensive"
+I-2.8.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-3,Is there a government interoperability framework?,"0= No / Unknown, 1= In draft / Planned, 2= Yes"
+I-3.1,Title of the GIF report,Text
+I-3.2,GIF report / draft URL,URL
+I-3.3,GIF was introduced / will be introduced in (year),YYYY
+I-3.4,GIF operational status,"0= Unknown, 1= Partially used, 2= Extensively used"
+I-3.5,GIF scope > Is there a shared GIF?,"0= Unknown, 1= Fragmented (Separate Central/Local), 2= Shared Central+Local (WoG)"
+I-3.6,Is there a data quality framework?,"0= No, 1= Yes"
+I-3.7,Is there a system to monitor the 'uptime' of government information systems?,"0= No, 1= Yes"
+I-3.8,Is there guidance for replacing legacy government information systems?,"0= No, 1= Yes"
+I-3.9,Are government agencies adhering to the GIF to ensure seamless data sharing?,"0= No / Unknown, 1= Yes"
+I-3.9.1,If Yes > How would you rate the adoption and utilization of the GIF?,"1= Minimal, 2= Moderate, 3= Significant, 4= Extensive"
+I-3.9.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-4,Is there a government service bus platform?,"0= No, 1= In draft / Planned, 2= Yes (platform in use)"
+I-4.1,Name of the Government Service Bus platform,Text
+I-4.2,GSB platform URL,URL
+I-4.3,GSB platform was launched / will be launched in (year),YYYY
+I-4.4,GSB operational status,"0= Unknown, 1= Partially used, 2= Extensively used"
+I-4.5,GSB scope > Is there a shared GSB platform?,"0= Unknown, 1= Fragmented (Separate Central/Local), 2= Shared Central+Local (WoG)"
+I-4.6,Are government systems / online services connected through the GSB?,"0= No / Unknown, 1= Yes"
+I-4.6.1,If Yes > How would you rate the adoption and utilization of the GSB?,"1= Minimal, 2= Moderate, 3= Significant, 4= Extensive"
+I-4.6.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-5,Is there an operational FMIS in place to support core PFM functions?,"0= No/Unknown, 1= Implementation in progress, 2= Yes (in use)"
+I-5.1,Official name of Finance Ministry / Department operating FMIS,Text
+I-5.2,Finance Ministry / Department home page URL,URL
+I-5.3,Name of the FMIS platform,Text
+I-5.4,FMIS platform URL,URL
+I-5.5,FMIS was launched / will be launched in (year),YYYY
+I-5.6,FMIS functional capabilities,"0= Unknown, 1= Treasury (execution), 2= T + Budget (preparation), 3= T + B + Other"
+I-5.7,Scope of FMIS (coverage of budgets),"0= Unknown, 1= Central gov, 2= Central + Local gov"
+I-5.8,Type of FMIS software,"0= Unknown, 1= Custom Software, 2= Commercial/COTS Software, 3= Hybrid (Custom + COTS)"
+I-5.9,Name of FMIS software package: If custom software > Please enter LDSW (Locally Developed Software) If commercial package > Please enter the name of Commercial-off-the-shelf (COTS) package If hybrid > Please enter LDSW + COTS package name,Text
+I-5.10,Is there a unified budget classification/chart of accounts?,0= No 1= Yes (Central government only) 2= Yes (Both central and sub-national government)
+I-5.11,Does FMIS capture expenses linked to the SDGs and other strategic goals?,0= No 1= Partially 2= Extensively
+I-5.12,Does FMIS capture non-financial data (KPIs) on programs/projects?,0= No 1= Partially (Some of the KPIs for selected programs) 2= Extensively (KPIs captured for most of the programs)
+I-5.13,Does FMIS exchange data with other systems?,"0= No, 1= Yes (via separate interfaces) 2= Yes (via Government Service Bus)"
+I-5.14,Are core PFM functions being effectively supported through FMIS?,"0= No / Unknown, 1= Yes"
+I-5.14.1,If Yes > How would you rate the functionality and coverage of the FMIS?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-5.14.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-6,Is there a TSA supported by FMIS to automate payments and bank reconciliation?,"0= No, 1= Implementation in progress, 2= Yes (in use)"
+I-6.1,Treasury home page URL,URL
+I-6.2,Treasury was established / will be established in (year),YYYY
+I-6.3,TSA regulation / introduction website URL,URL
+I-6.4,TSA was launched / will be launched in (year),YYYY
+I-6.5,Scope of TSA operations,"0= Unknown, 1= Partially used by the MDAs, 2= Extensively used by all MDAs"
+I-6.6,Type of electronic payment systems in place,"0= Unknown, 1= RTGS (Real-Time Gross Settlement), 2= FPS / ACH (Fast Payment System / Automated Clearinghouse System), 3= Both RTGS & FPS/ACH"
+I-6.7,Is there a TSA interface linking FMIS with the Central Bank systems?,"0= No, 1= Implementation in progress, 2= Yes (in use)"
+I-6.8,Are core TSA operations being effectively supported through FMIS?,"0= No / Unknown, 1= Yes"
+I-6.8.1,If Yes > How would you rate the TSA utilization supported by FMIS?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-6.8.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-7,Is there a Tax Management Information System in place?,"0= No, 1= Implementation in progress, 2= Yes (in use)"
+I-7.1,Tax Administration home page URL,URL
+I-7.2,Tax Administration was established / will be established in (year),YYYY
+I-7.3,Name of the TMIS platform,Text
+I-7.4,TMIS platform URL,URL
+I-7.5,TMIS was launched / will be launched in (year),YYYY
+I-7.6,Type of TMIS software,"0= Unknown, 1= Custom Software, 2= Commercial/COTS Software, 3= Hybrid (Custom + COTS)"
+I-7.7,Does TMIS exchange data with other systems?,"0= No, 1= Yes (via separate interfaces) 2= Yes (via Government Service Bus)"
+I-7.8,Are core tax administration operations being effectively supported through TMIS?,"0= No / Unknown, 1= Yes"
+I-7.8.1,If Yes > How would you rate the TMIS functionality and scope?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-7.8.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-8,Is there a Customs Management Information System in place?,"0= No, 1= Implementation in progress, 2= Yes (in use)"
+I-8.1,Customs Administration home page URL,URL
+I-8.2,Customs Administration was established / will be established in (year),YYYY
+I-8.3,Name of the CMIS,Text
+I-8.4,CMIS platform URL,URL
+I-8.5,CMIS was launched / will be launched in (year),YYYY
+I-8.6,Type of CMIS software,"0= Unknown, 1= Custom Software, 2= Commercial/COTS Software, 3= Hybrid (Custom + COTS)"
+I-8.7,Customs and Tax administrations merged?,"0= No, 1= Yes"
+I-8.8,Does CMIS exchange data with other systems?,"0= No, 1= Yes (via separate interfaces) 2= Yes (via Government Service Bus)"
+I-8.9,Are core customs operations effectively supported through CMIS?,"0= No / Unknown, 1= Yes"
+I-8.9.1,If Yes > How would you rate the CMIS adoption and functionality?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-8.9.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-9,Is there a Human Resources Management Information System with self-service portal?,"0= No, 1= Implementation in progress, 2= Yes (in use)"
+I-9.1,Name of the HRMIS platform (public sector),Text
+I-9.2,HRMIS platform URL,URL
+I-9.3,HRMIS was launched / will be launched in (year),YYYY
+I-9.4,Type of HRMIS software,"0= Unknown, 1= Custom Software, 2= Commercial/COTS Software, 3= Hybrid (Custom + COTS)"
+I-9.5,HRMIS topology,"0= Unknown, 1= Disconnected, 2= Distributed, 3= Connected, 4= Shared"
+I-9.6,Is there a HRMIS self-service portal for employees and managers?,0= No 1= Yes (but there are still manual processes/paperwork) 2= Yes (most of the services are online/digitized)
+I-9.7,Does HRMIS exchange data with other systems?,"0= No, 1= Yes (via separate interfaces) 2= Yes (via Government Service Bus)"
+I-9.8,Does HRMIS use national ID as primary or secondary identifier?,"0= No, 1= Yes"
+I-9.9,Are human resource management functions being effectively supported through HRMIS?,"0= No / Unknown, 1= Yes"
+I-9.9.1,If Yes > How would you rate the HRMIS adoption and functionality?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-9.9.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-10,Is there a Payroll System (MIS) linked with HRMIS?,"0= No, 1= Implementation in progress, 2= Yes (in use)"
+I-10.1,Name of the Payroll System (public sector),Text
+I-10.2,Payroll System (MIS) URL,URL
+I-10.3,Payroll System was launched / will be launched in (year),YYYY
+I-10.4,Type of Payroll System software,"0= Unknown, 1= Custom Software, 2= Commercial/COTS Software, 3= Hybrid (Custom + COTS)"
+I-10.5,Payroll System topology,"0= Unknown, 1= Disconnected, 2= Distributed, 3= Connected, 4= Shared"
+I-10.6,Are payroll calculations and payments being effectively supported through Payroll System?,"0= No / Unknown, 1= Yes"
+I-10.6.1,If Yes > How would you rate the Payroll System adoption and functionality?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-10.6.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-11,Is there a Social Insurance system (non-health) providing pensions (including public sector) and other SI programs?,"0= No, 1= Implementation in progress, 2= Yes (in use)"
+I-11.1,Official name of the main public entity operating SI / Pension program(s),Text
+I-11.2,Main SI / Pension entity's home page URL,URL
+I-11.3,Main SI / Pension entity was established / will be established in (year),YYYY
+I-11.4,Name of the primary SI / Pension system (MIS) solution,Text
+I-11.5,"If there is a system in use (I-11.4), Primary SI / Pension MIS platform URL",URL
+I-11.6,"If there is a system in use (I-11.4), Primary SI / Pension MIS was launched / will be launched in (year)",YYYY
+I-11.7,Status of public sector SI / Pension MIS platform,"0= Unknown, 1= Separate SI / Pension MIS for public employees, 2= Primary pension MIS is used for public employees as well"
+I-11.8,Type of primary SI / Pension MIS platform,"0= Unknown, 1= Custom Software, 2= Commercial/COTS Software, 3= Hybrid (Custom + COTS)"
+I-11.9,Is primary SI / Pension MIS exchanging data with other systems?,"0= No, 1= Yes (via separate interfaces) 2= Yes (via Government Service Bus)"
+I-11.10,Does the primary SI / Pension MIS use national ID as primary or secondary identifier?,"0= No, 1= Yes"
+I-11.11,Are all SI / Pension beneficiary records fully digitized?,"0= No / Unknown, 1= Partially digitized, 2= Fully digitized"
+I-11.12,Share of all SI / Pension benefit payments deposited digitally to individual bank accounts of beneficiaries (percentage),Text (% of payments or Unknown)
+I-11.13,Are all active insured public employee records fully digitized?,"0= No, 1= Partially digitized, 2= Fully digitized"
+I-11.13.1,If Digitized > In what year was digitization introduced for the contribution records? (year),YYYY
+I-11.14,Can a contribution report and payment be submitted online?,"0= No / Unknown, 1= Yes"
+I-11.15,Are pension and social insurance functions being effectively supported via SI system?,"0= No / Unknown, 1= Yes"
+I-11.15.1,If Yes > How would you rate the SI system adoption and functionality?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-11.15.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-12,Is there an e-Procurement portal?,"0= No, 1= Implementation in progress, 2= Yes (in use)"
+I-12.1,Name of eProcurement Portal,Text
+I-12.2,e-Procurement Portal URL,URL
+I-12.3,e-Procurement Portal was launched / will be launched in (year),YYYY
+I-12.4,e-Procurement Portal capabilities,"0= Unknown, 1= Tender notices + Contracts, 2= Online Tendering + Contracts, 3= OT + C + Interfaces with other systems"
+I-12.5,e-Procurement data published in line with OCDS?,"0= No, 1= Yes"
+I-12.6,Does eProcurement Portal exchange data with other systems?,"0= No, 1= Yes (via separate interfaces) 2= Yes (via Government Service Bus)"
+I-12.7,Any innovative approach in e-Procurement?,Text
+I-12.8,Are government procurement processes being supported through e-Procurement portal?,"0= No / Unknown, 1= Yes"
+I-12.8.1,If Yes > How would you rate the adoption and functionality of e-Procurement portal?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-12.8.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-13,Is there a Debt Management System (DMS) in place? (foreign and domestic debt),"0= No, 1= Implementation in progress, 2= Yes (in use)"
+I-13.1,Official name of Debt Management System (DMS) operator,Text
+I-13.2,DMS platform / operator home page URL,URL
+I-13.3,DMS platform was launched / will be launched in (year),YYYY
+I-13.4,Type of DMS software,"0= Unknown, 1= Custom Software, 2= Commercial/COTS Software, 3= Hybrid (Custom + COTS)"
+I-13.5,Abbreviation of DMS software solution,Text (short)
+I-13.6,Are the debt management functions being effectively supported through DMS?,"0= No / Unknown, 1= Yes"
+I-13.6.1,If Yes > How would you rate the functionality and coverage of the DMS?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-13.6.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-14,Is there a Public Investment Management System (PIMS) in place?,"0= No, 1= Implementation in progress, 2= Yes (in use)"
+I-14.1,Name of PIMS solution (information system),Text
+I-14.2,PIMS platform URL,URL
+I-14.3,PIMS was launched / will be launched in (year),YYYY
+I-14.4,Type of PIMS software,"0= Unknown, 1= Custom Software, 2= Commercial/COTS Software, 3= Hybrid (Custom + COTS)"
+I-14.5,PIMS functional capabilities,"0= Unknown, 1= Only PIM project registry, 2= Registry + PIM cycle, 3= Registry + PIM cycle + Project monitoring"
+I-14.6,Does PIMS exchange data with other systems?,"0= No, 1= Yes (via separate interfaces) 2= Yes (via Government Service Bus)"
+I-14.7,Are core public investment functions being effectively supported through PIMS?,"0= No / Unknown, 1= Yes"
+I-14.7.1,If Yes > How would you rate the functionality and coverage of the PIMS?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-14.7.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-15,Is there a government Open Source Software policy/action plan for public sector?,"0= No, 1= Yes (Advisory/R&D), 2= Yes (Mandatory)"
+I-15.1,OSS policy URL,URL
+I-15.2,OSS policy was approved / will be approved in (year),YYYY
+I-15.3,Is there an entity taking decisions on adopting/procuring an OSS solution?,"0= Unknown, 1= Ministry level Chief Information Officer 2= Government CIO, 3= Other"
+I-15-4,Are public sector entities implementing the government OSS policy or action plan?,"0= No / Unknown, 1= Yes"
+I-15.4.1,If Yes > How would you rate the implementation and impact of the OSS policy?,"1= Initial, 2= Developing, 3= Advanced, 4= Comprehensive"
+I-15.4.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-16,UN Telecommunication Infrastructure Index (TII),0 to 1 (external indicator extracted from the UN e-Gov Survey)
+I-17,Does government have a national strategy on disruptive / innovative technologies?,"0= No, 1= In draft / Planned, 2= Yes"
+I-17.1,Title of the latest Disruptive Technology (DT) strategy document,Text
+I-17.2,DT strategy URL,URL
+I-17.3,DT strategy was approved / will be approved in (year),YYYY
+I-17.4,DT strategy focus area(s) [please select all that apply],"1= AI/ML, 2= Blockchain/DLT, 3= IoT, 4= Drones, 5= Other (Smart Cities, Robotics, Virtual Reality, 3D printers, etc.)"
+I-17.5,Is there a ministry/department responsible for implementing the DT strategy?,0= No 1= Yes
+I-17.5.1,If Yes > URL of the responsible entity,URL
+I-17.6,Does the DT strategy have committed funding?,"0= No, 1= Yes"
+I-17.7,Are DT solutions being used to improve government systems and online services?,"0= No / Unknown, 1= Yes"
+I-17.7.1,If Yes > How would you rate the implementation and impact of the DT solutions?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-17.7.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-18,UN Online Service Index (OSI),0 to 1 (external indicator extracted from the UN e-Gov Survey)
+I-19,"Is there an online public service portal? (also called ""One-Stop Shop"" or similar)","0= No, 1 = Yes (Informational: Level 1 or 2), 2= Yes (Transactional: Level 3 or 4)"
+I-19.1,Online service (e-Service) portal URL,URL
+I-19.2,Are citizens / businesses involved in the design of e-Services (user-centric design)?,"0= No, 1= Yes"
+I-19.3,Universal accessibility (omnichannel access)?,"0= No, 1= Yes"
+I-19.4,Has the government released any mobile app for the citizens' access to public services?,"0= No, 1= Yes"
+I-19.5,Can residents start a business through online service portal?,"0= No, 1= Yes"
+I-19.6,Can individuals establish an e-residency through online service portal?,"0= No, 1= Yes"
+I-19.7,Are citizens actively accessing and using the online service portal?,"0= No / Unknown, 1= Yes"
+I-19.7.1,If Yes > How would you rate the adoption and coverage of the online service portal?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-19.7.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-20,Is there a Tax online service portal?,"0= No, 1= Implementation in progress, 2= Yes (in use)"
+I-20.1,Tax System service portal URL,URL
+I-20.2,Available Tax online transactional services,"0= Unknown, 1= Registration + Filing 2= R + F + Payment, 3= R + F + P + Other"
+I-20.3,Electronic Invoicing,"0= No / Unknown, 1= Planned / In progress 2= Partially implemented 3= Fully implemented / mandatory"
+I-20.4,Are citizens/businesses involved in the design of tax online services?,"0= No / Unknown, 1= Yes"
+I-20.5,Universal accessibility (omnichannel access)?,"0= No / Unknown, 1= Yes"
+I-20.6,Are taxpayers actively using the Tax online service portal?,"0= No / Unknown, 1= Yes"
+I-20.6.1,If Yes > How would you rate the adoption and functionality of the Tax portal?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-20.6.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-21,Is e-Filing available for tax and/or customs declarations?,"0= No, 1= Implementation in progress, 2= Yes (in use)"
+I-21.1,e-Filing service URL (or explanation / report),Enter URL (public link) or Attach relevant report
+I-21.2,Type of e-Filing service,0= Unknown 1= Online e-Filing services 2= Online e-Filing + e-Payments
+I-21.3,Available for all tax types and customs declarations?,"0= No / Unknown, 1= Yes"
+I-21.4,Available services for interconnectivity with business information systems?,"0= No / Unknown, 1= Yes"
+I-21.5,Available pre-populated returns?,"0= No / Unknown, 1= Yes"
+I-21.6,Is e-Filing available and being utilized for tax and/or customs declarations by individuals and businesses?,"0= No / Unknown, 1= Yes"
+I-21.6.1,If Yes > How would you rate the adoption and coverage of the e-Filing system?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-21.6.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-22,Are e-Payment services available?,"0= No, 1= Implementation in progress, 2= Yes (in use)"
+I-22.1,e-Payment service URL (or explanation / report),Enter URL (public link) or Attach relevant report
+I-22.2,Type of e-Payment service,"0= Unknown 1= Fragmented systems; multiple platforms, 2= Centralized shared platform"
+I-22.3,Available e-Payment methods?,"0= Unknown, 1= Bank Transfer, 2= BT + Credit / Debit Cards, 3= BT + CC + Mobile, 4= BT + CC + M + Others"
+I-22.4,e-Payment service for government / treasury payments?,"0= No / Unknown, 1= Yes"
+I-22.5,Are government e-Payment services widely adopted and used by citizens and businesses?,"0= No / Unknown, 1= Yes"
+I-22.5.1,If Yes > How would you rate the adoption and availability of e-Payment services?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-22.5.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-23,Is there a Customs online service portal (single window)?,"0= No, 1= Implementation in progress, 2=Yes (Customs Online Services), 3= Yes (Single Window)"
+I-23.1,Customs System service portal URL,URL
+I-23.2,Available Customs online transactional services,"0= Unknown, 1= Registration + Declaration, 2= R + D + Payments, 3= R + D + P + Other"
+I-23.3,Are citizens/businesses involved in the design of customs online services?,"0= No / Unknown, 1= Yes"
+I-23.4,Universal accessibility (omnichannel access)?,"0= No / Unknown, 1= Yes"
+I-23.5,Can citizens track the customs clearance process online?,"0= No / Unknown, 1= Yes"
+I-23.6,Is the Customs online service portal actively used by importers and exporters?,"0= No / Unknown, 1= Yes"
+I-23.6.1,If Yes > How would you rate the usage and impact of Customs online service portal?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-23.6.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-24,Is there a Social Insurance/Pension online service portal?,"0= No, 1= Implementation in progress, 2= Yes (in use)"
+I-24.1,Social Insurance/Pension online service portal URL,URL
+I-24.2,Available SI / Pension online transactional services,"0= Unknown, 1= Registration + Benefits, 2= R + B + Payments, 3= R + B + P + Other"
+I-24.3,Are citizens involved in the design of SI / Pension services/portal?,"0= No / Unknown, 1= Yes"
+I-24.4,Does the Gov provide any incentives for citizens to join an insurance scheme?,"0= No / Unknown, 1= Yes"
+I-24.5,Universal accessibility (omnichannel access)?,"0= No / Unknown, 1= Yes"
+I-24.6,Is the SI/Pension online service portal being effectively utilized?,"0= No / Unknown, 1= Yes"
+I-24.6.1,If Yes > How would you rate the availability and functionality of the SI/Pension portal?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-24.6.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-25,Is there a Job portal?,"0= No, 1= Implementation in progress, 2= Yes (in use)"
+I-25.1,Job portal URL,URL
+I-25.2,Available online transactional Job portal services,"0= Unknown, 1= Registration + Search, 2= R + S + Applications, 3= R + S + A + Other"
+I-25.3,Inclusion of public sector positions in the Job portal?,"0= Unknown, 1= Separate Job Portal for public employees, 2= Primary job portal is used for public employees as well"
+I-25.4,Are citizens/employees involved in the design of services/portal?,"0= No / Unknown, 1= Yes"
+I-25.5,Universal accessibility (omnichannel access)?,"0= No / Unknown, 1= Yes"
+I-25.6,Are job seekers actively using the government Job portal?,"0= No / Unknown, 1= Yes"
+I-25.6.1,If Yes > How would you rate the job portal’s coverage and usability?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-25.6.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-26,Is there a Digital ID (or equivalent) used for identification and online services based on a unique national ID?,"0= No, 1 = Yes"
+I-26.1,Is there a digital ID [credential / system] that enables remote authentication for online service access/transactions?,"0= No, 1 = Yes"
+I-26.2,Is the Digital ID actively utilized in online services / government systems?,"0= No / Unknown, 1 = Yes"
+I-26.2.1,If Yes > How would you rate the functionality and integration of Digital ID system?,"1= Basic, 2= Intermediate, 3= Advanced, 4= Extensive"
+I-26.2.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-27,UN E-Participation Index (EPI),0 to 1 (external indicator extracted from the UN e-Gov Survey)
+I-28,Is there an Open Government portal?,"0= No, 1 = Yes"
+I-28.1,Open Government portal URL,URL
+I-28.2,Update frequency of Open Gov portal,"0= Unknown, 1= Annually 2= Quarterly / Monthly, 3= Weekly / Daily"
+I-28.3,Contents / maturity of Open Gov portal,"0= Unknown, 1= Basic info/datasets, 2= Comprehensive data catalog"
+I-28.4,Is the Open Government portal regularly updated and actively used?,"0= No / Unknown, 1= Yes"
+I-28.4.1,If Yes > How would you rate the scope and adoption of Open Government portal?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-28.4.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-29,Is there an Open Data portal?,"0= No, 1 = Yes"
+I-29.1,Open Data portal URL,URL
+I-29.2,Update frequency of Open Data portal,"0= Unknown, 1= Annually 2= Quarterly / Monthly, 3= Weekly / Daily"
+I-29.3,Contents / maturity of Open Data portal,"0= Unknown, 1= Basic info / datasets, 2= Comprehensive data catalog"
+I-29.4,Is the portal dynamically updated (via APIs)?,"0= Unknown, 1= Yes (mostly manual), 2= Yes (automated updates via APIs)"
+I-29.5,Is the Open Data portal widely used for access to government data?,"0= No / Unknown, 1= Yes"
+I-29.5.1,If Yes > How would you rate the quality and usability of Open Data portal?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-29.5.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-30,Are there national platforms that allow citizens to participate in policy decision-making?,"0= No, 1 = Yes"
+I-30.1,Citizen participation portal URL,URL
+I-30.2,Is it possible to submit petitions?,"0= No, 1= Yes (the same citizen participation portal for petitions as well), 2= Yes (separate portal for petitions)"
+I-30.2.1,If Yes (2 = Separate) > URL of the separate portal for submitting petitions,URL
+I-30.3,Can citizens / businesses participate in policy decision-making through this platform?,"0= No / Unknown, 1= Yes"
+I-30.4,Can citizens / businesses provide anonymous feedback?,"0= No / Unknown, 1= Yes"
+I-30.5,Universal accessibility (omnichannel access)?,"0= No / Unknown, 1= Yes"
+I-30.6,Are citizen participation platforms being actively used for policy decision-making?,"0= No / Unknown, 1= Yes"
+I-30.6.1,If Yes > How would you rate the adoption and impact of the platform?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-30.6.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-31,"Are there government platforms that allow citizens to provide feedback (e.g., complements, complaints, suggestions, info requests) on service delivery?","0= No, 1 = Yes"
+I-31.1,Citizen feedback / GRM portal URL,URL
+I-31.2,"Does the government make the service standards (e.g., response times and procedures) available to the public?","0= No / Unknown, 1= Yes"
+I-31.3,"Are these platforms universally accessible or provide support for users with disabilities (e.g., e-services, availability of voice commands)?","0= No / Unknown, 1= Yes"
+I-31.4,"Is there any advanced technology (e.g., chatbots or AI-enabled discussion forums) used to improve citizen engagement?","0= No / Unknown, 1= Yes"
+I-31.5,Universal accessibility (omnichannel access)?,"0= No / Unknown, 1= Yes"
+I-31.6,Are citizen feedback platforms on service delivery operational and used effectively?,"0= No / Unknown, 1= Yes"
+I-31.6.1,If Yes > How would you rate the functionality and impact of the platform?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-31.6.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-32,Does the government publish its citizen engagement statistics and performance regularly?,"0= No, 1 = Yes"
+I-32.1,Government response portal URL,URL
+I-32.2,Are there standards or indicators to measure the performance of service delivery (and compliance)?,"0= No / Unknown, 1= Yes"
+I-32.3,Does the government publish its citizen engagement performance/results?,"0= No / Unknown, 1= Yes"
+I-32.4,Any government initiative to improve the representation of vulnerable groups?,"0= No / Unknown, 1= Yes"
+I-32.5,Does the government publish citizen engagement statistics and performance data online?,"0= No / Unknown, 1= Yes"
+I-32.5.1,If Yes > How would you rate the frequency and comprehensiveness of publications?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-32.5.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-33,"Is there a government entity focused on GovTech (digital transformation, WoG, online services, etc.)?","0= No, 1= Planned / In progress, 2= Yes (Established)"
+I-33.1,Official name of the main GovTech institution,Text
+I-33.2,Main GovTech institution URL,URL
+I-33.3,Main GovTech institution was established / will be established in (year),YYYY
+I-33.4,Type of main GovTech organization,"1= Government, 2= Private, 3= Investor, 4= Academia"
+I-33.5,Institutional responsibility for GovTech,"1= Autonomous entity, 2= President's / PM's Office, 3= MoICT, 4= MoF / MoE, 5= MoI / MoHA, 6= MoPS / Pub Adm, 7= Other"
+I-33.6,GovTech roles & responsibilities [please select all that apply],"1= Policy / Strategy, 2= eGovernment / eServices, 3= Private Sector / PPP, 4= Digital skills, 5= KS&L, 6= Innovation, 7= OSS, 8= DT, 9= Other"
+I-33.7,Other relevant GovTech institution links,URL
+I-33.8,"Is there a Coordination Body (SC, Council) leading GovTech initiatives?","0= No, 1= Yes"
+I-33.8.1,If Yes > URL of the coordination body,URL
+I-33.9,Is there an entity to monitor & report Digital/GovTech spending for the whole government?,"0= No, 1= Yes"
+I-33.9.1,If Yes > Name and/or URL of the public entity,URL
+I-33.10,Is the GovTech institution actively coordinating digital transformation initiatives?,"0= No / Unknown, 1= Yes"
+I-33.10.1,If Yes > How would you rate the capacity and influence of the GovTech entity?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-33.10.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-34,Is there a dedicated government entity in charge of data governance or data management?,"0= No, 1= Planned / In progress, 2= Yes (Established)"
+I-34.1,Name of Data Governance (DG) institution,Text
+I-34.2,Data Governance institution URL,URL
+I-34.3,Data Governance institution was established / will be established in (year),YYYY
+I-34.4,Type of Data Governance institution,"0= Unknown, 1= Part of another institution, 2= Autonomous institution"
+I-34.5,Data Governance implementation arrangements,"0= Unknown, 1= Holistic DG approach, 2= Multilevel DG approach"
+I-34.6,Is there a Data Governance strategy / policy?,"0= No, 1= Planned / In progress, 2= Yes (Approved)"
+I-34.6.1,If Yes > Supporting document (report / URL),Enter URL (public link) or Attach relevant report
+I-34.7,Is the Data Governance institution actively managing and regulating public sector data?,"0= No / Unknown, 1= Yes"
+I-34.7.1,If Yes > How would you rate the scope and effectiveness of the Data Governance entity?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-34.7.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-35,Is there a GovTech / Digital Transformation strategy?,"0= No, 1= Planned / In draft, 2= Yes (old/to be updated), 3= Yes (new/current)"
+I-35.1,GovTech / digital transformation strategy URL (approved / drafted),URL
+I-35.2,GovTech strategy was approved / will be approved in (year),YYYY
+I-35.3,Is the GovTech/digital transformation strategy actively implemented across government agencies?,"0= No / Unknown, 1= Yes"
+I-35.3.1,If Yes > How would you rate the coverage and impact of the strategy?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-35.3.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-36,Is there a whole-of-government approach to public sector digital transformation?,"0= No, 1= Planned / In draft, 2= Yes (Institutionalized)"
+I-36.1,Whole of Government (WoG) > Relevant policy/strategy URL,URL
+I-36.2,Is there a Ministry / Dept leading the public sector digital transformation / cultural change / WoG approach?,"0= No / Unknown, 1= Yes"
+I-36.2.1,If Yes > URL of the relevant public entity,URL
+I-36.3,"Is there a cross government forum where strategic WoG topics (digital, data, technology, capacity) can be addressed by senior digital officials across government?","0= No / Unknown, 1= Yes"
+I-36.3.1,If Yes > URL of the relevant platform/forum / entity,URL
+I-36.4,Are public sector digital transformation efforts coordinated under a whole-of-government approach?,"0= No / Unknown, 1= Yes"
+I-36.4.1,If Yes > How would you rate the extent and effectiveness of the WoG approach?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-36.4.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-37,Are there RTI Laws to make data/info available to the public online or digitally?,"0= No, 1= Draft / Consultations in progress, 2= Yes (Effective)"
+I-37.1,Right to Information (RTI) Law URL,URL
+I-37.2,RTI Law was approved / will be approved in (year),YYYY
+I-37.3,Is there an entity monitoring implementation/compliance?,"0= No / Unknown, 1= Yes"
+I-37.4,Are RTI laws enabling public access to government information actively enforced?,"0= No / Unknown, 1= Yes"
+I-37.4.1,If Yes > How would you rate the scope and effectiveness of RTI implementation?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-37.4.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-38,Is there a Data Protection / Privacy law?,"0= No, 1= Draft / Consultations in progress, 2= Yes (Effective)"
+I-38.1,Official title of the Data Protection / Privacy Law,Text
+I-38.2,Data Protection / Privacy Law URL,URL
+I-38.3,Data Protection / Privacy Law was approved / will be approved in (year),YYYY
+I-38.4,Is there an entity monitoring implementation/compliance?,"0= No / Unknown, 1= Yes"
+I-38.5,Is the data protection/privacy law actively enforced to ensure compliance across public and private sectors?,"0= No / Unknown, 1= Yes"
+I-38.5.1,If Yes > How would you rate the scope and enforcement of the data protection/privacy law?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-38.5.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-39,Is there a Data Protection Authority?,"0= No, 1= Not established yet (visible in law), 2= Yes"
+I-39.1,Name of the Data Protection Authority,Text
+I-39.2,Data Protection Authority URL,URL
+I-39.3,Data Protection Authority was established / will be established in (year),YYYY
+I-39.4,Is the data protection authority operational and effectively overseeing data governance?,"0= No / Unknown, 1= Yes"
+I-39.4.1,If Yes > How would you rate the capacity and impact of the Data Protection authority?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-39.4.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-40,Is there a government strategy or policy in place to promote the integration of Green Technology within GovTech initiatives?,"0= No, 1= Planned/In draft, 2= Yes (Institutionalized)"
+I-40.1,"Are government entities actively implementing Green Technology practices, such as using renewable energy for IT systems or reducing the carbon footprint of digital services?","0= No / Unknown, 1= Yes"
+I-40.1.1,If Yes > How would you rate the extent of Green Technology adoption by government entities?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-40.1.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-41,Are there ethical guidelines in place for the adoption of Artificial Intelligence?,"0= No, 1= Planned/In draft, 2= Yes (Institutionalized)"
+I-41.1,Does the government ensure transparency and accountability in the use of AI?,"0= No / Unknown, 1= Yes"
+I-41.1.1,If Yes > How would you rate the extent of adoption of AI guidelines by government entities?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-41.1.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-42,Is there a digital signature regulation and PKI to support service delivery?,"0= No, 1 = Regulation approved; no Infrastructure yet (PKI, CA), 2= Regulation and Infrastructure in place. Not used yet/in progress, 3= Operational. Used in practice for e-Services"
+I-42.1,Digital Signature URL,URL
+I-42.2,Digital Signature was launched / will be launched in (year),YYYY
+I-42.3,Use of Digital Signature in public sector?,"0= Unknown, 1= Back-office transactions, 2= Front-office service delivery, 3= Both back- and front-office transactions"
+I-42.4,Is Digital Signature linked with Digital ID/Mobile devices?,"0= No / Unknown, 1= Yes"
+I-42.5,Which entities provide Digital Signature services?,"0= Unknown, 1= Commercial providers only, 2= Designated government entities, 3= Both government and commercial entities"
+I-42.6,Are digital signature and PKI widely adopted for secure online service delivery?,"0= No / Unknown, 1= Yes"
+I-42.6.1,If Yes > How would you rate the scope and adoption of digital signature?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-42.6.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-43,ITU Global Cybersecurity Index (GCI),0 to 100 (external indicator extracted from the ITU GCI)
+I-44,UN Human Capital Index (HCI),0 to 1 (external indicator extracted from the UN e-Gov Survey)
+I-45,Is there a government strategy / program to improve digital skills in the public sector?,"0= No, 1= Yes (Only strategy or program), 2= Yes (Both strategy and program)"
+I-45.1,Title of Digital Skills (DS) strategy,Text
+I-45.2,Digital Skills strategy URL,URL
+I-45.3,Digital Skills strategy was approved / will be approved in (year),YYYY
+I-45.4,Focus areas of the DS strategy,"0= Unknown, 1= Basic Digital Skills, 2= Basic DS + Data Literacy, 3= Advanced DS + DL"
+I-45.5,Is there a DS program?,"0= No / Unknown, 1= Yes"
+I-45.5.1,If Yes > Type of primary DS program(s),"0= Unknown, 1= Academic program, 2= Public sector program, 3= CSO/Private program"
+I-45.5.2,If Yes > DS program URL,URL
+I-45.5.3,If Yes > DS program mandatory for new public employees?,"0= Unknown, 1= Not mandatory, 2= Mandatory"
+I-45.6,Are there digital skills programs offered by governments for citizens/schools?,"0= No / Unknown, 1= Yes (fee-based programs), 2= Yes (freely available programs)"
+I-45.7,Are government programs actively enhancing digital skills among public sector employees?,"0= No / Unknown, 1= Yes"
+I-45.7.1,If Yes > How would you rate the implementation and coverage of the strategy/program?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-45.7.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-46,Is there a strategy and/or program to improve public sector innovation?,"0= No, 1= Yes (Only strategy or program), 2= Yes (Both strategy and program)"
+I-46.1,Title of Public Sector Innovation strategy,Text
+I-46.2,PSI strategy URL,URL
+I-46.3,PSI strategy was approved / will be approved in (year),YYYY
+I-46.4,Is there a PSI program?,"0= No / Unknown, 1= Yes"
+I-46.4.1,If Yes > Type of primary PSI program(s),"0= Unknown, 1= Academic program, 2= Public sector program, 3= CSO/Private program"
+I-46.4.2,If Yes > PSI program URL,URL
+I-46.4.3,If Yes > PSI program mandatory for new public employees?,"0= Unknown, 1= Not mandatory, 2= Mandatory"
+I-46.5,Are government-led PSI strategies/programs being implemented?,"0= No / Unknown, 1= Yes"
+I-46.5.1,If Yes > How would you rate the implementation and impact of these programs?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-46.5.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-47,Is there a government entity focused on public sector innovation?,"0= No, 1= Planned / In progress, 2= Yes (Established)"
+I-47.1,Name of the PSI institution,Text
+I-47.2,PSI institution URL,URL
+I-47.3,PSI institution was established / will be established in (year),YYYY
+I-47.4,Focus areas of PSI institution (Innovation Lab),"0= Unknown, 1= Digital Skills, 2= PS Innovation, 3= Digital Skills + PS Innovation, 4= Other"
+I-47.5,Is there any collaboration on PSI with the private sector?,"0= No / Unknown, 1= Yes"
+I-47.5.1,If Yes > Is there any financial support/incentive for private GovTech entities,"0= No / Unknown, 1= Yes"
+I-47.6,Is the PSI institution operational and delivering results?,"0= No / Unknown, 1= Yes"
+I-47.6.1,If Yes > How would you rate the capacity and impact of the PSI institution?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-47.6.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-48,Is there a government policy to support GovTech startups and private sector investments?,"0= No, 1= Yes"
+I-48.1,National policy/strategy to support GovTech startups/investments (SMEs),Text
+I-48.2,National policy/strategy URL,URL
+I-48.3,National policy/strategy was approved / will be approved in (year),YYYY
+I-48.4,Does the Government provide financing to startups/SMEs for innovation?,"0= No / Unknown, 1= Yes"
+I-48.5,Capacity of Government to deliver online services via PPPs,"0= No PPP for online services 1= Yes, PPP arrangements exist for online service delivery"
+I-48.6,"Is there a procurement policy aimed at prioritizing bids from startups/SMEs? (e.g., having a quota for SMEs)","0= No / Unknown, 1= Yes"
+I-48.6.1,If Yes > Supporting document (report / URL),Enter URL (public link) or Attach relevant report
+I-48.7,Is the government policy to support GovTech startups being actively implemented?,"0= No / Unknown, 1= Yes"
+I-48.7.1,If Yes > How would you rate the scope and impact of the policy?,"1= Limited, 2= Moderate, 3= Significant, 4= Extensive"
+I-48.7.2,If Yes > Relevant document / web page (URL),Enter URL (public link) or Attach relevant document
+I-29,Key indicator,
+I-29.1,Sub-indicator in use since 2020,
+I-29.2,Sub-indicator included in 2022,
+I-29.5,Revised or New sub-indicator included in 2025,

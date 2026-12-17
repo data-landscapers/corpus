@@ -15,8 +15,8 @@ over a block nobody reads is a linter nobody will notice has stopped looking.
   caller that did not know to strip it. It showed on exactly one page of 125. `as_date` does it
   inside `structured_data` now, where a caller cannot forget.
 
-So the cases below are mostly failures: three real shipped pages — a document, a catalogue cut
-and a finance edition — mutated one fault at a time. Each mutation goes inside the block or outside it and never
+So the cases below are mostly failures: four real shipped pages — a document, the catalogue,
+a finance cut and a dataset edition — mutated one fault at a time. Each mutation goes inside the block or outside it and never
 blindly, because most of these faults *are* a disagreement between the two, and a replacement
 hitting both would leave them agreeing and the page reading clean.
 
@@ -39,8 +39,9 @@ _spec.loader.exec_module(lint)
 
 SITE = SCRIPTS.parent / "site"
 DOC_PAGE = SITE / "reports" / "ZAF" / "ZAF-status.html"
-SET_PAGE = SITE / "countries" / "ZAF" / "index.html"          # a catalogue cut — not an edition
-FIN_PAGE = SITE / "countries" / "ZAF" / "finance.html"        # a finance table — an edition
+SET_PAGE = SITE / "catalogue" / "index.html"                    # the whole catalogue — not an edition
+FIN_PAGE = SITE / "countries" / "ZAF" / "finance.html"        # a finance cut — a slice of /finance/
+EDN_PAGE = SITE / "datasets" / "data-centres" / "index.html"     # a dataset — a dated edition
 
 failures: list[str] = []
 
@@ -87,17 +88,18 @@ class Page:
         return lint.check(self.path.name, html) != []
 
 
-for p in (DOC_PAGE, SET_PAGE, FIN_PAGE):
+for p in (DOC_PAGE, SET_PAGE, FIN_PAGE, EDN_PAGE):
     if not p.exists():
         print(f"{p.relative_to(SCRIPTS.parent)} is not there — build the site first")
         sys.exit(1)
 
-doc, dset, fin = Page(DOC_PAGE), Page(SET_PAGE), Page(FIN_PAGE)
+doc, dset, fin, edn = Page(DOC_PAGE), Page(SET_PAGE), Page(FIN_PAGE), Page(EDN_PAGE)
 
 print("the shipped pages pass")
 check("the document page is clean", lint.check(doc.path.name, doc.html) == [])
-check("the catalogue-cut page is clean", lint.check(dset.path.name, dset.html) == [])
-check("the finance-edition page is clean", lint.check(fin.path.name, fin.html) == [])
+check("the catalogue page is clean", lint.check(dset.path.name, dset.html) == [])
+check("the finance-cut page is clean", lint.check(fin.path.name, fin.html) == [])
+check("the dataset-edition page is clean", lint.check(edn.path.name, edn.html) == [])
 
 print()
 print("a block that is not there, or not JSON")
@@ -161,25 +163,25 @@ check("a column with no definition is a finding",
       dset.caught(dset.in_block('"description": "The date the document was published"',
                                 '"description": ""')))
 check("keywords that do not name the corpus subjects is a finding",
-      dset.caught(dset.in_block('"Data governance",\n    "South Africa"',
-                                '"Something else",\n    "South Africa"')))
+      dset.caught(dset.in_block('"Data governance",\n    "Africa"',
+                                '"Something else",\n    "Africa"')))
 check("spatialCoverage with no place is a finding",
       dset.caught(dset.with_data(spatialCoverage={"@type": "Place", "name": ""})))
 check("spatialCoverage typed Country is a finding — Google reports it as an invalid type",
-      dset.caught(dset.with_data(spatialCoverage={"@type": "Country", "name": "South Africa"})))
+      dset.caught(dset.with_data(spatialCoverage={"@type": "Country", "name": "Africa"})))
 check("isPartOf naming no whole dataset this site publishes is a finding",
-      dset.caught(dset.with_data(isPartOf="https://example.com/other#dataset")))
+      fin.caught(fin.with_data(isPartOf="https://example.com/other#dataset")))
 check("isPartOf as a nested Dataset is a finding — Google fails it for missing name etc.",
-      dset.caught(dset.with_data(isPartOf={"@type": "Dataset",
-                                           "@id": dset.data["isPartOf"]})))
+      fin.caught(fin.with_data(isPartOf={"@type": "Dataset",
+                                         "@id": fin.data["isPartOf"]})))
 
 print()
 print("downloads — the two checks that shipped wrong")
 check("an undated CSV the page does not offer is a finding (the vacuous check)",
-      dset.caught(dset.in_block(CSV, CSV.replace("-catalogue.csv", "-nope.csv"))))
+      dset.caught(dset.in_block(CSV, CSV.replace("raw-catalogue.csv", "raw-nope.csv"))))
 check("an undated CSV missing from the built tree is a finding — nothing prunes those",
-      dset.caught(dset.in_page('href="ZAF-catalogue.csv"', 'href="ZAF-gone.csv"')
-                  .replace(CSV, CSV.replace("ZAF-catalogue.csv", "ZAF-gone.csv"))))
+      dset.caught(dset.in_page('href="raw-catalogue.csv"', 'href="raw-gone.csv"')
+                  .replace(CSV, CSV.replace("raw-catalogue.csv", "raw-gone.csv"))))
 check("a contentSize that is not the file's real size is a finding",
       dset.caught(dset.in_block(f'"contentSize": "{SIZE}"', '"contentSize": "1.0 MB"')))
 check("a relative link on the page still counts as offering the file (the over-correction)",
@@ -191,19 +193,19 @@ check("a PDF the document page does not offer is a finding",
 print()
 print("a dataset that is a dated edition")
 check("a version that is not an edition is a finding",
-      fin.caught(fin.with_data(version="the latest one")))
+      edn.caught(edn.with_data(version="the latest one")))
 check("an edition's dateModified and datePublished disagreeing is a finding",
-      fin.caught(fin.with_data(datePublished="2020-01-01")))
+      edn.caught(edn.with_data(datePublished="2020-01-01")))
 check("a version that is not the edition the page says it is offering is a finding",
-      fin.caught(fin.with_data(version="2019-01-01", dateModified="2019-01-01",
+      edn.caught(edn.with_data(version="2019-01-01", dateModified="2019-01-01",
                                datePublished="2019-01-01")))
 check("a download that is not the artefact the page records is a finding",
-      fin.caught(fin.with_data(distribution=[
-          dict(fin.data["distribution"][0],
-               contentUrl=fin.data["distribution"][0]["contentUrl"].replace(
-                   "-nonstate-", "-somethingelse-"))])))
+      edn.caught(edn.with_data(distribution=[
+          dict(edn.data["distribution"][0],
+               contentUrl=edn.data["distribution"][0]["contentUrl"].replace(
+                   "data-centres-", "somethingelse-"))])))
 check("a dated edition absent from the tree is NOT a finding — it is pruned to R2",
-      not fin.caught(fin.html))
+      not edn.caught(edn.html))
 check("year-precision temporalCoverage is accepted",
       not fin.caught(fin.with_data(temporalCoverage="2015/2042")))
 check("a year-precision span running backwards is a finding",
@@ -226,7 +228,7 @@ for _p in sorted(SITE.rglob("*.html")):
     if lint.BLOCK.search(_html):
         _carries.append(_rel)
         _findings += lint.check(_rel, _html)
-    elif lint.DOCUMENT_PAGE.match(_rel):
+    elif lint.DOCUMENT_PAGE.match(_rel) and 'http-equiv="refresh"' not in _html:   # a moved page's stub
         _findings.append(f"{_rel}: no block")
 check("every page with a block agrees with itself", _findings == [])
 check("and it looked at all of them (none skipped)", len(_carries) > 300)

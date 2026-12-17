@@ -99,10 +99,16 @@ def link_cell(url: str) -> str:
             f'title="{esc(url)}">{esc(label)}</a>')
 
 
+SITE_HOST = "corpus.data-landscapers.io"
+
+
 def icon_cell(url: str, icon: list[str]) -> str:
-    """`iconCell`: a link shown as one mark (`data-link-icons`). An off-site one gets its
-    new tab from `external_links()`, which every builder runs on the baked page."""
-    return f'<a href="{esc(url)}" title="{esc(icon[1])}" aria-label="{esc(icon[1])}">{esc(icon[0])}</a>'
+    """`iconCell`: a link shown as one mark (`data-link-icons`). An off-site one states its own new
+    tab, attribute for attribute as the script writes it, and `external_links()` leaves it alone."""
+    m = re.match(r"https?://([^/]*)", url, re.I)
+    away = m is not None and m.group(1).lower() != SITE_HOST
+    return (f'<a href="{esc(url)}"' + (' target="_blank" rel="noopener noreferrer"' if away else "")
+            + f' title="{esc(icon[1])}" aria-label="{esc(icon[1])}">{esc(icon[0])}</a>')
 
 
 def row_mark(v: str) -> str:

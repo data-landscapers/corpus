@@ -57,6 +57,7 @@ function check(label, cond, detail = '') {
 
 async function load(pageRel) {
   const dom = new JSDOM(fs.readFileSync(path.join(CORPUS, pageRel), 'utf8'), {
+    url: `${LIVE}/${pageRel.replace(/^site\//, '')}`,   // the site's own links open in place
     runScripts: 'outside-only', pretendToBeVisual: true, virtualConsole: new VirtualConsole(),
   });
   dom.window.fetch = async (url) => {
