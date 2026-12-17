@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: DJI
 ledger_rows: 30
 not_held: 10
-record: f3c748259f78
+record: f25df7ead96a
 ---
 
 # News, Nov – Dec 2026
@@ -67,6 +67,22 @@ Djibouti's state news agency reported that betting on 1xBit persists despite the
 **[Djibouti veut doter l'Afrique d'un réseau permanent des journaux officiels](https://www.adi.dj/article/139127)** — Agence djiboutienne d'information (ADI), 21 November 2026
 
 Djibouti will host the second African Forum of Official Gazettes on 16 and 17 December 2026, the national news agency reported on 21 November. Organisers plan a cooperation charter, a Djibouti Declaration and a permanent secretariat. The forum is to discuss common publication standards and interoperability between national gazette platforms.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[2e édition du Forum africain des journaux officiels : Djibouti au cœur d’une révolution numérique du droit africain](https://www.lanation.dj/2e-edition-du-forum-africain-des-journaux-officiels-djibouti-au-coeur-dune-revolution-numerique-du-droit-africain/)** — La Nation, 16 December 2026
+
+Nine panels; draft charter, permanent secretariat, 2027-2029 plan for interoperable gazette platforms.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Journaux officiels : Djibouti appelle l’Afrique à reprendre la main sur sa mémoire juridique face à l’IA](https://www.adi.dj/article/139213)** — Agence Djiboutienne d’Information (ADI), 16 December 2026
+
+PM urges Africa to build its own data against AI; charter, secretariat and 2027-2029 roadmap on the table.
 
 </div>
 
