@@ -21,3 +21,14 @@
 {"n": 83, "slug": "2026-11-30-xaf-13-african-nations-secure-seats-at-global-tech-table-as-itu-sets-new-ai-rules", "facts": [], "systems": [], "note": "No internet usage figure stated."}
 {"n": 85, "slug": "2024-03-15-tun-ooredoo-giz-gsma-digital-literacy-campaign", "facts": [], "systems": [], "note": "No internet use figure given."}
 {"n": 86, "slug": "2026-12-02-xaf-biometricupdate-experts-shared-standards-africa-dpi", "facts": [], "systems": [], "note": "The document gives an internet use figure for Africa only, not for this country."}
+{"n": 94, "slug": "2026-12-14-tun-int-mobile-internet-penetration-93-percent", "facts": [{"sub_indicator": "use", "aspect": "users", "value": "survey:85.9", "fact": "A national survey of 5,000 people in April and May 2026, cited by the telecom authority's head of databases, found 85.9 per cent of Tunisians use the internet.", "as_of": "2026-05", "date_precision": "month", "system": "national internet use survey 2026", "class": "use"}], "systems": [], "note": ""}
+{"n": 95, "slug": "2026-12-07-tun-int-kpi-post-5g-fwa-october-2026", "facts": [], "systems": [], "note": "Regulator count of fixed-wireless subscriptions; subscriptions are not a share of people using the internet."}
+{"n": 96, "slug": "2026-11-19-tun-alchourouk-76m-dinars-white-zones-copper-phase-out-2027", "facts": [], "systems": [], "note": "Gives network coverage above 90 per cent, which is coverage and not internet use."}
+{"n": 97, "slug": "2026-09-03-tunisie-ati-a-propos-tunixp", "facts": [], "systems": [], "note": "Institutional page on the exchange point; gives no share of the population using the internet."}
+{"n": 98, "slug": "2026-06-26-techafricanews-orange-medusa-cable-operational", "facts": [], "systems": [], "note": "Cable story; gives no share of the population using the internet."}
+{"n": 99, "slug": "2026-06-05-connectingafrica-viatunisia-subsea-live", "facts": [], "systems": [], "note": "Cable story; gives no share of the population using the internet."}
+{"n": 100, "slug": "2025-11-01-medusa-lands-in-bizerte", "facts": [], "systems": [], "note": "Cable landing story; gives no share of the population using the internet."}
+{"n": 101, "slug": "2025-02-17-developingtelecoms-three-operators-launch-5g", "facts": [], "systems": [], "note": "5G launch story; gives coverage and fibre figures, no share of the population using the internet."}
+{"n": 102, "slug": "2025-02-10-tunisie-telecom-joins-medusa-fibre-pair", "facts": [], "systems": [], "note": "Cable agreement; gives no share of the population using the internet."}
+{"n": 103, "slug": "2024-12-03-ec-cef-digital-viatunisia-project-record", "facts": [], "systems": [], "note": "Submarine cable project record; gives no share of the population using the internet."}
+{"n": 104, "slug": "2024-07-24-ebrd-tun-2024-tunisie-telecom-project-hannibal-bw01", "facts": [], "systems": [], "note": "Loan record; gives no share of the population using the internet."}

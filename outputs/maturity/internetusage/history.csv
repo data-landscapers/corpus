@@ -6,3 +6,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-10,TUN,infra.connect--internet-usage,fact,3,3,TUN-009,"Nessma, Nov 2026: official puts internet use at 77.7% of people 10+ (survey and year not named), replacing the ITU 2024 estimate of 70%; stays 3"
 2026-11-21,DJI,infra.connect--internet-usage,fact,3,3,DJI-006,"Minister put internet use at nearly 70 per cent of the population (November 2026), replacing the ITU 65.3 for 2024; still below 80, so 3"
 2026-12-09,SSD,infra.connect--internet-usage,fact,unplaced,1,SSD-002,"A national report published in March 2026 estimated that 13.2 per cent of the population used the internet, the first figure found for 2024 or later."
+2026-12-17,TUN,infra.connect--internet-usage,fact,3,4,TUN-010,"A May 2026 national survey found 85.9 per cent of Tunisians use the internet, replacing the earlier 77.7 per cent for people aged 10 and over: stage 3 to 4."

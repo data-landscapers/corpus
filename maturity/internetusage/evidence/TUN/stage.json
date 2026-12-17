@@ -3,14 +3,14 @@
   "cells": [
     {
       "sub_indicator": "use",
-      "stage": "3",
-      "users": "survey:77.7",
+      "stage": "4",
+      "users": "survey:85.9",
       "cap": "",
       "flags": "",
-      "stage_sources": "TUN-009",
-      "gaps": "The latest figure, 77.7 per cent of people aged 10 and over, stated in November 2026 with no survey or year named, is below 80 per cent.",
-      "note": "An official's figure of 77.7 per cent of people aged 10 and over, stated at a national forum in November 2026, replaces the ITU's 2024 estimate of 70 per cent. It is past half and below 80 per cent.",
-      "as_at": "2026-11-10"
+      "stage_sources": "TUN-010",
+      "gaps": "The 85.9 per cent is a national survey cited by an official, not published in full; it is below 95 per cent.",
+      "note": "A national survey of 5,000 people in April and May 2026, cited by the telecom authority, found 85.9 per cent of Tunisians use the internet. That replaces the earlier 77.7 per cent, which covered people aged 10 and over, and it is past four in five but below 95 per cent.",
+      "as_at": "2026-12-17"
     }
   ]
 }

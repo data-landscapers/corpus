@@ -21,8 +21,8 @@ The African Union's second ten-year plan for Agenda 2063 asks that 80 per cent o
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 3 |
-| 3 Established | 17 |
+| 4 Operating | 4 |
+| 3 Established | 16 |
 | 2 Nascent | 20 |
 | 1 Absent | 12 |
 | Unplaced | 2 |
@@ -47,6 +47,12 @@ In 2024, 91.2 per cent of the population used the internet, by a national survey
 In 2024, 87.8 per cent of the population used the internet, by an international estimate.
 
 - 87.8 per cent of the population of Seychelles used the internet in 2024, an estimate by the International Telecommunication Union ([source, 2024](https://unstats.un.org/sdgs/dataportal)).
+
+### Tunisia: 4 Operating
+
+A May 2026 national survey found 85.9 per cent of Tunisians use the internet.
+
+- A national survey of 5,000 people in April and May 2026, cited by the telecom authority's head of databases, found 85.9 per cent of Tunisians use the internet ([source, 2026-05](https://www.radionationale.tn/article/6b1fa13cda2f5e5f98425eb1/%D9%85%D8%AF%D9%8A%D8%B1-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A8%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-93--%D9%86%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D9%86%D9%81%D8%A7%D8%B0-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%86%D8%AA%D8%B1%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D9%84%D8%A9-%D9%88526-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A9)).
 
 ### Algeria: 3 Established
 
@@ -143,12 +149,6 @@ In 2024, 60.1 per cent of the population used the internet, by an international 
 In 2024, 78.4 per cent of the population used the internet, by an international estimate.
 
 - 78.4 per cent of the population of South Africa used the internet in 2024, an estimate by the International Telecommunication Union ([source, 2024](https://unstats.un.org/sdgs/dataportal)).
-
-### Tunisia: 3 Established
-
-In 2026 an official put internet use at 77.7 per cent of people aged 10 and over; the survey behind it is not known.
-
-- The Inspector General of Youth and Childhood said at a national forum on digital harassment that 77.7 percent of internet users are aged 10 and over, as stated in the article; survey and year not named, and the base is people aged 10 and over ([source, 2026-11-05](https://www.nessma.tv/fr/nationale/actu/ministere-de-la-famille-777-dutilisateurs-dinternet-des-10-ans/597664)).
 
 ### Benin: 2 Nascent
 

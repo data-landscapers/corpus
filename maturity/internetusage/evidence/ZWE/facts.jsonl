@@ -30,3 +30,7 @@
 {"n": 135, "slug": "2026-12-15-zwe-mavetera-cybersecurity-national-security", "facts": [], "systems": [{"system": "Internet penetration figure", "country_label": "internet penetration about 86%, Q2 2026 (minister)", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "The minister's figure is a penetration rate, not a share of people who use the internet."}
 {"n": 136, "slug": "2026-12-13-xsa-maseru-declaration-child-online-protection", "facts": [], "systems": [], "note": "No share of people using the internet is given."}
 {"n": 137, "slug": "2026-12-12-zwe-regulating-ai-zimbabwe-record-of-law", "facts": [], "systems": [], "note": "Only a POTRAZ mobile internet penetration figure, a subscription count."}
+{"n": 139, "slug": "2026-12-15-cybersecurity-now-national-security-priority", "facts": [], "systems": [], "note": "The 86% penetration and 13.7 million subscriptions are subscription counts, not a share of people."}
+{"n": 140, "slug": "2026-12-14-bridging-the-digital-divide-young-people-and-policymakers-explore-the-future-of", "facts": [], "systems": [], "note": "No usage figure."}
+{"n": 141, "slug": "2026-12-14-can-zimbabwe-build-a-digital-economy-everyone-can-use", "facts": [], "systems": [], "note": "DataReportal's 38.4% and a POTRAZ penetration rate are not usable figures under the study."}
+{"n": 142, "slug": "2026-12-15-xaf-accountability-lab-eight-lessons", "facts": [], "systems": [], "note": "Nothing stated."}
