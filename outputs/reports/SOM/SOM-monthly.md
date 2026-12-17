@@ -1,11 +1,11 @@
 ---
 title: Somalia — News, Nov – Dec 2026
-compiled: 2026-12-13
-period: 2026-11-01 to 2026-12-13
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: SOM
-ledger_rows: 25
+ledger_rows: 30
 not_held: 1
-record: 661870cbccfc
+record: 40e81416a89d
 ---
 
 # News, Nov – Dec 2026
@@ -51,6 +51,20 @@ record: 661870cbccfc
 **[Somaliland oo Diyaarinaysa Istaraatiijiyadda Hal-abuurka Dijitaalka ah ee 2027–2031](https://hadhwanaagnews.ca/mobile/articles/55382/Somaliland-oo-Diyaarinaysa-Istaraatiijiyadda-Hal-abuurka-Dijitaalka-ah-ee-20272031)** — Hadhwanaag Media Network, 11 December 2026
 
 Somaliland's ICT ministry has opened consultation on a draft digital innovation strategy for 2027 to 2031. The consultancy KCG presented it, with support under a World Bank-financed regional project. The draft has not been approved.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Payment Systems Strategic Plan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Building Somalia’s Interconnected Payment Future](https://cbpn.currencyresearch.com/blog/2026/12/16/building-somalias-interconnected-payment-future)** — Central Bank Payments News, 16 December 2026
+
+Governor's account: mobile money not yet on the instant switch; US$13.37bn mobile money value in 2025.
 
 </div>
 
@@ -141,6 +155,34 @@ The EU committed €20 million in Addis Ababa on 25 November 2026 to a four-year
 **[IGAD Strengthens Regional Digital Integration Through the Horn of Africa Digital Market Integration Project](https://igad.int/igad-strengthens-regional-digital-integration-through-the-horn-of-africa-digital-market-integration-project/)** — IGAD, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 IGAD's steering committee for the Horn of Africa digital market project met in Mogadishu on 3 and 4 December 2026. It reviewed progress, an African Development Bank mid-term review and the 2027 work plan. The project covers Djibouti, Ethiopia, Somalia and South Sudan.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Connection to the East African Payment System</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Building Somalia’s Interconnected Payment Future](https://cbpn.currencyresearch.com/blog/2026/12/16/building-somalias-interconnected-payment-future)** — Central Bank Payments News, 16 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Participation in Buna, the Arab regional payment system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Building Somalia’s Interconnected Payment Future](https://cbpn.currencyresearch.com/blog/2026/12/16/building-somalias-interconnected-payment-future)** — Central Bank Payments News, 16 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -315,6 +357,34 @@ Somalia's House of the People approved the federal government's 2025 audited acc
 **[Somali Banks Handle $2.4bn as Mobile Money Hits $13bn, Conference Hears](https://www.dawan.africa/news/somali-banks-handle-dollar24bn-as-mobile-money-hits-dollar13bn-conference-hears)** — Dawan Africa, 2 December 2026
 
 The fourth Somali Banking Association conference met in Mogadishu on 2 December 2026. Figures presented there showed that 14 banks handled $2.4 billion between January and June 2026. Mobile money services processed $13 billion over the year. Of that, $6.8 billion was remittances from abroad.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Somaliland electronic GST collection linked to digital payments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Opinion: Digital Receipts, Real Revenue: How E-Invoicing Is Transforming Indirect Tax Compliance in the Horn of Africa](https://www.horndiplomat.com/opinion-digital-receipts-real-revenue-how-e-invoicing-is-transforming-indirect-tax-compliance-in-the-horn-of-africa/)** — Horn Diplomat, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Opinion: e-invoicing tied to mobile money could widen the tax base in Somaliland, Kenya and Ethiopia.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government Payments Gateway</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Building Somalia’s Interconnected Payment Future](https://cbpn.currencyresearch.com/blog/2026/12/16/building-somalias-interconnected-payment-future)** — Central Bank Payments News, 16 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
