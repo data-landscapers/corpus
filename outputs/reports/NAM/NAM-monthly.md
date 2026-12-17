@@ -1,11 +1,11 @@
 ---
 title: Namibia — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: NAM
-ledger_rows: 50
+ledger_rows: 56
 not_held: 8
-record: 5bda66b3b698
+record: 59899d71be2a
 ---
 
 # News, Nov – Dec 2026
@@ -356,6 +356,62 @@ Oryx Fibre Infrastructure launched a wholesale, open-access fibre route in Namib
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Operator shares of internet traffic</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[A year in milliseconds: 2026 Radar Year in Review](https://blog.cloudflare.com/radar-2026-year-in-review/)** — Cloudflare Blog, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Starlink at 46% of Central African Republic traffic, 43% in Eritrea; Namibia's three operators level.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Quarterly connectivity usage</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Quarterly Statistics Bulletin, July 2026 - September 2026](https://www.cran.na/wp-content/uploads/2026/12/QUARTERLY-STATISTICS-BULLETIN-Q3-FESTIVE-EDITION-2026.pdf)** — Communications Regulatory Authority of Namibia, 16 December 2026
+
+CRAN's Q3 2026 figures on mobile data use, subscriptions, revenue, investment, cyber threats and post.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator coverage and subscriber statistics</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Quarterly Statistics Bulletin, July 2026 - September 2026](https://www.cran.na/wp-content/uploads/2026/12/QUARTERLY-STATISTICS-BULLETIN-Q3-FESTIVE-EDITION-2026.pdf)** — Communications Regulatory Authority of Namibia, 16 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Satellite and VSAT subscriptions</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Quarterly Statistics Bulletin, July 2026 - September 2026](https://www.cran.na/wp-content/uploads/2026/12/QUARTERLY-STATISTICS-BULLETIN-Q3-FESTIVE-EDITION-2026.pdf)** — Communications Regulatory Authority of Namibia, 16 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -634,6 +690,20 @@ Namibia's Roads Authority has limited cash payments to N$5,000 at 11 vehicle and
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bank Windhoek indirect participation in China's cross-border yuan payment system (CIPS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zero Tariffs Put China Within Reach of Namibian Business](https://www.bankwindhoek.com.na/Pages/Newsroom/News/Articles/zero-tariffs-put-china-within-reach-of-namibian-business.aspx)** — Bank Windhoek, 15 December 2026
+
+Bank joins CIPS indirectly via Bank of China; no cross-border fees on yuan payments with mainland until January 2028.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -689,6 +759,20 @@ Namibia's tourism minister asked the new Gambling Board on 1 December 2026 to pr
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online job application system for public-service vacancies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ngurare calls for online government job applications](https://futuremedianews.com.na/2026/12/15/ngurare-calls-for-online-government-job-applications/)** — Future Media News, 15 December 2026
+
+Prime Minister asks executive directors for online public-sector job applications, developed by young ICT graduates.
 
 </div>
 
