@@ -22,8 +22,8 @@ The AfCFTA Digital Trade Protocol asks states to accept electronic payment and e
 |---|---|
 | 5 Mature | 12 |
 | 4 Operating | 7 |
-| 3 Established | 31 |
-| 2 Nascent | 3 |
+| 3 Established | 32 |
+| 2 Nascent | 2 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
 | No evidence | 1 |
@@ -198,6 +198,13 @@ Two provinces put provincial tax payment online in 2026; whether the main taxes 
 
 - Kinshasa's provincial revenue directorate (DGRK) launched irms-dgrk.com on 5 March 2026 to let taxpayers file and pay provincial taxes online by several payment means ([source, 2026-03-05](https://deskeco.com/2026/03/06/kinshasa-la-dgrk-lance-la-plateforme-irms-dgrkcom-pour-la-declaration-et-le-paiement-des-impots-en)).
 - Tshopo provincial government officially launched Veri-Gov on 21 August 2026 in Kisangani, a platform for paying provincial taxes and revenues electronically by mobile phone, per Opinion Info ([source, 2026-08-21](https://www.opinion-info.cd/politique/2026/08/21/tshopo-le-gouvernement-lance-veri-gov-une-plateforme-pour-payer-les-impots-et)).
+
+### Djibouti: 3 Established
+
+Since November 2026 the road-use fee on the Djibouti-Ethiopia corridor is paid by mobile money; taxes are not yet shown online.
+
+- Djibouti Ports Corridor Road says the road-use fee on the Djibouti-Ethiopia corridor has been paid by Mobile Money since 13 November 2026, with cash payments ended at collection points ([source, 2026-11-13](https://africa24tv.com/djibouti-paiement-mobile-des-redevances-routieres-pour-numeriser-le-corridor-commercial-ethiopien/)).
+- The World Bank committed US$20m in 2025 to the Djibouti Economic and Financial Governance Project, which includes tax administration system modernization and sets a PDO target of 70% tax e-filing adoption by December 2029 (ITAS indicator at 0% as of the January 2026 review) ([source, 2025](https://projects.worldbank.org/en/projects-operations/project-detail/P180696)).
 
 ### Eswatini: 3 Established
 
@@ -379,12 +386,6 @@ Electronic payment of taxes or fees was under way in 2026; none in service is on
 
 - The Directorate General of Taxes launched a three-day workshop on 15 April 2026, funded by AFD's PAGFSI project, to validate the legal framework for fiscal teleprocedures and prepare the progressive rollout of tax e-filing (télédéclaration) and e-payment (télépaiement) under the 2026 finance law ([source, 2026-04-15](https://finances.gouv.km/actualite_post/atelier-dgi-au-retaj-sur-la-validation-du-cadre-juridique-des-teleprocedures-fiscales-2026/)).
 - The Directorate General of Taxes launched a three-day workshop on 15 April 2026, supported by AFD's PAGFSI project, to validate the legal framework for fiscal teleprocedures and prepare the progressive rollout of tax e-filing (télédéclaration) and e-payment (télépaiement) under the 2026 finance law ([source, 2026-04-15](https://web.archive.org/web/20260520073604/http://dgi.gouv.km/fr/actualite.php?article_id=93)).
-
-### Djibouti: 2 Nascent
-
-Electronic payment of taxes or fees was under way in 2025; none in service is on record.
-
-- The World Bank committed US$20m in 2025 to the Djibouti Economic and Financial Governance Project, which includes tax administration system modernization and sets a PDO target of 70% tax e-filing adoption by December 2029 (ITAS indicator at 0% as of the January 2026 review) ([source, 2025](https://projects.worldbank.org/en/projects-operations/project-detail/P180696)).
 
 ### Equatorial Guinea: 2 Nascent
 

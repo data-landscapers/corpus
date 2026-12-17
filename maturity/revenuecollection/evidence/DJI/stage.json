@@ -1,17 +1,18 @@
 {
- "iso3": "DJI",
- "cells": [
-  {
-   "sub_indicator": "revenue",
-   "stage": "2",
-   "payment": "underway",
-   "main": "",
-   "reported": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "DJI-001",
-   "gaps": "No source found since October 2023 says: can some taxes or fees be paid electronically.",
-   "note": "First pass: counted from the four questions by study-ladder-revenuecollection.py."
-  }
- ]
+  "iso3": "DJI",
+  "cells": [
+    {
+      "sub_indicator": "revenue",
+      "stage": "3",
+      "payment": "inservice",
+      "main": "",
+      "reported": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "DJI-002;DJI-001",
+      "gaps": "No source found since October 2023 says the main taxes and customs duties are filed and paid electronically.",
+      "note": "Djibouti Ports Corridor Road says the road-use fee on the Djibouti-Ethiopia corridor has been paid by mobile money since 13 November 2026, with cash ended at collection points, so some fees are paid electronically. Tax e-filing is still at 0 per cent in the World Bank project review, so the main taxes are not shown, and not 4.",
+      "as_at": "2026-12-17"
+    }
+  ]
 }
