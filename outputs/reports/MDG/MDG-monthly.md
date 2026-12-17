@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: MDG
-ledger_rows: 43
+ledger_rows: 44
 not_held: 4
-record: 2bf91486cfaa
+record: b57d9936161c
 ---
 
 # News, Nov – Dec 2026
@@ -449,6 +449,28 @@ Madagascar's interior minister said on national television on 1 November 2026 th
 **[M-BANKING - Les transferts entre comptes bancaires et mobile money accessibles](https://www.lexpress.mg/2026/12/m-banking-les-transferts-entre-comptes.html)** — L'Express de Madagascar, 7 December 2026
 
 The microfinance institution PAMF and Airtel Money have launched instant transfers between bank accounts and mobile wallets in Madagascar, L'Express de Madagascar reported on 7 December 2026. PAMF clients send money to wallets through a chatbot on Messenger or WhatsApp. Airtel Money users pay into PAMF accounts from a USSD menu.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BNI Madagascar digital banking services (BNI App)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les banques se mobilisent, BNI suspend ses services digitaux](https://www.madagascar-tribune.com/Cyberattaques-les-banques-se-mobilisent-BNI-suspend-ses-services-digitaux.html)** — Madagascar-Tribune.com, 15 December 2026
+
+BNI Madagascar halts its mobile app while checking its systems; branches stay open and no restart date is given.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Madagascar: Numérique - Les institutions se protègent contre les cyberattaques](https://fr.allafrica.com/stories/202612160575.html)** — L'Express de Madagascar (allAfrica), 16 December 2026
+
+BNI app suspended; finance ministry pulls platforms and staff shift to an intranet amid attack wave.
 
 </div>
 
