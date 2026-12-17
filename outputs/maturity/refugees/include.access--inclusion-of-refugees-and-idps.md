@@ -21,8 +21,8 @@ The Kampala Convention asks for registers and documents for internally displaced
 | Stage | Countries |
 |---|---|
 | 5 Mature | 9 |
-| 4 Operating | 12 |
-| 3 Established | 24 |
+| 4 Operating | 13 |
+| 3 Established | 23 |
 | 2 Nascent | 3 |
 | 1 Absent | 5 |
 | Unplaced | 1 |
@@ -153,6 +153,13 @@ Over 650,000 refugees held identity cards in 2024 and may register SIMs since 20
 
 - The Commissioner of Refugee Affairs said 12,750 refugee identity cards lay uncollected at centres including Dadaab (6,099) and Kakuma and Kalobeyei (2,302), among over 650,000 registered refugees and asylum-seekers, reports The Eastleigh Voice ([source, 2024-02-16](https://eastleighvoice.co.ke/news/18991/refugees-given-30-days-to-collect-unclaimed-id-cards)).
 - GSMA reports that on 30 May 2025 the Kenyan government enacted Legal Notice No. 90, formally recognising Refugee Identity Cards for SIM card registration for the first time, opening mobile connectivity and financial services to refugees ([source, 2025-05-30](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma_resources/connecting-refugees-in-kenya-overcoming-policy-barriers-to-accessing-digital-services/)).
+
+### Mozambique: 4 Operating
+
+Displaced people were registered in 2025, and the M-PESA terms of 2024 let refugees open a mobile money account on their identity card.
+
+- The National Director of Registries and Notaries says more than 145,000 IDPs have been registered since the attacks in the north began, with retroactive birth registration facilitated by the government with UNICEF, IOM and the World Bank ([source, 2025](https://www.child-identity.org/wp-content/uploads/2025/06/Arnaldo-ENglish-Reuniao-de-Lanc%C2%B8amento-Regional-do-Quadro-de-Programa-Estrate%C2%B4gico-para-o-Fortalecimento-do-RCEV-ENGL-1-002-en-GB.pdf)).
+- Vodafone M-PESA's terms of May 2024 list the refugee identity card (clause 3.9 f) among the identity documents it accepts for opening a mobile money account ([source, 2024-05-04](https://website-api.vm.co.mz/uploads/TERMOS_E_CONDICOES_DE_USO_DO_SERVICO_M_PESA_Rev_04_05_24_5598101987.pdf)).
 
 ### Namibia: 4 Operating
 
@@ -296,12 +303,6 @@ Refugees or displaced people were registered and documented in 2024; their acces
 UNHCR had registered 18,900 refugees and asylum-seekers by 2024; no source found says refugees may use SIM cards, mobile money or digital ID.
 
 - UNHCR states it had registered 18,900 individuals from 64 countries in Morocco by the end of 2024, including 4,679 new registrations in the year, primarily Sudanese ([source, 2024-12](https://www.unhcr.org/where-we-work/countries/morocco)).
-
-### Mozambique: 3 Established
-
-Refugees or displaced people were registered and documented in 2025; their access to digital services is not on record.
-
-- The National Director of Registries and Notaries says more than 145,000 IDPs have been registered since the attacks in the north began, with retroactive birth registration facilitated by the government with UNICEF, IOM and the World Bank ([source, 2025](https://www.child-identity.org/wp-content/uploads/2025/06/Arnaldo-ENglish-Reuniao-de-Lanc%C2%B8amento-Regional-do-Quadro-de-Programa-Estrate%C2%B4gico-para-o-Fortalecimento-do-RCEV-ENGL-1-002-en-GB.pdf)).
 
 ### Niger: 3 Established
 

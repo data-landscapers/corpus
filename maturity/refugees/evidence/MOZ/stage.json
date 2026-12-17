@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "3",
+      "stage": "4",
       "registration": "documented",
-      "access": "",
+      "access": "open",
       "counted": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MOZ-003",
-      "gaps": "No source since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID.",
-      "note": "Stage 3: the national registries had registered more than 145,000 displaced people by 2025, civil registration that issues the record itself. Nothing says displaced people may use SIM cards, accounts or digital ID, so not 4.",
-      "as_at": "2026-12-14"
+      "stage_sources": "MOZ-003;MOZ-007",
+      "gaps": "No source found since October 2023 gives the number or share of refugees or displaced people with a SIM card, an account or a digital ID.",
+      "note": "Stage 4: the registries had registered more than 145,000 displaced people by 2025 (MOZ-003), and M-PESA's terms of May 2024 accept the refugee identity card to open a mobile money account (MOZ-007), a rule in force. Nobody counts how many hold one, so not 5.",
+      "as_at": "2026-12-17"
     }
   ]
 }

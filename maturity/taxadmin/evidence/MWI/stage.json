@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "taxsystem",
-      "stage": "3",
+      "stage": "4",
       "filing": "inservice",
-      "payment": "",
+      "payment": "electronic",
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MWI-002",
-      "gaps": "No source found since October 2023 says taxes can be paid electronically through the tax authority's system.",
-      "note": "Rebuild 2026-11-13: The government told the 2025 GovTech survey that e-filing is in use through Msonkho Online (MWI-002); no payment through the MRA's system is shown, so 3 holds.",
+      "stage_sources": "MWI-002;MWI-003",
+      "gaps": "No source found since October 2023 puts online filing at half or more of all returns, or makes it mandatory for all filers of a core tax; the authority said in August 2025 that adoption was slow.",
+      "note": "Stage 4: the government told the 2025 GovTech survey that e-filing is in use through Msonkho Online (MWI-002), and in August 2025 the MRA said the same platform takes tax payments (MWI-003). The authority calls adoption slow, so not 5.",
       "as_at": "2026-12-17"
     }
   ]

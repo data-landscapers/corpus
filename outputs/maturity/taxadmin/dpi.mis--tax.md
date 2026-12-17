@@ -21,8 +21,8 @@ TADAT asks for electronic filing and payment of all core taxes, filing mandatory
 | Stage | Countries |
 |---|---|
 | 5 Mature | 3 |
-| 4 Operating | 24 |
-| 3 Established | 12 |
+| 4 Operating | 25 |
+| 3 Established | 11 |
 | 2 Nascent | 9 |
 | 1 Absent | 0 |
 | Unplaced | 4 |
@@ -202,6 +202,13 @@ Tax returns could be filed and taxes paid online in 2026; no source found report
 - Midi Madagasikara reports that taxpayers file returns online through the tax directorate's e-Hetra and HetraOnline platforms, temporarily unavailable on 15 December 2026 during technical work on the finance ministry's information system ([source, 2026-12-15](https://midi-madagasikara.mg/fiscalite-toutes-les-echeances-du-15-decembre-reportees/?utm_source=rss&utm_medium=rss&utm_campaign=fiscalite-toutes-les-echeances-du-15-decembre-reportees)).
 - Midi Madagasikara reports that the tax directorate's e-Hetra and HetraOnline platforms provide online tax payment as well as filing, temporarily unavailable on 15 December 2026, with payment still possible at tax offices ([source, 2026-12-15](https://midi-madagasikara.mg/fiscalite-toutes-les-echeances-du-15-decembre-reportees/?utm_source=rss&utm_medium=rss&utm_campaign=fiscalite-toutes-les-echeances-du-15-decembre-reportees)).
 
+### Malawi: 4 Operating
+
+Malawi files and pays taxes online through Msonkho Online, in full service since April 2025; adoption was slow that August.
+
+- The government told the World Bank's GovTech survey (2025 round) that e-filing is in use for tax and/or customs declarations in Malawi, linking the MRA's Msonkho Online portal; no earlier date is given, so the round's year stands for the year's end ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
+- The Malawi Revenue Authority said its Integrated Tax Administration System, known as Msonkho Online and fully implemented in April 2025, offers tax registration, filing returns and paying taxes; an official said the system works but adoption is slow ([source, 2025-08-12](https://times.mw/mra-advocates-digital-payment-systems-use/)).
+
 ### Mali: 4 Operating
 
 Taxes could be filed online and paid electronically in 2025; no source found reports mandatory or majority online filing.
@@ -276,12 +283,6 @@ Tax returns could be filed online in 2024; no source found reports electronic pa
 
 - The ICTD paper uses tax administrative records to examine the adoption rate trend of the e-filing system among large and medium taxpayers in Ethiopia, including timeliness of VAT and corporate income tax return filing ([source, 2024-01](https://www.ictd.ac/publication/e-tax-system-adoption-tax-compliance-ethiopia)).
 - The ICTD paper uses tax administrative records to examine the adoption rate trend of the e-filing system among large and medium taxpayers in Ethiopia, including timeliness of VAT and corporate income tax return filing ([source, 2024-01](https://www.ictd.ac/publication/e-tax-system-adoption-and-tax-compliance-in-ethiopia-large-and-medium-taxpayers-experience/)).
-
-### Malawi: 3 Established
-
-Malawi reported online tax filing in use in 2025; no source found since 2023 reports electronic payment.
-
-- The government told the World Bank's GovTech survey (2025 round) that e-filing is in use for tax and/or customs declarations in Malawi, linking the MRA's Msonkho Online portal; no earlier date is given, so the round's year stands for the year's end ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
 
 ### Mozambique: 3 Established
 
