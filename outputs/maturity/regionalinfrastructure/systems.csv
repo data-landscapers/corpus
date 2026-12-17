@@ -312,6 +312,7 @@ NER,câble à fibre optique transsaharien,Niger,shared,,,,2026-12-10-dza-transsa
 NER,Trans-Saharan Backbone,Trans-Saharan Backbone (TSB),shared,fibre,TSB Liaison Committee,,2026-12-11-xaf-algeria-seeks-to-expand-trans-saharan-fiber-backbone-across-africa
 NER,Trans-Saharan Fibre Optic Backbone,Niger,shared,cross-border fibre link,"Algeria, Niger, Mali, Mauritania, Nigeria, Chad",,2026-12-11-xna-trans-saharan-fibre-backbone-liaison-committee-zerrouki
 NER,Trans-Saharan fibre backbone,Niger,shared,,,,2026-12-14-trans-saharan-fibre-backbone-six-new-countries
+NER,Trans-Saharan Fibre Backbone (DTS),Niger,shared,fibre link,"multinational project (Algeria, Niger, Nigeria, Chad)",,2026-12-14-tcd-afdb-rede-dorsal-transaariana-chade
 NGA,WIOCC,WIOCC,other,,WIOCC (pan-African operator),,2026-05-19-ecofin-wiocc-european-dfis-chosen-vehicle-data-centre-race
 NGA,2Africa,2Africa,other,,,,2026-05-19-ecofin-wiocc-european-dfis-chosen-vehicle-data-centre-race
 NGA,2Africa,2Africa,other,,consortium including Meta and Vodafone,,2026-02-09-equinix-opens-south-south-data-centre-to-reroute-nigerias-internet
@@ -419,6 +420,8 @@ TCD,câble à fibre optique transsaharien,Chad,shared,,,,2026-12-10-dza-transsah
 TCD,Trans-Saharan Backbone,Trans-Saharan Backbone (TSB),shared,fibre,TSB Liaison Committee,,2026-12-11-xaf-algeria-seeks-to-expand-trans-saharan-fiber-backbone-across-africa
 TCD,Trans-Saharan Fibre Optic Backbone,Chad,shared,cross-border fibre link,"Algeria, Niger, Mali, Mauritania, Nigeria, Chad",,2026-12-11-xna-trans-saharan-fibre-backbone-liaison-committee-zerrouki
 TCD,Trans-Saharan fibre backbone,Chad,shared,,,,2026-12-14-trans-saharan-fibre-backbone-six-new-countries
+TCD,DTS-Chade / Trans-Saharan Fibre Backbone,Chad,shared,fibre link,"Ministry of Telecommunications, Digital Economy and Digitalisation",,2026-12-14-tcd-afdb-rede-dorsal-transaariana-chade
+TCD,Trans-Saharan fibre-optic backbone (Chad section),Chad,shared,,,,2026-12-15-tcd-atpe-td-2
 TGO,Lagos-to-Accra terrestrial fibre route,"Lagos-Accra via Ghana, Togo, Benin",shared,terrestrial fibre,"CSquared, Phase3, SBIN",,2025-05-06-gha-csquared-lagos-accra-terrestrial-fibre
 TGO,TGIX,Togo,other,,,,2026-07-01-isoc-pulse-ixp-tracker-tgix-togo
 TGO,Lome Data Centre,Togo,other,,SIN (state-owned),Tier 3,2026-05-28-st-digital-sin-partenariat-lome-data-centre-cloud-prive
