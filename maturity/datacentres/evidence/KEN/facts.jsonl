@@ -254,3 +254,6 @@
 {"n": 597, "slug": "2026-12-15-ken-kictanet-igf-2026-opens-nairobi-permanent-forum", "facts": [], "systems": [], "note": "A national data centre at Konza is named but not said to rent to others."}
 {"n": 598, "slug": "2026-12-15-ken-kictanet-igf-2026-youth-summit-ai-governance", "facts": [], "systems": [], "note": "No Kenyan data centre stated."}
 {"n": 600, "slug": "2026-12-15-kenya-un-african-role-global-ai-rules", "facts": [], "systems": [{"system": "National Data Centre, Konza Technopolis", "country_label": "Kenya", "class": "datacentre", "platform": "", "owner": "government", "tiers": "Tier III"}], "note": "A Tier III national data centre is stated but not that it rents to other organisations."}
+{"n": 609, "slug": "2026-12-16-ken-mfa-un-chief-inclusive-ai-governance", "facts": [], "systems": [], "note": "Data centres named only as infrastructure to protect; no facility stated."}
+{"n": 610, "slug": "2026-12-16-who-gets-to-sell-utility-fibre-kenya-and-south-africa-take-different-routes", "facts": [], "systems": [], "note": "Colocation appears only as a product Kenya Power asks operators to state demand for; no data centre stated."}
+{"n": 611, "slug": "2026-12-15-ken-kbc-kabogo-ai-investment-exclusion-gap", "facts": [], "systems": [], "note": "Data centres are mentioned only as infrastructure to secure."}

@@ -285,6 +285,9 @@ CIV,ST Digital data centre,Cote d'Ivoire,datacentre,,ST Digital (pan-African gro
 CIV,RAXIO Datacenter,Cote d'Ivoire,datacentre,,RAXIO Group,Tier III,2026-07-16-civ-stockage-de-donnees-les-10-datacenters-en-cote-d-ivoire-pour-un-debut
 CIV,ST Digital Datacenter,Cote d'Ivoire,datacentre,,ST Digital,Tier III,2026-07-16-civ-stockage-de-donnees-les-10-datacenters-en-cote-d-ivoire-pour-un-debut
 CIV,Grand-Bassam data centre,Côte d'Ivoire,other,,,,2026-04-30-civ-cote-d-ivoire-aip-intelligence-artificielle-djibrill-ouattara-met-en-a
+CIV,datacenter national d'Abidjan,Abidjan national datacentre,other,,State,,2026-12-16-xwa-dw-centres-de-donnees
+CIV,ST Digital datacenter,ST Digital,datacentre,,ST Digital,,2026-12-16-xwa-dw-centres-de-donnees
+CIV,Equinix datacenter,Equinix,datacentre,,Equinix,,2026-12-16-xwa-dw-centres-de-donnees
 CMR,CAMTEL Zamengoe data center,CMR,datacentre,,CAMTEL,Tier III,2026-09-07-cmr-businessincameroon-cybastion-75m
 CMR,ST Digital Douala data center,CMR,datacentre,,ST Digital,,2026-09-07-cmr-businessincameroon-cybastion-75m
 CMR,Cybastion Douala AI data center (planned),CMR,other,,Cybastion,,2026-09-07-cmr-businessincameroon-cybastion-75m
@@ -1268,6 +1271,7 @@ MAR,DGM data centre,Maroc,other,,Direction Générale de la Météorologie,TIER 
 MAR,Oracle Casablanca cloud region,Morocco,datacentre,Oracle Cloud,Oracle,,2026-12-06-mar-telquel-national-open-source-llm-2027
 MAR,"Nexus Core Systems AI factory, Nouaceur",Morocco,other,,Nexus Core Systems,,2026-12-09-mar-nexus-core-aleria-80mw-nouaceur-ai-factory
 MAR,N+ONE Datacenters,Maroc,datacentre,OneCloud managed services,N+ONE Datacenters,,2026-01-07-mar-n-one-et-onecloud-annoncent-la-mise-en-service-dinfrastructures-gpu-au
+MAR,Igoudar Numerique de Dakhla,"Dakhla green data-centre campus, target 500 MW",other,,,,2026-12-15-mar-igoudar-dakhla-data-centre-committee
 MDG,PRODIGY Tsimbazaza primary data centre,Data Center principal Tsimbazaza,other,,UGD / PRODIGY (state),,2026-04-21-publication-documents-gres-prodigy-datacenters
 MDG,PRODIGY Iavoloha secondary data centre,Data Center secondaire Iavoloha,other,,UGD / PRODIGY (state),,2026-04-21-publication-documents-gres-prodigy-datacenters
 MDG,STELLARIX data centres (Galaxy Andraharo; Analakely),Nos Datacenters,datacentre,,STELLARIX,"described as Tier III ready, not certified",2025-12-11-stellarix-colocation-housing-antananarivo
@@ -1294,6 +1298,7 @@ MLI,"Centre national de données (Tier III, since January)",Mali,other,,State,II
 MLI,SMTD-SA OpenStack cloud,Offre Cloud SMTD-SA,datacentre,OpenStack,Societe Malienne de Transmission et de Diffusion (SMTD-SA),,2026-01-01-mli-avis-a-manifestation-d-interet-n02-2026-dfc-smtd-sa-recrutement-d-un-c
 MLI,SMTD-SA data centre,Mali,other,OpenStack/Ceph cloud planned,SMTD-SA,,2025-06-17-mli-deploiement-dune-infrastructure-de-cloud-public
 MLI,MaliREN Data Center,MaliREN Data Center,other,,MaliREN,,2026-06-01-mli-the-journey-to-maliren-connectivity
+MLI,Bamako data centre (Tier III),data center de Bamako,datacentre,,State,Tier III,2026-12-16-mli-kura-taasira-digital-sovereignty-data-centre
 MOZ,Raxio MZ1,Raxio Mozambique (MZ1),datacentre,,Raxio Group,,2026-08-08-raxio-mozambique-mz1-data-centre-specification
 MOZ,Raxio MZ1,Raxio Mozambique,datacentre,,Raxio Group,,2026-07-23-raxio-afr-ix-data-centres-angola-mozambique
 MOZ,Vodacom Tchumene data centre,Vodacom Business Data Centre,datacentre,,Vodacom Mozambique,,"2025-03-31 Vodacom opens data center in Maputo, Mozambique"
@@ -1763,6 +1768,7 @@ NGA,OADC Lagos campus,Nigeria,datacentre,carrier-neutral facility,Open Access Da
 NGA,Open Access Data Centres Lekki facility,Nigeria,datacentre,,WIOCC,,2026-11-05-nga-nigeria-is-building-for-the-ai-boom-customers-are-slower-to-arrive
 NGA,Africa Data Centres Eko Atlantic facility,"Eko Atlantic facility, Lagos",datacentre,,Africa Data Centres,,2026-12-15-africa-data-centre-talent-gap
 NGA,Rack Centre,Rack Centre,datacentre,,Rack Centre,,2026-12-15-africa-data-centre-talent-gap
+NGA,MTN Nigeria data centres,Nigeria,datacentre,,MTN Nigeria,,2026-12-16-nga-moonshot-telcos-digital-infrastructure
 RWA,"AOS data centre, Kigali","AOS data centre, Kigali",other,,AOS,,2026-03-19-water-policy-data-centres-newtimes
 RWA,"Africa Data Centres Kigali (2MW, planned)","Africa Data Centres Kigali (2MW, planned)",other,,Africa Data Centres (Cassava Technologies),,2022-11-28-africa-data-centres-kigali-2mw-data-centre
 RWA,Strettch Cloud,Strettch Cloud,other,,Strettch,,2026-08-26-four-african-cloud-startups-to-watch-2026
