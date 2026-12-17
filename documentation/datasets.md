@@ -25,6 +25,8 @@ A new top-level nav item, **Datasets**, between Finance and Catalogue in `script
 
 **The change log stays at `corpus-logs/dataset-updates.csv`**, as briefed, with the newest row first. Two changes to the brief: the column is named `action`, which takes `add`, `modify` or `retire` (and `import` for the one-off baseline row), and there is a sixth column, **`sources`**. A change with no source cannot be defended. Every change is logged, including those from the validation passes.
 
+**Three published columns come from the log, not the master** *(Bill, 2026-12-17)*: `last_updated`, `update_reason` (new or revision) and `revision_details`, the latest change's summary. `scripts/datasets.py` adds them at publication (`UPDATE_META`), so nothing stamps them by hand; a row the log never names dates to the September 2026 launch as new.
+
 ## 2. Changes to the brief
 
 - **Publish first, then validate.** The v2 data is already public, so republishing it unchanged as Corpus's first edition carries no risk, and it gets the page live now instead of after a long validation. Each validation pass that changes the data then produces a new edition. This reverses the brief's order (step 5).

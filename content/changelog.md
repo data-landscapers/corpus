@@ -1,5 +1,6 @@
 ## 17 December 2026
 
+- [Data centres](/datasets/data-centres/) now shows when each facility was last updated and whether it is new or revised, with the latest updates first. Open a row to read what the last revision changed, and for hyperscaler presence and Chinese involvement, which moved there and can still be filtered.
 - [Shutdowns & Outages](/datasets/internet-shutdowns/) is a new dataset of internet shutdowns, social media blocks and network outages in 2026. Each can be searched and downloaded, with its cause, its length and who ordered it where that is known.
 
 ## 16 December 2026

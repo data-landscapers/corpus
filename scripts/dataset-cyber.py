@@ -73,7 +73,7 @@ def template() -> str:
         ("Africa &mdash; data centres", "Africa &mdash; cyber incidents"),
         ("{facilities} rows", "{records} rows"),
         ("No facility matches", "No incident matches"),
-        ('data-sort="country:asc"', 'data-sort="date:desc"'),
+        ('data-sort="last_updated:desc"', 'data-sort="date:desc"'),
         ("../metadata/#data-centres", "../metadata/#cyber-incidents"),
         (", its allowed values, and how the derived columns are worked out", " and its allowed values"),
     ):

@@ -16,8 +16,8 @@ same `lookup_tables` the lookups page uses. Each dataset's Metadata button links
 
 **A dataset here is maintained, not compiled** (documentation/datasets.md). The master in
 `outputs/datasets/{name}/` is edited record by record, and every edit is logged in
-`corpus-logs/dataset-updates.csv`. This script only publishes: it cuts an edition when the master's bytes
-move, and shows the latest changes from the log under the table.
+`corpus-logs/dataset-updates.csv`. This script only publishes: it adds each record's last update from
+that log (`UPDATE_META`), cuts an edition when the result moves, and shows the latest changes from the log under the table.
 
 **Institution Hosting is compiled, not maintained** *(Bill, 2026-09-30)*. It is the hyperscaler
 scan's per-institution file, `R&D/Hyperscaler-dependence/institution-hosting.csv`, written by
@@ -52,21 +52,41 @@ METADATA_CSV = f"{NAME}-metadata.csv"
 RECENT = 10        # log rows shown under the table
 
 # The columns the table shows, and those the row panel adds. Everything else is in the CSV and
-# searchable; twelve is what fits the page before the widths stop being readable.
-COLS = ("country", "facility_name", "city", "operational_status", "year_operational", "facility_type",
-        "operator_name", "ultimate_parent_company", "control_category", "it_capacity_mw",
-        "hyperscaler_presence", "chinese_involvement")
+# searchable. Twelve is the most `lint-page-weight.py` passes (3,000 elements at first draw), so a
+# column added here moves another to the panel; its filter can stay.
+COLS = ("country", "last_updated", "update_reason", "facility_name", "city", "operational_status", "year_operational", "facility_type",
+        "operator_name", "ultimate_parent_company", "control_category", "it_capacity_mw")
 FILTERS = ("country", "operational_status", "facility_type", "control_category", "ownership_type",
            "hyperscaler_presence", "chinese_involvement", "gpu_ai_capability")
 NUMERIC = ("year_operational", "it_capacity_mw", "rack_capacity", "total_floor_space_sqm", "investment_usd")
-DETAIL = ("services_offered", "govt_data_hosted", "ownership_type", "ownership_structure_type",
+DETAIL = ("revision_details", "services_offered", "govt_data_hosted", "ownership_type", "ownership_structure_type",
           "major_shareholders", "government_ownership_pct", "controlling_entities", "control_rationale",
-          "dfi_involvement", "investment_usd", "recent_investments", "hyperscaler_relationships",
-          "cloud_act_exposure", "chinese_entities", "data_residency_guarantee", "local_dp_compliance",
+          "dfi_involvement", "investment_usd", "recent_investments", "hyperscaler_presence", "hyperscaler_relationships",
+          "cloud_act_exposure", "chinese_involvement", "chinese_entities", "data_residency_guarantee", "local_dp_compliance",
           "submarine_cable_access", "ixp_presence", "carrier_neutrality", "gpu_ai_capability",
           "security_certifications", "comments", "source_urls")
 BADGES = {"control_category": {"African control": "green", "Joint African/foreign control": "blue",
                                "US control": "amber", "Other foreign control": "amber"}}
+
+# Three columns the published table carries and the master does not *(Bill, 2026-12-17)*. They are
+# read from the change log at publication, so they cannot disagree with it and no scan has to
+# stamp them. The master's own dictionary holds only the master's columns, so theirs is here.
+LAUNCH = "2026-09-23"      # the log is kept from here (Bill, 2026-09-23); a row it never names dates to launch
+UPDATE_AFTER = "country_name"
+UPDATE_META = (
+    {"column": "last_updated", "label": "Last updated", "type": "date", "values": "YYYY-MM-DD",
+     "derived": "from the change log",
+     "definition": "The date the record was added or last changed.",
+     "guidance": "A check that changes nothing moves last_verified and not this."},
+    {"column": "update_reason", "label": "Update", "type": "category", "values": "new; revision",
+     "derived": "from the change log",
+     "definition": "Whether the last update added the record (new) or changed it (revision).",
+     "guidance": "A facility in the dataset at its September 2026 launch and not changed since is new."},
+    {"column": "revision_details", "label": "Revision details", "type": "text", "values": "",
+     "derived": "from the change log",
+     "definition": "What the last revision changed in the record.",
+     "guidance": "Blank when update_reason is new. Earlier revisions are in the changes file."},
+)
 
 IH = "institution-hosting"
 IH_DIR = CORPUS / "R&D" / "Hyperscaler-dependence"
@@ -157,6 +177,41 @@ def changes_html(rows: list[dict], names: dict) -> str:
     return "\n".join(out)
 
 
+def update_fields(row: dict, log: list[dict]) -> dict:
+    """The three update columns for one facility, from its own log rows, newest first. Revisions
+    made on the same day are one update, told in the order they were made."""
+    if not log:
+        return {"last_updated": min(row["last_verified"] or LAUNCH, LAUNCH), "update_reason": "new",
+                "revision_details": ""}
+    day = log[0]["date"]
+    latest = [r for r in log if r["date"] == day]
+    if any(r["action"] == "add" for r in latest):
+        return {"last_updated": day, "update_reason": "new", "revision_details": ""}
+    return {"last_updated": day, "update_reason": "revision",
+            "revision_details": " ".join(said(r).strip() for r in reversed(latest))}
+
+
+def with_updates(items: list, key, new: list) -> list:
+    """`items` with `new` set in after the one `key` names `UPDATE_AFTER`."""
+    i = next(n for n, x in enumerate(items) if key(x) == UPDATE_AFTER) + 1
+    return items[:i] + list(new) + items[i:]
+
+
+def dc_metadata() -> list[dict]:
+    """The published dictionary: the master's, with the update columns in their place."""
+    return with_updates(dl.metadata(NAME), lambda m: m["column"], UPDATE_META)
+
+
+def dc_csv(rows: list[dict], changes: list[dict]) -> bytes:
+    """The download: the master with the update columns in their place."""
+    by: dict[str, list[dict]] = {}
+    for r in changes:
+        by.setdefault(r["record"], []).append(r)
+    header = [m["column"] for m in dc_metadata()]
+    return with_bom(dl._csv_text(header, [{**r, **update_fields(r, by.get(r["facility_id"], []))}
+                                          for r in rows]).encode("utf-8"))
+
+
 def publish_metadata(name: str, src: Path | None = None, facets: bool = False) -> Path:
     """The field dictionary beside the other two in `site/metadata/`, undated like them: it
     describes columns, not findings. A build product — the master is `outputs/datasets/`, or
@@ -165,6 +220,9 @@ def publish_metadata(name: str, src: Path | None = None, facets: bool = False) -
     its master dictionary is held to the schema, which does not."""
     dst = SITE / "metadata" / f"{name}-metadata.csv"
     body = (src or dl.DATASETS / name / "metadata.csv").read_bytes().replace(b"\r\n", b"\n")
+    if name == NAME:
+        body = dl._csv_text(list(dl.metadata(NAME)[0]),
+                            [{"v2_name": "", **m} for m in dc_metadata()]).encode("utf-8")
     if facets:
         lines = body.split(b"\n")
         extra = [ln for ln in (CORPUS / "lookups" / "all-finance-metadata.csv").read_bytes()
@@ -228,7 +286,7 @@ DC_PAGE = """<!DOCTYPE html>
       data-tips="{tips}"
       data-badges="{badges}"
       data-detail="{detail}"
-      data-sort="country:asc"
+      data-sort="last_updated:desc"
       data-empty="No facility matches those filters.">
       <div class="dt-controls">
         <span class="dt-title">Africa &mdash; data centres</span>
@@ -423,7 +481,7 @@ def dc_dataset(rows, csv_name, edition, n_countries) -> str:
         csv_url=f"{SITE_BASE}/datasets/data-centres/{csv_name}",
         csv_bytes=structured_data.bytes_of(OUT / NAME / csv_name),
         records=len(rows),
-        fields=fields(NAME),
+        fields=fields(NAME, dc_metadata()),
         entity={"@type": "Place", "name": "Africa"},
         modified=edition or None,
         version=edition or None,
@@ -565,14 +623,14 @@ def main() -> int:
     build_metadata()
 
     # Published before the page, which links it by name (finance.py sets out why, and why LF).
-    body = dl.master_path(NAME).read_bytes().replace(b"\r\n", b"\n")
+    changes, fnames = all_changes(NAME), facility_names(NAME)
+    body = dc_csv(rows, changes)
     page = out / "index.html"
     csv_path, _ = editions.publish(body, out, NAME, ".csv", page=page)
     edition = editions.edition_of(csv_path.stem) or ""
     artefacts = editions.artefact_meta(NAME, edition, editions.digest(body))
     # The change log as a download: one undated file, rewritten each render. It is not versioned
     # (Bill, 2026-09-23): it is the page's working list, not a table a reader cites.
-    changes, fnames = all_changes(NAME), facility_names(NAME)
     c_path = out / f"{NAME}-changes.csv"
     c_path.write_bytes(changes_csv(changes, fnames))
 
@@ -591,7 +649,7 @@ def main() -> int:
         csv_name=csv_path.name, metadata=METADATA_CSV,
         cols=", ".join(COLS), filters=", ".join(FILTERS), numeric=", ".join(NUMERIC),
         detail=", ".join(DETAIL), badges=attr(BADGES),
-        labels=attr({"country": {c: names.get(c, c) for c in used}}), tips=tips(dl.metadata(NAME)),
+        labels=attr({"country": {c: names.get(c, c) for c in used}}), tips=tips(dc_metadata()),
         changes=indent(changes_html(changes, fnames)), status=notice(),
         changes_csv=c_path.name, recent=min(RECENT, len(changes)), n_changes=f"{len(changes):,}", changes_s="" if len(changes) == 1 else "s",
         built=date.today().isoformat(), edition=edition, **counts)), encoding="utf-8")
