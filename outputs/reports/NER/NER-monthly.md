@@ -1,11 +1,11 @@
 ---
 title: Niger — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: NER
-ledger_rows: 24
+ledger_rows: 25
 not_held: 1
-record: ce4925078d87
+record: 0c473c70d061
 ---
 
 # News, Nov – Dec 2026
@@ -216,6 +216,14 @@ Chad provisionally accepted 559 km of Trans-Saharan fibre on 2 December 2026, op
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Trans-Saharan backbone: Chad takes another step towards regional interconnection](https://www.afdb.org/pt/noticias-e-eventos/rede-dorsal-transaariana-chade-passo-rumo-99391)** — African Development Bank Group, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+
+Financier's account: 559 km, 8 transmission sites, 7 solar stations; final acceptance and concession still due.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -307,6 +315,20 @@ Niger's SONILOGA signed a convention with Amana Transfert d'Argent on 12 Novembe
 **[Modernisation postale et souveraineté numérique : Le Ministre Hamani Kargné effectue sa première visite officielle à Niger Poste](https://mcnti.gouv.ne/modernisation-postale-et-souverainete-numerique-le-ministre-hamani-kargne-effectue-sa-premiere-visite-officielle-a-niger-poste/)** — Ministère de la Communication et des Nouvelles Technologies de l'Information (Niger), 3 December 2026
 
 Niger's Minister of Communication, Hamani Kargné, made his first official visit to the national postal operator, Niger Poste, on 2 December 2026. Managers told him of progress on mobile postal-account services, merchant payments and hosting data in-house.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sako diaspora money-transfer app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Niger : Sako simplifie les transferts d’argent entre la diaspora et l’Afrique](https://www.wearetech.africa/fr/fils/solutions/niger-sako-simplifie-les-transferts-d-argent-entre-la-diaspora-et-l-afrique)** — We Are Tech, 16 December 2026
+
+Niger's Sako app sends diaspora money into mobile wallets; 5,000-plus downloads, virtual card planned.
 
 </div>
 
