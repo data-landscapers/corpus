@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-17
+period: 2026-11-01 to 2026-12-17
 place: MWI
-ledger_rows: 54
+ledger_rows: 56
 not_held: 28
-record: f499a6da3449
+record: f6a2f239e27b
 ---
 
 # News, Nov – Dec 2026
@@ -325,6 +325,8 @@ Summarised under [Connectivity](#connectivity).
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
@@ -335,6 +337,22 @@ Summarised under [Connectivity](#connectivity).
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Interoperability framework linking early warnings to social protection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Early Warning and Social Protection Systems Interoperability Expert - CST II](https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Early-Warning-and-Social-Protection-Systems-Interoperability-Expert--CST-II_JR129199)** — World Food Programme, 14 December 2026
+
+Terms of reference: link drought and flood warnings to cash transfers via registry and government service bus.
+
+</div>
+
+</div>
 
 ### Digital Identity and CRVS
 
@@ -455,6 +473,20 @@ The Reserve Bank of Malawi's upgraded interbank transfer and settlement system, 
 **[Going cashless a good idea, but…](https://mwnation.com/going-cashless-a-good-idea-but/)** — Nation Online (Malawi), 28 November 2026
 
 An opinion column of 28 November 2026 reports figures the Reserve Bank of Malawi gave at its payments conference in Lilongwe. Registered mobile money wallets rose from 19.9 million in 2025 to 22.8 million, while the share active within 30 days fell from 44.8 to about 41.7 per cent. The merchant share of transactions fell from 7.7 to 7.2 per cent. The author doubts that providers can cut fees given their foreign-currency and diesel costs.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Six markets, thirty corridors on one Xend integration; wallet-to-wallet sends without agents or app switching.
 
 </div>
 
