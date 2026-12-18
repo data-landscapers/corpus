@@ -5,7 +5,7 @@
       "sub_indicator": "core",
       "stage": "unplaced",
       "finance": "",
-      "revenue": "",
+      "revenue": "inuse",
       "payroll": "inuse",
       "renewed": "live",
       "architecture": "",
@@ -13,8 +13,8 @@
       "flags": "",
       "stage_sources": "",
       "gaps": "No source found from 2023 or later says the financial management system is in use across central government, or that the finances are not run on a computer system.",
-      "note": "Restaged 2026-11-09 on Bill's ruling (message 114), each step met on its own evidence: no source says the money runs on a computer system; the May 2024 go-live of the blockchain payroll platform answered it only by the later-yes rule, now withdrawn.",
-      "as_at": "2026-12-03"
+      "note": "Restaged 2026-11-09 on Bill's ruling (message 114), each step met on its own evidence: no source says the money runs on a computer system, so the later tax (GNB-004, Kontaktu) and payroll rows answer nothing yet; the May 2024 payroll go-live is not counted by the later-yes rule.",
+      "as_at": "2026-12-18"
     }
   ]
 }

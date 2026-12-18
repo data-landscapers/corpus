@@ -15,3 +15,6 @@ UGA,007,removed,"Ladder rewrite 2026-12-03: HCM runs in 160 entities and is repl
 NGA,008,removed,"Ladder rewrite 2026-12-03: federal tertiary institutions' payroll only; not the whole system."
 NGA,010,removed,"Ladder rewrite 2026-12-03: one payroll platform migrated, the rest under way; not a go-live in full. NGA-004 and NGA-016 hold the go-live."
 SDN,002,removed,"Ladder rewrite 2026-12-03: a move from paper files to a digital platform replaces no system."
+KEN,024,revenue,inuse,removed,"Stage 4c: restates iTax in use, already held (KEN-001, KEN-005)"
+SLE,011,revenue,inuse,removed,"Stage 4c: repeats SLE-008, ITAS fully operational since 2021"
+GAB,018,finance,inuse,removed,"Stage 4c: restates SIGFIP in operation, already held (GAB-002, GAB-005)"

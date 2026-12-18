@@ -229,6 +229,8 @@ GAB,SIGFIP (Système d'information intégré de gestion des finances publiques),
 GAB,système d'information de la Solde,Gabon,core,,,,2026-12-14-gabon-sigrh-systeme-numerique-agents-publics
 GAB,système d'information du Budget,Gabon,core,,,,2026-12-14-gabon-sigrh-systeme-numerique-agents-publics
 GAB,Système intégré de gestion des ressources humaines (SIGRH),"Gabon (planned, operational 2027)",other,,Ministère de la Fonction publique,,2026-12-14-gabon-sigrh-systeme-numerique-agents-publics
+GAB,SIGFiP,Gabon,core,,Ministry of Economy and Finance,,2026-12-16-gab-tresorpay-gadiwa-decret-portail-unique
+GAB,Tresorpay,Gabon,other,,Ministry of Economy and Finance,,2026-12-16-gab-tresorpay-gadiwa-decret-portail-unique
 GHA,Integrated Tax Administration System (ITAS),Integrated Tax Administration System (ITAS),core,,Ghana Revenue Authority,,2026-08-20-ghana-news-gra-working-resolve-intermittent-tax-payment
 GHA,Ghana Integrated Tax Management and Information System (GITMIS),Ghana Integrated Tax Management and Information System (GITMIS),core,,Ghana Revenue Authority,,2026-08-20-ghana-news-gra-working-resolve-intermittent-tax-payment
 GHA,Integrated Customs Management System (ICUMS),Integrated Customs Management System (ICUMS),other,,Ghana Revenue Authority,,2026-08-20-ghana-news-gra-working-resolve-intermittent-tax-payment
@@ -268,6 +270,7 @@ GHA,Ghana Integrated Financial Management System,Ghana,other,,Local Government S
 GHA,DHIMS,Ghana,other,,Ministry of Health,,2026-11-24-gha-health-minister-directs-integration-of-dhims-and-ghims-to-unify-health-data-s
 GHA,GHIMS,Ghana,other,,Ministry of Health,,2026-11-24-gha-health-minister-directs-integration-of-dhims-and-ghims-to-unify-health-data-s
 GHA,GIFMIS,Ghana Integrated Financial Management Information System,core,ERP,Ministry of Finance,,2026-11-20-gha-government-to-relaunch-gifmis-ghana-news-agency
+GHA,Digital Permit Application Platform,Digital Permit Application Platform,other,,Petroleum Commission,,2026-11-11-gha-ghana-petroleum-commission-introduces-digital-permit-platform
 GIN,GEDA,GEDA,other,,Presidency,,2026-08-14-guinea-geda-doumbouya-decrets-arretes
 GIN,GEME,GEME,other,,Government,,2026-08-13-guinea-geme-digitalisation-missions-etat
 GIN,RTGS,RTGS,other,,BCRG,,2026-07-31-guinee-bcrg-projets-reformes-dsmp
@@ -297,6 +300,7 @@ GNB,National GovCloud for Guinea-Bissau,GNB,other,,MTTED / WARDIP,,2026-03-17-wo
 GNB,Interoperability and data exchange platforms (WARDIP-F-006-2024),GNB,other,,WARDIP,,2026-03-17-worldbank-wardip-p176932-procurement-plan-guinea-bissau
 GNB,SIGFiP,GNB,core,,Ministério das Finanças,,2025-12-01-mef-guine-bissau-oge-2026
 GNB,blockchain payroll platform,Guinea-Bissau,core,blockchain ledger,Ministry of Finance,,2024-12-30-gnb-fmi-sauda-a-implementacao-da-plataforma-para-melhorar-gestao-da-folha
+GNB,Kontaktu,Guinea-Bissau,core,,DGCI (Ministry of Finance),,2024-05-01-gnb-guinea-bissau-further-improvements-in-tax-compliance-high-level-summar
 GNQ,CONFIN,CONFIN,core,,"Ministerio de Hacienda, Planificacion y Desarrollo Economico",central government and autonomous bodies,2025-02-10-gnq-oficina-prensa-consejo-interministerial-confin
 KEN,iTax,iTax,core,,Kenya Revenue Authority,,2026-09-01-thestar-monari-when-itax-fails-the-taxpayer-still-pays
 KEN,eTIMS,eTIMS,other,,Kenya Revenue Authority,,2026-09-01-thestar-monari-when-itax-fails-the-taxpayer-still-pays
@@ -348,6 +352,8 @@ KEN,eTIMS,Kenya,core,,Kenya Revenue Authority,,2026-12-13-ken-kra-etims-mobile-m
 KEN,Integrated Financial Management System (IFMIS),Kenya,core,,,,2026-12-13-ken-kra-etims-mobile-money-merchant-link
 KEN,IFMIS,Kenya,core,,,,2026-06-17-ken-treasury-cs-defends-e-gp-rollout-citing-improved-transparency-efficien
 KEN,KRA iTax,Kenya,core,,Kenya Revenue Authority,,2026-06-17-ken-treasury-cs-defends-e-gp-rollout-citing-improved-transparency-efficien
+KEN,iTax,iTax,other,,Kenya Revenue Authority,,2025-06-12-ken-kenyans-now-ditch-itax-for-ecitizen-in-filing-nil-returns
+KEN,eCitizen,eCitizen,other,,,,2025-06-12-ken-kenyans-now-ditch-itax-for-ecitizen-in-filing-nil-returns
 LBR,IFMIS,IFMIS,core,,Ministry of Finance and Development Planning,,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for
 LBR,integrated tax administration system,integrated tax administration system components (revenue administration systems),other,,,,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for
 LBR,customs management information system,customs management information system,other,,,,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for
@@ -362,6 +368,7 @@ LBR,Budget Management System (BMS),Liberia,other,vendor RoviaGate Technology,Min
 LBR,LITAS,Liberia,other,,Liberia Revenue Authority,,2026-04-15-lbr-lra-hosts-first-digital-symposium-to-showcase-technology-driving-tax-c
 LBR,LRA revenue monitoring dashboard,dashboard integrating Customs and Domestic Taxes,other,,Liberia Revenue Authority,,2026-12-15-lbr-gambia-revenue-chief-digital-collection-lra-visit
 LBR,national E-Procurement platform,Liberia,other,,Public Procurement and Concessions Commission,,2026-08-12-liberia-sierra-leone-digital-transformation-cooperation
+LBR,Liberia Integrated Tax Administration System (LITAS),Liberia,other,,Liberia Revenue Authority,national,2026-12-17-lbr-lra-revenue-iips-onboarding
 LBY,Libya e-payment system (card/POS),e-payment system,other,,Central Bank of Libya,,2026-05-27-cbl-epayment-system-crash-2m-pos-libyaherald
 LBY,LYPay,LYPay,other,,,,2026-03-03-cbl-record-epayment-qr-launch-alwasat
 LBY,OnePay,OnePay,other,,,,2026-03-03-cbl-record-epayment-qr-launch-alwasat
@@ -495,6 +502,7 @@ NAM,Integrated Tax Administration System,Namibia,core,,Namibia Revenue Agency,,2
 NAM,Integrated Tax Administration System (ITAS),Namibia,other,CSS-CA Technology,Ministry of Finance,,2026-04-14-nam-namibia-wallows-in-digital-sovereignty-illusion
 NAM,ITAS,Namibia,core,,Namibia Revenue Agency,,2026-04-23-nam-namra-registers-over-1-million-taxpayers
 NAM,Integrated Tax Administration System (ITAS),ITAS,core,,Namibia Revenue Agency (NamRA),,2026-12-09-nam-gipf-namra-data-interface-mou
+NAM,Integrated Tax Administration System (ITAS),ITAS,core,,Namibia Revenue Agency,,2024-10-17-nam-namra-tax-amnesty-programme-generates-n-4-3bn-in-revenue
 NER,SIGRHEP (Système Intégré de Gestion des Ressources Humaines de l'État et de la Paie),Niger,other,,"Ministry of Public Service, Labour and Employment",central,2026-07-29-lesahel-ccr-sigrhep-gestion-ressources-humaines-etat
 NER,SIGRHEP (Système Intégré de Gestion des Ressources Humaines de l'État et de la Paie),Niger,other,,"Ministry of Public Service, Labour and Employment",central,2026-07-27-niger-sigrhep-16500-agent-files-digitised-payroll
 NER,DUNE-RH,Niger education ministry HR platform,other,,Ministère de l'Éducation nationale,,2026-10-15-ner-wassika-men-plateformes-numeriques-dune-rh
@@ -598,6 +606,7 @@ SLE,Integrated Financial Management Information System,IFMIS,other,,,,2026-12-14
 SLE,Salone e-GP,electronic procurement system,other,,National Public Procurement Authority,,2026-12-14-sle-appn-assembly-egp-rollout
 SLE,Integrated Financial Management Information System,IFMIS,core,,Government of Sierra Leone,,2025-12-08-sle-salone-egp-terms-and-conditions-of-use
 SLE,Integrated Tax Administration System,ITAS,core,,National Revenue Authority,,2025-12-08-sle-salone-egp-terms-and-conditions-of-use
+SLE,Integrated Tax Administration System (ITAS),ITAS,core,,National Revenue Authority,,2025-08-22-sle-nra-introduces-online-tax-filing-for-excise-taxpayers-in-sierra-leone
 SOM,SFMIS,Somali Financial Management Information System,core,,Office of the Accountant General,,2026-08-30-somalia-payroll-nira-id-database-link
 SOM,Government payroll system,Government payroll system,core,,Office of the Accountant General,,2026-08-30-somalia-payroll-nira-id-database-link
 SOM,NIRA national identification system,NIRA national identification system,other,,NIRA,,2026-08-30-somalia-payroll-nira-id-database-link
@@ -772,6 +781,7 @@ ZMB,TaxOnline,Zambia,core,,Zambia Revenue Authority,,2025-05-01-zra-smart-invoic
 ZMB,Smart Invoice,Zambia,other,e-invoicing,Zambia Revenue Authority,,2025-05-01-zra-smart-invoice
 ZMB,IFMIS,Integrated Financial Management Information System,core,,,,2025-01-01-zmb-evaluating-the-usage-of-integrated-financial-management-information-sy
 ZMB,IFMIS,Zambia: e-GP being integrated with it,other,,,,2025-06-24-zmb-zppa-enhances-e-gp-system-to-boost-efficiency-and-transparency
+ZMB,SmartCare Pro,SmartCare Pro,other,,Government of Zambia with IHM Southern Africa,,2026-01-15 How Digital Public Infrastructure Is Transforming Health and Identity in Rural Zambia
 ZWE,Tax and Revenue Management System (TaRMS),TaRMS,core,,Zimbabwe Revenue Authority,,2024-09-13-zimra-public-notice-69-tarms-release-3
 ZWE,ASYCUDA,ASYCUDA,other,,,,2024-09-13-zimra-public-notice-69-tarms-release-3
 ZWE,FDMS,FDMS,other,,,,2024-09-13-zimra-public-notice-69-tarms-release-3

@@ -4,7 +4,7 @@
 
 **Budget, accounts and payments.** Nothing found from 2023 or later says how the budget is executed and paid. The nearest fact found is the IMF's account that the new payroll platform [tracks budgeting, payment approvals and the disbursement of salaries and pensions](<https://www.mef.gw/noticias/fmi-sauda-a-implementacao-da-plataforma-para-melhorar-gestao-da-folha-salarial>).
 
-**Tax.** Nothing found from 2023 or later describes the tax system. The nearest fact found is the IMF's figure that [the wage bill fell from 84% of tax revenue in 2020 to 50% in 2024](<https://www.mef.gw/noticias/fmi-sauda-a-implementacao-da-plataforma-para-melhorar-gestao-da-folha-salarial>).
+**Tax.** The IMF says the tax administration [runs electronic filing and payment on the Kontaktu platform](<https://www.imf.org/-/media/files/publications/hls/2024/english/hlsea2024015.pdf>), launched in 2021. It monitored cashew revenue on it in real time in 2023.
 
 **Payroll.** The IMF says Guinea-Bissau [launched a blockchain platform for the public payroll in May 2024](<https://www.mef.gw/noticias/fmi-sauda-a-implementacao-da-plataforma-para-melhorar-gestao-da-folha-salarial>), under its Extended Credit Facility programme. It was being extended to other ministries. The IMF said it could cover all 26,600 civil servants and 8,100 pensioners by November 2024.
 
