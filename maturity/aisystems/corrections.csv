@@ -50,3 +50,4 @@ SWZ,002,build,inservice,removed,"Bill's ruling 219, 2026-12-14: a maker named af
 MDG,003,compute,compute,removed,"Bill's ruling 218, 2026-12-14: NVIDIA DGX Spark units are desktop AI computers, not a facility with GPU servers"
 MRT,007,compute,compute,removed,"Bill's ruling 218, 2026-12-14: two NVIDIA DGX Spark stations are desktop AI computers, not a facility with GPU servers"
 TZA,006,compute,compute,removed,"Bill's ruling 218, 2026-12-14: a single GPU workstation is not a facility with GPU servers; TZA-016's GPU servers carry the stage"
+ZWE,012,localai,underway,removed,"Stage 4c: the source record is not held in raw/, so the row cannot be cited; it was not a stage source"
