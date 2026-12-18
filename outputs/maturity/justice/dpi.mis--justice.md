@@ -23,10 +23,10 @@ The African Commission's Fair Trial Principles ask for systems recording proceed
 | 5 Mature | 7 |
 | 4 Operating | 7 |
 | 3 Established | 8 |
-| 2 Nascent | 20 |
+| 2 Nascent | 21 |
 | 1 Absent | 1 |
 | Unplaced | 4 |
-| No evidence | 7 |
+| No evidence | 6 |
 
 ## Countries
 
@@ -208,6 +208,12 @@ An e-justice platform to keep court case files was being prepared in 2026; none 
 - Wearetech, relaying Radio-Television nationale du Burundi, reports Burundi is preparing the E-Justice digital platform to link the penal chain from judicial police to prisons, to manage and keep judicial case files ([source, 2026-10-05](https://www.wearetech.africa/fr/fils/actualites/tech/burundi-la-numerisation-de-la-justice-face-au-defi-de-la-connectivite)).
 - Burundi Times reports the planned E-Justice platform, presented at a justice-sector meeting on 2 October with UNDP support, will connect judicial police, prosecutors, courts and prisons and improve management of judicial case files ([source, 2026-10-02](https://www.burunditimes.com/burundis-e-justice-platform-to-allow-online-criminal-complaints-and-case-tracking/)).
 
+### Central African Republic: 2 Nascent
+
+The digital ministry lists an e-Justice programme as being deployed in 2026; no case system is known to be in service.
+
+- The ministry lists e-Justice among sector digitisation programmes being deployed progressively ([source, 2026](https://www.menpt.cf/decouvrir-le-ministere.html)).
+
 ### Chad: 2 Nascent
 
 A court exchange platform was piloted in 2025; whether courts manage cases on it is not on record.
@@ -341,12 +347,6 @@ Not established: No source found since November 2023 says a court case managemen
 Nothing found since 2023 says how courts manage their cases, so no stage is set.
 
 Not established: The Justice App's case figures are dated 2022 and the 2017 app pilot is older. Nothing since November 2023 says how courts manage their cases.
-
-### Central African Republic: No evidence
-
-Nothing found names a court case management system or says there is none, so no stage is set.
-
-Not established: Nothing found says how courts manage their cases.
 
 ### Comoros: No evidence
 
