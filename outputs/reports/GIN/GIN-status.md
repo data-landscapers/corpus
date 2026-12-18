@@ -1,12 +1,12 @@
 ---
 title: Guinea: status report
-compiled: 2026-12-17
+compiled: 2026-12-18
 place: GIN
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 8
-sources_cited: 264
+sources_cited: 267
 sections_written: 39
 not_established: 0
 acquire_lines: 45
@@ -89,7 +89,7 @@ The state's own money carries 49.4 per cent of the digital lines in Guinea's 202
 
 [In January 2026 the central bank tendered for fitting out and certifying a Tier III data centre of its own, paid from its own resources](https://www.africaguinee.com/app/uploads/2026/01/Avis-dappel-Projet-DATACENTER.pdf).
 
-[Guinea opened 2026 on provisional twelfths that carried the 2025 appropriations forward](https://mbudget.gov.gn/wp-content/uploads/loi-de-finances-en-vigueur.pdf). [The 2026 initial finance law was enacted in March 2026](https://guineelex.com/lois/loi-l-2026-010-cnt).
+[Guinea opened 2026 on provisional twelfths that carried the 2025 appropriations forward](https://mbudget.gov.gn/wp-content/uploads/loi-de-finances-en-vigueur.pdf). [The 2026 initial finance law was enacted in March 2026](https://guineelex.com/lois/loi-l-2026-010-cnt). [For 2026 it transfers from the state's own money GNF 12.0 billion to the state digitalisation agency and GNF 13.5 billion to the information-systems security agency](https://dgb.gov.gn/wp-content/uploads/2026/02/loi-de-finances-en-vigueur-1.pdf). [The draft 2027 finance law, tabled in December 2026, puts the digitalisation agency's transfer at GNF 19.1 billion](https://dgb.gov.gn/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-Initiale-2027.pdf).
 
 ### MoUs and other agreements
 <!-- finance.mou -->
@@ -269,7 +269,7 @@ At least seven distinct government digital platforms entered service or procurem
 
 Guinea [ranked 133rd of 139 economies in the 2025 Global Innovation Index](https://www.wipo.int/edocs/gii-ranking/2025/gn.pdf). [In 2025 three organisations in the country appeared in the AfriLabs hub directory](https://new.afrilabs.com/index.php/hub_country/guinea/). [They are Trustee Sas, Dreams Tech Hub and Incubateur Saboutech](https://new.afrilabs.com/index.php/hub_country/guinea/). [They work with start-ups in ICT, renewable energy, agribusiness and digital education](https://new.afrilabs.com/index.php/hub_country/guinea/).
 
-[On 20 February 2025 the digital-economy ministry handed over a digital hub at Kankan, after hubs at Coyah, Conakry, Kindia, Labé and Nzérékoré](https://gouvernement.gov.gn/kankan-le-gouvernement-procede-a-la-mise-en-service-du-hub-numerique/). [In May 2025 the Mamou institute of technology launched UniPod Guinée, the country's first university innovation pod, backed by UNDP](https://www.guinee7.com/2025/05/17/lancement-officiel-de-unipod-guinee-un-nouvel-elan-pour-linnovation-technologique-en-guinee/).
+[On 20 February 2025 the digital-economy ministry handed over a digital hub at Kankan, after hubs at Coyah, Conakry, Kindia, Labé and Nzérékoré](https://gouvernement.gov.gn/kankan-le-gouvernement-procede-a-la-mise-en-service-du-hub-numerique/). [In May 2025 the Mamou institute of technology launched UniPod Guinée, the country's first university innovation pod, backed by UNDP](https://www.guinee7.com/2025/05/17/lancement-officiel-de-unipod-guinee-un-nouvel-elan-pour-linnovation-technologique-en-guinee/). [In June 2025 the universal-service agency opened the second edition of its Grand Prix for technology and innovation, offering winning projects GNF 100 to 200 million and technical support](https://mosaiqueguinee.com/2025/06/guinee-lancement-de-la-2eme-edition-du-grand-prix-ansuten-pour-la-technologie-et-linnovation/).
 
 [In April 2025 the commerce ministry held a pre-validation workshop on a draft startup law, discussing tax relief for labelled start-ups and a four-year support fund](https://gas-gn.org/?p=514). [In July 2026 the Guinée Startup Alliance urged that the bill be completed](https://fr.linkedin.com/posts/guinee-alliance-startup_l%C3%A9cosyst%C3%A8me-startup-au-c%C5%93ur-de-la-future-activity-7478024722543349763-xQOy). No adopted law has been found.
 
