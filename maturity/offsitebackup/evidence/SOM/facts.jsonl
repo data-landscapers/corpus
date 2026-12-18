@@ -4,3 +4,4 @@
 {"n": 29, "slug": "2025-11-27-som-garowe-hormuud-oped-solar-data-centres", "facts": [], "systems": [], "note": "The document says nothing about off-site backup for government systems."}
 {"n": 32, "slug": "2026-10-16-som-wb-op00475480-api-gateway-sso-portal-reoi", "facts": [], "systems": [], "note": "Backup and disaster-recovery arrangements are only a scope item of the consultancy; no site is named."}
 {"n": 38, "slug": "2026-09-08-som-pfm-smart-signs-contract-with-the-federal-government-of-somalia-to-enh", "facts": [], "systems": [], "note": "Document mentions disaster recovery arrangements as part of a contract only; no backup site in a named place."}
+{"n": 58, "slug": "2026-12-16-som-building-somalias-interconnected-payment-future", "facts": [], "systems": [], "note": "A disaster-recovery site for the payment system is being established, with no site in service or place named."}

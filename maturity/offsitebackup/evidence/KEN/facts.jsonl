@@ -15,3 +15,4 @@
 {"n": 116, "slug": "2026-11-17-ken-ict-authority-rfp-government-security-operations-center", "facts": [], "systems": [], "note": "No backup site is stated."}
 {"n": 119, "slug": "2026-12-10-ken-data-centre-partnerships-power-kabogo", "facts": [], "systems": [{"system": "Data embassy in Uganda (proposed)", "country_label": "Kenya", "class": "other", "platform": "", "owner": "Government of Kenya", "tiers": ""}], "note": "A data embassy in Uganda is only a concept; no backup site is in service."}
 {"n": 121, "slug": "2026-12-11-ken-kenya-airways-everest-ransomware-claim", "facts": [], "systems": [], "note": "No backup or recovery site is mentioned."}
+{"n": 125, "slug": "2026-12-16-upu-conducts-cyber-resilience-workshop-for-posta-kenya", "facts": [], "systems": [], "note": "Only a tabletop exercise and a planned action plan; no backup site stated."}

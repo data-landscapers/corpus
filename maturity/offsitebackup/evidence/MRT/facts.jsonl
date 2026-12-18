@@ -5,3 +5,4 @@
 {"n": 14, "slug": "2025-11-19-mauritanie-apd-reunion-mensuelle-referentiel-controle-agents-assermentes", "facts": [], "systems": [], "note": "APD monthly meeting agenda; no backup or disaster-recovery content."}
 {"n": 15, "slug": "2023-01-01-apd-plan-strategique-2023-2026-protection-donnees", "facts": [], "systems": [], "note": "APD strategic plan; mentions an IT platform with data availability for the APD itself but no backup site, DR plan or test."}
 {"n": 36, "slug": "2025-05-08-mrt-the-president-of-the-republic-supervises-the-inauguration-of-the-nouak", "facts": [], "systems": [], "note": "A backup service is offered but no backup site, place or distance is named."}
+{"n": 51, "slug": "2025-11-01-mrt-agenda-national-de-transformation-numerique-2030-projet-document-de-di", "facts": [], "systems": [], "note": "Nothing on a backup site."}
