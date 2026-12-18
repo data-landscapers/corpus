@@ -28,3 +28,6 @@
 {"n": 138, "slug": "2026-12-10-xaf-opera-state-of-the-mobile-web-africa-2026", "facts": [], "systems": [], "note": "No data price or share of income for the country."}
 {"n": 141, "slug": "2026-12-15-ken-kictanet-igf-2026-youth-summit-ai-governance", "facts": [], "systems": [], "note": "No data price stated."}
 {"n": 142, "slug": "2026-12-15-ken-kna-isaboke-ai-development-agenda-igf", "facts": [], "systems": [], "note": "No price or income share given."}
+{"n": 149, "slug": "2026-12-16-ken-mfa-un-chief-inclusive-ai-governance", "facts": [], "systems": [], "note": "A call for affordable access; no price stated."}
+{"n": 150, "slug": "2026-12-16-zambias-kezias-mwale-to-take-over-as-atu-secretary-general-in-january-2027", "facts": [], "systems": [], "note": "No data price or share of income stated."}
+{"n": 151, "slug": "2026-12-17-ken-kictanet-after-access-2026-kenya-digital-divide", "facts": [{"sub_indicator": "price", "aspect": "cost", "value": "price:USD:1.56:1", "fact": "Research ICT Africa's regional pricing index, as reported by KICTANet, puts one gigabyte of mobile data in Kenya at roughly 1.56 US dollars, tenth cheapest of 44 African markets.", "as_of": "2026", "date_precision": "year", "system": "RIA regional pricing index", "class": "price"}], "systems": [], "note": ""}

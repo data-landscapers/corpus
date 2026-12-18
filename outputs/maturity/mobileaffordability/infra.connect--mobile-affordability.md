@@ -146,9 +146,9 @@ In September 2025 a month of mobile data cost 3.86 per cent of average monthly i
 
 ### Kenya: 3 Established
 
-In 2025, 5 GB of mobile data for a month cost 4.1 per cent of average monthly income, on international price figures.
+In 2026, 5 GB of mobile data for a month cost about 4.25 per cent of average monthly income, on a regional price index.
 
-- The cheapest 30-day mobile data plan of at least 5 GB from the largest operator in Kenya cost 4.1 per cent of average monthly income in 2025, on the International Telecommunication Union's price figures ([source, 2025](https://www.itu.int/en/ITU-D/Statistics/Pages/ICTprices/default.aspx)).
+- Research ICT Africa's regional pricing index, as reported by KICTANet, puts one gigabyte of mobile data in Kenya at roughly 1.56 US dollars, tenth cheapest of 44 African markets ([source, 2026](https://www.kictanet.or.ke/after-access-2026-kenya-digital-divide-igf/)).
 
 ### Malawi: 3 Established
 

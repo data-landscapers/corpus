@@ -1,15 +1,16 @@
 {
- "iso3": "KEN",
- "cells": [
-  {
-   "sub_indicator": "price",
-   "stage": "3",
-   "cost": "share:4.1",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "KEN-004",
-   "gaps": "The newest figure, 4.1 per cent for 2025, is above 2 per cent.",
-   "note": "Counted from the four questions by study-ladder-mobileaffordability.py."
-  }
- ]
+  "iso3": "KEN",
+  "cells": [
+    {
+      "sub_indicator": "price",
+      "stage": "3",
+      "cost": "price:USD:1.56:1",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "KEN-005",
+      "gaps": "The newest figure, 4.25 per cent for 2026, is above 2 per cent.",
+      "note": "Counted from the four questions by study-ladder-mobileaffordability.py.",
+      "as_at": "2026-12-18"
+    }
+  ]
 }
