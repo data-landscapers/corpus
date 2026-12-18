@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: BFA
-ledger_rows: 44
+ledger_rows: 45
 not_held: 6
-record: 8946c8ae6b95
+record: b219ad11febe
 ---
 
 # News, Nov – Dec 2026
@@ -449,6 +449,20 @@ Burkina Faso's tax directorate (DGI) announced that from 1 January 2027 large an
 **[Communiqué du 4 décembre 2026 sur l’évolution de l’activité de PI-SPI suite à l’entrée en vigueur de l’Avis de la BCEAO relatif aux transactions de monnaie électronique](https://www.bceao.int/fr/communique-presse/communique-du-4-decembre-2026-sur-levolution-de-lactivite-de-pi-spi-suite-lentree)** — BCEAO, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 West Africa's central bank reported on its instant payment platform, PI-SPI, in December 2026. It had 175 participants a month after new e-money rules took effect. Daily transactions stood at about 250,000 on 2 December. Their value was over FCFA 13 billion.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Treasury deposit bank cards and cash machines</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ministère de l'Economie et des Finances : 3 717,92 milliards F CFA mobilisés au 30 novembre 2026](https://www.sidwaya.info/2026/12/16/ministere-de-leconomie-et-des-finances-3-71792-milliards-f-cfa-mobilises-au-30-novembre-2026/)** — Sidwaya, 16 December 2026
+
+Finance ministry session on certified e-invoicing reports 3,717.92 billion F CFA raised to 30 November.
 
 </div>
 
