@@ -11,6 +11,7 @@ COD,OADC Texaf Digital-Kinshasa,RDC,datacentre,,OADC (WIOCC group) with TEXAF,Ti
 COG,"Congo national data centre (Brazzaville, Bacongo)",Congo,datacentre,,State of Congo; contractor Sumec,"Tier III-equivalent design target, not in service",2026-09-24-cog-congo-le-nouveau-datacenter-national-livre-d-ici-la-fin-de-l-annee-202
 DZA,Centre national des services numériques,Algérie,datacentre,"sovereign cloud, Algiers (Mohammadia) mirrored with Blida",state,Tier III Design,2026-07-07-dza-jeune-independant-centre-national-services-numeriques
 DZA,Mohammadia Data Center,Algeria,datacentre,,Haut-commissariat a la numerisation,Tier III Design,2026-02-23-dza-le-mohammadia-datacenter-obtient-la-certification-tier-iii-design-une
+DZA,"Mobilis data centre, Lakhdaria",Algeria,other,,Mobilis,Tier IV planned,2026-12-14-dza-echo-souverainete-numerique-centres-de-donnees
 EGY,ADC Egypt,Egypt,other,,"Vodafone Business, Elsewedy Electric, Cassava Technologies",,2026-11-21-egy-national-data-centre-strategy-consultancy
 EGY,GPX Egypt,Egypt,datacentre,,GPX Egypt (being acquired by Raya Data Center),,2026-11-29-raya-holding-egy-2026-gpx-egypt-acquisition
 ETH,Ethio Telecom Gola Sefer modular data center,Ethiopia,datacentre,"Huawei modular Tier III, five PODs",ethio telecom,Tier III,2021-05-22-samena-ethio-telecom-huawei-tier-iii-modular-data-center-gola-sefer
@@ -25,6 +26,7 @@ GHA,PAIX,Ghana,other,,PAIX,,2025-07-01-xalam-d4d-data-centre-market-brief-ghana-
 GHA,ADC,Ghana,other,,Africa Data Centres,,2025-07-01-xalam-d4d-data-centre-market-brief-ghana-2025
 GHA,MTN,Ghana,other,,MTN,,2025-07-01-xalam-d4d-data-centre-market-brief-ghana-2025
 GHA,Onix Data Centre,"Onix data centre, Accra",datacentre,,Onix Data Centres,"Tier IV (claimed, Uptime Institute)",2026-01-01-gha-onix-infrastructure-solar-farm-power-water
+GHA,MTN Ghana data centre (one of three),MTN data centre,other,,MTN Ghana,,2026-12-11-gha-nca-to-inspect-mtn-data-centre-network-resilience-after-outage
 GNQ,Ministry of Finance principal and backup server rooms,Equatorial Guinea,datacentre,,"Ministry of Finance, Budget and National Planning",,2026-08-07-pamfp-amplia-plazo-licitacion-sala-servidores
 KEN,iXAfrica NBOX1,Kenya,datacentre,,iXAfrica Data Centres,,2026-09-28-cioafrica-tcs-sovereign-cloud-nairobi
 KEN,TCS Sovereign Secure Cloud,Kenya,other,TCS,Tata Consultancy Services,,2026-09-28-cioafrica-tcs-sovereign-cloud-nairobi
@@ -95,6 +97,7 @@ UGA,Centenary Group Data Centre (Masaka),Uganda,other,,Centenary Group,Tier III,
 UGA,Centenary Group Data Centre (Masaka),Uganda,other,,Centenary Group,Tier III,2026-03-11-pctechmag-centenary-masaka-data-centre-cleared-for-launch
 UGA,Centenary Group Data Centre (Masaka),Uganda,other,,Centenary Group,Tier III,2025-10-03 Centenary Group set to launch its Green Tier 3 Data Centre in 2026
 UGA,Centenary Group Data Centre (Masaka),Uganda,other,,Centenary Group,Tier III,2025-08-11 Centenary Group affirms data centre will be ready by late 2025
+UGA,National data centre,National data centre,other,,Government of Uganda,,2026-12-11-uga-national-data-centre-nears-full-capacity-as-ict-sector-faces-sh88b
 ZAF,Teraco data centres,South Africa,datacentre,,Teraco,,2026-08-28-itwebza-sa-data-centre-sahrc-sustainability-probe
 ZAF,Equinix South Africa data centres,South Africa,datacentre,,Equinix,,2026-08-28-itwebza-sa-data-centre-sahrc-sustainability-probe
 ZAF,Africa Data Centres,South Africa,datacentre,,Cassava Technologies,,2026-08-28-itwebza-sa-data-centre-sahrc-sustainability-probe
@@ -128,6 +131,7 @@ ZAF,Teraco 120MW Free State solar plant,South Africa,other,,Teraco,,2024-02-27-z
 ZAF,Teraco data centres,South Africa,datacentre,,Teraco,,2026-02-01-zaf-teraco-ct2-expands-cape-town-data-centre-capacity-now
 ZAF,Teraco data centres,South Africa,datacentre,,Teraco,,2025-03-12-zaf-water-scarcity-in-africa
 ZAF,"Sediba solar PV plant (120MW, under construction, Free State)",South Africa,other,,Teraco,,2026-11-17-zaf-itweb-teraco-wind-wheeling-sediba-solar
+ZAF,Africa Data Centres,South Africa,other,,,,2026-12-09-zaf-cassava-interview-live-gpus-ahmed-el-beheiry
 ZMB,National Data Centre,Zambia,datacentre,,"Government of Zambia, run by Infratel",,2025-07-01-data-centre-market-brief-zambia
 ZMB,Liquid/ADC facility,Zambia,other,,Liquid/ADC,,2025-07-01-data-centre-market-brief-zambia
 ZMB,National Data Centre,Zambia,datacentre,,"Government of Zambia, run by Infratel",,2026-01-01-xalam-zambia-data-center-market-briefing
