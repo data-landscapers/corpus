@@ -10,3 +10,4 @@
 {"n": 32, "slug": "2026-02-19-cod-rdc-gabon-signature-protocole-accord-roaming-acp", "facts": [], "systems": [], "note": "No outage figure."}
 {"n": 41, "slug": "2026-03-12-gab-gabon-courts-u-s-investors-to-finance-power-for-planned-ai-data-center", "facts": [], "systems": [{"system": "Libreville region electricity supply", "country_label": "estimated deficit of about 220 MW (Gabonese officials)", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "A supply shortfall, with no outage frequency."}
 {"n": 42, "slug": "2026-12-05-gab-inclusion-financiere-au-gabon-le-telephone-a-pris-de-vitesse-la-banque", "facts": [], "systems": [], "note": "Power cuts are mentioned as an obstacle with no outage count."}
+{"n": 44, "slug": "2026-12-16-gab-tribune-conseil-des-ministres-aveu-echec", "facts": [], "systems": [], "note": "Mentions load shedding in general terms only, with no outage count."}

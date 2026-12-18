@@ -3,20 +3,28 @@ BDI,"REGIDESO power supply (recurrent cuts, no count)",ARCT spokesman says recur
 BDI,Operator reports of power cuts several times a day,no count,other,,,,2026-11-02-bdi-penurie-de-cash-et-si-on-payait-enfin-avec-nos-telephones
 BEN,"SBEE SAIFI and SAIDI indices, Cotonou 2025",Cotonou only: 2025 SAIFI 3.35 and SAIDI 12.78 (January to November; December blank),other,,SBEE (Societe Beninoise d'Energie Electrique),,2026-02-06-sbee-bj-saifi-saidi-2025
 BEN,SBEE/SBPE national grid disruptions (February 2026),"weeks of nationwide supply disruptions to February 2026, no outage count",other,,SBEE; SBPE,,2026-02-10-beninintelligent-bj-sbpe-sbee-perturbations
+BWA,NGARi claim on grid,"""No load-shedding"", one of the continent's most reliable grids; no count given",other,,NGARi,,2026-08-01-bwa-ngari-botswana-the-setswana-ai-commons
 CAF,ENERCA national grid load shedding (2019 appraisal baseline),"load shedding and rolling blackouts up to 16-18 hours daily in 2019 (hours of load shedding, not an outage count)",other,,ENERCA,,2024-12-18-worldbank-icr-puracel-electricity-project
 CIV,"Temps moyen annuel de coupure (government, citing the energy minister, 2024)","29 hours a year in 2023, down from 47 hours in 2011 (duration, not a count of outages)",other,,"Ministere des Mines, du Petrole et de l'Energie",,2026-05-21-cote-divoire-coupures-electricite-politique-maillage-reseau-national
 CMR,ARSEL SAIDI 2025,147.83 h per customer in 2025 per annual report; 125.77 h per minutes (Socadel 45.59 h),other,,ARSEL,,2026-10-29-cmr-cameroun-coupures-d-electricite-126-heures-par-client-en-2025-selon-l
 CMR,SAIDI/SAIFI 2025 (ARSEL and SOCADEL),values not fixed,other,,ARSEL,,2026-08-12-cmr-arsel-socadel-indicateurs-performance-2025
+CMR,Power outages in some regions,"recurring power outages in some regions, no count",other,,,,2026-12-08-cmr-connect-three-procurement-platforms
 COG,"Count of blackouts and partial blackouts, 2021","54 blackouts and 41 partial blackouts in 2021, 38 of them in Brazzaville and three in Pointe-Noire",other,,E2C / World Bank PAD,,2024-05-07-world-bank-pasel-project-appraisal-document-congo
 COG,Transmission network disconnection events,"5 in 2017, 54 in 2021, 47 in 2022",other,,E2C / World Bank PAD,,2024-05-07-world-bank-pasel-project-appraisal-document-congo
 COG,"SAIDI (PDO indicator, no value stated)","duration index, hours; no figure given",other,,MEH and E2C,,2024-05-07-world-bank-pasel-project-appraisal-document-congo
 COG,E2C grid supply to operator sites,10 hours a day,other,,,,2026-10-17-cog-aci-arpce-livre-blanc-indicateurs-marche
 COG,ARPCE verification of operators,grid supply averages 9 hours a day,other,,ARPCE,,2026-10-27-cog-crise-du-carburant-les-reseaux-telecoms-a-bout-de-souffle
+COG,Recurring load shedding (delestages),"recurring load shedding, no count",other,,E2C,,2026-12-04-cog-ecomatin-e2c-pret-60-milliards-fcfa-parel
+COG,ARPCE operator verification of grid supply,"about 9 hours of grid supply a day on average, 6 hours battery backup (October 2026)",other,,ARPCE (Congo),,2026-10-26-cog-arpce-perturbations-energie
 COM,Power cuts recorded in 2024,"about 3,000 power cuts recorded in 2024, a count with no frequency per customer",other,,,national,2026-09-07-com-comores-trois-centrales-solaires-de-20-mw-renforcent-un-reseau-dependa
 CPV,"Sistema de despacho nacional (SCADA, Centro Nacional de Despacho, Praia)","Santiago, Sao Vicente and Sal integrated; Boa Vista first phase done, second phase pending (no outage figure)",other,SCADA,"Ministry of Industry, Commerce and Energy",,2026-01-09-cabo-verde-boa-vista-modernizacao-rede-eletrica-scada
 CPV,"Electra Norte SAIFI, January-September 2023","10.6 interruptions (0.88 a month), Electra Norte only",other,,Electra,region,2024-01-17-cpv-so-em-2023-electra-atingiu-perdas-de-24-6-na-producao-de-energia
 CPV,"Electra Sul SAIFI, January-September 2023","28.8 interruptions (2.40 a month), Electra Sul only",other,,Electra,region,2024-01-17-cpv-so-em-2023-electra-atingiu-perdas-de-24-6-na-producao-de-energia
 EGY,"Daily power cuts (load shedding), June-July 2024","Daily power cuts temporarily extended to three hours (Reuters, 24 June 2024, as cited); no outage count",other,,,,2025-11-12-freedom-on-the-net-2025-egypt
+EGY,Outages,"localised outages, no count",other,,,,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure
+ETH,Ethiopia Socioeconomic Panel Survey,"outages down 50% in some regions 2019-22, no count",other,,Ethiopian Statistical Service and World Bank,,2026-05-01-cod-access-to-electricity-who-remains-without-power
+GAB,power cuts at Glass health centre,no count given,other,,,,2025-10-28-gab-identifiant-unique-vers-une-modernisation-numerique-des-soins-au-gabon
+GAB,Libreville region electricity supply,estimated deficit of about 220 MW (Gabonese officials),other,,,,2026-03-12-gab-gabon-courts-u-s-investors-to-finance-power-for-planned-ai-data-center
 GHA,"National grid outage, morning of 20 August 2026","a fairly major power outage across the country on the morning of 20 August 2026, per NITA's board chairperson; no count",other,,,,2026-08-21-myjoyonline-nita-power-outages-cost-of-digital-services
 GIN,EDG-SA SAIFI,23 interruptions in 2025; 39.8 in 2024,grid,,Electricité de Guinée (EDG-SA),,2026-05-01-edg-rapport-annuel-2025
 GIN,EDG-SA SAIDI,72.1 hours in 2025 (2024 not available),other,,Electricité de Guinée (EDG-SA),,2026-05-01-edg-rapport-annuel-2025
@@ -26,6 +34,7 @@ GMB,"Electricity outages, Greater Banjul and elsewhere","more than two weeks of 
 GMB,NAWEC generation capacity,"about 104 MW, Kotu 31.7 MW with two of four engines operating (2026-06)",other,,NAWEC,,2026-06-04-nawec-worst-power-outages
 GMB,"NAWEC power outages, Greater Banjul and West Coast Region","outages persist, night peak demand exceeds supply, no count (2026-06-01)",other,,NAWEC,,2026-06-01-kerrfatou-nawec-restores-generators-50mw-soma-solar
 GMB,NAWEC load-shedding roster,7-8 feeders shed to remove a 26 MW deficit; 78 MW available against 106 MW peak (2026-04),other,,NAWEC,,2026-04-08-nawec-admits-crisis-long-term-load-shedding-thepoint
+GMB,electricity rationing,"scheduled power rationing and outages, no count given",other,,,,2026-06-04-gmb-gambiaj-gamtel-nationwide-outage
 KEN,"Kenya Power national grid VRE share (34% of energy mix at day peak of 1900MW, 36% at low load of 1200MW)","variable renewable energy share of the grid, 34% day peak and 36% low load, 2026-08",other,,Kenya Power PLC,,2026-08-11-kenya-power-vre-grid-stability-statement
 LBR,"LEC load-shedding schedules, Monrovia",intensified load-shedding in Monrovia after Cote d'Ivoire supply fell from 50 MW to 7.5 MW (February 2025); no outage count,other,,Liberia Electricity Corporation,,2025-02-07-liberia-power-shortage-cote-divoire
 LBR,Dry-season load shedding (December to April),"frequent load shedding, no count given",other,,Liberia Electricity Corporation,,2025-05-27-wb-blog-liberia-electricity-utility-outlook
@@ -37,6 +46,9 @@ MAR,NDFTHT-HT / NDPTHT-HT (fugitive and permanent fault counts),Counts of fugiti
 MDG,Rotating load-shedding on the Antananarivo Interconnected Network (RIA),Rotating load-shedding in Antananarivo from late August 2026 after the TAC 1 breaker failed; no outage count,other,,JIRAMA,,2026-08-29-newsmada-tac1-ambohimanambola-loadshedding
 MDG,Toamasina grid load-shedding after Cyclone Gezani,"About 4 MW offline causing continuing load-shedding in Toamasina (August 2026); one exporter, Jacarandas, reports an average of five outages a day (one customer, not the grid)",other,,JIRAMA,,2026-08-14-worldbank-toamasina-grid-recovery-cyclone-gezani
 MDG,Load-shedding on the Antananarivo Interconnected Network (RIA),"RIA short of 40 to 80 MW of generation (JIRAMA FAQ, published 2025-07-01); load-shedding expected to ease with first results by end 2026",other,,JIRAMA,,2025-07-01-jirama-faq-grid-reliability
+MLI,Power cuts in Commune IV civil-status centres,"power cuts, no count",other,,,,2026-11-26-mli-paiements-numeriques-en-commune-iv-des-avancees-des-centres-encore-a-la-pei
+MLI,Bamako power supply,5 to 6 hours of power a day in some Bamako districts,other,,,,2026-11-30-mli-digitalisation-des-communes-au-mali-des-outils-numriques-mais-pour-que
+MOZ,IASES 2022,65.9% of consumers report more than fourteen power cuts a week (2022),other,,INE Mozambique,,2024-09-16-moz-impact-of-access-to-sustainable-energy-survey-2022
 MUS,CEB severe yellow alert,"Record 540 MW demand peak on 25 March 2026 with two engines out (Nicolay, Champagne); no power cuts planned",other,,Central Electricity Board,,2026-03-26-newsmoris-ceb-severe-yellow-alert
 MUS,CEB SAIFI 2025 by region,"North 1.02, Centre 2.40, South 1.19 interruptions per customer a year",other,,Central Electricity Board,region,2025-01-01-mus-kpi-reliability-of-supply
 MWI,"Kanengo battery energy storage system (20 MW / 40 MWh), ESCOM and Global Energy Alliance",commissioned 2026-07-24; no outage count given,other,,ESCOM,,2026-07-24-malawi-first-battery-storage-project
@@ -46,9 +58,14 @@ NAM,Omburu Battery Project (54 MW/54 MWh BESS),commissioned March 2026; no outag
 NER,NIGELEC load shedding in Diffa,Diffa city only: NIGELEC produced about a third of local demand after nearly five months of breakdowns and load shedding (2026); no outage count,other,,NIGELEC,,2026-07-25-anp-diffa-delestages-groupes-electrogenes
 NER,System average interruption duration index (SAIDI),"165 (SAIDI, Doing Business 2020)",other,,World Bank Doing Business,,2019-10-24-worldbank-doing-business-2020-niger-electricity-reliability
 NGA,Center for Global Development and ONE Campaign survey of Nigerian tech firms,"average tech firm reports 30+ outages a month (93 firms surveyed, 2019); one customer class, not the whole grid",other,,Center for Global Development,,2019-11-12-power-outages-nigerian-tech-entrepreneurs
+NGA,Nigeria General Household Survey Panel Wave 5,"about 7 outages a week, 12 hours each, household-reported",other,,National Bureau of Statistics,,2026-05-01-cod-access-to-electricity-who-remains-without-power
+NGA,NBS household survey,6.7 blackouts a week per household,other,,National Bureau of Statistics,,2026-01-10-nga-can-nigeria-achieve-100-electricity-access-by-2030-as-pledged-in-new-n
+NGA,Outages,"frequent grid blackouts, no count",other,,,,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure
+NGA,Power interruptions during Edo digital skills assessment,participants experienced power interruptions; no count given,other,,,,2026-12-08-nga-world-bank-mastercard-fdn-digital-skills-future-workforce
 RWA,RURA SAIFI quality-of-service standard,"Regulatory standard in Regulation 02/R/EL-EWS/RURA/2016, not a measured figure; 15 unplanned and 10 planned interruptions per customer a year at the low standard, lower tiers of 11 and 5 also listed",other,,RURA,,2016-03-29-rura-regulation-02-el-ews-rura-2016-electricity-quality-of-service
 SDN,"Load shedding and power interruptions in the national and isolated grids (World Bank Sudan Energy Sector Update, Sept 2024)",No outage count given; interruptions sometimes last for months; load shedding from network damage,other,,Sudan Electricity Company,,2024-09-01-sudan-electricity-petroleum-update-worldbank
 SDN,"Summer peak load shedding (World Bank diagnostic, June 2019)",No count given; load shedding during summer peak hours,other,,National Electricity Corporation,,2019-06-30-sudan-electricity-sector-diagnostic-worldbank
+SDN,Drone strikes on power plants and power outages,"regular power outages, no count",other,,,,2025-03-11-sdn-sudanese-telecoms-crisis-escalating
 SEN,Diass battery energy storage system (BESS),"56 MW / 56 MWh, groundbreaking 31 March 2026, service due March 2027; no outage count given",other,,SENELEC,,2026-04-20-senelec-projet-stockage-batterie-diass
 SEN,SAIFI,9.12 interruptions per customer per year in 2024; 8.4 in 2023; norm 15,grid,,CRSE / Senelec,,2025-07-01-crse-rapport-annuel-2024
 SEN,SAIDI,06h40 in 2024; 07h19 in 2023; norm 1h30,other,,CRSE / Senelec,,2025-07-01-crse-rapport-annuel-2024
@@ -57,16 +74,19 @@ SLE,"EDSA national supply (blackouts, no count)","daily power outages stated, no
 SLE,Freetown load shedding (April 2026),"Freetown receiving 56-70 MW; Bumbuna about 5 MW; load shedding, no outage count",other,,Ministry of Energy,,2026-04-09-sierra-leone-government-update-national-electricity-status
 SLE,"nLine GridWatch sensors, Freetown MSMEs","6,195 outage interruptions across 48 Freetown businesses, Nov 2024-Jul 2025; about 300 outage hours a month",other,nLine GridWatch,IGC / nLine,,2025-01-01-power-quality-and-economic-growth-in-sierra-leone
 SLE,EDSA supply interruptions 2022,"18,231 interruptions recorded in 2022, a count with no per-customer frequency",other,,EDSA,national,2024-10-22-sle-over-18-000-power-interruptions-recorded-in-2022
+SLE,load shedding,"supply deficits cause load shedding, especially in dry season; no count",other,,,,2026-11-24-sle-sierra-leone-le-gouvernement-veut-r-duire-la-d-pendance-des-r-seaux-t-l-com
 STP,AfDB press release on daily power outages,daily power outages lasting three to four hours (stated 2026-04-23; no count of outages per month),other,,African Development Bank Group,,2026-04-23-afdb-sao-tome-etreep-245-million-grant
 TCD,"Farcha 1 thermal plant load-shedding, N'Djamena","Recurrent load-shedding in some N'Djamena districts, close to a month in places as at 2026-08-20, after the late-July 2026 fire at Farcha 1; no outage count",other,,Tchad Elec,,2026-08-20-rfi-delestages-recurrents-ndjamena-incendie-centrale-farcha
 TCD,Coupures intempestives in Mongo,"Power cuts in Mongo, a single city, no count given (July 2025)",other,,ADERM plant contractors,,2025-07-09-presidence-suivi-sectoriel-eau-energie-aderm-12-centrales
 TCD,Délestage (load shedding),"Load shedding of 7,628h41min and 54,283,422 MWh for one year, year not stated (compact dated December 2024)",other,,,,2024-12-01-pacte-national-de-lenergie-republique-du-tchad
+TCD,Moundou power supply,Moundou has permanent electricity; the centre has hybrid generator and solar backup for load shedding (no count),other,,,,2026-09-29-tcd-un-centre-communautaire-multimedia-inaugure-a-moundou
 TGO,"Delestage (load shedding) at peak hours, 2026",Peak demand about 360 MW against 180 MW domestic capacity; imports from Ghana fell from 110 to 20 MW and from Nigeria from 115 to 70 MW; no outage count,other,,Ministere de l'Energie et des Ressources Minieres,,2026-06-29-togo-ministre-energie-causes-coupures-delestages
 TGO,ARSE SAIFI (national),"SAIFI 28 (2022), 26 (2023), 23 (2024)",grid,,ARSE,,2026-02-13-arse-togo-rapport-activites-2024-complet
 TGO,ARSE SAIDI (national),"SAIDI 57 (2022), 53 (2023), 52 (2024)",other,,ARSE,,2026-02-13-arse-togo-rapport-activites-2024-complet
 TGO,ARSE CAIDI (national),"CAIDI 2.04 (2022), 2.04 (2023), 2.27 (2024)",other,,ARSE,,2026-02-13-arse-togo-rapport-activites-2024-complet
 TUN,STEG SAIDI (DLI1 Improved reliability of electricity supply),SAIDI 108 minutes at 31-Dec-2025 (133 at 30-Jun-2025; baseline 137 at Dec-2023; target 128 by Dec-2028),other,,STEG,,2026-06-12-tunisie-worldbank-isr-tereg-saidi
 TZA,National grid collapse of 27 June 2026,"One nationwide blackout, about 6:59 pm to midnight, 27 June 2026; no outage count or SAIFI given",other,TANESCO national grid,TANESCO,,2026-06-29-nationwide-blackout-investigation
+UGA,EPRC Business Climate Index survey,42% of businesses had electricity instability Apr-Jun 2025,other,,Economic Policy Research Centre,,2026-08-03-uga-can-mission-300-close-uganda-s-electricity-access-gap
 ZAF,Eskom loadshedding hours,26 hours of loadshedding between 1 April and 18 September 2025; 126 consecutive days without loadshedding,other,,Eskom,,2025-09-19-eskom-unplanned-outages-eight-year-low
 ZAF,Eskom Unplanned Capability Loss Factor (UCLF),26.08% year to date to 18 September 2025; unplanned outages 5 989MW on 14 September 2025,other,,Eskom,,2025-09-19-eskom-unplanned-outages-eight-year-low
 ZAF,Eskom load reduction schedules,"6.8% of Eskom customers impacted by load reduction as at 14 August 2026, down from a peak of 23.5%",other,,Eskom,,2026-08-14-eskom-eaf-67-55-eastern-cape-load-reduction-free-aug-2026
@@ -74,6 +94,10 @@ ZAF,Eskom loadshedding record,"455 consecutive days without loadshedding since 1
 ZAF,Kusile Unit 6,800 MW unit in commercial operation 29 September 2025; demand met 97% of the time since March 2025 per Eskom,other,,Eskom,,2025-09-29-eskom-kusile-unit-6-commercial-operation
 ZAF,Eskom load shedding,"Load shedding suspended 348 days in FY2024 against 32 days in FY2023, per NTCSA",other,,NTCSA System Operator,,2025-10-30-ntcsa-medium-term-system-adequacy-outlook-2026-2030
 ZAF,MTSAO unserved energy metric,Adequacy threshold of unserved energy under 20 GWh a year; forward-looking 2026-2030,other,,NTCSA System Operator,,2025-10-30-ntcsa-medium-term-system-adequacy-outlook-2026-2030
+ZAF,Outages,"localised outages, no count",other,,,,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure
+ZAF,Eskom power system update,South Africa: 560 consecutive days without load shedding since 16 May 2025; energy availability factor 68.04% financial year to date,other,,Eskom,,2026-12-05-zaf-sa-pitches-power-surplus-to-data-centre-investors
+ZAF,"Eskom interim results, six months to 30 September 2026",more than 550 consecutive days without loadshedding since May 2025; plant availability 67.68%,other,,Eskom,,2026-12-08-zaf-eskom-interim-results-5gw-surplus-data-centres
+ZAF,Operation Vulindlela load-shedding record,more than 500 days without load shedding by end September 2026,other,,National Treasury,,2026-12-04-zaf-dailymaverick-open-letter-ramaphosa-ai-plan
 ZMB,Zambia load shedding during the 2024 drought,"Blackouts of up to 72 consecutive hours; supply of as little as one to three hours a day (BBC, 3 October 2024); no outage count",other,,ZESCO,,2024-10-03-bbc-zambia-electricity-crisis-drought
 ZMB,Load-shedding schedules,"17-hour load-shedding schedules (hours, not outage count)",other,,,,2025-04-01-zambia-digital-health-case-study
 ZMB,Loadshedding,"20+ hours daily loadshedding during drought from January 2024 (hours, not outage count)",other,,,,2025-01-20 PID Appraisal Stage - Digital Zambia Acceleration Project (P505094)

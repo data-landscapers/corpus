@@ -8,3 +8,4 @@
 {"n": 28, "slug": "2026-04-27-tcd-internet-shutdowns-won-t-solve-central-africa-s-political-crises", "facts": [], "systems": [], "note": "Article on internet shutdowns; states nothing for this study."}
 {"n": 29, "slug": "2026-03-31-xaf-resilience-and-resistance-internet-shutdowns-in-africa-in-2025", "facts": [], "systems": [], "note": "Document covers internet shutdowns, not the power grid."}
 {"n": 36, "slug": "2026-10-27-tcd-digital-rights-chad", "facts": [], "systems": [], "note": "No outage figure stated."}
+{"n": 41, "slug": "2026-09-29-tcd-un-centre-communautaire-multimedia-inaugure-a-moundou", "facts": [], "systems": [{"system": "Moundou power supply", "country_label": "Moundou has permanent electricity; the centre has hybrid generator and solar backup for load shedding (no count)", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "No outage count for the whole grid is stated."}
