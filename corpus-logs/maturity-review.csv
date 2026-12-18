@@ -101,7 +101,7 @@ regionalpolicy,cooperation,gov.regional--regional-policy-collaboration,2026-11-2
 registry,civil,digital.rural--digitalisation-of-rural-registry-offices,2026-11-13,110,75,76,90,0
 retailpayments,retail,dpi.pay--p2p-p2g-and-p2b-functionality,2026-12-06,26,69,138,90,0
 revenuecollection,revenue,dpi.pay--revenue-collection,2026-11-13,100,60,184,100,2
-ruralelectrification,rural,infra.energy--rural-electrification,2026-11-13,110,60,147,100,8
+ruralelectrification,rural,infra.energy--rural-electrification,2026-12-18,26,4.1,47,80,0
 satellitebroadband,satellite,infra.connect--satellite-broadband-licensing-and-availability,2026-11-13,100,55,165,95,0
 schoolinternet,schools,capacity.training--dt-related-training-in-secondary-education,2026-11-13,100,50,118,100,1
 schools,emis,digital.rural--digitalisation-of-rural-primary-schools,2026-11-13,100,55,161,100,1
@@ -112,6 +112,6 @@ startups,startuppolicy,tech.innovate--tech-startup-ecosystem,2026-11-13,89,6.3,1
 statisticslaw,law,gov.legislate--statistics-legislation,2026-11-13,100,5.3,181,100,3
 statisticsstrategy,strategy,data.statistics--national-strategy-for-development-of-statistics,2026-11-13,100,5.3,134,90,0
 stemgraduates,graduates,capacity.training--dt-related-university-facilities-and-qualifications,2026-11-13,45,5.8,104,100,0
-taxadmin,taxsystem,dpi.mis--tax,2026-12-17,60,17.3,104,80,0
+taxadmin,taxsystem,dpi.mis--tax,2026-12-17,60,17.3,104,60,0
 taxregister,taxpayers,dpi.registry--tax-register,2026-11-13,50,6.2,126,95,0
 techhubs,hub,tech.innovate--technology-hubs,2026-11-13,50,7.2,288,100,0

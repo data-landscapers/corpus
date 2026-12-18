@@ -1,6 +1,6 @@
 # Rural electrification: rural access to electricity
 
-*As at 2026-11-13.*
+*As at 2026-12-18.*
 
 ## The norm
 
@@ -10,7 +10,7 @@ The African Union's Agenda 2063 first ten-year plan asks for 80% of households t
 
 | Stage | Answers |
 |---|---|
-| 1 Low | The latest figure, for 2023 or later, is below 27 |
+| 1 Low | The figure that sets the rung (below), for 2023 or later, is below 27 |
 | 2 | Yes to 1 |
 | 3 | Yes to 2 |
 | 4 | Yes to 3 |
@@ -23,8 +23,8 @@ The African Union's Agenda 2063 first ten-year plan asks for 80% of households t
 | 5 Mature | 7 |
 | 4 Operating | 4 |
 | 3 Established | 6 |
-| 2 Nascent | 14 |
-| 1 Absent | 22 |
+| 2 Nascent | 15 |
+| 1 Absent | 21 |
 | Unplaced | 1 |
 | No evidence | 0 |
 
@@ -204,6 +204,12 @@ In 2024, 33.9 per cent of rural people had electricity.
 
 - 33.9 per cent of rural people in Togo had electricity in 2024, by the World Bank's rural electricity access series ([source, 2024](https://data.worldbank.org/indicator/EG.ELC.ACCS.RU.ZS)).
 
+### Uganda: 2 Nascent
+
+In August 2026 an opinion piece put rural access to electricity at 9.1 per cent, without naming its source.
+
+- 44.8 per cent of rural people in Uganda had electricity in 2024, by the World Bank's rural electricity access series ([source, 2024](https://data.worldbank.org/indicator/EG.ELC.ACCS.RU.ZS)).
+
 ### Zambia: 2 Nascent
 
 In 2024, 31.3 per cent of rural people had electricity.
@@ -341,12 +347,6 @@ In 2024, 24.4 per cent of rural people had electricity.
 In 2024, 0.7 per cent of rural people had electricity.
 
 - 0.7 per cent of rural people in South Sudan had electricity in 2024, by the World Bank's rural electricity access series ([source, 2024](https://data.worldbank.org/indicator/EG.ELC.ACCS.RU.ZS)).
-
-### Uganda: 1 Absent
-
-In August 2026 an opinion piece put rural access to electricity at 9.1 per cent, without naming its source.
-
-- The Community Climate and Energy Shield Initiative's opinion piece says rural electricity access lags at just 9.1 percent (national grid access 25.3 percent) ([source, 2026-08-03](https://dailyexpress.co.ug/2026/08/03/can-mission-300-close-ugandas-electricity-access-gap/)).
 
 ### Libya: Unplaced
 

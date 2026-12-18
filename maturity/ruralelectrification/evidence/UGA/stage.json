@@ -3,14 +3,14 @@
   "cells": [
     {
       "sub_indicator": "rural",
-      "stage": "1",
-      "access": "official:9.1",
+      "stage": "2",
+      "access": "official:44.8",
       "cap": "",
       "flags": "",
-      "stage_sources": "UGA-005",
-      "gaps": "The August 2026 opinion piece gives no source for its 9.1 per cent; the World Bank's series gives 44.8 per cent for 2024.",
-      "note": "The latest figure, 9.1 per cent of rural people in an August 2026 opinion piece, is below the 27 per cent line, so stage 1. Under message 138 a figure from any source counts, not only the World Bank series.",
-      "as_at": "2026-11-16"
+      "stage_sources": "UGA-004",
+      "gaps": "An August 2026 opinion piece gives 9.1 per cent without naming who measured it, so it is not counted.",
+      "note": "The newest figure that names its measurer is the World Bank series' 44.8 per cent of rural people for 2024, which is 27 or more and below 53, so stage 2. An August 2026 opinion piece's 9.1 per cent names no measurer and is not counted.",
+      "as_at": "2026-12-18"
     }
   ]
 }

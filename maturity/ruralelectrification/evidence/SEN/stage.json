@@ -9,8 +9,8 @@
       "flags": "",
       "stage_sources": "SEN-005",
       "gaps": "The latest figure, 65.67 per cent given by the rural electrification agency in February 2025, is below 80.",
-      "note": "The latest figure, 65.67 per cent given by the rural electrification agency in February 2025, is 53 or more and below 80, so stage 3. Under message 138 a figure from any source counts, not only the World Bank series.",
-      "as_at": "2026-11-16"
+      "note": "The newest dated figure, 65.67 per cent for rural electrification, is the rural electrification agency's February 2025 statement, between 53 and 80, so stage 3. The World Bank series' 67.1 per cent for 2024 gives the same stage.",
+      "as_at": "2026-12-18"
     }
   ]
 }

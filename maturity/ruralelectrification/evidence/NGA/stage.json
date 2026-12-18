@@ -9,8 +9,8 @@
       "flags": "",
       "stage_sources": "NGA-005",
       "gaps": "The 40.4 per cent counts rural households, not people; the World Bank's series gives 23.5 per cent of rural people for 2024. The latest figure is below 53.",
-      "note": "The latest figure, the statistics bureau's 40.4 per cent of rural households connected, cited in January 2026, is 27 or more and below 53, so stage 2. Under message 138 a figure from any source counts, not only the World Bank series.",
-      "as_at": "2026-11-16"
+      "note": "The newest dated figure, 40.4 per cent of rural households connected, is cited to the National Bureau of Statistics in January 2026, between 27 and 53, so stage 2. It is later than the World Bank series' 23.5 per cent for 2024.",
+      "as_at": "2026-12-18"
     }
   ]
 }

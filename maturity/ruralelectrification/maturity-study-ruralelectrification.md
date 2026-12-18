@@ -35,15 +35,18 @@ The study redraws `infra.energy--rural-electrification`, which as at 2026-08-31 
 
 | Stage | Answers |
 |---|---|
-| 1 Low | The latest figure, for 2023 or later, is below 27 |
+| 1 Low | The figure that sets the rung (below), for 2023 or later, is below 27 |
 | 2 | Yes to 1 |
 | 3 | Yes to 2 |
 | 4 | Yes to 3 |
 | 5 Universal | Yes to 4 |
 
 - **The lines are the frame's own cuts** (`lookups/maturity-measures.csv`, direction higher), fixed and not redrawn as quintiles.
+- **Which figure sets the rung** *(rewritten 2026-12-18, R185, after eight rulings on one rung)*: the newest dated figure for rural people or rural households, whole country, for 2023 or later, from any source that names who measured it: a statistics office, ministry, utility or rural electrification agency, the World Bank, the African Development Bank or the UN, or a report quoting one by name. Households count as people. "About", "as low as" and "barely" count at the figure given. **It does not count** where it covers one region, where it is a national figure with no rural split, or where it is commentary naming no measurer (an opinion piece, an advocacy post).
+- **Two figures** *(2026-12-18)*: the later date stands, whoever gives it; a year is read as its last day. Where both are for the same year, the World Bank series stands.
 - **A fall is a fall**: the latest figure sets the stage. No figure for 2023 or later is *unplaced*.
-- **Any source's figure counts** *(Bill, 2026-11-16, message 138)*: a national or survey figure, most of which count households, as well as the World Bank series. The newest dated figure sets the stage.
+- **A figure a series flags suspect is set aside** and `corrections.csv` says why.
+- **The eight rulings of 2026-11-16 (message 138) are folded in**: they decided that a national or survey figure counts beside the World Bank series, which is the first rule above, and they are no longer applied one at a time.
 
 `study.json` holds this as one aspect, `access`, whose value is the figure (`official:…`).
 
