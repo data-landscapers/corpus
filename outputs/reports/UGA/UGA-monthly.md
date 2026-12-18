@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: UGA
-ledger_rows: 90
+ledger_rows: 94
 not_held: 10
-record: 3de95774617e
+record: f030714ea446
 ---
 
 # News, Nov – Dec 2026
@@ -482,6 +482,20 @@ President Museveni directed on 15 November 2026 that Uganda end its agreements w
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social media and OTT restriction</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kin Kariisa Urges Government to Cut Smartphone Taxes, Reopen Facebook](https://nilepost.co.ug/news/395177/kin-kariisa-urges-government-to-cut-smartphone-taxes-reopen-facebook)** — Nile Post, 16 December 2026
+
+Next Media chief urges cutting smartphone taxes, lifting Facebook curbs, reviewing 38% state ringback-tone cut.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -538,6 +552,8 @@ Summarised under [Cybersecurity](#cybersecurity).
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
@@ -900,6 +916,20 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PAPSS participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KCB bank Uganda introduces PAPSS to simplify cross-border payments and boost African trade](https://www.galaxyfm.co.ug/2026/12/16/kcb-bank-uganda-introduces-papss-to-simplify-cross-border-payments-and-boost-african-trade/)** — Galaxy FM, 16 December 2026
+
+KCB Bank Uganda launches PAPSS for cross-border payments in African currencies via mobile app and branches.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -933,6 +963,22 @@ Uganda's lands ministry told Parliament on 10 December 2026 that it has begun mo
 **[URSB launches mobile app for business registration services](https://pmldaily.com/news/2026/11/ursb-launches-mobile-app-for-business-registration-services.html)** — PML Daily, 5 November 2026
 
 Uganda's Registration Services Bureau launched URSB Connect, a mobile app, on 5 November 2026. It covers company and business-name registration, name searches, annual returns, trademarks and the SIMPO chattels registry. It runs alongside the bureau's eRegistry platform.
+
+</div>
+
+</div>
+
+### Sectoral management information systems
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Coffee Data Warehouse</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Uganda Turns to Digital Traceability to Protect Coffee, Cocoa Export Markets](https://nilepost.co.ug/agriculture/395266/uganda-turns-to-digital-traceability-to-protect-coffee-cocoa-export-markets)** — Nile Post, 16 December 2026
+
+EU commits €44m to Uganda agriculture; ~70% of coffee exports go to EU, EUDR traceability pressure.
 
 </div>
 
@@ -1415,6 +1461,20 @@ Paratus Uganda said it offers a Starlink-based satellite service at preferential
 **[Standard Bank deepens M-KOPA financing partnership](https://www.itweb.africa/article/standard-bank-deepens-m-kopa-financing-partnership/xA9PO7NEBXZvo4J8)** — ITWeb Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 Standard Bank has expanded its financing partnership with M-KOPA, as reported on 15 December 2026. It is also the company's sustainability coordinator in Kenya, Uganda, Nigeria and Ghana. No amount was stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jinja Service Uganda Centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[News: Jinja city to get one-stop government service centre](https://www.newvision.co.ug/category/news/jinja-city-to-get-one-stop-government-service-NV_245962_122026)** — New Vision, 17 December 2026
+
+Jinja to get a Service Uganda one-stop centre, one of 19 planned.
 
 </div>
 
