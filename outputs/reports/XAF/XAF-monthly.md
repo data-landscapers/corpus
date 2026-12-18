@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: XAF
-ledger_rows: 162
+ledger_rows: 169
 not_held: 3
-record: 1e83e59f4861
+record: 1cf618c2c2c2
 ---
 
 # News, Nov – Dec 2026
@@ -109,6 +109,14 @@ A Mauritius judgment ending AFRINIC's receivership records that 484 members vote
 **[AFRINIC CEO appointment: Mike Silber still needs Board action](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ceo-appointment-17-days)** — BTW Media, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
 
 A Mauritius Supreme Court judgment of 14 December 2026 says AFRINIC's board must still formally appoint a chief executive. Mike Silber was named chief executive designate in August, to start on 1 January 2027. BTW Media argues that the designation is not the appointment the constitution requires.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC Communiqué: Notice of Appeal against the Supreme Court Judgment of 14 December 2026](https://www.afrinic.net/afrinic-communique-16122026)** — AFRINIC, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
+
+Cloud Innovation appeals 14 Dec judgment; stay of execution keeps Receiver in place, board handover deferred.
 
 </div>
 
@@ -606,6 +614,14 @@ On 22 November 2026 a co-author said IPv6 proposal AFPUB-2026-v6-001-DRAFT03 rea
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC’s IPv6 Draft Still Makes IPv4 Conditional](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ipv6-soft-landing-last-call-word)** — BTW Media, 17 December 2026
+
+AFRINIC IPv6 soft-landing DRAFT04 Last Call closed 15 Dec 2026, still gating IPv4 on 25-95% IPv6 thresholds; not adopted.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -993,6 +1009,20 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[Call for Stakeholder Inputs to the Vision for Open Research in Africa](https://www.nepad.org/publication/call-stakeholder-inputs-vision-open-research-africa)** — AUDA-NEPAD, 9 November 2026
 
 AUDA-NEPAD and the Science for Africa Foundation invited stakeholders, in a notice on file under 9 November 2026, to comment on a draft Vision for Open Research in Africa. The draft sets an ambition for an African-led open research ecosystem by 2034, aligned with STISA-2034. The consultation asks for views on relevance, challenges and priorities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MapAfrica (African Development Bank project map)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Development Bank, IATI convene seven African countries to improve development finance data](https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-iati-convene-seven-99507)** — African Development Bank, 17 December 2026
+
+AfDB and IATI convene seven southern African countries on development finance data; IATI data quality dashboard due 2027.
 
 </div>
 
@@ -1626,6 +1656,14 @@ Bank, fintech and payment-system chiefs formed the Africa DPI Private Sector Coa
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Africa moves to link national payment systems through new coalition](https://sierraleoneconcordtimes.com/africa-moves-to-link-national-payment-systems-through-new-coalition)** — Concord Times (Sierra Leone), 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Africa DPI Private Sector Coalition meets Kigali 7 Dec 2026; Kagame to champion at AU; pricing, customer data excluded.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1687,6 +1725,34 @@ Flutterwave has entered Hong Kong through a partnership with Nuvion, a banking p
 **[Flutterwave Launches in Asia, Targets $10B in China-Africa Trade](https://techmoran.com/2026/12/15/flutterwave-launches-in-asia-with-nuvion-targets-10-billion-in-china-africa-payments/)** — TechMoran, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 Flutterwave announced its launch in Hong Kong with Nuvion on 15 December 2026. The partners are targeting $10 billion in monthly China-Africa payment volume by the end of June 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile money transaction value in sub-Saharan Africa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From Payments to Credit: Why AI-Driven Scoring on Mobile Money Data Raises New Regulatory Questions  ](https://techafricanews.com/2026/12/17/mobile-money-ai-credit-scoring-africa/)** — Tech Africa News, 17 December 2026
+
+AI credit scoring on mobile money data: $1.4tn through Sub-Saharan platforms in 2025; control and concentration risks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Onafriq integration with the Stellar network (USDC to local currency)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Onafriq s'intègre au réseau Stellar pour les retraits en monnaie locale en Afrique](https://www.wearetech.africa/fr/fils/breves/breves-simple/onafriq-sintegre-au-reseau-stellar-pour-les-retraits-en-monnaie-locale-en-afrique)** — wearetech.africa, 17 December 2026
+
+Onafriq joins Stellar for USDC-to-local-currency payouts to African mobile and bank accounts; first deals Q1-Q2 2027.
 
 </div>
 
@@ -1763,6 +1829,34 @@ African Union member states met Africa CDC and partners in Addis Ababa. They val
 **[The Addis Commitments](https://africacdc.org/download/the-addis-commitments/)** — Africa CDC, 27 November 2026
 
 Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Genomics Archive for Response and Insights (AGARI)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Designing trusted genomic data ecosystems: lessons from the participatory development of the African Genomics Archive for Response and Insights](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2019735/full)** — Frontiers in Public Health, 11 December 2026
+
+Frontiers paper on participatory design of AGARI, the African pathogen genomics archive; data governance and attribution.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africa CDC Primary Health Care Digitalisation Framework 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Beyond the AI Race- Part II: Who Pays for Africa’s AI Ambition? Why Finance Ministries Belong at the Governance Table](https://www.linkedin.com/pulse/part-ii-beyond-ai-race-who-pays-africas-ambition-why-kariuki-mppa-rcxlf/)** — LinkedIn, 17 December 2026
+
+Analyst essay: AI pilots in African health fail without recurrent financing; finance ministries belong in AI governance.
 
 </div>
 
@@ -2268,6 +2362,20 @@ GIZ and the African Union run a fellowship that places young African digital spe
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CyberGirls Fellowship (CyberSafe Foundation)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Women in Cybersecurity: A Growing but Underrepresented Force](https://techtrends.africa/african-women-in-cybersecurity-a-growing-but-underrepresented-force/)** — TechTrends Africa, 17 December 2026
+
+Women are about 9% of Africa's cybersecurity workforce vs 22-24% globally; cost and perception barriers cited.
+
+</div>
+
+</div>
+
 ### Research institutions
 
 <div class="monthly-story" markdown="1">
@@ -2465,6 +2573,20 @@ The African Union's Permanent Representatives' Committee opened its 53rd session
 </div>
 
 ### Financial sustainability
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Multilateral development banks' share of official development finance for African infrastructure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Multilateral development bank financing for infrastructure in Africa, 2000-2025](https://doi.org/10.1787/e7511ca3-en)** — OECD Development Centre, 1 December 2026
+
+OECD paper: MDBs 45% of official infrastructure finance in Africa (2024); USD 0.41 private per MDB dollar.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
