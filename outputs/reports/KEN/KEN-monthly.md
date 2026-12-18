@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: KEN
-ledger_rows: 171
+ledger_rows: 186
 not_held: 5
-record: cd1f161bc1fd
+record: d597ce605771
 ---
 
 # News, Nov – Dec 2026
@@ -494,6 +494,20 @@ KICTANet published Policy Brief No. 39 on 11 December 2026. It says Kenya's chil
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Plan of Action against Online Child Sexual Exploitation and Abuse</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From Paris to Nairobi: Making an AI that puts people first](https://nation.africa/kenya/blogs-opinion/blogs/from-paris-to-nairobi-making-an-ai-that-puts-people-first-11252034)** — Daily Nation, 16 December 2026
+
+French ambassador and Kenya's technology envoy on France-Kenya AI cooperation and four IGF 2026 priorities.
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -578,6 +592,48 @@ The 21st Internet Governance Forum opened in Nairobi on 15 December 2026, on the
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Call for Control of Frontier AI Models</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[From Paris to Nairobi: Making an AI that puts people first](https://nation.africa/kenya/blogs-opinion/blogs/from-paris-to-nairobi-making-an-ai-that-puts-people-first-11252034)** — Daily Nation, 16 December 2026
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Current AI founding partnership</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[From Paris to Nairobi: Making an AI that puts people first](https://nation.africa/kenya/blogs-opinion/blogs/from-paris-to-nairobi-making-an-ai-that-puts-people-first-11252034)** — Daily Nation, 16 December 2026
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Paris Call for AI Safety and Security</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[From Paris to Nairobi: Making an AI that puts people first](https://nation.africa/kenya/blogs-opinion/blogs/from-paris-to-nairobi-making-an-ai-that-puts-people-first-11252034)** — Daily Nation, 16 December 2026
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Summit on Responsible AI in the Military Domain, Nairobi 2027</p>
 
 <div class="bulletin-item" markdown="1">
@@ -585,6 +641,20 @@ The 21st Internet Governance Forum opened in Nairobi on 15 December 2026, on the
 **[UN Chief Calls for Inclusive AI Governance as Nairobi Hosts Global Internet Forum](https://mfa.go.ke/news/un-chief-calls-for-inclusive-ai-governance-as-nairobi-hosts-global-internet-forum)** — Ministry of Foreign and Diaspora Affairs (Kenya), 16 December 2026
 
 Kenya will host a Summit on Responsible AI in the Military Domain in Nairobi on 14 and 15 April 2027. Its ICT Cabinet Secretary said so at the Internet Governance Forum opening. The UN Secretary-General also called there for inclusive AI governance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Host of the African Telecommunications Union secretariat</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Reaffirms Commitment to Africa's Digital Agenda as ATU Changes Leadership](https://www.ca.go.ke/kenya-reaffirms-commitment-africas-digital-agenda-atu-changes-leadership)** — Communications Authority of Kenya, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+ATU leadership handover in Nairobi 16 Dec 2026; Mwale takes over 1 Jan 2027 for 2027-2030 term.
 
 </div>
 
@@ -1074,6 +1144,20 @@ Summarised under [Standards](#standards).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Broadband subscriptions reported by the communications regulator</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Demand for High-Speed Internet and Mobile Money Drives Kenya’s ICT Growth as Cyber Threats Rise](https://www.ca.go.ke/demand-high-speed-internet-and-mobile-money-drives-kenyas-ict-growth-cyber-threats-rise)** — Communications Authority of Kenya, 17 December 2026
+
+CA Kenya Q1 2026/27: 90.3m SIMs, 56.0m mobile money, 2.7bn cyber threat events; 5G at 2.3m.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -1327,6 +1411,8 @@ The Universal Postal Union ran a cyber resilience workshop with Posta Kenya in N
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
@@ -1337,6 +1423,30 @@ The Universal Postal Union ran a cyber resilience workshop with Posta Kenya in N
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unified verification of public servants' academic certificates</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PSC rolls out digital system to catch fake academic certificates](https://nation.africa/kenya/news/psc-rolls-out-digital-system-to-catch-fake-academic-certificates-11252330)** — Daily Nation, 16 December 2026
+
+PSC links recruitment systems to KNEC and IPRS; 235,000 officers' asset declarations processed in year.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[PSC turns to KNEC to curb fake academic certificates in public service jobs](https://www.standardmedia.co.ke/education/article/2001564487/psc-turns-to-knec-to-curb-fake-academic-certificates-in-public-service-jobs)** — The Standard, 17 December 2026
+
+PSC integrates with KNEC and IPRS to verify certificates and identity in public hiring; KNEC records back to 1985.
+
+</div>
+
+</div>
 
 ### Digital Identity and CRVS
 
@@ -1377,6 +1487,50 @@ The Daily Nation reported that Kenya's immigration department told a National As
 **[Kenya's Evolution from Digital ID to DPI (Grace Mutung'u), chapter 7 of Biometric Digital ID in Africa](https://doi.org/10.5040/9781350593923)** — Bloomsbury Academic, 16 November 2026
 
 Grace Mutung'u wrote chapter 7 of Biometric Digital ID in Africa (Bloomsbury, 2026), on Kenya. It traces the country's identification systems over the last century and the move from single-purpose digital ID systems in public agencies to digital public infrastructure. The chapter sets this against the 2010 Constitution and the funding that development agencies have given to ID systems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Adults holding a Maisha Number (After Access survey)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Data Exposes Digital Divides Beyond Network Coverage](https://www.kictanet.or.ke/after-access-2026-kenya-digital-divide-igf/)** — KICTANet, 17 December 2026
+
+After Access 2026 Kenya: 98% network coverage, 39% household internet, 16% hold Maisha Number; 1,723 households.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Automated border control e-gates, JKIA</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[JKIA banks on new tech to reduce immigration passport clearance](https://www.standardmedia.co.ke/national/article/2001564469/jkia-banks-on-new-tech-to-reduce-immigration-passport-clearance)** — The Standard, 17 December 2026
+
+10 SITA e-gates and two 3D baggage scanners at JKIA T1A; three-month citizen pilot; entry-exit system planned.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[New machines to slash clearance time at JKIA to 12 seconds](https://nation.africa/kenya/news/new-machines-slash-clearance-time-jkia-12-seconds-11252398)** — Daily Nation, 17 December 2026
+
+JKIA Terminal 1A e-gates launched 16 Dec: three-month pilot, chip-passport Kenyans aged 16-60, fingerprint and face.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UK, Kenya and Canada expand airport biometrics as 2027 approaches](https://www.biometricupdate.com/202612/uk-kenya-and-canada-expand-airport-biometrics-as-2027-approaches)** — Biometric Update, 17 December 2026
+
+UK, Kenya, Canada airport biometrics roundup; JKIA gates open to enrolled citizens aged 16-60.
 
 </div>
 
@@ -1668,6 +1822,34 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">M-PESA cross-border merchant payments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+M-PESA merchant payments to Uganda, Rwanda, Tanzania, UAE via TerraPay; 5% FX markup; merchant uptake undisclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile money subscriptions and agents</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Demand for High-Speed Internet and Mobile Money Drives Kenya’s ICT Growth as Cyber Threats Rise](https://www.ca.go.ke/demand-high-speed-internet-and-mobile-money-drives-kenyas-ict-growth-cyber-threats-rise)** — Communications Authority of Kenya, 17 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1729,6 +1911,14 @@ Kenya's electoral commission said in December 2026 that it has a preferred bidde
 **[IEBC warned of legal backlash on Smartmatic system in by-election](https://www.standardmedia.co.ke/politics/article/2001563605/iebc-warned-of-legal-backlash-on-smartmatic-system-in-by-election)** — The Standard, 4 December 2026
 
 Constitutional lawyers and analysts warned in December 2026 that Kenya's use of Smartmatic software for voter registration carries legal risks. The company's intellectual property rights prevent access to servers. A by-election in Migwani on 12 January 2027 is seen as a further test.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IEBC defends 25.4 million voter register, announces fresh registration drive](https://www.standardmedia.co.ke/national/article/2001564502/iebc-defends-254-million-voter-register-announces-fresh-registration-drive)** — The Standard, 17 December 2026
+
+IEBC explains county-total gap in 25,442,749-voter register; ECVR phase two from 11 January 2027; audit promised.
 
 </div>
 
@@ -2245,6 +2435,42 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[Government plans one login for multiple systems: How it will work](https://peopledaily.digital/news/government-plans-one-login-for-multiple-systems-how-it-will-work)** — People Daily, 16 December 2026
 
 Kenya is building a locally developed Single Window platform that gives civil servants one login to several government systems. The Head of Public Service gave no completion date.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Huduma Borderland Centres</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kabogo pushes for faster implementation of digital economy project](https://www.kenyanews.go.ke/kabogo-pushes-for-faster-implementation-of-digital-economy-project/)** — Kenya News Agency, 17 December 2026
+
+Kabogo asks World Bank, ICT Authority, Treasury to speed KDEAP; Huduma Borderland Centres and Data Embassy reviewed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated Border Management System</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[JKIA banks on new tech to reduce immigration passport clearance](https://www.standardmedia.co.ke/national/article/2001564469/jkia-banks-on-new-tech-to-reduce-immigration-passport-clearance)** — The Standard, 17 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[New machines to slash clearance time at JKIA to 12 seconds](https://nation.africa/kenya/news/new-machines-slash-clearance-time-jkia-12-seconds-11252398)** — Daily Nation, 17 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
@@ -2875,6 +3101,34 @@ The Assistive Technologies for Disability Trust and the Judith Neilson Foundatio
 **[From connectivity to meaningful digital inclusion in Kenya: Preliminary findings](https://researchictafrica.net/research/from-connectivity-to-meaningful-digital-inclusion-in-kenya-preliminary-findings/)** — Research ICT Africa, 14 December 2026
 
 Preliminary 2026 survey results from Research ICT Africa show 61% of Kenyan adults using the internet, up from about 27% in 2012. Among users, only 21% bank online and 29% access government services.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Household internet connection (After Access survey)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenya Data Exposes Digital Divides Beyond Network Coverage](https://www.kictanet.or.ke/after-access-2026-kenya-digital-divide-igf/)** — KICTANet, 17 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smartphone against feature-phone connections</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Demand for High-Speed Internet and Mobile Money Drives Kenya’s ICT Growth as Cyber Threats Rise](https://www.ca.go.ke/demand-high-speed-internet-and-mobile-money-drives-kenyas-ict-growth-cyber-threats-rise)** — Communications Authority of Kenya, 17 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
