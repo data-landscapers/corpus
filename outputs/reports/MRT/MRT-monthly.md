@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-14
-period: 2026-11-01 to 2026-12-14
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: MRT
 ledger_rows: 35
-not_held: 3
-record: e42876aef9cb
+not_held: 2
+record: 54a88ddbf800
 ---
 
 # News, Nov – Dec 2026
