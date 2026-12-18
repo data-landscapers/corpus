@@ -51,3 +51,4 @@
 {"n": 261, "slug": "2026-12-10-tgo-lome-data-center-occupe-a-45-pour-cent", "facts": [], "systems": [], "note": "No authentication service is described."}
 {"n": 262, "slug": "2026-12-14-tgo-identification-biometrique-keran", "facts": [], "systems": [{"system": "e-Id Togo", "country_label": "Togo", "class": "other", "platform": "", "owner": "ANID", "tiers": ""}], "note": "Reports mass biometric enrolment for a unique ID number; no authentication, e-signature or PKI service is stated."}
 {"n": 265, "slug": "2026-12-15-xwa-ecowas-biometric-id-travel-document-liberia", "facts": [], "systems": [], "note": "Only that the ECOWAS card is not rolled out."}
+{"n": 268, "slug": "2023-12-19-tgo-l-otr-digitalise-deux-nouvelles-procedures-fiscales", "facts": [], "systems": [], "note": "Document states nothing on authentication."}
