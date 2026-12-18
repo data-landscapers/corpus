@@ -372,6 +372,10 @@ LBR,National Switch,Liberia,other,,,,2026-12-07-lbr-freeport-congestion-customs-
 LBR,Pay Na-Na,national instant payment system (pilot launch about a year earlier),other,,,,2026-12-09-lbr-saamoi-local-expertise-digital-payments-mojaloop
 LBR,Pay Na-Na,Liberia,oversight,Mojaloop,Central Bank of Liberia,,2026-12-11-lbr-liberia-cbl-mojaloop-hackathon-local-payment-innovations
 LBR,PAY-NA-NA (Inclusive Instant Payment System),Liberia,oversight,,Central Bank of Liberia,,2026-12-16-lbr-cbl-pay-na-na-bank-participation
+LBR,Inclusive Instant Payment System,Liberia,oversight,National Electronic Payment Switch (NEPS),Central Bank of Liberia,,2026-12-17-lbr-cbl-link-banks-fintechs-instant-payment
+LBR,Inclusive Instant Payment System,Liberia,oversight,National Electronic Payment System,Central Bank of Liberia,,2026-12-17-lbr-cbl-neps-participation-agreements
+LBR,Domestic Card Switch,Liberia,other,National Electronic Payment System,Central Bank of Liberia,,2026-12-17-lbr-cbl-neps-participation-agreements
+LBR,Inclusive Instant Payment System (IIPS),Liberia,oversight,National Electronic Payment System,Central Bank of Liberia,national,2026-12-17-lbr-lra-revenue-iips-onboarding
 LBY,LYPay,Libya,other,instant payment service,,,2026-03-03-cbl-record-epayment-qr-launch-alwasat
 LBY,OnePay,Libya,other,instant payment service,,,2026-03-03-cbl-record-epayment-qr-launch-alwasat
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-cbl-electronic-transactions-865-billion-dinars
@@ -626,6 +630,9 @@ SOM,Somalia Payment Switch (SPS),Somalia,other,,Central Bank of Somalia,,2026-05
 SOM,Somali Payment Switch / Somali Instant Payment System,Somalia,other,,Central Bank of Somalia,,2026-05-15-som-soomaaliya-ma-u-diyaarsan-tahay-nolol-aan-lacag-caddaan-ah-lahayn
 SOM,Somalia Instant Payment System,SIPS,oversight,,Central Bank of Somalia,,2025-04-02-som-somalia-capacity-advancement-livelihoods-and-entrepreneurship-through
 SOM,Somalia Instant Payment System (SIPS),Somalia,oversight,Somalia Payment Switch,Central Bank of Somalia and 13 commercial banks,,2026-12-16-som-building-somalias-interconnected-payment-future
+SOM,National Payment System,Somalia,other,,Central Bank of Somalia,,2026-12-17-regional-somalia-joins-papss
+SOM,Somalia Instant Payment System,Somalia,other,,Central Bank of Somalia,,2026-12-17-regional-somalia-joins-papss
+SOM,Somalia Payment Switch,Somalia,other,,,,2026-12-17-regional-somalia-joins-papss
 SSD,National Instant Payment System,South Sudan,oversight,,Bank of South Sudan,,2025-02-05-africanenda-boss-nips-announcement
 SSD,Interbank Payment and Settlement System,South Sudan,other,,Bank of South Sudan,,2026-10-12-ssd-ramdiet-digital-payments-everyday-use
 SSD,Interbank Payment and Settlement System,South Sudan,oversight,,Bank of South Sudan,,2025-10-10-boss-launches-first-electronic-interbank-payment-system
@@ -718,6 +725,7 @@ TZA,Tanzania Instant Payment System (TIPS),Tanzania,oversight,instant payment sw
 TZA,PAPSS,Tanzania,oversight,pan-African payment and settlement system,PAPSS,,2026-06-01-papss-payments-network-coverage-june-2026
 TZA,Tanzania Instant Payment System (TIPS),Tanzania,other,,Bank of Tanzania,,2026-04-27-tza-serikali-huduma-za-fedha-kidijitali-zazidi-kuimarishwa
 TZA,Tanzania Automated Clearing House (TACH),Tanzania,other,,Bank of Tanzania,,2026-04-27-tza-serikali-huduma-za-fedha-kidijitali-zazidi-kuimarishwa
+TZA,Tanzania Instant Payments System (TIPS),TZA,oversight,instant payment system,central bank,,2024-08-12-tza-ict-surge-spurs-revenue-growth
 UGA,EAPS,Uganda,oversight,,,,2025-10-06 BoU's New Payment System Cuts Delays and Boosts E-Money by 28.6%
 UGA,RTGS and ACH,Uganda,oversight,,Bank of Uganda,,2026-11-03-uga-notice-of-temporary-closure-of-the-real-time-gross-settlement-rtgs-and-automated
 UGA,national central data hub for credit reference bureaus,Uganda,other,,,,2024-07-09-crs-1601-2024011309-01-2024-uganda-central-data-hub
@@ -730,6 +738,7 @@ UGA,EAPS,Uganda,other,,East African Community central banks,bank-to-bank,2026-11
 UGA,Bank of Uganda ACH,Uganda,oversight,,Bank of Uganda,,2026-11-04-uga-regional-payments-rail-carries-fewer-larger-ugandan-transfers
 UGA,National Payments Systems Act,Uganda,other,,Bank of Uganda,,2024-10-01-uga-navigating-uganda-s-regulatory-landscape-ensuring-consumer-protection
 UGA,National Payments Switch,Uganda,other,,Bank of Uganda,,2026-01-30-uga-why-withdrawal-bank-to-wallet-electronic-cash-movement-are-expensive
+UGA,PAPSS,Uganda,oversight,,Afreximbank,,2026-12-16-regional-kcb-uganda-papss-launch
 ZAF,National Payment System Act / proposed NPS Bill,South Africa,oversight,,SARB,,2026-09-28-zaf-asapp-payment-challengers-proposals-payshap-interchange
 ZAF,PayInc,South Africa,oversight,automated clearing house,SARB (50%) and banks,,2026-08-01-no-plans-to-add-non-banks-to-payinc-shareholding-kganyago
 ZAF,PayShap,South Africa,other,real-time payments,,,2026-08-01-no-plans-to-add-non-banks-to-payinc-shareholding-kganyago
