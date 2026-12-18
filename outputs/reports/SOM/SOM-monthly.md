@@ -1,11 +1,11 @@
 ---
 title: Somalia — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: SOM
-ledger_rows: 30
+ledger_rows: 31
 not_held: 1
-record: 36ff3d76c934
+record: 733689614828
 ---
 
 # News, Nov – Dec 2026
@@ -385,6 +385,20 @@ An opinion piece argues that e-invoicing and real-time reporting are changing in
 **[Building Somalia’s Interconnected Payment Future](https://cbpn.currencyresearch.com/blog/2026/12/16/building-somalias-interconnected-payment-future)** — Central Bank Payments News, 16 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National payment system volumes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia Connects Its Payment Systems and Joins Africa's Continental Payment Network](https://www.garoweonline.com/en/business/somalia-connects-its-payment-systems-and-joins-africas-continental-payment-network)** — Garowe Online, 17 December 2026
+
+Somalia NPS US$2.79bn and SIPS US$276m, Jan-Nov 2026; PAPSS joined March 2026.
 
 </div>
 
