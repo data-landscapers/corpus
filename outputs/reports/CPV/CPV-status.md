@@ -1,12 +1,12 @@
 ---
 title: Cape Verde: status report
-compiled: 2026-12-17
+compiled: 2026-12-18
 place: CPV
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 9
-sources_cited: 283
+sources_cited: 284
 sections_written: 39
 not_established: 0
 acquire_lines: 55
@@ -86,7 +86,7 @@ Cabo Verde [was admitted to the African Telecommunications Union as its 50th mem
 <!-- derived -->
 At the appropriated stage the state's own money made up 98.3% of the digital lines read in the 2026 budget, against 96.0% in 2025 and 61.1% in 2024, the lines counted including programmes only partly digital.
 
-[Ministries buy services from the state IT enterprise NOSi under protocols budgeted at CVE 333.3m for 2026](https://nosi.cv/documents/20121/3107159/PAO_2026.pdf.pdf/5abaf142-22e2-b38a-bc5e-ba6f5ddd5e7d). [In 2024 those protocols brought NOSi CVE 456m, and its service revenue reached CVE 1.0bn, 98.4% of plan](https://nosi.cv/documents/20121/3100977/Relat%C3%B3rio%20e%20Contas%20NOSi%20-%202024.pdf/2fe4a66a-1826-4951-4da3-9cce82aef26e). [Municipal councils paid on average 25 per cent of NOSi's invoices a year up to 2024](https://nosi.cv/pt/web/guest/w/nota-de-esclarecimento-ao-comunicado-da-anmcv-que-diz-estar-indignada-com-suspens%C3%A3o-dos-servi%C3%A7os-do-nosi-aos-munic%C3%ADpios-). [Decreto-Lei 36/2026 of 21 May 2026 sets the fees for digital public services delivered through the Portal Único, with a 10% reduction for services completed online](https://boe.incv.cv/Bulletins/DownloadAct?id=101439). [In the 2026 law, passport, residence-card and registry fees make up CVE 306.5m of the CVE 333.9m budget of the justice modernisation institute IMIJ](https://www.mf.gov.cv/documents/198414/5793427/Lei%20que%20aprova%20o%20OE%202026.pdf). [The universal-service fund FUSI is budgeted at CVE 122.1m, as in each of the two previous years](https://www.mf.gov.cv/documents/198414/5793427/Lei%20que%20aprova%20o%20OE%202026.pdf) (2026).
+[Ministries buy services from the state IT enterprise NOSi under protocols budgeted at CVE 333.3m for 2026](https://nosi.cv/documents/20121/3107159/PAO_2026.pdf.pdf/5abaf142-22e2-b38a-bc5e-ba6f5ddd5e7d). [In 2024 those protocols brought NOSi CVE 456m, and its service revenue reached CVE 1.0bn, 98.4% of plan](https://nosi.cv/documents/20121/3100977/Relat%C3%B3rio%20e%20Contas%20NOSi%20-%202024.pdf/2fe4a66a-1826-4951-4da3-9cce82aef26e). [Municipal councils paid on average 25 per cent of NOSi's invoices a year up to 2024](https://nosi.cv/pt/web/guest/w/nota-de-esclarecimento-ao-comunicado-da-anmcv-que-diz-estar-indignada-com-suspens%C3%A3o-dos-servi%C3%A7os-do-nosi-aos-munic%C3%ADpios-). [Decreto-Lei 36/2026 of 21 May 2026 sets the fees for digital public services delivered through the Portal Único, with a 10% reduction for services completed online](https://boe.incv.cv/Bulletins/DownloadAct?id=101439). [In the 2026 law, passport, residence-card and registry fees make up CVE 306.5m of the CVE 333.9m budget of the justice modernisation institute IMIJ](https://www.mf.gov.cv/documents/198414/5793427/Lei%20que%20aprova%20o%20OE%202026.pdf). [The universal-service fund FUSI is budgeted at CVE 122.1m, as in each of the two previous years](https://www.mf.gov.cv/documents/198414/5793427/Lei%20que%20aprova%20o%20OE%202026.pdf) (2026). [In 2025 only CVE 10m of operator contributions and spectrum fees was collected and passed to the fund, against CVE 122.1m budgeted](https://www.mf.gov.cv/documents/198414/7212456/CGE_2025_Relat%C3%B3rio_E_Mapas.pdf/66c7cbf5-5553-128f-60c2-95617411e4f0?download=true&t=1790782811320&version=1.0) (September 2026).
 
 [The 2026 law opens the first dedicated cybersecurity budget unit, at CVE 20m](https://www.mf.gov.cv/documents/198414/5793427/Lei%20que%20aprova%20o%20OE%202026.pdf). [The digital-platform programme executed 64.9% of its CVE 568.2m domestic budget in 2024](https://www.mf.gov.cv/documents/198414/5884176/Conta+Geral+do+Estado+2024.pdf).
 
@@ -122,7 +122,7 @@ In 2024 Cabo Verde had [one exchange point, CV-IXP in Praia, with five peers, si
 
 [On 29 September 2026 the national operator and DE-CIX announced a non-binding letter of intent: Lisbon–São Paulo transport capacity in exchange for access to DE-CIX exchanges in five cities](https://www.de-cix.net/en/about-de-cix/media/press-releases/de-cix-and-cabo-verde-telecom-plan-new-south-atlantic-interconnection-corridor). [In October 2026 the operator's outgoing chief executive said Cabo Verde had three international cable landings and at least three more investors seeking landings](https://expressodasilhas.cv/pais/2026/11/01/joao-domingos-ceo-cvtelecom-precisamos-de-ter-mais-cabos-amarrados-em-cabo-verde/105326).
 
-[A fire at CV Telecom's Mindelo station on the night of 10 November 2026 cut telecommunications on Fogo, Brava, Santo Antão and São Vicente](https://www.inforpress.cv/en/article-12372). [Fogo and Brava were restored the next day](https://www.anacao.cv/noticia/2026/11/11/cvtelecom-restabelece-servicos-de-telecomunicacoes-no-fogo-brava-sal-e-boa-vista/). [On 8 December 2026 São Nicolau lost mobile and internet service for about ten hours, which also cut card payments and digital terrestrial television](https://expressodasilhas.cv/pais/2026/12/09/sao-nicolau-ficou-cerca-de-dez-horas-sem-rede-movel-e-internet/105875).
+[A fire at CV Telecom's Mindelo station on the night of 10 November 2026 cut telecommunications on Fogo, Brava, Santo Antão and São Vicente](https://www.inforpress.cv/en/article-12372). [On 11 November CV Telecom said service was restored on every affected island](https://expressodasilhas.cv/pais/2026/11/12/telecomunicacoes-ja-funcionam-em-todas-as-ilhas-afectadas-anuncia-cvtelecom/105494). [On 8 December 2026 São Nicolau lost mobile and internet service for about ten hours, which also cut card payments and digital terrestrial television](https://expressodasilhas.cv/pais/2026/12/09/sao-nicolau-ficou-cerca-de-dez-horas-sem-rede-movel-e-internet/105875).
 
 ### Data Storage
 <!-- infra.store -->
