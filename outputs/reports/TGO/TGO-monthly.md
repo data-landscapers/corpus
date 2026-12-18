@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: TGO
-ledger_rows: 57
+ledger_rows: 58
 not_held: 12
-record: c9be052e86a9
+record: 107505e9a2d5
 ---
 
 # News, Nov – Dec 2026
@@ -959,6 +959,36 @@ Togo's reform and financial programmes secretariat keeps a library of 642 docume
 **[Le Togo mise sur l’information géospatiale pour accélérer son développement](https://www.republicoftogo.com/toutes-les-rubriques/developpement/le-togo-mise-sur-l-information-geospatiale-pour-accelerer-son-developpement)** — republicoftogo.com, 14 December 2026
 
 Togo is hosting a UN-backed conference on geospatial information in Lomé from 15 to 18 December 2026. The aim is to set priorities for modernising the national system and sharing data between government bodies.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo and ECA champion geospatial information for smarter planning and sustainable development](https://uneca.org/stories/togo-and-eca-champion-geospatial-information-smarter-planning-and-sustainable-development)** — UN Economic Commission for Africa, 16 December 2026
+
+Lomé opening of 15-18 Dec 2026 ECA workshop; Togo's land-use minister on geospatial data for planning and land rights.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo Drafts National Plan to Improve Geospatial Data Management](https://www.togofirst.com/en/economic-governance/1612-20985-togo-drafts-national-plan-to-improve-geospatial-data-management)** — Togo First, 16 December 2026
+
+Togo drafts a national geospatial plan with UNECA under the UN-IGIF, citing Greater Lome's growth to 2.18 million (2022).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Greater Lome geospatial database</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Togo Drafts National Plan to Improve Geospatial Data Management](https://www.togofirst.com/en/economic-governance/1612-20985-togo-drafts-national-plan-to-improve-geospatial-data-management)** — Togo First, 16 December 2026
+
+Summarised under [Geospatial data](#geospatial-data).
 
 </div>
 
