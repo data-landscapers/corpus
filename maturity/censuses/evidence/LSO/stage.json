@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "census",
-      "stage": "3",
+      "stage": "5",
       "census": "taken",
-      "results": "",
-      "survey": "",
+      "results": "preliminary",
+      "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "LSO-002;LSO-001",
-      "gaps": "No source found reports preliminary or final results of the 2026 census.",
-      "note": "The 2026 census, counted in April 2026, is the one that counts, and no results of it are out, so stage 3 (Bill, 2026-10-25). The 2016 census and its results set nothing.",
-      "as_at": "2026-10-24"
+      "stage_sources": "LSO-008;LSO-013;LSO-012",
+      "gaps": "",
+      "note": "The Bureau of Statistics released preliminary results of the 2026 census on 17 December 2026 (LSO-013), which also shows the count was taken (LSO-012), and its page lists the 2024 Labour Force Survey indicators for download (LSO-008). Each step is met, so 5.",
+      "as_at": "2026-12-18"
     }
   ]
 }

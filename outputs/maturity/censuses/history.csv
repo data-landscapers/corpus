@@ -69,3 +69,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-14,ETH,data.statistics--censuses-and-surveys,fact,unplaced,2,ETH-009,The World Bank approved a statistics project on 11 December 2026 that is intended to support preparations for a census.
 2026-12-16,CIV,data.statistics--censuses-and-surveys,fact,3,5,CIV-002;CIV-006;CIV-001,"The 2021 census population counts were in published use in December 2026, and household survey results on technology use were presented in April 2024."
 2026-12-16,COD,data.statistics--censuses-and-surveys,fact,2,2,COD-001;COD-005;COD-015,"The African Development Bank approved financing for the second census in December 2026. No census has been counted, so the stage holds."
+2026-12-18,LSO,data.statistics--censuses-and-surveys,fact,3,5,LSO-008;LSO-013;LSO-012,"The Bureau of Statistics released preliminary results of the 2026 census on 17 December 2026, and its page lists the 2024 Labour Force Survey indicators, so every step is met."

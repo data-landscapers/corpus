@@ -20,9 +20,9 @@ The African Charter on Statistics (2009) and SHaSA 2 ask each country to produce
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 14 |
+| 5 Mature | 15 |
 | 4 Operating | 13 |
-| 3 Established | 16 |
+| 3 Established | 15 |
 | 2 Nascent | 9 |
 | 1 Absent | 1 |
 | Unplaced | 1 |
@@ -60,6 +60,14 @@ Kenya's 2019 census data were on its open data portal in 2025, and its 2022 hous
 - Pollicy says Kenya's open data portal gives free access in machine-readable formats to government data such as the 2019 census; the report is undated, so its year stands ([source, 2025](https://pollicy.org/wp-content/uploads/2025/04/Policy-brief-13-Mar.pdf)).
 - Pollicy says the Kenya Open Data Initiative portal provides data such as the 2019 census ([source, 2019](https://pollicy.org/wp-content/uploads/2025/04/Policy-brief-13-Mar.pdf)).
 - The Communications Authority and KNBS released an analytical report on ICT uptake based on the 2022 Kenya Demographic and Health Survey, covering 42,022 households in 1,692 clusters ([source, 2024-12-17](http://www.ca.go.ke/households-electricity-have-higher-internet-usage-and-ict-device-ownership-survey-shows)).
+
+### Lesotho: 5 Mature
+
+The 2026 census's preliminary results came out in December 2026, and a 2024 labour force survey was published.
+
+- The Bureau of Statistics Lesotho page lists the Labour Force Survey 2024 Indicators as its latest release ([source, 2025-04](https://www.bos.gov.ls/publications.htm)).
+- The Bureau of Statistics released preliminary results of the 2026 census, counting 2,094,164 people, and says the figures may be adjusted when final results are published ([source, 2026-12-17](https://lestimes.com/?p=92244)).
+- Lesotho's 2026 Population and Housing Census, its first digital census, has been completed, according to Finance Minister Matlanyane, with 734,272 dwellings visited and a 91.3 percent response rate ([source, 2026](https://lestimes.com/?p=92244)).
 
 ### Mauritania: 5 Mature
 
@@ -276,13 +284,6 @@ A census was counted in 2017 and the next is set for 2028; no release of 2017 re
 The RGPL 2026 was counted in 2026; no results of it are known to be out.
 
 - The national population and housing census (RGPL) has been enumerated, with the Estuaire governor reporting coverage above 95% in her province; the document gives no enumeration date, so the document's published date is used ([source, 2026-08-21](https://www.gabonreview.com/rgpl-la-cour-constitutionnelle-lance-la-verification-des-chiffres-dans-les-neuf-provinces/)).
-
-### Lesotho: 3 Established
-
-The 2026 Housing and Population Census was counted in 2026; no results of it are known to be out.
-
-- Government states enumeration of the 2026 Housing and Population Census concluded, with mop-up in Maseru and cattle pounds; results not yet published; no enumeration date given, so the document date 2026-06-05 is used ([source, 2026-06-05](https://www.gov.ls/government/lesotho-completed-2026-housing-and-population-census-enumeration-successfully/)).
-- Enumeration of the 2026 Population and Housing Census, reference night 11 April 2026, has concluded with mop-up operations continuing in Maseru and cattle pounds; over 8,000 temporary field staff were employed; Bureau of Statistics says results come after review ([source, 2026-04-11](https://publiceyenews.com/2026/09/17/we-felt-like-part-of-the-basotho-census-gives-lgbtiq-community-a-place-in-national-data/)).
 
 ### Madagascar: 3 Established
 
