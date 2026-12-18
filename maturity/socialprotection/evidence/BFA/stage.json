@@ -11,7 +11,7 @@
       "flags": "",
       "stage_sources": "",
       "gaps": "Nothing found says how social programmes are administered.",
-      "note": "First pass: counted from the four questions by study-ladder-socialprotection.py. Kept no evidence on 2026-12-18 (housekeeping 281): the 2025 GovTech survey's portal (I-24) is the home page of CARFO, the civil servants' pension fund, with its services answered unknown, which this study does not assess, as with the same survey's social insurance answer (I-11, external.csv; GMB-003 reads the other way, scope put to Bill).",
+      "note": "First pass: counted from the four questions by study-ladder-socialprotection.py. Kept no evidence on 2026-12-18 (housekeeping 281): the 2025 GovTech survey's portal (I-24) is the home page of CARFO, the civil servants' pension fund, with its services answered unknown, which this study does not assess: documentation/external-datasets.md rules that GovTech's pensions system is not social assistance, as with the same survey's social insurance answer (I-11, external.csv).",
       "as_at": "2026-12-18"
     }
   ]
