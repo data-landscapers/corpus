@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 r"""no-prompt-deletes.py — refuse, never prompt, a deletion Claude Code would stop to ask about.
 
-A PreToolUse hook on Bash and PowerShell, for every session and sub-agent in this tree.
+A PreToolUse hook on Bash and PowerShell, for every session and sub-agent in this tree, and in
+the sweep cycle's tabs in `C:\OSINT`, which load it through `.claude/unattended.json` (`--settings`).
 
 **Why** *(2026-12-01)*: Claude Code's own deletion check asks the user even under
 `--dangerously-skip-permissions`, and an unattended cycle then waits for a human. On the night of
@@ -12,8 +13,13 @@ never-prompt-bill). This hook denies both before the check runs; a denial is an 
 reads and works past, so nothing waits.
 
 **Allowed**: `rm`, `rmdir`, `rd`, `del`, `erase`, `unlink`, `Remove-Item` and its aliases on
-literal paths that resolve under `C:\CORPUS`, `C:\CORPUS\manage` or Claude's temp tree
-(`%TEMP%\claude`). Everything else that deletes is refused with a reason saying so.
+literal paths that resolve under the session's own project (`CLAUDE_PROJECT_DIR`), `C:\CORPUS`,
+the share or Claude's temp tree (`%TEMP%\claude`). Everything else that deletes is refused with a
+reason saying so.
+
+**The sweep cycle too** *(2026-12-18)*: on 17 December an Opus drop-check agent in `C:\OSINT` ran
+a delete of a path held in a variable, in a `while read` loop, at 21:38; the vault had no hook,
+Claude Code asked, and the night sat until Bill answered at 05:42.
 
 **A relative path is resolved, not trusted** *(2026-12-10)*: against the session's cwd and any
 `cd` earlier in the same command, and a `..` in it is refused outright. On 9 December a
@@ -35,6 +41,8 @@ VERBS = {"rm", "rmdir", "rd", "del", "erase", "unlink", "remove-item", "ri"}
 TEMP = os.path.join(tempfile.gettempdir(), "claude")
 ROOTS = [r"C:\CORPUS", r"C:\CORPUS\corpus-manage",
          r"C:\OSINT\prepared", r"C:\OSINT\osint-new-queue", TEMP]
+if os.environ.get("CLAUDE_PROJECT_DIR"):
+    ROOTS.append(os.environ["CLAUDE_PROJECT_DIR"])
 DYNAMIC = re.compile(r"[$%`]")
 
 

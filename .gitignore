@@ -13,6 +13,8 @@
 !.claude/agents/
 # The hook settings.json names: refuse a deletion that would prompt an unattended run (2026-12-01).
 !.claude/hooks/
+# The same hook for the sweep cycle's tabs in C:\OSINT, which load it with --settings (2026-12-18).
+!.claude/unattended.json
 
 # FreeFileSync writes one HTML session log per mirror run. Diagnostics, not
 # history — the dated one-liner in corpus-logs/mirror_log.md is the record.

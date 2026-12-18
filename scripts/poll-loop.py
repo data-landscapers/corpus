@@ -28,6 +28,9 @@ Claude is opened only for work, in a new tab:
 2026-12-02), once a night, before any tab of its own is open. It also starts `memory-watch.ps1`,
 a reading every 20 seconds until 07:00 under `%LOCALAPPDATA%\corpus-memory\` (housekeeping 240).
 
+**Each tick runs the sweep's watchdog** (`C:\OSINT\scripts\sweep-watchdog.py`): a sweep cycle
+silent for 40 minutes, the shape of an agent waiting on a question, is killed and resumed.
+
 Each tick also runs `traffic.py pull`, which keeps Cloudflare's request log, and
 `link-check.py run`, a slice of the catalogue's source links, and `osint-backup.py run`, which
 copies OSINT's new git-ignored files to the private bucket; none needs a turn.
@@ -224,6 +227,11 @@ def tick() -> tuple[str, bool]:
             note += f" · {sent.splitlines()[-1]}"
         note += f" · sweep: {sweep_trigger()}"
 
+    # The sweep's watchdog, every tick (2026-12-18): a sweep cycle silent 40 minutes is killed and
+    # resumed in a new tab, because a hung agent wakes nothing inside the session. Quiet unless it acts.
+    if sweep_watch := sweep_watchdog():
+        note += f" · watchdog: {sweep_watch}"
+
     # OSINT's git-ignored evidence, to the private bucket (osint-backup.py, R196). No model
     # turn, at most six minutes of uploads, and a listing when nothing is new.
     _, backup = run("scripts/osint-backup.py", "run", "--quiet", "--minutes", "6")
@@ -262,6 +270,15 @@ def sweep_trigger() -> str:
                        env={**os.environ, "PYTHONIOENCODING": "utf-8"})
     out = (p.stdout + p.stderr).strip()
     return (out.splitlines()[-1].split("  ", 1)[-1] if out else f"exit {p.returncode}")[:160]
+
+
+def sweep_watchdog() -> str:
+    r"""`C:\OSINT\scripts\sweep-watchdog.py`, one check: a line only when it killed or gave up."""
+    p = subprocess.run([sys.executable, "scripts/sweep-watchdog.py"], cwd=OSINT_ROOT,
+                       capture_output=True, text=True, encoding="utf-8", errors="replace",
+                       env={**os.environ, "PYTHONIOENCODING": "utf-8"})
+    out = (p.stdout + p.stderr).strip()
+    return out.splitlines()[-1][:160] if out else ""
 
 
 def next_slot(now: dt.datetime, minutes: int) -> dt.datetime:
