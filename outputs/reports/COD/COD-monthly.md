@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: COD
-ledger_rows: 59
-not_held: 6
-record: 2f23388ef89b
+ledger_rows: 61
+not_held: 5
+record: 46c4d63a96d5
 ---
 
 # News, Nov – Dec 2026
@@ -176,6 +176,20 @@ DR Congo's National Assembly authorised the government to legislate by ordinance
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Private member's bills on non-consensual diffusion of intimate content</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : deux propositions de loi pour renforcer la protection de la vie privée - ACP](https://acp.cd/affaire-judiciare-et-droits-humains/rdc-deux-propositions-de-loi-pour-renforcer-la-protection-de-la-vie-privee/)** — Agence Congolaise de Presse, 17 December 2026
+
+Two DRC bills would punish non-consensual sharing of intimate content with 5 to 10 years, amending two codes.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -333,6 +347,28 @@ DR Congo's digital economy minister installed a steering committee for a nationa
 **[Orange multiplie par six la capacité de son réseau terrestre Djoliba pour renforcer la connectivité en Afrique de l'Ouest](https://newsroom.orange.com/orange-multiplie-par-six-la-capacite-de-son-reseau-terrestre-djoliba-pour-renforcer-la-connectivite-en-afrique-de-louest/?lang=fra)** — Orange, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 Orange announced a sixfold increase in capacity on its Djoliba terrestrial fibre network, adding 2 Tbit/s to carry traffic when submarine cables fail. Extensions to Guinea-Bissau, Sierra Leone and the DRC are due in service in 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecommunications cut in Fizi territory and Baraka, South Kivu</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Au Sud-Kivu, des habitants privés de réseau depuis 5 mois](https://www.dw.com/fr/rdc-au-sud-kivu-les-coupures-de-t%C3%A9l%C3%A9phone-et-dinternet-isolent-les-habitants-de-fizi/a-80226481)** — Deutsche Welle, 15 December 2026
+
+Fizi, South Kivu: five months without phone or internet; Starlink kits seized, RSF confirms July seizure.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sud-Kivu: le territoire de Fizi privé de téléphone et d'internet depuis plus de cinq mois](https://kivumedia.com/sud-kivu-le-territoire-de-fizi-prive-de-telephone-et-d-internet-depuis-plus-de-cinq-mois/)** — KivuMedia, 16 December 2026
+
+Fizi territory without phone or internet for over five months, RSF dates the cut to 3 July.
 
 </div>
 
