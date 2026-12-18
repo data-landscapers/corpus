@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: GMB
-ledger_rows: 28
+ledger_rows: 29
 not_held: 2
-record: 4dd3e7340997
+record: bfb7f8deeb90
 ---
 
 # News, Nov – Dec 2026
@@ -121,6 +121,8 @@ The African Development Bank posted an expression of interest on 6 November 2026
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
@@ -225,6 +227,22 @@ The Gambia's lands ministry briefed the press on National Land Policy implementa
 **[WANEP flags election disruptions, false claims & rising tensions in presidential polls](https://thepoint.gm/africa/gambia/national-news/wanep-flags-election-disruptions-false-claims-and-rising-tensions-in-presidential-polls)** — The Point, 7 December 2026
 
 The West Africa Network for Peacebuilding said its partner DUBAWA tracked 24 false or misleading claims online around The Gambia's presidential election of 5 December 2026. They included an audio message threatening violence and claims about endorsements and results. The network described voting as generally orderly and warned that unofficial figures during collation heightened tension.
+
+</div>
+
+</div>
+
+### Sectoral management information systems
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MedSafety App for reporting substandard medicines and adverse drug reactions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gambia Unveils Medsafety App To Combat Fake Drugs](https://standard.gm/gambia-unveils-medsafety-app-to-combat-fake-drugs/)** — The Standard, 17 December 2026
+
+National mobile app replaces paper reporting of falsified medicines and adverse drug reactions; WHO-backed launch.
 
 </div>
 
