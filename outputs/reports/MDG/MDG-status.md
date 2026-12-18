@@ -1,12 +1,12 @@
 ---
 title: Madagascar: status report
-compiled: 2026-12-17
+compiled: 2026-12-18
 place: MDG
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-02
 intersections_read: 25
-sources_cited: 322
+sources_cited: 323
 sections_written: 39
 not_established: 1
 acquire_lines: 25
@@ -343,6 +343,8 @@ Greater Antananarivo's communes are being equipped for digitalisation through se
 
 ### Literacy
 <!-- capacity.literacy -->
+
+[On 15 December 2026 the vocational training ministry, the digital ministry and France's Pix launched the Manampy project to train and certify the digital skills of young people and trainers](https://www.lexpress.mg/2026/12/projet-manampy-huit-centres-connectes.html). [It plans eight regional centres of 120 computers each, with 2,000 computers and 25 Starlink terminals provided for](https://www.lexpress.mg/2026/12/projet-manampy-huit-centres-connectes.html).
 
 [MICS-7 recorded a net adjusted primary attendance rate of 75 per cent and a primary completion rate of 47 per cent (2025)](https://instat.mg/p/enquete-par-grappes-a-indicateurs-multiples-mics-7-2025).
 
