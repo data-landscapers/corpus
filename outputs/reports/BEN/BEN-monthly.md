@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: BEN
-ledger_rows: 72
+ledger_rows: 73
 not_held: 5
-record: 58805839812b
+record: ef4955e7e539
 ---
 
 # News, Nov – Dec 2026
@@ -426,6 +426,8 @@ Benin's land agency ANDF launched the TERRA BÉNIN and PPMEC II programmes in Co
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-storage">Data Storage</a>
 </nav>
 
 ### Connectivity
@@ -453,6 +455,22 @@ Benin's Minister of Digital Transformation and Innovation presented a 2027 minis
 **[Stronger Site Economics Have Not Yet Closed the Financing Gap for Rural 4G](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — Tech Africa News, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
 NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G upgrades raised pilot-site revenue by up to 40%. On 27 November 2026 the AFRIGREEN Debt Impact Fund committee approved a senior secured facility of up to EUR 10 million. It is for solar and storage at sites in Cote d'Ivoire used by MTN. Signing is targeted for January 2027.
+
+</div>
+
+</div>
+
+### Data Storage
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">La Poste du Bénin data centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La Poste du Bénin mise sur un centre de données pour sa transformation numérique](https://www.wearetech.africa/fr/fils/actualites/tech/la-poste-du-benin-mise-sur-un-centre-de-donnees-pour-sa-transformation-numerique)** — wearetech.africa, 17 December 2026
+
+La Poste du Bénin plans a data centre, raised with regulator ARCEP; no cost, timetable or capacity published.
 
 </div>
 
