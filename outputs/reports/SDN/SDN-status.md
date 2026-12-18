@@ -1,12 +1,12 @@
 ---
 title: Sudan: status report
-compiled: 2026-12-17
+compiled: 2026-12-18
 place: SDN
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-25
 intersections_read: 7
-sources_cited: 256
+sources_cited: 257
 sections_written: 39
 not_established: 3
 acquire_lines: 49
@@ -95,7 +95,7 @@ Sudan had [17.8 million mobile connections by October 2025, 34.1 per cent of the
 
 [Used international bandwidth reached 245 Gbps for a population of 42.8 million in 2019](https://documents1.worldbank.org/curated/en/099062323175524277/pdf/P176361015e0f50d10b59f0191913079f51.pdf). [Four submarine systems, EASSy, FALCON, SAS-1 and SAS-2, land at Port Sudan](https://documents1.worldbank.org/curated/en/099062323175524277/pdf/P176361015e0f50d10b59f0191913079f51.pdf), and [the World Bank judged first-mile connectivity sufficient](https://documents1.worldbank.org/curated/en/099062323175524277/pdf/P176361015e0f50d10b59f0191913079f51.pdf). [A binding tripartite agreement covers a fibre corridor of about 2,800 km from Djibouti's subsea landings through Ethiopia to Port Sudan](https://www.lanation.dj/projet-de-fibre-optique-horizon-une-nouvelle-autoroute-numerique-pour-la-corne-de-lafrique/). [The incumbent's group reports over 25,000 km of terrestrial fibre, with 1,586 km added in 2025](https://sudatel.sd/en/fy2025-results/). The [single exchange point, SIXP, carried four members at 1 Gbps each in August 2026](https://pulse.internetsociety.org/en/ixp-tracker/ixp/660/). [No network had joined or left it in the preceding twelve months](https://pulse.internetsociety.org/en/ixp-tracker/ixp/660/).
 
-[The government ordered ten internet shutdowns between 13 and 23 April 2026 during school examinations](https://www.accessnow.org/noexamshutdown-one-step-forward-another-step-back/). [It was the sixth consecutive year it had cut connectivity for exams](https://www.accessnow.org/noexamshutdown-one-step-forward-another-step-back/). By March 2026, [army shutdowns of land-based internet had put the online application for humanitarian group cash out of reach across much of the country](https://www.calpnetwork.org/wp-content/uploads/2026/07/CALP-Network-Report-Group-Cash-Transfers-in-Sudan-July-2026.pdf). [Groups in Darfur sent one member to a town's Starlink terminal to file](https://www.calpnetwork.org/wp-content/uploads/2026/07/CALP-Network-Report-Group-Cash-Transfers-in-Sudan-July-2026.pdf), at risk on the road and from resellers who may be aligned with a party to the conflict. [An armed group ordered satellite internet cut off indefinitely in a West Kordofan locality from 26 August 2026](https://sudantribune.net/article/317878). [SIM registration is verified against the national ID platform](https://migrantmoney.uncdf.org/wp-content/uploads/2023/05/Sudan-Infrastructure-Assessment-Report-ENG.pdf). The network is [concentrated in Khartoum and a handful of urban centres](https://freedomhouse.org/index.php/country/sudan/freedom-net/2025).
+[The government ordered ten internet shutdowns between 13 and 23 April 2026 during school examinations](https://www.accessnow.org/noexamshutdown-one-step-forward-another-step-back/). [It was the sixth consecutive year it had cut connectivity for exams](https://www.accessnow.org/noexamshutdown-one-step-forward-another-step-back/). By March 2026, [army shutdowns of land-based internet had put the online application for humanitarian group cash out of reach across much of the country](https://www.calpnetwork.org/wp-content/uploads/2026/07/CALP-Network-Report-Group-Cash-Transfers-in-Sudan-July-2026.pdf). [Groups in Darfur sent one member to a town's Starlink terminal to file](https://www.calpnetwork.org/wp-content/uploads/2026/07/CALP-Network-Report-Group-Cash-Transfers-in-Sudan-July-2026.pdf), at risk on the road and from resellers who may be aligned with a party to the conflict. [An armed group ordered satellite internet cut off indefinitely in a West Kordofan locality from 26 August 2026](https://sudantribune.net/article/317878), and [the forces controlling Nyala closed telecommunications centres and suspended Starlink service after army airstrikes in December 2026](https://sudanechoes.com/daytime-curfew-communications-blackout-and-retaliatory-arrest-campaigns-in-nyala/). [SIM registration is verified against the national ID platform](https://migrantmoney.uncdf.org/wp-content/uploads/2023/05/Sudan-Infrastructure-Assessment-Report-ENG.pdf). The network is [concentrated in Khartoum and a handful of urban centres](https://freedomhouse.org/index.php/country/sudan/freedom-net/2025).
 
 ### Data Storage
 <!-- infra.store -->
