@@ -30,3 +30,5 @@
 {"n": 142, "slug": "2026-12-10-sen-entretien-matar-ndao-digitalisation-etat-civil", "facts": [], "systems": [], "note": "Says nothing on a data protection authority."}
 {"n": 143, "slug": "2026-12-14-sen-tax-code-digital-economy", "facts": [], "systems": [], "note": "No data protection authority is mentioned."}
 {"n": 144, "slug": "2026-12-14-sen-cooperation-interparlementaire-une-delegation-namibienne-a-d", "facts": [], "systems": [], "note": "Names the CDP only as a visit stop; no statement of its appointment, rulings or figures."}
+{"n": 145, "slug": "2026-03-31-sen-senegal-s-media-overhaul-sparks-concern", "facts": [], "systems": [{"system": "National Media Regulatory Council (CNRM)", "country_label": "Senegal", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Document is about a media regulator, not data protection."}
+{"n": 146, "slug": "2026-02-05-aps-daf-suspension-cni-communique", "facts": [], "systems": [], "note": "Document reports an ID-card agency incident and says nothing of a data protection authority."}
