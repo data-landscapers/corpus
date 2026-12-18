@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: MUS
 ledger_rows: 51
 not_held: 6
-record: a6969fa9aa86
+record: 92211c28f0c5
 ---
 
 # News, Nov – Dec 2026
@@ -264,7 +264,7 @@ A Mauritius Supreme Court judgment of 14 December 2026 says AFRINIC's board must
 
 **[AFRINIC Communiqué: Notice of Appeal against the Supreme Court Judgment of 14 December 2026](https://www.afrinic.net/afrinic-communique-16122026)** — AFRINIC, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Cloud Innovation appeals 14 Dec judgment; stay of execution keeps Receiver in place, board handover deferred.
+AFRINIC said on 16 December 2026 that Cloud Innovation Ltd had appealed the Supreme Court of Mauritius judgment of 14 December. Under Mauritian law the stay of execution keeps the Receiver in place and defers the board's takeover.
 
 </div>
 
@@ -520,7 +520,7 @@ In an interview, Emtel chief executive Marcelo Aleman argued that Mauritius can 
 
 **[Osman Mahomed : Des réformes engagées, du chemin à parcourir aussi](https://lexpress.mu/s/osman-mahomed-des-reformes-engagees-du-chemin-a-parcourir-aussi-565884)** — L'Express (Maurice), 16 December 2026
 
-Land transport minister at two years: 209,436 NLTA online transactions Dec 2024-Dec 2026 vs 28,713 over 2018-24.
+L'Express interviewed Mauritius's land transport minister on 16 December 2026, two years into his term. It reports 209,436 online transactions at the National Land Transport Authority between December 2024 and December 2026, against 28,713 over 2018 to 2024.
 
 </div>
 

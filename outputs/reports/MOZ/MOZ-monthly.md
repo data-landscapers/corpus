@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: MOZ
 ledger_rows: 66
 not_held: 15
-record: 6f4bb149d7cb
+record: 4b7afce47723
 ---
 
 # News, Nov – Dec 2026
@@ -480,7 +480,7 @@ Mozambique's communications regulator, INCM, has launched a system that lets it 
 
 **[INCM avalia desempenho do sector das comunicações e define prioridades para 2027](https://www.incm.gov.mz/2026/12/03/incm-avalia-desempenho-do-sector-das-comunicacoes/)** — INCM, 3 December 2026
 
-INCM annual review: 5G spectrum assigned to three operators, 300 PADIM towers, 2027 priorities.
+Mozambique's communications regulator INCM held its annual review and 2027 planning meeting in Mocuba, ending on 4 December 2026. It reported that spectrum for 5G had been assigned to Tmcel, Vodacom and Movitel. Operators had been selected to build at least 300 towers under the World Bank-financed PADIM project. A tender for about 600 rural towers, financed by China's Exim Bank, was still under evaluation.
 
 </div>
 
@@ -958,7 +958,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Delegação da UE visita projectos de digitalização em Marracuene](https://www.jornalnoticias.co.mz/destaque/delegacao-da-ue-visita-projectos-de-digitalizacao-em-marracuene/)** — Jornal Noticias, 16 December 2026
 
-EU delegation visits DigiGov Marracuene: multimedia centre rehabilitation, digital literacy for women, youth, disabled.
+A European Union delegation visited the DigiGov Marracuene project in Mozambique, reported on 16 December 2026. The project is EU-funded and run by TV Surdo and Humanity & Inclusion. The delegation met the municipal council president, saw the rehabilitation of the town's multimedia centre and attended a digital literacy session for women, young people and people with disabilities.
 
 </div>
 

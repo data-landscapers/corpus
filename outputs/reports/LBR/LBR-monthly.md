@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: LBR
 ledger_rows: 52
 not_held: 6
-record: 054713be0fcb
+record: 9a59d4c8e9e7
 ---
 
 # News, Nov – Dec 2026
@@ -428,7 +428,7 @@ The Central Bank of Liberia is to sign an agreement bringing commercial banks in
 
 **[CBL Moves to Link Banks, Fintechs to National Instant Payment System](https://www.liberianobserver.com/business/cbl-moves-to-link-banks-fintechs-to-national-instant-payment-system/article_03a0d983-38c4-429f-ab69-97c7353dca6e.html)** — Liberian Observer, 17 December 2026
 
-CBL signs NEPS participation agreements 16 December 2026; 7m transactions, US$46m since launch; January 2027 target.
+The Liberian Observer reported on 17 December 2026 that the Central Bank of Liberia signed participation agreements on 16 December. They are with providers joining the National Electronic Payment Switch. The switch has handled 7 million transactions worth US$46 million since launch. Its official launch is planned for January 2027.
 
 </div>
 
@@ -436,7 +436,7 @@ CBL signs NEPS participation agreements 16 December 2026; 7m transactions, US$46
 
 **[CBL Signs Digital Payment Agreements With 19 Financial Institutions, Targets January 2027 NEPS Launch](https://frontpageafricaonline.com/cbl-signs-digital-payment-agreements-with-19-financial-institutions-targets-january-2027-neps-launch/)** — FrontPage Africa, 17 December 2026
 
-CBL signs NEPS agreements with 10 banks, 9 fintechs; LRA, port integration; project runs to April 2028.
+The Central Bank of Liberia signed participation agreements on 16 December 2026. They bring 10 commercial banks and nine licensed fintechs into its National Electronic Payment System. The bank targets a January 2027 launch. The revenue authority and the port authority are to integrate.
 
 </div>
 
@@ -530,7 +530,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[LRA Reports US$1.255 Billion Revenue Collection as of December 15](https://www.liberianobserver.com/business/lra-reports-us-1-255-billion-revenue-collection-as-of-december-15/article_caad91b1-6898-45dc-98ce-cb2f7a9fb806.html)** — Liberian Observer, 17 December 2026
 
-LRA joins instant payment system; US$1.255bn domestic revenue to 15 Dec 2026, upgraded ASYCUDA due 1 Jan 2027.
+The Liberia Revenue Authority joined the central bank's instant payment system on 16 December 2026. It reported US$1.255 billion in domestic revenue collected to 15 December, 48 percent above 2025. It also reported an upgraded ASYCUDA customs system due on 1 January 2027 (Liberian Observer, 17 December 2026).
 
 </div>
 

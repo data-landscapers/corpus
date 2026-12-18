@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: LBY
 ledger_rows: 43
 not_held: 3
-record: f7f14c02df37
+record: 4cff83c4c06a
 ---
 
 # News, Nov – Dec 2026
@@ -594,7 +594,7 @@ Summarised under [Registries](#registries).
 
 **[«دولتي»: مستندات الأحوال المدنية ستصدر بصيغتها النهائية المعتمدة](https://alwasat.ly/news/488791)** — Alwasat (Bawabat Al-Wasat), 17 December 2026
 
-Dawlati says civil documents will issue sealed with a QR verification code, no registry visit needed.
+Libya's Dawlati platform, run by the Government of National Unity, announced that civil status documents will be issued in final form. Each will carry an official seal and a QR verification code. It can then be used without a visit to a civil registry office (Alwasat, 17 December 2026). The announcement followed user complaints. Users said registry visits were still needed after documents were issued online.
 
 </div>
 

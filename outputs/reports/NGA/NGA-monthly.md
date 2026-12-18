@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: NGA
 ledger_rows: 183
 not_held: 7
-record: 28e3ac4ef97e
+record: 49f4d7a895fa
 ---
 
 # News, Nov – Dec 2026
@@ -312,7 +312,7 @@ Nigeria's central bank governor opened the Virtual Asset Office in Abuja on 11 D
 
 **[Tinubu adds EFCC, police, NIA to virtual assets regulatory council](https://www.vanguardngr.com/2026/12/tinubu-adds-efcc-police-nia-to-virtual-assets-regulatory-council/)** — Vanguard, 15 December 2026
 
-EFCC, police, NIA join CBN-chaired council; Executive Order 17 of 2026 modified; Joint Virtual Assets Taskforce created.
+President Tinubu added the EFCC, the Nigeria Police Force and the NIA to Nigeria's Virtual Asset Council on 15 December 2026. He also modified Executive Order No. 17 of 2026 so that authorities coordinate registration and authorisation, and created a Joint Virtual Assets Taskforce. The notice creates no new regulator and grants no new powers.
 
 </div>
 
@@ -1170,7 +1170,7 @@ A TechCabal review of 2026 examines acquisitions by MTN and Vodacom. MTN agreed 
 
 **[IHS Holding and MTN Extend Merger Deadline to January 2027](https://techafricanews.com/2026/12/17/ihs-holding-mtn-extend-merger-deadline-january-2027/)** — Tech Africa News, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-MTN-IHS merger end date extended from 17 December 2026 to 15 January 2027, second extension.
+IHS Holding and MTN Group extended the end date of their merger agreement from 17 December 2026 to 15 January 2027. They did so by a letter agreement of 17 December. It is the second extension, after one from 17 November. Closing remains subject to regulatory approvals and other conditions.
 
 </div>
 
@@ -1178,7 +1178,7 @@ MTN-IHS merger end date extended from 17 December 2026 to 15 January 2027, secon
 
 **[MTN’s IHS deal heads into extra time](https://www.itweb.co.za/article/mtns-ihs-deal-heads-into-extra-time/kYbe97XbJ6PqAWpG)** — ITWeb South Africa, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-MTN's USD 2.2bn IHS buyout extended to 15 January; ECOWAS competition authority approval still open.
+MTN and IHS agreed to extend the deadline for MTN's USD 2.2 billion purchase of the 75.3 per cent of IHS it does not own. The new deadline is 15 January, ITWeb reported on 17 December 2026. The extension gives the parties more time to meet the outstanding closing conditions. MTN had sold at least 19,500 towers to IHS between 2014 and 2022.
 
 </div>
 
@@ -1886,7 +1886,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[At Moonshot, MTN CEO says home fibre could become 30% of revenue](https://techcabal.com/2026/12/17/moonshot-future-of-commerce-stage/)** — TechCabal, 17 December 2026
 
-MTN Nigeria CEO: home fibre could reach 30% of revenue in 10-20 years; equity fell to minus N458bn after 2024 naira drop.
+MTN Nigeria's chief executive, Karl Toriola, said at Moonshot by TechCabal on 28 October 2026 that home fibre could reach 30% of revenue within 10 to 20 years. TechCabal published the report on 17 December 2026. He also said mobile growth will slow, and that the company's equity fell to minus N458 billion after the 2024 naira drop.
 
 </div>
 

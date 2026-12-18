@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: XAF
 ledger_rows: 169
 not_held: 3
-record: 1cf618c2c2c2
+record: 42fd8f9c2157
 ---
 
 # News, Nov – Dec 2026
@@ -116,7 +116,7 @@ A Mauritius Supreme Court judgment of 14 December 2026 says AFRINIC's board must
 
 **[AFRINIC Communiqué: Notice of Appeal against the Supreme Court Judgment of 14 December 2026](https://www.afrinic.net/afrinic-communique-16122026)** — AFRINIC, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
 
-Cloud Innovation appeals 14 Dec judgment; stay of execution keeps Receiver in place, board handover deferred.
+AFRINIC said on 16 December 2026 that Cloud Innovation Ltd had appealed the Supreme Court of Mauritius judgment of 14 December. Under Mauritian law the stay of execution keeps the Receiver in place and defers the board's takeover.
 
 </div>
 
@@ -618,7 +618,7 @@ On 22 November 2026 a co-author said IPv6 proposal AFPUB-2026-v6-001-DRAFT03 rea
 
 **[AFRINIC’s IPv6 Draft Still Makes IPv4 Conditional](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ipv6-soft-landing-last-call-word)** — BTW Media, 17 December 2026
 
-AFRINIC IPv6 soft-landing DRAFT04 Last Call closed 15 Dec 2026, still gating IPv4 on 25-95% IPv6 thresholds; not adopted.
+AFRINIC's IPv6 soft-landing policy draft, AFPUB-2026-v6-001-DRAFT04, closed its Last Call on 15 December 2026 without adoption. It still makes an IPv4 request conditional on 25%, 50%, 75% and 95% IPv6 deployment thresholds.
 
 </div>
 
@@ -1022,7 +1022,7 @@ AUDA-NEPAD and the Science for Africa Foundation invited stakeholders, in a noti
 
 **[African Development Bank, IATI convene seven African countries to improve development finance data](https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-iati-convene-seven-99507)** — African Development Bank, 17 December 2026
 
-AfDB and IATI convene seven southern African countries on development finance data; IATI data quality dashboard due 2027.
+The African Development Bank and the International Aid Transparency Initiative held a two-day workshop in Pretoria, reported on 17 December 2026. Officials from Botswana, Eswatini, Lesotho, Malawi, Nigeria, Zambia and Zimbabwe set out what they need from published development finance data. Participants agreed follow-up actions in virtual sessions in early 2027.
 
 </div>
 
@@ -1660,7 +1660,7 @@ Bank, fintech and payment-system chiefs formed the Africa DPI Private Sector Coa
 
 **[Africa moves to link national payment systems through new coalition](https://sierraleoneconcordtimes.com/africa-moves-to-link-national-payment-systems-through-new-coalition)** — Concord Times (Sierra Leone), 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-Africa DPI Private Sector Coalition meets Kigali 7 Dec 2026; Kagame to champion at AU; pricing, customer data excluded.
+The Africa DPI Private Sector Coalition held its first meeting in Kigali on 7 December 2026, convened by the AfricaNenda Foundation with Gates Foundation support. Business leaders agreed to explore connecting national payment systems across the continent. Equity Group's chief executive chaired the roundtable.
 
 </div>
 
@@ -1738,7 +1738,7 @@ Flutterwave announced its launch in Hong Kong with Nuvion on 15 December 2026. T
 
 **[From Payments to Credit: Why AI-Driven Scoring on Mobile Money Data Raises New Regulatory Questions  ](https://techafricanews.com/2026/12/17/mobile-money-ai-credit-scoring-africa/)** — Tech Africa News, 17 December 2026
 
-AI credit scoring on mobile money data: $1.4tn through Sub-Saharan platforms in 2025; control and concentration risks.
+Tech Africa News published an explainer on 17 December 2026 on AI credit scoring built on mobile money data. It cites GSMA figures of US$1.4 trillion through Sub-Saharan platforms in 2025. It also sets out regulatory questions on control and concentration risk.
 
 </div>
 
@@ -1752,7 +1752,7 @@ AI credit scoring on mobile money data: $1.4tn through Sub-Saharan platforms in 
 
 **[Onafriq s'intègre au réseau Stellar pour les retraits en monnaie locale en Afrique](https://www.wearetech.africa/fr/fils/breves/breves-simple/onafriq-sintegre-au-reseau-stellar-pour-les-retraits-en-monnaie-locale-en-afrique)** — wearetech.africa, 17 December 2026
 
-Onafriq joins Stellar for USDC-to-local-currency payouts to African mobile and bank accounts; first deals Q1-Q2 2027.
+Onafriq announced on 15 December 2026 that it is joining the Stellar network. Stellar-based wallets will be able to convert USDC into local currency for African mobile and bank accounts. First transactions are targeted for late in the first quarter or early in the second quarter of 2027. This is subject to regulatory authorisation.
 
 </div>
 
@@ -1842,7 +1842,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Designing trusted genomic data ecosystems: lessons from the participatory development of the African Genomics Archive for Response and Insights](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2019735/full)** — Frontiers in Public Health, 11 December 2026
 
-Frontiers paper on participatory design of AGARI, the African pathogen genomics archive; data governance and attribution.
+A paper in Frontiers in Public Health, published on 11 December 2026, describes how the African Genomics Archive for Response and Insights (AGARI) was designed between 2023 and 2025. The authors argue that institutional responsibilities and governance arrangements should shape the design of pathogen genomic platforms from the start. AGARI was developed with Africa CDC and partner institutions.
 
 </div>
 
@@ -1856,7 +1856,7 @@ Frontiers paper on participatory design of AGARI, the African pathogen genomics 
 
 **[Beyond the AI Race- Part II: Who Pays for Africa’s AI Ambition? Why Finance Ministries Belong at the Governance Table](https://www.linkedin.com/pulse/part-ii-beyond-ai-race-who-pays-africas-ambition-why-kariuki-mppa-rcxlf/)** — LinkedIn, 17 December 2026
 
-Analyst essay: AI pilots in African health fail without recurrent financing; finance ministries belong in AI governance.
+In a LinkedIn essay of mid-December 2026, analyst Magdalene Kariuki argues that African health AI pilots fail when no recurrent financing is provided after donor projects end. She proposes that finance ministries join AI governance. She also proposes that health technology assessment be applied to AI tools. She cites Africa CDC's 2026 primary health care digitalisation framework and Kenya's proposed Health AI Sandbox.
 
 </div>
 
@@ -2370,7 +2370,7 @@ GIZ and the African Union run a fellowship that places young African digital spe
 
 **[African Women in Cybersecurity: A Growing but Underrepresented Force](https://techtrends.africa/african-women-in-cybersecurity-a-growing-but-underrepresented-force/)** — TechTrends Africa, 17 December 2026
 
-Women are about 9% of Africa's cybersecurity workforce vs 22-24% globally; cost and perception barriers cited.
+TechTrends Africa published an analysis on 17 December 2026 of the gender gap in African cybersecurity. It puts women at about 9% of the continent's workforce, against 22% to 24% globally, and cites cost and perception as barriers.
 
 </div>
 
@@ -2582,7 +2582,7 @@ The African Union's Permanent Representatives' Committee opened its 53rd session
 
 **[Multilateral development bank financing for infrastructure in Africa, 2000-2025](https://doi.org/10.1787/e7511ca3-en)** — OECD Development Centre, 1 December 2026
 
-OECD paper: MDBs 45% of official infrastructure finance in Africa (2024); USD 0.41 private per MDB dollar.
+The OECD Development Centre published Working Paper No. 360 in December 2026. It covers multilateral development bank financing for infrastructure in Africa from 2000 to 2025. It finds that these banks supplied 45% of official infrastructure finance in 2024. Private finance came to USD 0.41 for each MDB dollar.
 
 </div>
 

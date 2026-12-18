@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: ZAF
 ledger_rows: 159
 not_held: 14
-record: 900c7d27bef0
+record: f429624fcd5a
 ---
 
 # News, Nov – Dec 2026
@@ -304,7 +304,7 @@ South Africa's communications regulator, ICASA, has delayed its amended data rol
 
 **[Pick n Pay took asap! offline after a cyber incident, and it is far from the only one](https://www.businessbagel.com/pick-n-pay-asap-offline-cyber-incident/)** — Business Bagel, 15 December 2026
 
-asap! intrusion attempts blocked 11 Dec 2026; 34 customers' data accessed; 472 breach notices in November.
+Pick n Pay took its asap! online grocery platform offline after identifying attempts to access its systems on 11 December 2026. It reported that the personal information of 34 customers was accessed. It said it would notify the Information Regulator. The Regulator received 472 breach notifications in November, against a usual 250 or so a month.
 
 </div>
 
@@ -914,7 +914,7 @@ South Africa's Competition Tribunal approved MTN's US$2.2 billion purchase of th
 
 **[IHS Holding and MTN Extend Merger Deadline to January 2027](https://techafricanews.com/2026/12/17/ihs-holding-mtn-extend-merger-deadline-january-2027/)** — Tech Africa News, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-MTN-IHS merger end date extended from 17 December 2026 to 15 January 2027, second extension.
+IHS Holding and MTN Group extended the end date of their merger agreement from 17 December 2026 to 15 January 2027. They did so by a letter agreement of 17 December. It is the second extension, after one from 17 November. Closing remains subject to regulatory approvals and other conditions.
 
 </div>
 
@@ -922,7 +922,7 @@ MTN-IHS merger end date extended from 17 December 2026 to 15 January 2027, secon
 
 **[MTN’s IHS deal heads into extra time](https://www.itweb.co.za/article/mtns-ihs-deal-heads-into-extra-time/kYbe97XbJ6PqAWpG)** — ITWeb South Africa, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-MTN's USD 2.2bn IHS buyout extended to 15 January; ECOWAS competition authority approval still open.
+MTN and IHS agreed to extend the deadline for MTN's USD 2.2 billion purchase of the 75.3 per cent of IHS it does not own. The new deadline is 15 January, ITWeb reported on 17 December 2026. The extension gives the parties more time to meet the outstanding closing conditions. MTN had sold at least 19,500 towers to IHS between 2014 and 2022.
 
 </div>
 
@@ -1368,7 +1368,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Not so asap! - Pick n Pay app and website still offline after cyberattack | The Citizen](https://www.citizen.co.za/lifestyle/technology/not-so-asap-pick-n-pay-app-website-still-offline-cyberattack/)** — The Citizen, 17 December 2026
 
-Pick n Pay asap! app and website still offline on 17 December; Information Regulator warns of wave of breaches.
+Pick n Pay's asap! delivery app and website were still offline on 17 December 2026, nearly a week after the retailer detected suspicious activity on 11 December. The Information Regulator warned of a wave of breaches (The Citizen). The same incident is covered in an earlier record.
 
 </div>
 
@@ -1382,7 +1382,7 @@ Pick n Pay asap! app and website still offline on 17 December; Information Regul
 
 **[PSG Financial Services Temporarily Suspends Websites As A Precautionary Security Measure](https://www.psg.co.za/investor-relations/sens-and-share-data/570001)** — PSG Financial Services (JSE SENS), 15 December 2026
 
-Primary SENS notice: websites suspended as a precaution, restoration expected in about 48 hours.
+PSG Financial Services told the JSE on 15 December 2026 that it had suspended its websites as a precaution on security grounds. It expected them to be restored in about 48 hours.
 
 </div>
 
@@ -1398,7 +1398,7 @@ PSG Financial Services took its websites offline on 15 December 2026 after detec
 
 **[PSG Financial Services Limited - Update on cybersecurity incident](https://www.sharenet.co.za/v3/sens_display.php?seq=9&tdate=20261217080000)** — PSG Financial Services (JSE SENS), 17 December 2026
 
-PSG restores sites; personal information of a limited subset of clients on its local platform was accessed.
+PSG Financial Services restored its websites on 17 December 2026. It confirmed that personal information of a limited subset of clients on its local investment platform had been accessed, which replaces its 16 December statement that no client information was affected. It informed the Information Regulator, the FSCA and the Prudential Authority.
 
 </div>
 
@@ -1412,7 +1412,7 @@ PSG restores sites; personal information of a limited subset of clients on its l
 
 **[Right to Care NPC discloses details of a cybersecurity incident](https://novuspressbulletin.co.za/blog/right-to-care-npc-discloses-details-of-a-cybersecurity-incident)** — Novus Group Press Bulletin, 15 December 2026
 
-Health NPC confirms ransomware leak-site listing and says it will not pay.
+Right to Care, a South African health non-profit, confirmed in a statement of 15 December 2026 that an outside attacker had accessed its systems. It said the attacker had listed it on a ransomware leak site, that it had notified the Information Regulator and law enforcement, and that it would not pay. Its off-site backups were not affected.
 
 </div>
 
@@ -1426,7 +1426,7 @@ Health NPC confirms ransomware leak-site listing and says it will not pay.
 
 **[Spot Money Security Incident & Service Updates](https://spot.co.za/security-update-10-26/)** — Spot Money, 15 December 2026
 
-Spot Money app offline since 7 December security incident; incoming EFTs restored, real-time payments still down.
+Spot Money's update of 15 December 2026 said its app stayed offline after a security incident on 7 December involving unauthorised access to customer information. Incoming EFT payments have been restored, but real-time payments remain unavailable.
 
 </div>
 
@@ -1440,7 +1440,7 @@ Spot Money app offline since 7 December security incident; incoming EFTs restore
 
 **[Amplifin Cyber Security Incident: 11 December 2026](https://amplifin.co.za/cyber_security_notice/)** — Amplifin, 16 December 2026
 
-Attacker copied names, ID numbers and bank details 6-10 Dec 2026; Information Regulator and SAPS notified.
+South African financial services firm Amplifin disclosed that an unknown attacker accessed its systems between 6 and 10 December 2026. The attacker copied customers' names, identity numbers, contact details and bank and debit-order details. Amplifin ended the access on 10 December. It notified the Information Regulator and the police.
 
 </div>
 
@@ -1454,7 +1454,7 @@ Attacker copied names, ID numbers and bank details 6-10 Dec 2026; Information Re
 
 **[Sportsmans Warehouse reports data breach](https://www.enca.com/business-top-stories/sportsmans-warehouse-reports-data-breach)** — eNCA, 17 December 2026
 
-Sportsmans Warehouse customer names, contacts and order details exposed via third-party Yotpo review system.
+Sportsmans Warehouse disclosed on 17 December 2026 that an unauthorised party accessed its third-party Yotpo review system on 13 December. The party downloaded customer names, emails, phone numbers, delivery addresses and order details. Payment, bank and ID data were not shared with Yotpo.
 
 </div>
 
@@ -2784,7 +2784,7 @@ South Africa's Information Regulator and Stats SA signed a five-year memorandum 
 
 **[National Strategic Hub](https://nationalstrathub.cogta.gov.za/)** — Department of Cooperative Governance (COGTA), South Africa, 17 December 2026
 
-Cabinet-approved COGTA data and planning platform for 44 districts and 8 metros; profiles, dashboards, simulator.
+South Africa's Department of Cooperative Governance runs the National Strategic Hub, a data and planning platform described on its site as Cabinet-approved. It offers diagnostic profiles, thematic dashboards and planning tools for all 44 districts and 8 metropolitan municipalities. The page is undated and was retrieved on 17 December 2026.
 
 </div>
 
@@ -2850,7 +2850,7 @@ The University of Cape Town gave its DataFirst unit a 2026 service award for a r
 
 **[MTN Group Limited: Update on US Department of Justice investigation and US Anti-Terrorism Act lawsuits](https://www.moneyweb.co.za/mny_sens/mtn-group-limited-update-on-us-department-of-justice-investigation-and-us-anti-terrorism-act-lawsuits/)** — MTN Group (JSE SENS, via Moneyweb), 17 December 2026
 
-MTN's own SENS notice: documents show Irancell bought US-controlled tech via third parties; filed with the DoJ.
+In a stock exchange notice of 17 December 2026, MTN Group said documents it is reviewing show something about Irancell. With MTN's involvement, Irancell bought US-controlled technology through third parties without US authorisation. MTN has given these documents to the US Department of Justice. The Department is running a grand jury investigation. MTN says it has not been charged. It will keep defending the related US Anti-Terrorism Act lawsuits.
 
 </div>
 
@@ -2858,7 +2858,7 @@ MTN's own SENS notice: documents show Irancell bought US-controlled tech via thi
 
 **[MTN hands US investigators evidence of unauthorised Irancell tech purchases](https://techcabal.com/2026/12/17/mtn-irancell-us-technology-investigation/)** — TechCabal, 17 December 2026
 
-MTN's own records show Irancell bought US-controlled tech via third parties; papers with DOJ; shares fell 7.6%.
+MTN Group told shareholders on 17 December 2026 that its own records show Irancell, with MTN's involvement, bought US-controlled technology through third parties without US authorisation. The documents are with a US Department of Justice grand jury investigation, and MTN has not been charged. Its shares fell 7.6%.
 
 </div>
 

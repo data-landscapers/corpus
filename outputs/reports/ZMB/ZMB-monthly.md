@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: ZMB
 ledger_rows: 65
 not_held: 26
-record: fbcae595c5cb
+record: 1508b76a2446
 ---
 
 # News, Nov – Dec 2026
@@ -286,7 +286,7 @@ Zambia's police said on 3 December 2026 that they had charged opposition party l
 
 **[Review laws that restrict freedom of expression, HRC urges govt](https://diggers.news/local/2026/12/16/review-laws-that-restrict-freedom-of-expression-hrc-urges-govt/)** — News Diggers, 16 December 2026
 
-Rights commission wants Cyber Security and Cyber Crimes Acts reviewed for curbs on free expression; free lede only.
+Zambia's Human Rights Commission called on 15 December 2026 for a review of the Cyber Security Act, the Cyber Crimes Act and Penal Code provisions that restrict freedom of expression. It also asked for the Public Order Act to be replaced. Only the free opening of the article was available.
 
 </div>
 
@@ -294,7 +294,7 @@ Rights commission wants Cyber Security and Cyber Crimes Acts reviewed for curbs 
 
 **[Govt will review cyber laws if people demand – Nkandu](https://diggers.news/local/2026/12/17/govt-will-review-cyber-laws-if-people-demand-nkandu/)** — News Diggers, 17 December 2026
 
-Zambian government says it will review cyber laws if citizens demand it, after Human Rights Commission call.
+Zambia's Chief Government Spokesperson, Elvis Nkandu, said on 16 December 2026 that government would review its cyber laws if citizens demanded it. This followed the Human Rights Commission's call a day earlier. Only the free opening of the article was available.
 
 </div>
 
@@ -362,7 +362,7 @@ Zambia's technology minister, Felix Mutati, told Parliament in December 2026 tha
 
 **[MTN Zambia Launches Home Fibre Broadband Service](https://techafricanews.com/2026/12/17/mtn-zambia-launches-home-fibre-broadband-service/)** — Tech Africa News, 17 December 2026
 
-MTN Zambia moves into uncapped home fibre, with free installation; no prices or coverage published.
+MTN Zambia launched MTN Home Fibre, a fixed household broadband service, reported on 17 December 2026. The minister of Technology and Science attended the launch. The company announced uncapped data and free installation, subject to terms; prices and coverage were not given in the report.
 
 </div>
 
@@ -544,7 +544,7 @@ A University of Zambia study, reported on 8 November 2026, examined the electron
 
 **[Taxpayer touchpoints: Digitalisation and Digital Transformation in Tax Administrations](https://www.oecd.org/en/publications/digitalisation-and-digital-transformation-in-tax-administrations_5976063c-en/full-report/taxpayer-touchpoints_07505960.html)** — OECD, 12 November 2026
 
-OECD chapter on tax administration digitalisation: online services, digital channels, emerging technology (12 Nov 2026).
+The OECD published a chapter on taxpayer touchpoints in tax administrations on 12 November 2026. It covers the availability of online services and digital channels. It also covers the use of artificial intelligence in taxpayer interactions. A third topic is the embedding of touchpoints in taxpayers' own systems through application programming interfaces.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: XCA
 ledger_rows: 12
 not_held: 0
-record: 3161a81e2535
+record: 57dfe7cdf134
 ---
 
 # News, Nov – Dec 2026
@@ -50,7 +50,7 @@ Subscribers of the four main mobile operators in Gabon and Cameroon have paid lo
 
 **[CEMAC Fintech Forum 2026 : La BEAC réunit l’écosystème à Douala](https://www.camerounweb.com/CameroonHomePage/business/CEMAC-Fintech-Forum-2026-La-BEAC-r-unit-l-cosyst-me-Douala-801886)** — CamerounWeb, 17 December 2026
 
-BEAC holds second CEMAC Fintech Forum in Douala, 17-18 Dec 2026, on innovation for financial inclusion.
+The Bank of Central African States (BEAC) is holding the second CEMAC Fintech Forum in Douala on 17 and 18 December 2026. The theme is innovation for financial inclusion, and attendees include banks, fintechs, investors and regulators.
 
 </div>
 

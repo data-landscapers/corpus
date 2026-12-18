@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: BEN
 ledger_rows: 73
 not_held: 5
-record: ef4955e7e539
+record: 01e346e2bfcf
 ---
 
 # News, Nov – Dec 2026
@@ -470,7 +470,7 @@ NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G up
 
 **[La Poste du Bénin mise sur un centre de données pour sa transformation numérique](https://www.wearetech.africa/fr/fils/actualites/tech/la-poste-du-benin-mise-sur-un-centre-de-donnees-pour-sa-transformation-numerique)** — wearetech.africa, 17 December 2026
 
-La Poste du Bénin plans a data centre, raised with regulator ARCEP; no cost, timetable or capacity published.
+La Poste du Bénin plans to build a data centre, according to a report of 17 December 2026. The project was raised in a meeting between the regulator ARCEP and the postal operator's delegation. Cost, timetable and capacity were not disclosed.
 
 </div>
 

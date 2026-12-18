@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: SDN
 ledger_rows: 47
 not_held: 5
-record: dc7c0c38ef6d
+record: d2fd0bcc134e
 ---
 
 # News, Nov – Dec 2026
@@ -248,7 +248,7 @@ Proparco announced on 9 November 2026 a EUR 600,000 investment in Cashi, a finte
 
 **[الدعم السريع تمنع استخدام الإنترنت في النهود](https://darfur24.com/2026/11/07/%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9-%D8%AA%D9%85%D9%86%D8%B9-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%D9%81%D9%8A/)** — Darfur 24, 7 November 2026
 
-RSF confiscates Starlink terminals in Nuhud, West Kordofan, and bars residents from using them.
+Darfur 24 reported on 7 November 2026 that the Rapid Support Forces had confiscated Starlink terminals in Nuhud, West Kordofan. Residents were also barred from using the internet there.
 
 </div>
 
@@ -256,7 +256,7 @@ RSF confiscates Starlink terminals in Nuhud, West Kordofan, and bars residents f
 
 **[Daytime Curfew, Communications Blackout and Retaliatory Arrest Campaigns in Nyala](https://sudanechoes.com/daytime-curfew-communications-blackout-and-retaliatory-arrest-campaigns-in-nyala/)** — Sudan Echoes, 7 December 2026
 
-Nyala, South Darfur: telecom centres closed and Starlink suspended after army airstrikes; daytime curfew.
+Sudan Echoes reported on 7 December 2026 that the forces controlling Nyala, South Darfur, closed telecommunications centres and suspended Starlink service. The measures came after Sudanese army airstrikes and alongside a daytime curfew and arrests.
 
 </div>
 

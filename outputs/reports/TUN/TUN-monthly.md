@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: TUN
 ledger_rows: 75
 not_held: 4
-record: 44366f416070
+record: 54e4d8c46765
 ---
 
 # News, Nov – Dec 2026
@@ -268,7 +268,7 @@ Tunisia and Indonesia signed a health memorandum in Tokyo on 12 December 2026 th
 
 **[African Development Bank approves US$500,000 grant to modernise Tunisia's capital market](https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-approves-us500000-grant-99511)** — African Development Bank, 17 December 2026
 
-AfDB US$500,000 grant to Tunis Stock Exchange; XBRL reporting platform, 30% of listed firms to report by project end.
+The African Development Bank approved a US$500,000 technical assistance grant to the Tunis Stock Exchange, announced on 17 December 2026. It supports a capital market modernisation programme, including an XBRL reporting platform. By the end of the three-year project, 30% of listed firms are expected to report.
 
 </div>
 
@@ -556,7 +556,7 @@ Tunisia's business register will run its 2027 regularisation amnesty wholly onli
 
 **[المدير العام للسجل الوطني للمؤسسات لـ«الصباح»: عفو استثنائي لتسوية وضعيات المؤسسات قبل 30 جوان 2027..](https://www.assabahnews.tn/ar/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD/1128568-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%84%D8%B3%D8%AC%D9%84-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D9%84%D9%80/)** — Assabah News, 15 December 2026
 
-Registry head: exceptional amnesty before 30 June 2027; beneficial-owner declaration mandatory from January 2027.
+Tunisia's national business registry director general told Assabah on 15 December 2026 that an exceptional amnesty lets firms regularise their status before 30 June 2027. Declaring beneficial owners becomes mandatory for companies and associations from January 2027. Regularisation can be done remotely with a digital identity.
 
 </div>
 

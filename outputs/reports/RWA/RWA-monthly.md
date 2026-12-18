@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: RWA
 ledger_rows: 44
 not_held: 7
-record: 53ffb14e8df5
+record: 0676ecbee31a
 ---
 
 # News, Nov – Dec 2026
@@ -474,7 +474,7 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 **[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-M-PESA merchant payments to Uganda, Rwanda, Tanzania, UAE via TerraPay; 5% FX markup; merchant uptake undisclosed.
+Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, and to the UAE, TechCabal reported on 17 December 2026. The service uses MTN, Mobile Money Rwanda and Vodacom networks linked through TerraPay and carries a 5% foreign-exchange markup. Merchant uptake was not disclosed.
 
 </div>
 

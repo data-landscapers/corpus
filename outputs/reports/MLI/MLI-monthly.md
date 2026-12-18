@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: MLI
 ledger_rows: 38
 not_held: 1
-record: 2ab540e26138
+record: d55af64196a2
 ---
 
 # News, Nov – Dec 2026
@@ -94,7 +94,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Semaine de la justice : Le bracelet électronique et la digitalisation des documents au cœur des activités](https://www.lessor.ml/posts/semaine-de-la-justice-le-bracelet-electronique-et-la-digitalisation-des-documents-au-coeur-des-activites-6b23b3fddf851)** — L'Essor, 17 December 2026
 
-Justice week digital day: ankle-bracelet prototype, case software, computers for court heads.
+Mali's justice ministry held a digital day during Justice Week on 16 December 2026. It showed a prototype electronic ankle bracelet, a case-management software package and a renovated website. It also gave computers and internet kits to court heads, to support digital issue of nationality certificates and criminal records.
 
 </div>
 
@@ -428,7 +428,7 @@ Mali's minister of territorial administration opened the first board session of 
 
 **[Extension des fonctionnalités de E-impôt au paiement des impôts, droits et taxes par Mobile Money et Carte bancaire](https://www.dgi.gouv.ml/)** — Direction Générale des Impôts du Mali, 8 December 2026
 
-Mali tax directorate notice: e-Impot now takes tax payment by mobile money and bank card, 8 December 2026.
+Mali's tax directorate announced on 8 December 2026 that its e-Impôt service now accepts payment of taxes and duties by mobile money and bank card. The notice refers taxpayers to a practical guide annexed to it.
 
 </div>
 

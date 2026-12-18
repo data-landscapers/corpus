@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: GHA
 ledger_rows: 119
 not_held: 9
-record: 86eba17fe15a
+record: 6d58eb3572b1
 ---
 
 # News, Nov – Dec 2026
@@ -530,7 +530,7 @@ MTN Ghana said on 14 December 2026 that it will give relief to customers affecte
 
 **[Government approves new digital terrestrial television framework, sets monthly channel fees at US$4,200 from 2027](https://www.myjoyonline.com/government-approves-new-digital-terrestrial-television-framework-sets-monthly-channel-fees-at-us4200-from-2027/)** — MyJoyOnline, 17 December 2026
 
-Cabinet accepts all nine DTT committee recommendations; channel fee US$4,200 a month in 2027, full US$7,000 by 2030.
+MyJoyOnline reported on 17 December 2026 that Ghana accepted all nine recommendations of its digital terrestrial television pricing committee. The monthly channel fee is US$4,200 from 2027. It rises to the full fee of about US$7,000 in 2030. Ownership of the transmission company moves to SIGA.
 
 </div>
 
@@ -590,7 +590,7 @@ The Bank of Ghana has launched ECOMS, a currency-operations system built by its 
 
 **[Ghana’s NCA to tighten licensing requirements for telecommunications tower companies](https://www.techreviewafrica.com/news/8886/ghanas-nca-to-tighten-licensing-requirements-for-telecommunications-tower-companies)** — Tech Review Africa, 17 December 2026
 
-NCA to tighten TowerCo licence conditions on preventive maintenance, redundancy and availability.
+Ghana's National Communications Authority said on 15 December 2026 that it will tighten licence conditions for telecommunications tower companies. The planned requirements cover preventive maintenance, redundancy and infrastructure availability. The Director General announced this during inspections of an ATC Ghana cell site and an MTN Ghana data centre in Accra.
 
 </div>
 
@@ -1352,7 +1352,7 @@ Telecel Ghana's chief executive reported a first annual profit of about GH¢1 bi
 
 **[‘We want to fix cybersecurity issues first’ – Johnson Asiama on cash-lite agenda](https://www.myjoyonline.com/we-want-to-fix-cybersecurity-issues-first-johnson-asiama-on-cash-lite-agenda/)** — MyJoyOnline, 16 December 2026
 
-Governor: cyber fixes before wider e-Cedi rollout; one remote-area pilot done, more planned.
+Bank of Ghana Governor Johnson Asiama told Parliament on 16 December 2026 that the bank wants to fix cybersecurity weaknesses before advancing the e-Cedi. One pilot has been done and more are planned.
 
 </div>
 
@@ -1568,7 +1568,7 @@ The Ghana Standards Authority launched a digital product verification programme 
 
 **[372 Gov’t Agencies Fail Digital Presence Assessment- Sam George Reveals - Information Services Department](https://www.isd.gov.gh/372-govt-agencies-fail-digital-presence-assessment-sam-george-reveals/)** — Information Services Department (Ghana), 16 December 2026
 
-Ghana: 372 of 384 government entities failed a digital presence assessment, minister says (16 Dec 2026).
+Ghana's communications minister said on 16 December 2026 that 372 of the 384 government entities assessed failed a digital presence evaluation. He spoke at the launch of the Government Digital Presence Governance Framework.
 
 </div>
 
@@ -2090,7 +2090,7 @@ The US is backing rivals to Huawei and ZTE in African telecoms, Inside Towers re
 
 **[Gov’t Sets December 2026 Deadline for Public Institutions to Migrate Websites to .gov.gh domains - Information Services Department](https://www.isd.gov.gh/govt-sets-december-2026-deadline-for-public-institutions-to-migrate-websites-to-gov-gh-domains/)** — Information Services Department (Ghana), 16 December 2026
 
-Ghana: public institutions must move websites to .gov.gh by end-December 2026; enforcement from 1 Jan 2027.
+Ghana's communication minister announced on 16 December 2026 that public institutions must move their websites to .gov.gh domains registered through NITA by the end of the month. Enforcement begins on 1 January 2027. Domains must be held in the institution's name, and hosting exceptions need written approval from NITA.
 
 </div>
 

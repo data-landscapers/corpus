@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: SOM
 ledger_rows: 31
 not_held: 1
-record: 733689614828
+record: de3087ecb4ba
 ---
 
 # News, Nov – Dec 2026
@@ -398,7 +398,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Somalia Connects Its Payment Systems and Joins Africa's Continental Payment Network](https://www.garoweonline.com/en/business/somalia-connects-its-payment-systems-and-joins-africas-continental-payment-network)** — Garowe Online, 17 December 2026
 
-Somalia NPS US$2.79bn and SIPS US$276m, Jan-Nov 2026; PAPSS joined March 2026.
+Somalia's National Payment System processed US$2.79 billion in January to November 2026. Its Somalia Instant Payment System processed US$276.42 million. Garowe Online reported this on 17 December 2026. The article, from the central bank governor, dates Somalia's entry to PAPSS to March 2026.
 
 </div>
 

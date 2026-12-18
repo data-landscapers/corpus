@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: GAB
 ledger_rows: 46
 not_held: 9
-record: 123fddf55be4
+record: c5afcb58b69d
 ---
 
 # News, Nov – Dec 2026
@@ -128,7 +128,7 @@ Gabon's media regulator, the HAC, and Meta agreed the basis for cooperation on s
 
 **[Santé : la télémédecine entre dans la loi gabonaise](https://union.sonapresse.com/fr/sante-la-telemedecine-entre-dans-la-loi-gabonaise)** — L'Union - Sonapresse, 16 December 2026
 
-Gabon: bill adopted 15 Dec 2026 adds telemedicine articles 108a-108e to ordinance 1/95; implementing texts still to come.
+Gabon's Council of Ministers adopted a bill on 15 December 2026 amending the health ordinance of 14 January 1995. It adds articles 108 a to 108 e, which define remote medical acts, separate clinical from non-clinical uses and set the liability regime. The bill still needs to pass parliament, and implementing texts are still to come.
 
 </div>
 

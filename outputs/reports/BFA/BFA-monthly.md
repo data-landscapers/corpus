@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: BFA
 ledger_rows: 45
 not_held: 6
-record: b219ad11febe
+record: 94aa25d95b56
 ---
 
 # News, Nov – Dec 2026
@@ -462,7 +462,7 @@ West Africa's central bank reported on its instant payment platform, PI-SPI, in 
 
 **[Ministère de l'Economie et des Finances : 3 717,92 milliards F CFA mobilisés au 30 novembre 2026](https://www.sidwaya.info/2026/12/16/ministere-de-leconomie-et-des-finances-3-71792-milliards-f-cfa-mobilises-au-30-novembre-2026/)** — Sidwaya, 16 December 2026
 
-Finance ministry session on certified e-invoicing reports 3,717.92 billion F CFA raised to 30 November.
+Burkina Faso's finance ministry held a sector council session on 16 December 2026, themed on certified electronic invoicing. The minister reported 3,717.92 billion F CFA of own resources mobilised to 30 November. That is 102.18% of the annual forecast. He also reported a pilot production of Treasury prepaid and debit cards.
 
 </div>
 

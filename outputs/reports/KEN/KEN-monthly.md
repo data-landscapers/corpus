@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: KEN
 ledger_rows: 186
 not_held: 5
-record: d597ce605771
+record: f99af2e386dd
 ---
 
 # News, Nov – Dec 2026
@@ -502,7 +502,7 @@ KICTANet published Policy Brief No. 39 on 11 December 2026. It says Kenya's chil
 
 **[From Paris to Nairobi: Making an AI that puts people first](https://nation.africa/kenya/blogs-opinion/blogs/from-paris-to-nairobi-making-an-ai-that-puts-people-first-11252034)** — Daily Nation, 16 December 2026
 
-French ambassador and Kenya's technology envoy on France-Kenya AI cooperation and four IGF 2026 priorities.
+In an opinion piece in the Daily Nation on 16 December 2026, France's ambassador and Kenya's technology envoy set out France-Kenya cooperation on artificial intelligence. They also list four priorities for the Internet Governance Forum 2026.
 
 </div>
 
@@ -654,7 +654,7 @@ Kenya will host a Summit on Responsible AI in the Military Domain in Nairobi on 
 
 **[Kenya Reaffirms Commitment to Africa's Digital Agenda as ATU Changes Leadership](https://www.ca.go.ke/kenya-reaffirms-commitment-africas-digital-agenda-atu-changes-leadership)** — Communications Authority of Kenya, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-ATU leadership handover in Nairobi 16 Dec 2026; Mwale takes over 1 Jan 2027 for 2027-2030 term.
+Kenya handed over the secretary-generalship of the African Telecommunications Union at a ceremony in Nairobi on 16 December 2026. John Omo of Kenya is succeeded by Zambia's Kezias Mwale. Mwale takes office on 1 January 2027 for a 2027 to 2030 term.
 
 </div>
 
@@ -1152,7 +1152,7 @@ Summarised under [Standards](#standards).
 
 **[Demand for High-Speed Internet and Mobile Money Drives Kenya’s ICT Growth as Cyber Threats Rise](https://www.ca.go.ke/demand-high-speed-internet-and-mobile-money-drives-kenyas-ict-growth-cyber-threats-rise)** — Communications Authority of Kenya, 17 December 2026
 
-CA Kenya Q1 2026/27: 90.3m SIMs, 56.0m mobile money, 2.7bn cyber threat events; 5G at 2.3m.
+The Communications Authority of Kenya released its statistics for July to September 2026 on 17 December 2026. Active SIM subscriptions rose 2.7 per cent to 90.3 million, mobile money subscriptions to 56.0 million, and 5G subscriptions to 2.3 million. Its response team detected 2.7 billion cyber threat events in the quarter, up 14.4 per cent.
 
 </div>
 
@@ -1434,7 +1434,7 @@ The Universal Postal Union ran a cyber resilience workshop with Posta Kenya in N
 
 **[PSC rolls out digital system to catch fake academic certificates](https://nation.africa/kenya/news/psc-rolls-out-digital-system-to-catch-fake-academic-certificates-11252330)** — Daily Nation, 16 December 2026
 
-PSC links recruitment systems to KNEC and IPRS; 235,000 officers' asset declarations processed in year.
+Kenya's Public Service Commission gave its end-of-year report, reported on 16 December 2026. It said it is linking its systems to the examinations council KNEC and the IPRS population register. The links are meant to verify applicants' certificates and identity in public service recruitment.
 
 </div>
 
@@ -1442,7 +1442,7 @@ PSC links recruitment systems to KNEC and IPRS; 235,000 officers' asset declarat
 
 **[PSC turns to KNEC to curb fake academic certificates in public service jobs](https://www.standardmedia.co.ke/education/article/2001564487/psc-turns-to-knec-to-curb-fake-academic-certificates-in-public-service-jobs)** — The Standard, 17 December 2026
 
-PSC integrates with KNEC and IPRS to verify certificates and identity in public hiring; KNEC records back to 1985.
+The Standard reported on 17 December 2026 that Kenya's Public Service Commission is integrating its systems with the examinations council KNEC and the IPRS population register. The aim is real-time verification of applicants' certificates and identity in public recruitment.
 
 </div>
 
@@ -1500,7 +1500,7 @@ Grace Mutung'u wrote chapter 7 of Biometric Digital ID in Africa (Bloomsbury, 20
 
 **[Kenya Data Exposes Digital Divides Beyond Network Coverage](https://www.kictanet.or.ke/after-access-2026-kenya-digital-divide-igf/)** — KICTANet, 17 December 2026
 
-After Access 2026 Kenya: 98% network coverage, 39% household internet, 16% hold Maisha Number; 1,723 households.
+KICTANet and Research ICT Africa presented After Access 2026 Kenya findings at the Internet Governance Forum in Nairobi, reported on 17 December 2026. The survey covered 1,723 households. It found network coverage of 98% and household internet connection of 39%. It also found that 16% of respondents held a Maisha Number.
 
 </div>
 
@@ -1514,7 +1514,7 @@ After Access 2026 Kenya: 98% network coverage, 39% household internet, 16% hold 
 
 **[JKIA banks on new tech to reduce immigration passport clearance](https://www.standardmedia.co.ke/national/article/2001564469/jkia-banks-on-new-tech-to-reduce-immigration-passport-clearance)** — The Standard, 17 December 2026
 
-10 SITA e-gates and two 3D baggage scanners at JKIA T1A; three-month citizen pilot; entry-exit system planned.
+Kenya commissioned 10 biometric e-gates and two 3D baggage scanners at JKIA Terminal 1A, reported on 17 December 2026. SITA installed them under a public-private partnership. They run as a three-month pilot for enrolled citizens. An entry-exit system and facial recognition are to follow.
 
 </div>
 
@@ -1522,7 +1522,7 @@ After Access 2026 Kenya: 98% network coverage, 39% household internet, 16% hold 
 
 **[New machines to slash clearance time at JKIA to 12 seconds](https://nation.africa/kenya/news/new-machines-slash-clearance-time-jkia-12-seconds-11252398)** — Daily Nation, 17 December 2026
 
-JKIA Terminal 1A e-gates launched 16 Dec: three-month pilot, chip-passport Kenyans aged 16-60, fingerprint and face.
+Kenya launched automated e-gates at Jomo Kenyatta International Airport's Terminal 1A on 16 December 2026, in a three-month pilot. Ten gates read the passport chip and check face and fingerprints for enrolled Kenyan citizens aged 16 to 60 with chip passports. Staffed desks remain open for everyone else.
 
 </div>
 
@@ -1530,7 +1530,7 @@ JKIA Terminal 1A e-gates launched 16 Dec: three-month pilot, chip-passport Kenya
 
 **[UK, Kenya and Canada expand airport biometrics as 2027 approaches](https://www.biometricupdate.com/202612/uk-kenya-and-canada-expand-airport-biometrics-as-2027-approaches)** — Biometric Update, 17 December 2026
 
-UK, Kenya, Canada airport biometrics roundup; JKIA gates open to enrolled citizens aged 16-60.
+Biometric Update reported on 17 December 2026 on airport biometric deployments in the UK, Kenya and Canada. In Kenya, SITA has installed ten automated border gates at Jomo Kenyatta International Airport, Terminal 1A. In the first phase they are open to enrolled Kenyan citizens aged 16 to 60 with chip-enabled passports.
 
 </div>
 
@@ -1830,7 +1830,7 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 **[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-M-PESA merchant payments to Uganda, Rwanda, Tanzania, UAE via TerraPay; 5% FX markup; merchant uptake undisclosed.
+Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, and to the UAE, TechCabal reported on 17 December 2026. The service uses MTN, Mobile Money Rwanda and Vodacom networks linked through TerraPay and carries a 5% foreign-exchange markup. Merchant uptake was not disclosed.
 
 </div>
 
@@ -1918,7 +1918,7 @@ Constitutional lawyers and analysts warned in December 2026 that Kenya's use of 
 
 **[IEBC defends 25.4 million voter register, announces fresh registration drive](https://www.standardmedia.co.ke/national/article/2001564502/iebc-defends-254-million-voter-register-announces-fresh-registration-drive)** — The Standard, 17 December 2026
 
-IEBC explains county-total gap in 25,442,749-voter register; ECVR phase two from 11 January 2027; audit promised.
+Kenya's electoral commission defended its register of 25,442,749 voters on 17 December 2026. It attributed the gap with county totals to 16,774 diaspora and prison voters, and set the second phase of continuous registration for 11 January 2027.
 
 </div>
 
@@ -2448,7 +2448,7 @@ Kenya is building a locally developed Single Window platform that gives civil se
 
 **[Kabogo pushes for faster implementation of digital economy project](https://www.kenyanews.go.ke/kabogo-pushes-for-faster-implementation-of-digital-economy-project/)** — Kenya News Agency, 17 December 2026
 
-Kabogo asks World Bank, ICT Authority, Treasury to speed KDEAP; Huduma Borderland Centres and Data Embassy reviewed.
+Kenya's Cabinet Secretary for ICT, William Kabogo, asked the ICT Authority, the National Treasury and the World Bank to speed up the Kenya Digital Economy Acceleration Project, reported on 17 December 2026. A World Bank delegation reviewed progress with him. Topics included Huduma Borderland Centres at Amagoro, Taveta and Moyale and the proposed Data Embassy framework.
 
 </div>
 

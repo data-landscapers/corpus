@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: CIV
 ledger_rows: 84
 not_held: 9
-record: 3350858d80a8
+record: 4ffa5d2895ca
 ---
 
 # News, Nov – Dec 2026
@@ -326,7 +326,7 @@ The National Assembly's finance committee adopted the 2027 budget of Côte d'Ivo
 
 **[Sénat / Projet de budget 2027 : La CAEF adopte à l'unanimité les projets de budget des ministères en charge de l'Environnement, des Eaux et Forêts, de l'Hydraulique, des Transports, de la Transition Numérique et des Affaires Maritimes](https://www.dgbf.ci/senat-projet-de-budget-2027-la-caef-adopte-a-lunanimite-les-projets-de-budget-des-ministeres-en-charge-de-lenvironnement-des-eaux-et-forets-de-lhydraulique-des-transp/)** — Direction Générale du Budget et des Finances, 10 December 2026
 
-Senate committee adopts 2027 budgets: digital transition ministry FCFA 120.7 billion, six ministries 991.5 billion.
+On 10 December 2026 a Senate committee in Côte d'Ivoire unanimously adopted the 2027 budgets of six ministries. They total FCFA 991.5 billion, of which the digital transition ministry has FCFA 120.7 billion.
 
 </div>
 
@@ -406,7 +406,7 @@ NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G up
 
 **[Gilles Thierry Beugré, DG de l'ANSUT : ''Chaque franc engagé doit produire un résultat mesurable''](https://www.sikafinance.com/marches/gilles-thierry-beugre-dg-de-lansut-chaque-franc-engage-doit-produire-un-resultat-mesurable_65587)** — Sikafinance, 9 November 2026
 
-ANSUT director general on the universal service agency's Connect, Equip, Train strategy (Nov 2026 interview).
+In an interview published on 9 November 2026, the director general of Côte d'Ivoire's universal service agency ANSUT described its operating framework. It rests on connecting, equipping and training. It covers fibre, satellite, universal access points and subsidised devices.
 
 </div>
 

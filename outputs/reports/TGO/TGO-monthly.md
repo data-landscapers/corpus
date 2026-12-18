@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: TGO
 ledger_rows: 58
 not_held: 12
-record: 107505e9a2d5
+record: 311d394d367f
 ---
 
 # News, Nov – Dec 2026
@@ -966,7 +966,7 @@ Togo is hosting a UN-backed conference on geospatial information in Lomé from 1
 
 **[Togo and ECA champion geospatial information for smarter planning and sustainable development](https://uneca.org/stories/togo-and-eca-champion-geospatial-information-smarter-planning-and-sustainable-development)** — UN Economic Commission for Africa, 16 December 2026
 
-Lomé opening of 15-18 Dec 2026 ECA workshop; Togo's land-use minister on geospatial data for planning and land rights.
+The UN Economic Commission for Africa and Togo's Ministry of Land Use Planning and Urban Development opened a regional geospatial workshop in Lome on 15 December 2026, running to 18 December. The minister said reliable geospatial data supports land rights, the siting of schools and clinics, and investment decisions. The workshop promotes the UN Integrated Geospatial Information Framework.
 
 </div>
 
@@ -974,7 +974,7 @@ Lomé opening of 15-18 Dec 2026 ECA workshop; Togo's land-use minister on geospa
 
 **[Togo Drafts National Plan to Improve Geospatial Data Management](https://www.togofirst.com/en/economic-governance/1612-20985-togo-drafts-national-plan-to-improve-geospatial-data-management)** — Togo First, 16 December 2026
 
-Togo drafts a national geospatial plan with UNECA under the UN-IGIF, citing Greater Lome's growth to 2.18 million (2022).
+Togo First reported on 16 December 2026 that Togo is drafting a national geospatial data plan. The drafting is at a workshop in Lome with the UN Economic Commission for Africa, running to 18 December. The plan falls under the UN Integrated Geospatial Information Framework. It is to set priorities, responsibilities, deadlines and resources.
 
 </div>
 

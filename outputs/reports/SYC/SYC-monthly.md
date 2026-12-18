@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: SYC
 ledger_rows: 21
 not_held: 6
-record: 2891e5f518a9
+record: d3b48dc4556d
 ---
 
 # News, Nov – Dec 2026
@@ -126,7 +126,7 @@ Seychelles' Ministry of Finance published Part 1 of its 2027 budget book. It con
 
 **[National Assembly](https://nation.sc/articles/33378/national-assembly)** — Seychelles Nation, 27 November 2026
 
-Seychelles Assembly approves Department of ICT 2027 budget of R186.4 million, 18 for, 13 abstaining.
+Seychelles Nation reported on 27 November 2026 that the National Assembly approved the Department of ICT's 2027 budget of R186.4 million. Eighteen members voted in favour and 13 abstained.
 
 </div>
 
@@ -166,7 +166,7 @@ DataReportal published its Digital 2027 report on Seychelles on 5 November 2026.
 
 **[Budget Address 2027](https://www.actoffshore.com/wp-content/uploads/2026/11/Budget-Address-2027-English-Final.pdf)** — Government of Seychelles, 12 November 2026
 
-Seychelles 2027 budget delivered 12 Nov 2026 by the Finance Minister, with a digital economy section.
+Seychelles' Finance Minister, Pierre Laporte, delivered the 2027 Budget Address to the National Assembly on 12 November 2026. The speech includes a section on the digital economy.
 
 </div>
 

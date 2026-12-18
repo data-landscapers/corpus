@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: GNB
 ledger_rows: 10
 not_held: 2
-record: 4b53d1e78298
+record: b3f8155d9a10
 ---
 
 # News, Nov – Dec 2026
@@ -192,7 +192,7 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 **[PALOP avançam com instrumento comum para avaliar a maturidade digital da Administração Pública](https://intic.gov.mz/palop-avancam-com-instrumento-comum-para-avaliar-a-maturidade-digital-da-administracao-publica/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a>
 
-TriDigital: 17-month Portugal-funded project for a common PALOP digital-maturity assessment framework and platform.
+Mozambique's information technology institute announced on 17 December 2026 a 17-month project called TriDigital. It will build a common methodology and digital platform. They will assess the digital maturity of public administration in Mozambique, Angola, Guinea-Bissau and Sao Tome and Principe.
 
 </div>
 

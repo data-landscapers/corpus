@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: AGO
 ledger_rows: 39
 not_held: 6
-record: 4513c2b0f0bb
+record: 7ba82f2735ac
 ---
 
 # News, Nov – Dec 2026
@@ -520,7 +520,7 @@ Angola presented SILAC 2.0 on 14 December 2026, a system for applying for and tr
 
 **[PALOP avançam com instrumento comum para avaliar a maturidade digital da Administração Pública](https://intic.gov.mz/palop-avancam-com-instrumento-comum-para-avaliar-a-maturidade-digital-da-administracao-publica/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a>
 
-TriDigital: 17-month Portugal-funded project for a common PALOP digital-maturity assessment framework and platform.
+Mozambique's information technology institute announced on 17 December 2026 a 17-month project called TriDigital. It will build a common methodology and digital platform. They will assess the digital maturity of public administration in Mozambique, Angola, Guinea-Bissau and Sao Tome and Principe.
 
 </div>
 

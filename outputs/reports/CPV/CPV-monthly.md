@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: CPV
 ledger_rows: 32
 not_held: 20
-record: fc33e48d3379
+record: 2d25d3bff74c
 ---
 
 # News, Nov – Dec 2026
@@ -324,7 +324,7 @@ The council of Sao Filipe, on Fogo island in Cabo Verde, scheduled a working ses
 
 **[Inspecções automóveis passam a controlar quilometragem dos veículos](https://expressodasilhas.cv/pais/2026/12/15/inspeccoes-automoveis-passam-a-controlar-quilometragem-dos-veiculos/105969)** — Expresso das Ilhas, 15 December 2026
 
-Cape Verde inspections to record vehicle mileage; national DGTR inspection registry; in force 90 days after publication.
+Cape Verde's new vehicle inspection regime was published in the Boletim Oficial on 14 December 2026. It requires each vehicle's mileage to be recorded at inspection. It also creates a national registry of inspection data, run by the road transport directorate. The regime takes effect 90 days after publication.
 
 </div>
 

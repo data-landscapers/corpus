@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: DZA
 ledger_rows: 55
 not_held: 6
-record: abde5a678463
+record: fff284e2ff65
 ---
 
 # News, Nov – Dec 2026
@@ -852,7 +852,7 @@ At the sixth follow-up meeting on Algeria's national AI strategy, the higher edu
 
 **[تنصيب اللجنة الوطنية للذكاء الاصطناعي في الصحة.. وهذه مهامها](https://www.echoroukonline.com/%D8%AA%D9%86%D8%B5%D9%8A%D8%A8-%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9)** — Echorouk El Yawmi, 17 December 2026
 
-Algeria installs a national commission on AI in health under Prof. Ahmed Guessoum: priorities, ethics, health data.
+Algeria's health minister installed a National Commission on Artificial Intelligence in Health on 17 December 2026. Professor Ahmed Guessoum chairs it. Its tasks are to advise on priorities, set ethical and regulatory frameworks, vet projects and protect health data.
 
 </div>
 

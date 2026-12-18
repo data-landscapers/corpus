@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: NAM
 ledger_rows: 58
 not_held: 8
-record: 49eeeb399886
+record: 33792ef042db
 ---
 
 # News, Nov – Dec 2026
@@ -182,7 +182,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Govt increases revised 2026/27 budget to N$88.56 billion](https://observer24.com.na/govt-increases-revised-2026-27-budget-to-n88-56-billion/)** — Windhoek Observer, 15 December 2026
 
-Appropriation Amendment Act 2026 lifts 2026/27 budget to N$88.56 billion; ICT ministry N$681.06 million.
+Namibia's Appropriation Amendment Act, 2026, signed by President Netumbo Nandi-Ndaitwah, raises the 2026/27 budget to N$88.56 billion for the year ending 31 March 2027. The ICT ministry's allocation is N$681.06 million (Windhoek Observer, 15 December 2026).
 
 </div>
 
@@ -516,7 +516,7 @@ FIRST, the global incident-response forum, published an interview on 4 December 
 
 **[Expert warns Namibian organisations of undetected cyberattacks - The Namibian](https://www.namibian.com.na/expert-warns-namibian-organisations-of-undetected-cyberattacks/)** — The Namibian, 17 December 2026
 
-Nam-CSIRT logged about 325,000 cyber-events Apr-Sep 2026 on N$17 million budget; no cybercrime or data protection law.
+An ICT consultant warned on 17 December 2026 that Namibian organisations may have been breached without knowing it. Nam-CSIRT recorded about 325,000 cyber-events between April and September 2026. The article states that no cybercrime act or data protection law is in force.
 
 </div>
 

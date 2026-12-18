@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: GMB
 ledger_rows: 29
 not_held: 2
-record: bfb7f8deeb90
+record: f9df7a359d92
 ---
 
 # News, Nov – Dec 2026
@@ -242,7 +242,7 @@ The West Africa Network for Peacebuilding said its partner DUBAWA tracked 24 fal
 
 **[Gambia Unveils Medsafety App To Combat Fake Drugs](https://standard.gm/gambia-unveils-medsafety-app-to-combat-fake-drugs/)** — The Standard, 17 December 2026
 
-National mobile app replaces paper reporting of falsified medicines and adverse drug reactions; WHO-backed launch.
+The Gambia's Medicines Control Agency launched the MedSafety App, a national mobile platform for reporting substandard and falsified medical products and adverse drug reactions. It replaces paper reporting. The launch was on Tuesday 15 December 2026, inferred from a report of 17 December, with the Ministry of Health and the WHO present.
 
 </div>
 

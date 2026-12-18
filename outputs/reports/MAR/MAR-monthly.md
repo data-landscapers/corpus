@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: MAR
 ledger_rows: 93
 not_held: 12
-record: 53c06e78d8d1
+record: d64116441e66
 ---
 
 # News, Nov – Dec 2026
@@ -1130,7 +1130,7 @@ Morocco's transport ministry announced MATAS on 14 December 2026, an online plat
 
 **[تسوية استثنائية تنتظر محلات تجارية](https://www.hespress.com/%d8%aa%d8%b3%d9%88%d9%8a%d8%a9-%d8%a7%d8%b3%d8%aa%d8%ab%d9%86%d8%a7%d8%a6%d9%8a%d8%a9-%d8%aa%d9%86%d8%aa%d8%b8%d8%b1-%d9%85%d8%ad%d9%84%d8%a7%d8%aa-%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a%d8%a9-1856349.html)** — Hespress, 16 December 2026
 
-Interior Ministry to open temporary digital window on Rokhs for one-year regularisation of unlicensed shops.
+Morocco's Interior Minister, in a written parliamentary reply reported on 16 December 2026, announced a one-year exceptional window for regularising unlicensed shops. It will run through the Rokhs digital platform.
 
 </div>
 

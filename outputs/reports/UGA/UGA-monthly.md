@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: UGA
 ledger_rows: 94
 not_held: 10
-record: f030714ea446
+record: caf5bd5614d8
 ---
 
 # News, Nov – Dec 2026
@@ -490,7 +490,7 @@ President Museveni directed on 15 November 2026 that Uganda end its agreements w
 
 **[Kin Kariisa Urges Government to Cut Smartphone Taxes, Reopen Facebook](https://nilepost.co.ug/news/395177/kin-kariisa-urges-government-to-cut-smartphone-taxes-reopen-facebook)** — Nile Post, 16 December 2026
 
-Next Media chief urges cutting smartphone taxes, lifting Facebook curbs, reviewing 38% state ringback-tone cut.
+Kin Kariisa, chief executive of Next Media Group, urged Uganda's government on 15 December 2026 to cut smartphone taxes. He asked it to lift restrictions on Facebook. He also sought a review of the state's take of ringback-tone revenue, about 38% (Nile Post, 16 December 2026).
 
 </div>
 
@@ -924,7 +924,7 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 **[KCB bank Uganda introduces PAPSS to simplify cross-border payments and boost African trade](https://www.galaxyfm.co.ug/2026/12/16/kcb-bank-uganda-introduces-papss-to-simplify-cross-border-payments-and-boost-african-trade/)** — Galaxy FM, 16 December 2026
 
-KCB Bank Uganda launches PAPSS for cross-border payments in African currencies via mobile app and branches.
+KCB Bank Uganda launched the Pan-African Payment and Settlement System (PAPSS) for its customers, announced on 16 December 2026. The bank cites a network of 31 African countries, 25 central banks and more than 220 banks and fintechs.
 
 </div>
 
@@ -978,7 +978,7 @@ Uganda's Registration Services Bureau launched URSB Connect, a mobile app, on 5 
 
 **[Uganda Turns to Digital Traceability to Protect Coffee, Cocoa Export Markets](https://nilepost.co.ug/agriculture/395266/uganda-turns-to-digital-traceability-to-protect-coffee-cocoa-export-markets)** — Nile Post, 16 December 2026
 
-EU commits €44m to Uganda agriculture; ~70% of coffee exports go to EU, EUDR traceability pressure.
+At the annual coffee and cocoa stakeholders meeting in Kampala, reported on 16 December 2026, participants discussed farm-level digital traceability to meet EU deforestation rules. The EU ambassador cited a €44 million commitment to Uganda's agriculture.
 
 </div>
 
@@ -1474,7 +1474,7 @@ Standard Bank has expanded its financing partnership with M-KOPA, as reported on
 
 **[News: Jinja city to get one-stop government service centre](https://www.newvision.co.ug/category/news/jinja-city-to-get-one-stop-government-service-NV_245962_122026)** — New Vision, 17 December 2026
 
-Jinja to get a Service Uganda one-stop centre, one of 19 planned.
+Uganda's Ministry of Public Service plans a Service Uganda Centre in Jinja, an official said at a council meeting on 15 December 2026. Jinja is one of 19 locations earmarked under a Cabinet reform approved in 2019. The centre is to offer services such as identity registration, passport applications and business registration in one place.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: COG
 ledger_rows: 27
 not_held: 6
-record: d814c530d5a1
+record: 4d5aacaf37bb
 ---
 
 # News, Nov – Dec 2026
@@ -262,7 +262,7 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 
 **[Congo Cybersécurity challenge : une Cyber Team Congo mise en place](https://www.adiac-congo.com/node/172841)** — Les Dépêches de Brazzaville (ADIAC), 17 December 2026
 
-Congo's ANSSI forms a Cyber Team Congo of about forty challenge contestants to audit national digital platforms.
+Congo's national information security agency ANSSI formed a Cyber Team Congo, reported on 17 December 2026, from about 40 young contestants in a cybersecurity challenge. The team is to audit national digital platforms for threats.
 
 </div>
 

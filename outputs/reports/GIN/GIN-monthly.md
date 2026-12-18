@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: GIN
 ledger_rows: 33
 not_held: 2
-record: 02c183a7fd65
+record: 74ac8a722628
 ---
 
 # News, Nov – Dec 2026
@@ -200,7 +200,7 @@ Guinea's culture ministry announced on 10 December 2026 measures against online 
 
 **[Réseaux sociaux : la HAC suspend les comptes Facebook, TikTok et Snapchat de Djelykaba Bintou, Azaya et Ibro Gnamet](https://mediaguinee.com/2026/12/reseaux-sociaux-la-hac-suspend-les-comptes-facebook-tiktok-et-snapchat-de-djelykaba-bintou-azaya-et-ibro-gnamet/)** — Mediaguinee, 16 December 2026
 
-HAC suspends three artists' social accounts; ARPT and operators asked to block them technically.
+Guinea's media regulator, the HAC, suspended Facebook, TikTok and Snapchat accounts of three artists on 16 December 2026, after the culture ministry referred the matter on 15 December. It asked the telecoms regulator ARPT, internet providers and mobile operators to block the accounts. The decision cites insults, defamation and breaches of privacy.
 
 </div>
 
@@ -208,7 +208,7 @@ HAC suspends three artists' social accounts; ARPT and operators asked to block t
 
 **[HAC : après leurs excuses publiques, Djelykaba Bintou, Azaya et Ibro Gnamet retrouvent leurs comptes numériques](https://mediaguinee.com/2026/12/hac-apres-leurs-excuses-publiques-djelykaba-bintou-azaya-et-ibro-gnamet-retrouvent-leurs-comptes-numeriques/)** — Mediaguinee, 17 December 2026
 
-HAC lifts suspension of three artists' Facebook, TikTok and Snapchat accounts after public apologies (decision 057).
+Guinea's communications regulator HAC lifted on 17 December 2026 its provisional suspension of three artists' Facebook, TikTok and Snapchat accounts. It acted under decision 057 after their managers apologised publicly, a day after the suspension.
 
 </div>
 
@@ -230,7 +230,7 @@ HAC lifts suspension of three artists' Facebook, TikTok and Snapchat accounts af
 
 **[Projet de loi de finances initiale 2027](https://dgb.gov.gn/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-Initiale-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 1 December 2026
 
-Guinea draft initial finance bill for 2027, full PDF from the budget directorate (extracted text partly garbled).
+Guinea's budget directorate published the draft initial finance bill for 2027 as a PDF in December 2026. The extracted text is partly garbled.
 
 </div>
 

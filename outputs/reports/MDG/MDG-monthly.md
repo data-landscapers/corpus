@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: MDG
 ledger_rows: 45
 not_held: 4
-record: 98c681a4a9ae
+record: 082a67bac671
 ---
 
 # News, Nov – Dec 2026
@@ -716,7 +716,7 @@ Yas Group has signed Whale Cloud to modernise its operations and business suppor
 
 **[PROJET MANAMPY - Huit centres connectés et deux mille ordinateurs pour former les jeunes](https://www.lexpress.mg/2026/12/projet-manampy-huit-centres-connectes.html)** — L'Express de Madagascar, 17 December 2026
 
-Manampy: eight regional centres of 120 computers each, 2,000 computers and 25 Starlink kits.
+Madagascar's Manampy project, launched at the Iavoloha state palace two days before L'Express reported it on 17 December 2026, equips eight regional training centres. The plan covers 2,000 computers, with 120 per centre, and 25 Starlink kits.
 
 </div>
 

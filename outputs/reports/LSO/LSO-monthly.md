@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: LSO
 ledger_rows: 17
 not_held: 4
-record: d9adae168b9e
+record: 630334ad9bb3
 ---
 
 # News, Nov – Dec 2026
@@ -308,7 +308,7 @@ Lesotho told the IOM Council, meeting on 9 to 11 December 2026, that assessments
 
 **[IMF warns Lesotho's state-driven economy is failing to create jobs](https://lestimes.com/?p=92238)** — Lesotho Times, 17 December 2026
 
-IMF urges digital signatures, Treasury Single Account and PFM reform; growth down to 0.7% in FY2025/26.
+The IMF's 2026 Article IV statement on Lesotho followed a staff visit from 25 November to 8 December. It put growth in FY2025/26 at 0.7%, down from 4.8%. It called for faster rollout of digital signatures and the Treasury Single Account. The aim is to stop unauthorised spending and new arrears.
 
 </div>
 
@@ -330,7 +330,7 @@ IMF urges digital signatures, Treasury Single Account and PFM reform; growth dow
 
 **[Census puts Lesotho's population at 2.09 million](https://lestimes.com/?p=92244)** — Lesotho Times, 17 December 2026
 
-Preliminary 2026 census: 2,094,164 people, 91.3% response; minister cites first-digital-census problems.
+The Lesotho Times reported on 17 December 2026 that the preliminary 2026 census counted 2,094,164 people, with growth of 0.41 percent against 0.67 percent for 2006 to 2016. The minister acknowledged problems with the country's first digital census.
 
 </div>
 

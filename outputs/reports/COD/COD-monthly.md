@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-18
 place: COD
 ledger_rows: 61
 not_held: 5
-record: 46c4d63a96d5
+record: 2e424fc5abd3
 ---
 
 # News, Nov – Dec 2026
@@ -184,7 +184,7 @@ DR Congo's National Assembly authorised the government to legislate by ordinance
 
 **[RDC : deux propositions de loi pour renforcer la protection de la vie privée - ACP](https://acp.cd/affaire-judiciare-et-droits-humains/rdc-deux-propositions-de-loi-pour-renforcer-la-protection-de-la-vie-privee/)** — Agence Congolaise de Presse, 17 December 2026
 
-Two DRC bills would punish non-consensual sharing of intimate content with 5 to 10 years, amending two codes.
+The Agence Congolaise de Presse reported on 17 December 2026 that a member of the DRC National Assembly had tabled two bills on non-consensual sharing of intimate content. One amends the Penal Code. The other amends the Digital Code. Penalties are five to ten years' imprisonment.
 
 </div>
 
@@ -360,7 +360,7 @@ Orange announced a sixfold increase in capacity on its Djoliba terrestrial fibre
 
 **[Au Sud-Kivu, des habitants privés de réseau depuis 5 mois](https://www.dw.com/fr/rdc-au-sud-kivu-les-coupures-de-t%C3%A9l%C3%A9phone-et-dinternet-isolent-les-habitants-de-fizi/a-80226481)** — Deutsche Welle, 15 December 2026
 
-Fizi, South Kivu: five months without phone or internet; Starlink kits seized, RSF confirms July seizure.
+Deutsche Welle reported on 15 December 2026 that residents of Fizi territory in South Kivu had been without mobile and internet service for more than five months. Security services have seized Starlink kits. Reporters Without Borders confirmed an 8 July seizure at four community radios.
 
 </div>
 
@@ -368,7 +368,7 @@ Fizi, South Kivu: five months without phone or internet; Starlink kits seized, R
 
 **[Sud-Kivu: le territoire de Fizi privé de téléphone et d'internet depuis plus de cinq mois](https://kivumedia.com/sud-kivu-le-territoire-de-fizi-prive-de-telephone-et-d-internet-depuis-plus-de-cinq-mois/)** — KivuMedia, 16 December 2026
 
-Fizi territory without phone or internet for over five months, RSF dates the cut to 3 July.
+Fizi territory in South Kivu has been without phone and internet for more than five months, according to KivuMedia on 16 December 2026. Reporters Without Borders dates the cut to 3 July 2026 and attributes it to the Congolese army. The local administrator ties restoration to security.
 
 </div>
 
