@@ -1,12 +1,12 @@
 ---
 title: Gabon: status report
-compiled: 2026-12-17
+compiled: 2026-12-18
 place: GAB
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 8
-sources_cited: 280
+sources_cited: 281
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -33,7 +33,7 @@ The [World Bank's GovTech Maturity Index 2025 update](https://datacatalog.worldb
 
 [Electronic communications run under Law No. 026/2018](https://journal-officiel.ga/5055-026-2018-/). [Law No. 025/2021 of 28 December 2021 regulates electronic transactions, covering e-commerce, electronic signatures and online administration](https://journal-officiel.ga/18190-025-2021-/). [The 2023 cybersecurity and cybercrime law imposes data localisation on electronic communications operators](https://journal-officiel.ga/20087-027-2023-/). [Enrolment for the personal identification number is compulsory for every person present on Gabonese territory](https://www.interieur.gouv.ga/9-actualites/559-carte-nationale-didentite-electronique-cnie-/). [The 2025 electoral code builds the roll from the national biometric register](https://journal-officiel.ga/21554-001-2025-/). [Law 008/2022 provides for a centralised, digital and biometric civil registry](https://journal-officiel.ga/18873-008-2022-/).
 
-[An ordinance published in the Journal Officiel of 7 September 2025 gives e-government its first comprehensive legal basis](https://www.gabonreview.com/e-gouvernement-le-gabon-se-dote-dun-cadre-juridique-pour-accelerer-la-digitalisation-de-son-administration/). [It requires public administrations to digitise services, interconnect systems and bring in the private sector](https://www.wearetech.africa/en/fils-uk/news/public-management/gabon-s-2026-digital-budget-soars-by-156-to-fund-tech-overhaul). [Gabon has no right-to-information law, and none in draft](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). From 1 October 2026 [draft texts on digital infrastructure, cybersecurity, digital services and the institutional framework went to a validation review of about ten days at Nkok](https://techafricanews.com/2026/10/02/gabon-begins-validation-of-digital-transformation-legal-framework/). The texts have not been found.
+[An ordinance published in the Journal Officiel of 7 September 2025 gives e-government its first comprehensive legal basis](https://www.gabonreview.com/e-gouvernement-le-gabon-se-dote-dun-cadre-juridique-pour-accelerer-la-digitalisation-de-son-administration/). [It requires public administrations to digitise services, interconnect systems and bring in the private sector](https://www.wearetech.africa/en/fils-uk/news/public-management/gabon-s-2026-digital-budget-soars-by-156-to-fund-tech-overhaul). [Gabon has no right-to-information law, and none in draft](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). From 1 October 2026 [draft texts on digital infrastructure, cybersecurity, digital services and the institutional framework went to a validation review of about ten days at Nkok](https://techafricanews.com/2026/10/02/gabon-begins-validation-of-digital-transformation-legal-framework/). The texts have not been found. [On 15 December 2026 the Council of Ministers adopted a bill writing telemedicine into the 1995 health ordinance, defining remote medical acts and the liability regime, with Parliament and implementing texts still to come](https://union.sonapresse.com/fr/sante-la-telemedecine-entre-dans-la-loi-gabonaise).
 
 ### Data protection
 <!-- gov.protect -->
