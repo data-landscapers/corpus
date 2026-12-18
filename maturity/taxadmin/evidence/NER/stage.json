@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "taxsystem",
-      "stage": "unplaced",
-      "filing": "",
+      "stage": "3",
+      "filing": "inservice",
       "payment": "",
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says whether tax returns can be filed online.",
-      "note": "Rebuild 2026-11-13: The e-SISIC facts date from 2019 to 2021, older than three years, so none can set a rung. The cell stays unplaced.",
-      "as_at": "2026-12-17"
+      "stage_sources": "NER-003",
+      "gaps": "No source found since October 2023 says taxes can be paid electronically through the tax authority system; the 2021 e-SISIC facts are older than three years.",
+      "note": "In December 2023 the tax directorate said it offers online declaration or payment of taxes (NER-003), which with the e-SISIC declaration service (NER-001) puts online filing in service. Payment is not stated, so 3.",
+      "as_at": "2026-12-18"
     }
   ]
 }

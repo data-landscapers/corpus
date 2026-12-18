@@ -20,6 +20,7 @@ BFA,SECeF,Burkina Faso,other,certified electronic invoicing system,Direction gé
 BFA,eSINTAX JAVA,portail de teleprocedures fiscales,taxsystem,,Direction generale des impots,national,2026-11-05-bfa-burkina-economie-la-dgi-renforce-les-capacites-de-ses-agents-pour-accelerer-sa-d
 BFA,SYGMEF,certified electronic invoicing machines system,other,,Direction generale des impots,national,2026-11-05-bfa-burkina-economie-la-dgi-renforce-les-capacites-de-ses-agents-pour-accelerer-sa-d
 BFA,eSINTAX,Burkina Faso,taxsystem,,DGI,,2025-12-18-worldbank-govtech-dataset-dec2025
+BFA,eSINTAX,eSINTAX,taxsystem,,Burkinabe revenue authority,,2024-10-03-bfa-electronic-services-and-tax-compliance-evidence-from-medium-and-small
 BWA,BURS e-services portal and Mtax app,Botswana,taxsystem,web portal and mobile app,Botswana Unified Revenue Service,,2025-07-08-bwa-dailynews-tax-filing-season-commences
 BWA,MTax App,Botswana,taxsystem,mobile,Botswana Unified Revenue Service,,2020-08-20-bwa-dailynews-burs-tax-return-threshold-efiling
 BWA,Lekgetho Live,Botswana,taxsystem,,Botswana Unified Revenue Service,,2020-03-17-bwa-dailynews-lekgetho-live-tax-system
@@ -49,6 +50,7 @@ CIV,E-IMPOT,Cote d'Ivoire,taxsystem,,DGI,,2025-12-18-worldbank-govtech-dataset-d
 CMR,Système Intégré de Gestion des Impôts et Taxes (SIGIT),Cameroon,taxsystem,,Direction Générale des Impôts,,2026-05-13-leconomie-tax-digitalisation-dgi
 CMR,ATOM,Cameroon,taxsystem,,Direction Generale des Impots,named for tax declarations,2026-08-15-cmr-registrations-dgi-cm-enregistrer-un-acte-en-ligne
 CMR,HARMONY,Cameroon,taxsystem,,DGI,,2025-12-18-worldbank-govtech-dataset-dec2025
+CMR,Directorate General of Taxes web portal,Cameroon,taxsystem,web portal,Directorate General of Taxes,national,2024-02-22-cmr-digital-tax-policy-and-tax-revenue-collection-in-cameroon
 COD,Teledeclaration de la TVA,COD,taxsystem,,Direction generale des impots,,2026-09-03-cod-7sur7-tva-e-finance-huawei
 COD,E-Finance programme (DGI ERP),COD,taxsystem,Huawei,Ministry of Finance,,2026-09-03-cod-7sur7-tva-e-finance-huawei
 COD,SydoniaWorld,COD,other,,customs,,2026-09-03-cod-7sur7-tva-e-finance-huawei
@@ -56,6 +58,7 @@ COD,Teledeclaration de la TVA,COD,taxsystem,,,,2026-08-26-cod-fwamba-suminwa-int
 COD,Teledeclaration (quick link),COD,taxsystem,,Direction Generale des Impots,,2025-01-01-dgi-tva-page-at-teledeclaration-url
 COD,irms-dgrk.com,DR Congo,taxsystem,tax platform,Direction generale des recettes de Kinshasa,,2026-03-06-cod-kinshasa-la-dgrk-lance-la-plateforme-irms-dgrk-com-pour-la-declaration
 COD,LOGIRAD 1.0,Democratic Republic of the Congo,taxsystem,,DGI,,2025-12-18-worldbank-govtech-dataset-dec2025
+COD,portail E-tax,RDC,taxsystem,,Direction Generale des Impots,,2024-04-12-cod-parec-termes-de-reference-pour-une-assistance-technique-a-la-direction
 COG,E-Tax,E-Tax,taxsystem,,"Ministere des Finances, du Budget et du Portefeuille public","large then medium firms, then all taxpayers by end 2026",2026-08-03-leconomie-congo-paiement-impots-taxes-en-ligne
 COG,Fouta,Fouta national switch,other,,"Ministere des Finances, du Budget et du Portefeuille public",,2026-08-03-leconomie-congo-paiement-impots-taxes-en-ligne
 COG,FOUTA,Congo,taxsystem,online tax payment platform,"Ministere des finances, du budget et du portefeuille public","pilot enterprises, then large and medium, then all taxpayers",2026-07-03-cog-switch-monetique-national-mfbpp
@@ -66,12 +69,15 @@ COG,Guichet unique du paiement (GUP),Congo,other,single payment window,Banque po
 COG,E-Tax (impots.gouv.cg),COG,taxsystem,impots.gouv.cg,,,2024-11-20-cog-e-pay-for-e-tax-e-douane
 COG,e-Tax,e-Tax,taxsystem,,Direction générale des impôts,,2026-11-18-cog-congo-107-milliards-fcfa-de-recettes-publiques-collect-es-par-la-nouve
 COG,e-Tax,Congo,taxsystem,,,,2026-11-17-cog-questions-orales-avec-debat-a-l-assemblee-nationale-fouta
+COG,E-TAX,Congo,taxsystem,,"Ministère des finances, du budget et du portefeuille public",,2026-01-01-cog-fouta
+COG,FOUTA,Congo,other,,"Ministère des finances, du budget et du portefeuille public",,2026-01-01-cog-fouta
 COM,Plateforme fiscale (télé procédures),COM,taxsystem,"official tax administration platform, not named",Direction Générale des Impôts,mandatory by stages for large and medium enterprises,2025-12-26-loi-de-finances-2026-teledeclaration-telepaiement
 COM,SIGIT,Comoros,taxsystem,,Direction generale des impots,,2024-01-02-com-gazette-interconnexion-sigit-sydonia
 COM,AMG openIMIS instance,Comoros,other,openIMIS on AWS,UTGAM,,2026-05-18-com-webinaire-souverainete-appropriation-des-systemes-de-sante-numeriques
 CPV,portondinosilhas.gov.cv,Cabo Verde,taxsystem,web portal,Direção Nacional das Receitas de Estado,,2024-05-28-cpv-dnre-funcionamento-portal-declaracoes
 CPV,Portal do Cidadao online tax payment (DUC),Cabo Verde,taxsystem,www.portondinosilhas.cv,DNRE with Casa do Cidadao,,2019-03-08-cpv-dnre-novo-meio-pagamento-impostos-online
 CPV,GRE - Gestão de Receitas do Estado,Cabo Verde,taxsystem,,DNRE,,2025-12-18-worldbank-govtech-dataset-dec2025
+CPV,Portal Ponto Dinoshilhas,Cabo Verde,taxsystem,web portal,DNRE,,2025-01-16-cpv-comunicado
 DJI,ITAS,Djibouti,taxsystem,,,,2026-01-27-worldbank-p180696-isr-djibouti-economic-financial-governance
 DJI,SIGTAS,Djibouti,taxsystem,,,,2025-12-18-worldbank-govtech-dataset-dec2025
 DZA,Jibayatic,Algeria,taxsystem,,Direction générale des impôts (DGI),"DGE, tax centres, proximity centres, inspections, recettes",2026-06-15-algeriezoom-impots-jibayatic-generalisation
@@ -97,6 +103,7 @@ ETH,Electronic Invoice Management System,Ethiopia,other,,INSA for the Ministry o
 ETH,e-tax system,Ethiopia,taxsystem,,Ministry of Revenues,,2024-01-16-eth-ministry-embarks-on-e-tax-services
 ETH,SIGTAS - Standard Integrated Government Tax System,Ethiopia,taxsystem,,Ministry of Revenue,,2025-12-18-worldbank-govtech-dataset-dec2025
 ETH,digital excise tax stamp system,digital excise tax stamp system,other,,Ministry of Revenues,,2026-12-06-eth-mor-set-to-launch-digital-excise-stamp-system-this-month
+ETH,electronic tax filing and payment system,Ethiopia,taxsystem,,Ministry of Revenue,,2025-06-12-eth-fana-taxpayers-electronic-filing-payment-growing
 GAB,e-tax,Gabon,taxsystem,,Direction Générale des Impôts (DGI),,2025-08-18-gabon-etax-dgi-portal-launch
 GAB,Digitax Gabon,Gabon,other,,,,2025-08-18-gabon-etax-dgi-portal-launch
 GAB,Gabon Connect,Gabon,other,gabon-connect.gouv.ga,Direction Générale des Impôts,,2026-10-01-gab-gabon-connect-rencontre-du-gouvernement-avec-la-feg
@@ -130,6 +137,7 @@ GMB,ITAS,The Gambia,taxsystem,,Gambia Revenue Authority,,2026-12-14-gmb-cg-credi
 GNB,Kontaktu,Guinea-Bissau,,,Direcção-Geral das Contribuições e Impostos,,2025-12-18-worldbank-govtech-dataset-dec2025
 GNB,Kontaktu,Guinea-Bissau,taxsystem,web,DGCI,,2024-07-23-gnb-tecnicos-da-dgci-e-contribuintes-debatem-a-introducao-de-impostos-na-p
 GNB,Kontaktu,Guinea-Bissau,taxsystem,electronic filing and payment platform,DGCI,,2024-05-01 Guinea-Bissau - Further Improvements in Tax Compliance (IMF technical assistance)
+GNB,Kontaktu,Guinea-Bissau,taxsystem,,DGCI (Ministry of Finance),,2024-05-01-gnb-guinea-bissau-further-improvements-in-tax-compliance-high-level-summar
 GNQ,Integrated Tax Revenue Management System (SIGREF),Equatorial Guinea,taxsystem,,Ministerio de Hacienda,,2025-12-18-worldbank-govtech-dataset-dec2025
 KEN,iTax,Kenya,taxsystem,,Kenya Revenue Authority,,2026-09-01-thestar-monari-when-itax-fails-the-taxpayer-still-pays
 KEN,iTax,Kenya,taxsystem,,Kenya Revenue Authority,,2026-04-23-icms-vat-return-integration
@@ -144,12 +152,15 @@ KEN,iTax,Kenya,taxsystem,,Kenya Revenue Authority,,2025-12-18-worldbank-govtech-
 KEN,iTax,Kenya,taxsystem,,Kenya Revenue Authority,,2024-07-30-ken-stamp-duty-payments-simplified-by-ardhipay
 KEN,iTax,KEN,taxsystem,,Kenya Revenue Authority,,2025-11-08-ken-explainer-how-kra-will-use-ai-tools-to-validate-taxes-detect-fraudulen
 KEN,KRA iTax,Kenya,taxsystem,,Kenya Revenue Authority,,2026-06-17-ken-treasury-cs-defends-e-gp-rollout-citing-improved-transparency-efficien
+KEN,iTax,iTax,other,,Kenya Revenue Authority,,2025-06-12-ken-kenyans-now-ditch-itax-for-ecitizen-in-filing-nil-returns
+KEN,eCitizen,eCitizen,other,,,,2025-06-12-ken-kenyans-now-ditch-itax-for-ecitizen-in-filing-nil-returns
 LBR,LITAS,Liberia Integrated Tax Administration System,taxsystem,,Liberia Revenue Authority,one Tax Business Office,2026-08-20-lra-corporate-strategic-plan-2025-2029
 LBR,LITAS,Liberia Integrated Tax Administration System,taxsystem,,Liberia Revenue Authority,regional tax offices,2026-05-20-mfdp-lra-cbl-joint-press-conference-gac-revenue-collection-audit
 LBR,SIGTAS,Standard Integrated Government Tax Administration System,taxsystem,,Liberia Revenue Authority,,2026-05-20-mfdp-lra-cbl-joint-press-conference-gac-revenue-collection-audit
 LBR,Liberia Integrated Tax Administration System (LITAS),Liberia,taxsystem,,Liberia Revenue Authority,,2025-08-21-lbr-lra-trains-staff-on-new-digital-tax-payment-system
 LBR,LITAS,Liberia,taxsystem,,Liberia Revenue Authority,,2025-12-18-worldbank-govtech-dataset-dec2025
 LBR,LITAS,Liberia,taxsystem,,Liberia Revenue Authority,,2026-04-15-lbr-lra-hosts-first-digital-symposium-to-showcase-technology-driving-tax-c
+LBR,Liberia Integrated Tax Administration System (LITAS),Liberia,taxsystem,,Liberia Revenue Authority,national,2026-12-17-lbr-lra-revenue-iips-onboarding
 LBY,Unified Tax System,المنظومة الضريبية الموحدة,other,,Libyan Tax Authority,,2025-12-13-lby-lana-unified-tax-system-launch
 LBY,Forms and information,Libya,,,Tax Authority,,2025-12-18-worldbank-govtech-dataset-dec2025
 LSO,e-Taxation Platform (e-Filing),Lesotho,taxsystem,,Revenue Services Lesotho,,2025-02-06-lesotho-rsl-e-taxation-platform-guide
@@ -168,6 +179,7 @@ MAR,Taxation on Digital Services,Morocco,taxsystem,electronic platform,Direction
 MAR,Tax administration electronic platform for non-resident suppliers,Morocco,taxsystem,,Direction Generale des Impots,,2025-12-11-mar-decret-2-25-862-tva-services-electroniques-non-residents
 MAR,SIMPL Online Service,Morocco,taxsystem,,Direction Générale des Impôts,,2025-12-18-worldbank-govtech-dataset-dec2025
 MAR,SIMPL,Morocco,taxsystem,web,DGI,,2026-07-04-mar-impots-91-4-des-recettes-fiscales-encaissees-par-telepaiement-en-2025
+MAR,SIMPL,SIMPL,taxsystem,online tax services portal,General Directorate of Taxes,,2025-12-26-mar-morocco-s-tax-administration-advances-yet-faces-key-hurdles-imf-finds
 MDG,Système d'Administration Fiscale Intégré (SAFI),Madagascar,taxsystem,,Tax administration (DGI),,2025-09-19-safi-mise-en-production-moov-mg
 MDG,SAFI,Integrated Tax Administration System (SAFI),taxsystem,,Ministry of Economy and Finance,,2025-09-01-mdg-interview-with-hon-rindra-rabarinirinarison-minister-of-economy-and-fi
 MDG,e-Hetra,e-Hetra,taxsystem,,Ministry of Economy and Finance,,2025-09-01-mdg-interview-with-hon-rindra-rabarinirinarison-minister-of-economy-and-fi
@@ -181,6 +193,7 @@ MLI,Sigtas,Mali,taxsystem,,Direction générale des impôts,"DGE, CIME, Bamako a
 MLI,E-Impôt,Mali,taxsystem,Sigtas teleservices module,Direction générale des impôts,"DGE, CIME",2025-11-26-mali-dgi-recettes-electroniques
 MLI,SIGTAS,Mali,taxsystem,,DGI,,2024-09-30-mli-afdb-pasg-ami-digitalisation-dgi
 MLI,SIGTAS,Mali,,,Direction Générale des Impôts,,2025-12-18-worldbank-govtech-dataset-dec2025
+MLI,SIGTAS,Mali,taxsystem,,Direction Generale des Impots,,2024-10-04-mli-ami-mali-assistance-technique-a-la-digitalisation-de-la-dgi-extension
 MOZ,e-Declaracao,e-Declaração,taxsystem,,Autoridade Tributaria,,2022-03-22-moz-diarioeconomico-at-lanca-portal-do-contribuinte
 MOZ,Portal do Contribuinte,Portal do Contribuinte,taxsystem,,Autoridade Tributaria,,2022-03-22-moz-diarioeconomico-at-lanca-portal-do-contribuinte
 MOZ,eDeclaração,Mozambique,taxsystem,,Autoridade Tributária de Moçambique,,2026-08-11-moz-pwc-tax-administration-individual
@@ -188,6 +201,8 @@ MOZ,Contribuinte Portal,Mozambique,taxsystem,,Autoridade Tributária de Moçambi
 MOZ,Sistema Informatico para Gestao de Maquinas Fiscais (SGMF),Mozambique,other,,Autoridade Tributaria,,2025-07-08-moz-autoridade-tributaria-confirma-gasto-de-mais-de-70-milhoes-de-meticais
 MOZ,e-Taxation - Online services and forms,Mozambique,,,Autoridade Tributária de Moçambique,,2025-12-18-worldbank-govtech-dataset-dec2025
 MOZ,Integrated System for Tax Administration,Mozambique,taxsystem,,Ministry of Communications and Digital Transformation and Ministry of Finance,,2026-12-01-moz-cabinet-tax-system-ppp-data-governance-policy
+MOZ,Portal do Contribuinte,Mozambique,taxsystem,,Autoridade Tributaria de Mocambique,"VAT, ISPC",2025-02-27-moz-analistas-defendem-reestruturacao-urgente-da-autoridade-tributaria-de
+MOZ,e-declaracao,Mozambique,taxsystem,,Autoridade Tributaria de Mocambique,other taxes,2025-02-27-moz-analistas-defendem-reestruturacao-urgente-da-autoridade-tributaria-de
 MRT,Système de télédéclaration et télépaiement (STT),Mauritania,taxsystem,stt.e-tax.impots.gov.mr,Direction Générale des Impôts,,2026-09-16-dgi-mauritanie-teleservices
 MRT,Téléservices,Mauritania,taxsystem,www.tele-services.gov.mr,Direction Générale des Impôts,,2026-09-16-dgi-mauritanie-teleservices
 MRT,JIBAYA,Mauritania,,,Direction Générale des Impôts,,2025-12-18-worldbank-govtech-dataset-dec2025
@@ -199,6 +214,7 @@ MUS,ITAS - Integrated Tax Administration System,Mauritius,,,Mauritius Revenue Au
 MUS,MRA e-filing and Taxpayer Portal,Mauritius,taxsystem,"ITAS (Integrated Tax Administration Solution, per the glossary)",Mauritius Revenue Authority,,2023-01-01-mus-mra-integrated-annual-report-2022-23
 MUS,MRA website e-filing,Mauritius,taxsystem,web,MRA,standard and simplified returns,2026-08-28-mus-communique-individual-income-tax-returns-e-filing-season-2026
 MUS,Individual Income Tax e-Filing (MRA),Mauritius,taxsystem,MRA Taxpayer Portal,Mauritius Revenue Authority,,2025-01-01-mus-individual-e-filing-guide-season-2025
+MUS,MRA e-filing,Mauritius,taxsystem,,Mauritius Revenue Authority,,2024-10-01-mus-297-000-e-filers
 MWI,ITAS II,Malawi,taxsystem,in-house,Malawi Revenue Authority,,2026-10-12-mwi-mra-ataf-tax-administration-data-improvements
 MWI,Electronic Invoicing System,Malawi,other,,Malawi Revenue Authority,,2026-10-12-mwi-mra-ataf-tax-administration-data-improvements
 MWI,ASYCUDA World,ASYCUDA World,other,UNCTAD,Malawi Revenue Authority,,2026-08-13-mwi-mra-hails-automation-of-cargo-clearance
@@ -214,10 +230,12 @@ NAM,Integrated Tax Administration System (ITAS),Namibia,other,CSS-CA Technology,
 NAM,ITAS - Integrated Tax Administration System,Namibia,taxsystem,,Namibia Revenue Agency,,2025-12-18-worldbank-govtech-dataset-dec2025
 NAM,ITAS,Namibia,other,,Namibia Revenue Agency,,2026-04-23-nam-namra-registers-over-1-million-taxpayers
 NAM,Integrated Tax Administration System (ITAS),ITAS,other,,Namibia Revenue Agency (NamRA),,2026-12-09-nam-gipf-namra-data-interface-mou
+NAM,Integrated Tax Administration System (ITAS),ITAS,taxsystem,,Namibia Revenue Agency,,2024-10-17-nam-namra-tax-amnesty-programme-generates-n-4-3bn-in-revenue
 NER,e-SECeF,NER,other,online certified e-invoicing platform,Direction Generale des Impots,,2024-02-15-ner-lesahel-e-secef-sensibilisation-dgi
 NER,e-SISIC,e-SISIC,taxsystem,,Direction Generale des Impots,,2021-06-14-ner-finances-lancement-e-sisic
 NER,AFP,Niger,,professional tax application,Direction Générale des Impôts,,2025-12-18-worldbank-govtech-dataset-dec2025
 NER,REC,Niger,,application for managing tax revenue collection,Direction Générale des Impôts,,2025-12-18-worldbank-govtech-dataset-dec2025
+NER,DGI online tax declaration and payment,Niger,taxsystem,,Direction generale des impots,,2023-12-23-ner-message-de-la-direction-generale-des-impots-dgi-a-l-occasion-de-l-edit
 NGA,Case Management System (Office of the Tax Ombud),Nigeria,other,,Office of the Tax Ombud,,2026-05-19-tax-ombud-website-call-centre-case-management
 NGA,Integrated Tax Administration System (ITAS),Nigeria,taxsystem,,,national,2025-10-10 Digital Public Infrastructure (DPI) and Tax Administration in Nigeria The Current State of Play - ICTD
 NGA,Electronic Tax System (e-Tax),Nigeria,taxsystem,,,subnational,2025-10-10 Digital Public Infrastructure (DPI) and Tax Administration in Nigeria The Current State of Play - ICTD
@@ -225,6 +243,7 @@ NGA,TaxPro-Max,TaxPro-Max,taxsystem,,Federal Inland Revenue Service,,2021-06-01-
 NGA,TaxPro Max,TaxPro Max,taxsystem,,FIRS,,2025-04-30-nga-etn-firs-banks-close-accounts-taxpro-max
 NGA,Electronic Fiscal System (EFS) e-invoicing,Nigeria,other,,FIRS,,2025-08-11-nga-mtn-ihs-huawei-adopt-nigeria-s-new-e-fiscal-platform-for-tax-payments
 NGA,Integrated Tax Administration System (ITAS) / Standard Integrated Government Tax System,Nigeria,taxsystem,,FIRS,,2025-12-18-worldbank-govtech-dataset-dec2025
+NGA,TaxPro Max,Nigeria,taxsystem,,Federal Inland Revenue Service,,2025-03-20-nga-paying-your-taxes-to-the-firs-is-now-easier-with-flutterwave
 RWA,E-Tax,Rwanda,taxsystem,,Rwanda Revenue Authority,,2025-01-01-rwa-rra-tax-handbook-2025
 RWA,M-Declaration,Rwanda,taxsystem,mobile,Rwanda Revenue Authority,,2025-01-01-rwa-rra-tax-handbook-2025
 RWA,Local Government Taxes (LGT) system,Rwanda,taxsystem,,Rwanda Revenue Authority,,2025-01-01-rwa-rra-tax-handbook-2025
@@ -236,12 +255,16 @@ SEN,Etax,Senegal,taxsystem,,Direction générale des impôts et des domaines,,20
 SEN,Etax,Senegal,taxsystem,online declaration platform,DGID,,2024-07-24-sen-dgid-digital-vat-foreign-providers-from-1-july-2024
 SEN,SIGTAS - Standard Integrated Government Tax System,Senegal,taxsystem,,DGID,,2025-12-18-worldbank-govtech-dataset-dec2025
 SEN,Etax,Etax,taxsystem,,DGID Senegal,Large Taxpayers Centre firms,2026-06-09-sen-do-electronic-filing-and-payment-increase-tax-compliance-evidence-from
+SEN,Mon espace perso,Senegal,taxsystem,,DGID,individuals and small firms,2025-01-31-sen-modernisation-dgid-la-traque-continue
+SEN,Asref,Senegal,other,,DGID,,2025-01-31-sen-modernisation-dgid-la-traque-continue
 SLE,Integrated Tax Administration System (ITAS),Sierra Leone,taxsystem,,National Revenue Authority,,2025-12-01-nra-moves-to-digital-tax-and-mobile-payments-to-modernise-collection
 SLE,ITAS,Integrated Tax Administration System,taxsystem,,National Revenue Authority,national,2025-01-01 Sierra Leone Government Service Bus prototype - Terms of Reference (World Bank)
 SLE,ITAS / TRIPS,Sierra Leone,taxsystem,,NRA,,2025-12-18-worldbank-govtech-dataset-dec2025
 SLE,Integrated Tax Administration System (ITAS),Sierra Leone,taxsystem,,NRA,,2022-05-01-sle-fair-tax-monitor-study-sierra-leone
 SLE,ITAS,Sierra Leone,taxsystem,,National Revenue Authority,,2025-08-22-sle-nra-hits-100-digital-tax-filing-compliance-as-sierra-leone-s-revenue-r
 SLE,Integrated Tax Administration System,ITAS,taxsystem,,National Revenue Authority,,2025-12-08-sle-salone-egp-terms-and-conditions-of-use
+SLE,Integrated Tax Administration System (ITAS),ITAS,taxsystem,,National Revenue Authority,,2025-08-22-sle-nra-introduces-online-tax-filing-for-excise-taxpayers-in-sierra-leone
+SLE,ASYCUDA World,ASYCUDA World,other,,,,2025-08-22-sle-nra-introduces-online-tax-filing-for-excise-taxpayers-in-sierra-leone
 SOM,Integrated Tax Administration System (ITAS),Somalia,taxsystem,,Federal Government of Somalia,,2025-11-26-somalia-serp-isr-taxpayer-registration
 SOM,SFMIS,Somalia,other,,Federal Government of Somalia,,2025-11-26-somalia-serp-isr-taxpayer-registration
 SOM,ITAS (Integrated Tax Administration System),Somalia,taxsystem,,"Ministry of Finance, FGS",,2024-06-01-somalia-medium-term-revenue-roadmap
@@ -261,6 +284,7 @@ SSD,e-tax system,South Sudan,taxsystem,,South Sudan Revenue Authority,,2026-03-1
 SSD,E-Tax,E-Tax,taxsystem,,South Sudan Revenue Authority,national,2025-09-26-ssra-pushes-digital-reforms-transparency-efficiency
 SSD,Ensoft digital assurance system,South Sudan,other,Ensoft,SSRA and NCA,,2025-10-22-ssd-revenue-collection-hits-ssp-130-billion
 SSD,e-Tax,e-Tax system,taxsystem,,South Sudan Revenue Authority,,2026-03-14-ssd-revenue-authority-orders-e-tax-use-warns-against-manual-payments
+SSD,e-Tax,South Sudan,taxsystem,,South Sudan Revenue Authority,,2025-12-11-ssd-south-sudan-revenue-authority-hosts-tax-education-session-on-e-tax-and
 STP,SIT-IVA,São Tomé and Príncipe,taxsystem,,Direcção dos Impostos,,2022-04-11-stp-di-mais-uma-fase-sit-iva
 SWZ,TaxEase,Eswatini,taxsystem,digital platform,Eswatini Revenue Service,,2024-09-19-swz-edn-ers-tax-filing-season-taxease
 SWZ,eTax,Eswatini,taxsystem,,Eswatini Revenue Service,legacy,2024-09-19-swz-edn-ers-tax-filing-season-taxease
@@ -288,6 +312,7 @@ TGO,OTR teledeclaration and telepaiement,Togo,taxsystem,,Office Togolais des Rec
 TGO,Hospi-connect and Hospi-gestion,Togo,other,,Commune Golfe 3,municipal,2024-03-29-tgo-au-togo-une-commune-lance-la-teledeclaration-des-naissances-avec-lappu
 TGO,e-TPU,Togo,taxsystem,,Office Togolais des Recettes (OTR),micro-enterprises and small industry (TPU),2026-09-17-tgo-togopresse-otr-etpu-platform-launch
 TGO,Dimana,Togo,taxsystem,,OTR,,2025-12-18-worldbank-govtech-dataset-dec2025
+TGO,e-TPU,Togo,taxsystem,,Office Togolais des Recettes (OTR),"small and medium firms, micro-enterprises, artisans and traders under the TPU regime",2026-09-18-tgo-fiscalite-la-declaration-et-le-paiement-de-la-tpu-desormais-digitalise
 TUN,système de la télé-déclaration et du télé-paiement,Tunisia,taxsystem,,Direction Générale des Impôts,,2023-08-01-tun-jibaya-guide-adhesion-teledeclaration
 TUN,TEJ,Tunisia,taxsystem,e-platform,DGI,,2026-10-27-tun-tunisie-la-digitalisation-fiscale-permet-deconomiser-6-000-journees-de
 TUN,RAFIC,Tunisia,taxsystem,,Direction Generale des Impots,,2025-12-18-worldbank-govtech-dataset-dec2025
@@ -299,11 +324,14 @@ TZA,Tanzania Customs Integrated System (TANCIS),Tanzania,other,,TRA,,2025-12-18-
 TZA,TRA taxpayer portal,Tanzania,taxsystem,,TRA,,2025-12-18-worldbank-govtech-dataset-dec2025
 TZA,TRA e-filing system,Tanzania,taxsystem,,TRA,,2024-06-30-tza-ijpf-taxpayer-perception-e-filing-adoption
 TZA,IDRAS,Tanzania,taxsystem,Taxpayer Portal,Tanzania Revenue Authority,,2025-02-19-tza-tra-yatangaza-mfumo-mpya-wa-usajili-wa-magari-leseni-za-udereva
+TZA,E-filing system,Tanzania Revenue Authority e-filing,taxsystem,,Tanzania Revenue Authority,large taxpayers,2025-10-14-tza-e-filing-system-determinant-of-vat-revenue-collection-in-tanzania-a-ca
+TZA,IDRAS (Integrated Domestic Revenue Administration System),TZA,taxsystem,,Tanzania Revenue Authority,,2024-08-12-tza-ict-surge-spurs-revenue-growth
 UGA,e-tax2,Uganda,taxsystem,,Uganda Revenue Authority,,2026-07-29-uganda-ura-electronic-tax-software-e-tax2-procurement-scandal
 UGA,e-TAX,Uganda,taxsystem,URA web portal,Uganda Revenue Authority,,2026-03-03-ura-non-tax-revenues
 UGA,e-Tax and other portals + Inland Revenue Integrated System (IRIS),Uganda,taxsystem,,URA,,2025-12-18-worldbank-govtech-dataset-dec2025
 UGA,e-Tax,Uganda,taxsystem,,URA,,2023-09-01-uga-ura-newsletter-july-september-2023
 UGA,URA web portal e-services,Uganda,taxsystem,,URA,,2026-07-01-uga-ura-file-a-return-e-filing
+UGA,URA e-tax portal,Uganda,taxsystem,web portal,URA,,2024-01-03-uga-changes-to-ura-s-portal-should-enhance-taxpayers-experience
 ZAF,eFiling,South Africa,taxsystem,,SARS,,2026-08-03-itweb-sars-ai-filing-season-2026
 ZAF,SARS eFiling,South Africa,taxsystem,,SARS,,2026-10-23-zaf-sars-s-expanded-auto-assessments-pay-off
 ZAF,Web Services - Online services and forms,South Africa,,,SARS,,2025-12-18-worldbank-govtech-dataset-dec2025

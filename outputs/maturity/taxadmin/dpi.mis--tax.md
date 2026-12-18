@@ -20,12 +20,12 @@ TADAT asks for electronic filing and payment of all core taxes, filing mandatory
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 3 |
-| 4 Operating | 36 |
-| 3 Established | 3 |
+| 5 Mature | 4 |
+| 4 Operating | 35 |
+| 3 Established | 4 |
 | 2 Nascent | 8 |
 | 1 Absent | 0 |
-| Unplaced | 2 |
+| Unplaced | 1 |
 | No evidence | 2 |
 
 ## Countries
@@ -37,6 +37,14 @@ In 2022/23 almost all tax returns were filed online, and individuals and every c
 - The MRA's 2022/23 integrated annual report says it reached e-filing of tax returns in almost all cases ([source, 2023](https://www.mra.mu/download/AnnualReport22-23.pdf)).
 - The MRA states it is now a legal obligation for individuals to submit income tax returns and pay electronically, due 15 October 2025 ([source, 2025-01-01](https://www.mra.mu/download/IndividualeFilingGuide.pdf)).
 - The MRA says every company is required to file its return of income and pay tax electronically ([source, 2025-04](https://www.mra.mu/download/TaxBasicsForNewlyIncorporatedCompanies.pdf)).
+
+### Morocco: 5 Mature
+
+In December 2025 online filing was mandatory for all taxpayers and over 90% of tax declarations were made digitally, the IMF review reported.
+
+- Morocco World News reports the DGI's online portal SIMPL mandates electronic filing for all taxpayers, per the IMF review ([source, 2025-12-26](https://www.moroccoworldnews.com/2025/12/273037/moroccos-tax-administration-advances-yet-faces-key-hurdles-imf-finds/)).
+- Morocco World News reports SIMPL processes over 90% of tax declarations and payments digitally, per the IMF review ([source, 2025-12-26](https://www.moroccoworldnews.com/2025/12/273037/moroccos-tax-administration-advances-yet-faces-key-hurdles-imf-finds/)).
+- Morocco World News reports SIMPL mandates electronic filing for all taxpayers and processes over 90% of tax declarations digitally, per the IMF review ([source, 2025-12-26](https://www.moroccoworldnews.com/2025/12/273037/moroccos-tax-administration-advances-yet-faces-key-hurdles-imf-finds/)).
 
 ### Rwanda: 5 Mature
 
@@ -163,11 +171,13 @@ Taxes could be filed online and paid electronically in 2024; no source found rep
 
 ### Ethiopia: 4 Operating
 
-Taxes could be filed and paid online in 2025, the government told the World Bank; the share of returns filed online is not known.
+Taxes could be filed and paid online in 2025; the ministry said over 95% of declarations were electronic, for federal taxpayers.
 
 - The ICTD paper uses tax administrative records to examine the adoption rate trend of the e-filing system among large and medium taxpayers in Ethiopia, including timeliness of VAT and corporate income tax return filing ([source, 2024-01](https://www.ictd.ac/publication/e-tax-system-adoption-tax-compliance-ethiopia)).
 - The ICTD paper uses tax administrative records to examine the adoption rate trend of the e-filing system among large and medium taxpayers in Ethiopia, including timeliness of VAT and corporate income tax return filing ([source, 2024-01](https://www.ictd.ac/publication/e-tax-system-adoption-and-tax-compliance-in-ethiopia-large-and-medium-taxpayers-experience/)).
 - The government told the World Bank's GovTech survey (2025 round, question I-20.2) that Ethiopia's online tax portal, https://etax.mor.gov.et, offers registration, filing and payment; the round's year stands for as_of ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
+- Ethiopia's Ministry of Revenue IT centre head says over 95 percent of tax declarations were made electronically over the past ten months ([source, 2025-06-12](https://www.fanamc.com/archives/294707)).
+- The Ministry of Revenue's IT centre head says 75 to 80 percent of tax payments were made through the electronic system over the past ten months ([source, 2025-06-12](https://www.fanamc.com/archives/294707)).
 
 ### Gabon: 4 Operating
 
@@ -266,14 +276,6 @@ Taxes could be filed online and paid electronically in 2026; no source found rep
 - The Direction Générale des Impôts says its STT system (stt.e-tax.impots.gov.mr) lets taxpayers declare their taxes online ([source, 2026-09-16](https://impots.gov.mr/DGI/teleservices.html)).
 - The Direction Générale des Impôts says its STT system lets taxpayers pay their taxes online and add their means of payment ([source, 2026-09-16](https://impots.gov.mr/DGI/teleservices.html)).
 
-### Morocco: 4 Operating
-
-In 2025 taxpayers filed 5,031,004 returns online and paid 91.4% of tax revenue electronically; the share of all returns filed online is not known.
-
-- The DGI says Simpl lets taxpayers pay taxes online (telepaiements), with payment methods including direct debit and multichannel ([source, 2024-09](https://aujourdhui.ma/economie/e-services-la-dgi-etoffe-son-systeme-simpl)).
-- The DGI says SIMPL lets taxpayers file returns online, with 5,031,004 e-filed returns in 2025 ([source, 2025](https://fr.le360.ma/economie/impots-914-des-recettes-fiscales-encaissees-par-telepaiement-en-2025_UYH2TYM6ENA5HCQIPRGMWZML44/)).
-- The DGI says SIMPL lets taxpayers pay taxes electronically, with 91.4% of tax revenue tele-paid in 2025 ([source, 2025](https://fr.le360.ma/economie/impots-914-des-recettes-fiscales-encaissees-par-telepaiement-en-2025_UYH2TYM6ENA5HCQIPRGMWZML44/)).
-
 ### Nigeria: 4 Operating
 
 Taxes could be filed online and paid electronically in 2025; no source found reports mandatory or majority online filing.
@@ -360,6 +362,12 @@ Tax returns could be filed online in 2026; no source found reports electronic pa
 - NamRA says taxpayers file returns through its ITAS portal, which has faults but is partly restored, and it extended the filing deadline from 30 June to 31 August 2026 ([source, 2026-06-18](https://economist.com.na/tax-deadline-extended-to-august-as-namra-battles-continued-itas-portal-glitches/)).
 - The Namibia Revenue Agency's Integrated Tax Administration System e-portal (ITAS) states that once logged in, taxpayers can submit their returns online ([source, 2025](https://www.itas.namra.org.na/)).
 
+### Niger: 3 Established
+
+In December 2023 the tax directorate said taxes can be declared online; electronic payment is not on record since then.
+
+- The Direction generale des impots of Niger says it makes available procedures such as the declaration or payment of taxes online ([source, 2023-12-23](https://anp.ne/message-de-la-direction-generale-des-impots-dgi-a-l-occasion-de-ledition-du-sabre-national/)).
+
 ### Comoros: 2 Nascent
 
 An electronic tax system was under way in 2026; online filing is not on record.
@@ -411,12 +419,7 @@ An e-tax system for filing and payment was being rolled out in 2026, with taxes 
 
 - The SSRA is rolling out its e-tax system, described as a platform to automate tax filings and payments, with seven of its state head offices digitized so far and others to follow, per One Citizen Daily quoting the Commissioner of Domestic Taxes ([source, 2026-03-10](https://www.onecitizendaily.com/index.php/2026/03/10/south-sudan-tax-digital-first-strategy-to-combat-revenue-leakages/)).
 - One Citizen Daily reports the SSRA review of its E-Tax reform, a platform designed for tax registration, filing and payment, noting strides in automating tax filing alongside limited infrastructure and low taxpayer awareness ([source, 2025-09-25](https://www.onecitizendaily.com/index.php/2025/09/26/ssra-pushes-digital-reforms-to-boost-transparency-efficiency/)).
-
-### Niger: Unplaced
-
-Nothing found since 2023 names online tax filing and payment, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether tax returns can be filed online.
+- The South Sudan Revenue Authority says its e-Tax system is a digital service for complying with tax requirements, and lists it as encouraging online tax filing ([source, 2025-12-11](https://amnon.co.uk/2025/12/11/south-sudan-revenue-authority-hosts-tax-education-session-on-e-tax-and-e-customs-systems/)).
 
 ### Sao Tome and Principe: Unplaced
 

@@ -9,10 +9,10 @@
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ETH-003;ETH-004;ETH-006",
-      "gaps": "No source found since October 2023 puts online filing at half or more of all returns, or makes it mandatory for all filers of a core tax.",
-      "note": "Stage 4: the government told the 2025 GovTech survey that the tax portal offers registration, filing and payment (I-20.2 = 2). No share of all returns and no mandate for all filers is shown, so not 5.",
-      "as_at": "2026-12-17"
+      "stage_sources": "ETH-003;ETH-004;ETH-006;ETH-007;ETH-008",
+      "gaps": "The Ministry of Revenue gives over 95% of declarations and 75 to 80% of payments made electronically, for federal taxpayers; no share of all returns nationwide and no mandate for all filers is shown.",
+      "note": "The IT centre head says over 95% of tax declarations were electronic over ten months to June 2025 (ETH-007), but the story speaks of federal taxpayers and the regions are still being added, so a share of all returns is not plain and the cell stays at 4.",
+      "as_at": "2026-12-18"
     }
   ]
 }
