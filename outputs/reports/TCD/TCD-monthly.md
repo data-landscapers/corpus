@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: TCD
-ledger_rows: 33
+ledger_rows: 34
 not_held: 23
-record: 4127b397289d
+record: e6de0c6ab69a
 ---
 
 # News, Nov – Dec 2026
@@ -105,6 +105,20 @@ Chad's regulator ARCEP opened its 16th national quality-of-service audit of Airt
 **[Bol : la restriction de l’internet bouleverse le quotidien de la population](https://hirondelle-tchad.org/bol-la-restriction-de-linternet-bouleverse-le-quotidien-de-la-population/)** — Studio Hirondelle Tchad, 8 December 2026
 
 Internet restrictions in Chad's Lac province are disrupting work and access to information in Bol, Studio Hirondelle Tchad reported in December 2026. The authorities give security reasons. The Internet Society says security needs must be reconciled with people's right to internet access.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National internet governance forum on artificial intelligence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IGF 2026 à Nairobi : le Tchad porte sa voix dans la gouvernance mondiale de l’Internet](https://lendjampost.com/igf-2026-a-nairobi-le-tchad-porte-sa-voix-dans-la-gouvernance-mondiale-de-linternet/)** — Le N'Djam Post, 16 December 2026
+
+Chad's IGF delegation takes the 24 recommendations of its 10th national forum on AI to IGF 2026 in Nairobi.
 
 </div>
 
