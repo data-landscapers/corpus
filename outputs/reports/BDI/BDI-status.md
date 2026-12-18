@@ -1,12 +1,12 @@
 ---
 title: Burundi: status report
-compiled: 2026-12-17
+compiled: 2026-12-18
 place: BDI
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 28
-sources_cited: 287
+sources_cited: 288
 sections_written: 39
 not_established: 0
 acquire_lines: 44
@@ -139,7 +139,7 @@ The money arrives mostly as World Bank financing, with one vendor credit to the 
 ### Data Storage
 <!-- infra.store -->
 
-[At its mid-term review in March 2026 the World Bank-financed Digital Foundations project named a national data centre a priority](https://web.archive.org/web/20260416015304/https://finances.gov.bi/index.php/2026/03/23/pafen-une-evaluation-a-mi-parcours-pour-accelerer-la-transformation-numerique/). [In May 2022 government hosting rested on a single small network operations centre and data centre run by the state ICT agency SETIC](https://documents1.worldbank.org/curated/en/207441655916156350/pdf/Burundi-Digital-Foundations-Project.pdf). [In 2020 there was no shared government facility: the revenue authority, the central bank and the Presidency each ran their own](https://documents1.worldbank.org/curated/en/605991608528899689/pdf/Burundi-Digital-Economy-Assessment.pdf).
+[At its mid-term review in March 2026 the World Bank-financed Digital Foundations project named a national data centre a priority](https://web.archive.org/web/20260416015304/https://finances.gov.bi/index.php/2026/03/23/pafen-une-evaluation-a-mi-parcours-pour-accelerer-la-transformation-numerique/). [The 2026/27 annual work plan and budget gives the state ICT agency SETIC BIF 9,000,092,000 to set up an integrated national data centre](https://app.senat.bi/public/uploads/documents/projet_1795514372_PTBAPOURLESMINIST.pdf). [In May 2022 government hosting rested on a single small network operations centre and data centre run by the state ICT agency SETIC](https://documents1.worldbank.org/curated/en/207441655916156350/pdf/Burundi-Digital-Foundations-Project.pdf). [In 2020 there was no shared government facility: the revenue authority, the central bank and the Presidency each ran their own](https://documents1.worldbank.org/curated/en/605991608528899689/pdf/Burundi-Digital-Economy-Assessment.pdf).
 
 [In 2025 Bujumbura held small-scale colocation sites: Lacell SU's Smart Burundi and the Burundi Backbone System](https://inflect.com/datacenters/burundi/bujumbura). [No hyperscale or major regional colocation operator was present, and there were no direct cloud on-ramps to AWS, Google Cloud or Microsoft Azure](https://inflect.com/datacenters/burundi/bujumbura). [Traffic is typically routed via Nairobi](https://inflect.com/datacenters/burundi/bujumbura). [BBS hosts a national data centre that other public agencies use to back up their systems](https://documents1.worldbank.org/curated/en/605991608528899689/pdf/Burundi-Digital-Economy-Assessment.pdf).
 
