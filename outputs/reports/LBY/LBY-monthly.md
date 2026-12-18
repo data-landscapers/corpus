@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: LBY
 ledger_rows: 43
 not_held: 3
-record: 62a92fb50f36
+record: f7f14c02df37
 ---
 
 # News, Nov – Dec 2026
@@ -587,6 +587,14 @@ Users of Libya's Dawlati government services platform are divided after its tria
 **[منصة دولتي تسجل أكثر من 302 ألف خدمة واستعلام خلال أول 48 ساعة من إطلاقها التجريبي](https://ar.libyaobserver.ly/article/39868)** — Libya Observer, 16 December 2026
 
 Summarised under [Registries](#registries).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[«دولتي»: مستندات الأحوال المدنية ستصدر بصيغتها النهائية المعتمدة](https://alwasat.ly/news/488791)** — Alwasat (Bawabat Al-Wasat), 17 December 2026
+
+Dawlati says civil documents will issue sealed with a QR verification code, no registry visit needed.
 
 </div>
 
