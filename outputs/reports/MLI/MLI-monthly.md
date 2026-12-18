@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: MLI
-ledger_rows: 36
+ledger_rows: 38
 not_held: 1
-record: 5573be17c6ad
+record: 2ab540e26138
 ---
 
 # News, Nov – Dec 2026
@@ -81,6 +81,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Protection des données personnelles : l’APDP plaide pour une loi spécifique sur l’intelligence artificielle](https://amap.ml/2026/12/14/protection-des-donnees-personnelles-lapdp-plaide-pour-une-loi-specifique-sur-lintelligence-artificielle/)** — AMAP, 14 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic monitoring bracelet</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Semaine de la justice : Le bracelet électronique et la digitalisation des documents au cœur des activités](https://www.lessor.ml/posts/semaine-de-la-justice-le-bracelet-electronique-et-la-digitalisation-des-documents-au-coeur-des-activites-6b23b3fddf851)** — L'Essor, 17 December 2026
+
+Justice week digital day: ankle-bracelet prototype, case software, computers for court heads.
 
 </div>
 
@@ -408,6 +422,20 @@ Mali's minister of territorial administration opened the first board session of 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">E-Impôt online tax declaration and payment platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Extension des fonctionnalités de E-impôt au paiement des impôts, droits et taxes par Mobile Money et Carte bancaire](https://www.dgi.gouv.ml/)** — Direction Générale des Impôts du Mali, 8 December 2026
+
+Mali tax directorate notice: e-Impot now takes tax payment by mobile money and bank card, 8 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Judicial case management software</p>
 
 <div class="bulletin-item" markdown="1">
@@ -439,6 +467,14 @@ Summarised under [New investments](#new-investments).
 **[Mali : la délivrance numérique du casier judiciaire et du certificat de nationalité annoncée](https://amap.ml/2026/12/15/mali-la-delivrance-numerique-du-casier-judiciaire-et-du-certificat-de-nationalite-annoncee/)** — AMAP, 15 December 2026
 
 Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Semaine de la justice : Le bracelet électronique et la digitalisation des documents au cœur des activités](https://www.lessor.ml/posts/semaine-de-la-justice-le-bracelet-electronique-et-la-digitalisation-des-documents-au-coeur-des-activites-6b23b3fddf851)** — L'Essor, 17 December 2026
+
+Summarised under [Data protection](#data-protection).
 
 </div>
 
