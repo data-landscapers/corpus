@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: MDG
-ledger_rows: 44
+ledger_rows: 45
 not_held: 4
-record: dbce80294333
+record: 98c681a4a9ae
 ---
 
 # News, Nov – Dec 2026
@@ -701,8 +701,26 @@ Yas Group has signed Whale Cloud to modernise its operations and business suppor
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 </nav>
+
+### Literacy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pix digital-skills certification partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PROJET MANAMPY - Huit centres connectés et deux mille ordinateurs pour former les jeunes](https://www.lexpress.mg/2026/12/projet-manampy-huit-centres-connectes.html)** — L'Express de Madagascar, 17 December 2026
+
+Manampy: eight regional centres of 120 computers each, 2,000 computers and 25 Starlink kits.
+
+</div>
+
+</div>
 
 ### Training and skills
 
