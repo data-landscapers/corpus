@@ -8,3 +8,4 @@
 {"n": 30, "slug": "2025-09-29-swz-eswatini-s-international-bandwidth-reaches-67-150-gbps-in-2024", "facts": [], "systems": [], "note": "Gives bandwidth figures only; no route or cable is named."}
 {"n": 31, "slug": "2026-02-15-swz-eswatini-targets-120-000-homes-in-national-fibre-rollout", "facts": [], "systems": [], "note": "Gives cross-border capacity rising from 40 to 111 Gbps, which sets nothing; no fibre route is named."}
 {"n": 37, "slug": "2026-11-10-ict-regulatory-tracker-2026-11-10", "facts": [], "systems": [], "note": "ITU tracker line gives a gateway competition level only; no route or capacity sale stated.", "claims": {"itu-76049903cc": "nothing: gateway competition level, not routes or capacity sold"}}
+{"n": 49, "slug": "2026-08-12-swz-ministry-of-ict-spends-e69-3m-with-e1-43m-revenue-gain", "facts": [], "systems": [], "note": "A cross-border link upgraded to 10Gbps (120Gbps total) is stated, but not as fibre or a landing in service."}
