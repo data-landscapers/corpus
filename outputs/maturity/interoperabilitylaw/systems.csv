@@ -41,6 +41,7 @@ DZA,Numero d'Identification National (NIN) system,DZA,other,,Ministry of Interio
 DZA,Registre National Automatise de l'Etat Civil (RNAEC),DZA,other,,Ministry of Interior,,2025-12-08-dza-algerie360-nin-rnaec-administrations
 DZA,national data governance system (decree 25-320),Algeria,law,,High Commission for Digitalisation,,2026-02-10-dza-numerisation-un-cadre-juridique-avance-et-une-gouvernance-des-donnees
 DZA,référentiel national d'interopérabilité des systèmes d'information,Algeria,law,,"Ministry of Post, Telecommunications and Digital",,2019-10-09-dza-jo-decret-19-271-referentiel-interoperabilite
+DZA,système national d’interopérabilité,national interoperability system,other,,,,2026-12-14-dza-horizons-interoperabilite-reseau-souverain
 EGY,National Property Identification System (National Property ID),National Property ID,other,,"Egyptian government entities, under Law 88 of 2025 per other documents","government entities, utilities, municipalities, taxation authorities",2026-07-05-egypt-property-registration-rate-below-10pct
 EGY,Real Estate Wealth Management System (REWMS),REWMS,other,,,,2026-07-05-egypt-property-registration-rate-below-10pct
 EGY,Property Egypt platform,Property Egypt,other,,Ministry of Communications and Information Technology,national,2025-12-18-property-egypt-platform-launch
@@ -119,6 +120,7 @@ MOZ,Regulamento de Interoperabilidade de Sistemas de Governo Electrónico,Mozamb
 MOZ,e-government interoperability framework regulations,Mozambique,other,,Council of Ministers,,2026-12-01-moz-cabinet-tax-system-ppp-data-governance-policy
 MOZ,Regulamento do Quadro de Interoperabilidade,Mozambique,law,,Council of Ministers,,2026-12-02-moz-intic-interoperability-framework-regulation-approved
 MOZ,AML CONNECT (Resolution No. 95/2026),National Statistics System for Money Laundering and Terrorist Financing,other,,,,2026-12-07-moz-com-aml-connect-central-data-system
+MOZ,lei das bases gerais da organização e funcionamento da Administração Pública,Public Administration law (in force 2026-12-01),other,,,,2026-12-09-moz-public-administration-law-digital-obligations
 MUS,Mauritius Mobile ID,Mauritius Mobile ID (mID),other,,,,2024-01-01 National Identity Card (Mobile ID) Regulations 2024 (Mauritius)
 MUS,InfoHighway,InfoHighway,other,,"Ministry of Information Technology, Communication and Innovation","national: Bank of Mauritius, Registrar of Civil Status, Mauritius Police Force",2022-04-15-mus-bom-central-kyc-mous-infohighway
 MUS,Central KYC,Central KYC,other,,Bank of Mauritius,national,2022-04-15-mus-bom-central-kyc-mous-infohighway
@@ -153,6 +155,7 @@ NGA,NIMC identity database (NIN),National Identification Number database,other,,
 NGA,National Identity Management System (NIMS),NIMS,other,,National Identity Management Commission (NIMC),federal identity databases of stakeholder agencies,2010-01-01-nga-nimc-harmonization-integration-policy
 NGA,NGEA (Nigeria Government Enterprise Architecture),Nigeria,,,,,2026-11-06-dpi-map-2026-11-12
 NGA,Nigeria e-Government Interoperability Framework (Ne-GIF),Nigeria,other,,NITDA,,2019-08-01-nga-nitda-ne-gif-interoperability-framework
+NGA,National Digital Economy and E-Governance Bill,NGA,other,,,,2026-12-10-nga-tgov-brief-national-ai-observatory
 RWA,RGEA,Rwanda,,,,,2026-11-06-dpi-map-2026-11-12
 SDN,Data and Artificial Intelligence Regulation Act 2026 (draft law),قانون تنظيم البيانات والذكاء الاصطناعي لسنة 2026,other,,Ministry of Justice with Ministry of Digital Transformation and Communications,,2026-08-11-sudan-justice-ministry-ai-digital-laws
 SDN,Digital Transformation Regulation Act 2026 (draft law),قانون تنظيم التحول الرقمي لسنة 2026,other,,Ministry of Justice with Ministry of Digital Transformation and Communications,,2026-08-11-sudan-justice-ministry-ai-digital-laws
