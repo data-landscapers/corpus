@@ -1,3 +1,5 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-SWZ,rule,standing,coverage,in-force,2024,SWZ-001,,
-SWZ,rule,use,coverage,means,2024,SWZ-002,,
+SWZ,rule,standing,coverage,in-force,2024,SWZ-001;SWZ-005,,
+SWZ,rule,open,coverage,open,2022-03-04,SWZ-006,,nothing dated since 2023-12-18
+SWZ,rule,route,coverage,means,2024,SWZ-002,,
+SWZ,rule,africa,coverage,none,2026-07-10,SWZ-003;SWZ-004,,
