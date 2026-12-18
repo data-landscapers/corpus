@@ -53,6 +53,7 @@ BFA,Backbone national (BFS),Backbone national,backbone,,State-built; operated by
 BFA,"Interconnections to Ghana, Côte d'Ivoire, Mali",,other,,,,2026-08-18-digitalmagazine-bfs-backbone-national-interview
 BFA,"Second route to Mali and links to Togo, Benin, Niger (2027 study)",,other,,,,2026-08-18-digitalmagazine-bfs-backbone-national-interview
 BFA,Network Operations Centre of the national backbone (under construction),Centre d'Opération du Réseau Backbone National,other,,,,2026-08-07-burkina-noc-maison-du-citoyen-digital-infrastructure
+BFA,national fiber optic network,Burkina Faso,backbone,fibre,"Ministry of Digital Transition, Postal and Electronic Communications",,2026-01-05-bfa-burkina-faso-s-ministry-of-digital-transition-reports-78-activity-comp
 BWA,BoFiNet national fibre backbone ring,national fibre optic backbone,backbone,fibre,BoFiNet,,2018-06-01-bwa-national-broadband-strategy
 BWA,Mascom national backbone,private operator national backbone infrastructure,backbone,fibre,Mascom,,2018-06-01-bwa-national-broadband-strategy
 BWA,Government Data Network,GDN,other,,Government,,2018-06-01-bwa-national-broadband-strategy
@@ -157,6 +158,7 @@ DZA,Algerie Telecom national fibre backbone,Algeria,backbone,fibre,Algerie Telec
 DZA,Algerie Telecom fibre network,Algeria,backbone,,Algerie Telecom,,2024-11-20-dza-linterconnexion-et-ses-enjeux-dans-les-tic-en-algerie
 DZA,Dorsale transsaharienne à fibre optique,DZA,other,,,,2026-12-10-mli-algeria-fibre-cooperation-apa
 DZA,Trans-Saharan Fibre Optic Backbone,Trans-Saharan Fibre Optic Backbone,other,fibre,,,2026-12-14-algeria-medusa-cable-2027
+DZA,"National backbone (North-South, South-East)",Algeria,backbone,,Government,,2025-01-01-dza-service-universel-des-communications-electroniques
 EGY,FTTR (Fiber-to-the-Room),FTTR,other,Huawei,Telecom Egypt (WE),home,2026-05-24-telecom-egypt-huawei-fttr-launch-ahram
 EGY,Telecom Egypt fibre optic network,Egypt,backbone,,Telecom Egypt,,2024-11-11-egy-telecom-egypt-and-vodafone-egypt-strengthen-strategic-partnership-with
 ERI,EriTel landline and mobile network,EriTel,other,,EriTel (state operator),,2026-05-19 Eritrea substantial investment in communication service expansion
@@ -195,6 +197,7 @@ GAB,Gabon Fiber,Gabon,backbone,optical fibre,SPIN and Gabon Telecom with the min
 GAB,Airtel Gabon Libreville-Port-Gentil fibre network,Gabon,backbone,fibre,Airtel Gabon,,2024-09-30-gab-telecommunications-au-gabon-airtel-investit-plus-de-4-milliards-de-fcf
 GAB,Lambarene-Fougamou-Mouila fibre section,Lambarene-Fougamou-Mouila fibre,backbone,,Gabon Fiber,,2026-11-16-gab-gabon-fiber-lambarene-mouila
 GAB,Canal+ Telecom Gabon fibre network (Canalbox),"more than 225,000 homes and businesses in Libreville and 45,000 in Port-Gentil; over 80% of both cities",other,,Canal+ Telecom Gabon,,2026-12-07-gab-canal-telecom-gabon-fibre-bilan-2026
+GAB,national backbone,Gabon,backbone,fibre,,,2026-08-25-gab-gabonews-airtel-perturbation-provinces
 GHA,CSquared/NEDCo northern fibre project,,other,,CSquared Ghana Ltd; NEDCo power lines,,2026-09-09-ustda-csquared-ghana-fibre-feasibility
 GHA,Dig Once policy (road fibre chambers),Dig Once,other,,"Ministry of Communication, Digital Technology and Innovations",,2026-05-14-dig-once-policy-fibre-cost-cut-myjoy
 GHA,MTN Ghana fibre network,MTN fibre network,other,,MTN Ghana,,2026-04-18-mtn-fibre-cable-sabotage-157-sites-myjoy
@@ -221,6 +224,7 @@ GMB,GAMTEL national broadband backbone,GAMTEL national broadband backbone,backbo
 GMB,Gambia National Broadband Network (GNBN),Gambia National Broadband Network (GNBN),backbone,,GAMTEL,,2017-12-22-eximbank-cn-gmb-001-record
 GMB,ECOWAN,ECOWAN,backbone,,GAMTEL,,2017-12-22-eximbank-cn-gmb-001-record
 GMB,NBN data centre,NBN data centre,other,,GAMTEL,,2017-12-22-eximbank-cn-gmb-001-record
+GMB,ACE national fiber optic network,GAMTEL ACE national fibre network,backbone,fibre,GAMTEL,,2026-06-04-gmb-gambiaj-gamtel-nationwide-outage
 GNB,WARDIP-GB fibre-optic backbone,rede de espinha dorsal de fibra ótica (WARDIP-GB),other,,"Government of Guinea-Bissau, World Bank financed",,2026-05-21 WARDIP-GB fibre backbone environmental and social impact study (EIASS)
 GNB,Espinha Dorsal Nacional de Fibra Óptica (WARDIP),Espinha Dorsal Nacional / Rede Nacional de Fibra Óptica,other,,Government of Guinea-Bissau; a private partner to be selected with an exclusive wholesale licence,,2026-01-01 Guinea-Bissau National Fibre-Optic Backbone specifications (WARDIP-GB)
 GNB,ACE submarine cable,Africa Coast to Europe (ACE),other,,,,2025-08-29 Fibre-optic deployment - Guinea-Bissau wants to learn from Chad
@@ -414,6 +418,7 @@ NGA,Project BRIDGE,Project BRIDGE,backbone,,"Federal Ministry of Communications,
 NGA,Project BRIDGE,Nigeria,backbone,open-access fibre,Federal Government,national,2026-12-09-nga-ogun-abiodun-6000km-state-fibre-programme
 NGA,"Ogun State broadband and fibre-optic expansion programme (about 6,000 km)",Nigeria,other,fibre,Ogun State Government,state,2026-12-09-nga-ogun-abiodun-6000km-state-fibre-programme
 NGA,Project BRIDGE,NGA,backbone,fibre-optic cable,,,2026-12-09-nga-fmcide-project-bridge-ogun-invitation
+NGA,Project BRIDGE,Project BRIDGE,other,,"Federal Ministry of Communications, Innovation and Digital Economy",,2026-01-09-nga-fg-cuts-digital-economy-allocation-to-n84-56bn-in-2026-budget-despite
 RWA,Project East2West,East2West,other,terrestrial fibre (dark fibre and active capacity),Bayobab (MTN GlobalConnect) with Africa50,,2023-01-01-africa50-reg-east2west-fibre-2023-project-east2west-pan-african-terrestrial-fibre-optic
 RWA,National Backbone Optic Fiber,National Backbone Optic Fiber,backbone,,Government of Rwanda; managed and operated by a designated company under an SLA with RDB,central and local government institutions,2012-03-12-rwanda-ict-procurement-ministerial-instructions-2012
 RWA,National Data Center,NDC,other,,"Government of Rwanda, run by a selected managing company",government institutions,2012-03-12-rwanda-ict-procurement-ministerial-instructions-2012
@@ -554,6 +559,7 @@ TZA,NICTBB,Tanzania,backbone,optic fibre,TTCL,,2025-11-12-tza-tanzania-imejipang
 TZA,NICTBB,National ICT Broadband Backbone,backbone,,TTCL,,2024-02-26-bdi-la-tanzanie-signe-un-nouvel-accord-de-cinq-ans-avec-le-burundi-pour-lu
 TZA,National ICT Backbone,Tanzania,backbone,fibre,Government of Tanzania,,2024-03-01-tza-mawasiliano-completed-projects-nictbb-rcip
 TZA,National ICT Broadband Backbone (NICTBB),TZA,backbone,,,,2026-12-12-cod-socof-ttcl-kalemie-kigoma-fibre
+TZA,National ICT Broadband Backbone (NICTBB),TZA,backbone,,government,,2024-08-12-tza-ict-surge-spurs-revenue-growth
 UGA,National Backbone Infrastructure (NBI),National Backbone Infrastructure,backbone,,Government of Uganda,public institutions,2026-10-09-nilepost-museveni-orders-cancellation-utel-rcc-deal
 UGA,Uganda Telecom revival (RCC agreement),UTel,other,,Government of Uganda / Rowad Capital Commercial,,2026-10-09-nilepost-museveni-orders-cancellation-utel-rcc-deal
 UGA,National Backbone Infrastructure (NBI),National Backbone Infrastructure,backbone,,NITA-U,"MDAs, local governments, schools",2023-12-06-uganda-parliament-hansard-nbi-egi-phase-v-loan
