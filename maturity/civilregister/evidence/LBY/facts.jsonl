@@ -37,3 +37,4 @@
 {"n": 104, "slug": "2026-12-16-lby-dawlati-831-economic-registration-numbers", "facts": [], "systems": [], "note": "Nothing on civil registration."}
 {"n": 105, "slug": "2026-12-16-lby-alwasat-dawlati-user-experience", "facts": [], "systems": [], "note": "Certificate issuance through a portal is not digital registration of births or deaths."}
 {"n": 106, "slug": "2026-12-16-lby-dawlati-98000-civil-certificates", "facts": [], "systems": [], "note": "Electronic certificate issuance is not digital registration of births or deaths."}
+{"n": 107, "slug": "2026-12-17-lby-dawlati-civil-documents-final-form", "facts": [], "systems": [{"system": "Dawlati", "country_label": "Libya", "class": "other", "platform": "government services platform", "owner": "Government of National Unity", "tiers": ""}], "note": "Dawlati issues civil documents electronically; no register link, birth number or office-level digital entry stated."}
