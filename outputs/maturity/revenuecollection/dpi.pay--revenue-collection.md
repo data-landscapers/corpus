@@ -21,8 +21,8 @@ The AfCFTA Digital Trade Protocol asks states to accept electronic payment and e
 | Stage | Countries |
 |---|---|
 | 5 Mature | 12 |
-| 4 Operating | 7 |
-| 3 Established | 32 |
+| 4 Operating | 8 |
+| 3 Established | 31 |
 | 2 Nascent | 2 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -146,6 +146,14 @@ Chad's main taxes are filed and paid online and customs duties paid electronical
 - Chad's customs e-payment system, launched 21 February 2024, lets all customs duties and taxes be paid electronically by SYDONIA World tele-payment, bank transfer or mobile money, with an automatic receipt ([source, 2024-02-21](https://douanes.td/e-douane/e-paiement/)).
 - The Director General of Taxes said that through the E-Tax platform, launched in 2022, anyone can declare and pay taxes online, with banks and mobile operators facilitating electronic payments ([source, 2025-08-29](https://tchadinfos.com/2025/08/29/la-direction-generale-des-impots-lance-une-campagne-nationale-de-sensibilisation-sur-le-civisme-fiscal-et-la-plateforme-e-tax/)).
 
+### Ethiopia: 4 Operating
+
+In 2025 federal taxpayers filed and paid through the electronic system and customs payment was electronic; no figure for revenue paid electronically is known.
+
+- Ethiopia's Ministry of Revenue IT centre head says taxpayers file and pay taxes through the electronic system, with all federal taxpayers made to file and pay electronically and expansion to regions and city administrations under way ([source, 2025-06-12](https://www.fanamc.com/archives/294707)).
+- Webb Fontaine says electronic payment facilities were introduced in Ethiopia's Webb Customs eCMS, reducing manual paperwork ([source, 2024-06](https://webbfontaine.com/success-stories/ethiopia/customs-management-project)).
+- M-PESA Ethiopia launched a Tax Payment Mini App letting taxpayers in the Amhara Region pay the Amhara Bureau of Revenue by Bill ID, the first of planned integrations with regional revenue authorities ([source, 2026-07-28](https://techafricanews.com/2026/07/28/m-pesa-ethiopia-launches-digital-tax-payment-service-for-amhara-region/)).
+
 ### Lesotho: 4 Operating
 
 The main taxes and customs duties were filed and paid electronically in 2026; the electronic share is not reported.
@@ -213,13 +221,6 @@ In 2026 income tax was filed and paid online and customs duties paid through a b
 - ERS says filing and payment of the 2026 annual returns is 100 per cent online through Tax-Ease or the TaxPAL app, with payment by EFT, bank deposit, MoMo Pay or speed point, and no manual returns accepted ([source, 2026-10-19](https://swazidailynews.com/11479/national/your-side-hustle-could-cost-you-if-you-dont-file-ers-warns/)).
 - Eswatini Daily News reports ERS officials saying 2025/26 income tax returns must be filed electronically through eFiling and tax can be paid by EFT, bank deposit, Mobile Money or card, with a 30 November 2026 deadline ([source, 2026-11-10](https://swazidailynews.com/11962/business/ers-targets-multiple-income-earners-ahead-of-deadline/)).
 - The Eswatini Revenue Service launched its Integrated Payment Solution with FNB Eswatini on 12 June 2026, so customs duties and import VAT can be paid through the bank; domestic tax payments are the next phase ([source, 2026-06-12](https://www.linkedin.com/posts/brightwell-nkambule-9997209_today-we-launched-the-ers-integrated-payment-activity-7471306041775849472-7YZM)).
-
-### Ethiopia: 3 Established
-
-Some taxes or fees could be paid electronically in 2026; no source found reports the main taxes and duties.
-
-- Webb Fontaine says electronic payment facilities were introduced in Ethiopia's Webb Customs eCMS, reducing manual paperwork ([source, 2024-06](https://webbfontaine.com/success-stories/ethiopia/customs-management-project)).
-- M-PESA Ethiopia launched a Tax Payment Mini App letting taxpayers in the Amhara Region pay the Amhara Bureau of Revenue by Bill ID, the first of planned integrations with regional revenue authorities ([source, 2026-07-28](https://techafricanews.com/2026/07/28/m-pesa-ethiopia-launches-digital-tax-payment-service-for-amhara-region/)).
 
 ### Gabon: 3 Established
 

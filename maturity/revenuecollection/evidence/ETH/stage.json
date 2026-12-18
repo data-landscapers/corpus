@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "revenue",
-      "stage": "3",
+      "stage": "4",
       "payment": "inservice",
-      "main": "",
+      "main": "main",
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ETH-006;ETH-003",
-      "gaps": "Customs payment is electronic (ETH-006), but no source found since October 2023 says the main domestic taxes are filed and paid electronically nationwide: ETH-005 is an announced extension of e-tax and ETH-004 a mandate. No figure for revenue paid electronically.",
-      "note": "Reassessed 2026-11-13: ETH-006 (customs e-payment, June 2024) and ETH-003 (Amhara tax by M-PESA, July 2026) show some taxes paid electronically. Rung 4 needs the main taxes filed and paid as well, and ETH-005 (January 2024) only announces an e-tax extension and ETH-004 (May 2025) only orders bodies to accept e-payment, so neither shows it in service.",
-      "as_at": "2026-11-13"
+      "stage_sources": "ETH-014;ETH-006;ETH-003",
+      "gaps": "No source found since October 2023 gives a share or amount of revenue paid electronically; the 75 to 80 percent of payments the ministry cited is not stated as electronic.",
+      "note": "Stage 4c 2026-12-18: the Ministry of Revenue says all federal taxpayers file and pay through the electronic system (ETH-014), and customs e-payment was in the Webb Customs system by June 2024 (ETH-006), the rung-4 pair. No figure for revenue paid electronically is stated, so not 5.",
+      "as_at": "2026-12-18"
     }
   ]
 }

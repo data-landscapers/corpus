@@ -35,6 +35,7 @@ BFA,Arzêka Money,Burkina Faso,other,Faso Arzêka,,,2025-01-30-mef-faso-arzeka-p
 BFA,SECeF,Burkina Faso,other,certified electronic invoicing system,DGI,,2026-11-04-bfa-communiqu-dgi-facturation-lectronique-certifi-e-obligatoire-pour-les-g
 BFA,eSINTAX JAVA,portail de teleprocedures fiscales,revenue,,Direction generale des impots,national,2026-11-05-bfa-burkina-economie-la-dgi-renforce-les-capacites-de-ses-agents-pour-accelerer-sa-d
 BFA,SYGMEF,certified electronic invoicing machines system,other,,Direction generale des impots,national,2026-11-05-bfa-burkina-economie-la-dgi-renforce-les-capacites-de-ses-agents-pour-accelerer-sa-d
+BFA,eSINTAX,eSINTAX,revenue,,Burkinabe revenue authority,,2024-10-03-bfa-electronic-services-and-tax-compliance-evidence-from-medium-and-small
 BWA,BURS e-invoicing and e-billing,Botswana,revenue,,BURS,,2026-08-16-botswana-digital-tax-rules-e-invoicing
 BWA,electronic VAT invoicing,Botswana,revenue,,Botswana Unified Revenue Service,,2025-10-31-bwa-ndp12-burs-modernisation-proposed
 BWA,digital taxation for online services,Botswana,revenue,,Botswana Unified Revenue Service,,2025-10-31-bwa-ndp12-burs-modernisation-proposed
@@ -65,6 +66,7 @@ CMR,TRESOR PAY,TRESOR PAY,revenue,,Government of Cameroon,,2025-05-28-cmr-arrete
 CMR,Carte Business GUCE x BGFIBank,Cameroon,revenue,"Visa, Trustpayway","GUCE, BGFIBank Cameroun",,2026-03-31-cmr-vers-une-douane-sans-cash-visa-bgfibank-le-guce-et-trustpayway-misent
 CMR,Tresor Pay,Cameroon,revenue,dgi.tresorpublic.cm,DGI and Treasury,,2026-05-13-cmr-cameroun-la-dgi-simplifie-le-paiement-des-avis-d-imposition-via-mtn-mo
 CMR,Système intégré de gestion des impôts et taxes (SIGIT),Cameroon,other,,Ministère des Finances,,2026-12-08-cmr-dgi-liaisons-satellitaires-kfw
+CMR,Directorate General of Taxes web portal,Cameroon,revenue,web portal,Directorate General of Taxes,national,2024-02-22-cmr-digital-tax-policy-and-tax-revenue-collection-in-cameroon
 COD,FACNOR RDC,DR Congo,other,mobile app,DGI,,2026-10-09-cod-rdc-monde-dgi-facture-normalisee-controle
 COD,VAT télédéclaration,DR Congo,revenue,,DGI,,2026-09-03-cod-7sur7-tva-e-finance-huawei
 COD,E-Finance programme,DR Congo,other,Huawei,Ministry of Finance,,2026-09-03-cod-7sur7-tva-e-finance-huawei
@@ -76,6 +78,7 @@ COD,Veri-Gov,DR Congo (Tshopo province),revenue,mobile phone payment platform,Ts
 COD,Digital court-fee payment solution,DR Congo,revenue,,Ministry of Justice,,2026-11-05-cod-ue-pnud-digitalisation-justice-recettes-judiciaires
 COD,Wazzam,COD,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 COD,guichets avancés de paiement électronique,COD,revenue,"payment terminals and points of sale; mobile money, Visa, Mastercard",Kinshasa provincial government,province (city of Kinshasa),2026-12-08-cod-kinshasa-paiement-electronique-impots
+COD,portail E-tax,RDC,revenue,,Direction Generale des Impots,,2024-04-12-cod-parec-termes-de-reference-pour-une-assistance-technique-a-la-direction
 COG,Fouta,Congo,revenue,national switch monetique,"Ministere des Finances, du Budget et du Portefeuille public","large, then medium, then all taxpayers by end 2026",2026-08-03-leconomie-congo-paiement-impots-taxes-en-ligne
 COG,E-Tax,Congo,other,tax declaration platform,"Ministere des Finances, du Budget et du Portefeuille public",,2026-08-03-leconomie-congo-paiement-impots-taxes-en-ligne
 COG,Sydonia,Congo,other,customs declaration platform,,,2026-08-03-leconomie-congo-paiement-impots-taxes-en-ligne
@@ -88,6 +91,7 @@ COG,E-Tax / E-Douane (impots.gouv.cg),COG,revenue,impots.gouv.cg,,,2024-11-20-co
 COG,Fouta,Fouta,revenue,,Ministère des Finances,,2026-11-18-cog-congo-107-milliards-fcfa-de-recettes-publiques-collect-es-par-la-nouve
 COG,FOUTA,Congo,revenue,built by a Congolese company,Ministry of Finance,,2026-11-17-cog-questions-orales-avec-debat-a-l-assemblee-nationale-fouta
 COG,Système de facturation électronique certifiée,Système de facturation électronique certifiée,other,,,,2026-12-07-cog-cybersecurity-week-anssi-cadre-juridique
+COG,FOUTA,Congo,revenue,,"Ministère des finances, du budget et du portefeuille public",,2026-01-01-cog-fouta
 COM,téléprocédures fiscales (télédéclaration and télépaiement),Comoros,revenue,,Direction Générale des Impôts,,2026-04-15-com-dgi-atelier-teleprocedures-fiscales-cadre-juridique
 COM,téléprocédures fiscales (télédéclaration and télépaiement),Comoros,revenue,,Direction Générale des Impôts,,2026-04-15-com-dgi-validation-cadre-juridique-teleprocedures-fiscales
 COM,Plateforme fiscale (télédéclaration and télépaiement),Comoros,revenue,official tax platform,Tax administration,"large, medium, other taxpayers",2025-12-26-loi-de-finances-2026-teledeclaration-telepaiement
@@ -95,6 +99,7 @@ COM,KomorPay (ATS),Comoros,other,automated transfer system,Banque Centrale des C
 COM,Komor Switch,Comoros,other,interoperability switch,Banque Centrale des Comores,three phases,2026-05-04-com-bcc-lancement-komorpay-komor-switch-mali-ya-wakazi
 COM,Mali Ya Wakazi,Comoros,other,agent network,Banque Centrale des Comores,,2026-05-04-com-bcc-lancement-komorpay-komor-switch-mali-ya-wakazi
 COM,SIGIT,Comoros,revenue,,"Ministry of Finance, Budget and Banking Sector",,2025-10-07-com-mfbsb-ami-interfacage-sigit-mobile-banking-pagf-si
+COM,SIGIT,Comoros,other,,DGI,,2025-10-29-com-une-mission-du-fmi-en-sejour-a-moroni-du-27-octobre-au-7-novembre-2025
 CPV,Pagamento Online de Despacho,Cabo Verde,revenue,"DNRE web portal (Vinti4/Visa cards, SISP OTP)",Direção Nacional das Receitas de Estado,,2026-01-01-cpv-dnre-pagamento-online-de-despacho
 DJI,PAPSS,Djibouti,other,Pan-African Payment and Settlement System,PAPSS,"Participant, send and receive",2026-06-01-papss-payments-network-coverage-june-2026
 DJI,ITAS,Djibouti,revenue,,Ministry of Budget,,2025-01-01-wb-dji-001-djibouti-economic-and-financial-governance-project
@@ -137,6 +142,7 @@ ETH,Electronic Invoice Management System,Ethiopia,other,,INSA for the Ministry o
 ETH,e-tax system,Ethiopia,revenue,,Ministry of Revenues,,2024-01-16-eth-ministry-embarks-on-e-tax-services
 ETH,telebirr,Ethiopia,revenue,mobile money app and USSD,Ethio telecom,federal and regional,2026-07-14-eth-ethiopia-expands-mobile-tax-payments-nationwide-through-telebirr
 ETH,Central Billing System,Central Billing System,revenue,,EthSwitch,,2026-12-12-eth-ethswitch-reports-72-5-profit-growth-urges-financial-institutions-to-d
+ETH,electronic tax filing and payment system,Ethiopia,revenue,,Ministry of Revenue,,2025-06-12-eth-fana-taxpayers-electronic-filing-payment-growing
 GAB,e-tax,Gabon,revenue,e-tax.dgi.ga,Direction Générale des Impôts (DGI),,2025-08-18-gabon-etax-dgi-portal-launch
 GAB,Digitax Gabon,Gabon,other,,,,2025-08-18-gabon-etax-dgi-portal-launch
 GAB,Libreville municipal revenue digitalisation system,Gabon,revenue,,"Libreville city, Treasury",,2026-07-07-gabon-lunion-madigipaie-libreville
@@ -180,6 +186,7 @@ GNB,PAPSS,Guinea-Bissau,other,Pan-African Payment and Settlement System,PAPSS,"E
 GNB,Strengthening Tax Administration Capacity Project in West Africa (STACP-WA),Guinea-Bissau,revenue,,West African Tax Administration Forum (WATAF),,2026-08-18-african-development-bank-wataf-2026-stacp-wa
 GNB,Kontaktu,Guinea-Bissau,revenue,,Direção-Geral das Contribuições e Impostos (DGCI),,2026-01-12-kontaktu-mef-gw-portal
 GNB,Kontaktu,Guinea-Bissau,revenue,web,DGCI,,2024-07-23-gnb-tecnicos-da-dgci-e-contribuintes-debatem-a-introducao-de-impostos-na-p
+GNB,Kontaktu,Guinea-Bissau,revenue,,DGCI (Ministry of Finance),,2024-05-01-gnb-guinea-bissau-further-improvements-in-tax-compliance-high-level-summar
 KEN,Electronic invoicing (eTIMS) mandate / Incomes and Expenses Validation,Kenya,other,,Kenya Revenue Authority,,2026-08-19-horn-uganda-kenya-electronic-invoicing-divergence
 KEN,eTIMS,Kenya,other,electronic tax invoice management system,Kenya Revenue Authority,,2026-10-28-ken-kra-eyes-m-pesa-invoices-for-small-and-micro-traders
 KEN,eCitizen,Kenya,revenue,,National Treasury,,2026-10-28-ken-national-treasury-pushes-new-regulations-plan-to-run-e-citizen
@@ -210,6 +217,7 @@ LBY,Unified Tax System,المنظومة الضريبية الموحدة,other,,L
 LBY,Benghazi municipal electronic payment system,Benghazi Municipality e-payment,revenue,,Benghazi Municipality,,2025-10-29-lby-benghazi-municipality-starts-electronic-payment-for-fees
 LBY,electronic payment of taxes and customs duties,Libya,revenue,,Ministry of Finance (Government of National Unity),,2025-12-04-lby-national-unity-ministry-of-finance-requires-customs-and-tax-authoritie
 LBY,Wafid electronic fee payment system,Libya,revenue,Wafid,Ministry of Labour and Rehabilitation,,2026-12-01-lby-labour-wafed-platform-update
+LBY,electronic income tax payment system,Libya,revenue,,Ministry of Finance / Tax Authority,,2024-05-18-lby-libya-finance-ministry-introduces-electronic-income-tax-payments
 LSO,RSL-SLB integrated e-payment system,Lesotho,revenue,"USSD, internet banking, Standard Lesotho Bank mobile app",Revenue Services Lesotho with Standard Lesotho Bank,,2026-02-11 Revenue Services Lesotho and Standard Lesotho Bank launch e-payment integration for taxes
 LSO,Whole-of-government e-payment gateway,Lesotho,revenue,,Central Bank of Lesotho,in development,2026-09-27-lso-ppd-forum-lnsw-reforms-stalled
 LSO,Lesotho National Single Window,Lesotho,other,,Revenue Services Lesotho,,2026-09-27-lso-ppd-forum-lnsw-reforms-stalled
@@ -235,6 +243,7 @@ MAR,SIMPL,Morocco,other,web,DGI,,2026-07-04-mar-impots-91-4-des-recettes-fiscale
 MAR,UnionPay contactless and Mobile Pay,Morocco,other,card scheme,UnionPay International,,2026-12-02-mar-unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco
 MAR,Centre Monétique Interbancaire merchant network,Morocco,other,POS network,CMI,,2026-12-02-mar-unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco
 MAR,plateforme nationale de facturation électronique,Morocco,other,"invoice validation, no tax payment stated",Direction générale des impôts (DGI),,2026-12-10-mar-dgi-einvoicing-platform-awaits-decree
+MAR,SIMPL,SIMPL,revenue,online tax services portal,General Directorate of Taxes,,2025-12-26-mar-morocco-s-tax-administration-advances-yet-faces-key-hurdles-imf-finds
 MDG,SAFI (Système d'Administration Fiscale Intégré),Madagascar,revenue,,Tax administration (DGI),,2025-09-19-safi-mise-en-production-moov-mg
 MDG,e-Facturation,Madagascar,other,central tax-administration platform with API links to approved third-party systems,Tax administration,pilot with large enterprises first,2025-08-08-e-facturation-numerique-2424-mg
 MDG,SIGRNF,Madagascar,revenue,mobile banking and mobile money,Ministere de l'Economie et des Finances,,2025-05-09-sigrnf-lancement-mef-gov-mg
@@ -259,6 +268,7 @@ MLI,ANASER Ticketing Management System,ANASER fees,revenue,,ANASER,,2025-09-17-m
 MLI,Digital payment in public services (decree 2024-0429/PT-RM),Commune IV civil-status centres,revenue,Mobile money and Treasury payment terminal,Tresor public,,2026-11-26-mli-paiements-numeriques-en-commune-iv-des-avancees-des-centres-encore-a-la-pei
 MLI,TRESORPAY,Mali,revenue,,,District of Bamako communes,2026-12-09-mli-lessor-tresorpay-civil-registry-revenue
 MLI,TresorPay,TresorPay,revenue,tablets,Ministère de l'Économie et des Finances,civil status centres in Bamako District and Kati,2026-12-08-mli-matd-tresorpay-civil-registry-training
+MLI,E-Impôt,Mali,revenue,,Direction Générale des Impôts,,2026-12-08-mli-extension-des-fonctionnalites-de-e-impot-au-paiement-des-impots-droits
 MOZ,M-Pesa,MOZ,other,,Vodacom Mozambique,,2026-09-04-techreviewafrica-mpesa-maximo-cedsif-credit-mozambique
 MOZ,Adianta-La,MOZ,other,M-Pesa,Maximo Microbanco,,2026-09-04-techreviewafrica-mpesa-maximo-cedsif-credit-mozambique
 MOZ,e-Tributacao,Mozambique,revenue,,Autoridade Tributaria,,2016-05-01-moz-imf-fad-iva-administracao-tributaria
@@ -277,6 +287,7 @@ MRT,Espace du contribuable,Mauritania,revenue,,Direction Générale des Impôts,
 MRT,Electronic invoicing system for public institutions,Mauritania,other,,Ministry of Finance / DGI,,2026-07-30-ami-dgi-facturation-electronique-entites-publiques-telepaiement
 MRT,Treasury electronic payment system,Mauritanie,revenue,,Direction générale du Trésor et de la Comptabilité publique,,2026-05-18-mauritanie-finances-seminaire-recettes-non-fiscales-paiement-electronique
 MRT,remote tax declaration and e-wallet payment,Mauritania,revenue,bank apps and e-wallets,Ministry of Finance,,2026-01-20-mrt-ministry-of-finance-remote-tax-filing-and-payment-via-e-wallets
+MRT,STT,Mauritania,revenue,"online invoicing, filing and payment platform","General Tax Directorate, Ministry of Finance",,2026-10-01-mrt-finance-ministry-public-bodies-mandatory-e-invoicing-filing-payment
 MUS,MRA VAT Filing Portal,Mauritius,revenue,MRA online VAT portal,Mauritius Revenue Authority,"foreign digital-service suppliers, directly or via approved E-Filing Service Centre",2026-01-01-mra-vat-digital-services-foreign-suppliers
 MUS,MRA individual e-Filing,Mauritius,revenue,,Mauritius Revenue Authority,,2025-01-01-mra-individual-e-filing-season-2025
 MUS,TradeNet,Mauritius,revenue,,Mauritius Network Services Ltd,,2025-03-10-mus-customs-declarations-by-nta-and-registrar-general-tradenet-login-page
@@ -305,12 +316,14 @@ NER,GUCE-Niger,Guichet Unique du Commerce Exterieur,revenue,Webb Fontaine Single
 NER,SONIBANK electronic customs payment,Niger,revenue,SONIBANK,Direction Generale des Douanes,,2026-03-31-ner-point-de-presse-a-la-direction-generale-des-douanes-les-operations-de
 NER,Guichet unique automobile (GUAN),GUAN,revenue,,SONILOGA S.A.,,2026-11-13-ner-actuniger-soniloga-amana-guan-paiement-numerique
 NER,"Airtel Money, NITA, AMANA Transfert d'argent",Niger,revenue,,,,2026-10-05-ner-tillaberi-lancement-officiel-de-lenrolement-pour-la-carte-nationale-di
+NER,DGI online tax declaration and payment,Niger,other,,Direction generale des impots,,2023-12-23-ner-message-de-la-direction-generale-des-impots-dgi-a-l-occasion-de-l-edit
 NGA,PAPSS,Pan-African Payment and Settlement System,other,,,,2026-09-23-papss-remita-super-app
 NGA,Remita,Remita,other,Remita rails,Remita,,2026-09-23-papss-remita-super-app
 NGA,TaxPro Max,TaxPro Max,revenue,,FIRS,,2025-04-30-nga-etn-firs-banks-close-accounts-taxpro-max
 NGA,e-tax card,Nigeria,revenue,ATM/debit card online payment,,,2010-01-01-nga-cbn-draft-guidelines-e-payment-taxes
 NGA,Electronic Fiscal System (EFS) e-invoicing,Nigeria,other,,FIRS,,2025-08-11-nga-mtn-ihs-huawei-adopt-nigeria-s-new-e-fiscal-platform-for-tax-payments
 NGA,MEMS,Nigeria,revenue,MEMS,NIMASA,,2026-12-06-nga-nimasa-to-roll-out-ai-powered-mems-to-digitise-maritime-regulation-boost-revenue
+NGA,TaxPro Max,Nigeria,revenue,FIRS e-tax platform with Flutterwave gateway,Federal Inland Revenue Service,,2025-03-20-nga-paying-your-taxes-to-the-firs-is-now-easier-with-flutterwave
 RWA,eKash,Rwanda,other,"open-source, AfricaNenda-supported",National Bank of Rwanda via RSwitch,,2026-07-27-rwanda-unifies-digital-payments-national-launch-ekash
 RWA,M-Declaration,Rwanda,revenue,mobile dial-in,Rwanda Revenue Authority,,2013-12-31-rwa-worldbank-m-declaration-small-businesses
 RWA,e-filing,Rwanda,revenue,online,Rwanda Revenue Authority,,2013-12-31-rwa-worldbank-m-declaration-small-businesses
@@ -329,6 +342,7 @@ SDN,Isali,Sudan,revenue,,,,2026-11-29-sdn-suna-federal-state-digital-transformat
 SDN,Baladna platform,Sudan,revenue,,,,2026-11-29-sdn-suna-federal-state-digital-transformation-coordination-workshop
 SDN,Baladna platform,منصة بلدنا,other,Baladna,,,2026-12-08-sdn-tax-chamber-baladna-einvoicing-2027-budget
 SDN,Electronic invoicing,الفاتورة الإلكترونية,other,,Taxation Chamber,,2026-12-08-sdn-tax-chamber-baladna-einvoicing-2027-budget
+SDN,Sudan Taxation Chamber E-Portal,Sudan,revenue,web portal,Sudan Taxation Chamber,,2025-02-16-sdn-electronic-payment-sudan-taxation-chamber
 SEN,PI-SPI,PI-SPI,other,,BCEAO,,2026-09-23-sen-seneweb-mobile-money-paiement-establishments
 SEN,Orange Money,Orange Money,other,,Orange,,2026-09-23-sen-seneweb-mobile-money-paiement-establishments
 SEN,Wave,Wave,other,,Wave,,2026-09-23-sen-seneweb-mobile-money-paiement-establishments
@@ -338,10 +352,12 @@ SEN,MAX IT,Senegal,revenue,mobile app,Orange (Sonatel),,2025-11-12-sen-dgid-paie
 SEN,Etax,Senegal,revenue,online declaration platform,DGID,,2024-07-24-sen-dgid-digital-vat-foreign-providers-from-1-july-2024
 SEN,Etax,Senegal (csfe4.dgid.sn),revenue,,Direction Generale des Impots et des Domaines,,2024-07-01-sen-dgid-order-article-355-bis-digital-vat
 SEN,Etax,Etax,revenue,,DGID Senegal,Large Taxpayers Centre firms,2026-06-09-sen-do-electronic-filing-and-payment-increase-tax-compliance-evidence-from
+SEN,Mon espace perso,Senegal,revenue,,DGID,individuals and small firms,2025-01-31-sen-modernisation-dgid-la-traque-continue
 SLE,NTR Payment Mobile App,Sierra Leone,revenue,mobile app,National Revenue Authority,,2026-07-31-sierra-leone-nra-ntr-mobile-payment-app-provincial-rollout
 SLE,GovPay Sierra Leone,Sierra Leone,revenue,mobile money USSD,Bo District Council with GovPay SL,,2025-04-24-sle-bo-district-council-launches-electronic-tax-payment
 SLE,ITAS,Sierra Leone,other,,National Revenue Authority,,2025-08-22-sle-nra-hits-100-digital-tax-filing-compliance-as-sierra-leone-s-revenue-r
 SLE,Wazzam,SLE,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
+SLE,NRA mobile money platform for government service payments,mobile platform,revenue,mobile money,National Revenue Authority,,2025-08-22-sle-nra-introduces-online-tax-filing-for-excise-taxpayers-in-sierra-leone
 SOM,SIPS,Somalia,other,ISO 20022,Central Bank of Somalia and 13 commercial banks (Somalia Payment Switch),,2026-07-27-somalia-expand-instant-payment-system-hiiraan
 SOM,SOMQR,Somalia,other,QR code standard,,,2026-07-27-somalia-expand-instant-payment-system-hiiraan
 SOM,Somalia Instant Payment System (SIPS),Somalia,other,ISO 20022,Somalia Payment Switch (Central Bank and 13 banks),,2026-07-26-sonna-central-bank-one-payments-network
@@ -366,6 +382,7 @@ SWZ,Tax Ease,Eswatini,other,Oracle,Eswatini Revenue Service,,2024-02-29-swz-epn-
 SWZ,eFiling,Eswatini,revenue,ERS eFiling,Eswatini Revenue Service,,2026-11-10-swz-ers-targets-multiple-income-earners-ahead-of-deadline
 SWZ,Tax-Ease,Eswatini,revenue,ERS website,Eswatini Revenue Service,,2026-10-19-swz-your-side-hustle-could-cost-you-if-you-don-t-file-ers-warns
 SWZ,TaxPAL,Eswatini,revenue,mobile app,Eswatini Revenue Service,,2026-10-19-swz-your-side-hustle-could-cost-you-if-you-don-t-file-ers-warns
+SWZ,Government in Your Hand,Eswatini,revenue,mobile app,Ministry of ICT,,2026-08-12-swz-ministry-of-ict-spends-e69-3m-with-e1-43m-revenue-gain
 SYC,mandatory e-invoicing system,Seychelles,other,,Seychelles Revenue Commission,,2026-07-25-seychelles-src-final-stage-e-invoicing-procurement
 SYC,Fusepay,Seychelles,other,"digital money accounts, instant payments, FuseCheq",Fusepay,,2025-11-14-fusepay-psp-licence-approval
 SYC,e-service / e-gov platform,Seychelles,other,,SRC,,2024-03-04-syc-src-dedicated-return-forms-payment-slip
@@ -410,6 +427,7 @@ TGO,OTR TVM,Togo,revenue,smartphone app,OTR,,2023-12-20-tgo-otr-creation-nif-en-
 TGO,nif.otr.tg,Togo,other,web,OTR,,2023-12-18-tgo-otr-la-creation-du-numero-dimmatriculation-fiscale-et-le-paiement-de-l
 TGO,OTR TVM,Togo,revenue,mobile app and web,OTR,,2023-12-18-tgo-otr-la-creation-du-numero-dimmatriculation-fiscale-et-le-paiement-de-l
 TGO,GouvPay,Togo,other,Service Public Togo portal,Government of Togo,,2026-09-02-tgo-service-public-togo-lance-sa-nouvelle-plateforme-avec-gouvpay-et-de-no
+TGO,OTR online TVM payment,Togo,revenue,,Office Togolais des Recettes (OTR),,2023-12-19-tgo-l-otr-digitalise-deux-nouvelles-procedures-fiscales
 TUN,"Electronic invoicing (Finance Law 2026, article 53)",Tunisia,other,,Ministry of Finance,,2026-02-10-assabah-parliament-e-invoicing-law-amendment
 TUN,"Electronic invoicing (Finance Law 2026, article 53)",Tunisia,other,,Ministry of Finance,,2026-01-23-note-commune-02-2026-facturation-electronique
 TUN,PAPSS,Tunisia,other,,,,2025-02-01-tunisian-banks-urged-to-join-pan-african-papss-system
@@ -422,6 +440,7 @@ TZA,Mixx by Yas,Tanzania (Zanzibar),other,mobile money,Yas,,2026-08-27-thecitize
 TZA,Government control numbers,Tanzania,revenue,,,,2026-07-30-thecitizen-tz-cash-lite-drive-digital-payments
 TZA,Government Electronic Payment Gateway (GePG),GePG,revenue,,,,2026-10-20-tza-nalis-digital-transformation-brings-legal-services-closer-to-tanzanian
 TZA,Government Electronic Payment Gateway (GePG),Tanzania,revenue,,,,2025-06-01-tza-wsis-20-country-report-tanzania
+TZA,E-filing system,Tanzania Revenue Authority e-filing,other,,Tanzania Revenue Authority,large taxpayers,2025-10-14-tza-e-filing-system-determinant-of-vat-revenue-collection-in-tanzania-a-ca
 UGA,MTN Mobile Money,Uganda,other,,MTN Uganda,,2026-09-25-uga-mtn-mobile-money-toll-payments
 UGA,MTN MoMo,Uganda,other,mobile money,MTN Uganda,,2025-12-23 URA Launches Enhanced Tax Payment Services on MTN MoMo to Boost Digital Compliance
 UGA,URA tax payment on MTN MoMo,Uganda,revenue,USSD *165*18#,URA,,2025-12-23 URA Launches Enhanced Tax Payment Services on MTN MoMo to Boost Digital Compliance
@@ -447,6 +466,7 @@ ZMB,SZI talks with MTN MoMo,Zambia,other,,Smart Zambia Institute,,2026-11-16-zmb
 ZMB,electronic invoicing system,Zambia,other,VAT e-invoicing,,,2026-12-08-zmb-five-bills-vat-einvoicing-mobile-money-levy
 ZMB,ZEMA digital service platform,ZEMA digital service platform,revenue,,Zambia Environmental Management Agency,,2026-12-11-zmb-zema-fully-digital-service-platform
 ZMB,eZEMA,eZEMA,revenue,Government Service Bus,Zambia Environmental Management Agency,,2026-12-13-zmb-zema-ezema-revenue-target-2027
+ZMB,Integrated Payment System (IPS),Zambia,revenue,"TaxOnApp, TaxOnPhone, Customs Portal, TaxOnline Portal, WhatsApp Payment",Zambia Revenue Authority,,2024-02-06-zmb-zra-achieves-99-digitalization-in-payment-processes
 ZWE,TaRMS,Zimbabwe,revenue,,ZIMRA,,2023-10-01-zwe-zimra-tarms-single-account-payments
 ZWE,TaRMS,Zimbabwe Revenue Authority Tax and Revenue Management System,revenue,,Zimbabwe Revenue Authority,,2024-03-01-zwe-zimra-tarms-release-2-live
 ZWE,ZINARA multi-currency e-wallet platform,Zimbabwe,revenue,"iOS, Android, web, USSD",ZINARA,,2026-10-24-zwe-zinara-rolls-out-multi-currency-e-wallet-platform

@@ -16,3 +16,5 @@ BFA,005,payment,inservice,revalued: main:main,"Messages-for-bill 136 (separate s
 NAM,002,payment,inservice,revalued: main:main,"Messages-for-bill 136 (separate sources may add up): domestic tax liabilities confirmed on the ITAS portal and paid by EFT, and customs payments by EFT; the rung-4 row, held in LADDER_HELD as it also shows some taxes paid electronically"
 BEN,013,payment,inservice,removed,stage 4c 2026-11-29: a payment company's speaker says public services have been digitalised since 2018 and some can no longer be paid in person; no tax or fee is named
 MAR,014,payment,underway,removed,"an annual electronic information declaration in a finance bill, not a tax payment (stage 4c 2026-12-14)"
+ETH,015,reported,reported,removed,"Stage 4c 2026-12-18: the story says 75 to 80 percent of tax payments were made, for the federal ministry, without saying they were made electronically or giving a share of revenue"
+ETH,014,payment,inservice,revalued: main:main,"Stage 4c 2026-12-18: the Ministry of Revenue says all federal taxpayers file and pay through the electronic system; with ETH-006, customs payment, the rung-4 pair"
