@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: GAB
-ledger_rows: 45
+ledger_rows: 46
 not_held: 9
-record: 5ba2485f7327
+record: 123fddf55be4
 ---
 
 # News, Nov – Dec 2026
@@ -115,6 +115,20 @@ Central Africa's financial market regulator, COSUMAF, and the banks BGFIBank Gab
 **[Gabon/Régulation des réseaux sociaux : la HAC et le groupe Meta posent les bases d’une coopération - AGP - Agence Gabonaise de Presse](https://agpgabon.ga/gabon-regulation-des-reseaux-sociaux-la-hac-et-le-groupe-meta-posent-les-bases-dune-cooperation/)** — Agence Gabonaise de Presse, 10 December 2026
 
 Gabon's media regulator, the HAC, and Meta agreed the basis for cooperation on social network regulation, reported on 10 December 2026. Meta committed to give authorised HAC staff access to its reporting tools and to provide training. The HAC is beginning to apply a law of 5 October 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telemedicine bill amending the 1995 health ordinance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Santé : la télémédecine entre dans la loi gabonaise](https://union.sonapresse.com/fr/sante-la-telemedecine-entre-dans-la-loi-gabonaise)** — L'Union - Sonapresse, 16 December 2026
+
+Gabon: bill adopted 15 Dec 2026 adds telemedicine articles 108a-108e to ordinance 1/95; implementing texts still to come.
 
 </div>
 
