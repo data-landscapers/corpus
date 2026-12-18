@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: CPV
-ledger_rows: 31
-not_held: 21
-record: 8c0773da1e1a
+ledger_rows: 32
+not_held: 20
+record: fc33e48d3379
 ---
 
 # News, Nov – Dec 2026
@@ -316,6 +316,20 @@ The council of Sao Filipe, on Fogo island in Cabo Verde, scheduled a working ses
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Road transport directorate register of vehicle inspection data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inspecções automóveis passam a controlar quilometragem dos veículos](https://expressodasilhas.cv/pais/2026/12/15/inspeccoes-automoveis-passam-a-controlar-quilometragem-dos-veiculos/105969)** — Expresso das Ilhas, 15 December 2026
+
+Cape Verde inspections to record vehicle mileage; national DGTR inspection registry; in force 90 days after publication.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -349,6 +363,14 @@ Brazil's National Council of Justice, its cooperation agency and UNDP signed the
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Compulsory electronic booking for vehicle inspections</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Inspecções automóveis passam a controlar quilometragem dos veículos](https://expressodasilhas.cv/pais/2026/12/15/inspeccoes-automoveis-passam-a-controlar-quilometragem-dos-veiculos/105969)** — Expresso das Ilhas, 15 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
