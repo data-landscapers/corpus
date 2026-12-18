@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: CIV
-ledger_rows: 83
+ledger_rows: 84
 not_held: 9
-record: f5bcbc90061f
+record: 3350858d80a8
 ---
 
 # News, Nov – Dec 2026
@@ -322,6 +322,14 @@ The National Assembly's finance committee adopted the 2027 budget of Côte d'Ivo
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Sénat / Projet de budget 2027 : La CAEF adopte à l'unanimité les projets de budget des ministères en charge de l'Environnement, des Eaux et Forêts, de l'Hydraulique, des Transports, de la Transition Numérique et des Affaires Maritimes](https://www.dgbf.ci/senat-projet-de-budget-2027-la-caef-adopte-a-lunanimite-les-projets-de-budget-des-ministeres-en-charge-de-lenvironnement-des-eaux-et-forets-de-lhydraulique-des-transp/)** — Direction Générale du Budget et des Finances, 10 December 2026
+
+Senate committee adopts 2027 budgets: digital transition ministry FCFA 120.7 billion, six ministries 991.5 billion.
+
+</div>
+
 </div>
 
 ### MoUs and other agreements
@@ -389,6 +397,20 @@ NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G up
 </nav>
 
 ### Connectivity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National broadband network (RNHD)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gilles Thierry Beugré, DG de l'ANSUT : ''Chaque franc engagé doit produire un résultat mesurable''](https://www.sikafinance.com/marches/gilles-thierry-beugre-dg-de-lansut-chaque-franc-engage-doit-produire-un-resultat-mesurable_65587)** — Sikafinance, 9 November 2026
+
+ANSUT director general on the universal service agency's Connect, Equip, Train strategy (Nov 2026 interview).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1322,6 +1344,28 @@ In Côte d'Ivoire, 107 trainees graduated on 11 December 2026 from the Tremplin 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Subsidised smartphone access programme (PASS)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Gilles Thierry Beugré, DG de l'ANSUT : ''Chaque franc engagé doit produire un résultat mesurable''](https://www.sikafinance.com/marches/gilles-thierry-beugre-dg-de-lansut-chaque-franc-engage-doit-produire-un-resultat-mesurable_65587)** — Sikafinance, 9 November 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ivoire Tech Forum 2026 : l’ANSUT lance un programme pour faciliter l’accès aux smartphones](https://www.linfodrome.com/economie/127653-ivoire-tech-forum-2026-l-ansut-lance-un-programme-pour-faciliter-l-acces-aux-smartphones)** — Linfodrome, 15 November 2026
+
+The national universal service agency ANSUT launched Côte d'Ivoire's subsidised smartphone access programme (PASS) on 12 November 2026, at Ivoire Tech Forum. Its director-general said the aim is to raise smartphone penetration from about 40% to 80% by 2030. No subsidy terms, prices or beneficiary numbers were given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Digitisation of the national public-service quality barometer</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1351,20 +1395,6 @@ Côte d'Ivoire and the GSMA signed a memorandum of understanding on smartphone a
 **[Côte d’Ivoire : un programme pour rendre les smartphones accessibles à 25 USD](https://www.agenceecofin.com/actualites-numerique/1211-143364-cote-d-ivoire-un-programme-pour-rendre-les-smartphones-accessibles-a-25-usd)** — Agence Ecofin, 12 November 2026
 
 Côte d'Ivoire and the GSMA signed a memorandum of understanding on smartphone affordability on 10 November 2026 at the Mobile World Congress in Doha. The national programme aims at devices costing about 15,000 FCFA. It also aims at smartphone penetration of 80% by end-2027, against no more than 40% now. Subsidy terms and timetable are not yet set.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Subsidised smartphone access programme (PASS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ivoire Tech Forum 2026 : l’ANSUT lance un programme pour faciliter l’accès aux smartphones](https://www.linfodrome.com/economie/127653-ivoire-tech-forum-2026-l-ansut-lance-un-programme-pour-faciliter-l-acces-aux-smartphones)** — Linfodrome, 15 November 2026
-
-The national universal service agency ANSUT launched Côte d'Ivoire's subsidised smartphone access programme (PASS) on 12 November 2026, at Ivoire Tech Forum. Its director-general said the aim is to raise smartphone penetration from about 40% to 80% by 2030. No subsidy terms, prices or beneficiary numbers were given.
 
 </div>
 
