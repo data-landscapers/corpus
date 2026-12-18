@@ -38,3 +38,4 @@
 {"n": 222, "slug": "2026-12-08-apc-voices-afrisig-2026-shaping-ai-governance-africa", "facts": [], "systems": [], "note": "No local research institution named."}
 {"n": 224, "slug": "2025-12-23-sen-galsenai-lance-un-systeme-de-traduction-automatique-bidirectionnelle-f", "facts": [], "systems": [{"system": "GalsenAI Lab", "country_label": "Senegal", "class": "other", "platform": "", "owner": "GalsenAI", "tiers": ""}], "note": "Release of a French-Wolof translation model by an AI research lab; technical work, not research on digital policy."}
 {"n": 227, "slug": "2026-12-12-sen-eyone-shared-patient-record", "facts": [], "systems": [], "note": "No local digital policy research is mentioned."}
+{"n": 230, "slug": "2026-12-10-xaf-towards-a-continental-framework-for-dpi-in-africa", "facts": [], "systems": [], "note": "Abstract only; names the country as a case study with no stated fact."}
