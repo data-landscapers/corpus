@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: data.statistics
-places: DZA; AGO; BWA; BFA; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: 098dc0626cc1
+places: DZA; AGO; BWA; BFA; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
+record: bd578e9bcc2f
 ---
 
 # News, Nov – Dec 2026
@@ -43,6 +43,8 @@ record: 098dc0626cc1
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#guinea">Guinea</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#lesotho">Lesotho</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -479,6 +481,22 @@ Guinea opened a workshop on 9 December 2026 to validate an ILO-supported diagnos
 
 </div>
 
+## Lesotho
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Population and Housing Census</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Census puts Lesotho's population at 2.09 million](https://lestimes.com/?p=92244)** — Lesotho Times, 17 December 2026
+
+The Lesotho Times reported on 17 December 2026 that the preliminary 2026 census counted 2,094,164 people, with growth of 0.41 percent against 0.67 percent for 2006 to 2016. The minister acknowledged problems with the country's first digital census.
+
+</div>
+
+</div>
+
 ## Libya
 
 <div class="monthly-story" markdown="1">
@@ -888,6 +906,20 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 **[MEDIA STATEMENT: Information Regulator and Stats SA join hands to advance data collaboration](https://www.statssa.gov.za/?p=20204)** — Statistics South Africa, 11 December 2026
 
 South Africa's Information Regulator and Stats SA signed a five-year memorandum of understanding on data collaboration on 11 December 2026. It covers data exchange, capacity building, case-management analytics and joint policy work on big data, AI and data scraping.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Strategic Hub (municipal data and planning platform)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[National Strategic Hub](https://nationalstrathub.cogta.gov.za/)** — Department of Cooperative Governance (COGTA), South Africa, 17 December 2026
+
+South Africa's Department of Cooperative Governance runs the National Strategic Hub, a data and planning platform described on its site as Cabinet-approved. It offers diagnostic profiles, thematic dashboards and planning tools for all 44 districts and 8 metropolitan municipalities. The page is undated and was retrieved on 17 December 2026.
 
 </div>
 

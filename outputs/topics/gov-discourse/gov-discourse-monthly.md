@@ -1,10 +1,10 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: gov.discourse
 places: BWA; BFA; CAF; TCD; CIV; EGY; ETH; GAB; GMB; GHA; GIN; KEN; MWI; MAR; NGA; RWA; SEN; SSD; TZA; ZMB; ZWE
-record: 61cb5ecb3df3
+record: c93aeb6b1253
 ---
 
 # News, Nov – Dec 2026
@@ -112,6 +112,20 @@ The Central African Republic's communication council has published online a guid
 **[Bol : la restriction de l’internet bouleverse le quotidien de la population](https://hirondelle-tchad.org/bol-la-restriction-de-linternet-bouleverse-le-quotidien-de-la-population/)** — Studio Hirondelle Tchad, 8 December 2026
 
 Internet restrictions in Chad's Lac province are disrupting work and access to information in Bol, Studio Hirondelle Tchad reported in December 2026. The authorities give security reasons. The Internet Society says security needs must be reconciled with people's right to internet access.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National internet governance forum on artificial intelligence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IGF 2026 à Nairobi : le Tchad porte sa voix dans la gouvernance mondiale de l’Internet](https://lendjampost.com/igf-2026-a-nairobi-le-tchad-porte-sa-voix-dans-la-gouvernance-mondiale-de-linternet/)** — Le N'Djam Post, 16 December 2026
+
+A delegation from IGF Tchad and Youth IGF Tchad is attending the Internet Governance Forum in Nairobi from 14 to 18 December 2026. It is presenting the 24 recommendations from Chad's national forum on artificial intelligence, held in N'Djamena on 23 and 24 September 2026. The report records no decision or commitment.
 
 </div>
 
@@ -295,6 +309,28 @@ Guinea's communications regulator, the HAC, banned all activity and broadcasting
 **[Dérives entre communautés de fans : « le numérique n’est pas un espace de non-droit », rappelle le ministre de la Culture](https://mediaguinee.com/2026/12/derives-entre-communautes-de-fans-le-numerique-nest-pas-un-espace-de-non-droit-rappelle-le-ministre-de-la-culture/)** — Mediaguinee, 11 December 2026
 
 Guinea's culture ministry announced on 10 December 2026 measures against online insults and harassment between fan communities. Artists who publicly back offenders would be banned from performing, and victims would get help with complaints.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communication authority suspension of three artists' social-media accounts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Réseaux sociaux : la HAC suspend les comptes Facebook, TikTok et Snapchat de Djelykaba Bintou, Azaya et Ibro Gnamet](https://mediaguinee.com/2026/12/reseaux-sociaux-la-hac-suspend-les-comptes-facebook-tiktok-et-snapchat-de-djelykaba-bintou-azaya-et-ibro-gnamet/)** — Mediaguinee, 16 December 2026
+
+Guinea's media regulator, the HAC, suspended Facebook, TikTok and Snapchat accounts of three artists on 16 December 2026, after the culture ministry referred the matter on 15 December. It asked the telecoms regulator ARPT, internet providers and mobile operators to block the accounts. The decision cites insults, defamation and breaches of privacy.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[HAC : après leurs excuses publiques, Djelykaba Bintou, Azaya et Ibro Gnamet retrouvent leurs comptes numériques](https://mediaguinee.com/2026/12/hac-apres-leurs-excuses-publiques-djelykaba-bintou-azaya-et-ibro-gnamet-retrouvent-leurs-comptes-numeriques/)** — Mediaguinee, 17 December 2026
+
+Guinea's communications regulator HAC lifted on 17 December 2026 its provisional suspension of three artists' Facebook, TikTok and Snapchat accounts. It acted under decision 057 after their managers apologised publicly, a day after the suspension.
 
 </div>
 
@@ -568,6 +604,28 @@ A Zambian court sentenced TikToker Kennedy Mwansa, 39, to two months and two wee
 **[Police nab Kasonde Mwenda over 'seditious' Facebook posts](https://diggers.news/local/2026/12/04/police-nab-kasonde-mwenda-over-seditious-facebook-posts/)** — News Diggers, 4 December 2026
 
 Zambia's police said on 3 December 2026 that they had charged opposition party leader Kasonde Mwenda with seditious practices over Facebook posts from 24 October to 3 November. He has been released on police bond.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Calls to review the 2025 cyber laws</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Review laws that restrict freedom of expression, HRC urges govt](https://diggers.news/local/2026/12/16/review-laws-that-restrict-freedom-of-expression-hrc-urges-govt/)** — News Diggers, 16 December 2026
+
+Zambia's Human Rights Commission called on 15 December 2026 for a review of the Cyber Security Act, the Cyber Crimes Act and Penal Code provisions that restrict freedom of expression. It also asked for the Public Order Act to be replaced. Only the free opening of the article was available.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt will review cyber laws if people demand – Nkandu](https://diggers.news/local/2026/12/17/govt-will-review-cyber-laws-if-people-demand-nkandu/)** — News Diggers, 17 December 2026
+
+Zambia's Chief Government Spokesperson, Elvis Nkandu, said on 16 December 2026 that government would review its cyber laws if citizens demanded it. This followed the Human Rights Commission's call a day earlier. Only the free opening of the article was available.
 
 </div>
 

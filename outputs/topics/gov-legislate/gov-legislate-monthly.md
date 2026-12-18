@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: gov.legislate
 places: DZA; AGO; BEN; BWA; CMR; CPV; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: deaebbda0e70
+record: cd2d3127e860
 ---
 
 # News, Nov – Dec 2026
@@ -520,6 +520,20 @@ DR Congo's National Assembly authorised the government to legislate by ordinance
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Private member's bills on non-consensual diffusion of intimate content</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : deux propositions de loi pour renforcer la protection de la vie privée - ACP](https://acp.cd/affaire-judiciare-et-droits-humains/rdc-deux-propositions-de-loi-pour-renforcer-la-protection-de-la-vie-privee/)** — Agence Congolaise de Presse, 17 December 2026
+
+The Agence Congolaise de Presse reported on 17 December 2026 that a member of the DRC National Assembly had tabled two bills on non-consensual sharing of intimate content. One amends the Penal Code. The other amends the Digital Code. Penalties are five to ten years' imprisonment.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -783,6 +797,20 @@ Central Africa's financial market regulator, COSUMAF, and the banks BGFIBank Gab
 **[Gabon/Régulation des réseaux sociaux : la HAC et le groupe Meta posent les bases d’une coopération - AGP - Agence Gabonaise de Presse](https://agpgabon.ga/gabon-regulation-des-reseaux-sociaux-la-hac-et-le-groupe-meta-posent-les-bases-dune-cooperation/)** — Agence Gabonaise de Presse, 10 December 2026
 
 Gabon's media regulator, the HAC, and Meta agreed the basis for cooperation on social network regulation, reported on 10 December 2026. Meta committed to give authorised HAC staff access to its reporting tools and to provide training. The HAC is beginning to apply a law of 5 October 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telemedicine bill amending the 1995 health ordinance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Santé : la télémédecine entre dans la loi gabonaise](https://union.sonapresse.com/fr/sante-la-telemedecine-entre-dans-la-loi-gabonaise)** — L'Union - Sonapresse, 16 December 2026
+
+Gabon's Council of Ministers adopted a bill on 15 December 2026 amending the health ordinance of 14 January 1995. It adds articles 108 a to 108 e, which define remote medical acts, separate clinical from non-clinical uses and set the liability regime. The bill still needs to pass parliament, and implementing texts are still to come.
 
 </div>
 
@@ -1811,6 +1839,14 @@ Nigeria's central bank governor opened the Virtual Asset Office in Abuja on 11 D
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Tinubu adds EFCC, police, NIA to virtual assets regulatory council](https://www.vanguardngr.com/2026/12/tinubu-adds-efcc-police-nia-to-virtual-assets-regulatory-council/)** — Vanguard, 15 December 2026
+
+President Tinubu added the EFCC, the Nigeria Police Force and the NIA to Nigeria's Virtual Asset Council on 15 December 2026. He also modified Executive Order No. 17 of 2026 so that authorities coordinate registration and authorisation, and created a Joint Virtual Assets Taskforce. The notice creates no new regulator and grants no new powers.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2204,6 +2240,20 @@ South Africa's communications regulator deferred the start of amendments to its 
 **[ICASA defers start of data bundle rules](https://www.itweb.co.za/article/icasa-defers-start-of-data-bundle-rules/G98YdMLGeo67X2PD)** — ITWeb South Africa, 15 December 2026
 
 South Africa's communications regulator, ICASA, has delayed its amended data rollover rules. They now start 18 months after their 23 January 2026 gazetting, not 12. MTN and Vodacom are challenging one of the regulations in court.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Breach notification rate</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pick n Pay took asap! offline after a cyber incident, and it is far from the only one](https://www.businessbagel.com/pick-n-pay-asap-offline-cyber-incident/)** — Business Bagel, 15 December 2026
+
+Pick n Pay took its asap! online grocery platform offline after identifying attempts to access its systems on 11 December 2026. It reported that the personal information of 34 customers was accessed. It said it would notify the Information Regulator. The Regulator received 472 breach notifications in November, against a usual 250 or so a month.
 
 </div>
 

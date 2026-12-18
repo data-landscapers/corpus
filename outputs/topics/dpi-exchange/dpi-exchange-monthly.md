@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: dpi.exchange
-places: DZA; BEN; BDI; CMR; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
-record: c9bbce42241f
+places: DZA; BEN; BDI; CMR; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
+record: c97763b0316f
 ---
 
 # News, Nov – Dec 2026
@@ -37,6 +37,8 @@ record: c9bbce42241f
 <a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#lesotho">Lesotho</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -576,6 +578,30 @@ Ghana recorded 1.093 billion mobile money transactions worth GH¢552.1 billion i
 **[Interbank transfers, mobile money interoperability face prolonged disruptions](https://businesspostonline.com/2026/12/08/interbank-transfers-mobile-money-interoperability-face-prolonged-disruptions/)** — Business Post (Ghana), 8 December 2026
 
 A Bank of Ghana official said restrictions on interbank and mobile money interoperability could last up to a week. They followed cyber attacks on parts of the financial system in late November 2026. The timing depends on security assessments and on affected institutions showing their systems are safe.
+
+</div>
+
+</div>
+
+## Kenya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unified verification of public servants' academic certificates</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PSC rolls out digital system to catch fake academic certificates](https://nation.africa/kenya/news/psc-rolls-out-digital-system-to-catch-fake-academic-certificates-11252330)** — Daily Nation, 16 December 2026
+
+Kenya's Public Service Commission gave its end-of-year report, reported on 16 December 2026. It said it is linking its systems to the examinations council KNEC and the IPRS population register. The links are meant to verify applicants' certificates and identity in public service recruitment.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[PSC turns to KNEC to curb fake academic certificates in public service jobs](https://www.standardmedia.co.ke/education/article/2001564487/psc-turns-to-knec-to-curb-fake-academic-certificates-in-public-service-jobs)** — The Standard, 17 December 2026
+
+The Standard reported on 17 December 2026 that Kenya's Public Service Commission is integrating its systems with the examinations council KNEC and the IPRS population register. The aim is real-time verification of applicants' certificates and identity in public recruitment.
 
 </div>
 

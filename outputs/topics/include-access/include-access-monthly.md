@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: include.access
 places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; ETH; GAB; GHA; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; SSD; TZA; TUN; UGA; ZMB; ZWE
-record: cb7edc0f2373
+record: 68c5429af1e8
 ---
 
 # News, Nov – Dec 2026
@@ -249,6 +249,21 @@ Comoros's Interior Ministry denied on 1 December 2026 that its handling of migra
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Subsidised smartphone access programme (PASS)</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Ivoire Tech Forum 2026 : l’ANSUT lance un programme pour faciliter l’accès aux smartphones](https://www.linfodrome.com/economie/127653-ivoire-tech-forum-2026-l-ansut-lance-un-programme-pour-faciliter-l-acces-aux-smartphones)** — Linfodrome, 15 November 2026
+
+The national universal service agency ANSUT launched Côte d'Ivoire's subsidised smartphone access programme (PASS) on 12 November 2026, at Ivoire Tech Forum. Its director-general said the aim is to raise smartphone penetration from about 40% to 80% by 2030. No subsidy terms, prices or beneficiary numbers were given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Digitisation of the national public-service quality barometer</p>
 
 <div class="bulletin-item" markdown="1">
@@ -278,20 +293,6 @@ Côte d'Ivoire and the GSMA signed a memorandum of understanding on smartphone a
 **[Côte d’Ivoire : un programme pour rendre les smartphones accessibles à 25 USD](https://www.agenceecofin.com/actualites-numerique/1211-143364-cote-d-ivoire-un-programme-pour-rendre-les-smartphones-accessibles-a-25-usd)** — Agence Ecofin, 12 November 2026
 
 Côte d'Ivoire and the GSMA signed a memorandum of understanding on smartphone affordability on 10 November 2026 at the Mobile World Congress in Doha. The national programme aims at devices costing about 15,000 FCFA. It also aims at smartphone penetration of 80% by end-2027, against no more than 40% now. Subsidy terms and timetable are not yet set.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Subsidised smartphone access programme (PASS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ivoire Tech Forum 2026 : l’ANSUT lance un programme pour faciliter l’accès aux smartphones](https://www.linfodrome.com/economie/127653-ivoire-tech-forum-2026-l-ansut-lance-un-programme-pour-faciliter-l-acces-aux-smartphones)** — Linfodrome, 15 November 2026
-
-The national universal service agency ANSUT launched Côte d'Ivoire's subsidised smartphone access programme (PASS) on 12 November 2026, at Ivoire Tech Forum. Its director-general said the aim is to raise smartphone penetration from about 40% to 80% by 2030. No subsidy terms, prices or beneficiary numbers were given.
 
 </div>
 
@@ -1045,6 +1046,20 @@ Paratus Uganda said it offers a Starlink-based satellite service at preferential
 **[Standard Bank deepens M-KOPA financing partnership](https://www.itweb.africa/article/standard-bank-deepens-m-kopa-financing-partnership/xA9PO7NEBXZvo4J8)** — ITWeb Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 Standard Bank has expanded its financing partnership with M-KOPA, as reported on 15 December 2026. It is also the company's sustainability coordinator in Kenya, Uganda, Nigeria and Ghana. No amount was stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jinja Service Uganda Centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[News: Jinja city to get one-stop government service centre](https://www.newvision.co.ug/category/news/jinja-city-to-get-one-stop-government-service-NV_245962_122026)** — New Vision, 17 December 2026
+
+Uganda's Ministry of Public Service plans a Service Uganda Centre in Jinja, an official said at a council meeting on 15 December 2026. Jinja is one of 19 locations earmarked under a Cabinet reform approved in 2019. The centre is to offer services such as identity registration, passport applications and business registration in one place.
 
 </div>
 

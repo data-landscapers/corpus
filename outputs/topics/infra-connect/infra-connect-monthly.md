@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 2c6e349a4800
+record: ed22fa78244d
 ---
 
 # News, Nov – Dec 2026
@@ -665,6 +665,20 @@ Congo Telecom said the WACS submarine cable was back in service on 16 November 2
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National broadband network (RNHD)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gilles Thierry Beugré, DG de l'ANSUT : ''Chaque franc engagé doit produire un résultat mesurable''](https://www.sikafinance.com/marches/gilles-thierry-beugre-dg-de-lansut-chaque-franc-engage-doit-produire-un-resultat-mesurable_65587)** — Sikafinance, 9 November 2026
+
+In an interview published on 9 November 2026, the director general of Côte d'Ivoire's universal service agency ANSUT described its operating framework. It rests on connecting, equipping and training. It covers fibre, satellite, universal access points and subsidised devices.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Programme national de connectivite rurale</p>
 
 <div class="bulletin-item" markdown="1">
@@ -791,6 +805,28 @@ DR Congo's digital economy minister installed a steering committee for a nationa
 **[Orange multiplie par six la capacité de son réseau terrestre Djoliba pour renforcer la connectivité en Afrique de l'Ouest](https://newsroom.orange.com/orange-multiplie-par-six-la-capacite-de-son-reseau-terrestre-djoliba-pour-renforcer-la-connectivite-en-afrique-de-louest/?lang=fra)** — Orange, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 Orange announced a sixfold increase in capacity on its Djoliba terrestrial fibre network, adding 2 Tbit/s to carry traffic when submarine cables fail. Extensions to Guinea-Bissau, Sierra Leone and the DRC are due in service in 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecommunications cut in Fizi territory and Baraka, South Kivu</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Au Sud-Kivu, des habitants privés de réseau depuis 5 mois](https://www.dw.com/fr/rdc-au-sud-kivu-les-coupures-de-t%C3%A9l%C3%A9phone-et-dinternet-isolent-les-habitants-de-fizi/a-80226481)** — Deutsche Welle, 15 December 2026
+
+Deutsche Welle reported on 15 December 2026 that residents of Fizi territory in South Kivu had been without mobile and internet service for more than five months. Security services have seized Starlink kits. Reporters Without Borders confirmed an 8 July seizure at four community radios.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sud-Kivu: le territoire de Fizi privé de téléphone et d'internet depuis plus de cinq mois](https://kivumedia.com/sud-kivu-le-territoire-de-fizi-prive-de-telephone-et-d-internet-depuis-plus-de-cinq-mois/)** — KivuMedia, 16 December 2026
+
+Fizi territory in South Kivu has been without phone and internet for more than five months, according to KivuMedia on 16 December 2026. Reporters Without Borders dates the cut to 3 July 2026 and attributes it to the Congolese army. The local administrator ties restoration to security.
 
 </div>
 
@@ -1131,6 +1167,20 @@ MTN Ghana said on 14 December 2026 that it will give relief to customers affecte
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital terrestrial television network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government approves new digital terrestrial television framework, sets monthly channel fees at US$4,200 from 2027](https://www.myjoyonline.com/government-approves-new-digital-terrestrial-television-framework-sets-monthly-channel-fees-at-us4200-from-2027/)** — MyJoyOnline, 17 December 2026
+
+MyJoyOnline reported on 17 December 2026 that Ghana accepted all nine recommendations of its digital terrestrial television pricing committee. The monthly channel fee is US$4,200 from 2027. It rises to the full fee of about US$7,000 in 2030. Ownership of the transmission company moves to SIGA.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -1415,6 +1465,24 @@ Kenya's High Court ruled on 3 December 2026 that the Communications Authority's 
 **[Kenya Moves to Resume Stalled Mobile Network Projects in Garissa](https://techafricanews.com/2026/12/04/kenya-resume-stalled-mobile-network-projects-garissa/)** — Tech Africa News, 4 December 2026
 
 The Communications Authority of Kenya met Garissa County security officials, contractors and communities to restart Universal Service Fund mobile network sites at Korisa, Qaramadha, Damajale and Warsame. The projects had stalled. The parties agreed to consider other mast locations. The report is dated 4 December 2026 and does not give the meeting date.
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Broadband subscriptions reported by the communications regulator</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Demand for High-Speed Internet and Mobile Money Drives Kenya’s ICT Growth as Cyber Threats Rise](https://www.ca.go.ke/demand-high-speed-internet-and-mobile-money-drives-kenyas-ict-growth-cyber-threats-rise)** — Communications Authority of Kenya, 17 December 2026
+
+The Communications Authority of Kenya released its statistics for July to September 2026 on 17 December 2026. Active SIM subscriptions rose 2.7 per cent to 90.3 million, mobile money subscriptions to 56.0 million, and 5G subscriptions to 2.3 million. Its response team detected 2.7 billion cyber threat events in the quarter, up 14.4 per cent.
 
 </div>
 
@@ -1915,6 +1983,20 @@ Mozambique's communications regulator, INCM, has launched a system that lets it 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Rural Connectivity Project (FSAU)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[INCM avalia desempenho do sector das comunicações e define prioridades para 2027](https://www.incm.gov.mz/2026/12/03/incm-avalia-desempenho-do-sector-das-comunicacoes/)** — INCM, 3 December 2026
+
+Mozambique's communications regulator INCM held its annual review and 2027 planning meeting in Mocuba, ending on 4 December 2026. It reported that spectrum for 5G had been assigned to Tmcel, Vodacom and Movitel. Operators had been selected to build at least 300 towers under the World Bank-financed PADIM project. A tender for about 600 rural towers, financed by China's Exim Bank, was still under evaluation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">INCM US$35 million telecoms infrastructure plan</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2394,6 +2476,22 @@ A TechCabal review of 2026 examines acquisitions by MTN and Vodacom. MTN agreed 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[IHS Holding and MTN Extend Merger Deadline to January 2027](https://techafricanews.com/2026/12/17/ihs-holding-mtn-extend-merger-deadline-january-2027/)** — Tech Africa News, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+IHS Holding and MTN Group extended the end date of their merger agreement from 17 December 2026 to 15 January 2027. They did so by a letter agreement of 17 December. It is the second extension, after one from 17 November. Closing remains subject to regulatory approvals and other conditions.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN’s IHS deal heads into extra time](https://www.itweb.co.za/article/mtns-ihs-deal-heads-into-extra-time/kYbe97XbJ6PqAWpG)** — ITWeb South Africa, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+MTN and IHS agreed to extend the deadline for MTN's USD 2.2 billion purchase of the 75.3 per cent of IHS it does not own. The new deadline is 15 January, ITWeb reported on 17 December 2026. The extension gives the parties more time to meet the outstanding closing conditions. MTN had sold at least 19,500 towers to IHS between 2014 and 2022.
+
+</div>
+
 </div>
 
 
@@ -2543,6 +2641,20 @@ Senegal's telecoms regulator ARTP called for geospatial and mobile data to feed 
 **[Digital 2027: Seychelles](https://datareportal.com/reports/digital-2027-seychelles)** — DataReportal (Kepios), 5 November 2026
 
 DataReportal published its Digital 2027 report on Seychelles on 5 November 2026. It counts 119,000 internet users, 87.8% of the population, and 228,000 mobile connections, equal to 168% of the population, in late 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Third mobile operator licence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Budget Address 2027](https://www.actoffshore.com/wp-content/uploads/2026/11/Budget-Address-2027-English-Final.pdf)** — Government of Seychelles, 12 November 2026
+
+Seychelles' Finance Minister, Pierre Laporte, delivered the 2027 Budget Address to the National Assembly on 12 November 2026. The speech includes a section on the digital economy.
 
 </div>
 
@@ -2925,6 +3037,22 @@ South Africa's Competition Tribunal approved MTN's US$2.2 billion purchase of th
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[IHS Holding and MTN Extend Merger Deadline to January 2027](https://techafricanews.com/2026/12/17/ihs-holding-mtn-extend-merger-deadline-january-2027/)** — Tech Africa News, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+IHS Holding and MTN Group extended the end date of their merger agreement from 17 December 2026 to 15 January 2027. They did so by a letter agreement of 17 December. It is the second extension, after one from 17 November. Closing remains subject to regulatory approvals and other conditions.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN’s IHS deal heads into extra time](https://www.itweb.co.za/article/mtns-ihs-deal-heads-into-extra-time/kYbe97XbJ6PqAWpG)** — ITWeb South Africa, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+MTN and IHS agreed to extend the deadline for MTN's USD 2.2 billion purchase of the 75.3 per cent of IHS it does not own. The new deadline is 15 January, ITWeb reported on 17 December 2026. The extension gives the parties more time to meet the outstanding closing conditions. MTN had sold at least 19,500 towers to IHS between 2014 and 2022.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3064,6 +3192,28 @@ The East African Community's new digital and AI strategies raise questions about
 </div>
 
 ## Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Starlink satellite internet — regulatory status</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الدعم السريع تمنع استخدام الإنترنت في النهود](https://darfur24.com/2026/11/07/%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9-%D8%AA%D9%85%D9%86%D8%B9-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%D9%81%D9%8A/)** — Darfur 24, 7 November 2026
+
+Darfur 24 reported on 7 November 2026 that the Rapid Support Forces had confiscated Starlink terminals in Nuhud, West Kordofan. Residents were also barred from using the internet there.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Daytime Curfew, Communications Blackout and Retaliatory Arrest Campaigns in Nyala](https://sudanechoes.com/daytime-curfew-communications-blackout-and-retaliatory-arrest-campaigns-in-nyala/)** — Sudan Echoes, 7 December 2026
+
+Sudan Echoes reported on 7 December 2026 that the forces controlling Nyala, South Darfur, closed telecommunications centres and suspended Starlink service. The measures came after Sudanese army airstrikes and alongside a daytime curfew and arrests.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3489,6 +3639,20 @@ President Museveni directed on 15 November 2026 that Uganda end its agreements w
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social media and OTT restriction</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kin Kariisa Urges Government to Cut Smartphone Taxes, Reopen Facebook](https://nilepost.co.ug/news/395177/kin-kariisa-urges-government-to-cut-smartphone-taxes-reopen-facebook)** — Nile Post, 16 December 2026
+
+Kin Kariisa, chief executive of Next Media Group, urged Uganda's government on 15 December 2026 to cut smartphone taxes. He asked it to lift restrictions on Facebook. He also sought a review of the state's take of ringback-tone revenue, about 38% (Nile Post, 16 December 2026).
+
+</div>
+
+</div>
+
 ## Zambia
 
 <div class="monthly-story" markdown="1">
@@ -3500,6 +3664,20 @@ President Museveni directed on 15 November 2026 that Uganda end its agreements w
 **[We plan to upgrade all 2G sites countrywide to 4G - Mutati](https://diggers.news/local/2026/12/03/we-plan-to-upgrade-all-2g-sites-countrywide-to-4g-mutati/)** — News Diggers, 3 December 2026
 
 Zambia's technology minister, Felix Mutati, told Parliament in December 2026 that the government plans to upgrade all 2G sites to at least 4G through mobile operators. He said Zamtel is already upgrading more than 500 sites.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN Home Fibre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN Zambia Launches Home Fibre Broadband Service](https://techafricanews.com/2026/12/17/mtn-zambia-launches-home-fibre-broadband-service/)** — Tech Africa News, 17 December 2026
+
+MTN Zambia launched MTN Home Fibre, a fixed household broadband service, reported on 17 December 2026. The minister of Technology and Science attended the launch. The company announced uncapped data and free installation, subject to terms; prices and coverage were not given in the report.
 
 </div>
 

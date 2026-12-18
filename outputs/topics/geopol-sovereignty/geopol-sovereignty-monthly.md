@@ -1,19 +1,37 @@
 ---
 title: Digital sovereignty — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: geopol.sovereignty
-places: KEN; SLE
-record: 50d74a9763f8
+places: GHA; KEN; SLE
+record: e80a5ed53ade
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
 </nav>
+
+## Ghana
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rule on where state data is hosted</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gov’t Sets December 2026 Deadline for Public Institutions to Migrate Websites to .gov.gh domains - Information Services Department](https://www.isd.gov.gh/govt-sets-december-2026-deadline-for-public-institutions-to-migrate-websites-to-gov-gh-domains/)** — Information Services Department (Ghana), 16 December 2026
+
+Ghana's communication minister announced on 16 December 2026 that public institutions must move their websites to .gov.gh domains registered through NITA by the end of the month. Enforcement begins on 1 January 2027. Domains must be held in the institution's name, and hosting exceptions need written approval from NITA.
+
+</div>
+
+</div>
 
 ## Kenya
 

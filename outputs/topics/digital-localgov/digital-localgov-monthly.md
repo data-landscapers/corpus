@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: digital.localgov
-places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; KEN; MWI; MLI; MRT; MAR; NAM; NGA; SOM; ZAF; SDN; UGA
-record: e92e15029ea2
+places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; KEN; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; UGA
+record: fd68ebb8e616
 ---
 
 # News, Nov – Dec 2026
@@ -45,6 +45,8 @@ record: e92e15029ea2
 <a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#namibia">Namibia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -502,6 +504,22 @@ Faults in the Treasury-General's integrated expenditure and revenue management s
 **[Conception du cadre de gouvernance de la transformation digitale territoriale](https://www.ungm.org/Public/Notice/324948)** — United Nations Global Marketplace (UNDP Morocco notice), 7 December 2026
 
 UNDP Morocco is seeking proposals to design a governance framework for digital transformation at territorial level. The notice was published on 7 December 2026, and bids close on 21 December.
+
+</div>
+
+</div>
+
+## Mozambique
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DigiGov Marracuene municipal digitalisation project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Delegação da UE visita projectos de digitalização em Marracuene](https://www.jornalnoticias.co.mz/destaque/delegacao-da-ue-visita-projectos-de-digitalizacao-em-marracuene/)** — Jornal Noticias, 16 December 2026
+
+A European Union delegation visited the DigiGov Marracuene project in Mozambique, reported on 16 December 2026. The project is EU-funded and run by TV Surdo and Humanity & Inclusion. The delegation met the municipal council president, saw the rehabilitation of the town's multimedia centre and attended a digital literacy session for women, young people and people with disabilities.
 
 </div>
 

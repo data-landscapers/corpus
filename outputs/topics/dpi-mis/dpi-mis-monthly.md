@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: dpi.mis
-places: DZA; BEN; BWA; CMR; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 1f1a091e8c60
+places: DZA; BEN; BWA; CMR; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 8d96ca46a90a
 ---
 
 # News, Nov – Dec 2026
@@ -39,6 +39,8 @@ record: 1f1a091e8c60
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -91,6 +93,8 @@ record: 1f1a091e8c60
 <a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -572,6 +576,22 @@ Gabon's agriculture and digital-economy ministries signed a cooperation protocol
 
 </div>
 
+## Gambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MedSafety App for reporting substandard medicines and adverse drug reactions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gambia Unveils Medsafety App To Combat Fake Drugs](https://standard.gm/gambia-unveils-medsafety-app-to-combat-fake-drugs/)** — The Standard, 17 December 2026
+
+The Gambia's Medicines Control Agency launched the MedSafety App, a national mobile platform for reporting substandard and falsified medical products and adverse drug reactions. It replaces paper reporting. The launch was on Tuesday 15 December 2026, inferred from a report of 17 December, with the Ministry of Health and the WHO present.
+
+</div>
+
+</div>
+
 ## Ghana
 
 <div class="monthly-story" markdown="1">
@@ -1002,6 +1022,20 @@ Malawi publishes ministries' reform results on a public portal. As updated on 12
 </div>
 
 ## Mali
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Impôt online tax declaration and payment platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Extension des fonctionnalités de E-impôt au paiement des impôts, droits et taxes par Mobile Money et Carte bancaire](https://www.dgi.gouv.ml/)** — Direction Générale des Impôts du Mali, 8 December 2026
+
+Mali's tax directorate announced on 8 December 2026 that its e-Impôt service now accepts payment of taxes and duties by mobile money and bank card. The notice refers taxpayers to a practical guide annexed to it.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1825,6 +1859,22 @@ Tunisian Customs said on 6 December 2026 that first test phases of its new SINDA
 **[زغوان: المؤتمر الـ26 لجمعية الأطباء يبحث توظيف الذكاء الاصطناعي في الطب](https://www.alchourouk.com/article/%D8%B2%D8%BA%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D9%8026-%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B7%D8%A8)** — Al Chourouk, 12 December 2026
 
 A medical congress in Zaghouan, Tunisia, on 12 December 2026 discussed artificial intelligence in medicine. A doctor there said the health ministry is working on a digital hospital project for remote imaging diagnosis.
+
+</div>
+
+</div>
+
+## Uganda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Coffee Data Warehouse</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Uganda Turns to Digital Traceability to Protect Coffee, Cocoa Export Markets](https://nilepost.co.ug/agriculture/395266/uganda-turns-to-digital-traceability-to-protect-coffee-cocoa-export-markets)** — Nile Post, 16 December 2026
+
+At the annual coffee and cocoa stakeholders meeting in Kampala, reported on 16 December 2026, participants discussed farm-level digital traceability to meet EU deforestation rules. The EU ambassador cited a €44 million commitment to Uganda's agriculture.
 
 </div>
 

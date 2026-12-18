@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: dpi.registry
 places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; TUN; UGA; ZWE
-record: d8635bda2896
+record: 664bbe8402d1
 ---
 
 # News, Nov – Dec 2026
@@ -208,6 +208,20 @@ Cameroon's finance ministry has collected 580,856 birth certificates of an expec
 **[São Filipe: Projecto de toponímia avança para associação de nomes às vias, largos e praças do município](https://www.balai.cv/noticias/sao-filipe-projecto-de-toponimia-avanca-para-associacao-de-nomes-as-vias-largos-e-pracas-do-municipio/)** — Balai (Inforpress), 17 November 2026
 
 The council of Sao Filipe, on Fogo island in Cabo Verde, scheduled a working session for 19 November 2026. It was to consider matching inventoried place names to the municipality's streets, squares and plazas. The project is run with Cabo Verde's postal service, which has agreed to support street signs and house numbering.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Road transport directorate register of vehicle inspection data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inspecções automóveis passam a controlar quilometragem dos veículos](https://expressodasilhas.cv/pais/2026/12/15/inspeccoes-automoveis-passam-a-controlar-quilometragem-dos-veiculos/105969)** — Expresso das Ilhas, 15 December 2026
+
+Cape Verde's new vehicle inspection regime was published in the Boletim Oficial on 14 December 2026. It requires each vehicle's mileage to be recorded at inspection. It also creates a national registry of inspection data, run by the road transport directorate. The regime takes effect 90 days after publication.
 
 </div>
 
@@ -635,6 +649,14 @@ Constitutional lawyers and analysts warned in December 2026 that Kenya's use of 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[IEBC defends 25.4 million voter register, announces fresh registration drive](https://www.standardmedia.co.ke/national/article/2001564502/iebc-defends-254-million-voter-register-announces-fresh-registration-drive)** — The Standard, 17 December 2026
+
+Kenya's electoral commission defended its register of 25,442,749 voters on 17 December 2026. It attributed the gap with county totals to 16,774 diaspora and prison voters, and set the second phase of continuous registration for 11 January 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -920,6 +942,7 @@ Mozambique had digitised about 4.7 million of 5 million planned birth records by
 </div>
 
 </div>
+
 
 
 <div class="monthly-story" markdown="1">
@@ -1247,6 +1270,7 @@ A workshop in Lomé on 18 and 19 November 2026 evaluated the 2024 to 2027 cooper
 Tunisia's business register will run its 2027 regularisation amnesty wholly online, from January to June 2027. Its director general urged users to obtain the Mobile ID digital identity first.
 
 </div>
+
 
 </div>
 

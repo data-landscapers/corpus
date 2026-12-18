@@ -1,10 +1,10 @@
 ---
 title: Research institutions — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: capacity.research
-places: BFA; CAF; ETH; KEN; MWI; MRT; NER; NGA; RWA; SLE; ZAF; TZA; UGA
-record: 102d8b248f53
+places: BFA; CAF; ETH; GNB; KEN; MWI; MRT; NER; NGA; RWA; SLE; ZAF; TZA; UGA
+record: 68fe7c6127c0
 ---
 
 # News, Nov – Dec 2026
@@ -15,6 +15,8 @@ record: 102d8b248f53
 <a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea-bissau">Guinea-Bissau</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -80,6 +82,22 @@ The minister spoke at the ITU conference in Doha on 11 November 2026. He called 
 **[Ethiopia Targets to Become Africa’s Leading AI Innovation Hub by 2030: EAII Director General](https://www.ena.et/web/eng/w/eng_9899270)** — Ethiopian News Agency (ENA), 9 November 2026
 
 Ethiopia's AI Institute opened a residency for 51 AI start-up founders from 12 African countries on 9 November 2026, ENA reported. Its director general set a goal of a leading African AI hub by 2030. Japan's ambassador put Japanese support for the Addis Ababa AI UniPod at about US$1m a year.
+
+</div>
+
+</div>
+
+## Guinea-Bissau
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">TriDigital PALOP digital-maturity assessment framework and platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PALOP avançam com instrumento comum para avaliar a maturidade digital da Administração Pública](https://intic.gov.mz/palop-avancam-com-instrumento-comum-para-avaliar-a-maturidade-digital-da-administracao-publica/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a>
+
+Mozambique's information technology institute announced on 17 December 2026 a 17-month project called TriDigital. It will build a common methodology and digital platform. They will assess the digital maturity of public administration in Mozambique, Angola, Guinea-Bissau and Sao Tome and Principe.
 
 </div>
 

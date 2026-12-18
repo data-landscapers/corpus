@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: infra.cybersec
 places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; KEN; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZMB; ZWE
-record: f77974b37858
+record: af1dc3b534e5
 ---
 
 # News, Nov – Dec 2026
@@ -420,6 +420,20 @@ The minister told the ITU conference in Doha that the first seven digital public
 **[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
 UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyber Team Congo</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Congo Cybersécurity challenge : une Cyber Team Congo mise en place](https://www.adiac-congo.com/node/172841)** — Les Dépêches de Brazzaville (ADIAC), 17 December 2026
+
+Congo's national information security agency ANSSI formed a Cyber Team Congo, reported on 17 December 2026, from about 40 young contestants in a cybersecurity challenge. The team is to audit national digital platforms for threats.
 
 </div>
 
@@ -1198,6 +1212,20 @@ FIRST, the global incident-response forum, published an interview on 4 December 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data leak at the Namibia Airports Company</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Expert warns Namibian organisations of undetected cyberattacks - The Namibian](https://www.namibian.com.na/expert-warns-namibian-organisations-of-undetected-cyberattacks/)** — The Namibian, 17 December 2026
+
+An ICT consultant warned on 17 December 2026 that Namibian organisations may have been breached without knowing it. Nam-CSIRT recorded about 325,000 cyber-events between April and September 2026. The article states that no cybercrime act or data protection law is in force.
+
+</div>
+
+</div>
+
 ## Niger
 
 <div class="monthly-story" markdown="1">
@@ -1494,13 +1522,100 @@ The South African Computer Journal's editor reported that a website had cloned t
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Pick n Pay asap! cyber security incident</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Not so asap! - Pick n Pay app and website still offline after cyberattack | The Citizen](https://www.citizen.co.za/lifestyle/technology/not-so-asap-pick-n-pay-app-website-still-offline-cyberattack/)** — The Citizen, 17 December 2026
+
+Pick n Pay's asap! delivery app and website were still offline on 17 December 2026, nearly a week after the retailer detected suspicious activity on 11 December. The Information Regulator warned of a wave of breaches (The Citizen). The same incident is covered in an earlier record.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">PSG Financial Services cyber security incident</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PSG Financial Services Temporarily Suspends Websites As A Precautionary Security Measure](https://www.psg.co.za/investor-relations/sens-and-share-data/570001)** — PSG Financial Services (JSE SENS), 15 December 2026
+
+PSG Financial Services told the JSE on 15 December 2026 that it had suspended its websites as a precaution on security grounds. It expected them to be restored in about 48 hours.
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
 **[PSG Financial Services suspends its websites after 'detecting unusual activity'](https://www.citizen.co.za/business/psg-financial-services-suspends-its-websites-after-detecting-unusual-activity/)** — The Citizen (South Africa), 16 December 2026
 
 PSG Financial Services took its websites offline on 15 December 2026 after detecting unusual activity. The South African firm said it had told regulators and that no client information or assets were affected.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[PSG Financial Services Limited - Update on cybersecurity incident](https://www.sharenet.co.za/v3/sens_display.php?seq=9&tdate=20261217080000)** — PSG Financial Services (JSE SENS), 17 December 2026
+
+PSG Financial Services restored its websites on 17 December 2026. It confirmed that personal information of a limited subset of clients on its local investment platform had been accessed, which replaces its 16 December statement that no client information was affected. It informed the Information Regulator, the FSCA and the Prudential Authority.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Right to Care cyber security incident</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Right to Care NPC discloses details of a cybersecurity incident](https://novuspressbulletin.co.za/blog/right-to-care-npc-discloses-details-of-a-cybersecurity-incident)** — Novus Group Press Bulletin, 15 December 2026
+
+Right to Care, a South African health non-profit, confirmed in a statement of 15 December 2026 that an outside attacker had accessed its systems. It said the attacker had listed it on a ransomware leak site, that it had notified the Information Regulator and law enforcement, and that it would not pay. Its off-site backups were not affected.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Spot Money security incident</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Spot Money Security Incident & Service Updates](https://spot.co.za/security-update-10-26/)** — Spot Money, 15 December 2026
+
+Spot Money's update of 15 December 2026 said its app stayed offline after a security incident on 7 December involving unauthorised access to customer information. Incoming EFT payments have been restored, but real-time payments remain unavailable.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Amplifin cyber security incident</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Amplifin Cyber Security Incident: 11 December 2026](https://amplifin.co.za/cyber_security_notice/)** — Amplifin, 16 December 2026
+
+South African financial services firm Amplifin disclosed that an unknown attacker accessed its systems between 6 and 10 December 2026. The attacker copied customers' names, identity numbers, contact details and bank and debit-order details. Amplifin ended the access on 10 December. It notified the Information Regulator and the police.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sportsmans Warehouse review-system breach</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sportsmans Warehouse reports data breach](https://www.enca.com/business-top-stories/sportsmans-warehouse-reports-data-breach)** — eNCA, 17 December 2026
+
+Sportsmans Warehouse disclosed on 17 December 2026 that an unauthorised party accessed its third-party Yotpo review system on 13 December. The party downloaded customer names, emails, phone numbers, delivery addresses and order details. Payment, bank and ID data were not shared with Yotpo.
 
 </div>
 

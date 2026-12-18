@@ -1,10 +1,10 @@
 ---
 title: Geospatial data — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: data.geospatial
 places: DZA; AGO; BEN; BDI; COD; EGY; ETH; KEN; LBR; LBY; MLI; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SSD; TGO; TUN
-record: 7b97f6c272f4
+record: bf76573f4b2d
 ---
 
 # News, Nov – Dec 2026
@@ -512,6 +512,15 @@ The South Sudan Meteorological Service published a weekly outlook covering 4 to 
 Togo is hosting a UN-backed conference on geospatial information in Lomé from 15 to 18 December 2026. The aim is to set priorities for modernising the national system and sharing data between government bodies.
 
 </div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo and ECA champion geospatial information for smarter planning and sustainable development](https://uneca.org/stories/togo-and-eca-champion-geospatial-information-smarter-planning-and-sustainable-development)** — UN Economic Commission for Africa, 16 December 2026
+
+The UN Economic Commission for Africa and Togo's Ministry of Land Use Planning and Urban Development opened a regional geospatial workshop in Lome on 15 December 2026, running to 18 December. The minister said reliable geospatial data supports land rights, the siting of schools and clinics, and investment decisions. The workshop promotes the UN Integrated Geospatial Information Framework.
+
+</div>
+
 
 </div>
 

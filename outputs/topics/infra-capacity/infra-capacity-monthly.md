@@ -1,10 +1,10 @@
 ---
 title: Technical Capacity — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: infra.capacity
 places: BDI; TCD; CIV; GHA; KEN; RWA; ZAF
-record: 0a4c6bf975f3
+record: ad5ba9b5df28
 ---
 
 # News, Nov – Dec 2026
@@ -84,6 +84,20 @@ Côte d'Ivoire's supercomputer, installed in 2018 at a cost of about 7 billion C
 **[Bank of Ghana unveils homegrown currency management software](https://www.myjoyonline.com/bank-of-ghana-unveils-homegrown-currency-management-software/)** — MyJoyOnline, 12 November 2026
 
 The Bank of Ghana has launched ECOMS, a currency-operations system built by its own staff. The governor said other central banks want to learn from it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Licence conditions for tower companies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana’s NCA to tighten licensing requirements for telecommunications tower companies](https://www.techreviewafrica.com/news/8886/ghanas-nca-to-tighten-licensing-requirements-for-telecommunications-tower-companies)** — Tech Review Africa, 17 December 2026
+
+Ghana's National Communications Authority said on 15 December 2026 that it will tighten licence conditions for telecommunications tower companies. The planned requirements cover preventive maintenance, redundancy and infrastructure availability. The Director General announced this during inspections of an ATC Ghana cell site and an MTN Ghana data centre in Accra.
 
 </div>
 

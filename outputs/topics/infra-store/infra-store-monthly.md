@@ -1,10 +1,10 @@
 ---
 title: Data Storage — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: infra.store
-places: DZA; AGO; BWA; BFA; CMR; COD; EGY; SWZ; ETH; GHA; KEN; LSO; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
-record: 07f56dee0ea5
+places: DZA; AGO; BEN; BWA; BFA; CMR; COD; EGY; SWZ; ETH; GHA; KEN; LSO; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
+record: e5e9ad0292d8
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: 07f56dee0ea5
 <a href="#algeria">Algeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#angola">Angola</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -125,6 +127,22 @@ Raxio's Luanda data centre now holds Uptime Institute Tier III certification for
 **[Inaugurado Centro de Dados do Sistema Nacional de Informação Antecipada de passageiros](https://rna.ao/rna.ao/2026/12/14/inaugurado-centro-de-dados-do-sistema-nacional-de-informacao-antecipada-de-passageiros/)** — Rádio Nacional de Angola, 14 December 2026
 
 Angola has opened a data centre for advance passenger information at Luanda's new international airport. The Transport Minister put the investment at about USD 10 million.
+
+</div>
+
+</div>
+
+## Benin
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">La Poste du Bénin data centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La Poste du Bénin mise sur un centre de données pour sa transformation numérique](https://www.wearetech.africa/fr/fils/actualites/tech/la-poste-du-benin-mise-sur-un-centre-de-donnees-pour-sa-transformation-numerique)** — wearetech.africa, 17 December 2026
+
+La Poste du Bénin plans to build a data centre, according to a report of 17 December 2026. The project was raised in a meeting between the regulator ARCEP and the postal operator's delegation. Cost, timetable and capacity were not disclosed.
 
 </div>
 

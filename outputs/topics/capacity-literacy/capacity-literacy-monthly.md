@@ -1,10 +1,10 @@
 ---
 title: Literacy — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: capacity.literacy
-places: BFA; CPV; COG; CIV; COD; EGY; GAB; GMB; GHA; KEN; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; ZAF; SDN; TGO; UGA; ZMB
-record: 330415ffe98c
+places: BFA; CPV; COG; CIV; COD; EGY; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MUS; MOZ; NGA; SEN; SLE; ZAF; SDN; TGO; UGA; ZMB
+record: 151c20520b90
 ---
 
 # News, Nov – Dec 2026
@@ -31,6 +31,8 @@ record: 330415ffe98c
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -308,6 +310,22 @@ Kenya's ICT ministry presented its digital programmes at an event during the 202
 **[CBL Outlines Four Priorities to Transform Liberia’s Digital Payment System](https://www.liberianobserver.com/business/cbl-outlines-four-priorities-to-transform-liberia-s-digital-payment-system/article_39f669bb-c385-4c6e-a854-e9f6581fc1e6.html)** — Liberian Observer, 20 November 2026
 
 Central Bank of Liberia Governor Henry Saamoi set four priorities for the Pay Na-Na payment platform for the next 12 months, at a panel on 19 November 2026. They are onboarding banks and fintechs, interoperability, merchant payments and wider adoption through lower person-to-person charges. A financial-literacy curriculum is being developed with the Ministry of Education.
+
+</div>
+
+</div>
+
+## Madagascar
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pix digital-skills certification partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PROJET MANAMPY - Huit centres connectés et deux mille ordinateurs pour former les jeunes](https://www.lexpress.mg/2026/12/projet-manampy-huit-centres-connectes.html)** — L'Express de Madagascar, 17 December 2026
+
+Madagascar's Manampy project, launched at the Iavoloha state palace two days before L'Express reported it on 17 December 2026, equips eight regional training centres. The plan covers 2,000 computers, with 120 per centre, and 25 Starlink kits.
 
 </div>
 

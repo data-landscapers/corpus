@@ -1,10 +1,10 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: gov.regional
 places: BEN; BWA; BFA; BDI; CMR; CAF; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: a53f2cd0d1eb
+record: 579d8730943f
 ---
 
 # News, Nov – Dec 2026
@@ -814,6 +814,9 @@ The 21st Internet Governance Forum opened in Nairobi on 15 December 2026, on the
 
 </div>
 
+
+
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Summit on Responsible AI in the Military Domain, Nairobi 2027</p>
@@ -823,6 +826,20 @@ The 21st Internet Governance Forum opened in Nairobi on 15 December 2026, on the
 **[UN Chief Calls for Inclusive AI Governance as Nairobi Hosts Global Internet Forum](https://mfa.go.ke/news/un-chief-calls-for-inclusive-ai-governance-as-nairobi-hosts-global-internet-forum)** — Ministry of Foreign and Diaspora Affairs (Kenya), 16 December 2026
 
 Kenya will host a Summit on Responsible AI in the Military Domain in Nairobi on 14 and 15 April 2027. Its ICT Cabinet Secretary said so at the Internet Governance Forum opening. The UN Secretary-General also called there for inclusive AI governance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Host of the African Telecommunications Union secretariat</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Reaffirms Commitment to Africa's Digital Agenda as ATU Changes Leadership](https://www.ca.go.ke/kenya-reaffirms-commitment-africas-digital-agenda-atu-changes-leadership)** — Communications Authority of Kenya, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Kenya handed over the secretary-generalship of the African Telecommunications Union at a ceremony in Nairobi on 16 December 2026. John Omo of Kenya is succeeded by Zambia's Kezias Mwale. Mwale takes office on 1 January 2027 for a 2027 to 2030 term.
 
 </div>
 
@@ -1161,6 +1178,14 @@ A Mauritius judgment ending AFRINIC's receivership records that 484 members vote
 **[AFRINIC CEO appointment: Mike Silber still needs Board action](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ceo-appointment-17-days)** — BTW Media, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A Mauritius Supreme Court judgment of 14 December 2026 says AFRINIC's board must still formally appoint a chief executive. Mike Silber was named chief executive designate in August, to start on 1 January 2027. BTW Media argues that the designation is not the appointment the constitution requires.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC Communiqué: Notice of Appeal against the Supreme Court Judgment of 14 December 2026](https://www.afrinic.net/afrinic-communique-16122026)** — AFRINIC, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+AFRINIC said on 16 December 2026 that Cloud Innovation Ltd had appealed the Supreme Court of Mauritius judgment of 14 December. Under Mauritian law the stay of execution keeps the Receiver in place and defers the board's takeover.
 
 </div>
 

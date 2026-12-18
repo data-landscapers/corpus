@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: dpi.id
 places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA
-record: 2f793390293a
+record: 0f00829d5fd8
 ---
 
 # News, Nov – Dec 2026
@@ -574,6 +574,50 @@ The Daily Nation reported that Kenya's immigration department told a National As
 **[Kenya's Evolution from Digital ID to DPI (Grace Mutung'u), chapter 7 of Biometric Digital ID in Africa](https://doi.org/10.5040/9781350593923)** — Bloomsbury Academic, 16 November 2026
 
 Grace Mutung'u wrote chapter 7 of Biometric Digital ID in Africa (Bloomsbury, 2026), on Kenya. It traces the country's identification systems over the last century and the move from single-purpose digital ID systems in public agencies to digital public infrastructure. The chapter sets this against the 2010 Constitution and the funding that development agencies have given to ID systems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Adults holding a Maisha Number (After Access survey)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Data Exposes Digital Divides Beyond Network Coverage](https://www.kictanet.or.ke/after-access-2026-kenya-digital-divide-igf/)** — KICTANet, 17 December 2026
+
+KICTANet and Research ICT Africa presented After Access 2026 Kenya findings at the Internet Governance Forum in Nairobi, reported on 17 December 2026. The survey covered 1,723 households. It found network coverage of 98% and household internet connection of 39%. It also found that 16% of respondents held a Maisha Number.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Automated border control e-gates, JKIA</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[JKIA banks on new tech to reduce immigration passport clearance](https://www.standardmedia.co.ke/national/article/2001564469/jkia-banks-on-new-tech-to-reduce-immigration-passport-clearance)** — The Standard, 17 December 2026
+
+Kenya commissioned 10 biometric e-gates and two 3D baggage scanners at JKIA Terminal 1A, reported on 17 December 2026. SITA installed them under a public-private partnership. They run as a three-month pilot for enrolled citizens. An entry-exit system and facial recognition are to follow.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[New machines to slash clearance time at JKIA to 12 seconds](https://nation.africa/kenya/news/new-machines-slash-clearance-time-jkia-12-seconds-11252398)** — Daily Nation, 17 December 2026
+
+Kenya launched automated e-gates at Jomo Kenyatta International Airport's Terminal 1A on 16 December 2026, in a three-month pilot. Ten gates read the passport chip and check face and fingerprints for enrolled Kenyan citizens aged 16 to 60 with chip passports. Staffed desks remain open for everyone else.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UK, Kenya and Canada expand airport biometrics as 2027 approaches](https://www.biometricupdate.com/202612/uk-kenya-and-canada-expand-airport-biometrics-as-2027-approaches)** — Biometric Update, 17 December 2026
+
+Biometric Update reported on 17 December 2026 on airport biometric deployments in the UK, Kenya and Canada. In Kenya, SITA has installed ten automated border gates at Jomo Kenyatta International Airport, Terminal 1A. In the first phase they are open to enrolled Kenyan citizens aged 16 to 60 with chip-enabled passports.
 
 </div>
 

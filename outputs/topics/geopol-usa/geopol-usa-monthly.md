@@ -1,10 +1,10 @@
 ---
 title: US / hyperscaler activities — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: geopol.usa
-places: GHA; MDG; ZMB
-record: 791f94943433
+places: GHA; MDG; ZAF; ZMB
+record: eb910ebf1c85
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: 791f94943433
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
 </nav>
@@ -58,6 +60,30 @@ Madagascar and the United States signed a judicial cooperation agreement against
 **[Le ministère de la Justice affirme ne pas avoir engagé de poursuites contre les cinq Africains réclamés par Washington avant la demande d’extradition](https://www.2424.mg/cyberescroquerie-le-ministere-de-la-justice-affirme-navoir-jamais-engage-de-poursuites-contre-les-cinq-africains-recherches-par-washington)** — 2424.mg, 13 November 2026
 
 Madagascar's Ministry of Justice said on 13 November 2026 that it had brought no proceedings against five Africans wanted by Washington before the extradition request. It said two had never entered the country and three arrived in January 2025. A Malaysian described as the network's leader is in prison there.
+
+</div>
+
+</div>
+
+## South Africa
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">US Department of Justice investigation of MTN over Irancell</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN Group Limited: Update on US Department of Justice investigation and US Anti-Terrorism Act lawsuits](https://www.moneyweb.co.za/mny_sens/mtn-group-limited-update-on-us-department-of-justice-investigation-and-us-anti-terrorism-act-lawsuits/)** — MTN Group (JSE SENS, via Moneyweb), 17 December 2026
+
+In a stock exchange notice of 17 December 2026, MTN Group said documents it is reviewing show something about Irancell. With MTN's involvement, Irancell bought US-controlled technology through third parties without US authorisation. MTN has given these documents to the US Department of Justice. The Department is running a grand jury investigation. MTN says it has not been charged. It will keep defending the related US Anti-Terrorism Act lawsuits.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN hands US investigators evidence of unauthorised Irancell tech purchases](https://techcabal.com/2026/12/17/mtn-irancell-us-technology-investigation/)** — TechCabal, 17 December 2026
+
+MTN Group told shareholders on 17 December 2026 that its own records show Irancell, with MTN's involvement, bought US-controlled technology through third parties without US authorisation. The documents are with a US Department of Justice grand jury investigation, and MTN has not been charged. Its shares fell 7.6%.
 
 </div>
 

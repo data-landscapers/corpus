@@ -1,10 +1,10 @@
 ---
 title: New investments — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: finance.new
-places: DZA; BEN; BFA; CPV; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; SLE; ZAF; SDN; TZA; UGA
-record: cbbfea13d3e0
+places: DZA; BEN; BFA; CPV; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; SLE; ZAF; SDN; TZA; TUN; UGA
+record: e25581cd1420
 ---
 
 # News, Nov – Dec 2026
@@ -57,6 +57,8 @@ record: cbbfea13d3e0
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
 </nav>
@@ -862,6 +864,22 @@ AfriqueMatin sets out the European Investment Bank's country loans within the EU
 
 </div>
 
+
+</div>
+
+## Tunisia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AfDB grant for the Tunis stock exchange modernisation programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Development Bank approves US$500,000 grant to modernise Tunisia's capital market](https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-approves-us500000-grant-99511)** — African Development Bank, 17 December 2026
+
+The African Development Bank approved a US$500,000 technical assistance grant to the Tunis Stock Exchange, announced on 17 December 2026. It supports a capital market modernisation programme, including an XBRL reporting platform. By the end of the three-year project, 30% of listed firms are expected to report.
+
+</div>
 
 </div>
 

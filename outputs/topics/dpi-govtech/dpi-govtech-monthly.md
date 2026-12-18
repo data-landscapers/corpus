@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: dpi.govtech
-places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 879a1bff5eb9
+places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 8a324c5a72f4
 ---
 
 # News, Nov – Dec 2026
@@ -59,6 +59,8 @@ record: 879a1bff5eb9
 <a href="#guinea-bissau">Guinea-Bissau</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#lesotho">Lesotho</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -354,6 +356,20 @@ Angola has made Series I of its official gazette free to read and download onlin
 **[Modernização do Estado deve promover a dignidade do cidadão](https://topangola.com/politica/modernizacao-do-estado-deve-promover-a-dignidade-do-cidadao)** — Top Angola, 14 December 2026
 
 Angola presented SILAC 2.0 on 14 December 2026, a system for applying for and tracking commercial licences online. It issues a single licence with no expiry date.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">TriDigital PALOP digital maturity framework and platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PALOP avançam com instrumento comum para avaliar a maturidade digital da Administração Pública](https://intic.gov.mz/palop-avancam-com-instrumento-comum-para-avaliar-a-maturidade-digital-da-administracao-publica/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a>
+
+Mozambique's information technology institute announced on 17 December 2026 a 17-month project called TriDigital. It will build a common methodology and digital platform. They will assess the digital maturity of public administration in Mozambique, Angola, Guinea-Bissau and Sao Tome and Principe.
 
 </div>
 
@@ -729,6 +745,7 @@ Brazil's National Council of Justice, its cooperation agency and UNDP signed the
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Compulsory electronic booking for vehicle inspections</p>
+
 
 <div class="bulletin-item" markdown="1">
 
@@ -1649,6 +1666,20 @@ The Ghana Standards Authority launched a digital product verification programme 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government digital presence assessment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[372 Gov’t Agencies Fail Digital Presence Assessment- Sam George Reveals - Information Services Department](https://www.isd.gov.gh/372-govt-agencies-fail-digital-presence-assessment-sam-george-reveals/)** — Information Services Department (Ghana), 16 December 2026
+
+Ghana's communications minister said on 16 December 2026 that 372 of the 384 government entities assessed failed a digital presence evaluation. He spoke at the launch of the Government Digital Presence Governance Framework.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -1945,6 +1976,36 @@ Kenya is building a locally developed Single Window platform that gives civil se
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Huduma Borderland Centres</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kabogo pushes for faster implementation of digital economy project](https://www.kenyanews.go.ke/kabogo-pushes-for-faster-implementation-of-digital-economy-project/)** — Kenya News Agency, 17 December 2026
+
+Kenya's Cabinet Secretary for ICT, William Kabogo, asked the ICT Authority, the National Treasury and the World Bank to speed up the Kenya Digital Economy Acceleration Project, reported on 17 December 2026. A World Bank delegation reviewed progress with him. Topics included Huduma Borderland Centres at Amagoro, Taveta and Moyale and the proposed Data Embassy framework.
+
+</div>
+
+</div>
+
+## Lesotho
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Treasury Single Account</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IMF warns Lesotho's state-driven economy is failing to create jobs](https://lestimes.com/?p=92238)** — Lesotho Times, 17 December 2026
+
+The IMF's 2026 Article IV statement on Lesotho followed a staff visit from 25 November to 8 December. It put growth in FY2025/26 at 0.7%, down from 4.8%. It called for faster rollout of digital signatures and the Treasury Single Account. The aim is to stop unauthorised spending and new arrears.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -2184,6 +2245,14 @@ Users of Libya's Dawlati government services platform are divided after its tria
 
 </div>
 
+
+<div class="bulletin-item" markdown="1">
+
+**[«دولتي»: مستندات الأحوال المدنية ستصدر بصيغتها النهائية المعتمدة](https://alwasat.ly/news/488791)** — Alwasat (Bawabat Al-Wasat), 17 December 2026
+
+Libya's Dawlati platform, run by the Government of National Unity, announced that civil status documents will be issued in final form. Each will carry an official seal and a QR verification code. It can then be used without a visit to a civil registry office (Alwasat, 17 December 2026). The announcement followed user complaints. Users said registry visits were still needed after documents were issued online.
+
+</div>
 
 </div>
 
@@ -2611,6 +2680,20 @@ Morocco's transport ministry announced MATAS on 14 December 2026, an online plat
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rokhas permit platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تسوية استثنائية تنتظر محلات تجارية](https://www.hespress.com/%d8%aa%d8%b3%d9%88%d9%8a%d8%a9-%d8%a7%d8%b3%d8%aa%d8%ab%d9%86%d8%a7%d8%a6%d9%8a%d8%a9-%d8%aa%d9%86%d8%aa%d8%b8%d8%b1-%d9%85%d8%ad%d9%84%d8%a7%d8%aa-%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a%d8%a9-1856349.html)** — Hespress, 16 December 2026
+
+Morocco's Interior Minister, in a written parliamentary reply reported on 16 December 2026, announced a one-year exceptional window for regularising unlicensed shops. It will run through the Rokhs digital platform.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -3031,6 +3114,20 @@ KOICA opened bids on 16 December 2026 for digital equipment for the foreign mini
 **[Contract Award: Technical Assistance for Implementation of Digital Public Infrastructure (DPI) Modules (OP00487631)](https://projects.bancomundial.org/es/projects-operations/procurement-detail/OP00487631)** — World Bank, 15 December 2026
 
 Ooru Digital of India won a US$504,000, 24-month contract for technical assistance on São Tomé and Príncipe's digital public infrastructure. The work covers citizen and entity portals, a government dashboard, interoperability and electronic signatures, under a World Bank project. The award was notified on 19 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">TriDigital PALOP digital-maturity framework and platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PALOP avançam com instrumento comum para avaliar a maturidade digital da Administração Pública](https://intic.gov.mz/palop-avancam-com-instrumento-comum-para-avaliar-a-maturidade-digital-da-administracao-publica/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a>
+
+Mozambique's information technology institute announced on 17 December 2026 a 17-month project called TriDigital. It will build a common methodology and digital platform. They will assess the digital maturity of public administration in Mozambique, Angola, Guinea-Bissau and Sao Tome and Principe.
 
 </div>
 

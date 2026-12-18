@@ -1,10 +1,10 @@
 ---
 title: Domestic budget appropriations and expenditure — News, November – December 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 subject: finance.budget
-places: BEN; CIV; LBR; MLI; MRT; MAR; MOZ; SEN; SYC; SOM; SDN; TUN; ZMB; ZWE
-record: 185a09695329
+places: BEN; CIV; GIN; LBR; MLI; MRT; MAR; MOZ; NAM; SEN; SYC; SOM; SDN; TUN; ZMB; ZWE
+record: 63f3d90c7ac7
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: 185a09695329
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -23,6 +25,8 @@ record: 185a09695329
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#namibia">Namibia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -108,6 +112,30 @@ The digital ministry requests 120.72 billion FCFA for 2027 across five programme
 **[Côte d’Ivoire-AIP/ L’Assemblée nationale adopte le budget 2027 du ministère de la Transition numérique arrêté à 120,72 milliards FCFA - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-lassemblee-nationale-adopte-le-budget-2027-du-ministere-de-la-transition-numerique-arrete-a-12072-milliards-fcfa/)** — Agence Ivoirienne de Presse, 14 November 2026
 
 The National Assembly's finance committee adopted the 2027 budget of Côte d'Ivoire's Ministry of Digital Transition on 13 November 2026, at 120.72 billion FCFA. The 2026 budget was 83.3 billion FCFA. It includes 27.5 billion for the World Bank-financed PADCI and a first dedicated programme of 1.8 billion for the cybersecurity agency ANSSI.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sénat / Projet de budget 2027 : La CAEF adopte à l'unanimité les projets de budget des ministères en charge de l'Environnement, des Eaux et Forêts, de l'Hydraulique, des Transports, de la Transition Numérique et des Affaires Maritimes](https://www.dgbf.ci/senat-projet-de-budget-2027-la-caef-adopte-a-lunanimite-les-projets-de-budget-des-ministeres-en-charge-de-lenvironnement-des-eaux-et-forets-de-lhydraulique-des-transp/)** — Direction Générale du Budget et des Finances, 10 December 2026
+
+On 10 December 2026 a Senate committee in Côte d'Ivoire unanimously adopted the 2027 budgets of six ministries. They total FCFA 991.5 billion, of which the digital transition ministry has FCFA 120.7 billion.
+
+</div>
+
+</div>
+
+## Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Domestic budget appropriation for digital transformation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Projet de loi de finances initiale 2027](https://dgb.gov.gn/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-Initiale-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 1 December 2026
+
+Guinea's budget directorate published the draft initial finance bill for 2027 as a PDF in December 2026. The extracted text is partly garbled.
 
 </div>
 
@@ -207,6 +235,22 @@ Mozambique's Planning and Development Minister, Salim Valá, said on 20 November
 
 </div>
 
+## Namibia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Information and communications technology ministry budget vote</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt increases revised 2026/27 budget to N$88.56 billion](https://observer24.com.na/govt-increases-revised-2026-27-budget-to-n88-56-billion/)** — Windhoek Observer, 15 December 2026
+
+Namibia's Appropriation Amendment Act, 2026, signed by President Netumbo Nandi-Ndaitwah, raises the 2026/27 budget to N$88.56 billion for the year ending 31 March 2027. The ICT ministry's allocation is N$681.06 million (Windhoek Observer, 15 December 2026).
+
+</div>
+
+</div>
+
 ## Senegal
 
 <div class="monthly-story" markdown="1">
@@ -251,6 +295,14 @@ Senegal's FCFA 64.97 billion 2027 digital ministry budget cannot go to its 27 No
 **[Seychelles — 2027 Budget — Estimates of Revenue and Expenditure for the Fiscal Year Ending 31st December 2027 — Part 1](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-1-ESTIMATES-OF-REVENUE-AND-EXPENDITURE-FOR-THE-FISCAL-YEAR-ENDING-31ST-DECEMBER-2027-1.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, Republic of Seychelles, 13 November 2026
 
 Seychelles' Ministry of Finance published Part 1 of its 2027 budget book. It contains the estimates of revenue and expenditure for the year ending 31 December 2027. It covers the Appropriation Bill, 2027, which authorises SCR 12,855,170,854 from the Consolidated Fund. It carries forecasts for 2028 to 2029.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[National Assembly](https://nation.sc/articles/33378/national-assembly)** — Seychelles Nation, 27 November 2026
+
+Seychelles Nation reported on 27 November 2026 that the National Assembly approved the Department of ICT's 2027 budget of R186.4 million. Eighteen members voted in favour and 13 abstained.
 
 </div>
 
