@@ -4,6 +4,7 @@ AGO,SIGFE,Angola,other,,State,,2026-02-11-inteligencia-artificial-coloca-incumpr
 AGO,SIGT,Integrated Tax Management System,tax,,AGT,,2026-09-08-ago-modernisation-of-general-tax-administration-over-the-last-10-years-a-t
 AGO,electronic invoicing system (facturação electrónica),Angola,other,,AGT,,2026-11-04-ago-agt-pretende-integrar-dois-milhoes-de-contribuintes-no-sistema-de-facturacao
 AGO,AGT taxpayer cadastre (NIF),Angola,tax,,Administracao Geral Tributaria,,2024-04-02-ago-apenas-2-em-cada-10-cidadaos-tem-oficialmente-numero-de-identificacao
+AGO,Portal do Contribuinte,Angola,other,AGT web portal,Administracao Geral Tributaria,,2024-07-30-ago-dossier-de-precos-de-transferencia-submissao-por-via-electronica-como
 BDI,e-KORI,Burundi,tax,online platform of the OBR,Office burundais des recettes (OBR),"natural persons, legal persons, cooperative societies",2026-08-06-burundi-e-kori-online-taxpayer-registration-mandatory
 BDI,easybusiness.bi,Burundi,other,online business registration site,Agence de developpement du Burundi (ADB),,2026-08-06-burundi-e-kori-online-taxpayer-registration-mandatory
 BDI,e-KORI,Burundi,tax,online platform for internal taxes and non-tax revenue,Office Burundais des Recettes (OBR),"natural persons, legal persons, cooperative societies",2026-08-04-obr-e-kori-plateforme-immatriculation-en-ligne
@@ -27,6 +28,7 @@ COD,e-NIF,e-NIF,tax,online platform e-nif.dgirdc.cd,Direction Générale des Imp
 COD,e-NIF,e-NIF,tax,website app.dgirdc.cd,,,2025-06-06-actualite-cd-passeport-biometrique-rdc
 COD,Numero d'Identification Fiscale (NIF),RD Congo,tax,DGI online platform,Direction Generale des Impots,,2025-11-11-cod-numero-d-impot-fiscale-nif-la-dgi-reinvente-la-proximite-et-la-transpa
 COG,NIU,Congo,tax,,Direction générale des impôts et des domaines,,2020-08-10-cog-minfin-mise-en-production-nouveau-niu
+COM,SIGIT,Comoros,tax,,DGI,,2025-10-29-com-une-mission-du-fmi-en-sejour-a-moroni-du-27-octobre-au-7-novembre-2025
 CPV,GOV.CV,Cabo Verde,other,GOV.CV portal and app,Government of Cabo Verde,,2026-01-01-cpv-govcv-nif-pessoa-singular
 DJI,Registre national des personnes physiques,Djibouti,other,,Direction generale de la Population et de la Famille,,2026-07-23-lanation-carte-nationale-identite-biometrique
 DZA,Portail de l'immatriculation fiscale en ligne et d'authentification du NIF,Algeria,tax,nifenligne.mfdgi.gov.dz,Direction Générale des Impôts (DGI),"online portal; DIW, CDI and CPI offices",2023-11-10-dza-dgi-ouvrir-dossier-fiscal-nif
@@ -110,6 +112,7 @@ TGO,nif.otr.tg,Togo,tax,web,OTR,individual taxpayers,2023-12-20-tgo-otr-creation
 TGO,NIF particulier platform,nif.otr.tg,tax,nif.otr.tg,Office Togolais des Recettes,individuals,2025-01-01-tgo-otr-actu-18-janvier-juin-2025
 TGO,nif.otr.tg,Togo,tax,web,OTR,,2023-12-18-tgo-otr-la-creation-du-numero-dimmatriculation-fiscale-et-le-paiement-de-l
 TGO,OTR TVM,Togo,other,mobile app and web,OTR,,2023-12-18-tgo-otr-la-creation-du-numero-dimmatriculation-fiscale-et-le-paiement-de-l
+TGO,OTR NIF creation platform,Togo,tax,,Office Togolais des Recettes (OTR),,2023-12-19-tgo-l-otr-digitalise-deux-nouvelles-procedures-fiscales
 TZA,IDRAS,Tanzania,other,,Tanzania Revenue Authority,,2025-03-16-tza-dailynews-idras-driver-licence-digital
 TZA,IDRAS,Tanzania,other,Taxpayer Portal,Tanzania Revenue Authority,,2025-02-19-tza-tra-yatangaza-mfumo-mpya-wa-usajili-wa-magari-leseni-za-udereva
 UGA,TIN,Uganda,tax,,URA,,2026-09-30-uga-nilepost-ura-nin-tax-records-identity-theft
@@ -125,6 +128,7 @@ UGA,NIN,Uganda,tax,,NIRA,,2026-09-03-mulengeranews-uganda-nin-tin-interoperabili
 UGA,URA taxpayer register,Uganda,tax,,Uganda Revenue Authority,,2026-10-18-uga-nin-tin-transition-will-not-automatically-create-tax-liability-lugoloo
 UGA,Tax Identification Number (TIN),TIN,tax,,Uganda Revenue Authority,,2026-10-22-uga-uganda-moves-to-make-national-digital-id-number-its-tax-identifier
 UGA,TIN taxpayer register,URA taxpayer register,tax,,Uganda Revenue Authority,,2026-11-10-uga-nin-is-tin
+UGA,URA e-tax portal,Uganda,tax,web portal,URA,,2024-01-03-uga-changes-to-ura-s-portal-should-enhance-taxpayers-experience
 ZAF,Client Information System,South Africa,tax,SARS eFiling and branches,South African Revenue Service,,2026-10-17-zaf-sars-client-information-system
 ZMB,TPIN register (Zambia Revenue Authority),Zambia,tax,,Zambia Revenue Authority,,2026-07-29-zambia-tpin-holders-active-tax-accounts
 ZMB,TaxOnApp,Zambia,other,smartphone app,Zambia Revenue Authority,,2025-01-01-zmb-ati-zambia-digitalisation-drm-case-study

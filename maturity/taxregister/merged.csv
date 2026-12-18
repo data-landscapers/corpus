@@ -1,6 +1,7 @@
 iso3,source_slug,read,merged_on
 AGO,2024-04-02-ago-apenas-2-em-cada-10-cidadaos-tem-oficialmente-numero-de-identificacao,,2026-11-15
 AGO,2024-07-19-ago-angola-decision-on-infringement-proceedings,,2026-10-31
+AGO,2024-07-30-ago-dossier-de-precos-de-transferencia-submissao-por-via-electronica-como,,2026-12-18
 AGO,2025-04-23-ago-ministro-reafirma-aposta-na-atribuicao-de-15-milhoes-de-bi-ate-2027,,2026-11-08
 AGO,2025-09-18-ago-ministerio-da-justica-reitera-aposta-nas-tic-para-modernizar-e-simplif,,2026-10-23
 AGO,2026-02-11-inteligencia-artificial-coloca-incumpridores-sob-analise-reforcada-da-agt,,2026-10-19
@@ -85,7 +86,9 @@ CIV,2026-10-29-etat-civil-le-cameroun-sinspire-de-la-cote-divoire-pour-interconn
 CIV,2026-12-10-civ-linfodrome-oneci-modernisation-digitalisation-etat-civil,,2026-12-13
 CIV,2026-12-10-civ-oneci-etat-civil-cityweb-rnpp,,2026-12-13
 CIV,2026-12-11-civ-cote-d-ivoire-25-millions-d-actes-d-etat-civil-a-numeriser-d-ici-2028,,2026-12-13
+CIV,2026-12-16-civ-cote-divoire-loneci-poursuit-la-digitalisation-de-lidentite,,2026-12-18
 CMR,2025-01-01-immatriculation-taxpayer-registration-directorate-general-taxation-cameroon,,2026-10-19
+CMR,2025-06-03-cmr-mindcaf-engager-les-reflexions-pour-la-mise-en-uvre-progressive-de-la,,2026-12-18
 CMR,2025-07-11-cmr-presidentielle-2025-cameroun-le-corps-electoral-convoque-le-fichier-el,,2026-11-07
 CMR,2025-12-23-cmr-yaounde-ii-digitalise-l-etat-civil-un-poste-avance-100-informatise-ope,,2026-10-27
 CMR,2026-06-04-cmr-armp-sif-yaounde-douala-prequalification,,2026-10-19
@@ -119,8 +122,10 @@ COG,2020-08-10-cog-minfin-mise-en-production-nouveau-niu,,2026-10-19
 COG,2025-10-23-cog-relance-des-operations-de-production-de-la-carte-niu,,2026-11-01
 COG,2025-11-01-cog-congo-reforme-fonciere-et-patrouilles-domaniales,,2026-11-12
 COM,2024-02-28-com-les-litiges-fonciers-et-les-arnaques-immobilieres-demeurent-une-source,,2026-11-12
+COM,2025-10-29-com-une-mission-du-fmi-en-sejour-a-moroni-du-27-octobre-au-7-novembre-2025,,2026-12-18
 CPV,2023-11-15-cpv-queremos-um-estado-que-lidera-o-seu-processo-de-transformacao-digital,,2026-10-27
 CPV,2026-01-01-cpv-govcv-nif-pessoa-singular,,2026-10-19
+CPV,2026-01-01-cpv-manual-de-utilizador-do-portal-dnre,,2026-12-18
 CPV,2026-01-01-cpv-peo-sobre-nos-plataforma-empresa-online,,2026-10-19
 CPV,2026-09-17-cpv-inforpress-teleport-missao-novos-investimentos,,2026-10-19
 DJI,2024-01-01-numerique-gouv-dj-registre-national-personnes-physiques,,2026-10-19
@@ -197,16 +202,19 @@ GIN,2026-09-18-gin-guinee114-atelier-extension-rnpp,,2026-10-19
 GIN,2026-10-26-gin-peche-la-guinee-lance-le-sigpem-pour-simplifier-les-demarches-administrati,,2026-10-29
 GIN,2026-10-28-gin-guinee-le-matd-lance-via-loneci-le-projet-renec-pour-moderniser-et-sec,,2026-10-31
 GIN,2026-10-28-guin-e-la-num-risation-s-tend-la-gestion-des-activit-s-de-p-che,,2026-10-29
+GIN,2026-12-14-gin-journees-fiscales-dgi-digitalisation,,2026-12-18
 GMB,2024-07-23-gmb-gra-tin-e-registration-brochure,,2026-10-19
 GMB,2025-10-02-gmb-gra-introduces-itas-system-to-stakeholders,,2026-11-08
 GMB,2026-12-14-gmb-mops-civil-servant-pensioner-verification,,2026-12-16
 GNB,2024-05-01 Guinea-Bissau - Further Improvements in Tax Compliance (IMF technical assistance),,2026-11-15
+GNB,2024-05-01-gnb-guinea-bissau-further-improvements-in-tax-compliance-high-level-summar,,2026-12-18
 GNB,2025-12-03-dgci-instrucao-servico-25-2025-nif-kontaktu,,2026-10-19
 GNB,2026-01-01-cfe-gw-homepage,,2026-10-19
 GNB,2026-01-01-cfe-gw-numero-identificacao-fiscal,,2026-10-19
 GNB,2026-01-01-gnb-cfe-sobre-nos-centro-formalizacao-empresas,,2026-10-19
 GNB,2026-01-12-kontaktu-mef-gw-portal,,2026-10-19
 GNQ,2024-11-15-gnq-oficinainfo-consejo-hacienda-plan-choque-tributario,,2026-10-19
+GNQ,2024-11-15-gnq-reunion-del-consejo-directivo-del-ministerio-de-hacienda-planificacion,,2026-12-18
 GNQ,2026-08-10-consejo-interministerial-nueva-codificacion-nif,,2026-10-19
 KEN,2025-06-01-ken-itax-enhancements-and-resolution-of-defects-for-may-june-2025,,2026-12-04
 KEN,2025-12-01-itax-enhancements-nov-dec-2025,,2026-10-19
@@ -261,6 +269,7 @@ MRT,2023-08-11-mrt-procedures-immatriculation-contribuables,,2026-10-19
 MRT,2023-11-21-mrt-procedures-enrolement-enfant-rnp,,2026-10-19
 MRT,2023-12-26-mrt-le-president-de-la-republique-supervise-le-lancement-de-l-application,,2026-10-27
 MRT,2025-04-04-mrt-ami-lancement-services-numeriques-apim,,2026-10-19
+MRT,2025-09-02-mauritanie-conseil-ministres-decret-transactions-foncieres-electroniques-interoperabilite,,2026-12-18
 MRT,2026-02-10-mrt-mauritania-customs-regulations,,2026-12-02
 MRT,2026-06-18-ami-kassataya-enrolement-registre-national-population-service-public-permanent,,2026-10-19
 MRT,2026-08-27-mauritanie-conseil-ministres-referentiel-cadastral-identifiant-parcellaire-casier-judiciaire,,2026-11-07
@@ -361,6 +370,7 @@ SSD,2024-11-25-ssd-onecitizen-juba-geographic-addressing,,2026-10-19
 SSD,2025-07-18-ssd-nra-successfully-collected-100-billion-ssp-in-the-last-two-weeks-e-ser,,2026-11-12
 SSD,2026-05-14-taxpayers-clear-arrears-tin-warning,,2026-10-19
 SSD,2026-06-13-ssd-radioyei-ssra-arrears-file-pay-online,,2026-11-12
+SSD,2026-06-22-south-sudan-sets-dec22-elections-registration,,2026-12-18
 SSD,2026-06-25-ssd-onecitizen-juba-county-digital-land-registration,,2026-10-19
 SSD,2026-09-02-ssd-sudanspost-nec-rejects-biometrics,,2026-10-19
 SSD,2026-10-12-ssd-nec-chiefs-verify-voters-without-ids,,2026-12-09
@@ -370,6 +380,7 @@ SSD,2026-12-08-ssd-civicus-downgrade-cybercrime-law,,2026-12-09
 SSD,2026-12-09-ssd-eac-ai-strategy-south-sudan-digital-readiness,,2026-12-09
 STP,2022-03-16-stp-di-sistema-informacao-tributaria-sit-iva,,2026-10-19
 STP,2025-06-11-stp-ministra-da-justica-anuncia-o-sistema-de-identificacao-pessoal-a-ser-d,,2026-11-15
+STP,2025-09-12-wb-stp-003-social-protection-additional-financing,,2026-12-18
 STP,2026-01-01-sao-tome-dgrn-guiche-unico-para-empresa,,2026-10-19
 STP,2026-01-01-stp-digitising-a-nation-s-public-service-delivery,,2026-10-23
 STP,2026-08-31-stp-dpssf-inicia-4-o-pagamento-a-6-mil-familias-vulneraveis-em-stp,,2026-11-15
@@ -386,6 +397,7 @@ SYC,2025-01-01-seychelles-tin-registration-company,,2026-10-19
 SYC,2025-01-01-syc-the-seychelles-home-care-agency-invitation-to-tender-procurement-of-a,,2026-12-16
 SYC,2025-01-22-syc-ntb-land-valuation-system-tender,,2026-10-19
 SYC,2025-03-01-syc-dict-development-of-the-land-valuation-system-lvs,,2026-11-12
+SYC,2025-07-14-syc-nation-ecs-encourages-online-registration,,2026-12-18
 SYC,2026-11-03-syc-bill-no-20-companies-amendment-bill-2026,,2026-11-07
 SYC,2026-11-30-syc-bill-no-25-national-addressing-system-bill-2026,,2026-12-04
 TCD,2024-01-10-tcd-circulaire-portant-instructions-relatives-a-l-execution-du-budget-gene,,2026-10-27
@@ -403,8 +415,10 @@ TCD,2026-12-04-tcd-atpe-premieres-cartes-biometriques-refugies,,2026-12-05
 TCD,2026-12-04-tcd-kumba-recensement-biometrique-detenus-justice,,2026-12-05
 TGO,2023-11-15-tgo-processus-electoral-l-oif-certifie-la-fiabilite-du-fichier-electoral-t,,2026-11-07
 TGO,2023-12-18-tgo-otr-la-creation-du-numero-dimmatriculation-fiscale-et-le-paiement-de-l,,2026-11-15
+TGO,2023-12-19-tgo-l-otr-digitalise-deux-nouvelles-procedures-fiscales,,2026-12-18
 TGO,2023-12-20-tgo-otr-creation-nif-en-ligne,,2026-10-19
 TGO,2025-01-01-tgo-otr-actu-18-janvier-juin-2025,,2026-10-19
+TGO,2025-01-13-anid-biometric-identification-togo-transformation-e-id,,2026-12-18
 TGO,2025-03-17-tgo-decentralisation-doufelgou-1-et-sotouboua-2-valident-leur-fichier-des,,2026-10-19
 TGO,2025-10-29-tgo-grit-lome-fait-vibrer-la-tech-africaine,,2026-11-15
 TGO,2025-12-05-tgo-transformation-numerique-au-togo-l-otr-et-le-pagdsp-saluent-l-excellen,,2026-11-15
@@ -436,7 +450,9 @@ TUN,2026-11-06-tun-sofiene-hemissi-annonce-la-numerisation-de-plusieurs-services
 TUN,2026-11-07-tun-pour-accompagner-les-entrepreneurs-dans-leurs-demarches-le-rne-lance-d,,2026-11-30
 TUN,2026-11-27-tun-rne-cnfcpp-un-accord-pour-renforcer-la-formation-continue-en-tunisie,,2026-11-30
 TUN,2026-12-13-tun-rne-regularisation-mobile-id-2027,,2026-12-16
+TUN,2026-12-15-tun-assabah-registre-entreprises,,2026-12-18
 TZA,2024-04-01-tza-nida-yawa-ufunguo-wa-maendeleo-nchini-tanzania,,2026-11-08
+TZA,2024-08-12-tza-ict-surge-spurs-revenue-growth,,2026-12-18
 TZA,2025-02-19-tza-tra-yatangaza-mfumo-mpya-wa-usajili-wa-magari-leseni-za-udereva,,2026-11-15
 TZA,2025-03-16-tza-dailynews-idras-driver-licence-digital,,2026-10-19
 TZA,2025-05-01-tza-nida-id4africa-digital-identity,,2026-10-19
@@ -453,6 +469,7 @@ TZA,2026-11-18-tza-citizen-new-national-id-integrated-records,,2026-11-21
 TZA,2026-11-19-tza-tanzania-unveils-new-national-id-card-and-nida-wallet,,2026-11-21
 TZA,2026-11-22-zmb-tanzania-s-smart-id-puts-zambia-s-ageing-nrc-under-the-spotlight,,2026-11-30
 TZA,2026-12-09-ssd-eac-ai-strategy-south-sudan-digital-readiness,,2026-12-09
+UGA,2024-01-03-uga-changes-to-ura-s-portal-should-enhance-taxpayers-experience,,2026-12-18
 UGA,2026-05-08-ursb-non-individual-register-launch,,2026-10-19
 UGA,2026-06-01-uga-ask-ura-commissioner-general-19,,2026-10-27
 UGA,2026-07-01-uga-ura-file-a-return-e-filing,,2026-11-11
