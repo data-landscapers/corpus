@@ -84,3 +84,4 @@
 {"n": 261, "slug": "2026-12-16-dza-gouvernance-mondiale-ia-onu", "facts": [], "systems": [], "note": "A statement on global AI governance at the UN; no national rule or authority stated."}
 {"n": 262, "slug": "2026-12-15-dza-benmouloud-apn-digital-transformation", "facts": [], "systems": [], "note": "Nothing on rules or an authority against AI harms."}
 {"n": 263, "slug": "2026-12-15-dza-huawei-gaan-convention", "facts": [], "systems": [], "note": "Nothing on AI harms."}
+{"n": 264, "slug": "2026-12-17-dza-installation-de-la-commission-nationale-de-l-intelligence-artificielle-en-sante", "facts": [], "systems": [{"system": "National Commission on Artificial Intelligence in Health", "country_label": "Algeria", "class": "other", "platform": "", "owner": "Ministry of Health", "tiers": ""}], "note": "Advisory health-sector commission installed by the minister; the document names no law or decree designating it with a mandate over AI harms."}
