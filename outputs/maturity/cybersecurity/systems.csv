@@ -213,6 +213,7 @@ COG,Agence nationale de sécurité des systèmes d'information (ANSSI),ANSSI,res
 COG,Agence nationale de la sécurité des systèmes d'information (Anssi),Anssi,response,,state,,2026-12-09-cog-aci-nze-egov-platform-cyber-capacity
 COG,ANSSI,Agence nationale de la sécurité des systèmes d'information,response,,,,2026-12-12-cog-aci-cybersecurity-week-cloture-protocoles-cslc-africacert
 COG,ANSSI,Agence nationale de la securite des systemes d'information,response,,Government of Congo,,2026-12-15-cog-cybersecurite-financement-partenariats
+COG,ANSSI,Agence nationale de sécurité des systèmes d'information,response,,government,,2026-12-17-cog-anssi-cyber-team-congo
 COM,Direction Nationale de la Cybersecurite (ANADEN),Comoros,response,,ANADEN,national,2021-11-04-ancs-about-direction-nationale-cybersecurite
 COM,Portail National de Cybersécurité,ANADEN,other,web portal,ANADEN,,2024-05-15-com-presentation-officielle-du-portail-national-de-la-cybersecurite
 CPV,CSIRT RTPE,Cabo Verde,response,,"NOSi, E.P.E.",,2025-10-31 Cabo Verde launches national SOC and CSIRT
@@ -408,6 +409,7 @@ GHA,Cyber Security Authority,Cyber Security Authority,response,,,,2026-10-12-gha
 GHA,Cyber Security Authority,Cyber Security Authority (CSA),other,,,,2026-12-14-connectingafrica-ghana-unicef-child-online-protection
 GHA,Cyber Security Authority,Cyber Security Authority (CSA),other,,,,2026-12-14-ghana-partners-unicef-to-strengthen-child-online-protection
 GHA,Cyber Security Authority,Cyber Security Authority,response,,Government of Ghana,,2026-12-14-beyond-the-cyberattack-what-ghanas-banking-disruptions-reveal-about-cy
+GHA,National Computer Emergency Response Team,National CERT,response,,Cyber Security Authority,,2026-12-17-gha-empower-youth-to-navigate-dangers-of-technology-justice-pwamang
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-09-12-anssi-guinee-alerte-manipulations-par-ia
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-04-18-anssi-atelier-validation-pssie
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2016-01-01-guinea-loi-l2016-037-an-cybersecurite-protection-donnees
@@ -483,6 +485,7 @@ KEN,National Cyber Security Agency,NCSA,response,,,,2026-11-23-ken-ca-acdf-push-
 KEN,National Cybersecurity Agency,National Cybersecurity Agency,response,,Government of Kenya,,2026-12-02-ken-kenya-eu-launch-phase-ii-digital-transformation-center
 KEN,KE-CIRT/CC,National Kenya Computer Incident Response Team Coordination Centre,other,,,,2026-12-10-ken-kictanet-beyond-anecdotes-tfgbv-kenya
 KEN,National KE-CIRT/CC,National KE-CIRT/CC,response,,Communications Authority of Kenya,,2026-12-14-ken-ca-igf-2026-joint-approach-digital-policy
+KEN,National Kenya Computer Incident Response Team-Coordination Centre (KE-CIRT/CC),KE-CIRT/CC,response,,Communications Authority of Kenya,,2026-12-17-ken-demand-for-high-speed-internet-and-mobile-money-drives-kenya-s-ict-gro
 LBR,computer security incident response team (Cybaston Digital Fast Track),Liberia,response,,"Cybaston Institute of Technology, handover to Ministry of Posts and Telecommunications in September 2029",,2024-09-24-liberia-cybaston-five-year-digital-fast-track-agreement
 LBR,National Cybersecurity Strategy (2024-2029),Liberia,response,,Ministry of Posts and Telecommunications,,2026-03-01-liberia-national-data-governance-policy
 LBR,Liberia National CERT (proposed),Liberia,other,,,,2026-03-01-liberia-national-data-governance-policy
@@ -668,6 +671,7 @@ NAM,National Cybersecurity Incident Response Team,National Cybersecurity Inciden
 NAM,NAM-CSIRT,Namibia Cyber Security Incident Response Team,response,,Communications Regulatory Authority of Namibia,,2026-06-22-nam-entities-warned-of-fortinet-cyber-breach
 NAM,Nam-CSIRT,Namibia Cyber Security Incident Response Team,response,,Communication Regulatory Authority of Namibia,,2026-03-29-cran-calls-for-responsible-handling-of-nac-data-leakage-the-namibian
 NAM,NAM-CSIRT,NAM-CSIRT,response,,Government of Namibia,,2026-12-04-nam-great-things-come-from-tight-constraints
+NAM,Nam-CSIRT,Namibia Cybersecurity Incident Response Team (Nam-CSIRT),response,,,,2026-12-17-nam-expert-warns-undetected-cyberattacks-nam-csirt
 NER,"centre national de cyber-sécurité (CNAC), with a Security Operations Centre and a CERT",Centre national de cyber-sécurité (CNAC),response,,Ministry of Communication and New Information Technologies,,2025-07-24-national-committee-critical-digital-infrastructure-lesahel
 NER,Agence Nigérienne pour la Société de l'Information (ANSI),NER,other,,State,,2025-07-25-africacert-handshake-symposium-niamey-lesahel
 NER,Centre National de Cybersécurité (CNAC),NER,response,,State (public administrative establishment),,2025-10-11-gouv-conseil-ministres-cnac-ance
