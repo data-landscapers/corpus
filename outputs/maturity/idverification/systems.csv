@@ -329,6 +329,7 @@ LBR,National Biometric Identification System (NBIS),Liberia,other,,National Iden
 LBR,Liberia Integrated Tax Administration (LITAS),Liberia,other,,Liberia Revenue Authority,,2024-06-30-lra-2023-annual-report
 LBR,NIDCRVS,Liberia,other,,National Identification Registry,,2026-10-19-lbr-biometricupdate-mps-scrutinize-nidcrvs-concession
 LBR,NIR e-verification portal,Liberia,relying,e-verification portal,National Identification Registry,,2025-06-24-lbr-liberian-banks-no-longer-require-national-id-card-says-cbl-and-nir
+LBR,NIR e-verification platform,Liberia,other,National Biometric Identification System,National Identification Registry,,2025-06-06-gnnliberia-nir-milestones-challenges-executive-order-147
 LBY,Banking eKYC integration with the Digital Identity Management System for Citizens,Libya,relying,,Central Bank of Libya and participating banks,Level 3 biometric,2026-04-19-gia-cbl-level-3-biometric-digital-identity-ekyc
 LBY,National Digital Identity System (LY-DNID),Libya,other,LY-NDEX,General Information Authority,Level 1 G2G; Level 2 pilot,2025-11-20-gia-ly-dnid-second-level-trial-phases
 LBY,Libyan Digital National Identity (LY-DNID),Libya,other,,General Information Authority,,2026-07-09-gia-ly-ndex-ly-dnid-aml-information-exchange-workshop
@@ -702,6 +703,7 @@ SWZ,digital verification of identification via the national database centre,Eswa
 SWZ,National database centre ID verification,Eswatini,relying,,Eswatini Royal Science Technology Park,,2025-02-26-swz-deputy-governor-s-speech-the-nexus-between-aml-cft-and-financial-inclu
 SWZ,Government In Your Hand app,Eswatini,relying,,Ministry of ICT,,2025-05-21-eswatini-launches-new-apps-giyh-taxpal
 SWZ,Elderly Grants,Eswatini,relying,,Social Welfare Department,,2025-01-01-social-welfare-department
+SWZ,Government In Your Hand (GIYH),Eswatini,other,mobile app,Ministry of ICT,,2025-07-04-biometricupdate-eswatini-giyh-privacy-criticism
 SYC,SeyID,Seychelles,other,,Department of ICT with the Department of Immigration and Civil Status and the Seychelles Licensing Authority,,2024-01-01-seyid-seychelles-digital-identity-platform
 SYC,SeyID-gated government e-services,Seychelles,relying,,,,2024-01-01-seyid-seychelles-digital-identity-platform
 SYC,Digital Driving License,Seychelles,relying,SeyID ID-Wallet,Seychelles Licensing Authority,,2024-01-01-seyid-seychelles-digital-identity-platform
