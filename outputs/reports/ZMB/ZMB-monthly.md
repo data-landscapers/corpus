@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: ZMB
-ledger_rows: 61
+ledger_rows: 65
 not_held: 26
-record: 66aed0f6587e
+record: fbcae595c5cb
 ---
 
 # News, Nov – Dec 2026
@@ -278,6 +278,28 @@ Zambia's police said on 3 December 2026 that they had charged opposition party l
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Calls to review the 2025 cyber laws</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Review laws that restrict freedom of expression, HRC urges govt](https://diggers.news/local/2026/12/16/review-laws-that-restrict-freedom-of-expression-hrc-urges-govt/)** — News Diggers, 16 December 2026
+
+Rights commission wants Cyber Security and Cyber Crimes Acts reviewed for curbs on free expression; free lede only.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt will review cyber laws if people demand – Nkandu](https://diggers.news/local/2026/12/17/govt-will-review-cyber-laws-if-people-demand-nkandu/)** — News Diggers, 17 December 2026
+
+Zambian government says it will review cyber laws if citizens demand it, after Human Rights Commission call.
+
+</div>
+
+</div>
+
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
@@ -327,6 +349,20 @@ Zambia's 2027 budget proposal earmarks ZK367.8 million ($17.8 million) for digit
 **[We plan to upgrade all 2G sites countrywide to 4G - Mutati](https://diggers.news/local/2026/12/03/we-plan-to-upgrade-all-2g-sites-countrywide-to-4g-mutati/)** — News Diggers, 3 December 2026
 
 Zambia's technology minister, Felix Mutati, told Parliament in December 2026 that the government plans to upgrade all 2G sites to at least 4G through mobile operators. He said Zamtel is already upgrading more than 500 sites.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN Home Fibre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN Zambia Launches Home Fibre Broadband Service](https://techafricanews.com/2026/12/17/mtn-zambia-launches-home-fibre-broadband-service/)** — Tech Africa News, 17 December 2026
+
+MTN Zambia moves into uncapped home fibre, with free installation; no prices or coverage published.
 
 </div>
 
@@ -502,6 +538,20 @@ A University of Zambia study, reported on 8 November 2026, examined the electron
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Electronic share of tax payments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Taxpayer touchpoints: Digitalisation and Digital Transformation in Tax Administrations](https://www.oecd.org/en/publications/digitalisation-and-digital-transformation-in-tax-administrations_5976063c-en/full-report/taxpayer-touchpoints_07505960.html)** — OECD, 12 November 2026
+
+OECD chapter on tax administration digitalisation: online services, digital channels, emerging technology (12 Nov 2026).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Regional digital retail payments platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -509,6 +559,20 @@ A University of Zambia study, reported on 8 November 2026, examined the electron
 **[Central Bank Governors’ Bureau Strengthen Regional Monetary and Payments Institutions](https://www.comesa.int/central-bank-governors-bureau-strengthen-regional-monetary-and-payments-institutions/)** — Common Market for Eastern and Southern Africa (COMESA), 12 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 The bureau of COMESA's central bank governors met in Lilongwe on 11 November 2026 to review revised charters for the COMESA Clearing House and the COMESA Monetary Institute. COMESA said its Digital Retail Payment Platform, a cross-border retail system in local currencies, was nearing user trials. Live transactions are to be piloted between Malawi and Zambia.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revenue authority Integrated Payment System</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Taxpayer touchpoints: Digitalisation and Digital Transformation in Tax Administrations](https://www.oecd.org/en/publications/digitalisation-and-digital-transformation-in-tax-administrations_5976063c-en/full-report/taxpayer-touchpoints_07505960.html)** — OECD, 12 November 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
