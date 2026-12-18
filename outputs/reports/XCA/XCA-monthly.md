@@ -1,11 +1,11 @@
 ---
 title: Central Africa — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: XCA
-ledger_rows: 11
+ledger_rows: 12
 not_held: 0
-record: c5627808e1f3
+record: 3161a81e2535
 ---
 
 # News, Nov – Dec 2026
@@ -37,6 +37,20 @@ record: c5627808e1f3
 **[Fin des surtaxes d’itinérance : le Gabon donne l’exemple à ses voisins](https://actu241ga.com/fin-des-surtaxes-ditinerance-le-gabon-donne-lexemple-a-ses-voisins/)** — Actu241, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
 Subscribers of the four main mobile operators in Gabon and Cameroon have paid local rates across the border since 10 November 2026. Actu241 reports the change. Regional regulators had counted only two of 213 planned operator links across the Central African economic community in April 2024.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CEMAC Fintech Forum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CEMAC Fintech Forum 2026 : La BEAC réunit l’écosystème à Douala](https://www.camerounweb.com/CameroonHomePage/business/CEMAC-Fintech-Forum-2026-La-BEAC-r-unit-l-cosyst-me-Douala-801886)** — CamerounWeb, 17 December 2026
+
+BEAC holds second CEMAC Fintech Forum in Douala, 17-18 Dec 2026, on innovation for financial inclusion.
 
 </div>
 
