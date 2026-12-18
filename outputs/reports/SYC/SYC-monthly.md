@@ -1,11 +1,11 @@
 ---
 title: Seychelles — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: SYC
-ledger_rows: 18
+ledger_rows: 21
 not_held: 6
-record: d736b45135b9
+record: 2891e5f518a9
 ---
 
 # News, Nov – Dec 2026
@@ -122,6 +122,14 @@ Seychelles' Ministry of Finance published Part 1 of its 2027 budget book. It con
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[National Assembly](https://nation.sc/articles/33378/national-assembly)** — Seychelles Nation, 27 November 2026
+
+Seychelles Assembly approves Department of ICT 2027 budget of R186.4 million, 18 for, 13 abstaining.
+
+</div>
+
 </div>
 
 ## ICT Infrastructure
@@ -130,6 +138,8 @@ Seychelles' Ministry of Finance published Part 1 of its 2027 budget book. It con
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
@@ -143,6 +153,20 @@ Seychelles' Ministry of Finance published Part 1 of its 2027 budget book. It con
 **[Digital 2027: Seychelles](https://datareportal.com/reports/digital-2027-seychelles)** — DataReportal (Kepios), 5 November 2026
 
 DataReportal published its Digital 2027 report on Seychelles on 5 November 2026. It counts 119,000 internet users, 87.8% of the population, and 228,000 mobile connections, equal to 168% of the population, in late 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Third mobile operator licence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Budget Address 2027](https://www.actoffshore.com/wp-content/uploads/2026/11/Budget-Address-2027-English-Final.pdf)** — Government of Seychelles, 12 November 2026
+
+Seychelles 2027 budget delivered 12 Nov 2026 by the Finance Minister, with a digital economy section.
 
 </div>
 
@@ -173,6 +197,36 @@ Airtel Africa launched Starlink satellite-to-mobile service commercially in Seyc
 **[Seychelles — 2027 Budget — Assumptions and Objectives of the 2027 Budget — Part 2](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-2-ASSUMPTIONS-AND-OBJECTIVES-OF-THE-2027-BUDGET.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, Republic of Seychelles, 13 November 2026
 
 Seychelles' Ministry of Finance published Part 2 of its 2027 budget book. It covers the assumptions and objectives of the budget. It includes the Budget Speech that Minister Pierre Laporte gave to the National Assembly on 12 November 2026. The speech has a section on the digital economy and the National Digital and Artificial Intelligence Strategy 2026 to 2031.
+
+</div>
+
+</div>
+
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity Act</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Budget Address 2027](https://www.actoffshore.com/wp-content/uploads/2026/11/Budget-Address-2027-English-Final.pdf)** — Government of Seychelles, 12 November 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Cybersecurity Strategy 2027-2031</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Budget Address 2027](https://www.actoffshore.com/wp-content/uploads/2026/11/Budget-Address-2027-English-Final.pdf)** — Government of Seychelles, 12 November 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
