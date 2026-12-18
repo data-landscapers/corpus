@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: MAR
-ledger_rows: 92
-not_held: 13
-record: ed81867d3daf
+ledger_rows: 93
+not_held: 12
+record: 53c06e78d8d1
 ---
 
 # News, Nov – Dec 2026
@@ -1117,6 +1117,20 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 **[Lancement de MATAS, une plateforme numérique dédiée à la dématérialisation des autorisations de droits de trafic aérien](https://maroc.ma/fr/actualites/lancement-de-matas-une-plateforme-num%C3%A9rique-dediee-la-dematerialisation-des-autorisations-de-droits-de)** — Maroc.ma, 14 December 2026
 
 Morocco's transport ministry announced MATAS on 14 December 2026, an online platform for air traffic-rights authorisations. It was built with the Digital Development Agency and has been in service since 1 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rokhas permit platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تسوية استثنائية تنتظر محلات تجارية](https://www.hespress.com/%d8%aa%d8%b3%d9%88%d9%8a%d8%a9-%d8%a7%d8%b3%d8%aa%d8%ab%d9%86%d8%a7%d8%a6%d9%8a%d8%a9-%d8%aa%d9%86%d8%aa%d8%b8%d8%b1-%d9%85%d8%ad%d9%84%d8%a7%d8%aa-%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a%d8%a9-1856349.html)** — Hespress, 16 December 2026
+
+Interior Ministry to open temporary digital window on Rokhs for one-year regularisation of unlicensed shops.
 
 </div>
 
