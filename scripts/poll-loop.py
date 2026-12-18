@@ -7,7 +7,7 @@ turn**: the checks are scripts, and a tick that finds nothing prints one line.
 
 **Outside the window it still builds a close** *(Bill, 2026-12-18: a sweep that finished after
 06:00 left no cycle)*: every five minutes of the pause, `osint-cycle-ready.py --claim` alone, so a
-sweep closing at any hour gets its `/cycle`. Nothing else runs by day, apps are not closed, and the
+sweep closing at any hour gets its `/cycle`, and the sweep's watchdog. Nothing else runs by day, apps are not closed, and the
 check prints only when it opens a tab.
 
 **The night runs in order** *(Bill, 2026-12-02: one poll, not two)*:
@@ -325,6 +325,8 @@ def main() -> int:
                 # A long pause wakes every five minutes to re-read the night's hours, so an
                 # edit to poll-window.csv moves it without a restart.
                 time.sleep(min(wait, 300))
+                if sweep_watch := sweep_watchdog():   # a sweep overrunning 06:00 is still watched
+                    print(f"{dt.datetime.now():%H:%M}  watchdog: {sweep_watch}", flush=True)
                 line, going = close_check(" (outside the night window)")
                 if line:
                     print(f"{dt.datetime.now():%H:%M}  {line}", flush=True)
