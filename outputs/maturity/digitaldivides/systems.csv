@@ -30,6 +30,7 @@ BFA,Universal Access and Service Fund (FASU),FASU,ruralaccess,,government,,2026-
 BFA,FASU (Fonds pour l'acces et le service universels),Burkina Faso,ruralaccess,,Government of Burkina Faso,,2024-08-30-bfa-le-burkina-faso-veut-couvrir-1-000-zones-blanches-en-trois-ans
 BFA,PACTDigital,Burkina Faso,ruralaccess,,Government of Burkina Faso,,2026-07-14-bfa-burkina-faso-to-extend-telecom-access-to-1-52-million-people
 BFA,Burkina Faso Digital Acceleration Project (PACTDIGITAL),Burkina Faso,ruralaccess,,Ministry of Digital Transition,,2026-12-08-bfa-world-bank-pactdigital-stalled
+BFA,Zero White Zone,Burkina Faso,ruralaccess,3G/4G networks,"Ministry of Digital Transition, Postal and Electronic Communications",,2026-01-05-bfa-burkina-faso-s-ministry-of-digital-transition-reports-78-activity-comp
 BWA,Village Connectivity Project,Botswana,ruralaccess,,Ministry of Communications and Innovation,,2026-05-08-botswana-huawei-ict-congress-2026-itweb
 BWA,Universal Access and Service Fund (UASF),Botswana,ruralaccess,,BOCRA (Secretariat),,2025-03-01-uasf-annual-report-2024-25
 BWA,BoFiNet,Botswana,ruralaccess,national broadband provider,Government of Botswana,,2025-05-22-bwa-giga-school-connectivity-botswana
@@ -75,6 +76,8 @@ COD,Orange-Vodacom rural towerco joint venture,DRC,other,solar-powered 2G/4G bas
 COD,FDSU universal connectivity programme,DR Congo,other,,FDSU,,2026-08-08-cod-rdc-le-fdsu-passe-du-diagnostic-a-l-action-avec-les-premieres-conventi
 COD,FDSU pilot roaming and site acquisition programme,COD,ruralaccess,,Fonds de Développement du Service Universel,,2025-10-22-cod-phase-pilote-d-itinerance-et-d-acquisition-de-sites-au-kongo-central
 COD,Mbuji-Mayi–Mwene-Ditu fibre optic project,RDC,ruralaccess,fibre optic,"Ministry of Posts, Telecommunications and Digital",,2026-08-06-cod-kasai-oriental-ministre-des-postes-et-telecommunications-presente-au-g
+COD,FDSU (Fonds de Developpement du Service Universel),DR Congo,ruralaccess,,Government,,2026-07-23-cod-rdc-un-an-apres-la-nomination-de-ses-dirigeants-le-fdsu-revendique-son
+COD,Fonds de Développement du Service Universel (FDSU),DRC,ruralaccess,,Government (public establishment),,2026-04-29-cod-etats-generaux-des-postes-et-telecommunications-egpt-2026
 COG,FASUCE,Fonds pour l'accès et le service universel des communications électroniques,ruralaccess,,Government of Congo,,2026-01-28-congo-fasuce-connects-miaba-ehota-techafricanews
 COG,FASUCE,Fonds pour l'accès et le service universel des communications électroniques,ruralaccess,,Government of Congo,,2025-12-31-cog-2026-cst-fasuce
 COG,PATN,Digital Transformation Acceleration Project,ruralaccess,,"Government of Congo, World Bank, EU",,2025-10-20-congo-boosts-internet-access-rural-areas-connectingafrica
@@ -95,9 +98,11 @@ DZA,Fonds d'appui du service universel de la poste et du service universel des c
 DZA,Universal service programme,Universal service programme,ruralaccess,,Ministry of Post and Telecommunications,,2025-04-23-dza-zerrouki-devoile-la-feuille-de-route-de-la-5g-et-les-avancees-du-servi
 DZA,Service Universel des Communications Electroniques,Algeria,other,,Ministry of Post and Telecommunications,,2024-10-21-dza-ooredoo-etend-son-reseau-dans-le-cadre-du-service-universel
 DZA,Service universel des communications electroniques,Algeria,other,,Ministry of Post and Telecommunications,,2024-07-04-dza-jo-45-arretes-service-universel-localites-faible-densite
+DZA,Fonds du Service Universel de la Poste et des Communications Electroniques,Algeria,ruralaccess,,Ministry of Post and Telecommunications,,2025-01-01-dza-service-universel-des-communications-electroniques
 EGY,Decent Life Project,Egypt,other,,MCIT,,2025-09-01-egy-comcec-mcit-decent-life-rural-accessibility
 EGY,Haya Karima,Decent Life / Haya Karima rural development initiative,ruralaccess,,"Ministry of Planning, Economic Development and International Cooperation",,2025-03-01-egy-minister-of-planning-economic-development-and-international-cooperatio
 EGY,Universal Service Fund,EGY,ruralaccess,,NTRA,,2026-06-04-egy-aldawlanews-ntra-budget-2026-27-revenue-usf
+EGY,Universal service fund mobile tower project,Egypt,ruralaccess,,NTRA,,2026-04-24-egy-833-50
 ETH,Universal Access Fund,Ethiopia,ruralaccess,,,,2026-03-01-telecom-tax-universal-access-fund-reporter
 ETH,Universal Service Fund,Ethiopia,ruralaccess,,Ethiopian Communications Authority,,2025-06-30-wb-empowering-ethiopians-digital-foundations
 ETH,Next Horizon: Digital & Beyond 2028 Strategy rural connectivity programme,Ethiopia,other,,Ethio Telecom,,2026-07-31-ethio-telecom-rural-digital-access
@@ -118,10 +123,12 @@ GHA,Rural Telephony Project,GHA,ruralaccess,,Ghana Investment Fund for Electroni
 GHA,Rural Telephony and Digital Inclusion Project,Ghana,ruralaccess,,GIFEC,,2026-12-06-gha-gh45m-budget-allocation-inadequate-for-gifec-rural-4g-upgrade-plan
 GHA,rural connectivity projects,Ghana,ruralaccess,,Government of Ghana,,2026-12-08-ghana-girls-in-ict-oti-2026-closing
 GHA,Smart classroom block at Navrongo Senior High School,NAVASCO smart block,other,,Government,,2026-12-08-gha-smart-classroom-block-navasco
+GHA,Rural Telephony initiative,Rural Telephony initiative,ruralaccess,,GIFEC,,2025-10-03-gha-gifec-boss-govt-has-released-ghs-60m-to-continue-ongoing-projects-unde
 GIN,Universal Service Fund (ANSUTEN),Guinea,ruralaccess,,ANSUTEN,,2025-07-22-mediaguinee-ansuten-rural-coverage-2030
 GIN,National GIS of white zones,Guinea,other,SFM Technologies GIS with dashboards,ANSUTEN,,2025-07-22-mediaguinee-ansuten-rural-coverage-2030
 GIN,R-CUN (digital skills training programme),Guinea,other,,ANSUTEN,,2026-10-07-gin-renforcement-des-capacites-a-l-usage-du-numerique-l-ansuten-lance-la-q
 GIN,schéma directeur d'aménagement numérique,Guinea,other,,"Ministry of Communication, Digital Economy and Innovation",,2026-11-02-gin-connectivit-en-afrique-la-24e-runion-du-fratel-explore-les-grands-dfis
+GIN,Simandou corridor digital development project,Guinea,ruralaccess,,ANSUTEN,,2025-10-29-gin-avis-a-manifestation-d-interet-recrutement-d-un-cabinet-pour-l-etude-d
 GNB,Fundo de Acesso Universal (FAU),Guinea-Bissau,other,,Ministry of Transport and Communications / ARN,,2025-10-30-guinebissau-wardip-revisao-quadro-legal-acesso-servico-universal
 GNB,Fundo de Acesso e Servico Universal (FAU),Guinea-Bissau,other,,ARN,,2025-11-02-gnb-relatorio-final-sobre-o-projeto-wardip-revisao-do-quadro-legal-para-o
 KEN,Universal Service Fund,Kenya,other,,Kenya telecom regulator,,2026-09-10-ictworks-fcdo-digital-development-strategy-funding-gap
@@ -151,6 +158,7 @@ LSO,Universal Service Fund,Lesotho,other,,,,2024-05-24-lso-new-tower-for-ha-tsep
 MAR,Plan national pour le développement du haut et très haut débit (PNHD),Morocco,ruralaccess,,Ministry of Digital Transition and Administration Reform,,2026-04-21-mar-telquel-pnhd-phase1-10690-zones-vsat
 MAR,PNHD (National High and Very High Speed Plan),Morocco,ruralaccess,,Ministry of Digital Transition,second phase funded by the Universal Telecommunications Service Fund,2025-06-05-mar-morocco-partners-with-elon-musk-s-starlink-to-expand-rural-internet-ac
 MAR,Plan national de développement du haut débit,MAR,ruralaccess,,,,2026-12-07-mar-lematin-proximity-digital-service-points
+MAR,Fonds du service universel des télécommunications,Morocco,ruralaccess,,,,2026-12-12-mar-inclusion-numerique-pres-de-4-milliards-de-dh-dorment-dans-le-fonds-du
 MDG,Digital and Energy Connectivity for Inclusion in Madagascar Project (DECIM),Madagascar,ruralaccess,,"Ministry of Digital Development, Digital Transformation, Posts and Telecommunications; ARTEC",national,2024-05-10-decim-restructuring-paper-rural-schools-connectivity
 MDG,national telecom expansion programme,Madagascar,ruralaccess,,"Ministry of Digital Development, Posts and Telecommunications","district, commune, fokontany",2026-07-07-madagascar-parliament-network-rollout-underserved-areas
 MDG,Intelsat and AMN rural sites,Madagascar,other,,Africa Mobile Networks,,2024-02-27-mdg-intelsat-amn-expand-rural-connectivity-in-madagascar
@@ -224,6 +232,7 @@ NER,Fonds d'accès universel,Universal Access Fund,ruralaccess,,ANSI,,2025-10-14
 NER,PVI,Niger,ruralaccess,,ANSI,,2025-02-03-ner-tic-le-projet-villages-intelligents-ambitionne-d-assurer-l-inclusion-n
 NER,Projet Villages Intelligents,Niger,ruralaccess,,"ANSI, with World Bank support",,2025-10-17-ner-sante-le-niger-connecte-ses-structures-de-sante-au-haut-debit
 NER,Villages intelligents,Niger,ruralaccess,,government with World Bank,,2026-03-16-ner-numerique-le-niger-veut-devenir-un-hub-sous-regional
+NER,Projet Villages Intelligents (PVI),Niger,ruralaccess,,"ANSI, under the Ministry of Plan",,2024-01-01-ner-mission-de-lagefau-a-lansi-au-niger
 NGA,Universal Service Provision Fund (USPF),Nigeria,ruralaccess,,NCC,national,2026-10-05-nga-fg-turns-to-blended-funding-for-community-owned-rural-telecom-networks
 NGA,Nigeria Learning Passport,Nigeria,other,Microsoft,UNICEF with Federal Government,"national, state",2026-09-17-nga-vanguard-unicef-learning-passport-oyo
 NGA,Distributed Access through Renewable Energy Scale-Up (DARES),Nigeria,ruralaccess,,"Federal Government, World Bank, REA",national,2026-09-15-punch-hotspot-world-bank-500-communities
@@ -245,6 +254,7 @@ NGA,Building Resilient Digital Infrastructure for Growth (Project BRIDGE),Nigeri
 NGA,Project Bridge,Project Bridge Open Access Fibre Optic Network,ruralaccess,fibre,Federal Government,national,2026-12-09-nga-project-bridge-southwest-rollout-ogun
 NGA,Project BRIDGE,Project BRIDGE,ruralaccess,,"Federal Ministry of Communications, Innovation and Digital Economy",,2026-12-10-nga-project-bridge-northeast-bauchi-groundbreaking
 NGA,Project BRIDGE,Nigeria,ruralaccess,open-access fibre,Federal Government,national,2026-12-09-nga-ogun-abiodun-6000km-state-fibre-programme
+NGA,Universal Service Provision Fund,Nigeria,ruralaccess,,Government of Nigeria (USPF),,2025-07-08-nga-senate-backs-287b-ncc-uspf-budget-to-boost-digital-inclusion-in-2025
 RWA,Connect Rwanda,Rwanda,ruralaccess,,MINICT,phase 2,2024-03-19-rwa-rwanda-launches-connect-rwanda-program-phase-2-encourages-responsible
 SDN,Universal Service Fund,Sudan,ruralaccess,,TPRA,,2023-04-01-sdn-paradigm-londa-2022-sudan-universal-service
 SEN,FDSUT,SEN,other,,,,2026-09-11-sen-vibractu-starlink-fracture-numerique-sane
@@ -262,6 +272,7 @@ SEN,PAENS,Senegal,ruralaccess,,Ministere des Telecommunications et du Numerique,
 SEN,CONNECTA,Sénégal,other,,Simplon Sénégal,,2026-12-10-sen-connecta-simplon-internet-society-foundation
 SLE,Universal Access Development Fund (UADF),Sierra Leone,ruralaccess,,UADF,,2025-08-28-sle-premiernews-uadf-levy-rural-ict-expansion
 SLE,Rural Telephony Project,Sierra Leone,ruralaccess,"VSAT, microwave and fibre links with five towers",Universal Access Development Fund,,2024-07-01-sle-uadf-launch-rural-telephony-project
+SLE,Universal Access Development Fund (UADF),Sierra Leone,ruralaccess,,UADF,,2025-09-01-sle-communication-committee-drives-for-stronger-telecom-services
 SOM,Somalia National Digital Inclusion Policy,Somalia,ruralaccess,,Ministry of Communications and Technology,,2025-08-01-somalia-digital-inclusion-policy
 SSD,NCA 2026 digital transformation agenda,South Sudan,ruralaccess,,National Communication Authority,,2026-01-05-rural-connectivity-child-online-safety-2026-onecitizendaily
 SSD,Universal Service and Access Fund,South Sudan,other,,"Ministry of Information, Communication Technology and Postal Services",,2026-06-29-ict-ministry-staff-china-digital-training
@@ -269,6 +280,8 @@ SSD,Eastern Africa Regional Digital Integration Project (EARDIP),South Sudan,oth
 SSD,Universal Service and Access Fund,South Sudan,other,,USAF,,2025-07-09-ssd-mtn-south-sudan-expands-its-network-to-rural-abuyong
 SSD,MTN-UNHCR refugee connectivity partnership,South Sudan,other,,MTN South Sudan and UNHCR,,2026-12-01-ssd-mtn-unhcr-launch-partnership-digital-access-refugees-south-sudan
 SSD,Junub Academy,South Sudan,other,,,,2026-12-09-ssd-one-nation-one-digital-classroom-south-sudan-expands-access-to-educati
+SSD,special rural connectivity program,South Sudan,ruralaccess,VSAT,National Communication Authority,,2024-01-01-ssd-adoption-of-communication-satellites-to-bridge-the-digital-divide-in-s
+SSD,Universal Service and Access Fund network programme,South Sudan,ruralaccess,MTN network,Universal Service and Access Fund,,2025-07-06-ssd-mictps-mtn-network-abuyong-lakes-state
 STP,Government-Huawei MoU,Sao Tome and Principe,ruralaccess,,Government of Sao Tome and Principe,,2024-09-09-stp-governo-e-huawei-da-china-firmam-parceria-para-levar-internet-e-ilumin
 SWZ,Universal Access Service Fund,Eswatini,ruralaccess,,ESCCOM,,2026-08-06-eswatini-undp-macetjeni-ihub-digital-skills
 SWZ,Macetjeni iHub,Eswatini,ruralaccess,,Tofo Digital (manager),,2026-08-06-eswatini-undp-macetjeni-ihub-digital-skills
@@ -320,6 +333,7 @@ ZAF,Eastern Cape Fibre Project,South Africa,ruralaccess,,"SITA, Liquid and Easte
 ZAF,SA Connect,South Africa,ruralaccess,,Government of South Africa,,2026-11-30-sa-revives-plans-for-r12-5bn-undersea-internet-cable-to-asia
 ZAF,Telkom Universal Service and Access Obligations (connectivity to 171 Thusong Service Centres),South Africa,other,,ICASA; Telkom SA SOC Limited,,2026-12-07-zaf-icasa-amends-telkom-universal-service-obligations
 ZAF,Universal access and service obligations (2022 spectrum licence),South Africa,other,,MTN,,2026-12-11-zaf-mtn-reaches-major-milestone-in-connecting-public-service-institutions
+ZAF,Universal Service and Access Fund,South Africa,ruralaccess,,USAASA,,2026-09-04-zaf-question-nw4643-to-the-minister-of-communications-and-digital-technolo
 ZMB,UASF,Zambia,ruralaccess,,ZICTA,,2026-06-17-zicta-assesses-uasf-projects-muchinga
 ZMB,Universal Access and Service Fund (UASF),Zambia,ruralaccess,,ZICTA,,2025-09-01-zicta-uasf-copperbelt-northwestern
 ZMB,national broadband mapping system,Zambia,other,geospatial system,ZICTA (system custodian),,2026-02-01-africa-broadband-mapping-zambia-national-event-report

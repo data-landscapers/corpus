@@ -23,9 +23,9 @@ The Digital Transformation Strategy asks for universal, equitable and affordable
 | 5 Mature | 0 |
 | 4 Operating | 2 |
 | 3 Established | 27 |
-| 2 Nascent | 19 |
+| 2 Nascent | 20 |
 | 1 Absent | 0 |
-| Unplaced | 3 |
+| Unplaced | 2 |
 | No evidence | 3 |
 
 ## Countries
@@ -313,6 +313,12 @@ A programme to bring internet to rural areas was under way in 2026; sites connec
 - The Primature reports that AGEFAU's revised 2026 programme, adopted on 23 July 2026, includes extending network coverage and deploying Centres d'Acces Universel, Cases Wifi and Cases Numeriques to democratise internet access ([source, 2026-07-23](https://primature.ml/11e-session-ordinaire-du-conseil-dadministration-de-lagence-de-gestion-du-fonds-dacces-universel/)).
 - AGEFAU says its revised 2026 budget of FCFA 27.89bn retains network coverage extension in 162 localities of Mali, 80 Centres d'Acces Universel and 100 Cases Wifi ([source, 2026-07-23](https://agefaumali.com/archives/11e-session-ordinaire-du-conseil-dadministration-de-lagence-de-gestion-du-fonds-dacces-universel-agefau/)).
 
+### Mauritius: 2 Nascent
+
+A funded contract to bring internet to a remote island was signed in 2026; no site is yet connected.
+
+- ICTA, Mauritius's regulator, says it designated Emtel as Universal Service Provider and signed a contract, funded through the Universal Service Fund, to bring internet to remote Raphael Island in the St Brandon Archipelago ([source, 2026-08-28](https://www.icta.mu/documents/2026/08/news_release_st_brandon_280626.pdf)).
+
 ### Sao Tome and Principe: 2 Nascent
 
 The government agreed in 2024 to bring internet to 42 communities; no site is known to be connected.
@@ -350,12 +356,6 @@ No rural connectivity programme is known; a 2025 survey puts rural internet use 
 Not established: Nothing found since October 2023 says whether a programme to connect rural areas is under way.
 
 ### Libya: Unplaced
-
-Nothing found since 2023 names a programme to connect rural areas, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether a programme to connect rural areas is under way.
-
-### Mauritius: Unplaced
 
 Nothing found since 2023 names a programme to connect rural areas, so no stage is set.
 
