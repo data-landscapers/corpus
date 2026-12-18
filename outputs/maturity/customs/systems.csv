@@ -120,6 +120,7 @@ COG,SYDONIA,Congo,customs,,,,2026-11-17-cog-questions-orales-avec-debat-a-l-asse
 COG,GUOT,Guichet unique des operations transfrontalieres,customs,,Government of Congo,,2026-06-18-cog-congo-bets-on-single-window-to-ease-cross-border-trade
 COG,SEG,Congo,customs,,GUOT,,2026-10-21-cog-semaine-du-client-guot-2026-cinq-jours-pour-renforcer-la-qualite-de-se
 COG,Single Window for Cross-Border Operations (GUOT),Congo,customs,SEG,,,2026-12-10-cog-ecofin-commerce-digital-monitoring-platforms
+COG,SYDONIA,Congo,customs,,"Ministère des finances, du budget et du portefeuille public",,2026-01-01-cog-fouta
 COM,SYDONIA World,Comoros,customs,ASYCUDA World,Direction Generale des Douanes,national,2026-06-11-com-dgd-modernisation-sydonia-world-guichet-unique
 COM,Guichet Unique du Commerce Exterieur,Comoros,customs,,Direction Generale des Douanes,national,2026-06-11-com-dgd-modernisation-sydonia-world-guichet-unique
 COM,SYDONIA,Comoros,customs,,Direction generale des douanes,,2024-01-02-com-gazette-interconnexion-sigit-sydonia
@@ -134,6 +135,7 @@ COM,SYDONIAWorld,SYDONIAWorld,customs,ASYCUDA,Direction Generale des Douanes,,20
 COM,Guichet Unique du Commerce Exterieur,Guichet Unique,customs,,Direction Generale des Douanes,,2026-10-07-com-un-chantier-au-cur-de-la-reforme-douaniere
 COM,ASYCUDAWorld,ASYCUDAWorld,customs,ASYCUDA,Direction Generale des Douanes,,2025-11-07-com-the-economics-of-trust-comoros-and-the-un-s-digital-trade-model
 COM,ASYCUDA Single Window,Single Window,customs,ASYCUDA,Direction Generale des Douanes,,2025-11-07-com-the-economics-of-trust-comoros-and-the-un-s-digital-trade-model
+COM,SYDONIA,Comoros,other,,Customs,,2025-10-29-com-une-mission-du-fmi-en-sejour-a-moroni-du-27-octobre-au-7-novembre-2025
 CPV,SYDONIA World,Cabo Verde,customs,SYDONIA World 4.4.0 (UNCTAD),DGA / DNRE,,2026-07-09-cabo-verde-ugpe-upgrade-sydonia-world-4-4-0-modernizacao-aduaneira
 CPV,Single Window for Foreign Trade,Cabo Verde,customs,,,,2026-07-09-cabo-verde-ugpe-upgrade-sydonia-world-4-4-0-modernizacao-aduaneira
 CPV,ASYCUDAWorld,ASYCUDAWorld with ASYVAL valuation control module,customs,ASYCUDAWorld,Cabo Verde customs,,2025-03-01-cpv-cabo-verde-embraces-asyval-to-strengthen-trade-integrity-and-revenue-m
@@ -295,6 +297,7 @@ LBR,SIGMAT,SIGMAT,customs,,ECOWAS Commission,,2026-10-30-lbr-ecowas-parliament-c
 LBR,ASYCUDA (upgraded),LBR,customs,ASYCUDA,Liberia Revenue Authority,,2026-12-03-lbr-lra-requests-us-50-75m-for-fy2027
 LBR,National Single Window,National Single Window,customs,,Liberia Revenue Authority,,2026-12-08-lbr-lra-tax-exemptions-digital-revenue-systems
 LBR,National Single Window,Liberia,other,,Ministry of Commerce and Industry,,2026-12-16-lbr-gmb-digital-reforms-revenue-single-window
+LBR,ASYCUDA (upgraded),Liberia,customs,ASYCUDA,Liberia Revenue Authority,national,2026-12-17-lbr-lra-revenue-iips-onboarding
 LBY,ASYCUDA,Libya,customs,UNCTAD ASYCUDA,Customs Authority,,2025-08-25-lby-libyaherald-asycuda-full-launch
 LBY,ASYCUDA World,ASYCUDA World,customs,ASYCUDA World,Libyan Customs Authority,,2025-01-01-lby-metac-fy25-capacity-development-customs-asycuda
 LBY,customs declaration e-portal,Libya,customs,,Customs Authority,,2023-09-21-lby-libyaherald-customs-declaration-e-portal-pilot
@@ -475,6 +478,7 @@ SSD,Nimule One-Stop Border Post,South Sudan,customs,,Ministry of Trade and Indus
 SSD,Electronic Cargo Tracking Note,South Sudan,other,Invesco Uganda Limited,South Sudan Revenue Authority,,2024-03-05-ssd-south-sudan-directs-implementation-of-e-cargo-tracking-system
 SSD,RECTS (Regional Electronic Cargo Tracking System),South Sudan,other,,South Sudan Revenue Authority with Uganda Revenue Authority,,2025-04-01-ssd-south-sudan-joins-regional-cargo-tracking-system
 SSD,E-permit system,South Sudan,other,,South Sudan Revenue Authority,,2025-04-01-ssd-south-sudan-joins-regional-cargo-tracking-system
+SSD,e-Customs,South Sudan,customs,,South Sudan Revenue Authority,,2025-12-11-ssd-south-sudan-revenue-authority-hosts-tax-education-session-on-e-tax-and
 STP,ASYCUDAWorld 4.4,STP,customs,ASYCUDAWorld,Customs Directorate,,2025-06-01-stp-asycuda-asycudaworld-4-4-migration
 STP,Sydonia World 4.4.0,Sao Tome and Principe,customs,ASYCUDA World (UNCTAD),Autoridade Geral Aduaneira,,2025-05-27-stp-rstp-aga-sydonia-world-4-4
 STP,SIGE,São Tomé e Príncipe,other,,,,2026-04-01-sao-tome-afap-consultoria-implementacao-sige

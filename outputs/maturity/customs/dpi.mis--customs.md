@@ -22,8 +22,8 @@ The AfCFTA Protocol on Trade in Goods asks for customs automation, a single wind
 |---|---|
 | 5 Mature | 4 |
 | 4 Operating | 29 |
-| 3 Established | 16 |
-| 2 Nascent | 5 |
+| 3 Established | 17 |
+| 2 Nascent | 4 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
 | No evidence | 0 |
@@ -365,6 +365,13 @@ Customs declarations were processed electronically by 2022, a 2024 government pl
 
 - The Ministry of Finance plan says Mogadishu Customs introduced electronic customs systems, SOMCAS implemented in February 2022 alongside the current Port Customs Management Information System (PCMIS) ([source, 2022-02](https://mof.gov.so/sites/default/files/Publications/Somali%20Customs%20Strategic%20Plan2024-2027.pdf)).
 
+### South Sudan: 3 Established
+
+An automated customs system was in service in 2025; no trade single window is on record.
+
+- The South Sudan Revenue Authority describes e-Customs as a digital customs clearance service it offers taxpayers, discussed at its 7th Beledna talk show ([source, 2025-12-11](https://amnon.co.uk/2025/12/11/south-sudan-revenue-authority-hosts-tax-education-session-on-e-tax-and-e-customs-systems/)).
+- One Citizen Daily reports the SSRA review of its E-Customs reform, which aims to digitise import-export procedures, noting strides in automating customs clearance alongside limited infrastructure and staff capacity gaps ([source, 2025-09-25](https://www.onecitizendaily.com/index.php/2025/09/26/ssra-pushes-digital-reforms-to-boost-transparency-efficiency/)).
+
 ### Libya: 2 Nascent
 
 Libya announced the full launch of its automated customs system in 2025; no source found reports its use at the main ports.
@@ -383,12 +390,6 @@ An automated customs system was under way in 2026; none in service is on record.
 A national single window was being phased in with no completion date in 2026; no source found says whether declarations are processed electronically.
 
 - SARS told Freight News that the National Single Window is being introduced in phases, with an electronic inspection workflow implemented in September 2023 and selected importers in phased testing, and gave no completion date ([source, 2026-09-08](https://www.freightnews.co.za/article/no-completion-date-for-sas-single-window)).
-
-### South Sudan: 2 Nascent
-
-An automated customs system was under way in 2025; none in service is on record.
-
-- One Citizen Daily reports the SSRA review of its E-Customs reform, which aims to digitise import-export procedures, noting strides in automating customs clearance alongside limited infrastructure and staff capacity gaps ([source, 2025-09-25](https://www.onecitizendaily.com/index.php/2025/09/26/ssra-pushes-digital-reforms-to-boost-transparency-efficiency/)).
 
 ### Tunisia: 2 Nascent
 

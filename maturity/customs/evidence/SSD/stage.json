@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "customs",
-      "stage": "2",
-      "system": "underway",
+      "stage": "3",
+      "system": "inservice",
       "window": "",
       "exchange": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SSD-001",
-      "gaps": "No source found since October 2023 says: are declarations processed electronically.",
-      "note": "The SSRA's E-Customs reform to digitise import and export procedures was under review in September 2025, a stage-2 fact. No source says declarations are processed in an automated system.",
-      "as_at": "2026-12-01"
+      "stage_sources": "SSD-003;SSD-001",
+      "gaps": "No source found since October 2023 says a trade single window is in service.",
+      "note": "The revenue authority described e-Customs in December 2025 as a digital customs clearance service it offers taxpayers (SSD-003), so automated customs is in service. No single window is shown, so not stage 4.",
+      "as_at": "2026-12-18"
     }
   ]
 }

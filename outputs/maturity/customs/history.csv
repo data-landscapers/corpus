@@ -193,3 +193,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-14,BDI,dpi.mis--customs,ruling,5,4,BDI-001;BDI-004,"A statement that the customs system is interconnected through the East African Community platform shows no declarations or messages exchanged, so stage 4."
 2026-12-14,RWA,dpi.mis--customs,ruling,5,4,RWA-007;RWA-005;RWA-002,"A statement that the customs system is interconnected through the East African Community platform shows no declarations or messages exchanged, so stage 4."
 2026-12-14,TZA,dpi.mis--customs,ruling,5,4,TZA-006;TZA-004,"A statement that the customs system is interconnected through the East African Community platform shows no declarations or messages exchanged, so stage 4."
+2026-12-18,SSD,dpi.mis--customs,fact,2,3,SSD-003;SSD-001,"In December 2025 the revenue authority described e-Customs as a digital customs clearance service it offers taxpayers, so automated customs is in service; no single window is shown."
