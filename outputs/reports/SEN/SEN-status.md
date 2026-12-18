@@ -1,12 +1,12 @@
 ---
 title: Senegal: status report
-compiled: 2026-12-17
+compiled: 2026-12-18
 place: SEN
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 13
-sources_cited: 367
+sources_cited: 369
 sections_written: 39
 not_established: 1
 acquire_lines: 49
@@ -81,7 +81,7 @@ The telecoms regulator has [deployed eight digital regulatory platforms](https:/
 <!-- derived -->
 The state's own money is 28.8% of the digital lines of the 2026 budget as voted, XOF 22.0bn of XOF 76.5bn excluding personnel, against 31.2% in 2025.
 
-[In 2026 the treasury transfers XOF 5.77bn to the state digital operator SENUM SA and XOF 2.3bn to the universal-service fund FDSUT](https://budget.sec.gouv.sn/documents/public_download/69e798e4-19bc-4019-a1d6-45180a2a028a/telechargement). [In 2025 the digital-economy programme took up XOF 8.6bn of its XOF 9.65bn of domestic non-personnel credits](https://budget.sec.gouv.sn///articles/fichiers/69e67fd1-f9bc-4825-a4dc-44320a2a028a.pdf). [In 2024 it took up XOF 11.96bn against XOF 11.59bn](https://budget.sec.gouv.sn/documents/public_download/6859b9cc-9410-4bbd-a13d-4c180a2a028a/telechargement). [The telecoms regulator's radio-spectrum fees brought the budget XOF 45.6bn in 2025, 131% of target](https://budget.sec.gouv.sn///articles/fichiers/69e67fd1-f9bc-4825-a4dc-44320a2a028a.pdf).
+[In 2026 the treasury transfers XOF 5.77bn to the state digital operator SENUM SA and XOF 2.3bn to the universal-service fund FDSUT](https://budget.sec.gouv.sn/documents/public_download/69e798e4-19bc-4019-a1d6-45180a2a028a/telechargement). [In February 2026 the fund's staff union delegate said the treasury had never passed on in full its 0.75% levy on operators' receipts](https://www.dakaractu.com/Service-universel-le-FDSUT-denonce-le-non-versement-integral-des-fonds-destines-aux-zones-blanches_a269304.html). [The fund built ten new sites in 2025](https://www.dakaractu.com/Service-universel-le-FDSUT-denonce-le-non-versement-integral-des-fonds-destines-aux-zones-blanches_a269304.html). [In 2025 the digital-economy programme took up XOF 8.6bn of its XOF 9.65bn of domestic non-personnel credits](https://budget.sec.gouv.sn///articles/fichiers/69e67fd1-f9bc-4825-a4dc-44320a2a028a.pdf). [In 2024 it took up XOF 11.96bn against XOF 11.59bn](https://budget.sec.gouv.sn/documents/public_download/6859b9cc-9410-4bbd-a13d-4c180a2a028a/telechargement). [After four months of 2026 the telecommunications and digital ministry had executed XOF 1.94bn of the XOF 46.76bn of project credits that National Assembly committees tracked, 4.1%](https://www.vie-publique.sn/docs/c5905426-6b32-48df-8a6f-c68304d68aa6/rapport-auditions-ministeres-sectoriels-commissions-permanentes-dob-2026-assemblee-nationale-senegal.pdf). [The telecoms regulator's radio-spectrum fees brought the budget XOF 45.6bn in 2025, 131% of target](https://budget.sec.gouv.sn///articles/fichiers/69e67fd1-f9bc-4825-a4dc-44320a2a028a.pdf).
 
 [The World Bank's digital-economy acceleration project closes on 31 May 2028](https://documents1.worldbank.org/curated/en/099013026050538641/pdf/P172524-9a862e0b-dfb7-46ab-8c90-3096cadd5e1a.pdf). [It targets a model under which the health ministry takes the staff and system costs the project funds onto national health financing after closure](https://documents1.worldbank.org/curated/en/099013026050538641/pdf/P172524-9a862e0b-dfb7-46ab-8c90-3096cadd5e1a.pdf). [That model had not been developed as at October 2025](https://documents1.worldbank.org/curated/en/099013026050538641/pdf/P172524-9a862e0b-dfb7-46ab-8c90-3096cadd5e1a.pdf). [The 2026 restructuring cancelled the planned public-private partnerships to operate SENUM's fibre and build the backbone's missing links](https://documents1.worldbank.org/curated/en/099013026050538641/pdf/P172524-9a862e0b-dfb7-46ab-8c90-3096cadd5e1a.pdf). [It gave the reason that the government was not ready to support the SENUM reform](https://documents1.worldbank.org/curated/en/099013026050538641/pdf/P172524-9a862e0b-dfb7-46ab-8c90-3096cadd5e1a.pdf). In May 2026 the Diamniadio technology park, [about 95% built, was held up by its AfDB closing date and by unfinished concession talks with BOAD](https://primature.sn/publications/conseil-des-ministres/conseil-des-ministres-du-20-mai-2026).
 
