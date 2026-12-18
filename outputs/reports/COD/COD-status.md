@@ -1,12 +1,12 @@
 ---
 title: DR Congo: status report
-compiled: 2026-12-17
+compiled: 2026-12-18
 place: COD
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 6
-sources_cited: 322
+sources_cited: 325
 sections_written: 39
 not_established: 1
 acquire_lines: 50
@@ -99,9 +99,11 @@ The state's own money carried 73.0% of the CDF 745.4 billion appropriated to dig
 
 [The 2026 finance law's external side rests mostly on two lines](https://www.budget.gouv.cd/wp-content/uploads/budget2026/lf_2026_depenses_final.pdf). [In 2026 they are CDF 145.0 billion for the AFD-financed digital transformation support project and CDF 43.3 billion for a China-financed finance ministry modernisation](https://www.budget.gouv.cd/wp-content/uploads/budget2026/lf_2026_depenses_final.pdf). In 2024 [the largest external line was CDF 95.5 billion for the World Bank's broadband project](https://www.budget.gouv.cd/wp-content/uploads/budget2024/vote/lf_2024_depenses.pdf).
 
+[In the budget ministry's provisional first-half 2026 table, the digital economy section had paid CDF 30.7 billion, 67.5% of its CDF 45.5 billion commitment plan](https://www.budget.gouv.cd/wp-content/uploads/execution/esb2026/mars/tab_3_exec_de_deps_globales_par_etape_de_la_chaine_de_la_dep_et_par_section_au_premier_semestre_2026.pdf). [The posts and telecommunications section had paid CDF 28.1 billion in the first half of 2026, 94.9% of a CDF 29.6 billion plan](https://www.budget.gouv.cd/wp-content/uploads/execution/esb2026/mars/tab_3_exec_de_deps_globales_par_etape_de_la_chaine_de_la_dep_et_par_section_au_premier_semestre_2026.pdf). [Neither section used emergency-procedure payments](https://www.budget.gouv.cd/wp-content/uploads/execution/esb2026/mars/tab_3_exec_de_deps_globales_par_etape_de_la_chaine_de_la_dep_et_par_section_au_premier_semestre_2026.pdf).
+
 [The 2026-2030 national digital plan, launched in October 2025, puts US$1 billion of public investment over five years beside US$500 million of external support](https://www.agenceecofin.com/actualites-numerique/1110-132270-la-rdc-prevoit-1-5-milliard-de-budget-pour-son-plan-national-du-numerique-et-de-l-ia-2026-2030). [The 2026 law carries CDF 26.8 billion for a national data centre and CDF 20.2 billion for a government intranet](https://www.budget.gouv.cd/wp-content/uploads/budget2026/lf_2026_depenses_final.pdf). The 2024 law carried [CDF 48.1 billion and CDF 20.0 billion on those lines](https://www.budget.gouv.cd/wp-content/uploads/budget2024/vote/lf_2024_depenses.pdf).
 
-[The May 2026 ordinance creating the cybersecurity agency ANCY funds it from a 3% levy on certified cybersecurity firms' turnover, a 10% share of the universal service fund, fees and a sovereign fund](https://fr.scribd.com/document/1057825809/J-O-n-special-du-16-juin-2026-ANCY). Half of that fund may be spent only in a crisis.
+[The May 2026 ordinance creating the cybersecurity agency ANCY funds it from a 3% levy on certified cybersecurity firms' turnover, a 10% share of the universal service fund, fees and a sovereign fund](https://fr.scribd.com/document/1057825809/J-O-n-special-du-16-juin-2026-ANCY). Half of that fund may be spent only in a crisis. [The universal service fund said in July 2026 that it now collects its levy directly and has had its 2024 and 2025 accounts certified](https://actu7.cd/2026/07/23/rdc-un-an-apres-la-nomination-de-ses-dirigeants-le-fdsu-revendique-son-passage-au-statut-dacteur-operationnel-de-linclusion-numerique/). [The 2027 finance bill carries its special account at CDF 81.7 billion, CDF 69.4 billion of it for investment](https://www.budget.gouv.cd/wp-content/uploads/budget2027/plf2027/document_num_1_projet_de_loi_de_finances_2027.pdf).
 
 ### MoUs and other agreements
 <!-- finance.mou -->
@@ -134,7 +136,7 @@ DR Congo's digital estate has drawn 155 external commitments, worth about US$2.9
 ### Connectivity
 <!-- infra.connect -->
 
-[Civil society in Fizi territory and Baraka in South Kivu demanded in October 2026 the reopening of telecommunications networks cut since 3 July 2026](https://congorassure.com/societe/2026/10/13/sud-kivu-la-societe-civile-exige-la-reouverture-des-reseaux-de). [Rutshuru and Masisi in North Kivu went close to a month with no mobile network, from 19 January to 17 February 2026](https://actualite.cd/2026/02/18/les-territoires-de-rutshuru-et-masisi-de-nouveau-connectes-aux-reseaux-airtel-et-orange). At Walikale-centre in March 2025 [every network stopped because generator fuel could not reach tower sites in AFC/M23-held territory](https://actualite.cd/2025/03/28/rdc-en-plein-tourment-securitaire-tous-les-reseaux-de-telephonie-cessent-de-fonctionner).
+[Fizi territory and Baraka in South Kivu were still without phone and internet on 16 December 2026, more than five months after a cut that Reporters Without Borders dates to 3 July and attributes to the army](https://kivumedia.com/sud-kivu-le-territoire-de-fizi-prive-de-telephone-et-d-internet-depuis-plus-de-cinq-mois/). [The territory administrator says the connection will return when the state judges the security situation improved](https://kivumedia.com/sud-kivu-le-territoire-de-fizi-prive-de-telephone-et-d-internet-depuis-plus-de-cinq-mois/). [Rutshuru and Masisi in North Kivu went close to a month with no mobile network, from 19 January to 17 February 2026](https://actualite.cd/2026/02/18/les-territoires-de-rutshuru-et-masisi-de-nouveau-connectes-aux-reseaux-airtel-et-orange). At Walikale-centre in March 2025 [every network stopped because generator fuel could not reach tower sites in AFC/M23-held territory](https://actualite.cd/2025/03/28/rdc-en-plein-tourment-securitaire-tous-les-reseaux-de-telephonie-cessent-de-fonctionner).
 
 <!-- derived -->
 At least four network failures or restrictions were recorded between February 2025 and February 2026, from a 24-hour outage to a blackout of nearly a month, mobile money failing first in each of the eastern cases.
