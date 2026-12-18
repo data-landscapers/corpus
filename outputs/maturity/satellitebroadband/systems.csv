@@ -168,6 +168,7 @@ COD,Starlink Mobile,Democratic Republic of the Congo,other,Starlink,Airtel Afric
 COD,Starlink,DR Congo,satellite,low-orbit,Starlink,,2026-01-01-cod-tarifs-des-services-internet-rdc
 COD,Starlink,Starlink DRC,satellite,low-orbit constellation,SpaceX,,2026-02-02-cod-autorisation-de-starlink-en-rdc-une-mesure-entre-la-souverainete-numer
 COD,Starlink,DRC,satellite,low-orbit satellite,Starlink DRC S.A. (SpaceX),standard kit; Mini kit,2025-06-04-cod-starlink-live-in-drc
+COD,Starlink,Starlink,satellite,satellite,,,2026-12-15-cod-fizi-dw-coupures
 COG,OneWeb,,other,,Eutelsat,,2025-10-04-arpce-expertise-satellites-leo-eutelsat-oneweb-ldb
 COG,Starlink,,satellite,,SpaceX,,2026-08-31-starlink-16-nouveaux-marches-africains-agenceecofin
 COG,Starlink,,satellite,,SpaceX,,2026-07-17-starlink-launches-27th-african-country-ivory-coast
@@ -388,6 +389,7 @@ MDG,Starlink,Madagascar,satellite,low-orbit satellite,Starlink,,2025-02-04-mdg-i
 MDG,Starlink,Madagascar,satellite,LEO satellite,Starlink,,2024-07-10-mdg-lartec-recommande-aux-usagers-de-passer-uniquement-par-le-site-web-de
 MDG,Starlink,Madagascar,satellite,LEO satellite,SpaceX,,2024-07-01-mdg-starlink-beams-into-madagascar
 MDG,Starlink,Madagascar,satellite,LEO constellation,Starlink Madagascar,,2024-05-03-mdg-starlink-madagascar-obtient-sa-licence-internet-satellite-moyennant-10
+MDG,Starlink,25 Starlink units planned for Manampy centres (government training sites only),other,,,,2026-12-17-mdg-lexpress-projet-manampy-centres-numeriques
 MLI,Starlink,Starlink,satellite,,SpaceX,,2026-07-02-amrtp-controle-saisie-wifi-zone-starlink-talkie-walkie
 MLI,Starlink,Starlink,satellite,,SpaceX,,2026-03-13-amrtp-rappelle-interdiction-starlink-wifi-zone
 MLI,Starlink,Starlink,satellite,,SpaceX,,2026-02-26-amrtp-mali-interdiction-equipements-telecommunication-starlink-marches-bamako
@@ -414,6 +416,7 @@ MOZ,ANGOSAT-2,ANGOSAT-2,other,,Angola (GGPEN),Tmcel proof of concept; TVM broadc
 MOZ,ANGOSAT-2,ANGOSAT-2,other,,Angola (GGPEN),Boane Earth Station operational tests; INCM,2026-06-23-angola-mozambique-space-and-digital-cooperation-mous
 MOZ,Starlink,Mozambique,satellite,LEO,SpaceX,,2025-02-17-moz-economic-and-policy-aspects-of-providing-high-speed-internet-connectiv
 MOZ,SATCOM,Mozambique,satellite,VSAT,SATCOM,,2025-02-17-moz-economic-and-policy-aspects-of-providing-high-speed-internet-connectiv
+MOZ,Internet nas Escolas satellite links,More than 100 schools connected by satellite,other,satellite,INCM,,2025-03-28-moz-lancado-oficialmente-o-projecto-internet-para-todos
 MRT,Starlink,Starlink,satellite,LEO,SpaceX,,2026-09-15-mrt-maurinews-starlink-mauritanie-16-pays
 MRT,Starlink,Starlink,satellite,LEO,SpaceX,,2026-01-29-satellite-internet-licence-tender-are-techafricanews
 MRT,Starlink,Starlink,satellite,LEO,SpaceX,,2026-08-31-starlink-16-nouveaux-marches-africains-agenceecofin
@@ -568,6 +571,8 @@ SDN,YahClick,YahClick,satellite,,Yahsat,,2023-01-23-yahsat-sdn-2023-canar-satell
 SDN,Starlink,Starlink,satellite,,SpaceX,,2026-07-28-starlink-adds-cote-divoire-and-seychelles-reaching-28-african-countries
 SDN,Starlink,Sudan,satellite,satellite,SpaceX,,2026-04-15-sdn-shutdown-sudan-internet-connectivity-curtailed-during-examination-peri
 SDN,Starlink,Starlink,satellite,low-orbit satellite,SpaceX,,2026-02-05-sdn-starlink-on-the-ruins-of-sudans-networks
+SDN,Starlink,Starlink,other,satellite,,,2026-12-07-sdn-sudanechoes-nyala-communications-blackout
+SDN,Starlink,Sudan,satellite,,,,2026-11-07-sdn-darfur24-rsf-starlink-nuhud
 SEN,Starlink,Starlink Senegal,satellite,,SpaceX / Starlink Senegal Suarl,,2026-09-09-sonatel-starlink-senegal-licence-suspension
 SEN,"Eutelsat OneWeb gateway, Gandoul teleport",,other,,Sonatel,,2026-07-10-techafricanews-sonatel-gandoul-oneweb
 SEN,Starlink,Starlink Senegal,other,,State programme,,2026-04-11-lesoleil-alioune-sall-kolda-starlink
@@ -626,6 +631,8 @@ SSD,Starlink,South Sudan,satellite,SpaceX Starlink,"SpaceX, sold by MTN South Su
 SSD,Starlink,South Sudan,satellite,low-orbit satellite,SpaceX,,2024-10-31-ssd-starlink-au-soudan-du-sud-une-petite-avancee-dans-l-un-des-pays-les-mo
 SSD,Starlink,South Sudan,satellite,LEO satellite,SpaceX,"Standard, Priority, Mobile, Mobile Priority",2024-07-09-ssd-south-sudan-unveils-approved-starlink-tariffs
 SSD,Starlink at Basselia PHCC,South Sudan,other,Starlink,WHO with Ministry of Health,,2026-09-01-ssd-digital-care-companion-who-invests-in-technology-that-connects-the-las
+SSD,StarLink,South Sudan,satellite,satellite,,,2024-01-01-ssd-adoption-of-communication-satellites-to-bridge-the-digital-divide-in-s
+SSD,OneWeb,South Sudan,satellite,satellite,,,2024-01-01-ssd-adoption-of-communication-satellites-to-bridge-the-digital-divide-in-s
 STP,Starlink,Starlink,satellite,,SpaceX,,2025-12-11-starlink-begins-service-stp
 STP,Starlink,Starlink,satellite,,SpaceX,,2025-02-24-starlink-pretende-investir-stp-eua
 STP,Starlink,Starlink,other,,,civil registry brigade,2026-01-22-campanha-bi-gratuito-ilheu-das-rolas
