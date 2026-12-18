@@ -1,12 +1,12 @@
 ---
 title: Angola: status report
-compiled: 2026-12-17
+compiled: 2026-12-18
 place: AGO
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-04
 intersections_read: 12
-sources_cited: 327
+sources_cited: 328
 sections_written: 39
 not_established: 0
 acquire_lines: 47
@@ -95,7 +95,7 @@ Angola's cybersecurity statute [was published as Lei n.º 9/26 of 28 September 2
 <!-- derived -->
 The digital lines of the 2025 budget law come to Kz 384.4 billion appropriated, up from Kz 142.1 billion in 2024, and those two lines account for most of the rise (FY2025).
 
-[The 2025 law prints its financing split only for the budget as a whole, 20.47% of it external (FY2025)](https://www.cabri-sbo.org/uploads/bia/Angola_2025_Approval_External_EnactedBudget_MinistryOfFinance_ECCASSADC_Portuguese_2134e2.pdf). The 2025 budget law does not print the source of financing against its digital lines (FY2025). No outturn against the digital appropriations had been published as at September 2026.
+[The 2025 law prints its financing split only for the budget as a whole, 20.47% of it external (FY2025)](https://www.cabri-sbo.org/uploads/bia/Angola_2025_Approval_External_EnactedBudget_MinistryOfFinance_ECCASSADC_Portuguese_2134e2.pdf). The 2025 budget law does not print the source of financing against its digital lines (FY2025). [UNICEF's reading of the state's 2025 accounts puts communications and information technology spending at Kz 228.2 billion, 101% of its appropriation (FY2025)](https://www.unicef.org/angola/media/7431/file/An%C3%A1lise%20da%20Execu%C3%A7%C3%A3o%20Or%C3%A7amental%20de%202025.pdf). [That was 158% more than in 2024 (FY2025)](https://www.unicef.org/angola/media/7431/file/An%C3%A1lise%20da%20Execu%C3%A7%C3%A3o%20Or%C3%A7amental%20de%202025.pdf). No outturn against the individual digital lines had been published as at September 2026.
 
 [The World Bank's US$300 million digital acceleration loan of 2024 is on IBRD terms, a reference rate plus variable spread with a 0.25% front-end fee](https://documents1.worldbank.org/curated/en/099101524082514729/pdf/P1806931fa73930cd1b2b4110d75d4c2cfc.pdf). [It closes in March 2030](https://documents1.worldbank.org/curated/en/099061026070543652/txt/P180693-058921d6-9889-4e02-97c2-06851c475610.txt). [The President authorised US$210.91 million of digital-state purchases between February and August 2026, all run through that project](https://angop.ao/noticias/economia/governo-investe-usd-210-milhoes-na-digitalizacao-da-administracao-publica/). [They range from public digital infrastructure and digital identity to interoperability, AI and cybersecurity](https://angop.ao/noticias/economia/governo-investe-usd-210-milhoes-na-digitalizacao-da-administracao-publica/).
 
