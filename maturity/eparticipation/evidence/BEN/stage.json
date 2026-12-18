@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "BEN-001",
       "gaps": "No source found since October 2023 says a portal takes comments online on more than one draft.",
-      "note": "Reassessed 2026-11-04, no evidence to 2: the budget directorate's BousProB application lets citizens comment on the stages of the budget, reported in April 2025. Nothing shows a portal taking comments online on drafts, so it is not stage 3.",
-      "as_at": "2026-11-04"
+      "note": "Reassessed 2026-12-18: the government told the 2025 GovTech survey (I-30, I-30.3) that citizens take part in policy through a national platform, but the page it names, service-public.bj/public/report, is a public-service report page that names no draft for comment. The online consultations on the budget and the open government plan (BEN-001, BEN-002) are what is shown, and no portal takes comments on more than one draft, so it stays at 2.",
+      "as_at": "2026-12-18"
     }
   ]
 }

@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "RWA-001",
       "gaps": "No source found since October 2023 says a portal takes comments online on more than one draft.",
-      "note": "Reassessed 2026-11-03: the capital market regulator posted a draft regulation online in February 2026, with comments by email. Nothing shows a portal taking comments online on more than one draft, so it is not stage 3.",
-      "as_at": "2026-11-03"
+      "note": "Reassessed 2026-12-18: the government told the 2025 GovTech survey (I-30, I-30.3) that citizens take part in policy through a national platform, but it names gov.rw, the government home page, and the National Dialogue Council's site, neither of which takes comments on a draft, and parliament's petition page it names does not load. Nothing shows a portal taking comments online on more than one draft, so it stays at 2.",
+      "as_at": "2026-12-18"
     }
   ]
 }

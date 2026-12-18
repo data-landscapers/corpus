@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "TZA-001",
       "gaps": "No source found since October 2023 says a portal takes comments online on more than one draft.",
-      "note": "Reassessed 2026-11-04, no evidence to 2: the finance ministry's Maoni Portal opens a consultation on the tax system each December, as it said in June 2025. Nothing shows it taking comments on more than one draft, so it is not stage 3.",
-      "as_at": "2026-11-04"
+      "note": "Reassessed 2026-12-18: the government told the 2025 GovTech survey (I-30, I-30.3) that citizens take part in policy through a national platform, but the site it names, e-Dodoso, is the e-government authority's survey tool, whose 30 public surveys are tracer studies, feedback forms and registrations, none on a draft law or policy. The Maoni Portal's tax consultation (TZA-001) is the one shown, so it stays at 2.",
+      "as_at": "2026-12-18"
     }
   ]
 }
