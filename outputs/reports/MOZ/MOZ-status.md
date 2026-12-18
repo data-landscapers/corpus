@@ -1,12 +1,12 @@
 ---
 title: Mozambique: status report
-compiled: 2026-12-17
+compiled: 2026-12-18
 place: MOZ
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 8
-sources_cited: 300
+sources_cited: 302
 sections_written: 39
 not_established: 1
 acquire_lines: 48
@@ -80,7 +80,7 @@ In March 2026 the communications minister [publicly rejected the suggestion that
 ### Financial sustainability
 <!-- finance.sustain -->
 
-[The final 2026 budget maps give the Ministry of Communications and Digital Transformation MZN 2.64 billion of externally financed investment and nothing from internal funds (FY2026)](https://www.mef.gov.mz/index.php/publicacoes/politicas/plano-economico-e-social-e-orcamento-do-estado-pesoe/pesoe-2026/mapas-pesoe-2026/mapas-finais).
+[The final 2026 budget maps gave the Ministry of Communications and Digital Transformation MZN 2.64 billion of investment, all of it externally financed (FY2026)](https://www.mef.gov.mz/index.php/publicacoes/politicas/plano-economico-e-social-e-orcamento-do-estado-pesoe/pesoe-2026/mapas-pesoe-2026/mapas-finais). [Government alterations to 31 March 2026 raised it to MZN 2.73 billion, MZN 86.9 million of it from internal funds](https://mf.gov.mz/index.php/publicacoes/politicas/bdpesoe/bdpesoe-2026/2499-alteracoes-orcamentais-1/file).
 
 <!-- derived -->
 The domestic-state share of the digital lines of the 2026 budget is 40.0% at the appropriated stage, down from 62.3% in 2025 (FY2026).
@@ -263,7 +263,7 @@ In November 2026 the finance minister [launched an online auction platform for a
 
 As at 2024 [the revised Civil Registration Code had established the electronic civil registration system e-SiRCEV as integrated with the national identity and health systems](https://www.crvslaws.org/mozambique/summary). [The education data system still ran on physical questionnaires in 2025](https://www.iicba.unesco.org/sites/default/files/medias/fichiers/2025/10/KIX%20Knowledge%20Cafe%20Policy%20Brief_Building%20Responsive%20EMIS%20Policies%20for%20Robust%20Education%20Data%20Systems.docx%20%282%29.pdf). [A pilot begun in 2024 lets hospital staff send a birth straight into the civil registry, starting in five districts of Inhambane](https://www.jembi.org/post/mozambique-launches-digital-interoperability-for-birth-registration-in-public-hospitals). [One district of Zambézia has taken its education data system down to school level since mid-2024](https://education.dhis2.org/milange-emis/).
 
-[INCM put a 30-site rural connectivity project out to tender in August 2025](https://techafricanews.com/2025/08/26/mozambiques-rural-connectivity-project-seeks-bids-from-telecom-operators/). By [October 2025 it had awarded Vodacom a 60-station build across nine provinces](https://techafricanews.com/2025/10/20/mozambique-to-install-60-new-mobile-stations-to-boost-rural-connectivity/). A [separate World Bank operation runs last-mile rural broadband on the same infrastructure as rural electrification](https://projects.worldbank.org/en/projects-operations/project-detail/P175295). [Rural electricity access stood at a small fraction of the urban rate in 2022](https://www.iea.org/reports/mozambique-2024/executive-summary). The [agriculture ministry said in December 2025 that it was designing a single portal for producer and plot registration, certification and traceability](https://360mozambique.com/business/agri-business/ministry-of-agriculture-prepares-integrated-digital-ecosystem-for-producers-and-investors/). [In November 2026 the ministry began testing a single register of agricultural producers in five Niassa districts, aiming to enrol 20,600 under a unique producer number](https://noticias.mmo.co.mz/2026/12/governo-testa-plataforma-para-cadastro-de-produtores-agrarios-em-mocambique.html). [Most rural land was unregistered in 2021](https://doi.org/10.3390/land10080818).
+[INCM put a 30-site rural connectivity project out to tender in August 2025](https://techafricanews.com/2025/08/26/mozambiques-rural-connectivity-project-seeks-bids-from-telecom-operators/). By [October 2025 it had awarded Vodacom a 60-station build across nine provinces](https://techafricanews.com/2025/10/20/mozambique-to-install-60-new-mobile-stations-to-boost-rural-connectivity/). [By December 2026, 34 stations financed by the universal-access fund were in service, in a project meant to reach about one million people in 60 localities](https://www.incm.gov.mz/2026/12/03/incm-avalia-desempenho-do-sector-das-comunicacoes/). A [separate World Bank operation runs last-mile rural broadband on the same infrastructure as rural electrification](https://projects.worldbank.org/en/projects-operations/project-detail/P175295). [Rural electricity access stood at a small fraction of the urban rate in 2022](https://www.iea.org/reports/mozambique-2024/executive-summary). The [agriculture ministry said in December 2025 that it was designing a single portal for producer and plot registration, certification and traceability](https://360mozambique.com/business/agri-business/ministry-of-agriculture-prepares-integrated-digital-ecosystem-for-producers-and-investors/). [In November 2026 the ministry began testing a single register of agricultural producers in five Niassa districts, aiming to enrol 20,600 under a unique producer number](https://noticias.mmo.co.mz/2026/12/governo-testa-plataforma-para-cadastro-de-produtores-agrarios-em-mocambique.html). [Most rural land was unregistered in 2021](https://doi.org/10.3390/land10080818).
 
 ## Technology
 
