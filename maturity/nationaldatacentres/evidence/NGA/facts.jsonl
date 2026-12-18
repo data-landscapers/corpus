@@ -200,3 +200,5 @@
 {"n": 664, "slug": "2026-12-16-xwa-dw-centres-de-donnees", "facts": [], "systems": [], "note": "No nationally owned data centre stated."}
 {"n": 665, "slug": "2026-12-16-nga-immigration-breach-accountability", "facts": [{"sub_indicator": "national", "aspect": "state", "value": "hosted", "fact": "Interior Minister Olubunmi Tunji-Ojo said on 11 December 2026 that Nigeria Immigration Service systems, including parts of visa processing, have been moved into a government data centre.", "as_of": "2026-12-11", "date_precision": "day", "system": "Government data centre", "class": "datacentre"}], "systems": [], "note": ""}
 {"n": 666, "slug": "2026-12-16-nga-moonshot-telcos-digital-infrastructure", "facts": [], "systems": [], "note": "Ownership of the named data centres is not stated as national or foreign."}
+{"n": 668, "slug": "2026-12-17-nga-at-moonshot-mtn-ceo-says-home-fibre-could-become-30-of-revenue", "facts": [], "systems": [], "note": "Only a data centre being built is named; none in service."}
+{"n": 669, "slug": "2026-12-17-xaf-odugu-the-new-geopolitics-of-africas-digital-economy", "facts": [], "systems": [], "note": "Nothing stated."}

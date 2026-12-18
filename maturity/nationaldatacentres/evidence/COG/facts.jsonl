@@ -23,3 +23,5 @@
 {"n": 137, "slug": "2026-09-24-cog-les-politiques-numeriques-de-la-republique-du-congo-face-aux-dimension", "facts": [], "systems": [], "note": "The ARPCE data centre is not stated to be for hire."}
 {"n": 138, "slug": "2026-12-03-cog-wb-patn-ami-delivery-unit-advisory-firm", "facts": [], "systems": [{"system": "Data Center national", "country_label": "COG", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "A national data centre is named in the mission scope; nothing says it is in service, for hire, tiered or hosting state systems."}
 {"n": 142, "slug": "2024-11-21-cog-6e-edition-du-forum-ambition-africa-table-ronde-sur-lintelligence-arti", "facts": [], "systems": [], "note": "No data centre, its ownership or state hosting is identified."}
+{"n": 145, "slug": "2026-11-23-cog-ecofin-wacs-outage-rerouting", "facts": [], "systems": [], "note": "The document states nothing this study asks."}
+{"n": 146, "slug": "2026-10-26-cog-arpce-perturbations-energie", "facts": [], "systems": [], "note": "No nationally owned data centre for hire stated."}
