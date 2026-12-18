@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: GHA
-ledger_rows: 114
+ledger_rows: 119
 not_held: 9
-record: 378649b94932
+record: 86eba17fe15a
 ---
 
 # News, Nov – Dec 2026
@@ -522,6 +522,20 @@ MTN Ghana said on 14 December 2026 that it will give relief to customers affecte
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital terrestrial television network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government approves new digital terrestrial television framework, sets monthly channel fees at US$4,200 from 2027](https://www.myjoyonline.com/government-approves-new-digital-terrestrial-television-framework-sets-monthly-channel-fees-at-us4200-from-2027/)** — MyJoyOnline, 17 December 2026
+
+Cabinet accepts all nine DTT committee recommendations; channel fee US$4,200 a month in 2027, full US$7,000 by 2030.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -563,6 +577,20 @@ The Finance Minister said the National AI Centre will not compete with China or 
 **[Bank of Ghana unveils homegrown currency management software](https://www.myjoyonline.com/bank-of-ghana-unveils-homegrown-currency-management-software/)** — MyJoyOnline, 12 November 2026
 
 The Bank of Ghana has launched ECOMS, a currency-operations system built by its own staff. The governor said other central banks want to learn from it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Licence conditions for tower companies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana’s NCA to tighten licensing requirements for telecommunications tower companies](https://www.techreviewafrica.com/news/8886/ghanas-nca-to-tighten-licensing-requirements-for-telecommunications-tower-companies)** — Tech Review Africa, 17 December 2026
+
+NCA to tighten TowerCo licence conditions on preventive maintenance, redundancy and availability.
 
 </div>
 
@@ -1316,6 +1344,20 @@ Telecel Ghana's chief executive reported a first annual profit of about GH¢1 bi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank digital currency pilot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[‘We want to fix cybersecurity issues first’ – Johnson Asiama on cash-lite agenda](https://www.myjoyonline.com/we-want-to-fix-cybersecurity-issues-first-johnson-asiama-on-cash-lite-agenda/)** — MyJoyOnline, 16 December 2026
+
+Governor: cyber fixes before wider e-Cedi rollout; one remote-area pilot done, more planned.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1513,6 +1555,20 @@ Ghana's Trade Minister, Elizabeth Ofosu-Adjare, launched the National Non-Tariff
 **[GSA launches digital platform to combat counterfeit goods](https://gna.org.gh/2026/12/gsa-launches-digital-platform-to-combat-counterfeit-goods/)** — Ghana News Agency, 10 December 2026
 
 The Ghana Standards Authority launched a digital product verification programme on 9 December 2026. Consumers can scan goods free to check certification and report suspect items. Manufacturers that subscribe pay a fee.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government digital presence assessment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[372 Gov’t Agencies Fail Digital Presence Assessment- Sam George Reveals - Information Services Department](https://www.isd.gov.gh/372-govt-agencies-fail-digital-presence-assessment-sam-george-reveals/)** — Information Services Department (Ghana), 16 December 2026
+
+Ghana: 372 of 384 government entities failed a digital presence assessment, minister says (16 Dec 2026).
 
 </div>
 
@@ -2004,6 +2060,8 @@ Summarised under [Geospatial data](#geospatial-data).
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
 <a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-sovereignty">Digital sovereignty</a>
 </nav>
 
 ### US / hyperscaler activities
@@ -2017,6 +2075,22 @@ Summarised under [Geospatial data](#geospatial-data).
 **[U.S. Challenges China's Dominance in African Telecom Markets](https://insidetowers.com/u-s-challenges-chinas-dominance-in-african-telecom-markets/)** — Inside Towers, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 The US is backing rivals to Huawei and ZTE in African telecoms, Inside Towers reported on 19 November 2026, citing African Business. In May 2026 the US Trade and Development Agency began funding a feasibility study. It covers about 1,500 Vanu base stations for Benin, Côte d'Ivoire, Ghana and Nigeria. The article also cites a USD 100 million US loan to Africell in September.
+
+</div>
+
+</div>
+
+### Digital sovereignty
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rule on where state data is hosted</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gov’t Sets December 2026 Deadline for Public Institutions to Migrate Websites to .gov.gh domains - Information Services Department](https://www.isd.gov.gh/govt-sets-december-2026-deadline-for-public-institutions-to-migrate-websites-to-gov-gh-domains/)** — Information Services Department (Ghana), 16 December 2026
+
+Ghana: public institutions must move websites to .gov.gh by end-December 2026; enforcement from 1 Jan 2027.
 
 </div>
 
