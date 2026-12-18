@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GIN-002",
-      "gaps": "No source found since October 2023 says an authentication service is in use.",
-      "note": "Rebuild: ANDE is developing a PKI for electronic signatures (GIN-002); the voter-file convention cited before is a data source, not authentication. Nothing is in service.",
-      "as_at": "2026-10-22"
+      "gaps": "No source found since October 2023 names an authentication service in use; the 2025 GovTech survey's yes to a digital ID used in online services names none.",
+      "note": "Kept at 2 (housekeeping 281): the government told the 2025 GovTech survey (I-26 to I-26.2) that a digital ID enables remote authentication and is used online, but named no service, linked a WURI project presentation and reported no PKI yet (I-42). Every 2026 source has the PKI and e-signature still being built (GIN-002 to GIN-007), so the survey answer is not counted.",
+      "as_at": "2026-12-18"
     }
   ]
 }

@@ -9,10 +9,10 @@
       "remote": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TGO-004;TGO-005",
-      "gaps": "No source found says a mobile ID, ID wallet or signed credential is in service; OTP login by ID number is not one.",
-      "note": "ANID's 2026 deck says OTP authentication on the ID number is fully deployed and used on the public services portal, and that ANID verifies identity for banks and public services (TGO-004, TGO-005). Biometric authentication is the next phase, and no wallet is named.",
-      "as_at": "2026-10-23"
+      "stage_sources": "TGO-004;TGO-005;TGO-012",
+      "gaps": "No source found says a mobile ID, ID wallet or signed credential is in service; OTP login by ID number is not one. The 2025 GovTech survey's yes to remote authentication names no credential.",
+      "note": "Kept at 4 (housekeeping 281): the government's 2025 GovTech yes to remote authentication (I-26.1) links ANID's e-ID page and names no credential. The remote method on file is OTP login on the ID number (TGO-004, TGO-011), already counted as use across services, so the survey adds a source at 4.",
+      "as_at": "2026-12-18"
     }
   ]
 }

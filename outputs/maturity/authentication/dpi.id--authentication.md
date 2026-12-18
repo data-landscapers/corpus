@@ -151,10 +151,11 @@ Authentication was used across services in 2026; no source found reports remote 
 
 ### Benin: 4 Operating
 
-Authentication was used across services in 2026; no source found reports remote proof of identity by a digital ID.
+Authentication was used across services in 2026; no mobile ID or ID wallet in use to prove identity online has been found.
 
 - The playbook names phone-number acquisition (telecoms) and public service platforms as conditioned on NPI authentication ([source, 2026-05-01](https://id4africa.com/2026/files/T1-2-2-Benin-FINAL.pdf)).
 - The World Bank blog names microcredit (finance) and the education system among the programmes using the QR-code authentication app for fID certificates, and lists social protection, health, education, finance and SIM providers as services the fID enables ([source, 2025-11](https://blogs.worldbank.org/en/nasikiliza/identification-system-in-benin-increasing-access-to-services)).
+- The government told the World Bank's GovTech survey (2025 round, questions I-26 to I-26.2) that Benin has a digital ID based on the unique national ID that enables remote authentication for online services and is actively used in online services and government systems, rating its functionality intermediate, and linked ANIP's page on the biometric identity card; the round's year stands for as_of ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
 
 ### Burkina Faso: 4 Operating
 
@@ -182,10 +183,11 @@ Authentication was used across services in 2026; the ID app released in 2025 is 
 
 ### Kenya: 4 Operating
 
-Authentication was used across services in 2026; no source found reports remote proof of identity by a digital ID.
+Authentication was used across services in 2026; no mobile ID or ID wallet in use to prove identity online has been found.
 
 - IPRS Secretary Judith Kilobi said over 800 organisations, including banks, insurers, SACCOs, telecoms and employment agencies, are integrated for citizen verification ([source, 2026-06-26](https://www.kenyanews.go.ke/govt-enhances-registration-of-persons-through-new-technology/)).
 - The presentation says the Maisha Integrated Database has an eKYC layer through which relying agencies request validation, answered only with Boolean yes/no values, and that data goes only to whitelisted relying agencies ([source, 2024](https://id4africa.com/2024/ps1/PS1-2-Kenya-Final.pdf)).
+- The government told the World Bank's GovTech survey (2025 round, questions I-26 to I-26.2) that Kenya has a digital ID based on the unique national ID that enables remote authentication for online services and is actively used in online services and government systems, rating its functionality basic, and linked eCitizen's digital ID page, did.ecitizen.go.ke; the round's year stands for as_of ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
 
 ### Mozambique: 4 Operating
 
@@ -204,10 +206,11 @@ Authentication was used across services in 2026; no source found reports remote 
 
 ### Seychelles: 4 Operating
 
-SeyID sign-in was used across government e-services in 2025; no source found reports a state-accepted ID wallet.
+The national digital ID app served government e-services in 2025; no figure has been found for how many people use it online.
 
 - The SeyID page says government e-services that require SeyID need a 60% validation level, which is reached by checking the holder's NIN card or passport video against the Civil Status System ([source, 2024](https://seyid.gov.sc)).
 - Seychelles Nation reports the Agency for Social Protection's ASP Connect platform, launched internally on 15 October 2025, is accessible through the SeyID portal, which hosts all government entities' systems; the free text gives no detail of what SeyID checks ([source, 2025-10-15](https://www.nation.sc/articles/27935/asp-launches-digital-system)).
+- The government told the World Bank's GovTech survey (2025 round, questions I-26 to I-26.2) that Seychelles has a digital ID based on the unique national ID that enables remote authentication for online services and is actively used in online services and government systems, rating its functionality intermediate, and linked the monServis e-services portal; the round's year stands for as_of ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
 
 ### Sierra Leone: 4 Operating
 
@@ -226,17 +229,19 @@ Authentication was used across services in 2026; no source found reports remote 
 
 ### Tanzania: 4 Operating
 
-Authentication was used across services in 2026; no source found reports remote proof of identity by a digital ID.
+Authentication was used across services in 2026; no mobile ID or ID wallet in use to prove identity online has been found.
 
 - The 147 connected institutions comprise 66 public and 81 private institutions, per the Ministry of Home Affairs ([source, 2026-04](https://dailynews.co.tz/as-tanzania-goes-digital-who-protects-your-privacy/)).
 - The report names banks, insurance companies and social security institutions as using NIDA-connected e-KYC processes ([source, 2025](https://ippmedia.co.tz/the-guardian/business/read/tanzanias-financial-inclusion-expands-but-usage-gap-is-becoming-the-next-challenge-2026-07-28-120905)).
+- The government told the World Bank's GovTech survey (2025 round, questions I-26 to I-26.2) that Tanzania has a digital ID based on the unique national ID that enables remote authentication for online services and is actively used in online services and government systems, rating its functionality advanced, and linked a 2023 FSDT article on a universal ID for financial inclusion; the round's year stands for as_of ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
 
 ### Togo: 4 Operating
 
-In 2026 one-time-code login on the ID number served public services and banks; no source found reports remote proof by a digital ID.
+In 2026 one-time-code login on the ID number served public services and banks; no mobile ID or ID wallet in use has been found.
 
 - The National Identification Agency's deck says OTP authentication on the unique identification number is fully deployed and actively used, including through the digital one-stop portal for public services ([source, 2026](https://id4africa.com/2026/files/T1-2-4-Togo-FINAL.pdf)).
 - The deck says ANID serves as identity service provider to banks and financial institutions for e-KYC and to public services, with verification by QR code, remote API, mobile app and USSD ([source, 2026](https://id4africa.com/2026/files/T1-2-4-Togo-FINAL.pdf)).
+- The government told the World Bank's GovTech survey (2025 round, questions I-26 to I-26.2) that Togo has a digital ID based on the unique national ID that enables remote authentication for online services and is actively used in online services and government systems, rating its functionality basic, and linked ANID's e-ID Togo page; the round's year stands for as_of ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
 
 ### Angola: 3 Established
 
@@ -286,6 +291,7 @@ An authentication service was in use in 2026; no source found reports use across
 - OPM's Director of Architecture said government has already saved about N$16 million on social grants through electronic identity verification, including preventing payments to deceased beneficiaries ([source, 2026-07-25](https://informante.web.na/?p=398234)).
 - Namibia's Chief Registrar reports that the home affairs and social protection ministries integrated the National Population Registration System with the social protection system, which verifies beneficiaries' existence and live status against the population register and eliminated ghost beneficiaries ([source, 2026-07-18](https://apai-crvs.uneca.org/sites/default/files/resourceuploads/day-2-interoperability-namibia.pdf)).
 - Namibia launched its national public key infrastructure under the DigiNam initiative in August 2026, per Home Affairs Minister Lucia Iipumbu ([source, 2026-08](https://www.biometricupdate.com/202610/namibia-mps-press-government-on-security-access-and-reach-of-planned-digital-id)).
+- The government told the World Bank's GovTech survey (2025 round, questions I-26 to I-26.2) that Namibia has a digital ID based on the unique national ID that enables remote authentication for online services and is actively used in online services and government systems, rating its functionality basic, and linked an NBC news article on the new electronic ID card; the round's year stands for as_of ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
 
 ### Senegal: 3 Established
 

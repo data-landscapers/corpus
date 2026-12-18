@@ -9,10 +9,10 @@
       "remote": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TZA-008;TZA-002",
-      "gaps": "No source found says people yet prove their identity online with a mobile ID, ID wallet or signed credential: JamiiPocket (TZA-031) is described as a wallet for keeping documents, and the NIDA Wallet (TZA-027) as soon to be usable.",
-      "note": "147 public and private institutions are connected to NIDA (TZA-008). JamiiPocket, launched in December 2026, holds documents including national identity cards, but nothing found says it is used to prove identity online, so not 5.",
-      "as_at": "2026-12-09"
+      "stage_sources": "TZA-008;TZA-002;TZA-032",
+      "gaps": "No source found says people yet prove their identity online with a mobile ID, ID wallet or signed credential: JamiiPocket (TZA-031) is described as a wallet for keeping documents, and the NIDA Wallet (TZA-027) as soon to be usable. The 2025 GovTech survey's yes to remote authentication names no credential.",
+      "note": "Kept at 4 (housekeeping 281): the government's 2025 GovTech yes to remote authentication (I-26.1) links a 2023 article on e-KYC for financial inclusion and names no credential. The NIDA Wallet was unveiled in November 2026 for later use (TZA-027) and JamiiPocket holds documents (TZA-031), so the survey adds a source at 4.",
+      "as_at": "2026-12-18"
     }
   ]
 }

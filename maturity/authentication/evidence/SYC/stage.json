@@ -9,10 +9,10 @@
       "remote": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SYC-004;SYC-002",
-      "gaps": "The SeyID e-wallet holding the National ID as a checkable digital card rests only on WISeKey's own 2024 release; no state source shows the authorities accept it as proof of identity, and the state's ID-Wallet page shows a driving licence only.",
-      "note": "Reassessed under Bill's ruling of 23 October 2026 that a method counts only where the state accepts it: the e-wallet's National ID card is shown only by its supplier, WISeKey, so it sets no rung. SeyID, validated against the Civil Status System, gates government e-services on a portal hosting all entities' systems (SYC-004, SYC-002), which is stage 4.",
-      "as_at": "2026-10-23"
+      "stage_sources": "SYC-004;SYC-002;SYC-017",
+      "gaps": "No figure found for how many people use SeyID to prove who they are online. The e-wallet's National ID card rests only on WISeKey's 2024 release, and the state's ID-Wallet page shows a driving licence only.",
+      "note": "Kept at 4 (housekeeping 281): the 2025 GovTech survey's yes to remote authentication (I-26.1) points to SeyID, which a 2024 report says lets people prove who they are online (SYC-015). No source gives how many use it, and stage 5 needs evidence of volume, so SeyID sign-in across government e-services (SYC-004, SYC-002) holds 4.",
+      "as_at": "2026-12-18"
     }
   ]
 }

@@ -9,10 +9,10 @@
       "remote": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "KEN-009;KEN-006",
-      "gaps": "No source found since October 2023 says a mobile ID, ID wallet or signed credential is in service.",
-      "note": "Rebuild: over 800 organisations are integrated with IPRS for citizen verification (KEN-009). Nothing found says people prove who they are online with a mobile ID or wallet.",
-      "as_at": "2026-10-22"
+      "stage_sources": "KEN-009;KEN-006;KEN-023",
+      "gaps": "No source found since October 2023 says a mobile ID, ID wallet or signed credential is in service; the virtual Maisha Digital ID is on file only as a pilot from November 2023 (KEN-012). The 2025 GovTech survey's yes to remote authentication names no credential.",
+      "note": "Kept at 4 (housekeeping 281): the government's 2025 GovTech yes to remote authentication (I-26.1) links eCitizen's digital ID page and names no credential. Maisha Digital is on file only as a pilot (KEN-012) and the 2026 deck has e-KYC and digital signing still under way (KEN-015), so the survey adds a source at 4.",
+      "as_at": "2026-12-18"
     }
   ]
 }

@@ -9,10 +9,10 @@
       "remote": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "NAM-001;NAM-003;NAM-005",
-      "gaps": "No source found since October 2023 says authentication is used across services or channels. Sources disagree on the PKI: launched in August 2026 (NAM-005), still to launch in November 2026 (NAM-010).",
-      "note": "Reassessed 2026-11-15: social grants check beneficiaries electronically against the population register (NAM-001, NAM-003), which holds rung 3 whether or not the PKI has launched. The e-ID for government and private use was still to launch (NAM-006, NAM-010).",
-      "as_at": "2026-11-15"
+      "stage_sources": "NAM-001;NAM-003;NAM-005;NAM-012",
+      "gaps": "No source found since October 2023 says authentication is used across services or channels; the 2025 GovTech survey names no service using the digital ID. Sources disagree on the PKI: launched in August 2026 (NAM-005), still to launch in November 2026 (NAM-010).",
+      "note": "Kept at 3 (housekeeping 281): the government's 2025 GovTech yes (I-26 to I-26.2, rated basic) names no service and links an article on the new electronic ID card, which was still to launch in March and November 2026 (NAM-007, NAM-010). Grants verification against the population register (NAM-001, NAM-003) holds 3, and no use across services is shown.",
+      "as_at": "2026-12-18"
     }
   ]
 }
