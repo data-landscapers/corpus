@@ -168,7 +168,7 @@ Nigeria's Presidential Enabling Business Environment Council ranked 55 agencies 
 
 **[CIPESA Brief on Climate Change and Information Integrity in Africa Launched at IGF 2026](https://cipesa.org/2026/12/cipesa-brief-on-climate-change-and-information-integrity-in-africa-launched-at-igf-2026/)** — Collaboration on International ICT Policy for East and Southern Africa (CIPESA), 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-CIPESA launched a policy brief on climate information integrity in Africa at IGF 2026 in Nairobi, reported on 17 December 2026. The brief notes that 38% of Africans used the internet in 2024 and that few African states have signed the Belém Declaration. It makes seven recommendations ahead of COP32. <span class="bulletin-item__also">*Also under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).*</span>
+CIPESA launched a policy brief on climate information integrity in Africa at IGF 2026 in Nairobi, reported on 17 December 2026. The brief notes that 38% of Africans used the internet in 2024 and urges more African states to sign the Belém Declaration. It makes seven recommendations ahead of COP32. <span class="bulletin-item__also">*Also under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).*</span>
 
 </div>
 
