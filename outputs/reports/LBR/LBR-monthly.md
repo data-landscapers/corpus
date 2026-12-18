@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: LBR
-ledger_rows: 51
+ledger_rows: 52
 not_held: 6
-record: d9aa23032455
+record: 054713be0fcb
 ---
 
 # News, Nov – Dec 2026
@@ -424,6 +424,22 @@ The Central Bank of Liberia is to sign an agreement bringing commercial banks in
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[CBL Moves to Link Banks, Fintechs to National Instant Payment System](https://www.liberianobserver.com/business/cbl-moves-to-link-banks-fintechs-to-national-instant-payment-system/article_03a0d983-38c4-429f-ab69-97c7353dca6e.html)** — Liberian Observer, 17 December 2026
+
+CBL signs NEPS participation agreements 16 December 2026; 7m transactions, US$46m since launch; January 2027 target.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBL Signs Digital Payment Agreements With 19 Financial Institutions, Targets January 2027 NEPS Launch](https://frontpageafricaonline.com/cbl-signs-digital-payment-agreements-with-19-financial-institutions-targets-january-2027-neps-launch/)** — FrontPage Africa, 17 December 2026
+
+CBL signs NEPS agreements with 10 banks, 9 fintechs; LRA, port integration; project runs to April 2028.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -466,6 +482,22 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[CBL Moves to Link Banks, Fintechs to National Instant Payment System](https://www.liberianobserver.com/business/cbl-moves-to-link-banks-fintechs-to-national-instant-payment-system/article_03a0d983-38c4-429f-ab69-97c7353dca6e.html)** — Liberian Observer, 17 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[CBL Signs Digital Payment Agreements With 19 Financial Institutions, Targets January 2027 NEPS Launch](https://frontpageafricaonline.com/cbl-signs-digital-payment-agreements-with-19-financial-institutions-targets-january-2027-neps-launch/)** — FrontPage Africa, 17 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -477,6 +509,28 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 **[CBL Moves to Integrate Commercial Banks Into PAY-NA-NA](https://www.thenewdawnliberia.com/cbl-moves-to-integrate-commercial-banks-into-pay-na-na/)** — The New Dawn, 16 December 2026
 
 Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital payments in revenue collection</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[CBL Signs Digital Payment Agreements With 19 Financial Institutions, Targets January 2027 NEPS Launch](https://frontpageafricaonline.com/cbl-signs-digital-payment-agreements-with-19-financial-institutions-targets-january-2027-neps-launch/)** — FrontPage Africa, 17 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[LRA Reports US$1.255 Billion Revenue Collection as of December 15](https://www.liberianobserver.com/business/lra-reports-us-1-255-billion-revenue-collection-as-of-december-15/article_caad91b1-6898-45dc-98ce-cb2f7a9fb806.html)** — Liberian Observer, 17 December 2026
+
+LRA joins instant payment system; US$1.255bn domestic revenue to 15 Dec 2026, upgraded ASYCUDA due 1 Jan 2027.
 
 </div>
 
