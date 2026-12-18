@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: TUN
-ledger_rows: 72
+ledger_rows: 75
 not_held: 4
-record: 9ab13a01b318
+record: 44366f416070
 ---
 
 # News, Nov – Dec 2026
@@ -214,6 +214,8 @@ Tunisia's national standards body INNORPI said on 1 December 2026 that its elect
 <a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mous-and-other-agreements">MoUs and other agreements</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#new-investments">New investments</a>
 </nav>
 
 ### Domestic budget appropriations and expenditure
@@ -251,6 +253,22 @@ Tunisia's health minister met Indonesia's ambassador on 20 November 2026 to disc
 **[تونس وأندونيسيا توقعان مذكرة تفاهم لتعزيز التعاون في الصناعات الصيدلانية وإنتاج اللقاحات والصحة الرقمية](https://www.radiojeunes.tn/article/6b1d406cda2f5e5f98fc27bc/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%A3%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D8%A7-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%81%D9%8A_%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D8%A7%D9%86%D9%8A%D8%A9_%D9%88%D8%A5%D9%86%D8%AA%D8%A7%D8%AC_%D8%A7%D9%84%D9%84%D9%82%D8%A7%D8%AD%D8%A7%D8%AA_%D9%88%D8%A7%D9%84%D8%B5%D8%AD%D8%A9_%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9)** — Radio Jeunes (Radio Tunisienne), 12 December 2026
 
 Tunisia and Indonesia signed a health memorandum in Tokyo on 12 December 2026 that includes digital health. It also covers pharmaceuticals, vaccine production and technology transfer, with no sum stated.
+
+</div>
+
+</div>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AfDB grant for the Tunis stock exchange modernisation programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Development Bank approves US$500,000 grant to modernise Tunisia's capital market](https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-approves-us500000-grant-99511)** — African Development Bank, 17 December 2026
+
+AfDB US$500,000 grant to Tunis Stock Exchange; XBRL reporting platform, 30% of listed firms to report by project end.
 
 </div>
 
@@ -531,6 +549,42 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[RNE : comment régulariser sa situation en ligne avec Mobile ID ?](https://www.tunisienumerique.com/rne-regularisation-en-ligne-mobile-id-2027/)** — Tunisie Numérique, 13 December 2026
 
 Tunisia's business register will run its 2027 regularisation amnesty wholly online, from January to June 2027. Its director general urged users to obtain the Mobile ID digital identity first.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[المدير العام للسجل الوطني للمؤسسات لـ«الصباح»: عفو استثنائي لتسوية وضعيات المؤسسات قبل 30 جوان 2027..](https://www.assabahnews.tn/ar/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD/1128568-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%84%D8%B3%D8%AC%D9%84-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D9%84%D9%80/)** — Assabah News, 15 December 2026
+
+Registry head: exceptional amnesty before 30 June 2027; beneficial-owner declaration mandatory from January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Beneficial ownership register at the RNE</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[المدير العام للسجل الوطني للمؤسسات لـ«الصباح»: عفو استثنائي لتسوية وضعيات المؤسسات قبل 30 جوان 2027..](https://www.assabahnews.tn/ar/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD/1128568-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%84%D8%B3%D8%AC%D9%84-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D9%84%D9%80/)** — Assabah News, 15 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Business Register digitalisation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[المدير العام للسجل الوطني للمؤسسات لـ«الصباح»: عفو استثنائي لتسوية وضعيات المؤسسات قبل 30 جوان 2027..](https://www.assabahnews.tn/ar/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD/1128568-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%84%D8%B3%D8%AC%D9%84-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D9%84%D9%80/)** — Assabah News, 15 December 2026
+
+Summarised under [Registries](#registries).
 
 </div>
 
