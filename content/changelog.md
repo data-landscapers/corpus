@@ -1,3 +1,7 @@
+## 18 December 2026
+
+- Data centres has a [slides page](/datasets/data-centres/slides/): ten charts on where facilities are, what is planned, capacity, control, the hyperscalers, Chinese involvement and whether a backup can stay in the country. Each is redrawn whenever the table changes, and free to reuse.
+
 ## 17 December 2026
 
 - Sentences on governance in the 54 country status reports were checked against the sources they cite, 4,990 in all, and 318 were corrected, narrowed, relinked or cut. With the same check of digital public infrastructure, two of the reports’ sections have now been checked sentence by sentence.

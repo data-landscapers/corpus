@@ -29,7 +29,7 @@ to fix the claim (RENDER.md). `left out, financier not placed` is the one warnin
 hold: it drops rows, it falsifies nothing. Exit 0 either way; exit 1 only on a real failure.
 
 Needs PowerPoint (COM, via pywin32). It attaches to a running PowerPoint without touching what
-is open there, starts it itself when COM cannot (`powerpoint()`), and quits only an instance it
+is open there, starts it itself when COM cannot (`slides_lib.powerpoint()`), and quits only an instance it
 started. **PowerPoint failing to start is a hold, not a failure**: the published slides stay
 and `FINANCE-SLIDES: held` says so.
 """
@@ -41,6 +41,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from copy_lib import copy  # noqa: E402
 from chrome_lib import chrome, external_links, foot, ga, styles, title_head  # noqa: E402
+from slides_lib import PNG_W, PNG_H, export  # noqa: E402  (PowerPoint's export, shared with the data-centre slides)
 
 CORPUS = Path(__file__).resolve().parent.parent
 SCRIPTS = CORPUS / "scripts"
@@ -49,7 +50,6 @@ OUT = ALL / "slides"
 DECK = "all-finance-slides.pptx"
 SITE_BASE = "https://corpus.data-landscapers.io"
 MAIN_SITE = "https://data-landscapers.io"
-PNG_W, PNG_H = 1960, 1103            # the size of the 2 December post's images
 
 # Title prefix -> file name. The title slide has none: it is in the deck, not the gallery.
 SLUGS = [("Corpus joins up", "joined-up-finance"),
@@ -114,51 +114,6 @@ def slides(pptx: Path) -> list[tuple[str, str, str]]:
             raise LookupError(f"slide {i} '{title}' has no name in SLUGS")
         out.append((slug, title, texts[1] if len(texts) > 1 else ""))
     return out
-
-
-def powerpoint():
-    """The PowerPoint application object. COM's own launch failed with *Server execution failed*
-    on 2026-12-16 where PowerPoint opened by hand worked, so on that failure PowerPoint is started
-    as a click would start it, minimised, and COM attaches to it; it is quit after the export like
-    any instance this script started."""
-    import time, winreg, win32com.client
-    try:
-        return win32com.client.Dispatch("PowerPoint.Application")
-    except Exception:
-        pass
-    with winreg.OpenKey(winreg.HKEY_LOCAL_MACHINE,
-                        r"SOFTWARE\Microsoft\Windows\CurrentVersion\App Paths\powerpnt.exe") as k:
-        exe = winreg.QueryValue(k, None)
-    si = subprocess.STARTUPINFO()
-    si.dwFlags |= subprocess.STARTF_USESHOWWINDOW
-    si.wShowWindow = 7                                 # SW_SHOWMINNOACTIVE: no focus taken
-    subprocess.Popen([exe], startupinfo=si)
-    for _ in range(30):
-        time.sleep(2)
-        try:
-            app = win32com.client.Dispatch("PowerPoint.Application")
-            app.Presentations.Count                    # a half-started instance fails here
-            return app
-        except Exception:
-            continue
-    raise RuntimeError("PowerPoint started but COM could not attach within a minute")
-
-
-def export(pptx: Path, names: list[str], into: Path) -> None:
-    """PowerPoint draws each slide named in `names` (blank: skip) to `into/{name}.png`."""
-    import pythoncom
-    pythoncom.CoInitialize()
-    app = powerpoint()
-    had = app.Presentations.Count                      # Bill's own, if PowerPoint is running
-    pres = app.Presentations.Open(str(pptx), True, False, False)   # read-only, untitled, no window
-    try:
-        for i, name in enumerate(names, 1):
-            if name:
-                pres.Slides(i).Export(str(into / f"{name}.png"), "PNG", PNG_W, PNG_H)
-    finally:
-        pres.Close()
-        if had == 0 and app.Presentations.Count == 0:
-            app.Quit()
 
 
 PAGE = """<!DOCTYPE html>

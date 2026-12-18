@@ -157,11 +157,12 @@ python scripts/build-title-index.py --stats           # the same for the title s
 python scripts/finance.py         # -> site/finance/index.html + all-nonstate-{edition}.csv, budgets/, all/
 python scripts/finance-slides.py  # -> site/finance/all/slides/ (needs PowerPoint)
 python scripts/datasets.py        # -> site/datasets/ + data-centres-{edition}.csv, institution-hosting-{edition}.csv
+python scripts/data-centres-slides.py  # -> site/datasets/data-centres/slides/
 python scripts/dataset-cyber.py   # -> site/datasets/cyber-incidents/
 python scripts/dataset-shutdowns.py   # -> site/datasets/internet-shutdowns/
 ```
 
-**`FINANCE-SLIDES: held`** is a housekeeping job.
+**`FINANCE-SLIDES: held`**, **`DC-SLIDES: held`**: housekeeping jobs.
 
 The Datasets pages publish maintained tables (`documentation/datasets.md`): an edition is cut only when a master under `outputs/datasets/` has changed. Institution Hosting is the exception: its source is `R&D/Hyperscaler-dependence/institution-hosting.csv`, rewritten by `hyperscaler-combine.py` after a rescan.
 
