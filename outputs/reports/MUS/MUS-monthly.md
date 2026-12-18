@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: MUS
-ledger_rows: 49
+ledger_rows: 51
 not_held: 6
-record: dc76f369c3fa
+record: a6969fa9aa86
 ---
 
 # News, Nov – Dec 2026
@@ -260,6 +260,14 @@ A Mauritius Supreme Court judgment of 14 December 2026 says AFRINIC's board must
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC Communiqué: Notice of Appeal against the Supreme Court Judgment of 14 December 2026](https://www.afrinic.net/afrinic-communique-16122026)** — AFRINIC, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Cloud Innovation appeals 14 Dec judgment; stay of execution keeps Receiver in place, board handover deferred.
+
+</div>
+
 </div>
 
 ## Finance
@@ -504,6 +512,20 @@ In an interview, Emtel chief executive Marcelo Aleman argued that Mauritius can 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cashless Electronic Ticketing System (buses)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Osman Mahomed : Des réformes engagées, du chemin à parcourir aussi](https://lexpress.mu/s/osman-mahomed-des-reformes-engagees-du-chemin-a-parcourir-aussi-565884)** — L'Express (Maurice), 16 December 2026
+
+Land transport minister at two years: 209,436 NLTA online transactions Dec 2024-Dec 2026 vs 28,713 over 2018-24.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -545,6 +567,14 @@ Summarised under [Cybersecurity](#cybersecurity).
 **[Transport : Osman Mahomed mise sur la modernisation et la sécurité routière](https://lexpress.mu/node/564547)** — L'Express (Maurice), 9 November 2026
 
 Mauritius awarded the overhaul of the National Land Transport Authority's IT system to State Informatics Ltd. The land transport minister's second annual report says so (reported 9 November 2026). GPS tracking of about 2,000 buses was delayed by an Independent Review Panel challenge and re-evaluation. Bids for a cashless e-ticketing consultancy were still under evaluation.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Osman Mahomed : Des réformes engagées, du chemin à parcourir aussi](https://lexpress.mu/s/osman-mahomed-des-reformes-engagees-du-chemin-a-parcourir-aussi-565884)** — L'Express (Maurice), 16 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
@@ -629,6 +659,20 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 **[Cyclones, inondations... : Maurice veut prévenir la population directement sur les téléphones](https://www.agenceecofin.com/actualites-numerique/1412-144391-cyclones-inondations--maurice-veut-prevenir-la-population-directement-sur-les-telephones)** — Agence Ecofin, 14 December 2026
 
 Mauritius began testing cell broadcast disaster alerts to mobile phones on 11 December 2026. India is supplying the software free and granting 120 million Mauritian rupees for capital costs. The National Audit Office's 2023-24 report gave no indication that work on the broadcast centre had been carried out by July 2024.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online motor vehicle licence and road tax system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Osman Mahomed : Des réformes engagées, du chemin à parcourir aussi](https://lexpress.mu/s/osman-mahomed-des-reformes-engagees-du-chemin-a-parcourir-aussi-565884)** — L'Express (Maurice), 16 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
