@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: GIN
-ledger_rows: 31
+ledger_rows: 33
 not_held: 2
-record: a25c4910bb82
+record: 02c183a7fd65
 ---
 
 # News, Nov – Dec 2026
@@ -14,6 +14,8 @@ record: a25c4910bb82
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -185,6 +187,50 @@ Guinea's communications regulator, the HAC, banned all activity and broadcasting
 **[Dérives entre communautés de fans : « le numérique n’est pas un espace de non-droit », rappelle le ministre de la Culture](https://mediaguinee.com/2026/12/derives-entre-communautes-de-fans-le-numerique-nest-pas-un-espace-de-non-droit-rappelle-le-ministre-de-la-culture/)** — Mediaguinee, 11 December 2026
 
 Guinea's culture ministry announced on 10 December 2026 measures against online insults and harassment between fan communities. Artists who publicly back offenders would be banned from performing, and victims would get help with complaints.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communication authority suspension of three artists' social-media accounts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Réseaux sociaux : la HAC suspend les comptes Facebook, TikTok et Snapchat de Djelykaba Bintou, Azaya et Ibro Gnamet](https://mediaguinee.com/2026/12/reseaux-sociaux-la-hac-suspend-les-comptes-facebook-tiktok-et-snapchat-de-djelykaba-bintou-azaya-et-ibro-gnamet/)** — Mediaguinee, 16 December 2026
+
+HAC suspends three artists' social accounts; ARPT and operators asked to block them technically.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[HAC : après leurs excuses publiques, Djelykaba Bintou, Azaya et Ibro Gnamet retrouvent leurs comptes numériques](https://mediaguinee.com/2026/12/hac-apres-leurs-excuses-publiques-djelykaba-bintou-azaya-et-ibro-gnamet-retrouvent-leurs-comptes-numeriques/)** — Mediaguinee, 17 December 2026
+
+HAC lifts suspension of three artists' Facebook, TikTok and Snapchat accounts after public apologies (decision 057).
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
+</nav>
+
+### Domestic budget appropriations and expenditure
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Domestic budget appropriation for digital transformation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Projet de loi de finances initiale 2027](https://dgb.gov.gn/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-Initiale-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 1 December 2026
+
+Guinea draft initial finance bill for 2027, full PDF from the budget directorate (extracted text partly garbled).
 
 </div>
 
