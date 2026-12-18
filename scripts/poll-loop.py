@@ -5,6 +5,11 @@ r"""poll-loop.py — the one poll: dead links, then the sweep cycle, then /cycle
 tab, which starts it, and ticks every 10 minutes from 20:00 to 06:00. **A tick costs no model
 turn**: the checks are scripts, and a tick that finds nothing prints one line.
 
+**Outside the window it still builds a close** *(Bill, 2026-12-18: a sweep that finished after
+06:00 left no cycle)*: every five minutes of the pause, `osint-cycle-ready.py --claim` alone, so a
+sweep closing at any hour gets its `/cycle`. Nothing else runs by day, apps are not closed, and the
+check prints only when it opens a tab.
+
 **The night runs in order** *(Bill, 2026-12-02: one poll, not two)*:
 
 - **The window's first hour (`LINK_HOUR`; 20:00 to 21:00 by default), the dead-link hour**: `link-check.py run` in large slices.
@@ -238,6 +243,17 @@ def tick() -> tuple[str, bool]:
     if backup:
         note += f" · {backup.splitlines()[-1]}"
 
+    line, going = close_check(note)
+    if line:
+        return line, going
+    _, gates = run("scripts/corpus-status.py", "--gates")
+    gates = " · ".join(l.strip() for l in gates.splitlines() if l.strip())
+    return "nothing to do" + (f" · {gates}" if gates else "") + note, True
+
+
+def close_check(note: str = "") -> tuple[str, bool]:
+    """`osint-cycle-ready.py --claim`: a close opens `/cycle`, a critical error the alert and a stop.
+    "" when nothing is owed. The night's tick ends on it; by day it is all the poll does."""
     code, out = run("scripts/osint-cycle-ready.py", "--claim")
     first = out.splitlines()[0] if out else ""
     if code == 0:
@@ -246,9 +262,7 @@ def tick() -> tuple[str, bool]:
     if code == 2:
         alert("critical", out)
         return f"critical, poll stopped — {first}{note}", False
-    _, gates = run("scripts/corpus-status.py", "--gates")
-    gates = " · ".join(l.strip() for l in gates.splitlines() if l.strip())
-    return "nothing to do" + (f" · {gates}" if gates else "") + note, True
+    return "", True
 
 
 def night_phase(now: dt.datetime) -> str:
@@ -311,6 +325,11 @@ def main() -> int:
                 # A long pause wakes every five minutes to re-read the night's hours, so an
                 # edit to poll-window.csv moves it without a restart.
                 time.sleep(min(wait, 300))
+                line, going = close_check(" (outside the night window)")
+                if line:
+                    print(f"{dt.datetime.now():%H:%M}  {line}", flush=True)
+                    if not going:
+                        return 2
                 now = dt.datetime.now()
                 new = now if in_window(now) else next_slot(now, args.interval)
                 when = new
