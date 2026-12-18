@@ -227,3 +227,6 @@
 {"n": 422, "slug": "2026-12-10-uga-egp-phase-out-manual-procurement-january-2027", "facts": [], "systems": [], "note": "Cities, districts and municipal councils are among entities onboarded to eGP 2.0 but only ready to use it, and no office connection is stated."}
 {"n": 426, "slug": "2026-12-14-uga-cipesa-napbhr-digital-rights", "facts": [], "systems": [], "note": "No local government office connection is stated."}
 {"n": 428, "slug": "2026-12-14-uga-utel-rowad-backbone-control", "facts": [], "systems": [], "note": "Government sites are on the backbone, but no local government office is named."}
+{"n": 434, "slug": "2026-12-15-government-develops-digital-learning-framework-to-overhaul-civil-servant-trainin", "facts": [], "systems": [], "note": "Nothing on local government office connection."}
+{"n": 437, "slug": "2026-12-17-uga-newvision-jinja-service-uganda-centre", "facts": [], "systems": [{"system": "Service Uganda Centres", "country_label": "Uganda", "class": "central", "platform": "", "owner": "Ministry of Public Service", "tiers": ""}], "note": "Service centres run by the ministry are central, out of scope; no local government office connection stated."}
+{"n": 438, "slug": "2026-06-13-uga-pulseug-facebook-unblocked", "facts": [], "systems": [], "note": "Nothing on local government connection."}
