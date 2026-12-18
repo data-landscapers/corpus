@@ -22,8 +22,8 @@ The AfCFTA Protocol on Trade in Goods asks for customs automation, a single wind
 |---|---|
 | 5 Mature | 4 |
 | 4 Operating | 29 |
-| 3 Established | 17 |
-| 2 Nascent | 4 |
+| 3 Established | 20 |
+| 2 Nascent | 1 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
 | No evidence | 0 |
@@ -338,6 +338,13 @@ Mali's customs processed declarations in an automated system covering over 95 pe
 - Mali's Director-General of Customs said the move to SYDONIAWorld in 2015 built an integrated system that now covers over 95 percent of customs business procedures ([source, 2026-02-23](https://douanes.gouv.ml/node/535)).
 - The UN Global Survey 2025 round records Mali's automated customs system as fully implemented ([source, 2025](https://www.untfsurvey.org/economy?id=MLI)).
 
+### Mauritania: 3 Established
+
+Customs declarations were processed in SYDONIA World at 14 offices and ports in 2025; no trade single window is on record.
+
+- The government told the World Bank's GovTech survey (2025 round, question I-23.2) that Mauritania's customs online services, https://www.douanes.mr/service/YWn3R6M/RJbAJBeA24x?par1=q44r444978449774, offer registration, declaration and payment; the round's year stands for as_of ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
+- The finance ministry's public finance reform plan for 2025-2030 says customs completed its migration to SYDONIA World in 2016, that the system runs at 14 customs offices and ports and gives full electronic management of customs operations with remote clearance, and sets its complete deployment for 2027-2028; the plan's April 2025 publication stands for as_of ([source, 2025-04](https://finances.gov.mr/sites/default/files/2025-04/Sch%C3%A9ma%20Directeur%202025-20230.pdf)).
+
 ### Namibia: 3 Established
 
 Customs declarations were processed electronically in 2026; a single window is not on record.
@@ -365,6 +372,12 @@ Customs declarations were processed electronically by 2022, a 2024 government pl
 
 - The Ministry of Finance plan says Mogadishu Customs introduced electronic customs systems, SOMCAS implemented in February 2022 alongside the current Port Customs Management Information System (PCMIS) ([source, 2022-02](https://mof.gov.so/sites/default/files/Publications/Somali%20Customs%20Strategic%20Plan2024-2027.pdf)).
 
+### South Africa: 3 Established
+
+Customs declarations were lodged online in 2025; a national single window was still being phased in with no completion date in 2026.
+
+- The government told the World Bank's GovTech survey (2025 round, question I-23.2) that South Africa's customs online services offer registration and declaration, naming SARS's customs modernisation page, https://www.sars.gov.za/customs-and-excise/about-customs/modernisation/; the round's year stands for as_of ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
+
 ### South Sudan: 3 Established
 
 An automated customs system was in service in 2025; no trade single window is on record.
@@ -372,27 +385,16 @@ An automated customs system was in service in 2025; no trade single window is on
 - The South Sudan Revenue Authority describes e-Customs as a digital customs clearance service it offers taxpayers, discussed at its 7th Beledna talk show ([source, 2025-12-11](https://amnon.co.uk/2025/12/11/south-sudan-revenue-authority-hosts-tax-education-session-on-e-tax-and-e-customs-systems/)).
 - One Citizen Daily reports the SSRA review of its E-Customs reform, which aims to digitise import-export procedures, noting strides in automating customs clearance alongside limited infrastructure and staff capacity gaps ([source, 2025-09-25](https://www.onecitizendaily.com/index.php/2025/09/26/ssra-pushes-digital-reforms-to-boost-transparency-efficiency/)).
 
+### Tunisia: 3 Established
+
+Declarations were lodged and cleared through TradeNet and SINDA in 2025 while SINDA 2 was being built; no trade single window is on record.
+
+- The government told the World Bank's GovTech survey (2025 round, question I-23.2) that Tunisian customs' online services offer registration, declaration and payment and are used extensively by traders, linking its personal-effects declaration page, https://www.douane.gov.tn/declaration-des-effets-personnels/; the round's year stands for as_of ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
+- The WTO Secretariat's trade policy review of Tunisia says customs procedures run through the Tunisie TradeNet platform and the SINDA customs information system, from registering the detailed goods declaration to automatic selection of the control channel and automatic issue of the release order; the review's October 2025 publication stands for as_of ([source, 2025-10-14](https://www.wto.org/english/news_e/news_docs/s479r1.pdf)).
+
 ### Libya: 2 Nascent
 
 Libya announced the full launch of its automated customs system in 2025; no source found reports its use at the main ports.
 
 - Libya's Customs Authority announced on 21 August 2025 the full launch of the ASYCUDA customs system early the following month, after a two-week expert visit for the Customs Procedures Automation Project reviewed infrastructure readiness and implementation progress ([source, 2025-08-21](https://libyaherald.com/2025/08/customs-authority-announces-full-launch-of-asycuda-system-next-month)).
 - The IMF METAC says its August-September 2024 mission helped Libya Customs develop a National Standard Operating Procedure documenting the new automated clearing process using ASYCUDA World ([source, 2024-09](https://www.imfmetac.org/content/dam/METAC/Countries-Activities/FY25/Libya.pdf)).
-
-### Mauritania: 2 Nascent
-
-An automated customs system was under way in 2026; none in service is on record.
-
-- Mauritania's customs guide says import and export declarations are registered and printed in SYDONIA World, which also runs risk circuits, liquidation and payment receipts ([source, 2026](https://www.douanes.mr/uploads/files/P2026%20Guide%20de%20proc%C3%A9dures%20de%20d%C3%A9douanement%20des%20marchandises%20%C3%A0%20l'importation%20et%20%C3%A0%20l%E2%80%99exportation.pdf)).
-
-### South Africa: 2 Nascent
-
-A national single window was being phased in with no completion date in 2026; no source found says whether declarations are processed electronically.
-
-- SARS told Freight News that the National Single Window is being introduced in phases, with an electronic inspection workflow implemented in September 2023 and selected importers in phased testing, and gave no completion date ([source, 2026-09-08](https://www.freightnews.co.za/article/no-completion-date-for-sas-single-window)).
-
-### Tunisia: 2 Nascent
-
-An automated customs system was under way in 2025; none in service is on record.
-
-- Customs spokesman Chokri Jarraya said on 12 November 2025 that the SINDA 2 customs system will be ready in 2026, with the first applications entering service at the end of 2025 ([source, 2025-11-12](https://www.lapresse.tn/2025/11/12/douane-le-systeme-informatique-sinda-2-operationnel-a-partir-de-2026-2/)).

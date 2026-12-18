@@ -11,7 +11,7 @@
       "flags": "",
       "stage_sources": "SSD-003;SSD-001",
       "gaps": "No source found since October 2023 says a trade single window is in service.",
-      "note": "The revenue authority described e-Customs in December 2025 as a digital customs clearance service it offers taxpayers (SSD-003), so automated customs is in service. No single window is shown, so not stage 4.",
+      "note": "The revenue authority described e-Customs in December 2025 as a digital customs clearance service it offers taxpayers (SSD-003), so automated customs is in service. The 2025 GovTech survey answers customs online services, not a single window, and no source shows one, so not stage 4.",
       "as_at": "2026-12-18"
     }
   ]
