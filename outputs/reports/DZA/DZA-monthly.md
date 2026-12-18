@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: DZA
-ledger_rows: 54
+ledger_rows: 55
 not_held: 6
-record: e46c969c4459
+record: abde5a678463
 ---
 
 # News, Nov – Dec 2026
@@ -839,6 +839,20 @@ Algeria's labour minister told a parliamentary committee that the sector now off
 **[Le ministre de l'Enseignement supérieur et de la Recherche scientifique préside la sixième réunion multisectorielle consacrée au suivi de la mise en œuvre de la Stratégie nationale de l'intelligence artificielle](https://www.mesrs.dz/fr/2026/11/le-ministre-de-lenseignement-superieur-et-de-la-recherche-scientifique-preside-la-sixieme-reunion-multisectorielle-consacree-au-suivi-de-la-mise-en-oeuvre-de-la-strategie-nationale-de-l/)** — Ministère de l'Enseignement supérieur et de la Recherche scientifique (Algeria), 3 November 2026
 
 At the sixth follow-up meeting on Algeria's national AI strategy, the higher education minister heard that the data and infrastructure plan starts on 11 November 2026. Some 98% of the tax-law documents for a specialised language model have been collected. Forty-six universities have bid to join the AI doctoral school.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Commission on Artificial Intelligence in Health</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تنصيب اللجنة الوطنية للذكاء الاصطناعي في الصحة.. وهذه مهامها](https://www.echoroukonline.com/%D8%AA%D9%86%D8%B5%D9%8A%D8%A8-%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9)** — Echorouk El Yawmi, 17 December 2026
+
+Algeria installs a national commission on AI in health under Prof. Ahmed Guessoum: priorities, ethics, health data.
 
 </div>
 
