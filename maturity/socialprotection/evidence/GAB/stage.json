@@ -1,17 +1,18 @@
 {
- "iso3": "GAB",
- "cells": [
-  {
-   "sub_indicator": "socialmis",
-   "stage": "no evidence",
-   "system": "",
-   "payments": "",
-   "integrated": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "Nothing found says how social programmes are administered.",
-   "note": "First pass: counted from the four questions by study-ladder-socialprotection.py."
-  }
- ]
+  "iso3": "GAB",
+  "cells": [
+    {
+      "sub_indicator": "socialmis",
+      "stage": "no evidence",
+      "system": "",
+      "payments": "",
+      "integrated": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "",
+      "gaps": "Nothing found says how social programmes are administered.",
+      "note": "First pass: counted from the four questions by study-ladder-socialprotection.py. Kept no evidence on 2026-12-18 (housekeeping 281): the 2025 GovTech survey's portal (I-24, e.cnss.ga) is the contributory CNSS's, which this study does not assess, as with the same survey's social insurance answer (I-11, external.csv; GMB-003 reads the other way, scope put to Bill).",
+      "as_at": "2026-12-18"
+    }
+  ]
 }

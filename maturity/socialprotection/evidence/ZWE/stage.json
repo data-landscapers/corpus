@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "ZWE-003",
       "gaps": "No source found since October 2023 says a social programme's beneficiaries are enrolled and managed in an information system in service.",
-      "note": "Restaged by hand 2026-11-11 (housekeeping 57): the World Bank's February 2026 document says the social protection MIS launched in 2023, now ZISO, is still being made operational (ZWE-003), a yes to question 1; nothing in the window shows it running a programme, so 2.",
-      "as_at": "2026-11-11"
+      "note": "Restaged by hand 2026-11-11 (housekeeping 57): the World Bank's February 2026 document says the social protection MIS launched in 2023, now ZISO, is still being made operational (ZWE-003), a yes to question 1; nothing in the window shows it running a programme, so 2. Kept 2 on 2026-12-18 (housekeeping 281): the 2025 GovTech survey's portal (I-24, selfservice.nssa.org.zw) is NSSA's contributory social security portal, which this study does not assess, as with the same survey's social insurance answer (I-11, external.csv; GMB-003 reads the other way, scope put to Bill).",
+      "as_at": "2026-12-18"
     }
   ]
 }

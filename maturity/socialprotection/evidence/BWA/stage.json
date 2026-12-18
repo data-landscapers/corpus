@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "BWA-001",
       "gaps": "No source found since October 2023 says: is a programme management information system under way.",
-      "note": "First pass: counted from the four questions by study-ladder-socialprotection.py.",
-      "as_at": "2026-10-18"
+      "note": "First pass: counted from the four questions by study-ladder-socialprotection.py. Kept 1 on 2026-12-18 (housekeeping 281): the 2025 GovTech survey's portal (I-24) is a private firm's client login (nmg-group.com) showing no government service, for a pension scheme, which this study does not assess, as with the same survey's social insurance answer (I-11, external.csv; GMB-003 reads the other way, scope put to Bill).",
+      "as_at": "2026-12-18"
     }
   ]
 }
