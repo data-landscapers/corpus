@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "financing",
-      "stage": "3",
+      "stage": "4",
       "budget": "rose",
-      "commitment": "",
+      "commitment": "acted",
       "cap": "",
       "flags": "",
-      "stage_sources": "SEN-004;SEN-001",
-      "gaps": "No source from the last three years has the government both saying digital transformation must be paid for from the country's own resources and acting on it: no fund, levy or assigned tax is shown created, collecting or paying. The 2027 draft budget, 3.8% lower, was not approved in committee (SEN-010) and is read once adopted.",
-      "note": "The digital budget rose from 2024 to 2025 (SEN-004). The 2027 draft that would cut it was rejected in committee on 13 November 2026 and is not yet a budget, so 3 holds.",
-      "as_at": "2026-11-21"
+      "stage_sources": "SEN-015;SEN-004",
+      "gaps": "No budget execution report, settlement law, audited accounts or fund account from 2024 or later shows half or more of what was budgeted or available actually spent.",
+      "note": "The digital budget rose from 2024 to 2025 and the fund fed by 0.75% of operator sums built ten sites in 2025 (SEN-015), so 4. Not 5: no account shows most of a budget spent. The 2027 draft that would cut the budget was rejected in committee and is not yet a budget.",
+      "as_at": "2026-12-18"
     }
   ]
 }

@@ -21,8 +21,8 @@ Agenda 2063, Goal 20, and the African Union's Digital Transformation Strategy 20
 | Stage | Countries |
 |---|---|
 | 5 Mature | 3 |
-| 4 Operating | 9 |
-| 3 Established | 18 |
+| 4 Operating | 14 |
+| 3 Established | 13 |
 | 2 Nascent | 22 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -79,6 +79,21 @@ The digital programme rose 30.5% for 2026 and a SIM-terminal tax funds digital w
 - The director general of the digital economy agency ADEN told the National Assembly's finance committee on 16 July 2026 that a tax on newly imported SIM-equipped terminals, set up by the 2026 finance law and in force since 1 June 2026, is paid by importers by bank transfer and is meant to finance the digital ecosystem's structuring projects and connectivity; the article does not name the provision that assigns the yield or give any amount collected ([source, 2026-06-01](https://www.adiac-congo.com/content/assemblee-nationale-presentation-de-la-taxe-sur-les-nouveaux-terminaux-numeriques-cartes-sim)).
 - Budget tables: the 1 digital line(s) held in both 2025 and 2026 total 30,139,589,283 XAF for 2026, higher than the same lines for 2025, +30.5 per cent; 4 lines are held for 2026. Dated by the budget document ([source, 2026-01-05](https://sgg.cg/JO/2026/congo-jo-2026-3-3.pdf)).
 
+### Egypt: 4 Operating
+
+Egypt's ICT ministry budget rose for 2026/27 and a universal service fund paid for projects in 2025; what was spent is not known.
+
+- The universal service fund pays about 50% of the cost of the mobile tower project, with operators paying the rest; 833 towers built by 2025 ([source, 2025](https://www.youm7.com/story/2026/4/24/%D8%AA%D9%86%D9%81%D9%8A%D8%B0-833-%D8%A8%D8%B1%D8%AC%D9%8B%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D9%8B%D8%A7-%D9%84%D9%84%D9%85%D8%AD%D9%85%D9%88%D9%84-%D8%A8%D9%86%D8%B3%D8%A8%D8%A9-%D9%85%D8%B3%D8%A7%D9%87%D9%85%D8%A9-50-%D9%85%D9%86-%D8%B5%D9%86%D8%AF%D9%88%D9%82/7383867)).
+- NTRA head told parliament 40% of NTRA's annual surplus is transferred to the Universal Service Fund account, from which about EGP 3bn was spent in 2021-22 and about EGP 3.6bn so far in 2023-24 on infrastructure projects ([source, 2024-05](https://www.almasryalyoum.com/news/details/3174708)).
+- The House Plan and Budget Committee approved the 2026/27 appropriations for the general office of the Ministry of Communications and Information Technology, estimated at about 23.3 billion pounds against 19.69 billion as the actual estimate for the current year ([source, 2026-06-04](https://www.tafsela.net/62665)).
+
+### Ghana: 4 Operating
+
+Ghana's digital lines rose in the 2026 budget and an operator levy feeds its rural telephony fund; what was spent is not known.
+
+- GIFEC's CEO says licensed providers must by law pay 1% of their investment to GIFEC and that MTN, Telecel, AT and about four others of over 200 providers do so, and the fund is to sustain programmes such as One Million Coders ([source, 2025-04-17](https://metrotvonline.com/gifec-to-go-after-service-providers-over-non-payment-of-statutory-levies/)).
+- Budget tables: the 10 digital line(s) held in both 2025 and 2026 total 258,438,014 GHS for 2026, higher than the same lines for 2025, +510.8 per cent; 35 lines are held for 2026. Dated by the budget document ([source, 2026-01-01](https://mofep.gov.gh/sites/default/files/pbb-estimates/2026/2026-PBB-MOCD.pdf)).
+
 ### Guinea: 4 Operating
 
 Guinea's digital lines nearly doubled in the 2025 budget, and a May 2026 decree created a fund financed by a levy; spending is unknown.
@@ -102,6 +117,14 @@ The state's digital lines rose 4.1 per cent for 2026 and the universal access fu
 - The fund agency collected FCFA 23.18bn in the first half of 2026 and is financing network extension, access centres, school computer rooms and training of 1,000 young people from its revised 2026 budget ([source, 2026-07-23](https://primature.ml/11e-session-ordinaire-du-conseil-dadministration-de-lagence-de-gestion-du-fonds-dacces-universel/)).
 - Budget tables: the 7 digital line(s) held in both 2025 and 2026 total 10,339,800,000 XOF for 2026, higher than the same lines for 2025, +4.1 per cent; 103 lines are held for 2026. Dated by the budget document ([source, 2025-10-02](https://finances.ml/sites/default/files/2025-10/DPPD-PAP2026-2028_27-09-2025.pdf)).
 
+### Mauritius: 4 Operating
+
+Digital lines in the 2026/27 budget rose 10.0 per cent and the universal service fund paid for a 2026 contract; spending is not known.
+
+- ICTA says its Universal Service Fund is funding the signed St Brandon internet contract with Emtel, following earlier USF-funded connectivity in Agalega, free Wi-Fi zones and Digital Service Centres in Post Offices ([source, 2026-08-28](https://www.icta.mu/documents/2026/08/news_release_st_brandon_280626.pdf)).
+- ICTA guidelines say operators contribute to the Universal Service Fund under the ICT (USF) Regulations 2023, with the new gross-turnover contribution applying from January 2024 ([source, 2024-01](https://www.icta.mu/documents/2024/01/usf_guidelines_jan_2024.pdf)).
+- Budget tables: the 59 digital line(s) held in both 2025/26 and 2026/27 total 2,713,445,000 MUR for 2026/27, higher than the same lines for 2025/26, +10.0 per cent; 117 lines are held for 2026/27. Dated by the budget document ([source, 2026-06-19](https://nationalbudget2026.govmu.org/documents/2026_27_PMOAll.pdf)).
+
 ### Mozambique: 4 Operating
 
 Mozambique's digital budget rose 20.8 per cent for 2026 and a 1% operator levy funds universal access; what was actually spent is not known.
@@ -116,6 +139,20 @@ Digital budget lines rose in 2026/27, and since 2024 operators pay a levy into t
 
 - RURA Board Decision N 03/BD/ICT/RURA/2024 sets Universal Access Fund contributions on annual turnover, at 2% for network infrastructure and network services licensees and 0.5% for ISP retailers and postal licensees, under Presidential Order 025/01 of 2023 ([source, 2024-10-11](https://www.rura.rw/index.php?eID=dumpFile&f=121635&t=f&token=0e4a689f78dcd1a4fbdf50fe191d4f8d023be3ef)).
 - Budget tables: the 34 digital line(s) held in both 2025/26 and 2026/27 total 90,624,439,159 RWF for 2026/27, higher than the same lines for 2025/26, +4.1 per cent; 38 lines are held for 2026/27. Dated by the budget document ([source, 2026-06-30](https://www.minecofin.gov.rw/fileadmin/user_upload/Minecofin/Publications/REPORTS/National_Budget/Annual_State_Finance_Laws/2026_to_2027_Original_Annual_Finance_Law/2026-2027_Original_Annual_Finance_Law.pdf)).
+
+### Senegal: 4 Operating
+
+Senegal's digital budget rose to 31.1 billion CFA francs in 2025 and the universal fund built ten sites that year; spending is not known.
+
+- Decree 593/2019 requires 0.75% of sums recovered from operators to go to the FDSUT, which built ten new sites in 2025, though the union says the Treasury has never paid over the full amount ([source, 2025](https://www.dakaractu.com/Service-universel-le-FDSUT-denonce-le-non-versement-integral-des-fonds-destines-aux-zones-blanches_a269304.html)).
+- The digital sector's budget rose 93.2% from CFA 16.1bn in 2024 to CFA 31.1bn in 2025 ([source, 2024-12-17](https://www.digitalbusiness.africa/senegal-le-ministere-charge-du-numerique-a-un-budget-de-584-milliards-fcfa-en-2025-contre-427-milliards-fcfa-en-2024/)).
+
+### Tunisia: 4 Operating
+
+The ICT ministry's 2026 budget rose 7 per cent and a levy-fed fund spent 97 million dinars in 2024; total spending is not known.
+
+- ATGF says the Transport and ICT Development Fund, a special Treasury account created by law and fed by a 5 per cent levy on telecom operators' turnover plus other fees, financed public ICT bodies and programmes, with TND 97 million of 2024 spending ([source, 2024](https://www.atgf.org/archives/7962)).
+- L'Economiste Maghrébin reports the 2026 budget of the Ministry of Communication Technologies, including the telecommunications and ICT development fund, at TND 197.335 million against TND 184 million in the 2025 finance law, up 7.25% ([source, 2026](https://www.leconomistemaghrebin.com/2025/11/24/le-budget-du-ministere-des-technologies-de-la-communication-2026-fixe-a-plus-de-197-mdt/)).
 
 ### Zimbabwe: 4 Operating
 
@@ -154,13 +191,6 @@ Djibouti's digital budget line rose 6.3% in 2026, though the digital agency's bu
 - Budget tables: the 1 digital line(s) held in both exercice 2025 and exercice 2026 total 485,686,344 DJF for exercice 2026, higher than the same lines for exercice 2025, +6.3 per cent; 1 lines are held for exercice 2026. Dated by the budget document ([source, 2026-02-25](https://www.journalofficiel.dj/texte-juridique/arrete-n2026-041-pr-mefi-portant-approbation-du-projet-de-budget-previsionnel-de-linstitut-de-la-statistique-de-djibouti-instad-pour-lexercice-2026/)).
 - Budget tables: the budget for exercice 2026 gives 485,686,344 DJF to 1 digital line(s). Dated by the budget document ([source, 2026-02-25](https://www.journalofficiel.dj/texte-juridique/arrete-n2026-041-pr-mefi-portant-approbation-du-projet-de-budget-previsionnel-de-linstitut-de-la-statistique-de-djibouti-instad-pour-lexercice-2026/)).
 
-### Egypt: 3 Established
-
-Parliament gave the ICT ministry more money for 2026/27 than the year before; no fund, levy or assigned tax for digital work is known.
-
-- The House Plan and Budget Committee approved the 2026/27 appropriations for the general office of the Ministry of Communications and Information Technology, estimated at about 23.3 billion pounds against 19.69 billion as the actual estimate for the current year ([source, 2026-06-04](https://www.tafsela.net/62665)).
-- Budget tables: the 39 digital line(s) held in both 2025/26 and 2026/27 total 30,224,315,000 EGP for 2026/27, higher than the same lines for 2025/26, +24.4 per cent; 44 lines are held for 2026/27. Dated by the budget document ([source, 2026-09-14](https://assets.mof.gov.eg/files/75b68ce0-b031-11f1-9534-032ecbc6b98c.pdf)).
-
 ### Eswatini: 3 Established
 
 Eswatini raised its digital budget by 14.8 per cent for 2026/27; whether its universal service fund has paid for anything since 2023 is not known.
@@ -182,13 +212,6 @@ The Gambia's digital lines rose 5 per cent in the 2026 budget; no source found g
 - Budget tables: the 20 digital line(s) held in both 2025 and 2026 total 537,355,897 GMD for 2026, higher than the same lines for 2025, +5.0 per cent; 24 lines are held for 2026. Dated by the budget document ([source, 2026-01-05](https://mofea.gov.gm/wp-content/uploads/2026/01/Final-Approved-2026-Budget-5.1.26-V2.pdf)).
 - Budget tables: the budget for 2026 gives 661,855,897 GMD to 24 digital line(s). Dated by the budget document ([source, 2026-01-05](https://mofea.gov.gm/wp-content/uploads/2026/01/Final-Approved-2026-Budget-5.1.26-V2.pdf)).
 
-### Ghana: 3 Established
-
-Ghana's digital lines held for both years rose from 42 million to 258 million cedis in the 2026 budget; no source found reports spending.
-
-- Budget tables: the 10 digital line(s) held in both 2025 and 2026 total 258,438,014 GHS for 2026, higher than the same lines for 2025, +510.8 per cent; 35 lines are held for 2026. Dated by the budget document ([source, 2026-01-01](https://mofep.gov.gh/sites/default/files/pbb-estimates/2026/2026-PBB-MOCD.pdf)).
-- The Appropriation (No. 2) Act, 2025 (Act 1163) appropriates GHS 100,000,000 for the ICT Capacity Development programme (02602) of the Ministry of Communication, Digital Technology and Innovations for 2026, wholly from domestic revenue (goods and services 60m, capital 40m) ([source, 2026-01](https://www.mofep.gov.gh/sites/default/files/budget-statements/Appropriation%20%28%20No.%202%29%20Act%2C%202025%20Act%201163_0.pdf)).
-
 ### Lesotho: 3 Established
 
 Lesotho's digital budget lines rose 38.4 percent for 2026/27, after 539.7 million maloti spent in 2024/25; no source found says whether any fund pays.
@@ -203,26 +226,12 @@ Malawi's 2026/27 budget raised its comparable digital lines by 5.7 per cent; no 
 - Budget tables: the 131 digital line(s) held in both 2025/26 and 2026/27 total 71,039,592,349 MWK for 2026/27, higher than the same lines for 2025/26, +5.7 per cent; 178 lines are held for 2026/27. Dated by the budget document ([source, 2026-06-01](https://www.finance.gov.mw/documents/uploads/2026-06/Doc%204_2026-27%20Approved%20Detailed%20Document%20-%20Vol.%20III.pdf)).
 - Budget tables: the budget for 2026/27 gives 80,831,355,150 MWK to 178 digital line(s). Dated by the budget document ([source, 2026-06-01](https://www.finance.gov.mw/documents/uploads/2026-06/Doc%204_2026-27%20Approved%20Detailed%20Document%20-%20Vol.%20III.pdf)).
 
-### Mauritius: 3 Established
-
-Digital lines in the 2026/27 budget rose 10.0 per cent, but no fund, levy or assigned tax for digital programmes is known.
-
-- Budget tables: the 59 digital line(s) held in both 2025/26 and 2026/27 total 2,713,445,000 MUR for 2026/27, higher than the same lines for 2025/26, +10.0 per cent; 117 lines are held for 2026/27. Dated by the budget document ([source, 2026-06-19](https://nationalbudget2026.govmu.org/documents/2026_27_PMOAll.pdf)).
-- The 2026-2027 Budget allocates Rs 25 million to create a National AI Learning Platform with a certification and start-up incubation programme, as reported by L'Express; the date is the article's publication date ([source, 2026-06-20](https://lexpress.mu/node/559426)).
-
 ### Niger: 3 Established
 
 Niger's 2026 budget raised its comparable digital lines by 60.7 per cent; no source found says whether any fund pays for digital programmes.
 
 - Budget tables: the 8 digital line(s) held in both 2025 and 2026 total 841,593,044 XOF for 2026, higher than the same lines for 2025, +60.7 per cent; 100 lines are held for 2026. Dated by the budget document ([source, 2025-12-31](https://finances.gouv.ne/index.php/lois-de-finances/category/165-loi-de-finances-2026)).
 - Budget tables: the budget for 2026 gives 11,615,369,252 XOF to 100 digital line(s). Dated by the budget document ([source, 2025-12-31](https://finances.gouv.ne/index.php/lois-de-finances/category/165-loi-de-finances-2026)).
-
-### Senegal: 3 Established
-
-Senegal's digital sector budget rose from 16.1 to 31.1 billion CFA francs in 2025; no source reports the universal fund's payments.
-
-- The digital sector's budget rose 93.2% from CFA 16.1bn in 2024 to CFA 31.1bn in 2025 ([source, 2024-12-17](https://www.digitalbusiness.africa/senegal-le-ministere-charge-du-numerique-a-un-budget-de-584-milliards-fcfa-en-2025-contre-427-milliards-fcfa-en-2024/)).
-- Senegal's 2026 Digital Ministry budget was set at CFA 81.06bn, of which CFA 58.2bn (about 60%) goes to investment in digital and telecom projects; the document gives no date for the event, so its published date 2026-01 is used ([source, 2026-01](https://www.ecofinagency.com/news-digital/0912-51246-senegal-allocates-60-of-2026-digital-ministry-budget-to-investment)).
 
 ### Sierra Leone: 3 Established
 
@@ -237,13 +246,6 @@ Somalia's 2026 budget gives the digital lines held in both years 5.7 per cent mo
 
 - The Data Protection Authority's proposed recurrent budget is US$170,880 for 2026 against US$162,060 for 2025; the page also shows a project line of US$1,826,000 for the prior year ([source, 2025-11-15](https://mof.gov.so/sites/default/files/Publications/Xeerka%20Miisaaniyadda%202026.pdf)).
 - Budget tables: the budget for 2026 gives 6,247,842 USD to 13 digital line(s). Dated by the budget document ([source, 2026-04-29](https://mof.gov.so/sites/default/files/Publications/Sharciga%20Miisaaniyadda%20Sanadka%202026_0.pdf)).
-
-### Tunisia: 3 Established
-
-The ICT ministry's 2026 budget rose 7 per cent on 2025; no fund, levy or commitment to pay at home is known.
-
-- L'Economiste Maghrébin reports the 2026 budget of the Ministry of Communication Technologies, including the telecommunications and ICT development fund, at TND 197.335 million against TND 184 million in the 2025 finance law, up 7.25% ([source, 2026](https://www.leconomistemaghrebin.com/2025/11/24/le-budget-du-ministere-des-technologies-de-la-communication-2026-fixe-a-plus-de-197-mdt/)).
-- Budget tables: the budget for 2026 gives 102,130,000 TND to 2 digital line(s). Dated by the budget document ([source, 2025-12-12](https://www.finances.gov.tn/sites/default/files/2026-01/115725.pdf)).
 
 ### Zambia: 3 Established
 

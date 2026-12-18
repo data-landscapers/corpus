@@ -1,16 +1,17 @@
 {
- "iso3": "MUS",
- "cells": [
-  {
-   "sub_indicator": "financing",
-   "stage": "3",
-   "budget": "spent",
-   "commitment": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MUS-004;MUS-001",
-   "gaps": "No source from the last three years has the government both saying digital transformation must be paid for from the country's own resources and acting on it: no fund, levy or assigned tax is shown created, collecting or paying.",
-   "note": "Counted from the four questions by study-ladder-domesticfinancing.py."
-  }
- ]
+  "iso3": "MUS",
+  "cells": [
+    {
+      "sub_indicator": "financing",
+      "stage": "4",
+      "budget": "rose",
+      "commitment": "acted",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MUS-008;MUS-009;MUS-004",
+      "gaps": "No budget execution report, settlement law, audited accounts or fund account from 2024 or later shows half or more of what was budgeted or available actually spent.",
+      "note": "The budget tables' lines rose 10% for 2026/27 and the universal service fund, fed by an operator levy from January 2024, is paying for a connectivity contract (MUS-008, MUS-009), so 4. Not 5: the one spending figure has no budget for the same lines to set it against.",
+      "as_at": "2026-12-18"
+    }
+  ]
 }

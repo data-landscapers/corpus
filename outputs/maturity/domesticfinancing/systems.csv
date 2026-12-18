@@ -67,6 +67,8 @@ COD,Projet d'appui à la transformation numérique en RDC,Projet d'appui à la t
 COD,Section 52 external investment lines 2025,Acquisition d'equipements divers; Rehabilitation du batiment du SG; Acquisition des vehicules,other,,"External investment FC 105,512,273,724, financier not named",,2025-06-28-cod-2025-52
 COD,Projet CAB5 cinquième phase,Projet CAB5 cinquième phase,other,,"World Bank, FC 95,512,273,724 in budget 2024",,2023-12-10-cod-2024-52
 COD,IGF digitalisation plan 2026-2028,IGF digitalisation plan,financing,,Inspection generale des finances,,2026-08-26-cod-igf-22-millions-financement-etat
+COD,FDSU (Fonds de Developpement du Service Universel),DR Congo,financing,,Government,,2026-07-23-cod-rdc-un-an-apres-la-nomination-de-ses-dirigeants-le-fdsu-revendique-son
+COD,Fonds de Développement du Service Universel (FDSU),DRC,financing,,Government (public establishment),,2026-04-29-cod-etats-generaux-des-postes-et-telecommunications-egpt-2026
 COG,Fonds pour l'accès et le service universel des communications électroniques,FASUCE,financing,,Government of Congo (special treasury account),,2025-12-31-cog-2026-cst-fasuce
 COG,Fonds pour l'accès et le service universel des communications électroniques,FASUCE,financing,,Government of Congo (special treasury account),,2024-12-30-cog-2025-cst-fasuce
 COG,Fonds pour l'accès et le service universel des communications électroniques,FASUCE,financing,,Government of Congo (special treasury account),,2023-12-29-cog-2024-cst-fasuce
@@ -98,7 +100,10 @@ DZA,Fonds d'appui du service universel de la poste et du service universel des c
 DZA,Service universel des communications électroniques (universal service mechanism),service universel,financing,,ARPCE; Ministry of Post and Telecommunications,,2026-09-08-dza-agenceecofin-generalisation-services-telecoms-service-universel
 DZA,Algerian Startup Fund (ASF),Algerian Startup Fund,other,,state,,2025-12-16-volz-raises-5-million--techcabal
 DZA,African Startup and Young Innovators Financing Fund,African Startup and Young Innovators Financing Fund,other,,Algerian state,,2025-10-27 Algeria commits $1bn to African Startup Financing Fund
+DZA,Fonds du Service Universel de la Poste et des Communications Electroniques,Algeria,financing,,Ministry of Post and Telecommunications,,2025-01-01-dza-service-universel-des-communications-electroniques
 EGY,Universal Service Fund,EGY,financing,,NTRA,,2026-06-04-egy-aldawlanews-ntra-budget-2026-27-revenue-usf
+EGY,Universal Service Fund,Egypt,financing,,NTRA,,2026-04-24-egy-833-50
+EGY,Universal Service Fund,Egypt,financing,,NTRA,,2024-05-21-egy-9-8-10
 ETH,Artificial Intelligence Institution,Artificial Intelligence Institution,,,Government of Ethiopia,national,2026-07-07-eth-2026-144
 ETH,Ethiopian Digital Foundation Project,Ethiopian Digital Foundation Project,other,,"Government of Ethiopia, externally financed",national,2026-07-07-eth-2026-161
 GAB,Service universel des communications électroniques (special fund fed by telecom operators),Service universel des communications électroniques,financing,,Arcep Gabon,,2024-02-21-fracture-numerique-gabon-117000-sans-internet
@@ -118,9 +123,11 @@ GHA,"Cyber Security Authority, Cyber Security and Regulations sub-programme, 202
 GHA,"Ghana Domain Name Registry, Domain Management and Regulation sub-programme, 2026 budget",Ghana Domain Name Registry,financing,,"Ministry of Communication, Digital Technology and Innovations",national,2026-01-01-gha-2026-026-02603-02603004
 GHA,"Data Protection Commission, Data Management and Regulation sub-programme, 2026 budget",Data Protection Commission,financing,,"Ministry of Communication, Digital Technology and Innovations",national,2026-01-01-gha-2026-026-02603-02603005
 GHA,Rural Telephony Project,Rural Telephony Project,financing,,GIFEC,national,2026-09-05-ghana-rural-telephony-4g-upgrade-gna
+GHA,Ghana Investment Fund for Electronic Communications (GIFEC),Ghana,other,,Government of Ghana,,2025-04-17-gha-gifec-to-go-after-service-providers-over-non-payment-of-statutory-levi
 GIN,Digital Sovereignty Fund (FSN),Fonds de Souveraineté Numérique,financing,,State of Guinea (created by presidential decree),,2026-05-26-ecofin-guinea-3pct-tax-foreign-digital-services
 GIN,Digital Compliance Fee (RCN),Redevance de Conformité Numérique,financing,,State of Guinea,,2026-05-26-ecofin-guinea-3pct-tax-foreign-digital-services
 GIN,Digital Analysis and Regulation Platform (PARN),Plateforme d'Analyse et de Régulation Numérique,other,,State of Guinea,,2026-05-26-ecofin-guinea-3pct-tax-foreign-digital-services
+GIN,ANSUTEN,Guinea,financing,,"Ministry of Posts, Telecommunications and Digital Economy",,2025-10-29-gin-avis-a-manifestation-d-interet-recrutement-d-un-cabinet-pour-l-etude-d
 GNB,Fundo de Acesso Universal (FAU),Fundo de Acesso Universal,financing,,ARN; managed by the FAU Management Committee,,2025-10-30-guinebissau-wardip-revisao-quadro-legal-acesso-servico-universal
 GNB,Fundo de Acesso e Serviços Universais (FASU/UASF),Fundo de Acesso e Serviço Universal,financing,,ARN,,2026-05-01-wardip-plano-estrategico-fundo-acesso-servicos-universais-2026-2031
 KEN,Universal Service Fund,Universal Service Fund (USF),financing,,Communications Authority of Kenya,,2026-09-04-kenya-ag-opinion-digital-superhighway-quashed
@@ -163,6 +170,8 @@ MOZ,INAGE 2026 state budget,Instituto Nacional do Governo Electrónico,financing
 MOZ,Fundo de Segurança Cibernética,Fundo de Segurança Cibernética,financing,,Autoridade Nacional de Segurança Cibernética,national,2026-07-01-mocambique-lei-13-2026-seguranca-cibernetica-lei-14-2026-crimes-ciberneticos
 MOZ,Integrated Investment Programme (PII) 2026-30,Mozambique,other,,Ministry of Planning and Development,,2026-11-21-moz-governo-preve-investir-845-m-em-18-projectos-de-digitalizacao
 MOZ,Fundo de Serviço de Acesso Universal (FSAU),MOZ,financing,,INCM,,2026-12-04-moz-incm-conecta-mais-uma-escola-a-internet
+MOZ,Fundo de Serviço de Acesso Universal (FSAU),Mozambique,other,,INCM,,2025-10-17-moz-60-novas-estacoes-de-telefonia-movel-em-zonas-rurais
+MOZ,Fundo do Serviço de Acesso Universal (FSAU),Universal Access Service Fund,financing,,INCM,,2025-03-28-moz-lancado-oficialmente-o-projecto-internet-para-todos
 MRT,Fonds d'accès universel aux services (FAUS),Fonds d'accès universel aux services,financing,,State of Mauritania,,2026-07-31-emergence-conseil-ministres-nouveau-decret-gestion-faus-tresor-public
 MRT,Universal Access Fund for Services (صندوق النفاذ الشامل إلى الخدمات),صندوق النفاذ الشامل إلى الخدمات (FAUS),financing,,State of Mauritania,,2026-07-29-lequotidien-conseil-ministres-fonds-acces-universel
 MRT,National cloud,National cloud (Nouakchott National Data Center),other,,Ministry of Digital Transformation,government agencies,2026-06-30-national-cloud-launch-ecofin
@@ -191,6 +200,7 @@ NAM,Universal Service Fund,Universal Service Fund (USF),financing,,,,2025-06-04 
 NAM,Universal Service Levy,Universal service levy (General Notice 559 of 2024),financing,,CRAN,,2024-01-01-cran-revised-universal-access-and-gap-analysis-report-2024
 NAM,Universal Service Fund,Namibia,other,,CRAN,,2026-12-10-nam-sekotech-mtc-4g-coverage-gaps
 NER,Fonds d'accès universel,Fonds d'accès universel (decree n° 2018-736/PRN of 19 October 2018),financing,,ANSI (Agence nationale pour la société de l'information),national,2025-10-13-ner-anp-comite-strategie-acces-universel
+NER,Fonds d'Accès Universel,Niger,financing,,"ARCEP collects, ANSI receives",,2024-01-01-ner-mission-de-lagefau-a-lansi-au-niger
 NGA,Universal Service Provision Fund (USPF),Universal Service Provision Fund,financing,,NCC,federal,2026-10-05-nga-fg-turns-to-blended-funding-for-community-owned-rural-telecom-networks
 NGA,Rural Electrification Agency (REA) energy funding,Rural Electrification Agency,other,,REA,federal,2026-10-05-nga-fg-turns-to-blended-funding-for-community-owned-rural-telecom-networks
 NGA,Universal Service Provision Fund (USPF),Universal Service Provision Fund,financing,,NCC,federal,2026-10-04-nga-gentechnews-ncc-communique-digital-connectivity-investment-forum
@@ -200,6 +210,7 @@ NGA,Universal Service Provision Fund (USPF),Universal Service Provision Fund,fin
 NGA,Universal Service Provision Fund,USPF,financing,,NCC,national,2025-10-22-ncc-23pct-rural-internet-access
 NGA,Universal Service Provision Fund,USPF,financing,,USPF secretariat,national,2025-03-20-1000-rural-base-stations
 NGA,5% excise duty on telecom services,,other,,,,2025-08-25-nigeria-abolishes-5pct-telecom-tax
+NGA,Universal Service Provision Fund,Nigeria,financing,,Government of Nigeria (USPF),,2025-07-08-nga-senate-backs-287b-ncc-uspf-budget-to-boost-digital-inclusion-in-2025
 RWA,Universal Access and Service Fund (UAF),Universal Access and Service Fund,financing,,Rwanda Utilities Regulatory Authority (RURA),,2020-07-01-rwa-uaf-2020-universal-access-fund
 SEN,FDSUT (Fonds de développement du service universel des télécommunications),FDSUT,financing,,,,2026-09-11-sen-ecofin-cour-supreme-suspension-starlink-sonatel
 SEN,FDSUT (Fonds de développement du service universel des télécommunications),FDSUT,financing,,,,2026-09-09-sonatel-starlink-senegal-licence-suspension
@@ -213,6 +224,7 @@ SSD,National Communication Authority,National Communication Authority,other,,Sta
 SSD,Universal Service and Access Fund,Universal Service and Access Fund,financing,,"Parastatal of the Ministry of Information, Communication Technology and Postal Services",,2026-06-29-ict-ministry-staff-china-digital-training
 SSD,Universal Services Access Fund,Universal Services Access Fund,financing,,Listed as an agency under Public Administration in the FY2024/25 execution report,,2026-01-15-ssd-budget-performance-report-2024-25-companion
 SSD,Universal Service and Access Fund (USAF),USAF,financing,,"Ministry of Information, Communication Technology and Postal Services",,2025-09-04-moictps-usaf-information-commission-budget
+SSD,Universal Service and Access Fund,South Sudan,financing,,government,,2024-01-01-ssd-adoption-of-communication-satellites-to-bridge-the-digital-divide-in-s
 SWZ,Universal Access and Service Fund (UASF),Universal Access and Service Fund,financing,,ESCCOM,,2023-10-03-uasf-connectivity-programmes
 SWZ,Universal Access and Service Fund (USOF),Universal Service Obligations Fund / UAS Fund,financing,,ESCCOM,,2018-01-01-esccom-uas-regulatory-strategy-broadband-broadcasting
 SWZ,"Digital Eswatini Project (IBRD loan to EPTC, US$26m)",Digital Eswatini Project,other,,Ministry of ICT; EPTC; World Bank,,2026-10-06-swz-who-was-held-accountable-for-eptc-pension-crisis-sen-tony
@@ -270,6 +282,7 @@ ZAF,SA Connect,SA Connect,,,government,national,2026-10-10-zaf-sundaytimes-usaas
 ZAF,Universal Service and Access Fund,Universal Service and Access Fund (USAF),financing,,Universal Service and Access Agency of South Africa,national,2026-02-25-zaf-2026-vote-30-p4-digital-postal-access
 ZAF,Universal Service and Access Agency of South Africa,USAASA,financing,,Department of Communications and Digital Technologies,national,2026-02-25-zaf-2026-vote-30-p4-digital-postal-access
 ZAF,Equity Equivalent Investment Programmes (Starlink pledge),Equity Equivalent Investment Programmes,other,,Starlink (private operator),national,2026-06-17-nigeria-starlink-premium-customers-tax-businessday
+ZAF,Universal Service and Access Fund,South Africa,financing,,USAASA,,2026-09-04-zaf-question-nw4643-to-the-minister-of-communications-and-digital-technolo
 ZWE,Universal Service Fund (USF),Universal Service Fund,financing,,Potraz (administers),,2026-10-06-ict-minister-mavetera-directs-potraz-to-establish-unit-to-po
 ZWE,Universal Service Fund,Universal Service Fund,financing,,Postal and Telecommunications Regulatory Authority (POTRAZ),,2025-10-10-zimbabwe-postal-and-telecommunications-amendment-bill-hb-10-2025
 ZWE,Online Border Management System (OBMS),Online Border Management System,other,,Department of Immigration,national,2025-12-29-zwe-2026-18-v
