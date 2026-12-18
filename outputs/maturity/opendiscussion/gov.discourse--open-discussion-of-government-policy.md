@@ -228,6 +228,7 @@ Rights groups criticise policy publicly; an online outlet suspended in October 2
 A vlogger got nine months in September 2026 over a post about a presidential aide; whether any year passes without such cases is unknown.
 
 - The Christian Churches Monitoring Group, a Zambian church election monitor, said at a Lusaka media briefing that the adoption of the Mixed Member Proportional system, the increase in constituencies and the 2026 delimitation were done with insufficient consultation, too close to the election, and undermined equal representation ([source, 2026-08-14](https://www.zambiamonitor.com/churches-group-rates-conduct-of-august-general-elections/)).
+- Zambia's Human Rights Commission called publicly for a comprehensive review of the Cyber Security Act, Cyber Crimes Act and Penal Code provisions so they do not unduly restrict freedom of expression, and for the Public Order Act to be replaced ([source, 2026-12-15](https://diggers.news/local/2026/12/16/review-laws-that-restrict-freedom-of-expression-hrc-urges-govt/)).
 - The Lusaka Magistrates Court sentenced vlogger Joseph Chishimba to nine months for posting in a WhatsApp group in October 2024 a screenshot claiming a presidential aide, Chipo Mwanawasa, was made pregnant by a man at State House, under section 54 (publication of information) of the Cyber Security and Cyber Crimes Act No. 2 of 2021 ([source, 2026-09-15](https://diggers.news/courts/2026/09/15/vlogger-gets-9-months-for-sharing-screenshot-about-mwanawasas-false-pregnancy/)).
 - Police in Mansa arrested Kennedy Mwansa, 38, for allegedly insulting President Hakainde Hichilema in a TikTok video, charging him under the Cyber Crimes Act with harassment using electronic gadgets; the arrest date is not given, the police statement was on Friday 2026-09-11 and the video was reported to police on 2026-09-09, so the statement date is used ([source, 2026-09-11](https://diggers.news/local/2026/09/12/mansa-tailor-nabbed-for-insulting-hh-on-tiktok/)).
 
@@ -295,10 +296,11 @@ The regulator suspended social media in Gabon from February to October 2026; no 
 
 ### Guinea: 1 Absent
 
-In September 2026 the regulator barred France 24, and social media have been restricted since 28 July; no source found says who ordered the restrictions.
+Facebook, TikTok and YouTube were blocked from late July to 15 August 2026, and France 24 in September; who ordered the blocks is not known.
 
 - The HAC ordered the telecoms regulator ARPT to block without delay all France 24 digital access points (websites, streaming feeds, apps) in Guinea, and Canal+ Guinée to cut the channel's signal ([source, 2026-09-17](https://www.africaguinee.com/la-chaine-france-24-interdite-de-diffusion-en-guinee-larpt-et-canal-requisitionnes-par-la-hac/)).
 - Consumer union president Bany Sidibe says Facebook, TikTok, YouTube and WhatsApp have been restricted and national bandwidth sharply reduced for some time, attributes it to decisions of the public authorities, and says operators told him they were compelled to comply; he says it is not a total internet cut ([source, 2026-08-04](https://www.guinee114.com/2026/08/04/guinee-bany-sidibe-denonce-les-restrictions-sur-les-reseaux-sociaux-et-la-degradation-de-linternet/)).
+- OONI says its data show Facebook, TikTok and YouTube were blocked in Guinea from 27-28 July 2026 until 15 August 2026, by TLS interference suggestive of deep packet inspection, strongest on Orange Guinee; it does not name who ordered the block ([source, 2026-07-27](https://explorer.ooni.org/findings/2026-guinea-blocked-facebook-tiktok-and-youtube)).
 
 ### Guinea-Bissau: 1 Absent
 
@@ -333,7 +335,7 @@ In August 2026 a court in El Obeid jailed a pharmacist for six years over a priv
 
 ### Tanzania: 1 Absent
 
-Tanzania has blocked X since May 2025; in December 2026 it was still restricted despite a High Court order to restore access.
+Tanzania has blocked X since May 2025; a November 2026 court order to restore it is under appeal, and access was still restricted in December.
 
 - The EastAfrican says Tanzania's internet and communication slowdowns around major political and judicial events, such as the 6 November 2026 sentencing of Chadema leader Tundu Lissu, are part of a recurring pattern of state-managed bandwidth throttling ([source, 2026-11-06](https://www.theeastafrican.co.ke/tea/news/east-africa/digital-freedom-declining-in-east-africa-mo-ibrahim-report-5679002)).
 - The Chanzo reports that restrictions on X remained in place nearly two weeks after the High Court ordered access restored, and the government spokesman gave no restoration date ([source, 2026-12-13](https://thechanzo.com/2026/12/13/rioba-asks-for-time-on-x-ruling-as-journalists-challenge-openness-pledge/)).
@@ -347,10 +349,11 @@ Messaging apps were disrupted across Tunisia during the June 2026 exams, and jou
 
 ### Uganda: 1 Absent
 
-The government cut the internet for four days in January 2026, and Facebook stayed blocked in March; a bar on cuts is not known.
+The government cut the internet from 13 to 18 January 2026, and Facebook was reported restored in June; a bar on cuts is not known.
 
 - Access Now's #KeepItOn report describes Uganda's January 2026 blackout as a cut of internet and social media ([source, 2026-01](https://www.accessnow.org/internet-shutdowns-2025/)).
 - A nationwide internet shutdown in January 2026 ahead of the general elections lasted nearly 100 hours; authorities said it was to prevent misinformation and electoral violence ([source, 2026-01](https://www.newvision.co.ug/category/health/csos-raise-alarm-over-digital-violations-affe-NV_229061_092026)).
+- Internet Society Pulse says the Uganda Communications Commission ordered Internet connectivity suspended from 13 to 18 January 2026 around the general election, then ordered Facebook, Facebook Messenger and WhatsApp blocked, with OONI data showing WhatsApp, Facebook, Instagram and X blocked ([source, 2026-01-13](https://pulse.internetsociety.org/en/shutdowns/internet-services-blocked-in-uganda-january-2026/)).
 
 ### Algeria: Unplaced
 

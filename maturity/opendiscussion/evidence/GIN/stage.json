@@ -1,17 +1,18 @@
 {
- "iso3": "GIN",
- "cells": [
-  {
-   "sub_indicator": "discussion",
-   "stage": "1",
-   "debate": "criticised",
-   "connection": "cut",
-   "penalty": "punished",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "GIN-006;GIN-009",
-   "gaps": "",
-   "note": "Counted from the four questions by study-ladder-opendiscussion.py."
-  }
- ]
+  "iso3": "GIN",
+  "cells": [
+    {
+      "sub_indicator": "discussion",
+      "stage": "1",
+      "debate": "criticised",
+      "connection": "cut",
+      "penalty": "punished",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "GIN-006;GIN-009;GIN-017",
+      "gaps": "",
+      "note": "The HAC's September 2026 order to block France 24, and restrictions on Facebook, TikTok, YouTube and WhatsApp from late July that OONI measured until 15 August 2026, are cuts inside the twelve months, so stage 1 whatever else is held.",
+      "as_at": "2026-12-18"
+    }
+  ]
 }

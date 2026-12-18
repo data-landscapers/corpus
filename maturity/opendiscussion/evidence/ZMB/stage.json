@@ -9,10 +9,10 @@
       "penalty": "punished",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZMB-013;ZMB-009;ZMB-010",
+      "stage_sources": "ZMB-013;ZMB-028;ZMB-009;ZMB-010",
       "gaps": "A person was arrested, charged or jailed, or an outlet suspended or closed, for what was said or published, inside the last twelve months.",
-      "note": "Counted from the four questions by study-ladder-opendiscussion.py.",
-      "as_at": "2026-10-17"
+      "note": "Policy is criticised in public, including by the Human Rights Commission on 15 December 2026, but a nine-month sentence in September 2026 and the Mansa arrest fall inside the twelve months, so no one-year stretch without punishment: stage 2.",
+      "as_at": "2026-12-18"
     }
   ]
 }

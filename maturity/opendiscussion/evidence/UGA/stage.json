@@ -9,10 +9,10 @@
       "penalty": "punished",
       "cap": "",
       "flags": "",
-      "stage_sources": "UGA-008;UGA-013",
+      "stage_sources": "UGA-008;UGA-013;UGA-048",
       "gaps": "",
-      "note": "Counted from the four questions by study-ladder-opendiscussion.py.",
-      "as_at": "2026-10-28"
+      "note": "The commission ordered connectivity suspended from 13 to 18 January 2026 and Facebook, Messenger and WhatsApp blocked, a cut inside the twelve months, so stage 1 whatever else is held. Facebook appeared restored in June 2026, unconfirmed.",
+      "as_at": "2026-12-18"
     }
   ]
 }
