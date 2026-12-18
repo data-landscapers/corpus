@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: NGA
-ledger_rows: 181
+ledger_rows: 183
 not_held: 7
-record: 1a8e910791b7
+record: 28e3ac4ef97e
 ---
 
 # News, Nov – Dec 2026
@@ -305,6 +305,14 @@ On 7 December 2026 the head of the Nigeria Customs Service asked the National As
 **[Cardoso inaugurates Virtual Asset Office](https://www.vanguardngr.com/2026/12/cardoso-inaugurates-virtual-asset-office/)** — Vanguard, 13 December 2026
 
 Nigeria's central bank governor opened the Virtual Asset Office in Abuja on 11 December 2026. It is the operational base of the council created by a July presidential executive order.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tinubu adds EFCC, police, NIA to virtual assets regulatory council](https://www.vanguardngr.com/2026/12/tinubu-adds-efcc-police-nia-to-virtual-assets-regulatory-council/)** — Vanguard, 15 December 2026
+
+EFCC, police, NIA join CBN-chaired council; Executive Order 17 of 2026 modified; Joint Virtual Assets Taskforce created.
 
 </div>
 
@@ -1158,6 +1166,22 @@ A TechCabal review of 2026 examines acquisitions by MTN and Vodacom. MTN agreed 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[IHS Holding and MTN Extend Merger Deadline to January 2027](https://techafricanews.com/2026/12/17/ihs-holding-mtn-extend-merger-deadline-january-2027/)** — Tech Africa News, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+MTN-IHS merger end date extended from 17 December 2026 to 15 January 2027, second extension.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN’s IHS deal heads into extra time](https://www.itweb.co.za/article/mtns-ihs-deal-heads-into-extra-time/kYbe97XbJ6PqAWpG)** — ITWeb South Africa, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+MTN's USD 2.2bn IHS buyout extended to 15 January; ECOWAS competition authority approval still open.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1848,6 +1872,28 @@ SEC Nigeria granted full registration to three digital asset exchanges on 10 Dec
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Securities regulator's regulatory incubation programme for digital-asset firms</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Tinubu adds EFCC, police, NIA to virtual assets regulatory council](https://www.vanguardngr.com/2026/12/tinubu-adds-efcc-police-nia-to-virtual-assets-regulatory-council/)** — Vanguard, 15 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[At Moonshot, MTN CEO says home fibre could become 30% of revenue](https://techcabal.com/2026/12/17/moonshot-future-of-commerce-stage/)** — TechCabal, 17 December 2026
+
+MTN Nigeria CEO: home fibre could reach 30% of revenue in 10-20 years; equity fell to minus N458bn after 2024 naira drop.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">OPay daily active users</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2491,6 +2537,8 @@ First City Monument Bank (FCMB) and Mastercard launched AgroPass in Lagos, built
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-industry">ICT Industry</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
@@ -2575,6 +2623,22 @@ Google.org announced US$1 million for CultureSEEDS on 15 December 2026, a cohort
 **[Huawei Unveils Qore AI, Nigeria’s First AI Assistant Cloud for Financial Services](https://www.thisdaylive.com/2026/12/15/huawei-unveils-qore-ai-nigerias-first-ai-assistant-cloud-for-financial-services/)** — ThisDay, 15 December 2026
 
 Huawei unveiled Qore AI in Lagos on 10 December 2026, calling it Nigeria's first AI assistant cloud for financial services. FCMB, a Nigerian bank, said it now runs on Huawei's network after a migration completed in October.
+
+</div>
+
+</div>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Flutterwave national microfinance bank licence</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[At Moonshot, MTN CEO says home fibre could become 30% of revenue](https://techcabal.com/2026/12/17/moonshot-future-of-commerce-stage/)** — TechCabal, 17 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
