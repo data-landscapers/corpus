@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: MOZ
-ledger_rows: 62
+ledger_rows: 66
 not_held: 15
-record: 190355a97a4c
+record: 6f4bb149d7cb
 ---
 
 # News, Nov – Dec 2026
@@ -438,6 +438,8 @@ AfriqueMatin sets out the European Investment Bank's country loans within the EU
 <a href="#data-storage">Data Storage</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#energy">Energy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
@@ -465,6 +467,20 @@ DataReportal published its Digital 2027 report for Mozambique on 5 November 2026
 **[Mozambique Launches System to Audit Mobile Tariffs](https://techafricanews.com/2026/12/02/mozambique-incm-launches-tariff-audit-system/)** — Tech Africa News, 2 December 2026
 
 Mozambique's communications regulator, INCM, has launched a system that lets it monitor mobile operators' tariffs, bundles and promotions on a continuing basis. It has also capped each operator at 70 packages. Voice, data and SMS bundles are now sold in set denominations from 1 to 1,000 meticais.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rural Connectivity Project (FSAU)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[INCM avalia desempenho do sector das comunicações e define prioridades para 2027](https://www.incm.gov.mz/2026/12/03/incm-avalia-desempenho-do-sector-das-comunicacoes/)** — INCM, 3 December 2026
+
+INCM annual review: 5G spectrum assigned to three operators, 300 PADIM towers, 2027 priorities.
 
 </div>
 
@@ -567,6 +583,22 @@ Vodacom Mozambique has launched VodaCloud, a service that hosts organisations' d
 **[Mozambique: Estevão Pale unveils geospatial plan and integrated platform to guide electrification investment](https://clubofmozambique.com/news/mozambique-estevao-pale-unveils-geospatial-plan-and-integrated-platform-to-guide-electrification-investment/)** — Club of Mozambique, 9 November 2026
 
 Mozambique's energy ministry launched the National Geospatial Least-Cost Electrification Plan 2026-2030 and the Integrated Electrification Platform in Maputo on 6 November 2026. The plan uses geospatial data to choose between grid extension and off-grid solutions for each settlement. The platform pools sector data from MIREME, ARENE, EDM and FUNAE. The World Bank funded the work, with technical assistance from SEforALL.
+
+</div>
+
+</div>
+
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NUTEL App for remote update of subscriber registration data</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[INCM avalia desempenho do sector das comunicações e define prioridades para 2027](https://www.incm.gov.mz/2026/12/03/incm-avalia-desempenho-do-sector-das-comunicacoes/)** — INCM, 3 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -693,6 +725,20 @@ Mozambique had digitised about 4.7 million of 5 million planned birth records by
 **[Mozambique: Registries and Notary Services' online portal offers criminal record certificates, vehicle and company registration services](https://clubofmozambique.com/news/mozambique-registries-and-notary-services-online-portal-offers-criminal-record-certificates-vehicle-and-company-registration-services/)** — Club of Mozambique, 30 November 2026
 
 Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Virtual Postal Addressing Platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[INCM avalia desempenho do sector das comunicações e define prioridades para 2027](https://www.incm.gov.mz/2026/12/03/incm-avalia-desempenho-do-sector-das-comunicacoes/)** — INCM, 3 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -897,8 +943,26 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
+<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rural-digital-data-capture">Rural digital data capture</a>
 </nav>
+
+### Digitalisation of sub-national government
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DigiGov Marracuene municipal digitalisation project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Delegação da UE visita projectos de digitalização em Marracuene](https://www.jornalnoticias.co.mz/destaque/delegacao-da-ue-visita-projectos-de-digitalizacao-em-marracuene/)** — Jornal Noticias, 16 December 2026
+
+EU delegation visits DigiGov Marracuene: multimedia centre rehabilitation, digital literacy for women, youth, disabled.
+
+</div>
+
+</div>
 
 ### Rural digital data capture
 
