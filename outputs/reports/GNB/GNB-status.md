@@ -1,12 +1,12 @@
 ---
 title: Guinea-Bissau: status report
-compiled: 2026-12-17
+compiled: 2026-12-18
 place: GNB
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-27
 intersections_read: 22
-sources_cited: 201
+sources_cited: 202
 sections_written: 39
 not_established: 2
 acquire_lines: 31
@@ -325,6 +325,8 @@ The education ministry’s 2017 sector plan found [teachers’ subject competenc
 
 ### Research institutions
 <!-- capacity.research -->
+
+[On 17 December 2026 a 17-month project, TriDigital, was announced to build a common method and platform for assessing the digital maturity of public administration in four Portuguese-speaking African states](https://intic.gov.mz/palop-avancam-com-instrumento-comum-para-avaliar-a-maturidade-digital-da-administracao-publica/). [Guinea-Bissau's focal point is the state ICT institute ITMA, beside a consortium led by Argentina's Universidad Nacional del Sur with the University of Minho and UNU-EGOV](https://intic.gov.mz/palop-avancam-com-instrumento-comum-para-avaliar-a-maturidade-digital-da-administracao-publica/).
 
 [RNEP-GW, the national research and education network, became a full member of the regional network WACREN in November 2024](https://rnep.gw/2024/11/19/rnep-gw-torna-se-membro-pleno-da-wacren/).
 
