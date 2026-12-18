@@ -16,6 +16,7 @@ BFA,Initiative Open Data du Burkina (BODI),Initiative Open Data du Burkina (BODI
 BFA,Burkina Open Data Initiative (BODI),Burkina Open data initiative (BODI),other,,"Ministry of Economy and Finance, with ANPTIC and World Bank support",national,2014-06-05-bfa-burkina24-open-data-platform-launch
 BFA,Portail National de Données pour la Décision Publique (CITADEL),data.citadel.bf,other,,"CITADEL, Université Joseph Ki-Zerbo",,2026-06-17-bfa-citadel-portail-national-donnees
 BFA,Open Data portal (burkinafaso.opendataforafrica.org),Open Data portal,other,Open Data for Africa,,,2025-12-18-worldbank-govtech-dataset-dec2025
+BFA,portail de données ouvertes du Burkina Faso,Burkina Faso,other,,INSD,,2026-12-13-bfa-odin-2026-donnees-ouvertes-premier-africain
 BWA,SmartBots Lab,SmartBots Lab,other,,Botswana Digital Innovation Hub (BDIH),,2026-03-14-bwa-haus-open-data-hackathon-tor-phase2
 BWA,National Open Data Hackathons,National Open Data Hackathon,other,,"EU Support to Digital Transformation in Botswana project (Expertise France, ESTDEV, HAUS) with BDIH and SmartBots",,2026-03-14-bwa-haus-open-data-hackathon-tor-phase2
 BWA,Open Data portal (botswana.opendataforafrica.org),Open Data portal,other,Open Data for Africa,,,2025-12-18-worldbank-govtech-dataset-dec2025
@@ -34,6 +35,10 @@ CAF,Portail Open Data (ODP RCA),Portail Open Data (ODP RCA),other,,ICASEES,,2026
 CAF,Open Data Platform (ODP),national statistical dissemination platform (ODP 1.0),other,African Development Bank Open Data Platform,national statistics institute (CAF delegation attends),,2026-09-15-xca-7joursinfo-cemac-sdmx-odp2-cemac-data
 CAF,Portail Open Data de la République centrafricaine (ODP-RCA),CAF,other,,ICASEES,,2026-10-10-caf-icasees-evaluation-mi-parcours-snds2
 CAF,Portail Open Data de la République centrafricaine (ODP RCA),ODP RCA,policy,,ICASEES,,2026-07-23-caf-icasees-le-directeur-general-de-l-icasees-recoit-une-mission-d-evaluat
+CAF,ICASEES data dissemination policy (draft),Central African Republic,other,,ICASEES,,2026-11-24-caf-icasees-la-politique-de-diffusion-des-donnees-et-la-procedure-danonymi
+CAF,car.opendataforafrica.org,CAF,other,AfDB Open Data Platform 1.0,ICASEES,,2026-12-09-xca-icasees-atelier-odp2-sdmx-cemac
+CAF,ODP 2.0,"ODP 2.0 (SDMX-native open data platform, African Development Bank)",other,ODP 2.0,African Development Bank,,2026-12-10-caf-icasees-equipe-noyau-odp2-sdmx-formation-burkina-faso
+CAF,Portail de Données Ouvertes de la RCA (car.opendataforafrica.org),Central African Republic,other,Open Data for Africa,ICASEES,,2026-12-10-caf-odin-2026-4e-afrique
 CIV,portail Open Data de la Côte d'Ivoire,portail open data,policy,,,national,2025-01-01-cote-divoire-plan-daction-national-gouvernement-ouvert-2024-2026-pan5
 CIV,"Engagement 6 : promotion de l'open data (hackathons, renforcement de capacités, campagne digitale)",Engagement 6 du PAN 2024-2026,other,,"CICG (responsible), June 2026 end",national,2025-01-01-cote-divoire-plan-daction-national-gouvernement-ouvert-2024-2026-pan5
 CIV,e-mining cadastre portal,e-mining cadastre,other,Landfolio,"Ministry of Mines, Petroleum and Energy",national,2025-09-23-e-mining-cadastre-portal-wearetech
@@ -107,12 +112,14 @@ KEN,Kenya Open Data portal (opendata.go.ke),Kenya,policy,,,,2025-12-18-worldbank
 LBR,LISGIS microdata catalogue (microdata.lisgislr.org),Liberia,other,,Liberia Institute of Statistics and Geo-Information Services (LISGIS),,2026-02-01-liberia-lisgis-wen-survey-2024-public-use-dataset
 LBR,eLiberia national data portal,national data portal,policy,,Ministry of Posts and Telecommunications,national,2020-01-01-lbr-ogp-lr0036-open-data-citizen-portal
 LBR,Open Data/Citizen Navigation Portal (OGP commitment LR0036),LR0036,other,,Ministry of Posts and Telecommunications (lead),national,2020-01-01-lbr-ogp-lr0036-open-data-citizen-portal
+LBR,Liberia Development Dashboard,Liberia,other,web dashboard,Ministry of Finance and Development Planning,,2025-11-27-lbr-improving-development-outcomes-in-liberia-the-liberia-development-dash
 LBY,Open Data Platform,Open Data Platform,policy,,General Information Authority (GIA),national,2026-02-16 Libya's GIA presents Government Data Governance vision at cloud-computing workshop
 LBY,Government Data Governance Policies,Government Data Governance Policies,other,,General Information Authority (GIA),national,2026-02-16 Libya's GIA presents Government Data Governance vision at cloud-computing workshop
 LBY,Open Government Data Platform,Open Government Data Platform (opendata.gia.gov.ly),policy,,General Information Authority (GIA),national,2025-11-27-gia-open-government-data-platform-launch
 LBY,National Data Distributor (LY-NDEX),National Data Distributor (LY-NDEX),other,,General Information Authority (GIA),national,2025-11-27-gia-open-government-data-platform-launch
 LBY,Open Data Platform,Open Data Platform (opendata.gia.gov.ly),policy,,General Information Authority (GIA),national,2026-02-11-gia-open-data-platform-91-datasets
 LBY,LY-GOVREP,national platform for Libyan government reports,other,,"General Information Authority (GIA), with the Inspection and Follow-Up Department of the Cabinet",national,2025-07-20 Libya's GIA launches national government-reports platform LY-GOVREP
+LBY,National open data platform,National open data platform,other,,General Information Authority,,2026-06-01-lby-gia-presents-national-open-data-platform-at-university-of-tripoli
 LSO,Lesotho Open Data Initiative (LODI),LODI,other,,civil society,,2021-09-01-lesotho-data-use-statistical-capacity-assessment
 MAR,portail national des données ouvertes (data.gov.ma),Portail de l'Open Data au Maroc,policy,,Government of Morocco; Agence de Développement du Digital (ADD) hosts the national Open Data steering committee,national; producers are public bodies and institutions,2025-12-23-morocco-open-data-comite-pilotage-11e-reunion
 MAR,data.gov.ma,data.gov.ma,policy,CKAN,,national,2025-01-03-add-base-de-donnees-startups-marocaines
@@ -125,6 +132,7 @@ MAR,portail national Open Data (data.gov.ma),portail national Open Data,policy,,
 MAR,Portail national des données ouvertes (data.gov.ma),Portail national des données ouvertes,policy,,"Agence de Développement du Digital (ADD), with World Bank support",national,2021-12-13-mar-add-nouveau-portail-donnees-ouvertes
 MAR,Plan d'actions Open Data,plan d'actions Open Data,other,,"ADD, with a national Open Data steering committee",national,2021-12-13-mar-add-nouveau-portail-donnees-ouvertes
 MAR,National action plan for open data development,Morocco,other,,Digital Development Agency,,2024-01-01-mar-strengthening-open-data-practices-mo0034
+MAR,data.gov.ma,Portail Open Data - Donnees ouvertes du Maroc (data.gov.ma),other,data.gov.ma,,,2026-11-13-mar-parc-de-l-internet-portail-open-data-donnees-ouvertes-du-maroc
 MDG,Open Data Parlementaire (parlement.mg/opendata),Open Data - Assemblée Nationale de Madagascar,other,read-only REST API with JSON and CSV exports,Assemblée nationale de Madagascar (supported by EISA),national (parliament),2026-08-09-madagascar-assemblee-nationale-open-data-api
 MDG,INSTAT Madagascar microdata sharing platform (microdata.instat.mg),Microdonnees INSTAT Madagascar,other,,Institut National de la Statistique (INSTAT),national,2026-08-09-madagascar-instat-microdata-platform
 MDG,OpenData Madagascar (opendata.mg),MADA OPENDATA,other,Radias|IT (footer credit),not named; the page names no ministry or agency,,2026-08-09-madagascar-opendata-mg-portal
@@ -175,6 +183,7 @@ SLE,Stats SL Microdata Library,Sierra Leone - Sierra Leone Annual Agricultural S
 SLE,opendata.gov.sl,national Open Data Portal,policy,,"Government of Sierra Leone (Open Government Initiative, Ministry of Information and Communications)",national,2016-01-01-sle-worldbank-open-data-readiness-assessment
 SLE,Open Data Council,Open Data Council,other,,Ministry of Information and Communications / Right to Access Information Commission,national,2016-01-01-sle-worldbank-open-data-readiness-assessment
 SLE,Open Data Portal,Open Data Portal,other,,Ministry of Information and Communications (host); National Open Data Council of Sierra Leone (manager),,2019-11-01-sle-ogp-nap-iii-2019-2021
+SLE,Sierra Leone Data Portal (Opendata / Freedata),Sierra Leone,other,data portal,Statistics Sierra Leone,,2024-02-06-sle-statssl-proactive-publication-scheme
 SOM,Open Data Portal / Open Data Platform of the SNBS (Data portal of Somalia),Somalia Open Data Portal,other,,Somali National Bureau of Statistics (SNBS),,2024-07-13-somalia-open-data-portal-terms-of-use
 SOM,data.gov.so,data.gov.so,other,,Somalia Open Government Initiative,federal,2025-03-28-som-somalia-open-data-day-2025-unlocking-transparency-for-a-better-future
 SOM,data.gov.so,data.gov.so,other,,Somalia Open Government Initiative,federal,2025-03-01-som-open-data-archives-bareedo-platform-somalia
@@ -199,6 +208,7 @@ TCD,Archive Nationale des Données Statistiques,Archive Nationale des Données S
 TCD,Suivi des Indicateurs ODD (Goal Tracker),Goal Tracker,other,,INSEED,national,2026-01-01-inseed-portails-de-donnees-et-chiffres-cles
 TCD,Suivi des Indicateurs du PND Tchad Connexion2030,Tchad Connexion2030 tracker,other,,INSEED,national,2026-01-01-inseed-portails-de-donnees-et-chiffres-cles
 TCD,SITEAU Geoportail and SITEAU-APP,Chad,other,Geoportal and mobile application,CDIG (Centre de Documentation et d'Information Geographique),,2026-10-27-tcd-lendjampost-cdig-geoportail-siteau-app-launch
+TCD,DGDDI Données publiques page,Chad,other,website,DGDDI (customs),,2025-01-01-tcd-donnees-publiques-dgddi
 TGO,Open Data Portal (ODP) 1.0 / ODP 2.0,Plateforme de Données Ouvertes (ODP) du Togo,other,SDMX-based statistical platform,"INSEED (national statistics office), with sector ministries' focal points",national,2026-04-30-inseed-atelier-sdmx-plateforme-odp2-0
 TGO,Open Data platform (opendata.gouv.tg),Plateforme Open Data du Togo,policy,,"Government (page on opendata.gouv.tg, hashtags MENTD and ATD)",national,2024-12-18-togo-lancement-plateformes-open-data-geoportail
 TGO,Geoportail Open Data,Geoportail Open Data du Togo,other,,"Government (launched with the open data platform, hashtags MENTD and ATD)",national,2024-12-18-togo-lancement-plateformes-open-data-geoportail
@@ -207,6 +217,7 @@ TGO,Géoportail Open Data,Géoportail Open Data,policy,,Agence Togo Digital,,202
 TGO,Observatoire national du numérique (ONN),Observatoire national du numérique,other,,"Ministère de l'Efficacité de l'action publique et de la Transformation numérique, with GIZ support",,2025-11-18-togofirst-observatoire-national-du-numerique
 TGO,Open Data,Open Data,policy,,Agence Togo Digital (digital ministry),,2025-01-08-democratisation-de-l-acces-aux-donnees-publiques-au-togo
 TGO,Géoportail,Géoportail,policy,,Agence Togo Digital (digital ministry),,2025-01-08-democratisation-de-l-acces-aux-donnees-publiques-au-togo
+TGO,Open Data platform (opendata.gouv.tg),opendata.gouv.tg,other,opendata.gouv.tg,Agence Togo Digital for the Ministry of Digital Economy and Digital Transformation,,2024-12-24-tgo-togo-launches-open-data-platforms-for-public-access
 TUN,Mizaniatouna,Mizaniatouna,other,,Ministry of Finance,national,2026-08-04-tunisia-results-report-2023-2025
 TUN,National Open Data Registry,National Open Data Registry (registre.data.gov.tn),other,,Government of Tunisia,,2026-08-04-tunisia-results-report-2023-2025
 TUN,Portail national des données ouvertes,البوابة الوطنية للبيانات المفتوحة,policy,,e-Government Unit (Presidency of the Government),national; public bodies under art. 2 of organic law 2016-22,2021-01-06-tunisie-decret-gouvernemental-2021-3-donnees-publiques-ouvertes
@@ -218,6 +229,7 @@ TZA,National e-Procurement System of Tanzania (NeST),NeST,other,,Public Procurem
 TZA,National Open Data Policy,Takwimu Huria,policy,,"Open Data Task Force (National Bureau of Statistics chairing, eGovernment Agency, National Archives), reporting to the Ministry of Finance",national,2018-06-25-tza-worldbank-sogdat-year3-open-data-policy
 TZA,Tanzania Open Data Portal,opendata.go.tz,other,,"eGovernment Agency, coordinated by the National Bureau of Statistics",national,2018-06-25-tza-worldbank-sogdat-year3-open-data-policy
 TZA,TEITI Open Data Policy,TEITI's Open Data Policy,other,,"Tanzania Extractive Industries Transparency Initiative, Ministry of Minerals",sector,2023-03-01-tza-teiti-open-data-policy
+TZA,NeST OCDS portal,NeST Open Contracting Data Portal (data.nest.go.tz/ocds),other,,PPRA,,2026-02-01-tza-tanzania-public-procurement-regulatory-authority-ppra
 UGA,National SDG Open Data Portal,National SDG Open Data Portal,other,,"Office of the Prime Minister (National SDG Secretariat) publishes the report; the Data Technical Working Group, chaired by the Uganda Bureau of Statistics, reported the uploads; the document does not say who runs the portal",national,2026-07-17-national-sdg-task-force-july-2026
 UGA,Government Procurement Portal (GPP),Government Procurement Portal,other,,Public Procurement and Disposal of Public Assets Authority (PPDA),,2025-12-24-cost-uganda-gpp-data-upgrade
 UGA,Government Procurement Portal (GPP),Government Procurement Portal,other,,Public Procurement and Disposal of Public Assets Authority (PPDA),,2025-11-14-govt-upgrade-procurement-portal-oc4ids
@@ -227,6 +239,8 @@ ZAF,Sadis broadband GIS,South Africa Digital Infrastructure Investment Study GIS
 ZAF,MzansiXchange,MzansiXchange,other,,National Treasury,national,2025-11-04-ggf-south-africa-government-data-exchange-pilot
 ZAF,Open Data Policy Framework,Open Data Policy Framework,policy,,,,2026-09-01-xaf-ria-datacipation-data-policy-project
 ZAF,Icasa central GIS database of ICT infrastructure,South Africa,other,,Icasa,,2026-10-20-zaf-dcdt-policy-direction-icasa-network-deployment-facilities-leasing
+ZAF,Transparency Portal Beta,National Treasury eTender transparency portal (data.etenders.gov.za),other,,National Treasury,,2026-11-11-zaf-transparency-portal-beta-national-treasury
+ZAF,National Policy on Data and Cloud,South Africa,other,,Department of Communications and Digital Technologies,,2024-05-31-national-policy-on-data-and-cloud
 ZMB,Zambia National Spatial Data Infrastructure (ZNSDI) Policy 2026-2030,ZNSDI Policy,other,,Electronic Government Division (National NSDI Lead Authority),national,2026-06-18-zambia-launches-znsdi-policy-geoportal
 ZMB,"ZNSDI national geoportal (map server, map viewer, GeoNetwork catalogue)",ZNSDI portal,other,GeoNetwork (open source),Electronic Government Division,national,2026-06-18-zambia-launches-znsdi-policy-geoportal
 ZMB,Open Government Data framework,Open Government Data (OGD) framework,policy,,Electronic Government Division,national,2023-08-17-national-electronic-government-plan-2023-2026-zambia
