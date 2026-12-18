@@ -222,3 +222,9 @@
 {"n": 1220, "slug": "2026-12-16-nga-moonshot-telcos-digital-infrastructure", "facts": [], "systems": [], "note": "Verve card figures are a card scheme; no mobile money or wallet service stated."}
 {"n": 1221, "slug": "2026-06-23-nga-faster-payments-digital-finance-adoption-msmes-yaba", "facts": [], "systems": [], "note": "Describes NIP instant payments but names no mobile money or wallet service or wallet-bank switch."}
 {"n": 1222, "slug": "2026-12-16-from-side-hustle-to-startup-how-moonlighting-became-african-techs-quiet-incubato", "facts": [], "systems": [], "note": "Feature on moonlighting founders; states nothing this study asks."}
+{"n": 1224, "slug": "2026-12-16-regional-bawumia-papss-over-eco", "facts": [], "systems": [], "note": "Opinion post urging PAPSS adoption; states no delivered fact for this country."}
+{"n": 1225, "slug": "2026-12-16-xwa-bawumia-ecowas-momo-interoperability-papss", "facts": [], "systems": [], "note": "The document states nothing this study asks for this country."}
+{"n": 1226, "slug": "2026-12-17-nga-at-moonshot-mtn-ceo-says-home-fibre-could-become-30-of-revenue", "facts": [], "systems": [{"system": "Google Pay via Mastercard and Interswitch", "country_label": "Nigeria", "class": "other", "platform": "card wallet", "owner": "Google", "tiers": ""}], "note": "Only a card wallet launch and a payment firm's volume are stated; no mobile money or interoperability fact."}
+{"n": 1227, "slug": "2025-03-20-nga-paying-your-taxes-to-the-firs-is-now-easier-with-flutterwave", "facts": [], "systems": [], "note": "Describes a payment to government; no mobile money, interoperability or switch stated."}
+{"n": 1228, "slug": "2026-12-17-xaf-2026-in-focus-what-can-we-learn-from-the-120-acquisitions-in-africa-s-tech-ecosy", "facts": [], "systems": [], "note": "Nothing stated."}
+{"n": 1230, "slug": "2026-12-17-xaf-odugu-the-new-geopolitics-of-africas-digital-economy", "facts": [], "systems": [], "note": "Nothing stated."}

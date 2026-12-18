@@ -286,6 +286,8 @@ COD,Orange Money,COD,retail,mobile money,,,2026-12-08-cod-kinshasa-paiement-elec
 COD,Airtel Money,COD,retail,mobile money,,,2026-12-08-cod-kinshasa-paiement-electronique-impots
 COD,Afri Money,COD,retail,mobile money,,,2026-12-08-cod-kinshasa-paiement-electronique-impots
 COD,Pepele Mobile,RDC,retail,,Trust Merchant Bank,,2026-04-20-cod-cybercriminalite-un-presume-escroc-en-ligne-arrete-le-reseau-de-fraude
+COD,Mobile Money,COD,retail,Airtel network,Airtel,,2026-12-16-cod-kasai-airtel-defaillances
+COD,Mobile money,DRC,retail,mobile money,"Airtel, Orange, Vodacom",,2026-01-30-cod-mediacongo-irhambi-katana-coupure
 COG,Yano,Congo,retail,payment aggregation gateway,"Yano (Regis Dilou, Elwin Gomo)",,2026-09-29-cog-aci-yano-fintech-mobile-payments
 COG,Airtel Money,COG,retail,,Airtel Congo,,2026-04-23-airtel-money-education-digitalisation-techreviewafrica
 COG,Mobile Money Congo (MMC),Congo,retail,,MTN with Ecobank,,2025-02-24-inclusion-financiere-mobile-money-tribune-okamba-ldb
@@ -301,6 +303,7 @@ COG,Mobile Money,Mobile Money,retail,,,,2026-09-24-cog-les-politiques-numeriques
 COG,GIMACPAY,Congo,retail,interoperable merchant payment,GIMAC,,2026-07-31-cmr-paiement-marchand-interoperable-bgfibank-cameroun-capte-71-des-montant
 COG,Mobile Money,COG,retail,,,,2026-04-18-cog-la-police-a-mis-la-main-sur-deux-arnaqueurs-de-transferts-monetaires-e
 COG,Airtel Money,COG,retail,,,,2026-04-18-cog-la-police-a-mis-la-main-sur-deux-arnaqueurs-de-transferts-monetaires-e
+COG,Mobile Money,Mobile Money,retail,,,,2026-10-26-cog-arpce-perturbations-energie
 COM,PayLogic interoperable payment switch,Comoros,retail,PayLogic,,,2025-02-20-comoros-paylogic-payment-switch-award-wearetech
 COM,KomorPay (ATS),COM,other,ACH and RTGS,Banque Centrale des Comores,,2026-05-12-bcc-livret-nouveaux-moyens-de-paiement-komorpay-mali-ya-wakazi-komor-switch
 COM,Komor Switch,COM,retail,,Banque Centrale des Comores,,2026-05-12-bcc-livret-nouveaux-moyens-de-paiement-komorpay-mali-ya-wakazi-komor-switch
@@ -767,6 +770,8 @@ LBR,Vita Money,Liberia,retail,mobile money,Vita Business Line Incorporated,,2026
 LBR,National Switch,Liberia,other,,,,2026-12-07-lbr-freeport-congestion-customs-digital-payments
 LBR,Pay Na-Na,national instant payment system (pilot launch about a year earlier),other,,,,2026-12-09-lbr-saamoi-local-expertise-digital-payments-mojaloop
 LBR,National Transit Authority cashless transit cards,LBR,other,transit card,National Transit Authority,,2026-12-08-lbr-nta-cashless-transit-cards
+LBR,Inclusive Instant Payment System,Liberia,retail,National Electronic Payment Switch (NEPS),Central Bank of Liberia,,2026-12-17-lbr-cbl-link-banks-fintechs-instant-payment
+LBR,Inclusive Instant Payment System,Liberia,retail,National Electronic Payment System,Central Bank of Liberia,,2026-12-17-lbr-cbl-neps-participation-agreements
 LBY,OnePay - Mini Pay,Libya,retail,Masrafi Plus app,Jumhouria Bank,,2026-01-15-jumhuria-first-petrol-station-epayment-libyaherald
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-cbl-electronic-transactions-865-billion-dinars
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-lby-cbl-governor-banks-moamalat-liquidity-epayment
@@ -1082,6 +1087,7 @@ NGA,Y'ello Digital Financial Services,Nigeria,other,,MTN Nigeria,,2026-12-08-xaf
 NGA,NIBSS Instant Payment (NIP),Nigeria,retail,,NIBSS,,2026-12-10-xaf-africanenda-africa-instant-payments-measuring-inclusion-not-just-speed
 NGA,Google Pay,Nigeria,other,NFC tap-to-pay wallet on Android and Wear OS,Google,"six banks: First Bank, GTBank, Providus, UBA, Wema, Zenith",2026-12-11-nga-google-pay-s-launch-in-nigeria-set-to-amplify-contactless-payments
 NGA,mobile money,mobile money,retail,,,,2024-07-01-nga-financial-exclusion-of-forcibly-displaced-persons-in-nigeria
+NGA,Google Pay via Mastercard and Interswitch,Nigeria,other,card wallet,Google,,2026-12-17-nga-at-moonshot-mtn-ceo-says-home-fibre-could-become-30-of-revenue
 RWA,eKash,Rwanda,retail,National Instant Payment System,National Bank of Rwanda,,2026-10-09-bnr-moves-to-tackle-delayed-ekash-transfers
 RWA,eKash,Rwanda,retail,,National Bank of Rwanda,,2026-09-02-rwandas-new-ekash-payment-system-wins-praise-but-users-repor
 RWA,e-Kash,Rwanda,retail,common payment platform,,"banks, SACCOs, other financial service providers",2026-10-08-rwa-umunota-saccos-join-rwandas-e-kash-payment-system
@@ -1433,6 +1439,7 @@ TZA,mobile money,Tanzania,retail,,,,2026-12-08-tza-foreign-investment-backs-digi
 TZA,Jamii Pay,Tanzania,retail,Jamii Stack,,,2026-12-08-xea-eac-digital-ai-strategies-release
 TZA,mobile money,Tanzania,retail,,,,2026-12-08-xea-ecofin-eac-digital-ai-strategies-launch
 TZA,Airtel Money,TZA,retail,mobile money wallet,Airtel Money,,2026-12-16-airtel-money-and-terrapay-launch-cross-border-transfers-across-six-african-marke
+TZA,Tanzania Instant Payments System (TIPS),TZA,retail,instant payment system,central bank,,2024-08-12-tza-ict-surge-spurs-revenue-growth
 UGA,MTN MoMo,Uganda,retail,"MoMo app, USSD *165*3#",MTN Mobile Money (U) Limited,,2026-03-30-mtn-momo-power-of-momo-campaign
 UGA,MTN MoMo,Uganda,retail,mobile money,MTN Uganda,,2025-12-23 URA Launches Enhanced Tax Payment Services on MTN MoMo to Boost Digital Compliance
 UGA,URA tax payment on MTN MoMo,Uganda,other,USSD *165*18#,URA,,2025-12-23 URA Launches Enhanced Tax Payment Services on MTN MoMo to Boost Digital Compliance
@@ -1531,6 +1538,7 @@ ZMB,MTN mobile money,Zambia,retail,,MTN,,2026-03-16-zmb-zambia-six-men-arrested-
 ZMB,Airtel Mobile Money,Zambia,retail,,Airtel,,2024-08-01-zmb-dec-arrests-man-for-alleged-cybercrime-swindling-public-of-k626-700
 ZMB,Airtel Money,ZMB,retail,mobile money wallet,Airtel Money,,2026-12-16-airtel-money-and-terrapay-launch-cross-border-transfers-across-six-african-marke
 ZMB,Zamtel mobile money,Zambia,retail,,Zamtel,,2026-12-16-sct-beneficiary-campaigns-intensifies-in-chisamba
+ZMB,MTN MoMo,Zambia,retail,mobile money,MTN,,2026-12-17-xaf-from-payments-to-credit-why-ai-driven-scoring-on-mobile-money-data-raises-new-re
 ZWE,UPI-based real-time payments system,Zimbabwe,other,NPCI International UPI technology,Reserve Bank of Zimbabwe,,2026-10-06-zimbabwe-eyes-indias-upi-tech-for-national-payments-network
 ZWE,mobile money,Zimbabwe,retail,,,,2026-07-24-zimbabwe-digital-payments-surge-but-adoption-lags-topline-survey
 ZWE,Zimswitch,Zimbabwe,other,,,,2026-07-24-zimbabwe-digital-payments-surge-but-adoption-lags-topline-survey
