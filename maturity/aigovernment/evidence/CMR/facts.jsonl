@@ -83,3 +83,4 @@
 {"n": 280, "slug": "2025-08-06-crs-1601-2025013365-01-2025-advance-learning-and-research-on-language-ai-at-th", "facts": [], "systems": [], "note": "No government use of AI, or rules or register for it, is stated."}
 {"n": 281, "slug": "2026-12-15-cmr-fonkwen-ia-decision-bancaire", "facts": [], "systems": [], "note": "No government use of AI is mentioned."}
 {"n": 282, "slug": "2026-12-15-xaf-giz-au-digital-innovation-fellowship", "facts": [], "systems": [], "note": "Cameroon appears only as a former fellow's nationality."}
+{"n": 284, "slug": "2025-12-04-cmr-numerique-ce-que-change-la-loi-de-finances-2026", "facts": [], "systems": [{"system": "customs AI (loi de finances 2026, art. 20)", "country_label": "Cameroon", "class": "other", "platform": "", "owner": "customs administration", "tiers": ""}], "note": "Customs AI is a sector system and only authorised by law, not stated in use."}
