@@ -44,3 +44,7 @@
 {"n": 168, "slug": "2026-12-08-lby-civil-registry-forgery-13-national-numbers", "facts": [], "systems": [], "note": "National Numbers drawn from a family record; no number at birth registration stated."}
 {"n": 169, "slug": "2023-12-18-lby-dbeibah-orders-e-passport-e-id-card-system", "facts": [], "systems": [], "note": "Says nothing about an identity number given at birth."}
 {"n": 170, "slug": "2026-12-11-lby-abusalim-civil-registry-employee-held-forged-records", "facts": [], "systems": [], "note": "National numbers are mentioned, but not that one is given when a birth is registered."}
+{"n": 175, "slug": "2026-12-16-lby-alwasat-dawlati-user-experience", "facts": [], "systems": [], "note": "Nothing stated about an ID number given at birth."}
+{"n": 176, "slug": "2026-12-16-lby-dawlati-98000-civil-certificates", "facts": [], "systems": [], "note": "Nothing stated about an ID number given at birth."}
+{"n": 177, "slug": "2026-12-15-lby-almada-dawlati-39000-users", "facts": [], "systems": [], "note": "No number at birth stated."}
+{"n": 178, "slug": "2026-12-17-lby-dawlati-civil-documents-final-form", "facts": [], "systems": [{"system": "Dawlati", "country_label": "Libya", "class": "other", "platform": "government services platform", "owner": "Government of National Unity", "tiers": ""}], "note": "Dawlati issues civil documents electronically; no register link, birth number or office-level digital entry stated."}
