@@ -1,11 +1,11 @@
 ---
 title: Lesotho — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-18
+period: 2026-11-01 to 2026-12-18
 place: LSO
-ledger_rows: 15
+ledger_rows: 17
 not_held: 4
-record: 0168f05f6088
+record: d9adae168b9e
 ---
 
 # News, Nov – Dec 2026
@@ -18,6 +18,8 @@ record: 0168f05f6088
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data">Data</a>
 </nav>
 
 ## Governance
@@ -214,6 +216,8 @@ UNDP and the European Union handed ICT equipment to Lesotho's Independent Electo
 <a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
 ### Data Exchange
@@ -289,6 +293,44 @@ Lesotho's Independent Electoral Commission told Parliament's Law and Justice Com
 **[The 117th IOM Council Offered Lesotho a Platform to Advocate for Safe Legal Labour Migration, Stronger Borders and Protection for Basotho on the Move](https://www.gov.ls/security/the-117th-iom-council-offered-lesotho-a-platform-to-advocate-for-safe-legal-labour-migration-stronger-borders-and-protection-for-basotho-on-the-move/)** — Government of Lesotho, 11 December 2026
 
 Lesotho told the IOM Council, meeting on 9 to 11 December 2026, that assessments at 13 entry points are complete. They will guide the phased introduction of the MIDAS migration data system, with IOM support and World Bank financing.
+
+</div>
+
+</div>
+
+### Other GovTech and e-Gov
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Treasury Single Account</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IMF warns Lesotho's state-driven economy is failing to create jobs](https://lestimes.com/?p=92238)** — Lesotho Times, 17 December 2026
+
+IMF urges digital signatures, Treasury Single Account and PFM reform; growth down to 0.7% in FY2025/26.
+
+</div>
+
+</div>
+
+## Data
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+</nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Population and Housing Census</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Census puts Lesotho's population at 2.09 million](https://lestimes.com/?p=92244)** — Lesotho Times, 17 December 2026
+
+Preliminary 2026 census: 2,094,164 people, 91.3% response; minister cites first-digital-census problems.
 
 </div>
 
