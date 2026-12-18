@@ -218,6 +218,7 @@ GHA,PAPSS,Ghana,crossborder,,Afreximbank,,2025-06-20-gha-onafriq-papss-launch-cr
 GHA,Project DESFT,Digital Economy Semi-Fungible Token,crossborder,,Bank of Ghana,,2026-11-05-gha-bank-of-ghana-announces-successful-completion-of-cross-border-trade
 GHA,GhanaPay/ GIPS,Ghana,crossborder,,,,2026-11-06-dpi-map-2026-11-12
 GHA,eCedi (CBDC),Ghana,other,,,,2026-11-06-dpi-map-2026-11-12
+GHA,PAPSS,Ghana,crossborder,,,,2026-12-16-xwa-bawumia-ecowas-momo-interoperability-papss
 GIN,PAPSS,Guinea,other,,,possible future link,2026-07-28-guinea-ecofin-nimbapay-national-instant-payment-system
 GIN,NimbaPay,Guinea,crossborder,Mojaloop,BCRG,,2026-07-24-guinee-nimbapay-inclusion-financiere-infrastructure-numerique
 GIN,Orange Money,Orange Money,crossborder,USSD *144# and app,Orange Finances Mobiles Guinée,,2022-12-12-gin-guineematin-orange-money-transfert-international
@@ -392,6 +393,7 @@ NGA,Pesa,Nigeria,crossborder,app and wallet,Pesa,,2026-12-07-pesa-cards-esims-sa
 NGA,Clea,Nigeria,crossborder,stablecoin-powered infrastructure,Clea,,2026-12-09-xaf-clea-canada-msb-registration
 NGA,PAPSS,Nigeria,other,Pan-African Payment and Settlement System,Afreximbank,,2026-12-09-nga-firstbank-brings-papss-to-its-apps
 NGA,Flutterwave Nigeria-China payment corridor,NGA,crossborder,Flutterwave,Flutterwave,,2026-12-15-flutterwave-asia-nuvion-techmoran
+NGA,Flutterwave,Nigeria,crossborder,payment processor,Flutterwave,,2026-12-17-nga-at-moonshot-mtn-ceo-says-home-fibre-could-become-30-of-revenue
 RWA,Licence Passporting Framework,Rwanda,other,,Bank of Ghana and National Bank of Rwanda,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 RWA,CIPS (Cross-Border Interbank Payment System),China,crossborder,RMB clearing and settlement,People's Bank of China oversight,direct and indirect participants,2026-09-22-rwa-ktpress-bank-kigali-cips
 RWA,SWIFT,global,other,payment messaging network,,,2026-09-22-rwa-ktpress-bank-kigali-cips
@@ -516,6 +518,7 @@ UGA,Airtel Money,Uganda,crossborder,pawaPay,Airtel,,2026-11-18-businessday-afric
 UGA,EAPS,Uganda,crossborder,RTGS,East African Community central banks,bank-to-bank,2026-11-04-uga-regional-payments-rail-carries-fewer-larger-ugandan-transfers
 UGA,MTN MoMo cross-border merchant payments,Uganda,crossborder,TerraPay; Alipay,MTN Mobile Money Uganda,,2026-12-08-uga-mtn-momo-launches-cross-border-merchant-payments-acrossea
 UGA,Xend,UGA,crossborder,wallet interoperability network,TerraPay,,2026-12-16-airtel-money-and-terrapay-launch-cross-border-transfers-across-six-african-marke
+UGA,PAPSS,Uganda,crossborder,,Afreximbank,,2026-12-16-regional-kcb-uganda-papss-launch
 ZAF,CIPS,South Africa,crossborder,,CIPS,,2025-11-21-itweb-standard-bank-cips-live-sarb
 ZAF,CIPS,South Africa,crossborder,,CIPS,,2025-11-20-cips-goes-live-standard-bank-sarb-inauguration
 ZAF,CIPS,South Africa,crossborder,,China,,2025-06-19-standard-bank-first-african-bank-cips-access
