@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-MLI,eservices,services,coverage,inservice,2026-12-15,MLI-007,MLI-006=underway;MLI-004=underway;MLI-003=underway;MLI-005=underway;MLI-002=underway;MLI-001=underway,
+MLI,eservices,services,coverage,underway,2026-12-15,MLI-001;MLI-002;MLI-003;MLI-004;MLI-005;MLI-006;MLI-007,,
 MLI,eservices,gateway,coverage,,,,,nothing found
 MLI,eservices,usage,coverage,,,,,nothing found

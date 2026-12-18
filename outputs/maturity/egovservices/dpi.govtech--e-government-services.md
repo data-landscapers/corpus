@@ -211,6 +211,7 @@ Government services were going online in 2024; ten or more online are not on rec
 
 - The Government of Cabo Verde launched the Portal de Justica on 18 December 2024, offering online land, commercial, vehicle and criminal-record certificates, civil-registry certificates and national ID card renewal, with sign-in through the state Autentika platform ([source, 2024-12-18](https://www.governo.cv/primeiro-ministro-preside-acto-de-lancamento-oficial-do-portal-de-justica/)).
 - The Consular Portal, funded by the World Bank Digital Cabo Verde project, digitized consular services for the diaspora and cut processing times for electronic documents by 85% ([source, 2024](https://www.caboverdeexpert.com/cabo-verde-digital-operational-nucleus-for-the-information-society-nosi/)).
+- The DNRE user portal lists seven tax services (including online certificate requests, DUC payment, electronic tax declarations, current-account payment and taxpayer complaints) and five customs services (including online payment of customs dispatch) ([source, 2026](https://www.mf.gov.cv/documents/54571/0/Manual-de-Utilizador_Portal+DNRE.pdf/50d44b0e-c510-2147-919e-eab005116302?t=1779962154655&version=1.0)).
 
 ### Central African Republic: 2 Nascent
 
@@ -264,6 +265,7 @@ Government services were going online in 2025; ten or more online are not on rec
 - Techies reports Gabon's DGDI inaugurated an e-services portal where citizens can renew passports, national ID cards and residence permits online (three services named) ([source, 2023-11-13](https://techies.ga/article/la-dgdi-lance-un-portail-pour-simplifier-les-demarches-administratives)).
 - Techies reports that since July 2024 a citizen with a valid passport can apply online for the CNIE on the DGDI site edgdi.dgdi.ga using their NIP ([source, 2024-07](https://techies.ga/article/identite-numerique-quand-pourra-t-on-faire-une-demarche-sans-redonner-ses-papiers)).
 - Minister Doumba says companies have been created online at ANPI for 4 or 5 years, with close to 50,000 companies created, and that CNSS and CNAMGS declarations are expected to follow online ([source, 2025-10-07](https://www.gabonreview.com/e-gouvernement-le-gabon-se-dote-dun-cadre-juridique-pour-accelerer-la-digitalisation-de-son-administration/)).
+- ZyAfrik reports that Tresorpay, part of the Gabon Connect digital counter presented on 22 October 2026, opened in October 2026 for part of non-tax revenues, with services added progressively and full rollout announced for December 2027 ([source, 2026-10](https://zyafrik.com/gabon-tresorpay-gadiwa-decret-portail-unique/)).
 
 ### Gambia: 2 Nascent
 
