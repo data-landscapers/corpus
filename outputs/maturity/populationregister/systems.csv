@@ -85,6 +85,7 @@ KEN,Integrated Population Registration System (IPRS),Kenya,population,,National 
 KEN,National population register,Kenya,population,,State Department for Immigration and Citizen Services,,2026-11-09-ken-how-kenya-s-digital-birth-registration-system-will-work
 KEN,National Population Registration System (IPRS),IPRS,population,,Government of Kenya,,2024-06-01-ken-kippra-leveraging-digitalization-public-service-delivery
 KEN,national population database,national population database,population,,State Department for Immigration and Citizen Services,,2026-03-05-ken-gov-t-moves-to-modernise-civil-registration-as-stakeholders-validate-b
+KEN,Integrated Population Registration System (IPRS),Kenya,other,,,,2026-12-17-ken-psc-knec-iprs-integration
 LBR,NIDCRVS,Liberia,population,,Government of Liberia,,2026-10-16-lbr-liberiapublicradio-senate-review-52m-digital-id-concession
 LSO,National Population Database,Lesotho,population,,Ministry of Home Affairs (NICR),,2022-07-20-lso-moha-automated-births-deaths-registration-roma
 LSO,NICR (National Identity and Civil Registry),Lesotho,population,,Ministry of Home Affairs,,2020-08-10-lso-moha-nicr-database-pensions-service-delivery
@@ -123,6 +124,7 @@ NAM,National Population Registration System (NPRS / e-NPRS),Namibia,population,,
 NAM,National Population Register System,Namibia,population,,Ministry of Home Affairs,,2023-12-15-nam-92-000-birth-certificates-issued-for-2023
 NAM,National Population Register,Namibia,population,,,,2025-12-31-lso-monthly-statistical-report-as-of-31-dec-2025
 NAM,National Population Register,Namibia,population,,,,2025-09-30-mus-monthly-statistical-report-unhcr-samco-south-africa-representation-mul
+NAM,e-birth and e-death notification,Namibia,other,,Ministry of Home Affairs,,2026-03-27-namibia-strengthens-birth-registration-africacdc
 NER,Registre National de la Population (RNP),NER,population,,ANEI,,2026-08-20-lesahel-tillaberi-etat-civil-identification
 NER,Registre National de la Population (RNP),NER,population,,ANEI,,2026-08-17-niger-dosso-civil-status-tour-aneri-decrees
 NER,Registre National de la Population (RNP),NER,population,,ANEI,,2026-08-12-niger-tahoua-campagne-identite-legale-rnp
@@ -141,8 +143,10 @@ SOM,Biometric Registration and Verification (BRaVe),Somalia,other,,government wi
 SWZ,National Population Registry,Eswatini,population,,Ministry of Home Affairs,,2025-11-01-swz-2-home-affairs-employees-fired-over-id-fraud
 SYC,National Population Database,Seychelles,population,,"Civil Status Division, Department of Immigration and Civil Status",,2026-01-01-ics-civil-status-division
 SYC,National Population Database (NPD),SYC,population,,,,2025-03-01-syc-dict-development-of-the-land-valuation-system-lvs
+SYC,Online Voter Registration system,Seychelles,other,www.ecs.sc,Electoral Commission of Seychelles,,2025-07-14-syc-nation-ecs-encourages-online-registration
 TCD,registre national biométrique des populations,Chad,population,,ANATS,,2026-03-10-atpe-finances-anats-protocole-consultation-donnees
 TGO,base nationale d'identification,Togo,other,,ANID,,2026-11-10-tgo-politique-de-protection-des-donnees
+TGO,e-ID Togo,Togo,population,MOSIP,Agence Nationale d'Identification (ANID),,2025-01-13-anid-biometric-identification-togo-transformation-e-id
 TUN,Registre National Unifié de la Population,Tunisia,population,,INS / Ministry of the Interior,,2025-07-16-unfpa-atelier-registre-national-population
 TUN,Registre national des entreprises,Tunisia,other,,,,2026-08-15-tunisia-conseil-ministeriel-restreint-interoperabilite-tunisienumerique
 TUN,Registre national de l'identifiant de santé,Tunisia,other,,,,2026-08-15-tunisia-conseil-ministeriel-restreint-interoperabilite-tunisienumerique

@@ -1,3 +1,4 @@
 iso3,system,country_label,class,platform,owner,tiers,sources
 SYC,National Population Database,Seychelles,population,,"Civil Status Division, Department of Immigration and Civil Status",,2026-01-01-ics-civil-status-division
 SYC,National Population Database (NPD),SYC,population,,,,2025-03-01-syc-dict-development-of-the-land-valuation-system-lvs
+SYC,Online Voter Registration system,Seychelles,other,www.ecs.sc,Electoral Commission of Seychelles,,2025-07-14-syc-nation-ecs-encourages-online-registration
