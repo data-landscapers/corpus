@@ -117,7 +117,7 @@ first = min((c["date"] for c in changes), default="")
 frame(s, "Corpus tracks every data centre in Africa",
       f"{len(rows):,} facilities in {NCTRY} countries, each one linked to its sources. Since the table moved to Corpus "
       f"it has gained {added} facilities, and rows have been updated {updated:,} times as news arrives.",
-      "Facilities: every data centre found, whatever its status. Updates: a row changed because a new source said "
+      "Facilities: every data centre found, whatever its status, at each month’s end. Updates: a row changed because a new source said "
       f"something new about it. Change log from {__import__('datetime').date.fromisoformat(first):%B %Y}; {TODAY:%B} is to date.", SOURCE)
 BIG = [(f"{len(rows):,}", "facilities"), (f"{len(OP):,}", "operational"), (f"{len(PIPE):,}", "planned or being built"),
        (f"{NCTRY}", "countries"), (f"{len(urls):,}", "sources cited")]
@@ -127,19 +127,38 @@ for i, (n, lbl) in enumerate(BIG):
     text(s, 2.95, y + 0.22, 2.6, 0.4, lbl, 16, color=INK2)
 months = sorted({c["date"][:7] for c in changes})
 by = collections.Counter((c["date"][:7], c["change"]) for c in changes)
+# The table's size at each month's end: today's count, less what was added since, plus what was retired since.
+RETIRED = os.path.join(os.path.dirname(a.src), "retired.csv")
+retired = [r["retired"] for r in csv.DictReader(io.open(RETIRED, encoding="utf-8-sig"))] if os.path.exists(RETIRED) else []
+def size_at(m):
+    return (len(rows) - sum(1 for c in changes if c["change"] == "Added" and c["date"][:7] > m)
+            + sum(1 for d in retired if d[:7] > m))
 if months:
     X0, Y0, W, H = 6.4, 2.75, 6.3, 3.15
-    text(s, X0, 1.95, 6, 0.3, "Changes to the table, by month", 14, color=INK2, bold=True)
-    legend(s, X0 + 3.8, 1.97, [("Added", ACCENT), ("Updated", GREY)], 12)
-    top = max(by[(m, "Added")] + by[(m, "Updated")] for m in months)
+    text(s, X0, 1.95, 6, 0.3, "The table, month by month", 14, color=INK2, bold=True)
+    lx = X0
+    ln = s.shapes.add_connector(1, Inches(lx), Inches(2.46), Inches(lx + 0.35), Inches(2.46))
+    ln.line.color.rgb = rgb(INK); ln.line.width = Pt(3)
+    text(s, lx + 0.45, 2.33, 2.2, 0.3, "Facilities in the table", 12, color=INK2)
+    legend(s, X0 + 2.6, 2.33, [("Added", ACCENT), ("Updated", GREY)], 12)
+    top = max(by[(m, "Added")] + by[(m, "Updated")] for m in months) / 0.5    # bars fill the lower half
+    sizes = [size_at(m) for m in months]
+    ltop = max(sizes) * 1.08                                                   # the line rides above them
     cw = W / len(months)
+    pts = [(X0 + i * cw + cw / 2, Y0 + H - H * v / ltop) for i, v in enumerate(sizes)]
+    for (x1, y1), (x2, y2) in zip(pts, pts[1:]):
+        ln = s.shapes.add_connector(1, Inches(x1), Inches(y1), Inches(x2), Inches(y2))
+        ln.line.color.rgb = rgb(INK); ln.line.width = Pt(3)
+    for (x, y), v in zip(pts, sizes):
+        swatch(s, x - 0.08, y - 0.08, INK, 0.16, oval=True)
+        text(s, x - 0.5, y - 0.42, 1.0, 0.3, f"{v:,}", 14, color=INK, bold=True, align=PP_ALIGN.CENTER)
     for i, m in enumerate(months):
         ad, up = by[(m, "Added")], by[(m, "Updated")]
         x = X0 + i * cw + cw * 0.2; bw = cw * 0.6
         hu, ha = H * up / top, H * ad / top
         box(s, x, Y0 + H - ha - hu, bw, hu, GREY, line=PAPER)
         box(s, x, Y0 + H - ha, bw, ha, ACCENT, line=PAPER)
-        text(s, x, Y0 + H - ha - hu - 0.32, bw, 0.3, f"{ad + up}", 13, color=INK, bold=True, align=PP_ALIGN.CENTER)
+        text(s, x, Y0 + H - ha - hu - 0.3, bw, 0.28, f"{ad + up}", 12, color=INK2, bold=True, align=PP_ALIGN.CENTER)
         if ha > 0.28:
             text(s, x, Y0 + H - ha, bw, ha, f"{ad}", 12, color="FFFFFF", bold=True, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
         import datetime as _dt
@@ -265,11 +284,13 @@ for r in rows:
 def share(t, k): return 100 * ct[t][k] / max(sum(ct[t].values()), 1)
 colo_f = 100 - share("Colocation/carrier-neutral", "African control")
 hyp_f = 100 - share("Hyperscale", "African control")
+if share("Government", "African control") < 95:
+    print("WARNING: no longer almost every government data centre African-controlled; slide 5 subtitle is wrong")
 if share("All", "African control") < 50:
     print("WARNING: African control is no longer most facilities; slide 5 subtitle is wrong")
 frame(s, "Who controls Africa’s data centres",
-      f"African owners control {share('All', 'African control'):.0f}% of facilities, carried by the state’s own. "
-      f"In the colocation market {colo_f:.0f}% are under foreign or joint control, and of hyperscale sites {hyp_f:.0f}%.",
+      f"African owners control {share('All', 'African control'):.0f}% of facilities, and almost every government data centre. "
+      f"But in the colocation market {colo_f:.0f}% are under foreign or joint control, and of hyperscale sites {hyp_f:.0f}%.",
       "Control: the country of the ultimate parent; joint where African and non-African parents share it. "
       f"Facilities of unknown control and decommissioned ones are left out. Operational, being built and planned, as recorded to {AS_AT}.",
       SOURCE)
@@ -290,6 +311,45 @@ for i, (t, lbl) in enumerate([("All", "All facilities")] + TYPES):
         x += w
     text(s, X0 + LW + BW + 0.15, y, 0.8, RH, f"{n}", 13, color=INK2, anchor=MSO_ANCHOR.MIDDLE)
 text(s, X0 + LW + BW + 0.15, 2.12, 1.2, 0.3, "Facilities", 11, color=FAINT)
+
+
+# ---------- 5a. Who controls the capacity (Bill, 2026-12-18) ----------
+s = prs.slides.add_slide(BLANK)
+STS = ["Operational", "Under construction", "Planned"]
+cm = collections.defaultdict(lambda: collections.defaultdict(float)); cn = collections.Counter(); tn = collections.Counter()
+for r in rows:
+    st = r["operational_status"]
+    if st not in STS: continue
+    tn[st] += 1
+    if mw(r) is None or r["control_category"] not in CTRLS: continue
+    cm[st][r["control_category"]] += mw(r); cm["All"][r["control_category"]] += mw(r); cn[st] += 1
+def mshare(st, k): return 100 * cm[st][k] / max(sum(cm[st].values()), 1)
+afr_op, afr_pl = mshare("Operational", "African control"), mshare("Planned", "African control")
+frame(s, "Who controls the capacity",
+      f"Counted by power rather than by facility, African owners hold {afr_op:.0f}% of the capacity running and "
+      f"{afr_pl:.0f}% of what is planned. US owners hold {mshare('Operational', 'US control'):.0f}% of what runs "
+      f"and {mshare('Planned', 'US control'):.0f}% of what is planned.  Megawatts of IT power",
+      "IT power as reported, by the control of the facility; most facilities report none, so each bar is the facilities that do, "
+      f"as counted on the right. Facilities of unknown control are left out. As recorded to {AS_AT}.", SOURCE)
+legend(s, 0.6, 1.9, [(CTRL_NAME[k], CTRL_COL[k]) for k in CTRLS])
+text(s, X0 + LW + BW + 0.15, 2.12, 1.4, 0.3, "MW (facilities)", 11, color=FAINT)
+for i, st in enumerate(["All"] + STS):
+    y = 2.55 + i * 0.95 + (0.15 if i else 0)
+    tot = sum(cm[st].values())
+    lbl = "All" if st == "All" else st
+    text(s, X0, y, LW - 0.15, 0.7, lbl, 15, color=INK, bold=st == "All", align=PP_ALIGN.RIGHT, anchor=MSO_ANCHOR.MIDDLE)
+    x = X0 + LW
+    for k in CTRLS:
+        v = cm[st][k]
+        if not v: continue
+        w = BW * v / tot
+        box(s, x, y + 0.08, w, 0.54, CTRL_COL[k], line=PAPER)
+        if w > 0.45:
+            text(s, x, y, w, 0.7, f"{100 * v / tot:.0f}%", 13, color="FFFFFF", bold=True, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
+        x += w
+    n = sum(cn.values()) if st == "All" else cn[st]
+    text(s, X0 + LW + BW + 0.15, y, 1.4, 0.7, [(f"{tot:,.0f}", {"bold": True, "color": INK}), (f"  ({n})", {})], 13,
+         color=INK2, anchor=MSO_ANCHOR.MIDDLE)
 
 
 # ---------- 6. The hyperscalers ----------
@@ -560,7 +620,7 @@ if outside:
 
 title_slide(prs, "Africa’s Data Centres: who builds, owns and controls them", "https://corpus.data-landscapers.io/")
 ORDER = ["Africa’s Data Centres", "Corpus tracks", "Where the data centres are", "When Africa’s data centres opened",
-         "The pipeline", "Capacity", "Who controls", "The hyperscalers", "Chinese involvement",
+         "The pipeline", "Capacity", "Who controls Africa", "Who controls the capacity", "The hyperscalers", "Chinese involvement",
          "Can a backup stay at home", "Localise to the region"]
 reorder(prs, ORDER)
 os.makedirs(os.path.dirname(a.out), exist_ok=True)
