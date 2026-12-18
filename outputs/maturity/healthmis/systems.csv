@@ -49,6 +49,7 @@ CMR,DHIS2,DHIS2,other,DHIS2,,,2025-11-11 Assessing the landscape of digital heal
 CMR,DHIS2,Cameroun,hmis,DHIS2,Ministere de la Sante Publique,"facilities, districts, regions, national",2023-03-20-cmr-minsante-bulletin-epidemiologique-annuel-2022
 CMR,EWARS,Cameroun,other,EWARS,Ministere de la Sante Publique,districts,2023-03-20-cmr-minsante-bulletin-epidemiologique-annuel-2022
 CMR,DHIS2,système national d'information sanitaire (DHIS2),hmis,DHIS2,,,2025-11-03-cmr-vih-le-cameroun-muscle-sa-riposte-avec-le-nouvel-algorithme-de-depista
+CMR,iRHIS (Integrated Refugee Health Information System),Cameroon,other,iRHIS,UNHCR,,2026-12-14-cmr-unhcr-irhis-data-breach
 COD,DHIS2 Tracker (Ebola configuration),DRC,other,DHIS2,Ministry of Health with HISP DRC,provincial response teams,2026-06-02-dhis2-africa-cdc-ebola-outbreak-response-toolkit
 COD,national DHIS2 system,DRC,hmis,DHIS2,,"health facilities, health zones, province",2026-04-22-dhis2-community-surveillance-mpox-sud-kivu
 COD,Mpox surveillance mobile/web app connected to DHIS2,"South Kivu, DRC",other,"Flutter/Vue.js, ODK, DHIS2 REST API",Provincial Health Division Sud-Kivu,3 health zones,2026-04-22-dhis2-community-surveillance-mpox-sud-kivu
@@ -151,6 +152,9 @@ KEN,DHIS2 (Kenya),Kenya,hmis,DHIS2,,,2024-01-01-crs-302-2024020421d-2024-healthi
 KEN,SHA Oncology Module,Kenya,other,,Digital Health Agency,,2026-11-20-ken-sha-single-approval-cancer-treatment
 KEN,Kenya Health Information System,Kenya,hmis,DHIS2,Ministry of Health,,2025-10-13-ken-child-malnutrition-in-kenya-ai-model-can-forecast-rates-six-months-bef
 KEN,National Logistics Management Information System,Kenya,hmis,,Ministry of Health,,2026-12-01-ken-duale-world-bank-push-for-faster-implementation-of-kenya-s-uhc-reforms
+KEN,National Authentication and Traceability System,Kenya,other,,Pharmacy and Poisons Board / Digital Health Agency,,2026-12-08-ken-court-halts-digital-pharma-tracking-rules
+KEN,Practice 360,Kenya,other,,,,2026-12-08-ken-court-halts-digital-pharma-tracking-rules
+KEN,Facility 360,Kenya,other,,,,2026-12-08-ken-court-halts-digital-pharma-tracking-rules
 LBR,HMIS/DHIS2 at its national health data warehouse,Liberia,hmis,DHIS2,Ministry of Health,,2025-12-09-state-lbr-afghs-data-systems-2025-record
 LBR,eIDSR/IDSR,Liberia,other,,,,2025-12-09-state-lbr-afghs-data-systems-2025-record
 LBR,mSupply,Liberia,other,,,,2025-12-09-state-lbr-afghs-data-systems-2025-record
@@ -158,6 +162,7 @@ LBR,DHIS2,DHIS2,other,DHIS2,Ministry of Health,,2025-09-04-lbr-thenews-africa-cd
 LBR,DHIS2-based health management information system (NHMIS),Liberia,hmis,DHIS2,Ministry of Health,"facility, county, national",2026-04-03-lbr-mdpi-digital-vaccination-registry-dhis2
 LBR,DHIS2-based Digital Vaccination Registry (Electronic Immunization Registry),Liberia,other,DHIS2,Ministry of Health,19 pilot facilities in three counties,2026-04-03-lbr-mdpi-digital-vaccination-registry-dhis2
 LBR,National Health Intelligence Center,Liberia,other,,Ministry of Health,,2026-11-17-lbr-moh-sand-technologies-assess-digital-health-progress-ahead-of-december-emr-deployment
+LBR,DHIS2,District Health Information Software 2 (DHIS2),hmis,DHIS2,Ministry of Health,,2026-12-10-lbr-unfpa-emr-equipment-careysburg
 LBY,DHIS2,Libya,hmis,DHIS2,Ministry of Health,national and regional,2025-11-07-libya-who-national-digital-health-system
 LBY,Health Number System,Libya,other,,,,2026-07-23-ictworks-african-national-digital-health-strategies-2026
 LBY,health number system,health number system,other,,National Center for the Development of the Health System,,2025-04-17-lby-the-national-center-for-health-system-development-discusses-with-the-g
@@ -204,6 +209,7 @@ MWI,iCHIS,Malawi,other,DHIS2,Ministry of Health,community,2026-04-27-mwi-dhis2-d
 MWI,MaHIS,Malawi,other,OpenMRS,Ministry of Health,facility,2026-04-27-mwi-dhis2-diabetes-compass-project
 MWI,Child Protection Management Information System (CPMIS),CPMIS,other,DHIS2,"Ministry of Gender, Children, Disability and Social Welfare",,2026-06-01-mwi-malawi-launches-upgraded-national-child-protection-system
 MWI,SPSIS,Malawi,other,,Ministry of Agriculture,,2026-05-22-mwi-malawi-unveils-digital-spsis-to-transform-agricultural-trade
+MWI,DHIS2,Malawi,other,DHIS2,,,2026-12-12-mwi-mwapata-food-systems-dashboard-rfp
 NAM,DHIS2,DHIS2,hmis,DHIS2,,"facility, district, national",2025-06-01-nam-namibia-analysis-report-2025-analysis-of-reproductive-maternal-newborn
 NAM,DHIS2,national health information management system (District Health Information System or DHIS2),hmis,DHIS2,Ministry of Health and Social Services,"facility, national",2024-10-04-nam-u-s-cdc-namibia
 NER,DHIS2,Niger,hmis,DHIS2,"Ministry of Health, Directorate of Statistics","national, districts, health workers",2025-02-06-ner-how-dhis2-and-a-brand-new-vaccine-helped-niger-beat-a-major-meningitis
@@ -221,6 +227,7 @@ NGA,DNEMIS,Nigeria,other,DHIS2,Federal Ministry of Education,,2026-08-14-nga-nig
 NGA,HeliumMum,Nigeria,other,,Helium Health,,2026-11-04-nga-google-org-backs-helium-health-with-2-5-million-grant-to-scale-ai-powered-matern
 NGA,Logistics Management Information System (LoMIS),LoMIS,other,,eHealth Africa,,2026-11-12-ehealth-africa-using-tech-to-close-gaps
 NGA,NHMIS (DHIS-2),National Health Management Information System,hmis,DHIS2,Federal Ministry of Health,,2024-06-01-nga-nhmis-bulletin-june-2024-edition
+NGA,Hybrid Digital Health Information System (Hy-DHIS),NGA,other,Healthdocx,SAO Energy Services Africa,T3,2026-12-09-nga-ondo-solar-digital-health-system-50-phcs
 RWA,DHIS2,Rwanda,hmis,DHIS2,,700+ facilities,2026-01-20 Building Open Digital States Country Case Studies on the Impact of DPGs for DPI
 RWA,DHIS2-based student absence tracking,Rwanda,other,DHIS2,MINEDUC,,2026-02-11-hisp-rwanda-mineduc-education-data-partnership
 RWA,DHIS2,Rwanda,hmis,DHIS2,,,2026-01-01 Digital Public Goods Alliance
@@ -234,6 +241,9 @@ SDN,DHIS2,Sudan,hmis,DHIS2,,,2025-12-01-sudan-health-information-systems-needs-l
 SDN,Hospital Management System (HMS),Sudan HMS,hmis,,Ministry of Health; Ministry of Digital Transformation and Communications,,2026-05-11-sdn-ministries-of-health-and-digital-transformation-launch-the-first-phase
 SDN,DHIS2,Sudan,hmis,DHIS2,Federal Ministry of Health,,2026-08-12-sdn-suna-gedaref-dhis2-national-training-second-round
 SDN,DHIS2,SDN,hmis,DHIS2,Ministry of Health,,2026-12-04-sdn-health-ministry-dhis2-electronic-reporting-north-darfur
+SDN,DHIS2 maternal and perinatal death surveillance and response (MPDSR),نظام المعلومات الصحية الإلكتروني (DHIS2),other,DHIS2,,,2026-12-07-sdn-gezira-dhis2-maternal-death-surveillance-training
+SDN,Electronic epidemiological reporting system (النظام الإلكتروني للتبليغ الوبائي),"Gedaref State electronic epidemic reporting, in preparation, WHO-supported",other,,Gedaref State Ministry of Health,,2026-12-10-sdn-www-suna-sd-posts-sh-alkdarf-ttgh-llthol-alalktrony-fy-ntham
+SDN,"Early Warning, Alert and Response System (EWARS)",Sudan,other,EWARS,WHO and Health Cluster partners,,2026-12-10-sdn-who-electronic-disease-surveillance-ict-equipment
 SEN,DHIS2,Senegal,hmis,DHIS2,Ministry of Health,"facility, district, region, national",2025-01-01-sen-rapport-d-analyse-analyse-des-indicateurs-de-sante-reproductive-matern
 SEN,DHIS2,Senegal,hmis,DHIS2,MSAS,,2024-01-01-sen-digitalisation-de-certains-systemes-et-services-de-sante
 SEN,DHIS2 for Education,Senegal,other,DHIS2,Ministry of Education,two districts,2024-01-01-dhis2-education-senegal
@@ -247,6 +257,7 @@ SLE,DHIS2,Sierra Leone,hmis,DHIS2,Ministry of Health,"national, district, facili
 SLE,Electronic Medical Records (EMR) system,Sierra Leone,other,,Ministry of Health and Sanitation with Smart Systems Sierra Leone Limited,Connaught Hospital pilot,2023-10-11-sle-emr-system-to-improve-health-care-delivery-in-sierra-leone
 SLE,District Health Information System (DHIS2),Sierra Leone,hmis,DHIS2,,,2023-10-11-sle-emr-system-to-improve-health-care-delivery-in-sierra-leone
 SLE,PReSTrack,PReSTrack,other,mobile app,DSTI,,2024-07-03-sle-prestrack-will-revolutionize-maternal-health-in-sierra-leone-dr-austin
+SLE,QuestDAT,QuestDAT pregnancy and service data application,other,,,,2026-12-08-sle-ahpc-digital-regulatory-platform
 SOM,DHIS2,Somalia,hmis,DHIS2,Federal Ministry of Health,national,2026-05-27-somalia-raad-bamni-ehr-dhis2-integration
 SOM,RAAD (BAMNI),Somalia,other,,Ministry of Health,"111 primary healthcare facilities, six states",2026-05-27-somalia-raad-bamni-ehr-dhis2-integration
 SOM,DHIS2,Somalia,hmis,DHIS2,Federal Ministry of Health,national,2026-04-14-somalia-caafimaad-plus-digitalized-data-system
@@ -322,6 +333,7 @@ ZMB,eLMIS,Zambia,other,,,,2025-11-21-zambia-zm-core-fhir-implementation-guide
 ZMB,SmartCare,Zambia,other,,Ministry of Health,,2025-11-21-zambia-zm-core-fhir-implementation-guide
 ZMB,SmartCare Pro,SmartCare Pro,other,,Ministry of Health with SMART Zambia Institute,,2024-08-15-zmb-szi-smartcare-pro-400-facilities
 ZMB,MORE-ZM,Zambia,other,DHIS2,CDC-supported implementing partners,,2026-07-01-zmb-leveraging-a-dhis2-based-ecosystem-to-improve-health-data-management-a
+ZMB,openIMIS integrated Management Information System,Zambia,other,openIMIS,National Health Insurance Management Authority,,2026-12-11-zmb-nhima-openimis-integrated-health-insurance-mis
 ZWE,DHIS2,Zimbabwe,hmis,DHIS2,Ministry of Health and Child Care,national and sub-national,2025-08-01-global-fund-zimbabwe-digital-health-case-study
 ZWE,Impilo,Zimbabwe,other,,Government of Zimbabwe,"1,254 health facilities",2025-08-01-global-fund-zimbabwe-digital-health-case-study
 ZWE,DHIS2,Zimbabwe,hmis,DHIS2,,,2025-01-01-zwe-integration-and-interoperability-of-impilo-electronic-health-record-eh
