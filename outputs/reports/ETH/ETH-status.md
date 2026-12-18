@@ -1,12 +1,12 @@
 ---
 title: Ethiopia: status report
-compiled: 2026-12-17
+compiled: 2026-12-18
 place: ETH
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 8
-sources_cited: 290
+sources_cited: 291
 sections_written: 39
 not_established: 0
 acquire_lines: 67
@@ -81,7 +81,7 @@ On 26 August 2026 [Proclamation No. 1427/2026 on access to information was gazet
 
 [The media authority revoked Addis Standard's online media registration on 24 February 2026, a decision under court challenge](https://cpj.org/2026/08/ethiopian-security-detain-addis-standard-editor-raid-newsroom-seize-equipment/). [In August 2026 security forces detained the outlet's editor-in-chief and raided its newsroom](https://cpj.org/2026/08/ethiopian-security-detain-addis-standard-editor-raid-newsroom-seize-equipment/). [On 2 November 2026 the authority suspended the registration of The Reporter's publisher indefinitely, print and digital editions alike](https://cpj.org/2026/11/ethiopia-suspends-the-reporter-indefinitely-in-escalating-assault-on-independent-media/). [A media law amendment approved by parliament on 17 April 2025 moved licence refusals, suspensions and revocations from the authority's board to the authority itself](https://monitor.civicus.org/explore/ethiopia-political-bans-media-raids-as-fragile-peace-faces-risk/). [It also gave the Prime Minister the nomination of the authority's director general, previously the House's](https://monitor.civicus.org/explore/ethiopia-political-bans-media-raids-as-fragile-peace-faces-risk/).
 
-[Internet and telephone services were severely disrupted across Tigray as fighting escalated in September 2026](https://wardheernews.com/tigray-cut-off-again-as-communications-blackout-deepens-civilian-misery/).
+[Internet and telephone services were severely disrupted across Tigray as fighting escalated in September 2026](https://wardheernews.com/tigray-cut-off-again-as-communications-blackout-deepens-civilian-misery/). [Services were back in Mekelle by 5 October 2026, after rebel forces withdrew](https://www.bbc.com/news/articles/cqm249v07j4xo).
 
 [Freedom House's Freedom on the Net 2026 scores Ethiopia 30 out of 100 for internet freedom, and rates it not free](https://freedomhouse.org/country/ethiopia/freedom-net/2026). [In the 2024 Ibrahim Index, participation is Ethiopia's fastest-improving sub-category, up 12.4 points over 2014–2023 to 41.9 out of 100](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-et.pdf). [Civil society space rose 13.8 points to 39.8](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-et.pdf). [Media freedom fell 7.0 points to 34.1, 46th of 54 African states](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-et.pdf). [Rights is the worst-performing sub-category, at 28.5 and 44th of 54, down 4.7 points](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-et.pdf). [Ethiopians' own assessment of freedom of speech is among the country's five most deteriorated indicators](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-et.pdf).
 
