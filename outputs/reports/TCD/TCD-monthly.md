@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: TCD
-ledger_rows: 34
+ledger_rows: 37
 not_held: 23
-record: d00a1361133d
+record: c738c1261af8
 ---
 
 # News, Nov – Dec 2026
@@ -14,6 +14,8 @@ record: d00a1361133d
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -78,6 +80,20 @@ Chad's telecoms minister, Haliki Choua Mahamat, met Rwanda's ICT minister at ITU
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rwanda Biomedical Centre and public health institute cooperation memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda and Chad sign health cooperation agreement following exchanges in digital health and disease surveillance](https://radiotv10.rw/en/rwanda-and-chad-sign-health-cooperation-agreement-following-exchanges-in-digital-health-and-disease-surveillance/)** — RADIOTV10, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Biomedical centre and public-health institute agree work on digital health and disease surveillance.
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -119,6 +135,28 @@ Internet restrictions in Chad's Lac province are disrupting work and access to i
 **[IGF 2026 à Nairobi : le Tchad porte sa voix dans la gouvernance mondiale de l’Internet](https://lendjampost.com/igf-2026-a-nairobi-le-tchad-porte-sa-voix-dans-la-gouvernance-mondiale-de-linternet/)** — Le N'Djam Post, 16 December 2026
 
 A delegation from IGF Tchad and Youth IGF Tchad is attending the Internet Governance Forum in Nairobi from 14 to 18 December 2026. It is presenting the 24 recommendations from Chad's national forum on artificial intelligence, held in N'Djamena on 23 and 24 September 2026. The report records no decision or commitment.
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#new-investments">New investments</a>
+</nav>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Bank Group Country Partnership Framework FY26-FY31</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Tchad et la Banque mondiale renouvellent leur cadre de partenariat pour 6 ans](https://tchadinfos.com/2026/12/17/le-tchad-et-la-banque-mondiale-renouvellent-leur-cadre-de-partenariat-pour-6-ans/)** — Tchadinfos, 17 December 2026
+
+2026-2031 framework lists digital infrastructure; US$100m MSME and US$150m agribusiness projects launched.
 
 </div>
 
@@ -331,6 +369,20 @@ Chad's finance minister, Tahir Hamid Nguilin, announced on 4 December 2026 a pla
 **[Mobile Money : le Tchad veut lever la taxe de 0,2% fixée aux utilisateurs](https://lendjampost.com/mobile-money-le-tchad-veut-lever-la-taxe-de-02-fixee-aux-utilisateurs/)** — Le N'Djam Post, 4 December 2026
 
 Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cotontchad cotton-producer payments by Moov Money</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La Cotontchad et Moov Money s’allient pour digitaliser le paiement des producteurs](https://www.ndjamenaactu.com/2026/12/18/la-cotontchad-et-moov-money-sallient-pour-digitaliser-le-paiement-des-producteurs/)** — N'Djaména Actu, 18 December 2026
+
+MoU moves cotton growers' payments from cash transport to mobile money.
 
 </div>
 
