@@ -21,8 +21,8 @@ and changed 524; the gov run of the same day judged 4,990 and flagged 369.
 **A night** (`CYCLE.md` step 4a): `sample` 100, one fresh sub-agent a worksheet given only
 `brief`'s text, `record`, then repair each failure before the render and fill `repaired`.
 A failure in a Corpus file (Status, Maturity, bulletin, Who's Who, budget line) is fixed in
-place, in its own lookup or in the budget follow-ups; one in a field OSINT writes (a finance
-row's frontmatter) goes to OSINT as one note for the night. A verdict the reader reached on the
+place, in its own lookup or in the budget follow-ups; one in a field the evidence store writes (a finance
+record in `C:\OSINT\raw`) is fixed there by the same run, under `finance-record-spec.md`. A verdict the reader reached on the
 wrong text (a multi-link sentence before 2026-11-26, a URL several records share) is re-read
 and the line says so in `reason`.
 
@@ -290,7 +290,11 @@ def pool_budget(held):
                 # a partial chapter row is a sum of the lines taken, not a figure the page prints
                 if not stage or not r.get("source_slug") or (r.get("programme_level") == "chapter" and r.get("scope_confidence") != "whole"):
                     continue
-                what = " / ".join(x for x in (r["spending_entity"] or r["admin_head"], r["programme"], r["sub_programme"]) if x and x != "not printed")
+                parts = [x for x in (r["spending_entity"] or r["admin_head"], r["programme"], r["sub_programme"]) if x and x != "not printed"]
+                # an activity- or line-grain row names its own line, or the reader judges it against the whole action (2026-12-19)
+                if r.get("programme_line") and r["programme_line"] not in parts:
+                    parts.append(r["programme_line"])
+                what = " / ".join(parts)
                 claim = f"FY {r['fy']}: {what} — {stage} {r[stage]} {r['currency']}."
                 doc = _budget_doc(iso, r["source_slug"])
                 out.append(dict(doc_type="budget", where=f"budgets/{os.path.basename(p)} {r['record']}",
@@ -494,15 +498,20 @@ def cmd_repaired(a):
     done = {}
     for f in a.files:
         done.update({r["claim_id"]: r["repaired"] for r in csv.DictReader(open(f, encoding="utf-8-sig"))})
-    rows = list(csv.DictReader(open(SECTION_LOG, encoding="utf-8")))
-    n, known = 0, {r["claim_id"] for r in rows}
-    for r in rows:                      # an id can sit on two rows: a sentence judged once for each source it cites
-        if r["verdict"] not in ("supported", "not judgeable") and done.get(r["claim_id"], "").strip():
-            r["repaired"] = " ".join(done[r["claim_id"]].split()); n += 1
-    with open(SECTION_LOG, "w", encoding="utf-8", newline="") as fh:
-        wr = csv.DictWriter(fh, fieldnames=FIELDS, lineterminator="\n"); wr.writeheader(); wr.writerows(rows)
-    left = sum(1 for r in rows if r["verdict"] not in ("supported", "not judgeable") and not r["repaired"])
-    print(f"filled {n}; ids not in the log {sorted(set(done) - known)[:10]}; failures still unrepaired {left}")
+    n, known = 0, set()
+    for log in (NIGHT_LOG, SECTION_LOG):   # a night's repairs and a section run's both land here
+        if not os.path.exists(log):
+            continue
+        rows = list(csv.DictReader(open(log, encoding="utf-8")))
+        known |= {r["claim_id"] for r in rows}
+        for r in rows:                      # an id can sit on two rows: a sentence judged once for each source it cites
+            if r["verdict"] not in ("supported", "not judgeable") and done.get(r["claim_id"], "").strip():
+                r["repaired"] = " ".join(done[r["claim_id"]].split()); n += 1
+        with open(log, "w", encoding="utf-8", newline="") as fh:
+            wr = csv.DictWriter(fh, fieldnames=FIELDS, lineterminator="\n"); wr.writeheader(); wr.writerows(rows)
+        left = sum(1 for r in rows if r["verdict"] not in ("supported", "not judgeable") and not r["repaired"])
+        print(f"{os.path.basename(log)}: failures still unrepaired {left}")
+    print(f"filled {n}; ids not in either log {sorted(set(done) - known)[:10]}")
 
 
 def cmd_rate(a):
