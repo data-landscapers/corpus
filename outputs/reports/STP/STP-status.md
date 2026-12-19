@@ -1,12 +1,12 @@
 ---
 title: Sao Tome and Principe: status report
-compiled: 2026-12-17
+compiled: 2026-12-19
 place: STP
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-19
 intersections_read: 8
-sources_cited: 233
+sources_cited: 234
 sections_written: 39
 not_established: 0
 acquire_lines: 33
@@ -164,7 +164,7 @@ In 2020 [the health ministry extended DHIS2 to individual patient records for HI
 ### Cybersecurity
 <!-- infra.cybersec -->
 
-In September 2025 AGER [put the 2024-2028 strategy and its action plan to a 30-day public consultation](https://www.ager.st/index.php/pt/actualidades/19-annonces/106-estrategia-nacional-de-ciberseguranca-de-sao-tome-e-principe). [The drafting document names dependence on external hosting of data and core services as an aggravating factor](https://inic.gov.st/viewdoc.php?id=20). In the same month [a World Bank mission listed launching the incident response team, the CSIRT, among its five objectives](https://documents1.worldbank.org/curated/en/099102025185177863/pdf/P177158-d0ebd79d-6646-4e92-b9ae-1183b632c15a.pdf).
+[On 10 December 2026 the World Bank's Digital Sao Tome and Principe project awarded Cybers3c of Portugal a US$160,000, eight-month contract to deploy and configure the tools of the incident response team, the CSIRT](https://projects.bancomundial.org/es/projects-operations/procurement-detail/OP00487982). In September 2025 AGER [put the 2024-2028 strategy and its action plan to a 30-day public consultation](https://www.ager.st/index.php/pt/actualidades/19-annonces/106-estrategia-nacional-de-ciberseguranca-de-sao-tome-e-principe). [The drafting document names dependence on external hosting of data and core services as an aggravating factor](https://inic.gov.st/viewdoc.php?id=20).
 
 [Lei n. 15/2017 has been in force since 2017, creating computer-crime offences, powers over electronic evidence and a 24-hour police contact point](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/110002/152017.pdf). [Version 2 of the national cybersecurity strategy is dated 15 December 2023](https://ager.st/images/estrategia_cyber_.pdf). [It sets five objectives: coordination, awareness, capability, a stronger legal structure, and good practice including international standards in procurement](https://ager.st/images/estrategia_cyber_.pdf). [Coordination runs through a Cybersecurity Committee and a national incident response centre, CERT-STP](https://ager.st/images/estrategia_cyber_.pdf). [The strategy records no specific law on protecting children online](https://ager.st/images/estrategia_cyber_.pdf). [The committee is to evaluate it each year against yearly targets, but the action plan's tracking grids are blank templates](https://ager.st/images/estrategia_cyber_.pdf).
 
