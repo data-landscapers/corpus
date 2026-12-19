@@ -1,11 +1,11 @@
 ---
 title: Congo — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: COG
-ledger_rows: 27
+ledger_rows: 29
 not_held: 6
-record: 4d5aacaf37bb
+record: de71feb2365f
 ---
 
 # News, Nov – Dec 2026
@@ -81,6 +81,20 @@ A workshop in Brazzaville from 9 to 12 December 2026 pre-validated recommendatio
 **[CONGO/DROIT À L’INFORMATION: LE FOSSÉ QUI MAINTIENT LA LUTTE CONTRE LA CORRUPTION À QUAI EN AFRIQUE CENTRALE](https://www.groupecongomedias.com/congo-droit-a-linformation-le-fosse-qui-maintient-la-lutte-contre-la-corruption-a-quai-en-afrique-centrale/)** — Groupe Congo Médias, 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
 The Congolese group RPDH presented a report with Transparency International in Brazzaville on 20 November 2026 on access to information and anti-corruption in Central Africa. It calls on states in the region to enshrine access to information in general laws and enforce them. According to the catalogue entry, Angola alone in the region has such a law.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Organic law 27-2022 extending the press-freedom council to social media</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Questions orales avec débat au Sénat : le gouvernement rassure face aux interpellations](https://www.adiac-congo.com/content/questions-orales-avec-debat-au-senat-le-gouvernement-rassure-face-aux-interpellations-172853)** — Les Dépêches de Brazzaville, 18 December 2026
+
+Senate answers: local-revenue dematerialisation platform, automatic allocation by 2027, four-axis disinformation plan.
 
 </div>
 
@@ -271,12 +285,30 @@ Congo's national information security agency ANSSI formed a Cyber Team Congo, re
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ordinary passport production</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Questions orales avec débat au Sénat : le gouvernement rassure face aux interpellations](https://www.adiac-congo.com/content/questions-orales-avec-debat-au-senat-le-gouvernement-rassure-face-aux-interpellations-172853)** — Les Dépêches de Brazzaville, 18 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
 
 ### Digital Payments and Fintech
 
