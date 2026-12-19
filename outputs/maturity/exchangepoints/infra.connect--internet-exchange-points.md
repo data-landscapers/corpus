@@ -21,8 +21,8 @@ The African Union's Digital Transformation Strategy 2020–2030 and its African 
 | Stage | Countries |
 |---|---|
 | 5 Mature | 5 |
-| 4 Operating | 2 |
-| 3 Established | 8 |
+| 4 Operating | 3 |
+| 3 Established | 7 |
 | 2 Nascent | 31 |
 | 1 Absent | 5 |
 | Unplaced | 0 |
@@ -85,6 +85,13 @@ Content networks serve from Djibouti's exchange, where peak traffic had quadrupl
 - AMS-IX says peak traffic growth at DjIX is attributed to increased traffic by several content delivery networks located at AMS-IX Djibouti, none named ([source, 2024-09-12](https://www.ams-ix.net/ams/news/the-wingu-groups-partnership-with-ams-ix-in-djibouti-is-now-live-as-the-djibouti-internet-exchange-becomes-ams-ix-djibouti)).
 - AMS-IX says DjIX's peak traffic is currently four times that of a year ago ([source, 2024-09-12](https://www.ams-ix.net/ams/news/the-wingu-groups-partnership-with-ams-ix-in-djibouti-is-now-live-as-the-djibouti-internet-exchange-becomes-ams-ix-djibouti)).
 
+### Uganda: 4 Operating
+
+Global content networks serve the exchange and peak traffic reached 70Gbps in 2025; no second city or foreign networks are known.
+
+- Data Centres Africa reports that Meta and Akamai peer at the Uganda Internet Exchange Point and a Netflix cache is hosted there ([source, 2026-12-17](https://datacentresafrica.com/uganda-internet-exchange-point-marks-25-years-with-its-second-site-at-raxios-kampala-data-centre/)).
+- Data Centres Africa reports that peak traffic at the Uganda Internet Exchange Point was 26Gbps in 2021 and reached an all-time peak of 70Gbps in December 2025 ([source, 2025-12](https://datacentresafrica.com/uganda-internet-exchange-point-marks-25-years-with-its-second-site-at-raxios-kampala-data-centre/)).
+
 ### Angola: 3 Established
 
 Global content networks were present at Angola's exchange points in 2025; no traffic growth over a year is known.
@@ -127,12 +134,6 @@ Global content networks served caches from Malawi's exchange in 2024; no traffic
 An exchange point in service by 2025, with a global content network serving from it.
 
 - The operator's own site says a Microsoft Connected Cache node caches Microsoft content locally at the exchange, and Quad9 DNS is hosted on-net behind Michcom AS209049; page undated, 2025 capture year used ([source, 2025](https://www.michcom-ix.net/)).
-
-### Uganda: 3 Established
-
-An exchange point in service by 2024, with a global content network serving from it.
-
-- UIXP deployed a Netflix cache in 2024, reachable by connected networks through its route servers, with cache-fill donated by Lyca Mobile; Netflix also connected to UIXP as a new peer ([source, 2024](https://blog.uixp.co.ug/2025/01/endowment-fund-vas-and-other-updates.html)).
 
 ### Benin: 2 Nascent
 

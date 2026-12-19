@@ -1,16 +1,17 @@
 {
- "iso3": "UGA",
- "cells": [
-  {
-   "sub_indicator": "exchange",
-   "stage": "3",
-   "exchange": "content",
-   "reach": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "UGA-003",
-   "gaps": "No source found gives the exchange's traffic at two dates a year apart showing growth.",
-   "note": "Counted from the four questions by study-ladder-exchangepoints.py."
-  }
- ]
+  "iso3": "UGA",
+  "cells": [
+    {
+      "sub_indicator": "exchange",
+      "stage": "4",
+      "exchange": "growing",
+      "reach": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "UGA-011;UGA-012",
+      "gaps": "No source found names an exchange point in another city or networks from other countries peering at the exchange; the second site is in Kampala.",
+      "note": "Meta and Akamai peer at UIXP with a Netflix cache there, and peak traffic rose from 26Gbps in 2021 to 70Gbps in December 2025. No second city or foreign networks, so not 5.",
+      "as_at": "2026-12-19"
+    }
+  ]
 }
