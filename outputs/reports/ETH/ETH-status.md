@@ -6,7 +6,7 @@ region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 8
-sources_cited: 294
+sources_cited: 295
 sections_written: 39
 not_established: 0
 acquire_lines: 67
@@ -302,7 +302,7 @@ On declared arrangements the country scores well, in [Tier 2, Advancing, of the 
 ### Innovation ecosystem
 <!-- tech.innovate -->
 
-[The Startup Proclamation 1396/2025 was gazetted on 2 September 2025](https://justice.gov.et/en/?jet_download=65740b7974a8996ae040f207888439c0b35d36a2). [It creates a startup designation, a digital startup portal, a designation committee, a grant programme, a credit-guarantee fund and a fund of funds](https://justice.gov.et/en/?jet_download=65740b7974a8996ae040f207888439c0b35d36a2). [In August 2026 the innovation ministry put the framework for the proclamation's regulatory sandbox at 60 per cent complete, and its eligibility directive at 25 per cent](https://iaanetwork.org/storage/Uploads/Upload/Ethiopia_P2P_Report.pdf). [Ethiopia ranked 134th in the 2025 Global Innovation Index, down from 130th in 2024](https://www.wipo.int/edocs/gii-ranking/2025/et.pdf). [The National Bank's regulatory sandbox directive, FS/01/2026, entered into force on 17 November 2026, letting financial institutions test innovations under supervision for up to 12 months](https://www.nbe.gov.et/wp-content/uploads/2026/11/FS-01-2026-Regulatory-Sandbox-Directive.pdf).
+[The Startup Proclamation 1396/2025 was gazetted on 2 September 2025](https://justice.gov.et/en/?jet_download=65740b7974a8996ae040f207888439c0b35d36a2). [It creates a startup designation, a digital startup portal, a designation committee, a grant programme, a credit-guarantee fund and a fund of funds](https://justice.gov.et/en/?jet_download=65740b7974a8996ae040f207888439c0b35d36a2). [Directive 1154/2026, signed by the innovation minister in October 2026, sets the designation rules: a ministry answer within 30 working days, six-monthly performance reports from designated startups, and the same terms for foreign startups](https://justice.gov.et/wp-content/uploads/2026/11/1154_Startup_and_Startup_Ecosystem_Builder_Designation_Issuance.pdf). [In August 2026 the innovation ministry put the framework for the proclamation's regulatory sandbox at 60 per cent complete, and its eligibility directive at 25 per cent](https://iaanetwork.org/storage/Uploads/Upload/Ethiopia_P2P_Report.pdf). [Ethiopia ranked 134th in the 2025 Global Innovation Index, down from 130th in 2024](https://www.wipo.int/edocs/gii-ranking/2025/et.pdf). [The National Bank's regulatory sandbox directive, FS/01/2026, entered into force on 17 November 2026, letting financial institutions test innovations under supervision for up to 12 months](https://www.nbe.gov.et/wp-content/uploads/2026/11/FS-01-2026-Regulatory-Sandbox-Directive.pdf).
 
 [The 2025 GovTech index records a public-sector innovation institution working on digital skills and service innovation](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [There is no public-sector innovation strategy or programme for it to work to](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset).
 
