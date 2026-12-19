@@ -76,3 +76,6 @@
 {"n": 289, "slug": "2026-12-15-zimbabwe-data-price-gap", "facts": [], "systems": [], "note": "Nothing on retail digital payment services."}
 {"n": 294, "slug": "2026-12-16-ecofin-ebrd-pledges-usd75-million-helios-fund", "facts": [], "systems": [], "note": "Document states nothing on retail payments."}
 {"n": 296, "slug": "2026-12-17-xaf-2026-in-focus-what-can-we-learn-from-the-120-acquisitions-in-africa-s-tech-ecosy", "facts": [], "systems": [], "note": "Nothing stated."}
+{"n": 297, "slug": "2026-12-16-moz-digital-social-protection-payments-world-bank", "facts": [{"sub_indicator": "retail", "aspect": "service", "value": "inservice", "fact": "The World Bank says beneficiaries use mobile wallets in Mozambique to pay for goods at the market, save and make transfers, amid rapid growth of mobile money services.", "as_of": "2026-12-16", "date_precision": "day", "system": "mobile money", "class": "retail"}], "systems": [], "note": ""}
+{"n": 298, "slug": "2026-12-18-mozambique-digital-transformation-strategy-2027-2036", "facts": [], "systems": [], "note": "Progress in use of digital financial services is mentioned with no mobile money or e-money service named."}
+{"n": 299, "slug": "2026-12-18-xaf-norfund-budget-increase-75-percent", "facts": [], "systems": [], "note": "Nothing on mobile money or switches."}

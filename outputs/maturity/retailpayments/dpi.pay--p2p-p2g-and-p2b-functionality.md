@@ -310,11 +310,12 @@ Payments between mobile money providers or with banks were in service in 2026; n
 
 ### Liberia: 4 Operating
 
-Mobile money networks have been interoperable since December 2025; banks are not yet on the national system, with a switch due in 2027.
+Mobile money networks interoperated from December 2025, and three banks joined the national system in 2026; no bank-to-wallet transfer through it is reported.
 
 - The Inclusive Instant Payment System lets customers of Lonestar MTN Mobile Money and Orange Money Liberia make real-time interoperable transactions across the two networks, per the Central Bank of Liberia governor ([source, 2026-10-01](https://www.liberianobserver.com/business/liberia-s-instant-payment-system-crosses-5-3m-transactions/article_b75bc316-97ae-459f-840d-c2822b8e7a84.html)).
 - The IPS connected Liberia's two mobile money operators so their platforms support transfers across previously separate systems, said the Central Bank governor ([source, 2026-11-18](https://www.liberianobserver.com/business/cbl-governor-highlights-liberia-s-digital-payment-gains-in-mauritius/article_596d456e-3fae-4d52-bf5d-b592db44f2d3.html)).
 - Central Bank of Liberia Governor Henry Saamoi said Pay Na-Na, launched in December 2025, has begun with mobile money operators and records transactions, while full interoperability across mobile money networks and banks is still a priority, with banks and fintechs to be onboarded ([source, 2026-11-19](https://www.liberianobserver.com/business/cbl-outlines-four-priorities-to-transform-liberia-s-digital-payment-system/article_39f669bb-c385-4c6e-a854-e9f6581fc1e6.html)).
+- Liberian Observer reports that Pay Na-Na, which carries MTN Mobile Money and Orange Money, has processed about 7.9 million transactions since its launch, according to the central bank's Director of Payment Systems, and that GTBank, Access Bank, LBDI and KanaCash are the four of 24 onboarding institutions live on it, ahead of a January 2027 launch of the National Electronic Payment Switch ([source, 2026-12-18](https://www.liberianobserver.com/business/tech/kanacash-becomes-first-fintech-live-on-liberias-national-payment-switch/article_ba05bf19-bd6d-40ec-a0e8-9bd35a122dd9.html)).
 
 ### Madagascar: 4 Operating
 

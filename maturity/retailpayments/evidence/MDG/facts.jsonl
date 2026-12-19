@@ -65,3 +65,4 @@
 {"n": 261, "slug": "2025-01-01-crs-1601-2024012782-07-2025-campaign-worker-databases-to-facilitate-rapid-digi", "facts": [], "systems": [], "note": "Nothing on retail digital payment services."}
 {"n": 262, "slug": "2026-12-14-mdg-ambohitrimanjaka-orange-digital-library", "facts": [], "systems": [{"system": "Orange Money", "country_label": "Orange Money", "class": "retail", "platform": "", "owner": "Orange Madagascar", "tiers": ""}], "note": "Orange Money is named only as the channel of a project under study; the document states nothing about the service."}
 {"n": 264, "slug": "2026-12-14-xaf-yas-group-whale-cloud-oss-bss-transformation", "facts": [], "systems": [], "note": "Fintech is mentioned only for the group; no mobile money service stated for the country."}
+{"n": 265, "slug": "2026-12-18-mdg-tribune-cyberattaques-mef-cessation-travail", "facts": [], "systems": [], "note": "Nothing on payments between people or to shops."}
