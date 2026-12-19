@@ -1,11 +1,11 @@
 ---
 title: South Sudan — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: SSD
-ledger_rows: 24
+ledger_rows: 25
 not_held: 9
-record: b21b3213bb0a
+record: b6475bd091dd
 ---
 
 # News, Nov – Dec 2026
@@ -368,6 +368,8 @@ South Sudan's education and ICT ministries signed an agreement with MTN, Zain an
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
 <a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#research-institutions">Research institutions</a>
 </nav>
 
 ### Training and skills
@@ -381,6 +383,22 @@ South Sudan's education and ICT ministries signed an agreement with MTN, Zain an
 **[Rumbek University Unveils Plans to Introduce AI, Cybersecurity Programmes](https://thedawn.com.ss/?p=1562)** — The Dawn, 8 December 2026
 
 Rumbek University of Science and Technology in South Sudan plans programmes in AI, cybersecurity and computer engineering. They will centre on a 23-space technology hub donated by a presidential envoy and due within eight months.
+
+</div>
+
+</div>
+
+### Research institutions
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Space Science Laboratory, University of Juba (with the National Communication Authority)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Sudan’s NCA and University of Juba sign MoU to establish Space Science Laboratory](https://techreviewafrica.com/news/8897/south-sudans-nca-and-university-of-juba-sign-mou-to-establish-space-science-laboratory)** — Tech Review Africa, 18 December 2026
+
+Regulator and university plan a laboratory for satellite, Earth-observation and remote-sensing training.
 
 </div>
 
