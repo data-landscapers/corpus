@@ -3,8 +3,8 @@ title: Digital Identity and CRVS — News, November – December 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: dpi.id
-places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; MDG; MWI; MLI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA
-record: a9d4cf5bd310
+places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; MDG; MWI; MLI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB
+record: 30793401582d
 ---
 
 # News, Nov – Dec 2026
@@ -79,6 +79,8 @@ record: a9d4cf5bd310
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zambia">Zambia</a>
 </nav>
 
 ## Angola
@@ -378,6 +380,20 @@ The Democratic Republic of the Congo began identifying residents in four pilot K
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Birth-certificate issuance in government-held North Kivu</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : le Nord-Kivu sans acte de naissance depuis plus d’une année, enfants et parents pénalisés](https://actualite.cd/2026/12/17/rdc-le-nord-kivu-sans-acte-de-naissance-depuis-plus-dune-annee-enfants-et-parents)** — ACTUALITE.CD, 17 December 2026
+
+Civil registry offices in government-held North Kivu had been unable to issue birth certificates for more than a year by December 2026. They lacked registers. The Butembo civil registry coordinator blamed lost funding, not the war.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -570,6 +586,38 @@ Ghana's National Identification Authority began nationwide enforcement of L.I. 2
 **[FALSE! 91% of Ghanaians have not received their Ghana Cards](https://ghana.dubawa.org/false-91-of-ghanaians-have-not-received-their-ghana-cards/)** — Dubawa Ghana, 5 November 2026
 
 Dubawa Ghana rated false, on 5 November 2026, the Communication Minister's claim that 91% of Ghanaians hold a Ghana Card. National Identification Authority data at 30 October 2026 show 20,610,948 enrolled and 19,575,078 cards issued. That is about 57% of the projected 2026 population.
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DrinkingTech identity checks at drinking spots</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Beverage Consumers and Bar Owners Association introduces DrinkingTech to regulate alcohol consumption this Christmas](https://www.myjoyonline.com/beverage-consumers-and-bar-owners-association-introduces-drinkingtech-to-regulate-alcohol-consumption-this-christmas/)** — MyJoyOnline, 18 December 2026
+
+A Ghanaian bar owners' association announced DrinkingTech in December 2026, ahead of Christmas. Drinking spots would require Ghana Cards, film patrons and fine or ban those judged too drunk.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Card number at birth</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NIA prepares to register children aged 0–5 for Ghana Card PINs in 2027](https://www.myjoyonline.com/nia-prepares-to-register-children-aged-0-5-for-ghana-card-pins-in-2027/)** — MyJoyOnline, 19 December 2026
+
+Ghana's National Identification Authority said on 19 December 2026 that it is preparing to register children aged 0 to 5 in 2027. They will receive Ghana Card numbers. Testing registered more than 200 newborns in North East Region using a health service tracking system.
 
 </div>
 
@@ -1423,6 +1471,20 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National identity cards and passports issued</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Gal. de brigade Calixte Batossie Madjoulba présente le bilan sécuritaire 2026](https://togopresse.tg/le-gal-de-brigade-calixte-batossie-madjoulba-presente-le-bilan-securitaire-2026/)** — Togo-Presse, 18 December 2026
+
+Togo's security ministry reported in December 2026 that 212,484 national identity cards and 85,805 passports had been issued during the year. It also pledged to step up the fight against cybercrime.
+
+</div>
+
+</div>
+
 ## Tunisia
 
 <div class="monthly-story" markdown="1">
@@ -1556,6 +1618,22 @@ The Uganda Communications Commission has given SIM cards registered with refugee
 **[NIRA Gives Refugees Six Months to Surrender Illegally Obtained National IDs](https://nilepost.co.ug/news/393549/nira-gives-refugees-six-months-to-surrender-illegally-obtained-national-ids)** — Nile Post, 8 December 2026
 
 Uganda's identification authority will let refugees surrender illegally obtained national ID cards free of charge from 1 January to 30 June 2027. Each card handed in gets a cancellation notice, and the holder's registration status is reviewed.
+
+</div>
+
+</div>
+
+## Zambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MOSIP-based national digital ID system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[We’re bringing digital IDs in Jan to fight crime – Govt](https://diggers.news/local/2026/12/19/were-bringing-digital-ids-in-jan-to-fight-crime-govt/)** — News Diggers, 19 December 2026
+
+Zambia's Home Affairs minister told Parliament in December 2026 that his ministry aims to go digital, with national digital IDs, by January 2027. He said authorities would be able to retrieve a person's details by facial recognition.
 
 </div>
 

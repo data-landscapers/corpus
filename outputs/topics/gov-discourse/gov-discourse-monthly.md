@@ -3,13 +3,15 @@ title: Public debate and participation in policymaking — News, November – De
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: gov.discourse
-places: BWA; BFA; CAF; TCD; CIV; EGY; ETH; GAB; GMB; GHA; GIN; KEN; MWI; MAR; NGA; RWA; SEN; SSD; TZA; ZMB; ZWE
-record: 76949df4d3fc
+places: DZA; BWA; BFA; CAF; TCD; CIV; EGY; ETH; GAB; GMB; GHA; GIN; KEN; MWI; MAR; NGA; RWA; SEN; SSD; TZA; ZMB; ZWE
+record: 1a88ca5978b4
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
@@ -53,6 +55,22 @@ record: 76949df4d3fc
 <a href="#zimbabwe">Zimbabwe</a>
 </nav>
 
+## Algeria
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Blocking of online petition platforms (Change.org, Avaaz)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Algeria: Securing civic space in the digital age](https://www.article19.org/resources/algeria-securing-civic-space-in-the-digital-age/)** — ARTICLE 19, 18 December 2026
+
+Algeria is building digital institutions without matching rights safeguards, ARTICLE 19 said in December 2026. It cites prosecutions for online posts. It also points to broad state exemptions from data protection and no full AI framework.
+
+</div>
+
+</div>
+
 ## Botswana
 
 <div class="monthly-story" markdown="1">
@@ -80,6 +98,20 @@ Botswana's government told Parliament on 1 December 2026 that it has no law requ
 **[Burkina Faso : l’ARCOD prête serment, les internautes de 5 000 abonnés concernés](https://www.scoop-afrique.com/articles/burkina-faso-arcod-serment-regulation-medias-internautes-decembre-2026)** — Scoop Afrique, 6 December 2026
 
 Members of Burkina Faso's new communication and data protection regulator, ARCOD, were sworn in on 4 December 2026, Scoop Afrique reports. Its founding law, adopted in August, brings under its authority the publications of internet users with at least 5,000 followers. The penalties for those users were not detailed at the ceremony.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Press and audiovisual communication code</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina : « Aujourd’hui, il n’est pas question de permettre à toute personne de se faire accepter comme un journaliste professionnel » (ministre en charge de la communication)](https://lefaso.net/Burkina-L-ALP-a-adopte-la-loi-portant-Code-de-la-presse-et-de-la-communication)** — leFaso.net, 18 December 2026
+
+Burkina Faso's transitional legislature unanimously adopted a single press and broadcasting code on 18 December 2026. It merges the laws on print, online press and broadcasting. Some press offences can now carry custodial sentences.
 
 </div>
 
@@ -268,6 +300,20 @@ The Net Rights Coalition urged the Gambian government on 4 December 2026 to upho
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gambia Internet Governance Forum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NRIs Coordination Session (IGF 2026 session report)](https://dig.watch/event/igf-2026/nris-coordination-session)** — Digital Watch Observatory, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Representatives of national and regional internet governance forums met in Nairobi on 14 December 2026, according to Diplo's AI-assisted report. They discussed how to measure the forums' policy impact and governance problems at the Chad forum. Tanzanian and Gambian speakers cited their forums' influence on data protection policy.
+
+</div>
+
+</div>
+
 ## Ghana
 
 <div class="monthly-story" markdown="1">
@@ -331,6 +377,28 @@ Guinea's media regulator, the HAC, suspended Facebook, TikTok and Snapchat accou
 **[HAC : après leurs excuses publiques, Djelykaba Bintou, Azaya et Ibro Gnamet retrouvent leurs comptes numériques](https://mediaguinee.com/2026/12/hac-apres-leurs-excuses-publiques-djelykaba-bintou-azaya-et-ibro-gnamet-retrouvent-leurs-comptes-numeriques/)** — Mediaguinee, 17 December 2026
 
 Guinea's communications regulator HAC lifted on 17 December 2026 its provisional suspension of three artists' Facebook, TikTok and Snapchat accounts. It acted under decision 057 after their managers apologised publicly, a day after the suspension.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communication authority ban on live broadcasting of people under arrest or questioning</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué relatif à l’interdiction de la diffusion en direct d’images de personnes mises en cause devant les services de sécurité et les autorités judiciaires](https://mediaguinee.com/wp-content/uploads/2026/12/COMMUNIQUE-18-12-26.pdf)** — Haute Autorité de la Communication (copy hosted by Mediaguinee), 18 December 2026
+
+Guinea's media regulator banned live broadcasting of people arrested or questioned by police and courts in December 2026. It warned that pages and accounts could be blocked with the telecoms regulator and internet providers. It may also ask international platforms to remove content.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Réseaux sociaux : la HAC interdit la diffusion en direct d’images de personnes interpellées ou entendues par la justice](https://mediaguinee.com/2026/12/reseaux-sociaux-la-hac-interdit-la-diffusion-en-direct-dimages-de-personnes-interpellees-ou-entendues-par-la-justice/)** — Mediaguinee, 18 December 2026
+
+Guinea's media regulator banned live broadcasts of people under arrest or questioning on 18 December 2026. It warned that offending pages could be blocked nationwide. Telecoms regulators and internet providers would help.
 
 </div>
 
@@ -474,6 +542,34 @@ The rights group SERAP gave Ebonyi State's governor 48 hours to withdraw a polic
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SheetCheck NG election result-sheet monitoring platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2027: Nigerian Tech Experts Unveil Platform for Election Results Monitoring](https://www.thisdaylive.com/2026/12/17/2027-nigerian-tech-experts-unveil-platform-for-election-results-monitoring/)** — ThisDay, 17 December 2026
+
+Nigerian technologists have unveiled SheetCheck NG ahead of the 2027 general election. Citizens and party agents can use it to compare polling unit result sheets with the electoral commission's online copies. It declares no winners.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Editors' and SERAP's court challenge to the Cybercrimes Act</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Falana to Lead Legal Team as NGE, SERAP Prepares to Challenge Cybercrimes Act over Threats to Journalists, Free Speech](https://www.thisdaylive.com/2026/12/18/falana-to-lead-legal-team-as-nge-serap-prepares-to-challenge-cybercrimes-act-over-threats-to-journalists-free-speech/)** — ThisDay, 18 December 2026
+
+Nigeria's Guild of Editors and the rights group SERAP plan to challenge the Cybercrimes Act, as amended in 2024, in court. They say it threatens journalists and free speech. The lawyer Femi Falana is to lead their legal team.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -510,6 +606,21 @@ A draft Rwandan media action plan for 2027 to 2031 proposes an annual scorecard 
 **[Vidéos de migrants en pleine mer : comment la Police nationale a saisi TikTok pour obtenir leur retrait ?](https://lesoleil.sn/societe/videos-de-migrants-en-pleine-mer-comment-la-police-nationale-a-saisi-tiktok-pour-obtenir-leur-retrait/)** — Le Soleil, 4 December 2026
 
 Senegal's police asked TikTok on 30 November 2026 to remove videos promoting sea crossings to the Canary Islands, citing a 2005 trafficking law. They also sought a priority reporting channel. The police spokesman wants the law revised to cover such promotion.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National internet governance forum as a permanent monitoring space</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IGF 2026 – Daily 4](https://dig.watch/newsletters/events/igf-2026-daily-4)** — Digital Watch Observatory, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Diplo's digest of day three of IGF 2026 covers child safety online, AI governance, cybersecurity and infrastructure financing. It records that Senegal said it would make its national forum a permanent space for monitoring digital rules.
 
 </div>
 
@@ -566,6 +677,20 @@ The Southern Africa Litigation Centre commented on 30 November 2026 on Tanzania'
 **[Why Tanzania won't lift the ban on X just yet](https://www.theeastafrican.co.ke/tea/news/east-africa/why-tanzania-won-t-lift-the-ban-on-x-just-yet--11243904)** — The EastAfrican, 8 December 2026
 
 Tanzania's government has filed notice of appeal against the High Court ruling of 24 November 2026 that the national block on X is unconstitutional. X remained blocked on 8 December.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tanzania Internet Governance Forum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NRIs Coordination Session (IGF 2026 session report)](https://dig.watch/event/igf-2026/nris-coordination-session)** — Digital Watch Observatory, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Representatives of national and regional internet governance forums met in Nairobi on 14 December 2026, according to Diplo's AI-assisted report. They discussed how to measure the forums' policy impact and governance problems at the Chad forum. Tanzanian and Gambian speakers cited their forums' influence on data protection policy.
 
 </div>
 

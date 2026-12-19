@@ -4,7 +4,7 @@ compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: tech.innovate
 places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; COM; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; MWI; MRT; MUS; MAR; NAM; NER; NGA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB
-record: 8062e5ab5530
+record: 515d568a8379
 ---
 
 # News, Nov – Dec 2026
@@ -116,6 +116,20 @@ Huawei Algeria and the GAAN, a grouping of Algerian digital companies, signed a 
 **[Benin Plans Digital Fabrication Hubs to Boost Local Innovation](https://www.ecofinagency.com/news-digital/0511-60528-benin-plans-digital-fabrication-hubs-to-boost-local-innovation)** — Ecofin Agency, 5 November 2026
 
 Benin's Council of Ministers approved on 4 November 2026 a pilot to build two digital fabrication hubs, called Innobox, in Parakou and Porto-Novo. The hubs will offer equipment for prototyping, robotics and artificial intelligence work. The government plans to extend them to other municipalities after assessing the pilot.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">iPME platform for small-business support (ADPME)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ecosystème des médias: L’Etat mobilise ses dispositifs d’appui aux entreprises](https://lanation.bj/actualites/ecosysteme-des-medias-letat-mobilise-ses-dispositifs-dappui-aux-entreprises)** — La Nation, 18 December 2026
+
+Benin's communication minister said the media's legal framework must adapt to digital change. She spoke at a Cotonou workshop on 17 December 2026, where officials also presented state support for media businesses. Mobile internet traffic reached 375 million gigabytes by the end of 2024.
 
 </div>
 
@@ -559,6 +573,21 @@ Ethiopian Investment Holdings launched KAMA with ALX Africa on 26 November 2026.
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Startup and Startup Ecosystem Builder Designation Directive 1154/2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia Opens Startup Designation to Foreign Players Under Tighter Rules](https://www.thereporterethiopia.com/54146/)** — The Reporter, 19 December 2026
+
+Ethiopia's innovation minister signed a directive in October 2026 on how startups and ecosystem builders are designated. Foreign applicants may apply. The directive sets 100-point scoring, time-limited growth tracks and performance reporting.
+
+</div>
+
+</div>
+
 ## Gabon
 
 <div class="monthly-story" markdown="1">
@@ -994,6 +1023,20 @@ Senegal's digital economy ministry announced a demo day in Dakar on 24 November 
 **[Dakar accueille la 3e Conférence EdTech UEMOA 2026](https://lesoleil.sn/actualites/economie/dakar-accueille-la-3e-conference-edtech-uemoa-2026/)** — Le Soleil, 3 December 2026
 
 Dakar hosted the third West African education technology conference on 2 and 3 December 2026. The organiser, EtriLabs, reports that a Mastercard Foundation fellowship has supported 36 start-ups in Benin and Senegal over three years.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UniPod at Université Assane Seck, Ziguinchor</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Souveraineté technologique : le Sénégal ambitionne de passer de consommateur à exportateur d’innovations](https://www.seneweb.com/fr/news/Technologie/souverainete-technologique-le-senegal-ambitionne-de-passer-de-consommateur-a-exportateur-dinnovations_n_999006888.html)** — Seneweb, 19 December 2026
+
+Senegal has inaugurated its second UniPod innovation centre, at Assane Seck University in Ziguinchor, with UNDP support. The government links it to its aim of exporting technology as well as using it.
 
 </div>
 

@@ -4,7 +4,7 @@ compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: finance.new
 places: DZA; BEN; BFA; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
-record: fe2e93b5f397
+record: b7b3bca77314
 ---
 
 # News, Nov – Dec 2026
@@ -168,6 +168,20 @@ Portugal said in Praia on 17 December 2026 that it could enlarge its €100 mill
 **[Le Tchad et la Banque mondiale renouvellent leur cadre de partenariat pour 6 ans](https://tchadinfos.com/2026/12/17/le-tchad-et-la-banque-mondiale-renouvellent-leur-cadre-de-partenariat-pour-6-ans/)** — Tchadinfos, 17 December 2026
 
 Chad and the World Bank launched a 2026–2031 partnership framework on 17 December 2026 that includes support for digital infrastructure. They also launched a US$100 million project for small businesses and finance access, and a US$150 million agribusiness project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MSME development and access-to-finance project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : la Banque mondiale finance deux projets de 250 millions de dollars pour l’agriculture et les entreprises](https://www.lepaystchad.com/tchad-la-banque-mondiale-finance-deux-projets-de-250-millions-de-dollars-pour-lagriculture-et-les-entreprises/)** — Le Pays Tchad, 18 December 2026
+
+The World Bank is financing two projects worth US$250 million in Chad, officially launched on 17 December 2026. The US$100 million enterprise project includes digitising business registration. A US$150 million agriculture project was approved in April 2024.
 
 </div>
 
@@ -676,6 +690,20 @@ Assabah reported on 7 December 2026 that Morocco's National Social Support Agenc
 **[EBRD boosts finance for entrepreneurs in Morocco](https://www.ebrd.com/home/news-and-events/news/2026/ebrd-boosts-finance-for-entrepreneurs-in-morocco.html)** — EBRD, 16 December 2026
 
 The EBRD is lending up to EUR 40 million to Attawfiq Microfinance in Morocco, in two facilities for women-led and youth-led businesses. EU incentive grants cover up to 10 per cent of eligible women-led firms' digital investments.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Casablanca Finance City telecom infrastructure vehicle (USD 550m)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Connectivité en Afrique : Casa Finance City au cœur d’un projet de 550 millions de dollars](https://aujourdhui.ma/economie/connectivite-en-afrique-casa-finance-city-au-coeur-dun-projet-de-550-millions-de-dollars)** — Aujourd'hui le Maroc, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+A project company at Casablanca Finance City announced a plan in December 2026 to raise USD 550 million for African telecom networks. Financing would go through Arrow Securities. No countries or commitments have been named.
 
 </div>
 

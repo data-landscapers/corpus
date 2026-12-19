@@ -4,7 +4,7 @@ compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: f0ec2ecd8b61
+record: 109523afe4a8
 ---
 
 # News, Nov – Dec 2026
@@ -687,6 +687,20 @@ Burkina Faso's Ministry of Construction de la Patrie launched three online platf
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Remote court hearings system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : Un projet pour rapprocher la justice des populations et renforcer la cohésion sociale](https://lefaso.net/Burkina-Faso-Un-projet-pour-rapprocher-la-justice-des-populations-et-renforcer)** — leFaso.net, 17 December 2026
+
+Terre des hommes plans to help Burkina Faso's authorities pilot a digital system for remote court hearings. The system forms part of a community justice project. Stakeholders met in Ouagadougou on 17 December 2026 to validate the project document.
+
+</div>
+
+</div>
+
 ## Burundi
 
 <div class="monthly-story" markdown="1">
@@ -891,6 +905,22 @@ Congo's Council of Ministers met on 25 November 2026. It heard that about 100 pu
 
 </div>
 
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Blanche-Gomes hospital digital portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hôpital Blanche-Gomes : un portail numérique pour faciliter l’accès des usagers aux soins](https://www.adiac-congo.com/content/hopital-blanche-gomes-un-portail-numerique-pour-faciliter-lacces-des-usagers-aux-soins)** — Les Depeches de Brazzaville, 19 December 2026
+
+Blanche-Gomes mother and child hospital in Brazzaville received a digital portal on 18 December 2026. It offers online booking, queue management and a staff dashboard with an AI assistant. The NGO Pratic and the start-up Génération numérique helped build it.
+
+</div>
 
 </div>
 
@@ -1322,6 +1352,28 @@ The Digital Egypt platform now offers three more labour ministry services. Worke
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Judicial AI transcription system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Judiciary Engagement Session 1 (IGF 2026 session report)](https://dig.watch/event/igf-2026/judiciary-engagement-session-1)** — Digital Watch Observatory, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Judges at an IGF session in Nairobi on 14 December 2026 raised AI-invented citations and the authentication of digital evidence. A Kenyan speaker said the judiciary had just adopted an AI policy. An Egyptian judge described a sandbox for testing systems before deployment.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Legal governance for AI &amp; data for development and security (IGF 2026 session report)](https://dig.watch/event/igf-2026/legal-governance-for-ai-data-for-development-and-security)** — Digital Watch Observatory, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+At an Internet Governance Forum session in Nairobi on 14 December 2026, an Egyptian speaker described the country's approach to AI accountability. He said its AI governance guide, published in March, sorts systems into four risk tiers. It also requires impact assessments before government AI projects are approved.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Labour ministry mobile service units</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1631,6 +1683,20 @@ Gabon's digital economy minister signed a memorandum with the Emirati consortium
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AIS-VTS vessel traffic surveillance system, port of Owendo</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sécurité maritime : l’OPRAG met en service un système de surveillance au port d’Owendo](https://www.gabonreview.com/securite-maritime-loprag-met-en-service-un-systeme-de-surveillance-au-port-dowendo/)** — GabonReview, 18 December 2026
+
+Gabon's ports authority, OPRAG, brought a vessel surveillance and traffic control system into service at Owendo port on 17 December 2026. It combines radar, automatic vessel identification, cameras and radio. The work falls under a July 2024 cooperation agreement with Tanger Med Engineering.
+
+</div>
+
+</div>
+
 ## Gambia
 
 <div class="monthly-story" markdown="1">
@@ -1785,6 +1851,20 @@ The Ghana Standards Authority launched a digital product verification programme 
 **[372 Gov’t Agencies Fail Digital Presence Assessment- Sam George Reveals - Information Services Department](https://www.isd.gov.gh/372-govt-agencies-fail-digital-presence-assessment-sam-george-reveals/)** — Information Services Department (Ghana), 16 December 2026
 
 Ghana's communications minister said on 16 December 2026 that 372 of the 384 government entities assessed failed a digital presence evaluation. He spoke at the launch of the Government Digital Presence Governance Framework.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">eVisa portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana Immigration Service warns travellers against fake eVisa websites](https://www.graphic.com.gh/news/general-news/ghana-immigration-service-warns-travellers-against-fake-evisa-websites.html)** — Graphic Online, 19 December 2026
+
+Ghana Immigration Service said in December 2026 that evisa.immigration.gov.gh is its only official eVisa portal. It warned that applications and payments made through third-party sites cannot be tracked or verified.
 
 </div>
 
@@ -2051,6 +2131,14 @@ The Kenya Driving Schools Association gave NTSA seven days on 5 December 2026 to
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Relief for driving schools as court orders immediate reinstatement of NTSA portals](https://nation.africa/kenya/news/court-orders-immediate-reinstatement-of-ntsa-portals-11255232)** — Daily Nation, 19 December 2026
+
+Kenya's High Court ordered the National Transport and Safety Authority on 18 December 2026 to reopen its online portals to driving schools. The order holds while the Kenya Driving Schools Association's case is pending. The authority had suspended access while pressing schools to comply with 2020 rules.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2123,6 +2211,21 @@ Kenya is building a locally developed Single Window platform that gives civil se
 **[Kabogo pushes for faster implementation of digital economy project](https://www.kenyanews.go.ke/kabogo-pushes-for-faster-implementation-of-digital-economy-project/)** — Kenya News Agency, 17 December 2026
 
 Kenya's Cabinet Secretary for ICT, William Kabogo, asked the ICT Authority, the National Treasury and the World Bank to speed up the Kenya Digital Economy Acceleration Project, reported on 17 December 2026. A World Bank delegation reviewed progress with him. Topics included Huduma Borderland Centres at Amagoro, Taveta and Moyale and the proposed Data Embassy framework.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">eCitizen-only marine cargo and inbound travel insurance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Court halts eCitizen-only travel, marine cargo insurance requirement](https://www.standardmedia.co.ke/crime-and-justice/article/2001564517/court-halts-ecitizen-only-travel-marine-cargo-insurance-requirement)** — The Standard, 18 December 2026
+
+Kenya's High Court issued interim orders against requiring marine cargo insurance to be processed only through eCitizen, reported in December 2026. The petition also challenges mandatory travel health insurance for visitors on the platform. The case is due for mention on 22 January 2027.
 
 </div>
 
@@ -2347,6 +2450,14 @@ Libya's Tripoli-based Justice Ministry held a workshop on 6 December 2026 on ele
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[حكومة الدبيبة توقع قرارًا بجدولة صرف فروقات المعلمين.. وتعتمد مشروع السوار الإلكتروني](https://alwasat.ly/news/489008)** — Alwasat (Bawabat Al-Wasat), 19 December 2026
+
+Libya's Government of National Unity approved electronic bracelets in December 2026 to monitor accused or convicted people for some offences. Serious crimes are excluded. A trial is due to start once a budget is provided.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2389,6 +2500,20 @@ Users of Libya's Dawlati government services platform are divided after its tria
 **[«دولتي»: مستندات الأحوال المدنية ستصدر بصيغتها النهائية المعتمدة](https://alwasat.ly/news/488791)** — Alwasat (Bawabat Al-Wasat), 17 December 2026
 
 Libya's Dawlati platform, run by the Government of National Unity, announced that civil status documents will be issued in final form. Each will carry an official seal and a QR verification code. It can then be used without a visit to a civil registry office (Alwasat, 17 December 2026). The announcement followed user complaints. Users said registry visits were still needed after documents were issued online.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NAVIS N4 terminal operating system, Julyana Free Zone port</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Julyana Free Zone first to introduce NAVIS N4 Terminal Operating System to Libya](https://libyaherald.com/2026/12/julyana-free-zone-first-to-introduce-navis-n4-terminal-operating-system-to-libya/)** — Libya Herald, 19 December 2026
+
+Libya's Julyana Free Zone has introduced the NAVIS N4 terminal operating system, which it calls the first at a Libyan port. The zone says customs clearance, payment and electronic gate passes now take under ten minutes.
 
 </div>
 
@@ -2480,6 +2605,20 @@ Madagascar's Ministry of Population has adopted BASY EKY, a mobile app for repor
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">e-Lazao customs corruption reporting platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MODERNISATION - La Douane renforce la sécurisation des échanges commerciaux](https://www.lexpress.mg/2026/12/modernisation-la-douane-renforce-la.html)** — L'Express de Madagascar, 18 December 2026
+
+Madagascar's customs service inaugurated a mobile export scanner at Toamasina port on 16 December 2026. It also officially launched e-Lazao, a platform for anonymous corruption reports and complaints that has run since 26 November.
+
+</div>
+
+</div>
+
 ## Malawi
 
 <div class="monthly-story" markdown="1">
@@ -2542,6 +2681,20 @@ The Malawi Revenue Authority launched a portal on 8 December 2026 where business
 **[Malawi gets poor score on innovation ranking](https://mwnation.com/malawi-gets-poor-score-on-innovation-ranking/)** — Nation Online, 11 December 2026
 
 Malawi's Office of the President and Cabinet presented a public sector innovation outlook on 10 December 2026. It names digital transformation, staff capacity and service automation as priorities. It links a weak global innovation ranking to the lack of formal tracking of public sector innovation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Consular passport services abroad</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Immigration tackles three-year passport backlog](https://malawi24.com/2026/12/18/immigration-tackles-three-year-passport-backlog/)** — Malawi24, 18 December 2026
+
+Malawi's immigration department is clearing passport applications dating back to 2023, reported in December 2026. It is also piloting passport services at the Johannesburg consulate, with a Standard Bank payment gateway and biometric capture.
 
 </div>
 
@@ -2952,6 +3105,21 @@ Mozambique's Centro Pronto document service, run by the digital agency ATDI, tak
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic monitoring of alternative sentences</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PENAS ALTERNATIVAS À PRISÃO: Uso de pulseira electrónica na fase-piloto](https://www.jornalnoticias.co.mz/destaque/penas-alternativas-a-prisao-uso-de-pulseira-electronica-na-fase-piloto/)** — Jornal Noticias, 18 December 2026
+
+Mozambique began piloting electronic bracelets for alternative sentences on 17 December 2026, starting with 15 convicts. Up to 3,000 are to be covered in stages. Prisons hold about 23,000 people in space meant for 8,000.
+
+</div>
+
+</div>
+
 ## Namibia
 
 <div class="monthly-story" markdown="1">
@@ -3012,6 +3180,21 @@ Namibia's National Archives has digitised 130 of 188 boxes of its Administrator-
 </div>
 
 ## Nigeria
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs electronic currency declaration platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Customs process 9,195 PAARs, 99,839 SGDs in 2 months, highlights anti-money laundering efforts](https://businessaffairs.com.ng/customs-process-9195-paars-99839-sgds-in-2-months-highlights-anti-money-laundering-efforts/)** — Business Affairs, 13 November 2026
+
+The Nigeria Customs Service said it processed 9,195 pre-arrival assessment reports and 99,839 goods declarations in September and October 2026. It reported ₦1.42 trillion in revenue for the two months. It also cited its move to an electronic platform for currency declarations.
+
+</div>
+
+</div>
+
 
 <div class="monthly-story" markdown="1">
 
@@ -3255,6 +3438,34 @@ Dataphyte Foundation has begun trialling a digital governance toolkit and scorec
 **[Nigeria's National Digital Cloud Policy: Opportunities, Obligations and Investment Implications](https://loyalnigerianlawyer.com/nigerias-national-digital-cloud-policy-opportunities-obligations-and-investment-implications/)** — Loyal Nigerian Lawyer, 18 December 2026
 
 A law firm article of 18 December 2026 reviews Nigeria's National Digital Cloud Policy, unveiled on 17 August 2026. It covers investment incentives, cloud-first procurement and four levels of sovereign data. Only part of the article was captured.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic polling-unit result sheet (e-EC8A)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[INEC Insists on e-EC8A for 2027 Polls Despite Legal Objections](https://www.thisdaylive.com/2026/12/19/inec-insists-on-e-ec8a-for-2027-polls-despite-legal-objections/)** — ThisDay, 19 December 2026
+
+Nigeria's electoral commission said it will use an electronic polling unit result sheet, e-EC8A, in the 2027 elections. Civil society groups object that the Electoral Act does not mention it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financial Reporting Council regulatory management system (Project OMNI)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FRC to Launch Digital Regulatory Management System Dec. 23](https://www.thisdaylive.com/2026/12/19/frc-to-launch-digital-regulatory-management-system-dec-23/)** — ThisDay, 19 December 2026
+
+Nigeria's Financial Reporting Council plans to launch Project OMNI on 23 December 2026. The central platform will handle registration, certification, compliance monitoring and payments.
 
 </div>
 
@@ -3598,6 +3809,20 @@ Sierra Leone's Immigration Department set 1 January 2027 to finish digitalising 
 **[Somalia Moves Aviation Licensing Online in Step Towards EAC Safety Standards](https://www.dawan.africa/news/somalia-moves-aviation-licensing-online-in-step-towards-eac-safety-standards)** — Dawan Africa, 27 November 2026
 
 Somalia's civil aviation authority launched the first phase of SOFIA, an online licensing platform, announced on 26 November 2026. It follows the rules of CASSOA, the East African Community's aviation oversight body. Personal licensing is live and implementation is past 50%. The director general said at least US$500,000 was spent on servers and equipment.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Somali Customs Automated System (SOMCAS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Beyond Ports: Building a productive economy in Somalia](https://www.hiiraan.com/op4/2026/Dec/206940/beyond_ports_building_a_productive_economy_in_somalia.aspx)** — Hiiraan Online, 6 December 2026
+
+The director general of the Mogadishu Port Authority argued in December 2026 that Somalia's ports need productive industries around them. Goods exports covered 17% of imports in 2025. He wrote that the Somali Customs Automated System has been in full use at the port and airport since May 2025.
 
 </div>
 
@@ -4310,6 +4535,14 @@ Uganda's Ministry of Foreign Affairs launched the Integrated Foreign Affairs Sys
 **[Uganda Digitises Diplomatic Services to Improve Assistance to Citizens Abroad](https://nilepost.co.ug/news/393210/uganda-digitises-diplomatic-services-to-improve-assistance-to-citizens-abroad)** — Nile Post, 7 December 2026
 
 Uganda's Ministry of Foreign Affairs is rolling out E-Balozi, Nile Post reported on 7 December 2026. The system puts consular, legal-service and diplomatic-protocol requests online. It has been piloted in five diplomatic missions, with plans to extend it to all 39.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Uganda rolls out digital platform to unlock trade, investment and tourism](https://www.newvision.co.ug/category/news/uganda-rolls-out-digital-platform-to-unlock-t-NV_246046_122026)** — New Vision, 19 December 2026
+
+Uganda's foreign ministry trained priority agencies on 15 to 17 December 2026 to use a new commercial diplomacy module. It is part of the Integrated Foreign Affairs System and assigns and tracks trade, investment and tourism leads from missions.
 
 </div>
 

@@ -3,8 +3,8 @@ title: Cybersecurity — News, November – December 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: infra.cybersec
-places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; GIN; KEN; LSO; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZMB; ZWE
-record: e3badb8998a8
+places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZMB; ZWE
+record: dabd7c747c51
 ---
 
 # News, Nov – Dec 2026
@@ -49,6 +49,8 @@ record: e3badb8998a8
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -292,6 +294,14 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 **[Hyflock claim against Cameroon's Ministry of Defence: what is known, what is not](https://obs-cc.org/en/hyflock-claim-ministry-of-defence-cameroon/)** — Obs-cc, 13 December 2026
 
 The ransomware group Hyflock claimed in November 2026 to hold more than six million records from Cameroon's Ministry of Defence. No independent source had confirmed an intrusion three weeks later, and the ministry had not commented.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroon's Ministry of Defense data goes public: 175.54 GB with millions of personnel records, per DDoSecrets](https://darkeye.io/blog/cameroon-ministry-of-defense-leak-ddosecrets-hyflock)** — DarkEye, 17 December 2026
+
+DDoSecrets published 175.54 GB on 16 December 2026 that it describes as data from Cameroon's Ministry of Defense, including millions of personnel records. It names the ransomware group Hyflock as the source. The ministry had not confirmed an incident, and DarkEye found no statement from it.
 
 </div>
 
@@ -790,6 +800,20 @@ President Mahama directed Ghana's public institutions on 15 December 2026 to ado
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Civil Aviation Authority cyber attack</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattack did not affect flight operations in Ghana - GCAA assures passengers](https://www.ghanaweb.com/GhanaHomePage/business/Cyberattack-did-not-affect-flight-operations-in-Ghana-GCAA-assures-passengers-2066492)** — GhanaWeb, 17 December 2026
+
+Ghana's Civil Aviation Authority said in December 2026 that a cyberattack affected only some administrative operations. It said air navigation services were unaffected and that it was working with the Cyber Security Authority.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -948,6 +972,20 @@ Kenya Airways said on 11 December 2026 that it had detected and contained unauth
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">ARC Kenya cybersecurity toolkit</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Protecting trust, securing AI and emerging technologies \[WS\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/protecting-trust-securing-ai-and-emerging-technologies-ws)** — Digital Watch Observatory, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+An IGF session on 16 December 2026 heard that Kenya's government has endorsed the ARC Kenya cybersecurity toolkit. The ARC initiative had found that Kenya needed a clearer national incident response framework and reporting obligations.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Posta Kenya Cyber Resilience Action Plan</p>
 
 <div class="bulletin-item" markdown="1">
@@ -987,6 +1025,20 @@ Lesotho's finance ministry invited bids on 11 December 2026 for equipment and so
 **[Tripoli Government Delegation Holds Economic and Security Talks in DC](https://libyaherald.com/2026/11/high-level-tripoli-government-delegation-to-washington-dc-holds-several-key-meetings)** — Libya Herald, 27 November 2026
 
 A delegation of the Tripoli government held talks in Washington. They discussed a cybersecurity cooperation framework between Libya's National Cybersecurity Authority and the US State Department. It covers threat monitoring, incident response and training. With the IMF, they discussed unifying Libya's two banking clearing and payment systems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Defacement of government websites, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hackers target 71 Libyan government sites in mass defacement campaign](https://us.imago.com.ar/en/tecnologia/153610)** — Imago Argentina, 18 December 2026
+
+A monitoring alert from VECERT Analyzer reported 71 defacements across 68 Libyan government domains on 18 December 2026. Sites of parliament and the Government of National Unity were among them. Libyan authorities had not confirmed the attacks, and no data theft had been shown.
 
 </div>
 
@@ -1075,6 +1127,22 @@ Madagascar's electoral commission suspended access to its website as a precautio
 **[CYBERSÉCURITÉ – Les institutions publiques et financières malgaches en alerte face à une vague de cyberattaques](https://www.2424.mg/cybersecurite-les-institutions-publiques-et-financieres-malgaches-en-alerte-face-a-une-vague-de-cyberattaques)** — 2424.mg, 14 December 2026
 
 Madagascar's central bank and financial institutions warned on 14 December 2026 of a surge in cyberattacks on public and financial bodies. Some institutions suspended digital services and banks suspended mobile apps; no targets or scale were given.
+
+</div>
+
+</div>
+
+## Malawi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Anti-mobile fraud task force</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[International Cooperation in mobile cybersecurity \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/international-cooperation-in-mobile-cybersecurity-of)** — Digital Watch Observatory, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Regulators, operators and police discussed mobile cybersecurity in Africa in Nairobi on 18 December 2026, according to Diplo's AI-assisted report. Speakers raised mobile money fraud and attacks aided by AI. A Malawian speaker said a multi-agency task force had reduced fraud by sharing information.
 
 </div>
 
@@ -1614,6 +1682,14 @@ The South African Computer Journal's editor reported that a website had cloned t
 **[Not so asap! - Pick n Pay app and website still offline after cyberattack | The Citizen](https://www.citizen.co.za/lifestyle/technology/not-so-asap-pick-n-pay-app-website-still-offline-cyberattack/)** — The Citizen, 17 December 2026
 
 Pick n Pay's asap! delivery app and website were still offline on 17 December 2026, nearly a week after the retailer detected suspicious activity on 11 December. The Information Regulator warned of a wave of breaches (The Citizen). The same incident is covered in an earlier record.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pick n Pay asap! back online after six-day security shutdown](https://techcentral.co.za/pick-n-pay-asap-back-online/289753/)** — TechCentral, 18 December 2026
+
+Pick n Pay restored its asap! app and website on 18 December 2026, six days after taking them offline. An automated attack had reached 34 customers' personal information. The retailer found no sign of wider access.
 
 </div>
 

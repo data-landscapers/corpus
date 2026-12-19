@@ -4,7 +4,7 @@ compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: bc2c4315189c
+record: 3bae3b0ffeac
 ---
 
 # News, Nov – Dec 2026
@@ -1026,6 +1026,20 @@ Kenya's Principal Secretary for Medical Services, Dr Ouma Oluga, met a Google De
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Judiciary AI Policy</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Judiciary Engagement Session 1 (IGF 2026 session report)](https://dig.watch/event/igf-2026/judiciary-engagement-session-1)** — Digital Watch Observatory, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Judges at an IGF session in Nairobi on 14 December 2026 raised AI-invented citations and the authentication of digital evidence. A Kenyan speaker said the judiciary had just adopted an AI policy. An Egyptian judge described a sandbox for testing systems before deployment.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1216,6 +1230,22 @@ Sira Sojourner Touré of Mali shared first prize in a competition for young Afri
 **[وكالة «تشغيل»: 3 منصات بالذكاء الاصطناعي و4 برامج للإدماج المهني](https://madar.mr/mauritanie/mauritania-techghil-employment-agency-launches-ai-job-platforms-four-integration-programmes-20261126)** — Madar, 26 November 2026
 
 Mauritania's employment agency Techghil launched three AI-based job-matching platforms on 26 November 2026. It also launched a skills-assessment platform and four professional-integration programmes. The employment minister said human oversight stays in assessment and selection.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">LexCivis legal procedures assistant (SANAD-MR)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[What is the winning approach to building responsible AI? Winners from Mauritania, the UAE and Cameroon reveal their solutions at the AI for Good Lab Hackathon](https://aiforgood.itu.int/what-is-the-winning-approach-to-building-responsible-ai-winners-from-mauritania-the-uae-and-cameroon-reveal-their-solutions-at-the-ai-for-good-lab-hackathon/)** — ITU AI for Good, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+Mauritania's SANAD-MR team won the ITU AI for Good Lab Hackathon, announced in December 2026. Its open-source assistant, LexCivis, answers questions on procedures using 90,962 pages of legislation. Cameroon's RAGnarok team came third.
 
 </div>
 
@@ -1531,6 +1561,20 @@ Huawei unveiled Qore AI in Lagos on 10 December 2026, calling it Nigeria's first
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nigeria-Ghana adolescent AI safety mapping</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNESCO-Backed Project to Map AI Risks Facing Teenagers in Nigeria and Ghana](https://iafrica.com/unesco-backed-project-to-map-ai-risks-facing-teenagers-in-nigeria-and-ghana/)** — iAfrica, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+A UNESCO-backed project will map the risks AI poses to 13- to 17-year-olds in Nigeria and Ghana. It was launched at a consultation in Abuja in December 2026.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -1670,6 +1714,20 @@ Orange released five open-weight large language models for Wolof on Hugging Face
 **[L’ANACIM renforce l’accès à l’information climatique grâce aux outils numériques](https://anacim.sn/spip.php?article2121=)** — ANACIM, 24 November 2026
 
 Senegal's meteorological agency held a workshop on 24 November 2026, under a Mercy Corps project, on two digital tools. One is a data platform for agriculture and climate information. The other is an AI chatbot on WhatsApp for farmers and herders.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dedicated AI legislation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How to Rule AI – Lessons from Africa \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/how-to-rule-ai-lessons-from-africa-of)** — Digital Watch Observatory (Diplo / Geneva Internet Platform), 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+At an Internet Governance Forum session on 17 December 2026, Senegal's representative said the country is updating existing laws before writing a standalone AI law. Flexible guidance applies in the meantime. A risk-based AI law is reserved for harms those laws do not cover.
 
 </div>
 
@@ -1923,6 +1981,26 @@ Sudan's Data and Artificial Intelligence Authority is building a shared AI labor
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Jamii LLM, a Kiswahili large language model</p>
+
+
+
+
+
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Lost in Translation? Advancing African Language Integration \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/lost-in-translation-advancing-african-language-integration-of)** — Digital Watch Observatory, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+A Tanzanian official told the IGF on 15 December 2026 that the government had launched the open-source Jamii LLM a week earlier. The official also described a vetted Swahili corpus and a planned Pan-African language data centre.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">University of Dodoma National Artificial Intelligence Node</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1944,6 +2022,20 @@ Tanzania has designated the University of Dodoma as its national artificial inte
 **[AI readiness important to Tanzania’s $1 trillion ambition](https://www.thecitizen.co.tz/tanzania/news/national/ai-readiness-important-to-tanzania-s-1-trillion-ambition-11244244)** — The Citizen, 9 December 2026
 
 The World Bank's Africa chief economist, Andrew Dabalen, discussed AI readiness at a Dar es Salaam lecture on 8 December 2026. The Bank estimates that 98% of Tanzania's workforce is in jobs with low exposure to generative AI. He cautioned that low exposure does not mean safety from disruption.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI driver-monitoring cameras on buses</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Land transport regulator to require AI cameras on buses to detect driver fatigue](https://www.thecitizen.co.tz/tanzania/news/national/land-transport-regulator-to-require-ai-cameras-on-buses-to-detect-driver-fatigue-11254318)** — The Citizen, 18 December 2026
+
+Tanzania's land transport regulator said in December 2026 that new regulations will require at least five cameras on every bus. One must use AI to detect driver fatigue and phone use.
 
 </div>
 
@@ -2109,6 +2201,20 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 **[Zambia Validates AI Readiness Report to Guide Next National Strategy](https://www.ecofinagency.com/news-digital/1612-61925-zambia-validates-ai-readiness-report-to-guide-next-national-strategy)** — Ecofin Agency, 16 December 2026
 
 Zambia validated UNESCO's assessment of its AI readiness at a Lusaka workshop on 15 December 2026. It will inform the successor to the national AI strategy, which runs to 2026. The assessment covers 11 policy areas, and notes that there is no binding AI law yet.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dawa Health CerviTriageAI</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Khanyisile Magagula](https://reamby.substack.com/p/khanyisile-magagula-on-what-african)** — TAIS (Rebecca Mbaya, Substack), 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a>
+
+Khanyisile Magagula, research director at AI Eswatini, argued in a December 2026 interview that Africans must be able to research, maintain and govern AI systems locally. She drew on offline health AI work at Dawa Health in Zambia.
 
 </div>
 

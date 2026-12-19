@@ -3,8 +3,8 @@ title: Rural digital data capture — News, November – December 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: digital.rural
-places: BDI; CMR; ETH; GAB; MOZ; NGA; TZA; UGA; ZMB; ZWE
-record: 7c321d6bacff
+places: BDI; CMR; ETH; GAB; MOZ; NGA; SDN; TZA; UGA; ZMB; ZWE
+record: 074f4a470f1c
 ---
 
 # News, Nov – Dec 2026
@@ -21,6 +21,8 @@ record: 7c321d6bacff
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -152,6 +154,22 @@ Mozambique's meteorological institute and partners launched a WhatsApp forecasti
 **[FCMB and Mastercard Launch AgroPass to Expand Finance Access for Nigerian Farmers](https://techafricanews.com/2026/11/02/fcmb-mastercard-launch-agropass-expand-finance-access-nigerian-farmers/)** — Tech Africa News, 2 November 2026
 
 First City Monument Bank (FCMB) and Mastercard launched AgroPass in Lagos, built on Mastercard's Community Pass. It links Nigerian smallholder farmers to input suppliers, buyers and lenders and builds a digital record of their business activity. FCMB said it provided more than ₦364.6 billion in agricultural financing last year and supported over 196,000 smallholders.
+
+</div>
+
+</div>
+
+## Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Locality civil-registry centres for rural residents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[والي كسلا يضع حجري اساس مركزي السجل المدني والخدمات المرورية بريفي كسلا](https://suna.sd/posts/oaly-ksla-ydaa-hgry-asas-mrkzy-alsgl-almdny-oalkhdmat-almrory-bryfy-ksla)** — Sudan News Agency (SUNA), 17 December 2026
+
+The governor of Sudan's Kassala state laid foundation stones on 17 December 2026 for a civil registry centre and a traffic services centre. Both police projects are in Rural Kassala locality and are due to open in 2027. They are meant to bring registration closer to outlying residents.
 
 </div>
 

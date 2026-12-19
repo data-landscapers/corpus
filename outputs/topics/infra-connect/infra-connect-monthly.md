@@ -4,7 +4,7 @@ compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: b96b1e067359
+record: 85eb479332c1
 ---
 
 # News, Nov – Dec 2026
@@ -1204,6 +1204,20 @@ MTN Ghana said on 14 December 2026 that it will give relief to customers affecte
 **[Government approves new digital terrestrial television framework, sets monthly channel fees at US$4,200 from 2027](https://www.myjoyonline.com/government-approves-new-digital-terrestrial-television-framework-sets-monthly-channel-fees-at-us4200-from-2027/)** — MyJoyOnline, 17 December 2026
 
 MyJoyOnline reported on 17 December 2026 that Ghana accepted all nine recommendations of its digital terrestrial television pricing committee. The monthly channel fee is US$4,200 from 2027. It rises to the full fee of about US$7,000 in 2030. Ownership of the transmission company moves to SIGA.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IPv6 adoption</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why Ghana’s internet keeps asking if you are a robot](https://www.myjoyonline.com/why-ghanas-internet-keeps-asking-if-you-are-a-robot/)** — MyJoyOnline, 19 December 2026
+
+A MyJoyOnline opinion article puts Ghana's IPv6 adoption at 1.8% in October 2026, citing APNIC Labs. It says MTN, Telecel and AT measure zero, leaving many users to share internet addresses and face repeated security checks.
 
 </div>
 
@@ -2557,6 +2571,14 @@ Imose Mobile, a licensed virtual network operator in Nigeria, plans to launch on
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Imose Mobile Targets 80% Local Content as Nigerian Device Maker Enters Telecoms Market](https://www.thisdaylive.com/2026/12/17/imose-mobile-targets-80-local-content-as-nigerian-device-maker-enters-telecoms-market/)** — ThisDay, 17 December 2026
+
+Nigerian device maker Imose Technologies launched Imose Mobile in December 2026. The virtual operator sells its phones with data that does not expire. It aims to raise local content from about 40% to 80%, with no date set.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3183,6 +3205,28 @@ This explainer compares how power utilities in Kenya and South Africa sell fibre
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Licence category for community networks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lessons from Multistakeholder Collaboration for Local Access \[WS\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/lessons-from-multistakeholder-collaboration-for-local-access-ws)** — Digital Watch Observatory (Diplo / Geneva Internet Platform), 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+An IGF workshop on 17 December 2026 reviewed how community networks won recognition from regulators. Kenya introduced a 10-year sub-county licence costing about 40 US dollars. In South Africa, a 2024 spectrum policy expressly recognised community networks.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Community Networks Shape Telecom Rules Across Continents](https://www.kictanet.or.ke/community-networks-regulator-engagement-igf-2026/)** — KICTANet, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+At an Internet Governance Forum session, an ICASA councillor urged South Africa's parliament to create a licence category for community networks. He said one option is a spectrum sub-band reserved for them. The session report notes that national policy recognised these networks in May 2024.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -3263,6 +3307,14 @@ Sudan Echoes reported on 7 December 2026 that the forces controlling Nyala, Sout
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[عاجل من نيالا.. حظر تجوال ومصادرة «ستارلينك» وسط توتر داخل الدعم السريع](https://www.alsahafa.net/48020/)** — Al Sahafa, 8 December 2026
+
+Al Sahafa reported in December 2026 that Rapid Support Forces leaders ordered a month-long, renewable curfew in Nyala from 4pm to 8am. The report says Starlink was also banned and a number of devices were confiscated.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3288,6 +3340,34 @@ Rtmediasd reported on 9 November 2026 that Zain, Sudani and MTN raised internet 
 **[انقطاع خدمات الاتصالات والإنترنت من «سوداني» في مناطق واسعة بالسودان](https://sudanplatform.net/150731)** — Sudan Platform, 8 December 2026
 
 Sudani's telephone and internet services went down across wide areas of Sudan for lack of fuel to run its towers, it was reported on 8 December 2026. The report names no states and gives no duration.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State broadcaster's satellite contract with Arabsat</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الهيئة العامة للبث الإذاعي والتلفزيوني تضع اللمسات الأخيرة لعقد استراتيجي مع "عرب سات" لتحديث البث وترشيد الإنفاق](https://www.suna.sd/posts/alhyy-alaaam-llbth-alathaaay-oaltlfzyony-tdaa-allmsat-alakhyr-laakd-astratygy-maa-aarb-sat-lthdyth-albth-otrshyd-alanfak)** — Sudan News Agency (SUNA), 17 December 2026
+
+Sudan's state broadcasting authority was finalising a new Arabsat contract in December 2026, SUNA reported. It would end six analogue contracts and move broadcasting to high definition, saving an estimated US$1,031,000 a year.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Starlink share of internet traffic</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[خدمة «ستارلينك» تسيطر على 30 في المائة من حركة الإنترنت في السودان](https://www.dabangasudan.org/ar/all-news/article/%d8%ae%d8%af%d9%85%d8%a9-%d8%b3%d8%aa%d8%a7%d8%b1%d9%84%d9%8a%d9%86%d9%83-%d8%aa%d8%b3%d9%8a%d8%b7%d8%b1-%d8%b9%d9%84%d9%89-30-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d8%a7%d8%a6%d8%a9-%d9%85)** — Radio Dabanga, 18 December 2026
+
+Starlink carried 30% of Sudan's internet traffic in 2026 up to 18 December, according to Cloudflare Radar data seen by Radio Dabanga. Only Sudatel carried more, at 33.5%. Starlink is used without a licence across Darfur and much of Kordofan.
 
 </div>
 

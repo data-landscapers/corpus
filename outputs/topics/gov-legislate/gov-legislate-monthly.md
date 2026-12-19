@@ -3,8 +3,8 @@ title: Legislation and regulation — News, November – December 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: gov.legislate
-places: DZA; AGO; BEN; BWA; CMR; CPV; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 7d70e0a608e3
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 858c7bafd41f
 ---
 
 # News, Nov – Dec 2026
@@ -18,9 +18,13 @@ record: 7d70e0a608e3
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -250,6 +254,22 @@ Botswana Telecommunications Corporation reported 857,258 mobile subscribers at S
 
 </div>
 
+## Burkina Faso
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Postal activities law 010-2026/ALP and its implementing decrees</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : Compte rendu du Conseil des ministres du jeudi 17 décembre 2026](https://lefaso.net/Burkina-Faso-Compte-rendu-du-conseil-des-ministres-du-jeudi-17-decembre-2026)** — leFaso.net, 17 December 2026
+
+Burkina Faso's Council of Ministers adopted five postal-sector decrees on 17 December 2026. They cover licensing, fees, dead mail, universal service standards and compensation, and provide for licences to be issued through a paperless procedure.
+
+</div>
+
+</div>
+
 ## Cameroon
 
 <div class="monthly-story" markdown="1">
@@ -358,6 +378,22 @@ Cabo Verde's interim President promulgated the third amendment to the decree-law
 **[ARME coloca em Consulta Pública proposta de regulamento de identificação e sinalização de estações fixas de radiocomunicações](https://www.arme.cv/index.php/noticia-geral/1442-arme-coloca-em-consulta-publica-proposta-de-regulamento-de-identificacao-e-sinalizacao-de-estacoes-fixas-de-radiocomunicacoes)** — ARME (Cabo Verde), 9 December 2026
 
 Cabo Verde's regulator, ARME, has opened a consultation on identifying and signposting fixed radio stations. The draft sets rules on site identification, safety signs and access control. Comments run from 9 December 2026 to 9 January 2027.
+
+</div>
+
+</div>
+
+## Chad
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Finance Law 2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : Les commissions des distributeurs télécoms soumises à un précompte de 7 % dès 2027](https://leconomie.info/article/tchad-les-commissions-des-distributeurs-telecoms-soumises-a-un-precompte-de-7-des-2027)** — Le quotidien L'Economie, 19 December 2026
+
+Chad's 2027 finance law requires mobile operators to withhold 7% of the commissions paid to resellers from 1 January 2027. The sum is an advance on corporate income tax that can be credited later.
 
 </div>
 
@@ -737,6 +773,23 @@ The Senate's economic and finance committee approved, with amendments, the gover
 
 </div>
 
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill regulating digital healthcare and telehealth</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[النائبة نيفين إسكندر تكشف تفاصيل مشروع قانون لتنظيم الرعاية الصحية الرقمية](https://www.youm7.com/story/2026/12/17/%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8%D8%A9-%D9%86%D9%8A%D9%81%D9%8A%D9%86-%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9/7658546)** — Youm7, 17 December 2026
+
+An Egyptian MP filed a draft law on digital healthcare and telehealth, the MP said in December 2026. It proposes one health ministry platform to license providers. It also covers digital identities and limits on electronic prescribing.
+
+</div>
+
+</div>
+
 ## Equatorial Guinea
 
 <div class="monthly-story" markdown="1">
@@ -781,6 +834,20 @@ The Senate president of Equatorial Guinea closed the parliamentary session in a 
 **[Addis Ababa Bars Former Bid Officials From Public Tenders](https://birrmetrics.com/addis-ababa-bars-former-bid-officials-from-public-tenders/)** — Birr Metrics, 17 November 2026
 
 The directive bars anyone involved in preparing a bid from taking part in that tender. Other former employees of the procuring office must wait more than one year. It requires paperless procurement and beneficial-owner disclosure. The city plans to cover all its administrative structures within five years.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Income tax on digital content creators (Proclamation 1395/2025 and Regulation 597/2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Turning Clicks into Livelihoods:](https://www.thereporterethiopia.com/54128/)** — The Reporter, 19 December 2026
+
+The Reporter described Ethiopia's creator economy in December 2026. Digital content income is now taxable, and creators earning above 50,000 birr a year must register and file. Yet many cannot join platform payment programmes such as YouTube's from within Ethiopia.
 
 </div>
 
@@ -1508,6 +1575,20 @@ Morocco's central bank governor said on 15 December 2026 that a crypto-assets bi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Recast penal code covering digital offences</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وهبي يحرر القانون الجنائي من الاعتقال](https://assabah.ma/971631.html)** — Assabah, 18 December 2026
+
+Morocco's justice minister has won support for a full new penal code, according to unnamed sources cited by Assabah in December 2026. It would cover faked images and video, online defamation and internet use by under-16s.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -1541,6 +1622,28 @@ A new Mozambican law on public administration has been in force since 1 December
 **[Executivo Aprova Regulamento do Cadastro Social Único Para Organizar Informação da Protecção Social • Diário Económico](https://www.diarioeconomico.co.mz/2026/11/18/economia/desenvolvimento/executivo-aprova-regulamento-do-cadastro-social-unico-para-organizar-informacao-da-proteccao-social/)** — Diário Económico, 18 November 2026
 
 Mozambique's Council of Ministers approved the regulation of the single social registry on 17 November 2026. It sets rules for managing, updating, sharing and protecting the registry's data. The communiqué gives no timetable, managing institution or number of beneficiaries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Postal Security Regulation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Novo decreto reforça a segurança dos envios postais em Moçambique](https://pt.linkedin.com/posts/marroquim-nkutumula-macia-%26-associados---sociedade-de-advogados_novodecretorefor%C3%A7aaseguran%C3%A7adosenvios-activity-7531776302534651905-SWWR)** — Marroquim Advogados, 26 November 2026
+
+Mozambique's Decree 86/2026 of 26 November 2026 approves a Postal Security Regulation, Marroquim Advogados reports. From 24 February 2027, postal operators must track every item from acceptance to delivery. Failing to report a security incident immediately carries a fine of 20 civil service minimum salaries.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique: New postal security regulation takes effect in February — here’s what to expect](https://clubofmozambique.com/news/mozambique-new-postal-security-regulation-takes-effect-in-february-heres-what-to-expect/)** — Club of Mozambique, 18 December 2026
+
+Mozambique's new Postal Security Regulation takes effect on 24 February 2027. Licensed operators must trace parcels, keep security plans and officers, meet cybersecurity rules and report incidents.
 
 </div>
 
@@ -2017,6 +2120,20 @@ Senegal's Council of Ministers adopted a draft General Tax Code in December 2026
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Loi 2008-09 on copyright and neighbouring rights</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Art, justice et intelligence artificielle au cœur d’un dialogue](https://lesoleil.sn/actualites/art-justice-et-intelligence-artificielle-au-coeur-dun-dialogue/)** — Le Soleil, 18 December 2026
+
+Senegal's Supreme Court held a panel on AI, art and intellectual property on 16 December 2026. Former senior court officials explained how the 2008 copyright law applies and what generative AI will ask of judges.
+
+</div>
+
+</div>
+
 ## Seychelles
 
 <div class="monthly-story" markdown="1">
@@ -2036,6 +2153,22 @@ Seychelles gazetted a bill on 3 November 2026 that adds section 10A to the Compa
 **[Bill No. 21 - Registration of Business Names (Amendment) Bill 2026](https://www.gazette.sc/sites/default/files/2026-11/Bill%20No.%2021%20-%20Registration%20of%20Business%20Names%20%28Amendment%29%20Bill%202026.pdf)** — Official Gazette, Republic of Seychelles, 3 November 2026
 
 Seychelles gazetted a bill on 3 November 2026 that adds section 6(1A) to (1D) to the business names law. It allows electronic filing, records and fee payment for business names. Regulations are to follow.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Seychelles Pension Fund Act amendments 2026 (mandatory electronic payroll submission)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Seychelles to introduce mandatory pension contributions for foreign workers in 2027](https://www.seychellesnewsagency.com/articles/22836/seychelles-to-introduce-mandatory-pension-contributions-for-foreign-workers-in-2027)** — Seychelles News Agency, 17 December 2026
+
+Seychelles' National Assembly approved pension amendments on 15 December 2026. Electronic payroll filing becomes mandatory, and foreign workers must contribute from 1 January 2027. Remote digital services are being developed for members who leave the country.
 
 </div>
 

@@ -3,8 +3,8 @@ title: National statistics — News, November – December 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: data.statistics
-places: DZA; AGO; BWA; BFA; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: 9b19a8a59f46
+places: DZA; AGO; BEN; BWA; BFA; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
+record: 8278c1e14e81
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: 9b19a8a59f46
 <a href="#algeria">Algeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#angola">Angola</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -112,6 +114,22 @@ At the Council of Ministers on 8 November 2026, President Abdelmadjid Tebboune t
 **[Corredor do Lobito aposta na inteligência de dados com criação de Observatório de Transportes e apoio europeu de 5 milhões de euros](https://www.fetrans.ao/artigo/corredor-do-lobito-aposta-na-inteligncia-de-dados-com-criao-de-observatrio-de-transportes-e-apoio-europeu-de-5-milhes-de-euros)** — FETRANS Notícias, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Expertise France opened recruitment on 30 November 2026 for a transport data analyst. The analyst will help set up a transport observatory for the Lobito Corridor. A European Union project of 5 million euros funds the work, run with GIZ and Enabel.
+
+</div>
+
+</div>
+
+## Benin
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Harmonised protocol for collecting livestock herd performance data (FAO, West Africa and Sahel)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Elevage de ruminants en Afrique de l’Ouest et au Sahel: Vers une collecte harmonisée des données sur les performances du cheptel](https://lanation.bj/economie/elevage-de-ruminants-en-afrique-de-louest-et-au-sahel-vers-une-collecte-harmonisee-des-donnees-sur-les-performances-du-cheptel)** — La Nation, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Livestock services from West Africa and the Sahel met at Grand-Popo in Benin on 15 December 2026. They met to validate a common FAO protocol for collecting herd performance data. The protocol was piloted in Borgou and Mono across nearly 6,000 households.
 
 </div>
 

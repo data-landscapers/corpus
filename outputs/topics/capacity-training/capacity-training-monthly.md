@@ -3,8 +3,8 @@ title: Training and skills — News, November – December 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: capacity.training
-places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: b23173ae7e2d
+places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: cb124fc2be9a
 ---
 
 # News, Nov – Dec 2026
@@ -53,6 +53,8 @@ record: b23173ae7e2d
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -732,6 +734,20 @@ A KOICA request for proposals invites bids to develop a learning app. The app is
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Digital Skills Project (Nokia, Plan International Ghana)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[51 Ho Technical University graduates equipped with digital skills](https://www.myjoyonline.com/51-ho-technical-university-graduates-equipped-with-digital-skills/)** — MyJoyOnline, 17 December 2026
+
+In Ghana, 51 Ho Technical University students completed a 12-week digital skills programme, with certificates issued on 26 November 2026. Nokia funded the programme and Plan International Ghana ran it. It aims to train 360 undergraduates by December 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Ghana AI Talent Accelerator Programme</p>
 
 <div class="bulletin-item" markdown="1">
@@ -753,6 +769,20 @@ Forty-nine developers have completed the Ghana AI Talent Accelerator, the Ghana 
 **[KOICA ICT project benefits 16 schools in New Juaben North and South](https://gna.org.gh/2026/12/koica-ict-project-benefits-16-schools-in-new-juaben-north-and-south/)** — Ghana News Agency, 17 December 2026
 
 KOICA has completed a US$1.17 million volunteer programme in New Juaben, Ghana, reported on 17 December 2026. It refurbished computer laboratories in 16 schools and trained teachers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">TAF College AI Centre of Excellence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Speakers at TAF AI Centre launch caution against allowing AI to replace human thinking](https://www.myjoyonline.com/speakers-at-taf-ai-centre-launch-caution-against-allowing-ai-to-replace-human-thinking/)** — MyJoyOnline, 19 December 2026
+
+The African Founders College opened an AI Centre of Excellence in Accra in December 2026 to teach applied AI without tuition fees. Speakers at the launch warned against letting AI replace human thinking.
 
 </div>
 
@@ -928,6 +958,22 @@ Yas Madagascar certified the first 150 women entrepreneurs from its free digital
 **[MHUB graduates 40 youth leaders under Going Beyond programme](https://thetruthmw.com/2026/11/28/mhub-graduates-40-youth-leaders-under-going-beyond-programme/)** — The Truth (Malawi), 28 November 2026
 
 MHUB graduated 40 youth leaders from the third cohort of its Going Beyond programme, reported on 28 November 2026. Graduates train other young people in digital business skills, with support from Digital Opportunity Trust and the Mastercard Foundation. MHUB says the three cohorts have reached more than 7,500 young people. Competitive seed grants of up to USD 500 are available.
+
+</div>
+
+</div>
+
+## Mali
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital-skills programme for 15,000 young people</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bamako.AI : la saison 4 ‘Balanzan’ promet des merveilles](https://www.maliweb.net/societe/artculture/bamakoai-la-saison-4-balanzan-promet-des-merveilles-3122874.html)** — Maliweb, 18 December 2026
+
+Kabakoo Academies opened the fourth Bamako.ai with Mali's digital economy ministry on 17 December 2026. Their joint Kabakoo Sira programme then had 1,500 of a planned 15,000 young people in training.
 
 </div>
 
@@ -1366,6 +1412,34 @@ A career centre at the National Festival of Arts and Culture in Enugu ran from 2
 **[Anambra launches digital skills programme for 1m people](https://www.vanguardngr.com/2026/12/anambra-launches-digital-skills-programme-for-1m-people/)** — Vanguard, 6 December 2026
 
 Anambra State in Nigeria has launched the second phase of a digital skills programme that targets one million people, Vanguard reported on 6 December 2026. This cohort will train 5,000 participants, with AI compulsory. Training lasts four months, followed by two months of mentorship.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">21st Century Teachers Project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG targets 1.5m teachers for digital skills upgrade](https://www.vanguardngr.com/2026/12/fg-targets-1-5m-teachers-for-digital-skills-upgrade/)** — Vanguard, 17 December 2026
+
+Nigeria's federal government has unveiled a plan to give 1.5 million registered teachers digital literacy and teaching skills. A pilot will start in the Federal Capital Territory with its administration and the Teachers Registration Council.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africa-Taiwan Semiconductor Initiatives skills programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa, Taiwan Sign Landmark Semiconductor Skills Transfer Agreement](https://www.thisdaylive.com/2026/12/19/africa-taiwan-sign-landmark-semiconductor-skills-transfer-agreement/)** — ThisDay, 19 December 2026
+
+New Horizons Nigeria, for the Africa–Taiwan Semiconductor Initiatives, signed a memorandum with the National Taipei University of Technology on 16 December 2026. It covers semiconductor skills and proposes a programme at Babcock University.
 
 </div>
 

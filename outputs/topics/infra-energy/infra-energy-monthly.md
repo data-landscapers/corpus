@@ -3,8 +3,8 @@ title: Energy — News, November – December 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: infra.energy
-places: AGO; BDI; KEN; MDG; MRT; MOZ; SLE; ZAF; TUN
-record: 5572b8d8cead
+places: AGO; BDI; COD; KEN; MDG; MRT; MOZ; SLE; ZAF; TUN
+record: 38a4688d247e
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: 5572b8d8cead
 <a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -56,6 +58,22 @@ The US Trade and Development Agency announced funding for studies in four Africa
 **[Econet Burundi Invests $6.5 Million in Solar-Powered Telecom Network](https://techafricanews.com/2026/11/09/econet-burundi-invests-6-5-million-in-solar-powered-telecom-network/)** — Tech Africa News, 9 November 2026
 
 Econet Wireless Burundi broke ground in Bujumbura on 5 November 2026 on solar power for its network. The USD 2.5 million first phase of a USD 6.5 million programme covers about a third of its sites by July 2027. GEFI Solutions SEZ arranged the financing under a CRDB Bank guarantee. The company targets renewable power across the network by December 2028.
+
+</div>
+
+</div>
+
+## DR Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FOREC-ANSER rural electrification of ten sites, Sankuru and Tshuapa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Électrification rurale en RDC : le FOREC et l’ANSER mobilisent 34 millions USD pour dix sites au Sankuru et dans la Tshuapa](https://actualite.cd/2026/12/18/electrification-rurale-en-rdc-le-forec-et-lanser-mobilisent-34-millions-usd-pour-dix)** — ACTUALITE.CD, 18 December 2026
+
+The Democratic Republic of the Congo's FOREC and rural electrification agency ANSER signed a protocol on 16 December 2026 to electrify ten sites in Sankuru and Tshuapa. The work is costed at USD 34 million. It is due to start in January 2027 and last at most 18 months.
 
 </div>
 

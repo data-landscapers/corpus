@@ -3,8 +3,8 @@ title: Research institutions — News, November – December 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: capacity.research
-places: BFA; CAF; ETH; GNB; KEN; MWI; MRT; NER; NGA; RWA; SLE; ZAF; SSD; TZA; UGA
-record: a32897f761ae
+places: BFA; CAF; SWZ; ETH; GHA; GNB; KEN; MWI; MRT; NER; NGA; RWA; SLE; ZAF; SSD; TZA; UGA
+record: 6adb9da4beab
 ---
 
 # News, Nov – Dec 2026
@@ -14,7 +14,11 @@ record: a32897f761ae
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#eswatini">Eswatini</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#guinea-bissau">Guinea-Bissau</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -73,6 +77,22 @@ The minister spoke at the ITU conference in Doha on 11 November 2026. He called 
 
 </div>
 
+## Eswatini
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Eswatini research and innovation community</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Khanyisile Magagula](https://reamby.substack.com/p/khanyisile-magagula-on-what-african)** — TAIS (Rebecca Mbaya, Substack), 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Khanyisile Magagula, research director at AI Eswatini, argued in a December 2026 interview that Africans must be able to research, maintain and govern AI systems locally. She drew on offline health AI work at Dawa Health in Zambia.
+
+</div>
+
+</div>
+
 ## Ethiopia
 
 <div class="monthly-story" markdown="1">
@@ -84,6 +104,22 @@ The minister spoke at the ITU conference in Doha on 11 November 2026. He called 
 **[Ethiopia Targets to Become Africa’s Leading AI Innovation Hub by 2030: EAII Director General](https://www.ena.et/web/eng/w/eng_9899270)** — Ethiopian News Agency (ENA), 9 November 2026
 
 Ethiopia's AI Institute opened a residency for 51 AI start-up founders from 12 African countries on 9 November 2026, ENA reported. Its director general set a goal of a leading African AI hub by 2030. Japan's ambassador put Japanese support for the Addis Ababa AI UniPod at about US$1m a year.
+
+</div>
+
+</div>
+
+## Ghana
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nigeria-Ghana adolescent AI safety mapping</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNESCO-Backed Project to Map AI Risks Facing Teenagers in Nigeria and Ghana](https://iafrica.com/unesco-backed-project-to-map-ai-risks-facing-teenagers-in-nigeria-and-ghana/)** — iAfrica, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+A UNESCO-backed project will map the risks AI poses to 13- to 17-year-olds in Nigeria and Ghana. It was launched at a consultation in Abuja in December 2026.
 
 </div>
 

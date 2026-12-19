@@ -4,7 +4,7 @@ compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: gov.standards
 places: DZA; BEN; BWA; CMR; TCD; CIV; DJI; EGY; SWZ; GHA; KEN; LBR; MRT; MAR; NGA; RWA; SEN; ZAF; SDN; TGO; TUN; UGA; ZMB
-record: 53fb90e18b6b
+record: 84670876d2ed
 ---
 
 # News, Nov – Dec 2026
@@ -68,6 +68,20 @@ record: 53fb90e18b6b
 **[ISO - IANOR - Institut Algérien de Normalisation](https://www.iso.org/member/1499.html)** — International Organization for Standardization, 9 November 2026
 
 The ISO membership page, on file under 9 November 2026, lists the Institut Algérien de Normalisation as a member body. It sets out the institute's tasks, including national standards development, the WTO TBT information point and the Algerian conformity mark. It shows participation in 27 technical committees and observer status in 50.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Agreement on Arabic in the digital environment (High Commission for Digitalisation and High Council of the Arabic Language)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اتفاقية لتطوير حضور اللغة العربية في البيئة الرقمية](https://www.echoroukonline.com/%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a9-%d9%84%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d8%ad%d8%b6%d9%88%d8%b1-%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7)** — Echorouk El Yawmi, 19 December 2026
+
+Algeria's High Commission for Digitalisation and High Council of the Arabic Language signed an agreement on Arabic in digital settings in December 2026. It covers shared digital terminology, Arabic computing, AI applications and review of digital public services.
 
 </div>
 
@@ -220,6 +234,20 @@ Côte d'Ivoire's frequency agency, AIGF, said on 8 December 2026 that 5G will go
 **[Forum sur la normalisation des TICs : La Côte d'Ivoire veut peser dans l'élaboration des normes internationales](https://www.linfodrome.com/economie/128610-forum-sur-la-normalisation-des-tics-la-cote-d-ivoire-veut-peser-dans-l-elaboration-des-normes-internationales)** — Linfodrome, 10 December 2026
 
 Côte d'Ivoire opened its 13th national forum on ICT standardisation in Yamoussoukro on 9-10 December 2026. Minister Djibril Ouattara called for a national ecosystem to shape international standards, and the regulator ARTCI backed more coordinated national expertise.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AIGF ISO 9001 quality certification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Certification qualité : l’Aigf vise une reconnaissance internationale d’ici décembre 2027](https://www.fratmat.info/article/2647313/economie/certification-qualite-laigf-vise-une-reconnaissance-internationale-dici-decembre-2027)** — Fraternite Matin, 18 December 2026
+
+Côte d'Ivoire's frequency management agency, AIGF, set out on 18 December 2026 to certify its quality management system. It aims for certification by December 2027, with first internal audits in June 2027.
 
 </div>
 

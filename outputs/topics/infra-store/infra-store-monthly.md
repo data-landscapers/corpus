@@ -4,7 +4,7 @@ compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: infra.store
 places: DZA; AGO; BEN; BWA; BFA; CMR; COM; COD; EGY; SWZ; ETH; GHA; KEN; LSO; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
-record: a8e93187df9e
+record: c53d98c15f92
 ---
 
 # News, Nov – Dec 2026
@@ -714,6 +714,20 @@ The Central Bank of Nigeria said in December 2026 that its 1 January 2027 data l
 **[National Digital Cloud Policy: Nigeria picks Egbin Power for first National Data Park to power cloud, AI ambitions](https://technologytimes.ng/national-cloud-policy-nigeria-picks-egbin-power/)** — Technology Times, 15 December 2026
 
 Nigeria's National Digital Cloud Policy designates the Egbin site for a national data park. The text describes Tier III and IV facilities, a public-private partnership structure and a proposed technology trade-free zone. Investment, capacity and timetable are not disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kasi Cloud LOS1 hyperscale campus</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kasi Cloud builds $250m, 100MW data centre in Lagos to anchor Nigeria's AI ambitions](https://technext24.com/reviews/kasi-cloud-100mw-lagos-data-centre/)** — Technext24, 18 December 2026
+
+Kasi Cloud expects its LOS1 data centre in Lagos to begin initial operations in the first quarter of 2027. It will start with 5.2 to 5.4 megawatts, on a campus planned for up to 100 megawatts.
 
 </div>
 

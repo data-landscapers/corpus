@@ -4,7 +4,7 @@ compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 5fa05ab8d583
+record: 45fc2354c6a5
 ---
 
 # News, Nov – Dec 2026
@@ -234,6 +234,28 @@ Algeria's social insurance fund CNAS and Algerie Poste signed a framework agreem
 **[Regulating Crypto in Africa: Who Is Moving Forward and Who Is Holding Back](https://techtrends.africa/regulating-crypto-in-africa/)** — TechTrends Africa, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A survey of crypto regulation finds South Africa furthest advanced in supervision, with Kenya and Ghana moving from law to licensing. Algeria criminalised crypto activity in 2025, while Morocco's ban stands pending a draft law. The article argues that legalising an industry and supervising it are different tasks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Non-cash payment obligation (Executive Decree 15-153, amended by Decree 26-396)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Décret exécutif n° 26-396 du 7 décembre 2026 modifiant et complétant le décret exécutif n° 15-153 fixant le seuil applicable aux paiements devant être effectués par les moyens de paiements scripturaux à travers les circuits bancaires et financiers](https://www.joradp.dz/FTP/JO-FRANCAIS/2026/F2026087.pdf)** — Journal officiel de la République algérienne (Secrétariat général du Gouvernement), 16 December 2026
+
+Algeria published decree 26-396 on 16 December 2026, amending its rules on non-cash payment. Payments of 1,000,000 dinars or more for precious metals, art, antiques and auction goods must go through banking channels. Property and vehicle dealer sales and compulsory insurance may not be paid in cash at any amount.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Algeria Caps Cash Transactions at 1 Million Dinars for Certain Purchases](https://www.echoroukonline.com/algeria-caps-cash-transactions-at-1-million-dinars-for-certain-purchases)** — Echorouk El Yawmi, 18 December 2026
+
+An Algerian decree published on 16 December 2026 amends the 2015 rules on non-cash payment. Purchases such as precious metals and art from one million dinars must go through banks. Property and vehicle sales and compulsory insurance must do so at any value.
 
 </div>
 
@@ -579,6 +601,20 @@ Payments company dLocal bought Cameroon's Mint Code Solutions in February 2026, 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile money accounts and activity rate</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Forum fintech de Douala : comment mesurer l’usage réel du mobile money](https://onlybenki.com/cemac-fintech-forum-douala-paiements-marchands-2026/)** — ONLY BENKI, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+Only 41.5% of Cameroon's 45.3 million mobile money accounts were active in the third quarter of 2025. The figure comes from the economic report annexed to the 2027 draft budget, as reported by ONLY BENKI.
+
+</div>
+
+</div>
+
 ## Cape Verde
 
 <div class="monthly-story" markdown="1">
@@ -772,6 +808,7 @@ From 2 November 2026 the BCEAO required interoperable e-money transfers across W
 Wave announced on 6 November 2026 that its customers in Senegal and Côte d'Ivoire can use the PI-SPI instant-payment system from its app. Sending is free up to 8,000 FCFA a day and costs 0.8% plus taxes above that. Receiving is free. Withdrawing PI-SPI funds at an agent costs 1%.
 
 </div>
+
 
 </div>
 
@@ -1471,6 +1508,20 @@ Bank of Ghana Governor Johnson Asiama told Parliament on 16 December 2026 that t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guidelines for the Registration and Operations of International Money Transfer Operators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pesa secures Bank of Ghana approval as International Money Transfer Operator](https://www.graphic.com.gh/business/business-news/pesa-secures-bank-of-ghana-approval-as-international-money-transfer-operator.html)** — Graphic Online, 18 December 2026
+
+The payments platform Pesa said on 18 December 2026 that the Bank of Ghana had approved it as an International Money Transfer Operator. A framework introduced in December 2025 requires inward remittance operators to register.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -1831,6 +1882,21 @@ Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, 
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KCB M-PESA</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KCB M-PESA announces service disruption affecting mobile banking](https://peopledaily.digital/news/kcb-m-pesa-announces-service-disruption-affecting-mobile-banking)** — People Daily, 18 December 2026
+
+KCB M-PESA told customers on 18 December 2026 of a temporary service disruption. It gave no cause, scale or restoration time.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -1842,6 +1908,20 @@ Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, 
 **[Ambassador Yang Xiaokun Attended the Standard Lesotho Bank Cross-Border Interbank Payment System Launch](https://ls.china-embassy.gov.cn/eng/dshd/202612/t20261201_12071031.htm)** — Embassy of the People's Republic of China in Lesotho, 1 December 2026
 
 Standard Lesotho Bank launched direct participation in China's Cross-Border Interbank Payment System on 1 December 2026. It offers renminbi settlement for trade between Lesotho and China. The Chinese ambassador and Lesotho's trade minister attended the event.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lesotho Post Bank card fraud, November 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Harare businessman in court over US$1.36m Lesotho bank fraud proceeds](https://www.newzimbabwe.com/harare-businessman-in-court-over-us1-36m-lesotho-bank-fraud-proceeds/)** — NewZimbabwe, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
+
+A Harare company director has been charged with laundering US$1,366,700 from an alleged fraud on Lesotho Post Bank, reported in December 2026. Cards from accounts opened at two Lesotho branches were allegedly used abroad. The state says US$1,356,700 was recovered.
 
 </div>
 
@@ -2179,6 +2259,34 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Money wrong-number reversal procedure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel explains why reversals need approval](https://malawi24.com/2026/12/18/airtel-explains-why-reversals-need-approval/)** — Malawi24, 18 December 2026
+
+Airtel Money Malawi now requires the recipient's approval before it completes a reversal of money sent to a wrong number. The disputed sum is frozen meanwhile. The change is meant to curb fraudulent reversal requests.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital payment of farm subsidy beneficiary contributions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Development Fund grants Malawi US$30 million to mitigate the impact of El Niño and rising import costs on farmers](https://www.afdb.org/en/news-and-events/african-development-fund-grants-malawi-us30-99554)** — African Development Bank, 18 December 2026
+
+The African Development Fund approved a US$30 million grant to Malawi in December 2026. Linked reforms include replacing farmers' cash contributions to the input subsidy programme with digital payments.
+
+</div>
+
+</div>
+
 ## Mali
 
 <div class="monthly-story" markdown="1">
@@ -2336,6 +2444,20 @@ Morocco's House of Representatives passed the 2027 finance bill on second readin
 **[Partenariat stratégique : Saham Bank et Mastercard s’allient pour accélérer l’innovation dans les paiements](https://aujourdhui.ma/economie/partenariat-strategique-saham-bank-et-mastercard-sallient-pour-accelerer-linnovation-dans-les-paiements)** — Aujourd’hui Le Maroc, 15 December 2026
 
 Saham Bank and Mastercard signed a strategic partnership in Casablanca on 11 December 2026. It covers new payment services, the use of data and AI in customer journeys, and transaction security. No sum or timetable was stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bank Al-Maghrib merchant acceptance fund</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[من أجهزة الأداء إلى الهواتف الذكية.. تجار القرب يستعدون لتحول رقمي جديد](https://www.hespress.com/%d9%85%d9%86-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a7%d9%84%d8%a3%d8%af%d8%a7%d8%a1-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%a7%d9%84%d8%b0%d9%83%d9%8a%d8%a9-%d8%aa%d8%ac%d8%a7-1856950.html)** — Hespress, 17 December 2026
+
+Moroccan traders' representatives welcomed Bank Al-Maghrib's fund for accepting electronic payments in December 2026. They want lower fees and free terminals. One said negotiation had already cut the commission from 0.68% to 0.15%.
 
 </div>
 
@@ -2928,7 +3050,7 @@ Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, 
 
 **[Bank to Wallet et Wallet to Bank : la BCEAO chamboule les règles du jeu](https://lesoleil.sn/actualites/economie/bank-to-wallet-et-wallet-to-bank-la-bceao-chamboule-les-regles-du-jeu/)** — Le Soleil, 2 November 2026
 
-Banks in Senegal stopped their bank-to-wallet and wallet-to-bank services from 2 November 2026, Le Soleil reported. They sent customers to the BCEAO's PI-SPI instead; the Launch Base Africa entry covers the rollout. Customers, told a few days ahead, said no reason was given. Using PI-SPI requires an updated banking app and an alias. Its transfers are instant and cannot be reversed.
+Banks in Senegal stopped their bank-to-wallet and wallet-to-bank services from 2 November 2026, Le Soleil reported. They sent customers to the BCEAO's PI-SPI instead. Customers, told a few days ahead, said no reason was given. Using PI-SPI requires an updated banking app and an alias. Its transfers are instant and cannot be reversed.
 
 </div>
 
@@ -3009,6 +3131,20 @@ The head of digital payments at CBAO, a Senegalese bank, discussed its strategy 
 **[Inclusion financière et diaspora : la BNDE lance « Sama BNDE », sa nouvelle plateforme bancaire et wallet tout-en-un](https://www.seneweb.com/fr/news/Video/inclusion-financiere-et-diaspora-la-bnde-lance-sama-bnde-sa-nouvelle-plateforme-bancaire-et-wallet-tout-en-un_n_999006549.html)** — Seneweb, 15 December 2026
 
 Senegal's state development bank, BNDE, has launched Sama BNDE, a digital banking and wallet platform. It is open to non-customers and the diaspora. It connects to the instant payment system of the West African central bank, BCEAO.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wave users in Senegal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mobile money : comment Wave veut renforcer la sécurité de ses 10 millions de clients](https://www.seneweb.com/fr/news/Economie/mobile-money-comment-wave-veut-renforcer-la-securite-de-ses-10-millions-de-clients_n_999006873.html)** — Seneweb, 19 December 2026
+
+Wave said at Dakar's SIPEN event that it has nearly 10 million users in Senegal. It called for stronger cybersecurity and resilience in digital payments, citing the central bank's business continuity requirements.
 
 </div>
 
@@ -3745,6 +3881,28 @@ Uganda's dfcu Bank and Visa signed a five-year memorandum of understanding to wi
 **[KCB bank Uganda introduces PAPSS to simplify cross-border payments and boost African trade](https://www.galaxyfm.co.ug/2026/12/16/kcb-bank-uganda-introduces-papss-to-simplify-cross-border-payments-and-boost-african-trade/)** — Galaxy FM, 16 December 2026
 
 KCB Bank Uganda launched the Pan-African Payment and Settlement System (PAPSS) for its customers, announced on 16 December 2026. The bank cites a network of 31 African countries, 25 central banks and more than 220 banks and fintechs.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa's Local-Currency Payment System Adds KCB in Uganda](https://www.ecofinagency.com/news-finances/1712-61955-africas-local-currency-payment-system-adds-kcb-in-uganda)** — Ecofin Agency, 17 December 2026
+
+KCB Bank Uganda launched the Pan-African Payment and Settlement System for its customers on 16 December 2026. They can use it on the bank's mobile app or in branches. Five banks in Uganda can now send and receive payments through the system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Equity Bank Uganda PayPal account linking</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Equity Bank, PayPal Partner to Connect Ugandan Creatives to Global Markets](https://nilepost.co.ug/business/395624/equity-bank-paypal-partner-to-connect-ugandan-creatives-to-global-markets)** — Nile Post, 17 December 2026
+
+Equity Bank Uganda and PayPal launched a service in December 2026 that lets customers link PayPal accounts to the bank's app and business platform. It is meant for receiving earnings from abroad.
 
 </div>
 

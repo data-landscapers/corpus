@@ -3,8 +3,8 @@ title: Data Exchange — News, November – December 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: dpi.exchange
-places: DZA; BEN; BDI; CMR; CPV; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TZA; TGO; TUN; ZMB; ZWE
-record: 676fcbee0f11
+places: DZA; BEN; BDI; CMR; CPV; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; ZMB; ZWE
+record: 5d28f3aa342c
 ---
 
 # News, Nov – Dec 2026
@@ -73,6 +73,8 @@ record: 676fcbee0f11
 <a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -849,6 +851,20 @@ Namibia's business registrar BIPA and the financial regulator NAMFISA signed an 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Single Window for trade</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Port of Walvis Bay operating below container terminal capacity](https://observer24.com.na/port-of-walvis-bay-operating-below-container-terminal-capacity/)** — Windhoek Observer, 30 November 2026
+
+Namibia's works and transport minister told parliament that Walvis Bay's container terminal has spare capacity. Missed calls were not due to congestion, the minister said. The first National Single Window tender drew no bids on 14 September 2026 and has been relaunched.
+
+</div>
+
+</div>
+
 
 <div class="monthly-story" markdown="1">
 
@@ -1154,6 +1170,36 @@ The South African Revenue Service said it signed an agreement with the Zambia Re
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Single Window for trade</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Updated Guide: Single Window Portal](https://www.sars.gov.za/latest-news/updated-guide-single-window-portal/)** — South African Revenue Service, 4 December 2026
+
+The South African Revenue Service revised its Single Window Portal guide on 4 December 2026. The update covers declaration alerts, resending customs status messages, supporting documents for provisional payments and booking goods inspections.
+
+</div>
+
+</div>
+
+## Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Single window for foreign trade at the ports</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اللجنة العليا للأداء الاقتصادي توجّه ببدء التشغيل التجريبي للنافذة الموحدة بالموانئ في 28 نوفمبر](https://www.atheernews.net/227475/)** — شبكة أثير نيوز الإخبارية, 16 November 2026
+
+On 16 November 2026, Sudan's higher committee on economic performance ordered a trial of the ports single window from 28 November. Formal launch is set for 1 January 2027, with airports and other bodies to follow.
+
+</div>
+
+</div>
+
 ## Tanzania
 
 <div class="monthly-story" markdown="1">
@@ -1231,6 +1277,20 @@ Tunisia's national business registry signed a cooperation agreement with the nat
 </div>
 
 ## Zambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zambia Electronic Single Window</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Revenue authority prioritises tech, smart borders to improve trade efficiency](https://www.zambiamonitor.com/revenue-authority-prioritises-tech-smart-borders-to-improve-trade-efficiency/)** — Zambia Monitor, 5 November 2026
+
+The Zambia Revenue Authority said in November 2026 that it will use technology and integrated data to speed up customs clearance. Its priorities for 2027 to 2031 include Smart Borders, an advanced Electronic Single Window and paperless customs. Customs declarations rose from 885,172 in 2021 to 1,346,946 in 2025.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

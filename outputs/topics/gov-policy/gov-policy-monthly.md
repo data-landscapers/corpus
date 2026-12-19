@@ -4,7 +4,7 @@ compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: gov.policy
 places: DZA; AGO; BEN; BWA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: c81f4ac58121
+record: 1c0a3c11f185
 ---
 
 # News, Nov – Dec 2026
@@ -711,9 +711,37 @@ Guinea's communications and digital economy minister opened a workshop on 16 Dec
 
 <div class="bulletin-item" markdown="1">
 
-**[Kenya to fast-track access to public information- PS Isaboke](https://www.kenyanews.go.ke/kenya-to-fast-track-access-to-public-information-ps-isaboke/)** — Kenya News Agency, 9 December 2026
+**[Kenya to fast-track access to public information- PS Isaboke](https://web.archive.org/web/20261210045156/https://www.kenyanews.go.ke/kenya-to-fast-track-access-to-public-information-ps-isaboke/)** — Kenya News Agency, 9 December 2026
 
 Kenya has launched an Access to Information Policy, the Kenya News Agency reported on 9 December 2026. Broadcasting Principal Secretary Stephen Isaboke proposed shortening the law's 21-day response period and answering requests on life and health within 48 hours.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government open source policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Open Source for competitiveness and sovereign choices \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/open-source-for-competitiveness-and-sovereign-choices-of)** — Digital Watch Observatory, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+A panel at the Internet Governance Forum in Nairobi on 16 December 2026 discussed open source and digital sovereignty. Victoria Ottah, speaking about Kenya, called for open source to be written into policy, tenders and government enterprise architecture.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IEBC policy on the progressive use of election technology</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Court rejects bid to scrap IEBC's 2027 manual voting, orders technology reforms](https://www.standardmedia.co.ke/article/2001564535/court-rejects-bid-to-scrap-iebc-s-2027-manual-voting-orders-technology-reforms)** — The Standard, 18 December 2026
+
+Kenya's High Court refused to abolish manual voting in December 2026. It ordered the electoral commission to publish a policy on election technology within 12 months, with draft regulations six months later. The August 2027 election is exempt.
 
 </div>
 
@@ -790,6 +818,20 @@ Libya's National Economic and Social Development Board said it has agreed to wor
 **[الباعور يستعرض رؤية مستقبل قطاع الاتصالات والاقتصاد الرقمي في ليبيا](https://lana.gov.ly/post.php?id=372294&lang=ar)** — Libyan News Agency (LANA), 15 December 2026
 
 Libya's telecom regulator set out a 2027-2030 vision for the sector at a summit in Tripoli on 15 December 2026. It covers telecom, digital and AI infrastructure and digital services, with cybersecurity and digital sovereignty as foundations.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank seven-pillar reform roadmap</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conclusion of Libya IMF Article IV preliminary consultations in Cairo – CBL Governor offers seven reform priorities](https://libyaherald.com/2026/12/conclusion-of-libya-imf-article-iv-preliminary-consultations-in-cairo-cbl-governor-offers-seven-reform-priorities/)** — Libya Herald, 18 December 2026
+
+Libya's central bank named seven priorities after preliminary IMF consultations in Cairo from 14 to 18 December 2026. They include stronger data and statistical systems and wider use of electronic payments.
 
 </div>
 
@@ -1172,6 +1214,14 @@ Communications minister Bosun Tijani announced the launch of Nigeria's National 
 **[Nigeria Moves to Integrate MDAs Under New Digital Governance Plan](https://www.thisdaylive.com/2026/11/14/nigeria-moves-to-integrate-mdas-under-new-digital-governance-plan/)** — ThisDay, 14 November 2026
 
 KOICA handed Nigeria's e-Government Master Plan 2.0 for 2026 to 2030 to the communications ministry in November 2026. It consolidates the first plan's 25 initiatives into 10 under five pillars, and awaits formal adoption. KOICA's 2022 to 2026 project also delivered 572 NIN registration devices.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria Approves 42 Digital Economy Policy Proposals](https://von.gov.ng/nigeria-approves-42-digital-economy-policy-proposals/)** — Voice of Nigeria, 19 December 2026
+
+Nigeria's national council on communications and digital economy approved e-Government Master Plan 2.0 for 2026–2030 in December 2026. It was one of 42 memoranda, which also adopted a sector cyber resilience framework.
 
 </div>
 

@@ -3,8 +3,8 @@ title: Digital sovereignty — News, November – December 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: geopol.sovereignty
-places: GHA; KEN; SLE
-record: 73ea5c1d9f3e
+places: GHA; KEN; SLE; ZWE
+record: 7e007f191804
 ---
 
 # News, Nov – Dec 2026
@@ -15,6 +15,8 @@ record: 73ea5c1d9f3e
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zimbabwe">Zimbabwe</a>
 </nav>
 
 ## Ghana
@@ -60,6 +62,22 @@ Kenya's Special Envoy on Technology, Philip Thigo, described the AI Middle Power
 **[Sierra Leone establishes Working Group to transfer .SL internet domain to local management](https://techreviewafrica.com/news/8122/sierra-leone-establishes-working-group-to-transfer-sl-internet-domain-to-local-management)** — Tech Review Africa, 4 November 2026
 
 Sierra Leone's communications ministry set up a .SL ccTLD Stakeholder Working Group, reported on 4 November 2026. It is to guide the move of the .sl registry, run abroad by a private operator since 2007, onto national infrastructure and its redelegation through IANA. The World Bank funds the work through the SLDTP.
+
+</div>
+
+</div>
+
+## Zimbabwe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revenue authority control of the fiscalisation system's source code</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sovereignty by Design: Sustainable Digital Infrastructure \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/sovereignty-by-design-sustainable-digital-infrastructure-of)** — Digital Watch Observatory, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Lithuania's foreign ministry and NRD companies held a forum on digital sovereignty in Nairobi on 15 December 2026, Diplo's AI-assisted report says. Speakers described digitalised revenue collection in Zimbabwe and Kenya's investment in undersea cables. They framed sovereignty as freedom of choice, which does not require isolation.
 
 </div>
 

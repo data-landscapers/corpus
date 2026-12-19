@@ -3,8 +3,8 @@ title: ICT Industry — News, November – December 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: tech.industry
-places: DZA; BEN; BWA; CMR; CPV; CIV; EGY; GNQ; SWZ; GMB; GIN; KEN; MDG; MAR; RWA; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
-record: 5aa8a7ada98c
+places: DZA; BEN; BWA; CMR; CPV; CIV; EGY; GNQ; SWZ; GMB; GIN; KEN; MDG; MAR; NGA; RWA; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
+record: b50ca664b537
 ---
 
 # News, Nov – Dec 2026
@@ -37,6 +37,8 @@ record: 5aa8a7ada98c
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -435,6 +437,36 @@ Yas Group has signed Whale Cloud to modernise its operations and business suppor
 **[Présentation du projet de budget sectoriel 2027 du ministère de l’Intelligence artificielle, de la Transformation numérique et de la Réforme de l’administration devant la Chambre des conseillers](https://mmsp.gov.ma/fr/actualites/pr%C3%A9sentation-du-projet-de-budget-sectoriel-2027-du-minist%C3%A8re-de-l%E2%80%99intelligence-artificielle-de-la-transformation-num%C3%A9rique-et-de-la-r%C3%A9forme-de-l%E2%80%99administration-devant-la-chambre-des-conseillers)** — Ministère de l'Intelligence artificielle, de la Transformation numérique et de la Réforme de l'Administration, 24 November 2026
 
 On 24 November 2026, Morocco's AI and digital ministry presented its 2027 budget to the House of Councillors. Its 2027 plans include open-source national language models, more Jazari institutes and a 'Cloud First' policy. It put 2025 offshoring export receipts at MAD 27.08 billion, with 167,000 jobs.
+
+</div>
+
+</div>
+
+## Nigeria
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN MyKiya e-commerce platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN Expands Market Access for Small Businesses](https://www.thisdaylive.com/2026/12/17/mtn-expands-market-access-for-small-businesses/)** — ThisDay, 17 December 2026
+
+MTN Nigeria launched MyKiya, an e-commerce platform for small businesses, in December 2026. The launch came with a three-day trade fair in Lagos.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PANTECH EMS smartphone factory, Abia</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Korean Investors Plan Smartphone Factory in Abia, Target Dec 2027](https://www.thisdaylive.com/2026/12/17/korean-investors-plan-smartphone-factory-in-abia-target-dec-2027/)** — ThisDay, 17 December 2026
+
+Korea's PANTECH EMS and the African-Korean Economic Development Association have proposed a smartphone factory and training school in Abia State. The public-private partnership targets completion before December 2027. No investment figure has been published.
 
 </div>
 

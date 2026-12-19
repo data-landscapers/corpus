@@ -4,7 +4,7 @@ compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: digital.localgov
 places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; KEN; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; UGA
-record: 79a37906a133
+record: 0b2b0a1aab20
 ---
 
 # News, Nov – Dec 2026
@@ -289,6 +289,20 @@ Egypt's ICT minister ended a visit to New Valley governorate, reported on 17 Dec
 **[وزير الاتصالات يشهد توقيع 4 اتفاقيات تعاون لدعم التحول الرقمي والتنمية المجتمعية الرقمية](https://sis.gov.eg/ar/المركز-الإعلامي/الأخبار-والتقارير/وزير-الاتصالات-يشهد-توقيع-4-اتفاقيات-تعاون-لدعم-التحول-الرقمي-والتنمية-المجتمعية-الرقمية/)** — State Information Service (Egypt), 17 December 2026
 
 Egypt's ICT ministry signed four agreements in New Valley governorate on 17 December 2026. They cover digital development of local government, digital skills and research with local universities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">New Valley Land Reclamation Fund digital platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الاتصالات ومحافظ الوادى الجديد يطلقان التشغيل التجريبى للمنصة الرقمية لصندوق الأراضى](https://www.youm7.com/story/2026/12/17/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%89-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D8%B7%D9%84%D9%82%D8%A7%D9%86-%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%89-%D9%84%D9%84%D9%85%D9%86%D8%B5%D8%A9/7659208)** — Youm7, 17 December 2026
+
+Egypt's communications minister and the New Valley governor began a pilot of a digital platform for the governorate's Land Reclamation Fund on 17 December 2026. It handles land data, investment offers, applications, allocation and payment.
 
 </div>
 
@@ -687,6 +701,20 @@ Lagos State's Security Trust Fund said in December 2026 that it has bought high-
 **[GBB automates Zamfara Assembly chambers to boost digital governance](https://guardian.ng/technology/gbb-automates-zamfara-assembly-chambers-to-boost-digital-governance/)** — The Guardian Nigeria, 6 December 2026
 
 Galaxy Backbone delivered automated legislative chambers for the Zamfara State House of Assembly, commissioned in Gusau on 4 December 2026. No cost or contract terms were given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lagos education quality assurance online platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lagos records drop in exam malpractice, begins digital school monitoring in 2027](https://www.vanguardngr.com/2026/12/lagos-records-drop-in-exam-malpractice-begins-digital-school-monitoring-in-2027/)** — Vanguard, 17 December 2026
+
+Lagos State plans to fully automate school quality assurance in 2027. About 13,000 schools had already registered on the quality assurance agency's online platform by December 2026.
 
 </div>
 

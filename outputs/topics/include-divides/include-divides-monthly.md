@@ -4,7 +4,7 @@ compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: include.divides
 places: AGO; BFA; CPV; CAF; CIV; COD; ERI; ETH; GHA; KEN; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; SDN; TZA; ZWE
-record: 49d07a586c85
+record: 240960fe8ec8
 ---
 
 # News, Nov – Dec 2026
@@ -258,6 +258,20 @@ Ghana's communications investment fund, GIFEC, says upgrading about 2,016 rural 
 **[GH¢45m budget allocation inadequate for GIFEC's rural 4G upgrade plan - Rashid Tanko Computer](https://www.myjoyonline.com/gh%C2%A245m-budget-allocation-inadequate-for-gifecs-rural-4g-upgrade-plan-rashid-tanko-computer/)** — MyJoyOnline, 6 December 2026
 
 GIFEC's chief executive, Rashid Tanko Computer, said GH¢45 million in the 2027 Budget falls short. He put the cost of upgrading rural telephony sites from 3G to 4G at over GH¢1 billion. About 460 of 2,016 sites in the current project remain unfinished.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public library digital learning project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Policy Network on Digital Inclusion Session (IGF 2026 session report)](https://dig.watch/event/igf-2026/policy-network-on-digital-inclusion-session)** — Digital Watch Observatory, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+The internet governance forum's Policy Network on Digital Inclusion met in Nairobi on 17 December 2026, Diplo's AI-assisted report says. Speakers said current measures rely too heavily on network coverage and national averages. One case study was a digital learning project in Ghana's public libraries.
 
 </div>
 

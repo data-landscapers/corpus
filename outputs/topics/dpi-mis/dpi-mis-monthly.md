@@ -4,7 +4,7 @@ compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 subject: dpi.mis
 places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: c4450a2afbf4
+record: 1a89e9a96215
 ---
 
 # News, Nov – Dec 2026
@@ -364,6 +364,21 @@ The African Development Bank approved a €119.75 million budget support loan to
 **[Côte d’Ivoire : la BAD prête 120 M€ et vise les exonérations fiscales](https://bankfinancemag.com/a-la-une/cote-divoire-la-bad-prete-120-me-et-vise-les-exonerations-fiscales/)** — Bank Finance Magazine, 12 December 2026
 
 The African Development Bank approved a €119.75 million budget-support loan to Côte d'Ivoire, announced on 10 December 2026. The linked reforms include wider use of standardised electronic invoicing, digital customs procedures and an online freight exchange. No timetable or targets were given.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital system for targeted assistance to vulnerable smallholder farmers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d'Ivoire: African Development Bank Group approves €182 million to support agriculture and drinking water services amid global energy and fertiliser crisis](https://www.afdb.org/en/news-and-events/press-releases/cote-divoire-african-development-bank-group-99546)** — African Development Bank, 18 December 2026
+
+The African Development Bank approved €182.08 million in budget support to Côte d'Ivoire on 16 December 2026. The measures include a digital system for targeting aid to vulnerable smallholders. No separate amount is stated for the system.
 
 </div>
 
@@ -1211,6 +1226,20 @@ Mauritius's social security minister reports that about six million of 10.5 mill
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Health electronic medical record</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[E-Health : le déploiement national repoussé à mars 2027](https://lexpress.mu/s/e-health-le-deploiement-national-repousse-a-mars-2027-565980)** — L'Express (Maurice), 19 December 2026
+
+Mauritius has pushed its national e-health rollout back to 15 March 2027 in a fourth contract extension. The health minister told the National Assembly on 18 December 2026 that 46 of about 150 facilities are equipped.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -2009,6 +2038,8 @@ Chief Justice Mumba Malila opened a training-of-trainers workshop for Zambia's E
 </div>
 
 </div>
+
+
 
 <div class="monthly-story" markdown="1">
 
