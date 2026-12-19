@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "g2p",
-      "stage": "2",
-      "payment": "underway",
-      "streams": "",
+      "stage": "4",
+      "payment": "inservice",
+      "streams": "several",
       "linked": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MDG-001",
-      "gaps": "No source found since October 2023 says a government transfer, salary or pension is paid digitally in service.",
-      "note": "The FID's July 2025 tender for QR-code payment of FSP transfers is procurement under way, so stage 2. The FIAVOTA mobile money payments date from 2022 and set no rung.",
-      "as_at": "2026-11-05"
+      "stage_sources": "MDG-005;MDG-006",
+      "gaps": "No source found since October 2023 shows payments checked against the national ID or a social registry, or social transfers paid digitally in service. Cash vouchers were still paid at regional treasuries in December 2026.",
+      "note": "The Treasury said in December 2026 that pension transfers had been launched and salary transfers were in progress, two main streams paid digitally, and the social registry study holds a register in service, so stage 4. No ID check, so not 5.",
+      "as_at": "2026-12-19"
     }
   ]
 }

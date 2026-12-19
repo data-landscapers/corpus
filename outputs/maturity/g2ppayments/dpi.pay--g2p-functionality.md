@@ -21,11 +21,11 @@ The African Union's Digital Transformation Strategy asks governments to digitise
 | Stage | Countries |
 |---|---|
 | 5 Mature | 2 |
-| 4 Operating | 7 |
-| 3 Established | 32 |
-| 2 Nascent | 7 |
+| 4 Operating | 8 |
+| 3 Established | 33 |
+| 2 Nascent | 6 |
 | 1 Absent | 0 |
-| Unplaced | 4 |
+| Unplaced | 3 |
 | No evidence | 2 |
 
 ## Countries
@@ -68,6 +68,13 @@ Social cash transfers and civil service salaries were paid digitally in 2026; no
 - The Government of Liberia's REALISE Social Cash Transfer programme pays extremely poor families quarterly by MTN mobile money, with all transfers delivered digitally (REALISE Project, Government of Liberia) ([source, 2026-05-06](https://realise.liberiasp.gov.lr/2026/05/18/government-of-liberia-presents-crisis-response-plan-to-world-bank/)).
 - The directive names salaries, pensions, social benefits and other transfers as the government payments by mobile money routed through NEPS/IIPS ([source, 2025-10-27](https://cbl.org.lr/sites/default/files/documents/NEPS-IIPS%20Directive%20-%20092325.pdf)).
 - The speaker says civil servants' salaries were pushed to wallets through the instant payment system, with government payments as its first use case ([source, 2026-08-16](https://www.linkedin.com/posts/africanenda_bringing-every-stakeholder-to-the-table-isnt-activity-7494679350248820736--7a1)).
+
+### Madagascar: 4 Operating
+
+Civil service salaries and pensions were paid by Treasury transfer in December 2026; no ID check on payments is known.
+
+- Madagascar-Tribune reports the Treasury saying December pension transfers had been launched and salary transfers were in progress, with cash vouchers still paid at regional treasuries ([source, 2026-12-17](https://www.madagascar-tribune.com/Cyberattaques-cessation-de-travail-au-niveau-du-MEF-grosses-inquietudes-sur-le.html)).
+- Madagascar-Tribune reports that both civil-service salaries and pensions are paid by bank transfer through the Treasury, which said pension transfers were launched and salary transfers in progress ([source, 2026-12-17](https://www.madagascar-tribune.com/Cyberattaques-cessation-de-travail-au-niveau-du-MEF-grosses-inquietudes-sur-le.html)).
 
 ### Mali: 4 Operating
 
@@ -239,6 +246,12 @@ Direct social support was paid into accounts and checked against the social regi
 - Between 2023 and 2025 Morocco's National Social Support Agency disbursed 51 billion dirhams of direct social assistance to nearly four million families, deposited monthly into payment accounts (TelQuel) ([source, 2025](https://telquel.ma/2026/10/02/digital-payment-the-failed-revolution-against-the-reign-of-cash_2008499)).
 - The government's written answer says Direct Social Support eligibility rests on household scoring in the Unified Social Register, with monthly electronic data exchanges used to verify ongoing eligibility ([source, 2025-11](https://www.moroccoworldnews.com/2025/12/272839/morocco-expands-direct-social-support-with-measured-data-driven-reform/)).
 
+### Mozambique: 3 Established
+
+A government social programme paid beneficiaries to mobile wallets in 2026; whether salaries or pensions are paid digitally is not known.
+
+- The World Bank says the government's Productive Social Action Programme, run by INAS, pays beneficiaries to mobile wallets and has opened more than 200,000 mobile accounts over the past three years ([source, 2026-12-16](https://www.worldbank.org/en/news/feature/2026/12/16/digital-payments-gateway-to-financial-inclusion-in-mozambique)).
+
 ### Namibia: 3 Established
 
 Social grants were paid over the instant payment system in 2026 and checked against the population register; salaries and pensions are not shown.
@@ -332,12 +345,6 @@ Digital government payments to people were under way in 2026; none in service is
 
 - The prime minister said the government will make every effort for each teacher to be paid at their workplace through bank branches or Orange Money, and the education minister listed dematerialised salary payment as a pillar of a strategy being implemented ([source, 2026-09-11](https://ang.gw/pm-promete-elevar-para-15-por-cento-do-orcamento-geral-do-estado-os-fundos-destinados-ao-setor-do-ensino-nacional/)).
 
-### Madagascar: 2 Nascent
-
-Digital government payments to people were under way in 2025; none in service is on record.
-
-- The Fonds d'Intervention pour le Développement, under the World Bank-financed Projet Filets de Sécurité et de Résilience, opened a consultation on 30 July 2025 (bids due 19 August 2025) for payment services for the FSP cash transfers by QR code on the PGP platform, in two lots covering six communes of Benenitra district ([source, 2025-07-30](https://web.archive.org/web/20250810133338/https://www.fid.mg/services-pour-le-paiement-des-transferts-monetaires-du-programme-fsp-par-qr-code-sur-la-plateforme-pgp-n03-dc-fid-dru-fsr-25-19-08-2025/)).
-
 ### South Sudan: 2 Nascent
 
 A system to pay government beneficiaries into bank accounts launched in November 2026; no salary, transfer or pension paid through it has been found.
@@ -359,12 +366,6 @@ Nothing found since 2023 names digital government payments to people, so no stag
 Not established: Nothing found since October 2023 says whether government pays people digitally.
 
 ### Eritrea: Unplaced
-
-Nothing found since 2023 names digital government payments to people, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether government pays people digitally.
-
-### Mozambique: Unplaced
 
 Nothing found since 2023 names digital government payments to people, so no stage is set.
 

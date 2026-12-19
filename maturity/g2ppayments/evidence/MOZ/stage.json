@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "g2p",
-      "stage": "unplaced",
-      "payment": "",
+      "stage": "3",
+      "payment": "inservice",
       "streams": "",
       "linked": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says whether government pays people digitally.",
-      "note": "Both rows, PASD-PE transfers paid into M-Pesa wallets in 2022 and by March 2023, are older than three years and set no rung.",
-      "as_at": "2026-11-05"
+      "stage_sources": "MOZ-003",
+      "gaps": "No source found since October 2023 shows civil service salaries or pensions paid digitally, or payments checked against the national ID or a social registry.",
+      "note": "INAS pays Productive Social Action Programme beneficiaries to mobile wallets (World Bank, December 2026), one programme paid digitally in service, so stage 3. No second main stream is shown.",
+      "as_at": "2026-12-19"
     }
   ]
 }
