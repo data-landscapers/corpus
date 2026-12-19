@@ -3,9 +3,9 @@ title: Mozambique — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: MOZ
-ledger_rows: 72
+ledger_rows: 75
 not_held: 15
-record: 4a9e11691c4a
+record: b7c08349edd5
 ---
 
 # News, Nov – Dec 2026
@@ -151,6 +151,28 @@ A new Mozambican law on public administration has been in force since 1 December
 **[Executivo Aprova Regulamento do Cadastro Social Único Para Organizar Informação da Protecção Social • Diário Económico](https://www.diarioeconomico.co.mz/2026/11/18/economia/desenvolvimento/executivo-aprova-regulamento-do-cadastro-social-unico-para-organizar-informacao-da-proteccao-social/)** — Diário Económico, 18 November 2026
 
 Mozambique's Council of Ministers approved the regulation of the single social registry on 17 November 2026. It sets rules for managing, updating, sharing and protecting the registry's data. The communiqué gives no timetable, managing institution or number of beneficiaries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Postal Security Regulation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Novo decreto reforça a segurança dos envios postais em Moçambique](https://pt.linkedin.com/posts/marroquim-nkutumula-macia-%26-associados---sociedade-de-advogados_novodecretorefor%C3%A7aaseguran%C3%A7adosenvios-activity-7531776302534651905-SWWR)** — Marroquim Advogados, 26 November 2026
+
+Decree 86/2026: parcel traceability from 24 February 2027; unreported incidents fined 20 minimum salaries.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique: New postal security regulation takes effect in February — here’s what to expect](https://clubofmozambique.com/news/mozambique-new-postal-security-regulation-takes-effect-in-february-heres-what-to-expect/)** — Club of Mozambique, 18 December 2026
+
+Parcel tracing, security officers and cyber rules for postal operators from 24 February 2027.
 
 </div>
 
@@ -1018,6 +1040,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic monitoring of alternative sentences</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PENAS ALTERNATIVAS À PRISÃO: Uso de pulseira electrónica na fase-piloto](https://www.jornalnoticias.co.mz/destaque/penas-alternativas-a-prisao-uso-de-pulseira-electronica-na-fase-piloto/)** — Jornal Noticias, 18 December 2026
+
+First 15 electronic bracelets fitted on convicts; up to 3,000 to follow in overcrowded system.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1076,6 +1112,8 @@ Mozambique's meteorological institute and partners launched a WhatsApp forecasti
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-industry">ICT Industry</a>
 </nav>
 
 ### AI
@@ -1117,6 +1155,22 @@ The 2026 Ayre Index, reported on 6 November 2026, ranks Mozambique 44th of 56 Co
 **[Chapo launches PROSPERA to strengthen households' productive capacity](https://aimnews.org/2026/11/11/chapo-launches-prospera-to-strengthen-households-productive-capacity/)** — Agência de Informação de Moçambique (AIM), 11 November 2026
 
 Summarised under [Rural digital data capture](#rural-digital-data-capture).
+
+</div>
+
+</div>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Licensed postal operators</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Mozambique: New postal security regulation takes effect in February — here’s what to expect](https://clubofmozambique.com/news/mozambique-new-postal-security-regulation-takes-effect-in-february-heres-what-to-expect/)** — Club of Mozambique, 18 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
