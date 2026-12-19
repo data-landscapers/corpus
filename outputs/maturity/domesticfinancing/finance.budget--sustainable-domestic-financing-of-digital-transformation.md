@@ -21,9 +21,9 @@ Agenda 2063, Goal 20, and the African Union's Digital Transformation Strategy 20
 | Stage | Countries |
 |---|---|
 | 5 Mature | 3 |
-| 4 Operating | 14 |
+| 4 Operating | 15 |
 | 3 Established | 13 |
-| 2 Nascent | 22 |
+| 2 Nascent | 21 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
 | No evidence | 2 |
@@ -54,6 +54,14 @@ In 2026/27 the ICT ministry's budget rises to 144.7 billion shillings and a levy
 - The Uganda Communications Commission re-advertised on 2026-09-29, through UCUSAF, which draws on levies paid by telecom operators, a call for one implementing partner to run Phase III of the National e-Booster Programme planned for FY2026/27; the document does not name the law that sets up the levy ([source, 2026-09-29](https://pmldaily.com/news/2026/09/ucc-seeks-partner-to-accelerate-local-ict-innovations-under-third-e-booster-phase.html)).
 - ATC Uganda paid UGX 20.9 billion to the Uganda Communications Commission as its statutory 2% of gross annual revenue under the Uganda Communications Act, 2013, to finance UCUSAF; the UCC Executive Director said half goes to the Consolidated Fund and half is retained by UCC for UCUSAF; no event date is given, so the document's published date is used ([source, 2026-08-05](https://techafricanews.com/2026/08/05/atc-uganda-contributes-ugx-20-9-billion-to-advance-digital-inclusion/)).
 - The Ministry of ICT and National Guidance vote total (GoU, excluding arrears) is UGX 144.696 billion for FY2026/27 against an approved UGX 105.963 billion for FY2025/26, which is higher; both figures are the ministry's own and external financing is zero in both years ([source, 2026](https://budget.finance.go.ug/sites/default/files/Sector%20Spending%20Agency%20Budgets%20and%20Performance/Ministry%20of%20ICT%20and%20National%20Guidance_26.pdf)).
+
+### Algeria: 4 Operating
+
+The 2027 finance bill raises the telecommunications ministry's payment credits 51.55%, and a state fund pays for rural coverage; spending is not known.
+
+- The ARPCE launched on 7 September 2026 a tender for mobile coverage of 3000 localities of under 2000 inhabitants, with financing wholly assured by the state through the universal service mechanism for electronic communications; a similar 1,400-locality 4G programme is being completed ([source, 2026-09-07](https://www.agenceecofin.com/actualites-numerique/0809-141386-algerie-un-nouveau-pas-vers-la-generalisation-des-services-telecoms)).
+- The state pays for the 201-site Mobilis 4G universal service programme, more than DZD 27.3 billion (about USD 204 million per Algérie Eco), through the fund d'appui du service universel (set up by decree 18-247 of 2018 as cited elsewhere), under a cahier des charges approved by arrêté of 4 August 2026; the document says it is not Mobilis's own investment ([source, 2026-08-04](https://algerian-business.com/mobilis-4g-algerie-201-sites-27-milliards/)).
+- Maghreb Emergent reports that the 2027 finance bill raises the payment credits of the Ministry of Post and Telecommunications from DZD 15.87 billion in 2026 to DZD 24.045 billion, up 51.55% ([source, 2026-10-12](https://maghrebemergent.news/fr/plf-2027-les-autorisations-dengagement-du-ministere-de-rezig-bondissent-de-726/)).
 
 ### Angola: 4 Operating
 
@@ -253,12 +261,6 @@ The digital lines in Zambia's 2026 budget total more than in 2025; no fund or le
 
 - Budget tables: the 44 digital line(s) held in both 2025 and 2026 total 1,792,946,905 ZMW for 2026, higher than the same lines for 2025, +12.4 per cent; 45 lines are held for 2026. Dated by the budget document ([source, 2025-09-26](https://www.mofnp.gov.zm/?wpdmpro=2026-national-budget)).
 - Minister Mutati announced that government approved K255 million to upgrade digital infrastructure and Quality of Service, particularly in rural areas; the report does not say whether this is an appropriation, and gives no budget year (2026 inferred from the in-year announcement) ([source, 2026-05-15](https://techafricanews.com/2026/05/15/zambia-approves-k255-million-to-upgrade-digital-infrastructure-and-network-quality/)).
-
-### Algeria: 2 Nascent
-
-Algeria's 2026 budget gives money to 10 digital lines and the state pays for universal service mobile coverage; no source found reports the prior year.
-
-- Budget tables: the budget for 2026 gives 20,589,518,000 DZD to 10 digital line(s). Dated by the budget document ([source, 2026-01-11](https://www.joradp.dz/FTP/jo-francais/2026/F2026002.pdf)).
 
 ### Benin: 2 Nascent
 

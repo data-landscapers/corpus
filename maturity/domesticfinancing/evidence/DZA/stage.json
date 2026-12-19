@@ -1,16 +1,17 @@
 {
- "iso3": "DZA",
- "cells": [
-  {
-   "sub_indicator": "financing",
-   "stage": "2",
-   "budget": "allocated",
-   "commitment": "acted",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "DZA-003",
-   "gaps": "Nothing found gives the money for digital transformation in two budget years running, so no source found says whether it rose.",
-   "note": "Counted from the four questions by study-ladder-domesticfinancing.py."
-  }
- ]
+  "iso3": "DZA",
+  "cells": [
+    {
+      "sub_indicator": "financing",
+      "stage": "4",
+      "budget": "rose",
+      "commitment": "acted",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "DZA-002;DZA-001;DZA-008",
+      "gaps": "No budget execution report, settlement law, audited accounts or fund account from 2024 or later shows half or more of what was budgeted or available actually spent.",
+      "note": "Stage 4c 2026-12-19: the 2027 finance bill raises the Ministry of Post and Telecommunications' payment credits 51.55% on 2026 (DZA-008), and the universal service fund is paying for projects (DZA-001, DZA-002). Not 5: no account of spending is held.",
+      "as_at": "2026-12-19"
+    }
+  ]
 }
