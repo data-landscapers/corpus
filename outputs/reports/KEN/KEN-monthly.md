@@ -3,9 +3,9 @@ title: Kenya — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: KEN
-ledger_rows: 189
+ledger_rows: 194
 not_held: 5
-record: 72dcc3a498dd
+record: fe6a5d877929
 ---
 
 # News, Nov – Dec 2026
@@ -61,6 +61,34 @@ record: 72dcc3a498dd
 **[Kenya to fast-track access to public information- PS Isaboke](https://web.archive.org/web/20261210045156/https://www.kenyanews.go.ke/kenya-to-fast-track-access-to-public-information-ps-isaboke/)** — Kenya News Agency, 9 December 2026
 
 Kenya has launched an Access to Information Policy, the Kenya News Agency reported on 9 December 2026. Broadcasting Principal Secretary Stephen Isaboke proposed shortening the law's 21-day response period and answering requests on life and health within 48 hours.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government open source policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Open Source for competitiveness and sovereign choices \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/open-source-for-competitiveness-and-sovereign-choices-of)** — Digital Watch Observatory, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Open source programme offices and sovereignty for public administrations; EU strategy, Kenya OSPO, procurement backing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IEBC policy on the progressive use of election technology</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Court rejects bid to scrap IEBC's 2027 manual voting, orders technology reforms](https://www.standardmedia.co.ke/article/2001564535/court-rejects-bid-to-scrap-iebc-s-2027-manual-voting-orders-technology-reforms)** — The Standard, 18 December 2026
+
+IEBC ordered to publish election-technology policy within 12 months; manual voting stays for 2027.
 
 </div>
 
@@ -1460,6 +1488,20 @@ Kenya Airways said on 11 December 2026 that it had detected and contained unauth
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">ARC Kenya cybersecurity toolkit</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Protecting trust, securing AI and emerging technologies \[WS\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/protecting-trust-securing-ai-and-emerging-technologies-ws)** — Digital Watch Observatory, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+AI security paper launch; ARC Kenya toolkit endorsed by government; Microsoft Kenya report, government 27% of threats.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Posta Kenya Cyber Resilience Action Plan</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1909,6 +1951,20 @@ Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, 
 **[Demand for High-Speed Internet and Mobile Money Drives Kenya’s ICT Growth as Cyber Threats Rise](https://www.ca.go.ke/demand-high-speed-internet-and-mobile-money-drives-kenyas-ict-growth-cyber-threats-rise)** — Communications Authority of Kenya, 17 December 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KCB M-PESA</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KCB M-PESA announces service disruption affecting mobile banking](https://peopledaily.digital/news/kcb-m-pesa-announces-service-disruption-affecting-mobile-banking)** — People Daily, 18 December 2026
+
+KCB M-PESA service disrupted 18 December 2026; no cause or restoration time given.
 
 </div>
 
@@ -2382,6 +2438,14 @@ The Kenya Driving Schools Association gave NTSA seven days on 5 December 2026 to
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Relief for driving schools as court orders immediate reinstatement of NTSA portals](https://nation.africa/kenya/news/court-orders-immediate-reinstatement-of-ntsa-portals-11255232)** — Daily Nation, 19 December 2026
+
+High Court orders NTSA to reopen driving-school licensing portals at once, pending hearing of association's case.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2535,6 +2599,20 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 **[New machines to slash clearance time at JKIA to 12 seconds](https://nation.africa/kenya/news/new-machines-slash-clearance-time-jkia-12-seconds-11252398)** — Daily Nation, 17 December 2026
 
 Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">eCitizen-only marine cargo and inbound travel insurance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Court halts eCitizen-only travel, marine cargo insurance requirement](https://www.standardmedia.co.ke/crime-and-justice/article/2001564517/court-halts-ecitizen-only-travel-marine-cargo-insurance-requirement)** — The Standard, 18 December 2026
+
+High Court conservatory order on eCitizen-only marine cargo insurance; petition questions traveller data custody.
 
 </div>
 
@@ -2781,6 +2859,14 @@ Kenya's Principal Secretary for Medical Services, Dr Ouma Oluga, met a Google De
 **[State of Human Rights in Kenya: Annual Report December 2025-November 2026](https://www.knchr.org/Portals/0/State%20of%20Human%20Rights%20in%20Kenya%202026%20-%20Digital%20%281%29.pdf)** — Kenya National Commission on Human Rights, 10 December 2026
 
 Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Judiciary Engagement Session 1 (IGF 2026 session report)](https://dig.watch/event/igf-2026/judiciary-engagement-session-1)** — Digital Watch Observatory, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+IGF 2026 judiciary session 1: African judges on AI hallucinations, digital evidence and a judicial network.
 
 </div>
 
