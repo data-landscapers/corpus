@@ -1,11 +1,11 @@
 ---
 title: East Africa — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: XEA
-ledger_rows: 36
+ledger_rows: 41
 not_held: 0
-record: 7523df925448
+record: a31a82527350
 ---
 
 # News, Nov – Dec 2026
@@ -454,6 +454,72 @@ Kenya's ICT minister told Semafor the country is in advanced talks with East Afr
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">EAC CERT/CSIRT Cooperation Forum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Terms of Reference, framework contract: Cybersecurity Expert, EU-EAC DEEP Programme (SO5)](https://expertise-france.gestmax.fr/_expertise_france/public_files/tor-framework-contract-cps-ei-cybersecurity-expert-so-deep.pdf)** — Expertise France, 12 November 2026
+
+EU-EAC cyber expert: drills, CERT forum, payment-system simulations; ceiling EUR 39,000 to March 2029.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’Afrique de l’Est envisage des exercices régionaux pour tester la réponse aux cyberattaques](https://www.agenceecofin.com/actualites-numerique/1812-144575-lafrique-de-lest-envisage-des-exercices-regionaux-pour-tester-la-reponse-aux-cyberattaques)** — Agence Ecofin, 18 December 2026
+
+EU-EAC DEEP documents envisage regional cyber exercises, possibly on payment systems; no dates set.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EAC Cybersecurity Technical Working Group (CTWG)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Terms of Reference, framework contract: Cybersecurity Expert, EU-EAC DEEP Programme (SO5)](https://expertise-france.gestmax.fr/_expertise_france/public_files/tor-framework-contract-cps-ei-cybersecurity-expert-so-deep.pdf)** — Expertise France, 12 November 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[L’Afrique de l’Est envisage des exercices régionaux pour tester la réponse aux cyberattaques](https://www.agenceecofin.com/actualites-numerique/1812-144575-lafrique-de-lest-envisage-des-exercices-regionaux-pour-tester-la-reponse-aux-cyberattaques)** — Agence Ecofin, 18 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EAC regional cyber exercises</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Terms of Reference, framework contract: Cybersecurity Expert, EU-EAC DEEP Programme (SO5)](https://expertise-france.gestmax.fr/_expertise_france/public_files/tor-framework-contract-cps-ei-cybersecurity-expert-so-deep.pdf)** — Expertise France, 12 November 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[L’Afrique de l’Est envisage des exercices régionaux pour tester la réponse aux cyberattaques](https://www.agenceecofin.com/actualites-numerique/1812-144575-lafrique-de-lest-envisage-des-exercices-regionaux-pour-tester-la-reponse-aux-cyberattaques)** — Agence Ecofin, 18 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">IGAD Regional Information Sharing and Analysis Center (ISAC)</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -551,6 +617,42 @@ The 13th East Africa Internet Governance Forum met in Kampala on 2 and 3 Decembe
 **[MTN MoMo Launches Cross-Border Merchant Payments AcrossEA](https://www.galaxyfm.co.ug/2026/12/08/mtn-momo-launches-cross-border-merchant-payments-across-east-africa-and-china/)** — Galaxy FM, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
 MTN Mobile Money Uganda launched cross-border merchant payments on 8 December 2026. Its customers can pay participating merchants in Kenya, Tanzania, Rwanda and China from their wallets. TerraPay connects the East African payments, and Alipay is the partner for China.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Money cross-border wallet transfers (TerraPay Xend)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Money partners with TerraPay to simplify cross-border payments](https://www.terrapay.com/media/airtelmoney-terrapay-xend-cross-border-payments-africa/)** — TerraPay, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+TerraPay release: Airtel Money wallets in six markets, thirty corridors, one Xend integration.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vodacom/Safaricom M-PESA regional expansion</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom Extends M-PESA Merchant Payments to Uganda, Rwanda, and Tanzania](https://www.safaricom.co.ke/media-center-landing/press-releases/safaricom-extends-m-pesa-merchant-payments-to-uganda-rwanda-and-tanzania)** — Safaricom PLC, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+Safaricom's own release on Lipa Kama Kawaida: wallet-to-merchant payments across Uganda, Rwanda, Tanzania and UAE.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, and to the UAE, TechCabal reported on 17 December 2026. The service uses MTN, Mobile Money Rwanda and Vodacom networks linked through TerraPay and carries a 5% foreign-exchange markup. Merchant uptake was not disclosed.
 
 </div>
 
