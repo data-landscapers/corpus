@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: RWA
-ledger_rows: 44
+ledger_rows: 49
 not_held: 7
-record: 0676ecbee31a
+record: 7b6e493171f0
 ---
 
 # News, Nov – Dec 2026
@@ -117,6 +117,20 @@ Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that 
 **[COMESA advances regional digital inclusion framework at Kigali validation workshop](https://rwandainspirer.com/comesa-advances-regional-digital-inclusion-framework-at-kigali-validation-workshop/)** — Rwanda Inspirer, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 A COMESA workshop to validate a draft model policy and regulatory framework for digital inclusion opened in Kigali on 7 December 2026. The draft covers affordable broadband, regulatory alignment, cybersecurity and data governance, among other subjects. A Rwandan ICT ministry official cited a national target of 85% digital inclusion by 2029.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public health memorandum with Chad</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda and Chad sign health cooperation agreement following exchanges in digital health and disease surveillance](https://radiotv10.rw/en/rwanda-and-chad-sign-health-cooperation-agreement-following-exchanges-in-digital-health-and-disease-surveillance/)** — RADIOTV10, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+
+Biomedical centre and public-health institute agree work on digital health and disease surveillance.
 
 </div>
 
@@ -472,7 +486,7 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 <div class="bulletin-item" markdown="1">
 
-**[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+**[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, and to the UAE, TechCabal reported on 17 December 2026. The service uses MTN, Mobile Money Rwanda and Vodacom networks linked through TerraPay and carries a 5% foreign-exchange markup. Merchant uptake was not disclosed.
 
@@ -491,6 +505,20 @@ Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, 
 **[Consulting, IT-Platform Modernisation and Upgrade (E-Government)](https://www.gtai.de/en/trade/rwanda/tenders/consulting-it-platform-modernisation-and-upgrade-e-government--2050164)** — Germany Trade & Invest, 11 December 2026
 
 A KfW-financed request for expressions of interest seeks a firm to rebuild the monitoring system of Rwanda's local development agency, LODA. It would connect to national ID, the social registry, financial management and e-procurement. Submissions close on 14 January 2027, and no value is stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cooperative Management Information System (CMIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MPs Tasked MINICOM to Present Roadmap for Addressing Challenges in Cooperative Sector](https://www.parliament.gov.rw/news-details/mps-tasked-minicom-to-present-roadmap-for-addressing-challenges-in-cooperative-sector)** — Parliament of Rwanda, 17 December 2026
+
+All 30 districts' cooperative figures differ from RCA's; 7 of 11 CMIS modules live at 20 October 2026.
 
 </div>
 
@@ -544,6 +572,8 @@ The Institute of Engineering Rwanda set out plans in December 2026. It would lin
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-industry">ICT Industry</a>
 </nav>
 
 ### AI
@@ -599,6 +629,22 @@ The Rwanda Artificial Intelligence Agency invited quotations on 2 December 2026 
 **[Urubyiruko rwo mu Rwanda ku isonga muri Afurika mu gukoresha AI](https://igihe.com/ikoranabuhanga/article/urubyiruko-rwo-mu-rwanda-ku-isonga-muri-afurika-mu-gukoresha-ai)** — IGIHE, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 The African Youth Survey 2026 found that 57 per cent of young Rwandans use AI daily, the highest of 16 countries polled. Some 75 per cent of those asked in Rwanda think AI will make jobs harder to find.
+
+</div>
+
+</div>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Information and communication services output</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GDP National Accounts, Quarter 3, 2026](https://statistics.gov.rw/sites/default/files/documents/2026-12/GDP%20National%20Accounts%202026%20Q3.pdf)** — National Institute of Statistics of Rwanda, 15 December 2026
+
+Q3 2026 GDP up 8.6% to Frw 6,989bn; information and communication services up 21%.
 
 </div>
 
@@ -788,6 +834,28 @@ Airtel Rwanda has signed an agreement with Samsung 250, an authorised distributo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Connectivity for Refugees initiative (MTN and UNHCR)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN Rwanda yahaye telefone 1.000 impunzi zo mu nkambi ya Mahama n'abaturage bayituriye](https://igihe.com/ikoranabuhanga/article/mtn-rwanda-yahaye-telefone-1-000-impunzi-zo-mu-nkambi-ya-mahama-nabaturage-bayituriye)** — IGIHE, 17 December 2026
+
+First 1,000 of a planned 5,000 phones handed out at Mahama camp, at RWF 22,240 each.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNHCR, MTN partner to connect refugees, host communities in Rwanda's Mahama refugee camp](https://www.unhcr.org/africa/news/press-releases/unhcr-mtn-partner-connect-refugees-host-communities-rwandas-mahama-refugee-camp)** — UNHCR, 17 December 2026
+
+1,000 4G smartphones for Mahama refugees and hosts at RWF 22,240, with 12 months of 30 GB a month.
+
+</div>
+
+</div>
+
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
@@ -805,6 +873,20 @@ Airtel Rwanda has signed an agreement with Samsung 250, an authorised distributo
 **[Rwanda Space Agency Unveils Smart Irrigation Application to Guide Irrigation Planning With Satellite Data](https://spaceinafrica.com/2026/12/08/rwanda-space-agency-unveils-smart-irrigation-application-to-guide-irrigation-planning-with-satellite-data/)** — Space in Africa, 8 December 2026
 
 The Rwanda Space Agency has presented an early version of an application that uses satellite data to guide irrigation planning. It belongs to the French-supported GeoHub project. Final validation and operation are scheduled for early 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Food Basket Sites digital monitoring and reporting system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RSA-RAB : Renforcement de la planification agricole](https://lecanape.rw/rsa-rab-renforcement-de-la-planification-agricole/)** — Le Canapé, 17 December 2026
+
+Geospatial platform, field app and dashboard; 467 extension staff trained, digital reporting on 200 sites.
 
 </div>
 
