@@ -3,9 +3,9 @@ title: Gabon — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: GAB
-ledger_rows: 47
+ledger_rows: 49
 not_held: 9
-record: f7e88f9bda3e
+record: 8c9ffd88b950
 ---
 
 # News, Nov – Dec 2026
@@ -201,6 +201,20 @@ Gabon's data protection authority, APDPVP, announced on 7 December 2026 an on-si
 </div>
 
 ### Regional collaboration
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">United Nations Convention on Negotiable Cargo Documents (Accra Convention)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon : la modernisation documentaire s'impose dans la stratégie de compétitivité du commerce extérieur](https://www.agenceecofin.com/actualites-numerique/0311-143054-gabon-la-modernisation-documentaire-simpose-dans-la-strategie-de-competitivite-du-commerce-exterieur)** — Agence Ecofin, 3 November 2026
+
+Gabon signs Accra Convention on negotiable cargo documents; single window interconnection still ahead.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -601,6 +615,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Gabon signs MoU with UAE consortium to drive digitalisation of public services](https://techreviewafrica.com/news/8908/gabon-signs-mou-with-uae-consortium-to-drive-digitalisation-of-public-services)** — Tech Review Africa, 18 December 2026
 
 Gabon's digital economy minister signed a memorandum with the Emirati consortium Tahaluf and National Pulse Group on digitising public administration. It covers work on the National Public Services Portal. The report of 18 December 2026 gives no signing date.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AIS-VTS vessel traffic surveillance system, port of Owendo</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sécurité maritime : l’OPRAG met en service un système de surveillance au port d’Owendo](https://www.gabonreview.com/securite-maritime-loprag-met-en-service-un-systeme-de-surveillance-au-port-dowendo/)** — GabonReview, 18 December 2026
+
+AIS-VTS live at Owendo port from 17 Dec 2026: radars, vessel identification, day-night cameras, VHF.
 
 </div>
 
