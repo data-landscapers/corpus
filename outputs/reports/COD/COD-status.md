@@ -6,7 +6,7 @@ region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 6
-sources_cited: 326
+sources_cited: 327
 sections_written: 39
 not_established: 1
 acquire_lines: 50
@@ -220,7 +220,7 @@ The [US$1.2 billion biometric identity contract with IDEMIA, held through the in
 
 [No national identity card has been issued for decades, and the voter's card serves as the identity document in practice](https://www.ecoi.net/en/document/2092753.html) (2022). The new platform [links biometrics to SIM-card registration, among uses that include access to government services and identity checks for digital payments](https://www.biometricupdate.com/202508/drc-digital-id-phased-deployment-underway-following-contract-do-over).
 
-Civil registration is paper: [digitisation is at pilot stage in the Kinshasa commune of Masina](https://drc.unfpa.org/fr/news/rdc-masina-commune-pilote-pour-la-digitalisation-des-faits-de-letat-civil) (2025). [It runs through 979 local civil registration offices, each event recorded on paper in four carbon copies](https://apai-crvs.uneca.org/sites/default/files/resourcefiles/CRVS_CongoDRSnapshot_e.pdf). [Birth registration stood at 32% in the 2023-24 demographic and health survey](https://www.mediacongo.net/dpics/filesmanager/jobaof/2025/08-aout/04/patn_250818_01_04.pdf).
+Civil registration is paper: [digitisation is at pilot stage in the Kinshasa commune of Masina](https://drc.unfpa.org/fr/news/rdc-masina-commune-pilote-pour-la-digitalisation-des-faits-de-letat-civil) (2025). [It runs through 979 local civil registration offices, each event recorded on paper in four carbon copies](https://apai-crvs.uneca.org/sites/default/files/resourcefiles/CRVS_CongoDRSnapshot_e.pdf). [By December 2026 civil-status offices across government-held North Kivu had had no birth registers for more than a year and issued no birth certificates](https://actualite.cd/2026/12/17/rdc-le-nord-kivu-sans-acte-de-naissance-depuis-plus-dune-annee-enfants-et-parents). [Birth registration stood at 32% in the 2023-24 demographic and health survey](https://www.mediacongo.net/dpics/filesmanager/jobaof/2025/08-aout/04/patn_250818_01_04.pdf).
 
 ### Digital Payments and Fintech
 <!-- dpi.pay -->

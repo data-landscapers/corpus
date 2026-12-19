@@ -3,9 +3,9 @@ title: DR Congo — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: COD
-ledger_rows: 63
+ledger_rows: 65
 not_held: 5
-record: 689eb140d92b
+record: 12ad5a99d68c
 ---
 
 # News, Nov – Dec 2026
@@ -275,6 +275,8 @@ The African Development Bank Group approved US$90 million for a census and econo
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#energy">Energy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
@@ -393,6 +395,22 @@ The Democratic Republic of the Congo's digital economy minister, Augustin Kibass
 **[Économie numérique : Augustin Kibassa Maliba encourage les agents en formation à prendre leurs responsabilités dans la gestion du futur Cloud souverain - Augustin Kibassa](https://augustinkibassa.cd/2026/12/12/economie-numerique-augustin-kibassa-maliba-encourage-les-agents-en-formation-a-prendre-leurs-responsabilites-dans-la-gestion-du-futur-cloud-souverain/)** — Augustin Kibassa, 12 December 2026
 
 DR Congo's digital economy minister visited staff training at Huawei's centre on 10 December 2026 to run the government's sovereign cloud. The cloud is due to enter service at the end of December. BUROTOP IRIS is supplying data-centre equipment under a project backed by the World Bank and the French Development Agency.
+
+</div>
+
+</div>
+
+### Energy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FOREC-ANSER rural electrification of ten sites, Sankuru and Tshuapa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Électrification rurale en RDC : le FOREC et l’ANSER mobilisent 34 millions USD pour dix sites au Sankuru et dans la Tshuapa](https://actualite.cd/2026/12/18/electrification-rurale-en-rdc-le-forec-et-lanser-mobilisent-34-millions-usd-pour-dix)** — ACTUALITE.CD, 18 December 2026
+
+FOREC and ANSER protocol: USD 34m to electrify ten sites in Sankuru and Tshuapa from January 2027.
 
 </div>
 
@@ -567,6 +585,20 @@ ICPS, a subsidiary of Margins ID Group, is to make the DR Congo's national ident
 **[RDC : les opérations d’identification de la population lancées dans quatre communes de Kinshasa](https://acp.cd/nation/rdc-les-operations-didentification-de-la-population-lancees-dans-quatre-communes-de-kinshasa/)** — Agence Congolaise de Presse, 18 December 2026
 
 The Democratic Republic of the Congo began identifying residents in four pilot Kinshasa communes on 17 December 2026. The communes are Ngaliema, Ngiri-Ngiri, Lemba and Masina. The work is the first phase of building a general population file.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Birth-certificate issuance in government-held North Kivu</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : le Nord-Kivu sans acte de naissance depuis plus d’une année, enfants et parents pénalisés](https://actualite.cd/2026/12/17/rdc-le-nord-kivu-sans-acte-de-naissance-depuis-plus-dune-annee-enfants-et-parents)** — ACTUALITE.CD, 17 December 2026
+
+Civil registry offices still held by the government lack birth registers for over a year.
 
 </div>
 
