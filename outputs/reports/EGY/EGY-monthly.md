@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: EGY
-ledger_rows: 116
+ledger_rows: 127
 not_held: 27
-record: d9532fc31bcc
+record: 0818e77a5778
 ---
 
 # News, Nov – Dec 2026
@@ -610,6 +610,28 @@ Telecom Egypt and e-finance signed a memorandum at Cairo ICT 2026, held from 7 t
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">IFC equity investment in Nawy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IFC — Nawy proptech equity investment, 2026](https://www.technotime.net/19568)** — IFC, 12 November 2026
+
+Up to USD 20m equity to Nawy, approved 12 November 2026, pending signing.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IFC Approves $20 Million Equity Investment in Egypt's Proptech Platform Nawy](https://www.technotime.net/19568)** — Techno Time, 18 December 2026
+
+Up to $20m equity approved 12 November 2026, still pending signing; Nawy reports 1m+ monthly users.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">EIB loan to Vodafone Egypt for mobile network expansion</p>
 
 <div class="bulletin-item" markdown="1">
@@ -840,6 +862,20 @@ National Bank of Egypt signed an MoU with Moro Hub, a subsidiary of Digital DEWA
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GPX Cairo 2 carrier-neutral data centre, New Cairo</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GPX Global Systems agrees US$145m sale of its Egyptian data centre business to Raya Data Center](https://datacentresafrica.com/gpx-global-systems-agrees-us145m-sale-of-its-egyptian-data-centre-business-to-raya-data-center/)** — Data Centres Africa, 17 December 2026
+
+All-cash, plus up to US$7m on performance; 9,000m2 Cairo 2 expansion due Q1 2027.
+
+</div>
+
+</div>
+
 ### Energy
 
 <div class="monthly-story" markdown="1">
@@ -899,6 +935,20 @@ The Central Bank of Egypt launched version 2.0 of its Egyptian Financial Cyberse
 **[البنك المركزي يُطلق الإصدار الثاني من الإطار الشامل للأمن السيبراني للقطاع المصرفي والمالي](https://www.youm7.com/story/2026/12/6/البنك-المركزي-يُطلق-الإصدار-الثاني-من-الإطار-الشامل-للأمن-السيبراني/7644664)** — Al-Youm7 (Youm7), 6 December 2026
 
 The Central Bank of Egypt launched version 2.0 of its cybersecurity framework for banks and the financial sector, Youm7 reported on 6 December 2026. It has 388 security controls drawn from more than 38 international standards and a three-stage, risk-based assessment. Institutions have a grace period before it applies.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ESET and e-finance cybersecurity memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ESET ME and e-finance sign MoU at Cairo ICT to advance secure digital transformation](https://www.midisgroup.com/eset-me-and-e-finance-sign-mou-at-cairo-ict-to-advance-secure-digital-transformation/)** — Midis Group, 17 December 2026
+
+ESET tools to go into e-finance cloud and data centres protecting government and enterprise financial networks.
 
 </div>
 
@@ -987,6 +1037,34 @@ Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a l
 **[La RDC et l’Égypte signent deux accords sur le transport maritime et les ports](https://congointer.info/2026/12/10/rdc-egypte-deux-accords-transport-maritime-ports/)** — Congo Inter, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
 The DR Congo and Egypt signed two memoranda on maritime transport and ports in Kinshasa on 10 December 2026. They provide for linking port computer systems and sharing maritime traffic data. Neither the ports nor a timetable is named.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistics agency and human rights council data protocol</p>
+
+<div class="bulletin-item" markdown="1">
+
+**['التعبئة والإحصاء' و'القومي لحقوق الإنسان' يبحثان سبل تعظيم الاستفادة من البيانات](https://capmas.gov.eg/mediaLanding/news/13585)** — CAPMAS, 16 December 2026
+
+Joint committee to set timetable for using disaggregated official data in human rights monitoring.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Labour ministry and Education Development Fund platform link</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الحكومة المصرية تستهدف ربط منصات «العمل» و«تطوير التعليم» إلكترونيًا لتأهيل الشباب للعمل بالخارج](https://www.fintechgate.net/260471)** — FinTech Gate, 17 December 2026
+
+Joint committee to draft MoU; database sharing subject to legal data-protection and confidentiality rules.
 
 </div>
 
@@ -1420,6 +1498,20 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Labour ministry mobile service units</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[6 خدمات إلكترونية ووحدات متنقلة.. وزارة العمل تطور منظومة تقديم الخدمات للعمال وأصحاب الأعمال](https://www.youm7.com/story/2026/12/18/6-خدمات-إلكترونية-ووحدات-متنقلة-وزارة-العمل-تطور-منظومة-تقديم/7658695)** — Youm7, 18 December 2026
+
+Two mobile units take work certificates, contract filing and e-authenticated resignations to industrial zones.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1451,6 +1543,42 @@ Egypt's local development minister said 52 local government services are fully o
 **[محافظ القليوبية يبحث إنشاء منصة إلكترونية موحدة للخدمات الحكومية بالمحافظة](https://www.maspero.eg/radio/2026/12/16/1014751/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D9%86%D8%B5%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%85%D9%88%D8%AD%D8%AF%D8%A9-%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9)** — Maspero, 16 December 2026
 
 The governor of Qalyubia in Egypt chaired a meeting on 16 December 2026 on building and running one electronic platform for government services. It would cover the governorate and its service directorates.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Governorate digital transformation programmes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt’s ICT Minister Concludes New Valley Visit with Post Office Inauguration and Review of Digital Projects](https://www.technotime.net/19553)** — Techno Time, 17 December 2026
+
+Fibre to 1,896 homes in El Kharga; 10 of 21 remote diagnostic units working; digitised land reclamation fund.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الاتصالات يشهد توقيع 4 اتفاقيات تعاون لدعم التحول الرقمي والتنمية المجتمعية الرقمية](https://sis.gov.eg/ar/المركز-الإعلامي/الأخبار-والتقارير/وزير-الاتصالات-يشهد-توقيع-4-اتفاقيات-تعاون-لدعم-التحول-الرقمي-والتنمية-المجتمعية-الرقمية/)** — State Information Service (Egypt), 17 December 2026
+
+Two MoUs and two protocols; targets include ICT training for 1,000 young people in the governorate.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sharqia Governorate electronic institutional memory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[محافظ الشرقية يشيد بأرشفة وحفظ أكثر من 119 ألف ملف إلكتروني خلال 2026](http://sharkia.gov.eg/DispNews.aspx?ID=195)** — Sharqia Governorate, 17 December 2026
+
+119,476 files in 2026, 871,220 since 2021 across the governorate headquarters, cities and districts.
 
 </div>
 
@@ -1844,6 +1972,34 @@ The two ministries opened a hackathon on 25 November 2026. Startups have three w
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Aqar Exit</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La proptech égyptienne Aqar Exit lance ses opérations aux Émirats arabes unis](https://www.wearetech.africa/fr/fils/breves/breves-simple/la-proptech-egyptienne-aqar-exit-lance-ses-operations-aux-emirats-arabes-unis)** — wearetech.africa, 18 December 2026
+
+Founded July 2026, valued at $2m in October; contract transfers across all seven emirates; $5m raise sought 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FitNot Games</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’Égyptien Abdallah Elshabrawy adapte le quotidien arabe en jeux de simulation et puzzle](https://www.wearetech.africa/fr/fils/tech-stars/l-egyptien-abdallah-elshabrawy-adapte-le-quotidien-arabe-en-jeux-de-simulation-et-puzzle)** — wearetech.africa, 18 December 2026
+
+FitNot Games, founded 2019, builds Arabic-culture mobile games including a puzzle on bureaucratic errands.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -2013,6 +2169,20 @@ Egypt's foreign and education ministries have launched an online lessons platfor
 **[Vodafone Foundation signs five-year agreement to expand digital learning in 70 Egyptian schools](https://techreviewafrica.com/news/8769/vodafone-foundation-signs-five-year-agreement-to-expand-digital-learning-in-70-egyptian-schools)** — Tech Review Africa, 11 December 2026
 
 The Vodafone Foundation signed a five-year agreement with Egypt's education ministry, reported on 11 December 2026, to run Instant Network Schools in 70 schools. It is to reach 78,000 students and equip 15,000 young people with skills.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Presidential Initiative for Remote Diagnostics</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Egypt’s ICT Minister Concludes New Valley Visit with Post Office Inauguration and Review of Digital Projects](https://www.technotime.net/19553)** — Techno Time, 17 December 2026
+
+Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
 
 </div>
 
