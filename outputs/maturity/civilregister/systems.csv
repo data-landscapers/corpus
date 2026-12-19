@@ -191,6 +191,7 @@ LBR,NIDCRVS,National Identification Central Digital Civil Registration and Vital
 LBR,National Identification Central Digital Civil Registration and Vital Statistics system (NIDCRVS),NIDCRVS,civil,,National Identification Registry,,2026-10-19-lbr-biometricupdate-mps-scrutinize-nidcrvs-concession
 LBR,Birth Registration Information Management System,BRIMS,civil,"tablets, online registration, integrated into DHIS2",,health districts,2024-08-12-lbr-liberianinvestigator-unicef-crvs-day-birth-registration
 LBR,NIDCRVS,Liberia,civil,,OeSD International GmbH (proposed BOT concession),,2026-12-11-lbr-liberia-house-reverses-and-approves-52m-national-id-concession-oesd
+LBR,NIDCRVS,National Identification Central Digital Civil Registry and Vital Statistics System,civil,Build-operate-transfer concession,Government of Liberia; OESD International,,2026-12-18-lbr-senate-passes-oesd-national-id-concession
 LBY,Project Intilaqa,Libya,civil,,Civil Registry Authority,257 offices,2024-09-06 Libya's Project Intilaqa matches Civil Registry electronic data with paper records
 LBY,National ID Number,Libya,other,,Civil Registry Authority,,2024-09-06 Libya's Project Intilaqa matches Civil Registry electronic data with paper records
 LBY,unified electronic system for national numbers,Libya,other,,Civil Status Authority,,2026-09-27-lby-alwasat-national-number-fraud-civil-registry
@@ -361,6 +362,7 @@ SEN,Registre national de l'État civil,Senegal,civil,,Agence nationale de l'éta
 SEN,Système de gestion des faits d'état civil,digitalisation des centres d'état civil,civil,,ANEC,local,2026-12-10-sen-entretien-matar-ndao-digitalisation-etat-civil
 SEN,Sama État Civil,Sama Etat Civil,other,,ANEC,national,2026-12-10-sen-entretien-matar-ndao-digitalisation-etat-civil
 SEN,SAMA ETAT CIVIL,Senegal,other,,,,2026-12-16-sen-relance-identite-numerique-senin
+SEN,ANEC digitised civil registry,Senegal,civil,,National Civil Registry Agency (ANEC),,2026-12-17-senegal-integrated-digital-public-services-2027
 SLE,NCRA integrated CRVS and ID services,Sierra Leone,civil,,NCRA,"regional and district offices, mobile centres",2025-05-22-sle-civil-registration-in-sierra-leone-progress-and-policy-reforms
 SLE,NIN system,Sierra Leone,other,,NCRA,,2025-05-22-sle-civil-registration-in-sierra-leone-progress-and-policy-reforms
 SLE,digital birth registration system,Sierra Leone,civil,portable digital device,National Civil Registration Authority (NCRA),"district registration officers, community health centres",2026-10-06-sle-unicef-children-digital-public-infrastructure
@@ -420,6 +422,7 @@ TZA,eRITA,Tanzania,civil,"web and Android apps, mobile phones at health faciliti
 TZA,Unique Number ID,Tanzania,other,,NIDA,,2025-05-29-tanzania-budgets-4-5m-digital-id-pilot-minors
 TZA,NIDA Online Registration Portal,Tanzania,other,web portal,National Identification Authority (NIDA),national,2025-01-01 Tanzania - National Identification Card guidance (Baker McKenzie)
 TZA,electronic civil registration services,Tanzania,civil,,,,2025-06-01-tza-wsis-20-country-report-tanzania
+TZA,ZCSRA digital civil registration,Tanzania (Zanzibar),other,,Zanzibar Civil Status Registration Agency,,2026-12-17-tza-digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar
 UGA,Partner Management System,Uganda,other,,NIRA,,2026-06-01-nira-birth-registration-alien-registration
 UGA,MVRS,Uganda,civil,,NIRA,,2026-07-18-nira-crvs-national-id-integration-egmrg
 UGA,NSIS with BDR module,Uganda,civil,OpenCRVS,NIRA,,2026-07-18-nira-crvs-national-id-integration-egmrg
