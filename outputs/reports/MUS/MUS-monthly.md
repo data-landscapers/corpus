@@ -3,9 +3,9 @@ title: Mauritius — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: MUS
-ledger_rows: 52
+ledger_rows: 53
 not_held: 6
-record: 4a4486904ea7
+record: c43e0633f658
 ---
 
 # News, Nov – Dec 2026
@@ -551,6 +551,20 @@ L'Express interviewed Mauritius's land transport minister on 16 December 2026, t
 **[Ile Maurice: Des réformes engagées, des échéances en 2027](https://fr.allafrica.com/stories/202612130091.html)** — L'Express (allAfrica), 13 December 2026
 
 Mauritius's social security minister reports that about six million of 10.5 million archive pages have been digitised. A new online estimator for the State Age Pension has also drawn more than 700,000 visits.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Health electronic medical record</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[E-Health : le déploiement national repoussé à mars 2027](https://lexpress.mu/s/e-health-le-deploiement-national-repousse-a-mars-2027-565980)** — L'Express (Maurice), 19 December 2026
+
+46 of about 150 health sites equipped; contract extended a fourth time to 15 March 2027; Rs 283m spent.
 
 </div>
 
