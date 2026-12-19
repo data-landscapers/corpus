@@ -84,3 +84,4 @@
 {"n": 147, "slug": "2026-12-10-cod-rdc-pass-enrolement-medd", "facts": [], "systems": [], "note": "Nothing on civil registration offices."}
 {"n": 148, "slug": "2026-12-14-cod-carte-identite-ppp-15-ans-margins", "facts": [], "systems": [], "note": "Nothing on digital entry of births or deaths at civil registry offices."}
 {"n": 149, "slug": "2026-12-14-drc-awards-15-year-national-id-card-production-contract-to-margins-id-group", "facts": [], "systems": [], "note": "Nothing on civil registration."}
+{"n": 153, "slug": "2026-12-18-cod-rdc-les-operations-didentification-de-la-population-lancees-dans-quatr", "facts": [], "systems": [{"system": "Fichier général de la population", "country_label": "DR Congo", "class": "identity", "platform": "", "owner": "Office national d'identification de la population", "tiers": ""}], "note": "Identity enrolment only; nothing on civil registration of births or deaths."}

@@ -244,7 +244,9 @@ Births were registered digitally at 30 health-facility stations in three distric
 
 ### Liberia: 3 Established
 
-County teams registered births online in 2024, with deaths added to the platform; no source found says how many of the 58 centres enter them.
+County teams registered births online in 2024 and a new registry concession passed in 2026; how many centres enter events is not known.
+
+*Advancing.*
 
 - The Ministry of Health's report for 2024 says birth and death registration have been integrated into the DHIS2 platform, to improve monitoring and reporting of both ([source, 2024](https://moh.gov.lr/wp-content/uploads/Ministry-of-Health-Annual-Report.pdf)).
 - The Ministry of Health states that as of 2023, 93,031 birth registrations had been recorded in DHIS2, which it gives as 67 per cent of all birth registrations and certifications ([source, 2023](https://moh.gov.lr/wp-content/uploads/Ministry-of-Health-Annual-Report.pdf)).
