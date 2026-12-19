@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: LBY
-ledger_rows: 43
+ledger_rows: 46
 not_held: 3
-record: 4cff83c4c06a
+record: 18704ff20c07
 ---
 
 # News, Nov – Dec 2026
@@ -432,6 +432,20 @@ Libya's Dawlati portal recorded 130,968 activated accounts and 200,178 civil cer
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National artworks registration system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[بحث إطلاق مشروع وطني لإنشاء منظومة لتسجيل الأعمال الفنية](https://lana.gov.ly/post.php?id=372433&lang=ar)** — Libyan News Agency (LANA), 18 December 2026
+
+Culture minister and artists discuss a national database to prove ownership and curb unauthorised use.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -457,6 +471,20 @@ Khalifa Ashour coordinates the Libyan Public Prosecution's digital transformatio
 **[Tripoli Ministry of Health signs cooperation agreement with American company IQVIA](https://libyaherald.com/2026/12/tripoli-ministry-of-health-signs-cooperation-agreement-with-american-company-iqvia/)** — Libya Herald, 15 December 2026
 
 Libya's health ministry in Tripoli has signed a cooperation agreement with the American company IQVIA, reported on 15 December 2026. It covers electronic medical records, health information systems, drug tracking and a national pharmaceutical market database.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Labour ministry private-sector employer and worker registration platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير العمل والتأهيل يتفقد مركز المعلومات والتوثيق ويطّلع على تحديثات المنظومة الرقمية ومشروعات التحول الإلكتروني](https://labour.gov.ly/media/news/44)** — Ministry of Labour and Rehabilitation, Libya, 17 December 2026
+
+Labour data centre plans links to civil, commercial and tax registries and to the Dawlati portal.
 
 </div>
 
@@ -659,6 +687,20 @@ Libya's Audit Bureau presented version 2 of its Diwan Bot AI platform in Tunis o
 **[اللجنة الوطنية الليبية للتربية والثقافة تبحث مع وزارة الدولة للاقتصاد الرقمي والذكاء الاصطناعي آليات تقييم الجاهزية الوطنية للذكاء الاصطناعي](https://lana.gov.ly/post.php?id=371628&lang=ar)** — وكالة الأنباء الليبية (LANA), 7 December 2026
 
 Libya's national commission for education, culture and science met the digital economy and AI ministry on 6 December 2026. They discussed applying RAM 2.0, UNESCO's AI readiness assessment method. They agreed to hold an introductory workshop on it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sawt LY Libyan-dialect speech recognition (Sila)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ابتكارات ليبية في معرض الاتصالات ترسم ملامح المستقبل الرقمي](https://lana.gov.ly/post.php?id=372414&lang=ar)** — Libyan News Agency (LANA), 17 December 2026
+
+Expo exhibitors pitch a secure inter-agency government network and Libyan-dialect speech-to-text.
 
 </div>
 
