@@ -68,6 +68,7 @@ CAF,ODP 1.0,ODP 1.0 (ICASEES),open,ODP,ICASEES,,2026-12-10-caf-icasees-equipe-no
 CAF,ODP 2.0,ODP 2.0 (planned migration),other,ODP 2.0,African Development Bank,,2026-12-10-caf-icasees-equipe-noyau-odp2-sdmx-formation-burkina-faso
 CAF,ODP 2.0 portal,icasees.opendataforafrica.org,open,Open Data for Africa (AfDB),ICASEES,national,2026-12-12-caf-icasees-odp2-premieres-donnees
 CAF,Portail de Données Ouvertes de la RCA,car.opendataforafrica.org,open,Open Data for Africa,ICASEES,,2026-12-10-caf-odin-2026-4e-afrique
+CAF,Portail Open Data RCA,Portail Open Data RCA,open,,,,2026-12-18-caf-icasees-atelier-de-formation-sur-lextension-de-la-base-de-lihpc-et-le
 CIV,Géoportail d'urbanisme du Grand Abidjan,Géoportail du Grand Abidjan (no address given),other,geoportal,"Ministère de l'Urbanisme, du Logement et du Cadre de vie (with JICA)",,2026-06-11-geoportail-grand-abidjan-ville-intelligente-fratmat
 CIV,portail Open Data de la Côte d'Ivoire,portail open data,other,,,national,2025-01-01-cote-divoire-plan-daction-national-gouvernement-ouvert-2024-2026-pan5
 CIV,"Engagement 6 : promotion de l'open data (hackathons, renforcement de capacités, campagne digitale)",Engagement 6 du PAN 2024-2026,other,,"CICG (responsible), June 2026 end",national,2025-01-01-cote-divoire-plan-daction-national-gouvernement-ouvert-2024-2026-pan5
@@ -236,6 +237,7 @@ MAR,data.gov.ma,Morocco (www.data.gov.ma),open,,Digital Development Agency,,2024
 MAR,data.gov.ma,data.gov.ma,open,,,,2025-01-01-nga-transparency-and-accountability-as-trust-builders-in-the-african-data
 MAR,data.gov.ma,Portail Open Data - Donnees ouvertes du Maroc (data.gov.ma),open,data.gov.ma,ANRT,,2026-11-13-mar-parc-de-l-internet-portail-open-data-donnees-ouvertes-du-maroc
 MAR,Portail Open Data - Donnees ouvertes du Maroc,data.gov.ma,open,,,,2026-06-23-mar-indicateurs-sectoriels-portail-open-data-donnees-ouvertes-du-maroc
+MAR,Bank Al-Maghrib open data portal,Morocco,other,,Bank Al-Maghrib,,2026-12-16-mar-lematin-data-territoires-regions-finer-data
 MDG,Open Data Parlementaire,parlement.mg/opendata,open,REST API with JSON and CSV,Assemblée nationale de Madagascar,,2026-08-09-madagascar-assemblee-nationale-open-data-api
 MDG,OpenData Madagascar,opendata.mg,other,web portal landing page,,,2026-08-09-madagascar-opendata-mg-portal
 MDG,INSTAT microdata sharing platform,microdata.instat.mg,other,login-gated microdata platform,Institut National de la Statistique (INSTAT),,2026-08-09-madagascar-instat-microdata-platform
