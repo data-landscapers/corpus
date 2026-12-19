@@ -3,9 +3,9 @@ title: Egypt — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: EGY
-ledger_rows: 127
+ledger_rows: 130
 not_held: 27
-record: e56115970238
+record: 057ef6b3f3c0
 ---
 
 # News, Nov – Dec 2026
@@ -349,6 +349,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[ثورة تشريعية.. 16 مشروع قانون للاقتصاد الرقمي وحماية البيئة أمام النواب](https://www.youm7.com/story/2026/12/15/ثورة-تشريعية-16-مشروع-قانون-للاقتصاد-الرقمي-وحماية-البيئة-أمام/7656094)** — Youm7, 15 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill regulating digital healthcare and telehealth</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[النائبة نيفين إسكندر تكشف تفاصيل مشروع قانون لتنظيم الرعاية الصحية الرقمية](https://www.youm7.com/story/2026/12/17/%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8%D8%A9-%D9%86%D9%8A%D9%81%D9%8A%D9%86-%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9/7658546)** — Youm7, 17 December 2026
+
+Telehealth bill proposes single national platform, clinician and patient digital IDs and online drug limits.
 
 </div>
 
@@ -1500,6 +1514,28 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Judicial AI transcription system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Judiciary Engagement Session 1 (IGF 2026 session report)](https://dig.watch/event/igf-2026/judiciary-engagement-session-1)** — Digital Watch Observatory, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+IGF 2026 judiciary session 1: African judges on AI hallucinations, digital evidence and a judicial network.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Legal governance for AI &amp; data for development and security (IGF 2026 session report)](https://dig.watch/event/igf-2026/legal-governance-for-ai-data-for-development-and-security)** — Digital Watch Observatory, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+IGF 2026 event on legal governance of AI and data, with Egyptian, Kenyan and Beninese accounts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Labour ministry mobile service units</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1565,6 +1601,20 @@ Egypt's ICT minister ended a visit to New Valley governorate, reported on 17 Dec
 **[وزير الاتصالات يشهد توقيع 4 اتفاقيات تعاون لدعم التحول الرقمي والتنمية المجتمعية الرقمية](https://sis.gov.eg/ar/المركز-الإعلامي/الأخبار-والتقارير/وزير-الاتصالات-يشهد-توقيع-4-اتفاقيات-تعاون-لدعم-التحول-الرقمي-والتنمية-المجتمعية-الرقمية/)** — State Information Service (Egypt), 17 December 2026
 
 Egypt's ICT ministry signed four agreements in New Valley governorate on 17 December 2026. They cover digital development of local government, digital skills and research with local universities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">New Valley Land Reclamation Fund digital platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الاتصالات ومحافظ الوادى الجديد يطلقان التشغيل التجريبى للمنصة الرقمية لصندوق الأراضى](https://www.youm7.com/story/2026/12/17/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%89-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D8%B7%D9%84%D9%82%D8%A7%D9%86-%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%89-%D9%84%D9%84%D9%85%D9%86%D8%B5%D8%A9/7659208)** — Youm7, 17 December 2026
+
+New Valley pilots online platform for land offers, applications, allocation and payment.
 
 </div>
 
