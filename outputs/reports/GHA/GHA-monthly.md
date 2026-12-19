@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: GHA
-ledger_rows: 119
+ledger_rows: 121
 not_held: 9
-record: 6d58eb3572b1
+record: 686d148aa551
 ---
 
 # News, Nov – Dec 2026
@@ -1732,6 +1732,14 @@ Google DeepMind and Fab AI will build open Gemma-based AI tools for teachers in 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Google and Gates bet $6M on offline AI for African classrooms](https://www.devex.com/news/google-and-gates-bet-6m-on-offline-ai-for-african-classrooms-114082)** — Devex, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Google.org and Gates Foundation put nearly USD 6m into Fab AI for offline AI teaching tools in Africa.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1849,6 +1857,34 @@ KOICA's procurement plan of 15 December 2026 lists a KRW 2.76 billion app-develo
 **[가나 디지털 기초교육 역량강화 프로그램 STEM 학습을 위한 앱 개발 용역(PC) 제안요청서](https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316373&fileType=BFDTL&fileSeq=2)** — Korea International Cooperation Agency (KOICA), 16 December 2026
 
 A KOICA request for proposals invites bids to develop a learning app. The app is for mathematics and science in the first year of Ghana's junior high school. The ceiling is US$2 million. The contract runs 12 months. The app is to carry 500 game activities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ghana AI Talent Accelerator Programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghanaian AI developers showcase 13 innovations at Codetrain Africa Demo Day](https://gna.org.gh/2026/12/ghanaian-ai-developers-showcase-13-innovations-at-codetrain-africa-demo-day/)** — Ghana News Agency, 17 December 2026
+
+Ghana AI Talent Accelerator: 49 of 56 developers finish, 13 solutions shown in Accra.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KOICA New Juaben school ICT volunteer project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KOICA ICT project benefits 16 schools in New Juaben North and South](https://gna.org.gh/2026/12/koica-ict-project-benefits-16-schools-in-new-juaben-north-and-south/)** — Ghana News Agency, 17 December 2026
+
+KOICA's US$1.17m volunteer programme ends: ICT labs in 16 New Juaben schools, teachers trained.
 
 </div>
 
