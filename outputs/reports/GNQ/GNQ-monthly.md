@@ -1,11 +1,11 @@
 ---
 title: Equatorial Guinea — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: GNQ
-ledger_rows: 22
+ledger_rows: 24
 not_held: 6
-record: e77c59e3edc5
+record: 7e1b988447e2
 ---
 
 # News, Nov – Dec 2026
@@ -184,6 +184,20 @@ Equatorial Guinea restored direct access to Facebook and TikTok on 30 November 2
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GETESA consumer eSIM service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Trasna deploys its Consumer eSIM platform for GETESA in Equatorial Guinea](https://www.einpresswire.com/article/962922045/trasna-deploys-its-consumer-esim-platform-for-getesa-in-equatorial-guinea)** — EIN Presswire (Trasna release), 16 December 2026
+
+GETESA customers can now take a mobile line as an eSIM; Trasna's cloud platform is live.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -261,6 +275,20 @@ Equatorial Guinea opened a Credit Information Office, run by Creditinfo Central 
 **[El Ejecutivo aprueba la segunda propuesta para la modernización integral de CNEDOGE](https://www.guineaecuatorialpress.com/noticias/el_ejecutivo_aprueba_la_segunda_propuesta_para_la_modernizacion_integral_de_cnedoge)** — Oficina de Información y Prensa de Guinea Ecuatorial, 12 November 2026
 
 Equatorial Guinea's government approved on 11 November 2026 the second of three investment options to modernise CNEDOGE, which issues national identity documents and passports. The plan renews servers, storage, security, networks, power supply and biometric capture and issuing equipment, much of it in service since 2017. The initial invoice was revised 40% downward; the amount is not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CEMAC biometric passport</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Llega a Houston la primera remesa de pasaportes tras la iniciativa del Vicepresidente de la República](https://www.guineaecuatorialpress.com/noticias/llega_a_houston_la_primera_remesa_de_pasaportes_tras_la_iniciativa_del_vicepresidente_de_la_republica)** — Oficina de Información y Prensa de Guinea Ecuatorial, 17 December 2026
+
+First ordinary passports processed through the Houston consulate arrive, after CNEDOGE installed biometrics in July.
 
 </div>
 
