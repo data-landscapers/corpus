@@ -1,12 +1,12 @@
 ---
 title: Cote d'Ivoire: status report
-compiled: 2026-12-18
+compiled: 2026-12-19
 place: CIV
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 13
-sources_cited: 343
+sources_cited: 344
 sections_written: 39
 not_established: 0
 acquire_lines: 59
@@ -381,7 +381,7 @@ Across the 21 categories that carry a score the average is 6.0 out of 10 (2024),
 ### Geospatial data
 <!-- data.geospatial -->
 
-[In June 2026 a project to develop the Geoportail du Grand Abidjan, an urban-planning data platform to be built with Japanese cooperation over 2025-2027, was launched](https://www.fratmat.info/article/2642517/economie/ville-intelligente-le-projet-de-promotion-du-geoportail-du-grand-abidjan-lance). [In May 2026 a Huawei platform to map agricultural plots, for traceability in cocoa and cashew under European environmental rules, received preliminary ministerial approval](https://www.wearetech.africa/en/fils-uk/news/tech/ivory-coast-eyes-huawei-partnership-to-digitize-agriculture-sector).
+[In June 2026 a project to develop the Geoportail du Grand Abidjan, an urban-planning data platform to be built with Japanese cooperation over 2025-2027, was launched](https://www.fratmat.info/article/2642517/economie/ville-intelligente-le-projet-de-promotion-du-geoportail-du-grand-abidjan-lance). [In December 2026 the rural land agency put a public geoportal online to check the status of rural land certificates and locate certified parcels](https://www.aip.ci/cote-divoire-aip-foncier-rural-lafor-lance-un-geoportail-pour-verifier-en-ligne-les-certificats-fonciers/). [In May 2026 a Huawei platform to map agricultural plots, for traceability in cocoa and cashew under European environmental rules, received preliminary ministerial approval](https://www.wearetech.africa/en/fils-uk/news/tech/ivory-coast-eyes-huawei-partnership-to-digitize-agriculture-sector).
 
 [Orange has sold satellite broadband over Eutelsat KONNECT capacity into rural areas since January 2026](https://www.connectingafrica.com/connectivity/orange-c-te-d-ivoire-eutelsat-launch-satellite-broadband-services). [MTN followed with its own KONNECT deal in April 2026](https://techafricanews.com/2026/04/24/mtn-cote-divoire-partners-eutelsat-to-boost-broadband-coverage-with-konnect-satellite-capacity/), and [Starlink was given a 12-month provisional licence in June 2026](https://techafricanews.com/2026/06/15/cote-divoire-accelerates-digital-push-with-starlink-licence-and-5g-launch/). These services connect the territory and do not observe it. [In 2026 the environment ministry signed a framework memorandum with an Ivorian company to monitor land use and carbon stocks from satellite data](https://techreviewafrica.com/news/7588/x).
 
