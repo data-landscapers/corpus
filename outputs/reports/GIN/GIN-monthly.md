@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: GIN
-ledger_rows: 33
+ledger_rows: 38
 not_held: 2
-record: 74ac8a722628
+record: 13a6c5315c4f
 ---
 
 # News, Nov – Dec 2026
@@ -22,6 +22,8 @@ record: 74ac8a722628
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
@@ -240,6 +242,8 @@ Guinea's budget directorate published the draft initial finance bill for 2027 as
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
@@ -328,9 +332,27 @@ Orange announced a sixfold increase in capacity on its Djoliba terrestrial fibre
 
 </div>
 
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ARPT Cyber Challenge national cybersecurity competition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyber Challenge ARPT 2026 : l’équipe 0x224 remporte la première édition](https://www.guinee7.com/2026/12/18/cyber-challenge-arpt-2026-lequipe-0x224-remporte-la-premiere-edition-100-millions-gnf-a-la-cle/)** — Guinee7, 18 December 2026
+
+First ARPT Cyber Challenge: 364 registrations, 204 teams; team 0x224 wins GNF 100 million.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
@@ -339,6 +361,22 @@ Orange announced a sixfold increase in capacity on its Djoliba terrestrial fibre
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online passport application and delivery platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée/Sécurité : un atelier de validation de la plateforme numérique de demande de passeport lancé à Maférinyah](https://agpguinee.com/guinee-securite-un-atelier-de-validation-de-la-plateforme-numerique-de-demande-de-passeport-lance-a-maferinyah/)** — Agence Guinéenne de Presse, 17 December 2026
+
+Guinea validates an online biometric passport application platform built with Louba Services.
+
+</div>
+
+</div>
 
 ### Digital Payments and Fintech
 
@@ -532,6 +570,34 @@ A Liberian delegation studied Guinea's digital monitoring of gaming operators on
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GEVA administrative visits management platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lancement de GEVA : une solution numérique pour moderniser la gestion des visites administratives](https://ande.gov.gn/lancement-de-geva-une-solution-numerique-pour-moderniser-la-gestion-des-visites-administratives/)** — Agence Nationale de Digitalisation de l’État (ANDE), 17 December 2026
+
+Guinea's ANDE launches GEVA: online booking and tracking of visits to public offices.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">La Poste Guinéenne digital services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conakry/Poste guinéenne : le ministre Fana Soumah inaugure le showroom moderne d’Almamya](https://agpguinee.com/conakry-poste-guineenne-le-ministre-fana-soumah-inaugure-le-showroom-moderne-dalmamya/)** — Agence Guinéenne de Presse, 18 December 2026
+
+Almamya showroom adds digital counters; Poste guinéenne reports 25 modern agencies and plans more.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -589,6 +655,28 @@ The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce pr
 **[Conakry : Le ministre Fana Soumah lance le programme E-Gate](https://agpguinee.com/conakry-le-ministre-fana-soumah-lance-le-programme-e-gate/)** — Agence Guinéenne de Presse, 2 December 2026
 
 Guinea's digital-economy ministry launched the World Bank's E-GATE e-commerce programme in Conakry on 1 December 2026. It aims to bring Guinean small businesses onto platforms including Alibaba.com and Jumia and to train entrepreneurs. The minister, Fana Soumah, first received a World Bank delegation.
+
+</div>
+
+</div>
+
+## Capacity
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#literacy">Literacy</a>
+</nav>
+
+### Literacy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communication authority's national week on responsible social-media use</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : la HAC annonce une semaine nationale de sensibilisation dès janvier pour « humaniser l’espace numérique »](https://guineenews.org/2026/12/18/guinee-la-hac-annonce-une-semaine-nationale-de-sensibilisation-des-janvier-pour-humaniser-lespace-numerique/)** — Guinéenews, 18 December 2026
+
+Five teams to tour schools and universities from January on responsible social media use; sanctions remain.
 
 </div>
 
