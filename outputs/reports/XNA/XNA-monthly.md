@@ -3,9 +3,9 @@ title: North Africa — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: XNA
-ledger_rows: 10
+ledger_rows: 12
 not_held: 0
-record: cc9d55b6c7c0
+record: ab7de37b7697
 ---
 
 # News, Nov – Dec 2026
@@ -95,6 +95,34 @@ The Arab ICT Organization discussed a 2027-2031 roadmap for financial sustainabi
 **[The Arab ICT Organization Holds a Regional Conference on Digital Sovereignty](https://www.aicto.org/the-arab-ict-organization-holds-a-regional-conference-on-digital-sovereignty-calling-for-stronger-arab-integration-in-data-infrastructure-and-artificial-intelligence-tunis-15-december-2026/)** — Arab ICT Organization (AICTO), 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
 The Arab ICT Organization and Tunisia's foreign ministry held a conference on digital sovereignty in Tunis on 15 December 2026. Priorities set out for 2027-2030 include an Arab data governance framework and shared computing capacity.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">League of Arab States-ESCWA memorandum of understanding (2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[League of Arab States and ESCWA Launch New Phase of Joint Action to Advance Regional Cooperation on Development](https://www.unescwa.org/news/league-arab-states-and-escwa-launch-new-phase-joint-action-advance-regional-cooperation)** — ESCWA, 17 December 2026
+
+New memorandum puts Arab AI governance frameworks and cybersecurity on the joint agenda.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">League of Arab States-King Salman Global Academy for Arabic Language memorandum on Arabic in the digital sphere and AI</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[League celebrates World Arabic Language Day calls for concerted efforts to preserve cultural identity](http://www.lasportal.org/en/news/Pages/NewsDetails.aspx?RID=4389)** — League of Arab States, 17 December 2026
+
+Arab League and King Salman Academy sign memorandum on Arabic in the digital sphere and AI.
 
 </div>
 
