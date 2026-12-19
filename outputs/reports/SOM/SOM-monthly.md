@@ -3,9 +3,9 @@ title: Somalia — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: SOM
-ledger_rows: 33
+ledger_rows: 35
 not_held: 1
-record: 355e4cc36198
+record: b9621abfcbca
 ---
 
 # News, Nov – Dec 2026
@@ -36,6 +36,8 @@ record: 355e4cc36198
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 </nav>
@@ -117,6 +119,22 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Electronic Transactions Bill Goes Before Somalia's Senate](https://somaliprobe.com/electronic-transactions-bill-somalia/)** — Somali Probe, 30 November 2026
 
 Somalia's communications minister presented an Electronic Transactions Bill to the Senate, reported on 29 November 2026. It has 10 chapters and 51 articles. It would give legal force to electronic records and signatures, put mobile money under the central bank, and add data protection and anti-fraud provisions.
+
+</div>
+
+</div>
+
+### Data protection
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Joint National Action Framework on online violence against women journalists</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia moves to protect women journalists from workplace harassment and online violence](https://www.hiiraan.com/news4/2026/Dec/207037/somalia_moves_to_protect_women_journalists_from_workplace_harassment_and_online_violence_.aspx)** — Hiiraan Online, 19 December 2026
+
+Joint framework on online violence against women journalists agreed in Mogadishu, 9-10 December 2026.
 
 </div>
 
@@ -463,6 +481,20 @@ Somalia's Council of Ministers appointed Feisal Mohamed Hashi on 12 November 202
 **[Somalia Moves Aviation Licensing Online in Step Towards EAC Safety Standards](https://www.dawan.africa/news/somalia-moves-aviation-licensing-online-in-step-towards-eac-safety-standards)** — Dawan Africa, 27 November 2026
 
 Somalia's civil aviation authority launched the first phase of SOFIA, an online licensing platform, announced on 26 November 2026. It follows the rules of CASSOA, the East African Community's aviation oversight body. Personal licensing is live and implementation is past 50%. The director general said at least US$500,000 was spent on servers and equipment.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Somali Customs Automated System (SOMCAS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Beyond Ports: Building a productive economy in Somalia](https://www.hiiraan.com/op4/2026/Dec/206940/beyond_ports_building_a_productive_economy_in_somalia.aspx)** — Hiiraan Online, 6 December 2026
+
+Port authority chief: exports cover 17% of imports; SOMCAS in full use at port and airport since May 2025.
 
 </div>
 
