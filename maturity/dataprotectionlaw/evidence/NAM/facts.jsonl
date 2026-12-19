@@ -52,3 +52,5 @@
 {"n": 235, "slug": "2025-09-30-mus-monthly-statistical-report-unhcr-samco-south-africa-representation-mul", "facts": [], "systems": [], "note": "Nothing on a data protection law."}
 {"n": 236, "slug": "2026-12-14-sen-cooperation-interparlementaire-une-delegation-namibienne-a-d", "facts": [], "systems": [], "note": "Nothing on a data protection law."}
 {"n": 237, "slug": "2026-12-17-nam-expert-warns-undetected-cyberattacks-nam-csirt", "facts": [{"sub_indicator": "general", "aspect": "standing", "value": "none", "fact": "Consultant Paul Rowney says Namibia still has no data protection law in force.", "as_of": "2026-12-17", "date_precision": "day", "system": "data protection law", "class": "general"}], "systems": [], "note": ""}
+{"n": 239, "slug": "2026-12-18-sen-cdp-namibia-parliament-delegation", "facts": [], "systems": [], "note": "Nothing on a Namibian data protection law."}
+{"n": 240, "slug": "2026-12-18-nam-observer-editorial-digitally-backward", "facts": [], "systems": [], "note": "Data protection named only as a general requirement; no law or bill mentioned."}
