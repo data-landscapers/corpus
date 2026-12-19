@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: XAF
-ledger_rows: 169
+ledger_rows: 179
 not_held: 3
-record: 42fd8f9c2157
+record: 443f937c428d
 ---
 
 # News, Nov – Dec 2026
@@ -998,6 +998,20 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CIPESA AI governance framework and model policy for African civil society</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Data privacy concerns spark calls for responsible AI use among CSOs](https://www.newvision.co.ug/category/science/data-privacy-concerns-spark-calls-for-respons-NV_245994_122026)** — New Vision, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+CIPESA drafting an AI governance framework and risk tool for African civil society organisations.
+
+</div>
+
+</div>
+
 ### Open data
 
 <div class="monthly-story" markdown="1">
@@ -1255,6 +1269,20 @@ Summarised under [Connectivity](#connectivity).
 **[Algeria Seeks to Expand Trans-Saharan Fiber Backbone Across Africa](https://www.ecofinagency.com/news-digital/1112-61738-algeria-seeks-to-expand-trans-saharan-fiber-backbone-across-africa)** — Ecofin Agency, 11 December 2026
 
 Algeria's Minister of Post and Telecommunications, Sid Ali Zerrouki, proposed on 10 December 2026 that more African countries join the Trans-Saharan Backbone fibre project. He spoke at the second ministerial meeting of its Liaison Committee in Algiers. The meeting set seven priorities. It invited six more countries to join.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telesat Lightspeed low-earth-orbit constellation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ATF 2026: Telesat eyes Africa's enterprise market as Lightspeed launch nears](https://www.connectingafrica.com/connectivity/atf-2026-telesat-eyes-africa-s-enterprise-market-as-lightspeed-launch-nears)** — Connecting Africa, 17 December 2026
+
+Lightspeed global service planned for early 2028; African enterprise and government users targeted.
 
 </div>
 
@@ -1964,6 +1992,22 @@ STATAFRIC reported on 10 December 2026 on the SHaSA 2 executive committee meetin
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[20th Session of the Committee of Directors General of National Statistical Offices (CoDGs) held in Abuja](https://statafric.au.int/en/news/press-releases/2026-12-18/20th-session-codgs)** — STATAFRIC, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Africa's statistics chiefs extend SHaSA 2 to December 2027 and endorse a revised statistics charter.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[21st Session of the African Statistical Coordination Committee (ASCC), held in Abuja](https://statafric.au.int/en/news/press-releases/2026-12-18/21st-session-african-statistical-coordination-committee)** — STATAFRIC, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Statistics coordination committee seeks shared work programme, common data standards and AI training.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1975,6 +2019,50 @@ STATAFRIC reported on 10 December 2026 on the SHaSA 2 executive committee meetin
 **[Africa Health Atlas launched in Ethiopia](https://www.healthdata.org/news-events/newsroom/announcements/africa-health-atlas-launched-ethiopia)** — Institute for Health Metrics and Evaluation, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
 
 The Institute for Health Metrics and Evaluation and Africa CDC launched the Africa Health Atlas in Addis Ababa on 24 November 2026. The map-based platform presents disease burden estimates for the continent, its five regions and 54 countries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pan-African Data Sharing Community</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[20th Session of the Committee of Directors General of National Statistical Offices (CoDGs) held in Abuja](https://statafric.au.int/en/news/press-releases/2026-12-18/20th-session-codgs)** — STATAFRIC, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Summarised under [National statistics](#national-statistics).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[21st Session of the African Statistical Coordination Committee (ASCC), held in Abuja](https://statafric.au.int/en/news/press-releases/2026-12-18/21st-session-african-statistical-coordination-committee)** — STATAFRIC, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Summarised under [National statistics](#national-statistics).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revised African Charter on Statistics</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[20th Session of the Committee of Directors General of National Statistical Offices (CoDGs) held in Abuja](https://statafric.au.int/en/news/press-releases/2026-12-18/20th-session-codgs)** — STATAFRIC, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Summarised under [National statistics](#national-statistics).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[21st Session of the African Statistical Coordination Committee (ASCC), held in Abuja](https://statafric.au.int/en/news/press-releases/2026-12-18/21st-session-african-statistical-coordination-committee)** — STATAFRIC, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Summarised under [National statistics](#national-statistics).
 
 </div>
 
@@ -2019,6 +2107,28 @@ Space in Africa released its African Satellite Manufacturing and Launch Market R
 **[African Union Concludes 6th Ordinary Session of the Specialized Technical Committee on Education, Science and Technology](https://au.int/en/pressreleases/20261109/african-union-concludes-6th-ordinary-session-specialized-technical-committee)** — African Union Commission, 9 November 2026
 
 Summarised under [National statistics](#national-statistics).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jumia profitability guidance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Jumia Reports Third Quarter 2026 Results](https://www.sec.gov/Archives/edgar/data/1756708/000175670826000029/os-jumiaxex991q32026.htm)** — Jumia Technologies AG (SEC Form 6-K, Exhibit 99.1), 18 November 2026
+
+Q3 revenue up 33% to $60.7m; Q4 GMV growth guidance cut to 4-8% as Ivory Coast demand slows.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Jumia's guidance cut sent its shares below the price the IFC paid in August](https://techcocoon.org/blog/jumias-guidance-cut-sent-its-shares-below-the-price-the-ifc-paid-in-august/)** — TechCocoon, 18 December 2026
+
+Q4 breakeven target dropped on 18 Nov 2026; shares about a third below the August price IFC paid.
 
 </div>
 
@@ -2107,6 +2217,20 @@ The Visa Africa Fintech Accelerator's sixth cohort, 21 start-ups from nine count
 **[Science Diplomacy: Africa Must Move from Participation to Influence](https://thekenyatimes.com/sci-tech/science-diplomacy-africa-must-move-from-participation-to-influence/)** — The Kenya Times, 14 December 2026
 
 An opinion piece argues that African states take part in global decisions on AI, climate, health and data but have limited influence over the rules. It presents science diplomacy as a way to change that. It reports no action by an actor.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MEST Africa AI Startup Program</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MEST Africa investit 300 000 $ dans Omaya Care, Rodium AI et Afriklang](https://www.wearetech.africa/fr/fils/breves/breves-simple/mest-africa-investit-300-000-dans-omaya-care-rodium-ai-et-afriklang)** — wearetech.africa, 18 December 2026
+
+MEST Africa puts US$300,000 seed into Omaya Care, Rodium AI and Afriklang.
 
 </div>
 
@@ -2376,6 +2500,28 @@ TechTrends Africa published an analysis on 17 December 2026 of the gender gap in
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Continental AI and data science training programme for statistical systems (PANSTAT)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[20th Session of the Committee of Directors General of National Statistical Offices (CoDGs) held in Abuja](https://statafric.au.int/en/news/press-releases/2026-12-18/20th-session-codgs)** — STATAFRIC, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Summarised under [National statistics](#national-statistics).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[21st Session of the African Statistical Coordination Committee (ASCC), held in Abuja](https://statafric.au.int/en/news/press-releases/2026-12-18/21st-session-african-statistical-coordination-committee)** — STATAFRIC, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Summarised under [National statistics](#national-statistics).
+
+</div>
+
+</div>
+
 ### Research institutions
 
 <div class="monthly-story" markdown="1">
@@ -2459,6 +2605,20 @@ Opera's survey, published on 10 December 2026, found that 67% of internet users 
 **[Kenya retains Vice-Presidency of Smart Africa Council of African Regulators](https://www.ca.go.ke/kenya-retains-vice-presidency-smart-africa-council-african-regulators)** — Communications Authority of Kenya, 11 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kigali Declaration on the Elimination of Gender Violence in and through Media in Africa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Journalists’ Safety Must Be Central to Africa’s Internet Governance Agenda](https://cipesa.org/2026/12/journalists-safety-must-be-central-to-africas-internet-governance-agenda/)** — CIPESA, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+CIPESA argues journalists' safety belongs on the Nairobi IGF agenda: surveillance, platform abuse, AI.
 
 </div>
 
@@ -2728,6 +2888,20 @@ The Economic Commission for Africa and ICANN signed a memorandum on internet coo
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Google.org and Gates Foundation funding for Fab AI offline classroom models</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google — Fab AI offline classroom models, with Gates Foundation, 2026](https://www.devex.com/news/google-and-gates-bet-6m-on-offline-ai-for-african-classrooms-114082)** — Google, 4 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
+
+Nearly USD 6m from Google.org and Gates Foundation to Fab AI for offline teacher AI, 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Enza Capital artificial-intelligence fund</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2963,6 +3137,20 @@ The EBRD has committed up to US$75 million to Helios Investors V, a pan-African 
 **[European Development Bank Pledges Up to $75 Million to Helios Fund for African Businesses](https://www.ecofinagency.com/news-finances/1612-61911-european-development-bank-pledges-up-to-75-million-to-helios-fund-for-african-businesses)** — Ecofin Agency, 16 December 2026
 
 The EBRD has pledged up to US$75 million to the Helios Investors V fund, which aims to raise US$750 million for about ten mid-sized and large African companies. The bank approved the commitment on 8 July. Other development lenders are already in the fund.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Norfund state capital allocation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Norwegian Parliament lifts Norfund funding by 75%, paving the way for more investments in Africa](https://www.mynewsdesk.com/norfund/pressreleases/norwegian-parliament-lifts-norfund-funding-by-75-percent-paving-the-way-for-more-investments-in-africa-3490472)** — Norfund, 18 December 2026
+
+2027 budget lifts allocation about USD 240m to a record USD 560m; no digital earmark stated.
 
 </div>
 
