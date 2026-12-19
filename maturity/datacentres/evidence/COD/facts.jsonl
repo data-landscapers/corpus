@@ -98,3 +98,4 @@
 {"n": 244, "slug": "2026-07-29-drc-kibassa-launches-strategic-framework-digital-transformation", "facts": [], "systems": [], "note": "Sovereign cloud is named only as a project; no data centre for hire stated."}
 {"n": 246, "slug": "2026-12-12-cod-kibassa-formation-cloud-souverain", "facts": [], "systems": [{"system": "Data Center Cloud souverain", "country_label": "RDC", "class": "other", "platform": "", "owner": "Government", "tiers": ""}], "note": "The sovereign cloud data centre is not yet in service (due end December 2026) and is for the state; no facility for hire is described."}
 {"n": 247, "slug": "2026-12-14-xaf-ustda-commitments-kenya-data-centre", "facts": [], "systems": [], "note": "The only data centre project mentioned is in Kenya."}
+{"n": 249, "slug": "2026-12-17-xaf-ustda-dfc-briefing-aid-to-trade-pipeline", "facts": [], "systems": [], "note": "No data centre is named for DR Congo."}

@@ -66,6 +66,7 @@ AGO,Data centre for the Cadastro Mineiro Digital Angolano,stated ready; serves t
 AGO,AO1,"Raxio Angola carrier-neutral data centre, Luanda",datacentre,,Raxio,Tier III,2026-12-08-ago-raxio-ao1-uptime-tier-iii-constructed-facility
 AGO,Centro de Dados do Sistema Nacional de Informação Antecipada de passageiros,AGO,other,,,,2026-12-14-ago-api-passenger-data-centre-airport
 AGO,Centro de Dados Principal do Sistema de Informação Antecipada sobre Passageiros (API/PNR),AGO,other,,,,2026-12-15-angola-api-pnr-data-centre
+AGO,Data Center and Cloud do Governo,"government Data Center and Cloud, Camama",other,,government,,2026-12-18-angola-cloud-offre-nationale
 BDI,ADB data center (server room),data center de l'ADB,other,,Agence de Développement du Burundi,,2026-02-18-adb-appel-offres-racks-data-center-stabilisateurs-projecteurs
 BDI,BBS national data center,national data center,datacentre,,Burundi Backbone System (BBS),level-3 (not stated as Uptime or TIA-942),2020-01-01-world-bank-burundi-digital-economy-assessment
 BDI,Burundi IXP,Burundi Internet Exchange Point,other,,BBS,,2020-01-01-world-bank-burundi-digital-economy-assessment
@@ -494,6 +495,7 @@ COM,AWS cloud (AMG openIMIS hosting),AWS,other,AWS,Amazon Web Services,,2026-05-
 COM,PADEC main data centre,Comoros,other,,ANADEN,to be built,2025-06-18-com-avis-general-de-passation-de-marches-projet-d-appui-a-la-digitalisatio
 COM,Data center de l'administration publique,Comoros,other,,ANADEN and Comores Cables,,2025-05-20-com-journee-mondiale-des-telecommunications-i-une-journee-pour-une-double
 COM,Technopole Numerique des Comores data center,Comoros,other,,"Ministry of Posts, Telecommunications, Digital Economy and Transparency",,2026-04-04-com-technopole-numerique-des-comores-note-de-synthese
+COM,Datacenter de l'Administration,Comoros,other,,State (ANADEN),,2026-12-18-com-anaden-ecosysteme-souverainete-numerique
 CPV,Praia state data centre (Data Center do Estado de Cabo Verde),Data Center do Estado,datacentre,,"NOSi, E.P.E.",,2024-12-31-nosi-relatorio-de-gestao-e-contas-2024
 CPV,Praia state data centre (Data Center do Estado de Cabo Verde),Data Center do Estado,datacentre,,"NOSi, E.P.E.",,2026-02-17-cpv-nosi-sistema-fotovoltaico-data-center
 CPV,Technology Park Data Center (DC3),DC3,other,,UGPE / Cabo Verde Technology Park Phase II,,2024-09-09-cabo-verde-technology-park-phase-ii-ifb-011-dc3-datacom
@@ -723,6 +725,8 @@ EGY,Link Datacenter,Egypt,datacentre,,Link Datacenter,,2026-12-07-egy-cubic-link
 EGY,Data Center Project (up to 100 MW),MoU of 7 December 2026 to study its grid supply,other,,,,2026-12-07-egy-eetc-hassan-allam-data-centre-power-mou
 EGY,Africa Data Centers Egypt,Egypt,other,,"Vodafone Business, Elsewedy Electric and Cassava Technologies partnership",,2026-12-08-xaf-techcabal-mtn-vodacom-reshaped-telecoms-2026
 EGY,Africa Data Centres Egypt,"announced project, 20 MW initial, Vodafone Business with Elsewedy Electric and Cassava Technologies",other,,,,2026-12-15-vodafone-egypt-egp18bn-technotime
+EGY,GPX Egypt data centre,EGY,datacentre,,GPX Global Systems,,2026-12-17-gpx-egypt-data-centre-sale-to-raya
+EGY,e-finance data centres,Egypt,datacentre,data centres and cloud platforms,e-finance,,2026-12-17-egy-eset-efinance-mou-cairo-ict
 ERI,National Statistics Office data centre,National Statistics Office data centre,other,,Eritrea National Statistics Office,,2016-07-04-afdb-eri-001-eritrea-pfm-statistics-capacity-building
 ERI,Eritel Datacenters,Eritel's Datacenters,datacentre,,Eritel Telecom Corporation,,2026-08-31-eritel-private-cloud-services
 ERI,Eritel Nextcloud,Eritel Private Cloud Services,other,Nextcloud,Eritel Telecom Corporation,Platinum; Gold; Silver,2026-08-31-eritel-private-cloud-services
@@ -802,6 +806,8 @@ ETH,Raxio,Ethiopia,datacentre,Data Center as a Service,Raxio,,2025-01-26-shega-d
 ETH,Safaricom Addis Ababa facilities,Ethiopia,other,,Safaricom,,2026-11-27-ken-vodafone-to-triple-safaricoms-data-center-footprint-to-35mw
 ETH,ZERGAW Cloud,Ethiopia,datacentre,cloud servers,ZERGAW Cloud Service Provider,,2025-12-17-eth-gpu-workloads-are-now-running-on-zergaw-cloud
 ETH,National Data Center,Ethiopia,other,,,,2026-12-13-eth-ai-institute-language-data-sovereignty
+ETH,"Raxio data centre, Addis Ababa",ETH,datacentre,,Raxio,,2026-12-18-eth-local-cloud-safaricom-wingu-analysis
+ETH,Wingu Africa Ethiopia data centre,ETH,datacentre,,Wingu Africa,,2026-12-17-wingu-safaricom-ethiopia-cloud-mou
 GAB,ACE Gabon Carrier Hotel Tier III datacenter,Carrier Hôtel neutre Datacenter Tier III,other,,ACE Gabon SA (state-owned),,2026-07-31-gabon-datacenter-tier-iii-avancement-chantier
 GAB,ST Digital Nkok data center,"first national data center, Nkok",datacentre,,ST Digital,Tier III,2026-07-07-gabon-datacenter-inauguration-figures
 GAB,La Poste SA Charbonnages data site,site de La Poste SA,other,,La Poste SA,,2026-09-16-gab-gabonreview-data-center-ia-administration-publique-chine
@@ -895,6 +901,7 @@ GHA,National data centre,NITA data centre,datacentre,,NITA,,2024-08-27-gha-nita-
 GHA,NITA Data Centre Facility,Ghana,other,data centre and network operations centre,"NITA (state), access denied by Smart Infraco",,2025-04-10-gha-communication-ministry-saddled-with-debt-strangulating-contracts-minis
 GHA,NITA data centre,Ghana,datacentre,,NITA,Tier III,2024-08-31-gha-nita-gets-three-iso-certifications-at-a-go
 GHA,MTN Ghana data centres,Ghana,other,,MTN Ghana,,2026-12-11-gha-mtn-outage-compensation-package-ussd-anomaly
+GHA,"MTN Ghana Data Centre, Tetteh Quarshie",GHA,other,,MTN Ghana,,2026-12-16-gha-nca-tower-company-requirements
 GIN,Guinea national data centre (Koloma),Data Center National,other,,"Government of Guinea, Ministry of Communication, Digital Economy and Innovation",,2026-09-15-guinee-amadou-oury-bah-exige-lacceleration-de-la-mise-en-service-du-data-center
 GIN,Guinea national data centre (Koloma),Data Center National,other,,"Government of Guinea, Ministry of Communication, Digital Economy and Innovation",,2026-09-14-gin-guineenews-data-center-national-koloma-operationnalisation
 GIN,Guinea national data centre (Koloma),Data Center National,other,,"Government of Guinea, Ministry of Communication, Digital Economy and Innovation",,2026-09-10-gin-visionguinee-data-center-souverainete-numerique
@@ -1135,6 +1142,7 @@ KEN,"Tatu City data centre (44 MW), under development",Kenya,other,,Nxtra by Air
 KEN,Microsoft-G42 Olkaria data-centre project,Kenya,other,,Microsoft and G42,,2026-12-10-ken-data-centre-partnerships-power-kabogo
 KEN,Konza Data Centre,KEN,other,,,,2026-09-10-ken-today-undp-kenya-and-the-technopolis-development-authority-signed-a-le
 KEN,"National Data Centre, Konza Technopolis",Kenya,datacentre,,government,Tier III,2026-12-15-kenya-un-african-role-global-ai-rules
+KEN,Konza National Data Centre,KEN,datacentre,,,,2026-12-18-ken-konza-power-water-ppp-data-centre
 LBR,Cable Consortium of Liberia Monrovia landing facility,Co-location services,datacentre,,Cable Consortium of Liberia,,2025-04-29-cable-consortium-of-liberia-co-location-services
 LBR,National data center (planned),national data center,other,,Government of Liberia (Ministry of Posts and Telecommunications),,2026-09-30-liberia-national-data-center-investors-power
 LBR,National data center (planned),national data center,other,,Government of Liberia,,2026-07-23-liberia-lta-commissioner-honnah-expanding-digital-access
@@ -2093,6 +2101,7 @@ TZA,National Internet Data Centre (NIDC),Tanzania,other,,Ministry of Communicati
 TZA,National Internet Data Centre (NIDC),NIDC,datacentre,,,,2026-11-20-tza-citizen-digital-systems-global-outages
 TZA,Wingu Africa Dar es Salaam data centre,Tanzania,datacentre,,Wingu Africa,,2026-12-09-tza-ai-readiness-world-bank-lecture-data-centre-budget
 TZA,National Internet Data Centre,Tanzania,other,,Government of Tanzania,,2026-12-09-tza-ai-readiness-world-bank-lecture-data-centre-budget
+TZA,ZICTIA data centre,Tanzania (Zanzibar),other,,Zanzibar ICT Infrastructure Agency,,2026-12-17-tza-digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar
 UGA,"Centenary Group Data Centre, Masaka",Centenary Group Data Centre,other,,Centenary Group / Centenary Technology Services,,2026-03-13-monitor-centenary-masaka-tier-iii-data-centre
 UGA,"Centenary Group Data Centre, Masaka",Centenary Group Data Centre,other,,Centenary Group / Centenary Technology Services,,2026-03-11-pctechmag-centenary-masaka-data-centre-cleared-for-launch
 UGA,Raxio Data Center Namanve,"Raxio Data Center, Namanve Industrial Park, Kampala",datacentre,,Raxio Group,,2026-03-10-equity-bank-uganda-migrates-data-center-operations-to-raxio-data-center-in-naman
@@ -2162,6 +2171,8 @@ UGA,"NITA-U central data centre, Statistics House",Statistics House data centre,
 UGA,Raxio UG1 (Kampala),Raxio UG1,datacentre,,Raxio Group,Tier III,2026-11-12-workonline-extends-into-uganda-raxio-kampala
 UGA,National data centre,National data centre,other,,Government of Uganda,,2026-12-11-uga-national-data-centre-nears-full-capacity-as-ict-sector-faces-sh88b
 UGA,National Data Centre,UGA,other,,,,2026-12-11-uga-akandwanaho-ict-permanent-secretary-ughub
+UGA,"Raxio data centre, Kampala",UGA,datacentre,,Raxio,III,2026-12-17-uganda-internet-exchange-point-25-years
+UGA,National Data Centre,UGA,other,,NITA-U,,2026-12-18-uga-nita-u-rolls-out-ugmeet-to-boost-secure-virtual-collaboration-across-g
 ZAF,"Equinix King Air Industria, Cape Town",ZAF,other,,Equinix,,2026-10-12-zaf-dailymaverick-foxglove-cape-town-data-centre-appeal
 ZAF,Continent 8 Johannesburg data center,ZAF,datacentre,,Continent 8 Technologies,,2026-10-05-dcd-continent-8-johannesburg-data-center
 ZAF,"Equinix King Air Industria, Cape Town",ZAF,other,,Equinix,,2026-09-17-zaf-techcentral-cape-town-data-centre-planning-rules-equinix
