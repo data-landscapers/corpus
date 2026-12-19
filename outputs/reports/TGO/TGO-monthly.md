@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: TGO
-ledger_rows: 58
+ledger_rows: 63
 not_held: 12
-record: 311d394d367f
+record: 87a562dda749
 ---
 
 # News, Nov – Dec 2026
@@ -14,6 +14,8 @@ record: 311d394d367f
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -168,6 +170,20 @@ Togo's media regulator is moving to license online audiovisual media. A communiq
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Freedom of association bill with a national register of associations and foundations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conseil des ministres du 17 décembre 2026](https://www.republiquetogolaise.tg/gestion-publique/1812-12609-conseil-des-ministres-du-17-decembre-2026)** — Togo Officiel, 18 December 2026
+
+17 Dec 2026: interoperable national address base gets first reading; DVB-T2 and HEVC adopted for digital TV.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -242,6 +258,34 @@ Togo's telecoms regulator, ARCEP, issued new equipment approval rules in Septemb
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator's customer satisfaction survey of telecoms operators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo : l’enquête ARCEP 2026 donne 67 % d’abonnés mobiles satisfaits](https://actulome.com/enquete-arcep-2026-satisfaction-mobile/)** — ActuLome, 16 December 2026
+
+10,752 respondents: mobile satisfaction 67% in 2026 against 57% in 2025; fixed internet 61% against 52%.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Decree fixing digital terrestrial television standards</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Conseil des ministres du 17 décembre 2026](https://www.republiquetogolaise.tg/gestion-publique/1812-12609-conseil-des-ministres-du-17-decembre-2026)** — Togo Officiel, 18 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -253,6 +297,28 @@ Togo's telecoms regulator, ARCEP, issued new equipment approval rules in Septemb
 **[The Shrinking Civic Space in Togo: A Situational Report on Freedom of Expression, Press Freedom and Digital Rights in Togo, September 2025 – September 2026](https://mfwa.org/wp-content/uploads/2026/11/Togo-FoE-Annual-Report_2025-2026-designed-2.pdf)** — Media Foundation for West Africa, 1 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#new-investments">New investments</a>
+</nav>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Second Development Policy Operation (IDA policy credit)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo Uses Innovative Debt Financing to Expand Electricity Access and Support Job Creation](https://www.worldbank.org/en/news/press-release/2026/12/17/togo-innovative-debt-financing-expand-electricity-access-and-support-job-creation)** — World Bank, 17 December 2026
+
+IDA €107.1m DPO credit approved 14 Dec 2026; IDA-MIGA guarantees for up to €180m swap still to be signed.
 
 </div>
 
@@ -723,6 +789,20 @@ Golfe 2, a commune in Greater Lomé, Togo, launched its official web portal on 1
 **[Décentralisation : Golfe 2 digitalise ses services municipaux pour faciliter les démarches administratives](https://www.togofirst.com/fr/tic/1612-20986-decentralisation-golfe-2-digitalise-ses-services-municipaux-pour-faciliter-les-demarches-administratives)** — Togo First, 16 December 2026
 
 Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Decree on the national addressing framework and National Address Base</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Conseil des ministres du 17 décembre 2026](https://www.republiquetogolaise.tg/gestion-publique/1812-12609-conseil-des-ministres-du-17-decembre-2026)** — Togo Officiel, 18 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
