@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: MRT
-ledger_rows: 35
+ledger_rows: 39
 not_held: 2
-record: 54a88ddbf800
+record: be3a74f5f9eb
 ---
 
 # News, Nov – Dec 2026
@@ -84,6 +84,20 @@ Mauritania's digital ministry held a private-sector round table in Nouakchott on
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Closure of gambling and betting platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الأمن الوطني يعلن إغلاق منصات القمار والمراهنات في موريتانيا](https://madar.mr/%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D9%85%D9%86%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D9%85%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%87%D9%86%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7)** — Madar, 18 December 2026
+
+Police chief announces closure of all gambling and betting platforms from 18 December.
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -154,6 +168,8 @@ Mauritania's National Assembly adopted two bills on 16 November 2026 ratifying f
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#energy">Energy</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
@@ -243,6 +259,22 @@ Algeria's telecommunications minister reported progress on the trans-Saharan fib
 **[MATTEL lance commercialement la 5G et dévoile sa filiale de paiement mobile MATTEL MONEY - Le Quotidien](https://lequotidien.mr/?p=42746)** — Le Quotidien, 9 November 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+### Energy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PROREV rural electrification programme, first phase</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritania: African Development Bank Group approves financing to connect 154,500 rural residents to electricity](https://www.afdb.org/en/news-and-events/press-releases/mauritania-african-development-bank-group-approves-98987)** — African Development Bank, 27 November 2026
+
+AfDB package for PROREV: 30,000 rural connections, about 154,500 people, SOMELEC implementing.
 
 </div>
 
@@ -369,6 +401,34 @@ Mauritania's health ministry launched a human resources information system on 12
 **[تحديث منصة «SIGAR» وتسليم 123 جهازًا لوحيًا لدعم رقمنة قطاع الصيد القاري في موريتانيا](https://ainmauritanie.net/archives/6257)** — عين موريتانيا, 14 December 2026
 
 Mauritania's inland fisheries agency presented an upgraded SIGAR data platform on 14 December 2026 and received 123 tablets funded by UNDP. Satellite monitoring widened from seven lakes to 16 during 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Cardiology Centre registry and electronic health record</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Development of a Digital Cardiology Registry Embedded in Routine Care in Mauritania: Design, Implementation, and Lessons for Resource-Constrained Settings](https://www.mdpi.com/2076-3417/16/24/12472)** — Applied Sciences (MDPI), 16 December 2026
+
+Nouakchott cardiology centre builds 15,246-record registry from routine care and scanned paper charts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SONADER information system modernisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[صونادير توقع مذكرة تفاهم مع وزارة التحول الرقمي](https://www.tidjikja.info/ar/node/13571)** — Tidjikja Info, 18 December 2026
+
+SONADER and digital ministry sign MoU to modernise the rural development company's information system.
 
 </div>
 
