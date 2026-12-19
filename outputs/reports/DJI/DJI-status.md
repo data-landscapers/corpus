@@ -1,12 +1,12 @@
 ---
 title: Djibouti: status report
-compiled: 2026-12-17
+compiled: 2026-12-19
 place: DJI
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-01
 intersections_read: 25
-sources_cited: 257
+sources_cited: 258
 sections_written: 39
 not_established: 0
 acquire_lines: 21
@@ -18,7 +18,7 @@ acquire_lines: 21
 
 [Djibouti's 2026 budget law orders three pieces of digital work: the customs single window, an update of the Fichier Unique and a budget data-exchange platform](https://www.journalofficiel.dj/texte-juridique/loi-de-finances-n203-an-25-9eme-l-portant-budget-initial-de-letat-pour-lexercice-2026/). [Its tables stop at title-level totals and name no ICT ministry line, no ANSIE allocation and no e-government envelope](https://www.journalofficiel.dj/texte-juridique/loi-de-finances-n203-an-25-9eme-l-portant-budget-initial-de-letat-pour-lexercice-2026/).
 
-The Council of Ministers [approved the decree adopting the third National Development Plan, PND-ADEEG 2025-2030, on 30 June 2026](https://www.adi.dj/article/138724). [The World Bank's eighth implementation report records a decision to begin updating the flagship Smart Nation Strategy](https://documents1.worldbank.org/curated/en/099021026071059349/pdf/P174461-c8bd0e28-2653-456e-845a-f8242ec8facc.pdf). [The update is to align it with the new plan and the new cybersecurity agency, and to speed up the Digital Code's telecommunications and cybersecurity books](https://documents1.worldbank.org/curated/en/099021026071059349/pdf/P174461-c8bd0e28-2653-456e-845a-f8242ec8facc.pdf). On 1 September 2026 the President [named the digitalisation of procedures, paperless public services and interoperability between administrations as the means of modernising the state](https://africa24tv.com/djibouti-2026-government-work-programme-omar-guelleh-sets-out-his-key-priorities/).
+The Council of Ministers [approved the decree adopting the third National Development Plan, PND-ADEEG 2025-2030, on 30 June 2026](https://www.adi.dj/article/138724). [Its digital-hub objective sets 2030 targets of broadband for the whole population, internet access at least 40% cheaper, 10,000 young digital specialists trained and 200 tech start-ups](https://direction-economie.gouv.dj/2025/1/PND_ADEEG_2025-2030.pdf). [The World Bank's eighth implementation report records a decision to begin updating the flagship Smart Nation Strategy](https://documents1.worldbank.org/curated/en/099021026071059349/pdf/P174461-c8bd0e28-2653-456e-845a-f8242ec8facc.pdf). [The update is to align it with the new plan and the new cybersecurity agency, and to speed up the Digital Code's telecommunications and cybersecurity books](https://documents1.worldbank.org/curated/en/099021026071059349/pdf/P174461-c8bd0e28-2653-456e-845a-f8242ec8facc.pdf). On 1 September 2026 the President [named the digitalisation of procedures, paperless public services and interoperability between administrations as the means of modernising the state](https://africa24tv.com/djibouti-2026-government-work-programme-omar-guelleh-sets-out-his-key-priorities/).
 
 [The main lines of the artificial-intelligence strategy for 2026 to 2030 were presented on 3 September 2026 at the country's first national forum on artificial intelligence](https://www.wearetech.africa/fr/fils/actualites/tech/djibouti-se-dote-d-une-strategie-d-ia-sur-fond-de-preparation-encore-limitee). [The strategy is led by the ministry responsible for education, innovation and digital development, with UNESCO and UN-ESCWA support](https://techafricanews.com/2026/01/29/djibouti-develops-national-ai-strategy-with-un-support). No adopted text has been found.
 
