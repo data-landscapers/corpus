@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: TUN
 ledger_rows: 75
 not_held: 4
-record: 54e4d8c46765
+record: e76a7d80b0a1
 ---
 
 # News, Nov – Dec 2026
@@ -671,6 +671,14 @@ Tunisia held a national workshop on 30 November 2026 to draft a roadmap for a un
 **[La Douane tunisienne célèbre 70 ans de tunisification et accélère sa transition numérique](https://www.tunisienumerique.com/la-douane-tunisienne-celebre-70-ans-de-tunisification-et-accelere-sa-transition-numerique/)** — Tunisie Numérique, 6 December 2026
 
 Tunisian Customs said on 6 December 2026 that first test phases of its new SINDA 2 information system should begin in January 2027. It aims at paperless procedures through electronic signature. It also plans a unified digital space linking ministries and traders.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الإنطلاق الفعلي لمنصة الخدمات على الخط الخاصة بنظام «سند 2» للديوانة](https://www.douane.gov.tn/ar/?news=%D8%A7%D9%84%D8%A5%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%81%D8%B9%D9%84%D9%8A-%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AE%D8%B7-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D8%A8%D9%86%D8%B8%D8%A7%D9%85-%C2%AB%D8%B3%D9%86%D8%AF-2%C2%BB-%D9%84%D9%84%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D8%A9)** — Direction générale des douanes (Tunisie), 16 December 2026
+
+SINDA 2 online platform live on 16 Dec 2026 for customs authorisations and administrative decisions.
 
 </div>
 
