@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: ZWE
-ledger_rows: 65
+ledger_rows: 67
 not_held: 5
-record: 7a770dba9ec5
+record: e78e389ae4c5
 ---
 
 # News, Nov – Dec 2026
@@ -226,6 +226,8 @@ Zimbabwe's information ministry has advertised for a Deputy Director for Cyber C
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
 <a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mous-and-other-agreements">MoUs and other agreements</a>
 </nav>
 
 ### Domestic budget appropriations and expenditure
@@ -247,6 +249,22 @@ Techzim reported on 19 November 2026 that Zimbabwe's 2027 Budget allocates about
 **[ICT Ministry welcomes 2027 Budget measures to reduce mobile phone costs](https://www.heraldonline.co.zw/ict-ministry-welcomes-2027-budget-measures-to-reduce-mobile-phone-costs/)** — The Herald, 2 December 2026
 
 Zimbabwe's ICT ministry welcomed the 2027 budget at the country's AI and Innovation Week in Harare. The budget removes the 25% duty on mobile phones and defers VAT on telecom equipment. It gives the ministry over ZWG1 billion. The money covers last-mile connectivity, school ICT labs, an AI laboratory and local device production.
+
+</div>
+
+</div>
+
+### MoUs and other agreements
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Skills ministry memorandum with Binary University, Malaysia</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe, Malaysia sign five-year MoU to train thousands in digital skills](https://www.heraldonline.co.zw/new-zimbabwe-malaysia-sign-five-year-mou-to-train-thousands-in-digital-skills/)** — The Herald (Zimbabwe), 18 December 2026
+
+Five-year MoU with Binary University for subsidised AI, cybersecurity and data training; no sum stated.
 
 </div>
 
@@ -326,6 +344,14 @@ Zimbabwe's ICT minister, Tatenda Mavetera, spoke at the ZARNet 2026-2030 strateg
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Minister Mavetera challenges ZARNet board to build world-class research network](https://www.heraldonline.co.zw/minister-mavetera-challenges-zarnet-board-to-build-world-class-research-network/)** — The Herald (Zimbabwe), 17 December 2026
+
+New board told to cut grant reliance, build shared AI computing and review constitution in 100 days.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -373,6 +399,20 @@ Zimbabwe's ICT minister, Tatenda Mavetera, said the government has asked Starlin
 **[Econet says it needs $500 million to migrate 5mln customers to 4G, 5G](https://newsday.co.zw/article/econet-says-it-needs-500-million-to-migrate-5mln-customers-to-4g-5g)** — NewsDay, 9 December 2026
 
 Econet Wireless Zimbabwe says it needs US$500 million over three years to move about five million customers from 2G and 3G to 4G and 5G. Its group chief executive said 60% of customers are now on 4G or 5G.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State fixed operator's legacy debt</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TelOne seeks legacy debt warehousing to enable new investment](https://www.telecompaper.com/news/telone-seeks-legacy-debt-warehousing-to-enable-new-investment--1592178)** — Telecompaper, 17 December 2026
+
+CEO asks shareholders to warehouse USD 427m in inherited liabilities to unlock investment.
 
 </div>
 
