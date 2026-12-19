@@ -1,12 +1,12 @@
 ---
 title: Madagascar: status report
-compiled: 2026-12-18
+compiled: 2026-12-19
 place: MDG
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-02
 intersections_read: 25
-sources_cited: 323
+sources_cited: 324
 sections_written: 39
 not_established: 1
 acquire_lines: 25
@@ -220,7 +220,7 @@ Madagascar's national data exchange went live on 28 April 2026: [Rahaka is built
 
 [Décret n° 2023-515 created a random ten-digit unique identification number](https://web.archive.org/web/20241010065931/https://digital.gov.mg/wp-content/uploads/2024/04/2023-515-NUI.pdf). [It requires the data-protection authority's prior authorisation before the civil-status and identity registers are linked to another public database](https://web.archive.org/web/20241010065931/https://digital.gov.mg/wp-content/uploads/2024/04/2023-515-NUI.pdf). [In 2020 the electoral commission traced repeated identity-card numbers to a card register that was not centralised](https://www.ceni-madagascar.mg/wp-content/uploads/2020/03/Cadre-de-concertation-et-s%C3%A9ance-dinformations-techniques-sur-le-fichier-%C3%A9lectoral-1.pdf).
 
-[The system captures fingerprints, facial images and iris](https://www.biometricupdate.com/202601/madagascar-digital-id-pilot-kicks-off-testing-infrastructure-ahead-of-nationwide-rollout) (January 2026). [The card is a chipless polycarbonate ID-1 card carrying a W3C verifiable-credential QR code](https://digital.gov.mg/wp-content/uploads/2025/06/Webinaire-PRODIGY-CNI-Biometrique-Malagasy-11062025.pdf). [As at October 2024 the register enabled neither authentication nor electronic know-your-customer checks](https://dpimap.org/madagascar/). [The World Bank project PRODIGY financed the programme with a USD 140 million IDA credit and a USD 3 million trust-fund grant](https://documents1.worldbank.org/curated/en/099062426090526515/pdf/P169413-42280b60-8510-4ffb-a9c0-1ef6a0cab3d5.pdf) (June 2026). [It closed in June 2026](https://www.moov.mg/article/116742-gouvernance-digitale-a-madagascar-prodigy-passe-le-relais-apres-avoir-bati-les-institutions-cles), [on a date extended after earlier timelines were missed](https://www.biometricupdate.com/202508/madagascars-digital-governance-id-project-timeline-extended-to-2026). [Its closing report recorded no biometric card yet activated against a ten-million target, with printing expected around December 2026](https://documents1.worldbank.org/curated/en/099062426090526515/pdf/P169413-42280b60-8510-4ffb-a9c0-1ef6a0cab3d5.pdf).
+[The system captures fingerprints, facial images and iris](https://www.biometricupdate.com/202601/madagascar-digital-id-pilot-kicks-off-testing-infrastructure-ahead-of-nationwide-rollout) (January 2026). [The card is a chipless polycarbonate ID-1 card carrying a W3C verifiable-credential QR code](https://digital.gov.mg/wp-content/uploads/2025/06/Webinaire-PRODIGY-CNI-Biometrique-Malagasy-11062025.pdf). [As at October 2024 the register enabled neither authentication nor electronic know-your-customer checks](https://dpimap.org/madagascar/). [The World Bank project PRODIGY financed the programme with a USD 140 million IDA credit and a USD 3 million trust-fund grant](https://documents1.worldbank.org/curated/en/099062426090526515/pdf/P169413-42280b60-8510-4ffb-a9c0-1ef6a0cab3d5.pdf) (June 2026). [It closed in June 2026](https://www.moov.mg/article/116742-gouvernance-digitale-a-madagascar-prodigy-passe-le-relais-apres-avoir-bati-les-institutions-cles), [on a date extended after earlier timelines were missed](https://www.biometricupdate.com/202508/madagascars-digital-governance-id-project-timeline-extended-to-2026). [Its closing report recorded no biometric card yet activated against a ten-million target, with printing expected around December 2026](https://documents1.worldbank.org/curated/en/099062426090526515/pdf/P169413-42280b60-8510-4ffb-a9c0-1ef6a0cab3d5.pdf). [In December 2026 card printing and distribution were moved into an additional World Bank financing for DECIM, appraised but not yet shown as approved](https://documents1.worldbank.org/curated/en/099121726084540473/txt/P178701-0ac01abe-ccb6-4c32-875a-311291baa0dc.txt).
 
 ### Digital Payments and Fintech
 <!-- dpi.pay -->
