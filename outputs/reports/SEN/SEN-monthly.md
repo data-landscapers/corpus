@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: SEN
 ledger_rows: 91
 not_held: 2
-record: 37f52564c35c
+record: fa0a89492769
 ---
 
 # News, Nov – Dec 2026
@@ -144,7 +144,7 @@ Senegal's Council of Ministers adopted a draft General Tax Code in December 2026
 
 **[Art, justice et intelligence artificielle au cœur d’un dialogue](https://lesoleil.sn/actualites/art-justice-et-intelligence-artificielle-au-coeur-dun-dialogue/)** — Le Soleil, 18 December 2026
 
-Supreme Court panel on AI and authors' rights cites 2008 copyright law and a December 2024 Dakar infringement ruling.
+Senegal's Supreme Court held a panel on AI, art and intellectual property on 16 December 2026. Former senior court officials explained how the 2008 copyright law applies and what generative AI will ask of judges.
 
 </div>
 
@@ -330,7 +330,7 @@ Summarised under [Public debate and participation in policymaking](#public-debat
 
 **[IGF 2026 – Daily 4](https://dig.watch/newsletters/events/igf-2026-daily-4)** — Digital Watch Observatory, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Diplo digest of IGF 2026 Day 3: social media bans, data flows, African infrastructure funding, NRIs.
+Diplo's digest of day three of IGF 2026 covers child safety online, AI governance, cybersecurity and infrastructure financing. It records that Senegal said it would make its national forum a permanent space for monitoring digital rules.
 
 </div>
 
@@ -874,7 +874,7 @@ Senegal's state development bank, BNDE, has launched Sama BNDE, a digital bankin
 
 **[Mobile money : comment Wave veut renforcer la sécurité de ses 10 millions de clients](https://www.seneweb.com/fr/news/Economie/mobile-money-comment-wave-veut-renforcer-la-securite-de-ses-10-millions-de-clients_n_999006873.html)** — Seneweb, 19 December 2026
 
-Wave says it has nearly 10 million users in Senegal and presses for cyber-resilience at the SIPEN show in Dakar.
+Wave said at Dakar's SIPEN event that it has nearly 10 million users in Senegal. It called for stronger cybersecurity and resilience in digital payments, citing the central bank's business continuity requirements.
 
 </div>
 
@@ -1182,7 +1182,7 @@ Senegal's meteorological agency held a workshop on 24 November 2026, under a Mer
 
 **[How to Rule AI – Lessons from Africa \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/how-to-rule-ai-lessons-from-africa-of)** — Digital Watch Observatory (Diplo / Geneva Internet Platform), 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Senegal and Kenya on phased AI regulation, regulator design gaps and participation; Senegal's New Deal Technologique.
+At an Internet Governance Forum session on 17 December 2026, Senegal's representative said the country is updating existing laws before writing a standalone AI law. Flexible guidance applies in the meantime. A risk-based AI law is reserved for harms those laws do not cover.
 
 </div>
 
@@ -1300,7 +1300,7 @@ Dakar hosted the third West African education technology conference on 2 and 3 D
 
 **[Souveraineté technologique : le Sénégal ambitionne de passer de consommateur à exportateur d’innovations](https://www.seneweb.com/fr/news/Technologie/souverainete-technologique-le-senegal-ambitionne-de-passer-de-consommateur-a-exportateur-dinnovations_n_999006888.html)** — Seneweb, 19 December 2026
 
-Senegal's second UniPod opens at Assane Seck University with 3D printers and AI and robotics kit, backed by UNDP.
+Senegal has inaugurated its second UniPod innovation centre, at Assane Seck University in Ziguinchor, with UNDP support. The government links it to its aim of exporting technology as well as using it.
 
 </div>
 

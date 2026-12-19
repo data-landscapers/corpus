@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: ZAF
 ledger_rows: 165
 not_held: 14
-record: 83beb286c9ba
+record: d8e079dfb827
 ---
 
 # News, Nov – Dec 2026
@@ -1036,7 +1036,7 @@ This explainer compares how power utilities in Kenya and South Africa sell fibre
 
 **[Lessons from Multistakeholder Collaboration for Local Access \[WS\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/lessons-from-multistakeholder-collaboration-for-local-access-ws)** — Digital Watch Observatory (Diplo / Geneva Internet Platform), 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Community-network licensing wins in Kenya, South Africa, Colombia and Brazil; advocacy and regulator lessons.
+An IGF workshop on 17 December 2026 reviewed how community networks won recognition from regulators. Kenya introduced a 10-year sub-county licence costing about 40 US dollars. In South Africa, a 2024 spectrum policy expressly recognised community networks.
 
 </div>
 
@@ -1044,7 +1044,7 @@ Community-network licensing wins in Kenya, South Africa, Colombia and Brazil; ad
 
 **[How Community Networks Shape Telecom Rules Across Continents](https://www.kictanet.or.ke/community-networks-regulator-engagement-igf-2026/)** — KICTANet, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Kenya, South Africa, Brazil, Colombia on licensing community networks; ICASA floats a dedicated sub-band.
+At an Internet Governance Forum session, an ICASA councillor urged South Africa's parliament to create a licence category for community networks. He said one option is a spectrum sub-band reserved for them. The session report notes that national policy recognised these networks in May 2024.
 
 </div>
 
@@ -1436,7 +1436,7 @@ Pick n Pay's asap! delivery app and website were still offline on 17 December 20
 
 **[Pick n Pay asap! back online after six-day security shutdown](https://techcentral.co.za/pick-n-pay-asap-back-online/289753/)** — TechCentral, 18 December 2026
 
-Pick n Pay asap! back after six days; 34 customers' data accessed in automated attack.
+Pick n Pay restored its asap! app and website on 18 December 2026, six days after taking them offline. An automated attack had reached 34 customers' personal information. The retailer found no sign of wider access.
 
 </div>
 
@@ -1566,7 +1566,7 @@ The South African Revenue Service said it signed an agreement with the Zambia Re
 
 **[Updated Guide: Single Window Portal](https://www.sars.gov.za/latest-news/updated-guide-single-window-portal/)** — South African Revenue Service, 4 December 2026
 
-4 December 2026 revision adds response resending, declaration alerts and inspection booking.
+The South African Revenue Service revised its Single Window Portal guide on 4 December 2026. The update covers declaration alerts, resending customs status messages, supporting documents for provisional payments and booking goods inspections.
 
 </div>
 

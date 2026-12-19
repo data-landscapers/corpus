@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: MDG
 ledger_rows: 46
 not_held: 4
-record: a7fd30be923a
+record: 2ab5b302fc75
 ---
 
 # News, Nov – Dec 2026
@@ -646,7 +646,7 @@ Madagascar's Ministry of Population has adopted BASY EKY, a mobile app for repor
 
 **[MODERNISATION - La Douane renforce la sécurisation des échanges commerciaux](https://www.lexpress.mg/2026/12/modernisation-la-douane-renforce-la.html)** — L'Express de Madagascar, 18 December 2026
 
-Export scanner complements Smart Scanning at Toamasina; e-Lazao takes anonymous corruption reports.
+Madagascar's customs service inaugurated a mobile export scanner at Toamasina port on 16 December 2026. It also officially launched e-Lazao, a platform for anonymous corruption reports and complaints that has run since 26 November.
 
 </div>
 

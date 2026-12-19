@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: SOM
 ledger_rows: 35
 not_held: 1
-record: b9621abfcbca
+record: 79ad2a85045c
 ---
 
 # News, Nov – Dec 2026
@@ -134,7 +134,7 @@ Somalia's communications minister presented an Electronic Transactions Bill to t
 
 **[Somalia moves to protect women journalists from workplace harassment and online violence](https://www.hiiraan.com/news4/2026/Dec/207037/somalia_moves_to_protect_women_journalists_from_workplace_harassment_and_online_violence_.aspx)** — Hiiraan Online, 19 December 2026
 
-Joint framework on online violence against women journalists agreed in Mogadishu, 9-10 December 2026.
+Somali journalists, media executives and government representatives agreed a joint action framework on online violence against women journalists in December 2026. Its priorities include confidential reporting, survivor referral and engagement with technology companies.
 
 </div>
 
@@ -494,7 +494,7 @@ Somalia's civil aviation authority launched the first phase of SOFIA, an online 
 
 **[Beyond Ports: Building a productive economy in Somalia](https://www.hiiraan.com/op4/2026/Dec/206940/beyond_ports_building_a_productive_economy_in_somalia.aspx)** — Hiiraan Online, 6 December 2026
 
-Port authority chief: exports cover 17% of imports; SOMCAS in full use at port and airport since May 2025.
+The director general of the Mogadishu Port Authority argued in December 2026 that Somalia's ports need productive industries around them. Goods exports covered 17% of imports in 2025. He wrote that the Somali Customs Automated System has been in full use at the port and airport since May 2025.
 
 </div>
 

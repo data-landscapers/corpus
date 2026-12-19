@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: MRT
 ledger_rows: 40
 not_held: 2
-record: aab4b35ab12f
+record: 0944d302aacd
 ---
 
 # News, Nov – Dec 2026
@@ -618,7 +618,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[What is the winning approach to building responsible AI? Winners from Mauritania, the UAE and Cameroon reveal their solutions at the AI for Good Lab Hackathon](https://aiforgood.itu.int/what-is-the-winning-approach-to-building-responsible-ai-winners-from-mauritania-the-uae-and-cameroon-reveal-their-solutions-at-the-ai-for-good-lab-hackathon/)** — ITU AI for Good, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
-Mauritania's SANAD-MR wins with a legal-citation assistant on 90,962 pages of law; Cameroon's RAGnarok third.
+Mauritania's SANAD-MR team won the ITU AI for Good Lab Hackathon, announced in December 2026. Its open-source assistant, LexCivis, answers questions on procedures using 90,962 pages of legislation. Cameroon's RAGnarok team came third.
 
 </div>
 

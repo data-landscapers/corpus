@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: SYC
 ledger_rows: 24
 not_held: 6
-record: dc4d9aba7ae3
+record: d4f78f97c757
 ---
 
 # News, Nov – Dec 2026
@@ -138,7 +138,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Seychelles to introduce mandatory pension contributions for foreign workers in 2027](https://www.seychellesnewsagency.com/articles/22836/seychelles-to-introduce-mandatory-pension-contributions-for-foreign-workers-in-2027)** — Seychelles News Agency, 17 December 2026
 
-5% levy on about 23,500 foreign workers from 2027; electronic payroll filing made mandatory.
+Seychelles' National Assembly approved pension amendments on 15 December 2026. Electronic payroll filing becomes mandatory, and foreign workers must contribute from 1 January 2027. Remote digital services are being developed for members who leave the country.
 
 </div>
 

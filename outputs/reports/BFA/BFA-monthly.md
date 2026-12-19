@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: BFA
 ledger_rows: 50
 not_held: 6
-record: 95833c0d09e4
+record: 6ce371c6290e
 ---
 
 # News, Nov – Dec 2026
@@ -54,7 +54,7 @@ record: 95833c0d09e4
 
 **[Burkina Faso : Compte rendu du Conseil des ministres du jeudi 17 décembre 2026](https://lefaso.net/Burkina-Faso-Compte-rendu-du-conseil-des-ministres-du-jeudi-17-decembre-2026)** — leFaso.net, 17 December 2026
 
-Council of 17 December adopts five postal decrees, including a dematerialised licensing procedure.
+Burkina Faso's Council of Ministers adopted five postal-sector decrees on 17 December 2026. They cover licensing, fees, dead mail, universal service standards and compensation, and provide for licences to be issued through a paperless procedure.
 
 </div>
 
@@ -190,7 +190,7 @@ Members of Burkina Faso's new communication and data protection regulator, ARCOD
 
 **[Burkina : « Aujourd’hui, il n’est pas question de permettre à toute personne de se faire accepter comme un journaliste professionnel » (ministre en charge de la communication)](https://lefaso.net/Burkina-L-ALP-a-adopte-la-loi-portant-Code-de-la-presse-et-de-la-communication)** — leFaso.net, 18 December 2026
 
-Unanimous 18 December 2026 vote merges print, online and broadcast laws; some press offences now carry custody.
+Burkina Faso's transitional legislature unanimously adopted a single press and broadcasting code on 18 December 2026. It merges the laws on print, online press and broadcasting. Some press offences can now carry custodial sentences.
 
 </div>
 
@@ -662,7 +662,7 @@ Burkina Faso's Ministry of Construction de la Patrie launched three online platf
 
 **[Burkina Faso : Un projet pour rapprocher la justice des populations et renforcer la cohésion sociale](https://lefaso.net/Burkina-Faso-Un-projet-pour-rapprocher-la-justice-des-populations-et-renforcer)** — leFaso.net, 17 December 2026
 
-Community-justice project includes a pilot of remote digital court hearings, put to validation 17 December 2026.
+Terre des hommes plans to help Burkina Faso's authorities pilot a digital system for remote court hearings. The system forms part of a community justice project. Stakeholders met in Ouagadougou on 17 December 2026 to validate the project document.
 
 </div>
 

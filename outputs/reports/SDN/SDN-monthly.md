@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: SDN
 ledger_rows: 52
 not_held: 5
-record: 8e429e266c00
+record: 727a5739c993
 ---
 
 # News, Nov – Dec 2026
@@ -278,7 +278,7 @@ Sudan Echoes reported on 7 December 2026 that the forces controlling Nyala, Sout
 
 **[عاجل من نيالا.. حظر تجوال ومصادرة «ستارلينك» وسط توتر داخل الدعم السريع](https://www.alsahafa.net/48020/)** — Al Sahafa, 8 December 2026
 
-RSF said to set month-long 4pm-8am curfew in Nyala, ban Starlink and seize devices.
+Al Sahafa reported in December 2026 that Rapid Support Forces leaders ordered a month-long, renewable curfew in Nyala from 4pm to 8am. The report says Starlink was also banned and a number of devices were confiscated.
 
 </div>
 
@@ -320,7 +320,7 @@ Sudani's telephone and internet services went down across wide areas of Sudan fo
 
 **[الهيئة العامة للبث الإذاعي والتلفزيوني تضع اللمسات الأخيرة لعقد استراتيجي مع "عرب سات" لتحديث البث وترشيد الإنفاق](https://www.suna.sd/posts/alhyy-alaaam-llbth-alathaaay-oaltlfzyony-tdaa-allmsat-alakhyr-laakd-astratygy-maa-aarb-sat-lthdyth-albth-otrshyd-alanfak)** — Sudan News Agency (SUNA), 17 December 2026
 
-Draft Arabsat deal would end six analogue contracts, move to HD and IPTV; est. US$1.031m annual saving.
+Sudan's state broadcasting authority was finalising a new Arabsat contract in December 2026, SUNA reported. It would end six analogue contracts and move broadcasting to high definition, saving an estimated US$1,031,000 a year.
 
 </div>
 
@@ -334,7 +334,7 @@ Draft Arabsat deal would end six analogue contracts, move to HD and IPTV; est. U
 
 **[خدمة «ستارلينك» تسيطر على 30 في المائة من حركة الإنترنت في السودان](https://www.dabangasudan.org/ar/all-news/article/%d8%ae%d8%af%d9%85%d8%a9-%d8%b3%d8%aa%d8%a7%d8%b1%d9%84%d9%8a%d9%86%d9%83-%d8%aa%d8%b3%d9%8a%d8%b7%d8%b1-%d8%b9%d9%84%d9%89-30-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d8%a7%d8%a6%d8%a9-%d9%85)** — Radio Dabanga, 18 December 2026
 
-Cloudflare Radar puts unlicensed Starlink at 30% of 2026 traffic, behind Sudatel; Khartoum takes 94%.
+Starlink carried 30% of Sudan's internet traffic in 2026 up to 18 December, according to Cloudflare Radar data seen by Radio Dabanga. Only Sudatel carried more, at 33.5%. Starlink is used without a licence across Darfur and much of Kordofan.
 
 </div>
 
@@ -426,7 +426,7 @@ Sudan's Ministry of Digital Transformation and Communications launched the natio
 
 **[اللجنة العليا للأداء الاقتصادي توجّه ببدء التشغيل التجريبي للنافذة الموحدة بالموانئ في 28 نوفمبر](https://www.atheernews.net/227475/)** — شبكة أثير نيوز الإخبارية, 16 November 2026
 
-Trial set for 28 November 2026, formal launch 1 January; airports and other bodies to follow.
+On 16 November 2026, Sudan's higher committee on economic performance ordered a trial of the ports single window from 28 November. Formal launch is set for 1 January 2027, with airports and other bodies to follow.
 
 </div>
 
@@ -882,7 +882,7 @@ Khartoum State's secretary-general has ordered all state units to stop paper cor
 
 **[والي كسلا يضع حجري اساس مركزي السجل المدني والخدمات المرورية بريفي كسلا](https://suna.sd/posts/oaly-ksla-ydaa-hgry-asas-mrkzy-alsgl-almdny-oalkhdmat-almrory-bryfy-ksla)** — Sudan News Agency (SUNA), 17 December 2026
 
-Foundation stones laid for civil registry and traffic centres in Rural Kassala, projects due in 2027.
+The governor of Sudan's Kassala state laid foundation stones on 17 December 2026 for a civil registry centre and a traffic services centre. Both police projects are in Rural Kassala locality and are due to open in 2027. They are meant to bring registration closer to outlying residents.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: MWI
 ledger_rows: 63
 not_held: 28
-record: 5637a3bf59b4
+record: af0c6f290e1e
 ---
 
 # News, Nov – Dec 2026
@@ -330,7 +330,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[International Cooperation in mobile cybersecurity \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/international-cooperation-in-mobile-cybersecurity-of)** — Digital Watch Observatory, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Mobile cybersecurity in Africa: mobile money fraud, AI-enabled attacks and cross-border legal cooperation.
+Regulators, operators and police discussed mobile cybersecurity in Africa in Nairobi on 18 December 2026, according to Diplo's AI-assisted report. Speakers raised mobile money fraud and attacks aided by AI. A Malawian speaker said a multi-agency task force had reduced fraud by sharing information.
 
 </div>
 
@@ -514,7 +514,7 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 **[Airtel explains why reversals need approval](https://malawi24.com/2026/12/18/airtel-explains-why-reversals-need-approval/)** — Malawi24, 18 December 2026
 
-Sender reversals freeze funds; active recipients must approve, to stop abuse against traders and riders.
+Airtel Money Malawi now requires the recipient's approval before it completes a reversal of money sent to a wrong number. The disputed sum is frozen meanwhile. The change is meant to curb fraudulent reversal requests.
 
 </div>
 
@@ -528,7 +528,7 @@ Sender reversals freeze funds; active recipients must approve, to stop abuse aga
 
 **[African Development Fund grants Malawi US$30 million to mitigate the impact of El Niño and rising import costs on farmers](https://www.afdb.org/en/news-and-events/african-development-fund-grants-malawi-us30-99554)** — African Development Bank, 18 December 2026
 
-US$30m grant; reforms include replacing cash farmer contributions to input subsidy with digital payments.
+The African Development Fund approved a US$30 million grant to Malawi in December 2026. Linked reforms include replacing farmers' cash contributions to the input subsidy programme with digital payments.
 
 </div>
 
@@ -746,7 +746,7 @@ Malawi's Office of the President and Cabinet presented a public sector innovatio
 
 **[Immigration tackles three-year passport backlog](https://malawi24.com/2026/12/18/immigration-tackles-three-year-passport-backlog/)** — Malawi24, 18 December 2026
 
-Applications from 2023-25 being cleared; Johannesburg consulate pilot adds payment gateway and biometric capture.
+Malawi's immigration department is clearing passport applications dating back to 2023, reported in December 2026. It is also piloting passport services at the Johannesburg consulate, with a Standard Bank payment gateway and biometric capture.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: COD
 ledger_rows: 65
 not_held: 5
-record: 12ad5a99d68c
+record: 8f1fd3239516
 ---
 
 # News, Nov – Dec 2026
@@ -410,7 +410,7 @@ DR Congo's digital economy minister visited staff training at Huawei's centre on
 
 **[Électrification rurale en RDC : le FOREC et l’ANSER mobilisent 34 millions USD pour dix sites au Sankuru et dans la Tshuapa](https://actualite.cd/2026/12/18/electrification-rurale-en-rdc-le-forec-et-lanser-mobilisent-34-millions-usd-pour-dix)** — ACTUALITE.CD, 18 December 2026
 
-FOREC and ANSER protocol: USD 34m to electrify ten sites in Sankuru and Tshuapa from January 2027.
+The Democratic Republic of the Congo's FOREC and rural electrification agency ANSER signed a protocol on 16 December 2026 to electrify ten sites in Sankuru and Tshuapa. The work is costed at USD 34 million. It is due to start in January 2027 and last at most 18 months.
 
 </div>
 
@@ -598,7 +598,7 @@ The Democratic Republic of the Congo began identifying residents in four pilot K
 
 **[RDC : le Nord-Kivu sans acte de naissance depuis plus d’une année, enfants et parents pénalisés](https://actualite.cd/2026/12/17/rdc-le-nord-kivu-sans-acte-de-naissance-depuis-plus-dune-annee-enfants-et-parents)** — ACTUALITE.CD, 17 December 2026
 
-Civil registry offices still held by the government lack birth registers for over a year.
+Civil registry offices in government-held North Kivu had been unable to issue birth certificates for more than a year by December 2026. They lacked registers. The Butembo civil registry coordinator blamed lost funding, not the war.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: MAR
 ledger_rows: 101
 not_held: 12
-record: 39a976795176
+record: d1fa998ae070
 ---
 
 # News, Nov – Dec 2026
@@ -254,7 +254,7 @@ Morocco's central bank governor said on 15 December 2026 that a crypto-assets bi
 
 **[وهبي يحرر القانون الجنائي من الاعتقال](https://assabah.ma/971631.html)** — Assabah, 18 December 2026
 
-Unnamed sources: full penal code to cover faked images and video, online defamation and under-16s' internet use.
+Morocco's justice minister has won support for a full new penal code, according to unnamed sources cited by Assabah in December 2026. It would cover faked images and video, online defamation and internet use by under-16s.
 
 </div>
 
@@ -530,7 +530,7 @@ The EBRD is lending up to EUR 40 million to Attawfiq Microfinance in Morocco, in
 
 **[Connectivité en Afrique : Casa Finance City au cœur d’un projet de 550 millions de dollars](https://aujourdhui.ma/economie/connectivite-en-afrique-casa-finance-city-au-coeur-dun-projet-de-550-millions-de-dollars)** — Aujourd'hui le Maroc, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Project company plans to raise $550m via Luxembourg's Arrow Securities; no countries or partners named yet.
+A project company at Casablanca Finance City announced a plan in December 2026 to raise USD 550 million for African telecom networks. Financing would go through Arrow Securities. No countries or commitments have been named.
 
 </div>
 
@@ -842,7 +842,7 @@ Saham Bank and Mastercard signed a strategic partnership in Casablanca on 11 Dec
 
 **[من أجهزة الأداء إلى الهواتف الذكية.. تجار القرب يستعدون لتحول رقمي جديد](https://www.hespress.com/%d9%85%d9%86-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a7%d9%84%d8%a3%d8%af%d8%a7%d8%a1-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%a7%d9%84%d8%b0%d9%83%d9%8a%d8%a9-%d8%aa%d8%ac%d8%a7-1856950.html)** — Hespress, 17 December 2026
 
-Traders back the central bank acceptance fund but want lower fees and free terminals; tobacconists stay out.
+Moroccan traders' representatives welcomed Bank Al-Maghrib's fund for accepting electronic payments in December 2026. They want lower fees and free terminals. One said negotiation had already cut the commission from 0.68% to 0.15%.
 
 </div>
 

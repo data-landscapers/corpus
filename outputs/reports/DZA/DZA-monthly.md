@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: DZA
 ledger_rows: 59
 not_held: 6
-record: 6494cd505170
+record: c70d6c03dbea
 ---
 
 # News, Nov – Dec 2026
@@ -160,7 +160,7 @@ Algeria's data protection authority, the ANPDP, announced its deliberation numbe
 
 **[الجزائر تدافع عن ذكاء اصطناعي مسؤول وأخلاقي وشامل](https://www.ech-chaab.com/new/2026/12/19/%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1-%d8%aa%d8%af%d8%a7%d9%81%d8%b9-%d8%b9%d9%86-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%85%d8%b3%d8%a4%d9%88%d9%84-%d9%88%d8%a3/)** — El Chaab (الشعب), 19 December 2026
 
-Algeria asks WAICO for fair geographic representation and consensus rules at its first ordinary session.
+Algeria told the World AI Cooperation Organisation in Shanghai in December 2026 that AI governance should not rest on unilateral choices or big-company monopoly. It asked for fair geographic representation in the secretariat and decisions by consensus.
 
 </div>
 
@@ -190,7 +190,7 @@ The ISO membership page, on file under 9 November 2026, lists the Institut Algé
 
 **[اتفاقية لتطوير حضور اللغة العربية في البيئة الرقمية](https://www.echoroukonline.com/%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a9-%d9%84%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d8%ad%d8%b6%d9%88%d8%b1-%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7)** — Echorouk El Yawmi, 19 December 2026
 
-Digitalisation commission and Arabic language council to unify tech terms and support Arabic AI tools.
+Algeria's High Commission for Digitalisation and High Council of the Arabic Language signed an agreement on Arabic in digital settings in December 2026. It covers shared digital terminology, Arabic computing, AI applications and review of digital public services.
 
 </div>
 
@@ -206,7 +206,7 @@ Digitalisation commission and Arabic language council to unify tech terms and su
 
 **[Algeria: Securing civic space in the digital age](https://www.article19.org/resources/algeria-securing-civic-space-in-the-digital-age/)** — ARTICLE 19, 18 December 2026
 
-Online-speech prosecutions, platform blocking and data-law exemptions set against Algeria's 2026 digital build-out.
+Algeria is building digital institutions without matching rights safeguards, ARTICLE 19 said in December 2026. It cites prosecutions for online posts. It also points to broad state exemptions from data protection and no full AI framework.
 
 </div>
 
@@ -670,7 +670,7 @@ A survey of crypto regulation finds South Africa furthest advanced in supervisio
 
 **[Décret exécutif n° 26-396 du 7 décembre 2026 modifiant et complétant le décret exécutif n° 15-153 fixant le seuil applicable aux paiements devant être effectués par les moyens de paiements scripturaux à travers les circuits bancaires et financiers](https://www.joradp.dz/FTP/JO-FRANCAIS/2026/F2026087.pdf)** — Journal officiel de la République algérienne (Secrétariat général du Gouvernement), 16 December 2026
 
-Gazette text: non-cash payment from 1m dinars for valuables; property, vehicles, compulsory insurance never in cash.
+Algeria published decree 26-396 on 16 December 2026, amending its rules on non-cash payment. Payments of 1,000,000 dinars or more for precious metals, art, antiques and auction goods must go through banking channels. Property and vehicle dealer sales and compulsory insurance may not be paid in cash at any amount.
 
 </div>
 
@@ -678,7 +678,7 @@ Gazette text: non-cash payment from 1m dinars for valuables; property, vehicles,
 
 **[Algeria Caps Cash Transactions at 1 Million Dinars for Certain Purchases](https://www.echoroukonline.com/algeria-caps-cash-transactions-at-1-million-dinars-for-certain-purchases)** — Echorouk El Yawmi, 18 December 2026
 
-One-million-dinar cash ceiling for valuables; property, vehicle and compulsory-insurance payments must be non-cash.
+An Algerian decree published on 16 December 2026 amends the 2015 rules on non-cash payment. Purchases such as precious metals and art from one million dinars must go through banks. Property and vehicle sales and compulsory insurance must do so at any value.
 
 </div>
 

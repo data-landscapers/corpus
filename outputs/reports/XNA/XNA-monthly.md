@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: XNA
 ledger_rows: 12
 not_held: 0
-record: ab7de37b7697
+record: 3ba59cc0ff00
 ---
 
 # News, Nov – Dec 2026
@@ -108,7 +108,7 @@ The Arab ICT Organization and Tunisia's foreign ministry held a conference on di
 
 **[League of Arab States and ESCWA Launch New Phase of Joint Action to Advance Regional Cooperation on Development](https://www.unescwa.org/news/league-arab-states-and-escwa-launch-new-phase-joint-action-advance-regional-cooperation)** — ESCWA, 17 December 2026
 
-New memorandum puts Arab AI governance frameworks and cybersecurity on the joint agenda.
+The League of Arab States and ESCWA have signed a cooperation memorandum, announced on 17 December 2026. Priority areas discussed include Arab AI governance frameworks and cybersecurity.
 
 </div>
 
@@ -122,7 +122,7 @@ New memorandum puts Arab AI governance frameworks and cybersecurity on the joint
 
 **[League celebrates World Arabic Language Day calls for concerted efforts to preserve cultural identity](http://www.lasportal.org/en/news/Pages/NewsDetails.aspx?RID=4389)** — League of Arab States, 17 December 2026
 
-Arab League and King Salman Academy sign memorandum on Arabic in the digital sphere and AI.
+The League of Arab States signed a memorandum with Saudi Arabia's King Salman Global Academy for Arabic Language on 17 December 2026. The two plan joint projects on Arabic in the digital sphere and artificial intelligence.
 
 </div>
 

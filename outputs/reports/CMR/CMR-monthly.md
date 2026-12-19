@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: CMR
 ledger_rows: 59
 not_held: 4
-record: 97650d617358
+record: 50441b3a0e97
 ---
 
 # News, Nov – Dec 2026
@@ -698,7 +698,7 @@ The ransomware group Hyflock claimed in November 2026 to hold more than six mill
 
 **[Cameroon's Ministry of Defense data goes public: 175.54 GB with millions of personnel records, per DDoSecrets](https://darkeye.io/blog/cameroon-ministry-of-defense-leak-ddosecrets-hyflock)** — DarkEye, 17 December 2026
 
-Hyflock listed the ministry on 9 Nov 2026, 37 days before release; no ministry statement found by 17 Dec.
+DDoSecrets published 175.54 GB on 16 December 2026 that it describes as data from Cameroon's Ministry of Defense, including millions of personnel records. It names the ransomware group Hyflock as the source. The ministry had not confirmed an incident, and DarkEye found no statement from it.
 
 </div>
 
@@ -946,7 +946,7 @@ Payments company dLocal bought Cameroon's Mint Code Solutions in February 2026, 
 
 **[Forum fintech de Douala : comment mesurer l’usage réel du mobile money](https://onlybenki.com/cemac-fintech-forum-douala-paiements-marchands-2026/)** — ONLY BENKI, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
 
-Cameroon: 41.5% of 45.3 million mobile money accounts active, merchant use not measured.
+Only 41.5% of Cameroon's 45.3 million mobile money accounts were active in the third quarter of 2025. The figure comes from the economic report annexed to the 2027 draft budget, as reported by ONLY BENKI.
 
 </div>
 

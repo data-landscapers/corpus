@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: NAM
 ledger_rows: 60
 not_held: 8
-record: ce47f1078ab5
+record: 5a537a7e4259
 ---
 
 # News, Nov – Dec 2026
@@ -574,7 +574,7 @@ Namibia's business registrar BIPA and the financial regulator NAMFISA signed an 
 
 **[Port of Walvis Bay operating below container terminal capacity](https://observer24.com.na/port-of-walvis-bay-operating-below-container-terminal-capacity/)** — Windhoek Observer, 30 November 2026
 
-Minister denies Walvis Bay congestion; National Single Window tender relaunched after drawing no bids.
+Namibia's works and transport minister told parliament that Walvis Bay's container terminal has spare capacity. Missed calls were not due to congestion, the minister said. The first National Single Window tender drew no bids on 14 September 2026 and has been relaunched.
 
 </div>
 

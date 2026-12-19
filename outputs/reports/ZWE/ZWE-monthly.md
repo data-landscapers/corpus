@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: ZWE
 ledger_rows: 68
 not_held: 5
-record: 38081df5eaa1
+record: 251e82b5d3de
 ---
 
 # News, Nov – Dec 2026
@@ -1268,7 +1268,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Sovereignty by Design: Sustainable Digital Infrastructure \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/sovereignty-by-design-sustainable-digital-infrastructure-of)** — Digital Watch Observatory, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Lithuania and NRD open forum on digital sovereignty: Zimbabwe revenue digitalisation, Kenya's cables, EU open source.
+Lithuania's foreign ministry and NRD companies held a forum on digital sovereignty in Nairobi on 15 December 2026, Diplo's AI-assisted report says. Speakers described digitalised revenue collection in Zimbabwe and Kenya's investment in undersea cables. They framed sovereignty as freedom of choice, which does not require isolation.
 
 </div>
 

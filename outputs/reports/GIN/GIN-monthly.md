@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: GIN
 ledger_rows: 40
 not_held: 2
-record: 12f8e33742e2
+record: 40e4a29e6fe9
 ---
 
 # News, Nov – Dec 2026
@@ -172,7 +172,7 @@ Guinea's telecoms regulator ARPT said on 1 December 2026 that the Republic of Gu
 
 **[Coopération bilatérale : le Bénin et la Guinée ouvrent un nouveau chapitre de leur partenariat](https://fraternite.bj/cooperation-bilaterale-le-benin-et-la-guinee-ouvrent-un-nouveau-chapitre-de-leur-partenariat/)** — Fraternite, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
-Wadagni and Doumbouya name civil registration and personal identification among cooperation priorities.
+Benin and Guinea named civil registration and personal identification as priorities for technical cooperation. The commitment came on 17 December 2026, during President Wadagni's visit to Conakry.
 
 </div>
 
@@ -238,7 +238,7 @@ Guinea's communications regulator HAC lifted on 17 December 2026 its provisional
 
 **[Communiqué relatif à l’interdiction de la diffusion en direct d’images de personnes mises en cause devant les services de sécurité et les autorités judiciaires](https://mediaguinee.com/wp-content/uploads/2026/12/COMMUNIQUE-18-12-26.pdf)** — Haute Autorité de la Communication (copy hosted by Mediaguinee), 18 December 2026
 
-HAC communiqué: live broadcast of suspects banned; blocking with ARPT and ISPs, platform takedown requests.
+Guinea's media regulator banned live broadcasting of people arrested or questioned by police and courts in December 2026. It warned that pages and accounts could be blocked with the telecoms regulator and internet providers. It may also ask international platforms to remove content.
 
 </div>
 
@@ -246,7 +246,7 @@ HAC communiqué: live broadcast of suspects banned; blocking with ARPT and ISPs,
 
 **[Réseaux sociaux : la HAC interdit la diffusion en direct d’images de personnes interpellées ou entendues par la justice](https://mediaguinee.com/2026/12/reseaux-sociaux-la-hac-interdit-la-diffusion-en-direct-dimages-de-personnes-interpellees-ou-entendues-par-la-justice/)** — Mediaguinee, 18 December 2026
 
-HAC bans live-streaming of people arrested or questioned; threatens page blocking via ARPT and ISPs.
+Guinea's media regulator banned live broadcasts of people under arrest or questioning on 18 December 2026. It warned that offending pages could be blocked nationwide. Telecoms regulators and internet providers would help.
 
 </div>
 

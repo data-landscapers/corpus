@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: MOZ
 ledger_rows: 75
 not_held: 15
-record: b7c08349edd5
+record: 9b2d1448e99a
 ---
 
 # News, Nov – Dec 2026
@@ -164,7 +164,7 @@ Mozambique's Council of Ministers approved the regulation of the single social r
 
 **[Novo decreto reforça a segurança dos envios postais em Moçambique](https://pt.linkedin.com/posts/marroquim-nkutumula-macia-%26-associados---sociedade-de-advogados_novodecretorefor%C3%A7aaseguran%C3%A7adosenvios-activity-7531776302534651905-SWWR)** — Marroquim Advogados, 26 November 2026
 
-Decree 86/2026: parcel traceability from 24 February 2027; unreported incidents fined 20 minimum salaries.
+Mozambique's Decree 86/2026 of 26 November 2026 approves a Postal Security Regulation, Marroquim Advogados reports. From 24 February 2027, postal operators must track every item from acceptance to delivery. Failing to report a security incident immediately carries a fine of 20 civil service minimum salaries.
 
 </div>
 
@@ -172,7 +172,7 @@ Decree 86/2026: parcel traceability from 24 February 2027; unreported incidents 
 
 **[Mozambique: New postal security regulation takes effect in February — here’s what to expect](https://clubofmozambique.com/news/mozambique-new-postal-security-regulation-takes-effect-in-february-heres-what-to-expect/)** — Club of Mozambique, 18 December 2026
 
-Parcel tracing, security officers and cyber rules for postal operators from 24 February 2027.
+Mozambique's new Postal Security Regulation takes effect on 24 February 2027. Licensed operators must trace parcels, keep security plans and officers, meet cybersecurity rules and report incidents.
 
 </div>
 
@@ -1048,7 +1048,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[PENAS ALTERNATIVAS À PRISÃO: Uso de pulseira electrónica na fase-piloto](https://www.jornalnoticias.co.mz/destaque/penas-alternativas-a-prisao-uso-de-pulseira-electronica-na-fase-piloto/)** — Jornal Noticias, 18 December 2026
 
-First 15 electronic bracelets fitted on convicts; up to 3,000 to follow in overcrowded system.
+Mozambique began piloting electronic bracelets for alternative sentences on 17 December 2026, starting with 15 convicts. Up to 3,000 are to be covered in stages. Prisons hold about 23,000 people in space meant for 8,000.
 
 </div>
 

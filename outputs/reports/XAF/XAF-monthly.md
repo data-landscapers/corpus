@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: XAF
 ledger_rows: 184
 not_held: 3
-record: da758a48a67f
+record: 23df854df8ee
 ---
 
 # News, Nov – Dec 2026
@@ -474,7 +474,7 @@ Zambia's Kezias Mwale received the instruments of office as Secretary-General-el
 
 **[AfIGF 2026: Where Was Data Access in the Conversation?](https://digitalrightsalliance.africa/afigf-2026-where-was-data-access-in-the-conversation/)** — Digital Rights Alliance Africa, 17 December 2026
 
-Alliance member finds data access had no AfIGF 2026 agenda item; ACHPR draft guidelines due in February.
+Africa's 2026 internet governance forum had no agenda item on data access, an access-to-data alliance member wrote. The African Commission on Human and Peoples' Rights has draft guidelines. It is due to consider them in February.
 
 </div>
 
@@ -488,7 +488,7 @@ Alliance member finds data access had no AfIGF 2026 agenda item; ACHPR draft gui
 
 **[The Africa Team shifts focus to bankable infrastructure projects, targets investor capital](https://www.myjoyonline.com/the-africa-team-shifts-focus-to-bankable-infrastructure-projects-targets-investor-capital/)** — MyJoyOnline, 18 December 2026
 
-30 of 80 regional projects lack any cost estimate; seven-stage readiness scale adopted in Accra, December 2026.
+AUDA-NEPAD and Africa's eight regional economic communities adopted a seven-stage readiness scale for 80 infrastructure projects at Accra in December 2026. No cost estimate was on record for 30 of the projects.
 
 </div>
 
@@ -1034,7 +1034,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Responsible AI in electoral administration \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/responsible-ai-in-electoral-administration-of)** — Digital Watch Observatory, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-UNDP survey of 53 election bodies; African AI use up from 5 to about 14 countries; AU guidelines due by Q2 2027.
+The African Union Peace and Security Council has asked for guidelines on the use of AI by electoral commissions. A forum in Nairobi heard on 16 December 2026 that continental guidelines are expected by the second quarter of 2027.
 
 </div>
 
@@ -2934,7 +2934,7 @@ The Economic Commission for Africa and ICANN signed a memorandum on internet coo
 
 **[L’Union africaine des télécoms (UAT) s’allie à l’ICANN et Microsoft pour le numérique en Afrique](https://digitalmag.ci/lunion-africaine-des-telecoms-uat-sallie-a-licann-et-microsoft-pour-le-numerique-en-afrique/)** — Digital Mag Côte d’Ivoire, 17 December 2026
 
-ATU meets ICANN and Microsoft at Nairobi IGF; Microsoft partnership to be formalised early 2027.
+The African Telecommunications Union plans to formalise a partnership with Microsoft in early 2027. It would cover AI deployment, emerging technologies and local capacity. The plan followed meetings with Microsoft and ICANN around the Nairobi IGF in December 2026.
 
 </div>
 
@@ -3206,7 +3206,7 @@ The EBRD has pledged up to US$75 million to the Helios Investors V fund, which a
 
 **[Connectivité en Afrique : Casa Finance City au cœur d’un projet de 550 millions de dollars](https://aujourdhui.ma/economie/connectivite-en-afrique-casa-finance-city-au-coeur-dun-projet-de-550-millions-de-dollars)** — Aujourd'hui le Maroc, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
 
-Project company plans to raise $550m via Luxembourg's Arrow Securities; no countries or partners named yet.
+A project company at Casablanca Finance City announced a plan in December 2026 to raise USD 550 million for African telecom networks. Financing would go through Arrow Securities. No countries or commitments have been named.
 
 </div>
 

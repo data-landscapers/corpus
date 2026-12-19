@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: XSA
 ledger_rows: 12
 not_held: 2
-record: 37ad1332b78b
+record: b26b066fa835
 ---
 
 # News, Nov – Dec 2026
@@ -148,7 +148,7 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 
 **[SADC: scaling up cross-border early warning in Southern Africa](https://civil-protection-knowledge-network.europa.eu/media/sadc-scaling-cross-border-early-warning-southern-africa)** — UCP Knowledge Network, 17 December 2026
 
-SADC's own multi-hazard early warning system due for operational launch in mid-2027.
+The Southern African Development Community plans to start using SADC Hazard Watch, its own early warning system for multiple hazards, in May or June 2027. A prototype was shown in August 2026.
 
 </div>
 
@@ -214,7 +214,7 @@ The Communications Regulators' Association of Southern Africa and Cenerva signed
 
 **[Protokoll fört vid föredragning för rektor 2026-12-17](https://medarbetare.su.se/download/18.29f231731a278ac6e262f541/1797503847642/Protokoll%20RF%20261217.pdf)** — Stockholm University, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Rector's minutes record iPRIS agreements with West, East and Southern African regulator associations.
+Stockholm University decided on 17 December 2026 to sign iPRIS training agreements with communications regulator associations in Africa. They are WATRA in West Africa, EACO in East Africa and CRASA in Southern Africa.
 
 </div>
 

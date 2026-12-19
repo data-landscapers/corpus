@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: ZMB
 ledger_rows: 71
 not_held: 26
-record: 13abceab7440
+record: 476244f85ca4
 ---
 
 # News, Nov – Dec 2026
@@ -466,7 +466,7 @@ Zambia's Cyber Security Agency warned in December 2026 of CastleRAT malware infe
 
 **[Revenue authority prioritises tech, smart borders to improve trade efficiency](https://www.zambiamonitor.com/revenue-authority-prioritises-tech-smart-borders-to-improve-trade-efficiency/)** — Zambia Monitor, 5 November 2026
 
-Declarations rose from 885,172 (2021) to 1,346,946 (2025); 2027-31 plan adds advanced single window, paperless customs.
+The Zambia Revenue Authority said in November 2026 that it will use technology and integrated data to speed up customs clearance. Its priorities for 2027 to 2031 include Smart Borders, an advanced Electronic Single Window and paperless customs. Customs declarations rose from 885,172 in 2021 to 1,346,946 in 2025.
 
 </div>
 
@@ -546,7 +546,7 @@ Zambia's Smart Zambia Institute listed consultancy work on e-service integration
 
 **[We’re bringing digital IDs in Jan to fight crime – Govt](https://diggers.news/local/2026/12/19/were-bringing-digital-ids-in-jan-to-fight-crime-govt/)** — News Diggers, 19 December 2026
 
-Zambia minister promises national digital IDs by January 2027, with facial recognition.
+Zambia's Home Affairs minister told Parliament in December 2026 that his ministry aims to go digital, with national digital IDs, by January 2027. He said authorities would be able to retrieve a person's details by facial recognition.
 
 </div>
 
@@ -1022,7 +1022,7 @@ Zambia validated UNESCO's assessment of its AI readiness at a Lusaka workshop on
 
 **[Khanyisile Magagula](https://reamby.substack.com/p/khanyisile-magagula-on-what-african)** — TAIS (Rebecca Mbaya, Substack), 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a>
 
-AI Eswatini research director on low-resource health AI, dependency risk and national research capacity.
+Khanyisile Magagula, research director at AI Eswatini, argued in a December 2026 interview that Africans must be able to research, maintain and govern AI systems locally. She drew on offline health AI work at Dawa Health in Zambia.
 
 </div>
 

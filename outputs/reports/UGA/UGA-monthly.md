@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: UGA
 ledger_rows: 101
 not_held: 10
-record: 1abe1f1af2fd
+record: c4cca15b54bf
 ---
 
 # News, Nov – Dec 2026
@@ -974,7 +974,7 @@ KCB Bank Uganda launched the Pan-African Payment and Settlement System (PAPSS) f
 
 **[Africa's Local-Currency Payment System Adds KCB in Uganda](https://www.ecofinagency.com/news-finances/1712-61955-africas-local-currency-payment-system-adds-kcb-in-uganda)** — Ecofin Agency, 17 December 2026
 
-Five Ugandan banks send and receive on PAPSS; only 15 countries have two-way participants (Nov 2026).
+KCB Bank Uganda launched the Pan-African Payment and Settlement System for its customers on 16 December 2026. They can use it on the bank's mobile app or in branches. Five banks in Uganda can now send and receive payments through the system.
 
 </div>
 
@@ -988,7 +988,7 @@ Five Ugandan banks send and receive on PAPSS; only 15 countries have two-way par
 
 **[Equity Bank, PayPal Partner to Connect Ugandan Creatives to Global Markets](https://nilepost.co.ug/business/395624/equity-bank-paypal-partner-to-connect-ugandan-creatives-to-global-markets)** — Nile Post, 17 December 2026
 
-Customers link PayPal to Equity Mobile App or Business Online to receive foreign earnings.
+Equity Bank Uganda and PayPal launched a service in December 2026 that lets customers link PayPal accounts to the bank's app and business platform. It is meant for receiving earnings from abroad.
 
 </div>
 
@@ -1138,7 +1138,7 @@ Uganda's Ministry of Foreign Affairs is rolling out E-Balozi, Nile Post reported
 
 **[Uganda rolls out digital platform to unlock trade, investment and tourism](https://www.newvision.co.ug/category/news/uganda-rolls-out-digital-platform-to-unlock-t-NV_246046_122026)** — New Vision, 19 December 2026
 
-IFAS module assigns and tracks trade, investment and tourism leads from Uganda's missions; ITC-backed training.
+Uganda's foreign ministry trained priority agencies on 15 to 17 December 2026 to use a new commercial diplomacy module. It is part of the Integrated Foreign Affairs System and assigns and tracks trade, investment and tourism leads from missions.
 
 </div>
 

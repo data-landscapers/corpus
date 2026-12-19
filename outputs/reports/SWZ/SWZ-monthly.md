@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: SWZ
 ledger_rows: 36
 not_held: 3
-record: 519ee89f2418
+record: 723da9175248
 ---
 
 # News, Nov – Dec 2026
@@ -652,7 +652,7 @@ Summarised under [Research institutions](#research-institutions).
 
 **[Khanyisile Magagula](https://reamby.substack.com/p/khanyisile-magagula-on-what-african)** — TAIS (Rebecca Mbaya, Substack), 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-AI Eswatini research director on low-resource health AI, dependency risk and national research capacity.
+Khanyisile Magagula, research director at AI Eswatini, argued in a December 2026 interview that Africans must be able to research, maintain and govern AI systems locally. She drew on offline health AI work at Dawa Health in Zambia.
 
 </div>
 

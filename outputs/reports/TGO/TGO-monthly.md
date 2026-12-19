@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: TGO
 ledger_rows: 64
 not_held: 12
-record: e0cd44d09c0a
+record: b1477764b99d
 ---
 
 # News, Nov – Dec 2026
@@ -610,7 +610,7 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 **[Le Gal. de brigade Calixte Batossie Madjoulba présente le bilan sécuritaire 2026](https://togopresse.tg/le-gal-de-brigade-calixte-batossie-madjoulba-presente-le-bilan-securitaire-2026/)** — Togo-Presse, 18 December 2026
 
-212,484 national ID cards and 85,805 passports issued in 2026; minister pledges to step up cybercrime fight.
+Togo's security ministry reported in December 2026 that 212,484 national identity cards and 85,805 passports had been issued during the year. It also pledged to step up the fight against cybercrime.
 
 </div>
 

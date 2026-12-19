@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: XCA
 ledger_rows: 13
 not_held: 0
-record: d25f68ee4aa3
+record: 7385762c7188
 ---
 
 # News, Nov – Dec 2026
@@ -230,7 +230,7 @@ The Bank of Central African States (BEAC) issued a pre-selection notice on 12 No
 
 **[Communiqué de presse de la session ordinaire du Conseil d'Administration de la BEAC du 15 décembre 2026](https://www.beac.int/wp-content/uploads/2016/10/Communiqué-de-presse-CA-du-15-décembre-2026_.pdf)** — BEAC, 17 December 2026
 
-BEAC board backs CEMAC payment services regulations for ministerial adoption and approves its 2027 draft budget.
+The board of the Bank of Central African States met in N'Djamena on 15 December 2026. It cleared new regional payment services regulations to go to the Monetary Union's Ministerial Committee for adoption. It also approved the bank's 2027 draft budget.
 
 </div>
 

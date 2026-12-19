@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: TCD
 ledger_rows: 39
 not_held: 23
-record: 64f56d01a089
+record: cbfda67ea2ba
 ---
 
 # News, Nov – Dec 2026
@@ -54,7 +54,7 @@ record: 64f56d01a089
 
 **[Tchad : Les commissions des distributeurs télécoms soumises à un précompte de 7 % dès 2027](https://leconomie.info/article/tchad-les-commissions-des-distributeurs-telecoms-soumises-a-un-precompte-de-7-des-2027)** — Le quotidien L'Economie, 19 December 2026
 
-From 1 January 2027 Chad's mobile operators withhold 7% of reseller commissions as a corporate tax advance.
+Chad's 2027 finance law requires mobile operators to withhold 7% of the commissions paid to resellers from 1 January 2027. The sum is an advance on corporate income tax that can be credited later.
 
 </div>
 
@@ -188,7 +188,7 @@ Chad and the World Bank launched a 2026–2031 partnership framework on 17 Decem
 
 **[Tchad : la Banque mondiale finance deux projets de 250 millions de dollars pour l’agriculture et les entreprises](https://www.lepaystchad.com/tchad-la-banque-mondiale-finance-deux-projets-de-250-millions-de-dollars-pour-lagriculture-et-les-entreprises/)** — Le Pays Tchad, 18 December 2026
 
-ProAGRI approved 25 April 2024; MSME project digitises business registration; OCP fertiliser protocol signed.
+The World Bank is financing two projects worth US$250 million in Chad, officially launched on 17 December 2026. The US$100 million enterprise project includes digitising business registration. A US$150 million agriculture project was approved in April 2024.
 
 </div>
 

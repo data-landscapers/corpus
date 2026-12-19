@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: KEN
 ledger_rows: 194
 not_held: 5
-record: fe6a5d877929
+record: 3c64f2f46a7b
 ---
 
 # News, Nov – Dec 2026
@@ -74,7 +74,7 @@ Kenya has launched an Access to Information Policy, the Kenya News Agency report
 
 **[Open Source for competitiveness and sovereign choices \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/open-source-for-competitiveness-and-sovereign-choices-of)** — Digital Watch Observatory, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Open source programme offices and sovereignty for public administrations; EU strategy, Kenya OSPO, procurement backing.
+A panel at the Internet Governance Forum in Nairobi on 16 December 2026 discussed open source and digital sovereignty. Victoria Ottah, speaking about Kenya, called for open source to be written into policy, tenders and government enterprise architecture.
 
 </div>
 
@@ -88,7 +88,7 @@ Open source programme offices and sovereignty for public administrations; EU str
 
 **[Court rejects bid to scrap IEBC's 2027 manual voting, orders technology reforms](https://www.standardmedia.co.ke/article/2001564535/court-rejects-bid-to-scrap-iebc-s-2027-manual-voting-orders-technology-reforms)** — The Standard, 18 December 2026
 
-IEBC ordered to publish election-technology policy within 12 months; manual voting stays for 2027.
+Kenya's High Court refused to abolish manual voting in December 2026. It ordered the electoral commission to publish a policy on election technology within 12 months, with draft regulations six months later. The August 2027 election is exempt.
 
 </div>
 
@@ -1494,7 +1494,7 @@ Kenya Airways said on 11 December 2026 that it had detected and contained unauth
 
 **[Protecting trust, securing AI and emerging technologies \[WS\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/protecting-trust-securing-ai-and-emerging-technologies-ws)** — Digital Watch Observatory, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-AI security paper launch; ARC Kenya toolkit endorsed by government; Microsoft Kenya report, government 27% of threats.
+An IGF session on 16 December 2026 heard that Kenya's government has endorsed the ARC Kenya cybersecurity toolkit. The ARC initiative had found that Kenya needed a clearer national incident response framework and reporting obligations.
 
 </div>
 
@@ -1964,7 +1964,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[KCB M-PESA announces service disruption affecting mobile banking](https://peopledaily.digital/news/kcb-m-pesa-announces-service-disruption-affecting-mobile-banking)** — People Daily, 18 December 2026
 
-KCB M-PESA service disrupted 18 December 2026; no cause or restoration time given.
+KCB M-PESA told customers on 18 December 2026 of a temporary service disruption. It gave no cause, scale or restoration time.
 
 </div>
 
@@ -2442,7 +2442,7 @@ The Kenya Driving Schools Association gave NTSA seven days on 5 December 2026 to
 
 **[Relief for driving schools as court orders immediate reinstatement of NTSA portals](https://nation.africa/kenya/news/court-orders-immediate-reinstatement-of-ntsa-portals-11255232)** — Daily Nation, 19 December 2026
 
-High Court orders NTSA to reopen driving-school licensing portals at once, pending hearing of association's case.
+Kenya's High Court ordered the National Transport and Safety Authority on 18 December 2026 to reopen its online portals to driving schools. The order holds while the Kenya Driving Schools Association's case is pending. The authority had suspended access while pressing schools to comply with 2020 rules.
 
 </div>
 
@@ -2612,7 +2612,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[Court halts eCitizen-only travel, marine cargo insurance requirement](https://www.standardmedia.co.ke/crime-and-justice/article/2001564517/court-halts-ecitizen-only-travel-marine-cargo-insurance-requirement)** — The Standard, 18 December 2026
 
-High Court conservatory order on eCitizen-only marine cargo insurance; petition questions traveller data custody.
+Kenya's High Court issued interim orders against requiring marine cargo insurance to be processed only through eCitizen, reported in December 2026. The petition also challenges mandatory travel health insurance for visitors on the platform. The case is due for mention on 22 January 2027.
 
 </div>
 
@@ -2866,7 +2866,7 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 **[Judiciary Engagement Session 1 (IGF 2026 session report)](https://dig.watch/event/igf-2026/judiciary-engagement-session-1)** — Digital Watch Observatory, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-IGF 2026 judiciary session 1: African judges on AI hallucinations, digital evidence and a judicial network.
+Judges at an IGF session in Nairobi on 14 December 2026 raised AI-invented citations and the authentication of digital evidence. A Kenyan speaker said the judiciary had just adopted an AI policy. An Egyptian judge described a sandbox for testing systems before deployment.
 
 </div>
 

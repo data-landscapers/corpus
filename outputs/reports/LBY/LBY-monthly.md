@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: LBY
 ledger_rows: 49
 not_held: 3
-record: f0e3dbfb34f5
+record: b572f664d444
 ---
 
 # News, Nov – Dec 2026
@@ -78,7 +78,7 @@ Libya's telecom regulator set out a 2027-2030 vision for the sector at a summit 
 
 **[Conclusion of Libya IMF Article IV preliminary consultations in Cairo – CBL Governor offers seven reform priorities](https://libyaherald.com/2026/12/conclusion-of-libya-imf-article-iv-preliminary-consultations-in-cairo-cbl-governor-offers-seven-reform-priorities/)** — Libya Herald, 18 December 2026
 
-Governor lists data and statistics and e-payments among seven priorities after Cairo IMF talks, 14-18 Dec 2026.
+Libya's central bank named seven priorities after preliminary IMF consultations in Cairo from 14 to 18 December 2026. They include stronger data and statistical systems and wider use of electronic payments.
 
 </div>
 
@@ -270,7 +270,7 @@ A delegation of the Tripoli government held talks in Washington. They discussed 
 
 **[Hackers target 71 Libyan government sites in mass defacement campaign](https://us.imago.com.ar/en/tecnologia/153610)** — Imago Argentina, 18 December 2026
 
-VECERT alert: 71 defacements on 68 .gov.ly domains on 18 Dec; unconfirmed officially, no data theft shown.
+A monitoring alert from VECERT Analyzer reported 71 defacements across 68 Libyan government domains on 18 December 2026. Sites of parliament and the Government of National Unity were among them. Libyan authorities had not confirmed the attacks, and no data theft had been shown.
 
 </div>
 
@@ -606,7 +606,7 @@ Libya's Tripoli-based Justice Ministry held a workshop on 6 December 2026 on ele
 
 **[حكومة الدبيبة توقع قرارًا بجدولة صرف فروقات المعلمين.. وتعتمد مشروع السوار الإلكتروني](https://alwasat.ly/news/489008)** — Alwasat (Bawabat Al-Wasat), 19 December 2026
 
-Cabinet approves electronic-bracelet monitoring for some offences; trial waits on budget.
+Libya's Government of National Unity approved electronic bracelets in December 2026 to monitor accused or convicted people for some offences. Serious crimes are excluded. A trial is due to start once a budget is provided.
 
 </div>
 
@@ -672,7 +672,7 @@ Libya's Dawlati platform, run by the Government of National Unity, announced tha
 
 **[Julyana Free Zone first to introduce NAVIS N4 Terminal Operating System to Libya](https://libyaherald.com/2026/12/julyana-free-zone-first-to-introduce-navis-n4-terminal-operating-system-to-libya/)** — Libya Herald, 19 December 2026
 
-NAVIS N4 handles container tracking, customs, payment and gate pass in under 10 minutes; 102 staff trained.
+Libya's Julyana Free Zone has introduced the NAVIS N4 terminal operating system, which it calls the first at a Libyan port. The zone says customs clearance, payment and electronic gate passes now take under ten minutes.
 
 </div>
 

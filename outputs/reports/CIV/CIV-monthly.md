@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: CIV
 ledger_rows: 93
 not_held: 9
-record: 213e6d7bb61f
+record: b225c8652f3c
 ---
 
 # News, Nov – Dec 2026
@@ -298,7 +298,7 @@ Côte d'Ivoire opened its 13th national forum on ICT standardisation in Yamousso
 
 **[Certification qualité : l’Aigf vise une reconnaissance internationale d’ici décembre 2027](https://www.fratmat.info/article/2647313/economie/certification-qualite-laigf-vise-une-reconnaissance-internationale-dici-decembre-2027)** — Fraternite Matin, 18 December 2026
 
-Ivorian spectrum agency AIGF targets quality certification by December 2027, audits from June 2027.
+Côte d'Ivoire's frequency management agency, AIGF, set out on 18 December 2026 to certify its quality management system. It aims for certification by December 2027, with first internal audits in June 2027.
 
 </div>
 
@@ -744,7 +744,7 @@ Wave announced on 6 November 2026 that its customers in Senegal and Côte d'Ivoi
 
 **[Paiement instantané dans l’UEMOA : la CAPI veut accélérer la révolution numérique](https://www.fratmat.info/article/2647317/economie/paiement-instantane-dans-luemoa-la-capi-veut-accelerer-la-revolution-numerique)** — Fraternite Matin, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-PI-SPI had 175 participants and 10.3m transactions worth 603bn FCFA by 17 December 2026; adoption coalition launched.
+A coalition to promote the West African central bank's PI-SPI instant payment platform was launched in Abidjan on 18 December 2026. By 17 December, 175 participants were connected and had carried 10.3 million transactions worth 603 billion CFA francs.
 
 </div>
 
@@ -876,7 +876,7 @@ Summarised under [Data Exchange](#data-exchange).
 
 **[Côte d'Ivoire: African Development Bank Group approves €182 million to support agriculture and drinking water services amid global energy and fertiliser crisis](https://www.afdb.org/en/news-and-events/press-releases/cote-divoire-african-development-bank-group-99546)** — African Development Bank, 18 December 2026
 
-AfDB approves €182.08m budget support that includes a digital aid-targeting system for smallholder farmers.
+The African Development Bank approved €182.08 million in budget support to Côte d'Ivoire on 16 December 2026. The measures include a digital system for targeting aid to vulnerable smallholders. No separate amount is stated for the system.
 
 </div>
 

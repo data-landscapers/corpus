@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: LSO
 ledger_rows: 19
 not_held: 4
-record: 8c4a3e898817
+record: d506d75e1c8d
 ---
 
 # News, Nov – Dec 2026
@@ -292,7 +292,7 @@ Standard Lesotho Bank launched direct participation in China's Cross-Border Inte
 
 **[Harare businessman in court over US$1.36m Lesotho bank fraud proceeds](https://www.newzimbabwe.com/harare-businessman-in-court-over-us1-36m-lesotho-bank-fraud-proceeds/)** — NewZimbabwe, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
 
-Harare director charged over US$1.37m from alleged Lesotho Post Bank card fraud of November 2026.
+A Harare company director has been charged with laundering US$1,366,700 from an alleged fraud on Lesotho Post Bank, reported in December 2026. Cards from accounts opened at two Lesotho branches were allegedly used abroad. The state says US$1,356,700 was recovered.
 
 </div>
 

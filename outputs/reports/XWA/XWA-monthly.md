@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: XWA
 ledger_rows: 54
 not_held: 1
-record: ad3651416c76
+record: a9dcdb21c772
 ---
 
 # News, Nov – Dec 2026
@@ -122,7 +122,7 @@ The ECOWAS commissioner responsible for digitalisation, Amin Amidu Sulemani, add
 
 **[NRIs Session on Digital Inclusion (IGF 2026 session report)](https://dig.watch/event/igf-2026/nris-session-on-digital-inclusion)** — Digital Watch Observatory, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-National and regional IGFs on affordability, community networks and youth; Tanzania, Kenya and West Africa examples.
+National and regional internet governance forums discussed digital inclusion in Nairobi on 16 December 2026, Diplo's AI-assisted report says. A West African speaker named the cost of devices, data and electricity as a critical barrier. She called for investment in digital literacy and online safety.
 
 </div>
 
@@ -520,7 +520,7 @@ Ghana's health minister urged West African states on 15 December 2026 to sign a 
 
 **[West African health ministers adopt Accra commitments to strengthen regional health security](https://www.ghanaweb.com/GhanaHomePage/africa/West-African-health-ministers-adopt-Accra-commitments-to-strengthen-regional-health-security-2066537)** — GhanaWeb, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-Ministers target data-sharing sign-up by all 15 states by June 2027, with a scorecard to track progress.
+West African health ministers adopted the Accra Commitments at an Africa CDC regional meeting in December 2026. Targets include data-sharing agreements from all 15 member states by 30 June 2027. A regional public health emergency operations centre is due by 31 March 2027.
 
 </div>
 
@@ -716,7 +716,7 @@ West Africa's central bank reported on its instant payment platform, PI-SPI, in 
 
 **[Paiement instantané dans l’UEMOA : la CAPI veut accélérer la révolution numérique](https://www.fratmat.info/article/2647317/economie/paiement-instantane-dans-luemoa-la-capi-veut-accelerer-la-revolution-numerique)** — Fraternite Matin, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
-PI-SPI had 175 participants and 10.3m transactions worth 603bn FCFA by 17 December 2026; adoption coalition launched.
+A coalition to promote the West African central bank's PI-SPI instant payment platform was launched in Abidjan on 18 December 2026. By 17 December, 175 participants were connected and had carried 10.3 million transactions worth 603 billion CFA francs.
 
 </div>
 
@@ -968,7 +968,7 @@ ECOWAS opened six regional workshops in Cotonou on 15 December 2026 to validate 
 
 **[Elevage de ruminants en Afrique de l’Ouest et au Sahel: Vers une collecte harmonisée des données sur les performances du cheptel](https://lanation.bj/economie/elevage-de-ruminants-en-afrique-de-louest-et-au-sahel-vers-une-collecte-harmonisee-des-donnees-sur-les-performances-du-cheptel)** — La Nation, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
-FAO-led Grand-Popo workshop examines a common livestock data protocol; regional 2027-2030 roadmap expected.
+Livestock services from West Africa and the Sahel met at Grand-Popo in Benin on 15 December 2026. They met to validate a common FAO protocol for collecting herd performance data. The protocol was piloted in Borgou and Mono across nearly 6,000 households.
 
 </div>
 

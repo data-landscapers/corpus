@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: MLI
 ledger_rows: 42
 not_held: 1
-record: 90e4968ea0d9
+record: b6bc5eed45c0
 ---
 
 # News, Nov – Dec 2026
@@ -708,7 +708,7 @@ Sira Sojourner Touré of Mali shared first prize in a competition for young Afri
 
 **[Bamako.AI : la saison 4 ‘Balanzan’ promet des merveilles](https://www.maliweb.net/societe/artculture/bamakoai-la-saison-4-balanzan-promet-des-merveilles-3122874.html)** — Maliweb, 18 December 2026
 
-Bamako.ai season 4 opens; Kabakoo Sira has 1,500 of a planned 15,000 youth in training.
+Kabakoo Academies opened the fourth Bamako.ai with Mali's digital economy ministry on 17 December 2026. Their joint Kabakoo Sira programme then had 1,500 of a planned 15,000 young people in training.
 
 </div>
 

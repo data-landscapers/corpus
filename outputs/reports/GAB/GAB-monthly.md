@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: GAB
 ledger_rows: 49
 not_held: 9
-record: 8c9ffd88b950
+record: d24094853b2f
 ---
 
 # News, Nov – Dec 2026
@@ -210,7 +210,7 @@ Gabon's data protection authority, APDPVP, announced on 7 December 2026 an on-si
 
 **[Gabon : la modernisation documentaire s'impose dans la stratégie de compétitivité du commerce extérieur](https://www.agenceecofin.com/actualites-numerique/0311-143054-gabon-la-modernisation-documentaire-simpose-dans-la-strategie-de-competitivite-du-commerce-exterieur)** — Agence Ecofin, 3 November 2026
 
-Gabon signs Accra Convention on negotiable cargo documents; single window interconnection still ahead.
+Gabon signed the United Nations convention on negotiable cargo documents in Accra on 26 October 2026. The convention covers paper and electronic documents. Agence Ecofin reports that ratification, legal adaptation and connection to a planned foreign-trade single window are still needed.
 
 </div>
 
@@ -628,7 +628,7 @@ Gabon's digital economy minister signed a memorandum with the Emirati consortium
 
 **[Sécurité maritime : l’OPRAG met en service un système de surveillance au port d’Owendo](https://www.gabonreview.com/securite-maritime-loprag-met-en-service-un-systeme-de-surveillance-au-port-dowendo/)** — GabonReview, 18 December 2026
 
-AIS-VTS live at Owendo port from 17 Dec 2026: radars, vessel identification, day-night cameras, VHF.
+Gabon's ports authority, OPRAG, brought a vessel surveillance and traffic control system into service at Owendo port on 17 December 2026. It combines radar, automatic vessel identification, cameras and radio. The work falls under a July 2024 cooperation agreement with Tanger Med Engineering.
 
 </div>
 

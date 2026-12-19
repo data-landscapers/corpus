@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: NGA
 ledger_rows: 205
 not_held: 7
-record: aa6c3e628d67
+record: e5038d63094a
 ---
 
 # News, Nov – Dec 2026
@@ -116,7 +116,7 @@ KOICA handed Nigeria's e-Government Master Plan 2.0 for 2026 to 2030 to the comm
 
 **[Nigeria Approves 42 Digital Economy Policy Proposals](https://von.gov.ng/nigeria-approves-42-digital-economy-policy-proposals/)** — Voice of Nigeria, 19 December 2026
 
-National ICT council approves 42 memoranda, including an e-Government Master Plan 2.0 for 2026–2030.
+Nigeria's national council on communications and digital economy approved e-Government Master Plan 2.0 for 2026–2030 in December 2026. It was one of 42 memoranda, which also adopted a sector cyber resilience framework.
 
 </div>
 
@@ -548,7 +548,7 @@ PAPSS deputy chief executive John Sebabi said on 12 November 2026 that transacti
 
 **[OPay, PalmPay Now Support PAPSS, Letting Nigerians Send Money to 14 African Countries Without Dollars](https://campusbusiness.com.ng/opay-palmpay-now-support-papss-letting-nigerians-send-money-to-14-african-countries-without-dollars/)** — Campus Business, 18 December 2026
 
-Both apps add PAPSS local-currency transfers to 14 African countries; CBN rules in force since 2 Dec.
+OPay and PalmPay have added the Pan-African Payment and Settlement System to their apps, Campus Business reported in December 2026. Nigerian users can send local-currency payments to 14 African countries.
 
 </div>
 
@@ -860,7 +860,7 @@ The rights group SERAP gave Ebonyi State's governor 48 hours to withdraw a polic
 
 **[2027: Nigerian Tech Experts Unveil Platform for Election Results Monitoring](https://www.thisdaylive.com/2026/12/17/2027-nigerian-tech-experts-unveil-platform-for-election-results-monitoring/)** — ThisDay, 17 December 2026
 
-SheetCheck NG compares agents' polling unit sheet photos with INEC IReV copies; declares no winners; offline retention.
+Nigerian technologists have unveiled SheetCheck NG ahead of the 2027 general election. Citizens and party agents can use it to compare polling unit result sheets with the electoral commission's online copies. It declares no winners.
 
 </div>
 
@@ -874,7 +874,7 @@ SheetCheck NG compares agents' polling unit sheet photos with INEC IReV copies; 
 
 **[Falana to Lead Legal Team as NGE, SERAP Prepares to Challenge Cybercrimes Act over Threats to Journalists, Free Speech](https://www.thisdaylive.com/2026/12/18/falana-to-lead-legal-team-as-nge-serap-prepares-to-challenge-cybercrimes-act-over-threats-to-journalists-free-speech/)** — ThisDay, 18 December 2026
 
-Falana to lead court challenge to the Act as amended in 2024, citing the 2022 ECOWAS Court ruling.
+Nigeria's Guild of Editors and the rights group SERAP plan to challenge the Cybercrimes Act, as amended in 2024, in court. They say it threatens journalists and free speech. The lawyer Femi Falana is to lead their legal team.
 
 </div>
 
@@ -1286,7 +1286,7 @@ Imose Mobile, a licensed virtual network operator in Nigeria, plans to launch on
 
 **[Imose Mobile Targets 80% Local Content as Nigerian Device Maker Enters Telecoms Market](https://www.thisdaylive.com/2026/12/17/imose-mobile-targets-80-local-content-as-nigerian-device-maker-enters-telecoms-market/)** — ThisDay, 17 December 2026
 
-Local content target 80% from about 40%, no date; data from N15, bundles from N70,000; BoI lent N2bn in 2023.
+Nigerian device maker Imose Technologies launched Imose Mobile in December 2026. The virtual operator sells its phones with data that does not expire. It aims to raise local content from about 40% to 80%, with no date set.
 
 </div>
 
@@ -1408,7 +1408,7 @@ Nigeria's National Digital Cloud Policy designates the Egbin site for a national
 
 **[Kasi Cloud builds $250m, 100MW data centre in Lagos to anchor Nigeria's AI ambitions](https://technext24.com/reviews/kasi-cloud-100mw-lagos-data-centre/)** — Technext24, 18 December 2026
 
-LOS1 starts with 5.2-5.4MW, first customers from January and initial operations in Q1 2027.
+Kasi Cloud expects its LOS1 data centre in Lagos to begin initial operations in the first quarter of 2027. It will start with 5.2 to 5.4 megawatts, on a campus planned for up to 100 megawatts.
 
 </div>
 
@@ -2320,7 +2320,7 @@ A Nigeria Revenue Service director argues that e-invoicing can widen the tax bas
 
 **[Customs process 9,195 PAARs, 99,839 SGDs in 2 months, highlights anti-money laundering efforts](https://businessaffairs.com.ng/customs-process-9195-paars-99839-sgds-in-2-months-highlights-anti-money-laundering-efforts/)** — Business Affairs, 13 November 2026
 
-9,195 PAARs and 99,839 goods declarations processed September-October 2026.
+The Nigeria Customs Service said it processed 9,195 pre-arrival assessment reports and 99,839 goods declarations in September and October 2026. It reported ₦1.42 trillion in revenue for the two months. It also cited its move to an electronic platform for currency declarations.
 
 </div>
 
@@ -2608,7 +2608,7 @@ A law firm article of 18 December 2026 reviews Nigeria's National Digital Cloud 
 
 **[INEC Insists on e-EC8A for 2027 Polls Despite Legal Objections](https://www.thisdaylive.com/2026/12/19/inec-insists-on-e-ec8a-for-2027-polls-despite-legal-objections/)** — ThisDay, 19 December 2026
 
-INEC defends electronic polling-unit result sheets for 2027 against civil society legal objections.
+Nigeria's electoral commission said it will use an electronic polling unit result sheet, e-EC8A, in the 2027 elections. Civil society groups object that the Electoral Act does not mention it.
 
 </div>
 
@@ -2622,7 +2622,7 @@ INEC defends electronic polling-unit result sheets for 2027 against civil societ
 
 **[FRC to Launch Digital Regulatory Management System Dec. 23](https://www.thisdaylive.com/2026/12/19/frc-to-launch-digital-regulatory-management-system-dec-23/)** — ThisDay, 19 December 2026
 
-Nigeria's Financial Reporting Council to launch Project OMNI, a digital regulatory platform.
+Nigeria's Financial Reporting Council plans to launch Project OMNI on 23 December 2026. The central platform will handle registration, certification, compliance monitoring and payments.
 
 </div>
 
@@ -2758,7 +2758,7 @@ Galaxy Backbone delivered automated legislative chambers for the Zamfara State H
 
 **[Lagos records drop in exam malpractice, begins digital school monitoring in 2027](https://www.vanguardngr.com/2026/12/lagos-records-drop-in-exam-malpractice-begins-digital-school-monitoring-in-2027/)** — Vanguard, 17 December 2026
 
-About 13,000 schools registered online; 1,800 evaluated January to November 2026; malpractice cases down to 20.
+Lagos State plans to fully automate school quality assurance in 2027. About 13,000 schools had already registered on the quality assurance agency's online platform by December 2026.
 
 </div>
 
@@ -2898,7 +2898,7 @@ Huawei unveiled Qore AI in Lagos on 10 December 2026, calling it Nigeria's first
 
 **[UNESCO-Backed Project to Map AI Risks Facing Teenagers in Nigeria and Ghana](https://iafrica.com/unesco-backed-project-to-map-ai-risks-facing-teenagers-in-nigeria-and-ghana/)** — iAfrica, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-Abuja consultation launches Nigeria-Ghana mapping of AI risks to 13- to 17-year-olds.
+A UNESCO-backed project will map the risks AI poses to 13- to 17-year-olds in Nigeria and Ghana. It was launched at a consultation in Abuja in December 2026.
 
 </div>
 
@@ -2928,7 +2928,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[MTN Expands Market Access for Small Businesses](https://www.thisdaylive.com/2026/12/17/mtn-expands-market-access-for-small-businesses/)** — ThisDay, 17 December 2026
 
-MyKiya platform launched with three-day Lagos trade fair; SMEDAN urges MSMEs to use it.
+MTN Nigeria launched MyKiya, an e-commerce platform for small businesses, in December 2026. The launch came with a three-day trade fair in Lagos.
 
 </div>
 
@@ -2942,7 +2942,7 @@ MyKiya platform launched with three-day Lagos trade fair; SMEDAN urges MSMEs to 
 
 **[Korean Investors Plan Smartphone Factory in Abia, Target Dec 2027](https://www.thisdaylive.com/2026/12/17/korean-investors-plan-smartphone-factory-in-abia-target-dec-2027/)** — ThisDay, 17 December 2026
 
-Proposed PPP on about 20 hectares at Abiriba with six-month repair training; no investment figure.
+Korea's PANTECH EMS and the African-Korean Economic Development Association have proposed a smartphone factory and training school in Abia State. The public-private partnership targets completion before December 2027. No investment figure has been published.
 
 </div>
 
@@ -3342,7 +3342,7 @@ Anambra State in Nigeria has launched the second phase of a digital skills progr
 
 **[FG targets 1.5m teachers for digital skills upgrade](https://www.vanguardngr.com/2026/12/fg-targets-1-5m-teachers-for-digital-skills-upgrade/)** — Vanguard, 17 December 2026
 
-21st Century Teachers Project starts with FCT pilot; no budget or timetable published.
+Nigeria's federal government has unveiled a plan to give 1.5 million registered teachers digital literacy and teaching skills. A pilot will start in the Federal Capital Territory with its administration and the Teachers Registration Council.
 
 </div>
 
@@ -3356,7 +3356,7 @@ Anambra State in Nigeria has launched the second phase of a digital skills progr
 
 **[Africa, Taiwan Sign Landmark Semiconductor Skills Transfer Agreement](https://www.thisdaylive.com/2026/12/19/africa-taiwan-sign-landmark-semiconductor-skills-transfer-agreement/)** — ThisDay, 19 December 2026
 
-New Horizons Nigeria and a Taipei university sign an MoU on semiconductor skills for young Africans.
+New Horizons Nigeria, for the Africa–Taiwan Semiconductor Initiatives, signed a memorandum with the National Taipei University of Technology on 16 December 2026. It covers semiconductor skills and proposes a programme at Babcock University.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: BEN
 ledger_rows: 77
 not_held: 5
-record: 5f1809abc40a
+record: 945e7c0de7ef
 ---
 
 # News, Nov – Dec 2026
@@ -334,7 +334,7 @@ Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African
 
 **[Coopération bilatérale : le Bénin et la Guinée ouvrent un nouveau chapitre de leur partenariat](https://fraternite.bj/cooperation-bilaterale-le-benin-et-la-guinee-ouvrent-un-nouveau-chapitre-de-leur-partenariat/)** — Fraternite, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a>
 
-Wadagni and Doumbouya name civil registration and personal identification among cooperation priorities.
+Benin and Guinea named civil registration and personal identification as priorities for technical cooperation. The commitment came on 17 December 2026, during President Wadagni's visit to Conakry.
 
 </div>
 
@@ -1152,7 +1152,7 @@ Benin's Council of Ministers approved on 4 November 2026 a pilot to build two di
 
 **[Ecosystème des médias: L’Etat mobilise ses dispositifs d’appui aux entreprises](https://lanation.bj/actualites/ecosysteme-des-medias-letat-mobilise-ses-dispositifs-dappui-aux-entreprises)** — La Nation, 18 December 2026
 
-Minister says media law must adapt to digital shifts; cites 375 million GB of mobile internet traffic at end-2024.
+Benin's communication minister said the media's legal framework must adapt to digital change. She spoke at a Cotonou workshop on 17 December 2026, where officials also presented state support for media businesses. Mobile internet traffic reached 375 million gigabytes by the end of 2024.
 
 </div>
 
@@ -1314,7 +1314,7 @@ MTN Mobile Money Bénin held its first customer dialogue in Cotonou on 10 Decemb
 
 **[Elevage de ruminants en Afrique de l’Ouest et au Sahel: Vers une collecte harmonisée des données sur les performances du cheptel](https://lanation.bj/economie/elevage-de-ruminants-en-afrique-de-louest-et-au-sahel-vers-une-collecte-harmonisee-des-donnees-sur-les-performances-du-cheptel)** — La Nation, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-FAO-led Grand-Popo workshop examines a common livestock data protocol; regional 2027-2030 roadmap expected.
+Livestock services from West Africa and the Sahel met at Grand-Popo in Benin on 15 December 2026. They met to validate a common FAO protocol for collecting herd performance data. The protocol was piloted in Borgou and Mono across nearly 6,000 households.
 
 </div>
 

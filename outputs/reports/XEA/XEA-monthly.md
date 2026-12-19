@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: XEA
 ledger_rows: 43
 not_held: 0
-record: 3f97262fcf6d
+record: 8cfd5f5762ca
 ---
 
 # News, Nov – Dec 2026
@@ -252,7 +252,7 @@ The East African Community Secretariat and Expertise France have signed a cooper
 
 **[Parliamentary: What do we know about the impact of AI on children? (IGF 2026 session report)](https://dig.watch/event/igf-2026/parliamentary-what-do-we-know-about-the-impact-of-ai-on-children)** — Digital Watch Observatory, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Parliamentary Track on AI and children; Kenya Senate AI and Online Safety bills, East African Assembly child bill.
+Parliamentarians discussed the effects of AI on children in Nairobi on 17 December 2026, according to Diplo's AI-assisted report. A Kenyan senator outlined the Artificial Intelligence Bill 2026 and Online Safety Bill 2026. A Ugandan member of the East African Legislative Assembly said she had moved a bill on online child protection.
 
 </div>
 
@@ -816,7 +816,7 @@ UNEP and the EU-BMZ Data Economy initiative built EA-READY, a prototype flood ea
 
 **[Protokoll fört vid föredragning för rektor 2026-12-17](https://medarbetare.su.se/download/18.29f231731a278ac6e262f541/1797503847642/Protokoll%20RF%20261217.pdf)** — Stockholm University, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Rector's minutes record iPRIS agreements with West, East and Southern African regulator associations.
+Stockholm University decided on 17 December 2026 to sign iPRIS training agreements with communications regulator associations in Africa. They are WATRA in West Africa, EACO in East Africa and CRASA in Southern Africa.
 
 </div>
 

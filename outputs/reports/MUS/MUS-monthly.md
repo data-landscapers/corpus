@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: MUS
 ledger_rows: 53
 not_held: 6
-record: c43e0633f658
+record: b467202c5730
 ---
 
 # News, Nov – Dec 2026
@@ -564,7 +564,7 @@ Mauritius's social security minister reports that about six million of 10.5 mill
 
 **[E-Health : le déploiement national repoussé à mars 2027](https://lexpress.mu/s/e-health-le-deploiement-national-repousse-a-mars-2027-565980)** — L'Express (Maurice), 19 December 2026
 
-46 of about 150 health sites equipped; contract extended a fourth time to 15 March 2027; Rs 283m spent.
+Mauritius has pushed its national e-health rollout back to 15 March 2027 in a fourth contract extension. The health minister told the National Assembly on 18 December 2026 that 46 of about 150 facilities are equipped.
 
 </div>
 

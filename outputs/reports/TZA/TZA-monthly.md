@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: TZA
 ledger_rows: 85
 not_held: 4
-record: 41570fea8288
+record: b49e58971302
 ---
 
 # News, Nov – Dec 2026
@@ -352,7 +352,7 @@ Tanzania's government has filed notice of appeal against the High Court ruling o
 
 **[NRIs Coordination Session (IGF 2026 session report)](https://dig.watch/event/igf-2026/nris-coordination-session)** — Digital Watch Observatory, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-IGF 2026 NRI coordination: measuring national IGF policy impact, with Tanzania, Gambia and Chad examples.
+Representatives of national and regional internet governance forums met in Nairobi on 14 December 2026, according to Diplo's AI-assisted report. They discussed how to measure the forums' policy impact and governance problems at the Chad forum. Tanzanian and Gambian speakers cited their forums' influence on data protection policy.
 
 </div>
 
@@ -1322,7 +1322,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[Lost in Translation? Advancing African Language Integration \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/lost-in-translation-advancing-african-language-integration-of)** — Digital Watch Observatory, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-African language integration in AI and platforms: Kiswahili, Tanzania's corpus and Jamii LLM, platform gaps.
+A Tanzanian official told the IGF on 15 December 2026 that the government had launched the open-source Jamii LLM a week earlier. The official also described a vetted Swahili corpus and a planned Pan-African language data centre.
 
 </div>
 
@@ -1364,7 +1364,7 @@ The World Bank's Africa chief economist, Andrew Dabalen, discussed AI readiness 
 
 **[Land transport regulator to require AI cameras on buses to detect driver fatigue](https://www.thecitizen.co.tz/tanzania/news/national/land-transport-regulator-to-require-ai-cameras-on-buses-to-detect-driver-fatigue-11254318)** — The Citizen, 18 December 2026
 
-New rules to require at least five cameras per bus, one AI-enabled to detect driver fatigue and phone use.
+Tanzania's land transport regulator said in December 2026 that new regulations will require at least five cameras on every bus. One must use AI to detect driver fatigue and phone use.
 
 </div>
 

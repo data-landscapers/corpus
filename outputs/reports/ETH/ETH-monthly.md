@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: ETH
 ledger_rows: 70
 not_held: 5
-record: 832fa1763517
+record: 36d371fdcb6a
 ---
 
 # News, Nov – Dec 2026
@@ -104,7 +104,7 @@ The directive bars anyone involved in preparing a bid from taking part in that t
 
 **[Turning Clicks into Livelihoods:](https://www.thereporterethiopia.com/54128/)** — The Reporter, 19 December 2026
 
-Ethiopia's creator economy: taxed under Schedule D, yet shut out of direct platform monetisation.
+The Reporter described Ethiopia's creator economy in December 2026. Digital content income is now taxable, and creators earning above 50,000 birr a year must register and file. Yet many cannot join platform payment programmes such as YouTube's from within Ethiopia.
 
 </div>
 
@@ -1132,7 +1132,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Ethiopia Opens Startup Designation to Foreign Players Under Tighter Rules](https://www.thereporterethiopia.com/54146/)** — The Reporter, 19 December 2026
 
-Directive sets 100-point rubrics, timed growth tracks and six-monthly reporting; foreign startups may apply.
+Ethiopia's innovation minister signed a directive in October 2026 on how startups and ecosystem builders are designated. Foreign applicants may apply. The directive sets 100-point scoring, time-limited growth tracks and performance reporting.
 
 </div>
 

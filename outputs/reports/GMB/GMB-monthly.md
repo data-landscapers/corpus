@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: GMB
 ledger_rows: 30
 not_held: 2
-record: 835ebcfe98a5
+record: 86d1ac72b5c4
 ---
 
 # News, Nov – Dec 2026
@@ -88,7 +88,7 @@ The Net Rights Coalition urged the Gambian government on 4 December 2026 to upho
 
 **[NRIs Coordination Session (IGF 2026 session report)](https://dig.watch/event/igf-2026/nris-coordination-session)** — Digital Watch Observatory, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-IGF 2026 NRI coordination: measuring national IGF policy impact, with Tanzania, Gambia and Chad examples.
+Representatives of national and regional internet governance forums met in Nairobi on 14 December 2026, according to Diplo's AI-assisted report. They discussed how to measure the forums' policy impact and governance problems at the Chad forum. Tanzanian and Gambian speakers cited their forums' influence on data protection policy.
 
 </div>
 

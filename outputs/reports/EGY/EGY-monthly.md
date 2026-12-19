@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: EGY
 ledger_rows: 130
 not_held: 27
-record: 057ef6b3f3c0
+record: 7c2a228699d2
 ---
 
 # News, Nov – Dec 2026
@@ -362,7 +362,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[النائبة نيفين إسكندر تكشف تفاصيل مشروع قانون لتنظيم الرعاية الصحية الرقمية](https://www.youm7.com/story/2026/12/17/%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8%D8%A9-%D9%86%D9%8A%D9%81%D9%8A%D9%86-%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9/7658546)** — Youm7, 17 December 2026
 
-Telehealth bill proposes single national platform, clinician and patient digital IDs and online drug limits.
+An Egyptian MP filed a draft law on digital healthcare and telehealth, the MP said in December 2026. It proposes one health ministry platform to license providers. It also covers digital identities and limits on electronic prescribing.
 
 </div>
 
@@ -1520,7 +1520,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[Judiciary Engagement Session 1 (IGF 2026 session report)](https://dig.watch/event/igf-2026/judiciary-engagement-session-1)** — Digital Watch Observatory, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-IGF 2026 judiciary session 1: African judges on AI hallucinations, digital evidence and a judicial network.
+Judges at an IGF session in Nairobi on 14 December 2026 raised AI-invented citations and the authentication of digital evidence. A Kenyan speaker said the judiciary had just adopted an AI policy. An Egyptian judge described a sandbox for testing systems before deployment.
 
 </div>
 
@@ -1528,7 +1528,7 @@ IGF 2026 judiciary session 1: African judges on AI hallucinations, digital evide
 
 **[Legal governance for AI &amp; data for development and security (IGF 2026 session report)](https://dig.watch/event/igf-2026/legal-governance-for-ai-data-for-development-and-security)** — Digital Watch Observatory, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-IGF 2026 event on legal governance of AI and data, with Egyptian, Kenyan and Beninese accounts.
+At an Internet Governance Forum session in Nairobi on 14 December 2026, an Egyptian speaker described the country's approach to AI accountability. He said its AI governance guide, published in March, sorts systems into four risk tiers. It also requires impact assessments before government AI projects are approved.
 
 </div>
 
@@ -1614,7 +1614,7 @@ Egypt's ICT ministry signed four agreements in New Valley governorate on 17 Dece
 
 **[وزير الاتصالات ومحافظ الوادى الجديد يطلقان التشغيل التجريبى للمنصة الرقمية لصندوق الأراضى](https://www.youm7.com/story/2026/12/17/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%89-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D8%B7%D9%84%D9%82%D8%A7%D9%86-%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%89-%D9%84%D9%84%D9%85%D9%86%D8%B5%D8%A9/7659208)** — Youm7, 17 December 2026
 
-New Valley pilots online platform for land offers, applications, allocation and payment.
+Egypt's communications minister and the New Valley governor began a pilot of a digital platform for the governorate's Land Reclamation Fund on 17 December 2026. It handles land data, investment offers, applications, allocation and payment.
 
 </div>
 

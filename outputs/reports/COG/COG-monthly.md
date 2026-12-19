@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: COG
 ledger_rows: 30
 not_held: 6
-record: dccaeed9a940
+record: f961cb32cb3d
 ---
 
 # News, Nov – Dec 2026
@@ -460,7 +460,7 @@ Summarised under [Registries](#registries).
 
 **[Hôpital Blanche-Gomes : un portail numérique pour faciliter l’accès des usagers aux soins](https://www.adiac-congo.com/content/hopital-blanche-gomes-un-portail-numerique-pour-faciliter-lacces-des-usagers-aux-soins)** — Les Depeches de Brazzaville, 19 December 2026
 
-Brazzaville mother-child hospital takes delivery 18 Dec of portal with online booking, queue management, AI dashboard.
+Blanche-Gomes mother and child hospital in Brazzaville received a digital portal on 18 December 2026. It offers online booking, queue management and a staff dashboard with an AI assistant. The NGO Pratic and the start-up Génération numérique helped build it.
 
 </div>
 
