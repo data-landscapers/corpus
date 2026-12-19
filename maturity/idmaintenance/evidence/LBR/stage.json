@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "LBR-002;LBR-006",
-      "gaps": "No source found says national staff maintain the system. The House approved the OeSD build-operate-transfer concession on 10 December 2026; the Senate has yet to concur.",
-      "note": "NIR owns and administers the system, with OeSD as technology partner. Nothing says national staff maintain it.",
-      "as_at": "2026-12-12"
+      "gaps": "No source found says national staff maintain the system. The Senate passed the OeSD build-operate-transfer concession, reported 18 December 2026; its operation is not yet reported under way.",
+      "note": "NIR owns and administers the system in service, with OeSD as technology partner. The concession has OeSD develop and maintain the new system before transfer, and nothing says national staff maintain either.",
+      "as_at": "2026-12-19"
     }
   ]
 }

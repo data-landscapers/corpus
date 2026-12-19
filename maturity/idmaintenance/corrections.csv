@@ -12,3 +12,4 @@ SDN,006,maintenance,national,removed,Stage 4c 2026-12-11: officers and specialis
 CAF,001,operation,supplier,classed other,"Stage 4c 2026-12-11: card production by a foreign company does not say it builds, hosts and runs the system with no national capacity"
 COM,004,operation,national,classed other,Stage 4c 2026-12-11: police issuance on Anjouan alone does not carry the country
 NER,003,operation,national,removed,a police station issuing one card does not say who runs the system (stage 4c 2026-12-14)
+COD,008,operation,national,revalued: transfer,Stage 4c: a statutory charge to conduct enrolment read as the authority running the system day to day
