@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: MOZ
-ledger_rows: 66
+ledger_rows: 72
 not_held: 15
-record: 4b7afce47723
+record: 1a8954a6de37
 ---
 
 # News, Nov – Dec 2026
@@ -288,6 +288,14 @@ Mozambique's Assembly passed the Personal Data Protection Bill in generality, by
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Parlamento aprova na especialidade proposta de Lei de Protecção de Dados Pessoais](https://intic.gov.mz/parlamento-aprova-na-especialidade-proposta-de-lei-de-proteccao-de-dados-pessoais/)** — INTIC, 18 December 2026
+
+Data protection bill clears detail-stage vote on 18 December; final overall vote still to come.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -359,6 +367,20 @@ Nine southern African countries signed the Maseru Declaration on protecting chil
 **[Moçambique prepara adesão à Convenção de Budapeste para reforçar o combate aos crimes cibernéticos](https://intic.gov.mz/mocambique-prepara-adesao-a-convencao-de-budapeste-para-reforcar-o-combate-aos-crimes-ciberneticos/)** — INTIC (Mozambique), 9 December 2026
 
 Mozambique expects to complete accession to the Budapest Convention on Cybercrime in 2027, its ICT institute INTIC said on 9 December 2026. National laws on cybersecurity and cybercrime came into force in September.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National position on the application of international law in cyberspace</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Moçambique participa no Mecanismo Global das Nações Unidas sobre Segurança Cibernética](https://intic.gov.mz/mocambique-participa-no-mecanismo-global-das-nacoes-unidas-sobre-seguranca-cibernetica/)** — INTIC Mozambique, 17 December 2026
+
+Mozambique reports national position on cyber international law and Budapest accession efforts at UN.
 
 </div>
 
@@ -604,6 +626,20 @@ Summarised under [Connectivity](#connectivity).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National CSIRT (nCSIRT.mz) membership of FIRST</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Moçambique participa no Mecanismo Global das Nações Unidas sobre Segurança Cibernética](https://intic.gov.mz/mocambique-participa-no-mecanismo-global-das-nacoes-unidas-sobre-seguranca-cibernetica/)** — INTIC Mozambique, 17 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -673,6 +709,20 @@ The Bank of Mozambique's Financial Stability Report says electronic money instit
 **[Mozambique: Domestic debt reached 551.8 billion meticais in first half of this year](https://clubofmozambique.com/news/mozambique-domestic-debt-reached-551-8-billion-meticais-in-first-half-of-this-year/)** — Club of Mozambique, 30 November 2026
 
 Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile accounts opened for Productive Social Action Programme beneficiaries</p>
+
+<div class="bulletin-item" markdown="1">
+
+**["On the Phone, It's Better": Digital Payments as a Gateway to Financial Inclusion in Mozambique](https://www.worldbank.org/en/news/feature/2026/12/16/digital-payments-gateway-to-financial-inclusion-in-mozambique)** — World Bank, 16 December 2026
+
+Over 200,000 mobile accounts opened through digitised social payments; nearly half used beyond cash-out.
 
 </div>
 
@@ -783,6 +833,34 @@ Mozambique announced in September 2026 that it is extending its PAAD immunisatio
 **[Mozambique: Cabinet approves PPP concession for the Integrated System for Tax Administration](https://clubofmozambique.com/news/mozambique-cabinet-approves-ppp-concession-for-the-integrated-system-for-tax-administration/)** — Club of Mozambique, 1 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Capulana home-visit and family counselling app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government of Mozambique and UNICEF strengthen integrated social services in Zambézia](https://www.unicef.org/mozambique/en/stories/government-mozambique-and-unicef-strengthen-integrated-social-services-zamb%C3%A9zia)** — UNICEF Mozambique, 16 December 2026
+
+eProSAS case management system in development and Capulana home-visit app in Zambézia social protection.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">eProSAS electronic case management system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Government of Mozambique and UNICEF strengthen integrated social services in Zambézia](https://www.unicef.org/mozambique/en/stories/government-mozambique-and-unicef-strengthen-integrated-social-services-zamb%C3%A9zia)** — UNICEF Mozambique, 16 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
 
 </div>
 
@@ -1129,6 +1207,20 @@ Summarised under [Training and skills](#training-and-skills).
 **[INTIC e UniTiva reforçam cooperação em cibersegurança, protecção de dados e inteligência artificial](https://intic.gov.mz/intic-e-unitiva-reforcam-cooperacao-em-ciberseguranca-proteccao-de-dados-e-inteligencia-artificial/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 11 December 2026
 
 Mozambique's INTIC and UniTiva University signed a memorandum of understanding on 11 December 2026 on cybersecurity, personal-data protection, cybercrime and AI training and research. It covers simulation labs, institutional maturity assessments and digital-evidence skills for magistrates and investigators.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT institute and TRANSCOM (ISUTC) AI and digital transformation memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Parceria estratégica impulsiona investigação e inovação em Inteligência Artificial em Moçambique](https://intic.gov.mz/parceria-estrategica-impulsiona-investigacao-e-inovacao-em-inteligencia-artificial-em-mocambique/)** — INTIC, 17 December 2026
+
+INTIC and ISUTC's owner agree AI, cybersecurity and data protection teaching; AI test lab floated.
 
 </div>
 
