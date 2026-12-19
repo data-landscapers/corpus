@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: GAB
-ledger_rows: 46
+ledger_rows: 47
 not_held: 9
-record: c5afcb58b69d
+record: 1526ad841ddd
 ---
 
 # News, Nov – Dec 2026
@@ -57,6 +57,14 @@ record: c5afcb58b69d
 **[Gabon/Intelligence artificielle : la Stratégie nationale 2026-2030 entre en phase de consolidation](https://agpgabon.ga/gabon-intelligence-artificielle-la-strategie-nationale-2026-2030-entre-en-phase-de-consolidation/)** — Agence Gabonaise de Presse, 28 November 2026
 
 Gabon's digital economy ministry and UNDP held a working session on 27 November 2026 on the National AI Strategy for 2026-2030. They set the timetable for its adoption. Review by experts and administrations, re-reading workshops and consultation of the private sector come next. The strategy has five pillars, from data, compute and security to trust, ethics and regulation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon/Intelligence artificielle : la stratégie nationale 2026-2030 soumise à validation](https://agpgabon.ga/gabon-intelligence-artificielle-la-strategie-nationale-2026-2030-soumise-a-validation/)** — Agence Gabonaise de Presse, 18 December 2026
+
+Draft strategy, 2026-2030 roadmap and AI framework bill put to validation meeting on 18 December.
 
 </div>
 
@@ -129,6 +137,20 @@ Gabon's media regulator, the HAC, and Meta agreed the basis for cooperation on s
 **[Santé : la télémédecine entre dans la loi gabonaise](https://union.sonapresse.com/fr/sante-la-telemedecine-entre-dans-la-loi-gabonaise)** — L'Union - Sonapresse, 16 December 2026
 
 Gabon's Council of Ministers adopted a bill on 15 December 2026 amending the health ordinance of 14 January 1995. It adds articles 108 a to 108 e, which define remote medical acts, separate clinical from non-clinical uses and set the liability regime. The bill still needs to pass parliament, and implementing texts are still to come.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Draft framework law on regulating artificial intelligence</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Gabon/Intelligence artificielle : la stratégie nationale 2026-2030 soumise à validation](https://agpgabon.ga/gabon-intelligence-artificielle-la-strategie-nationale-2026-2030-soumise-a-validation/)** — Agence Gabonaise de Presse, 18 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -574,6 +596,14 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Gabon signs MoU with UAE consortium to drive digitalisation of public services](https://techreviewafrica.com/news/8908/gabon-signs-mou-with-uae-consortium-to-drive-digitalisation-of-public-services)** — Tech Review Africa, 18 December 2026
+
+Minister Doumba signs MoU with Tahaluf-National Pulse for public-services portal; signing date not stated.
+
+</div>
+
 </div>
 
 ## Digitalisation
@@ -887,6 +917,14 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 **[Communiqué final du Conseil des ministres du 15 décembre 2026](https://agpgabon.ga/wp-content/uploads/2026/12/Communique-final-du-15-decembre-2026-JAL-.pdf)** — Présidence de la République gabonaise, 15 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Gabon signs MoU with UAE consortium to drive digitalisation of public services](https://techreviewafrica.com/news/8908/gabon-signs-mou-with-uae-consortium-to-drive-digitalisation-of-public-services)** — Tech Review Africa, 18 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
