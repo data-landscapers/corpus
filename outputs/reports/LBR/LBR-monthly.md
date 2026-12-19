@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: LBR
-ledger_rows: 52
+ledger_rows: 53
 not_held: 6
-record: 9a59d4c8e9e7
+record: a48102f328f9
 ---
 
 # News, Nov – Dec 2026
@@ -344,6 +344,14 @@ Liberia's House of Representatives voted unanimously on 10 December 2026 to appr
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Senate passes OESD International national identification concession](https://verityonlinenews.com/senate-passes-oesd-international-national-identification-concession/)** — Verity News, 18 December 2026
+
+Senate vote 20 for, three against, one abstention on the build-operate-transfer digital ID and civil registry deal.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -440,6 +448,14 @@ The Central Bank of Liberia signed participation agreements on 16 December 2026.
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[KanaCash becomes first fintech live on Liberia’s national payment switch](https://www.liberianobserver.com/business/tech/kanacash-becomes-first-fintech-live-on-liberias-national-payment-switch/article_ba05bf19-bd6d-40ec-a0e8-9bd35a122dd9.html)** — Liberian Observer, 18 December 2026
+
+KanaCash first fintech live on Pay Na-Na; four of 24 onboarding institutions are connected.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -531,6 +547,20 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 **[LRA Reports US$1.255 Billion Revenue Collection as of December 15](https://www.liberianobserver.com/business/lra-reports-us-1-255-billion-revenue-collection-as-of-december-15/article_caad91b1-6898-45dc-98ce-cb2f7a9fb806.html)** — Liberian Observer, 17 December 2026
 
 The Liberia Revenue Authority joined the central bank's instant payment system on 16 December 2026. It reported US$1.255 billion in domestic revenue collected to 15 December, 48 percent above 2025. It also reported an upgraded ASYCUDA customs system due on 1 January 2027 (Liberian Observer, 17 December 2026).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNDP Seoul Policy Centre SDG Partnership on digital payments for market traders</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP expands partnerships with SCCEI and NIA to fuel digital, AI and innovation opportunities for MSMEs in developing countries](https://www.undp.org/policy-centre/seoul/news/undp-expands-partnerships-sccei-and-nia-fuel-digital-ai-and-innovation-opportunities-msmes-developing-countries)** — UNDP, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+UNDP Seoul and Korean partners plan 2027-2029 digital payments support for Liberian market traders.
 
 </div>
 
