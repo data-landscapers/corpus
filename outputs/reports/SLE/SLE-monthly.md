@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: SLE
-ledger_rows: 50
+ledger_rows: 52
 not_held: 4
-record: c5174df21975
+record: e1ee4ea46f00
 ---
 
 # News, Nov – Dec 2026
@@ -55,6 +55,20 @@ record: c5174df21975
 **[NIB and UNCTAD Advance Sierra Leone’s Digital Investment Agenda Through Policy Review and Capacity Building](https://nib.gov.sl/nib-and-unctad-advance-sierra-leones-digital-investment-agenda-through-policy-review-and-capacity-building/)** — National Investment Board, 15 December 2026
 
 Sierra Leone's National Investment Board and UNCTAD validated an Investment Policy Review focused on the digital economy. Workshops took place in Freetown on 24 to 26 November 2026. They fall under a four-year UN Development Account project running from 2026 to 2029.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital Health Policy 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MoH Sets Strategic Direction for 2027 Through “One Plan, One Budget, One Report, One Monitoring and Evaluation”](https://thecalabashnewspaper.com/archives/67182)** — The Calabash Newspaper, 18 December 2026
+
+Annual health review tables a 2026 digital health policy and records guideline for 300 facilities.
 
 </div>
 
@@ -525,6 +539,20 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 **[Sierra Leone reports sharp drop in maternal and child mortality](https://apanews.net/sierra-leone-reports-sharp-drop-in-maternal-and-child-mortality/)** — APAnews, 13 December 2026
 
 Sierra Leone's deputy health minister said hospitals and community health centres now use the Prex app to follow women through pregnancy and after birth. Campaign figures put the fall in maternal mortality at 32 per cent.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital health information system and electronic medical records</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[MoH Sets Strategic Direction for 2027 Through “One Plan, One Budget, One Report, One Monitoring and Evaluation”](https://thecalabashnewspaper.com/archives/67182)** — The Calabash Newspaper, 18 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
