@@ -130,10 +130,11 @@ Free roaming with Gabon covered 83% of Chad's operators in 2026; no figures of i
 
 ### Cote d'Ivoire: 4 Operating
 
-Cote d'Ivoire's free roaming with Ghana, launched in 2023, cut charges for its subscribers; no figures of its use are known.
+Cote d'Ivoire has free roaming in effect with Ghana since 2023 and Senegal since 2025; no figures of its use are known.
 
 - Smart Africa said its 8th CMICT on 2026-03-24 elected Cote d'Ivoire's minister Djibril Ouattara Vice Chair of the Council for a two-year term ([source, 2026-03-24](https://smartafrica.org/zimbabwe-elected-chair-of-cmict-as-smart-africa-welcomes-new-member-states/)).
 - Ecofin Agency reports on 26 October 2026 that Cote d'Ivoire's regulator says the roaming agreement with Ghana, launched 14 June 2023, cut charges for Ivorian subscribers in Ghana by as much as 90 per cent ([source, 2023-06-14](https://www.ecofinagency.com/news-digital/2610-60121-west-africa-struggles-to-deliver-free-roaming-nearly-nine-years-after-regional-agreement)).
+- Agence Ecofin reports that free roaming between Cote d'Ivoire and Senegal, under a bilateral protocol signed in Abidjan on 24 July 2025, has applied since 1 October 2025, making incoming calls free for up to 30 days and 300 minutes ([source, 2025-10-01](https://www.agenceecofin.com/actualites-numerique/1812-144581-le-senegal-et-la-cote-d-ivoire-officialisent-le-free-roaming-et-renforcent-leur-cooperation)).
 
 ### Equatorial Guinea: 4 Operating
 
@@ -221,11 +222,12 @@ Free roaming among Niger, Burkina Faso and Mali, agreed in 2024, was working by 
 
 ### Senegal: 4 Operating
 
-Senegal's roaming arrangement took effect in April 2026 and a regional backbone council was installed in October 2026; no source found reports figures of use.
+Senegal has free roaming in effect with Côte d'Ivoire since 2025 and Togo and Benin since 2026; no figures of use are known.
 
 - The ROA-BN Interministerial Council, described as its highest political and strategic body, was reported as installed, as of the 8 October 2026 report; no installation date given ([source, 2026-10-08](https://aps.sn/lintegration-numerique-ouest-africaine-au-menu-dune-rencontre-a-dakar/)).
 - The first Steering Committee Meeting under the Senegal-Gambia MoU was held in Banjul to set an implementation roadmap; the meeting day is not given, so the published date month is used ([source, 2026-08](https://gambiaj.com/economy/policy/gambia-senegal-move-to-implement-digital-cooperation-agreement/)).
 - Ministers in charge of telecommunications and digital affairs of the ten ROA-BN members opened a two-day meeting in Dakar on 8 October 2026, hosted by Senegal, to validate a 2030 strategic vision ([source, 2026-10-08](https://aps.sn/lintegration-numerique-ouest-africaine-au-menu-dune-rencontre-a-dakar/)).
+- Agence Ecofin reports that free roaming between Senegal and Cote d'Ivoire, under a bilateral protocol signed in Abidjan on 24 July 2025, has applied since 1 October 2025, making incoming calls free for up to 30 days and 300 minutes ([source, 2025-10-01](https://www.agenceecofin.com/actualites-numerique/1812-144581-le-senegal-et-la-cote-d-ivoire-officialisent-le-free-roaming-et-renforcent-leur-cooperation)).
 
 ### Sierra Leone: 4 Operating
 

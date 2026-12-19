@@ -8,10 +8,10 @@
       "effect": "in-effect",
       "cap": "",
       "flags": "",
-      "stage_sources": "CIV-012;CIV-014",
+      "stage_sources": "CIV-012;CIV-014;CIV-038",
       "gaps": "No source found gives figures of the roaming arrangement's use or a review of what it delivered.",
-      "note": "Its regulator reports roaming with Ghana launched in June 2023 and charges cut, so something agreed is in effect. A cut in charges is the effect itself, not figures of use, so it is not stage 5.",
-      "as_at": "2026-11-28"
+      "note": "Roaming with Ghana (2023) and with Senegal (since October 2025) is in effect, so stage 4. No figures of use or review are reported, so not stage 5.",
+      "as_at": "2026-12-19"
     }
   ]
 }

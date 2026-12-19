@@ -8,10 +8,10 @@
       "effect": "in-effect",
       "cap": "",
       "flags": "",
-      "stage_sources": "SEN-005;SEN-008;SEN-004",
+      "stage_sources": "SEN-005;SEN-008;SEN-004;SEN-023",
       "gaps": "No source found gives figures of use, or a review of what an agreement has delivered, in the last three years.",
-      "note": "Counted from the four questions by study-ladder-regionalpolicy.py.",
-      "as_at": "2026-11-28"
+      "note": "Roaming with Côte d'Ivoire, Togo and Benin is in effect, so stage 4. No figures of use or review are reported, so not stage 5.",
+      "as_at": "2026-12-19"
     }
   ]
 }
