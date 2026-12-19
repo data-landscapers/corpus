@@ -341,3 +341,5 @@ NER,053,standing,drafting,removed,"Stage 4c: repeats the March 2026 validation o
 NER,054,standing,validated,removed,"Stage 4c: repeats the minister's 2025 word that the policy was drawn up and awaiting adoption, already held (NER-015)"
 SEN,224,period,to:2029,removed,"Stage 4c: the New Deal's master plan years, not the strategy's period, which the published text puts at 2034 (SEN-058)"
 SEN,224,reporting,results,removed,"Stage 4c: the results are the predecessor Senegal Numerique 2025's, not a measure against the New Deal's own targets (SEN-062 holds the same)"
+CIV,089,period,to:2028,removed,"Stage 4c check: the 2026-2028 digital roadmap a minister cites is a ministry roadmap, not the national class (study section 2; already ruled for CIV)"
+CIV,090,plan,actions,removed,"Stage 4c check: the 2026-2028 digital roadmap a minister cites is a ministry roadmap, not the national class (study section 2; already ruled for CIV)"
