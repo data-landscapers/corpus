@@ -3,9 +3,9 @@ title: Congo — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: COG
-ledger_rows: 29
+ledger_rows: 30
 not_held: 6
-record: 27f9cd09f5b3
+record: dccaeed9a940
 ---
 
 # News, Nov – Dec 2026
@@ -447,6 +447,20 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 **[Congo Expands Digital Monitoring to New Areas of Commercial Activity](https://www.ecofinagency.com/news-digital/1012-61698-congo-expands-digital-monitoring-to-new-areas-of-commercial-activity)** — Ecofin Agency, 10 December 2026
 
 Summarised under [Registries](#registries).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Blanche-Gomes hospital digital portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hôpital Blanche-Gomes : un portail numérique pour faciliter l’accès des usagers aux soins](https://www.adiac-congo.com/content/hopital-blanche-gomes-un-portail-numerique-pour-faciliter-lacces-des-usagers-aux-soins)** — Les Depeches de Brazzaville, 19 December 2026
+
+Brazzaville mother-child hospital takes delivery 18 Dec of portal with online booking, queue management, AI dashboard.
 
 </div>
 
