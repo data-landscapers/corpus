@@ -6,7 +6,7 @@ region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-25
 intersections_read: 9
-sources_cited: 265
+sources_cited: 266
 sections_written: 39
 not_established: 0
 acquire_lines: 62
@@ -72,7 +72,7 @@ At a [UEMOA digital-economy salon in Ouagadougou on 14–15 July 2026, professio
 ### Public debate and participation in policymaking
 <!-- gov.discourse -->
 
-[The law on freedom of association of July 2025 had been invoked to suspend or dissolve 1,174 organisations from mid-April to 11 June 2026](https://monitor.civicus.org/explore/military-authorities-continue-to-suspend-csos-including-largest-student-union/). [The largest student union was suspended on 26 May after criticising the government's security record](https://monitor.civicus.org/explore/military-authorities-continue-to-suspend-csos-including-largest-student-union/). [The communication regulator suspended TV5 Monde indefinitely on 5 May](https://monitor.civicus.org/explore/military-authorities-continue-to-suspend-csos-including-largest-student-union/); [it was the channel's third suspension after two in 2024](https://www.hrw.org/news/2026/05/06/burkina-fasos-junta-escalates-attack-on-information). [The intelligence agency took editors from their newsrooms in October 2025, releasing them within days](https://rsf.org/en/alarming-resurgence-journalist-arrests-burkina-faso).
+[The law on freedom of association of July 2025 had been invoked to suspend or dissolve 1,174 organisations from mid-April to 11 June 2026](https://monitor.civicus.org/explore/military-authorities-continue-to-suspend-csos-including-largest-student-union/). [The largest student union was suspended on 26 May after criticising the government's security record](https://monitor.civicus.org/explore/military-authorities-continue-to-suspend-csos-including-largest-student-union/). [The communication regulator suspended TV5 Monde indefinitely on 5 May](https://monitor.civicus.org/explore/military-authorities-continue-to-suspend-csos-including-largest-student-union/); [it was the channel's third suspension after two in 2024](https://www.hrw.org/news/2026/05/06/burkina-fasos-junta-escalates-attack-on-information). [The intelligence agency took editors from their newsrooms in October 2025, releasing them within days](https://rsf.org/en/alarming-resurgence-journalist-arrests-burkina-faso). [On 18 December 2026 the legislature adopted a single press and audiovisual code that, the communication minister said, makes publications contrary to the government's orientation punishable by imprisonment](https://lefaso.net/Burkina-L-ALP-a-adopte-la-loi-portant-Code-de-la-presse-et-de-la-communication).
 
 [Civil Society Space is the country's third most deteriorated IIAG indicator of the decade, down 39.8 points over 2014–2023 to 59.7 out of 100, 22nd of 54 (2023)](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bf.pdf). Over the same decade [Media Freedom fell 25.3 points to 53.4 and Freedom of Expression & Belief 31.1 points to 64.9](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bf.pdf). [Digital Freedom fell 16.5 points to 45.3, 32nd of 54 (2023)](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bf.pdf).
 

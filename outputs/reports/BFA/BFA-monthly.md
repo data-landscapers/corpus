@@ -3,9 +3,9 @@ title: Burkina Faso — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: BFA
-ledger_rows: 47
+ledger_rows: 50
 not_held: 6
-record: c0b9012b728b
+record: 95833c0d09e4
 ---
 
 # News, Nov – Dec 2026
@@ -35,12 +35,30 @@ record: c0b9012b728b
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
+
+### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Postal activities law 010-2026/ALP and its implementing decrees</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : Compte rendu du Conseil des ministres du jeudi 17 décembre 2026](https://lefaso.net/Burkina-Faso-Compte-rendu-du-conseil-des-ministres-du-jeudi-17-decembre-2026)** — leFaso.net, 17 December 2026
+
+Council of 17 December adopts five postal decrees, including a dematerialised licensing procedure.
+
+</div>
+
+</div>
 
 ### Data protection
 
@@ -159,6 +177,20 @@ Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African
 **[Burkina Faso : l’ARCOD prête serment, les internautes de 5 000 abonnés concernés](https://www.scoop-afrique.com/articles/burkina-faso-arcod-serment-regulation-medias-internautes-decembre-2026)** — Scoop Afrique, 6 December 2026
 
 Members of Burkina Faso's new communication and data protection regulator, ARCOD, were sworn in on 4 December 2026, Scoop Afrique reports. Its founding law, adopted in August, brings under its authority the publications of internet users with at least 5,000 followers. The penalties for those users were not detailed at the ceremony.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Press and audiovisual communication code</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina : « Aujourd’hui, il n’est pas question de permettre à toute personne de se faire accepter comme un journaliste professionnel » (ministre en charge de la communication)](https://lefaso.net/Burkina-L-ALP-a-adopte-la-loi-portant-Code-de-la-presse-et-de-la-communication)** — leFaso.net, 18 December 2026
+
+Unanimous 18 December 2026 vote merges print, online and broadcast laws; some press offences now carry custody.
 
 </div>
 
@@ -617,6 +649,20 @@ Burkina Faso's justice ministry launched three online platforms on 9 December 20
 **[Digitalisation de l'administration: Le ministère de la Construction de la Patrie lance trois nouvelles plateformes numériques](https://burkina24.com/2026/12/10/digitalisation-de-ladministration-le-ministere-de-la-construction-de-la-patrie-lance-trois-nouvelles-plateformes-numeriques/)** — Burkina24, 10 December 2026
 
 Burkina Faso's Ministry of Construction de la Patrie launched three online platforms on 10 December 2026. They handle construction permits and related acts, professional approvals, and complaints about illegal building.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Remote court hearings system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : Un projet pour rapprocher la justice des populations et renforcer la cohésion sociale](https://lefaso.net/Burkina-Faso-Un-projet-pour-rapprocher-la-justice-des-populations-et-renforcer)** — leFaso.net, 17 December 2026
+
+Community-justice project includes a pilot of remote digital court hearings, put to validation 17 December 2026.
 
 </div>
 
