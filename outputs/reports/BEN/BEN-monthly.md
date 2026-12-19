@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: BEN
-ledger_rows: 73
+ledger_rows: 74
 not_held: 5
-record: 01e346e2bfcf
+record: f14eaa3a5e6f
 ---
 
 # News, Nov – Dec 2026
@@ -165,6 +165,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Numérique au Bénin : deux missions de conseil estimées à 1,2 million de dollars chacune](https://beninwebtv.com/benin-wardip2-missions-conseil-infrastructures-gouvernance-numerique/)** — Bénin Web TV, 12 December 2026
 
 Benin's WARDIP2 procurement plan, updated on 9 December 2026, adds two advisory missions on digital infrastructure and on digital and data governance. Each is estimated at US$1.2 million, with signature scheduled for September 2027. No award has been made.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pacte pour le numérique et l'intelligence artificielle 2026-2033</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin : 654 millions $ pour faire du numérique un moteur de croissance](https://www.wearetech.africa/fr/fils/actualites/tech/benin-654-millions-pour-faire-du-numerique-un-moteur-de-croissance)** — wearetech.africa, 18 December 2026
+
+Pact 2026-2033 launched 14 December with World Bank support; aims to mobilise 400 billion FCFA.
 
 </div>
 
