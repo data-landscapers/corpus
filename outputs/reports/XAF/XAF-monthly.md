@@ -3,9 +3,9 @@ title: Africa — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: XAF
-ledger_rows: 179
+ledger_rows: 184
 not_held: 3
-record: 1b51efaf6c8b
+record: da758a48a67f
 ---
 
 # News, Nov – Dec 2026
@@ -461,6 +461,34 @@ BTW Media disputes a reading that AFRINIC's 2027 budget cuts operating costs by 
 **[Zambia’s Kezias Mwale to Take Over as ATU Secretary-General in January 2027](https://techafricanews.com/2026/12/16/zambia-kezias-mwale-atu-secretary-general-january-2027/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Zambia's Kezias Mwale received the instruments of office as Secretary-General-elect of the African Telecommunications Union. He takes up a four-year term on 1 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Guidelines on Promoting and Harnessing Data Access as a Tool for Advancing Human Rights and Sustainable Development in the Digital Age</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AfIGF 2026: Where Was Data Access in the Conversation?](https://digitalrightsalliance.africa/afigf-2026-where-was-data-access-in-the-conversation/)** — Digital Rights Alliance Africa, 17 December 2026
+
+Alliance member finds data access had no AfIGF 2026 agenda item; ACHPR draft guidelines due in February.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africa Team 2.0 joint regional project portfolio (AUDA-NEPAD and the regional economic communities)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Africa Team shifts focus to bankable infrastructure projects, targets investor capital](https://www.myjoyonline.com/the-africa-team-shifts-focus-to-bankable-infrastructure-projects-targets-investor-capital/)** — MyJoyOnline, 18 December 2026
+
+30 of 80 regional projects lack any cost estimate; seven-stage readiness scale adopted in Accra, December 2026.
 
 </div>
 
@@ -993,6 +1021,20 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[DG-BREWAH participates in the 16th Smart Africa Council of African Regulators meeting in Nairobi](https://owlpress-sl.com/dg-brewah-participates-in-the-16th-smart-africa-council-of-african-regulators-meeting-in-nairobi/)** — OWLPRESS, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
 
 Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Continental AI guidelines for electoral commissions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Responsible AI in electoral administration \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/responsible-ai-in-electoral-administration-of)** — Digital Watch Observatory, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+UNDP survey of 53 election bodies; African AI use up from 5 to about 14 countries; AU guidelines due by Q2 2027.
 
 </div>
 
@@ -2884,6 +2926,20 @@ The Economic Commission for Africa and ICANN signed a memorandum on internet coo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ATU-Microsoft partnership on AI and digital skills</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’Union africaine des télécoms (UAT) s’allie à l’ICANN et Microsoft pour le numérique en Afrique](https://digitalmag.ci/lunion-africaine-des-telecoms-uat-sallie-a-licann-et-microsoft-pour-le-numerique-en-afrique/)** — Digital Mag Côte d’Ivoire, 17 December 2026
+
+ATU meets ICANN and Microsoft at Nairobi IGF; Microsoft partnership to be formalised early 2027.
+
+</div>
+
+</div>
+
 ### New investments
 
 <div class="monthly-story" markdown="1">
@@ -3137,6 +3193,20 @@ The EBRD has committed up to US$75 million to Helios Investors V, a pan-African 
 **[European Development Bank Pledges Up to $75 Million to Helios Fund for African Businesses](https://www.ecofinagency.com/news-finances/1612-61911-european-development-bank-pledges-up-to-75-million-to-helios-fund-for-african-businesses)** — Ecofin Agency, 16 December 2026
 
 The EBRD has pledged up to US$75 million to the Helios Investors V fund, which aims to raise US$750 million for about ten mid-sized and large African companies. The bank approved the commitment on 8 July. Other development lenders are already in the fund.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Casablanca Finance City telecom infrastructure project company</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Connectivité en Afrique : Casa Finance City au cœur d’un projet de 550 millions de dollars](https://aujourdhui.ma/economie/connectivite-en-afrique-casa-finance-city-au-coeur-dun-projet-de-550-millions-de-dollars)** — Aujourd'hui le Maroc, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+Project company plans to raise $550m via Luxembourg's Arrow Securities; no countries or partners named yet.
 
 </div>
 
