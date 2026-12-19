@@ -271,10 +271,12 @@ Taxes could be filed online and paid electronically in 2025; no source found rep
 
 ### Mauritania: 4 Operating
 
-Taxes could be filed online and paid electronically in 2026; no source found reports mandatory or majority online filing.
+Taxes could be filed and paid online in 2026; only public bodies are known to be required to, and the share filing online is unknown.
 
 - The Direction Générale des Impôts says its STT system (stt.e-tax.impots.gov.mr) lets taxpayers declare their taxes online ([source, 2026-09-16](https://impots.gov.mr/DGI/teleservices.html)).
 - The Direction Générale des Impôts says its STT system lets taxpayers pay their taxes online and add their means of payment ([source, 2026-09-16](https://impots.gov.mr/DGI/teleservices.html)).
+- Atlas Info reports the finance ministry's announcement that public bodies must use the STT platform from 1 November 2026, a system through which tax returns are filed electronically ([source, 2026-10-01](https://www.atlasinfo.info/node/54030)).
+- Atlas Info reports that the STT platform allows taxes, fees and withholdings at source to be paid electronically, per the finance ministry's announcement ([source, 2026-10-01](https://www.atlasinfo.info/node/54030)).
 
 ### Nigeria: 4 Operating
 

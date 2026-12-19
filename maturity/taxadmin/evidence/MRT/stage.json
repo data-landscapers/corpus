@@ -9,10 +9,10 @@
       "uptake": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MRT-001;MRT-002",
-      "gaps": "No source found since October 2023 says online filing is mandatory or used for half or more of returns.",
-      "note": "Rebuild 2026-11-13: The DGI's STT system takes online declaration and payment (MRT-001, MRT-002, September 2026); nothing makes online filing mandatory, so 4 holds.",
-      "as_at": "2026-12-17"
+      "stage_sources": "MRT-001;MRT-002;MRT-003;MRT-004",
+      "gaps": "No source found since October 2023 says online filing is mandatory for all filers of a core tax or used for half or more of returns.",
+      "note": "The DGI's STT system takes online declaration and payment (MRT-001, MRT-002). The mandate from 1 November 2026 covers public bodies only (MRT-003), a named group, so not 5.",
+      "as_at": "2026-12-19"
     }
   ]
 }
