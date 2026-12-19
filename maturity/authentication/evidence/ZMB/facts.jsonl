@@ -60,3 +60,4 @@
 {"n": 313, "slug": "2026-12-10-gha-ghana-linked-cyber-breach-passport-details-visa-systems", "facts": [], "systems": [], "note": "Reports an unauthenticated immigration API; states no authentication service, e-signature or digital ID."}
 {"n": 322, "slug": "2026-12-17-xaf-from-payments-to-credit-why-ai-driven-scoring-on-mobile-money-data-raises-new-re", "facts": [], "systems": [], "note": "States no authentication service for Zambia."}
 {"n": 323, "slug": "2026-12-17-xaf-linkedin-kariuki-beyond-ai-race-part-iii-who-owns", "facts": [], "systems": [], "note": "The document states nothing the study asks for this country."}
+{"n": 325, "slug": "2026-12-17-xaf-digital-ids-mean-little-without-better-services", "facts": [], "systems": [], "note": "Beneficiary verification against a UNHCR database at one settlement is not a national authentication service."}

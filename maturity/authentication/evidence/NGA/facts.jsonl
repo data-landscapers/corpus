@@ -197,3 +197,5 @@
 {"n": 938, "slug": "2026-12-16-nga-fg-uncovers-digital-service-failures-in-14-agencies", "facts": [], "systems": [], "note": "Nothing stated on authentication services."}
 {"n": 939, "slug": "2026-12-16-nga-moonshot-telcos-digital-infrastructure", "facts": [], "systems": [], "note": "Nothing stated on authentication services."}
 {"n": 942, "slug": "2026-12-17-xaf-odugu-the-new-geopolitics-of-africas-digital-economy", "facts": [], "systems": [], "note": "Nothing stated."}
+{"n": 945, "slug": "2026-12-18-nga-dataphyte-digital-governance-scorecard", "facts": [], "systems": [{"system": "Bank Verification Number", "country_label": "Nigeria", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "The Bank Verification Number is cited as working across institutions; no authentication service on the national ID is described."}
+{"n": 946, "slug": "2026-12-16-nga-nitda-scale-framework-digital-commerce", "facts": [], "systems": [], "note": "Digital identity is mentioned only as important to digital commerce."}
