@@ -1,12 +1,12 @@
 ---
 title: Mali: status report
-compiled: 2026-12-18
+compiled: 2026-12-19
 place: MLI
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 7
-sources_cited: 243
+sources_cited: 244
 sections_written: 39
 not_established: 1
 acquire_lines: 46
@@ -72,7 +72,7 @@ In January 2026 [the board of the standards agency AMANORM was submitted a draft
 
 In 2025 [Mali had no dedicated data exchange or interoperability strategy and no published implementation roadmap](https://dig.watch/resource/national-strategy-for-the-development-of-the-digital-economy-in-mali-draft). In 2023 [none of its core registers — commercial, civil registration, land, tax, address and electoral — connected to a national data exchange platform](https://www.digitaldevelopment.org/countries/mali/).
 
-[Règlement n° 15/2002/CM/UEMOA recognises electronic signatures for payment-system purposes](https://downloads.bceao.int/sites/default/files/2017-11/8-%20Reglement_n_15_2002_CM_UEMOA_relatif_aux_systemes_de_paiement_dans_les_Etats_membres_de_l_UEMOA.pdf), and provides for netting and settlement finality. [On 26–27 March 2024 an ECOWAS and EU expert meeting formulated guidelines for a certified electronic signature and left a roadmap being defined](https://www.ecowas.int/towards-a-certified-electronic-signature-in-west-africa/).
+[Règlement n° 15/2002/CM/UEMOA recognises electronic signatures for payment-system purposes](https://downloads.bceao.int/sites/default/files/2017-11/8-%20Reglement_n_15_2002_CM_UEMOA_relatif_aux_systemes_de_paiement_dans_les_Etats_membres_de_l_UEMOA.pdf), and provides for netting and settlement finality. [On 26–27 March 2024 an ECOWAS and EU expert meeting formulated guidelines for a certified electronic signature and left a roadmap being defined](https://www.ecowas.int/towards-a-certified-electronic-signature-in-west-africa/). On 17 December 2026 [Mali's electronic certification and signature committee reported work since 2021 to prepare a national public key infrastructure](https://www.lessor.ml/posts/certification-et-signature-electroniques-le-comite-tient-sa-premiere-session-ordinaire-6b2514cf2dc8e). [The certification service's missions are to pass to the new information-systems security agency](https://www.lessor.ml/posts/certification-et-signature-electroniques-le-comite-tient-sa-premiere-session-ordinaire-6b2514cf2dc8e).
 
 ### Public debate and participation in policymaking
 <!-- gov.discourse -->
