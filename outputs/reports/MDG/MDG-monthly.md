@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: MDG
 ledger_rows: 45
 not_held: 4
-record: 082a67bac671
+record: 50d7d5fb1f68
 ---
 
 # News, Nov – Dec 2026
@@ -281,6 +281,14 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 **[Ausbau der Stromversorgung und Förderung der Digitalisierung - Zusätzliche Finanzierung](https://www.gtai.de/de/trade/madagaskar/entwicklungsprojekte/ausbau-der-stromversorgung-und-foerderung-der-digitalisierung-zusaetzliche-finanzierung-2047830)** — Germany Trade & Invest (GTAI), 3 December 2026
 
 Madagascar has asked the World Bank for an additional USD 100 million IBRD credit for the Digital and Energy Connectivity for Inclusion project (DECIM). German trade agency GTAI logged the request on 3 December 2026. No approval has been reported.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital and Energy Connectivity for Inclusion in Madagascar Project (P178701): Additional Financing Appraisal Environmental and Social Review Summary](https://documents1.worldbank.org/curated/en/099121726084540473/txt/P178701-0ac01abe-ccb6-4c32-875a-311291baa0dc.txt)** — World Bank, 17 December 2026
+
+DECIM top-up adds biometric ID cards and CIRT support; total project cost 475 million, approval not yet shown.
 
 </div>
 
