@@ -1,11 +1,11 @@
 ---
 title: Central African Republic — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: CAF
-ledger_rows: 18
+ledger_rows: 19
 not_held: 5
-record: 2ca6b2f9dcbc
+record: f8daf47c0d3a
 ---
 
 # News, Nov – Dec 2026
@@ -329,6 +329,20 @@ The Central African Republic's regulator ARCEP said on 15 December 2026 that ret
 **[RGPH-4 : la Centrafrique compte 6 656 269 habitants, l’ICASEES pose la première pierre de son siège R+5](https://icasees.org/actualites/449-rgph4-resultats-6659269-habitants-premiere-pierre-r5)** — ICASEES, 12 December 2026
 
 The Central African Republic's statistics institute presented census results on 10 December 2026 showing 6,656,269 people. The count was fully digital and had World Bank support. The 2003 census had recorded 3,895,139.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Harmonised consumer price index (IHPC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASEES : atelier de formation sur l’extension de la base de l’IHPC et le logiciel MATRIX](https://icasees.org/actualites/toutes-les-actualites/452-icasees-atelier-formation-extension-base-ihpc-logiciel-matrix)** — ICASEES, 18 December 2026
+
+Price index to cover 13 towns from 2027, up from six; collectors trained on CEMAC MATRIX application.
 
 </div>
 
