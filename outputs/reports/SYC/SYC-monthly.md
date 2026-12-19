@@ -1,11 +1,11 @@
 ---
 title: Seychelles — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: SYC
-ledger_rows: 21
+ledger_rows: 23
 not_held: 6
-record: d3b48dc4556d
+record: d1ec0998e14d
 ---
 
 # News, Nov – Dec 2026
@@ -97,6 +97,34 @@ Seychelles gazetted a bill on 3 November 2026 that adds section 10A to the Compa
 **[Bill No. 21 - Registration of Business Names (Amendment) Bill 2026](https://www.gazette.sc/sites/default/files/2026-11/Bill%20No.%2021%20-%20Registration%20of%20Business%20Names%20%28Amendment%29%20Bill%202026.pdf)** — Official Gazette, Republic of Seychelles, 3 November 2026
 
 Seychelles gazetted a bill on 3 November 2026 that adds section 6(1A) to (1D) to the business names law. It allows electronic filing, records and fee payment for business names. Regulations are to follow.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Children's Code Bill 2026 (replacing the Children Act 1982, with provisions on digital harm)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cabinet Business - Wednesday 16th December 2026](https://www.statehouse.gov.sc/news/7424/cabinet-business-wednesday-16th-december-2026)** — State House Seychelles, 16 December 2026
+
+VAT amendments for digital services and e-invoicing, and a children's code white paper covering digital harm.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Value Added Tax Act 2010 amendments (taxation of digital services, e-invoicing framework)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Cabinet Business - Wednesday 16th December 2026](https://www.statehouse.gov.sc/news/7424/cabinet-business-wednesday-16th-december-2026)** — State House Seychelles, 16 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
