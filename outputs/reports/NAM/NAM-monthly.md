@@ -1,11 +1,11 @@
 ---
 title: Namibia — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: NAM
-ledger_rows: 58
+ledger_rows: 59
 not_held: 8
-record: 33792ef042db
+record: 62e626319b78
 ---
 
 # News, Nov – Dec 2026
@@ -801,6 +801,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Ngurare calls for online government job applications](https://futuremedianews.com.na/2026/12/15/ngurare-calls-for-online-government-job-applications/)** — Future Media News, 15 December 2026
 
 Namibia's Prime Minister, Elijah Ngurare, asked government executive directors to work towards an online application system for public-sector vacancies. He said young ICT graduates should develop it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Archives digitisation of historical collections</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Young Archivists with UNESCO’s Support Bring Namibia’s History into the Digital Age](https://www.unesco.org/en/articles/young-archivists-unescos-support-bring-namibias-history-digital-age)** — UNESCO, 16 December 2026
+
+130 of 188 Administrator-General Collection boxes digitised; Japan-funded UNESCO kit of four scanners.
 
 </div>
 
