@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: ETH
-ledger_rows: 67
+ledger_rows: 68
 not_held: 5
-record: 59b1854c35bb
+record: d40456ff8b88
 ---
 
 # News, Nov – Dec 2026
@@ -375,6 +375,28 @@ Ethiopia's Innovation and Technology Minister, Frehiwot Tamru, ordered faster co
 **[Ethiopia’s Calub Natural Gas to Power New 80MW Computing Hub under Hong Kong Firm’s Deal](https://www.thereporterethiopia.com/53954/)** — The Reporter, 11 December 2026
 
 Dynasty Digital Holdings, a Hong Kong-listed firm, won shareholder approval for agreements on an 80MW computing facility at Calub in Ethiopia's Somali Region. It will run on natural gas. The firm will build and operate it. The three-year operating contract is expected to earn 192 million yuan in service fees.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wingu Africa and Safaricom Ethiopia locally hosted cloud partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Wingu Africa and Safaricom Partner to Expand Access to Cloud Services in Ethiopia](https://www.wingu.africa/latest-news/wingu-africa-and-safaricom-partner-to-expand-access-to-cloud-services-in-ethiopia)** — Wingu Africa, 17 December 2026
+
+MoU splits roles: Wingu runs cloud platforms, Safaricom sells and bills; no prices or launch date.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Can Local Cloud Win Over Ethiopian Businesses?](https://cioafrica.co/can-local-cloud-win-over-ethiopian-businesses/)** — CIO Africa, 18 December 2026
+
+Analysis: localisation law favours local cloud, but MoU has no prices or date; signed 16 December.
 
 </div>
 
