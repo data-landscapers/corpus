@@ -3,9 +3,9 @@ title: Eswatini — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: SWZ
-ledger_rows: 35
+ledger_rows: 36
 not_held: 3
-record: 2123fcf05c8e
+record: 519ee89f2418
 ---
 
 # News, Nov – Dec 2026
@@ -639,6 +639,20 @@ Eswatini's ICT ministry says it is preparing a National AI Strategy, a revised s
 **[Eswatini seeks bigger role in global innovation](https://eswatinipositivenews.online/eswatini-seeks-bigger-role-in-global-innovation/)** — Eswatini Positive News, 9 December 2026
 
 Summarised under [Research institutions](#research-institutions).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Eswatini research and innovation community</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Khanyisile Magagula](https://reamby.substack.com/p/khanyisile-magagula-on-what-african)** — TAIS (Rebecca Mbaya, Substack), 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+AI Eswatini research director on low-resource health AI, dependency risk and national research capacity.
 
 </div>
 
