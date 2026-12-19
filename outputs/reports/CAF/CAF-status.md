@@ -1,12 +1,12 @@
 ---
 title: Central African Republic: status report
-compiled: 2026-12-17
+compiled: 2026-12-19
 place: CAF
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-26
 intersections_read: 6
-sources_cited: 193
+sources_cited: 194
 sections_written: 39
 not_established: 1
 acquire_lines: 27
@@ -332,6 +332,8 @@ Of the five citizen- or business-facing portals the 2025 index assesses — publ
 [On 10 December 2026 the statistics institute presented the main results of the fourth general population and housing census to the national census commission, chaired by the prime minister](https://icasees.org/actualites/449-rgph4-resultats-6659269-habitants-premiere-pierre-r5). [It counted 6,656,269 people, against 3,895,139 at the previous census in 2003](https://icasees.org/actualites/449-rgph4-resultats-6659269-habitants-premiere-pierre-r5). [Enumeration ran from 8 December 2025 to 31 January 2026, entirely on tablets, with World Bank financing](https://icasees.org/actualites/449-rgph4-resultats-6659269-habitants-premiere-pierre-r5). [Detailed tables by region, prefecture and sub-prefecture are still to be produced](https://icasees.org/actualites/449-rgph4-resultats-6659269-habitants-premiere-pierre-r5) (December 2026).
 
 [From July 2026 the institute ran a harmonised household living-conditions survey of about 7,000 households, entirely by tablet](https://www.icasees.org/index.php/actualites/387-icasees-enquete-harmonisee-sur-les-conditions-de-vie-des-menages-ehcvm-2026-mieux-connaitre-les-realites-des-menages-centrafricains-pour-mieux-orienter-les-politiques-publiques). [Its second wave began on 17 October 2026 and extends collection to regions left out of the first](https://www.icasees.org/index.php/actualites/430-icasees-lancement-de-la-deuxieme-vague-de-collecte-de-lehcvm2-en-republique-centrafricaine).
+
+[In December 2026 the institute calculated its harmonised consumer price index in six towns, from about 13,000 price readings a month collected on tablets](https://icasees.org/actualites/toutes-les-actualites/452-icasees-atelier-formation-extension-base-ihpc-logiciel-matrix). [On 17 December 2026 it opened training for collectors to extend the index to thirteen towns in 2027, on the CEMAC MATRIX application](https://icasees.org/actualites/toutes-les-actualites/452-icasees-atelier-formation-extension-base-ihpc-logiciel-matrix).
 
 [In the ten years to 2023 the country ran two health surveys, one household survey and one agricultural survey, and no labour force or business survey](https://www.worldbank.org/en/programs/statistical-performance-indicators). [It had held a population census in the past twenty years, but no agricultural or economic census](https://www.worldbank.org/en/programs/statistical-performance-indicators) (2023). [On the World Bank's Statistical Performance Indicators, data use, services and products scored 50-69%, data infrastructure 20-49% and data sources under 20%](https://www.worldbank.org/en/programs/statistical-performance-indicators) (2023).
 
