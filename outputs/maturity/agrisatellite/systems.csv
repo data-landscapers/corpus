@@ -36,10 +36,12 @@ CIV,RIICE,Cote d'Ivoire,agrisat,digital platform,"Ministry of Agriculture (with 
 CIV,Projet PASSIR index insurance,Cote d'Ivoire,agrisat,,BOAD-funded project with the Ministry of Agriculture,,2025-11-28-civ-l-assurance-indicielle-gagne-du-terrain-en-cote-d-ivoire
 CIV,Pastoral Early Warning System,CIV,agrisat,Copernicus Land Monitoring Service data,Action Against Hunger,regional,2026-01-01-mrt-reading-the-pasture-from-space-how-action-against-hunger-uses-copernic
 CIV,Système National de Statistiques Agricoles (SNSA),"Modernisation et renforcement du SNSA, project 2027-2032",agrisat,,"Ministère de l'Agriculture, du Développement Rural et des Productions Vivrières",national,2026-07-08-civ-fiche-projet-modernisation-et-renforcement-du-systeme-national-de-stat
+CIV,AFOR geoportal,geoportail.afor.ci,other,Web mapping geoportal,Agence foncière rurale (AFOR),,2026-12-18-civ-cote-divoire-aip-foncier-rural-lafor-lance-un-geoportail-pour-verifier
 CMR,Cartographie du cacao au Cameroun et caractérisation de son impact sur les forêts,Cameroun,agrisat,"SEPAL, Google Earth Engine, Copernicus4GEOGLAM",FAO with EU Programme Cacao Durable,,2025-07-22-cmr-fao-carte-cacao-images-satellites
 CMR,ONACC satellite products and climate database,Cameroon,other,"PostgreSQL/PostGIS; Sentinel, MODIS, GPM",ONACC,,2026-10-20-cmr-donnees-modelisation-geomatique-onacc
 CMR,ONACC plateforme numérique de suivi des risques climatiques,Plateforme ONACC,other,web,ONACC,,2026-02-03-cmr-cameroun-catastrophes-climatiques-une-plateforme-de-l-onac-pour-antici
 CMR,CRASTE-LF crop-mapping pilot proposal,Cameroun,agrisat,,CRASTE-LF,,2025-11-21-cmr-cooperation-scientifique-une-cartographie-des-cultures-sur-la-table
+CMR,GEOCONTROL II,GEOCONTROL II,other,Satellite imagery and digital mapping,Cameroon Customs,,2026-12-18-cmr-cameroon-nigeria-to-use-satellite-data-to-combat-cross-border-trade-fr
 COD,RDC-SAT,DRC,agrisat,Earth observation satellite,National Centre for Remote Sensing (CNT),national,2026-06-17-spacebel-rdc-sat-contract
 COD,CNT-JICA remote sensing project,DR Congo,agrisat,,Centre national de teledetection,,2026-03-30-cod-projet-teledetection-le-cnt-et-la-jica-mettent-en-place-le-comite-conj
 COD,PNDA parametric climate insurance,DRC,other,"TAMSAT, ERA5 rainfall indices","Ministry of Agriculture (PNDA), distributed by Mayfair Insurance Congo",three pilot provinces,2025-01-23-cod-axa-climate-contributes-to-the-launch-of-the-first-climate-insurance-p
@@ -227,6 +229,7 @@ NGA,CropWatch Nigeria,Nigeria,agrisat,"satellite-based agro-climatic monitoring 
 NGA,RIICE approach,Nigeria,agrisat,"Sentinel-1, Sentinel-2, ORYZA crop model","AfricaRice, IRRI, sarmap",Kano and Jigawa States,2026-09-30-nga-earth-observation-based-rice-area-seasonal-dynamics-and-yield-monitori
 NGA,High-Resolution Cropland Mapping of Nigeria,Nigeria,agrisat,"satellite Earth observation, proximal sensors, deep learning",NASRDA,,2025-02-01-nga-national-statement-of-the-federal-republic-of-nigeria-on-general-activ
 NGA,Crop Watch,Nigeria,agrisat,CropWatch,NASRDA with AIRCAS,,2025-02-01-nga-national-statement-of-the-federal-republic-of-nigeria-on-general-activ
+NGA,GEOCONTROL II,GEOCONTROL II,other,Satellite imagery and digital mapping,Nigeria Customs Service with Cameroon Customs,,2026-12-18-cmr-cameroon-nigeria-to-use-satellite-data-to-combat-cross-border-trade-fr
 RWA,Planet national satellite data program,Rwanda,agrisat,Planet satellite data,Rwanda Space Agency,national,2026-08-10-itweb-planet-rwanda-national-satellite-data-program
 RWA,GeoHub,Rwanda,agrisat,satellite images,Rwanda Space Agency,national,2024-09-30 Rwanda's digital transformation an effort at intergovernmental collaboration
 RWA,satellite and AI crop type maps,Rwanda,agrisat,satellite imagery and field data,"Rwanda Space Agency, Ministry of Agriculture, Alliance Bioversity-CIAT, BMZ FAIR Forward",four-district test,2026-01-28-rwa-solutions-from-space-rwanda-s-smart-harvest-planning
@@ -241,6 +244,7 @@ RWA,Geospatial Hub (Geo-Hub),Rwanda,agrisat,,Rwanda Space Agency,,2025-12-19-rwa
 RWA,Smart Irrigation Application,Rwanda,agrisat,,Rwanda Space Agency,,2026-12-10-rwanda-space-agency-unveils-smart-irrigation-application-to-support-cl
 RWA,satellite-based smart irrigation system (GeoHub Project),Rwanda,agrisat,GeoHub,Rwanda Space Agency,,2026-12-14-rwa-satellite-smart-irrigation-platform
 RWA,GeoHub,Rwanda,other,,Rwanda Space Agency,,2026-12-14-rwanda-space-agency-holds-consultations-with-eu-french-agencies-on-geohub-phase
+RWA,Integrated geospatial platform for Food Basket Sites,Plateforme géospatiale intégrée (Food Basket Sites),agrisat,"Geospatial platform, mobile data collection app and dashboard",Rwanda Space Agency with RAB,,2026-12-17-rwa-rsa-rab-geospatial-monitoring-system
 SDN,FAO remote sensing assessment of cultivated cropland in the Sudan,Sudan,agrisat,remote sensing (Sentinel-2 and high-resolution imagery named for related Gezira report),FAO,,2025-01-01-fao-remote-sensing-cultivated-cropland-sudan-2024
 SDN,Digital investment map,Sudan,other,,National Investment Authority with Sudanese Survey Authority,,2026-10-13-sdn-investment-map-digital-governance
 SDN,Giga Project Connect,Sudan,other,,Giga (UNICEF and ITU),,2026-08-10-omdena-giga-unicef-sudan-ai-school-detection
@@ -287,6 +291,7 @@ SOM,Strengthening Food Security and Agricultural Data Systems in Somalia (SFADS-
 SSD,Joint Food Security Monitor,South Sudan,agrisat,World Bank microdata catalogue,"World Bank Development Data Group, Joint Monitoring Report team",admin-2 (78 areas),2025-10-20-south-sudan-joint-food-security-monitor
 SSD,Joint Food Security Monitor,South Sudan,agrisat,World Bank microdata catalogue,"World Bank Development Data Group, Joint Monitoring Report team",admin-2 (78 areas),2026-07-06-south-sudan-joint-food-security-monitor
 SSD,South Sudan Land Cover Atlas,South Sudan,agrisat,,FAO with the Government of South Sudan,,2025-06-01-ssd-south-sudan-launches-landmark-land-cover-atlas-to-drive-sustainable-de
+SSD,Space Science Laboratory,Space Science Laboratory,agrisat,Planned university laboratory,National Communication Authority and University of Juba,,2026-12-18-ssd-south-sudans-nca-and-university-of-juba-sign-mou-to-establish-space-sc
 STP,TRI-Acorn agroforestry carbon credit system,Sao Tome and Principe,agrisat,Acorn,The Restoration Initiative with Acorn (Rabobank),,2024-11-25-stp-tri-in-sao-tome-and-principe-setting-up-a-carbon-credit-system-with-lo
 SWZ,Eswatini DroughtMap Hub,Eswatini,agrisat,"GeoNode, Django and NextJS web app","National Drought Management Center, Ministry of Agriculture, Eswatini Meteorological Service",public area for visitors; admin and reviewer areas,2025-01-01-swz-akvo-droughtmap-hub-handbook
 SWZ,NDMA UAV and satellite crop monitoring pilot,Eswatini,agrisat,"Sentinel-2, MODIS, drones",National Disaster Management Agency with RCMRD,,2021-10-01-swz-ctcn-uav-satellite-agri-monitoring
