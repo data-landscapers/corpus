@@ -1,6 +1,6 @@
 ---
 title: Egypt: status report
-compiled: 2026-12-17
+compiled: 2026-12-19
 place: EGY
 region: XNA
 built_by: STATUS-INIT
@@ -115,7 +115,7 @@ In June 2026 the point-of-sale consumer lender Blnk [closed a raise of equity le
 [In 2023 the AIIB gave a US$200m partial guarantee on a Chinese-market bond whose proceeds go to digital infrastructure and green transport](https://www.aiib.org/en/projects/details/2026/_download/Egypt/PIMR_SBF-Guarantee-on-Bond_P000692_Egypt-Sustainable-Transport-and-Digital-Infrastructure-Guarantee_November-2025_Final.pdf). The source does not split out the digital share. [In April 2026 the EBRD lent up to EGP 250m to Fawry's small-business finance arm under a youth credit line](https://www.ebrd.com/home/news-and-events/news/2026/ebrd--eu-and-fawry-support-young-entrepreneurs-in-egypt.html). [XDR 376,350.87 of the African Development Bank's XDR 1,890,224.56 court-automation grant had been disbursed against a project window that closed in 2022](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=46002-G-EG-KZ0-ZZZ-001). [The grant was for an automated case management system for the Court of Cassation and for legislative drafting and open rule-making in the Ministry of Justice](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=46002-G-EG-KZ0-ZZZ-001).
 
 <!-- derived -->
-In all, 92 non-state deals are on record for Egypt, 90 of them with an amount, together about US$1.7 billion, starting between 2015 and 2026 (December 2026). Of these, 71 are donor grants, together about US$123 million (December 2026). Data storage takes most of the value, about US$1.3 billion across seven data-centre and cloud deals between 2021 and 2026. Development-finance institutions hold eight of the records, an AIIB guarantee (2023) and seven equity stakes, together about a tenth of the value.
+In all, 95 non-state deals are on record for Egypt, 93 of them with an amount, together about US$1.7 billion, starting between 2015 and 2026 (December 2026). Of these, 72 are donor grants, together about US$124 million (December 2026). Data storage takes most of the value, about US$1.3 billion across seven data-centre and cloud deals between 2021 and 2026. Development-finance institutions hold ten of the records, an AIIB guarantee (2023) and nine equity stakes, together about a tenth of the value.
 
 ## ICT Infrastructure
 
