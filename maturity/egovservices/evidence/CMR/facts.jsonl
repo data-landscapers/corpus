@@ -24,3 +24,4 @@
 {"n": 133, "slug": "2026-12-04-cmr-e-gov-le-cameroun-leader-en-afrique-centrale", "facts": [], "systems": [], "note": "Only the EGDI score and rank; no count of services or portal use stated."}
 {"n": 134, "slug": "2026-12-08-cmr-connect-three-procurement-platforms", "facts": [], "systems": [{"system": "COLEPS", "country_label": "COLEPS", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Only procurement platforms are described; no government services portal, service count, single gateway or portal usage is stated."}
 {"n": 137, "slug": "2026-03-02-cmr-le-cameroun-impose-une-tolerance-zero-pour-le-procurement", "facts": [], "systems": [], "note": "Covers only e-procurement; no government services portal or count of online services."}
+{"n": 138, "slug": "2026-12-17-cmr-minfopra-korea-ambassador-smart-campus", "facts": [], "systems": [], "note": "A move to paperless procedures is stated only as an aim of the project."}
