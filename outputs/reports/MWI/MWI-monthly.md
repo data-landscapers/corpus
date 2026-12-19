@@ -3,9 +3,9 @@ title: Malawi — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: MWI
-ledger_rows: 59
+ledger_rows: 63
 not_held: 28
-record: 36c477c14c84
+record: 5637a3bf59b4
 ---
 
 # News, Nov – Dec 2026
@@ -322,6 +322,20 @@ Summarised under [Connectivity](#connectivity).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Anti-mobile fraud task force</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[International Cooperation in mobile cybersecurity \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/international-cooperation-in-mobile-cybersecurity-of)** — Digital Watch Observatory, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Mobile cybersecurity in Africa: mobile money fraud, AI-enabled attacks and cross-border legal cooperation.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -487,6 +501,34 @@ An opinion column of 28 November 2026 reports figures the Reserve Bank of Malawi
 **[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Money wrong-number reversal procedure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel explains why reversals need approval](https://malawi24.com/2026/12/18/airtel-explains-why-reversals-need-approval/)** — Malawi24, 18 December 2026
+
+Sender reversals freeze funds; active recipients must approve, to stop abuse against traders and riders.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital payment of farm subsidy beneficiary contributions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Development Fund grants Malawi US$30 million to mitigate the impact of El Niño and rising import costs on farmers](https://www.afdb.org/en/news-and-events/african-development-fund-grants-malawi-us30-99554)** — African Development Bank, 18 December 2026
+
+US$30m grant; reforms include replacing cash farmer contributions to input subsidy with digital payments.
 
 </div>
 
@@ -691,6 +733,20 @@ The Malawi Revenue Authority launched a portal on 8 December 2026 where business
 **[Malawi gets poor score on innovation ranking](https://mwnation.com/malawi-gets-poor-score-on-innovation-ranking/)** — Nation Online, 11 December 2026
 
 Malawi's Office of the President and Cabinet presented a public sector innovation outlook on 10 December 2026. It names digital transformation, staff capacity and service automation as priorities. It links a weak global innovation ranking to the lack of formal tracking of public sector innovation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Consular passport services abroad</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Immigration tackles three-year passport backlog](https://malawi24.com/2026/12/18/immigration-tackles-three-year-passport-backlog/)** — Malawi24, 18 December 2026
+
+Applications from 2023-25 being cleared; Johannesburg consulate pilot adds payment gateway and biometric capture.
 
 </div>
 
