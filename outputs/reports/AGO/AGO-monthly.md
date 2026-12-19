@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: AGO
-ledger_rows: 39
+ledger_rows: 43
 not_held: 6
-record: 7ba82f2735ac
+record: 1e383f51bee4
 ---
 
 # News, Nov – Dec 2026
@@ -220,6 +220,20 @@ Angola has opened a data centre for advance passenger information at Luanda's ne
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National cloud</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cloud : l'Angola développe des solutions locales de stockage et d'hébergement](https://www.wearetech.africa/fr/fils/actualites/gestion-publique/cloud-langola-developpe-des-solutions-locales-de-stockage-et-dhebergement)** — wearetech.africa, 18 December 2026
+
+Angola Cloud offer presented 15 December; InfosiDrive storage takes up to 10,000 simultaneous users.
+
+</div>
+
+</div>
+
 ### Energy
 
 <div class="monthly-story" markdown="1">
@@ -287,6 +301,20 @@ Angola's National Assembly adopted the Law on Civil and Criminal Identification 
 **[Governo começa esta sexta-feira a preparar o registo eleitoral oficioso no exterior](https://www.novojornal.co.ao/politica/detalhe/governo-comeca-esta-sexta-feira-a-preparar-o-registo-eleitoral-oficioso-no-exterior-76331.html)** — Novo Jornal, 27 November 2026
 
 Angola's government began preparing the official electoral registration of citizens abroad on 27 November 2026, at a meeting of heads of diplomatic and consular missions in Luanda. The government says over five million adults have updated their registration since 15 June through 648 one-stop counters. It targets about 16 million by 31 March 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Biometric electronic passport</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Passaporte electrónico emitido nos consulados de Angola em Lisboa e São Paulo](https://opais.ao/politica/passaporte-electronico-emitido-nos-consulados-de-angola-em-lisboa-e-sao-paulo/)** — OPaís, 18 December 2026
+
+Lisbon, Porto, Paris, São Paulo, Johannesburg first; gradual extension to 85 missions.
 
 </div>
 
@@ -514,6 +542,20 @@ Angola presented SILAC 2.0 on 14 December 2026, a system for applying for and tr
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">SIGGEC consular management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola vai digitalizar serviços diplomáticos e consulares através de novas soluções tecnológicas - Menos Fios](https://www.menosfios.com/angola-vai-digitalizar-servicos-diplomaticos-e-consulares-atraves-de-novas-solucoes-tecnologicas/)** — Menos Fios, 17 December 2026
+
+MIREX-IMA memorandum: SIGGEC consular system to roll out from São Paulo; legal archive since 1975 digitised.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">TriDigital PALOP digital maturity framework and platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -521,6 +563,20 @@ Angola presented SILAC 2.0 on 14 December 2026, a system for applying for and tr
 **[PALOP avançam com instrumento comum para avaliar a maturidade digital da Administração Pública](https://intic.gov.mz/palop-avancam-com-instrumento-comum-para-avaliar-a-maturidade-digital-da-administracao-publica/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a>
 
 Mozambique's information technology institute announced on 17 December 2026 a 17-month project called TriDigital. It will build a common methodology and digital platform. They will assess the digital maturity of public administration in Mozambique, Angola, Guinea-Bissau and Sao Tome and Principe.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Migration service modernisation and digitalisation programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ministério do Interior pretende reforçar eficiência e transparência no atendimento do SME](https://correiokianda.info/ministerio-do-interior-pretende-reforcar-eficiencia-e-transparencia-no-atendimento-do-sme/)** — Correio da Kianda, 18 December 2026
+
+Interior minister on 16 December: SME digitisation to move procedures online and modernise border control.
 
 </div>
 
