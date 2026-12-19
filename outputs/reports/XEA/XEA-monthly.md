@@ -3,9 +3,9 @@ title: East Africa — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: XEA
-ledger_rows: 41
+ledger_rows: 43
 not_held: 0
-record: b3c7519a14a6
+record: 3f97262fcf6d
 ---
 
 # News, Nov – Dec 2026
@@ -167,6 +167,8 @@ IGAD member states endorsed the organisation's 2027 budget at an ambassadors' me
 <nav class="article-toc monthly-subnav" aria-label="Topics under Instruments and harmonisation">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ai">AI</a>
@@ -235,6 +237,22 @@ The East African Community's digital transformation strategy for 2026 to 2031 re
 **[EAC and Expertise France Sign Cooperation Agreement to Advance Regional Cybersecurity and Digital Governance](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3717-eac-and-expertise-france-sign-cooperation-agreement-to-advance-regional-cybersecurity-and-digital-governance%20)** — East African Community, 15 December 2026
 
 The East African Community Secretariat and Expertise France have signed a cooperation agreement on cybersecurity and e-governance. It covers a regional cybersecurity strategy, a critical infrastructure protection policy and a digital policy observatory. The EU funds the work.
+
+</div>
+
+</div>
+
+### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EAC Child Online Safety Bill (EALA private member's bill)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Parliamentary: What do we know about the impact of AI on children? (IGF 2026 session report)](https://dig.watch/event/igf-2026/parliamentary-what-do-we-know-about-the-impact-of-ai-on-children)** — Digital Watch Observatory, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Parliamentary Track on AI and children; Kenya Senate AI and Online Safety bills, East African Assembly child bill.
 
 </div>
 
@@ -783,8 +801,26 @@ UNEP and the EU-BMZ Data Economy initiative built EA-READY, a prototype flood ea
 ## Capacity and inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity and inclusion">
+<a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-divides">Digital divides</a>
 </nav>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPIDER iPRIS regulatory capacity programme with EACO</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Protokoll fört vid föredragning för rektor 2026-12-17](https://medarbetare.su.se/download/18.29f231731a278ac6e262f541/1797503847642/Protokoll%20RF%20261217.pdf)** — Stockholm University, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Rector's minutes record iPRIS agreements with West, East and Southern African regulator associations.
+
+</div>
+
+</div>
 
 ### Digital divides
 
