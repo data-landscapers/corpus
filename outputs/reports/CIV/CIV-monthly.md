@@ -3,9 +3,9 @@ title: Cote d'Ivoire — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: CIV
-ledger_rows: 90
+ledger_rows: 93
 not_held: 9
-record: febe1667142d
+record: 213e6d7bb61f
 ---
 
 # News, Nov – Dec 2026
@@ -285,6 +285,20 @@ Côte d'Ivoire's frequency agency, AIGF, said on 8 December 2026 that 5G will go
 **[Forum sur la normalisation des TICs : La Côte d'Ivoire veut peser dans l'élaboration des normes internationales](https://www.linfodrome.com/economie/128610-forum-sur-la-normalisation-des-tics-la-cote-d-ivoire-veut-peser-dans-l-elaboration-des-normes-internationales)** — Linfodrome, 10 December 2026
 
 Côte d'Ivoire opened its 13th national forum on ICT standardisation in Yamoussoukro on 9-10 December 2026. Minister Djibril Ouattara called for a national ecosystem to shape international standards, and the regulator ARTCI backed more coordinated national expertise.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AIGF ISO 9001 quality certification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Certification qualité : l’Aigf vise une reconnaissance internationale d’ici décembre 2027](https://www.fratmat.info/article/2647313/economie/certification-qualite-laigf-vise-une-reconnaissance-internationale-dici-decembre-2027)** — Fraternite Matin, 18 December 2026
+
+Ivorian spectrum agency AIGF targets quality certification by December 2027, audits from June 2027.
 
 </div>
 
@@ -726,6 +740,14 @@ Wave announced on 6 November 2026 that its customers in Senegal and Côte d'Ivoi
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Paiement instantané dans l’UEMOA : la CAPI veut accélérer la révolution numérique](https://www.fratmat.info/article/2647317/economie/paiement-instantane-dans-luemoa-la-capi-veut-accelerer-la-revolution-numerique)** — Fraternite Matin, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+PI-SPI had 175 participants and 10.3m transactions worth 603bn FCFA by 17 December 2026; adoption coalition launched.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -737,6 +759,20 @@ Wave announced on 6 November 2026 that its customers in Senegal and Côte d'Ivoi
 **[Ecobank, Mobile Money Fintech Ltd launch cross-border MoMo transfers between Ghana and Côte d’Ivoire](https://www.myjoyonline.com/ecobank-mobile-money-fintech-ltd-launch-cross-border-momo-transfers-between-ghana-and-cote-divoire/)** — MyJoyOnline, 25 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 Ecobank Ghana and Mobile Money Fintech Limited launched a cross-border service on Ecobank Rapid Transfer. Senders in Cote d'Ivoire can pay straight into Ghanaian MoMo wallets. The Bank of Ghana approved it, and more corridors are planned.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Coalition for the adoption of instant payments (CAPI)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Paiement instantané dans l’UEMOA : la CAPI veut accélérer la révolution numérique](https://www.fratmat.info/article/2647317/economie/paiement-instantane-dans-luemoa-la-capi-veut-accelerer-la-revolution-numerique)** — Fraternite Matin, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
@@ -827,6 +863,20 @@ The African Development Bank approved a €119.75 million budget-support loan to
 **[La CNAM annonce une phase expérimentale du numéro CMU comme identifiant unique de santé de chaque patient à partir de janvier 2027](https://www.aip.ci/cote-divoire-aip-la-cnam-annonce-une-phase-experimentale-du-numero-cmu-comme-identifiant-unique-de-sante-de-chaque-patient-a-partir-de-janvier-2027/)** — Agence Ivoirienne de Presse, 11 December 2026
 
 Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital system for targeted assistance to vulnerable smallholder farmers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d'Ivoire: African Development Bank Group approves €182 million to support agriculture and drinking water services amid global energy and fertiliser crisis](https://www.afdb.org/en/news-and-events/press-releases/cote-divoire-african-development-bank-group-99546)** — African Development Bank, 18 December 2026
+
+AfDB approves €182.08m budget support that includes a digital aid-targeting system for smallholder farmers.
 
 </div>
 
