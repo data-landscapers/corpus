@@ -1,12 +1,12 @@
 ---
 title: Lesotho: status report
-compiled: 2026-12-18
+compiled: 2026-12-19
 place: LSO
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 8
-sources_cited: 267
+sources_cited: 268
 sections_written: 39
 not_established: 0
 acquire_lines: 31
@@ -168,7 +168,7 @@ The [Auditor-General's Strategic Plan 2026–2031, launched in August 2026 and c
 ### Cybersecurity
 <!-- infra.cybersec -->
 
-Lesotho [launched an interim national Computer Security Incident Response Team in August 2026](https://lesothotribune.co.ls/interim-csirt-lesotho-cybersecurity-launch/). It is interim because it operates ahead of the Cybersecurity Bill that would give it statutory powers. At the launch the government said it had [appointed its first Chief Information Security Officer and was setting up a national Security Operations Centre](https://lesothotribune.co.ls/interim-csirt-lesotho-cybersecurity-launch/). The Bill was [still at stakeholder consultation in September 2026, its second round after a draft circulated in August, with the communications authority designated as the interim response team](https://www.gov.ls/development/stakeholders-engage-on-cybersecurity-bill-2026/). The companion Cybercrime Bill was [awaiting National Assembly approval](https://lesothotribune.co.ls/interim-csirt-lesotho-cybersecurity-launch/) as at August 2026.
+Lesotho [launched an interim national Computer Security Incident Response Team in August 2026](https://lesothotribune.co.ls/interim-csirt-lesotho-cybersecurity-launch/). It is interim because it operates ahead of the Cybersecurity Bill that would give it statutory powers. At the launch the government said it had [appointed its first Chief Information Security Officer and was setting up a national Security Operations Centre](https://lesothotribune.co.ls/interim-csirt-lesotho-cybersecurity-launch/). [In December 2026 the finance ministry was still buying the centre's equipment, inviting bids for its threat-detection platform and analyst workstations under a World Bank-financed project, to close in January 2027](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487066). The Bill was [still at stakeholder consultation in September 2026, its second round after a draft circulated in August, with the communications authority designated as the interim response team](https://www.gov.ls/development/stakeholders-engage-on-cybersecurity-bill-2026/). The companion Cybercrime Bill was [awaiting National Assembly approval](https://lesothotribune.co.ls/interim-csirt-lesotho-cybersecurity-launch/) as at August 2026.
 
 The government [warned the public in August 2025 about AI-generated deepfake videos impersonating King Letsie III and the Prime Minister, with no dedicated cyber law to enforce against them](https://digitalrightsalliance.africa/lesotho-government-warns-public-on-deep-fakes-amid-lack-of-cyber-law/). The police service's [Cybercrime Unit was set up in August 2022](https://publiceyenews.com/2023/05/10/spotlight-on-digital-hygiene-to-curb-crime/), and in 2023 it [was charging online offences under the Penal Code for want of a cyber law](https://newsdayonline.co.ls/scammers-target-police-through-social-media/). The ICT ministry's principal secretary [tied rising AI-enabled threats to the stalled bill in January 2026](https://www.gov.ls/ict/ramashamole-urges-lca-to-safeguard-end-users-against-cyber-attacks/). [In September 2026 MISA reported that Newsday Media had suffered a severe cyberattack on its website and email after its investigative reporting](https://misa.org/blog/media_violations/misa-calls-for-thorough-investigation-into-abduction-and-torture-of-lesotho-editor/). [No cross-government data-sharing legislation was in force in 2024](https://www.policyvault.africa/wp-content/uploads/2025/09/LSO61.pdf).
 
