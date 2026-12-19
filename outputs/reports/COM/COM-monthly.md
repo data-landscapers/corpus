@@ -1,11 +1,11 @@
 ---
 title: Comoros — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: COM
-ledger_rows: 18
-not_held: 22
-record: 3605b1c6fcb9
+ledger_rows: 20
+not_held: 21
+record: fb875e5f41ac
 ---
 
 # News, Nov – Dec 2026
@@ -56,6 +56,8 @@ Comoros' national digital development agency, Anaden, and UNDP launched a Digita
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-storage">Data Storage</a>
 </nav>
 
 ### Connectivity
@@ -133,6 +135,22 @@ Summarised under [Connectivity](#connectivity).
 **[Une troisième liaison pour «améliorer la bande passante»](https://alwatwan.net/societe/une-troisième-liaison-pour-«améliorer-la-bande-passante».html)** — Al-Watwan, 15 December 2026
 
 Comores Telecom has announced a third 10 Gbit/s international link, taking capacity from 20 to 30 Gbit/s. Technicians had reported saturation at peak hours. The company says all three links will carry traffic at once.
+
+</div>
+
+</div>
+
+### Data Storage
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data centre capacity and utilisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Souveraineté numérique : les Comores se dotent de leur propre écosystème](https://alwatwan.net/societe/souveraineté-numérique-i-les-comores-se-dotent-de-leur-propre-écosystème.html)** — Al-Watwan, 18 December 2026
+
+National datacentre holds over half of state data; home-built government mail; .km registry upgrade.
 
 </div>
 
@@ -267,6 +285,20 @@ The steering committee of the Comoros E-administration project met on 26 Novembe
 **[Finances : le ministère engage la modernisation de ses infrastructures informatiques](https://alwatwan.net/economie/finances-le-minist%C3%A8re-engage-i-la-modernisation-de-ses-infrastructures-informatiques.html)** — Al-Watwan, 4 December 2026
 
 Comoros's finance ministry began network cabling of its 23 sites across the three islands in late November 2026, funded by the French development agency AFD. Softnet Technologies will install about 1,150 network points over eleven months. Infoset will deploy a network and security platform linking the sites to the administration's data centre.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government messaging system and the .km domain</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Souveraineté numérique : les Comores se dotent de leur propre écosystème](https://alwatwan.net/societe/souveraineté-numérique-i-les-comores-se-dotent-de-leur-propre-écosystème.html)** — Al-Watwan, 18 December 2026
+
+Summarised under [Data Storage](#data-storage).
 
 </div>
 
