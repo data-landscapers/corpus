@@ -245,9 +245,10 @@ Morocco hosts its social aid systems in a ministry data centre and plans a sover
 
 ### Mozambique: 2 Nascent
 
-Mozambique consulted on a draft cloud regulation in 2025; no rule in force covers state data.
+Mozambique adopted a Data Governance Policy in 2026 aiming at national jurisdiction over public data; no binding requirement is on record.
 
 - INTIC's draft Regulamento dos Servicos de Computacao em Nuvem, in public consultation from 2025-02-24 (day inferred from the consultation window, the document's published date), says in Art. 11(2) that classified information may be handled only in private clouds and must always stay in national territory unless the regulator expressly authorises otherwise ([source, 2025-02-24](https://web.archive.org/web/20250331090445/https://intic.gov.mz/wp-content/uploads/2025/02/INTIC-Regulamento-dos-Provedores-de-Servic%CC%A7os-de-Computac%CC%A7a%CC%83o-em-Nuvem-23-12-2024-versa%CC%83o-consulta-pu%CC%81blica-1.pdf)).
+- The government spokesperson said the Data Governance Policy approved by the Council of Ministers aims to keep data relevant to public administration under national jurisdiction, to secure data sovereignty ([source, 2026-12-01](https://clubofmozambique.com/news/mozambique-cabinet-approves-ppp-concession-for-the-integrated-system-for-tax-administration/)).
 
 ### Namibia: 2 Nascent
 
