@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: GNQ
 ledger_rows: 24
 not_held: 6
-record: 7e1b988447e2
+record: f27803d42a24
 ---
 
 # News, Nov – Dec 2026
@@ -192,7 +192,7 @@ Equatorial Guinea restored direct access to Facebook and TikTok on 30 November 2
 
 **[Trasna deploys its Consumer eSIM platform for GETESA in Equatorial Guinea](https://www.einpresswire.com/article/962922045/trasna-deploys-its-consumer-esim-platform-for-getesa-in-equatorial-guinea)** — EIN Presswire (Trasna release), 16 December 2026
 
-GETESA customers can now take a mobile line as an eSIM; Trasna's cloud platform is live.
+GETESA in Equatorial Guinea now offers consumer eSIMs on a cloud platform from Trasna. Trasna's release, dated 4 December 2026, says the service is live and available in all GETESA shops.
 
 </div>
 
@@ -288,7 +288,7 @@ Equatorial Guinea's government approved on 11 November 2026 the second of three 
 
 **[Llega a Houston la primera remesa de pasaportes tras la iniciativa del Vicepresidente de la República](https://www.guineaecuatorialpress.com/noticias/llega_a_houston_la_primera_remesa_de_pasaportes_tras_la_iniciativa_del_vicepresidente_de_la_republica)** — Oficina de Información y Prensa de Guinea Ecuatorial, 17 December 2026
 
-First ordinary passports processed through the Houston consulate arrive, after CNEDOGE installed biometrics in July.
+Equatorial Guinea's consulate in Houston has received the first ordinary passports processed through its own office, the government reported on 17 December 2026. A national documents team installed the biometric equipment there in July.
 
 </div>
 

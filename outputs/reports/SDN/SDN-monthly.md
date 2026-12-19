@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: SDN
 ledger_rows: 48
 not_held: 5
-record: 8b402b4be7f6
+record: 0f3afa3f35ab
 ---
 
 # News, Nov – Dec 2026
@@ -172,7 +172,7 @@ Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African
 
 **[بنك السودان المركزي وبنك المغرب يوقعان مذكرة تفاهم لتعزيز التعاون المصرفي والمالي](https://cbos.gov.sd/ar/news/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D9%88%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A-%D9%88%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A)** — Central Bank of Sudan, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
 
-Rabat MoU covers supervisory data exchange, AML, bank branches, financial inclusion and payment systems.
+The central banks of Sudan and Morocco signed a memorandum of understanding in Rabat on 16 December 2026. It covers supervisory information, anti-money-laundering work, financial inclusion, digital transformation and payment systems.
 
 </div>
 

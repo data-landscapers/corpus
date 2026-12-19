@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: SOM
 ledger_rows: 33
 not_held: 1
-record: fe1671bc540d
+record: 355e4cc36198
 ---
 
 # News, Nov – Dec 2026
@@ -222,7 +222,7 @@ Somalia's Ministry of Finance published the Appropriation Act for 2027 as submit
 
 **[Building Somalia's Digital Future](https://www.worldbank.org/en/news/video/2026/12/16/building-somalia-digital-future)** — World Bank, 16 December 2026
 
-SCALED-UP results: about 1.5 million digital IDs and finance for nearly 6,000 small businesses.
+The World Bank reported on 16 December 2026 that Somalia's SCALED-UP project had enabled about 1.5 million digital IDs. It had also supported finance for nearly 6,000 small businesses.
 
 </div>
 
@@ -476,7 +476,7 @@ Somalia's civil aviation authority launched the first phase of SOFIA, an online 
 
 **[Somalia’s parliament embraces digital technology to improve transparency](https://www.trtafrika.com/english/article/3afaba563bda)** — TRT Afrika, 18 December 2026
 
-Electronic voting, seat microphones and unified live-streaming replace hand-raising in the lower house.
+Somalia's lower house has introduced electronic voting, microphones at members' seats and unified live-streaming of proceedings. TRT Afrika reported the changes on 18 December 2026 as part of the Speaker's first 100 days. Members previously voted by raising their hands.
 
 </div>
 

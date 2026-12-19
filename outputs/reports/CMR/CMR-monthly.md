@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: CMR
 ledger_rows: 58
 not_held: 4
-record: bc8437d961e0
+record: 120e856e3cfd
 ---
 
 # News, Nov – Dec 2026
@@ -1108,7 +1108,7 @@ Cameroon's order of chartered accountants presented a verification tool in Doual
 
 **[Avis d'attribution du contrat n°014/2026 : système d'agrément des transporteurs et des moyens de transport routier au Cameroun](https://armp.cm/details?id_publication=38191&type_publication=COMM)** — Projet PCDN (MINT Cameroun), publié par l'ARMP, 14 December 2026
 
-SERVOO wins road-transport licensing system at CFA 142.4m, negotiated down from 208.7m; 12 months.
+A notice dated 14 December 2026 shows Cameroon's transport ministry has awarded SERVOO a contract. The system will license road hauliers and vehicles. The price was negotiated down from CFA 208.7 million to CFA 142.4 million. The contract runs 12 months.
 
 </div>
 
@@ -1116,7 +1116,7 @@ SERVOO wins road-transport licensing system at CFA 142.4m, negotiated down from 
 
 **[Cameroon Awards CFA 142 Million Contract for New Road Transport Licensing System](https://www.businessincameroon.com/public-management/1812-17422-cameroon-awards-cfa-142-million-contract-for-new-road-transport-licensing-system)** — Business in Cameroon, 18 December 2026
 
-SERVOO wins CFA 142.4m, 12-month contract under Douala-N'Djamena corridor project; notice dated 14 Dec 2026.
+Cameroon awarded Douala firm SERVOO a CFA 142.4 million contract to build a licensing system for road transport operators and vehicles. The award notice, dated 14 December 2026, allows 12 months. The work falls under the Douala–N'Djamena corridor project.
 
 </div>
 
@@ -1258,7 +1258,7 @@ At a MINFOPRA steering committee on 1 December 2026, works on the Cameroon-Korea
 
 **[Promotion du e-government : le nouvel ambassadeur de la Corée du Sud au Cameroun reçu en audience par le ministre Joseph Lé](https://www.minfopra.gov.cm/index.php/fr/a-la-une/2417-promotion-de-l-e-government-le-nouvel-ambassadeur-de-coree-du-sud-au-cameroun-recu-en-audience-par-le-ministre-joseph-le)** — MINFOPRA, 17 December 2026
 
-Smart Campus delays discussed 17 Dec 2026; delivery still set for 2028; four sites, nearly 10,000 trainees a year.
+Cameroon's civil service minister and South Korea's ambassador discussed delays to the KOICA-backed Smart Campus project on 17 December 2026. Delivery is still planned for 2028, with an ambition of training nearly 10,000 young people a year.
 
 </div>
 
@@ -1280,7 +1280,7 @@ Smart Campus delays discussed 17 Dec 2026; delivery still set for 2028; four sit
 
 **[Cameroon, Nigeria to Use Satellite Data to Combat Cross-Border Trade Fraud](https://www.businessincameroon.com/cooperation/1812-17427-cameroon-nigeria-to-use-satellite-data-to-combat-cross-border-trade-fraud)** — Business in Cameroon, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-GEOCONTROL II with Nigeria due within days; unrecorded imports from Nigeria were CFAF 176.58bn in 2024.
+Cameroon Customs announced on 17 December 2026 a joint operation with Nigeria, GEOCONTROL II, to start in the coming days. It will use satellite imagery and digital mapping to detect smuggling along the northern border.
 
 </div>
 

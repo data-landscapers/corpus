@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: GIN
 ledger_rows: 38
 not_held: 2
-record: 13a6c5315c4f
+record: 0d85d24eedbd
 ---
 
 # News, Nov – Dec 2026
@@ -342,7 +342,7 @@ Orange announced a sixfold increase in capacity on its Djoliba terrestrial fibre
 
 **[Cyber Challenge ARPT 2026 : l’équipe 0x224 remporte la première édition](https://www.guinee7.com/2026/12/18/cyber-challenge-arpt-2026-lequipe-0x224-remporte-la-premiere-edition-100-millions-gnf-a-la-cle/)** — Guinee7, 18 December 2026
 
-First ARPT Cyber Challenge: 364 registrations, 204 teams; team 0x224 wins GNF 100 million.
+Guinea's telecoms regulator, ARPT, closed its first national cybersecurity competition on 17 December 2026. Organisers validated 364 registrations in 204 teams. Team 0x224 took the first prize of 100 million Guinean francs.
 
 </div>
 
@@ -372,7 +372,7 @@ First ARPT Cyber Challenge: 364 registrations, 204 teams; team 0x224 wins GNF 10
 
 **[Guinée/Sécurité : un atelier de validation de la plateforme numérique de demande de passeport lancé à Maférinyah](https://agpguinee.com/guinee-securite-un-atelier-de-validation-de-la-plateforme-numerique-de-demande-de-passeport-lance-a-maferinyah/)** — Agence Guinéenne de Presse, 17 December 2026
 
-Guinea validates an online biometric passport application platform built with Louba Services.
+Guinea's Security Ministry opened a three-day workshop on 17 December 2026 to validate an online platform for biometric passports. The platform covers applications and delivery, and Louba Services is taking part.
 
 </div>
 
@@ -578,7 +578,7 @@ A Liberian delegation studied Guinea's digital monitoring of gaming operators on
 
 **[Lancement de GEVA : une solution numérique pour moderniser la gestion des visites administratives](https://ande.gov.gn/lancement-de-geva-une-solution-numerique-pour-moderniser-la-gestion-des-visites-administratives/)** — Agence Nationale de Digitalisation de l’État (ANDE), 17 December 2026
 
-Guinea's ANDE launches GEVA: online booking and tracking of visits to public offices.
+Guinea's digitalisation agency ANDE announced the GEVA platform on 17 December 2026. It handles online appointments and administrative visits to public institutions.
 
 </div>
 
@@ -592,7 +592,7 @@ Guinea's ANDE launches GEVA: online booking and tracking of visits to public off
 
 **[Conakry/Poste guinéenne : le ministre Fana Soumah inaugure le showroom moderne d’Almamya](https://agpguinee.com/conakry-poste-guineenne-le-ministre-fana-soumah-inaugure-le-showroom-moderne-dalmamya/)** — Agence Guinéenne de Presse, 18 December 2026
 
-Almamya showroom adds digital counters; Poste guinéenne reports 25 modern agencies and plans more.
+Guinea's postal operator opened a modernised showroom at its Almamya main branch in Conakry on 18 December 2026. It adds digital counters and is meant to offer paperless financial and administrative services over time.
 
 </div>
 
@@ -676,7 +676,7 @@ Guinea's digital-economy ministry launched the World Bank's E-GATE e-commerce pr
 
 **[Guinée : la HAC annonce une semaine nationale de sensibilisation dès janvier pour « humaniser l’espace numérique »](https://guineenews.org/2026/12/18/guinee-la-hac-annonce-une-semaine-nationale-de-sensibilisation-des-janvier-pour-humaniser-lespace-numerique/)** — Guinéenews, 18 December 2026
 
-Five teams to tour schools and universities from January on responsible social media use; sanctions remain.
+Guinea's High Authority for Communication said on 17 December 2026 that it plans a national week on responsible social media use. It is due in early January 2027 and targets young people, pupils and students. The announcement follows the authority's first sanctions.
 
 </div>
 

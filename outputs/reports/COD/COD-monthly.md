@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: COD
 ledger_rows: 63
 not_held: 5
-record: d1ab0a958b42
+record: 689eb140d92b
 ---
 
 # News, Nov – Dec 2026
@@ -504,7 +504,7 @@ The DR Congo and Egypt signed two memoranda on maritime transport and ports in K
 
 **[RDC : vers la mise en place d’un Hub national du commerce pour accélérer la digitalisation des procédures commerciales](http://congorassure.com/politique/2026/12/18/rdc-vers-la-mise-en-place-dun-hub-national-du-commerce-pour-accelerer-la)** — CongoRassure, 18 December 2026
 
-Single hub to link trade platforms, built with Tunisia's ADDINN; to enter new Commercial Code, AfCFTA-aligned.
+The DRC began work on a National Trade Hub at a Kinshasa workshop on 18 December 2026. The hub would link existing trade platforms to cut processing times and costs, with Tunisia's ADDINN providing expertise. The reform is to be included in the new Commercial Code.
 
 </div>
 
@@ -566,7 +566,7 @@ ICPS, a subsidiary of Margins ID Group, is to make the DR Congo's national ident
 
 **[RDC : les opérations d’identification de la population lancées dans quatre communes de Kinshasa](https://acp.cd/nation/rdc-les-operations-didentification-de-la-population-lancees-dans-quatre-communes-de-kinshasa/)** — Agence Congolaise de Presse, 18 December 2026
 
-Identification began 17 Dec 2026 in Ngaliema, Ngiri-Ngiri, Lemba and Masina to build the General Population File.
+The Democratic Republic of the Congo began identifying residents in four pilot Kinshasa communes on 17 December 2026. The communes are Ngaliema, Ngiri-Ngiri, Lemba and Masina. The work is the first phase of building a general population file.
 
 </div>
 
@@ -1114,7 +1114,7 @@ The Kadea training programme reported on 9 November 2026 that 19,073 Congolese w
 
 **[RDC : Huawei mobilisé pour accélérer la transformation numérique de l’enseignement supérieur](https://www.wearetech.africa/fr/fils/actualites/tech/rdc-huawei-mobilise-pour-accelerer-la-transformation-numerique-de-l-enseignement-superieur)** — wearetech.africa, 18 December 2026
 
-15 December MoU: distance learning, skills certification, one digital classroom a year; operational plan pending.
+DR Congo's higher education ministry signed a memorandum with Huawei on 15 December 2026. It covers distance learning, digital skills certification, equipment upgrades and one digital classroom for a university each year. An operational plan has yet to be drawn up.
 
 </div>
 

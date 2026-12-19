@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: LBR
 ledger_rows: 53
 not_held: 6
-record: a48102f328f9
+record: 2fcd2ead7d0e
 ---
 
 # News, Nov – Dec 2026
@@ -348,7 +348,7 @@ Liberia's House of Representatives voted unanimously on 10 December 2026 to appr
 
 **[Senate passes OESD International national identification concession](https://verityonlinenews.com/senate-passes-oesd-international-national-identification-concession/)** — Verity News, 18 December 2026
 
-Senate vote 20 for, three against, one abstention on the build-operate-transfer digital ID and civil registry deal.
+Liberia's Senate has passed a concession with OESD International for a national identity and civil registration system, Verity News reported on 18 December 2026. The vote was 20 in favour, three against and one abstention. The deal is structured as build, operate and transfer.
 
 </div>
 
@@ -452,7 +452,7 @@ The Central Bank of Liberia signed participation agreements on 16 December 2026.
 
 **[KanaCash becomes first fintech live on Liberia’s national payment switch](https://www.liberianobserver.com/business/tech/kanacash-becomes-first-fintech-live-on-liberias-national-payment-switch/article_ba05bf19-bd6d-40ec-a0e8-9bd35a122dd9.html)** — Liberian Observer, 18 December 2026
 
-KanaCash first fintech live on Pay Na-Na; four of 24 onboarding institutions are connected.
+KanaCash is the first fintech live on Pay Na-Na, the Central Bank of Liberia's instant payment system, the Liberian Observer reported on 18 December 2026. Four of 24 institutions being onboarded are connected. The national payment switch is due to launch in January 2027.
 
 </div>
 
@@ -560,7 +560,7 @@ The Liberia Revenue Authority joined the central bank's instant payment system o
 
 **[UNDP expands partnerships with SCCEI and NIA to fuel digital, AI and innovation opportunities for MSMEs in developing countries](https://www.undp.org/policy-centre/seoul/news/undp-expands-partnerships-sccei-and-nia-fuel-digital-ai-and-innovation-opportunities-msmes-developing-countries)** — UNDP, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-UNDP Seoul and Korean partners plan 2027-2029 digital payments support for Liberian market traders.
+The UNDP Seoul Policy Centre said on 17 December 2026 that it has new Korean partners for its small-business programme from 2027. In Liberia, a 2027–2029 project will help market traders and suppliers, particularly women, use digital payments. The amount of seed funding was not disclosed.
 
 </div>
 

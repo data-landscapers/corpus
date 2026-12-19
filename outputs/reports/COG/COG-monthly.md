@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: COG
 ledger_rows: 29
 not_held: 6
-record: de71feb2365f
+record: 27f9cd09f5b3
 ---
 
 # News, Nov – Dec 2026
@@ -94,7 +94,7 @@ The Congolese group RPDH presented a report with Transparency International in B
 
 **[Questions orales avec débat au Sénat : le gouvernement rassure face aux interpellations](https://www.adiac-congo.com/content/questions-orales-avec-debat-au-senat-le-gouvernement-rassure-face-aux-interpellations-172853)** — Les Dépêches de Brazzaville, 18 December 2026
 
-Senate answers: local-revenue dematerialisation platform, automatic allocation by 2027, four-axis disinformation plan.
+Congo's finance minister told the Senate that a platform to digitise local authority revenue collection is being developed (reported 18 December 2026). Automatic allocation of receipts is proposed by 2027. The communication minister also set out a four-part approach to online disinformation.
 
 </div>
 

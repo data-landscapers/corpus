@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: LSO
 ledger_rows: 18
 not_held: 4
-record: ee89b22409c1
+record: d8bda4a1c65a
 ---
 
 # News, Nov – Dec 2026
@@ -218,7 +218,7 @@ UNDP and the European Union handed ICT equipment to Lesotho's Independent Electo
 
 **[Lesotho: Supply, Delivery, Installation and Integration of Cybersecurity equipment and software tools for cybersecurity incident visibility, response and recovery (GOVSOC)](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487066)** — World Bank, 11 December 2026
 
-World Bank-financed bids for government security operations centre kit close 27 January 2027.
+Lesotho's finance ministry invited bids on 11 December 2026 for equipment and software for a government security operations centre. The World Bank-financed tender closes on 27 January 2027.
 
 </div>
 

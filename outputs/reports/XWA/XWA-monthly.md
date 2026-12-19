@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: XWA
 ledger_rows: 50
 not_held: 1
-record: bf97147a41f1
+record: e0311f39b6ae
 ---
 
 # News, Nov – Dec 2026
@@ -512,7 +512,7 @@ Ghana's health minister urged West African states on 15 December 2026 to sign a 
 
 **[AGPAOC defende a transformação digital, a redução dos custos e a integração logística](https://www.portoluanda.co.ao/agpaoc-defende-a-transformacao-digital-a-reducao-dos-custos-e-a-integracao-logistica/)** — Porto de Luanda, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
 
-Malabo port council, 16-20 November: maritime single window, data-sharing mechanism, harmonised port statistics.
+Port managers from West and Central Africa met in Malabo on 16-20 November 2026. They recommended a faster maritime single window, stronger cybersecurity, permanent data sharing and harmonised port statistics.
 
 </div>
 

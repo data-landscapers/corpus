@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: CPV
 ledger_rows: 35
 not_held: 19
-record: e62cfcee6f00
+record: 015de8fc7d2a
 ---
 
 # News, Nov – Dec 2026
@@ -92,7 +92,7 @@ Portugal is launching a €100 million credit line for business investment in Ca
 
 **[Nova Linha de Crédito Portugal – Cabo Verde](https://www.bpfomento.pt/pt/noticias/nova-linha-de-credito-portugal-cabo-verde/)** — Banco Português de Fomento, 17 December 2026
 
-EUR 100m revolving line, up to EUR 20m per deal, 2-year grace; digital economy among priority sectors.
+Portugal's development bank announced a revolving EUR 100 million credit line on 17 December 2026 for Portuguese firms investing in Cabo Verde. Each operation can receive up to EUR 20 million, and the digital economy is a priority sector.
 
 </div>
 
@@ -100,7 +100,7 @@ EUR 100m revolving line, up to EUR 20m per deal, 2-year grace; digital economy a
 
 **[Cabo Verde: Portugal Admite Reforçar Linha de Crédito de 100 M€](https://www.diarioeconomico.co.mz/2026/12/18/mundo/africa/cabo-verde-portugal-admite-reforcar-linha-de-credito-de-100-me/)** — Diário Económico, 18 December 2026
 
-Portugal may enlarge EUR 100m Cape Verde line; first guaranteed loans expected Q1 2027.
+Portugal said in Praia on 17 December 2026 that it could enlarge its €100 million credit line for Cabo Verde if demand warrants. The first state-guaranteed loans are expected in the first quarter of 2027. The digital economy is among the eligible areas.
 
 </div>
 
@@ -258,7 +258,7 @@ Enapor, Cabo Verde's port company, joined a full-scale cyber-crisis exercise in 
 
 **[Cabo Verde and Frontex strengthen cooperation at sea](https://www.frontex.europa.eu/media-centre/news/news-release/cabo-verde-and-frontex-strengthen-cooperation-at-sea-QEuVvV)** — Frontex, 17 December 2026
 
-First non-European Frontex arrangement covering personal data; EDPS-authorised transfers; flights continue.
+Cabo Verde and Frontex signed an updated working arrangement on 17 December 2026. It covers exchange of operational and personal data, and aerial surveillance flights will continue beyond 2026.
 
 </div>
 
@@ -378,7 +378,7 @@ Cape Verde's new vehicle inspection regime was published in the Boletim Oficial 
 
 **[Assinatura de Acordo de Nível de Serviço entre a Alta Autoridade para a Imigração e a Direção Geral do Trabalho](https://aai.gov.cv/noticias-aai/474-assinatura-de-acordo-de-nivel-de-servico-entre-a-alta-autoridade-para-a-imigracao-e-a-direcao-geral-do-trabalho)** — Alta Autoridade para a Imigração (Cabo Verde), 17 December 2026
 
-15 December SLA brings labour directorate into SIRA immigrant case platform built with NOSi.
+Cabo Verde's immigration authority and labour directorate signed a service-level agreement on 15 December 2026. It brings the directorate into SIRA, a platform for recording services to immigrants, and covers visa requests on work contracts.
 
 </div>
 
@@ -676,7 +676,7 @@ Cabo Verde launched a National Human Rights Observatory in December 2026, with 1
 
 **[Ministério das Finanças autoriza 222 mil contos para adesão ao programa digital da Microsoft](https://www.balai.cv/noticias/ministerio-das-financas-autoriza-222-mil-contos-para-adesao-ao-programa-digital-da-microsoft/)** — Balai, 18 December 2026
 
-CVE 222m authorised: 9,000 public-service Microsoft 365 licences, 135,000 free for pupils, via NOSi and Crayon.
+Cabo Verde authorised 221,990,443 escudos on 17 December 2026 to join Microsoft's Digital Development Program, contracting Crayon Mauritius through NOSi. It provides 9,000 Microsoft 365 licences for the public administration and 9,000 for teachers. Pupils get 135,000 free licences.
 
 </div>
 

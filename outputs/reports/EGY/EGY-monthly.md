@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: EGY
 ledger_rows: 127
 not_held: 27
-record: 0818e77a5778
+record: e56115970238
 ---
 
 # News, Nov – Dec 2026
@@ -616,7 +616,7 @@ Telecom Egypt and e-finance signed a memorandum at Cairo ICT 2026, held from 7 t
 
 **[IFC — Nawy proptech equity investment, 2026](https://www.technotime.net/19568)** — IFC, 12 November 2026
 
-Up to USD 20m equity to Nawy, approved 12 November 2026, pending signing.
+IFC approved up to US$20 million in equity for Nawy, an Egyptian property technology platform, on 12 November 2026. The agreements had not then been signed.
 
 </div>
 
@@ -624,7 +624,7 @@ Up to USD 20m equity to Nawy, approved 12 November 2026, pending signing.
 
 **[IFC Approves $20 Million Equity Investment in Egypt's Proptech Platform Nawy](https://www.technotime.net/19568)** — Techno Time, 18 December 2026
 
-Up to $20m equity approved 12 November 2026, still pending signing; Nawy reports 1m+ monthly users.
+The International Finance Corporation approved up to US$20 million in equity for Egyptian property platform Nawy on 12 November 2026. Its disclosure still lists the investment as pending signature.
 
 </div>
 
@@ -870,7 +870,7 @@ National Bank of Egypt signed an MoU with Moro Hub, a subsidiary of Digital DEWA
 
 **[GPX Global Systems agrees US$145m sale of its Egyptian data centre business to Raya Data Center](https://datacentresafrica.com/gpx-global-systems-agrees-us145m-sale-of-its-egyptian-data-centre-business-to-raya-data-center/)** — Data Centres Africa, 17 December 2026
 
-All-cash, plus up to US$7m on performance; 9,000m2 Cairo 2 expansion due Q1 2027.
+GPX Global Systems agreed to sell its Egyptian data centre business to Raya Data Center. The price is US$145 million, plus up to US$7 million on performance. The sale needs regulatory approval. It is expected to close in the first half of 2027.
 
 </div>
 
@@ -948,7 +948,7 @@ The Central Bank of Egypt launched version 2.0 of its cybersecurity framework fo
 
 **[ESET ME and e-finance sign MoU at Cairo ICT to advance secure digital transformation](https://www.midisgroup.com/eset-me-and-e-finance-sign-mou-at-cairo-ict-to-advance-secure-digital-transformation/)** — Midis Group, 17 December 2026
 
-ESET tools to go into e-finance cloud and data centres protecting government and enterprise financial networks.
+ESET Middle East and e-finance Egypt signed a memorandum of understanding at Cairo ICT, held on 7-10 November 2026. ESET's security tools are to protect e-finance's infrastructure, cloud platforms and data centres.
 
 </div>
 
@@ -1050,7 +1050,7 @@ The DR Congo and Egypt signed two memoranda on maritime transport and ports in K
 
 **['التعبئة والإحصاء' و'القومي لحقوق الإنسان' يبحثان سبل تعظيم الاستفادة من البيانات](https://capmas.gov.eg/mediaLanding/news/13585)** — CAPMAS, 16 December 2026
 
-Joint committee to set timetable for using disaggregated official data in human rights monitoring.
+Egypt's statistics agency CAPMAS and the National Council for Human Rights met on 15 December 2026. They agreed to activate a joint committee on using official data to monitor the national human rights strategy.
 
 </div>
 
@@ -1064,7 +1064,7 @@ Joint committee to set timetable for using disaggregated official data in human 
 
 **[الحكومة المصرية تستهدف ربط منصات «العمل» و«تطوير التعليم» إلكترونيًا لتأهيل الشباب للعمل بالخارج](https://www.fintechgate.net/260471)** — FinTech Gate, 17 December 2026
 
-Joint committee to draft MoU; database sharing subject to legal data-protection and confidentiality rules.
+Egypt's labour ministry and Education Development Fund agreed on 17 December 2026 to link their platforms and share databases under data-protection rules. A joint committee will draft a memorandum of understanding.
 
 </div>
 
@@ -1506,7 +1506,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[6 خدمات إلكترونية ووحدات متنقلة.. وزارة العمل تطور منظومة تقديم الخدمات للعمال وأصحاب الأعمال](https://www.youm7.com/story/2026/12/18/6-خدمات-إلكترونية-ووحدات-متنقلة-وزارة-العمل-تطور-منظومة-تقديم/7658695)** — Youm7, 18 December 2026
 
-Two mobile units take work certificates, contract filing and e-authenticated resignations to industrial zones.
+Egypt's labour ministry added three services on the Digital Egypt platform, bringing its total there to six (reported 18 December 2026). It also launched two mobile units. They handle work certificates, contract filing and authenticated resignations at work sites.
 
 </div>
 
@@ -1556,7 +1556,7 @@ The governor of Qalyubia in Egypt chaired a meeting on 16 December 2026 on build
 
 **[Egypt’s ICT Minister Concludes New Valley Visit with Post Office Inauguration and Review of Digital Projects](https://www.technotime.net/19553)** — Techno Time, 17 December 2026
 
-Fibre to 1,896 homes in El Kharga; 10 of 21 remote diagnostic units working; digitised land reclamation fund.
+Egypt's ICT minister ended a visit to New Valley governorate, reported on 17 December 2026, by inspecting digital and postal projects. A Telecom Egypt fibre project in El Kharga reaches 1,896 homes, with 722 customers using the service.
 
 </div>
 
@@ -1564,7 +1564,7 @@ Fibre to 1,896 homes in El Kharga; 10 of 21 remote diagnostic units working; dig
 
 **[وزير الاتصالات يشهد توقيع 4 اتفاقيات تعاون لدعم التحول الرقمي والتنمية المجتمعية الرقمية](https://sis.gov.eg/ar/المركز-الإعلامي/الأخبار-والتقارير/وزير-الاتصالات-يشهد-توقيع-4-اتفاقيات-تعاون-لدعم-التحول-الرقمي-والتنمية-المجتمعية-الرقمية/)** — State Information Service (Egypt), 17 December 2026
 
-Two MoUs and two protocols; targets include ICT training for 1,000 young people in the governorate.
+Egypt's ICT ministry signed four agreements in New Valley governorate on 17 December 2026. They cover digital development of local government, digital skills and research with local universities.
 
 </div>
 
@@ -1578,7 +1578,7 @@ Two MoUs and two protocols; targets include ICT training for 1,000 young people 
 
 **[محافظ الشرقية يشيد بأرشفة وحفظ أكثر من 119 ألف ملف إلكتروني خلال 2026](http://sharkia.gov.eg/DispNews.aspx?ID=195)** — Sharqia Governorate, 17 December 2026
 
-119,476 files in 2026, 871,220 since 2021 across the governorate headquarters, cities and districts.
+Egypt's Sharqia Governorate says it archived 119,476 files electronically during 2026. Its total since 2021 stands at 871,220.
 
 </div>
 
@@ -1980,7 +1980,7 @@ The two ministries opened a hackathon on 25 November 2026. Startups have three w
 
 **[La proptech égyptienne Aqar Exit lance ses opérations aux Émirats arabes unis](https://www.wearetech.africa/fr/fils/breves/breves-simple/la-proptech-egyptienne-aqar-exit-lance-ses-operations-aux-emirats-arabes-unis)** — wearetech.africa, 18 December 2026
 
-Founded July 2026, valued at $2m in October; contract transfers across all seven emirates; $5m raise sought 2027.
+Aqar Exit, an Egyptian property resale platform founded in July 2026, has launched in the United Arab Emirates (reported 18 December 2026). It was valued at US$2 million in October and aims to raise US$5 million in 2027.
 
 </div>
 
@@ -1994,7 +1994,7 @@ Founded July 2026, valued at $2m in October; contract transfers across all seven
 
 **[L’Égyptien Abdallah Elshabrawy adapte le quotidien arabe en jeux de simulation et puzzle](https://www.wearetech.africa/fr/fils/tech-stars/l-egyptien-abdallah-elshabrawy-adapte-le-quotidien-arabe-en-jeux-de-simulation-et-puzzle)** — wearetech.africa, 18 December 2026
 
-FitNot Games, founded 2019, builds Arabic-culture mobile games including a puzzle on bureaucratic errands.
+A profile published on 18 December 2026 covers Egyptian developer Abdallah Elshabrawy, who founded FitNot Games in 2019. The studio makes mobile games drawing on Arab daily life, including a puzzle about administrative errands.
 
 </div>
 

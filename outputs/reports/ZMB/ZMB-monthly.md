@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: ZMB
 ledger_rows: 66
 not_held: 26
-record: dbd2c9c57248
+record: f3e86f283383
 ---
 
 # News, Nov – Dec 2026
@@ -728,7 +728,7 @@ Zambia's health insurance authority is having an integrated management informati
 
 **[PSMD receives ICT equipment to boost digitalisation](https://www.lusakatimes.com/2026/12/18/psmd-receives-ict-equipment-to-boost-digitalisation/)** — Lusaka Times, 18 December 2026
 
-German-funded ICT equipment via GIZ for HR management system and e-Registry; value not stated.
+Zambia's Public Service Management Division has received ICT equipment from German development cooperation through GIZ. It is for the human resource management system and an electronic registry. The report of 18 December 2026 gives no value.
 
 </div>
 

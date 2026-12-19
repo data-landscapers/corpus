@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: MAR
 ledger_rows: 98
 not_held: 12
-record: 6807c704e731
+record: cfda105eb5d8
 ---
 
 # News, Nov – Dec 2026
@@ -342,7 +342,7 @@ Côte d'Ivoire's data-protection authority ARTCI and Morocco's CNDP discussed in
 
 **[بنك السودان المركزي وبنك المغرب يوقعان مذكرة تفاهم لتعزيز التعاون المصرفي والمالي](https://cbos.gov.sd/ar/news/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D9%88%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A-%D9%88%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A)** — Central Bank of Sudan, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a>
 
-Rabat MoU covers supervisory data exchange, AML, bank branches, financial inclusion and payment systems.
+The central banks of Sudan and Morocco signed a memorandum of understanding in Rabat on 16 December 2026. It covers supervisory information, anti-money-laundering work, financial inclusion, digital transformation and payment systems.
 
 </div>
 
@@ -844,7 +844,7 @@ Morocco launched Sijil Coop on 28 November 2026, a national platform for coopera
 
 **[Données publiques: un audit des registres administratifs à 1,9 MDH](https://leseco.ma/business/donnees-publiques-un-audit-des-registres-administratifs-a-19-mdh.html)** — Les Inspirations ÉCO, 18 December 2026
 
-MAD1.92m tender to score data maturity of registers at 34 public bodies; bids due 19 January 2027.
+Morocco's digital transition ministry has tendered a platform to measure the digital maturity of administrative registers at 34 public bodies. The tender, published on 16 December 2026, is estimated at MAD 1.92 million. Bids are due on 19 January 2027.
 
 </div>
 
@@ -1172,7 +1172,7 @@ Morocco's Interior Minister, in a written parliamentary reply reported on 16 Dec
 
 **[Documents judiciaires en ligne : le Ministère public lance la plateforme « KHADAMAT »](https://telquel.ma/2026/12/18/documents-judiciaires-en-ligne-le-ministere-public-lance-la-plateforme-khadamat_2023747)** — TelQuel, 18 December 2026
 
-Release omits response times, fees and ID checks; prosecutors logged 574,972 complaints in 2025.
+TelQuel reports that the announcement of Morocco's Khadamat prosecution platform on 18 December 2026 gave neither response times nor any fee. It notes that prosecutors recorded 574,972 complaints in 2025.
 
 </div>
 
@@ -1180,7 +1180,7 @@ Release omits response times, fees and ID checks; prosecutors logged 574,972 com
 
 **[الإطلاق الرسمي لمنصة "خدمات" الرقمية لطلب الوثائق القضائية والخدمات القانونية](https://www.medi1news.com/ar/article/420105.html)** — Medi1News, 18 December 2026
 
-Five prosecution-service requests online at khadamat.pmp.ma; AI complaint handling planned.
+Morocco's public prosecution service launched Khadamat on 18 December 2026, an online platform for judicial documents. It opens with five requests, including copies of complaints and police reports. Officials also described plans to use AI to speed up complaint handling.
 
 </div>
 
@@ -1258,7 +1258,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Les régions veulent des données plus fines pour mieux piloter leur développement](https://lematin.ma/economie/les-regions-veulent-des-donnees-plus-fines-pour-piloter-leur-developpement/381384)** — Le Matin, 16 December 2026
 
-Bank Al-Maghrib readies open data portal; Tangier region plans observatory on 300-plus indicators.
+Speakers at a Tangier data forum on 15 December 2026 called for more detailed local statistics and regular exchanges between administrations. Bank Al-Maghrib said it is preparing an open data portal with territorial figures.
 
 </div>
 

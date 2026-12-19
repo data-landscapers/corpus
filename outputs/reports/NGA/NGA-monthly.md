@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: NGA
 ledger_rows: 189
 not_held: 7
-record: ddc305c5321d
+record: f9c46bd77347
 ---
 
 # News, Nov – Dec 2026
@@ -122,7 +122,7 @@ KOICA handed Nigeria's e-Government Master Plan 2.0 for 2026 to 2030 to the comm
 
 **[Nigeria Deepens Digital Connectivity Drive to Accelerate Inclusive Economic Growth](https://nitda.gov.ng/media/news/nigeria-digital-connectivity-inclusive-growth)** — NITDA, 18 December 2026
 
-National ICT council meets in Abuja on meaningful connectivity; minister cites 13.53% sector growth in Q3 2026.
+Nigeria's National Council on Communications, Innovation and Digital Economy held its 14th regular meeting in Abuja on meaningful connectivity. Communications minister Bosun Tijani said the information and communication sector grew 13.53% in the third quarter of 2026. NITDA reported the meeting on 18 December.
 
 </div>
 
@@ -618,7 +618,7 @@ Algeria's telecommunications minister reported progress on the trans-Saharan fib
 
 **[Cameroon, Nigeria to Use Satellite Data to Combat Cross-Border Trade Fraud](https://www.businessincameroon.com/cooperation/1812-17427-cameroon-nigeria-to-use-satellite-data-to-combat-cross-border-trade-fraud)** — Business in Cameroon, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
-GEOCONTROL II with Nigeria due within days; unrecorded imports from Nigeria were CFAF 176.58bn in 2024.
+Cameroon Customs announced on 17 December 2026 a joint operation with Nigeria, GEOCONTROL II, to start in the coming days. It will use satellite imagery and digital mapping to detect smuggling along the northern border.
 
 </div>
 
@@ -1942,7 +1942,7 @@ An OPay executive said at TechCabal's Moonshot in Lagos on 29 October 2026 that 
 
 **[At Moonshot, Paystack tests a wallet for employees spending company money](https://techcabal.com/2026/12/18/moonshot-startup-stage/)** — TechCabal, 18 December 2026
 
-Paystack is piloting a wallet for employees who spend company money, alongside its business bank.
+Paystack is piloting a wallet for employees who spend their employer's money. Chief executive Shola Akinlade previewed it in Lagos on 28 October 2026. It is meant to sit alongside the company's business banking service.
 
 </div>
 
@@ -2458,7 +2458,7 @@ NITDA consulted Nigerian IT firms on a redesigned portal for its IT company regi
 
 **[CSO deploys scorecard to track digital governance in 10 federal agencies](https://businessday.ng/news-2/article/cso-deploys-scorecard-to-track-digital-governance-in-10-federal-agencies/)** — BusinessDay, 18 December 2026
 
-Dataphyte trials a digital governance toolkit and scorecard across 10 federal agencies.
+Dataphyte Foundation has begun trialling a digital governance toolkit and scorecard with 10 Nigerian federal agencies, BusinessDay reported on 18 December 2026. The agencies are to give feedback within three months. The foundation names data exchange between agencies as the main gap.
 
 </div>
 
@@ -2472,7 +2472,7 @@ Dataphyte trials a digital governance toolkit and scorecard across 10 federal ag
 
 **[Nigeria's National Digital Cloud Policy: Opportunities, Obligations and Investment Implications](https://loyalnigerianlawyer.com/nigerias-national-digital-cloud-policy-opportunities-obligations-and-investment-implications/)** — Loyal Nigerian Lawyer, 18 December 2026
 
-Law-firm article sets out the cloud policy's incentives, cloud-first procurement and four sovereign data levels.
+A law firm article of 18 December 2026 reviews Nigeria's National Digital Cloud Policy, unveiled on 17 August 2026. It covers investment incentives, cloud-first procurement and four levels of sovereign data. Only part of the article was captured.
 
 </div>
 
@@ -2594,7 +2594,7 @@ Galaxy Backbone delivered automated legislative chambers for the Zamfara State H
 
 **[Cross River State Takes Its Digital Transformation Agenda to the Global Stage at GovTech AI Bootcamp in South Korea](https://news.crossriverstate.gov.ng/cross-river-state-takes-its-digital-transformation-agenda-to-the-global-stage-at-govtech-ai-bootcamp-in-south-korea/)** — Cross River State Ministry of Information, 18 December 2026
 
-Cross River plans an AI assistant for officials, piloting in two agencies, after a World Bank bootcamp in Seoul.
+Nigeria's Cross River State attended a World Bank GovTech AI bootcamp in Seoul from 7 to 11 December 2026. It plans to pilot its 360 Gov AI programme in the revenue service and lands ministry. A first milestone is set for February 2027.
 
 </div>
 

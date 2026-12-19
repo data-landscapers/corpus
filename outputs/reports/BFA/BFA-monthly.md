@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: BFA
 ledger_rows: 47
 not_held: 6
-record: 0d762b6bb9ef
+record: c0b9012b728b
 ---
 
 # News, Nov – Dec 2026
@@ -262,7 +262,7 @@ Digital Magazine Burkina reported on 28 November 2026 on the opening of the 21st
 
 **[Acquisition d’équipements, intégration, mise en service et formation (plateforme mutualisée de calcul intensif, UNDP-BFA-00774)](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52705)** — UNDP, 18 December 2026
 
-RFQ closes 28 December 2026 for a shared supercomputing platform for climate research; no amount stated.
+UNDP is seeking quotations in Burkina Faso to supply and install a shared high-performance computing platform for climate research, with training. Bids close on 28 December 2026, and no amount is stated.
 
 </div>
 
@@ -536,7 +536,7 @@ Burkina Faso's parliament reported on 24 November 2026 that the VENEEM civil-reg
 
 **[Burkina Faso: African Development Bank Group approves US$107.2 million to protect farmers from agricultural and energy shocks](https://www.afdb.org/en/news-and-events/burkina-faso-african-development-bank-group-99547)** — African Development Bank Group, 18 December 2026
 
-US$107.2m for Burkina Faso input subsidies; Agri-voucher platform to track 2026-27 seed and fertiliser.
+The African Development Bank Group approved US$107.2 million in budget support for Burkina Faso (announced 18 December 2026). It will fund subsidised fertiliser and certified seed for farmers. An agri-voucher platform is to track inputs in 2026–27.
 
 </div>
 

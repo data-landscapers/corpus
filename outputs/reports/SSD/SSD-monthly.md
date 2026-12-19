@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: SSD
 ledger_rows: 25
 not_held: 9
-record: b6475bd091dd
+record: 4d30280e194a
 ---
 
 # News, Nov – Dec 2026
@@ -398,7 +398,7 @@ Rumbek University of Science and Technology in South Sudan plans programmes in A
 
 **[South Sudan’s NCA and University of Juba sign MoU to establish Space Science Laboratory](https://techreviewafrica.com/news/8897/south-sudans-nca-and-university-of-juba-sign-mou-to-establish-space-science-laboratory)** — Tech Review Africa, 18 December 2026
 
-Regulator and university plan a laboratory for satellite, Earth-observation and remote-sensing training.
+South Sudan's National Communication Authority and the University of Juba have signed a memorandum to set up a space science laboratory. The university will host it for training and research in satellite technology, Earth observation and remote sensing. It was reported on 18 December 2026.
 
 </div>
 

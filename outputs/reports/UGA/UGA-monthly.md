@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: UGA
 ledger_rows: 100
 not_held: 10
-record: 4b33ade83f42
+record: 25aa1cbd69a3
 ---
 
 # News, Nov – Dec 2026
@@ -218,7 +218,7 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 
 **[UCC survey reveals 74% of learners do not report online risks](https://charmarnews.com/ucc-survey-reveals-74-of-learners-do-not-report-online-risks/)** — Charmar News, 18 December 2026
 
-Content Moderation Symposium 2026: UCC legal head urges enforcing existing online-harm laws over new legislation.
+A Uganda Communications Commission survey of more than 5,700 learners found that 74.2% of those who met online risks did not report them. At a symposium, the commission's legal head urged enforcing existing online harm laws before writing new ones. Charmar News reported this on 18 December 2026.
 
 </div>
 
@@ -518,7 +518,7 @@ Kin Kariisa, chief executive of Next Media Group, urged Uganda's government on 1
 
 **[Uganda Internet Exchange Point marks 25 years, with its second site at Raxio’s Kampala data centre](https://datacentresafrica.com/uganda-internet-exchange-point-marks-25-years-with-its-second-site-at-raxios-kampala-data-centre/)** — Data Centres Africa, 17 December 2026
 
-UIXP at 25: about 40 networks, some 40Gbps across two sites, 70Gbps all-time peak in December 2025.
+The Uganda Internet Exchange Point has reached 25 years, with about 40 networks exchanging some 40Gbps across two sites (reported 17 December 2026). Traffic peaked at 70Gbps in December 2025.
 
 </div>
 
@@ -952,7 +952,7 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 **[dfcu Bank and Visa Ink Five-Year Deal to Boost Digital Payments in Uganda](https://www.independent.co.ug/dfcu-bank-and-visa-ink-five-year-deal-to-boost-digital-payments-in-uganda/)** — The Independent (Uganda), 16 December 2026
 
-dfcu Bank and Visa sign five-year MoU on card and digital payments; no sum stated.
+Uganda's dfcu Bank and Visa signed a five-year memorandum of understanding to widen card use and digital payments, The Independent reported on 16 December 2026. No sum was stated.
 
 </div>
 
@@ -1034,7 +1034,7 @@ At the annual coffee and cocoa stakeholders meeting in Kampala, reported on 16 D
 
 **[IGG Participates In Justice Sector Leadership Meeting On Digital Transformation And Access To Justice](https://www.igg.go.ug/updates/news/igg-participates-in-justice-sector-leadership-meeting-on-digital-transformation-and-access-to-justice/)** — Inspectorate of Government (Uganda), 18 December 2026
 
-Chief Justice: court case system ECCMIS live in 56 courts; calls for integrated justice information system.
+Uganda's Chief Justice said on 17 December 2026 that the electronic court case management system was working in 56 courts. He called for an integrated justice information system so that institutions can share data.
 
 </div>
 
@@ -1150,7 +1150,7 @@ Uganda will bar parallel manual procurement in 100 public entities from January 
 
 **[Ministry of Trade Launches E-services Portal to Cut Paperwork for Traders](https://explorer.co.ug/ministry-of-trade-launches-e-services-portal-to-cut-paperwork-for-traders/)** — Explorer Uganda, 18 December 2026
 
-Uganda Trade Ministry opens single e-services portal for permits, licences, registration and trade-barrier reports.
+Uganda's trade ministry has opened a single online portal for import and export permits, industrial licences and cooperative registration. Traders can also report non-tariff barriers there. The launch was reported on 18 December 2026.
 
 </div>
 
@@ -1164,7 +1164,7 @@ Uganda Trade Ministry opens single e-services portal for permits, licences, regi
 
 **[NITA-U Rolls Out UgMeet to Boost Secure Virtual Collaboration Across Government](https://nita.go.ug/news-updates/nita-u-rolls-out-ugmeet-boost-secure-virtual-collaboration-across-government)** — NITA-U, 18 December 2026
 
-meet.go.ug hosted in Uganda for MDAs and district governments; NITA-U cites sovereignty and software costs.
+Uganda's IT authority, NITA-U, has introduced UgMeet, a locally hosted video conferencing platform for ministries, agencies and district governments. The authority says it strengthens data sovereignty and helps manage software subscription costs. It was reported on 18 December 2026.
 
 </div>
 

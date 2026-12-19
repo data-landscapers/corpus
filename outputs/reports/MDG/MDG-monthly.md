@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: MDG
 ledger_rows: 45
 not_held: 4
-record: 50d7d5fb1f68
+record: 6a836e20b75b
 ---
 
 # News, Nov – Dec 2026
@@ -288,7 +288,7 @@ Madagascar has asked the World Bank for an additional USD 100 million IBRD credi
 
 **[Digital and Energy Connectivity for Inclusion in Madagascar Project (P178701): Additional Financing Appraisal Environmental and Social Review Summary](https://documents1.worldbank.org/curated/en/099121726084540473/txt/P178701-0ac01abe-ccb6-4c32-875a-311291baa0dc.txt)** — World Bank, 17 December 2026
 
-DECIM top-up adds biometric ID cards and CIRT support; total project cost 475 million, approval not yet shown.
+A World Bank appraisal review printed on 17 December 2026 covers extra financing for Madagascar's DECIM connectivity project. It would add biometric ID cards, public-finance digitalisation and support for the incident response team. It gives a total project cost of 475 million, with no currency printed, and shows no approval.
 
 </div>
 

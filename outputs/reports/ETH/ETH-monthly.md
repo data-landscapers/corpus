@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: ETH
 ledger_rows: 68
 not_held: 5
-record: d40456ff8b88
+record: 93e4e58320dc
 ---
 
 # News, Nov – Dec 2026
@@ -388,7 +388,7 @@ Dynasty Digital Holdings, a Hong Kong-listed firm, won shareholder approval for 
 
 **[Wingu Africa and Safaricom Partner to Expand Access to Cloud Services in Ethiopia](https://www.wingu.africa/latest-news/wingu-africa-and-safaricom-partner-to-expand-access-to-cloud-services-in-ethiopia)** — Wingu Africa, 17 December 2026
 
-MoU splits roles: Wingu runs cloud platforms, Safaricom sells and bills; no prices or launch date.
+Wingu Africa and Safaricom Ethiopia announced an agreement on 17 December 2026 to sell cloud services hosted in Ethiopia. Wingu will run the infrastructure, while Safaricom leads sales, billing and first-line support. No prices or launch date were given.
 
 </div>
 
@@ -396,7 +396,7 @@ MoU splits roles: Wingu runs cloud platforms, Safaricom sells and bills; no pric
 
 **[Can Local Cloud Win Over Ethiopian Businesses?](https://cioafrica.co/can-local-cloud-win-over-ethiopian-businesses/)** — CIO Africa, 18 December 2026
 
-Analysis: localisation law favours local cloud, but MoU has no prices or date; signed 16 December.
+A CIO Africa analysis on 18 December 2026 says Ethiopia's data storage rules favour locally hosted cloud. It notes that the Safaricom Ethiopia and Wingu Africa agreement, which it dates to 16 December, gives no prices or launch date.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: COM
 ledger_rows: 20
 not_held: 21
-record: fb875e5f41ac
+record: 60332baf6a8a
 ---
 
 # News, Nov – Dec 2026
@@ -150,7 +150,7 @@ Comores Telecom has announced a third 10 Gbit/s international link, taking capac
 
 **[Souveraineté numérique : les Comores se dotent de leur propre écosystème](https://alwatwan.net/societe/souveraineté-numérique-i-les-comores-se-dotent-de-leur-propre-écosystème.html)** — Al-Watwan, 18 December 2026
 
-National datacentre holds over half of state data; home-built government mail; .km registry upgrade.
+The Comoros digital agency ANADEN says its government data centre hosts more than half of the administration's data (reported 18 December 2026). The agency's own engineers have also built a secure government messaging platform. It is modernising the .km domain registry.
 
 </div>
 

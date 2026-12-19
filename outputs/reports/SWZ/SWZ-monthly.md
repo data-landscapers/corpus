@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: SWZ
 ledger_rows: 35
 not_held: 3
-record: 71df067b48a1
+record: 2123fcf05c8e
 ---
 
 # News, Nov – Dec 2026
@@ -660,7 +660,7 @@ Summarised under [Research institutions](#research-institutions).
 
 **[U.S. Embassy and Eswatini Renew 15-Year Partnership to Operate American Corners](https://sz.usembassy.gov/u-s-embassy-and-eswatini-renew-15-year-partnership-to-operate-american-corners/)** — U.S. Embassy Eswatini, 17 December 2026
 
-Three public-library corners with internet, e-library access and a recording studio continue under a renewed MoU.
+The US Embassy and Eswatini's ICT ministry renewed their American Corners agreement (reported 17 December 2026). It keeps US-supported equipment, internet access and online library resources at public libraries in Mbabane, Manzini and Nhlangano.
 
 </div>
 

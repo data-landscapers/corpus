@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: GHA
 ledger_rows: 121
 not_held: 9
-record: 686d148aa551
+record: e0306f844bb5
 ---
 
 # News, Nov – Dec 2026
@@ -1736,7 +1736,7 @@ Google DeepMind and Fab AI will build open Gemma-based AI tools for teachers in 
 
 **[Google and Gates bet $6M on offline AI for African classrooms](https://www.devex.com/news/google-and-gates-bet-6m-on-offline-ai-for-african-classrooms-114082)** — Devex, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-Google.org and Gates Foundation put nearly USD 6m into Fab AI for offline AI teaching tools in Africa.
+Google.org and the Gates Foundation are putting nearly US$6 million into offline AI for teachers, Devex reported on 16 December 2026. Fab AI will test apps in Ghana, Kenya and South Africa. The first aim is to reach up to 500 teachers.
 
 </div>
 
@@ -1870,7 +1870,7 @@ A KOICA request for proposals invites bids to develop a learning app. The app is
 
 **[Ghanaian AI developers showcase 13 innovations at Codetrain Africa Demo Day](https://gna.org.gh/2026/12/ghanaian-ai-developers-showcase-13-innovations-at-codetrain-africa-demo-day/)** — Ghana News Agency, 17 December 2026
 
-Ghana AI Talent Accelerator: 49 of 56 developers finish, 13 solutions shown in Accra.
+Forty-nine developers have completed the Ghana AI Talent Accelerator, the Ghana News Agency reported on 17 December 2026. They presented 13 technology solutions at a demonstration day in Accra.
 
 </div>
 
@@ -1884,7 +1884,7 @@ Ghana AI Talent Accelerator: 49 of 56 developers finish, 13 solutions shown in A
 
 **[KOICA ICT project benefits 16 schools in New Juaben North and South](https://gna.org.gh/2026/12/koica-ict-project-benefits-16-schools-in-new-juaben-north-and-south/)** — Ghana News Agency, 17 December 2026
 
-KOICA's US$1.17m volunteer programme ends: ICT labs in 16 New Juaben schools, teachers trained.
+KOICA has completed a US$1.17 million volunteer programme in New Juaben, Ghana, reported on 17 December 2026. It refurbished computer laboratories in 16 schools and trained teachers.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: AGO
 ledger_rows: 43
 not_held: 6
-record: 1e383f51bee4
+record: 6c810c2c3d9d
 ---
 
 # News, Nov – Dec 2026
@@ -228,7 +228,7 @@ Angola has opened a data centre for advance passenger information at Luanda's ne
 
 **[Cloud : l'Angola développe des solutions locales de stockage et d'hébergement](https://www.wearetech.africa/fr/fils/actualites/gestion-publique/cloud-langola-developpe-des-solutions-locales-de-stockage-et-dhebergement)** — wearetech.africa, 18 December 2026
 
-Angola Cloud offer presented 15 December; InfosiDrive storage takes up to 10,000 simultaneous users.
+Angola presented a national cloud offer, Angola Cloud, on 15 December 2026. It includes InfosiDrive, an online storage platform that authorities say can serve up to 10,000 users at once.
 
 </div>
 
@@ -314,7 +314,7 @@ Angola's government began preparing the official electoral registration of citiz
 
 **[Passaporte electrónico emitido nos consulados de Angola em Lisboa e São Paulo](https://opais.ao/politica/passaporte-electronico-emitido-nos-consulados-de-angola-em-lisboa-e-sao-paulo/)** — OPaís, 18 December 2026
 
-Lisbon, Porto, Paris, São Paulo, Johannesburg first; gradual extension to 85 missions.
+Angola's migration service said on 17 December 2026 that electronic passports will be issued at consulates once systems are installed. The first are Lisbon, Porto, Paris, São Paulo and Johannesburg. The service is to extend gradually to 85 missions.
 
 </div>
 
@@ -548,7 +548,7 @@ Angola presented SILAC 2.0 on 14 December 2026, a system for applying for and tr
 
 **[Angola vai digitalizar serviços diplomáticos e consulares através de novas soluções tecnológicas - Menos Fios](https://www.menosfios.com/angola-vai-digitalizar-servicos-diplomaticos-e-consulares-atraves-de-novas-solucoes-tecnologicas/)** — Menos Fios, 17 December 2026
 
-MIREX-IMA memorandum: SIGGEC consular system to roll out from São Paulo; legal archive since 1975 digitised.
+Angola's foreign ministry and Institute of Administrative Modernisation signed a memorandum to digitise diplomatic and consular services, reported on 17 December 2026. It covers legal archives dating from 1975 and extends the SIGGEC consular system, starting in São Paulo.
 
 </div>
 
@@ -576,7 +576,7 @@ Mozambique's information technology institute announced on 17 December 2026 a 17
 
 **[Ministério do Interior pretende reforçar eficiência e transparência no atendimento do SME](https://correiokianda.info/ministerio-do-interior-pretende-reforcar-eficiencia-e-transparencia-no-atendimento-do-sme/)** — Correio da Kianda, 18 December 2026
 
-Interior minister on 16 December: SME digitisation to move procedures online and modernise border control.
+Angola's interior minister said on 16 December 2026 that the migration service will continue its digitisation programme. The stated aim is simpler, faster migration services with more procedures online.
 
 </div>
 

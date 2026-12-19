@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: TCD
 ledger_rows: 37
 not_held: 23
-record: c738c1261af8
+record: cee713c4acf9
 ---
 
 # News, Nov – Dec 2026
@@ -88,7 +88,7 @@ Chad's telecoms minister, Haliki Choua Mahamat, met Rwanda's ICT minister at ITU
 
 **[Rwanda and Chad sign health cooperation agreement following exchanges in digital health and disease surveillance](https://radiotv10.rw/en/rwanda-and-chad-sign-health-cooperation-agreement-following-exchanges-in-digital-health-and-disease-surveillance/)** — RADIOTV10, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-Biomedical centre and public-health institute agree work on digital health and disease surveillance.
+Rwanda Biomedical Centre and Chad's National Institute of Public Health signed a memorandum by videoconference on 17 December 2026. It covers digital health, disease surveillance, research and capacity building.
 
 </div>
 
@@ -156,7 +156,7 @@ A delegation from IGF Tchad and Youth IGF Tchad is attending the Internet Govern
 
 **[Le Tchad et la Banque mondiale renouvellent leur cadre de partenariat pour 6 ans](https://tchadinfos.com/2026/12/17/le-tchad-et-la-banque-mondiale-renouvellent-leur-cadre-de-partenariat-pour-6-ans/)** — Tchadinfos, 17 December 2026
 
-2026-2031 framework lists digital infrastructure; US$100m MSME and US$150m agribusiness projects launched.
+Chad and the World Bank launched a 2026–2031 partnership framework on 17 December 2026 that includes support for digital infrastructure. They also launched a US$100 million project for small businesses and finance access, and a US$150 million agribusiness project.
 
 </div>
 
@@ -382,7 +382,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[La Cotontchad et Moov Money s’allient pour digitaliser le paiement des producteurs](https://www.ndjamenaactu.com/2026/12/18/la-cotontchad-et-moov-money-sallient-pour-digitaliser-le-paiement-des-producteurs/)** — N'Djaména Actu, 18 December 2026
 
-MoU moves cotton growers' payments from cash transport to mobile money.
+Chad's cotton company, Cotontchad, and Moov Money signed a memorandum on 18 December 2026. Payments to cotton growers are to move gradually from cash to mobile money.
 
 </div>
 

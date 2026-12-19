@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: CAF
 ledger_rows: 19
 not_held: 5
-record: f8daf47c0d3a
+record: 5e19c920288c
 ---
 
 # News, Nov – Dec 2026
@@ -342,7 +342,7 @@ The Central African Republic's statistics institute presented census results on 
 
 **[ICASEES : atelier de formation sur l’extension de la base de l’IHPC et le logiciel MATRIX](https://icasees.org/actualites/toutes-les-actualites/452-icasees-atelier-formation-extension-base-ihpc-logiciel-matrix)** — ICASEES, 18 December 2026
 
-Price index to cover 13 towns from 2027, up from six; collectors trained on CEMAC MATRIX application.
+The Central African Republic's statistics institute began ten days of training on 17 December 2026 for price collectors and supervisors. The consumer price index is to cover 13 towns from 2027, up from six, using CEMAC's MATRIX application.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: MWI
 ledger_rows: 59
 not_held: 28
-record: 5071e00ed21f
+record: 36c477c14c84
 ---
 
 # News, Nov – Dec 2026
@@ -786,7 +786,7 @@ Summarised under [AI](#ai).
 
 **[AI powers special needs education](https://times.mw/ai-powers-special-needs-education/)** — The Times Group, 18 December 2026
 
-Student-built AI tutor piloted with about 20 children; 20-school rollout in 2027 awaits ministry approval.
+AutLearn, a student-built AI tutor for learners with special needs, is being piloted with about 20 children near Lilongwe. Its developers want to reach 20 schools in 2027, subject to approval. The Times reported on 18 December 2026 that the education ministry had not been shown the system.
 
 </div>
 
@@ -1020,7 +1020,7 @@ Stanley Ndebvu of Mzuzu University has released a Chichewa speech corpus on Hugg
 
 **[Teaching AI Chichewa: how a language data trust unlocked 13,000 hours of audio data in Malawi](https://blogs.worldbank.org/en/opendata/teaching-ai-chichewa--how-a-language-data-trust-unlocked-13-000-)** — World Bank (Data Blog), 17 December 2026
 
-13,000 licensed audio hours from 17 content deals; two AI developers given early access on open-release terms.
+Malawi's Chichewa language data trust now holds more than 13,000 hours of licensed audio. It has 17 content agreements, the World Bank reported on 17 December 2026. Two AI developers have early access. They must release their models openly.
 
 </div>
 

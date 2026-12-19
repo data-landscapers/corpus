@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: MLI
 ledger_rows: 41
 not_held: 1
-record: aa15bf9c85eb
+record: 0d09d8266528
 ---
 
 # News, Nov – Dec 2026
@@ -342,7 +342,7 @@ Mali's Directorate of Pharmacy and Medicines held a workshop in Koulikoro on 17 
 
 **[Protection des Données à Caractère Personnel : Le MATD et l’APDP envisagent de renforcer leur collaboration](https://gouvernement.ml/protection-des-donnees-a-caractere-personnel-le-matd-et-lapdp-envisagent-de-renforcer-leur-collaboration/)** — Gouvernement du Mali, 17 December 2026
 
-Data regulator seeks formal tie with interior ministry over civil-registry data; pupil enrolment drive planned.
+Mali's data protection authority proposed a formal working arrangement with the Ministry of Territorial Administration, which oversees civil registration data (reported 17 December 2026). The minister also said a special enrolment drive for pupils is being prepared.
 
 </div>
 
@@ -548,7 +548,7 @@ Mali's Transport Directorate is taking motorbike and tricycle registration appli
 
 **[Le Mali prépare un suivi en temps réel de l’action gouvernementale](https://aesnews.com/mali-suivi-temps-reel-action-gouvernementale/)** — AES News, 16 December 2026
 
-Refoundation ministry studies a real-time results tracker; form and institutional home still undecided.
+Mali's Ministry of State Refoundation is studying a mechanism to track public policies and government results in real time. Experts reviewed a provisional report in Bamako on 15 December 2026, and its form is still undecided.
 
 </div>
 
@@ -562,7 +562,7 @@ Refoundation ministry studies a real-time results tracker; form and institutiona
 
 **[Au Mali, e-Vérif doit contrôler l’authenticité des documents administratifs](https://aesnews.com/mali-e-verif-authenticite-documents-administratifs/)** — AES News, 18 December 2026
 
-e-Vérif to check criminal-record and nationality certificates, with diplomas and attestations possibly later.
+Mali's e-Vérif platform, validated on 17 December 2026, is meant to check whether official documents are genuine. Criminal record and nationality certificates come first. Diplomas and attestations could be added later.
 
 </div>
 
@@ -570,7 +570,7 @@ e-Vérif to check criminal-record and nationality certificates, with diplomas an
 
 **[Certification et signature électroniques : Le comité tient sa première session ordinaire](https://www.lessor.ml/posts/certification-et-signature-electroniques-le-comite-tient-sa-premiere-session-ordinaire-6b2514cf2dc8e)** — L’Essor, 18 December 2026
 
-Committee validates AGETIC's e-Vérif; certification and signature functions to pass to ANSSI.
+Mali's electronic certification and signature committee validated e-Vérif, a tool built by the state ICT agency AGETIC, on 17 December 2026. The certification service's duties are due to pass to the new information systems security agency, ANSSI.
 
 </div>
 

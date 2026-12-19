@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: XAF
 ledger_rows: 179
 not_held: 3
-record: 443f937c428d
+record: 1b51efaf6c8b
 ---
 
 # News, Nov – Dec 2026
@@ -1006,7 +1006,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Data privacy concerns spark calls for responsible AI use among CSOs](https://www.newvision.co.ug/category/science/data-privacy-concerns-spark-calls-for-respons-NV_245994_122026)** — New Vision, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
-CIPESA drafting an AI governance framework and risk tool for African civil society organisations.
+CIPESA said it is drafting an AI governance framework, a risk assessment tool and a model policy for African civil society groups. A workshop in Nairobi heard that entering community members' personal data into AI tools can expose it. New Vision reported it on 18 December 2026.
 
 </div>
 
@@ -1282,7 +1282,7 @@ Algeria's Minister of Post and Telecommunications, Sid Ali Zerrouki, proposed on
 
 **[ATF 2026: Telesat eyes Africa's enterprise market as Lightspeed launch nears](https://www.connectingafrica.com/connectivity/atf-2026-telesat-eyes-africa-s-enterprise-market-as-lightspeed-launch-nears)** — Connecting Africa, 17 December 2026
 
-Lightspeed global service planned for early 2028; African enterprise and government users targeted.
+Telesat plans global service from its Lightspeed low-Earth orbit satellites from early 2028, with African businesses among its targets (reported 17 December 2026). An executive said work has started on landing stations in Africa.
 
 </div>
 
@@ -1996,7 +1996,7 @@ STATAFRIC reported on 10 December 2026 on the SHaSA 2 executive committee meetin
 
 **[20th Session of the Committee of Directors General of National Statistical Offices (CoDGs) held in Abuja](https://statafric.au.int/en/news/press-releases/2026-12-18/20th-session-codgs)** — STATAFRIC, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Africa's statistics chiefs extend SHaSA 2 to December 2027 and endorse a revised statistics charter.
+Heads of African national statistics offices met in Abuja from 14 to 16 December 2026. They extended the continental strategy for harmonising statistics to December 2027. They also endorsed a revised African Charter on Statistics, subject to comments, and a Pan-African data sharing community.
 
 </div>
 
@@ -2004,7 +2004,7 @@ Africa's statistics chiefs extend SHaSA 2 to December 2027 and endorse a revised
 
 **[21st Session of the African Statistical Coordination Committee (ASCC), held in Abuja](https://statafric.au.int/en/news/press-releases/2026-12-18/21st-session-african-statistical-coordination-committee)** — STATAFRIC, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Statistics coordination committee seeks shared work programme, common data standards and AI training.
+The African Statistical Coordination Committee met in Abuja on 11 and 12 December 2026. It agreed quarterly follow-up meetings and called for a single continental work programme. It also sought phased training in AI and data science.
 
 </div>
 
@@ -2120,7 +2120,7 @@ Summarised under [National statistics](#national-statistics).
 
 **[Jumia Reports Third Quarter 2026 Results](https://www.sec.gov/Archives/edgar/data/1756708/000175670826000029/os-jumiaxex991q32026.htm)** — Jumia Technologies AG (SEC Form 6-K, Exhibit 99.1), 18 November 2026
 
-Q3 revenue up 33% to $60.7m; Q4 GMV growth guidance cut to 4-8% as Ivory Coast demand slows.
+Jumia reported third-quarter 2026 revenue of US$60.7 million on 18 November, up 33% on a year earlier. It cut its fourth-quarter guidance for growth in goods sold to 4-8%, as demand in Côte d'Ivoire slowed.
 
 </div>
 
@@ -2128,7 +2128,7 @@ Q3 revenue up 33% to $60.7m; Q4 GMV growth guidance cut to 4-8% as Ivory Coast d
 
 **[Jumia's guidance cut sent its shares below the price the IFC paid in August](https://techcocoon.org/blog/jumias-guidance-cut-sent-its-shares-below-the-price-the-ifc-paid-in-august/)** — TechCocoon, 18 December 2026
 
-Q4 breakeven target dropped on 18 Nov 2026; shares about a third below the August price IFC paid.
+Jumia dropped its target of breaking even in the fourth quarter of 2026 when it reported results on 18 November. Its shares fell to about USD 3.58. In August the International Finance Corporation had bought in at USD 5.52, putting USD 25 million into a USD 50 million raise.
 
 </div>
 
@@ -2230,7 +2230,7 @@ An opinion piece argues that African states take part in global decisions on AI,
 
 **[MEST Africa investit 300 000 $ dans Omaya Care, Rodium AI et Afriklang](https://www.wearetech.africa/fr/fils/breves/breves-simple/mest-africa-investit-300-000-dans-omaya-care-rodium-ai-et-afriklang)** — wearetech.africa, 18 December 2026
 
-MEST Africa puts US$300,000 seed into Omaya Care, Rodium AI and Afriklang.
+MEST Africa announced US$300,000 in seed investment for three AI start-ups on 14 December 2026. They are Omaya Care, Rodium AI and Afriklang, from the first cohort of its AI Startup Program.
 
 </div>
 
@@ -2618,7 +2618,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Journalists’ Safety Must Be Central to Africa’s Internet Governance Agenda](https://cipesa.org/2026/12/journalists-safety-must-be-central-to-africas-internet-governance-agenda/)** — CIPESA, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-CIPESA argues journalists' safety belongs on the Nairobi IGF agenda: surveillance, platform abuse, AI.
+CIPESA argued on 18 December 2026 that journalists' safety should be central to the Internet Governance Forum in Nairobi. It points to surveillance, online harassment, restrictive cybercrime laws and AI-produced information as growing threats.
 
 </div>
 
@@ -2894,7 +2894,7 @@ The Economic Commission for Africa and ICANN signed a memorandum on internet coo
 
 **[Google — Fab AI offline classroom models, with Gates Foundation, 2026](https://www.devex.com/news/google-and-gates-bet-6m-on-offline-ai-for-african-classrooms-114082)** — Google, 4 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
 
-Nearly USD 6m from Google.org and Gates Foundation to Fab AI for offline teacher AI, 2026.
+Google.org and the Gates Foundation are committing nearly US$6 million to Fab AI's Small Models Lab. The money is for offline AI tools to help primary teachers in Ghana, Kenya and South Africa.
 
 </div>
 
@@ -3150,7 +3150,7 @@ The EBRD has pledged up to US$75 million to the Helios Investors V fund, which a
 
 **[Norwegian Parliament lifts Norfund funding by 75%, paving the way for more investments in Africa](https://www.mynewsdesk.com/norfund/pressreleases/norwegian-parliament-lifts-norfund-funding-by-75-percent-paving-the-way-for-more-investments-in-africa-3490472)** — Norfund, 18 December 2026
 
-2027 budget lifts allocation about USD 240m to a record USD 560m; no digital earmark stated.
+Norway's Parliament raised Norfund's allocation for 2027 by 75%, to about USD 560 million, on 18 December 2026. No amount is earmarked for digital work. Africa took 70% of the fund's new investments in 2025.
 
 </div>
 

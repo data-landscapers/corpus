@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: LBY
 ledger_rows: 46
 not_held: 3
-record: 18704ff20c07
+record: c79d5821b3c3
 ---
 
 # News, Nov – Dec 2026
@@ -440,7 +440,7 @@ Libya's Dawlati portal recorded 130,968 activated accounts and 200,178 civil cer
 
 **[بحث إطلاق مشروع وطني لإنشاء منظومة لتسجيل الأعمال الفنية](https://lana.gov.ly/post.php?id=372433&lang=ar)** — Libyan News Agency (LANA), 18 December 2026
 
-Culture minister and artists discuss a national database to prove ownership and curb unauthorised use.
+The culture minister in Libya's Government of National Unity discussed a national registration system for artworks with artists on 17 December 2026. The proposal includes a database of artists and their work, to prove ownership and curb unauthorised use.
 
 </div>
 
@@ -484,7 +484,7 @@ Libya's health ministry in Tripoli has signed a cooperation agreement with the A
 
 **[وزير العمل والتأهيل يتفقد مركز المعلومات والتوثيق ويطّلع على تحديثات المنظومة الرقمية ومشروعات التحول الإلكتروني](https://labour.gov.ly/media/news/44)** — Ministry of Labour and Rehabilitation, Libya, 17 December 2026
 
-Labour data centre plans links to civil, commercial and tax registries and to the Dawlati portal.
+Libya's labour minister reviewed the ministry's digital systems, according to a ministry report of 17 December 2026. Plans include links to the civil, commercial and tax registries and the Dawlati platform.
 
 </div>
 
@@ -700,7 +700,7 @@ Libya's national commission for education, culture and science met the digital e
 
 **[ابتكارات ليبية في معرض الاتصالات ترسم ملامح المستقبل الرقمي](https://lana.gov.ly/post.php?id=372414&lang=ar)** — Libyan News Agency (LANA), 17 December 2026
 
-Expo exhibitors pitch a secure inter-agency government network and Libyan-dialect speech-to-text.
+Libya's telecom and IT expo runs from 14 to 19 December 2026. New Generation Technology presented a proposed secure network linking state institutions. Sila AI launched a speech-to-text tool for the Libyan dialect. By the firm's own comparison, it outperforms ChatGPT by 37%.
 
 </div>
 

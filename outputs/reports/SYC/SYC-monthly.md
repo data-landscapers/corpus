@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: SYC
 ledger_rows: 23
 not_held: 6
-record: d1ec0998e14d
+record: 5d7db57f6e1b
 ---
 
 # News, Nov – Dec 2026
@@ -110,7 +110,7 @@ Seychelles gazetted a bill on 3 November 2026 that adds section 6(1A) to (1D) to
 
 **[Cabinet Business - Wednesday 16th December 2026](https://www.statehouse.gov.sc/news/7424/cabinet-business-wednesday-16th-december-2026)** — State House Seychelles, 16 December 2026
 
-VAT amendments for digital services and e-invoicing, and a children's code white paper covering digital harm.
+Seychelles' Cabinet on 16 December 2026 approved proposed VAT amendments that cover the taxation of digital services and e-invoicing. State House also reports approval of a children's law reform paper that addresses digital harm.
 
 </div>
 

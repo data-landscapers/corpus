@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: DZA
 ledger_rows: 55
 not_held: 6
-record: 4e8c4b892ae0
+record: aae2d5abe404
 ---
 
 # News, Nov – Dec 2026
@@ -550,7 +550,7 @@ Algeria's public banks began raising CIB card payment ceilings, Echorouk reporte
 
 **[Les banques réhaussent les plafonds des paiements par CIB : Ce qu’il faut savoir](https://lasentinelle.dz/index.php/2026/12/16/les-banques-rehaussent-les-plafonds-des-paiements-par-cib-ce-quil-faut-savoir/)** — La Sentinelle, 16 December 2026
 
-Bank-by-bank CIB ceilings for six public banks; 180,000 terminals due by 22 January 2027.
+Algeria's six public banks and several private ones have raised payment limits on CIB interbank cards, La Sentinelle reported on 16 December 2026. Public banks are also to install 180,000 payment terminals before 22 January 2027.
 
 </div>
 
@@ -726,7 +726,7 @@ Education directorates in Algeria's wilayas have told school heads to appoint ag
 
 **[On refuse encore vos documents numériques au guichet ? Ce nouveau mécanisme de l’État écarte toute excuse](https://www.algerie360.com/dzair-digital-services-documents-numeriques-benmouloud/)** — Algérie360, 18 December 2026
 
-Unique number per portal document; refusal complaints visible to the administration, agent and centre.
+Algeria's High Commissioner for Digitisation says each document from the Dzair Digital Services portal now carries its own national number (reported 18 December 2026). Officials can use it to check the original. Citizens' complaints about refused documents are visible to the administrations concerned and centrally.
 
 </div>
 

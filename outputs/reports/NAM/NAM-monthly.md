@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: NAM
 ledger_rows: 59
 not_held: 8
-record: 62e626319b78
+record: dbf50a4191c9
 ---
 
 # News, Nov – Dec 2026
@@ -814,7 +814,7 @@ Namibia's Prime Minister, Elijah Ngurare, asked government executive directors t
 
 **[Young Archivists with UNESCO’s Support Bring Namibia’s History into the Digital Age](https://www.unesco.org/en/articles/young-archivists-unescos-support-bring-namibias-history-digital-age)** — UNESCO, 16 December 2026
 
-130 of 188 Administrator-General Collection boxes digitised; Japan-funded UNESCO kit of four scanners.
+Namibia's National Archives has digitised 130 of 188 boxes of its Administrator-General Collection, UNESCO reported on 16 December 2026. UNESCO supplied computers and scanners for the work.
 
 </div>
 

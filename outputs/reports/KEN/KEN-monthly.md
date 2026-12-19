@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: KEN
 ledger_rows: 189
 not_held: 5
-record: 0e444ae8fd7d
+record: 72dcc3a498dd
 ---
 
 # News, Nov – Dec 2026
@@ -592,7 +592,7 @@ The 21st Internet Governance Forum opened in Nairobi on 15 December 2026, on the
 
 **[Global leaders call for responsible AI governance at Nairobi forum](https://www.kbc.co.ke/global-leaders-call-for-responsible-ai-governance-at-nairobi-forum/)** — KBC Digital, 18 December 2026
 
-IGF 2026 closes with Nairobi Messages; over 8,000 participants, UN AI panel brief on children's risks.
+The Internet Governance Forum in Nairobi closed on 18 December 2026 with the Nairobi Messages, a set of recommendations on digital governance. More than 8,000 people took part in person and online. A UN scientific panel also released a brief on AI's risks to children.
 
 </div>
 
@@ -600,7 +600,7 @@ IGF 2026 closes with Nairobi Messages; over 8,000 participants, UN AI panel brie
 
 **[Internet Governance Forum closes with call for inclusive, accountable AI](https://news.un.org/en/story/2026/12/1169032)** — UN News, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-IGF 2026 closes in Nairobi: 8,000 participants, calls for inclusive and accountable AI.
+The 21st Internet Governance Forum closed in Nairobi on 18 December 2026, the first under its permanent UN mandate. It drew more than 8,000 participants from over 160 countries. Speakers called for inclusive and accountable governance of AI.
 
 </div>
 
@@ -608,7 +608,7 @@ IGF 2026 closes in Nairobi: 8,000 participants, calls for inclusive and accounta
 
 **[PS Sing’Oei Calls for Stronger Digital Diplomacy as UN Internet Governance Forum Concludes in Nairobi](https://mfa.go.ke/news/ps-sing-oei-calls-for-stronger-digital-diplomacy-as-un-internet-governance-forum-concludes-in-nairobi)** — Ministry of Foreign and Diaspora Affairs (Kenya), 18 December 2026
 
-Kenya to host REAIM military-AI summit in April 2027; Sing'Oei urges digital diplomacy at IGF close.
+Kenya's foreign affairs principal secretary, Korir Sing'Oei, closed the Internet Governance Forum on 18 December 2026 with a call for investment in digital diplomacy. He said developing countries need a larger role in setting the global digital agenda. Kenya is also due to host a summit on military AI in April 2027.
 
 </div>
 
@@ -616,7 +616,7 @@ Kenya to host REAIM military-AI summit in April 2027; Sing'Oei urges digital dip
 
 **[What business delivered at the 2026 Internet Governance Forum](https://iccwbo.org/news-publications/news/what-business-delivered-at-the-2026-internet-governance-forum/)** — International Chamber of Commerce, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-ICC's IGF case: sovereignty should widen choice, not localise data; IGF 2027 set for Tashkent.
+The International Chamber of Commerce set out its input to the Internet Governance Forum in Nairobi on 18 December 2026. It argued that digital sovereignty should widen countries' choices without isolating them or localising data.
 
 </div>
 
@@ -1200,7 +1200,7 @@ The Communications Authority of Kenya released its statistics for July to Septem
 
 **[Kenya Power and TESPOK partner to streamline fibre deployment and accelerate broadband connectivity](https://newsroom.kplc.co.ke/articles/kenya-power-and-tespok-partner-to-streamline-fibre-deployment-and-accelerate-broadband-connectivity)** — Kenya Power, 17 December 2026
 
-Joint committee to survey fibre on power poles, then pilot new mounting standards in Nairobi.
+Kenya Power and the technology providers' association TESPOK announced a partnership on overhead fibre on 17 December 2026. A joint committee is to survey cables on power poles, followed by a Nairobi pilot.
 
 </div>
 
@@ -1296,7 +1296,7 @@ The US Trade and Development Agency announced funding for studies in four Africa
 
 **[Govt plans dedicated power and water supply for Konza City’s next phase](https://peopledaily.digital/news/govt-plans-dedicated-power-and-water-supply-for-konza-citys-next-phase)** — People Daily, 18 December 2026
 
-PPP options weighed for Konza's own power and water, alongside national data centre expansion.
+Kenya is looking at public-private partnerships to give Konza Technopolis its own power and water supply, officials said on 18 December 2026. The talks also covered expanding the Konza National Data Centre. No investor, cost or timetable is named.
 
 </div>
 
@@ -2838,7 +2838,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[ATF 2026: Mugo Kibati on Telkom Kenya's infrastructure-first pivot](https://www.connectingafrica.com/investment/atf-2026-mugo-kibati-on-telkom-kenya-s-infrastructure-first-pivot)** — Connecting Africa, 17 December 2026
 
-CEO interview: fibre, cable landing stations and T-kash over retail; data-centre talks, new majority shareholder pending.
+Telkom Kenya's chief executive said the company is shifting from retail mobile towards infrastructure (interview published 17 December 2026). The focus is cable landing stations, national fibre and the T-kash mobile money service.
 
 </div>
 

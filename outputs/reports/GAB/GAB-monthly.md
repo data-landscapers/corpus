@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: GAB
 ledger_rows: 47
 not_held: 9
-record: 1526ad841ddd
+record: f7e88f9bda3e
 ---
 
 # News, Nov – Dec 2026
@@ -64,7 +64,7 @@ Gabon's digital economy ministry and UNDP held a working session on 27 November 
 
 **[Gabon/Intelligence artificielle : la stratégie nationale 2026-2030 soumise à validation](https://agpgabon.ga/gabon-intelligence-artificielle-la-strategie-nationale-2026-2030-soumise-a-validation/)** — Agence Gabonaise de Presse, 18 December 2026
 
-Draft strategy, 2026-2030 roadmap and AI framework bill put to validation meeting on 18 December.
+On 18 December 2026 Gabon put a draft national AI strategy for 2026-2030 to a validation meeting in Libreville. A roadmap and a draft AI framework law were also on the table. The digital economy ministry organised the meeting with the UN Development Programme.
 
 </div>
 
@@ -600,7 +600,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Gabon signs MoU with UAE consortium to drive digitalisation of public services](https://techreviewafrica.com/news/8908/gabon-signs-mou-with-uae-consortium-to-drive-digitalisation-of-public-services)** — Tech Review Africa, 18 December 2026
 
-Minister Doumba signs MoU with Tahaluf-National Pulse for public-services portal; signing date not stated.
+Gabon's digital economy minister signed a memorandum with the Emirati consortium Tahaluf and National Pulse Group on digitising public administration. It covers work on the National Public Services Portal. The report of 18 December 2026 gives no signing date.
 
 </div>
 

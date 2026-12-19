@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: SEN
 ledger_rows: 86
 not_held: 2
-record: f8c5233930fd
+record: ac7e17e11d4b
 ---
 
 # News, Nov – Dec 2026
@@ -218,7 +218,7 @@ Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African
 
 **[Free Roaming : le Sénégal et la Côte d’Ivoire renforcent leur coopération numérique](https://aps.sn/free-roaming-le-senegal-et-la-cote-divoire-renforcent-leur-cooperation-numerique/)** — APS, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
-ARTP and ARTCI launch Senegal–Côte d'Ivoire free roaming and sign a memorandum in Dakar.
+The telecoms regulators of Senegal and Côte d'Ivoire launched free roaming between the two countries in Dakar on 17 December 2026. They also signed a memorandum of understanding.
 
 </div>
 
@@ -226,7 +226,7 @@ ARTP and ARTCI launch Senegal–Côte d'Ivoire free roaming and sign a memorandu
 
 **[Le Sénégal et la Côte d’Ivoire officialisent le free roaming et renforcent leur coopération](https://www.agenceecofin.com/actualites-numerique/1812-144581-le-senegal-et-la-cote-d-ivoire-officialisent-le-free-roaming-et-renforcent-leur-cooperation)** — Agence Ecofin, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
-Applied since 1 Oct 2025; free receipt 30 days, 300 minutes; new ARTP-ARTCI MoU replaces 2005 accord.
+Senegal's and Côte d'Ivoire's telecoms regulators formally launched free roaming in Dakar on 17 December 2026 and signed a new cooperation agreement. The arrangement has applied since 1 October 2025. Visitors receive calls free for up to 30 days, capped at 300 minutes.
 
 </div>
 
@@ -360,7 +360,7 @@ Senegal's FCFA 64.97 billion 2027 digital ministry budget cannot go to its 27 No
 
 **[Conseil des ministres du 16 décembre 2026](https://www.primature.sn/publications/conseil-des-ministres/conseil-des-ministres-du-16-decembre-2026)** — Primature du Sénégal, 16 December 2026
 
-Aly Ka replaces Isidore Diouf as director general of state digital company Sénégal Numérique.
+Senegal's Council of Ministers on 16 December 2026 appointed Aly Ka to head the state company Sénégal Numérique SA. He replaces Isidore Diouf.
 
 </div>
 
@@ -646,7 +646,7 @@ Senegal's coordination committee for the National Interoperability Platform met 
 
 **[Senegal targets integrated digital public services in 2027 with ID, civil registry reforms](https://www.biometricupdate.com/202612/senegal-targets-integrated-digital-public-services-in-2027-with-id-civil-registry-reforms)** — Biometric Update, 17 December 2026
 
-Dakar workshop weighs 20-plus uses for shared digital infrastructure; SenIN ID pilot said to be imminent.
+Senegal held a workshop on 16 and 17 December 2026. It set out to choose priority services for shared digital infrastructure in 2027. A pilot of the SenIN national digital ID, built on MOSIP, is due soon. The telecommunications ministry's secretary-general announced it.
 
 </div>
 
@@ -1570,7 +1570,7 @@ Summarised under [Data protection](#data-protection).
 
 **[Senegal and Germany explore space cooperation through SPACE4DEV Initiative](https://techreviewafrica.com/news/8907/senegal-and-germany-explore-space-cooperation-through-space4dev-initiative)** — Tech Review Africa, 18 December 2026
 
-ASES mission to Germany, 14-17 December 2026, seeks partners in satellites, smart farming and water.
+Senegal's space studies agency, ASES, sought partners in Germany from 14 to 17 December 2026 under the SPACE4DEV initiative. The areas discussed include smart farming, satellite engineering, water management and climate resilience.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: TZA
 ledger_rows: 83
 not_held: 4
-record: 7b09c74e43cc
+record: 8d0a73a83db5
 ---
 
 # News, Nov – Dec 2026
@@ -688,7 +688,7 @@ Air Tanzania is installing SITA Connect Go, a secure software-defined network, a
 
 **[Digital4Tanzania Twinning And The Governments of Tanzania And Zanzibar: Working Together on Digital Transformation](https://haus.fi/en/topical/digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar-working-together-on-digital-transformation/)** — HAUS, 17 December 2026
 
-Two assessments handed to Zanzibar 2 Dec 2026: ZanExchange still in testing, no common login or shared e-signature.
+Zanzibar received two assessments of its digital government on 2 December 2026. They found the ZanExchange data platform still in testing, and no common government login or shared electronic signature. They propose nine actions on digital public infrastructure and a 24-month architecture roadmap.
 
 </div>
 
@@ -904,7 +904,7 @@ Summarised under [Data Exchange](#data-exchange).
 
 **[Yas highlights digital access gap despite wider network coverage](https://www.thecitizen.co.tz/tanzania/business/yas-highlights-digital-access-gap-despite-wider-network-coverage-11254776)** — The Citizen (Tanzania), 18 December 2026
 
-Yas Tanzania: network reaches about 96% of people, but only about 52% of its subscribers used mobile data in 2025.
+Yas Tanzania says its network reaches about 96% of the population. Its 2025 sustainability report shows that only about 52% of its subscribers used mobile data that year. The Citizen reported the findings on 18 December 2026.
 
 </div>
 
@@ -1212,7 +1212,7 @@ Tanzania's Public Procurement Appeals Authority plans to record and transcribe a
 
 **[Tanzania expands digital public services with five new Huduma Pamoja centres](https://techreviewafrica.com/news/8901/tanzania-expands-digital-public-services-with-five-new-huduma-pamoja-centres)** — Tech Review Africa, 18 December 2026
 
-Five new Huduma Pamoja post-office one-stop shops to reach 60,000 more people a year, Japan-funded via UPU.
+Five more Huduma Pamoja one-stop centres are due to open through Tanzania's postal network, according to a report of 18 December 2026. Japan funds the project through the Universal Postal Union. The centres are expected to reach 60,000 more people a year.
 
 </div>
 
@@ -1590,7 +1590,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Closing the Circle: Digital4Tanzania at the 2nd Tanzania AI Forum 2026](https://haus.fi/en/topical/closing-the-circle-digital4tanzania-at-the-2nd-tanzania-ai-forum-2026/)** — HAUS, 17 December 2026
 
-EU twinning results 2023-26: 2,000+ Tanzanians trained, 15 national frameworks assessed; project ends 31 Dec 2026.
+The EU-funded Digital4Tanzania project presented its results at the 2nd Tanzania AI Forum, held from 7 to 9 December 2026. It reported more than 2,000 training participants and 15 national frameworks assessed. The project ends on 31 December 2026.
 
 </div>
 

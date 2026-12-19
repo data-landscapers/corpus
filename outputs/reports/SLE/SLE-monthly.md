@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: SLE
 ledger_rows: 52
 not_held: 4
-record: e1ee4ea46f00
+record: 6297a250ff34
 ---
 
 # News, Nov – Dec 2026
@@ -68,7 +68,7 @@ Sierra Leone's National Investment Board and UNCTAD validated an Investment Poli
 
 **[MoH Sets Strategic Direction for 2027 Through “One Plan, One Budget, One Report, One Monitoring and Evaluation”](https://thecalabashnewspaper.com/archives/67182)** — The Calabash Newspaper, 18 December 2026
 
-Annual health review tables a 2026 digital health policy and records guideline for 300 facilities.
+Sierra Leone's health ministry presented a National Digital Health Policy 2026 at its annual sector review, which opened on 16 December 2026. It also presented a guideline on electronic medical records targeting 300 health facilities.
 
 </div>
 

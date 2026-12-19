@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: XEA
 ledger_rows: 41
 not_held: 0
-record: a31a82527350
+record: b3c7519a14a6
 ---
 
 # News, Nov – Dec 2026
@@ -460,7 +460,7 @@ Kenya's ICT minister told Semafor the country is in advanced talks with East Afr
 
 **[Terms of Reference, framework contract: Cybersecurity Expert, EU-EAC DEEP Programme (SO5)](https://expertise-france.gestmax.fr/_expertise_france/public_files/tor-framework-contract-cps-ei-cybersecurity-expert-so-deep.pdf)** — Expertise France, 12 November 2026
 
-EU-EAC cyber expert: drills, CERT forum, payment-system simulations; ceiling EUR 39,000 to March 2029.
+Expertise France issued terms of reference on 12 November 2026 for a cybersecurity expert. The post sits under the EU-EAC DEEP programme. It covers regional drills, a CERT forum and payment-system simulations. The ceiling is EUR 39,000 up to March 2029.
 
 </div>
 
@@ -468,7 +468,7 @@ EU-EAC cyber expert: drills, CERT forum, payment-system simulations; ceiling EUR
 
 **[L’Afrique de l’Est envisage des exercices régionaux pour tester la réponse aux cyberattaques](https://www.agenceecofin.com/actualites-numerique/1812-144575-lafrique-de-lest-envisage-des-exercices-regionaux-pour-tester-la-reponse-aux-cyberattaques)** — Agence Ecofin, 18 December 2026
 
-EU-EAC DEEP documents envisage regional cyber exercises, possibly on payment systems; no dates set.
+Planning documents for the EU–EAC DEEP programme envisage regional cybersecurity exercises, possibly including attacks on payment systems (reported 18 December 2026). The East African Community and Expertise France signed a cooperation agreement on 15 December. No exercise dates are set.
 
 </div>
 
@@ -630,7 +630,7 @@ MTN Mobile Money Uganda launched cross-border merchant payments on 8 December 20
 
 **[Airtel Money partners with TerraPay to simplify cross-border payments](https://www.terrapay.com/media/airtelmoney-terrapay-xend-cross-border-payments-africa/)** — TerraPay, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-TerraPay release: Airtel Money wallets in six markets, thirty corridors, one Xend integration.
+Airtel Money and TerraPay announced cross-border wallet transfers on 16 December 2026. The service links Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya through TerraPay's Xend network.
 
 </div>
 
@@ -644,7 +644,7 @@ TerraPay release: Airtel Money wallets in six markets, thirty corridors, one Xen
 
 **[Safaricom Extends M-PESA Merchant Payments to Uganda, Rwanda, and Tanzania](https://www.safaricom.co.ke/media-center-landing/press-releases/safaricom-extends-m-pesa-merchant-payments-to-uganda-rwanda-and-tanzania)** — Safaricom PLC, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-Safaricom's own release on Lipa Kama Kawaida: wallet-to-merchant payments across Uganda, Rwanda, Tanzania and UAE.
+Safaricom said on 17 December 2026 that M-PESA customers can now pay participating merchants in Uganda, Rwanda and Tanzania from their wallets. Customers of partner networks can also pay merchants in Kenya. TerraPay supplies the technology, and the service also covers merchants in the United Arab Emirates.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: XNA
 ledger_rows: 10
 not_held: 0
-record: 9de737d3aa52
+record: cc9d55b6c7c0
 ---
 
 # News, Nov – Dec 2026
@@ -94,7 +94,7 @@ The Arab ICT Organization discussed a 2027-2031 roadmap for financial sustainabi
 
 **[The Arab ICT Organization Holds a Regional Conference on Digital Sovereignty](https://www.aicto.org/the-arab-ict-organization-holds-a-regional-conference-on-digital-sovereignty-calling-for-stronger-arab-integration-in-data-infrastructure-and-artificial-intelligence-tunis-15-december-2026/)** — Arab ICT Organization (AICTO), 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
-AICTO release: 2027-2030 priorities include Arab data governance framework, shared compute, trust-service recognition.
+The Arab ICT Organization and Tunisia's foreign ministry held a conference on digital sovereignty in Tunis on 15 December 2026. Priorities set out for 2027-2030 include an Arab data governance framework and shared computing capacity.
 
 </div>
 

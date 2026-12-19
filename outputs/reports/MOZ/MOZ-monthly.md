@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: MOZ
 ledger_rows: 72
 not_held: 15
-record: 1a8954a6de37
+record: 4a9e11691c4a
 ---
 
 # News, Nov – Dec 2026
@@ -292,7 +292,7 @@ Mozambique's Assembly passed the Personal Data Protection Bill in generality, by
 
 **[Parlamento aprova na especialidade proposta de Lei de Protecção de Dados Pessoais](https://intic.gov.mz/parlamento-aprova-na-especialidade-proposta-de-lei-de-proteccao-de-dados-pessoais/)** — INTIC, 18 December 2026
 
-Data protection bill clears detail-stage vote on 18 December; final overall vote still to come.
+Mozambique's Assembly passed the Personal Data Protection Bill at detail stage on 18 December 2026. The 59-article government bill covers public and private bodies. It still needs a final overall vote, promulgation and publication.
 
 </div>
 
@@ -380,7 +380,7 @@ Mozambique expects to complete accession to the Budapest Convention on Cybercrim
 
 **[Moçambique participa no Mecanismo Global das Nações Unidas sobre Segurança Cibernética](https://intic.gov.mz/mocambique-participa-no-mecanismo-global-das-nacoes-unidas-sobre-seguranca-cibernetica/)** — INTIC Mozambique, 17 December 2026
 
-Mozambique reports national position on cyber international law and Budapest accession efforts at UN.
+Mozambique attended the UN Global Mechanism's first thematic meetings on ICT security in New York from 7 to 11 December 2026. It reported that drafting of its position on international law in cyberspace has begun. It is also working towards joining the Budapest Convention and ratifying the UN Cybercrime Convention.
 
 </div>
 
@@ -722,7 +722,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **["On the Phone, It's Better": Digital Payments as a Gateway to Financial Inclusion in Mozambique](https://www.worldbank.org/en/news/feature/2026/12/16/digital-payments-gateway-to-financial-inclusion-in-mozambique)** — World Bank, 16 December 2026
 
-Over 200,000 mobile accounts opened through digitised social payments; nearly half used beyond cash-out.
+The World Bank reported on 16 December 2026 that Mozambique had opened more than 200,000 mobile accounts through social payments over three years. Nearly half of beneficiaries use them for more than receiving and withdrawing money.
 
 </div>
 
@@ -846,7 +846,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Government of Mozambique and UNICEF strengthen integrated social services in Zambézia](https://www.unicef.org/mozambique/en/stories/government-mozambique-and-unicef-strengthen-integrated-social-services-zamb%C3%A9zia)** — UNICEF Mozambique, 16 December 2026
 
-eProSAS case management system in development and Capulana home-visit app in Zambézia social protection.
+Mozambique's government and UNICEF reviewed integrated social services in two Zambézia districts, according to a UNICEF account of 16 December 2026. The work includes the Capulana home-visit app and an electronic case management system, eProSAS, still in development.
 
 </div>
 
@@ -1220,7 +1220,7 @@ Mozambique's INTIC and UniTiva University signed a memorandum of understanding o
 
 **[Parceria estratégica impulsiona investigação e inovação em Inteligência Artificial em Moçambique](https://intic.gov.mz/parceria-estrategica-impulsiona-investigacao-e-inovacao-em-inteligencia-artificial-em-mocambique/)** — INTIC, 17 December 2026
 
-INTIC and ISUTC's owner agree AI, cybersecurity and data protection teaching; AI test lab floated.
+Mozambique's ICT institute INTIC signed an agreement on 17 December 2026 with TRANSCOM, which owns the ISUTC higher institute. It covers lectures on AI, cybersecurity and data protection, and student internships. INTIC's chair also argued for an AI research and testing laboratory.
 
 </div>
 

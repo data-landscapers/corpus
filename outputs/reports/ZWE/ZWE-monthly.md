@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: ZWE
 ledger_rows: 67
 not_held: 5
-record: e78e389ae4c5
+record: e9b3e4b405ba
 ---
 
 # News, Nov – Dec 2026
@@ -264,7 +264,7 @@ Zimbabwe's ICT ministry welcomed the 2027 budget at the country's AI and Innovat
 
 **[Zimbabwe, Malaysia sign five-year MoU to train thousands in digital skills](https://www.heraldonline.co.zw/new-zimbabwe-malaysia-sign-five-year-mou-to-train-thousands-in-digital-skills/)** — The Herald (Zimbabwe), 18 December 2026
 
-Five-year MoU with Binary University for subsidised AI, cybersecurity and data training; no sum stated.
+Zimbabwe's skills ministry has signed a five-year memorandum with Malaysia's Binary University. It provides subsidised training in AI, cybersecurity and data skills. The report of 18 December 2026 states no sum.
 
 </div>
 
@@ -348,7 +348,7 @@ Zimbabwe's ICT minister, Tatenda Mavetera, spoke at the ZARNet 2026-2030 strateg
 
 **[Minister Mavetera challenges ZARNet board to build world-class research network](https://www.heraldonline.co.zw/minister-mavetera-challenges-zarnet-board-to-build-world-class-research-network/)** — The Herald (Zimbabwe), 17 December 2026
 
-New board told to cut grant reliance, build shared AI computing and review constitution in 100 days.
+Zimbabwe's ICT minister told ZARNet's new board to rely less on government grants, as reported on 17 December 2026. ZARNet is the academic research network. The board is to develop shared AI computing and protect research data. It will also review the network's constitution within 100 days.
 
 </div>
 
@@ -412,7 +412,7 @@ Econet Wireless Zimbabwe says it needs US$500 million over three years to move a
 
 **[TelOne seeks legacy debt warehousing to enable new investment](https://www.telecompaper.com/news/telone-seeks-legacy-debt-warehousing-to-enable-new-investment--1592178)** — Telecompaper, 17 December 2026
 
-CEO asks shareholders to warehouse USD 427m in inherited liabilities to unlock investment.
+Zimbabwe's TelOne wants the government and the Mutapa Investment Fund, its shareholders, to take over its US$427 million legacy debt (reported 17 December 2026). The operator says the debt hampers investment and network upgrades.
 
 </div>
 

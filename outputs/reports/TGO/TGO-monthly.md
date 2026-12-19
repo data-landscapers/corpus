@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: TGO
 ledger_rows: 63
 not_held: 12
-record: 87a562dda749
+record: 62d5a9061d2c
 ---
 
 # News, Nov – Dec 2026
@@ -178,7 +178,7 @@ Togo's media regulator is moving to license online audiovisual media. A communiq
 
 **[Conseil des ministres du 17 décembre 2026](https://www.republiquetogolaise.tg/gestion-publique/1812-12609-conseil-des-ministres-du-17-decembre-2026)** — Togo Officiel, 18 December 2026
 
-17 Dec 2026: interoperable national address base gets first reading; DVB-T2 and HEVC adopted for digital TV.
+Togo's Council of Ministers gave a first reading on 17 December 2026 to a decree creating an interoperable national address base. It also adopted DVB-T2 and HEVC as the standards for digital terrestrial television.
 
 </div>
 
@@ -266,7 +266,7 @@ Togo's telecoms regulator, ARCEP, issued new equipment approval rules in Septemb
 
 **[Togo : l’enquête ARCEP 2026 donne 67 % d’abonnés mobiles satisfaits](https://actulome.com/enquete-arcep-2026-satisfaction-mobile/)** — ActuLome, 16 December 2026
 
-10,752 respondents: mobile satisfaction 67% in 2026 against 57% in 2025; fixed internet 61% against 52%.
+A survey by Togo's regulator ARCEP found 67% of mobile subscribers satisfied in 2026, up from 57% in 2025. Fixed internet satisfaction rose from 52% to 61%. The report, published in December 2026, drew 10,752 responses.
 
 </div>
 
@@ -318,7 +318,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Togo Uses Innovative Debt Financing to Expand Electricity Access and Support Job Creation](https://www.worldbank.org/en/news/press-release/2026/12/17/togo-innovative-debt-financing-expand-electricity-access-and-support-job-creation)** — World Bank, 17 December 2026
 
-IDA €107.1m DPO credit approved 14 Dec 2026; IDA-MIGA guarantees for up to €180m swap still to be signed.
+The World Bank Group said on 17 December 2026 it is backing a debt swap for Togo, expected to raise up to €180 million. A related €107.1 million policy credit, approved on 14 December, supports reforms that include wider digital connectivity. The guarantees for the swap have not yet been signed.
 
 </div>
 

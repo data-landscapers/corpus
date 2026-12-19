@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: MRT
 ledger_rows: 39
 not_held: 2
-record: be3a74f5f9eb
+record: 17bad0a83cc7
 ---
 
 # News, Nov – Dec 2026
@@ -92,7 +92,7 @@ Mauritania's digital ministry held a private-sector round table in Nouakchott on
 
 **[الأمن الوطني يعلن إغلاق منصات القمار والمراهنات في موريتانيا](https://madar.mr/%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D9%85%D9%86%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D9%85%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%87%D9%86%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7)** — Madar, 18 December 2026
 
-Police chief announces closure of all gambling and betting platforms from 18 December.
+Mauritania's national police chief announced that all gambling and betting platforms would be closed from 18 December 2026. He presented the step as protecting society from harmful effects of technology.
 
 </div>
 
@@ -274,7 +274,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Mauritania: African Development Bank Group approves financing to connect 154,500 rural residents to electricity](https://www.afdb.org/en/news-and-events/press-releases/mauritania-african-development-bank-group-approves-98987)** — African Development Bank, 27 November 2026
 
-AfDB package for PROREV: 30,000 rural connections, about 154,500 people, SOMELEC implementing.
+The African Development Bank Group approved the first phase of a rural electrification programme in Mauritania on 25 November 2026. It aims to connect about 154,500 people in 55 localities, with SOMELEC carrying out the work.
 
 </div>
 
@@ -414,7 +414,7 @@ Mauritania's inland fisheries agency presented an upgraded SIGAR data platform o
 
 **[Development of a Digital Cardiology Registry Embedded in Routine Care in Mauritania: Design, Implementation, and Lessons for Resource-Constrained Settings](https://www.mdpi.com/2076-3417/16/24/12472)** — Applied Sciences (MDPI), 16 December 2026
 
-Nouakchott cardiology centre builds 15,246-record registry from routine care and scanned paper charts.
+Researchers described a cardiology registry at Mauritania's National Cardiology Centre in a paper published on 16 December 2026. It combines electronic health records with a digitised paper archive and holds 15,246 admission records.
 
 </div>
 
@@ -428,7 +428,7 @@ Nouakchott cardiology centre builds 15,246-record registry from routine care and
 
 **[صونادير توقع مذكرة تفاهم مع وزارة التحول الرقمي](https://www.tidjikja.info/ar/node/13571)** — Tidjikja Info, 18 December 2026
 
-SONADER and digital ministry sign MoU to modernise the rural development company's information system.
+Mauritania's rural development company, SONADER, signed a memorandum with the Digital Transformation Ministry on 18 December 2026. The ministry will support the modernisation of the company's information system, including monitoring of its field work.
 
 </div>
 

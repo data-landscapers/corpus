@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: TUN
 ledger_rows: 75
 not_held: 4
-record: e76a7d80b0a1
+record: c5a99f513858
 ---
 
 # News, Nov – Dec 2026
@@ -678,7 +678,7 @@ Tunisian Customs said on 6 December 2026 that first test phases of its new SINDA
 
 **[الإنطلاق الفعلي لمنصة الخدمات على الخط الخاصة بنظام «سند 2» للديوانة](https://www.douane.gov.tn/ar/?news=%D8%A7%D9%84%D8%A5%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%81%D8%B9%D9%84%D9%8A-%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AE%D8%B7-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D8%A8%D9%86%D8%B8%D8%A7%D9%85-%C2%AB%D8%B3%D9%86%D8%AF-2%C2%BB-%D9%84%D9%84%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D8%A9)** — Direction générale des douanes (Tunisie), 16 December 2026
 
-SINDA 2 online platform live on 16 Dec 2026 for customs authorisations and administrative decisions.
+Tunisian Customs opened the SINDA 2 online services platform on 16 December 2026. It issues the permits and administrative decisions that fall to the customs directorate.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: MUS
 ledger_rows: 52
 not_held: 6
-record: 62fbae40e1c2
+record: 4a4486904ea7
 ---
 
 # News, Nov – Dec 2026
@@ -190,7 +190,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Mauritius raises the bar on personal data (interview of Drudeisha Madhub, Data Protection Commissioner)](https://lexpress.mu/s/mauritius-raises-the-bar-on-personal-data-565940)** — L’Express (Mauritius), 18 December 2026
 
-Amendment bill due in Parliament in 2027 for EU adequacy; DPO rules bite 1 January with certification exam.
+Mauritius's Data Protection Commissioner said an amendment bill will go to Parliament in 2027, with the aim of winning EU adequacy. New rules on data protection officers come into operation on 1 January 2027. L'Express published the interview on 18 December 2026.
 
 </div>
 

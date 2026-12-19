@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: BEN
 ledger_rows: 74
 not_held: 5
-record: f14eaa3a5e6f
+record: ab7523f3da87
 ---
 
 # News, Nov – Dec 2026
@@ -178,7 +178,7 @@ Benin's WARDIP2 procurement plan, updated on 9 December 2026, adds two advisory 
 
 **[Bénin : 654 millions $ pour faire du numérique un moteur de croissance](https://www.wearetech.africa/fr/fils/actualites/tech/benin-654-millions-pour-faire-du-numerique-un-moteur-de-croissance)** — wearetech.africa, 18 December 2026
 
-Pact 2026-2033 launched 14 December with World Bank support; aims to mobilise 400 billion FCFA.
+Benin launched its Digital and Artificial Intelligence Pact 2026–2033 in Cotonou on 14 December 2026, with World Bank support. It aims to mobilise CFA 400 billion, about US$654 million, for infrastructure, services, innovation and skills.
 
 </div>
 

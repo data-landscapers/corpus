@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: RWA
 ledger_rows: 49
 not_held: 7
-record: 7b6e493171f0
+record: 0dcfb8a87960
 ---
 
 # News, Nov – Dec 2026
@@ -130,7 +130,7 @@ A COMESA workshop to validate a draft model policy and regulatory framework for 
 
 **[Rwanda and Chad sign health cooperation agreement following exchanges in digital health and disease surveillance](https://radiotv10.rw/en/rwanda-and-chad-sign-health-cooperation-agreement-following-exchanges-in-digital-health-and-disease-surveillance/)** — RADIOTV10, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
 
-Biomedical centre and public-health institute agree work on digital health and disease surveillance.
+Rwanda Biomedical Centre and Chad's National Institute of Public Health signed a memorandum by videoconference on 17 December 2026. It covers digital health, disease surveillance, research and capacity building.
 
 </div>
 
@@ -518,7 +518,7 @@ A KfW-financed request for expressions of interest seeks a firm to rebuild the m
 
 **[MPs Tasked MINICOM to Present Roadmap for Addressing Challenges in Cooperative Sector](https://www.parliament.gov.rw/news-details/mps-tasked-minicom-to-present-roadmap-for-addressing-challenges-in-cooperative-sector)** — Parliament of Rwanda, 17 December 2026
 
-All 30 districts' cooperative figures differ from RCA's; 7 of 11 CMIS modules live at 20 October 2026.
+Rwanda's Chamber of Deputies asked the trade ministry on 17 December 2026 for a roadmap on problems in the cooperative sector. A committee found that all 30 districts' cooperative figures differed from the Rwanda Cooperative Agency's. Seven of 11 modules in the agency's information system were working at 20 October 2026.
 
 </div>
 
@@ -644,7 +644,7 @@ The African Youth Survey 2026 found that 57 per cent of young Rwandans use AI da
 
 **[GDP National Accounts, Quarter 3, 2026](https://statistics.gov.rw/sites/default/files/documents/2026-12/GDP%20National%20Accounts%202026%20Q3.pdf)** — National Institute of Statistics of Rwanda, 15 December 2026
 
-Q3 2026 GDP up 8.6% to Frw 6,989bn; information and communication services up 21%.
+Rwanda's statistics institute reported in December 2026 that information and communication services grew 21% year on year in the third quarter. GDP as a whole grew 8.6%.
 
 </div>
 
@@ -842,7 +842,7 @@ Airtel Rwanda has signed an agreement with Samsung 250, an authorised distributo
 
 **[MTN Rwanda yahaye telefone 1.000 impunzi zo mu nkambi ya Mahama n'abaturage bayituriye](https://igihe.com/ikoranabuhanga/article/mtn-rwanda-yahaye-telefone-1-000-impunzi-zo-mu-nkambi-ya-mahama-nabaturage-bayituriye)** — IGIHE, 17 December 2026
 
-First 1,000 of a planned 5,000 phones handed out at Mahama camp, at RWF 22,240 each.
+MTN Rwanda, the emergency management ministry and UNHCR handed out 1,000 phones to refugees and neighbours of Mahama camp on 17 December 2026. Each costs RWF 22,240. The programme plans 5,000 phones in stages and is due to extend to other camps.
 
 </div>
 
@@ -850,7 +850,7 @@ First 1,000 of a planned 5,000 phones handed out at Mahama camp, at RWF 22,240 e
 
 **[UNHCR, MTN partner to connect refugees, host communities in Rwanda's Mahama refugee camp](https://www.unhcr.org/africa/news/press-releases/unhcr-mtn-partner-connect-refugees-host-communities-rwandas-mahama-refugee-camp)** — UNHCR, 17 December 2026
 
-1,000 4G smartphones for Mahama refugees and hosts at RWF 22,240, with 12 months of 30 GB a month.
+MTN Rwanda and UNHCR launched a connectivity programme at Mahama refugee camp on 17 December 2026. It offers 1,000 subsidised 4G smartphones at RWF 22,240, each with a 12-month connectivity package. Rwanda is among the first three markets for the wider MTN Group and UNHCR partnership.
 
 </div>
 
@@ -886,7 +886,7 @@ The Rwanda Space Agency has presented an early version of an application that us
 
 **[RSA-RAB : Renforcement de la planification agricole](https://lecanape.rw/rsa-rab-renforcement-de-la-planification-agricole/)** — Le Canapé, 17 December 2026
 
-Geospatial platform, field app and dashboard; 467 extension staff trained, digital reporting on 200 sites.
+Rwanda's space agency and agriculture board began training 467 extension and site staff on 17 December 2026 on a digital monitoring system. It combines a geospatial platform, a field data app and a dashboard. Digital reporting starts on 200 priority food-production sites with the 2027A season.
 
 </div>
 

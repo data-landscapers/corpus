@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: ZAF
 ledger_rows: 163
 not_held: 14
-record: c8246292e629
+record: 11fa50218b53
 ---
 
 # News, Nov – Dec 2026
@@ -318,7 +318,7 @@ Pick n Pay took its asap! online grocery platform offline after identifying atte
 
 **[Telecoms giants clash over proposed laws as MTN, Telkom demand withdrawal](https://sundayworld.co.za/business/telecoms-giants-clash-over-proposed-laws-as-mtn-telkom-demand-withdrawal/)** — Sunday World, 15 December 2026
 
-MTN and Telkom want the ECA Amendment Bill withdrawn; Vodacom cites property rights; Cell C backs it.
+South Africa's mobile operators are split over the Electronic Communications Amendment Bill, Sunday World reported on 15 December 2026. MTN and Telkom want it withdrawn and Vodacom warns of constitutional problems. Cell C backs stronger regulation.
 
 </div>
 
@@ -326,7 +326,7 @@ MTN and Telkom want the ECA Amendment Bill withdrawn; Vodacom cites property rig
 
 **[Google, Rain, Liquid raise concerns over South Africa’s proposed telecoms shake-up](https://sundayworld.co.za/business/google-rain-liquid-raise-concerns-over-south-africas-proposed-telecoms-shake-up/)** — Sunday World, 18 December 2026
 
-Operators and Google tell MPs the amendment Bill risks spectrum certainty and stretches Icasa's mandate.
+Rain, Liquid Intelligent Technologies and Google have raised concerns with MPs about South Africa's Electronic Communications Amendment Bill, 2026. They cite risks to investment certainty and spectrum rights, and question Icasa's powers. Sunday World reported this on 18 December 2026.
 
 </div>
 
@@ -1348,7 +1348,7 @@ Transnet Port Terminals says its container terminals have resumed operations aft
 
 **[No data compromised during Transnet cyber threat](https://www.sanews.gov.za/south-africa/no-data-compromised-during-transnet-cyber-threat)** — SAnews, 18 December 2026
 
-Force majeure lifted and customer links restored; investigators still seek entry point and root cause.
+Transnet Port Terminals said no data was compromised in the December 2026 cyber incident, SAnews reported on 18 December. It has restored external links and lifted force majeure for container customers. Investigators are still seeking the point of entry and root cause.
 
 </div>
 
@@ -1356,7 +1356,7 @@ Force majeure lifted and customer links restored; investigators still seek entry
 
 **[Transnet clears the ports, but cyber mystery lingers](https://www.itweb.co.za/article/transnet-clears-the-ports-but-cyber-mystery-lingers/Gb3Bw7WaZNZq2k6V)** — ITWeb South Africa, 18 December 2026
 
-Force majeure lifted for container customers; no customer data compromised; hackers' entry point still unknown.
+Transnet Port Terminals has lifted force majeure for container customers after its December 2026 cyber incident. It says no customer data was compromised. ITWeb reported on 18 December that how the attackers got in was still unknown.
 
 </div>
 
@@ -2086,7 +2086,7 @@ Gauteng's roads department is piloting traffic lights with steerable cameras, mi
 
 **[HANS travels south - AI-Powered Municipal SDG Intelligence Partnership between Hamburg and eThekwini, South Africa](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=DE-1-202649218-118275)** — Federal Ministry for Economic Cooperation and Development (BMZ), 15 December 2026
 
-US$30,763 commitment: BMZ grant for an AI tool extracting SDG information from eThekwini municipal data.
+Germany's development ministry reports a commitment of US$30,763 for a Hamburg partnership with eThekwini, South Africa. The project concerns an AI tool that draws information on the Sustainable Development Goals from municipal data.
 
 </div>
 
@@ -2424,7 +2424,7 @@ The Visa Africa Fintech Accelerator's sixth cohort, 21 start-ups from nine count
 
 **[A father’s late-night worry inspired Matthew Rolls to build PocketCare](https://techcabal.com/2026/12/18/matthew-rolls-pocketcare-healthcare-sa/)** — TechCabal, 18 December 2026
 
-Self-funded telehealth platform launched October 2026, now courting employers to pay for staff access.
+TechCabal profiled Matthew Rolls, founder of PocketCare, a South African platform connecting patients with medical professionals, on 18 December 2026. The self-funded service launched in October 2026. It is now asking employers to pay for staff access.
 
 </div>
 
@@ -2796,7 +2796,7 @@ An Opera survey of its own users found 38% of South African respondents had been
 
 **[Jobjack facilitates 65 000 hires as platform scales](https://www.itweb.co.za/article/jobjack-facilitates-65-000-hires-as-platform-scales/mQwkoM6YxKZ73r9A)** — ITWeb South Africa, 18 December 2026
 
-Recruitment platform reports 5.5 million registered job seekers and over 65,000 hires.
+Jobjack, a South African recruitment platform, reports more than 5.5 million registered job seekers and over 65,000 hires. These are the company's own figures, reported on 18 December 2026.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: STP
 ledger_rows: 14
 not_held: 5
-record: 890824fb9224
+record: d3607f0776f1
 ---
 
 # News, Nov – Dec 2026
@@ -98,7 +98,7 @@ GeoCables measurements show part of Companhia Santomense de Telecomunicações' 
 
 **[Contract Award: Technical Assistance for the Deployment and Configuration of CSIRT Tools (Digital Sao Tome and Principe)](https://projects.bancomundial.org/es/projects-operations/procurement-detail/OP00487982)** — World Bank, 16 December 2026
 
-Cybers3c of Portugal, US$160,000 to deploy and configure CSIRT tools with training under Digital STP.
+Cybers3c of Portugal won a US$160,000 contract to deploy cyber incident response tools in São Tomé and Príncipe and train users. The award under a World Bank-financed project was notified on 10 December 2026 and runs eight months.
 
 </div>
 

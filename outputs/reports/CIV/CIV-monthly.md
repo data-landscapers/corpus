@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: CIV
 ledger_rows: 90
 not_held: 9
-record: dcbae467227b
+record: febe1667142d
 ---
 
 # News, Nov – Dec 2026
@@ -232,7 +232,7 @@ West African states will accept the regional biometric identity card as a travel
 
 **[Free Roaming : le Sénégal et la Côte d’Ivoire renforcent leur coopération numérique](https://aps.sn/free-roaming-le-senegal-et-la-cote-divoire-renforcent-leur-cooperation-numerique/)** — APS, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-ARTP and ARTCI launch Senegal–Côte d'Ivoire free roaming and sign a memorandum in Dakar.
+The telecoms regulators of Senegal and Côte d'Ivoire launched free roaming between the two countries in Dakar on 17 December 2026. They also signed a memorandum of understanding.
 
 </div>
 
@@ -240,7 +240,7 @@ ARTP and ARTCI launch Senegal–Côte d'Ivoire free roaming and sign a memorandu
 
 **[Le Sénégal et la Côte d’Ivoire officialisent le free roaming et renforcent leur coopération](https://www.agenceecofin.com/actualites-numerique/1812-144581-le-senegal-et-la-cote-d-ivoire-officialisent-le-free-roaming-et-renforcent-leur-cooperation)** — Agence Ecofin, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-Applied since 1 Oct 2025; free receipt 30 days, 300 minutes; new ARTP-ARTCI MoU replaces 2005 accord.
+Senegal's and Côte d'Ivoire's telecoms regulators formally launched free roaming in Dakar on 17 December 2026 and signed a new cooperation agreement. The arrangement has applied since 1 October 2025. Visitors receive calls free for up to 30 days, capped at 300 minutes.
 
 </div>
 
@@ -464,7 +464,7 @@ Summarised under [New investments](#new-investments).
 
 **[NuRAN Wireless Adds Eight New 2G/4G Towers in Ivory Coast; Monthly Revenue Across Three 4G-Upgraded Towers in Cameroon Up by More Than 60%](https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/nuran-wireless-adds-eight-new-2g-4g-towers-in-ivory-coast-monthly-1554911)** — NuRAN Wireless (ACCESS Newswire), 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
-Company says eight new 2G/4G towers in Côte d'Ivoire; Cameroon 4G tower revenue up over 60% (Dec 2026).
+NuRAN Wireless said on 17 December 2026 that it had added eight 2G/4G towers in Côte d'Ivoire during December. The company also reported monthly revenue up more than 60% across three upgraded 4G towers in Cameroon.
 
 </div>
 
@@ -626,7 +626,7 @@ Côte d'Ivoire's health insurance fund will trial the universal health coverage 
 
 **[ZLECAf : le Secrétaire général Wamkele Mene en visite de travail au ministère du Commerce, de l’Industrie et de l’Artisanat](https://www.commerce.gouv.ci/actualite/469)** — Ministère du Commerce, de l’Industrie et de l’Artisanat (Côte d’Ivoire), 17 December 2026
 
-AfCFTA origin certificate to go paperless; customs systems await implementing decrees for tariff preferences.
+AfCFTA Secretary-General Wamkele Mene visited Côte d'Ivoire's commerce ministry, which reported the meeting on 17 December 2026. Officials said work is under way to put the certificate of origin online, and implementing decrees are still needed.
 
 </div>
 
@@ -920,7 +920,7 @@ Côte d'Ivoire's drinking water office ONEP announced a reporting platform on 11
 
 **[Côte d'Ivoire : Guichet unique automobile, plus de 200 000 véhicules immatriculés en un an, Souleymane Touré annonce une modernisation - KOACI](https://www.koaci.com/article/2026/12/17/cote-divoire/societe/cote-divoire-guichet-unique-automobile-plus-de-200-000-vehicules-immatricules-en-un-an-soulaymane-toure-annonce-une-modernisation_203794.html)** — KOACI, 17 December 2026
 
-Over 200,000 vehicles registered in the year since digitisation began on 1 December 2025.
+Côte d'Ivoire's single window for vehicles reported on 17 December 2026 that more than 200,000 vehicles had been registered in a year. The registration process was digitised on 1 December 2025.
 
 </div>
 
@@ -934,7 +934,7 @@ Over 200,000 vehicles registered in the year since digitisation began on 1 Decem
 
 **[Côte d’Ivoire-AIP / La DGE forme les acteurs du vivrier marchand à l’appropriation d’une solution digitale du parcours d’activité - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-la-dge-forme-les-acteurs-du-vivrier-marchand-a-lappropriation-dune-solution-digitale-du-parcours-dactivite/)** — Agence Ivoirienne de Presse, 18 December 2026
 
-30 market traders test JULABA on 17 Dec 2026; deployment due from 2027 under formalisation strategy.
+Côte d'Ivoire's employment directorate and the universal service agency ANSUT introduced food-crop traders to JULABA, a digital activity tool, on 17 December 2026. Operational deployment is due from 2027 as part of the strategy to formalise the economy.
 
 </div>
 
@@ -1510,7 +1510,7 @@ Orange Côte d'Ivoire, Orange Money and Orange Bank Africa signed an agreement o
 
 **[Côte d’Ivoire-AIP / Violences numériques : des jeunes femmes proposent des solutions technologiques pour protéger les victimes - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-violences-numeriques-des-jeunes-femmes-proposent-des-solutions-technologiques-pour-proteger-les-victimes/)** — Agence Ivoirienne de Presse, 17 December 2026
 
-SafeHER Digital targets 50,000 women by 2030; hackathon winner tackles non-consensual intimate videos.
+DigiFemmes Côte d'Ivoire presented SafeHER Digital on 16 December 2026, a programme against technology-facilitated violence running to 2030. It aims to reach more than 50,000 women through awareness work, victim guidance and new digital tools.
 
 </div>
 
@@ -1578,7 +1578,7 @@ Côte d'Ivoire's commerce ministry opened a two-day workshop on 14 December 2026
 
 **[Côte d’Ivoire-AIP/ Foncier rural : l’AFOR lance un géoportail pour vérifier en ligne les certificats fonciers - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-foncier-rural-lafor-lance-un-geoportail-pour-verifier-en-ligne-les-certificats-fonciers/)** — Agence Ivoirienne de Presse, 18 December 2026
 
-Public map at geoportail.afor.ci shows land-certificate status and certified rural parcels.
+Côte d'Ivoire's rural land agency has opened a public geoportal at geoportail.afor.ci (reported 18 December 2026). Users can check the status of land certificates and locate certified rural parcels.
 
 </div>
 
