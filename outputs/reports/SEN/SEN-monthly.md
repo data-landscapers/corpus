@@ -3,9 +3,9 @@ title: Senegal — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: SEN
-ledger_rows: 86
+ledger_rows: 91
 not_held: 2
-record: f87ce4766357
+record: 37f52564c35c
 ---
 
 # News, Nov – Dec 2026
@@ -131,6 +131,20 @@ Senegal published Law No. 2026-20 on digital security in its Journal officiel. I
 **[New General Tax Code: digital economy, mobile money and foreign platforms in the tax base](https://www.socialnetlink.org/2026/12/14/nouveau-code-general-des-impots-economie-numerique-mobile-money/)** — SocialNetLink, 14 December 2026
 
 Senegal's Council of Ministers adopted a draft General Tax Code in December 2026 that extends the tax base to the digital economy and electronic money. It would tax non-resident digital firms with a significant presence. The National Assembly has yet to vote, and no rates were published.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Loi 2008-09 on copyright and neighbouring rights</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Art, justice et intelligence artificielle au cœur d’un dialogue](https://lesoleil.sn/actualites/art-justice-et-intelligence-artificielle-au-coeur-dun-dialogue/)** — Le Soleil, 18 December 2026
+
+Supreme Court panel on AI and authors' rights cites 2008 copyright law and a December 2024 Dakar infringement ruling.
 
 </div>
 
@@ -303,6 +317,20 @@ Senegal's police asked TikTok on 30 November 2026 to remove videos promoting sea
 **[Migration irrégulière : sur requête de la police sénégalaise, TikTok commence à supprimer des vidéos](https://www.seneweb.com/fr/news/Societe/migration-irreguliere-sur-requete-de-la-police-senegalaise-tiktok-commence-a-supprimer-des-videos_n_999005533.html)** — Seneweb, 4 December 2026
 
 Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National internet governance forum as a permanent monitoring space</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IGF 2026 – Daily 4](https://dig.watch/newsletters/events/igf-2026-daily-4)** — Digital Watch Observatory, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Diplo digest of IGF 2026 Day 3: social media bans, data flows, African infrastructure funding, NRIs.
 
 </div>
 
@@ -838,6 +866,20 @@ Senegal's state development bank, BNDE, has launched Sama BNDE, a digital bankin
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wave users in Senegal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mobile money : comment Wave veut renforcer la sécurité de ses 10 millions de clients](https://www.seneweb.com/fr/news/Economie/mobile-money-comment-wave-veut-renforcer-la-securite-de-ses-10-millions-de-clients_n_999006873.html)** — Seneweb, 19 December 2026
+
+Wave says it has nearly 10 million users in Senegal and presses for cyber-resilience at the SIPEN show in Dakar.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1132,6 +1174,20 @@ Senegal's meteorological agency held a workshop on 24 November 2026, under a Mer
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dedicated AI legislation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How to Rule AI – Lessons from Africa \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/how-to-rule-ai-lessons-from-africa-of)** — Digital Watch Observatory (Diplo / Geneva Internet Platform), 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Senegal and Kenya on phased AI regulation, regulator design gaps and participation; Senegal's New Deal Technologique.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -1231,6 +1287,20 @@ Senegal's digital economy ministry announced a demo day in Dakar on 24 November 
 **[Dakar accueille la 3e Conférence EdTech UEMOA 2026](https://lesoleil.sn/actualites/economie/dakar-accueille-la-3e-conference-edtech-uemoa-2026/)** — Le Soleil, 3 December 2026
 
 Dakar hosted the third West African education technology conference on 2 and 3 December 2026. The organiser, EtriLabs, reports that a Mastercard Foundation fellowship has supported 36 start-ups in Benin and Senegal over three years.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UniPod at Université Assane Seck, Ziguinchor</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Souveraineté technologique : le Sénégal ambitionne de passer de consommateur à exportateur d’innovations](https://www.seneweb.com/fr/news/Technologie/souverainete-technologique-le-senegal-ambitionne-de-passer-de-consommateur-a-exportateur-dinnovations_n_999006888.html)** — Seneweb, 19 December 2026
+
+Senegal's second UniPod opens at Assane Seck University with 3D printers and AI and robotics kit, backed by UNDP.
 
 </div>
 
