@@ -8,10 +8,10 @@
       "use": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GAB-008;GAB-005",
-      "gaps": "No source found says a national AI strategy is adopted and still running: the 2026-2030 draft entered its consolidation phase on 27 November 2026, with adoption still to come.",
-      "note": "Fact 2026-11-30: the 2026-2030 strategy is a draft in consolidation with an adoption timetable set (GAB-008), which is being written, so stage 2. Stage 3 needs the strategy approved or formally validated.",
-      "as_at": "2026-11-30"
+      "stage_sources": "GAB-012;GAB-008",
+      "gaps": "No source found says a national AI strategy is adopted and still running: the 2026-2030 draft was presented for validation on 18 December 2026, with no validation or government approval reported.",
+      "note": "Fact 2026-12-18: the draft was presented at a validation meeting; a meeting is not adoption, so stage 2.",
+      "as_at": "2026-12-19"
     }
   ]
 }

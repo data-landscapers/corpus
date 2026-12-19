@@ -211,10 +211,10 @@ Eswatini engaged a consultant in 2026 to draft its national AI strategy; no sour
 
 ### Gabon: 2 Nascent
 
-Gabon's draft AI strategy for 2026 to 2030 entered its consolidation phase in November 2026; when it will be adopted is not known.
+Gabon's AI strategy for 2026 to 2030 was presented for validation in December 2026; when it will be adopted is not known.
 
+- Agence Gabonaise de Presse reports that the 2026-2030 national AI strategy was presented for validation at a meeting in Libreville organised by the digital economy ministry with UNDP ([source, 2026-12-18](https://agpgabon.ga/gabon-intelligence-artificielle-la-strategie-nationale-2026-2030-soumise-a-validation/)).
 - Gabon's digital economy ministry and UNDP, at a working session on 27 November 2026, put the 2026-2030 National AI Strategy into its consolidation phase and set the timetable for its adoption, with expert review, re-reading workshops and private-sector consultation still to come ([source, 2026-11-27](https://agpgabon.ga/gabon-intelligence-artificielle-la-strategie-nationale-2026-2030-entre-en-phase-de-consolidation/)).
-- The ministry and UNDP held a three-day co-creation workshop as the first step of Gabon's future national AI strategy, with the draft strategy, a validation workshop and government adoption still to come ([source, 2026-10-09](https://techies.ga/article/strategie-nationale-ia-ce-quil-faut-retenir-de-latelier-de-co-creation)).
 
 ### Gambia: 2 Nascent
 
