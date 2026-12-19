@@ -99,3 +99,6 @@
 {"n": 566, "slug": "2026-12-15-ken-kna-isaboke-ai-development-agenda-igf", "facts": [], "systems": [], "note": "No hub or technology park stated."}
 {"n": 575, "slug": "2026-12-15-ken-ajira-digital-programme-phase-two-mastercard-foundation", "facts": [], "systems": [], "note": "Clubs and youth centres are training venues, not startup hubs."}
 {"n": 576, "slug": "2026-12-17-ken-kictanet-after-access-2026-kenya-digital-divide", "facts": [], "systems": [], "note": "Document names no hub, incubator or park."}
+{"n": 580, "slug": "2026-12-18-ken-konza-power-water-ppp-data-centre", "facts": [{"sub_indicator": "hub", "aspect": "hubs", "value": "underway", "fact": "People Daily reports that Konza Technopolis is being developed as a technology and innovation hub, with roads, power distribution, water treatment and fibre in place to accommodate businesses and research institutions.", "as_of": "2026-12-18", "date_precision": "day", "system": "Konza Technopolis", "class": "hub"}], "systems": [], "note": ""}
+{"n": 581, "slug": "2026-12-18-paras-patel-journey-to-watu", "facts": [], "systems": [], "note": "No hub or technology park."}
+{"n": 582, "slug": "2026-12-16-google-gates-6m-offline-ai-african-classrooms-devex", "facts": [], "systems": [], "note": "No technology hub or park."}
