@@ -196,3 +196,14 @@
 {"n": 510, "slug": "2026-12-15-mar-saham-bank-mastercard-payments", "facts": [], "systems": [], "note": "AI mentioned as an intention of a bank partnership; nothing built."}
 {"n": 511, "slug": "2026-12-14-mar-tribune-digital-sovereignty-foreign-technology", "facts": [], "systems": [], "note": "Only an announced first national open-source language model for 2027, with no builder, funder or site named."}
 {"n": 512, "slug": "2026-10-23-mar-2027-2026", "facts": [], "systems": [], "note": "Budget table only; no AI rule, use, sector tool or build stated."}
+{"n": 514, "slug": "2026-12-16-mar-rahhou-ai-casablanca-future-of-work", "facts": [], "systems": [], "note": "No AI model, dataset or computing is mentioned."}
+{"n": 515, "slug": "2026-12-18-cndp-data-leak-risk-practices", "facts": [], "systems": [], "note": "No AI model, dataset or computing is stated."}
+{"n": 516, "slug": "2026-12-18-laayoune-apebi-ai-public-procurement", "facts": [{"sub_indicator": "localai", "aspect": "build", "value": "underway", "fact": "The president of the IT federation APEBI presented a proposed GPU as a Service initiative, shared AI computing hosted in Morocco and described as carried with AUSIM, TelQuel reports.", "as_of": "2026-12-17", "date_precision": "day", "system": "GPU as a Service", "class": "localai"}], "systems": [{"system": "GPU as a Service", "country_label": "Morocco", "class": "localai", "platform": "", "owner": "APEBI", "tiers": ""}], "note": ""}
+{"n": 517, "slug": "2026-12-18-mar-leseco-audit-registres-administratifs", "facts": [], "systems": [], "note": "No AI model, dataset or computing."}
+{"n": 518, "slug": "2026-12-18-mar-medi1-khadamat-launch", "facts": [], "systems": [], "note": "No model, AI dataset or computing stated."}
+{"n": 519, "slug": "2026-12-18-orange-maroc-laayoune-regional-directorate", "facts": [], "systems": [], "note": "No model, dataset or AI computing named."}
+{"n": 520, "slug": "2026-12-17-mar-maroc-diplomatique-documents-administratifs", "facts": [], "systems": [], "note": "The ministry's AI agents and legal assistant are applications; no model, dataset or AI computing is stated."}
+{"n": 521, "slug": "2026-12-17-mar-mwn-kabir-cybersecurity-opinion", "facts": [], "systems": [], "note": "No AI model, dataset or computing."}
+{"n": 522, "slug": "2026-12-16-mar-alittihad-digital-sovereignty-study-day", "facts": [], "systems": [], "note": "The AI roadmap's JAZARI ROOT institutes and a generative AI research lab are mentioned, with no model, dataset or AI computing stated."}
+{"n": 523, "slug": "2026-12-16-mar-lematin-data-territoires-regions-finer-data", "facts": [], "systems": [], "note": "No AI model, dataset or computing is stated."}
+{"n": 524, "slug": "2026-12-16-mar-nichan-labs-manual-entry-health-insurance", "facts": [], "systems": [], "note": "Nothing on locally built AI."}

@@ -207,6 +207,8 @@ GHA,Google AI Research Centre,Ghana,other,,Google,,2026-12-09-google-accra-ai-co
 GHA,High-Performance Computing (HPC) facility,GHA,localai,,University of Ghana,,2026-07-24-gha-university-of-ghana-upgrades-computing-facility-to-boost-climate-resea
 GHA,Optomus,Ghana,other,Optomus,Elvis Gyasi Owusu,,2026-12-14-elvis-gyasi-owusu-mechafrica-offline-farmers
 GHA,Artificial Intelligence Computing Centre,Ghana,localai,,Government of Ghana,,2026-12-14-gha-dbg-ict-innovative-financing
+GHA,Dosely,AI pharmacy support platform,other,,Codetrain Africa students,,2026-12-17-gha-codetrain-ai-talent-accelerator-demo-day
+GHA,Small Models Lab,offline lesson-planning app,localai,Google Gemma,Fab AI,,2026-12-16-google-gates-6m-offline-ai-african-classrooms-devex
 GIN,projet de supercalculateur,Guinea,localai,,Cite des sciences et de l'innovation de Guinee,,2025-05-01-gin-lelynx-dounia-supercalculateur-ia
 GIN,Nma Xui,Guinée,localai,,,,2024-03-16-gin-le360-nma-xui-ia-langues-locales
 GIN,224 N'Lambé API,Guinea,localai,translation API,224 N'Lambé,,2026-09-10-gin-224-n-lambe-api-l-infrastructure-linguistique-pour-les-technologies-gu
@@ -270,6 +272,7 @@ LBY,LIBIGPT,Libya,localai,generative AI model,Smart Co for Technology Projects a
 LBY,Diwan Bot,Diwan Bot,other,,Libyan Audit Bureau,,2026-06-01-lby-lana-audit-bureau-diwan-bot
 LBY,LIBI GPT,Libya,localai,generative AI model,Smart Co,,2025-10-28-lby-libi-gpt-generative-ai-model-launch
 LBY,Diwan Bot,LBY,localai,,Court of Accounts of Libya,,2026-12-14-tun-cour-des-comptes-plateforme-ia-sanad
+LBY,SawtLY (صوت إل واي),Libya,localai,speech-to-text,Sila AI,,2026-12-17-lby-libyan-innovations-telecom-expo-government-network
 LSO,Sesotho word bank,Lesotho,localai,,National University of Lesotho,,2026-02-18-lesotho-sesotho-word-bank-ai-training
 LSO,Kobong Project,Lesotho,localai,hydropower and AI data centre,Convalt,,2026-07-31-lso-govls-kobong-launch-m100bn-investment
 LSO,SeSoDa,SeSoDa,localai,,,,2025-01-01-lso-sesoda-sesotho-english-dataset-lora-fine-tuning
@@ -316,6 +319,7 @@ MAR,Digital Innovation Lab,MAR,other,,Al Akhawayn University,,2026-12-08-mar-al-
 MAR,OneCloud GPU infrastructure,Maroc,localai,Nvidia Enterprise; Oracle partnership,OneCloud (N+ONE Datacenters),,2026-01-07-mar-n-one-et-onecloud-annoncent-la-mise-en-service-dinfrastructures-gpu-au
 MAR,"Nexus Core Systems AI factory, Nouaceur",Morocco,localai,liquid-cooled GPU infrastructure,Nexus Core Systems,,2026-12-09-mar-nexus-core-aleria-80mw-nouaceur-ai-factory
 MAR,Cluster IA de l'INPT,MAR,localai,HPC cluster,INPT,,2025-01-01-mar-un-cluster-ia-au-sein-de-linpt
+MAR,GPU as a Service,Morocco,localai,,APEBI,,2026-12-18-laayoune-apebi-ai-public-procurement
 MDG,Technopole Madagascar,Madagascar,other,,Technopole Madagascar,,2026-01-01-mdg-technopole-madagascar-entrepreneuriat-numerique
 MDG,NVIDIA DGX Spark,MDG,localai,NVIDIA GB10 Grace Blackwell,Ingedata,,2025-11-06-mdg-ingedata-revolutionne-l-ia-a-madagascar-et-dans-l-ocean-indien
 MDG,ABIDI v1,MDG,localai,text-to-speech model,Artifisialy,,2025-11-04-mdg-lancement-dabidi-v1-alpha-publique
@@ -370,6 +374,8 @@ MWI,Africa GPU Hub (AGHCloud.ai),Malawi,localai,AGHCloud.ai,Udu Technologies,,20
 MWI,AI for Public Good Challenge,AI for Public Good Challenge,other,,"UniPod Malawi, supported by UNDP",,2026-06-24-mwi-malawi-government-stakeholders-convene-at-unipod-to-shape-ai-solutions
 MWI,MWIDSRQA1.0,Malawi,localai,Zenodo,"Kuyesera AI Lab, Malawi University of Business and Applied Sciences",,2024-01-01-mwi-mwidsrqa1-0-malawi-integrated-disease-surveillance-and-response-questi
 MWI,Homona AI,Malawi,other,,Vanessa Zamadunga (co-creator),,2026-12-10-mwi-undp-young-women-technology-gender-based-violence
+MWI,Language Data Trust,Malawi,localai,,Malawi Data Trust Board,,2026-12-17-mwi-language-data-trust-chichewa-world-bank
+MWI,AutLearn,AutLearn,localai,AI tutor application,"Dumisani Nyirenda, Peter Phiri and Robert Chinkoka",,2026-12-18-mwi-times-ai-special-needs-education
 NAM,National Artificial Intelligence Institute,Namibia,localai,,NCRST,,2026-09-27-nam-namibian-national-ai-institute-launched
 NAM,ATLAS Umoja AI,Namibia,localai,,GSMA and five governments,,2026-07-31-gsma-atlas-umoja-ai-launch
 NAM,National Artificial Intelligence Institute,Namibia,localai,,NCRST,national,2026-09-25-nam-neweralive-ncrst-ai-institute-opens
@@ -602,6 +608,7 @@ ZMB,Zambia Revenue Authority customs machine-learning model,Zambia,localai,,Zamb
 ZMB,Africa GPU Hub (AGHCloud.ai),Zambia,localai,AGHCloud.ai,Udu Technologies,,2026-09-25-zmb-nigerian-startup-challenges-expensive-foreign-ai-compute-with-gpus-bel
 ZMB,Africa GPU Hub,Zambia,localai,GPU compute,,,2026-05-05-zmb-excited-to-see-this-going-live-finally-gpus-on-the-zambian-soil-to-gro
 ZMB,UNZA AI UniPod,"University of Zambia, Lusaka",localai,,"University of Zambia, with UNDP timbuktoo",,2026-12-15-zmb-undp-timbuktoo-unza-ai-unipod-refurbishment
+ZMB,AI UniPod,University of Zambia,localai,,University of Zambia,,2026-12-16-zmb-zambias-university-ai-lab-needs-a-route-from-prototype-to-public-servi
 ZWE,Yamurai,Zimbabwe,localai,Shona customer-support chatbot,Econet Ai,,2026-09-06-citezw-econet-ai-ndebele-chatbot
 ZWE,Econet AI,Zimbabwe,localai,"Yamurai AI, OmniContact AI, compute accessed through Cassava Technologies",Econet Wireless Zimbabwe / Econet Group,,2026-04-17-econet-ai-launch-cassava-compute
 ZWE,High Performance Computer at the University of Zimbabwe,Zimbabwe,other,,University of Zimbabwe,,2026-04-17-econet-ai-launch-cassava-compute
@@ -621,3 +628,4 @@ ZWE,AI fraud management system,Zimbabwe,other,GPU supercomputer,EcoCash,,2026-12
 ZWE,Sentia,ZWE,localai,,TelOne Centre for Learning,,2026-12-11-zwe-mavetera-fourth-industrial-revolution
 ZWE,Zimbabwe Centre for High Performance Computing (ZCHPC),ZWE,localai,,Government of Zimbabwe,,2026-12-10-zwe-national-ai-institute-project-pangolin
 ZWE,Yamurai,Zimbabwe,localai,,Cassava AI,,2026-12-14-zwe-masiyiwa-yamurai-ai-maths-science
+ZWE,ZARNet shared AI computing,ZARNet,localai,,ZARNet,,2026-12-17-zwe-minister-mavetera-challenges-zarnet-board-to-build-world-class-researc
