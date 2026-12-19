@@ -3,9 +3,9 @@ title: South Africa — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: ZAF
-ledger_rows: 163
+ledger_rows: 165
 not_held: 14
-record: 11fa50218b53
+record: 83beb286c9ba
 ---
 
 # News, Nov – Dec 2026
@@ -1028,6 +1028,28 @@ This explainer compares how power utilities in Kenya and South Africa sell fibre
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Licence category for community networks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lessons from Multistakeholder Collaboration for Local Access \[WS\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/lessons-from-multistakeholder-collaboration-for-local-access-ws)** — Digital Watch Observatory (Diplo / Geneva Internet Platform), 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Community-network licensing wins in Kenya, South Africa, Colombia and Brazil; advocacy and regulator lessons.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Community Networks Shape Telecom Rules Across Continents](https://www.kictanet.or.ke/community-networks-regulator-engagement-igf-2026/)** — KICTANet, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Kenya, South Africa, Brazil, Colombia on licensing community networks; ICASA floats a dedicated sub-band.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -1410,6 +1432,14 @@ Pick n Pay's asap! delivery app and website were still offline on 17 December 20
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Pick n Pay asap! back online after six-day security shutdown](https://techcentral.co.za/pick-n-pay-asap-back-online/289753/)** — TechCentral, 18 December 2026
+
+Pick n Pay asap! back after six days; 34 customers' data accessed in automated attack.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1523,6 +1553,20 @@ Sportsmans Warehouse disclosed on 17 December 2026 that an unauthorised party ac
 **[SARS advances connected customs corridor to accelerate trade across Southern Africa | South African Revenue Service](https://www.sars.gov.za/media-release/sars-advances-connected-customs-corridor-to-accelerate-trade-across-southern-africa/)** — South African Revenue Service, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 The South African Revenue Service said it signed an agreement with the Zambia Revenue Authority on the Friday before 23 November 2026. The agreement is to exchange customs consignment data before goods reach the border. A similar arrangement with Malawi was signed on 30 July 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Single Window for trade</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Updated Guide: Single Window Portal](https://www.sars.gov.za/latest-news/updated-guide-single-window-portal/)** — South African Revenue Service, 4 December 2026
+
+4 December 2026 revision adds response resending, declaration alerts and inspection booking.
 
 </div>
 
