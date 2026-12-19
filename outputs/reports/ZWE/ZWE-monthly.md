@@ -3,9 +3,9 @@ title: Zimbabwe — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: ZWE
-ledger_rows: 67
+ledger_rows: 68
 not_held: 5
-record: e9b3e4b405ba
+record: 38081df5eaa1
 ---
 
 # News, Nov – Dec 2026
@@ -1255,6 +1255,20 @@ Summarised under [Connectivity](#connectivity).
 **[Zimbabwe makes major demand as Starlink prepares 2027 expansion](https://www.thesouthafrican.com/technology/zimbabwe-makes-major-demand-as-starlink-prepares-2027-expansion/)** — The South African, 7 December 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revenue authority control of the fiscalisation system's source code</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sovereignty by Design: Sustainable Digital Infrastructure \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/sovereignty-by-design-sustainable-digital-infrastructure-of)** — Digital Watch Observatory, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Lithuania and NRD open forum on digital sovereignty: Zimbabwe revenue digitalisation, Kenya's cables, EU open source.
 
 </div>
 
