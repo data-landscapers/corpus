@@ -162,6 +162,7 @@ CPV,VKonekta,VKonekta,staff,,NOSi,,2024-08-14-cpv-nosi-apresenta-vkonekta-a-nova
 CPV,Sistema de Informação da Justiça (SIJ),Cabo Verde,staff,,Ministry of Justice / NOSi,,2025-01-23-cpv-implementacao-do-sij-inicia-com-16-dias-de-atraso-nas-comarcas-da-prai
 CPV,SIRA,Sistema Integrado de Registro de Atendimento dos Imigrantes (SIRA),staff,,NOSi,,2025-07-25-cpv-projecto-coop4int-nosi-apresenta-plataforma-integrado-de-registro-de-a
 CPV,Sistema Banco do Tesouro (SBT),Sistema Banco do Tesouro,other,,Ministério das Finanças (Direção-Geral do Tesouro),,2026-12-07-cpv-mf-sistema-banco-do-tesouro
+CPV,SIRA – Sistema Integrado de Registo de Atendimentos,SIRA,staff,,Alta Autoridade para a Imigração,,2026-12-17-cabo-verde-aai-sira-platform-agreement
 DJI,ANSIE (Agence Nationale des Systèmes d'Information de l'État),Agence Nationale des Systèmes d'Information de l'État,other,,Government of Djibouti,,2026-03-26-dji-ansie-comptes-financiers-2024-companion
 DJI,ANSIE (Agence Nationale des Systèmes d'Information de l'État),Agence Nationale des Systèmes d'Information de l'État,other,,Government of Djibouti,,2025-06-16-dji-ansie-budget-previsionnel-2025-companion
 DJI,ANSIE (Agence Nationale des Systèmes d'Information de l'État),Agence Nationale des Systèmes d'Information de l'État,other,,Government of Djibouti,,2024-01-30-dji-ansie-budget-previsionnel-2024-companion
@@ -289,6 +290,7 @@ KEN,Projects Monitoring and Tracking System (PMTS),Kenya,staff,"web-based, cloud
 KEN,Bajeti Yetu,Bajeti Yetu,staff,,National Treasury,,2024-01-01-ken-kenya-country-case-digital-pfm
 KEN,Smart Enforcement App,Smart Enforcement App,staff,app,National Transport and Safety Authority,national,2026-12-07-ken-ntsa-digital-enforcement-cameras
 KEN,Intelligent Road Safety Management System (IRSMS),IRSMS,other,,National Transport and Safety Authority,national,2026-12-07-ken-ntsa-digital-enforcement-cameras
+KEN,Taifa One,TAIFA ONE,other,,government,,2026-12-18-ken-taifa-one-single-login-platform
 LBR,Online police clearance system,Police clearance platform,other,,Liberia National Police,,2026-10-08-lbr-police-online-clearance-us200k
 LBR,National E-Procurement platform,E-Procurement platform,other,,,,2026-08-12-liberia-sierra-leone-digital-transformation-cooperation
 LBR,Electronic Government Procurement (e-GP) system,e-GP,other,,Public Procurement and Concessions Commission,,2026-08-07-liberias-e-gp-system-becomes-regional-model
@@ -343,6 +345,10 @@ MLI,SPIDER,SPIDER,staff,,ANICT,,2024-10-31-mli-focus-sur-la-division-des-systeme
 MLI,E-Quitus,E-Quitus fiscal,staff,,Ministere de l'Economie et des Finances (CAISFF),,2024-01-24-mli-digitalisation-de-la-delivrance-du-quitus-fiscal-le-ministre-de-l-econ
 MLI,Sigtas,Sigtas,other,,DGI,,2025-11-26-mali-dgi-recettes-electroniques
 MLI,E-Impot,E-Impot,other,,DGI,,2025-11-26-mali-dgi-recettes-electroniques
+MLI,e-Vérif,e-Vérif,other,,AGETIC,,2026-12-18-mli-comite-certification-signature-electroniques-everif
+MLI,e-Vérif,e-Vérif,staff,,AGETIC,,2026-12-18-mli-e-verif-authenticite-documents
+MLI,bracelet électronique,bracelet électronique (prototype),other,,Ministry of Justice,,2026-12-17-mli-lessor-semaine-justice-numerique
+MLI,E-Impôt,E-Impôt,other,,Direction Générale des Impôts,,2026-12-08-mli-extension-des-fonctionnalites-de-e-impot-au-paiement-des-impots-droits
 MOZ,Huawei-built data centre (Mozambique),Huawei-built data centre,other,data centre,,,2025-09-18-bagwandeen-huawei-african-data-sovereignty-georgetown
 MOZ,CloudGov,CloudGov,staff,"file storage, sharing and synchronisation",INAGE,public administration institutions,2020-08-13-inage-cloudgov-sistema-de-armazenamento-de-arquivos
 MOZ,e-SNGD,Sistema Nacional de Gestao Documental,other,,INAGE,,2020-08-13-inage-cloudgov-sistema-de-armazenamento-de-arquivos
@@ -502,6 +508,7 @@ SEN,Senegal Numerique SA,Senegal,staff,,State,,2026-11-25-sen-budget-2027-du-num
 SEN,Senegal Numerique datacentre,datacenter national de Diamniadio,other,"inaugurated 2021, Smart Senegal programme",Senegal Numerique,,2026-09-06-sen-ia-au-senegal-le-pari-de-la-souverainete
 SEN,REMONTER,"REMONTER (waste collection app, pilot)",staff,,SONAGED,,2025-04-24-sen-remonter-la-sonaged-mise-sur-le-numerique-pour-revolutionner-la-gestio
 SEN,système d'information de l'État,système d'information de l'État,other,,État du Sénégal,,2025-03-05-sen-jo-7812-decret-2025-383-gouvnum
+SEN,Société Sénégal Numérique SA,Sénégal,other,,,,2026-12-16-sen-conseil-des-ministres-senegal-numerique-dg
 SLE,e-Cabinet,Sierra Leone,other,,MoCTI Directorate of Technology,,2024-04-17-sierra-leone-mocti-directorate-of-technology
 SLE,e-Parliament,Sierra Leone,other,,MoCTI Directorate of Technology,,2024-04-17-sierra-leone-mocti-directorate-of-technology
 SLE,IFMIS,IFMIS,other,,Ministry of Finance DFMST,,2026-10-16-sle-mof-dfmst-tier-iii-data-centre-co-location
