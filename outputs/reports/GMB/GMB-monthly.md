@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: GMB
-ledger_rows: 29
+ledger_rows: 30
 not_held: 2
-record: f9df7a359d92
+record: 835ebcfe98a5
 ---
 
 # News, Nov – Dec 2026
@@ -75,6 +75,20 @@ The Gambia's government has approved electronic invoicing for VAT and other taxe
 **[Net Rights Coalition urges the Gambian government to uphold digital rights ahead of the 2026 presidential election](https://paradigmhq.org/net-rights-coalition-urges-the-gambian-government-to-uphold-digital-rights-ahead-of-the-2026-presidential-election/)** — Paradigm Initiative, 4 December 2026
 
 The Net Rights Coalition urged the Gambian government on 4 December 2026 to uphold digital rights at the next day's presidential election. Its 13 signatories called for voter data to be protected under the Personal Data Protection and Privacy Act 2025. They asked for no repeat of the 2016 internet shutdown. They also asked that measures against misinformation not justify censorship or arbitrary arrests.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gambia Internet Governance Forum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NRIs Coordination Session (IGF 2026 session report)](https://dig.watch/event/igf-2026/nris-coordination-session)** — Digital Watch Observatory, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+IGF 2026 NRI coordination: measuring national IGF policy impact, with Tanzania, Gambia and Chad examples.
 
 </div>
 
