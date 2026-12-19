@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: NGA
-ledger_rows: 183
+ledger_rows: 189
 not_held: 7
-record: 49f4d7a895fa
+record: ddc305c5321d
 ---
 
 # News, Nov – Dec 2026
@@ -109,6 +109,20 @@ Communications minister Bosun Tijani announced the launch of Nigeria's National 
 **[Nigeria Moves to Integrate MDAs Under New Digital Governance Plan](https://www.thisdaylive.com/2026/11/14/nigeria-moves-to-integrate-mdas-under-new-digital-governance-plan/)** — ThisDay, 14 November 2026
 
 KOICA handed Nigeria's e-Government Master Plan 2.0 for 2026 to 2030 to the communications ministry in November 2026. It consolidates the first plan's 25 initiatives into 10 under five pillars, and awaits formal adoption. KOICA's 2022 to 2026 project also delivered 572 NIN registration devices.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Federal Civil Service Strategy and Implementation Plan 2026-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria Deepens Digital Connectivity Drive to Accelerate Inclusive Economic Growth](https://nitda.gov.ng/media/news/nigeria-digital-connectivity-inclusive-growth)** — NITDA, 18 December 2026
+
+National ICT council meets in Abuja on meaningful connectivity; minister cites 13.53% sector growth in Q3 2026.
 
 </div>
 
@@ -591,6 +605,20 @@ Algeria proposed on 10 December 2026 inviting six more countries onto the Trans-
 **[Dorsale transsaharienne à fibre optique : le projet enregistre des avancées tangibles](https://news.radioalgerie.dz/fr/node/101144)** — Radio Algérienne (APS), 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a>
 
 Algeria's telecommunications minister reported progress on the trans-Saharan fibre backbone at a ministerial meeting in Algiers. The Algeria–Niger link entered service on 6 October 2026, and Niger and Chad completed provisional technical acceptance of theirs on 2 December.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GEOCONTROL II joint Cameroon-Nigeria customs geospatial operation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroon, Nigeria to Use Satellite Data to Combat Cross-Border Trade Fraud](https://www.businessincameroon.com/cooperation/1812-17427-cameroon-nigeria-to-use-satellite-data-to-combat-cross-border-trade-fraud)** — Business in Cameroon, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+GEOCONTROL II with Nigeria due within days; unrecorded imports from Nigeria were CFAF 176.58bn in 2024.
 
 </div>
 
@@ -1906,6 +1934,20 @@ An OPay executive said at TechCabal's Moonshot in Lagos on 29 October 2026 that 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Paystack Wallet for employee spending</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[At Moonshot, Paystack tests a wallet for employees spending company money](https://techcabal.com/2026/12/18/moonshot-startup-stage/)** — TechCabal, 18 December 2026
+
+Paystack is piloting a wallet for employees who spend company money, alongside its business bank.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -2408,6 +2450,34 @@ NITDA consulted Nigerian IT firms on a redesigned portal for its IT company regi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dataphyte digital governance toolkit and scorecard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CSO deploys scorecard to track digital governance in 10 federal agencies](https://businessday.ng/news-2/article/cso-deploys-scorecard-to-track-digital-governance-in-10-federal-agencies/)** — BusinessDay, 18 December 2026
+
+Dataphyte trials a digital governance toolkit and scorecard across 10 federal agencies.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital Marketplace for government cloud procurement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria's National Digital Cloud Policy: Opportunities, Obligations and Investment Implications](https://loyalnigerianlawyer.com/nigerias-national-digital-cloud-policy-opportunities-obligations-and-investment-implications/)** — Loyal Nigerian Lawyer, 18 December 2026
+
+Law-firm article sets out the cloud policy's incentives, cloud-first procurement and four sovereign data levels.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -2511,6 +2581,20 @@ Lagos State's Security Trust Fund said in December 2026 that it has bought high-
 **[GBB automates Zamfara Assembly chambers to boost digital governance](https://guardian.ng/technology/gbb-automates-zamfara-assembly-chambers-to-boost-digital-governance/)** — The Guardian Nigeria, 6 December 2026
 
 Galaxy Backbone delivered automated legislative chambers for the Zamfara State House of Assembly, commissioned in Gusau on 4 December 2026. No cost or contract terms were given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cross River 360 Gov AI</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cross River State Takes Its Digital Transformation Agenda to the Global Stage at GovTech AI Bootcamp in South Korea](https://news.crossriverstate.gov.ng/cross-river-state-takes-its-digital-transformation-agenda-to-the-global-stage-at-govtech-ai-bootcamp-in-south-korea/)** — Cross River State Ministry of Information, 18 December 2026
+
+Cross River plans an AI assistant for officials, piloting in two agencies, after a World Bank bootcamp in Seoul.
 
 </div>
 
