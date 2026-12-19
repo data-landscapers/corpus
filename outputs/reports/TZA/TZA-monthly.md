@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: TZA
-ledger_rows: 78
+ledger_rows: 83
 not_held: 4
-record: e397835d364d
+record: 7b09c74e43cc
 ---
 
 # News, Nov – Dec 2026
@@ -667,6 +667,8 @@ Air Tanzania is installing SITA Connect Go, a secure software-defined network, a
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
@@ -675,6 +677,22 @@ Air Tanzania is installing SITA Connect Go, a secure software-defined network, a
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ZanExchange, Zanzibar government data exchange platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital4Tanzania Twinning And The Governments of Tanzania And Zanzibar: Working Together on Digital Transformation](https://haus.fi/en/topical/digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar-working-together-on-digital-transformation/)** — HAUS, 17 December 2026
+
+Two assessments handed to Zanzibar 2 Dec 2026: ZanExchange still in testing, no common login or shared e-signature.
+
+</div>
+
+</div>
 
 ### Digital Identity and CRVS
 
@@ -856,9 +874,37 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 <div class="bulletin-item" markdown="1">
 
-**[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+**[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, and to the UAE, TechCabal reported on 17 December 2026. The service uses MTN, Mobile Money Rwanda and Vodacom networks linked through TerraPay and carries a 5% foreign-exchange markup. Merchant uptake was not disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ZanMalipo, Zanzibar government payment gateway</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Digital4Tanzania Twinning And The Governments of Tanzania And Zanzibar: Working Together on Digital Transformation](https://haus.fi/en/topical/digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar-working-together-on-digital-transformation/)** — HAUS, 17 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mixx by Yas mobile-money platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yas highlights digital access gap despite wider network coverage](https://www.thecitizen.co.tz/tanzania/business/yas-highlights-digital-access-gap-despite-wider-network-coverage-11254776)** — The Citizen (Tanzania), 18 December 2026
+
+Yas Tanzania: network reaches about 96% of people, but only about 52% of its subscribers used mobile data in 2025.
 
 </div>
 
@@ -1153,6 +1199,20 @@ Tanzania has built an electronic system, CAMIS, for appeals against workers' com
 **[PPAA kupambana na ucheleweshaji wa mashauri kwa teknolojia](https://www.mwananchi.co.tz/mw/habari/kitaifa/ppaa-kupambana-na-ucheleweshaji-wa-mashauri-kwa-teknolojia-11251290)** — Mwananchi, 15 December 2026
 
 Tanzania's Public Procurement Appeals Authority plans to record and transcribe appeal hearings electronically from 2027, replacing largely handwritten records. From January it will also train bidders to file complaints through the NeST e-procurement system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Huduma Pamoja one-stop public service centres at post offices</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania expands digital public services with five new Huduma Pamoja centres](https://techreviewafrica.com/news/8901/tanzania-expands-digital-public-services-with-five-new-huduma-pamoja-centres)** — Tech Review Africa, 18 December 2026
+
+Five new Huduma Pamoja post-office one-stop shops to reach 60,000 more people a year, Japan-funded via UPU.
 
 </div>
 
@@ -1454,6 +1514,20 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yas smartphone device financing</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Yas highlights digital access gap despite wider network coverage](https://www.thecitizen.co.tz/tanzania/business/yas-highlights-digital-access-gap-despite-wider-network-coverage-11254776)** — The Citizen (Tanzania), 18 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
@@ -1509,6 +1583,22 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[Tanzania eyes East Africa's AI leadership as regional strategy takes shape](https://www.thecitizen.co.tz/tanzania/business/tanzania-eyes-east-africa-s-ai-leadership-as-regional-strategy-takes-shape-11239352)** — The Citizen (Tanzania), 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Closing the Circle: Digital4Tanzania at the 2nd Tanzania AI Forum 2026](https://haus.fi/en/topical/closing-the-circle-digital4tanzania-at-the-2nd-tanzania-ai-forum-2026/)** — HAUS, 17 December 2026
+
+EU twinning results 2023-26: 2,000+ Tanzanians trained, 15 national frameworks assessed; project ends 31 Dec 2026.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Digital4Tanzania Twinning And The Governments of Tanzania And Zanzibar: Working Together on Digital Transformation](https://haus.fi/en/topical/digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar-working-together-on-digital-transformation/)** — HAUS, 17 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
 
 </div>
 
