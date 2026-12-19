@@ -3,9 +3,9 @@ title: Tanzania — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: TZA
-ledger_rows: 83
+ledger_rows: 85
 not_held: 4
-record: 8d0a73a83db5
+record: 41570fea8288
 ---
 
 # News, Nov – Dec 2026
@@ -339,6 +339,20 @@ The Southern Africa Litigation Centre commented on 30 November 2026 on Tanzania'
 **[Why Tanzania won't lift the ban on X just yet](https://www.theeastafrican.co.ke/tea/news/east-africa/why-tanzania-won-t-lift-the-ban-on-x-just-yet--11243904)** — The EastAfrican, 8 December 2026
 
 Tanzania's government has filed notice of appeal against the High Court ruling of 24 November 2026 that the national block on X is unconstitutional. X remained blocked on 8 December.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tanzania Internet Governance Forum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NRIs Coordination Session (IGF 2026 session report)](https://dig.watch/event/igf-2026/nris-coordination-session)** — Digital Watch Observatory, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+IGF 2026 NRI coordination: measuring national IGF policy impact, with Tanzania, Gambia and Chad examples.
 
 </div>
 
@@ -1304,6 +1318,14 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Lost in Translation? Advancing African Language Integration \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/lost-in-translation-advancing-african-language-integration-of)** — Digital Watch Observatory, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+African language integration in AI and platforms: Kiswahili, Tanzania's corpus and Jamii LLM, platform gaps.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1329,6 +1351,20 @@ Tanzania has designated the University of Dodoma as its national artificial inte
 **[AI readiness important to Tanzania’s $1 trillion ambition](https://www.thecitizen.co.tz/tanzania/news/national/ai-readiness-important-to-tanzania-s-1-trillion-ambition-11244244)** — The Citizen, 9 December 2026
 
 The World Bank's Africa chief economist, Andrew Dabalen, discussed AI readiness at a Dar es Salaam lecture on 8 December 2026. The Bank estimates that 98% of Tanzania's workforce is in jobs with low exposure to generative AI. He cautioned that low exposure does not mean safety from disruption.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI driver-monitoring cameras on buses</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Land transport regulator to require AI cameras on buses to detect driver fatigue](https://www.thecitizen.co.tz/tanzania/news/national/land-transport-regulator-to-require-ai-cameras-on-buses-to-detect-driver-fatigue-11254318)** — The Citizen, 18 December 2026
+
+New rules to require at least five cameras per bus, one AI-enabled to detect driver fatigue and phone use.
 
 </div>
 

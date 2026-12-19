@@ -3,9 +3,9 @@ title: Chad — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: TCD
-ledger_rows: 37
+ledger_rows: 39
 not_held: 23
-record: cee713c4acf9
+record: 64f56d01a089
 ---
 
 # News, Nov – Dec 2026
@@ -35,12 +35,30 @@ record: cee713c4acf9
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
+
+### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Finance Law 2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : Les commissions des distributeurs télécoms soumises à un précompte de 7 % dès 2027](https://leconomie.info/article/tchad-les-commissions-des-distributeurs-telecoms-soumises-a-un-precompte-de-7-des-2027)** — Le quotidien L'Economie, 19 December 2026
+
+From 1 January 2027 Chad's mobile operators withhold 7% of reseller commissions as a corporate tax advance.
+
+</div>
+
+</div>
 
 ### Regional collaboration
 
@@ -157,6 +175,20 @@ A delegation from IGF Tchad and Youth IGF Tchad is attending the Internet Govern
 **[Le Tchad et la Banque mondiale renouvellent leur cadre de partenariat pour 6 ans](https://tchadinfos.com/2026/12/17/le-tchad-et-la-banque-mondiale-renouvellent-leur-cadre-de-partenariat-pour-6-ans/)** — Tchadinfos, 17 December 2026
 
 Chad and the World Bank launched a 2026–2031 partnership framework on 17 December 2026 that includes support for digital infrastructure. They also launched a US$100 million project for small businesses and finance access, and a US$150 million agribusiness project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MSME development and access-to-finance project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : la Banque mondiale finance deux projets de 250 millions de dollars pour l’agriculture et les entreprises](https://www.lepaystchad.com/tchad-la-banque-mondiale-finance-deux-projets-de-250-millions-de-dollars-pour-lagriculture-et-les-entreprises/)** — Le Pays Tchad, 18 December 2026
+
+ProAGRI approved 25 April 2024; MSME project digitises business registration; OCP fertiliser protocol signed.
 
 </div>
 
