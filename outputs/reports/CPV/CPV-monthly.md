@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: CPV
-ledger_rows: 32
-not_held: 20
-record: 2d25d3bff74c
+ledger_rows: 35
+not_held: 19
+record: e62cfcee6f00
 ---
 
 # News, Nov – Dec 2026
@@ -28,6 +28,8 @@ record: 2d25d3bff74c
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
@@ -83,6 +85,22 @@ Cabo Verde's regulator, ARME, has opened a consultation on identifying and signp
 **[Portugal lança linha de crédito de 100 ME para investimento em Cabo Verde](https://expressodasilhas.cv/economia/2026/12/15/portugal-lanca-linha-de-credito-de-100-me-para-investimento-em-cabo-verde/105953)** — Expresso das Ilhas, 15 December 2026
 
 Portugal is launching a €100 million credit line for business investment in Cape Verde, announced in December 2026. The digital economy is among the target sectors. The state guarantees up to 70%, and Banco Português de Fomento operates the line.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nova Linha de Crédito Portugal – Cabo Verde](https://www.bpfomento.pt/pt/noticias/nova-linha-de-credito-portugal-cabo-verde/)** — Banco Português de Fomento, 17 December 2026
+
+EUR 100m revolving line, up to EUR 20m per deal, 2-year grace; digital economy among priority sectors.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cabo Verde: Portugal Admite Reforçar Linha de Crédito de 100 M€](https://www.diarioeconomico.co.mz/2026/12/18/mundo/africa/cabo-verde-portugal-admite-reforcar-linha-de-credito-de-100-me/)** — Diário Económico, 18 December 2026
+
+Portugal may enlarge EUR 100m Cape Verde line; first guaranteed loans expected Q1 2027.
 
 </div>
 
@@ -217,14 +235,34 @@ Enapor, Cabo Verde's port company, joined a full-scale cyber-crisis exercise in 
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Frontex working arrangement on operational and personal data exchange</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cabo Verde and Frontex strengthen cooperation at sea](https://www.frontex.europa.eu/media-centre/news/news-release/cabo-verde-and-frontex-strengthen-cooperation-at-sea-QEuVvV)** — Frontex, 17 December 2026
+
+First non-European Frontex arrangement covering personal data; EDPS-authorised transfers; flights continue.
+
+</div>
+
+</div>
 
 ### Digital Identity and CRVS
 
@@ -325,6 +363,22 @@ The council of Sao Filipe, on Fogo island in Cabo Verde, scheduled a working ses
 **[Inspecções automóveis passam a controlar quilometragem dos veículos](https://expressodasilhas.cv/pais/2026/12/15/inspeccoes-automoveis-passam-a-controlar-quilometragem-dos-veiculos/105969)** — Expresso das Ilhas, 15 December 2026
 
 Cape Verde's new vehicle inspection regime was published in the Boletim Oficial on 14 December 2026. It requires each vehicle's mileage to be recorded at inspection. It also creates a national registry of inspection data, run by the road transport directorate. The regime takes effect 90 days after publication.
+
+</div>
+
+</div>
+
+### Sectoral management information systems
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated immigrant service registry (SIRA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Assinatura de Acordo de Nível de Serviço entre a Alta Autoridade para a Imigração e a Direção Geral do Trabalho](https://aai.gov.cv/noticias-aai/474-assinatura-de-acordo-de-nivel-de-servico-entre-a-alta-autoridade-para-a-imigracao-e-a-direcao-geral-do-trabalho)** — Alta Autoridade para a Imigração (Cabo Verde), 17 December 2026
+
+15 December SLA brings labour directorate into SIRA immigrant case platform built with NOSi.
 
 </div>
 
@@ -601,6 +655,28 @@ Cabo Verde launched a National Human Rights Observatory on 11 December 2026, run
 **[Cabo Verde: Governo Cria Observatório Para Monitorizar Direitos Humanos Com 141 Indicadores](https://www.diarioeconomico.co.mz/2026/12/14/mundo/africa/cabo-verde-governo-cria-observatorio-para-monitorizar-direitos-humanos-com-141-indicadores/)** — Diário Económico, 14 December 2026
 
 Cabo Verde launched a National Human Rights Observatory in December 2026, with 141 indicators on human rights, children and LGBTQIA+ people. The platform also lets citizens file complaints and track them. Partner institutions supply and validate the data, under the National Commission for Human Rights and Citizenship.
+
+</div>
+
+</div>
+
+## Geopolitics
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
+</nav>
+
+### US / hyperscaler activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Microsoft Digital Development Program accession</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ministério das Finanças autoriza 222 mil contos para adesão ao programa digital da Microsoft](https://www.balai.cv/noticias/ministerio-das-financas-autoriza-222-mil-contos-para-adesao-ao-programa-digital-da-microsoft/)** — Balai, 18 December 2026
+
+CVE 222m authorised: 9,000 public-service Microsoft 365 licences, 135,000 free for pupils, via NOSi and Crayon.
 
 </div>
 
