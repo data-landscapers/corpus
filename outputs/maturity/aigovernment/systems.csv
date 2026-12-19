@@ -54,6 +54,7 @@ CPV,Microsoft Copilot,Cabo Verde,govai,Microsoft,Government of Cabo Verde,,2024-
 CPV,Portal e Sistema Integrado de Gestão da IGT,Cabo Verde,govai,web portal,Inspecção-Geral do Trabalho,,2026-11-03-cpv-nova-plataforma-digital-da-igt-queixas-laborais
 CPV,IGT portal AI-powered virtual assistant,Portal IGT,govai,web portal,Inspeccao-Geral do Trabalho,,2026-11-19-cpv-ilo-supports-digital-transformation-of-cabo-verde-s-general-labour-ins
 CPV,SIGT,Labour Inspection Management Information System,other,,Inspeccao-Geral do Trabalho,,2026-11-19-cpv-ilo-supports-digital-transformation-of-cabo-verde-s-general-labour-ins
+CPV,Microsoft Copilot,Microsoft 365 for public administration,govai,Microsoft,Government of Cabo Verde,,2026-12-18-cpv-microsoft-digital-development-program-222-mil-contos
 DJI,"Assistant virtuel, plateforme des marchés publics",Djibouti,govai,public procurement platform,ANSIE,,2025-06-30-dji-un-ansie-assistant-virtuel-marches-publics
 DJI,e-JO,Djibouti,other,,Secretariat general du gouvernement,,2026-11-21-dji-adi-forum-africain-journaux-officiels-fajo
 DJI,e-JO,Djibouti,other,,Secretariat general du Gouvernement,,2026-12-16-dji-forum-journaux-officiels-interoperabilite
@@ -172,6 +173,7 @@ MAR,Sovereign AI platform for public administrations,منصة سيادية لل�
 MAR,Idarati (إدارتي) integrated assistant,Morocco,govai,Idarati,"Ministry of AI, Digital Transition and Administration Reform",,2026-12-06-mar-telquel-national-open-source-llm-2027
 MAR,Meeting assistant,Morocco,govai,,"Ministry of AI, Digital Transition and Administration Reform",,2026-12-06-mar-telquel-national-open-source-llm-2027
 MAR,ANSS AI chatbot on WhatsApp,chatbot basé sur l'intelligence artificielle,govai,WhatsApp,Agence nationale du soutien social (ANSS),,2026-12-12-mar-anss-ai-chatbot-social-support
+MAR,intelligent agents for businesses and a legal assistant,Morocco,govai,AI agents,"Ministry of AI, Digital Transition and Administration Reform",,2026-12-17-mar-maroc-diplomatique-documents-administratifs
 MDG,Logipenal,Madagascar,other,,Judicial authorities,,2026-06-08-wearetech-madagascar-digital-criminal-records-platform
 MDG,Customs AI for data analysis and risk,Madagascar,govai,,Madagascar Customs,,2025-08-22-mdg-newsmada-douane-univ-antananarivo-data-ai
 MDG,chatbot douanier,Madagascar,govai,,Direction générale des douanes,,2025-05-23-mdg-la-douane-malagasy-a-la-foire-internationale-de-madagascar-cap-sur-la
@@ -260,6 +262,7 @@ NGA,AI assistant in the Border Management Information System,Nigeria,govai,Borde
 NGA,artificial intelligence assistant within Nigeria's border management system,Nigeria,govai,,,,2026-12-13-nga-op-ed-immigration-breach-cybersecurity-reform
 NGA,Supervisory Examination Application,Nigeria,other,,Central Bank of Nigeria,,2026-12-13-nga-zenith-cbn-bank-auditors-ai-cyber-risk
 NGA,Integrated Operations Centre,Nigeria Immigration Service,govai,,Nigeria Immigration Service,,2026-12-16-nga-immigration-breach-accountability
+NGA,360 Gov AI,Cross River State,other,,Cross River State Government,,2026-12-18-cross-river-govtech-ai-bootcamp-seoul
 RWA,Mbaza,Mbaza,govai,Proto AI agent,MINALOC with RISA,,2026-02-01-rwa-rwanda-s-government-and-proto-partner-to-deploy-integrated-ai-citizen
 RWA,Intumwa,Intumwa,govai,Proto AI agent,National Bank of Rwanda,,2026-02-01-rwa-rwanda-s-government-and-proto-partner-to-deploy-integrated-ai-citizen
 RWA,Kubaka AI agent,Rwanda,govai,Kubaka.gov.rw,MININFRA and Rwanda Housing Authority,,2025-11-05-rwa-yesterday-our-team-at-the-rwanda-ministry-of-infrastructure-mininfra-a
@@ -344,6 +347,8 @@ ZAF,integrated ecosystem of cybersecurity tools with artificial intelligence,Sou
 ZAF,Policy Compass,ZAF,govai,,"Stellenbosch University Policy Innovation Lab and Google, supported by the Presidency",,2026-12-09-zaf-su-presidency-google-policy-compass-students-think-innovation
 ZAF,Students Think Innovation,ZAF,other,Google Cloud,Stellenbosch University with the Presidency's Digital Services Unit,,2026-12-09-zaf-su-presidency-google-policy-compass-students-think-innovation
 ZAF,AI-powered chatbot for the Opt-Out Registry,South Africa,govai,,National Consumer Commission,,2026-12-15-opt-out-registry-tweaks-wont-delay-direct-marketing-enforcement
+ZAF,AI cybersecurity tools,South Africa,other,cyber defence tools,Transnet,,2026-12-18-zaf-transnet-clears-the-ports-but-cyber-mystery-lingers
+ZAF,HANS (Hamburg Analysis Tool for Sustainability),South Africa,govai,,eThekwini Municipality,,2026-12-15-iati-de-1-202649218-118275-ethekwini-hamburg-ai-sdg-tool
 ZMB,Ask Viamo Anything (AVA),Zambia,other,"voice service on any phone, AI-generated voice responses",Viamo,,2026-01-15 Leveraging AI to Bypass the Smartphone Barrier and Advance Digital Inclusion in Africa
 ZMB,AI-enabled Endpoint Detection and Response (EDR),Zambia,govai,,National Pension Scheme Authority,,2025-07-03-zmb-tender-for-the-provision-of-an-artificial-intelligence-enabled-ai-endp
 ZMB,ZRA AI-powered chatbot,Zambia,govai,,Zambia Revenue Authority,,2026-07-16-zmb-techbytes-zra-turns-to-ai-research-to-strengthen-tax-administration
@@ -351,6 +356,7 @@ ZMB,ZRA taxpayer nudging system,Zambia,other,,Zambia Revenue Authority,,2026-07-
 ZMB,SMART Zambia AI chatbot,Zambia,other,chatbot,SMART Zambia,planned,2025-01-30-zmb-zambia-to-introduce-ai-power-system-to-tackle-misinformation-disinform
 ZMB,ZRA AI-powered chatbot,Zambia,govai,,Zambia Revenue Authority,,2026-11-13-zmb-zra-zamtel-turn-to-local-innovation-to-drive-economic-growth
 ZMB,Global AI Access Group AI search and analytical tools,ZMB,govai,commercial service providers,Intellectual property office of Zambia,,2026-12-14-tza-africa-ip-register-zanzibar-meeting
+ZMB,AI citizen service assistant,Lusaka City Council proposal,other,,Lusaka City Council,,2026-12-16-zmb-zambias-university-ai-lab-needs-a-route-from-prototype-to-public-servi
 ZWE,National Budget Automation System (Blue Book System),Zimbabwe,govai,,,,2026-09-23-zwe-sirdc-budget-automation-pilot
 ZWE,Learner's Hub Chatbot,Zimbabwe,govai,UChat Africa,Ministry of Primary and Secondary Education,,2026-04-23-zwe-government-launches-learner-s-hub-chatbot-at-zitf
 ZWE,Pangolin AI,Zimbabwe,other,national AI and data platform,"Ministry of ICT, Postal and Courier Services",,2026-10-28-zimbabwe-to-fully-operationalise-pangolin-ai-platform-by-q1-2027
