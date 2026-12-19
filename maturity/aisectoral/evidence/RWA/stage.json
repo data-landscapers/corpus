@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "RWA-006;RWA-007",
       "gaps": "No source found since October 2023 plainly shows AI outputs in use in the public systems of a second sector, or measured results.",
-      "note": "Health uses AI to read chest X-rays for TB. The space agency's Geo-Hub was reported deployed in December 2025 with its first estimates still scheduled, and a January 2026 account has AI crop mapping still being tested, so agriculture is not counted as a second sector in service.",
-      "as_at": "2026-12-09"
+      "note": "Health uses AI to read chest X-rays for TB. The space agency's Geo-Hub was reported deployed in December 2025 with its first estimates still scheduled, and a January 2026 account has AI crop mapping still being tested, so agriculture is not counted as a second sector in service. Stage 4c 2026-12-19: the space agency head's statement that it uses AI for agriculture (RWA-016) names no tool or output, so it does not show a second sector in service.",
+      "as_at": "2026-12-19"
     }
   ]
 }

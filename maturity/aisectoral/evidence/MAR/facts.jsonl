@@ -194,3 +194,13 @@
 {"n": 494, "slug": "2026-12-15-mar-saham-bank-mastercard-payments", "facts": [], "systems": [], "note": "No public sector AI tool stated."}
 {"n": 495, "slug": "2026-12-14-mar-tribune-digital-sovereignty-foreign-technology", "facts": [], "systems": [], "note": "No sectoral AI tool is stated."}
 {"n": 496, "slug": "2026-10-23-mar-2027-2026", "facts": [], "systems": [], "note": "Budget table only; no AI rule, use, sector tool or build stated."}
+{"n": 498, "slug": "2026-12-16-mar-rahhou-ai-casablanca-future-of-work", "facts": [], "systems": [], "note": "No sectoral AI tool is mentioned."}
+{"n": 499, "slug": "2026-12-18-cndp-data-leak-risk-practices", "facts": [], "systems": [], "note": "No AI tool in a public sector system is stated."}
+{"n": 500, "slug": "2026-12-18-mar-leseco-audit-registres-administratifs", "facts": [], "systems": [], "note": "No AI tool in a sector system."}
+{"n": 501, "slug": "2026-12-18-mar-medi1-khadamat-launch", "facts": [{"sub_indicator": "sectorai", "aspect": "use", "value": "underway", "fact": "The head of the public prosecution, Hicham Balaoui, said projects being carried out with the digital ministry include using AI to shorten complaint processing and giving prosecutors speech-to-text tools.", "as_of": "2026-12-18", "date_precision": "day", "system": "AI for complaint processing and speech-to-text for the public prosecution", "class": "sectorai"}], "systems": [{"system": "AI for complaint processing and speech-to-text", "country_label": "Public prosecution", "class": "sectorai", "platform": "", "owner": "Presidency of the Public Prosecution", "tiers": ""}], "note": ""}
+{"n": 502, "slug": "2026-12-18-orange-maroc-laayoune-regional-directorate", "facts": [], "systems": [], "note": "No AI tool in a public sector; only a conference topic and a planned white paper."}
+{"n": 503, "slug": "2026-12-17-mar-maroc-diplomatique-documents-administratifs", "facts": [], "systems": [], "note": "No sectoral AI tool stated."}
+{"n": 504, "slug": "2026-12-17-mar-mwn-kabir-cybersecurity-opinion", "facts": [], "systems": [], "note": "No AI tool in a sector system."}
+{"n": 505, "slug": "2026-12-16-mar-alittihad-digital-sovereignty-study-day", "facts": [], "systems": [], "note": "No sectoral AI tool stated."}
+{"n": 506, "slug": "2026-12-16-mar-lematin-data-territoires-regions-finer-data", "facts": [], "systems": [], "note": "No sector AI tool is stated."}
+{"n": 507, "slug": "2026-12-16-mar-nichan-labs-manual-entry-health-insurance", "facts": [], "systems": [], "note": "Nothing on AI in a sector system."}

@@ -108,6 +108,7 @@ EGY,WORX AI 720 powered by Aurai Box,Egypt,other,Aurai Box,Cubic Information Sys
 EGY,Locust early-warning system,Egypt,sectorai,,Ministry of Agriculture and Land Reclamation,,2026-01-14-egy-sfegypt-agriculture-minister-fao-locust-early-warning
 EGY,Senna,Senna,sectorai,,"Applied Innovation Center, MCIT",,2026-12-14-egy-mcit-national-ai-ecosystem
 EGY,Karnak Legal / intelligent judicial assistant,Karnak Legal,other,,"Applied Innovation Center, MCIT",,2026-12-14-egy-mcit-national-ai-ecosystem
+EGY,Remote diagnostic units,Presidential Initiative for Remote Diagnostics,other,Telemedicine,Ministry of Communications and Information Technology,,2026-12-17-egy-ict-minister-new-valley-digital-projects
 ERI,CAD4TB,CAD4TB,sectorai,offline software,Thirona and Delft Imaging,,2020-03-06-eri-delft-cad4tb-moh-tb-screening
 ERI,CAD4TB,Eritrea,sectorai,Delft Light,Ministry of Health,,2026-01-01-eri-delft-imaging-impact-eritrea-cad4tb
 ETH,national monitoring and evaluation platform,Ethiopia,sectorai,"unified digital platform ('One Plan, One Report')",Ministry of Planning and Development,national,2026-05-18-ethiopia-data-sovereignty-ai-monitoring-platform
@@ -209,6 +210,7 @@ MAR,échographie prénatale assistée par intelligence artificielle,MAR,sectorai
 MAR,BlinkLab Dx1,MAR,sectorai,BlinkLab,Fondation Mohammed V pour la Solidarité,,2026-10-22-mar-depistage-de-l-autisme-blinklab-entame-le-deploiement-de-sa-technologi
 MAR,CGMS-Maroc,MAR,sectorai,machine-learning yield forecasting modules,Ministry of Agriculture,,2026-06-18-mar-cerealiculture-le-maroc-veut-developper-un-indice-composite-de-sechere
 MAR,Pôle Digital crop-mapping platform,Maroc,sectorai,,"Pôle Digital de l'Agriculture, de la Forêt et Observatoire de la Sécheresse",,2026-02-09-mar-atelier-de-formation
+MAR,AI for complaint processing and speech-to-text,Public prosecution,sectorai,,Presidency of the Public Prosecution,,2026-12-18-mar-medi1-khadamat-launch
 MDG,Enhanced Risk Assessment (ERA),Madagascar,sectorai,,Malagasy customs,,2025-06-07-douanes-madagascar-modele-ia-cedia-midi
 MDG,EC-MADA programme civil registration digitisation,Madagascar,other,Studia Inc OCR and AI-driven indexing,,,2026-05-08-studia-ai-digitisation-civil-records-intelligentcio
 MDG,Customs AI for data analysis and risk,Madagascar,sectorai,,Madagascar Customs,,2025-08-22-mdg-newsmada-douane-univ-antananarivo-data-ai
@@ -267,6 +269,7 @@ MWI,Malawi Digital Health Plant Services (MaDiPHS),MaDiPHS,sectorai,PlantVillage
 MWI,NDK AI loan scoring,Malawi,other,,TNM,,2026-12-09-mwi-tnm-ai-credit-scoring-mobile-loans
 MWI,AI for Public Good Challenge,AI for Public Good Challenge,other,,"UniPod Malawi, supported by UNDP",,2026-06-24-mwi-malawi-government-stakeholders-convene-at-unipod-to-shape-ai-solutions
 MWI,AI Collaborative: Health (AIC:H),Malawi,other,,"Emerson Collective, Google.org, Global Fund, Gates Foundation Exemplars with health ministries",,2026-12-09-gha-aic-h-40m-ai-for-health-in-africa
+MWI,AutLearn,AutLearn,other,AI tutor application,Student developers,,2026-12-18-mwi-times-ai-special-needs-education
 NAM,Remote Sensing Agricultural Services Agreement crop monitoring system,Namibia,sectorai,AI and satellite imagery,Ministry of Agriculture (contractor 6th Grain Corporation),,2026-08-20-namibian-cabinet-blocks-us-ai-crop-monitoring-tender
 NAM,AI agricultural monitoring programme,Namibia,sectorai,6th Grain Corporation,"Ministry of Agriculture, Fisheries, Water and Land Reform",,2026-08-17-namibia-agriculture-ai-deal-6th-grain-transparency
 NAM,CAD4TB,Namibia,sectorai,,Delft Imaging,,2026-02-15-nam-namibia-occurrence-of-asymptomatic-tb-in-active-case-finding-campaign
@@ -308,6 +311,7 @@ RWA,Vidante AI,Rwanda,sectorai,,Rwanda TVET Board initiative,,2026-12-09-rwa-ai-
 RWA,Lesson Plan AI,Rwanda,other,,,,2026-12-09-rwa-ai-training-200-tvet-teachers
 RWA,Afu,Rwanda,other,,Ant Group,,2026-12-08-rwa-ai-health-assistant-afu-draws-interest
 RWA,Tunga Agricultural Chatbot,Rwanda,other,,,,2026-03-25-rwa-rwanda-s-tunga-ai-project-releases-open-source-kinyarwanda-ai-models-a
+RWA,Rwanda Space Agency agricultural Earth observation and AI support,RSA,sectorai,,Rwanda Space Agency,,2026-12-17-rwa-rsa-rab-geospatial-monitoring-system
 SDN,Project Connect,Sudan,other,Giga real-time school connectivity map,Giga (UNICEF and ITU),,2026-08-10-omdena-giga-unicef-sudan-ai-school-detection
 SDN,mobile-first AI tool for detecting manipulated narratives and bot-amplified disinformation,Sudan,other,Valent,CDAC Network with Valent,,2025-11-04-cdac-network-sudan-ai-information-environment
 SEN,local AI application for judicial archives,Senegal,other,NVIDIA DGX Spark,"Direction de la Dematerialisation et de l'Automatisation, Ministry of Justice",TGI Pikine-Guediawaye pilot,2026-10-06-sen-rts-tgi-pikine-ia-archives-judiciaires
@@ -432,6 +436,8 @@ ZMB,Larry RX AI,Zambia,sectorai,drug interaction and compliance analysis tool,de
 ZMB,ZRA customs valuation risk management engine,Zambia,sectorai,,Zambia Revenue Authority,,2026-11-13-zmb-zra-zamtel-turn-to-local-innovation-to-drive-economic-growth
 ZMB,Obrizum AI learning pilot,Zambia,sectorai,AI-driven learning solution,Ministry of Technology and Science with Obrizum Group,,2026-03-11-zmb-zambia-tests-ai-powered-learning-in-schools
 ZMB,Zambia Revenue Authority customs machine-learning model,Zambia,sectorai,,Zambia Revenue Authority,,2026-10-22-zmb-smarter-customs-management-in-zambia-building-from-learnings-in-paragu
+ZMB,Zambia Revenue Authority AI initiatives,Zambia,sectorai,,Zambia Revenue Authority,,2026-12-17-zmb-institutionalising-artificial-intelligence-in-tax-administration-the-c
+ZMB,AI-supported document verification,Zambia Revenue Authority proposal,other,,Zambia Revenue Authority,,2026-12-16-zmb-zambias-university-ai-lab-needs-a-route-from-prototype-to-public-servi
 ZWE,AI Fuel Manager,Zimbabwe,other,,InfraCo,,2026-07-21-infraco-expands-ai-powered-towers
 ZWE,Smart Traffic Management and Surveillance Programme,Zimbabwe,sectorai,"AI cameras, 20 installed in Harare",Ministry of Home Affairs and Cultural Heritage with TelOne,national,2026-09-27-zwe-ai-traffic-camera-enforcement
 ZWE,Smart Traffic Management System,Zimbabwe,sectorai,AI traffic cameras,Zimbabwe Republic Police,national,2026-08-07-zimbabwe-ai-traffic-cameras-national-rollout
