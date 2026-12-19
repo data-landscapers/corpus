@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: gov.policy
 places: DZA; AGO; BEN; BWA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: e7828791c434
+record: c81f4ac58121
 ---
 
 # News, Nov – Dec 2026
@@ -246,6 +246,20 @@ Benin's mid-term evaluation of its 2023 to 2027 AI and big data strategy is due 
 **[Numérique au Bénin : deux missions de conseil estimées à 1,2 million de dollars chacune](https://beninwebtv.com/benin-wardip2-missions-conseil-infrastructures-gouvernance-numerique/)** — Bénin Web TV, 12 December 2026
 
 Benin's WARDIP2 procurement plan, updated on 9 December 2026, adds two advisory missions on digital infrastructure and on digital and data governance. Each is estimated at US$1.2 million, with signature scheduled for September 2027. No award has been made.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pacte pour le numérique et l'intelligence artificielle 2026-2033</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin : 654 millions $ pour faire du numérique un moteur de croissance](https://www.wearetech.africa/fr/fils/actualites/tech/benin-654-millions-pour-faire-du-numerique-un-moteur-de-croissance)** — wearetech.africa, 18 December 2026
+
+Benin launched its Digital and Artificial Intelligence Pact 2026–2033 in Cotonou on 14 December 2026, with World Bank support. It aims to mobilise CFA 400 billion, about US$654 million, for infrastructure, services, innovation and skills.
 
 </div>
 
@@ -561,6 +575,14 @@ Gabon's digital economy ministry and UNDP held a working session on 27 November 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Gabon/Intelligence artificielle : la stratégie nationale 2026-2030 soumise à validation](https://agpgabon.ga/gabon-intelligence-artificielle-la-strategie-nationale-2026-2030-soumise-a-validation/)** — Agence Gabonaise de Presse, 18 December 2026
+
+On 18 December 2026 Gabon put a draft national AI strategy for 2026-2030 to a validation meeting in Libreville. A roadmap and a draft AI framework law were also on the table. The digital economy ministry organised the meeting with the UN Development Programme.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -871,6 +893,20 @@ Mauritania's digital ministry held a private-sector round table in Nouakchott on
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Closure of gambling and betting platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الأمن الوطني يعلن إغلاق منصات القمار والمراهنات في موريتانيا](https://madar.mr/%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D9%85%D9%86%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D9%85%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%87%D9%86%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7)** — Madar, 18 December 2026
+
+Mauritania's national police chief announced that all gambling and betting platforms would be closed from 18 December 2026. He presented the step as protecting society from harmful effects of technology.
+
+</div>
+
+</div>
+
 ## Mauritius
 
 <div class="monthly-story" markdown="1">
@@ -1141,6 +1177,20 @@ KOICA handed Nigeria's e-Government Master Plan 2.0 for 2026 to 2030 to the comm
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Federal Civil Service Strategy and Implementation Plan 2026-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria Deepens Digital Connectivity Drive to Accelerate Inclusive Economic Growth](https://nitda.gov.ng/media/news/nigeria-digital-connectivity-inclusive-growth)** — NITDA, 18 December 2026
+
+Nigeria's National Council on Communications, Innovation and Digital Economy held its 14th regular meeting in Abuja on meaningful connectivity. Communications minister Bosun Tijani said the information and communication sector grew 13.53% in the third quarter of 2026. NITDA reported the meeting on 18 December.
+
+</div>
+
+</div>
+
 ## Sao Tome and Principe
 
 <div class="monthly-story" markdown="1">
@@ -1200,6 +1250,20 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 **[NIB and UNCTAD Advance Sierra Leone’s Digital Investment Agenda Through Policy Review and Capacity Building](https://nib.gov.sl/nib-and-unctad-advance-sierra-leones-digital-investment-agenda-through-policy-review-and-capacity-building/)** — National Investment Board, 15 December 2026
 
 Sierra Leone's National Investment Board and UNCTAD validated an Investment Policy Review focused on the digital economy. Workshops took place in Freetown on 24 to 26 November 2026. They fall under a four-year UN Development Account project running from 2026 to 2029.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital Health Policy 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MoH Sets Strategic Direction for 2027 Through “One Plan, One Budget, One Report, One Monitoring and Evaluation”](https://thecalabashnewspaper.com/archives/67182)** — The Calabash Newspaper, 18 December 2026
+
+Sierra Leone's health ministry presented a National Digital Health Policy 2026 at its annual sector review, which opened on 16 December 2026. It also presented a guideline on electronic medical records targeting 300 health facilities.
 
 </div>
 

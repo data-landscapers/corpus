@@ -1,10 +1,10 @@
 ---
 title: MoUs and other agreements — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: finance.mou
-places: BEN; BWA; BDI; CAF; CIV; COD; EGY; KEN; MUS; MOZ; NGA; SEN; ZAF; TZA; TUN
-record: 20e8fcede57c
+places: BEN; BWA; BDI; CAF; CIV; COD; EGY; KEN; MUS; MOZ; NGA; SEN; ZAF; TZA; TUN; ZWE
+record: 3d7979d2a7b0
 ---
 
 # News, Nov – Dec 2026
@@ -39,6 +39,8 @@ record: 20e8fcede57c
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zimbabwe">Zimbabwe</a>
 </nav>
 
 ## Benin
@@ -402,6 +404,22 @@ Tunisia's health minister met Indonesia's ambassador on 20 November 2026 to disc
 **[تونس وأندونيسيا توقعان مذكرة تفاهم لتعزيز التعاون في الصناعات الصيدلانية وإنتاج اللقاحات والصحة الرقمية](https://www.radiojeunes.tn/article/6b1d406cda2f5e5f98fc27bc/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%A3%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D8%A7-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%81%D9%8A_%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D8%A7%D9%86%D9%8A%D8%A9_%D9%88%D8%A5%D9%86%D8%AA%D8%A7%D8%AC_%D8%A7%D9%84%D9%84%D9%82%D8%A7%D8%AD%D8%A7%D8%AA_%D9%88%D8%A7%D9%84%D8%B5%D8%AD%D8%A9_%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9)** — Radio Jeunes (Radio Tunisienne), 12 December 2026
 
 Tunisia and Indonesia signed a health memorandum in Tokyo on 12 December 2026 that includes digital health. It also covers pharmaceuticals, vaccine production and technology transfer, with no sum stated.
+
+</div>
+
+</div>
+
+## Zimbabwe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Skills ministry memorandum with Binary University, Malaysia</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe, Malaysia sign five-year MoU to train thousands in digital skills](https://www.heraldonline.co.zw/new-zimbabwe-malaysia-sign-five-year-mou-to-train-thousands-in-digital-skills/)** — The Herald (Zimbabwe), 18 December 2026
+
+Zimbabwe's skills ministry has signed a five-year memorandum with Malaysia's Binary University. It provides subsidised training in AI, cybersecurity and data skills. The report of 18 December 2026 states no sum.
 
 </div>
 

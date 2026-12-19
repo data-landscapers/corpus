@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: gov.legislate
 places: DZA; AGO; BEN; BWA; CMR; CPV; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: cd2d3127e860
+record: 7d70e0a608e3
 ---
 
 # News, Nov – Dec 2026
@@ -374,6 +374,20 @@ Cabo Verde's regulator, ARME, has opened a consultation on identifying and signp
 **[CONGO/DROIT À L’INFORMATION: LE FOSSÉ QUI MAINTIENT LA LUTTE CONTRE LA CORRUPTION À QUAI EN AFRIQUE CENTRALE](https://www.groupecongomedias.com/congo-droit-a-linformation-le-fosse-qui-maintient-la-lutte-contre-la-corruption-a-quai-en-afrique-centrale/)** — Groupe Congo Médias, 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
 The Congolese group RPDH presented a report with Transparency International in Brazzaville on 20 November 2026 on access to information and anti-corruption in Central Africa. It calls on states in the region to enshrine access to information in general laws and enforce them. According to the catalogue entry, Angola alone in the region has such a law.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Organic law 27-2022 extending the press-freedom council to social media</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Questions orales avec débat au Sénat : le gouvernement rassure face aux interpellations](https://www.adiac-congo.com/content/questions-orales-avec-debat-au-senat-le-gouvernement-rassure-face-aux-interpellations-172853)** — Les Dépêches de Brazzaville, 18 December 2026
+
+Congo's finance minister told the Senate that a platform to digitise local authority revenue collection is being developed (reported 18 December 2026). Automatic allocation of receipts is proposed by 2027. The communication minister also set out a four-part approach to online disinformation.
 
 </div>
 
@@ -1372,6 +1386,20 @@ Mauritius's Cabinet approved digital driving licence regulations on 11 December 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data Protection Amendment Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritius raises the bar on personal data (interview of Drudeisha Madhub, Data Protection Commissioner)](https://lexpress.mu/s/mauritius-raises-the-bar-on-personal-data-565940)** — L’Express (Mauritius), 18 December 2026
+
+Mauritius's Data Protection Commissioner said an amendment bill will go to Parliament in 2027, with the aim of winning EU adequacy. New rules on data protection officers come into operation on 1 January 2027. L'Express published the interview on 18 December 2026.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -2259,6 +2287,28 @@ Pick n Pay took its asap! online grocery platform offline after identifying atte
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Communications Amendment Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Telecoms giants clash over proposed laws as MTN, Telkom demand withdrawal](https://sundayworld.co.za/business/telecoms-giants-clash-over-proposed-laws-as-mtn-telkom-demand-withdrawal/)** — Sunday World, 15 December 2026
+
+South Africa's mobile operators are split over the Electronic Communications Amendment Bill, Sunday World reported on 15 December 2026. MTN and Telkom want it withdrawn and Vodacom warns of constitutional problems. Cell C backs stronger regulation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google, Rain, Liquid raise concerns over South Africa’s proposed telecoms shake-up](https://sundayworld.co.za/business/google-rain-liquid-raise-concerns-over-south-africas-proposed-telecoms-shake-up/)** — Sunday World, 18 December 2026
+
+Rain, Liquid Intelligent Technologies and Google have raised concerns with MPs about South Africa's Electronic Communications Amendment Bill, 2026. They cite risks to investment certainty and spectrum rights, and question Icasa's powers. Sunday World reported this on 18 December 2026.
+
+</div>
+
+</div>
+
 ## Sudan
 
 <div class="monthly-story" markdown="1">
@@ -2345,6 +2395,20 @@ The Media Foundation for West Africa reviewed free expression in Togo to Septemb
 **[Togo : la HARC renforce l'encadrement des acteurs du numérique](https://techs.tg/2026/12/11/togo-la-harc-renforce-lencadrement-des-acteurs-du-numerique/)** — Techs Togo, 11 December 2026
 
 Togo's media regulator is moving to license online audiovisual media. A communiqué of 11 November 2026 gave operators until 18 December to file, ahead of authorisation agreements due at the session of 28 to 31 December.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Freedom of association bill with a national register of associations and foundations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conseil des ministres du 17 décembre 2026](https://www.republiquetogolaise.tg/gestion-publique/1812-12609-conseil-des-ministres-du-17-decembre-2026)** — Togo Officiel, 18 December 2026
+
+Togo's Council of Ministers gave a first reading on 17 December 2026 to a decree creating an interoperable national address base. It also adopted DVB-T2 and HEVC as the standards for digital terrestrial television.
 
 </div>
 

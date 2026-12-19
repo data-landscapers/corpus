@@ -1,10 +1,10 @@
 ---
 title: Open data — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: data.open
 places: AGO; BWA; BFA; CAF; TCD; COD; GNB; KEN; LBR; LBY; MDG; MWI; MUS; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
-record: 3b97640d2245
+record: c7b0908b3f50
 ---
 
 # News, Nov – Dec 2026
@@ -342,6 +342,20 @@ The Malawi Energy Regulatory Authority's reports page lists annual reports, fuel
 **[Mzuzu University lecturer releases Chichewa speech corpus on Hugging Face](https://ict.mzuni.ac.mw/2026/11/30/mzuzu-university-lecturer-releases-chichewa-speech-corpus-on-hugging-face/)** — Mzuzu University, Department of ICT, 30 November 2026
 
 Stanley Ndebvu of Mzuzu University has released a Chichewa speech corpus on Hugging Face, pairing recorded speech with text. Researchers can request access for approved non-commercial work on speech synthesis and recognition.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Malawi Low Resource Language Data Trust</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Teaching AI Chichewa: how a language data trust unlocked 13,000 hours of audio data in Malawi](https://blogs.worldbank.org/en/opendata/teaching-ai-chichewa--how-a-language-data-trust-unlocked-13-000-)** — World Bank (Data Blog), 17 December 2026
+
+Malawi's Chichewa language data trust now holds more than 13,000 hours of licensed audio. It has 17 content agreements, the World Bank reported on 17 December 2026. Two AI developers have early access. They must release their models openly.
 
 </div>
 

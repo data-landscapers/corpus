@@ -1,10 +1,10 @@
 ---
 title: Data Storage — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: infra.store
-places: DZA; AGO; BEN; BWA; BFA; CMR; COD; EGY; SWZ; ETH; GHA; KEN; LSO; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
-record: e5e9ad0292d8
+places: DZA; AGO; BEN; BWA; BFA; CMR; COM; COD; EGY; SWZ; ETH; GHA; KEN; LSO; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
+record: a8e93187df9e
 ---
 
 # News, Nov – Dec 2026
@@ -21,6 +21,8 @@ record: e5e9ad0292d8
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -132,6 +134,20 @@ Angola has opened a data centre for advance passenger information at Luanda's ne
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National cloud</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cloud : l'Angola développe des solutions locales de stockage et d'hébergement](https://www.wearetech.africa/fr/fils/actualites/gestion-publique/cloud-langola-developpe-des-solutions-locales-de-stockage-et-dhebergement)** — wearetech.africa, 18 December 2026
+
+Angola presented a national cloud offer, Angola Cloud, on 15 December 2026. It includes InfosiDrive, an online storage platform that authorities say can serve up to 10,000 users at once.
+
+</div>
+
+</div>
+
 ## Benin
 
 <div class="monthly-story" markdown="1">
@@ -227,6 +243,22 @@ Germany Trade & Invest posted on 17 November 2026 that a KfW-financed tender for
 
 </div>
 
+## Comoros
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data centre capacity and utilisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Souveraineté numérique : les Comores se dotent de leur propre écosystème](https://alwatwan.net/societe/souveraineté-numérique-i-les-comores-se-dotent-de-leur-propre-écosystème.html)** — Al-Watwan, 18 December 2026
+
+The Comoros digital agency ANADEN says its government data centre hosts more than half of the administration's data (reported 18 December 2026). The agency's own engineers have also built a secure government messaging platform. It is modernising the .km domain registry.
+
+</div>
+
+</div>
+
 ## DR Congo
 
 <div class="monthly-story" markdown="1">
@@ -311,6 +343,20 @@ National Bank of Egypt signed an MoU with Moro Hub, a subsidiary of Digital DEWA
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GPX Cairo 2 carrier-neutral data centre, New Cairo</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GPX Global Systems agrees US$145m sale of its Egyptian data centre business to Raya Data Center](https://datacentresafrica.com/gpx-global-systems-agrees-us145m-sale-of-its-egyptian-data-centre-business-to-raya-data-center/)** — Data Centres Africa, 17 December 2026
+
+GPX Global Systems agreed to sell its Egyptian data centre business to Raya Data Center. The price is US$145 million, plus up to US$7 million on performance. The sale needs regulatory approval. It is expected to close in the first half of 2027.
+
+</div>
+
+</div>
+
 ## Eswatini
 
 <div class="monthly-story" markdown="1">
@@ -368,6 +414,28 @@ Ethiopia's Innovation and Technology Minister, Frehiwot Tamru, ordered faster co
 **[Ethiopia’s Calub Natural Gas to Power New 80MW Computing Hub under Hong Kong Firm’s Deal](https://www.thereporterethiopia.com/53954/)** — The Reporter, 11 December 2026
 
 Dynasty Digital Holdings, a Hong Kong-listed firm, won shareholder approval for agreements on an 80MW computing facility at Calub in Ethiopia's Somali Region. It will run on natural gas. The firm will build and operate it. The three-year operating contract is expected to earn 192 million yuan in service fees.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wingu Africa and Safaricom Ethiopia locally hosted cloud partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Wingu Africa and Safaricom Partner to Expand Access to Cloud Services in Ethiopia](https://www.wingu.africa/latest-news/wingu-africa-and-safaricom-partner-to-expand-access-to-cloud-services-in-ethiopia)** — Wingu Africa, 17 December 2026
+
+Wingu Africa and Safaricom Ethiopia announced an agreement on 17 December 2026 to sell cloud services hosted in Ethiopia. Wingu will run the infrastructure, while Safaricom leads sales, billing and first-line support. No prices or launch date were given.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Can Local Cloud Win Over Ethiopian Businesses?](https://cioafrica.co/can-local-cloud-win-over-ethiopian-businesses/)** — CIO Africa, 18 December 2026
+
+A CIO Africa analysis on 18 December 2026 says Ethiopia's data storage rules favour locally hosted cloud. It notes that the Safaricom Ethiopia and Wingu Africa agreement, which it dates to 16 December, gives no prices or launch date.
 
 </div>
 

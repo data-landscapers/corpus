@@ -1,10 +1,10 @@
 ---
 title: Innovation ecosystem — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: tech.innovate
 places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; COM; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; MWI; MRT; MUS; MAR; NAM; NER; NGA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB
-record: 73cdd5d3d059
+record: 8062e5ab5530
 ---
 
 # News, Nov – Dec 2026
@@ -480,6 +480,34 @@ Egypt launched a Trade Tech Regulatory Sandbox and Innovation Hub on 18 November
 **[Egypt’s Finance and ICT Ministries Launch AI Hackathon to Engage Startups in Government Innovation](https://mof.gov.eg/en/media/learn-more/news-57)** — Ministry of Finance, Egypt, 25 November 2026
 
 The two ministries opened a hackathon on 25 November 2026. Startups have three weeks to build AI tools for tax, property valuation, financial analysis and social media. Winners receive cash prizes and may win contracts to implement their solutions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Aqar Exit</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La proptech égyptienne Aqar Exit lance ses opérations aux Émirats arabes unis](https://www.wearetech.africa/fr/fils/breves/breves-simple/la-proptech-egyptienne-aqar-exit-lance-ses-operations-aux-emirats-arabes-unis)** — wearetech.africa, 18 December 2026
+
+Aqar Exit, an Egyptian property resale platform founded in July 2026, has launched in the United Arab Emirates (reported 18 December 2026). It was valued at US$2 million in October and aims to raise US$5 million in 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FitNot Games</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’Égyptien Abdallah Elshabrawy adapte le quotidien arabe en jeux de simulation et puzzle](https://www.wearetech.africa/fr/fils/tech-stars/l-egyptien-abdallah-elshabrawy-adapte-le-quotidien-arabe-en-jeux-de-simulation-et-puzzle)** — wearetech.africa, 18 December 2026
+
+A profile published on 18 December 2026 covers Egyptian developer Abdallah Elshabrawy, who founded FitNot Games in 2019. The studio makes mobile games drawing on Arab daily life, including a puzzle about administrative errands.
 
 </div>
 
@@ -1040,6 +1068,20 @@ Le Shift Lab, an incubator set up by the French embassy with Wits University's T
 **[Six cohorts in, Visa Accelerator start-ups have combined portfolio value of $1.5bn](https://www.itweb.co.za/article/six-cohorts-in-visa-accelerator-start-ups-have-combined-portfolio-value-of-15bn/j5alrMQAXDGMpYQk)** — ITWeb South Africa, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 The Visa Africa Fintech Accelerator's sixth cohort, 21 start-ups from nine countries, closed with a demo day in Cape Town in late November. The 125 firms across six cohorts have raised more than $150 million since taking part. Their combined portfolio value is put at over $1.5 billion.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PocketCare digital healthcare platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[A father’s late-night worry inspired Matthew Rolls to build PocketCare](https://techcabal.com/2026/12/18/matthew-rolls-pocketcare-healthcare-sa/)** — TechCabal, 18 December 2026
+
+TechCabal profiled Matthew Rolls, founder of PocketCare, a South African platform connecting patients with medical professionals, on 18 December 2026. The self-funded service launched in October 2026. It is now asking employers to pay for staff access.
 
 </div>
 

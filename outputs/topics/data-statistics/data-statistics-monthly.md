@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: data.statistics
 places: DZA; AGO; BWA; BFA; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: bd578e9bcc2f
+record: 9b19a8a59f46
 ---
 
 # News, Nov – Dec 2026
@@ -220,6 +220,20 @@ Cabo Verde launched a National Human Rights Observatory in December 2026, with 1
 **[RGPH-4 : la Centrafrique compte 6 656 269 habitants, l’ICASEES pose la première pierre de son siège R+5](https://icasees.org/actualites/449-rgph4-resultats-6659269-habitants-premiere-pierre-r5)** — ICASEES, 12 December 2026
 
 The Central African Republic's statistics institute presented census results on 10 December 2026 showing 6,656,269 people. The count was fully digital and had World Bank support. The 2003 census had recorded 3,895,139.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Harmonised consumer price index (IHPC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASEES : atelier de formation sur l’extension de la base de l’IHPC et le logiciel MATRIX](https://icasees.org/actualites/toutes-les-actualites/452-icasees-atelier-formation-extension-base-ihpc-logiciel-matrix)** — ICASEES, 18 December 2026
+
+The Central African Republic's statistics institute began ten days of training on 17 December 2026 for price collectors and supervisors. The consumer price index is to cover 13 towns from 2027, up from six, using CEMAC's MATRIX application.
 
 </div>
 

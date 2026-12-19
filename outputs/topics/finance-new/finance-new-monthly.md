@@ -1,10 +1,10 @@
 ---
 title: New investments — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: finance.new
-places: DZA; BEN; BFA; CPV; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; SLE; ZAF; SDN; TZA; TUN; UGA
-record: e25581cd1420
+places: DZA; BEN; BFA; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
+record: fe2e93b5f397
 ---
 
 # News, Nov – Dec 2026
@@ -17,6 +17,8 @@ record: e25581cd1420
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -52,11 +54,15 @@ record: e25581cd1420
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#somalia">Somalia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -130,6 +136,38 @@ The World Bank and Burkina Faso are trying to speed up a US$150 million digital 
 **[Portugal lança linha de crédito de 100 ME para investimento em Cabo Verde](https://expressodasilhas.cv/economia/2026/12/15/portugal-lanca-linha-de-credito-de-100-me-para-investimento-em-cabo-verde/105953)** — Expresso das Ilhas, 15 December 2026
 
 Portugal is launching a €100 million credit line for business investment in Cape Verde, announced in December 2026. The digital economy is among the target sectors. The state guarantees up to 70%, and Banco Português de Fomento operates the line.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nova Linha de Crédito Portugal – Cabo Verde](https://www.bpfomento.pt/pt/noticias/nova-linha-de-credito-portugal-cabo-verde/)** — Banco Português de Fomento, 17 December 2026
+
+Portugal's development bank announced a revolving EUR 100 million credit line on 17 December 2026 for Portuguese firms investing in Cabo Verde. Each operation can receive up to EUR 20 million, and the digital economy is a priority sector.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cabo Verde: Portugal Admite Reforçar Linha de Crédito de 100 M€](https://www.diarioeconomico.co.mz/2026/12/18/mundo/africa/cabo-verde-portugal-admite-reforcar-linha-de-credito-de-100-me/)** — Diário Económico, 18 December 2026
+
+Portugal said in Praia on 17 December 2026 that it could enlarge its €100 million credit line for Cabo Verde if demand warrants. The first state-guaranteed loans are expected in the first quarter of 2027. The digital economy is among the eligible areas.
+
+</div>
+
+</div>
+
+## Chad
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Bank Group Country Partnership Framework FY26-FY31</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Tchad et la Banque mondiale renouvellent leur cadre de partenariat pour 6 ans](https://tchadinfos.com/2026/12/17/le-tchad-et-la-banque-mondiale-renouvellent-leur-cadre-de-partenariat-pour-6-ans/)** — Tchadinfos, 17 December 2026
+
+Chad and the World Bank launched a 2026–2031 partnership framework on 17 December 2026 that includes support for digital infrastructure. They also launched a US$100 million project for small businesses and finance access, and a US$150 million agribusiness project.
 
 </div>
 
@@ -252,6 +290,28 @@ The African Development Bank Group approved US$90 million for a census and econo
 </div>
 
 ## Egypt
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IFC equity investment in Nawy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IFC — Nawy proptech equity investment, 2026](https://www.technotime.net/19568)** — IFC, 12 November 2026
+
+IFC approved up to US$20 million in equity for Nawy, an Egyptian property technology platform, on 12 November 2026. The agreements had not then been signed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IFC Approves $20 Million Equity Investment in Egypt's Proptech Platform Nawy](https://www.technotime.net/19568)** — Techno Time, 18 December 2026
+
+The International Finance Corporation approved up to US$20 million in equity for Egyptian property platform Nawy on 12 November 2026. Its disclosure still lists the investment as pending signature.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -725,6 +785,22 @@ Sierra Leone's finance ministry has published environmental and social commitmen
 
 </div>
 
+## Somalia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SCALED-UP project (World Bank and Somalia Multi-Partner Fund)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Building Somalia's Digital Future](https://www.worldbank.org/en/news/video/2026/12/16/building-somalia-digital-future)** — World Bank, 16 December 2026
+
+The World Bank reported on 16 December 2026 that Somalia's SCALED-UP project had enabled about 1.5 million digital IDs. It had also supported finance for nearly 6,000 small businesses.
+
+</div>
+
+</div>
+
 ## South Africa
 
 <div class="monthly-story" markdown="1">
@@ -864,6 +940,22 @@ AfriqueMatin sets out the European Investment Bank's country loans within the EU
 
 </div>
 
+
+</div>
+
+## Togo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Second Development Policy Operation (IDA policy credit)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo Uses Innovative Debt Financing to Expand Electricity Access and Support Job Creation](https://www.worldbank.org/en/news/press-release/2026/12/17/togo-innovative-debt-financing-expand-electricity-access-and-support-job-creation)** — World Bank, 17 December 2026
+
+The World Bank Group said on 17 December 2026 it is backing a debt swap for Togo, expected to raise up to €180 million. A related €107.1 million policy credit, approved on 14 December, supports reforms that include wider digital connectivity. The guarantees for the swap have not yet been signed.
+
+</div>
 
 </div>
 

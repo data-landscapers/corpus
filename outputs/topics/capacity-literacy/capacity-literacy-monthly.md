@@ -1,10 +1,10 @@
 ---
 title: Literacy — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: capacity.literacy
-places: BFA; CPV; COG; CIV; COD; EGY; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MUS; MOZ; NGA; SEN; SLE; ZAF; SDN; TGO; UGA; ZMB
-record: 151c20520b90
+places: BFA; CPV; COG; CIV; COD; EGY; GAB; GMB; GHA; GIN; KEN; LBR; MDG; MWI; MUS; MOZ; NGA; SEN; SLE; ZAF; SDN; TGO; UGA; ZMB
+record: 042ddaecce58
 ---
 
 # News, Nov – Dec 2026
@@ -27,6 +27,8 @@ record: 151c20520b90
 <a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -278,6 +280,22 @@ GICTA opened a two-week training programme in AI and software engineering for go
 **[Government inaugurates smart classroom block at NAVASCO](https://www.graphic.com.gh/news/general-news/ghana-news-government-inaugurates-smart-classroom-block-at-navasco.html)** — Graphic Online, 8 December 2026
 
 Ghana has inaugurated a 13-classroom smart block at Navrongo Senior High School. It is the country's third such block. It was built with KATON, whose country manager said all pre-tertiary students are on its learning system.
+
+</div>
+
+</div>
+
+## Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communication authority's national week on responsible social-media use</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : la HAC annonce une semaine nationale de sensibilisation dès janvier pour « humaniser l’espace numérique »](https://guineenews.org/2026/12/18/guinee-la-hac-annonce-une-semaine-nationale-de-sensibilisation-des-janvier-pour-humaniser-lespace-numerique/)** — Guinéenews, 18 December 2026
+
+Guinea's High Authority for Communication said on 17 December 2026 that it plans a national week on responsible social media use. It is due in early January 2027 and targets young people, pupils and students. The announcement follows the authority's first sanctions.
 
 </div>
 

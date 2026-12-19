@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: digital.localgov
 places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; KEN; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; UGA
-record: fd68ebb8e616
+record: 79a37906a133
 ---
 
 # News, Nov – Dec 2026
@@ -272,6 +272,42 @@ The governor of Qalyubia in Egypt chaired a meeting on 16 December 2026 on build
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Governorate digital transformation programmes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt’s ICT Minister Concludes New Valley Visit with Post Office Inauguration and Review of Digital Projects](https://www.technotime.net/19553)** — Techno Time, 17 December 2026
+
+Egypt's ICT minister ended a visit to New Valley governorate, reported on 17 December 2026, by inspecting digital and postal projects. A Telecom Egypt fibre project in El Kharga reaches 1,896 homes, with 722 customers using the service.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الاتصالات يشهد توقيع 4 اتفاقيات تعاون لدعم التحول الرقمي والتنمية المجتمعية الرقمية](https://sis.gov.eg/ar/المركز-الإعلامي/الأخبار-والتقارير/وزير-الاتصالات-يشهد-توقيع-4-اتفاقيات-تعاون-لدعم-التحول-الرقمي-والتنمية-المجتمعية-الرقمية/)** — State Information Service (Egypt), 17 December 2026
+
+Egypt's ICT ministry signed four agreements in New Valley governorate on 17 December 2026. They cover digital development of local government, digital skills and research with local universities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sharqia Governorate electronic institutional memory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[محافظ الشرقية يشيد بأرشفة وحفظ أكثر من 119 ألف ملف إلكتروني خلال 2026](http://sharkia.gov.eg/DispNews.aspx?ID=195)** — Sharqia Governorate, 17 December 2026
+
+Egypt's Sharqia Governorate says it archived 119,476 files electronically during 2026. Its total since 2021 stands at 871,220.
+
+</div>
+
+</div>
+
 ## Eswatini
 
 <div class="monthly-story" markdown="1">
@@ -509,6 +545,21 @@ UNDP Morocco is seeking proposals to design a governance framework for digital t
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tanger-Tetouan-Al Hoceima regional strategic watch observatory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les régions veulent des données plus fines pour mieux piloter leur développement](https://lematin.ma/economie/les-regions-veulent-des-donnees-plus-fines-pour-piloter-leur-developpement/381384)** — Le Matin, 16 December 2026
+
+Speakers at a Tangier data forum on 15 December 2026 called for more detailed local statistics and regular exchanges between administrations. Bank Al-Maghrib said it is preparing an open data portal with territorial figures.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -641,6 +692,20 @@ Galaxy Backbone delivered automated legislative chambers for the Zamfara State H
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cross River 360 Gov AI</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cross River State Takes Its Digital Transformation Agenda to the Global Stage at GovTech AI Bootcamp in South Korea](https://news.crossriverstate.gov.ng/cross-river-state-takes-its-digital-transformation-agenda-to-the-global-stage-at-govtech-ai-bootcamp-in-south-korea/)** — Cross River State Ministry of Information, 18 December 2026
+
+Nigeria's Cross River State attended a World Bank GovTech AI bootcamp in Seoul from 7 to 11 December 2026. It plans to pilot its 360 Gov AI programme in the revenue service and lands ministry. A first milestone is set for February 2027.
+
+</div>
+
+</div>
+
 ## Somalia
 
 <div class="monthly-story" markdown="1">
@@ -682,6 +747,20 @@ The City of Cape Town said on 9 December 2026 that it has set up a digital foren
 **[WATCH: Taxi driver left baffled as smart traffic cameras track him](https://www.citizen.co.za/news/watch-taxi-driver-left-baffled-as-mec-tracks-him-using-smart-traffic-cameras/)** — The Citizen, 9 December 2026
 
 Gauteng's roads department is piloting traffic lights with steerable cameras, microphones and speakers that track vehicles and capture registrations. In a demonstration on 7 December 2026, a parked taxi's owner was traced in about eight minutes. An AI facial recognition feature is under development, and the department says privacy law would need to be addressed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">eThekwini adaptation of Hamburg's HANS SDG analysis tool</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[HANS travels south - AI-Powered Municipal SDG Intelligence Partnership between Hamburg and eThekwini, South Africa](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=DE-1-202649218-118275)** — Federal Ministry for Economic Cooperation and Development (BMZ), 15 December 2026
+
+Germany's development ministry reports a commitment of US$30,763 for a Hamburg partnership with eThekwini, South Africa. The project concerns an AI tool that draws information on the Sustainable Development Goals from municipal data.
 
 </div>
 

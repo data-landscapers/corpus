@@ -1,10 +1,10 @@
 ---
 title: ICT Industry — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: tech.industry
-places: DZA; BEN; BWA; CMR; CPV; CIV; EGY; GNQ; SWZ; GMB; GIN; KEN; MDG; MAR; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
-record: ac221f23cb6e
+places: DZA; BEN; BWA; CMR; CPV; CIV; EGY; GNQ; SWZ; GMB; GIN; KEN; MDG; MAR; RWA; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
+record: 5aa8a7ada98c
 ---
 
 # News, Nov – Dec 2026
@@ -37,6 +37,8 @@ record: ac221f23cb6e
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -377,6 +379,21 @@ Vodafone's H1 FY27 results say Kenya's Court of Appeal ordered on 13 October 202
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telkom Kenya repositioning as an infrastructure company</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ATF 2026: Mugo Kibati on Telkom Kenya's infrastructure-first pivot](https://www.connectingafrica.com/investment/atf-2026-mugo-kibati-on-telkom-kenya-s-infrastructure-first-pivot)** — Connecting Africa, 17 December 2026
+
+Telkom Kenya's chief executive said the company is shifting from retail mobile towards infrastructure (interview published 17 December 2026). The focus is cable landing stations, national fibre and the T-kash mobile money service.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -418,6 +435,22 @@ Yas Group has signed Whale Cloud to modernise its operations and business suppor
 **[Présentation du projet de budget sectoriel 2027 du ministère de l’Intelligence artificielle, de la Transformation numérique et de la Réforme de l’administration devant la Chambre des conseillers](https://mmsp.gov.ma/fr/actualites/pr%C3%A9sentation-du-projet-de-budget-sectoriel-2027-du-minist%C3%A8re-de-l%E2%80%99intelligence-artificielle-de-la-transformation-num%C3%A9rique-et-de-la-r%C3%A9forme-de-l%E2%80%99administration-devant-la-chambre-des-conseillers)** — Ministère de l'Intelligence artificielle, de la Transformation numérique et de la Réforme de l'Administration, 24 November 2026
 
 On 24 November 2026, Morocco's AI and digital ministry presented its 2027 budget to the House of Councillors. Its 2027 plans include open-source national language models, more Jazari institutes and a 'Cloud First' policy. It put 2025 offshoring export receipts at MAD 27.08 billion, with 167,000 jobs.
+
+</div>
+
+</div>
+
+## Rwanda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Information and communication services output</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GDP National Accounts, Quarter 3, 2026](https://statistics.gov.rw/sites/default/files/documents/2026-12/GDP%20National%20Accounts%202026%20Q3.pdf)** — National Institute of Statistics of Rwanda, 15 December 2026
+
+Rwanda's statistics institute reported in December 2026 that information and communication services grew 21% year on year in the third quarter. GDP as a whole grew 8.6%.
 
 </div>
 

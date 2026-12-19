@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 8a324c5a72f4
+record: f0ec2ecd8b61
 ---
 
 # News, Nov – Dec 2026
@@ -134,6 +134,14 @@ Algeria's High Commission for Digitization trained information system officials 
 **[تحريات في صحة الوثائق الإلكترونية بقطاع التربية](https://www.echoroukonline.com/تحريات-في-صحة-الوثائق-الإلكترونية-بقط)** — Echorouk El Yawmi, 6 December 2026
 
 Education directorates in Algeria's wilayas have told school heads to appoint agents to verify electronically issued administrative documents, Echorouk reported on 6 December 2026. The deadline was 8 December. Agents need accounts on the national government digital services portal to use the verification platform.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[On refuse encore vos documents numériques au guichet ? Ce nouveau mécanisme de l’État écarte toute excuse](https://www.algerie360.com/dzair-digital-services-documents-numeriques-benmouloud/)** — Algérie360, 18 December 2026
+
+Algeria's High Commissioner for Digitisation says each document from the Dzair Digital Services portal now carries its own national number (reported 18 December 2026). Officials can use it to check the original. Citizens' complaints about refused documents are visible to the administrations concerned and centrally.
 
 </div>
 
@@ -363,6 +371,20 @@ Angola presented SILAC 2.0 on 14 December 2026, a system for applying for and tr
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">SIGGEC consular management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola vai digitalizar serviços diplomáticos e consulares através de novas soluções tecnológicas - Menos Fios](https://www.menosfios.com/angola-vai-digitalizar-servicos-diplomaticos-e-consulares-atraves-de-novas-solucoes-tecnologicas/)** — Menos Fios, 17 December 2026
+
+Angola's foreign ministry and Institute of Administrative Modernisation signed a memorandum to digitise diplomatic and consular services, reported on 17 December 2026. It covers legal archives dating from 1975 and extends the SIGGEC consular system, starting in São Paulo.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">TriDigital PALOP digital maturity framework and platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -370,6 +392,20 @@ Angola presented SILAC 2.0 on 14 December 2026, a system for applying for and tr
 **[PALOP avançam com instrumento comum para avaliar a maturidade digital da Administração Pública](https://intic.gov.mz/palop-avancam-com-instrumento-comum-para-avaliar-a-maturidade-digital-da-administracao-publica/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a>
 
 Mozambique's information technology institute announced on 17 December 2026 a 17-month project called TriDigital. It will build a common methodology and digital platform. They will assess the digital maturity of public administration in Mozambique, Angola, Guinea-Bissau and Sao Tome and Principe.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Migration service modernisation and digitalisation programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ministério do Interior pretende reforçar eficiência e transparência no atendimento do SME](https://correiokianda.info/ministerio-do-interior-pretende-reforcar-eficiencia-e-transparencia-no-atendimento-do-sme/)** — Correio da Kianda, 18 December 2026
+
+Angola's interior minister said on 16 December 2026 that the migration service will continue its digitisation programme. The stated aim is simpler, faster migration services with more procedures online.
 
 </div>
 
@@ -712,6 +748,28 @@ Cameroon's order of chartered accountants presented a verification tool in Doual
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Road haulier and vehicle licensing system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Avis d'attribution du contrat n°014/2026 : système d'agrément des transporteurs et des moyens de transport routier au Cameroun](https://armp.cm/details?id_publication=38191&type_publication=COMM)** — Projet PCDN (MINT Cameroun), publié par l'ARMP, 14 December 2026
+
+A notice dated 14 December 2026 shows Cameroon's transport ministry has awarded SERVOO a contract. The system will license road hauliers and vehicles. The price was negotiated down from CFA 208.7 million to CFA 142.4 million. The contract runs 12 months.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroon Awards CFA 142 Million Contract for New Road Transport Licensing System](https://www.businessincameroon.com/public-management/1812-17422-cameroon-awards-cfa-142-million-contract-for-new-road-transport-licensing-system)** — Business in Cameroon, 18 December 2026
+
+Cameroon awarded Douala firm SERVOO a CFA 142.4 million contract to build a licensing system for road transport operators and vehicles. The award notice, dated 14 December 2026, allows 12 months. The work falls under the Douala–N'Djamena corridor project.
+
+</div>
+
+</div>
+
 ## Cape Verde
 
 <div class="monthly-story" markdown="1">
@@ -911,6 +969,34 @@ Quipux Afrique opened its second digital transport services agency in Abidjan on
 **[L'ONEP célèbre 20 ans d'engagement citoyen avec une nouvelle ambition de modernisation et de proximité](https://www.linfodrome.com/societe/128713-l-onep-celebre-20-ans-d-engagement-citoyen-avec-une-nouvelle-ambition-de-modernisation-et-de-proximite)** — Linfodrome, 12 December 2026
 
 Côte d'Ivoire's drinking water office ONEP announced a reporting platform on 11 December 2026. The public will use ONEP CONNECT to report supply problems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digitised vehicle registration at the single vehicle window (GUA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d'Ivoire : Guichet unique automobile, plus de 200 000 véhicules immatriculés en un an, Souleymane Touré annonce une modernisation - KOACI](https://www.koaci.com/article/2026/12/17/cote-divoire/societe/cote-divoire-guichet-unique-automobile-plus-de-200-000-vehicules-immatricules-en-un-an-soulaymane-toure-annonce-une-modernisation_203794.html)** — KOACI, 17 December 2026
+
+Côte d'Ivoire's single window for vehicles reported on 17 December 2026 that more than 200,000 vehicles had been registered in a year. The registration process was digitised on 1 December 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">JULABA digital activity pathway for food-crop traders</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP / La DGE forme les acteurs du vivrier marchand à l’appropriation d’une solution digitale du parcours d’activité - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-la-dge-forme-les-acteurs-du-vivrier-marchand-a-lappropriation-dune-solution-digitale-du-parcours-dactivite/)** — Agence Ivoirienne de Presse, 18 December 2026
+
+Côte d'Ivoire's employment directorate and the universal service agency ANSUT introduced food-crop traders to JULABA, a digital activity tool, on 17 December 2026. Operational deployment is due from 2027 as part of the strategy to formalise the economy.
 
 </div>
 
@@ -1232,6 +1318,22 @@ The Digital Egypt platform now offers three more labour ministry services. Worke
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Labour ministry mobile service units</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[6 خدمات إلكترونية ووحدات متنقلة.. وزارة العمل تطور منظومة تقديم الخدمات للعمال وأصحاب الأعمال](https://www.youm7.com/story/2026/12/18/6-خدمات-إلكترونية-ووحدات-متنقلة-وزارة-العمل-تطور-منظومة-تقديم/7658695)** — Youm7, 18 December 2026
+
+Egypt's labour ministry added three services on the Digital Egypt platform, bringing its total there to six (reported 18 December 2026). It also launched two mobile units. They handle work certificates, contract filing and authenticated resignations at work sites.
+
+</div>
+
+</div>
+
 ## Equatorial Guinea
 
 <div class="monthly-story" markdown="1">
@@ -1519,6 +1621,14 @@ Gabon began preparatory work on a national public services portal with the Emira
 </div>
 
 
+<div class="bulletin-item" markdown="1">
+
+**[Gabon signs MoU with UAE consortium to drive digitalisation of public services](https://techreviewafrica.com/news/8908/gabon-signs-mou-with-uae-consortium-to-drive-digitalisation-of-public-services)** — Tech Review Africa, 18 December 2026
+
+Gabon's digital economy minister signed a memorandum with the Emirati consortium Tahaluf and National Pulse Group on digitising public administration. It covers work on the National Public Services Portal. The report of 18 December 2026 gives no signing date.
+
+</div>
+
 </div>
 
 ## Gambia
@@ -1750,6 +1860,34 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 **[Régulation des jeux : le Liberia s’inspire du modèle guinéen pour renforcer son dispositif de contrôle](https://mediaguinee.com/2026/12/regulation-des-jeux-le-liberia-sinspire-du-modele-guineen-pour-renforcer-son-dispositif-de-controle/)** — Mediaguinee, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
 
 A Liberian delegation studied Guinea's digital monitoring of gaming operators on 10 and 11 December 2026. The system combines regulation with payment gateways. The delegation's head said Liberia wants to draw on the model.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GEVA administrative visits management platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lancement de GEVA : une solution numérique pour moderniser la gestion des visites administratives](https://ande.gov.gn/lancement-de-geva-une-solution-numerique-pour-moderniser-la-gestion-des-visites-administratives/)** — Agence Nationale de Digitalisation de l’État (ANDE), 17 December 2026
+
+Guinea's digitalisation agency ANDE announced the GEVA platform on 17 December 2026. It handles online appointments and administrative visits to public institutions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">La Poste Guinéenne digital services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conakry/Poste guinéenne : le ministre Fana Soumah inaugure le showroom moderne d’Almamya](https://agpguinee.com/conakry-poste-guineenne-le-ministre-fana-soumah-inaugure-le-showroom-moderne-dalmamya/)** — Agence Guinéenne de Presse, 18 December 2026
+
+Guinea's postal operator opened a modernised showroom at its Almamya main branch in Conakry on 18 December 2026. It adds digital counters and is meant to offer paperless financial and administrative services over time.
 
 </div>
 
@@ -2440,6 +2578,42 @@ Mali's Transport Directorate is taking motorbike and tricycle registration appli
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Real-time monitoring mechanism for government action</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Mali prépare un suivi en temps réel de l’action gouvernementale](https://aesnews.com/mali-suivi-temps-reel-action-gouvernementale/)** — AES News, 16 December 2026
+
+Mali's Ministry of State Refoundation is studying a mechanism to track public policies and government results in real time. Experts reviewed a provisional report in Bamako on 15 December 2026, and its form is still undecided.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">e-Vérif administrative document verification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Au Mali, e-Vérif doit contrôler l’authenticité des documents administratifs](https://aesnews.com/mali-e-verif-authenticite-documents-administratifs/)** — AES News, 18 December 2026
+
+Mali's e-Vérif platform, validated on 17 December 2026, is meant to check whether official documents are genuine. Criminal record and nationality certificates come first. Diplomas and attestations could be added later.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Certification et signature électroniques : Le comité tient sa première session ordinaire](https://www.lessor.ml/posts/certification-et-signature-electroniques-le-comite-tient-sa-premiere-session-ordinaire-6b2514cf2dc8e)** — L’Essor, 18 December 2026
+
+Mali's electronic certification and signature committee validated e-Vérif, a tool built by the state ICT agency AGETIC, on 17 December 2026. The certification service's duties are due to pass to the new information systems security agency, ANSSI.
+
+</div>
+
+</div>
+
 ## Mauritania
 
 <div class="monthly-story" markdown="1">
@@ -2694,6 +2868,28 @@ Morocco's Interior Minister, in a written parliamentary reply reported on 16 Dec
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Khadamat public prosecution online services platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Documents judiciaires en ligne : le Ministère public lance la plateforme « KHADAMAT »](https://telquel.ma/2026/12/18/documents-judiciaires-en-ligne-le-ministere-public-lance-la-plateforme-khadamat_2023747)** — TelQuel, 18 December 2026
+
+TelQuel reports that the announcement of Morocco's Khadamat prosecution platform on 18 December 2026 gave neither response times nor any fee. It notes that prosecutors recorded 574,972 complaints in 2025.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الإطلاق الرسمي لمنصة "خدمات" الرقمية لطلب الوثائق القضائية والخدمات القانونية](https://www.medi1news.com/ar/article/420105.html)** — Medi1News, 18 December 2026
+
+Morocco's public prosecution service launched Khadamat on 18 December 2026, an online platform for judicial documents. It opens with five requests, including copies of complaints and police reports. Officials also described plans to use AI to speed up complaint handling.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -2796,6 +2992,20 @@ Namibia's tourism minister asked the new Gambling Board on 1 December 2026 to pr
 **[Ngurare calls for online government job applications](https://futuremedianews.com.na/2026/12/15/ngurare-calls-for-online-government-job-applications/)** — Future Media News, 15 December 2026
 
 Namibia's Prime Minister, Elijah Ngurare, asked government executive directors to work towards an online application system for public-sector vacancies. He said young ICT graduates should develop it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Archives digitisation of historical collections</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Young Archivists with UNESCO’s Support Bring Namibia’s History into the Digital Age](https://www.unesco.org/en/articles/young-archivists-unescos-support-bring-namibias-history-digital-age)** — UNESCO, 16 December 2026
+
+Namibia's National Archives has digitised 130 of 188 boxes of its Administrator-General Collection, UNESCO reported on 16 December 2026. UNESCO supplied computers and scanners for the work.
 
 </div>
 
@@ -3017,6 +3227,34 @@ The Central Bank of Nigeria inaugurated a Federation Account system called One V
 **[NITDA Engages IT Companies On Redesigned Registration Portal, Seeks Improved Digital Regulatory Service](https://www.cyberera.com.ng/nitda-engages-it-companies-on-redesigned-registration-portal-seeks-improved-digital-regulatory-service/)** — Cyber Era, 15 December 2026
 
 NITDA consulted Nigerian IT firms on a redesigned portal for its IT company registration service and on the registration guidelines. It asked the firms to test the portal and review the guidelines.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dataphyte digital governance toolkit and scorecard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CSO deploys scorecard to track digital governance in 10 federal agencies](https://businessday.ng/news-2/article/cso-deploys-scorecard-to-track-digital-governance-in-10-federal-agencies/)** — BusinessDay, 18 December 2026
+
+Dataphyte Foundation has begun trialling a digital governance toolkit and scorecard with 10 Nigerian federal agencies, BusinessDay reported on 18 December 2026. The agencies are to give feedback within three months. The foundation names data exchange between agencies as the main gap.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital Marketplace for government cloud procurement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria's National Digital Cloud Policy: Opportunities, Obligations and Investment Implications](https://loyalnigerianlawyer.com/nigerias-national-digital-cloud-policy-opportunities-obligations-and-investment-implications/)** — Loyal Nigerian Lawyer, 18 December 2026
+
+A law firm article of 18 December 2026 reviews Nigeria's National Digital Cloud Policy, unveiled on 17 August 2026. It covers investment incentives, cloud-first procurement and four levels of sovereign data. Only part of the article was captured.
 
 </div>
 
@@ -3360,6 +3598,20 @@ Sierra Leone's Immigration Department set 1 January 2027 to finish digitalising 
 **[Somalia Moves Aviation Licensing Online in Step Towards EAC Safety Standards](https://www.dawan.africa/news/somalia-moves-aviation-licensing-online-in-step-towards-eac-safety-standards)** — Dawan Africa, 27 November 2026
 
 Somalia's civil aviation authority launched the first phase of SOFIA, an online licensing platform, announced on 26 November 2026. It follows the rules of CASSOA, the East African Community's aviation oversight body. Personal licensing is live and implementation is past 50%. The director general said at least US$500,000 was spent on servers and equipment.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Parliament system of the House of the People</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia’s parliament embraces digital technology to improve transparency](https://www.trtafrika.com/english/article/3afaba563bda)** — TRT Afrika, 18 December 2026
+
+Somalia's lower house has introduced electronic voting, microphones at members' seats and unified live-streaming of proceedings. TRT Afrika reported the changes on 18 December 2026 as part of the Speaker's first 100 days. Members previously voted by raising their hands.
 
 </div>
 
@@ -3783,6 +4035,20 @@ Tanzania's Public Procurement Appeals Authority plans to record and transcribe a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Huduma Pamoja one-stop public service centres at post offices</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania expands digital public services with five new Huduma Pamoja centres](https://techreviewafrica.com/news/8901/tanzania-expands-digital-public-services-with-five-new-huduma-pamoja-centres)** — Tech Review Africa, 18 December 2026
+
+Five more Huduma Pamoja one-stop centres are due to open through Tanzania's postal network, according to a report of 18 December 2026. Japan funds the project through the Universal Postal Union. The centres are expected to reach 60,000 more people a year.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -4072,6 +4338,34 @@ UNDP is seeking a firm to build and pilot an SMS and USSD platform in Uganda for
 **[Govt to phase out manual procurement in 100 entities by January 2027](https://www.monitor.co.ug/uganda/news/national/govt-to-phase-out-manual-procurement-in-100-entities-by-january-2027-11245614)** — Daily Monitor, 10 December 2026
 
 Uganda will bar parallel manual procurement in 100 public entities from January 2027, the Acting Accountant General said on 9 December 2026. They must run the whole cycle on the electronic procurement system. That brings coverage to 136 of 441 entities, with 2029 the target for all.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trade ministry e-services portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ministry of Trade Launches E-services Portal to Cut Paperwork for Traders](https://explorer.co.ug/ministry-of-trade-launches-e-services-portal-to-cut-paperwork-for-traders/)** — Explorer Uganda, 18 December 2026
+
+Uganda's trade ministry has opened a single online portal for import and export permits, industrial licences and cooperative registration. Traders can also report non-tariff barriers there. The launch was reported on 18 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UgMeet government video conferencing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NITA-U Rolls Out UgMeet to Boost Secure Virtual Collaboration Across Government](https://nita.go.ug/news-updates/nita-u-rolls-out-ugmeet-boost-secure-virtual-collaboration-across-government)** — NITA-U, 18 December 2026
+
+Uganda's IT authority, NITA-U, has introduced UgMeet, a locally hosted video conferencing platform for ministries, agencies and district governments. The authority says it strengthens data sovereignty and helps manage software subscription costs. It was reported on 18 December 2026.
 
 </div>
 

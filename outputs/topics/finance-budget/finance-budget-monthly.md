@@ -1,10 +1,10 @@
 ---
 title: Domestic budget appropriations and expenditure — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: finance.budget
 places: BEN; CIV; GIN; LBR; MLI; MRT; MAR; MOZ; NAM; SEN; SYC; SOM; SDN; TUN; ZMB; ZWE
-record: 63f3d90c7ac7
+record: 97befbb90418
 ---
 
 # News, Nov – Dec 2026
@@ -279,6 +279,14 @@ Committees of Senegal's National Assembly declined on 13 November 2026 to approv
 **[Budget 2027 du numérique : la plénière de vendredi est bloquée, et 65 milliards de FCFA de projets attendent leur sort](https://novotech.blog/article/budget-2027-du-numerique-la-pleniere-de-vendredi-est-bloquee-et-65-milliards-de)** — NovoTech, 25 November 2026
 
 Senegal's FCFA 64.97 billion 2027 digital ministry budget cannot go to its 27 November plenary, NovoTech reported on 25 November 2026. The National Assembly rejected the first part of the finance bill on 18 November, and its president said that bars debate on ministry credits. The minister's report shows the PAENS programme spent under 10% of its 2026 funds. None of over 400 Startup Act registrants had been labelled by 30 June 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conseil des ministres du 16 décembre 2026](https://www.primature.sn/publications/conseil-des-ministres/conseil-des-ministres-du-16-decembre-2026)** — Primature du Sénégal, 16 December 2026
+
+Senegal's Council of Ministers on 16 December 2026 appointed Aly Ka to head the state company Sénégal Numérique SA. He replaces Isidore Diouf.
 
 </div>
 

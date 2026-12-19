@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: aafe5a4b4b84
+record: bc2c4315189c
 ---
 
 # News, Nov – Dec 2026
@@ -1099,6 +1099,20 @@ Libya's national commission for education, culture and science met the digital e
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sawt LY Libyan-dialect speech recognition (Sila)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ابتكارات ليبية في معرض الاتصالات ترسم ملامح المستقبل الرقمي](https://lana.gov.ly/post.php?id=372414&lang=ar)** — Libyan News Agency (LANA), 17 December 2026
+
+Libya's telecom and IT expo runs from 14 to 19 December 2026. New Generation Technology presented a proposed secure network linking state institutions. Sila AI launched a speech-to-text tool for the Libyan dialect. By the firm's own comparison, it outperforms ChatGPT by 37%.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -1155,6 +1169,21 @@ Emerson Collective, Google.org, the Global Fund and the Gates Foundation launche
 **[Forex, power shortages threaten Malawi’s AI ambitions](https://malawi24.com/2026/12/09/forex-power-shortages-threaten-malawis-ai-ambitions/)** — Malawi24, 9 December 2026
 
 Malawi's ICT minister said AI ambitions are threatened. The causes named were foreign exchange shortages, unreliable power and weak digital infrastructure. At the same Lilongwe summit, TNM said it plans graphics processors for its data centres by July 2027.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AutLearn AI tutor for learners with special needs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI powers special needs education](https://times.mw/ai-powers-special-needs-education/)** — The Times Group, 18 December 2026
+
+AutLearn, a student-built AI tutor for learners with special needs, is being piloted with about 20 children near Lilongwe. Its developers want to reach 20 schools in 2027, subject to approval. The Times reported on 18 December 2026 that the education ministry had not been shown the system.
 
 </div>
 

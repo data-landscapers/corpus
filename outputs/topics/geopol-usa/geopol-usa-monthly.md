@@ -1,15 +1,17 @@
 ---
 title: US / hyperscaler activities — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: geopol.usa
-places: GHA; MDG; ZAF; ZMB
-record: eb910ebf1c85
+places: CPV; GHA; MDG; ZAF; ZMB
+record: cf618f9b7c26
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#cape-verde">Cape Verde</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
@@ -18,6 +20,22 @@ record: eb910ebf1c85
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
 </nav>
+
+## Cape Verde
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Microsoft Digital Development Program accession</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ministério das Finanças autoriza 222 mil contos para adesão ao programa digital da Microsoft](https://www.balai.cv/noticias/ministerio-das-financas-autoriza-222-mil-contos-para-adesao-ao-programa-digital-da-microsoft/)** — Balai, 18 December 2026
+
+Cabo Verde authorised 221,990,443 escudos on 17 December 2026 to join Microsoft's Digital Development Program, contracting Crayon Mauritius through NOSi. It provides 9,000 Microsoft 365 licences for the public administration and 9,000 for teachers. Pupils get 135,000 free licences.
+
+</div>
+
+</div>
 
 ## Ghana
 

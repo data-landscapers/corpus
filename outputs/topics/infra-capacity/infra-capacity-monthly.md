@@ -1,15 +1,17 @@
 ---
 title: Technical Capacity — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: infra.capacity
-places: BDI; TCD; CIV; GHA; KEN; RWA; ZAF
-record: ad5ba9b5df28
+places: BFA; BDI; TCD; CIV; GHA; KEN; RWA; ZAF
+record: 098ad9377372
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
@@ -24,6 +26,22 @@ record: ad5ba9b5df28
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 </nav>
+
+## Burkina Faso
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Shared high-performance computing platform for climate research (UNDP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Acquisition d’équipements, intégration, mise en service et formation (plateforme mutualisée de calcul intensif, UNDP-BFA-00774)](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52705)** — UNDP, 18 December 2026
+
+UNDP is seeking quotations in Burkina Faso to supply and install a shared high-performance computing platform for climate research, with training. Bids close on 28 December 2026, and no amount is stated.
+
+</div>
+
+</div>
 
 ## Burundi
 

@@ -1,10 +1,10 @@
 ---
 title: Research institutions — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: capacity.research
-places: BFA; CAF; ETH; GNB; KEN; MWI; MRT; NER; NGA; RWA; SLE; ZAF; TZA; UGA
-record: 68fe7c6127c0
+places: BFA; CAF; ETH; GNB; KEN; MWI; MRT; NER; NGA; RWA; SLE; ZAF; SSD; TZA; UGA
+record: a32897f761ae
 ---
 
 # News, Nov – Dec 2026
@@ -33,6 +33,8 @@ record: 68fe7c6127c0
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-sudan">South Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -254,6 +256,22 @@ South Africa's science minister Blade Nzimande tied the country's AI work to the
 **[NRF and Standard Bank commit R100 million to advance research excellence in South Africa](https://www.techreviewafrica.com/news/8853/nrf-and-standard-bank-commit-r100-million-to-advance-research-excellence-in-south-africa)** — Tech Review Africa, 16 December 2026
 
 South Africa's National Research Foundation and Standard Bank committed R100 million to up to six research chairs. One of the four themes is artificial intelligence practice for Africa.
+
+</div>
+
+</div>
+
+## South Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Space Science Laboratory, University of Juba (with the National Communication Authority)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Sudan’s NCA and University of Juba sign MoU to establish Space Science Laboratory](https://techreviewafrica.com/news/8897/south-sudans-nca-and-university-of-juba-sign-mou-to-establish-space-science-laboratory)** — Tech Review Africa, 18 December 2026
+
+South Sudan's National Communication Authority and the University of Juba have signed a memorandum to set up a space science laboratory. The university will host it for training and research in satellite technology, Earth observation and remote sensing. It was reported on 18 December 2026.
 
 </div>
 

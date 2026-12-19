@@ -1,10 +1,10 @@
 ---
 title: Digital divides — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: include.divides
 places: AGO; BFA; CPV; CAF; CIV; COD; ERI; ETH; GHA; KEN; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; SDN; TZA; ZWE
-record: 04d63d71022b
+record: 49d07a586c85
 ---
 
 # News, Nov – Dec 2026
@@ -128,6 +128,20 @@ The Central African Republic's regulator ARCEP said on 15 December 2026 that ret
 **[Côte d'Ivoire : Orange lance une ligne annuelle de 250 millions FCFA pour les femmes entrepreneures du WIC](https://www.agenceecofin.com/actualites-services/0612-144128-cote-d-ivoire-orange-lance-une-ligne-annuelle-de-250-millions-fcfa-pour-les-femmes-entrepreneures-du-wic)** — Agence Ecofin, 6 December 2026
 
 Orange Côte d'Ivoire, Orange Money and Orange Bank Africa signed an agreement on 4 December 2026 with the Women Investment Club for an annual FCFA 250 million financing line for women-led businesses. Terms were not disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SafeHER Digital initiative against technology-facilitated violence (DigiFemmes)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP / Violences numériques : des jeunes femmes proposent des solutions technologiques pour protéger les victimes - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-violences-numeriques-des-jeunes-femmes-proposent-des-solutions-technologiques-pour-proteger-les-victimes/)** — Agence Ivoirienne de Presse, 17 December 2026
+
+DigiFemmes Côte d'Ivoire presented SafeHER Digital on 16 December 2026, a programme against technology-facilitated violence running to 2030. It aims to reach more than 50,000 women through awareness work, victim guidance and new digital tools.
 
 </div>
 

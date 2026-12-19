@@ -1,10 +1,10 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: gov.regional
 places: BEN; BWA; BFA; BDI; CMR; CAF; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 579d8730943f
+record: a9323602a2cb
 ---
 
 # News, Nov – Dec 2026
@@ -315,6 +315,20 @@ Chad's telecoms minister, Haliki Choua Mahamat, met Rwanda's ICT minister at ITU
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rwanda Biomedical Centre and public health institute cooperation memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda and Chad sign health cooperation agreement following exchanges in digital health and disease surveillance](https://radiotv10.rw/en/rwanda-and-chad-sign-health-cooperation-agreement-following-exchanges-in-digital-health-and-disease-surveillance/)** — RADIOTV10, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Rwanda Biomedical Centre and Chad's National Institute of Public Health signed a memorandum by videoconference on 17 December 2026. It covers digital health, disease surveillance, research and capacity building.
+
+</div>
+
+</div>
+
 ## Congo
 
 <div class="monthly-story" markdown="1">
@@ -406,6 +420,28 @@ Roger Félix Adom, who chairs the regulatory council of Côte d'Ivoire's telecom
 **[Fin du passeport obligatoire dans la CEDEAO dès 2027, qui est concerné ?](https://www.linfodrome.com/economie/128778-fin-du-passeport-obligatoire-dans-la-cedeao-des-2027-qui-est-concerne)** — Linfodrome, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 West African states will accept the regional biometric identity card as a travel document from 1 January 2027. Côte d'Ivoire's national card does not meet the regional standard. Linfodrome reports that only six member states have finished rolling out the regional card.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cooperation memorandum between the telecoms regulators of Côte d'Ivoire and Senegal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Free Roaming : le Sénégal et la Côte d’Ivoire renforcent leur coopération numérique](https://aps.sn/free-roaming-le-senegal-et-la-cote-divoire-renforcent-leur-cooperation-numerique/)** — APS, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+The telecoms regulators of Senegal and Côte d'Ivoire launched free roaming between the two countries in Dakar on 17 December 2026. They also signed a memorandum of understanding.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Sénégal et la Côte d’Ivoire officialisent le free roaming et renforcent leur coopération](https://www.agenceecofin.com/actualites-numerique/1812-144581-le-senegal-et-la-cote-d-ivoire-officialisent-le-free-roaming-et-renforcent-leur-cooperation)** — Agence Ecofin, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+Senegal's and Côte d'Ivoire's telecoms regulators formally launched free roaming in Dakar on 17 December 2026 and signed a new cooperation agreement. The arrangement has applied since 1 October 2025. Visitors receive calls free for up to 30 days, capped at 300 minutes.
 
 </div>
 
@@ -809,6 +845,38 @@ At the Nairobi Internet Governance Forum's opening on 15 December 2026, the UN S
 **[Internet Governance Forum opens in Nairobi, marking new chapter in global digital cooperation](https://www.un.org/en/desa/internet-governance-forum-opens-in-nairobi-marking-new-chapter-in-global-digital-cooperation)** — UN DESA, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The 21st Internet Governance Forum opened in Nairobi on 15 December 2026, on the theme of governing the internet in the age of AI. It is the first annual meeting since the UN General Assembly made the forum permanent.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Global leaders call for responsible AI governance at Nairobi forum](https://www.kbc.co.ke/global-leaders-call-for-responsible-ai-governance-at-nairobi-forum/)** — KBC Digital, 18 December 2026
+
+The Internet Governance Forum in Nairobi closed on 18 December 2026 with the Nairobi Messages, a set of recommendations on digital governance. More than 8,000 people took part in person and online. A UN scientific panel also released a brief on AI's risks to children.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Internet Governance Forum closes with call for inclusive, accountable AI](https://news.un.org/en/story/2026/12/1169032)** — UN News, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+The 21st Internet Governance Forum closed in Nairobi on 18 December 2026, the first under its permanent UN mandate. It drew more than 8,000 participants from over 160 countries. Speakers called for inclusive and accountable governance of AI.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[PS Sing’Oei Calls for Stronger Digital Diplomacy as UN Internet Governance Forum Concludes in Nairobi](https://mfa.go.ke/news/ps-sing-oei-calls-for-stronger-digital-diplomacy-as-un-internet-governance-forum-concludes-in-nairobi)** — Ministry of Foreign and Diaspora Affairs (Kenya), 18 December 2026
+
+Kenya's foreign affairs principal secretary, Korir Sing'Oei, closed the Internet Governance Forum on 18 December 2026 with a call for investment in digital diplomacy. He said developing countries need a larger role in setting the global digital agenda. Kenya is also due to host a summit on military AI in April 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[What business delivered at the 2026 Internet Governance Forum](https://iccwbo.org/news-publications/news/what-business-delivered-at-the-2026-internet-governance-forum/)** — International Chamber of Commerce, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+The International Chamber of Commerce set out its input to the Internet Governance Forum in Nairobi on 18 December 2026. It argued that digital sovereignty should widen countries' choices without isolating them or localising data.
 
 </div>
 
@@ -1221,6 +1289,20 @@ Côte d'Ivoire's data-protection authority ARTCI and Morocco's CNDP discussed in
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bank Al-Maghrib memorandum with the Central Bank of Sudan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[بنك السودان المركزي وبنك المغرب يوقعان مذكرة تفاهم لتعزيز التعاون المصرفي والمالي](https://cbos.gov.sd/ar/news/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D9%88%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A-%D9%88%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A)** — Central Bank of Sudan, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a>
+
+The central banks of Sudan and Morocco signed a memorandum of understanding in Rabat on 16 December 2026. It covers supervisory information, anti-money-laundering work, financial inclusion, digital transformation and payment systems.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -1276,6 +1358,20 @@ Nine southern African countries signed the Maseru Declaration on protecting chil
 **[Moçambique prepara adesão à Convenção de Budapeste para reforçar o combate aos crimes cibernéticos](https://intic.gov.mz/mocambique-prepara-adesao-a-convencao-de-budapeste-para-reforcar-o-combate-aos-crimes-ciberneticos/)** — INTIC (Mozambique), 9 December 2026
 
 Mozambique expects to complete accession to the Budapest Convention on Cybercrime in 2027, its ICT institute INTIC said on 9 December 2026. National laws on cybersecurity and cybercrime came into force in September.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National position on the application of international law in cyberspace</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Moçambique participa no Mecanismo Global das Nações Unidas sobre Segurança Cibernética](https://intic.gov.mz/mocambique-participa-no-mecanismo-global-das-nacoes-unidas-sobre-seguranca-cibernetica/)** — INTIC Mozambique, 17 December 2026
+
+Mozambique attended the UN Global Mechanism's first thematic meetings on ICT security in New York from 7 to 11 December 2026. It reported that drafting of its position on international law in cyberspace has begun. It is also working towards joining the Budapest Convention and ratifying the UN Cybercrime Convention.
 
 </div>
 
@@ -1503,6 +1599,20 @@ Algeria's telecommunications minister reported progress on the trans-Saharan fib
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GEOCONTROL II joint Cameroon-Nigeria customs geospatial operation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroon, Nigeria to Use Satellite Data to Combat Cross-Border Trade Fraud](https://www.businessincameroon.com/cooperation/1812-17427-cameroon-nigeria-to-use-satellite-data-to-combat-cross-border-trade-fraud)** — Business in Cameroon, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+Cameroon Customs announced on 17 December 2026 a joint operation with Nigeria, GEOCONTROL II, to start in the coming days. It will use satellite imagery and digital mapping to detect smuggling along the northern border.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -1542,6 +1652,20 @@ Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that 
 **[COMESA advances regional digital inclusion framework at Kigali validation workshop](https://rwandainspirer.com/comesa-advances-regional-digital-inclusion-framework-at-kigali-validation-workshop/)** — Rwanda Inspirer, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 A COMESA workshop to validate a draft model policy and regulatory framework for digital inclusion opened in Kigali on 7 December 2026. The draft covers affordable broadband, regulatory alignment, cybersecurity and data governance, among other subjects. A Rwandan ICT ministry official cited a national target of 85% digital inclusion by 2029.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public health memorandum with Chad</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda and Chad sign health cooperation agreement following exchanges in digital health and disease surveillance](https://radiotv10.rw/en/rwanda-and-chad-sign-health-cooperation-agreement-following-exchanges-in-digital-health-and-disease-surveillance/)** — RADIOTV10, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+
+Rwanda Biomedical Centre and Chad's National Institute of Public Health signed a memorandum by videoconference on 17 December 2026. It covers digital health, disease surveillance, research and capacity building.
 
 </div>
 
@@ -1750,6 +1874,20 @@ The central banks of Sudan and Egypt signed a memorandum of understanding in Cai
 **[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
 
 Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African Republic, Senegal and Sudan onto the Trans-Saharan fibre committee. Their participation has yet to be confirmed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank memorandum with Bank Al-Maghrib</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[بنك السودان المركزي وبنك المغرب يوقعان مذكرة تفاهم لتعزيز التعاون المصرفي والمالي](https://cbos.gov.sd/ar/news/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D9%88%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A-%D9%88%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A)** — Central Bank of Sudan, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+The central banks of Sudan and Morocco signed a memorandum of understanding in Rabat on 16 December 2026. It covers supervisory information, anti-money-laundering work, financial inclusion, digital transformation and payment systems.
 
 </div>
 

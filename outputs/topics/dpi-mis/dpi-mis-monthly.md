@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: dpi.mis
-places: DZA; BEN; BWA; CMR; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 8d96ca46a90a
+places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: c4450a2afbf4
 ---
 
 # News, Nov – Dec 2026
@@ -16,7 +16,11 @@ record: 8d96ca46a90a
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -247,6 +251,22 @@ Botswana's minerals ministry is refusing to pay P28.9 million claimed for a nati
 
 </div>
 
+## Burkina Faso
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Agri-voucher digital platform for subsidised agricultural inputs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso: African Development Bank Group approves US$107.2 million to protect farmers from agricultural and energy shocks](https://www.afdb.org/en/news-and-events/burkina-faso-african-development-bank-group-99547)** — African Development Bank Group, 18 December 2026
+
+The African Development Bank Group approved US$107.2 million in budget support for Burkina Faso (announced 18 December 2026). It will fund subsidised fertiliser and certified seed for farmers. An agri-voucher platform is to track inputs in 2026–27.
+
+</div>
+
+</div>
+
 ## Cameroon
 
 <div class="monthly-story" markdown="1">
@@ -272,6 +292,22 @@ Cameroon's Ministry of Defence launched a computerised human-resources system fo
 **[Cameroun : AMI pour un cabinet d'études chargé de mettre en place des plateformes numériques intégrées de suivi-évaluation de la SND30 (INS, projet HISWACA, Banque mondiale)](https://consult.africa/offre/cameroun-ami-pour-un-cabinet-detudes-charge-de-mettre-en-place-des-plateformes-numeriques-integrees-de-suivi-evaluation-de-la-snd30-ins-projet-hiswaca-banque-mondiale/)** — consult.africa, 7 December 2026
 
 Cameroon's statistics institute invited consulting firms to express interest in building digital monitoring platforms for the 2020-2030 national development strategy. The 75-day assignment covers the industry and services, infrastructure and rural sectors. It is financed by World Bank credit under a statistics project.
+
+</div>
+
+</div>
+
+## Cape Verde
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated immigrant service registry (SIRA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Assinatura de Acordo de Nível de Serviço entre a Alta Autoridade para a Imigração e a Direção Geral do Trabalho](https://aai.gov.cv/noticias-aai/474-assinatura-de-acordo-de-nivel-de-servico-entre-a-alta-autoridade-para-a-imigracao-e-a-direcao-geral-do-trabalho)** — Alta Autoridade para a Imigração (Cabo Verde), 17 December 2026
+
+Cabo Verde's immigration authority and labour directorate signed a service-level agreement on 15 December 2026. It brings the directorate into SIRA, a platform for recording services to immigrants, and covers visa requests on work contracts.
 
 </div>
 
@@ -953,6 +989,20 @@ Libya's health ministry in Tripoli has signed a cooperation agreement with the A
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Labour ministry private-sector employer and worker registration platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير العمل والتأهيل يتفقد مركز المعلومات والتوثيق ويطّلع على تحديثات المنظومة الرقمية ومشروعات التحول الإلكتروني](https://labour.gov.ly/media/news/44)** — Ministry of Labour and Rehabilitation, Libya, 17 December 2026
+
+Libya's labour minister reviewed the ministry's digital systems, according to a ministry report of 17 December 2026. Plans include links to the civil, commercial and tax registries and the Dawlati platform.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -1112,6 +1162,34 @@ Mauritania's health ministry launched a human resources information system on 12
 **[تحديث منصة «SIGAR» وتسليم 123 جهازًا لوحيًا لدعم رقمنة قطاع الصيد القاري في موريتانيا](https://ainmauritanie.net/archives/6257)** — عين موريتانيا, 14 December 2026
 
 Mauritania's inland fisheries agency presented an upgraded SIGAR data platform on 14 December 2026 and received 123 tablets funded by UNDP. Satellite monitoring widened from seven lakes to 16 during 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Cardiology Centre registry and electronic health record</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Development of a Digital Cardiology Registry Embedded in Routine Care in Mauritania: Design, Implementation, and Lessons for Resource-Constrained Settings](https://www.mdpi.com/2076-3417/16/24/12472)** — Applied Sciences (MDPI), 16 December 2026
+
+Researchers described a cardiology registry at Mauritania's National Cardiology Centre in a paper published on 16 December 2026. It combines electronic health records with a digitised paper archive and holds 15,246 admission records.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SONADER information system modernisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[صونادير توقع مذكرة تفاهم مع وزارة التحول الرقمي](https://www.tidjikja.info/ar/node/13571)** — Tidjikja Info, 18 December 2026
+
+Mauritania's rural development company, SONADER, signed a memorandum with the Digital Transformation Ministry on 18 December 2026. The ministry will support the modernisation of the company's information system, including monitoring of its field work.
 
 </div>
 
@@ -1395,6 +1473,20 @@ A Nigeria Revenue Service director argues that e-invoicing can widen the tax bas
 **[Consulting, IT-Platform Modernisation and Upgrade (E-Government)](https://www.gtai.de/en/trade/rwanda/tenders/consulting-it-platform-modernisation-and-upgrade-e-government--2050164)** — Germany Trade & Invest, 11 December 2026
 
 A KfW-financed request for expressions of interest seeks a firm to rebuild the monitoring system of Rwanda's local development agency, LODA. It would connect to national ID, the social registry, financial management and e-procurement. Submissions close on 14 January 2027, and no value is stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cooperative Management Information System (CMIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MPs Tasked MINICOM to Present Roadmap for Addressing Challenges in Cooperative Sector](https://www.parliament.gov.rw/news-details/mps-tasked-minicom-to-present-roadmap-for-addressing-challenges-in-cooperative-sector)** — Parliament of Rwanda, 17 December 2026
+
+Rwanda's Chamber of Deputies asked the trade ministry on 17 December 2026 for a roadmap on problems in the cooperative sector. A committee found that all 30 districts' cooperative figures differed from the Rwanda Cooperative Agency's. Seven of 11 modules in the agency's information system were working at 20 October 2026.
 
 </div>
 
@@ -1848,6 +1940,14 @@ Tunisian Customs said on 6 December 2026 that first test phases of its new SINDA
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[الإنطلاق الفعلي لمنصة الخدمات على الخط الخاصة بنظام «سند 2» للديوانة](https://www.douane.gov.tn/ar/?news=%D8%A7%D9%84%D8%A5%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%81%D8%B9%D9%84%D9%8A-%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AE%D8%B7-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D8%A8%D9%86%D8%B8%D8%A7%D9%85-%C2%AB%D8%B3%D9%86%D8%AF-2%C2%BB-%D9%84%D9%84%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D8%A9)** — Direction générale des douanes (Tunisie), 16 December 2026
+
+Tunisian Customs opened the SINDA 2 online services platform on 16 December 2026. It issues the permits and administrative decisions that fall to the customs directorate.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1875,6 +1975,20 @@ A medical congress in Zaghouan, Tunisia, on 12 December 2026 discussed artificia
 **[Uganda Turns to Digital Traceability to Protect Coffee, Cocoa Export Markets](https://nilepost.co.ug/agriculture/395266/uganda-turns-to-digital-traceability-to-protect-coffee-cocoa-export-markets)** — Nile Post, 16 December 2026
 
 At the annual coffee and cocoa stakeholders meeting in Kampala, reported on 16 December 2026, participants discussed farm-level digital traceability to meet EU deforestation rules. The EU ambassador cited a €44 million commitment to Uganda's agriculture.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Court Case Management Information System (ECCMIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IGG Participates In Justice Sector Leadership Meeting On Digital Transformation And Access To Justice](https://www.igg.go.ug/updates/news/igg-participates-in-justice-sector-leadership-meeting-on-digital-transformation-and-access-to-justice/)** — Inspectorate of Government (Uganda), 18 December 2026
+
+Uganda's Chief Justice said on 17 December 2026 that the electronic court case management system was working in 56 courts. He called for an integrated justice information system so that institutions can share data.
 
 </div>
 
@@ -1919,6 +2033,20 @@ Zambia's social services ministry received 44 Starlink kits from Both Ends Belie
 **[Zambia strengthens access to healthcare through digital innovation](https://www.ilo.org/resource/article/zambia-strengthens-access-healthcare-through-digital-innovation)** — International Labour Organization, 11 December 2026
 
 Zambia's health insurance authority is having an integrated management information system built on the openIMIS software. The ILO reported this on 11 December 2026. The EU funds the work and a three-firm consortium holds an ILO contract. A pilot comes before national rollout.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public service Human Resource Management Information System (HRMIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PSMD receives ICT equipment to boost digitalisation](https://www.lusakatimes.com/2026/12/18/psmd-receives-ict-equipment-to-boost-digitalisation/)** — Lusaka Times, 18 December 2026
+
+Zambia's Public Service Management Division has received ICT equipment from German development cooperation through GIZ. It is for the human resource management system and an electronic registry. The report of 18 December 2026 gives no value.
 
 </div>
 

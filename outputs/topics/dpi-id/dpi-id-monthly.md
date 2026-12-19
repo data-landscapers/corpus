@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: dpi.id
-places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA
-record: 0f00829d5fd8
+places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; MDG; MWI; MLI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA
+record: a9d4cf5bd310
 ---
 
 # News, Nov – Dec 2026
@@ -38,6 +38,8 @@ record: 0f00829d5fd8
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea">Guinea</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
@@ -45,6 +47,8 @@ record: 0f00829d5fd8
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -102,6 +106,20 @@ Angola's National Assembly adopted the Law on Civil and Criminal Identification 
 **[Governo começa esta sexta-feira a preparar o registo eleitoral oficioso no exterior](https://www.novojornal.co.ao/politica/detalhe/governo-comeca-esta-sexta-feira-a-preparar-o-registo-eleitoral-oficioso-no-exterior-76331.html)** — Novo Jornal, 27 November 2026
 
 Angola's government began preparing the official electoral registration of citizens abroad on 27 November 2026, at a meeting of heads of diplomatic and consular missions in Luanda. The government says over five million adults have updated their registration since 15 June through 648 one-stop counters. It targets about 16 million by 31 March 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Biometric electronic passport</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Passaporte electrónico emitido nos consulados de Angola em Lisboa e São Paulo](https://opais.ao/politica/passaporte-electronico-emitido-nos-consulados-de-angola-em-lisboa-e-sao-paulo/)** — OPaís, 18 December 2026
+
+Angola's migration service said on 17 December 2026 that electronic passports will be issued at consulates once systems are installed. The first are Lisbon, Porto, Paris, São Paulo and Johannesburg. The service is to extend gradually to 85 missions.
 
 </div>
 
@@ -350,6 +368,14 @@ ICPS, a subsidiary of Margins ID Group, is to make the DR Congo's national ident
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[RDC : les opérations d’identification de la population lancées dans quatre communes de Kinshasa](https://acp.cd/nation/rdc-les-operations-didentification-de-la-population-lancees-dans-quatre-communes-de-kinshasa/)** — Agence Congolaise de Presse, 18 December 2026
+
+The Democratic Republic of the Congo began identifying residents in four pilot Kinshasa communes on 17 December 2026. The communes are Ngaliema, Ngiri-Ngiri, Lemba and Masina. The work is the first phase of building a general population file.
+
+</div>
+
 </div>
 
 ## Egypt
@@ -394,6 +420,20 @@ Egypt's Financial Regulatory Authority sandbox extended by three months the live
 **[El Ejecutivo aprueba la segunda propuesta para la modernización integral de CNEDOGE](https://www.guineaecuatorialpress.com/noticias/el_ejecutivo_aprueba_la_segunda_propuesta_para_la_modernizacion_integral_de_cnedoge)** — Oficina de Información y Prensa de Guinea Ecuatorial, 12 November 2026
 
 Equatorial Guinea's government approved on 11 November 2026 the second of three investment options to modernise CNEDOGE, which issues national identity documents and passports. The plan renews servers, storage, security, networks, power supply and biometric capture and issuing equipment, much of it in service since 2017. The initial invoice was revised 40% downward; the amount is not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CEMAC biometric passport</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Llega a Houston la primera remesa de pasaportes tras la iniciativa del Vicepresidente de la República](https://www.guineaecuatorialpress.com/noticias/llega_a_houston_la_primera_remesa_de_pasaportes_tras_la_iniciativa_del_vicepresidente_de_la_republica)** — Oficina de Información y Prensa de Guinea Ecuatorial, 17 December 2026
+
+Equatorial Guinea's consulate in Houston has received the first ordinary passports processed through its own office, the government reported on 17 December 2026. A national documents team installed the biometric equipment there in July.
 
 </div>
 
@@ -530,6 +570,22 @@ Ghana's National Identification Authority began nationwide enforcement of L.I. 2
 **[FALSE! 91% of Ghanaians have not received their Ghana Cards](https://ghana.dubawa.org/false-91-of-ghanaians-have-not-received-their-ghana-cards/)** — Dubawa Ghana, 5 November 2026
 
 Dubawa Ghana rated false, on 5 November 2026, the Communication Minister's claim that 91% of Ghanaians hold a Ghana Card. National Identification Authority data at 30 October 2026 show 20,610,948 enrolled and 19,575,078 cards issued. That is about 57% of the projected 2026 population.
+
+</div>
+
+</div>
+
+## Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online passport application and delivery platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée/Sécurité : un atelier de validation de la plateforme numérique de demande de passeport lancé à Maférinyah](https://agpguinee.com/guinee-securite-un-atelier-de-validation-de-la-plateforme-numerique-de-demande-de-passeport-lance-a-maferinyah/)** — Agence Guinéenne de Presse, 17 December 2026
+
+Guinea's Security Ministry opened a three-day workshop on 17 December 2026 to validate an online platform for biometric passports. The platform covers applications and delivery, and Louba Services is taking part.
 
 </div>
 
@@ -691,6 +747,14 @@ Liberia's House of Representatives voted unanimously on 10 December 2026 to appr
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Senate passes OESD International national identification concession](https://verityonlinenews.com/senate-passes-oesd-international-national-identification-concession/)** — Verity News, 18 December 2026
+
+Liberia's Senate has passed a concession with OESD International for a national identity and civil registration system, Verity News reported on 18 December 2026. The vote was 20 in favour, three against and one abstention. The deal is structured as build, operate and transfer.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -748,6 +812,22 @@ Madagascar's interior minister said on national television on 1 November 2026 th
 **[Malawi’s Nzika digital ID bounced at the bank](https://malawi24.com/2026/11/09/malawis-nzika-digital-id-bounced-at-the-bank/)** — Malawi24, 9 November 2026
 
 Some Malawian banks are refusing the Nzika digital ID wallet, Zodiak Online reported on 9 November 2026. The wallet launched on 16 September 2026. The Bankers Association of Malawi says it is still a pilot with one bank. The National Registration Bureau promised it the card's validity but set no compliance deadline.
+
+</div>
+
+</div>
+
+## Mali
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Special enrolment operation for pupils</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Protection des Données à Caractère Personnel : Le MATD et l’APDP envisagent de renforcer leur collaboration](https://gouvernement.ml/protection-des-donnees-a-caractere-personnel-le-matd-et-lapdp-envisagent-de-renforcer-leur-collaboration/)** — Gouvernement du Mali, 17 December 2026
+
+Mali's data protection authority proposed a formal working arrangement with the Ministry of Territorial Administration, which oversees civil registration data (reported 17 December 2026). The minister also said a special enrolment drive for pupils is being prepared.
 
 </div>
 

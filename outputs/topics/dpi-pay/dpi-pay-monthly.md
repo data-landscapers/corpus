@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 9c14909551b0
+record: 5fa05ab8d583
 ---
 
 # News, Nov – Dec 2026
@@ -196,6 +196,14 @@ Algeria's Finance Minister instructed the banks' association ABEF and the interb
 **[الدفع الإلكتروني.. سقوف جديدة تصل إلى 50 مليون دينار و180 ألف جهاز قبل جانفي](https://www.echoroukonline.com/الدفع-الإلكتروني-سقوف-جديدة-تصل-إلى-50-م)** — Echorouk El Yawmi, 7 December 2026
 
 Algeria's public banks began raising CIB card payment ceilings, Echorouk reported on 7 December 2026, after the finance minister's instruction of 22 November. BNA set limits of DZD 500,000 a day for individuals and DZD 20 million a month for professionals and firms. A parallel instruction requires public banks to deploy 180,000 payment terminals before 22 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les banques réhaussent les plafonds des paiements par CIB : Ce qu’il faut savoir](https://lasentinelle.dz/index.php/2026/12/16/les-banques-rehaussent-les-plafonds-des-paiements-par-cib-ce-quil-faut-savoir/)** — La Sentinelle, 16 December 2026
+
+Algeria's six public banks and several private ones have raised payment limits on CIB interbank cards, La Sentinelle reported on 16 December 2026. Public banks are also to install 180,000 payment terminals before 22 January 2027.
 
 </div>
 
@@ -685,6 +693,21 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 **[Tchad : vers un approvisionnement régulier des provinces grâce aux virements électroniques](https://www.alwihdainfo.com/tchad-vers-un-approvisionnement-regulier-des-provinces-grace-aux-virements-electroniques/)** — Alwihda Info, 4 December 2026
 
 Chad's finance minister, Tahir Hamid Nguilin, announced on 4 December 2026 a planned return to regular funding of the provinces through standardised electronic transfers. He said digitalisation would improve tracing of spending and control of provincial budgets.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cotontchad cotton-producer payments by Moov Money</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La Cotontchad et Moov Money s’allient pour digitaliser le paiement des producteurs](https://www.ndjamenaactu.com/2026/12/18/la-cotontchad-et-moov-money-sallient-pour-digitaliser-le-paiement-des-producteurs/)** — N'Djaména Actu, 18 December 2026
+
+Chad's cotton company, Cotontchad, and Moov Money signed a memorandum on 18 December 2026. Payments to cotton growers are to move gradually from cash to mobile money.
 
 </div>
 
@@ -1800,7 +1823,7 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 <div class="bulletin-item" markdown="1">
 
-**[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+**[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, and to the UAE, TechCabal reported on 17 December 2026. The service uses MTN, Mobile Money Rwanda and Vodacom networks linked through TerraPay and carries a 5% foreign-exchange markup. Merchant uptake was not disclosed.
 
@@ -1869,6 +1892,14 @@ The Central Bank of Liberia said on 2 December 2026 that its instant payment sys
 
 
 
+<div class="bulletin-item" markdown="1">
+
+**[KanaCash becomes first fintech live on Liberia’s national payment switch](https://www.liberianobserver.com/business/tech/kanacash-becomes-first-fintech-live-on-liberias-national-payment-switch/article_ba05bf19-bd6d-40ec-a0e8-9bd35a122dd9.html)** — Liberian Observer, 18 December 2026
+
+KanaCash is the first fintech live on Pay Na-Na, the Central Bank of Liberia's instant payment system, the Liberian Observer reported on 18 December 2026. Four of 24 institutions being onboarded are connected. The national payment switch is due to launch in January 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1911,6 +1942,20 @@ Liberia's National Transit Authority announced cashless fares paid with transit 
 **[LRA Reports US$1.255 Billion Revenue Collection as of December 15](https://www.liberianobserver.com/business/lra-reports-us-1-255-billion-revenue-collection-as-of-december-15/article_caad91b1-6898-45dc-98ce-cb2f7a9fb806.html)** — Liberian Observer, 17 December 2026
 
 The Liberia Revenue Authority joined the central bank's instant payment system on 16 December 2026. It reported US$1.255 billion in domestic revenue collected to 15 December, 48 percent above 2025. It also reported an upgraded ASYCUDA customs system due on 1 January 2027 (Liberian Observer, 17 December 2026).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNDP Seoul Policy Centre SDG Partnership on digital payments for market traders</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP expands partnerships with SCCEI and NIA to fuel digital, AI and innovation opportunities for MSMEs in developing countries](https://www.undp.org/policy-centre/seoul/news/undp-expands-partnerships-sccei-and-nia-fuel-digital-ai-and-innovation-opportunities-msmes-developing-countries)** — UNDP, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+The UNDP Seoul Policy Centre said on 17 December 2026 that it has new Korean partners for its small-business programme from 2027. In Liberia, a 2027–2029 project will help market traders and suppliers, particularly women, use digital payments. The amount of seed funding was not disclosed.
 
 </div>
 
@@ -2307,6 +2352,22 @@ Saham Bank and Mastercard signed a strategic partnership in Casablanca on 11 Dec
 **[Inquérito FinScope às Micro, Pequenas e Médias Empresas — Moçambique 2025 (Relatório)](https://clubofmozambique.com/wp-content/uploads/2026/11/Portuguese_FinScope_MSME_Mozambique_2025-VF.pdf)** — FSD Moçambique (Financial Sector Deepening Moçambique), Banco de Moçambique and INE, with FinMark Trust, 19 November 2026
 
 The FinScope survey counts 5.2 million MSME owners and 5.9 million firms in Mozambique, of which 12% are formal. It finds 88% of owners financially included, 87% using mobile money and 19% banked. Only 42% use any technology.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile accounts opened for Productive Social Action Programme beneficiaries</p>
+
+<div class="bulletin-item" markdown="1">
+
+**["On the Phone, It's Better": Digital Payments as a Gateway to Financial Inclusion in Mozambique](https://www.worldbank.org/en/news/feature/2026/12/16/digital-payments-gateway-to-financial-inclusion-in-mozambique)** — World Bank, 16 December 2026
+
+The World Bank reported on 16 December 2026 that Mozambique had opened more than 200,000 mobile accounts through social payments over three years. Nearly half of beneficiaries use them for more than receiving and withdrawing money.
 
 </div>
 
@@ -2733,6 +2794,20 @@ An OPay executive said at TechCabal's Moonshot in Lagos on 29 October 2026 that 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Paystack Wallet for employee spending</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[At Moonshot, Paystack tests a wallet for employees spending company money](https://techcabal.com/2026/12/18/moonshot-startup-stage/)** — TechCabal, 18 December 2026
+
+Paystack is piloting a wallet for employees who spend their employer's money. Chief executive Shola Akinlade previewed it in Lagos on 28 October 2026. It is meant to sit alongside the company's business banking service.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -2835,7 +2910,7 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 <div class="bulletin-item" markdown="1">
 
-**[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+**[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, and to the UAE, TechCabal reported on 17 December 2026. The service uses MTN, Mobile Money Rwanda and Vodacom networks linked through TerraPay and carries a 5% foreign-exchange markup. Merchant uptake was not disclosed.
 
@@ -3382,9 +3457,24 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 <div class="bulletin-item" markdown="1">
 
-**[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+**[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, and to the UAE, TechCabal reported on 17 December 2026. The service uses MTN, Mobile Money Rwanda and Vodacom networks linked through TerraPay and carries a 5% foreign-exchange markup. Merchant uptake was not disclosed.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mixx by Yas mobile-money platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yas highlights digital access gap despite wider network coverage](https://www.thecitizen.co.tz/tanzania/business/yas-highlights-digital-access-gap-despite-wider-network-coverage-11254776)** — The Citizen (Tanzania), 18 December 2026
+
+Yas Tanzania says its network reaches about 96% of the population. Its 2025 sustainability report shows that only about 52% of its subscribers used mobile data that year. The Citizen reported the findings on 18 December 2026.
 
 </div>
 
@@ -3627,6 +3717,20 @@ Uganda says it is in advanced stages of procuring a switch to connect mobile mon
 **[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">dfcu Bank and Visa card partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[dfcu Bank and Visa Ink Five-Year Deal to Boost Digital Payments in Uganda](https://www.independent.co.ug/dfcu-bank-and-visa-ink-five-year-deal-to-boost-digital-payments-in-uganda/)** — The Independent (Uganda), 16 December 2026
+
+Uganda's dfcu Bank and Visa signed a five-year memorandum of understanding to widen card use and digital payments, The Independent reported on 16 December 2026. No sum was stated.
 
 </div>
 

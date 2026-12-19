@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: include.access
-places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; ETH; GAB; GHA; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; SSD; TZA; TUN; UGA; ZMB; ZWE
-record: 68c5429af1e8
+places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GHA; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; SSD; TZA; TUN; UGA; ZMB; ZWE
+record: 928e756341d9
 ---
 
 # News, Nov – Dec 2026
@@ -33,6 +33,8 @@ record: 68c5429af1e8
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -383,6 +385,22 @@ Egypt's foreign and education ministries have launched an online lessons platfor
 **[Vodafone Foundation signs five-year agreement to expand digital learning in 70 Egyptian schools](https://techreviewafrica.com/news/8769/vodafone-foundation-signs-five-year-agreement-to-expand-digital-learning-in-70-egyptian-schools)** — Tech Review Africa, 11 December 2026
 
 The Vodafone Foundation signed a five-year agreement with Egypt's education ministry, reported on 11 December 2026, to run Instant Network Schools in 70 schools. It is to reach 78,000 students and equip 15,000 young people with skills.
+
+</div>
+
+</div>
+
+## Eswatini
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">American Corners at public libraries (US Embassy and ICT ministry MoU)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[U.S. Embassy and Eswatini Renew 15-Year Partnership to Operate American Corners](https://sz.usembassy.gov/u-s-embassy-and-eswatini-renew-15-year-partnership-to-operate-american-corners/)** — U.S. Embassy Eswatini, 17 December 2026
+
+The US Embassy and Eswatini's ICT ministry renewed their American Corners agreement (reported 17 December 2026). It keeps US-supported equipment, internet access and online library resources at public libraries in Mbabane, Manzini and Nhlangano.
 
 </div>
 
@@ -818,6 +836,28 @@ Airtel Rwanda has signed an agreement with Samsung 250, an authorised distributo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Connectivity for Refugees initiative (MTN and UNHCR)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN Rwanda yahaye telefone 1.000 impunzi zo mu nkambi ya Mahama n'abaturage bayituriye](https://igihe.com/ikoranabuhanga/article/mtn-rwanda-yahaye-telefone-1-000-impunzi-zo-mu-nkambi-ya-mahama-nabaturage-bayituriye)** — IGIHE, 17 December 2026
+
+MTN Rwanda, the emergency management ministry and UNHCR handed out 1,000 phones to refugees and neighbours of Mahama camp on 17 December 2026. Each costs RWF 22,240. The programme plans 5,000 phones in stages and is due to extend to other camps.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNHCR, MTN partner to connect refugees, host communities in Rwanda's Mahama refugee camp](https://www.unhcr.org/africa/news/press-releases/unhcr-mtn-partner-connect-refugees-host-communities-rwandas-mahama-refugee-camp)** — UNHCR, 17 December 2026
+
+MTN Rwanda and UNHCR launched a connectivity programme at Mahama refugee camp on 17 December 2026. It offers 1,000 subsidised 4G smartphones at RWF 22,240, each with a 12-month connectivity package. Rwanda is among the first three markets for the wider MTN Group and UNHCR partnership.
+
+</div>
+
+</div>
+
 ## Seychelles
 
 <div class="monthly-story" markdown="1">
@@ -890,6 +930,20 @@ South Africa's Parliament launched an online e-Petitions system on 30 November 2
 **[South Africans turn smartphones into income-generating tools](https://www.itweb.co.za/article/south-africans-turn-smartphones-into-income-generating-tools/nWJadvbNW4avbjO1)** — ITWeb South Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
 An Opera survey of its own users found 38% of South African respondents had been paid from abroad for work or business in the past year. Some 26% said they had earned money from content they posted.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jobjack recruitment platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Jobjack facilitates 65 000 hires as platform scales](https://www.itweb.co.za/article/jobjack-facilitates-65-000-hires-as-platform-scales/mQwkoM6YxKZ73r9A)** — ITWeb South Africa, 18 December 2026
+
+Jobjack, a South African recruitment platform, reports more than 5.5 million registered job seekers and over 65,000 hires. These are the company's own figures, reported on 18 December 2026.
 
 </div>
 

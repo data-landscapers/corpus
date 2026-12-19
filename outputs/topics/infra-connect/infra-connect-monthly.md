@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: ed22fa78244d
+record: b96b1e067359
 ---
 
 # News, Nov – Dec 2026
@@ -691,6 +691,20 @@ Côte d'Ivoire's rural connectivity programme (PNCR) and universal-service agenc
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NuRAN Wireless rural sites for MTN</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[NuRAN Wireless Adds Eight New 2G/4G Towers in Ivory Coast; Monthly Revenue Across Three 4G-Upgraded Towers in Cameroon Up by More Than 60%](https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/nuran-wireless-adds-eight-new-2g-4g-towers-in-ivory-coast-monthly-1554911)** — NuRAN Wireless (ACCESS Newswire), 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+NuRAN Wireless said on 17 December 2026 that it had added eight 2G/4G towers in Côte d'Ivoire during December. The company also reported monthly revenue up more than 60% across three upgraded 4G towers in Cameroon.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -952,6 +966,20 @@ Equatorial Guinea's Vice-President Nguema Obiang Mangue gave GETESA until Februa
 **[Equatorial Guinea Restores Access to Facebook, TikTok After Nearly Three-Month Ban](https://newspotng.com/equatorial-guinea-restores-access-to-facebook-tiktok-after-nearly-three-month-ban/)** — Newspot Nigeria (AFP), 30 November 2026
 
 Equatorial Guinea restored direct access to Facebook and TikTok on 30 November 2026. Authorities had throttled speeds and blocked both platforms since 2 September. Users in Malabo and Bata still reported intermittent outages. AFP reported that the ban followed a viral video accusing the vice president of corruption. Authorities gave no explanation for the restoration.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GETESA consumer eSIM service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Trasna deploys its Consumer eSIM platform for GETESA in Equatorial Guinea](https://www.einpresswire.com/article/962922045/trasna-deploys-its-consumer-esim-platform-for-getesa-in-equatorial-guinea)** — EIN Presswire (Trasna release), 16 December 2026
+
+GETESA in Equatorial Guinea now offers consumer eSIMs on a cloud platform from Trasna. Trasna's release, dated 4 December 2026, says the service is live and available in all GETESA shops.
 
 </div>
 
@@ -1488,6 +1516,20 @@ The Communications Authority of Kenya released its statistics for July to Septem
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenya Power and TESPOK aerial fibre partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Power and TESPOK partner to streamline fibre deployment and accelerate broadband connectivity](https://newsroom.kplc.co.ke/articles/kenya-power-and-tespok-partner-to-streamline-fibre-deployment-and-accelerate-broadband-connectivity)** — Kenya Power, 17 December 2026
+
+Kenya Power and the technology providers' association TESPOK announced a partnership on overhead fibre on 17 December 2026. A joint committee is to survey cables on power poles, followed by a Nairobi pilot.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -1633,6 +1675,14 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 **[Ausbau der Stromversorgung und Förderung der Digitalisierung - Zusätzliche Finanzierung](https://www.gtai.de/de/trade/madagaskar/entwicklungsprojekte/ausbau-der-stromversorgung-und-foerderung-der-digitalisierung-zusaetzliche-finanzierung-2047830)** — Germany Trade & Invest (GTAI), 3 December 2026
 
 Madagascar has asked the World Bank for an additional USD 100 million IBRD credit for the Digital and Energy Connectivity for Inclusion project (DECIM). German trade agency GTAI logged the request on 3 December 2026. No approval has been reported.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital and Energy Connectivity for Inclusion in Madagascar Project (P178701): Additional Financing Appraisal Environmental and Social Review Summary](https://documents1.worldbank.org/curated/en/099121726084540473/txt/P178701-0ac01abe-ccb6-4c32-875a-311291baa0dc.txt)** — World Bank, 17 December 2026
+
+A World Bank appraisal review printed on 17 December 2026 covers extra financing for Madagascar's DECIM connectivity project. It would add biometric ID cards, public-finance digitalisation and support for the incident response team. It gives a total project cost of 475 million, with no currency printed, and shows no approval.
 
 </div>
 
@@ -3653,6 +3703,20 @@ Kin Kariisa, chief executive of Next Media Group, urged Uganda's government on 1
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Uganda Internet eXchange Point</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Uganda Internet Exchange Point marks 25 years, with its second site at Raxio’s Kampala data centre](https://datacentresafrica.com/uganda-internet-exchange-point-marks-25-years-with-its-second-site-at-raxios-kampala-data-centre/)** — Data Centres Africa, 17 December 2026
+
+The Uganda Internet Exchange Point has reached 25 years, with about 40 networks exchanging some 40Gbps across two sites (reported 17 December 2026). Traffic peaked at 70Gbps in December 2025.
+
+</div>
+
+</div>
+
 ## Zambia
 
 <div class="monthly-story" markdown="1">
@@ -3721,6 +3785,14 @@ Zimbabwe's ICT minister, Tatenda Mavetera, spoke at the ZARNet 2026-2030 strateg
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Minister Mavetera challenges ZARNet board to build world-class research network](https://www.heraldonline.co.zw/minister-mavetera-challenges-zarnet-board-to-build-world-class-research-network/)** — The Herald (Zimbabwe), 17 December 2026
+
+Zimbabwe's ICT minister told ZARNet's new board to rely less on government grants, as reported on 17 December 2026. ZARNet is the academic research network. The board is to develop shared AI computing and protect research data. It will also review the network's constitution within 100 days.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3768,6 +3840,20 @@ Zimbabwe's ICT minister, Tatenda Mavetera, said the government has asked Starlin
 **[Econet says it needs $500 million to migrate 5mln customers to 4G, 5G](https://newsday.co.zw/article/econet-says-it-needs-500-million-to-migrate-5mln-customers-to-4g-5g)** — NewsDay, 9 December 2026
 
 Econet Wireless Zimbabwe says it needs US$500 million over three years to move about five million customers from 2G and 3G to 4G and 5G. Its group chief executive said 60% of customers are now on 4G or 5G.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State fixed operator's legacy debt</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TelOne seeks legacy debt warehousing to enable new investment](https://www.telecompaper.com/news/telone-seeks-legacy-debt-warehousing-to-enable-new-investment--1592178)** — Telecompaper, 17 December 2026
+
+Zimbabwe's TelOne wants the government and the Mutapa Investment Fund, its shareholders, to take over its US$427 million legacy debt (reported 17 December 2026). The operator says the debt hampers investment and network upgrades.
 
 </div>
 

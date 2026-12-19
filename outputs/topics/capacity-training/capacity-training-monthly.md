@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 58d64fc0544b
+record: b23173ae7e2d
 ---
 
 # News, Nov – Dec 2026
@@ -245,6 +245,14 @@ At a MINFOPRA steering committee on 1 December 2026, works on the Cameroon-Korea
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Promotion du e-government : le nouvel ambassadeur de la Corée du Sud au Cameroun reçu en audience par le ministre Joseph Lé](https://www.minfopra.gov.cm/index.php/fr/a-la-une/2417-promotion-de-l-e-government-le-nouvel-ambassadeur-de-coree-du-sud-au-cameroun-recu-en-audience-par-le-ministre-joseph-le)** — MINFOPRA, 17 December 2026
+
+Cameroon's civil service minister and South Korea's ambassador discussed delays to the KOICA-backed Smart Campus project on 17 December 2026. Delivery is still planned for 2028, with an ambition of training nearly 10,000 young people a year.
+
+</div>
+
 </div>
 
 ## Cape Verde
@@ -427,6 +435,20 @@ The Kadea training programme reported on 9 November 2026 that 19,073 Congolese w
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Higher-education ministry partnership with Huawei</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : Huawei mobilisé pour accélérer la transformation numérique de l’enseignement supérieur](https://www.wearetech.africa/fr/fils/actualites/tech/rdc-huawei-mobilise-pour-accelerer-la-transformation-numerique-de-l-enseignement-superieur)** — wearetech.africa, 18 December 2026
+
+DR Congo's higher education ministry signed a memorandum with Huawei on 15 December 2026. It covers distance learning, digital skills certification, equipment upgrades and one digital classroom for a university each year. An operational plan has yet to be drawn up.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -591,6 +613,14 @@ Google DeepMind and Fab AI will build open Gemma-based AI tools for teachers in 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Google and Gates bet $6M on offline AI for African classrooms](https://www.devex.com/news/google-and-gates-bet-6m-on-offline-ai-for-african-classrooms-114082)** — Devex, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Google.org and the Gates Foundation are putting nearly US$6 million into offline AI for teachers, Devex reported on 16 December 2026. Fab AI will test apps in Ghana, Kenya and South Africa. The first aim is to reach up to 500 teachers.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -695,6 +725,34 @@ KOICA's procurement plan of 15 December 2026 lists a KRW 2.76 billion app-develo
 **[가나 디지털 기초교육 역량강화 프로그램 STEM 학습을 위한 앱 개발 용역(PC) 제안요청서](https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316373&fileType=BFDTL&fileSeq=2)** — Korea International Cooperation Agency (KOICA), 16 December 2026
 
 A KOICA request for proposals invites bids to develop a learning app. The app is for mathematics and science in the first year of Ghana's junior high school. The ceiling is US$2 million. The contract runs 12 months. The app is to carry 500 game activities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ghana AI Talent Accelerator Programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghanaian AI developers showcase 13 innovations at Codetrain Africa Demo Day](https://gna.org.gh/2026/12/ghanaian-ai-developers-showcase-13-innovations-at-codetrain-africa-demo-day/)** — Ghana News Agency, 17 December 2026
+
+Forty-nine developers have completed the Ghana AI Talent Accelerator, the Ghana News Agency reported on 17 December 2026. They presented 13 technology solutions at a demonstration day in Accra.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KOICA New Juaben school ICT volunteer project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KOICA ICT project benefits 16 schools in New Juaben North and South](https://gna.org.gh/2026/12/koica-ict-project-benefits-16-schools-in-new-juaben-north-and-south/)** — Ghana News Agency, 17 December 2026
+
+KOICA has completed a US$1.17 million volunteer programme in New Juaben, Ghana, reported on 17 December 2026. It refurbished computer laboratories in 16 schools and trained teachers.
 
 </div>
 
@@ -1040,6 +1098,20 @@ The UN Office on Drugs and Crime has launched the second phase of SaferCyber in 
 **[INTIC e UniTiva reforçam cooperação em cibersegurança, protecção de dados e inteligência artificial](https://intic.gov.mz/intic-e-unitiva-reforcam-cooperacao-em-ciberseguranca-proteccao-de-dados-e-inteligencia-artificial/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 11 December 2026
 
 Mozambique's INTIC and UniTiva University signed a memorandum of understanding on 11 December 2026 on cybersecurity, personal-data protection, cybercrime and AI training and research. It covers simulation labs, institutional maturity assessments and digital-evidence skills for magistrates and investigators.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT institute and TRANSCOM (ISUTC) AI and digital transformation memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Parceria estratégica impulsiona investigação e inovação em Inteligência Artificial em Moçambique](https://intic.gov.mz/parceria-estrategica-impulsiona-investigacao-e-inovacao-em-inteligencia-artificial-em-mocambique/)** — INTIC, 17 December 2026
+
+Mozambique's ICT institute INTIC signed an agreement on 17 December 2026 with TRANSCOM, which owns the ISUTC higher institute. It covers lectures on AI, cybersecurity and data protection, and student internships. INTIC's chair also argued for an AI research and testing laboratory.
 
 </div>
 

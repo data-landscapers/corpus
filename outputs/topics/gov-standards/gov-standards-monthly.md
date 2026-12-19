@@ -1,10 +1,10 @@
 ---
 title: Standards — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: gov.standards
 places: DZA; BEN; BWA; CMR; TCD; CIV; DJI; EGY; SWZ; GHA; KEN; LBR; MRT; MAR; NGA; RWA; SEN; ZAF; SDN; TGO; TUN; UGA; ZMB
-record: d3618d41dc57
+record: 53fb90e18b6b
 ---
 
 # News, Nov – Dec 2026
@@ -674,6 +674,20 @@ The ISO membership page, on file under 9 November 2026, lists the Sudanese Stand
 **[Togo Issues New Telecom Equipment Homologation Rules](https://globalvalidity.com/togo-arcep-issues-new-rules-for-equipment-homologation-and-installer-approval/)** — globalvalidity.com, 14 December 2026
 
 Togo's telecoms regulator, ARCEP, issued new equipment approval rules in September 2026. Terminal and radio equipment needs prior approval, certificates last five years and installers must be approved. The decision applies a UEMOA directive of 2023 and repeals the 2001 rules.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator's customer satisfaction survey of telecoms operators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo : l’enquête ARCEP 2026 donne 67 % d’abonnés mobiles satisfaits](https://actulome.com/enquete-arcep-2026-satisfaction-mobile/)** — ActuLome, 16 December 2026
+
+A survey by Togo's regulator ARCEP found 67% of mobile subscribers satisfied in 2026, up from 57% in 2025. Fixed internet satisfaction rose from 52% to 61%. The report, published in December 2026, drew 10,752 responses.
 
 </div>
 

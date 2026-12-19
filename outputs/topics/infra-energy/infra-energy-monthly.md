@@ -1,10 +1,10 @@
 ---
 title: Energy — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: infra.energy
-places: AGO; BDI; MDG; MOZ; SLE; ZAF; TUN
-record: a454ff3e3b28
+places: AGO; BDI; KEN; MDG; MRT; MOZ; SLE; ZAF; TUN
+record: 5572b8d8cead
 ---
 
 # News, Nov – Dec 2026
@@ -14,7 +14,11 @@ record: a454ff3e3b28
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#kenya">Kenya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -57,6 +61,22 @@ Econet Wireless Burundi broke ground in Bujumbura on 5 November 2026 on solar po
 
 </div>
 
+## Kenya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Konza Technopolis dedicated power and water PPP</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt plans dedicated power and water supply for Konza City’s next phase](https://peopledaily.digital/news/govt-plans-dedicated-power-and-water-supply-for-konza-citys-next-phase)** — People Daily, 18 December 2026
+
+Kenya is looking at public-private partnerships to give Konza Technopolis its own power and water supply, officials said on 18 December 2026. The talks also covered expanding the Konza National Data Centre. No investor, cost or timetable is named.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -68,6 +88,22 @@ Econet Wireless Burundi broke ground in Bujumbura on 5 November 2026 on solar po
 **[Discours du Team Leader de l'unité croissance verte, inclusive et durable, représentant le PNUD à la cérémonie d’ouverture officielle de l’atelier Digital Readiness Assessment for Madagascar's Minigrids](https://www.undp.org/fr/madagascar/discours/discours-du-team-leader-de-lunite-croissance-verte-inclusive-et-durable-representant-le-pnud-la-ceremonie-douverture-officielle)** — UNDP Madagascar, 10 December 2026
 
 Madagascar's government and UNDP opened a workshop to assess the digital readiness of electricity minigrids, in a speech published on 10 December 2026. The assessment is meant to feed a national minigrid digitalisation strategy for 2026 to 2030.
+
+</div>
+
+</div>
+
+## Mauritania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PROREV rural electrification programme, first phase</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritania: African Development Bank Group approves financing to connect 154,500 rural residents to electricity](https://www.afdb.org/en/news-and-events/press-releases/mauritania-african-development-bank-group-approves-98987)** — African Development Bank, 27 November 2026
+
+The African Development Bank Group approved the first phase of a rural electrification programme in Mauritania on 25 November 2026. It aims to connect about 154,500 people in 55 localities, with SOMELEC carrying out the work.
 
 </div>
 

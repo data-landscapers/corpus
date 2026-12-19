@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: dpi.registry
 places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; TUN; UGA; ZWE
-record: 664bbe8402d1
+record: fac8fe8e9c90
 ---
 
 # News, Nov – Dec 2026
@@ -791,6 +791,20 @@ Libya's Dawlati portal recorded 130,968 activated accounts and 200,178 civil cer
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National artworks registration system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[بحث إطلاق مشروع وطني لإنشاء منظومة لتسجيل الأعمال الفنية](https://lana.gov.ly/post.php?id=372433&lang=ar)** — Libyan News Agency (LANA), 18 December 2026
+
+The culture minister in Libya's Government of National Unity discussed a national registration system for artworks with artists on 17 December 2026. The proposal includes a database of artists and their work, to prove ownership and curb unauthorised use.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -907,6 +921,20 @@ Morocco's land conservation agency, ANCFCC, has opened an online service for own
 **[إطلاق المنصة الوطنية «Sijil Coop» لرقمنة المساطر القانونية للتعاونيات وتعزيز الحكامة الرقمية للقطاع التعاوني بالمغرب](https://mtaess.gov.ma/ar/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-sijil-coop-%D9%84%D8%B1%D9%82%D9%85%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B3/)** — Ministère délégué chargé de l'Artisanat et de l'Économie sociale et solidaire (Maroc), 28 November 2026
 
 Morocco launched Sijil Coop on 28 November 2026, a national platform for cooperatives. It moves their legal steps online, from name certification and court registration to year-end filings and deregistration. The crafts and social economy ministry built it with the justice ministry and the Office du Développement de la Coopération. More than 150 people attended the launch.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Administrative registers digital maturity platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Données publiques: un audit des registres administratifs à 1,9 MDH](https://leseco.ma/business/donnees-publiques-un-audit-des-registres-administratifs-a-19-mdh.html)** — Les Inspirations ÉCO, 18 December 2026
+
+Morocco's digital transition ministry has tendered a platform to measure the digital maturity of administrative registers at 34 public bodies. The tender, published on 16 December 2026, is estimated at MAD 1.92 million. Bids are due on 19 January 2027.
 
 </div>
 

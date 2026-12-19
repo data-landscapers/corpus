@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: infra.cybersec
-places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; KEN; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZMB; ZWE
-record: af1dc3b534e5
+places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; GIN; KEN; LSO; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZMB; ZWE
+record: e3badb8998a8
 ---
 
 # News, Nov – Dec 2026
@@ -40,7 +40,11 @@ record: af1dc3b534e5
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea">Guinea</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#lesotho">Lesotho</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -61,6 +65,8 @@ record: af1dc3b534e5
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rwanda">Rwanda</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sao-tome-and-principe">Sao Tome and Principe</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -567,6 +573,20 @@ The Central Bank of Egypt launched version 2.0 of its cybersecurity framework fo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ESET and e-finance cybersecurity memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ESET ME and e-finance sign MoU at Cairo ICT to advance secure digital transformation](https://www.midisgroup.com/eset-me-and-e-finance-sign-mou-at-cairo-ict-to-advance-secure-digital-transformation/)** — Midis Group, 17 December 2026
+
+ESET Middle East and e-finance Egypt signed a memorandum of understanding at Cairo ICT, held on 7-10 November 2026. ESET's security tools are to protect e-finance's infrastructure, cloud platforms and data centres.
+
+</div>
+
+</div>
+
 ## Ethiopia
 
 <div class="monthly-story" markdown="1">
@@ -770,6 +790,22 @@ President Mahama directed Ghana's public institutions on 15 December 2026 to ado
 
 </div>
 
+## Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ARPT Cyber Challenge national cybersecurity competition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyber Challenge ARPT 2026 : l’équipe 0x224 remporte la première édition](https://www.guinee7.com/2026/12/18/cyber-challenge-arpt-2026-lequipe-0x224-remporte-la-premiere-edition-100-millions-gnf-a-la-cle/)** — Guinee7, 18 December 2026
+
+Guinea's telecoms regulator, ARPT, closed its first national cybersecurity competition on 17 December 2026. Organisers validated 364 registrations in 204 teams. Team 0x224 took the first prize of 100 million Guinean francs.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -919,6 +955,22 @@ Kenya Airways said on 11 December 2026 that it had detected and contained unauth
 **[UPU conducts cyber resilience workshop for Posta Kenya](https://www.techreviewafrica.com/news/8851/upu-conducts-cyber-resilience-workshop-for-posta-kenya)** — Tech Review Africa, 16 December 2026
 
 The Universal Postal Union ran a cyber resilience workshop with Posta Kenya in Nairobi. It drew 35 participants from 13 departmental groupings. A Cyber Resilience Action Plan is the expected outcome.
+
+</div>
+
+</div>
+
+## Lesotho
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Security Operations Centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lesotho: Supply, Delivery, Installation and Integration of Cybersecurity equipment and software tools for cybersecurity incident visibility, response and recovery (GOVSOC)](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487066)** — World Bank, 11 December 2026
+
+Lesotho's finance ministry invited bids on 11 December 2026 for equipment and software for a government security operations centre. The World Bank-financed tender closes on 27 January 2027.
 
 </div>
 
@@ -1316,6 +1368,22 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 
 </div>
 
+## Sao Tome and Principe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CSIRT (Computer Security Incident Response Team)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Contract Award: Technical Assistance for the Deployment and Configuration of CSIRT Tools (Digital Sao Tome and Principe)](https://projects.bancomundial.org/es/projects-operations/procurement-detail/OP00487982)** — World Bank, 16 December 2026
+
+Cybers3c of Portugal won a US$160,000 contract to deploy cyber incident response tools in São Tomé and Príncipe and train users. The award under a World Bank-financed project was notified on 10 December 2026 and runs eight months.
+
+</div>
+
+</div>
+
 ## Senegal
 
 <div class="monthly-story" markdown="1">
@@ -1487,6 +1555,22 @@ Transnet Port Terminals said on 8 December 2026 that all its container terminals
 **[Transnet Port Terminals fully resumes operations after cyber threat](https://www.sanews.gov.za/south-africa/transnet-port-terminals-fully-resumes-operations-after-cyber-threat)** — SAnews, 10 December 2026
 
 Transnet Port Terminals says its container terminals have resumed operations after a cyber threat forced a system shutdown, and that no data was compromised. The Transport Department put capacity at about 85%, and the investigation continues.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[No data compromised during Transnet cyber threat](https://www.sanews.gov.za/south-africa/no-data-compromised-during-transnet-cyber-threat)** — SAnews, 18 December 2026
+
+Transnet Port Terminals said no data was compromised in the December 2026 cyber incident, SAnews reported on 18 December. It has restored external links and lifted force majeure for container customers. Investigators are still seeking the point of entry and root cause.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Transnet clears the ports, but cyber mystery lingers](https://www.itweb.co.za/article/transnet-clears-the-ports-but-cyber-mystery-lingers/Gb3Bw7WaZNZq2k6V)** — ITWeb South Africa, 18 December 2026
+
+Transnet Port Terminals has lifted force majeure for container customers after its December 2026 cyber incident. It says no customer data was compromised. ITWeb reported on 18 December that how the attackers got in was still unknown.
 
 </div>
 

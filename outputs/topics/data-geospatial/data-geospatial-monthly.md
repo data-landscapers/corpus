@@ -1,10 +1,10 @@
 ---
 title: Geospatial data — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: data.geospatial
-places: DZA; AGO; BEN; BDI; COD; EGY; ETH; KEN; LBR; LBY; MLI; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SSD; TGO; TUN
-record: bf76573f4b2d
+places: DZA; AGO; BEN; BDI; CMR; CIV; COD; EGY; ETH; KEN; LBR; LBY; MLI; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SSD; TGO; TUN
+record: b824799b2087
 ---
 
 # News, Nov – Dec 2026
@@ -17,6 +17,10 @@ record: bf76573f4b2d
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cameroon">Cameroon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -130,6 +134,38 @@ Météo-Bénin's satellite imagery page presents Meteosat products covering clou
 **[Alertes](https://www.igebu.bi/alerte/)** — Institut Géographique du Burundi (IGEBU), 4 November 2026
 
 Burundi's meteorological institute, IGEBU, issued a moderate-severity heavy rain alert on 4 November 2026 for parts of the country, including Mugamba and Buyenzi. It had issued a similar alert on 27 October 2026. Both appear on its page as expired.
+
+</div>
+
+</div>
+
+## Cameroon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GEOCONTROL II joint customs satellite-surveillance operation with Nigeria</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroon, Nigeria to Use Satellite Data to Combat Cross-Border Trade Fraud](https://www.businessincameroon.com/cooperation/1812-17427-cameroon-nigeria-to-use-satellite-data-to-combat-cross-border-trade-fraud)** — Business in Cameroon, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Cameroon Customs announced on 17 December 2026 a joint operation with Nigeria, GEOCONTROL II, to start in the coming days. It will use satellite imagery and digital mapping to detect smuggling along the northern border.
+
+</div>
+
+</div>
+
+## Cote d'Ivoire
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AFOR rural land geoportal (geoportail.afor.ci)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP/ Foncier rural : l’AFOR lance un géoportail pour vérifier en ligne les certificats fonciers - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-foncier-rural-lafor-lance-un-geoportail-pour-verifier-en-ligne-les-certificats-fonciers/)** — Agence Ivoirienne de Presse, 18 December 2026
+
+Côte d'Ivoire's rural land agency has opened a public geoportal at geoportail.afor.ci (reported 18 December 2026). Users can check the status of land certificates and locate certified rural parcels.
 
 </div>
 
@@ -430,6 +466,20 @@ Nigeria's North East Development Commission is seeking consultants to establish 
 **[Rwanda Space Agency Unveils Smart Irrigation Application to Guide Irrigation Planning With Satellite Data](https://spaceinafrica.com/2026/12/08/rwanda-space-agency-unveils-smart-irrigation-application-to-guide-irrigation-planning-with-satellite-data/)** — Space in Africa, 8 December 2026
 
 The Rwanda Space Agency has presented an early version of an application that uses satellite data to guide irrigation planning. It belongs to the French-supported GeoHub project. Final validation and operation are scheduled for early 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Food Basket Sites digital monitoring and reporting system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RSA-RAB : Renforcement de la planification agricole](https://lecanape.rw/rsa-rab-renforcement-de-la-planification-agricole/)** — Le Canapé, 17 December 2026
+
+Rwanda's space agency and agriculture board began training 467 extension and site staff on 17 December 2026 on a digital monitoring system. It combines a geospatial platform, a field data app and a dashboard. Digital reporting starts on 200 priority food-production sites with the 2027A season.
 
 </div>
 

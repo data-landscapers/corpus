@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 subject: dpi.exchange
-places: DZA; BEN; BDI; CMR; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
-record: c97763b0316f
+places: DZA; BEN; BDI; CMR; CPV; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TZA; TGO; TUN; ZMB; ZWE
+record: 676fcbee0f11
 ---
 
 # News, Nov – Dec 2026
@@ -17,6 +17,8 @@ record: c97763b0316f
 <a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -71,6 +73,8 @@ record: c97763b0316f
 <a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -229,6 +233,22 @@ Nigeria's customs chief announced that Nigeria, Benin and Cameroon would sign a 
 
 </div>
 
+## Cape Verde
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Frontex working arrangement on operational and personal data exchange</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cabo Verde and Frontex strengthen cooperation at sea](https://www.frontex.europa.eu/media-centre/news/news-release/cabo-verde-and-frontex-strengthen-cooperation-at-sea-QEuVvV)** — Frontex, 17 December 2026
+
+Cabo Verde and Frontex signed an updated working arrangement on 17 December 2026. It covers exchange of operational and personal data, and aerial surveillance flights will continue beyond 2026.
+
+</div>
+
+</div>
+
 ## Chad
 
 <div class="monthly-story" markdown="1">
@@ -270,6 +290,20 @@ Côte d'Ivoire's trade ministry launched online issuance of prior export authori
 **[La CNAM annonce une phase expérimentale du numéro CMU comme identifiant unique de santé de chaque patient à partir de janvier 2027](https://www.aip.ci/cote-divoire-aip-la-cnam-annonce-une-phase-experimentale-du-numero-cmu-comme-identifiant-unique-de-sante-de-chaque-patient-a-partir-de-janvier-2027/)** — Agence Ivoirienne de Presse, 11 December 2026
 
 Côte d'Ivoire's health insurance fund will trial the universal health coverage number as each patient's unique health identifier from 1 January 2027. Use becomes mandatory from July 2027. The fund reported 27,428,257 people enrolled, or 84% of the population, on 6 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic AfCFTA certificate of origin through the foreign-trade single window</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ZLECAf : le Secrétaire général Wamkele Mene en visite de travail au ministère du Commerce, de l’Industrie et de l’Artisanat](https://www.commerce.gouv.ci/actualite/469)** — Ministère du Commerce, de l’Industrie et de l’Artisanat (Côte d’Ivoire), 17 December 2026
+
+AfCFTA Secretary-General Wamkele Mene visited Côte d'Ivoire's commerce ministry, which reported the meeting on 17 December 2026. Officials said work is under way to put the certificate of origin online, and implementing decrees are still needed.
 
 </div>
 
@@ -371,6 +405,20 @@ The DR Congo and Egypt signed two memoranda on maritime transport and ports in K
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Trade Hub</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : vers la mise en place d’un Hub national du commerce pour accélérer la digitalisation des procédures commerciales](http://congorassure.com/politique/2026/12/18/rdc-vers-la-mise-en-place-dun-hub-national-du-commerce-pour-accelerer-la)** — CongoRassure, 18 December 2026
+
+The DRC began work on a National Trade Hub at a Kinshasa workshop on 18 December 2026. The hub would link existing trade platforms to cut processing times and costs, with Tunisia's ADDINN providing expertise. The reform is to be included in the new Commercial Code.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -440,6 +488,34 @@ Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a l
 **[La RDC et l’Égypte signent deux accords sur le transport maritime et les ports](https://congointer.info/2026/12/10/rdc-egypte-deux-accords-transport-maritime-ports/)** — Congo Inter, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
 The DR Congo and Egypt signed two memoranda on maritime transport and ports in Kinshasa on 10 December 2026. They provide for linking port computer systems and sharing maritime traffic data. Neither the ports nor a timetable is named.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistics agency and human rights council data protocol</p>
+
+<div class="bulletin-item" markdown="1">
+
+**['التعبئة والإحصاء' و'القومي لحقوق الإنسان' يبحثان سبل تعظيم الاستفادة من البيانات](https://capmas.gov.eg/mediaLanding/news/13585)** — CAPMAS, 16 December 2026
+
+Egypt's statistics agency CAPMAS and the National Council for Human Rights met on 15 December 2026. They agreed to activate a joint committee on using official data to monitor the national human rights strategy.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Labour ministry and Education Development Fund platform link</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الحكومة المصرية تستهدف ربط منصات «العمل» و«تطوير التعليم» إلكترونيًا لتأهيل الشباب للعمل بالخارج](https://www.fintechgate.net/260471)** — FinTech Gate, 17 December 2026
+
+Egypt's labour ministry and Education Development Fund agreed on 17 December 2026 to link their platforms and share databases under data-protection rules. A joint committee will draft a memorandum of understanding.
 
 </div>
 
@@ -964,6 +1040,20 @@ Senegal's coordination committee for the National Interoperability Platform met 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Priority public services on shared digital infrastructure for 2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal targets integrated digital public services in 2027 with ID, civil registry reforms](https://www.biometricupdate.com/202612/senegal-targets-integrated-digital-public-services-in-2027-with-id-civil-registry-reforms)** — Biometric Update, 17 December 2026
+
+Senegal held a workshop on 16 and 17 December 2026. It set out to choose priority services for shared digital infrastructure in 2027. A pilot of the SenIN national digital ID, built on MOSIP, is due soon. The telecommunications ministry's secretary-general announced it.
+
+</div>
+
+</div>
+
 ## Seychelles
 
 <div class="monthly-story" markdown="1">
@@ -1059,6 +1149,22 @@ The Somali Disaster Management Agency launched a shared digital platform for ant
 **[SARS advances connected customs corridor to accelerate trade across Southern Africa | South African Revenue Service](https://www.sars.gov.za/media-release/sars-advances-connected-customs-corridor-to-accelerate-trade-across-southern-africa/)** — South African Revenue Service, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 The South African Revenue Service said it signed an agreement with the Zambia Revenue Authority on the Friday before 23 November 2026. The agreement is to exchange customs consignment data before goods reach the border. A similar arrangement with Malawi was signed on 30 July 2026.
+
+</div>
+
+</div>
+
+## Tanzania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ZanExchange, Zanzibar government data exchange platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital4Tanzania Twinning And The Governments of Tanzania And Zanzibar: Working Together on Digital Transformation](https://haus.fi/en/topical/digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar-working-together-on-digital-transformation/)** — HAUS, 17 December 2026
+
+Zanzibar received two assessments of its digital government on 2 December 2026. They found the ZanExchange data platform still in testing, and no common government login or shared electronic signature. They propose nine actions on digital public infrastructure and a 24-month architecture roadmap.
 
 </div>
 
