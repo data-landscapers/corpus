@@ -3,9 +3,9 @@ title: Algeria — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: DZA
-ledger_rows: 55
+ledger_rows: 59
 not_held: 6
-record: aae2d5abe404
+record: 6494cd505170
 ---
 
 # News, Nov – Dec 2026
@@ -39,7 +39,11 @@ record: aae2d5abe404
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -146,6 +150,22 @@ Algeria's data protection authority, the ANPDP, announced its deliberation numbe
 
 </div>
 
+### Regional collaboration
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World AI Cooperation Organization founding membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الجزائر تدافع عن ذكاء اصطناعي مسؤول وأخلاقي وشامل](https://www.ech-chaab.com/new/2026/12/19/%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1-%d8%aa%d8%af%d8%a7%d9%81%d8%b9-%d8%b9%d9%86-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%85%d8%b3%d8%a4%d9%88%d9%84-%d9%88%d8%a3/)** — El Chaab (الشعب), 19 December 2026
+
+Algeria asks WAICO for fair geographic representation and consensus rules at its first ordinary session.
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -157,6 +177,36 @@ Algeria's data protection authority, the ANPDP, announced its deliberation numbe
 **[ISO - IANOR - Institut Algérien de Normalisation](https://www.iso.org/member/1499.html)** — International Organization for Standardization, 9 November 2026
 
 The ISO membership page, on file under 9 November 2026, lists the Institut Algérien de Normalisation as a member body. It sets out the institute's tasks, including national standards development, the WTO TBT information point and the Algerian conformity mark. It shows participation in 27 technical committees and observer status in 50.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Agreement on Arabic in the digital environment (High Commission for Digitalisation and High Council of the Arabic Language)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اتفاقية لتطوير حضور اللغة العربية في البيئة الرقمية](https://www.echoroukonline.com/%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a9-%d9%84%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d8%ad%d8%b6%d9%88%d8%b1-%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7)** — Echorouk El Yawmi, 19 December 2026
+
+Digitalisation commission and Arabic language council to unify tech terms and support Arabic AI tools.
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Blocking of online petition platforms (Change.org, Avaaz)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Algeria: Securing civic space in the digital age](https://www.article19.org/resources/algeria-securing-civic-space-in-the-digital-age/)** — ARTICLE 19, 18 December 2026
+
+Online-speech prosecutions, platform blocking and data-law exemptions set against Algeria's 2026 digital build-out.
 
 </div>
 
@@ -607,6 +657,28 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Regulating Crypto in Africa: Who Is Moving Forward and Who Is Holding Back](https://techtrends.africa/regulating-crypto-in-africa/)** — TechTrends Africa, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A survey of crypto regulation finds South Africa furthest advanced in supervision, with Kenya and Ghana moving from law to licensing. Algeria criminalised crypto activity in 2025, while Morocco's ban stands pending a draft law. The article argues that legalising an industry and supervising it are different tasks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Non-cash payment obligation (Executive Decree 15-153, amended by Decree 26-396)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Décret exécutif n° 26-396 du 7 décembre 2026 modifiant et complétant le décret exécutif n° 15-153 fixant le seuil applicable aux paiements devant être effectués par les moyens de paiements scripturaux à travers les circuits bancaires et financiers](https://www.joradp.dz/FTP/JO-FRANCAIS/2026/F2026087.pdf)** — Journal officiel de la République algérienne (Secrétariat général du Gouvernement), 16 December 2026
+
+Gazette text: non-cash payment from 1m dinars for valuables; property, vehicles, compulsory insurance never in cash.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Algeria Caps Cash Transactions at 1 Million Dinars for Certain Purchases](https://www.echoroukonline.com/algeria-caps-cash-transactions-at-1-million-dinars-for-certain-purchases)** — Echorouk El Yawmi, 18 December 2026
+
+One-million-dinar cash ceiling for valuables; property, vehicle and compulsory-insurance payments must be non-cash.
 
 </div>
 
