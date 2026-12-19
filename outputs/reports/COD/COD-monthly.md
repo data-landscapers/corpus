@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: COD
-ledger_rows: 61
+ledger_rows: 63
 not_held: 5
-record: 2e424fc5abd3
+record: d1ab0a958b42
 ---
 
 # News, Nov – Dec 2026
@@ -496,6 +496,20 @@ The DR Congo and Egypt signed two memoranda on maritime transport and ports in K
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Trade Hub</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : vers la mise en place d’un Hub national du commerce pour accélérer la digitalisation des procédures commerciales](http://congorassure.com/politique/2026/12/18/rdc-vers-la-mise-en-place-dun-hub-national-du-commerce-pour-accelerer-la)** — CongoRassure, 18 December 2026
+
+Single hub to link trade platforms, built with Tunisia's ADDINN; to enter new Commercial Code, AfCFTA-aligned.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -545,6 +559,14 @@ DR Congo's 2027 draft finance law schedules CDF 264.3 billion for its identifica
 **[DRC Awards 15-Year National ID Card Production Contract to Margins ID Group](https://techafricanews.com/2026/12/14/drc-awards-15-year-national-id-card-production-contract-to-margins-id-group/)** — Tech Africa News, 14 December 2026
 
 ICPS, a subsidiary of Margins ID Group, is to make the DR Congo's national identity cards, Tech Africa News reported in December 2026. The work falls under a 15-year public-private partnership with the identification office, ONIP.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : les opérations d’identification de la population lancées dans quatre communes de Kinshasa](https://acp.cd/nation/rdc-les-operations-didentification-de-la-population-lancees-dans-quatre-communes-de-kinshasa/)** — Agence Congolaise de Presse, 18 December 2026
+
+Identification began 17 Dec 2026 in Ngaliema, Ngiri-Ngiri, Lemba and Masina to build the General Population File.
 
 </div>
 
@@ -1079,6 +1101,20 @@ Enabel, GIZ and the Centre de Ressources du Haut-Katanga presented a mobile digi
 **[Plus de 19.000 Congolais déjà formés au numérique](https://acp.cd/nation/plus-de-19-000-congolais-deja-formes-au-numerique/)** — ACP, 9 November 2026
 
 The Kadea training programme reported on 9 November 2026 that 19,073 Congolese were trained in digital trades in 2025 and 2026. Most took short courses. A further phase for 2027 to 2028 is planned with European Union support, focused on the Lobito Corridor.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Higher-education ministry partnership with Huawei</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : Huawei mobilisé pour accélérer la transformation numérique de l’enseignement supérieur](https://www.wearetech.africa/fr/fils/actualites/tech/rdc-huawei-mobilise-pour-accelerer-la-transformation-numerique-de-l-enseignement-superieur)** — wearetech.africa, 18 December 2026
+
+15 December MoU: distance learning, skills certification, one digital classroom a year; operational plan pending.
 
 </div>
 
