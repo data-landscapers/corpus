@@ -1,12 +1,12 @@
 ---
 title: Zambia: status report
-compiled: 2026-12-18
+compiled: 2026-12-19
 place: ZMB
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 7
-sources_cited: 273
+sources_cited: 274
 sections_written: 39
 not_established: 2
 acquire_lines: 49
@@ -194,7 +194,7 @@ Zambia's government systems are bought rather than built: of the eight whose sof
 
 [By 2026 the system carrying Zambia's digital identity had been deployed in 11 of the country's 116 districts](https://www.parliament.gov.zm/sites/default/files/images/publication_docs/INRIS%20IMPLEMENTATION%20-%20Mr%20Mwiimbu.pdf). [Around 1.3 million people were enrolled on it, and more than 500,000 births and deaths recorded (December 2025)](https://znbc.co.zm/?p=10211).
 
-[The World Bank operation carrying the work targets 4 million people holding a digitally verifiable identity by October 2030](https://documents1.worldbank.org/curated/en/099012025023033676/txt/P505094-630a5ef9-d23a-4221-b7c8-397c94a90b4d.txt). [Its baseline was 1.5 million in December 2022](https://documents1.worldbank.org/curated/en/099012025023033676/txt/P505094-630a5ef9-d23a-4221-b7c8-397c94a90b4d.txt). [In July 2026 the implementing institute still maintained that digital identity cards will issue by the end of 2026](https://www.itweb.co.za/article/from-rails-to-routine/dgp45vaB8nQ7X9l8). [The registrar general puts population-scale coverage at the end of 2027 (June 2025)](https://www.biometricupdate.com/202506/zambia-says-using-multiple-strategies-to-meet-50-percent-birth-registration-goal-by-2026). [The home affairs ministry collects the identity data, and the Smart Zambia Institute implements the project](https://documents1.worldbank.org/curated/en/099012025023033676/txt/P505094-630a5ef9-d23a-4221-b7c8-397c94a90b4d.txt).
+[The World Bank operation carrying the work targets 4 million people holding a digitally verifiable identity by October 2030](https://documents1.worldbank.org/curated/en/099012025023033676/txt/P505094-630a5ef9-d23a-4221-b7c8-397c94a90b4d.txt). [Its baseline was 1.5 million in December 2022](https://documents1.worldbank.org/curated/en/099012025023033676/txt/P505094-630a5ef9-d23a-4221-b7c8-397c94a90b4d.txt). [In December 2026 the home affairs minister told Parliament that national digital IDs would be introduced in January 2027](https://diggers.news/local/2026/12/19/were-bringing-digital-ids-in-jan-to-fight-crime-govt/). [The registrar general puts population-scale coverage at the end of 2027 (June 2025)](https://www.biometricupdate.com/202506/zambia-says-using-multiple-strategies-to-meet-50-percent-birth-registration-goal-by-2026). [The home affairs ministry collects the identity data, and the Smart Zambia Institute implements the project](https://documents1.worldbank.org/curated/en/099012025023033676/txt/P505094-630a5ef9-d23a-4221-b7c8-397c94a90b4d.txt).
 
 [In January 2025 a World Bank appraisal put biometric registration at 15 percent of adults](https://documents1.worldbank.org/curated/en/099012025023033676/txt/P505094-630a5ef9-d23a-4221-b7c8-397c94a90b4d.txt). [The paper card is the legally recognised proof of identity](https://www.parliament.gov.zm/sites/default/files/documents/acts/Act%20No.%2041%20OF%202021,%20THE%20ELECTRONIC%20GOVERNMENT%20ACT,%202021_0.pdf). [The great majority of adults hold one (2024)](https://www.undp.org/digital/blog/dpi-safeguards-come-online-zambias-next-phase-digital-integration). [Registration is mandatory from age 16 in the areas the Chief Registrar specifies](https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Registration%20Act.pdf).
 

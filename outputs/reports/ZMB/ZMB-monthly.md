@@ -3,9 +3,9 @@ title: Zambia — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: ZMB
-ledger_rows: 66
+ledger_rows: 71
 not_held: 26
-record: f3e86f283383
+record: 13abceab7440
 ---
 
 # News, Nov – Dec 2026
@@ -447,6 +447,8 @@ Zambia's Cyber Security Agency warned in December 2026 of CastleRAT malware infe
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
@@ -455,6 +457,20 @@ Zambia's Cyber Security Agency warned in December 2026 of CastleRAT malware infe
 </nav>
 
 ### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zambia Electronic Single Window</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Revenue authority prioritises tech, smart borders to improve trade efficiency](https://www.zambiamonitor.com/revenue-authority-prioritises-tech-smart-borders-to-improve-trade-efficiency/)** — Zambia Monitor, 5 November 2026
+
+Declarations rose from 885,172 (2021) to 1,346,946 (2025); 2027-31 plan adds advanced single window, paperless customs.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -515,6 +531,22 @@ The South African Revenue Service said it signed an agreement with the Zambia Re
 **[Procurement Plan for Consultancy Services for the Integration, Interoperability and Data Exchange of Eservices (Smart Zambia Institute)](https://www.tendersontime.com/tenders-details/procurement-plan-consultancy-services-integration-interoperability-and-data-exchange-eservices-oper-928ff43/)** — TendersOnTime, 10 December 2026
 
 Zambia's Smart Zambia Institute listed consultancy work on e-service integration and data exchange in a procurement plan notice published on 10 December 2026. It is self-financed and due for national competitive bidding. No tender has been issued yet.
+
+</div>
+
+</div>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MOSIP-based national digital ID system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[We’re bringing digital IDs in Jan to fight crime – Govt](https://diggers.news/local/2026/12/19/were-bringing-digital-ids-in-jan-to-fight-crime-govt/)** — News Diggers, 19 December 2026
+
+Zambia minister promises national digital IDs by January 2027, with facial recognition.
 
 </div>
 
@@ -687,6 +719,34 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 **[CHIEF JUSTICE OPENS TRAINING AHEAD OF DIGITAL COURT SYSTEM ROLLOUT](https://diamondtvzambia.com/chief-justice-opens-training-ahead-of-digital-court-system-rollout/)** — Diamond Media, 2 November 2026
 
 Chief Justice Mumba Malila opened a training-of-trainers workshop for Zambia's Electronic Case Management System, Diamond Media reported on 2 November 2026. Malila said the system should allow electronic filing, real-time case tracking and remote access for lawyers. Malila added that some litigants had travelled long distances only to learn their files could not be found.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs declarations processed</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Revenue authority prioritises tech, smart borders to improve trade efficiency](https://www.zambiamonitor.com/revenue-authority-prioritises-tech-smart-borders-to-improve-trade-efficiency/)** — Zambia Monitor, 5 November 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Cargo Tracking System</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Revenue authority prioritises tech, smart borders to improve trade efficiency](https://www.zambiamonitor.com/revenue-authority-prioritises-tech-smart-borders-to-improve-trade-efficiency/)** — Zambia Monitor, 5 November 2026
+
+Summarised under [Data Exchange](#data-exchange).
 
 </div>
 
@@ -949,6 +1009,20 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 **[Zambia Validates AI Readiness Report to Guide Next National Strategy](https://www.ecofinagency.com/news-digital/1612-61925-zambia-validates-ai-readiness-report-to-guide-next-national-strategy)** — Ecofin Agency, 16 December 2026
 
 Zambia validated UNESCO's assessment of its AI readiness at a Lusaka workshop on 15 December 2026. It will inform the successor to the national AI strategy, which runs to 2026. The assessment covers 11 policy areas, and notes that there is no binding AI law yet.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dawa Health CerviTriageAI</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Khanyisile Magagula](https://reamby.substack.com/p/khanyisile-magagula-on-what-african)** — TAIS (Rebecca Mbaya, Substack), 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a>
+
+AI Eswatini research director on low-resource health AI, dependency risk and national research capacity.
 
 </div>
 
