@@ -15,3 +15,4 @@
 {"n": 87, "slug": "2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre", "facts": [], "systems": [], "note": "The Paratus route is a company's cross-border route, not stated to link the capital to other regions."}
 {"n": 92, "slug": "2026-12-12-cod-socof-ttcl-kalemie-kigoma-fibre", "facts": [], "systems": [{"system": "Kalemie–Kigoma fibre link via Lake Tanganyika", "country_label": "COD", "class": "other", "platform": "", "owner": "SOCOF and TTCL", "tiers": ""}], "note": "Only a cross-border link to Tanzania; nothing stated on fibre between the capital and DRC regions."}
 {"n": 93, "slug": "2026-12-15-orange-djoliba-capacite-terrestre", "facts": [], "systems": [], "note": "Djoliba extension to the DRC is a cross-border link due in 2027; no national backbone stated."}
+{"n": 94, "slug": "2026-12-17-xaf-ustda-dfc-briefing-aid-to-trade-pipeline", "facts": [], "systems": [], "note": "Nothing on fibre."}
