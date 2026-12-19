@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: BFA
-ledger_rows: 45
+ledger_rows: 47
 not_held: 6
-record: 94aa25d95b56
+record: 0d762b6bb9ef
 ---
 
 # News, Nov – Dec 2026
@@ -201,6 +201,8 @@ The World Bank and Burkina Faso are trying to speed up a US$150 million digital 
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#technical-capacity">Technical Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
@@ -245,6 +247,22 @@ Burkina Faso's Prime Minister opened the 21st Semaine du numérique in Ouagadoug
 **[Burkina Faso : La 21e Semaine du Numérique s’ouvre avec un accent sur la transformation digitale sécurisée et inclusive](https://digitalmagazine.bf/2026/11/28/burkina-faso-la-21e-semaine-du-numerique-souvre-avec-un-accent-sur-la-transformation-digitale-securisee-et-inclusive/)** — Digital Magazine Burkina, 28 November 2026
 
 Digital Magazine Burkina reported on 28 November 2026 on the opening of the 21st Digital Week on 24 November, themed on technological sovereignty. Moov Africa Burkina announced an in-country data centre and about 800 sites. It also announced internet price cuts of up to 65% and a 4G phone at 20,000 FCFA.
+
+</div>
+
+</div>
+
+### Technical Capacity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Shared high-performance computing platform for climate research (UNDP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Acquisition d’équipements, intégration, mise en service et formation (plateforme mutualisée de calcul intensif, UNDP-BFA-00774)](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52705)** — UNDP, 18 December 2026
+
+RFQ closes 28 December 2026 for a shared supercomputing platform for climate research; no amount stated.
 
 </div>
 
@@ -344,6 +362,8 @@ Burkina Faso's security minister opened a regional anti-cybercrime unit in Bobo-
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
@@ -501,6 +521,22 @@ A Burkina Faso parliamentary mission on civil registration was shown the VENEEM 
 **[Modernisation de l’état civil : À Réo, Ténado et Poa, la digitalisation face aux défis de sa mise en œuvre](https://www.assembleenationale.bf/997)** — Assemblée législative du peuple, 24 November 2026
 
 Burkina Faso's parliament reported on 24 November 2026 that the VENEEM civil-registration platform sits idle in Réo. The commune lacks reliable internet, and staff in secondary centres still work on paper. Ténado's civil-status office has three staff, and Poa's digitised registers are not yet used on any platform.
+
+</div>
+
+</div>
+
+### Sectoral management information systems
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Agri-voucher digital platform for subsidised agricultural inputs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso: African Development Bank Group approves US$107.2 million to protect farmers from agricultural and energy shocks](https://www.afdb.org/en/news-and-events/burkina-faso-african-development-bank-group-99547)** — African Development Bank Group, 18 December 2026
+
+US$107.2m for Burkina Faso input subsidies; Agri-voucher platform to track 2026-27 seed and fertiliser.
 
 </div>
 
