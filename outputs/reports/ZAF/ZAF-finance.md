@@ -1,6 +1,6 @@
 ---
 title: South Africa: finance
-compiled: 2026-12-15
+compiled: 2026-12-19
 place: ZAF
 ---
 
@@ -40,7 +40,7 @@ place: ZAF
 <tfoot><tr><th scope="row">All topics</th><td class="num">2,011</td><td class="num">875</td><td class="num">1,878</td><td class="num">1,894</td><td class="num">2,319</td><td class="num">2,805</td><td class="num total">11,782</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/ZAF/all-finance.html">Full table &mdash; 467 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/ZAF/all-finance.html">Full table &mdash; 468 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/ZAF/ZAF-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -110,6 +110,6 @@ place: ZAF
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/ZAF/finance.html">Full table &mdash; 232 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/ZAF/finance.html">Full table &mdash; 233 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/ZAF/ZAF-nonstate.csv" download>&darr; Download CSV</a>
 </div>

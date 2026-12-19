@@ -1,6 +1,6 @@
 ---
 title: Ghana: finance
-compiled: 2026-12-15
+compiled: 2026-12-19
 place: GHA
 ---
 
@@ -10,7 +10,7 @@ place: GHA
 <thead><tr><th scope="col">Topic (USDm)</th><th class="num">-2022</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026</th><th class="num">2027</th><th class="num total">Total</th></tr></thead>
 <tbody>
 <tr><th scope="row">Connectivity</th><td class="num">245</td><td class="num">421</td><td class="num zero"></td><td class="num">33</td><td class="num">90</td><td class="num">1,335</td><td class="num">53</td><td class="num total">2,177</td></tr>
-<tr><th scope="row">Training and skills</th><td class="num">262</td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num">9</td><td class="num">9</td><td class="num zero"></td><td class="num total">282</td></tr>
+<tr><th scope="row">Training and skills</th><td class="num">262</td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num">10</td><td class="num">9</td><td class="num zero"></td><td class="num total">283</td></tr>
 <tr><th scope="row">Cybersecurity</th><td class="num">200</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">2</td><td class="num">3</td><td class="num">2</td><td class="num">&lt;1</td><td class="num total">208</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">6</td><td class="num zero"></td><td class="num zero"></td><td class="num">25</td><td class="num">60</td><td class="num">38</td><td class="num">36</td><td class="num total">165</td></tr>
 <tr><th scope="row">Sectoral management information systems</th><td class="num">112</td><td class="num">2</td><td class="num">2</td><td class="num">2</td><td class="num">1</td><td class="num">2</td><td class="num">1</td><td class="num total">120</td></tr>
@@ -30,10 +30,10 @@ place: GHA
 <tr><th scope="row">Standards</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Digitalisation of sub-national government</th><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">862</td><td class="num">431</td><td class="num">66</td><td class="num">113</td><td class="num">220</td><td class="num">1,431</td><td class="num">102</td><td class="num total">3,225</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">862</td><td class="num">431</td><td class="num">66</td><td class="num">113</td><td class="num">221</td><td class="num">1,431</td><td class="num">102</td><td class="num total">3,227</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/GHA/all-finance.html">Full table &mdash; 387 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/GHA/all-finance.html">Full table &mdash; 389 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/GHA/GHA-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -70,7 +70,7 @@ place: GHA
 <thead><tr><th scope="col">Topic (USDm)</th><th class="num">-2022</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026</th><th class="num total">Total</th></tr></thead>
 <tbody>
 <tr><th scope="row">Connectivity</th><td class="num">245</td><td class="num">421</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">70</td><td class="num">1,300</td><td class="num total">2,037</td></tr>
-<tr><th scope="row">Training and skills</th><td class="num">262</td><td class="num">1</td><td class="num">1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">264</td></tr>
+<tr><th scope="row">Training and skills</th><td class="num">262</td><td class="num">1</td><td class="num">1</td><td class="num">&lt;1</td><td class="num">1</td><td class="num zero"></td><td class="num total">265</td></tr>
 <tr><th scope="row">Cybersecurity</th><td class="num">200</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">200</td></tr>
 <tr><th scope="row">Sectoral management information systems</th><td class="num">112</td><td class="num">2</td><td class="num">2</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">116</td></tr>
 <tr><th scope="row">Data Storage</th><td class="num zero"></td><td class="num zero"></td><td class="num">50</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">50</td></tr>
@@ -87,10 +87,10 @@ place: GHA
 <tr><th scope="row">Open data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Digitalisation of sub-national government</th><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">862</td><td class="num">431</td><td class="num">66</td><td class="num">4</td><td class="num">108</td><td class="num">1,313</td><td class="num total">2,784</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">862</td><td class="num">431</td><td class="num">66</td><td class="num">4</td><td class="num">109</td><td class="num">1,313</td><td class="num total">2,785</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/GHA/finance.html">Full table &mdash; 228 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/GHA/finance.html">Full table &mdash; 230 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/GHA/GHA-nonstate.csv" download>&darr; Download CSV</a>
 </div>

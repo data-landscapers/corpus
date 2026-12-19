@@ -1,6 +1,6 @@
 ---
 title: Uganda: finance
-compiled: 2026-12-17
+compiled: 2026-12-19
 place: UGA
 ---
 
@@ -20,7 +20,7 @@ place: UGA
 <tr><th scope="row">Training and skills</th><td class="num">4</td><td class="num">&lt;1</td><td class="num">13</td><td class="num">3</td><td class="num">4</td><td class="num">5</td><td class="num total">30</td></tr>
 <tr><th scope="row">Digital divides</th><td class="num">20</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">20</td></tr>
 <tr><th scope="row">Access to services</th><td class="num">17</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">17</td></tr>
-<tr><th scope="row">Innovation ecosystem</th><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">8</td><td class="num">5</td><td class="num">1</td><td class="num total">13</td></tr>
+<tr><th scope="row">Innovation ecosystem</th><td class="num zero"></td><td class="num">1</td><td class="num">&lt;1</td><td class="num">8</td><td class="num">5</td><td class="num">1</td><td class="num total">14</td></tr>
 <tr><th scope="row">Cybersecurity</th><td class="num">10</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">1</td><td class="num">1</td><td class="num total">11</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">3</td><td class="num zero"></td><td class="num zero"></td><td class="num">6</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">9</td></tr>
 <tr><th scope="row">Data Storage</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">2</td><td class="num">1</td><td class="num">&lt;1</td><td class="num total">3</td></tr>
@@ -38,7 +38,7 @@ place: UGA
 <tfoot><tr><th scope="row">All topics</th><td class="num">418</td><td class="num">87</td><td class="num">190</td><td class="num">275</td><td class="num">389</td><td class="num">249</td><td class="num total">1,608</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/UGA/all-finance.html">Full table &mdash; 689 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/UGA/all-finance.html">Full table &mdash; 690 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/UGA/UGA-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -85,8 +85,8 @@ place: UGA
 <tr><th scope="row">Cybersecurity</th><td class="num">10</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">10</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">3</td><td class="num zero"></td><td class="num zero"></td><td class="num">6</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">9</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">8</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">8</td></tr>
+<tr><th scope="row">Innovation ecosystem</th><td class="num zero"></td><td class="num">1</td><td class="num">&lt;1</td><td class="num">7</td><td class="num zero"></td><td class="num zero"></td><td class="num total">8</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num">2</td><td class="num">1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num">4</td><td class="num total">7</td></tr>
-<tr><th scope="row">Innovation ecosystem</th><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">7</td><td class="num zero"></td><td class="num zero"></td><td class="num total">7</td></tr>
 <tr><th scope="row">Open data</th><td class="num">2</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">2</td></tr>
 <tr><th scope="row">AI</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">1</td></tr>
 <tr><th scope="row">Registries</th><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">1</td></tr>
@@ -99,10 +99,10 @@ place: UGA
 <tr><th scope="row">Data protection</th><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Literacy</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">418</td><td class="num">87</td><td class="num">190</td><td class="num">30</td><td class="num">115</td><td class="num">4</td><td class="num total">843</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">418</td><td class="num">87</td><td class="num">190</td><td class="num">30</td><td class="num">115</td><td class="num">4</td><td class="num total">844</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/UGA/finance.html">Full table &mdash; 251 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/UGA/finance.html">Full table &mdash; 252 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/UGA/UGA-nonstate.csv" download>&darr; Download CSV</a>
 </div>
