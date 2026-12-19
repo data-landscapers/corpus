@@ -79,3 +79,6 @@
 {"n": 279, "slug": "2026-12-14-sdn-mtn-momo-relaunch-ussd", "facts": [], "systems": [], "note": "The deputy central bank governor attended the MoMo relaunch, but the document states no central bank licensing, mandate, switch or PAPSS role."}
 {"n": 283, "slug": "2026-12-15-sdn-the-national-instant-payment-system-nips-a-step-towards-rebu", "facts": [], "systems": [{"system": "National Instant Payment System (NIPS)", "country_label": "Sudan", "class": "oversight", "platform": "", "owner": "Central Bank of Sudan", "tiers": ""}], "note": "The Central Bank of Sudan has only signed an implementation agreement for NIPS; no system carrying payments is stated."}
 {"n": 285, "slug": "2025-02-16-sdn-electronic-payment-sudan-taxation-chamber", "facts": [], "systems": [], "note": "Document does not mention the central bank."}
+{"n": 286, "slug": "2026-12-17-sdn-khartoum-wali-electronic-banking-nile-bank", "facts": [], "systems": [], "note": "Nothing on the central bank."}
+{"n": 287, "slug": "2026-12-17-sdn-nazaha-e-procurement-system", "facts": [], "systems": [], "note": "Nothing on the central bank."}
+{"n": 288, "slug": "2026-12-16-sdn-cbos-bank-al-maghrib-mou", "facts": [], "systems": [], "note": "A central bank cooperation MoU naming payment systems; no mandate, licensing, switch or PAPSS statement."}

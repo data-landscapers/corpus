@@ -80,3 +80,5 @@
 {"n": 230, "slug": "2026-11-23-dza-police-bring-43-suspects-before-prosecutor-over-fake-official-accounts", "facts": [], "systems": [], "note": "Nothing on the central bank's payments role."}
 {"n": 232, "slug": "2026-12-16-dza-inclusion-financiere-epargne-hors-banque", "facts": [{"sub_indicator": "centralbank", "aspect": "mandate", "value": "licensing", "fact": "Algerie Eco, reporting a 14 December 2026 Bank ABC Algerie session, says new payment service providers authorised by the Banque d'Algerie are expected to widen mobile payment options.", "as_of": "2026-12-14", "date_precision": "day", "system": "Banque d'Algerie payment service provider authorisation", "class": "oversight"}], "systems": [], "note": ""}
 {"n": 233, "slug": "2026-12-15-dza-commerce-electronique-transformation-numerique", "facts": [], "systems": [], "note": "No central bank role stated."}
+{"n": 235, "slug": "2026-12-16-dza-plafonds-paiements-cib-terminaux", "facts": [], "systems": [], "note": "Nothing on the central bank."}
+{"n": 236, "slug": "2026-12-18-dza-refus-documents-numeriques-mecanisme", "facts": [], "systems": [], "note": "Nothing on the central bank."}

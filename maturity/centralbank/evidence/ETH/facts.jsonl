@@ -122,3 +122,6 @@
 {"n": 577, "slug": "2026-10-05-eth-bbc-mekelle-withdrawal-phones-restored", "facts": [], "systems": [], "note": "The document reports restored phone and mobile banking services in Mekelle after a withdrawal; it states nothing this study asks."}
 {"n": 578, "slug": "2025-06-12-eth-fana-taxpayers-electronic-filing-payment-growing", "facts": [], "systems": [], "note": "No central bank role stated."}
 {"n": 579, "slug": "2026-12-17-xaf-2026-in-focus-what-can-we-learn-from-the-120-acquisitions-in-africa-s-tech-ecosy", "facts": [], "systems": [], "note": "Nothing stated."}
+{"n": 581, "slug": "2026-12-18-eth-ethswitch-unified-government-payments", "facts": [], "systems": [], "note": "A National Bank of Ethiopia official spoke at the workshop, but no licensing or oversight of a switch by the bank is stated."}
+{"n": 582, "slug": "2026-12-18-xaf-norfund-budget-increase-75-percent", "facts": [], "systems": [], "note": "Nothing on a central bank."}
+{"n": 583, "slug": "2026-12-17-xaf-digital-ids-mean-little-without-better-services", "facts": [], "systems": [{"system": "EthSwitch", "country_label": "Ethiopia", "class": "other", "platform": "national payment network", "owner": "", "tiers": ""}], "note": "EthSwitch is named with no central bank role."}
