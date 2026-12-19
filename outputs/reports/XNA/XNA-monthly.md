@@ -1,11 +1,11 @@
 ---
 title: North Africa — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: XNA
-ledger_rows: 9
+ledger_rows: 10
 not_held: 0
-record: 4714afb350d1
+record: 9de737d3aa52
 ---
 
 # News, Nov – Dec 2026
@@ -81,6 +81,20 @@ Arab League media experts met in Cairo on 7 December 2026 to discuss two draft g
 **[The Arab ICT Organization Holds the 22nd Extraordinary Session of its General Assembly in Tunis, Tunisia](https://www.aicto.org/the-arab-ict-organization-holds-the-22nd-extraordinary-session-of-its-general-assembly-in-tunistunisia-13-december-2026/)** — AICTO, 15 December 2026
 
 The Arab ICT Organization discussed a 2027-2031 roadmap for financial sustainability and governance. The talks took place at an extraordinary General Assembly in Tunis on 13 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AICTO Strategy 2027-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Arab ICT Organization Holds a Regional Conference on Digital Sovereignty](https://www.aicto.org/the-arab-ict-organization-holds-a-regional-conference-on-digital-sovereignty-calling-for-stronger-arab-integration-in-data-infrastructure-and-artificial-intelligence-tunis-15-december-2026/)** — Arab ICT Organization (AICTO), 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
+
+AICTO release: 2027-2030 priorities include Arab data governance framework, shared compute, trust-service recognition.
 
 </div>
 
