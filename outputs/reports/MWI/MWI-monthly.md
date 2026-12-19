@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: MWI
-ledger_rows: 56
+ledger_rows: 59
 not_held: 28
-record: f0ebe30821d4
+record: 5071e00ed21f
 ---
 
 # News, Nov – Dec 2026
@@ -778,6 +778,20 @@ Summarised under [AI](#ai).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AutLearn AI tutor for learners with special needs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI powers special needs education](https://times.mw/ai-powers-special-needs-education/)** — The Times Group, 18 December 2026
+
+Student-built AI tutor piloted with about 20 children; 20-school rollout in 2027 awaits ministry approval.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -845,6 +859,20 @@ A Malawian magazine article says access to phones does not mean people can use t
 **[MHUB graduates 40 youth leaders under Going Beyond programme](https://thetruthmw.com/2026/11/28/mhub-graduates-40-youth-leaders-under-going-beyond-programme/)** — The Truth (Malawi), 28 November 2026
 
 MHUB graduated 40 youth leaders from the third cohort of its Going Beyond programme, reported on 28 November 2026. Graduates train other young people in digital business skills, with support from Digital Opportunity Trust and the Mastercard Foundation. MHUB says the three cohorts have reached more than 7,500 young people. Competitive seed grants of up to USD 500 are available.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Schools offering ICT lessons</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[AI powers special needs education](https://times.mw/ai-powers-special-needs-education/)** — The Times Group, 18 December 2026
+
+Summarised under [AI](#ai).
 
 </div>
 
@@ -979,6 +1007,20 @@ The Malawi Energy Regulatory Authority's reports page lists annual reports, fuel
 **[Mzuzu University lecturer releases Chichewa speech corpus on Hugging Face](https://ict.mzuni.ac.mw/2026/11/30/mzuzu-university-lecturer-releases-chichewa-speech-corpus-on-hugging-face/)** — Mzuzu University, Department of ICT, 30 November 2026
 
 Stanley Ndebvu of Mzuzu University has released a Chichewa speech corpus on Hugging Face, pairing recorded speech with text. Researchers can request access for approved non-commercial work on speech synthesis and recognition.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Malawi Low Resource Language Data Trust</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Teaching AI Chichewa: how a language data trust unlocked 13,000 hours of audio data in Malawi](https://blogs.worldbank.org/en/opendata/teaching-ai-chichewa--how-a-language-data-trust-unlocked-13-000-)** — World Bank (Data Blog), 17 December 2026
+
+13,000 licensed audio hours from 17 content deals; two AI developers given early access on open-release terms.
 
 </div>
 
