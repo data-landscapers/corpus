@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: KEN
-ledger_rows: 186
+ledger_rows: 189
 not_held: 5
-record: f99af2e386dd
+record: 0e444ae8fd7d
 ---
 
 # News, Nov – Dec 2026
@@ -588,6 +588,38 @@ The 21st Internet Governance Forum opened in Nairobi on 15 December 2026, on the
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Global leaders call for responsible AI governance at Nairobi forum](https://www.kbc.co.ke/global-leaders-call-for-responsible-ai-governance-at-nairobi-forum/)** — KBC Digital, 18 December 2026
+
+IGF 2026 closes with Nairobi Messages; over 8,000 participants, UN AI panel brief on children's risks.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Internet Governance Forum closes with call for inclusive, accountable AI](https://news.un.org/en/story/2026/12/1169032)** — UN News, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+IGF 2026 closes in Nairobi: 8,000 participants, calls for inclusive and accountable AI.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[PS Sing’Oei Calls for Stronger Digital Diplomacy as UN Internet Governance Forum Concludes in Nairobi](https://mfa.go.ke/news/ps-sing-oei-calls-for-stronger-digital-diplomacy-as-un-internet-governance-forum-concludes-in-nairobi)** — Ministry of Foreign and Diaspora Affairs (Kenya), 18 December 2026
+
+Kenya to host REAIM military-AI summit in April 2027; Sing'Oei urges digital diplomacy at IGF close.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[What business delivered at the 2026 Internet Governance Forum](https://iccwbo.org/news-publications/news/what-business-delivered-at-the-2026-internet-governance-forum/)** — International Chamber of Commerce, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+ICC's IGF case: sovereignty should widen choice, not localise data; IGF 2027 set for Tashkent.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -862,6 +894,8 @@ The French Development Agency's board has approved Africa Forward, a digital inv
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#energy">Energy</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technical-capacity">Technical Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -1158,6 +1192,20 @@ The Communications Authority of Kenya released its statistics for July to Septem
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenya Power and TESPOK aerial fibre partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Power and TESPOK partner to streamline fibre deployment and accelerate broadband connectivity](https://newsroom.kplc.co.ke/articles/kenya-power-and-tespok-partner-to-streamline-fibre-deployment-and-accelerate-broadband-connectivity)** — Kenya Power, 17 December 2026
+
+Joint committee to survey fibre on power poles, then pilot new mounting standards in Nairobi.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -1233,6 +1281,22 @@ Summarised under [Data Storage](#data-storage).
 **[Deputy Director Hardy Announces New Commitments in Africa](https://ustda.gov/deputy-director-hardy-announces-new-commitments-in-africa/)** — USTDA, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
 The US Trade and Development Agency announced funding for studies in four African countries. They include a data centre campus in Kenya and a power line linking Angola and the Democratic Republic of the Congo. Sierra Leone's study concerns a bridge to its main airport.
+
+</div>
+
+</div>
+
+### Energy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Konza Technopolis dedicated power and water PPP</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt plans dedicated power and water supply for Konza City’s next phase](https://peopledaily.digital/news/govt-plans-dedicated-power-and-water-supply-for-konza-citys-next-phase)** — People Daily, 18 December 2026
+
+PPP options weighed for Konza's own power and water, alongside national data centre expansion.
 
 </div>
 
@@ -1828,7 +1892,7 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 <div class="bulletin-item" markdown="1">
 
-**[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+**[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, and to the UAE, TechCabal reported on 17 December 2026. The service uses MTN, Mobile Money Rwanda and Vodacom networks linked through TerraPay and carries a 5% foreign-exchange markup. Merchant uptake was not disclosed.
 
@@ -2761,6 +2825,20 @@ Vodafone's H1 FY27 results say Kenya's Court of Appeal ordered on 13 October 202
 **[Kenya Government and Private Sector Agree on Actions to Advance Digital Economy](https://techafricanews.com/2026/11/30/kenya-government-private-sector-actions-advance-digital-economy/)** — Tech Africa News, 30 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telkom Kenya repositioning as an infrastructure company</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ATF 2026: Mugo Kibati on Telkom Kenya's infrastructure-first pivot](https://www.connectingafrica.com/investment/atf-2026-mugo-kibati-on-telkom-kenya-s-infrastructure-first-pivot)** — Connecting Africa, 17 December 2026
+
+CEO interview: fibre, cable landing stations and T-kash over retail; data-centre talks, new majority shareholder pending.
 
 </div>
 
