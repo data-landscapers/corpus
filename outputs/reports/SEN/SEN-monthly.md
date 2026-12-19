@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-19
 place: SEN
 ledger_rows: 86
 not_held: 2
-record: ac7e17e11d4b
+record: f87ce4766357
 ---
 
 # News, Nov – Dec 2026
@@ -752,7 +752,7 @@ Senegal's telecoms and digital ministry said on 15 December 2026 that a digital 
 
 **[Bank to Wallet et Wallet to Bank : la BCEAO chamboule les règles du jeu](https://lesoleil.sn/actualites/economie/bank-to-wallet-et-wallet-to-bank-la-bceao-chamboule-les-regles-du-jeu/)** — Le Soleil, 2 November 2026
 
-Banks in Senegal stopped their bank-to-wallet and wallet-to-bank services from 2 November 2026, Le Soleil reported. They sent customers to the BCEAO's PI-SPI instead; the Launch Base Africa entry covers the rollout. Customers, told a few days ahead, said no reason was given. Using PI-SPI requires an updated banking app and an alias. Its transfers are instant and cannot be reversed.
+Banks in Senegal stopped their bank-to-wallet and wallet-to-bank services from 2 November 2026, Le Soleil reported. They sent customers to the BCEAO's PI-SPI instead. Customers, told a few days ahead, said no reason was given. Using PI-SPI requires an updated banking app and an alias. Its transfers are instant and cannot be reversed.
 
 </div>
 
