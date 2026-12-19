@@ -3,9 +3,9 @@ title: Guinea — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: GIN
-ledger_rows: 38
+ledger_rows: 40
 not_held: 2
-record: 0d85d24eedbd
+record: 12f8e33742e2
 ---
 
 # News, Nov – Dec 2026
@@ -164,6 +164,20 @@ Guinea's telecoms regulator ARPT said on 1 December 2026 that the Republic of Gu
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Benin-Guinea technical cooperation on civil registration and identification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Coopération bilatérale : le Bénin et la Guinée ouvrent un nouveau chapitre de leur partenariat](https://fraternite.bj/cooperation-bilaterale-le-benin-et-la-guinee-ouvrent-un-nouveau-chapitre-de-leur-partenariat/)** — Fraternite, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+Wadagni and Doumbouya name civil registration and personal identification among cooperation priorities.
+
+</div>
+
+</div>
+
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -211,6 +225,28 @@ Guinea's media regulator, the HAC, suspended Facebook, TikTok and Snapchat accou
 **[HAC : après leurs excuses publiques, Djelykaba Bintou, Azaya et Ibro Gnamet retrouvent leurs comptes numériques](https://mediaguinee.com/2026/12/hac-apres-leurs-excuses-publiques-djelykaba-bintou-azaya-et-ibro-gnamet-retrouvent-leurs-comptes-numeriques/)** — Mediaguinee, 17 December 2026
 
 Guinea's communications regulator HAC lifted on 17 December 2026 its provisional suspension of three artists' Facebook, TikTok and Snapchat accounts. It acted under decision 057 after their managers apologised publicly, a day after the suspension.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communication authority ban on live broadcasting of people under arrest or questioning</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué relatif à l’interdiction de la diffusion en direct d’images de personnes mises en cause devant les services de sécurité et les autorités judiciaires](https://mediaguinee.com/wp-content/uploads/2026/12/COMMUNIQUE-18-12-26.pdf)** — Haute Autorité de la Communication (copy hosted by Mediaguinee), 18 December 2026
+
+HAC communiqué: live broadcast of suspects banned; blocking with ARPT and ISPs, platform takedown requests.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Réseaux sociaux : la HAC interdit la diffusion en direct d’images de personnes interpellées ou entendues par la justice](https://mediaguinee.com/2026/12/reseaux-sociaux-la-hac-interdit-la-diffusion-en-direct-dimages-de-personnes-interpellees-ou-entendues-par-la-justice/)** — Mediaguinee, 18 December 2026
+
+HAC bans live-streaming of people arrested or questioned; threatens page blocking via ARPT and ISPs.
 
 </div>
 
