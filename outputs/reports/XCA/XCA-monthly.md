@@ -1,11 +1,11 @@
 ---
 title: Central Africa — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: XCA
-ledger_rows: 12
+ledger_rows: 13
 not_held: 0
-record: 57dfe7cdf134
+record: d25f68ee4aa3
 ---
 
 # News, Nov – Dec 2026
@@ -217,6 +217,20 @@ The Bank of Central African States (BEAC) issued a pre-selection notice on 12 No
 **[Réserves de change : la BEAC veut reprendre la main sur ses outils de gestion](https://www.echosdeleco.com/articles/reserves-de-change-la-beac-veut-reprendre-la-main-sur-ses-outils-de-gestion)** — Échos de l'Éco, 13 November 2026
 
 The Bank of Central African States (BEAC) issued a pre-selection notice on 12 November 2026. It is for an international procurement of a new foreign-exchange reserves management system. It is financed from the bank's own funds. Applications are due by 17 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CEMAC Regulation 04/18 on payment services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué de presse de la session ordinaire du Conseil d'Administration de la BEAC du 15 décembre 2026](https://www.beac.int/wp-content/uploads/2016/10/Communiqué-de-presse-CA-du-15-décembre-2026_.pdf)** — BEAC, 17 December 2026
+
+BEAC board backs CEMAC payment services regulations for ministerial adoption and approves its 2027 draft budget.
 
 </div>
 

@@ -3,9 +3,9 @@ title: Mauritania — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: MRT
-ledger_rows: 39
+ledger_rows: 40
 not_held: 2
-record: 17bad0a83cc7
+record: aab4b35ab12f
 ---
 
 # News, Nov – Dec 2026
@@ -605,6 +605,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[On Mauritania's Independence Day, ESCWA Executive Secretary Reaffirms Support for Digital Transformation, Social Protection and Sustainable Development](https://www.unescwa.org/news/mauritania%E2%80%99s-independence-day-escwa-executive-secretary-reaffirms-support-digital)** — United Nations Economic and Social Commission for Western Asia (ESCWA), 28 November 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">LexCivis legal procedures assistant (SANAD-MR)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[What is the winning approach to building responsible AI? Winners from Mauritania, the UAE and Cameroon reveal their solutions at the AI for Good Lab Hackathon](https://aiforgood.itu.int/what-is-the-winning-approach-to-building-responsible-ai-winners-from-mauritania-the-uae-and-cameroon-reveal-their-solutions-at-the-ai-for-good-lab-hackathon/)** — ITU AI for Good, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+Mauritania's SANAD-MR wins with a legal-citation assistant on 90,962 pages of law; Cameroon's RAGnarok third.
 
 </div>
 

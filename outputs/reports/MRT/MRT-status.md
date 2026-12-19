@@ -6,7 +6,7 @@ region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-20
 intersections_read: 7
-sources_cited: 250
+sources_cited: 251
 sections_written: 39
 not_established: 1
 acquire_lines: 39
@@ -200,7 +200,7 @@ In January 2026 [the regulator issued formal notices to Mattel, Mauritel and Chi
 ### Digital Payments and Fintech
 <!-- dpi.pay -->
 
-In July 2026 [66 public bodies were enrolled on the tax authority's online system, 53 filed electronically and 3 paid through it](https://www.ami.mr/archives/265398). [From 1 November 2026 public establishments must invoice, declare and pay through an electronic platform](https://fr.tawassoul.net/mauritanie-les-etablissements-publics-passeront-a-la-facturation-et-aux-paiements-electroniques-des-novembre/), and no invoice is payable unless registered on it. [Electronic payment of import and export duties is a Trade Facilitation Agreement commitment the WTO records as showing no progress](https://tfadatabase.org/fr/members/mauritania/technical-assistance-projects/article-7-2) (2026).
+In July 2026 [66 public bodies were enrolled on the tax authority's online system, 53 filed electronically and 3 paid through it](https://www.ami.mr/archives/265398). [From 1 November 2026 public establishments must invoice, declare and pay through an electronic platform](https://fr.tawassoul.net/mauritanie-les-etablissements-publics-passeront-a-la-facturation-et-aux-paiements-electroniques-des-novembre/), and no invoice is payable unless registered on it. [In May 2025 customs launched payment of duties on goods and vehicles through banking apps](https://lequotidien.mr/ar/%d8%a7%d9%84%d8%ac%d9%85%d8%a7%d8%b1%d9%83-%d8%a7%d9%84%d9%85%d9%88%d8%b1%d9%8a%d8%aa%d8%a7%d9%86%d9%8a%d8%a9-%d8%aa%d8%b9%d9%84%d9%86-%d8%b9%d9%86-%d8%a7%d8%b7%d9%84%d8%a7%d9%82-%d8%ae%d8%af%d9%85/). [The WTO still records the Trade Facilitation Agreement commitment to electronic payment of duties as showing no progress](https://tfadatabase.org/fr/members/mauritania/technical-assistance-projects/article-7-2) (2026).
 
 In October 2024 [GIMTEL, the interbank card and payments switch, launched the interconnection of bank applications and electronic wallets](https://fr.saharamedias.net/gimtel-annonce-le-debut-des-transactions-interbancaires-des-differentes-applications/). [GIMTEL was set up under the aegis of the Banque Centrale de Mauritanie](https://gimtel.mr/fr/missions). [In 2025 the central bank moved its national switch for mobile payment providers, banks and operators from testing to wider deployment](https://bo.bcm.mr/sites/default/files/2026-07/Rapport%20annuel%202025-BCM.pdf). [It named the instant payment system, still in preparation, among its priorities](https://bo.bcm.mr/sites/default/files/2026-07/Rapport%20annuel%202025-BCM.pdf) (July 2026).
 
