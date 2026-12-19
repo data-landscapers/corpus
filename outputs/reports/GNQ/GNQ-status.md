@@ -1,12 +1,12 @@
 ---
 title: Equatorial Guinea: status report
-compiled: 2026-12-17
+compiled: 2026-12-19
 place: GNQ
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-20
 intersections_read: 17
-sources_cited: 250
+sources_cited: 251
 sections_written: 39
 not_established: 0
 acquire_lines: 23
@@ -138,7 +138,7 @@ In 2024 the World Bank found that [GITGE operates national data-centre facilitie
 ### Energy
 <!-- infra.energy -->
 
-[Electricity reached 65.1% of Equatorial Guinea's population and 89.3% of town dwellers in 2024](https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators). [It reached 2.4% of the rural population in 2023](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GQ). [Access to energy scores 43.6 out of 100 on the Ibrahim Index, 24th of 54 African states, down 0.5 points over 2014–2023](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-gq.pdf). It is the country's strongest infrastructure measure on that index. [A third of firms, 33.3%, reported electrical outages in the 2024 World Bank Enterprise Survey](https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Equatorial-Guinea-2024.pdf), averaging 0.9 a month.
+[Electricity reached 65.1% of Equatorial Guinea's population and 89.3% of town dwellers in 2024](https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators). [It reached 2.4% of the rural population in 2023](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GQ). [In INEGE's household survey of 2024, 74.5% of households took their light mainly from the public grid](https://inege.org/wp-content/uploads/2024/12/Informe-Definitivo-de-la-ENH2.pdf). [In the countryside 37.0% did, and 61.0% lit their homes with lamps](https://inege.org/wp-content/uploads/2024/12/Informe-Definitivo-de-la-ENH2.pdf) (2024). [Access to energy scores 43.6 out of 100 on the Ibrahim Index, 24th of 54 African states, down 0.5 points over 2014–2023](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-gq.pdf). It is the country's strongest infrastructure measure on that index. [A third of firms, 33.3%, reported electrical outages in the 2024 World Bank Enterprise Survey](https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Equatorial-Guinea-2024.pdf), averaging 0.9 a month.
 
 [A Joint SDG Fund programme is establishing solar mini-grids for rural and coastal communities](https://www.jointsdgfund.org/programme/just-energy-transition-equatorial-guinea-enhancing-food-security-and-livelihoods-through), alongside donor-supported off-grid solar and small-hydro work (2024). [The backup data centre tendered for the public finances in June 2026 is to run on solar power](https://realequatorialguinea.com/economia/el-proyecto-de-apoyo-a-la-modernizacion-de-las-finanzas-publicas-lanza-una-licitacion-para-equipar-centros-de-datos-en-malabo-y-bata/). [Infrastructure as a whole rose 8.7 points over 2014–2023 to 28.1 out of 100, still 42nd of 54](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-gq.pdf). [It is the country's second-fastest improving of the index's sixteen sub-categories](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-gq.pdf) (2023).
 
