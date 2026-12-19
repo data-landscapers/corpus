@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: MLI
-ledger_rows: 38
+ledger_rows: 41
 not_held: 1
-record: d55af64196a2
+record: aa15bf9c85eb
 ---
 
 # News, Nov – Dec 2026
@@ -305,6 +305,8 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
@@ -325,6 +327,22 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Interopérabilité DHIS2–OSPSANTE : la DPM a réuni les administrateurs des deux plateformes à Koulikoro](https://www.dirpharma.ml/index.php/fr/blog/interoperabilite-dhis2-ospsante-atelier-koulikoro-2026)** — Direction de la Pharmacie et du Médicament (Mali), 19 November 2026
 
 Mali's Directorate of Pharmacy and Medicines held a workshop in Koulikoro on 17 and 18 November 2026, with UNICEF support. It restored automatic data migration between DHIS2, the national health information platform, and OSPSANTE, the health-logistics system. Corrections covered the HIV and laboratory form, organisation-unit groups and the facility list. Batch transfer of facility data was due to start on 19 November 2026.
+
+</div>
+
+</div>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Special enrolment operation for pupils</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Protection des Données à Caractère Personnel : Le MATD et l’APDP envisagent de renforcer leur collaboration](https://gouvernement.ml/protection-des-donnees-a-caractere-personnel-le-matd-et-lapdp-envisagent-de-renforcer-leur-collaboration/)** — Gouvernement du Mali, 17 December 2026
+
+Data regulator seeks formal tie with interior ministry over civil-registry data; pupil enrolment drive planned.
 
 </div>
 
@@ -517,6 +535,42 @@ Summarised under [Registries](#registries).
 **[Immatriculation des motos et tricycles : La DGT facilite les démarches grâce à une application](https://lessor.ml/posts/immatriculation-des-motos-et-tricycles-la-dgt-facilite-les-demarches-grace-a-une-application-6b21956c5fa93)** — L'Essor, 15 December 2026
 
 Mali's Transport Directorate is taking motorbike and tricycle registration applications through its Sigi Dolo phone app, as reported on 15 December 2026. Users can track their files and pay through TrésorPay.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Real-time monitoring mechanism for government action</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Mali prépare un suivi en temps réel de l’action gouvernementale](https://aesnews.com/mali-suivi-temps-reel-action-gouvernementale/)** — AES News, 16 December 2026
+
+Refoundation ministry studies a real-time results tracker; form and institutional home still undecided.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">e-Vérif administrative document verification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Au Mali, e-Vérif doit contrôler l’authenticité des documents administratifs](https://aesnews.com/mali-e-verif-authenticite-documents-administratifs/)** — AES News, 18 December 2026
+
+e-Vérif to check criminal-record and nationality certificates, with diplomas and attestations possibly later.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Certification et signature électroniques : Le comité tient sa première session ordinaire](https://www.lessor.ml/posts/certification-et-signature-electroniques-le-comite-tient-sa-premiere-session-ordinaire-6b2514cf2dc8e)** — L’Essor, 18 December 2026
+
+Committee validates AGETIC's e-Vérif; certification and signature functions to pass to ANSSI.
 
 </div>
 
