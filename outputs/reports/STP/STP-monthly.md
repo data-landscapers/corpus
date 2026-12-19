@@ -1,11 +1,11 @@
 ---
 title: Sao Tome and Principe — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: STP
-ledger_rows: 13
+ledger_rows: 14
 not_held: 5
-record: 2b7599317f87
+record: 890824fb9224
 ---
 
 # News, Nov – Dec 2026
@@ -68,6 +68,8 @@ São Tomé and Príncipe's foreign ministry launched SYDOC, an electronic docume
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
@@ -81,6 +83,22 @@ São Tomé and Príncipe's foreign ministry launched SYDOC, an electronic docume
 **[São Tomé & Príncipe: 59% of the Companhia Santomense de Telecomunicacoes network went silent for 6 h](https://geocables.com/cable-news/sao-tome-principe-operator-outage-20261212)** — GeoCables, 12 December 2026
 
 GeoCables measurements show part of Companhia Santomense de Telecomunicações' network unresponsive for six hours on 12 December 2026. Of 98 addresses normally online, 58 stopped answering. The measurements give no cause.
+
+</div>
+
+</div>
+
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CSIRT (Computer Security Incident Response Team)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Contract Award: Technical Assistance for the Deployment and Configuration of CSIRT Tools (Digital Sao Tome and Principe)](https://projects.bancomundial.org/es/projects-operations/procurement-detail/OP00487982)** — World Bank, 16 December 2026
+
+Cybers3c of Portugal, US$160,000 to deploy and configure CSIRT tools with training under Digital STP.
 
 </div>
 
