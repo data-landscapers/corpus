@@ -28,3 +28,4 @@
 {"n": 37, "slug": "2026-11-14-govt-to-set-up-24-7-cybersecurity-centre-after-attacks", "facts": [], "systems": [], "note": "States no hosting or cloud policy."}
 {"n": 40, "slug": "2026-11-19-swz-another-govt-online-services-blackout", "facts": [], "systems": [], "note": "Document states nothing this study asks."}
 {"n": 42, "slug": "2026-12-01-no-data-compromised-in-rstp-cyberattack-savannah", "facts": [], "systems": [{"system": "Royal Science and Technology Park data centre", "country_label": "Eswatini", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Reports a cyberattack on the RSTP data centre and a replacement system being procured; states no hosting or cloud policy."}
+{"n": 46, "slug": "2026-11-16-new-health-platform-to-help-govt-anticipate-medicine-stockouts-eswatin", "facts": [], "systems": [], "note": "A health information platform and strategy; no government hosting or cloud policy."}
