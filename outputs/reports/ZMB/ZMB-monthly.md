@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: ZMB
-ledger_rows: 65
+ledger_rows: 66
 not_held: 26
-record: 1508b76a2446
+record: dbd2c9c57248
 ---
 
 # News, Nov – Dec 2026
@@ -715,6 +715,20 @@ Zambia's social services ministry received 44 Starlink kits from Both Ends Belie
 **[Zambia strengthens access to healthcare through digital innovation](https://www.ilo.org/resource/article/zambia-strengthens-access-healthcare-through-digital-innovation)** — International Labour Organization, 11 December 2026
 
 Zambia's health insurance authority is having an integrated management information system built on the openIMIS software. The ILO reported this on 11 December 2026. The EU funds the work and a three-firm consortium holds an ILO contract. A pilot comes before national rollout.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public service Human Resource Management Information System (HRMIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PSMD receives ICT equipment to boost digitalisation](https://www.lusakatimes.com/2026/12/18/psmd-receives-ict-equipment-to-boost-digitalisation/)** — Lusaka Times, 18 December 2026
+
+German-funded ICT equipment via GIZ for HR management system and e-Registry; value not stated.
 
 </div>
 
