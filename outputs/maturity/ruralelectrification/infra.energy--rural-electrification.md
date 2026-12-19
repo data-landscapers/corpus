@@ -23,8 +23,8 @@ The African Union's Agenda 2063 first ten-year plan asks for 80% of households t
 | 5 Mature | 7 |
 | 4 Operating | 4 |
 | 3 Established | 6 |
-| 2 Nascent | 15 |
-| 1 Absent | 21 |
+| 2 Nascent | 13 |
+| 1 Absent | 23 |
 | Unplaced | 1 |
 | No evidence | 0 |
 
@@ -150,12 +150,6 @@ In 2024, 47.7 per cent of rural people had electricity.
 
 - 47.7 per cent of rural people in Cote d'Ivoire had electricity in 2024, by the World Bank's rural electricity access series ([source, 2024](https://data.worldbank.org/indicator/EG.ELC.ACCS.RU.ZS)).
 
-### Eritrea: 2 Nascent
-
-In 2024, 43.2 per cent of rural people had electricity.
-
-- 43.2 per cent of rural people in Eritrea had electricity in 2024, by the World Bank's rural electricity access series ([source, 2024](https://data.worldbank.org/indicator/EG.ELC.ACCS.RU.ZS)).
-
 ### Ethiopia: 2 Nascent
 
 In 2024, 44.8 per cent of rural people had electricity.
@@ -206,7 +200,7 @@ In 2024, 33.9 per cent of rural people had electricity.
 
 ### Uganda: 2 Nascent
 
-In August 2026 an opinion piece put rural access to electricity at 9.1 per cent, without naming its source.
+In 2024, 44.8 per cent of rural people had electricity.
 
 - 44.8 per cent of rural people in Uganda had electricity in 2024, by the World Bank's rural electricity access series ([source, 2024](https://data.worldbank.org/indicator/EG.ELC.ACCS.RU.ZS)).
 
@@ -215,12 +209,6 @@ In August 2026 an opinion piece put rural access to electricity at 9.1 per cent,
 In 2024, 31.3 per cent of rural people had electricity.
 
 - 31.3 per cent of rural people in Zambia had electricity in 2024, by the World Bank's rural electricity access series ([source, 2024](https://data.worldbank.org/indicator/EG.ELC.ACCS.RU.ZS)).
-
-### Zimbabwe: 2 Nascent
-
-In 2024, 46.6 per cent of rural people had electricity.
-
-- 46.6 per cent of rural people in Zimbabwe had electricity in 2024, by the World Bank's rural electricity access series ([source, 2024](https://data.worldbank.org/indicator/EG.ELC.ACCS.RU.ZS)).
 
 ### Angola: 1 Absent
 
@@ -266,15 +254,21 @@ In September 2025 the energy minister put rural access to electricity at 1 per c
 
 ### DR Congo: 1 Absent
 
-In 2024, 1 per cent of rural people had electricity.
+In July 2025 the rural electrification agency was reported as putting rural access to electricity at 1 per cent.
 
-- 1 per cent of rural people in DR Congo had electricity in 2024, by the World Bank's rural electricity access series ([source, 2024](https://data.worldbank.org/indicator/EG.ELC.ACCS.RU.ZS)).
+- UNE.CD, reporting a briefing by the rural electrification agency ANSER, states that only 1 percent of rural areas have access to electricity ([source, 2025-07](https://www.une.cd/rdc-22-projets-delectrification-realises-en-milieu-rural-grace-a-lanser-en-cinq-ans)).
 
 ### Equatorial Guinea: 1 Absent
 
 In 2024, 5.1 per cent of rural people had electricity.
 
 - 5.1 per cent of rural people in Equatorial Guinea had electricity in 2024, by the World Bank's rural electricity access series ([source, 2024](https://data.worldbank.org/indicator/EG.ELC.ACCS.RU.ZS)).
+
+### Eritrea: 1 Absent
+
+In December 2025 the African Development Bank put rural access to electricity at 10 per cent; its figure names no year.
+
+- The African Development Bank's page for the Eritrea Energy Integrated Project states that 10 percent of people in rural areas have electricity, against 76 percent urban and 53 percent overall ([source, 2025-12-02](https://www.afdb.org/en/documents/eritrea-eritrea-energy-integrated-project-p-er-ff0-002)).
 
 ### Guinea: 1 Absent
 
@@ -314,9 +308,9 @@ In March 2025 a rural electrification agency official put rural access to electr
 
 ### Mauritania: 1 Absent
 
-In 2023 nearly 6 per cent of rural people had electricity, by the African Development Bank's figure.
+In November 2026 the African Development Bank said fewer than 10 per cent of rural people had electricity.
 
-- The African Development Bank's October 2023 appraisal report says Mauritania's rural electrification rate is nearly 6% ([source, 2023-10](https://www.gtai.de/resource/blob/1052984/0a8f772c021b78a8401a4c30cd56b06a/PRO202311151052970.pdf)).
+- The African Development Bank states that fewer than 10 percent of people in rural Mauritania have access to electricity, against more than 90 percent in urban areas ([source, 2026-11-27](https://www.afdb.org/en/news-and-events/press-releases/mauritania-african-development-bank-group-approves-98987)).
 
 ### Mozambique: 1 Absent
 
@@ -347,6 +341,12 @@ In 2024, 24.4 per cent of rural people had electricity.
 In 2024, 0.7 per cent of rural people had electricity.
 
 - 0.7 per cent of rural people in South Sudan had electricity in 2024, by the World Bank's rural electricity access series ([source, 2024](https://data.worldbank.org/indicator/EG.ELC.ACCS.RU.ZS)).
+
+### Zimbabwe: 1 Absent
+
+In April 2025 the energy ministry said only about 20 per cent of the rural population had electricity.
+
+- The Permanent Secretary of the Ministry of Energy and Power Development said only about 20 percent of Zimbabwe's rural population has access to electricity from grid and off-grid systems ([source, 2025-04-22](https://www.heraldonline.co.zw/80-percent-of-rural-population-has-no-access-to-electricity-for-productive-use/)).
 
 ### Libya: Unplaced
 

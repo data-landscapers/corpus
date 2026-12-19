@@ -119,3 +119,7 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-18,ZAF,infra.energy--rural-electrification,ladder,4,4,ZAF-004,"Ladder rewritten: the newest dated figure from a source that names its measurer sets the rung; restaged against it, stage unchanged"
 2026-12-18,ZMB,infra.energy--rural-electrification,ladder,2,2,ZMB-004,"Ladder rewritten: the newest dated figure from a source that names its measurer sets the rung; restaged against it, stage unchanged"
 2026-12-18,ZWE,infra.energy--rural-electrification,ladder,2,2,ZWE-004,"Ladder rewritten: the newest dated figure from a source that names its measurer sets the rung; restaged against it, stage unchanged"
+2026-12-19,COD,infra.energy--rural-electrification,fact,1,1,COD-006,"A July 2025 report of the rural electrification agency puts rural access at 1 per cent, the same figure the World Bank series gave for 2024."
+2026-12-19,ERI,infra.energy--rural-electrification,fact,2,1,ERI-005,"A December 2025 African Development Bank project page puts rural access at 10 per cent; it is later than the World Bank figure of 43.2 per cent for 2024, and names no year."
+2026-12-19,MRT,infra.energy--rural-electrification,fact,1,1,MRT-003,The African Development Bank said in November 2026 that fewer than 10 per cent of rural people had electricity.
+2026-12-19,ZWE,infra.energy--rural-electrification,fact,2,1,ZWE-006,The energy ministry said in April 2025 that about 20 per cent of the rural population had electricity; this is later than the World Bank figure of 46.6 per cent for 2024.

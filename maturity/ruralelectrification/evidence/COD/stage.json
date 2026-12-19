@@ -7,10 +7,10 @@
       "access": "official:1",
       "cap": "",
       "flags": "",
-      "stage_sources": "COD-004",
-      "gaps": "",
-      "note": "The World Bank series gives 1 per cent of rural people with electricity in 2024, below the 27 per cent line, so stage 1.",
-      "as_at": "2026-12-18"
+      "stage_sources": "COD-006",
+      "gaps": "No figure of 27 per cent or more has been found.",
+      "note": "The newest dated figure, ANSER's 1 per cent as reported in July 2025, is below the 27 per cent line, so stage 1; the World Bank series gives the same 1 per cent for 2024.",
+      "as_at": "2026-12-19"
     }
   ]
 }

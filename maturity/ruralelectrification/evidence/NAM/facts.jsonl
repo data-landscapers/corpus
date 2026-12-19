@@ -5,3 +5,4 @@
 {"n": 56, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "Lines give national and urban access, not rural access, which is what the study assesses.", "claims": {"wdi-725cc6cbd2": "nothing: national figure, study assesses rural access", "wdi-74ac9d0e87": "nothing: urban figure, study assesses rural access"}}
 {"n": 59, "slug": "2026-11-10-namibia-could-gain-us-219-million-from-ai-but-youth-face-readiness-cha", "facts": [], "systems": [], "note": "Gives 59.3% national electricity access, not a rural figure."}
 {"n": 60, "slug": "2026-10-21-nam-amutse-sets-80-electricity-access-target", "facts": [], "systems": [], "note": "No rural access share stated; only about 212 000 rural households without electricity."}
+{"n": 86, "slug": "2026-12-17-nam-financial-fraud-n503m-2026", "facts": [], "systems": [], "note": "Nothing on electricity access."}

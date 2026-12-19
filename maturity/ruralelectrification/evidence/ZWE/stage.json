@@ -3,14 +3,14 @@
   "cells": [
     {
       "sub_indicator": "rural",
-      "stage": "2",
-      "access": "official:46.6",
+      "stage": "1",
+      "access": "official:20",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZWE-004",
-      "gaps": "The latest figure, 46.6 per cent of rural people for 2024, is below 53.",
-      "note": "The World Bank series gives 46.6 per cent of rural people with electricity in 2024, below the 53 per cent line, so stage 2.",
-      "as_at": "2026-12-18"
+      "stage_sources": "ZWE-006",
+      "gaps": "The ministry's figure is about 20 per cent; the World Bank series gives 46.6 per cent for 2024.",
+      "note": "The newest dated figure is the energy ministry's about 20 per cent of April 2025, later than the World Bank series' 2024 figure and below the 27 per cent line, so stage 1.",
+      "as_at": "2026-12-19"
     }
   ]
 }

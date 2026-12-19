@@ -3,14 +3,14 @@
   "cells": [
     {
       "sub_indicator": "rural",
-      "stage": "2",
-      "access": "official:43.2",
+      "stage": "1",
+      "access": "official:10",
       "cap": "",
       "flags": "",
-      "stage_sources": "ERI-004",
-      "gaps": "The latest figure, 43.2 per cent of rural people for 2024, is below 53.",
-      "note": "The World Bank series gives 43.2 per cent of rural people with electricity in 2024, below the 53 per cent line, so stage 2.",
-      "as_at": "2026-12-18"
+      "stage_sources": "ERI-005",
+      "gaps": "The African Development Bank's 10 per cent names no year; the World Bank series gives 43.2 per cent for 2024.",
+      "note": "The newest dated figure is the African Development Bank's 10 per cent of December 2025, later than the World Bank series' 2024 figure and below the 27 per cent line, so stage 1.",
+      "as_at": "2026-12-19"
     }
   ]
 }
