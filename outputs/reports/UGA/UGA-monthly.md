@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: UGA
-ledger_rows: 94
+ledger_rows: 100
 not_held: 10
-record: caf5bd5614d8
+record: 4b33ade83f42
 ---
 
 # News, Nov – Dec 2026
@@ -205,6 +205,20 @@ A 2026 study by the Women of Uganda Network found 30% of surveyed female univers
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Learners not reporting online risks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UCC survey reveals 74% of learners do not report online risks](https://charmarnews.com/ucc-survey-reveals-74-of-learners-do-not-report-online-risks/)** — Charmar News, 18 December 2026
+
+Content Moderation Symposium 2026: UCC legal head urges enforcing existing online-harm laws over new legislation.
 
 </div>
 
@@ -491,6 +505,20 @@ President Museveni directed on 15 November 2026 that Uganda end its agreements w
 **[Kin Kariisa Urges Government to Cut Smartphone Taxes, Reopen Facebook](https://nilepost.co.ug/news/395177/kin-kariisa-urges-government-to-cut-smartphone-taxes-reopen-facebook)** — Nile Post, 16 December 2026
 
 Kin Kariisa, chief executive of Next Media Group, urged Uganda's government on 15 December 2026 to cut smartphone taxes. He asked it to lift restrictions on Facebook. He also sought a review of the state's take of ringback-tone revenue, about 38% (Nile Post, 16 December 2026).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Uganda Internet eXchange Point</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Uganda Internet Exchange Point marks 25 years, with its second site at Raxio’s Kampala data centre](https://datacentresafrica.com/uganda-internet-exchange-point-marks-25-years-with-its-second-site-at-raxios-kampala-data-centre/)** — Data Centres Africa, 17 December 2026
+
+UIXP at 25: about 40 networks, some 40Gbps across two sites, 70Gbps all-time peak in December 2025.
 
 </div>
 
@@ -918,6 +946,20 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">dfcu Bank and Visa card partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[dfcu Bank and Visa Ink Five-Year Deal to Boost Digital Payments in Uganda](https://www.independent.co.ug/dfcu-bank-and-visa-ink-five-year-deal-to-boost-digital-payments-in-uganda/)** — The Independent (Uganda), 16 December 2026
+
+dfcu Bank and Visa sign five-year MoU on card and digital payments; no sum stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">PAPSS participation</p>
 
 <div class="bulletin-item" markdown="1">
@@ -979,6 +1021,20 @@ Uganda's Registration Services Bureau launched URSB Connect, a mobile app, on 5 
 **[Uganda Turns to Digital Traceability to Protect Coffee, Cocoa Export Markets](https://nilepost.co.ug/agriculture/395266/uganda-turns-to-digital-traceability-to-protect-coffee-cocoa-export-markets)** — Nile Post, 16 December 2026
 
 At the annual coffee and cocoa stakeholders meeting in Kampala, reported on 16 December 2026, participants discussed farm-level digital traceability to meet EU deforestation rules. The EU ambassador cited a €44 million commitment to Uganda's agriculture.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Court Case Management Information System (ECCMIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IGG Participates In Justice Sector Leadership Meeting On Digital Transformation And Access To Justice](https://www.igg.go.ug/updates/news/igg-participates-in-justice-sector-leadership-meeting-on-digital-transformation-and-access-to-justice/)** — Inspectorate of Government (Uganda), 18 December 2026
+
+Chief Justice: court case system ECCMIS live in 56 courts; calls for integrated justice information system.
 
 </div>
 
@@ -1081,6 +1137,34 @@ UNDP is seeking a firm to build and pilot an SMS and USSD platform in Uganda for
 **[Govt to phase out manual procurement in 100 entities by January 2027](https://www.monitor.co.ug/uganda/news/national/govt-to-phase-out-manual-procurement-in-100-entities-by-january-2027-11245614)** — Daily Monitor, 10 December 2026
 
 Uganda will bar parallel manual procurement in 100 public entities from January 2027, the Acting Accountant General said on 9 December 2026. They must run the whole cycle on the electronic procurement system. That brings coverage to 136 of 441 entities, with 2029 the target for all.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trade ministry e-services portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ministry of Trade Launches E-services Portal to Cut Paperwork for Traders](https://explorer.co.ug/ministry-of-trade-launches-e-services-portal-to-cut-paperwork-for-traders/)** — Explorer Uganda, 18 December 2026
+
+Uganda Trade Ministry opens single e-services portal for permits, licences, registration and trade-barrier reports.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UgMeet government video conferencing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NITA-U Rolls Out UgMeet to Boost Secure Virtual Collaboration Across Government](https://nita.go.ug/news-updates/nita-u-rolls-out-ugmeet-boost-secure-virtual-collaboration-across-government)** — NITA-U, 18 December 2026
+
+meet.go.ug hosted in Uganda for MDAs and district governments; NITA-U cites sovereignty and software costs.
 
 </div>
 
