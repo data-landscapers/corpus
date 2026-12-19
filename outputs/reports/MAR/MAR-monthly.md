@@ -3,9 +3,9 @@ title: Morocco — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: MAR
-ledger_rows: 98
+ledger_rows: 101
 not_held: 12
-record: cfda105eb5d8
+record: 39a976795176
 ---
 
 # News, Nov – Dec 2026
@@ -241,6 +241,20 @@ Morocco's Council of Ministers adopted five draft organic laws on 14 December 20
 **["الكاش" والأصول المشفرة و"ريفولوت" .. الجواهري يوضح التحول المالي](https://www.hespress.com/%d8%a7%d9%84%d9%83%d8%a7%d8%b4-%d9%88%d8%a7%d9%84%d8%a3%d8%b5%d9%88%d9%84-%d8%a7%d9%84%d9%85%d8%b4%d9%81%d8%b1%d8%a9-%d9%88%d8%b1%d9%8a%d9%81%d9%88%d9%84%d9%88%d8%aa-%d8%a7%d9%84%d8%ac-1856405.html)** — Hespress, 15 December 2026
 
 Morocco's central bank governor said on 15 December 2026 that a crypto-assets bill is due before the Government Council on 24 December. It would then go to Parliament. He also ruled out a licence for Revolut for now.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Recast penal code covering digital offences</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وهبي يحرر القانون الجنائي من الاعتقال](https://assabah.ma/971631.html)** — Assabah, 18 December 2026
+
+Unnamed sources: full penal code to cover faked images and video, online defamation and under-16s' internet use.
 
 </div>
 
@@ -503,6 +517,20 @@ Assabah reported on 7 December 2026 that Morocco's National Social Support Agenc
 **[EBRD boosts finance for entrepreneurs in Morocco](https://www.ebrd.com/home/news-and-events/news/2026/ebrd-boosts-finance-for-entrepreneurs-in-morocco.html)** — EBRD, 16 December 2026
 
 The EBRD is lending up to EUR 40 million to Attawfiq Microfinance in Morocco, in two facilities for women-led and youth-led businesses. EU incentive grants cover up to 10 per cent of eligible women-led firms' digital investments.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Casablanca Finance City telecom infrastructure vehicle (USD 550m)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Connectivité en Afrique : Casa Finance City au cœur d’un projet de 550 millions de dollars](https://aujourdhui.ma/economie/connectivite-en-afrique-casa-finance-city-au-coeur-dun-projet-de-550-millions-de-dollars)** — Aujourd'hui le Maroc, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Project company plans to raise $550m via Luxembourg's Arrow Securities; no countries or partners named yet.
 
 </div>
 
@@ -801,6 +829,20 @@ Morocco's House of Representatives passed the 2027 finance bill on second readin
 **[Partenariat stratégique : Saham Bank et Mastercard s’allient pour accélérer l’innovation dans les paiements](https://aujourdhui.ma/economie/partenariat-strategique-saham-bank-et-mastercard-sallient-pour-accelerer-linnovation-dans-les-paiements)** — Aujourd’hui Le Maroc, 15 December 2026
 
 Saham Bank and Mastercard signed a strategic partnership in Casablanca on 11 December 2026. It covers new payment services, the use of data and AI in customer journeys, and transaction security. No sum or timetable was stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bank Al-Maghrib merchant acceptance fund</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[من أجهزة الأداء إلى الهواتف الذكية.. تجار القرب يستعدون لتحول رقمي جديد](https://www.hespress.com/%d9%85%d9%86-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a7%d9%84%d8%a3%d8%af%d8%a7%d8%a1-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%a7%d9%84%d8%b0%d9%83%d9%8a%d8%a9-%d8%aa%d8%ac%d8%a7-1856950.html)** — Hespress, 17 December 2026
+
+Traders back the central bank acceptance fund but want lower fees and free terminals; tobacconists stay out.
 
 </div>
 
