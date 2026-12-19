@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-18-zmb-psmd-ict-equipment-giz",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Human Resource Management Information System",
+   "country_label": "HRMIS",
+   "class": "other",
+   "platform": "",
+   "owner": "Public Service Management Division",
+   "tiers": ""
+  }
+ ],
+ "note": "Donated equipment to support HRMIS implementation; the system is said not yet fully operational and no payroll use is stated."
+}

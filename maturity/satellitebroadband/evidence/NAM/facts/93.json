@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-18-nam-eutelsat-oneweb-mtc-backhaul",
+ "facts": [],
+ "systems": [
+  {
+   "system": "OneWeb LEO backhaul for MTC",
+   "country_label": "Twoobii-OneWeb Smart Satellite Services",
+   "class": "other",
+   "platform": "OneWeb",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "Satellite backhaul carrying a mobile operator's own traffic, which the study does not count."
+}

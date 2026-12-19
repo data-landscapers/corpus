@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-18-angola-cloud-offre-nationale",
+ "facts": [],
+ "systems": [
+  {
+   "system": "government cloud backup centre",
+   "country_label": "centro de salvaguarda (backup) do cloud governamental",
+   "class": "other",
+   "platform": "",
+   "owner": "government",
+   "tiers": ""
+  }
+ ],
+ "note": "A government cloud backup centre is said to be in service but its place is not named, so the 200 km test cannot be met from this document."
+}

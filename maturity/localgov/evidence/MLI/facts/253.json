@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-18-mli-info360-paiement-digital-mairies-yirimadjo",
+ "facts": [],
+ "systems": [
+  {
+   "system": "TresorPay",
+   "country_label": "Mali",
+   "class": "application",
+   "platform": "TresorPay",
+   "owner": "",
+   "tiers": "commune"
+  }
+ ],
+ "note": "Electronic fee payment through TresorPay is described, but not a connection at the town hall or staff entering transactions over it."
+}

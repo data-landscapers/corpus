@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-16-mar-lematin-data-territoires-regions-finer-data",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Bank Al-Maghrib open data portal",
+   "country_label": "Morocco",
+   "class": "other",
+   "platform": "",
+   "owner": "Bank Al-Maghrib",
+   "tiers": ""
+  }
+ ],
+ "note": "A central bank portal in preparation is one body's, with no government open data policy stated."
+}
