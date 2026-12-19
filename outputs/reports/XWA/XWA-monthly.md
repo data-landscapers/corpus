@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: XWA
-ledger_rows: 49
+ledger_rows: 50
 not_held: 1
-record: 5b4421dbb642
+record: bf97147a41f1
 ---
 
 # News, Nov – Dec 2026
@@ -499,6 +499,20 @@ Ghana's health minister said only Ghana, Liberia and Nigeria had signed the Afri
 **[Sign data-sharing agreement - Akandoh urges West African countries](https://www.graphic.com.gh/news/general-news/sign-data-sharing-agreement-akandoh-urges-west-african-countries.html)** — Graphic Online, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 Ghana's health minister urged West African states on 15 December 2026 to sign a regional health data-sharing agreement. Only Ghana, Liberia and Nigeria of 15 states had done so. He also proposed closer coordination of public health emergency operations centres.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AGPAOC permanent port data-sharing mechanism</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AGPAOC defende a transformação digital, a redução dos custos e a integração logística](https://www.portoluanda.co.ao/agpaoc-defende-a-transformacao-digital-a-reducao-dos-custos-e-a-integracao-logistica/)** — Porto de Luanda, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+Malabo port council, 16-20 November: maritime single window, data-sharing mechanism, harmonised port statistics.
 
 </div>
 
