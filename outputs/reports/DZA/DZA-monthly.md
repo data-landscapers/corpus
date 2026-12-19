@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: DZA
 ledger_rows: 55
 not_held: 6
-record: fff284e2ff65
+record: 4e8c4b892ae0
 ---
 
 # News, Nov – Dec 2026
@@ -546,6 +546,14 @@ Algeria's public banks began raising CIB card payment ceilings, Echorouk reporte
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Les banques réhaussent les plafonds des paiements par CIB : Ce qu’il faut savoir](https://lasentinelle.dz/index.php/2026/12/16/les-banques-rehaussent-les-plafonds-des-paiements-par-cib-ce-quil-faut-savoir/)** — La Sentinelle, 16 December 2026
+
+Bank-by-bank CIB ceilings for six public banks; 180,000 terminals due by 22 January 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -711,6 +719,14 @@ Algeria's High Commission for Digitization trained information system officials 
 **[تحريات في صحة الوثائق الإلكترونية بقطاع التربية](https://www.echoroukonline.com/تحريات-في-صحة-الوثائق-الإلكترونية-بقط)** — Echorouk El Yawmi, 6 December 2026
 
 Education directorates in Algeria's wilayas have told school heads to appoint agents to verify electronically issued administrative documents, Echorouk reported on 6 December 2026. The deadline was 8 December. Agents need accounts on the national government digital services portal to use the verification platform.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[On refuse encore vos documents numériques au guichet ? Ce nouveau mécanisme de l’État écarte toute excuse](https://www.algerie360.com/dzair-digital-services-documents-numeriques-benmouloud/)** — Algérie360, 18 December 2026
+
+Unique number per portal document; refusal complaints visible to the administration, agent and centre.
 
 </div>
 
