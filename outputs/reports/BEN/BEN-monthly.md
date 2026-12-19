@@ -3,9 +3,9 @@ title: Benin — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: BEN
-ledger_rows: 74
+ledger_rows: 77
 not_held: 5
-record: ab7523f3da87
+record: 5f1809abc40a
 ---
 
 # News, Nov – Dec 2026
@@ -321,6 +321,20 @@ A conference on corruption in the digital era met in Cotonou from 1 to 3 Decembe
 **[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
 
 Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African Republic, Senegal and Sudan onto the Trans-Saharan fibre committee. Their participation has yet to be confirmed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Benin-Guinea technical cooperation on civil registration and identification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Coopération bilatérale : le Bénin et la Guinée ouvrent un nouveau chapitre de leur partenariat](https://fraternite.bj/cooperation-bilaterale-le-benin-et-la-guinee-ouvrent-un-nouveau-chapitre-de-leur-partenariat/)** — Fraternite, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a>
+
+Wadagni and Doumbouya name civil registration and personal identification among cooperation priorities.
 
 </div>
 
@@ -1130,6 +1144,20 @@ Benin's Council of Ministers approved on 4 November 2026 a pilot to build two di
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">iPME platform for small-business support (ADPME)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ecosystème des médias: L’Etat mobilise ses dispositifs d’appui aux entreprises](https://lanation.bj/actualites/ecosysteme-des-medias-letat-mobilise-ses-dispositifs-dappui-aux-entreprises)** — La Nation, 18 December 2026
+
+Minister says media law must adapt to digital shifts; cites 375 million GB of mobile internet traffic at end-2024.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -1269,10 +1297,28 @@ MTN Mobile Money Bénin held its first customer dialogue in Cotonou on 10 Decemb
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#open-data">Open data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Harmonised protocol for collecting livestock herd performance data (FAO, West Africa and Sahel)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Elevage de ruminants en Afrique de l’Ouest et au Sahel: Vers une collecte harmonisée des données sur les performances du cheptel](https://lanation.bj/economie/elevage-de-ruminants-en-afrique-de-louest-et-au-sahel-vers-une-collecte-harmonisee-des-donnees-sur-les-performances-du-cheptel)** — La Nation, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+FAO-led Grand-Popo workshop examines a common livestock data protocol; regional 2027-2030 roadmap expected.
+
+</div>
+
+</div>
 
 ### Open data
 
