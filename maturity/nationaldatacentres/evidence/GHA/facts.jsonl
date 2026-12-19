@@ -75,3 +75,5 @@
 {"n": 325, "slug": "2026-12-16-xwa-dw-centres-de-donnees", "facts": [], "systems": [], "note": "No nationally owned data centre stated."}
 {"n": 328, "slug": "2026-12-16-gha-gov-t-sets-december-2026-deadline-for-public-institutions-to-migrate-w", "facts": [], "systems": [], "note": "Government infrastructure in the country is mentioned, but no nationally owned data centre for hire is stated."}
 {"n": 329, "slug": "2026-12-17-gha-ghanas-nca-to-tighten-licensing-requirements-for-telecommunications-tower-compan", "facts": [], "systems": [], "note": "The document names an MTN Ghana data centre but does not say it rents to others or give its Tier or owner status."}
+{"n": 330, "slug": "2026-12-17-bandim-parliaments-fund-ai-strategies", "facts": [], "systems": [], "note": "No data centre is named."}
+{"n": 331, "slug": "2026-12-16-gha-nca-tower-company-requirements", "facts": [], "systems": [{"system": "MTN Ghana Data Centre, Tetteh Quarshie", "country_label": "GHA", "class": "other", "platform": "", "owner": "MTN Ghana", "tiers": ""}], "note": "No data centre for hire or ownership is stated."}

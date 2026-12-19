@@ -1,17 +1,18 @@
 {
- "iso3": "COM",
- "cells": [
-  {
-   "sub_indicator": "national",
-   "stage": "2",
-   "centre": "service",
-   "owner": "national",
-   "state": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "COM-001",
-   "gaps": "No source found says a nationally owned data centre for hire is Tier III or above.",
-   "note": "Counted from the four questions by study-ladder-nationaldatacentres.py."
-  }
- ]
+  "iso3": "COM",
+  "cells": [
+    {
+      "sub_indicator": "national",
+      "stage": "2",
+      "centre": "service",
+      "owner": "national",
+      "state": "hosted",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "COM-001",
+      "gaps": "No source found says a nationally owned data centre for hire is Tier III or above.",
+      "note": "A nationally owned data centre for hire is in service, none found at Tier III or above, so stage 2. The administration's data centre holds more than half of the administration's data (COM-004), which counts only from stage 4.",
+      "as_at": "2026-12-19"
+    }
+  ]
 }

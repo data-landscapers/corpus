@@ -146,3 +146,6 @@
 {"n": 623, "slug": "2026-12-16-who-gets-to-sell-utility-fibre-kenya-and-south-africa-take-different-routes", "facts": [], "systems": [], "note": "No data centre stated."}
 {"n": 624, "slug": "2026-12-15-ken-kbc-kabogo-ai-investment-exclusion-gap", "facts": [], "systems": [], "note": "No nationally owned data centre is stated."}
 {"n": 625, "slug": "2026-12-17-ken-kictanet-after-access-2026-kenya-digital-divide", "facts": [], "systems": [], "note": "Document names no nationally owned data centre."}
+{"n": 627, "slug": "2026-12-18-ken-konza-power-water-ppp-data-centre", "facts": [], "systems": [{"system": "Konza National Data Centre", "country_label": "KEN", "class": "datacentre", "platform": "", "owner": "", "tiers": ""}], "note": "The data centre is not said to be for hire, and neither its owner nor any state hosting is stated."}
+{"n": 628, "slug": "2026-12-17-telkom-kenya-infrastructure-first-pivot", "facts": [], "systems": [], "note": "Only talks about building data centres; none nationally owned in service is stated."}
+{"n": 629, "slug": "2026-12-17-xaf-ustda-dfc-briefing-aid-to-trade-pipeline", "facts": [], "systems": [], "note": "A data centre project only; none in service or with an owner named."}
