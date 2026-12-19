@@ -1,12 +1,12 @@
 ---
 title: South Sudan: status report
-compiled: 2026-12-17
+compiled: 2026-12-19
 place: SSD
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-10
 intersections_read: 7
-sources_cited: 253
+sources_cited: 254
 sections_written: 39
 not_established: 2
 acquire_lines: 51
@@ -313,7 +313,7 @@ In 2025 there was [no state-run employment or jobs-matching platform](https://da
 
 [The University of Juba's UNIPOD, a US$1.2 million innovation facility, was launched in 2023](https://www.undp.org/south-sudan/news/future-forward-unipod-launched-university-juba-south-sudan) with UNDP support.
 
-In 2025 [at least three institutions taught computer science and information technology, the oldest the University of Juba's own school, established in 2009](https://www.juba-university.com/school/school-of-computer-science-and-information-technology). [A regional artificial intelligence innovation challenge open to the eight East African Community partner states drew 3,900 students from 100 universities in its 2025 pilot](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/eac-obtains-eur5m-for-ai-network-training-youths-2026-08-13-103440). [A second edition was launched in August 2026](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/eac-obtains-eur5m-for-ai-network-training-youths-2026-08-13-103440). [On 14 October 2026 universities and research institutions in Juba resolved to found a national research and education network, SSuREN](https://ubuntunet.net/members/south-sudan-stakeholders-resolve-to-establish-national-research-and-education-network/). [It is World Bank-funded and expected to operate from early 2027](https://www.bucp.edu.ss/news/bup-took-part-in-the-launching-of-a-high-level-stakeholders-workshop-for-establishment-of-south-sudan-research-and-education-network-ssuren).
+In 2025 [at least three institutions taught computer science and information technology, the oldest the University of Juba's own school, established in 2009](https://www.juba-university.com/school/school-of-computer-science-and-information-technology). [A regional artificial intelligence innovation challenge open to the eight East African Community partner states drew 3,900 students from 100 universities in its 2025 pilot](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/eac-obtains-eur5m-for-ai-network-training-youths-2026-08-13-103440). [A second edition was launched in August 2026](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/eac-obtains-eur5m-for-ai-network-training-youths-2026-08-13-103440). [On 14 October 2026 universities and research institutions in Juba resolved to found a national research and education network, SSuREN](https://ubuntunet.net/members/south-sudan-stakeholders-resolve-to-establish-national-research-and-education-network/). [It is World Bank-funded and expected to operate from early 2027](https://www.bucp.edu.ss/news/bup-took-part-in-the-launching-of-a-high-level-stakeholders-workshop-for-establishment-of-south-sudan-research-and-education-network-ssuren). [In December 2026 the National Communication Authority and the University of Juba signed a memorandum to set up a Space Science Laboratory at the university for satellite, Earth-observation and remote-sensing training and research](https://techreviewafrica.com/news/8897/south-sudans-nca-and-university-of-juba-sign-mou-to-establish-space-science-laboratory).
 
 ## Inclusion
 
