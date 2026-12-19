@@ -3,9 +3,9 @@ title: Uganda — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: UGA
-ledger_rows: 100
+ledger_rows: 101
 not_held: 10
-record: 25aa1cbd69a3
+record: 1abe1f1af2fd
 ---
 
 # News, Nov – Dec 2026
@@ -970,6 +970,28 @@ KCB Bank Uganda launched the Pan-African Payment and Settlement System (PAPSS) f
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Africa's Local-Currency Payment System Adds KCB in Uganda](https://www.ecofinagency.com/news-finances/1712-61955-africas-local-currency-payment-system-adds-kcb-in-uganda)** — Ecofin Agency, 17 December 2026
+
+Five Ugandan banks send and receive on PAPSS; only 15 countries have two-way participants (Nov 2026).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Equity Bank Uganda PayPal account linking</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Equity Bank, PayPal Partner to Connect Ugandan Creatives to Global Markets](https://nilepost.co.ug/business/395624/equity-bank-paypal-partner-to-connect-ugandan-creatives-to-global-markets)** — Nile Post, 17 December 2026
+
+Customers link PayPal to Equity Mobile App or Business Online to receive foreign earnings.
+
+</div>
+
 </div>
 
 ### Registries
@@ -1109,6 +1131,14 @@ Uganda's Ministry of Foreign Affairs launched the Integrated Foreign Affairs Sys
 **[Uganda Digitises Diplomatic Services to Improve Assistance to Citizens Abroad](https://nilepost.co.ug/news/393210/uganda-digitises-diplomatic-services-to-improve-assistance-to-citizens-abroad)** — Nile Post, 7 December 2026
 
 Uganda's Ministry of Foreign Affairs is rolling out E-Balozi, Nile Post reported on 7 December 2026. The system puts consular, legal-service and diplomatic-protocol requests online. It has been piloted in five diplomatic missions, with plans to extend it to all 39.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Uganda rolls out digital platform to unlock trade, investment and tourism](https://www.newvision.co.ug/category/news/uganda-rolls-out-digital-platform-to-unlock-t-NV_246046_122026)** — New Vision, 19 December 2026
+
+IFAS module assigns and tracks trade, investment and tourism leads from Uganda's missions; ITC-backed training.
 
 </div>
 
