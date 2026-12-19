@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "sovereignty",
-      "stage": "unplaced",
-      "rule": "",
-      "hosted": "",
+      "stage": "2",
+      "rule": "underway",
+      "hosted": "national",
       "terms": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "No source found since October 2023 says control of state data is a stated goal or a rule in force; NITA-U's National Data Centre (UGA-001, UGA-002) does not answer that.",
-      "note": "Reassessed under Bill's ruling of 2026-10-31 (every lower rung shown by its own evidence): NITA-U's National Data Centre hosted 305 applications from 100 government entities by 2024 (UGA-002, UGA-001), but no source in the window states a goal or a rule on state data, so the hosting fact no longer places the country.",
-      "as_at": "2026-11-28"
+      "stage_sources": "UGA-003;UGA-004",
+      "gaps": "No source found since October 2023 says a law, decree or policy in force classifies government data or requires state data to be held in the country.",
+      "note": "NITA-U says that under its 2025/26-2029/30 strategic plan it is expanding locally managed government services, and that hosting UgMeet locally strengthens data sovereignty (UGA-003, December 2026), a stated goal, so stage 2. No rule on state data is in force, so hosting does not lift the cell further.",
+      "as_at": "2026-12-19"
     }
   ]
 }

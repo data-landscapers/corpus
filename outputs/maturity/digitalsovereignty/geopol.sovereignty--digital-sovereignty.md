@@ -23,9 +23,9 @@ The AU Data Policy Framework asks for localisation of certain categories of data
 | 5 Mature | 0 |
 | 4 Operating | 8 |
 | 3 Established | 1 |
-| 2 Nascent | 35 |
+| 2 Nascent | 36 |
 | 1 Absent | 0 |
-| Unplaced | 7 |
+| Unplaced | 6 |
 | No evidence | 3 |
 
 ## Countries
@@ -69,6 +69,8 @@ Government data or a core system was hosted in the country in 2026; contract ter
 Nigeria's 2025 cloud policy keeps sensitive government data at home and its identity database is hosted nationally; no contract data terms are on record.
 
 - The Nigeria Sovereign Investment Authority's release says the National Cloud Policy 2025 mandates in-country hosting for sensitive government and financial data ([source, 2026-05-19](https://nsia.com.ng/kasi-cloud-datacenters-commissions-west-africas-first-hyperscaleready-ai-capable-data-centre-campus-in-lagos/)).
+- Tech Africa News says the NITDA Sovereign Data Guidelines mandate that data generated, owned or controlled by the Nigerian government be hosted domestically, permitting foreign hosting only with explicit regulatory approval ([source, 2026-10-29](https://techafricanews.com/2026/10/29/from-informal-landmarks-to-sovereign-data-the-governance-challenge-facing-digital-postcodes/)).
+- A circular issued through the Office of the Secretary to the Government of the Federation orders ministries, departments and agencies hosting official data on foreign platforms to migrate to government-owned Galaxy Backbone, under a policy to safeguard digital sovereignty, as Galaxy Backbone's chief executive says ([source, 2025-08-19](https://technologytimes.ng/fg-orders-mdas-to-host-with-galaxy-backbone/)).
 - The director of NIMC's Strategic Programme Office said the national identity database is hosted entirely in Nigeria, maintained internally and managed by NIMC employees, has never been hosted abroad and does not use cloud hosting for its core database; the date is the article's published date ([source, 2026-10-16](https://guardian.ng/business-services/nimc-onboards-63-biometric-agents-reaffirms-local-hosting-of-national-database/)).
 
 ### Senegal: 4 Operating
@@ -302,6 +304,13 @@ Government cloud labels from 2024 make control of state data a stated goal; no s
 
 - The communications ministry says G-Cloud labels, awarded in July 2024 under decree-law 2023-17 and a ministerial decision of 13 September 2023, go only to Tunisian hosting providers linked to the administration's network, as part of the 2025 digital strategy to guarantee digital sovereignty ([source, 2024-07](https://www.webmanagercenter.com/2024/07/12/527554/tunisie-3s-et-eo-data-center-recoivent-le-label-g-cloud/)).
 
+### Uganda: 2 Nascent
+
+Uganda stated data sovereignty as an aim of locally hosted government systems in December 2026; no rule on state data is on record.
+
+- NITA-U states that, under its Strategic Plan FY2025/26-FY2029/30, it is intensifying work to expand locally managed digital government services, and that hosting UgMeet locally strengthens data sovereignty ([source, 2026-12-18](https://nita.go.ug/news-updates/nita-u-rolls-out-ugmeet-boost-secure-virtual-collaboration-across-government)).
+- NITA-U states that UgMeet, its video conferencing platform for ministries, agencies and district local governments, is hosted locally on Uganda's digital infrastructure ([source, 2026-12-18](https://nita.go.ug/news-updates/nita-u-rolls-out-ugmeet-boost-secure-virtual-collaboration-across-government)).
+
 ### Zambia: 2 Nascent
 
 Zambia enacted a 2025 law keeping critical information, including the public sector's, in the country; its commencement and any designated state data are not known.
@@ -350,12 +359,6 @@ Not established: Nothing found since October 2023 says whether control of state 
 The only fact found is Somaliland's 2025 start on a government data centre, which does not cover Somalia, so no stage is set.
 
 Not established: The one fact is Somaliland's plan for a government data centre (SOM-001); nothing found since October 2023 covers the federal government.
-
-### Uganda: Unplaced
-
-Uganda hosts government systems in its national data centre; no goal or rule on state data is on record.
-
-Not established: No source found since October 2023 says control of state data is a stated goal or a rule in force; NITA-U's National Data Centre (UGA-001, UGA-002) does not answer that.
 
 ### Equatorial Guinea: No evidence
 
