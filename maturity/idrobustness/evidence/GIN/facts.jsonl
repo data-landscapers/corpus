@@ -41,3 +41,4 @@
 {"n": 233, "slug": "2026-06-20-gin-journee-mondiale-des-refugies-tant-que-chacun-ne-sera-pas-en-securite", "facts": [], "systems": [], "note": "Nothing on the national ID system."}
 {"n": 237, "slug": "2026-12-15-gin-ande-chef-service-pki-confiance", "facts": [], "systems": [], "note": "Nothing stated about a national ID system."}
 {"n": 238, "slug": "2026-12-15-gin-loi-face-aux-derives-numeriques", "facts": [], "systems": [], "note": "Nothing stated on the national ID system."}
+{"n": 241, "slug": "2026-12-17-gin-plateforme-numerique-demande-passeport-atelier", "facts": [], "systems": [{"system": "Plateforme numérique de demande et de délivrance des passeports biométriques", "country_label": "Guinée", "class": "other", "platform": "", "owner": "Ministère de la Sécurité et de la Protection civile", "tiers": ""}], "note": "A passport platform only; nothing on a national ID system."}

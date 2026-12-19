@@ -410,8 +410,9 @@ A national ID system was under way in 2026; none in service is on record.
 
 ### DR Congo: 2 Nascent
 
-The biometric national ID card was piloted in Kinshasa from 2024 and had not reached the provinces by 2026; no biometric checks are on record.
+Population identification began in four Kinshasa pilot communes in December 2026; no biometric checks are on record.
 
+- An interior ministry communiqué cited by the Agence Congolaise de Presse says population identification to build the General Population File was launched on 17 December 2026 in the four pilot communes of Ngaliema, Ngiri-Ngiri, Lemba and Masina in Kinshasa ([source, 2026-12-17](https://acp.cd/nation/rdc-les-operations-didentification-de-la-population-lancees-dans-quatre-communes-de-kinshasa/)).
 - ONIP resumed issuing the new biometric national ID card on 26 April 2024 in the pilot Kinshasa communes of Bandalungwa, Lingwala, Limete and N'sele, with 8 further communes and then 12 to follow, per BBC News Afrique ([source, 2024-04-26](https://www.bbc.com/afrique/articles/cy633p6ezq1o)).
 - ONIP handed the first national ID card to the President on 2023-06-30 as the start of a national process; a civil-society group says mass enrolment has not reached provinces such as Tshopo and demands a delivery timetable ([source, 2026-09-24](https://lumiernews.net/carte-didentite-nationale-en-rdc-ou-en-est-le-projet-trois-ans-apres-la-premiere-carte-remise-a-felix-tshisekedi/)).
 - Communication minister Patrick Muyaya said a population identification process is under way that will end in the grant of a national identity card ([source, 2026-09-30](https://mail.7sur7.cd/index.php/2026/10/01/recensement-identification-et-enrolement-en-rdc-ce-quil-faut-savoir)).

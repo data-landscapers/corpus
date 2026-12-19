@@ -76,3 +76,5 @@
 {"n": 467, "slug": "2026-07-01-tza-unhcr-tanzania-operational-update-july-2026", "facts": [], "systems": [], "note": "Nothing on a national identity system."}
 {"n": 468, "slug": "2026-12-14-pollicy-data-yetu-communique", "facts": [], "systems": [], "note": "Only continental remarks on biometric systems."}
 {"n": 478, "slug": "2026-12-16-call-for-joint-action-as-telecom-fraud-attempts-rise-7-8-percent-in-tanzania", "facts": [], "systems": [], "note": "No statement on the ID system's issuance, biometrics or certification."}
+{"n": 480, "slug": "2026-12-18-tza-tanzania-expands-digital-public-services-with-five-new-huduma-pamoja-c", "facts": [], "systems": [], "note": "National identity card applications are only listed as a service at centres yet to open; nothing on the ID system."}
+{"n": 481, "slug": "2026-12-17-tza-digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar", "facts": [], "systems": [{"system": "ZAN ID", "country_label": "Tanzania (Zanzibar)", "class": "other", "platform": "", "owner": "Zanzibar Civil Status Registration Agency", "tiers": ""}], "note": "Biometric ZAN ID issuance is Zanzibar's; the national ID (NIDA) is only named."}
