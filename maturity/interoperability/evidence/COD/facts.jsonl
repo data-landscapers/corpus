@@ -19,3 +19,4 @@
 {"n": 57, "slug": "2026-11-11-iati-gb-gov-1-400199-413-ai-institute-and-hubs-support-south-africa", "facts": [], "systems": [], "note": "Document is about South Africa."}
 {"n": 61, "slug": "2026-12-08-cod-fao-une-sante-partage-donnees-sanitaires", "facts": [], "systems": [{"system": "Cadre national de partage des données sanitaires", "country_label": "COD", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "A health-sector-only data-sharing framework being drafted, not a government interoperability framework."}
 {"n": 62, "slug": "2026-12-01-iati-xm-dac-7-ppr-260001709-ken-business-climate-digital-regulatory-services", "facts": [], "systems": [], "note": "Document covers Kenya only; nothing on DR Congo."}
+{"n": 63, "slug": "2026-12-15-iati-de-1-202649218-118275-ethekwini-hamburg-ai-sdg-tool", "facts": [], "systems": [], "note": "The Democratic Republic of the Congo is not named in the document."}
