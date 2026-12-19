@@ -3,9 +3,9 @@ title: West Africa — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: XWA
-ledger_rows: 50
+ledger_rows: 54
 not_held: 1
-record: e0311f39b6ae
+record: ad3651416c76
 ---
 
 # News, Nov – Dec 2026
@@ -109,6 +109,20 @@ At its 2026 second ordinary session in Abuja, the ECOWAS Parliament discussed ne
 **[ECOWAS urges member states to regulate digital service providers to curb consumer exploitation](https://ahotoronline.com/ecowas-urges-member-states-to-regulate-digital-service-providers-to-curb-consumer-exploitation/)** — Ahotor 92.3 FM, 6 December 2026
 
 The ECOWAS commissioner responsible for digitalisation, Amin Amidu Sulemani, addressed the ECOWAS Parliament. He urged member states on 4 December 2026 to strengthen regulation of digital service providers. He said states would have three to four years to write the regional digital instruments into national law once published.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">West Africa Internet Governance Forum (WAIGF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NRIs Session on Digital Inclusion (IGF 2026 session report)](https://dig.watch/event/igf-2026/nris-session-on-digital-inclusion)** — Digital Watch Observatory, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+National and regional IGFs on affordability, community networks and youth; Tanzania, Kenya and West Africa examples.
 
 </div>
 
@@ -502,6 +516,14 @@ Ghana's health minister urged West African states on 15 December 2026 to sign a 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[West African health ministers adopt Accra commitments to strengthen regional health security](https://www.ghanaweb.com/GhanaHomePage/africa/West-African-health-ministers-adopt-Accra-commitments-to-strengthen-regional-health-security-2066537)** — GhanaWeb, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Ministers target data-sharing sign-up by all 15 states by June 2027, with a scorecard to track progress.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -560,7 +582,7 @@ The West African summit in Abuja on 13 December 2026 announced a counter-terrori
 
 **[Finances : La BCEAO se dote d'un nouveau systeme de paiement instantane](https://anp.ne/finances-la-bceao-se-dote-dun-nouveau-systeme-de-paiement-instantane/)** — Agence Nigerienne de Presse, 3 November 2026
 
-Agence Nigérienne de Presse relayed a BCEAO statement of 2 November 2026 on mandatory PI-SPI routing; the Launch Base Africa entry covers the rollout. It sets a FCFA 100 million ceiling on instant business-to-business payments, which banks may lower. The same rules are to cover cross-border WAEMU transfers from 1 June 2027.
+Agence Nigérienne de Presse relayed a BCEAO statement of 2 November 2026 on mandatory PI-SPI routing. It sets a FCFA 100 million ceiling on instant business-to-business payments, which banks may lower. The same rules are to cover cross-border WAEMU transfers from 1 June 2027.
 
 </div>
 
@@ -568,7 +590,7 @@ Agence Nigérienne de Presse relayed a BCEAO statement of 2 November 2026 on man
 
 **[Monnaie électronique dans l'Uemoa : le passage obligatoire à la PI-SPI sème la confusion chez les usagers](https://www.pressafrik.com/%E2%80%8BMonnaie-electronique-dans-l-Uemoa-le-passage-obligatoire-a-la-PI-SPI-seme-la-confusion-chez-les-usagers_a313990.html)** — PressAfrik, 3 November 2026
 
-PressAfrik reported failed bank-to-wallet transfers as mandatory PI-SPI routing began on 2 November 2026; the Launch Base Africa entry covers the rollout. Economist Souleymane Astou Diagne said coverage is incomplete, as microfinance has until 30 June 2027 to connect. He named fraud, platform outages and state use of payment data as risks.
+PressAfrik reported failed bank-to-wallet transfers as mandatory PI-SPI routing began on 2 November 2026. Economist Souleymane Astou Diagne said coverage is incomplete, as microfinance has until 30 June 2027 to connect. He named fraud, platform outages and state use of payment data as risks.
 
 </div>
 
@@ -690,6 +712,14 @@ West Africa's central bank reported on its instant payment platform, PI-SPI, in 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Paiement instantané dans l’UEMOA : la CAPI veut accélérer la révolution numérique](https://www.fratmat.info/article/2647317/economie/paiement-instantane-dans-luemoa-la-capi-veut-accelerer-la-revolution-numerique)** — Fraternite Matin, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+PI-SPI had 175 participants and 10.3m transactions worth 603bn FCFA by 17 December 2026; adoption coalition launched.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -779,6 +809,34 @@ A practitioner's commentary examines the 12 circulars that the West African mone
 **[UMOA 2027 : un droit unifié, des systèmes divisés](https://www.financialafrik.com/2026/12/11/umoa-2027-un-droit-unifie-des-systemes-divises/)** — Financial Afrik, 11 December 2026
 
 A legal scholar writes that the West African banking law lacks a shared technical language for incidents. The law applies fully from January 2027. A December 2026 circular requires a security officer and reporting of major cyber incidents.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Coalition for the adoption of instant payments (CAPI)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Paiement instantané dans l’UEMOA : la CAPI veut accélérer la révolution numérique](https://www.fratmat.info/article/2647317/economie/paiement-instantane-dans-luemoa-la-capi-veut-accelerer-la-revolution-numerique)** — Fraternite Matin, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Institutions connected to PI-SPI</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Paiement instantané dans l’UEMOA : la CAPI veut accélérer la révolution numérique](https://www.fratmat.info/article/2647317/economie/paiement-instantane-dans-luemoa-la-capi-veut-accelerer-la-revolution-numerique)** — Fraternite Matin, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
@@ -897,6 +955,20 @@ Summarised under [National statistics](#national-statistics).
 **[Des experts de la CEDEAO à Cotonou pour harmoniser les normes statistiques](https://www.24haubenin.info/?Des-experts-de-la-CEDEAO-a-Cotonou-pour-harmoniser-les-normes-statistiques=)** — 24 Heures au Bénin, 15 December 2026
 
 ECOWAS opened six regional workshops in Cotonou on 15 December 2026 to validate common statistical standards and data governance documents. The workshops run to 20 December. A dashboard of member states' performance is announced from 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Harmonised protocol for collecting livestock herd performance data in West Africa and the Sahel</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Elevage de ruminants en Afrique de l’Ouest et au Sahel: Vers une collecte harmonisée des données sur les performances du cheptel](https://lanation.bj/economie/elevage-de-ruminants-en-afrique-de-louest-et-au-sahel-vers-une-collecte-harmonisee-des-donnees-sur-les-performances-du-cheptel)** — La Nation, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+FAO-led Grand-Popo workshop examines a common livestock data protocol; regional 2027-2030 roadmap expected.
 
 </div>
 
