@@ -92,7 +92,7 @@ GPU hosting for AI was available from a Douala data centre in 2025; no user of i
 
 A national supercomputer with GPU nodes was in place in 2026, little used when last measured in 2022; no outside user is named.
 
-- The CNCCI director says Côte d'Ivoire's supercomputer, in the country since June 2018, has 300 nodes including 12 hybrid GPU nodes and 288 CPU nodes, 8,064 cores and 1.6 petabytes of storage ([source, 2025-07-18](https://www.enseignement.gouv.ci/actualite/190)).
+- The CNCCI director says Côte d'Ivoire's supercomputer, in the country since June 2018, has 300 nodes including 12 hybrid GPU nodes and 288 CPU nodes, 8,064 cores and 1.6 petabytes of storage ([source, 2025-07-18](https://web.archive.org/web/20250719093904/https://enseignement.gouv.ci/actualite/190)).
 - Connection Ivoirienne reports that the CNCCI supercomputer in Bingerville, in place since June 2018, has 300 nodes, 12 of them with GPUs, and a theoretical 322.56 teraflops, the figure still given in September 2026 ([source, 2026-09](https://connectionivoirienne.net/2026/11/27/intelligence-artificielle-sous-exploite-depuis-2018-le-supercalculateur-ivoirien-a-7-milliards-de-fcfa-est-il-deja-depasse/)).
 
 ### Egypt: 4 Operating

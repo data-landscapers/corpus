@@ -58,7 +58,7 @@ record: 72dcc3a498dd
 
 <div class="bulletin-item" markdown="1">
 
-**[Kenya to fast-track access to public information- PS Isaboke](https://www.kenyanews.go.ke/kenya-to-fast-track-access-to-public-information-ps-isaboke/)** — Kenya News Agency, 9 December 2026
+**[Kenya to fast-track access to public information- PS Isaboke](https://web.archive.org/web/20261210045156/https://www.kenyanews.go.ke/kenya-to-fast-track-access-to-public-information-ps-isaboke/)** — Kenya News Agency, 9 December 2026
 
 Kenya has launched an Access to Information Policy, the Kenya News Agency reported on 9 December 2026. Broadcasting Principal Secretary Stephen Isaboke proposed shortening the law's 21-day response period and answering requests on life and health within 48 hours.
 
