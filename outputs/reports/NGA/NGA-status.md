@@ -1,12 +1,12 @@
 ---
 title: Nigeria: status report
-compiled: 2026-12-18
+compiled: 2026-12-19
 place: NGA
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-09
 intersections_read: 16
-sources_cited: 419
+sources_cited: 420
 sections_written: 39
 not_established: 0
 acquire_lines: 41
@@ -213,7 +213,7 @@ Behind that sits about US$4.2 billion of external and private commitment to Nige
 
 [On 7 December 2026 the communications ministry launched the Nigerian Design System, shared standards, components and starter kits for government websites](https://fmcide.gov.ng/fg-launches-nigerian-design-system-to-make-government-digital-services-simpler-and-more-consistent/). [Its Government Web Quality Index scores sites on performance, accessibility and discoverability](https://fmcide.gov.ng/fg-launches-nigerian-design-system-to-make-government-digital-services-simpler-and-more-consistent/). [In December 2026 NITDA also introduced an automated portal for registering and verifying .gov.ng domains](https://von.gov.ng/nitda-launches-automated-portal-to-secure-government-websites/).
 
-[On 30 July 2026 the Government Service Portal was soft-launched as a single sign-on gateway to federal services](https://www.biometricupdate.com/202607/nigeria-unveils-digital-govt-platform-for-unified-access-to-public-services). [It was built by Galaxy Backbone with Korea's KOICA under the e-Government Master Plan 2.0, after pilots with a few agencies since 2025](https://www.biometricupdate.com/202607/nigeria-unveils-digital-govt-platform-for-unified-access-to-public-services). [In May 2026 the government launched GovGuide, a multilingual assistant built on Meta's Llama model, to guide citizens through federal services](https://techcabal.com/2026/05/22/nigeria-taps-meta-ai-to-help-citizens-access-government-services/).
+[On 30 July 2026 the Government Service Portal was soft-launched as a single sign-on gateway to federal services](https://www.biometricupdate.com/202607/nigeria-unveils-digital-govt-platform-for-unified-access-to-public-services). [It was built by Galaxy Backbone with Korea's KOICA under the e-Government Master Plan 2.0, after pilots with a few agencies since 2025](https://www.biometricupdate.com/202607/nigeria-unveils-digital-govt-platform-for-unified-access-to-public-services). [In December 2026 the national council on the digital economy approved that plan as the 2026-2030 national digital government programme, with the communications ministry as coordinator](https://von.gov.ng/nigeria-approves-42-digital-economy-policy-proposals/). [In May 2026 the government launched GovGuide, a multilingual assistant built on Meta's Llama model, to guide citizens through federal services](https://techcabal.com/2026/05/22/nigeria-taps-meta-ai-to-help-citizens-access-government-services/).
 
 [The World Bank's 2025 GovTech index rates the national service portal transactional, so services can be completed through it](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [Businesses and individuals can register, file and pay taxes online, and electronic procurement publishes tenders and awards](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [A national contractor database, deployed from 2010, was joined in 2018 to the companies registry, revenue service and pension commission](https://www.thisdaylive.com/2018/07/08/bpp-unveils-e-government-procurement-system/). [On 8 October 2026 the procurement bureau said its new electronic system would end physical submission of bids](https://dailytrust.com/bpp-to-end-physical-bidding-for-govt-contracts/). [The index records no government online employment portal](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [Equal access to public services barely moved](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ng.pdf). [In December 2026 the business-environment council scored 55 federal agencies at 60.2% on average for mystery shopping and 36.4% for timeliness](https://pebec.gov.ng/reports).
 
