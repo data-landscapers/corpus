@@ -9,10 +9,10 @@
       "exchange": "exchange",
       "cap": "",
       "flags": "",
-      "stage_sources": "KEN-005",
+      "stage_sources": "KEN-005;KEN-013",
       "gaps": "",
-      "note": "Under the EAC single customs territory the importing country's revenue authority submits import documents electronically and the exporting country's issues a road manifest against them, per a 2025 source, so stage 5. iCMS and KenTrade's single window are fully integrated.",
-      "as_at": "2026-12-01"
+      "note": "Under the EAC single customs territory import documents are submitted electronically against road manifests, per a 2025 source, and Kenya had sent over 20,000 cargo images to Uganda, so stage 5. iCMS and KenTrade's single window are fully integrated.",
+      "as_at": "2026-12-19"
     }
   ]
 }

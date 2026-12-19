@@ -1,6 +1,6 @@
 # Customs: customs
 
-*As at 2026-12-01.*
+*As at 2026-12-19.*
 
 ## The norm
 
@@ -34,24 +34,23 @@ The AfCFTA Protocol on Trade in Goods asks for customs automation, a single wind
 
 Customs joined West Africa's regional transit data exchange in 2024 and used it with Mali in 2026, beside a single window.
 
-- ECOWAS says Cote d'Ivoire was connected to the SIGMAT goods-in-transit data exchange system for its customs administration in July 2024 ([source, 2024-07](https://www.ecowas.int/for-better-knowledge-and-understanding-of-the-interconnected-system-for-the-management-of-goods-in-transit-sigmat/)).
-- ECOWAS says it launched deployment of SIGMAT between Cote d'Ivoire, Guinea and Liberia on 31 October 2025, exchanging electronic transit messages through interconnection of their national customs systems; Liberia joins Guinea and Cote d'Ivoire on the platform ([source, 2025-10-31](https://www.ecowas.int/ecowas-strengthens-intra-regional-trade-with-the-launch-of-sigmat-between-cote-divoire-guinea-and-liberia/)).
 - Douanes Ivoiriennes report that Cote d Ivoire and Mali teams met on 24-25 September 2026 to assess SIGMAT in its operating phase on the Abidjan-Bamako transit corridor, sharing information between the two administrations ([source, 2026-09-25](https://apps.douanes.ci/info/cooperation-bilaterale)).
+- GIZ describes customs officers at the Elubo crossing between Ghana and Cote d'Ivoire now receiving cargo information ahead of arrival through the ECOWAS SIGMAT transit system, with a single digital declaration shared across borders ([source, 2025-12-11](https://www.giz.de/en/regions/africa/nigeria/news/sigmat-connecting-corridors-unlocking-futures)).
 
 ### Ghana: 5 Mature
 
-Ghana processes customs declarations electronically, has a single window, and joined the ECOWAS transit data exchange in July 2024.
+Ghana processes customs declarations electronically, has a single window, and received cargo data ahead of arrival at Elubo in 2025.
 
-- The ECOWAS Commission says SIGMAT, its interconnected transit-goods system for electronic data exchange between Member States, has been in use by implementing states since 2019, and that a 21-25 July 2025 mission to Ghana resolved the technical and functional challenges hindering transit between Cote d'Ivoire and Ghana ([source, 2025-07-25](https://www.ecowas.int/technical-mission-to-ghana-on-the-deployment-of-sigmat-between-ghana-and-cote-divoire/)).
-- ECOWAS says Ghana was connected to the SIGMAT goods-in-transit data exchange system for its customs administration in July 2024 ([source, 2024-07](https://www.ecowas.int/for-better-knowledge-and-understanding-of-the-interconnected-system-for-the-management-of-goods-in-transit-sigmat/)).
 - The government told the World Bank's GovTech survey (2025) that Ghana has a customs online portal that is a single window, linked to the ICUMS external login; no year is given, so the survey round's year is used ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
 - Graphic Online reports ICUMS is the main interface used for declarations, classification, valuation and clearing of goods at Ghana's ports of entry ([source, 2026-03-30](https://www.graphic.com.gh/business/business-news/freight-forwarders-importers-raise-concern-over-publican-ai-o-system-flags-only-values-lower-than-minimum-global-average-ministry-of-finance.html)).
+- GIZ describes customs officers at the Elubo crossing between Ghana and Cote d'Ivoire now receiving cargo information ahead of arrival through the ECOWAS SIGMAT transit system, with a single digital declaration shared across borders ([source, 2025-12-11](https://www.giz.de/en/regions/africa/nigeria/news/sigmat-connecting-corridors-unlocking-futures)).
 
 ### Kenya: 5 Mature
 
 Customs exchanged data electronically with another country in 2025.
 
 - Business Daily says under the EAC single customs territory, the importing country's revenue authority submits import documents electronically and the exporting country's authority issues a road manifest against them ([source, 2025-08-25](https://www.businessdailyafrica.com/bd/economy/kra-in-major-customs-income-tax-systems-upgrade-after-snags-5167392)).
+- A KRA officer writing in WCO News says the EAC Single Customs Territory Centralized Platform, built for Burundi, Kenya, Rwanda, Uganda, Tanzania and South Sudan, has shared customs declarations and scanned-cargo images since July 2024, with Kenya sending over 20,000 images to Uganda ([source, 2024-07](https://mag.wcoomd.org/magazine/wco-news-106-issue-1-2025/kenya-uganda-exchanging-images-scanned-cargo/)).
 
 ### Uganda: 5 Mature
 

@@ -2,7 +2,7 @@
 type: task
 reader: cc
 title: maturity-study-customs.md — customs declarations processed electronically, in four questions
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-19
 status: first pass run 2026-10-16; staged, written and on the soft-launch map; waits for Bill's acceptance
 ---
 
@@ -31,9 +31,11 @@ Asked in order. Each is answered with a date and a link.
 | 1 | Is an automated customs system under way? | A source from the last three years says a customs management system is procured, being installed, piloted at some posts or upgraded |
 | 2 | Are declarations processed electronically? | A source from the last three years says customs declarations are lodged and processed in an automated system at the main port, airport or border posts |
 | 3 | Is there a single window for other agencies? | A source from the last three years says a trade single window is in service, where traders meet the formalities of customs and of other border agencies. A source naming the national, foreign-trade or electronic single window as in service answers it without listing the agencies |
-| 4 | Does it exchange data across its regional community? | A source from the last three years shows the customs system exchanging declaration or transit data in operation through a system open to every country of its regional economic community, such as ECOWAS's SIGMAT or the EAC single customs territory, even where not every member yet reciprocates: transit messages, declarations or images exchanged, or an operating phase on a corridor. A connection, an installation, a launch of deployment or a statement that systems are interconnected is not a yes |
+| 4 | Does it exchange data across its regional community? | A source from the last three years shows declaration, transit or cargo data passing, in operation, between this country's customs and another's through a system open to every country of its regional economic community, such as ECOWAS's SIGMAT or the EAC single customs territory, even where not every member yet reciprocates: an operating phase on a corridor, a count of messages, declarations or images, the working steps a declaration goes through, or data received at a named crossing. A connection, installation, launch of deployment, national node or general statement that the country exchanges, integrates or is interconnected is not a yes |
 
 **A single window named as in service answers question 3** *(rewritten 2026-12-01 at the rebuild, R185)*. The rung had been read two ways: the single windows of Ghana, Senegal and the Republic of Congo counted with no agencies listed, while Mozambique's Janela Única Electrónica, named in operation in November 2025, did not. A customs system described only as taking declarations does not answer it, nor a window still being built or in testing.
+
+**Data shown passing** *(rewritten 2026-12-19 at the rebuild, R185, after eight rulings)*. Question 4 is answered by what the source shows moving, not by what it says is joined. Rows that only say a country is connected, has launched or implements SIGMAT, or exchanges data in general terms were revalued (`corrections.csv`); no stage moved.
 
 **Transit messages exchanged, not connection alone** *(Bill, 2026-12-14, message 222)*: ECOWAS saying a country was connected to SIGMAT, or a launch of its deployment, is not a yes to question 4, and nor is a statement that customs systems are interconnected through the EAC platform. Benin, Burkina Faso, Guinea, Niger and Togo fall to 4, and with them Burundi, Rwanda and Tanzania, whose only exchange fact is TradeMark Africa's interconnection statement (staged low). Côte d'Ivoire and Ghana stay on SIGMAT's operating phase and advance cargo data at Elubo, Kenya and Uganda on the images and declarations they exchanged. Restaged `--kind ruling`.
 
@@ -77,6 +79,8 @@ The AfCFTA Protocol on Trade in Goods asks for customs automation, a single wind
 - [x] **Rebuild reassess**, 2026-10-26: the second-drafter check agreed on 20 of 20 cells (`agreement.csv`); the 51 first-pass cells were read afresh and four moved. The ECOWAS SIGMAT launch Guinea stood on names Cote d'Ivoire and Liberia equally, so both took it as a fact and stage 5; Libya fell to 2, its full ASYCUDA launch still announced; Mauritania's 2026 clearance guide set 3.
 
 - [x] **Ladder rewritten**, 2026-12-01, at the rebuild: question 3 takes a single window named as in service; every cell restaged `--kind ladder`.
+
+- [x] **Ladder rewritten**, 2026-12-19, at the rebuild: question 4 takes data shown passing; every cell restaged `--kind ladder`, the agreement draw retaken.
 
 **Decided in the run**: Nothing removed at the top-stage check.
 

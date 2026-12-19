@@ -1,5 +1,5 @@
 {
-  "searched": "2026-12-01",
+  "searched": "2026-12-19",
  "id": "customs",
  "study_file": "maturity-study-customs.md",
  "pass": "first",
@@ -61,7 +61,7 @@
     "A customs management system is procured, being installed, piloted at some posts or upgraded.",
     "Customs declarations are lodged and processed in an automated system at the main port, airport or border posts.",
     "A trade single window is in service, joining customs and other border agencies; a source naming the national, foreign-trade or electronic single window as in service is enough.",
-    "The customs system exchanges declaration or transit data electronically, in operation, through a system open to every country of its regional economic community, such as ECOWAS's SIGMAT or the EAC single customs territory: transit messages exchanged, not connection alone."
+    "A source from the past three years shows declaration, transit or cargo data passing, in operation, between this country's customs and another's through a system open to every country of its regional economic community: an operating phase, a count, the working steps a declaration goes through, or data received at a crossing. A connection, launch, national node or general statement of exchange is not enough."
    ],
    "criteria_of": "5f70de8ed7cc"
   }
@@ -119,7 +119,7 @@
   "counter": "first",
   "sub": "customs",
   "gaps": {
-   "4": "No source found since October 2023 shows customs exchanging data in operation through a system open to its whole regional community; a connection or launch is not enough.",
+   "4": "No source found since October 2023 shows customs data passing, in operation, through a system open to its whole regional community; a connection, launch or general statement is not enough.",
    "3": "No source found since October 2023 says a trade single window is in service.",
    "2": "No source found since October 2023 says: are declarations processed electronically.",
    "1": "No source found since October 2023 says: is an automated customs system under way.",
@@ -128,5 +128,5 @@
   "empty": "Nothing found says how customs declarations are processed.",
   "unplaced": "Nothing found since October 2023 says whether customs declarations are processed electronically."
  },
- "ladder_rewritten": "2026-12-01"
+ "ladder_rewritten": "2026-12-19"
 }

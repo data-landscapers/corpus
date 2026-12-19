@@ -9,10 +9,10 @@
       "exchange": "exchange",
       "cap": "",
       "flags": "",
-      "stage_sources": "GHA-006;GHA-007;GHA-010;GHA-003",
+      "stage_sources": "GHA-010;GHA-003;GHA-011",
       "gaps": "",
-      "note": "ICUMS is the interface for declarations and clearance at the ports in 2026 and the government told the World Bank in 2025 that its customs portal is a single window; ECOWAS connected Ghana to SIGMAT in July 2024, with issues resolved in July 2025, so stage 5.",
-      "as_at": "2026-12-01"
+      "note": "ICUMS processes declarations at the ports in 2026 and the government told the World Bank in 2025 that its customs portal is a single window; officers at Elubo received cargo information from across the border through SIGMAT in December 2025, so stage 5.",
+      "as_at": "2026-12-19"
     }
   ]
 }
