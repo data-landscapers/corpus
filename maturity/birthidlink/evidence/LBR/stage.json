@@ -9,10 +9,10 @@
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBR-002;LBR-001;LBR-006",
+      "stage_sources": "LBR-002;LBR-001;LBR-006;LBR-008",
       "gaps": "No source found since October 2023 says: is one link in service.",
-      "note": "A NID-CRVS system is contracted, and on 10 December 2026 the House approved the concession (LBR-006); the Senate has yet to concur. Nothing found says records pass.",
-      "as_at": "2026-12-12"
+      "note": "A NID-CRVS system is contracted; the House approved the concession on 10 December 2026 (LBR-006) and the Senate passed it (LBR-008). Nothing found says records pass.",
+      "as_at": "2026-12-19"
     }
   ]
 }
