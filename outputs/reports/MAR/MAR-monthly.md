@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: MAR
-ledger_rows: 93
+ledger_rows: 98
 not_held: 12
-record: d64116441e66
+record: 6807c704e731
 ---
 
 # News, Nov – Dec 2026
@@ -329,6 +329,20 @@ Morocco's public prosecution authority and France's Justice Ministry signed a de
 **[Côte d’Ivoire and Morocco strengthen cooperation on personal data protection](https://techreviewafrica.com/news/8576/c-te-divoire-and-morocco-strengthen-cooperation-on-personal-data-protection)** — Tech Review Africa, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
 Côte d'Ivoire's data-protection authority ARTCI and Morocco's CNDP discussed institutional cooperation on personal-data protection, reported on 30 November 2026. Both belong to the RAPDP-NADPA network, where Morocco holds the secretariat and Côte d'Ivoire the first vice-presidency.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bank Al-Maghrib memorandum with the Central Bank of Sudan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[بنك السودان المركزي وبنك المغرب يوقعان مذكرة تفاهم لتعزيز التعاون المصرفي والمالي](https://cbos.gov.sd/ar/news/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D9%88%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A-%D9%88%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A)** — Central Bank of Sudan, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a>
+
+Rabat MoU covers supervisory data exchange, AML, bank branches, financial inclusion and payment systems.
 
 </div>
 
@@ -822,6 +836,20 @@ Morocco launched Sijil Coop on 28 November 2026, a national platform for coopera
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Administrative registers digital maturity platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Données publiques: un audit des registres administratifs à 1,9 MDH](https://leseco.ma/business/donnees-publiques-un-audit-des-registres-administratifs-a-19-mdh.html)** — Les Inspirations ÉCO, 18 December 2026
+
+MAD1.92m tender to score data maturity of registers at 34 public bodies; bids due 19 January 2027.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -1136,6 +1164,28 @@ Morocco's Interior Minister, in a written parliamentary reply reported on 16 Dec
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Khadamat public prosecution online services platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Documents judiciaires en ligne : le Ministère public lance la plateforme « KHADAMAT »](https://telquel.ma/2026/12/18/documents-judiciaires-en-ligne-le-ministere-public-lance-la-plateforme-khadamat_2023747)** — TelQuel, 18 December 2026
+
+Release omits response times, fees and ID checks; prosecutors logged 574,972 complaints in 2025.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الإطلاق الرسمي لمنصة "خدمات" الرقمية لطلب الوثائق القضائية والخدمات القانونية](https://www.medi1news.com/ar/article/420105.html)** — Medi1News, 18 December 2026
+
+Five prosecution-service requests online at khadamat.pmp.ma; AI complaint handling planned.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1195,6 +1245,20 @@ UNDP Morocco is seeking proposals to design a governance framework for digital t
 **[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tanger-Tetouan-Al Hoceima regional strategic watch observatory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les régions veulent des données plus fines pour mieux piloter leur développement](https://lematin.ma/economie/les-regions-veulent-des-donnees-plus-fines-pour-piloter-leur-developpement/381384)** — Le Matin, 16 December 2026
+
+Bank Al-Maghrib readies open data portal; Tangier region plans observatory on 300-plus indicators.
 
 </div>
 
@@ -1657,6 +1721,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bank Al-Maghrib open data portal</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Les régions veulent des données plus fines pour mieux piloter leur développement](https://lematin.ma/economie/les-regions-veulent-des-donnees-plus-fines-pour-piloter-leur-developpement/381384)** — Le Matin, 16 December 2026
+
+Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
 
 </div>
 
