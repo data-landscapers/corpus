@@ -3,9 +3,9 @@ title: Madagascar — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: MDG
-ledger_rows: 45
+ledger_rows: 46
 not_held: 4
-record: 6a836e20b75b
+record: a7fd30be923a
 ---
 
 # News, Nov – Dec 2026
@@ -633,6 +633,20 @@ Madagascar's customs directorate began issuing the Modèle n° 1 registration ce
 **[BASY EKY : Une application pour faciliter le signalement des VBG](https://midi-madagasikara.mg/basy-eky-une-application-pour-faciliter-le-signalement-des-vbg/)** — Midi Madagasikara, 11 December 2026
 
 Madagascar's Ministry of Population has adopted BASY EKY, a mobile app for reporting gender-based violence and human trafficking. The association Tavandra launched it on 7 December 2026, with Orange as a partner.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">e-Lazao customs corruption reporting platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MODERNISATION - La Douane renforce la sécurisation des échanges commerciaux](https://www.lexpress.mg/2026/12/modernisation-la-douane-renforce-la.html)** — L'Express de Madagascar, 18 December 2026
+
+Export scanner complements Smart Scanning at Toamasina; e-Lazao takes anonymous corruption reports.
 
 </div>
 
