@@ -25,8 +25,8 @@ The African Union's Digital Transformation Strategy asks for consumer protection
 | 3 Established | 11 |
 | 2 Nascent | 3 |
 | 1 Absent | 1 |
-| Unplaced | 9 |
-| No evidence | 9 |
+| Unplaced | 10 |
+| No evidence | 8 |
 
 ## Countries
 
@@ -321,6 +321,12 @@ Nothing found since 2023 names consumer-protection rules for digital finance, so
 
 Not established: Nothing found since October 2023 says whether consumer-protection rules apply to digital finance.
 
+### Togo: Unplaced
+
+ARCEP took mobile money complaints in 2026, but no rules for digital finance are known, so no stage is set.
+
+Not established: Nothing found says whether consumer-protection rules apply to digital finance, so no rung can be set.
+
 ### Central African Republic: No evidence
 
 Nothing found names consumer-protection rules for digital finance or says there is none, so no stage is set.
@@ -364,12 +370,6 @@ Nothing found names consumer-protection rules for digital finance or says there 
 Not established: Nothing found says whether consumer-protection rules apply to digital finance.
 
 ### Mauritius: No evidence
-
-Nothing found names consumer-protection rules for digital finance or says there is none, so no stage is set.
-
-Not established: Nothing found says whether consumer-protection rules apply to digital finance.
-
-### Togo: No evidence
 
 Nothing found names consumer-protection rules for digital finance or says there is none, so no stage is set.
 

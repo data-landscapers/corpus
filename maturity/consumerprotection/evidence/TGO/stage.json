@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "protection",
-      "stage": "no evidence",
+      "stage": "unplaced",
       "rules": "",
-      "redress": "",
-      "enforced": "",
+      "redress": "redress",
+      "enforced": "enforced",
       "cap": "",
       "flags": "",
       "stage_sources": "",
-      "gaps": "Nothing found says whether consumer-protection rules apply to digital finance.",
-      "note": "First pass: counted from the four questions by study-ladder-consumerprotection.py.",
-      "as_at": "2026-11-30"
+      "gaps": "Nothing found says whether consumer-protection rules apply to digital finance, so no rung can be set.",
+      "note": "A December 2026 report says mobile money problems can be taken to ARCEP (TGO-001) and gives the share of operator complaints about mobile money (TGO-002); without rules shown, no rung is met.",
+      "as_at": "2026-12-19"
     }
   ]
 }
