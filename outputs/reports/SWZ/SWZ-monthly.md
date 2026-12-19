@@ -1,11 +1,11 @@
 ---
 title: Eswatini — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: SWZ
-ledger_rows: 34
+ledger_rows: 35
 not_held: 3
-record: 1cea7ca4575f
+record: 71df067b48a1
 ---
 
 # News, Nov – Dec 2026
@@ -26,6 +26,8 @@ record: 1cea7ca4575f
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
@@ -637,6 +639,28 @@ Eswatini's ICT ministry says it is preparing a National AI Strategy, a revised s
 **[Eswatini seeks bigger role in global innovation](https://eswatinipositivenews.online/eswatini-seeks-bigger-role-in-global-innovation/)** — Eswatini Positive News, 9 December 2026
 
 Summarised under [Research institutions](#research-institutions).
+
+</div>
+
+</div>
+
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+</nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">American Corners at public libraries (US Embassy and ICT ministry MoU)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[U.S. Embassy and Eswatini Renew 15-Year Partnership to Operate American Corners](https://sz.usembassy.gov/u-s-embassy-and-eswatini-renew-15-year-partnership-to-operate-american-corners/)** — U.S. Embassy Eswatini, 17 December 2026
+
+Three public-library corners with internet, e-library access and a recording studio continue under a renewed MoU.
 
 </div>
 
