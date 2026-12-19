@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: CIV
-ledger_rows: 84
+ledger_rows: 90
 not_held: 9
-record: 4ffa5d2895ca
+record: dcbae467227b
 ---
 
 # News, Nov – Dec 2026
@@ -219,6 +219,28 @@ Roger Félix Adom, who chairs the regulatory council of Côte d'Ivoire's telecom
 **[Fin du passeport obligatoire dans la CEDEAO dès 2027, qui est concerné ?](https://www.linfodrome.com/economie/128778-fin-du-passeport-obligatoire-dans-la-cedeao-des-2027-qui-est-concerne)** — Linfodrome, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 West African states will accept the regional biometric identity card as a travel document from 1 January 2027. Côte d'Ivoire's national card does not meet the regional standard. Linfodrome reports that only six member states have finished rolling out the regional card.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cooperation memorandum between the telecoms regulators of Côte d'Ivoire and Senegal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Free Roaming : le Sénégal et la Côte d’Ivoire renforcent leur coopération numérique](https://aps.sn/free-roaming-le-senegal-et-la-cote-divoire-renforcent-leur-cooperation-numerique/)** — APS, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+ARTP and ARTCI launch Senegal–Côte d'Ivoire free roaming and sign a memorandum in Dakar.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Sénégal et la Côte d’Ivoire officialisent le free roaming et renforcent leur coopération](https://www.agenceecofin.com/actualites-numerique/1812-144581-le-senegal-et-la-cote-d-ivoire-officialisent-le-free-roaming-et-renforcent-leur-cooperation)** — Agence Ecofin, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+Applied since 1 Oct 2025; free receipt 30 days, 300 minutes; new ARTP-ARTCI MoU replaces 2005 accord.
 
 </div>
 
@@ -438,6 +460,14 @@ Summarised under [New investments](#new-investments).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[NuRAN Wireless Adds Eight New 2G/4G Towers in Ivory Coast; Monthly Revenue Across Three 4G-Upgraded Towers in Cameroon Up by More Than 60%](https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/nuran-wireless-adds-eight-new-2g-4g-towers-in-ivory-coast-monthly-1554911)** — NuRAN Wireless (ACCESS Newswire), 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+Company says eight new 2G/4G towers in Côte d'Ivoire; Cameroon 4G tower revenue up over 60% (Dec 2026).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -583,6 +613,20 @@ Côte d'Ivoire's trade ministry launched online issuance of prior export authori
 **[La CNAM annonce une phase expérimentale du numéro CMU comme identifiant unique de santé de chaque patient à partir de janvier 2027](https://www.aip.ci/cote-divoire-aip-la-cnam-annonce-une-phase-experimentale-du-numero-cmu-comme-identifiant-unique-de-sante-de-chaque-patient-a-partir-de-janvier-2027/)** — Agence Ivoirienne de Presse, 11 December 2026
 
 Côte d'Ivoire's health insurance fund will trial the universal health coverage number as each patient's unique health identifier from 1 January 2027. Use becomes mandatory from July 2027. The fund reported 27,428,257 people enrolled, or 84% of the population, on 6 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic AfCFTA certificate of origin through the foreign-trade single window</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ZLECAf : le Secrétaire général Wamkele Mene en visite de travail au ministère du Commerce, de l’Industrie et de l’Artisanat](https://www.commerce.gouv.ci/actualite/469)** — Ministère du Commerce, de l’Industrie et de l’Artisanat (Côte d’Ivoire), 17 December 2026
+
+AfCFTA origin certificate to go paperless; customs systems await implementing decrees for tariff preferences.
 
 </div>
 
@@ -863,6 +907,34 @@ Quipux Afrique opened its second digital transport services agency in Abidjan on
 **[L'ONEP célèbre 20 ans d'engagement citoyen avec une nouvelle ambition de modernisation et de proximité](https://www.linfodrome.com/societe/128713-l-onep-celebre-20-ans-d-engagement-citoyen-avec-une-nouvelle-ambition-de-modernisation-et-de-proximite)** — Linfodrome, 12 December 2026
 
 Côte d'Ivoire's drinking water office ONEP announced a reporting platform on 11 December 2026. The public will use ONEP CONNECT to report supply problems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digitised vehicle registration at the single vehicle window (GUA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d'Ivoire : Guichet unique automobile, plus de 200 000 véhicules immatriculés en un an, Souleymane Touré annonce une modernisation - KOACI](https://www.koaci.com/article/2026/12/17/cote-divoire/societe/cote-divoire-guichet-unique-automobile-plus-de-200-000-vehicules-immatricules-en-un-an-soulaymane-toure-annonce-une-modernisation_203794.html)** — KOACI, 17 December 2026
+
+Over 200,000 vehicles registered in the year since digitisation began on 1 December 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">JULABA digital activity pathway for food-crop traders</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP / La DGE forme les acteurs du vivrier marchand à l’appropriation d’une solution digitale du parcours d’activité - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-la-dge-forme-les-acteurs-du-vivrier-marchand-a-lappropriation-dune-solution-digitale-du-parcours-dactivite/)** — Agence Ivoirienne de Presse, 18 December 2026
+
+30 market traders test JULABA on 17 Dec 2026; deployment due from 2027 under formalisation strategy.
 
 </div>
 
@@ -1430,10 +1502,26 @@ Orange Côte d'Ivoire, Orange Money and Orange Bank Africa signed an agreement o
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SafeHER Digital initiative against technology-facilitated violence (DigiFemmes)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP / Violences numériques : des jeunes femmes proposent des solutions technologiques pour protéger les victimes - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-violences-numeriques-des-jeunes-femmes-proposent-des-solutions-technologiques-pour-proteger-les-victimes/)** — Agence Ivoirienne de Presse, 17 December 2026
+
+SafeHER Digital targets 50,000 women by 2030; hackathon winner tackles non-consensual intimate videos.
+
+</div>
+
+</div>
+
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
@@ -1475,6 +1563,22 @@ Côte d'Ivoire launched its first statistical yearbook of local authorities on 1
 **[Côte d’Ivoire-AIP /Annuaire statistique : le ministère du Commerce appelle à des données fiables pour une meilleure prise de décision](https://www.aip.ci/cote-divoire-aip-annuaire-statistiques-le-directeur-de-cabinet-du-ministere-du-commerce-appelle-a-des-donnees-fiables-pour-une-meilleure-prise-de-decision/)** — Agence Ivoirienne de Presse, 14 December 2026
 
 Côte d'Ivoire's commerce ministry opened a two-day workshop on 14 December 2026. It is to validate the ministry's statistical yearbook for 2020 to 2025. A senior official also called for a statistical information system, a secure database and a dashboard of sector indicators.
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AFOR rural land geoportal (geoportail.afor.ci)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP/ Foncier rural : l’AFOR lance un géoportail pour vérifier en ligne les certificats fonciers - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-foncier-rural-lafor-lance-un-geoportail-pour-verifier-en-ligne-les-certificats-fonciers/)** — Agence Ivoirienne de Presse, 18 December 2026
+
+Public map at geoportail.afor.ci shows land-certificate status and certified rural parcels.
 
 </div>
 
