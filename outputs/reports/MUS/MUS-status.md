@@ -1,12 +1,12 @@
 ---
 title: Mauritius: status report
-compiled: 2026-12-18
+compiled: 2026-12-19
 place: MUS
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 7
-sources_cited: 239
+sources_cited: 240
 sections_written: 39
 not_established: 1
 acquire_lines: 29
@@ -356,7 +356,7 @@ In 2025 the World Bank recorded [a digital skills strategy and programme for the
 ### EU activities
 <!-- geopol.eu -->
 
-[Mauritius is aligning its data-protection law fully with the EU GDPR (2026)](https://www.biometricupdate.com/202605/theres-no-digital-id-without-data-protection-mauritius-privacy-chief). [It is pursuing the European Union's adequacy assessment during 2026](https://www.biometricupdate.com/202605/theres-no-digital-id-without-data-protection-mauritius-privacy-chief). [The 2026-27 investment programme labels one e-government initiative, an electronic catch-reporting system, as EU-funded](https://nationalbudget2026.govmu.org/documents/2026_27_PSIP.pdf).
+[Mauritius is aligning its data-protection law fully with the EU GDPR (2026)](https://www.biometricupdate.com/202605/theres-no-digital-id-without-data-protection-mauritius-privacy-chief). [Talks with the European Commission on an adequacy decision began in 2022](https://lexpress.mu/s/mauritius-raises-the-bar-on-personal-data-565940). [In December 2026 the Data Protection Commissioner said a Data Protection Amendment bill would go to Parliament in 2027 to that end](https://lexpress.mu/s/mauritius-raises-the-bar-on-personal-data-565940). [The 2026-27 investment programme labels one e-government initiative, an electronic catch-reporting system, as EU-funded](https://nationalbudget2026.govmu.org/documents/2026_27_PSIP.pdf).
 
 ### Gulf/UAE activities
 <!-- geopol.gulf -->
