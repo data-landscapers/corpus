@@ -3,9 +3,9 @@ title: Namibia — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: NAM
-ledger_rows: 59
+ledger_rows: 60
 not_held: 8
-record: dbf50a4191c9
+record: ce47f1078ab5
 ---
 
 # News, Nov – Dec 2026
@@ -561,6 +561,20 @@ The Namibia Revenue Agency signed a customs data agreement with Russia in Moscow
 **[BIPA, NAMFISA sign MoU](https://observer24.com.na/bipa-namfisa-sign-mou/)** — Windhoek Observer, 18 November 2026
 
 Namibia's business registrar BIPA and the financial regulator NAMFISA signed an MoU on cooperation and information sharing, reported on 18 November 2026. It covers exchange of data, including beneficial ownership information, overseen by a Joint Working Committee. The two will explore real-time data exchange between their systems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Single Window for trade</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Port of Walvis Bay operating below container terminal capacity](https://observer24.com.na/port-of-walvis-bay-operating-below-container-terminal-capacity/)** — Windhoek Observer, 30 November 2026
+
+Minister denies Walvis Bay congestion; National Single Window tender relaunched after drawing no bids.
 
 </div>
 

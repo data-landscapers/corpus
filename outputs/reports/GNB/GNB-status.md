@@ -1,12 +1,12 @@
 ---
 title: Guinea-Bissau: status report
-compiled: 2026-12-18
+compiled: 2026-12-19
 place: GNB
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-27
 intersections_read: 22
-sources_cited: 202
+sources_cited: 203
 sections_written: 39
 not_established: 2
 acquire_lines: 31
@@ -50,7 +50,7 @@ Both obligations have been owed for sixteen years, binding the country since the
 ### Regional collaboration
 <!-- gov.regional -->
 
-[In March 2026, 262 women cross-border traders received ECOWAS biometric identity cards in Cacheu under a Guinea-Bissau–Senegal mobility project](https://ang.gw/regioes-mulheres-comerciantes-de-zonas-fronteiricas-recebem-bilhete-de-identidadebi-biometrico-da-cedeao-em-sao-domingos/). [The regional customs transit system was not functional in Guinea-Bissau in November 2024, when a roadmap to connect every member state was adopted](https://www.ecowas.int/relevant-recommendations-to-ensure-the-success-of-sigmat-in-the-eco-was-region/). [In May 2025 the ECOWAS Commission again named it one of two states that had not installed the system](https://www.ecowas.int/launch-of-the-interconnected-transit-goods-management-system-sigmat-between-benin-and-nigeria/).
+[In March 2026, 262 women cross-border traders received ECOWAS biometric identity cards in Cacheu under a Guinea-Bissau–Senegal mobility project](https://ang.gw/regioes-mulheres-comerciantes-de-zonas-fronteiricas-recebem-bilhete-de-identidadebi-biometrico-da-cedeao-em-sao-domingos/). [The regional customs transit system was not functional in Guinea-Bissau in November 2024, when a roadmap to connect every member state was adopted](https://www.ecowas.int/relevant-recommendations-to-ensure-the-success-of-sigmat-in-the-eco-was-region/). [In May 2025 the ECOWAS Commission again named it one of two states that had not installed the system](https://www.ecowas.int/launch-of-the-interconnected-transit-goods-management-system-sigmat-between-benin-and-nigeria/). [In 2025 Guinea sought consultants to audit its own and Guinea-Bissau's customs systems and specify their interconnection, with African Development Bank and EU funding](https://www.afdb.org/sites/default/files/documents/project-related-procurement/08_12_2025_ami_orrige_etude_informatique_interconnexion_052025_revu_ssnfi_1.pdf).
 
 [ECOWAS Supplementary Act A/SA.1/01/10 on Personal Data Protection was adopted in Abuja on 16 February 2010](https://www.statewatch.org/media/documents/news/2013/mar/ecowas-dp-act.pdf). [Article 48 annexes it to the ECOWAS Treaty, and makes its entry into force conditional on publication in each member state's Official Gazette](https://www.statewatch.org/media/documents/news/2013/mar/ecowas-dp-act.pdf). [A Draft Directive Governing Electronic Communications in West Africa, begun in 2019, reached a validation workshop in September 2025](https://www.ecowas.int/ecowas-commission-convenes-validation-workshop-for-the-draft-directive-governing-electronic-communications-in-west-africa/). [ECOWAS ministers adopted the Digital Sector Development Strategy 2024–2029 at Cotonou on 4 October 2024](https://www.ecowas.int/the-19th-meeting-of-ecowas-ministers-in-charge-of-telecommunications-ict-and-digitalization-adopts-the-ecowas-digital-sector-development-strategy-for-the-period-2024-2029/). [In 2021 Guinea-Bissau created a technical committee, chaired by ARN-TIC, to implement the ECOWAS free-roaming regulation](https://arn.gw/site24/wp-content/uploads/2024/06/ARN-Relatorio-2021.pdf).
 

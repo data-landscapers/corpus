@@ -1,11 +1,11 @@
 ---
 title: Southern Africa — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: XSA
-ledger_rows: 8
+ledger_rows: 12
 not_held: 2
-record: 2ab8b1ac6cba
+record: 37ad1332b78b
 ---
 
 # News, Nov – Dec 2026
@@ -118,6 +118,8 @@ An AfricaNenda assessment of the Southern African Development Community, reporte
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Shared systems and infrastructure">
 <a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
@@ -131,6 +133,50 @@ An AfricaNenda assessment of the Southern African Development Community, reporte
 **[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Six southern African countries drew up 12-month plans to use mobile phone data in official statistics, the World Bank reports. The plans, made at an October 2026 workshop in Gaborone, include finalising data access agreements with mobile operators. Several countries had already tabled drafts.
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">INFORM SADC sub-national risk model</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SADC: scaling up cross-border early warning in Southern Africa](https://civil-protection-knowledge-network.europa.eu/media/sadc-scaling-cross-border-early-warning-southern-africa)** — UCP Knowledge Network, 17 December 2026
+
+SADC's own multi-hazard early warning system due for operational launch in mid-2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">myDewetra multi-hazard platform at SHOC</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[SADC: scaling up cross-border early warning in Southern Africa](https://civil-protection-knowledge-network.europa.eu/media/sadc-scaling-cross-border-early-warning-southern-africa)** — UCP Knowledge Network, 17 December 2026
+
+Summarised under [Geospatial data](#geospatial-data).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SADC Hazard Watch multi-hazard early warning system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[SADC: scaling up cross-border early warning in Southern Africa](https://civil-protection-knowledge-network.europa.eu/media/sadc-scaling-cross-border-early-warning-southern-africa)** — UCP Knowledge Network, 17 December 2026
+
+Summarised under [Geospatial data](#geospatial-data).
 
 </div>
 
@@ -155,6 +201,20 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 **[CRASA and Cenerva sign MoU on specialised training and knowledge exchange](https://x.com/CRASA_ORG/status/2132362568672961023)** — CRASA, 14 December 2026
 
 The Communications Regulators' Association of Southern Africa and Cenerva signed a memorandum on 10 December 2026. It covers specialised training and knowledge exchange across the region.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">iPRIS regulatory capacity programme with CRASA (Stockholm University, SPIDER)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Protokoll fört vid föredragning för rektor 2026-12-17](https://medarbetare.su.se/download/18.29f231731a278ac6e262f541/1797503847642/Protokoll%20RF%20261217.pdf)** — Stockholm University, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Rector's minutes record iPRIS agreements with West, East and Southern African regulator associations.
 
 </div>
 
