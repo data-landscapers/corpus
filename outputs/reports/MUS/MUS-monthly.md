@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: MUS
-ledger_rows: 51
+ledger_rows: 52
 not_held: 6
-record: 92211c28f0c5
+record: 62fbae40e1c2
 ---
 
 # News, Nov – Dec 2026
@@ -177,6 +177,20 @@ Mauritius's Cabinet approved digital driving licence regulations on 11 December 
 **[Highlights of Cabinet Meeting, Friday 11 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20-%20Friday%2011%20December%20%202026.pdf)** — Prime Minister's Office, Republic of Mauritius, 11 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data Protection Amendment Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritius raises the bar on personal data (interview of Drudeisha Madhub, Data Protection Commissioner)](https://lexpress.mu/s/mauritius-raises-the-bar-on-personal-data-565940)** — L’Express (Mauritius), 18 December 2026
+
+Amendment bill due in Parliament in 2027 for EU adequacy; DPO rules bite 1 January with certification exam.
 
 </div>
 
