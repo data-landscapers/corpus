@@ -3,9 +3,9 @@ title: Seychelles — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: SYC
-ledger_rows: 23
+ledger_rows: 24
 not_held: 6
-record: 5d7db57f6e1b
+record: dc4d9aba7ae3
 ---
 
 # News, Nov – Dec 2026
@@ -125,6 +125,20 @@ Seychelles' Cabinet on 16 December 2026 approved proposed VAT amendments that co
 **[Cabinet Business - Wednesday 16th December 2026](https://www.statehouse.gov.sc/news/7424/cabinet-business-wednesday-16th-december-2026)** — State House Seychelles, 16 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Seychelles Pension Fund Act amendments 2026 (mandatory electronic payroll submission)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Seychelles to introduce mandatory pension contributions for foreign workers in 2027](https://www.seychellesnewsagency.com/articles/22836/seychelles-to-introduce-mandatory-pension-contributions-for-foreign-workers-in-2027)** — Seychelles News Agency, 17 December 2026
+
+5% levy on about 23,500 foreign workers from 2027; electronic payroll filing made mandatory.
 
 </div>
 
