@@ -3,9 +3,9 @@ title: Mali — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: MLI
-ledger_rows: 41
+ledger_rows: 42
 not_held: 1
-record: 0d09d8266528
+record: 90e4968ea0d9
 ---
 
 # News, Nov – Dec 2026
@@ -24,6 +24,8 @@ record: 0d09d8266528
 <a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -685,6 +687,28 @@ L'Essor reports on the TresorPay platform for collecting civil registry revenue 
 **[IA et santé des jeunes : la Malienne Sira Sojourner Touré remporte 15 000 dollars](https://malijet.com/la_sante_au_mali/313165-ia-et-sante-des-jeunes-la-malienne-sira-sojourner-toure-re.html)** — Malijet, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Sira Sojourner Touré of Mali shared first prize in a competition for young African health innovators, receiving USD 15,000. Her chatbot answers young people's questions on sexual health and family planning through WhatsApp or Messenger.
+
+</div>
+
+</div>
+
+## Capacity
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#training-and-skills">Training and skills</a>
+</nav>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital-skills programme for 15,000 young people</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bamako.AI : la saison 4 ‘Balanzan’ promet des merveilles](https://www.maliweb.net/societe/artculture/bamakoai-la-saison-4-balanzan-promet-des-merveilles-3122874.html)** — Maliweb, 18 December 2026
+
+Bamako.ai season 4 opens; Kabakoo Sira has 1,500 of a planned 15,000 youth in training.
 
 </div>
 

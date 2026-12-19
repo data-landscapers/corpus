@@ -3,9 +3,9 @@ title: Lesotho — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: LSO
-ledger_rows: 18
+ledger_rows: 19
 not_held: 4
-record: d8bda4a1c65a
+record: 8c4a3e898817
 ---
 
 # News, Nov – Dec 2026
@@ -279,6 +279,20 @@ Twelve Lesotho government agencies signed a memorandum of understanding on the L
 **[Ambassador Yang Xiaokun Attended the Standard Lesotho Bank Cross-Border Interbank Payment System Launch](https://ls.china-embassy.gov.cn/eng/dshd/202612/t20261201_12071031.htm)** — Embassy of the People's Republic of China in Lesotho, 1 December 2026
 
 Standard Lesotho Bank launched direct participation in China's Cross-Border Interbank Payment System on 1 December 2026. It offers renminbi settlement for trade between Lesotho and China. The Chinese ambassador and Lesotho's trade minister attended the event.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lesotho Post Bank card fraud, November 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Harare businessman in court over US$1.36m Lesotho bank fraud proceeds](https://www.newzimbabwe.com/harare-businessman-in-court-over-us1-36m-lesotho-bank-fraud-proceeds/)** — NewZimbabwe, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
+
+Harare director charged over US$1.37m from alleged Lesotho Post Bank card fraud of November 2026.
 
 </div>
 
