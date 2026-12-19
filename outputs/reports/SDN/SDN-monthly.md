@@ -3,9 +3,9 @@ title: Sudan — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: SDN
-ledger_rows: 48
+ledger_rows: 52
 not_held: 5
-record: 0f3afa3f35ab
+record: 8e429e266c00
 ---
 
 # News, Nov – Dec 2026
@@ -274,6 +274,14 @@ Sudan Echoes reported on 7 December 2026 that the forces controlling Nyala, Sout
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[عاجل من نيالا.. حظر تجوال ومصادرة «ستارلينك» وسط توتر داخل الدعم السريع](https://www.alsahafa.net/48020/)** — Al Sahafa, 8 December 2026
+
+RSF said to set month-long 4pm-8am curfew in Nyala, ban Starlink and seize devices.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -299,6 +307,34 @@ Rtmediasd reported on 9 November 2026 that Zain, Sudani and MTN raised internet 
 **[انقطاع خدمات الاتصالات والإنترنت من «سوداني» في مناطق واسعة بالسودان](https://sudanplatform.net/150731)** — Sudan Platform, 8 December 2026
 
 Sudani's telephone and internet services went down across wide areas of Sudan for lack of fuel to run its towers, it was reported on 8 December 2026. The report names no states and gives no duration.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State broadcaster's satellite contract with Arabsat</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الهيئة العامة للبث الإذاعي والتلفزيوني تضع اللمسات الأخيرة لعقد استراتيجي مع "عرب سات" لتحديث البث وترشيد الإنفاق](https://www.suna.sd/posts/alhyy-alaaam-llbth-alathaaay-oaltlfzyony-tdaa-allmsat-alakhyr-laakd-astratygy-maa-aarb-sat-lthdyth-albth-otrshyd-alanfak)** — Sudan News Agency (SUNA), 17 December 2026
+
+Draft Arabsat deal would end six analogue contracts, move to HD and IPTV; est. US$1.031m annual saving.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Starlink share of internet traffic</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[خدمة «ستارلينك» تسيطر على 30 في المائة من حركة الإنترنت في السودان](https://www.dabangasudan.org/ar/all-news/article/%d8%ae%d8%af%d9%85%d8%a9-%d8%b3%d8%aa%d8%a7%d8%b1%d9%84%d9%8a%d9%86%d9%83-%d8%aa%d8%b3%d9%8a%d8%b7%d8%b1-%d8%b9%d9%84%d9%89-30-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d8%a7%d8%a6%d8%a9-%d9%85)** — Radio Dabanga, 18 December 2026
+
+Cloudflare Radar puts unlicensed Starlink at 30% of 2026 traffic, behind Sudatel; Khartoum takes 94%.
 
 </div>
 
@@ -367,6 +403,8 @@ Sudan's Ministry of Digital Transformation and Communications launched the natio
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
@@ -377,6 +415,22 @@ Sudan's Ministry of Digital Transformation and Communications launched the natio
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Single window for foreign trade at the ports</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اللجنة العليا للأداء الاقتصادي توجّه ببدء التشغيل التجريبي للنافذة الموحدة بالموانئ في 28 نوفمبر](https://www.atheernews.net/227475/)** — شبكة أثير نيوز الإخبارية, 16 November 2026
+
+Trial set for 28 November 2026, formal launch 1 January; airports and other bodies to follow.
+
+</div>
+
+</div>
 
 ### Digital Identity and CRVS
 
@@ -748,6 +802,8 @@ Sudan plans to offer Humanitarian Aid Commission services on its Baldna governme
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
 <a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rural-digital-data-capture">Rural digital data capture</a>
 </nav>
 
 ### Digitalisation of sub-national government
@@ -811,6 +867,22 @@ North Kordofan's revenue agency signed with several banks on 14 December 2026 to
 **[حكومة الخرطوم تقرر إيقاف التراسل الورقي واعتماد النظام الإلكتروني مطلع العام المقبل](https://almasarnews.com/59006-2/)** — Al Masar News, 10 December 2026
 
 Khartoum State's secretary-general has ordered all state units to stop paper correspondence from the start of 2027. Networked messaging and electronic archiving are to replace it.
+
+</div>
+
+</div>
+
+### Rural digital data capture
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Locality civil-registry centres for rural residents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[والي كسلا يضع حجري اساس مركزي السجل المدني والخدمات المرورية بريفي كسلا](https://suna.sd/posts/oaly-ksla-ydaa-hgry-asas-mrkzy-alsgl-almdny-oalkhdmat-almrory-bryfy-ksla)** — Sudan News Agency (SUNA), 17 December 2026
+
+Foundation stones laid for civil registry and traffic centres in Rural Kassala, projects due in 2027.
 
 </div>
 
