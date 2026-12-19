@@ -422,7 +422,7 @@ Libya's data protection law was still a draft in 2026, no authority is known, an
 
 ### Mozambique: 1 Absent
 
-No law is in force and no authority is appointed; a draft law is on parliament's October 2026 agenda. No ruling is known.
+No law is in force and no authority is appointed; a data protection bill passed its detail stage in December 2026. No ruling is known.
 
 - The Assembly of the Republic's Standing Commission (CPAR) decided on 2026-10-01 to place a draft law on Personal Data Protection on the initial 35-item agenda of the 4th Ordinary Session opening 2026-10-28 ([source, 2026-10-01](https://clubofmozambique.com/news/mozambique-parliament-convenes-extraordinary-and-ordinary-sessions-for-october/)).
 - A roundtable in Maputo reported on 2026-09-03 (held the previous week) discussed a forthcoming Personal Data Protection Law; the report gives no stage of the bill and no submission date ([source, 2026-08](https://ikweli.co.mz/2026/09/03/protecao-de-dados-nao-pode-travar-liberdade-de-imprensa-alerta-misa/)).

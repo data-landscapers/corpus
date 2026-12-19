@@ -1,18 +1,19 @@
 {
- "iso3": "MOZ",
- "cells": [
-  {
-   "sub_indicator": "system",
-   "stage": "1",
-   "law": "not-yet",
-   "treaty": "ratified",
-   "authority": "none",
-   "practice": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MOZ-001;MOZ-002;MOZ-018",
-   "gaps": "The country has ratified the Malabo Convention and has no data protection law in force.",
-   "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py."
-  }
- ]
+  "iso3": "MOZ",
+  "cells": [
+    {
+      "sub_indicator": "system",
+      "stage": "1",
+      "law": "not-yet",
+      "treaty": "ratified",
+      "authority": "none",
+      "practice": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MOZ-001;MOZ-002;MOZ-018",
+      "gaps": "The country has ratified the Malabo Convention and has no data protection law in force. The bill passed in detail on 18 December 2026 and awaits a final vote, promulgation and publication.",
+      "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py.",
+      "as_at": "2026-12-19"
+    }
+  ]
 }
