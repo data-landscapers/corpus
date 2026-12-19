@@ -3,9 +3,9 @@ title: Ghana — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: GHA
-ledger_rows: 121
+ledger_rows: 135
 not_held: 9
-record: e0306f844bb5
+record: 3e87e925171f
 ---
 
 # News, Nov – Dec 2026
@@ -316,6 +316,34 @@ Ghana's health minister urged West African states on 15 December 2026 to sign a 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Freedom Online Coalition chairship</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FOC at 15: Shaping the Next Chapter of Digital Governance \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/foc-at-15-shaping-the-next-chapter-of-digital-governance-of)** — Digital Watch Observatory, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Freedom Online Coalition at 15: Ghana takes 2027 chair; Multi-Stakeholder Cooperation Hub launched.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Host of the 15th Africa Internet Governance Forum</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[FOC at 15: Shaping the Next Chapter of Digital Governance \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/foc-at-15-shaping-the-next-chapter-of-digital-governance-of)** — Digital Watch Observatory, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -531,6 +559,20 @@ MTN Ghana said on 14 December 2026 that it will give relief to customers affecte
 **[Government approves new digital terrestrial television framework, sets monthly channel fees at US$4,200 from 2027](https://www.myjoyonline.com/government-approves-new-digital-terrestrial-television-framework-sets-monthly-channel-fees-at-us4200-from-2027/)** — MyJoyOnline, 17 December 2026
 
 MyJoyOnline reported on 17 December 2026 that Ghana accepted all nine recommendations of its digital terrestrial television pricing committee. The monthly channel fee is US$4,200 from 2027. It rises to the full fee of about US$7,000 in 2030. Ownership of the transmission company moves to SIGA.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IPv6 adoption</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why Ghana’s internet keeps asking if you are a robot](https://www.myjoyonline.com/why-ghanas-internet-keeps-asking-if-you-are-a-robot/)** — MyJoyOnline, 19 December 2026
+
+Op-ed: Ghana IPv6 adoption 1.8% (October 2026, APNIC Labs); MTN, Telecel and AT at zero, regulator faulted.
 
 </div>
 
@@ -882,6 +924,20 @@ President Mahama directed Ghana's public institutions on 15 December 2026 to ado
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Civil Aviation Authority cyber attack</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattack did not affect flight operations in Ghana - GCAA assures passengers](https://www.ghanaweb.com/GhanaHomePage/business/Cyberattack-did-not-affect-flight-operations-in-Ghana-GCAA-assures-passengers-2066492)** — GhanaWeb, 17 December 2026
+
+Director-General: administrative systems only; air navigation, communications and surveillance stayed operational.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -1009,6 +1065,34 @@ Ghana's National Identification Authority requires a gazette notice before it ch
 **[NIA requires gazette notice for Ghana Card name change](https://www.myjoyonline.com/nia-requires-gazette-notice-for-ghana-card-name-change/)** — MyJoyOnline, 9 December 2026
 
 Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DrinkingTech identity checks at drinking spots</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Beverage Consumers and Bar Owners Association introduces DrinkingTech to regulate alcohol consumption this Christmas](https://www.myjoyonline.com/beverage-consumers-and-bar-owners-association-introduces-drinkingtech-to-regulate-alcohol-consumption-this-christmas/)** — MyJoyOnline, 18 December 2026
+
+Bar owners plan Ghana Card checks, patron cameras, WhatsApp footage and private fines.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Card number at birth</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NIA prepares to register children aged 0–5 for Ghana Card PINs in 2027](https://www.myjoyonline.com/nia-prepares-to-register-children-aged-0-5-for-ghana-card-pins-in-2027/)** — MyJoyOnline, 19 December 2026
+
+2027 rollout planned after failed 2024 pilot; over 200 newborns registered in North-East Region testing.
 
 </div>
 
@@ -1358,6 +1442,20 @@ Bank of Ghana Governor Johnson Asiama told Parliament on 16 December 2026 that t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guidelines for the Registration and Operations of International Money Transfer Operators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pesa secures Bank of Ghana approval as International Money Transfer Operator](https://www.graphic.com.gh/business/business-news/pesa-secures-bank-of-ghana-approval-as-international-money-transfer-operator.html)** — Graphic Online, 18 December 2026
+
+Canada-based Pesa registered under central bank IMTO guidelines for inward remittances paid out in cedis.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1474,6 +1572,20 @@ The West African Examinations Council has extended its Student Assessment Portal
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Tracker patient-level data capture app</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[NIA prepares to register children aged 0–5 for Ghana Card PINs in 2027](https://www.myjoyonline.com/nia-prepares-to-register-children-aged-0-5-for-ghana-card-pins-in-2027/)** — MyJoyOnline, 19 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -1569,6 +1681,20 @@ The Ghana Standards Authority launched a digital product verification programme 
 **[372 Gov’t Agencies Fail Digital Presence Assessment- Sam George Reveals - Information Services Department](https://www.isd.gov.gh/372-govt-agencies-fail-digital-presence-assessment-sam-george-reveals/)** — Information Services Department (Ghana), 16 December 2026
 
 Ghana's communications minister said on 16 December 2026 that 372 of the 384 government entities assessed failed a digital presence evaluation. He spoke at the launch of the Government Digital Presence Governance Framework.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">eVisa portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana Immigration Service warns travellers against fake eVisa websites](https://www.graphic.com.gh/news/general-news/ghana-immigration-service-warns-travellers-against-fake-evisa-websites.html)** — Graphic Online, 19 December 2026
+
+Only evisa.immigration.gov.gh is official; payments via third-party sites cannot be tracked or verified.
 
 </div>
 
@@ -1700,6 +1826,8 @@ The Kosmos Innovation Center and the Mastercard Foundation awarded a combined US
 <a href="#literacy">Literacy</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#research-institutions">Research institutions</a>
 </nav>
 
 ### Literacy
@@ -1864,6 +1992,20 @@ A KOICA request for proposals invites bids to develop a learning app. The app is
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Digital Skills Project (Nokia, Plan International Ghana)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[51 Ho Technical University graduates equipped with digital skills](https://www.myjoyonline.com/51-ho-technical-university-graduates-equipped-with-digital-skills/)** — MyJoyOnline, 17 December 2026
+
+Nokia-funded Plan International project has trained 106 of a targeted 360 undergraduates.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Ghana AI Talent Accelerator Programme</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1885,6 +2027,36 @@ Forty-nine developers have completed the Ghana AI Talent Accelerator, the Ghana 
 **[KOICA ICT project benefits 16 schools in New Juaben North and South](https://gna.org.gh/2026/12/koica-ict-project-benefits-16-schools-in-new-juaben-north-and-south/)** — Ghana News Agency, 17 December 2026
 
 KOICA has completed a US$1.17 million volunteer programme in New Juaben, Ghana, reported on 17 December 2026. It refurbished computer laboratories in 16 schools and trained teachers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">TAF College AI Centre of Excellence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Speakers at TAF AI Centre launch caution against allowing AI to replace human thinking](https://www.myjoyonline.com/speakers-at-taf-ai-centre-launch-caution-against-allowing-ai-to-replace-human-thinking/)** — MyJoyOnline, 19 December 2026
+
+TAF College opens a tuition-free AI Centre of Excellence in Accra; speakers warn against AI replacing thinking.
+
+</div>
+
+</div>
+
+### Research institutions
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nigeria-Ghana adolescent AI safety mapping</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNESCO-Backed Project to Map AI Risks Facing Teenagers in Nigeria and Ghana](https://iafrica.com/unesco-backed-project-to-map-ai-risks-facing-teenagers-in-nigeria-and-ghana/)** — iAfrica, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Abuja consultation launches Nigeria-Ghana mapping of AI risks to 13- to 17-year-olds.
 
 </div>
 
@@ -1956,6 +2128,20 @@ Standard Bank has expanded its financing partnership with M-KOPA, as reported on
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Korle Bu Teaching Hospital patient feedback QR codes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Korle Bu Teaching Hospital introduces QR code feedback system for patient complaints](https://www.myjoyonline.com/korle-bu-teaching-hospital-introduces-qr-code-feedback-system-for-patient-complaints/)** — MyJoyOnline, 18 December 2026
+
+QR codes at service points let patients rate care and report complaints straight to hospital management.
+
+</div>
+
+</div>
+
 ### Digital divides
 
 <div class="monthly-story" markdown="1">
@@ -2005,6 +2191,20 @@ Ghana's communications investment fund, GIFEC, says upgrading about 2,016 rural 
 **[GH¢45m budget allocation inadequate for GIFEC's rural 4G upgrade plan - Rashid Tanko Computer](https://www.myjoyonline.com/gh%C2%A245m-budget-allocation-inadequate-for-gifecs-rural-4g-upgrade-plan-rashid-tanko-computer/)** — MyJoyOnline, 6 December 2026
 
 GIFEC's chief executive, Rashid Tanko Computer, said GH¢45 million in the 2027 Budget falls short. He put the cost of upgrading rural telephony sites from 3G to 4G at over GH¢1 billion. About 460 of 2,016 sites in the current project remain unfinished.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public library digital learning project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Policy Network on Digital Inclusion Session (IGF 2026 session report)](https://dig.watch/event/igf-2026/policy-network-on-digital-inclusion-session)** — Digital Watch Observatory, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Policy Network on Digital Inclusion; meaningful connectivity, measurement gaps, Ghana library project.
 
 </div>
 
