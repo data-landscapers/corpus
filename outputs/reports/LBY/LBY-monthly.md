@@ -3,9 +3,9 @@ title: Libya — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: LBY
-ledger_rows: 46
+ledger_rows: 49
 not_held: 3
-record: c79d5821b3c3
+record: f0e3dbfb34f5
 ---
 
 # News, Nov – Dec 2026
@@ -65,6 +65,20 @@ Libya's National Economic and Social Development Board said it has agreed to wor
 **[الباعور يستعرض رؤية مستقبل قطاع الاتصالات والاقتصاد الرقمي في ليبيا](https://lana.gov.ly/post.php?id=372294&lang=ar)** — Libyan News Agency (LANA), 15 December 2026
 
 Libya's telecom regulator set out a 2027-2030 vision for the sector at a summit in Tripoli on 15 December 2026. It covers telecom, digital and AI infrastructure and digital services, with cybersecurity and digital sovereignty as foundations.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank seven-pillar reform roadmap</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conclusion of Libya IMF Article IV preliminary consultations in Cairo – CBL Governor offers seven reform priorities](https://libyaherald.com/2026/12/conclusion-of-libya-imf-article-iv-preliminary-consultations-in-cairo-cbl-governor-offers-seven-reform-priorities/)** — Libya Herald, 18 December 2026
+
+Governor lists data and statistics and e-payments among seven priorities after Cairo IMF talks, 14-18 Dec 2026.
 
 </div>
 
@@ -243,6 +257,20 @@ Summarised under [Connectivity](#connectivity).
 **[Tripoli Government Delegation Holds Economic and Security Talks in DC](https://libyaherald.com/2026/11/high-level-tripoli-government-delegation-to-washington-dc-holds-several-key-meetings)** — Libya Herald, 27 November 2026
 
 A delegation of the Tripoli government held talks in Washington. They discussed a cybersecurity cooperation framework between Libya's National Cybersecurity Authority and the US State Department. It covers threat monitoring, incident response and training. With the IMF, they discussed unifying Libya's two banking clearing and payment systems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Defacement of government websites, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hackers target 71 Libyan government sites in mass defacement campaign](https://us.imago.com.ar/en/tecnologia/153610)** — Imago Argentina, 18 December 2026
+
+VECERT alert: 71 defacements on 68 .gov.ly domains on 18 Dec; unconfirmed officially, no data theft shown.
 
 </div>
 
@@ -574,6 +602,14 @@ Libya's Tripoli-based Justice Ministry held a workshop on 6 December 2026 on ele
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[حكومة الدبيبة توقع قرارًا بجدولة صرف فروقات المعلمين.. وتعتمد مشروع السوار الإلكتروني](https://alwasat.ly/news/489008)** — Alwasat (Bawabat Al-Wasat), 19 December 2026
+
+Cabinet approves electronic-bracelet monitoring for some offences; trial waits on budget.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -623,6 +659,20 @@ Summarised under [Registries](#registries).
 **[«دولتي»: مستندات الأحوال المدنية ستصدر بصيغتها النهائية المعتمدة](https://alwasat.ly/news/488791)** — Alwasat (Bawabat Al-Wasat), 17 December 2026
 
 Libya's Dawlati platform, run by the Government of National Unity, announced that civil status documents will be issued in final form. Each will carry an official seal and a QR verification code. It can then be used without a visit to a civil registry office (Alwasat, 17 December 2026). The announcement followed user complaints. Users said registry visits were still needed after documents were issued online.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NAVIS N4 terminal operating system, Julyana Free Zone port</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Julyana Free Zone first to introduce NAVIS N4 Terminal Operating System to Libya](https://libyaherald.com/2026/12/julyana-free-zone-first-to-introduce-navis-n4-terminal-operating-system-to-libya/)** — Libya Herald, 19 December 2026
+
+NAVIS N4 handles container tracking, customs, payment and gate pass in under 10 minutes; 102 staff trained.
 
 </div>
 
