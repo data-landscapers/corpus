@@ -1,11 +1,11 @@
 ---
 title: Somalia — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: SOM
-ledger_rows: 31
+ledger_rows: 33
 not_held: 1
-record: de3087ecb4ba
+record: fe1671bc540d
 ---
 
 # News, Nov – Dec 2026
@@ -192,6 +192,8 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
 <a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#new-investments">New investments</a>
 </nav>
 
 ### Domestic budget appropriations and expenditure
@@ -205,6 +207,22 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Appropriation Act for 2027 submitted to Parliament](https://mof.gov.so/storage/documents/2026/11/xihvtskp/Appropriation%20Act%20for%202027%20Submitted%20to%20Parlement.pdf)** — Ministry of Finance, Federal Government of Somalia, 8 November 2026
 
 Somalia's Ministry of Finance published the Appropriation Act for 2027 as submitted to Parliament. The document runs to 150 pages. It was found on the ministry's publications page in November 2026.
+
+</div>
+
+</div>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SCALED-UP project (World Bank and Somalia Multi-Partner Fund)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Building Somalia's Digital Future](https://www.worldbank.org/en/news/video/2026/12/16/building-somalia-digital-future)** — World Bank, 16 December 2026
+
+SCALED-UP results: about 1.5 million digital IDs and finance for nearly 6,000 small businesses.
 
 </div>
 
@@ -445,6 +463,20 @@ Somalia's Council of Ministers appointed Feisal Mohamed Hashi on 12 November 202
 **[Somalia Moves Aviation Licensing Online in Step Towards EAC Safety Standards](https://www.dawan.africa/news/somalia-moves-aviation-licensing-online-in-step-towards-eac-safety-standards)** — Dawan Africa, 27 November 2026
 
 Somalia's civil aviation authority launched the first phase of SOFIA, an online licensing platform, announced on 26 November 2026. It follows the rules of CASSOA, the East African Community's aviation oversight body. Personal licensing is live and implementation is past 50%. The director general said at least US$500,000 was spent on servers and equipment.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Parliament system of the House of the People</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia’s parliament embraces digital technology to improve transparency](https://www.trtafrika.com/english/article/3afaba563bda)** — TRT Afrika, 18 December 2026
+
+Electronic voting, seat microphones and unified live-streaming replace hand-raising in the lower house.
 
 </div>
 
