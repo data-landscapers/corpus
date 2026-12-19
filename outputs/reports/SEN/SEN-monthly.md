@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-16
-period: 2026-11-01 to 2026-12-16
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: SEN
-ledger_rows: 82
+ledger_rows: 86
 not_held: 2
-record: 1d77d2448266
+record: f8c5233930fd
 ---
 
 # News, Nov – Dec 2026
@@ -210,6 +210,50 @@ Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bilateral roaming protocol with Côte d'Ivoire</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Free Roaming : le Sénégal et la Côte d’Ivoire renforcent leur coopération numérique](https://aps.sn/free-roaming-le-senegal-et-la-cote-divoire-renforcent-leur-cooperation-numerique/)** — APS, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+ARTP and ARTCI launch Senegal–Côte d'Ivoire free roaming and sign a memorandum in Dakar.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Sénégal et la Côte d’Ivoire officialisent le free roaming et renforcent leur coopération](https://www.agenceecofin.com/actualites-numerique/1812-144581-le-senegal-et-la-cote-d-ivoire-officialisent-le-free-roaming-et-renforcent-leur-cooperation)** — Agence Ecofin, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Applied since 1 Oct 2025; free receipt 30 days, 300 minutes; new ARTP-ARTCI MoU replaces 2005 accord.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecoms regulators' cooperation memorandum with Côte d'Ivoire</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Free Roaming : le Sénégal et la Côte d’Ivoire renforcent leur coopération numérique](https://aps.sn/free-roaming-le-senegal-et-la-cote-divoire-renforcent-leur-cooperation-numerique/)** — APS, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Le Sénégal et la Côte d’Ivoire officialisent le free roaming et renforcent leur coopération](https://www.agenceecofin.com/actualites-numerique/1812-144581-le-senegal-et-la-cote-d-ivoire-officialisent-le-free-roaming-et-renforcent-leur-cooperation)** — Agence Ecofin, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -309,6 +353,14 @@ Committees of Senegal's National Assembly declined on 13 November 2026 to approv
 **[Budget 2027 du numérique : la plénière de vendredi est bloquée, et 65 milliards de FCFA de projets attendent leur sort](https://novotech.blog/article/budget-2027-du-numerique-la-pleniere-de-vendredi-est-bloquee-et-65-milliards-de)** — NovoTech, 25 November 2026
 
 Senegal's FCFA 64.97 billion 2027 digital ministry budget cannot go to its 27 November plenary, NovoTech reported on 25 November 2026. The National Assembly rejected the first part of the finance bill on 18 November, and its president said that bars debate on ministry credits. The minister's report shows the PAENS programme spent under 10% of its 2026 funds. None of over 400 Startup Act registrants had been labelled by 30 June 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conseil des ministres du 16 décembre 2026](https://www.primature.sn/publications/conseil-des-ministres/conseil-des-ministres-du-16-decembre-2026)** — Primature du Sénégal, 16 December 2026
+
+Aly Ka replaces Isidore Diouf as director general of state digital company Sénégal Numérique.
 
 </div>
 
@@ -581,6 +633,20 @@ Senegal's shippers' council, COSEC, and the customs service are setting up a joi
 **[Senegal advances National Interoperability Platform to strengthen digital public services](https://techreviewafrica.com/news/8745/senegal-advances-national-interoperability-platform-to-strengthen-digital-public-services)** — Tech Review Africa, 10 December 2026
 
 Senegal's coordination committee for the National Interoperability Platform met to consolidate the first phase and prepare the second. Phase one starts services in social protection and public finances. Phase two is to add business registration and tax and social wage declarations.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Priority public services on shared digital infrastructure for 2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal targets integrated digital public services in 2027 with ID, civil registry reforms](https://www.biometricupdate.com/202612/senegal-targets-integrated-digital-public-services-in-2027-with-id-civil-registry-reforms)** — Biometric Update, 17 December 2026
+
+Dakar workshop weighs 20-plus uses for shared digital infrastructure; SenIN ID pilot said to be imminent.
 
 </div>
 
@@ -1465,6 +1531,8 @@ Summarised under [Geospatial data](#geospatial-data).
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
 <a href="#china-activities">China activities</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#eu-activities">EU activities</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gulfuae-activities">Gulf/UAE activities</a>
 </nav>
 
@@ -1487,6 +1555,22 @@ Summarised under [Data Storage](#data-storage).
 **[SALTIS 2026 : Maram Kairé veut une plateforme IA géospatiale](https://www.socialnetlink.org/2026/12/09/saltis-2026-maram-kaire-plateforme-ia-geospatiale-supercalculateur/)** — Socialnetlink, 9 December 2026
 
 Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
+### EU activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPACE4DEV space cooperation with Germany</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal and Germany explore space cooperation through SPACE4DEV Initiative](https://techreviewafrica.com/news/8907/senegal-and-germany-explore-space-cooperation-through-space4dev-initiative)** — Tech Review Africa, 18 December 2026
+
+ASES mission to Germany, 14-17 December 2026, seeks partners in satellites, smart farming and water.
 
 </div>
 
