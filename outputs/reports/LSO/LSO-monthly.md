@@ -1,11 +1,11 @@
 ---
 title: Lesotho — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: LSO
-ledger_rows: 17
+ledger_rows: 18
 not_held: 4
-record: 630334ad9bb3
+record: ee89b22409c1
 ---
 
 # News, Nov – Dec 2026
@@ -158,6 +158,8 @@ UNICEF said children from seven Southern African countries presented recommendat
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
@@ -201,6 +203,22 @@ Data Matrix reported on 6 November 2026 that one gigabyte of mobile data in Leso
 **[UNDP and European Union Hand Over ICT Equipment to IEC Lesotho](https://www.undp.org/lesotho/news/undp-and-european-union-hand-over-ict-equipment-iec-lesotho)** — UNDP Lesotho, 15 December 2026
 
 UNDP and the European Union handed ICT equipment to Lesotho's Independent Electoral Commission in Maseru on 20 November 2026. It includes equipment for a disaster-recovery site and voter ID card printers.
+
+</div>
+
+</div>
+
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Security Operations Centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lesotho: Supply, Delivery, Installation and Integration of Cybersecurity equipment and software tools for cybersecurity incident visibility, response and recovery (GOVSOC)](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487066)** — World Bank, 11 December 2026
+
+World Bank-financed bids for government security operations centre kit close 27 January 2027.
 
 </div>
 
