@@ -315,6 +315,7 @@ MAR,CNDP,Commission nationale de contrôle de la protection des données à cara
 MAR,National Commission for the Control of Personal Data Protection (CNDP),MAR,authority,,,,2026-12-06-mar-hespress-algorithm-power-digital-sovereignty-opinion
 MAR,CNDP,Commission Nationale de contrôle de la protection des Données à caractère Personnel,authority,,,,2026-12-08-mar-cndp-dashcam-deliberation-788bis
 MAR,CNDP,Morocco,authority,,,,2026-12-12-mar-dash-cams-data-protection-column
+MAR,National Commission for the Control of Personal Data Protection (CNDP),Morocco,authority,,,,2026-12-18-cndp-data-leak-risk-practices
 MDG,Loi n° 2014-038 sur la protection des données à caractère personnel,Loi n° 2014-038,other,,,,2026-03-27-ugd-rapport-annuel-confidentialite-protection-donnees
 MDG,Commission Malagasy de l'Informatique et des Libertés (CMIL),CMIL,authority,,,,2026-03-27-ugd-rapport-annuel-confidentialite-protection-donnees
 MDG,Commission Malagasy de l'Informatique et des Libertés (CMIL),CMIL,authority,,,,2025-08-06-cmil-operationalisation
@@ -352,6 +353,7 @@ MLI,APDP,Mali,authority,,,,2024-02-08-mli-mali-l-apdp-examine-le-programme-annue
 MLI,Autorite de Protection des Donnees a caractere Personnel (APDP),Mali,authority,,,,2026-02-03-mli-protection-des-donnees-l-apdp-ouvre-sa-premiere-session-ordinaire-de-2
 MLI,Autorité de protection des données à caractère personnel (APDP),Mali,authority,,,,2026-11-02-mli-cybercriminalite-l-apdp-plaide-pour-une-majorite-numerique-dans-l-espac
 MLI,APDP,MLI,authority,,,,2026-12-14-mli-apdp-ai-specific-law
+MLI,Autorité de Protection des Données à caractère Personnel (APDP),Mali,authority,,,,2026-12-17-mli-apdp-matd-collaboration
 MOZ,Personal Data Protection Law (draft),Personal Data Protection Law,other,,Government of Mozambique,,2025-09-23 Review of Mozambique's Proposed Personal Data Protection Law
 MOZ,National Authority for the Protection of Personal Data (ANPD),ANPD,authority,,Regulatory Authority for ICT (designated by the draft),,2025-09-23 Review of Mozambique's Proposed Personal Data Protection Law
 MOZ,National Council for the Protection of Personal Data (CNPD),CNPD,authority,,Prime Minister (chair),,2025-09-23 Review of Mozambique's Proposed Personal Data Protection Law
@@ -364,6 +366,7 @@ MOZ,African Union Convention on Cybersecurity and Personal Data Protection (Mala
 MOZ,National Data Governance Strategy and National Data Policy (in development),National Data Policy,other,,INTIC,,2025-06-19-uneca-intic-mozambique-data-governance-project-inception-report
 MOZ,Data Protection Act (pending),Data Protection Law,other,,Ministry of Communications and Digital Transformation,,2026-01-16-worldbank-mozambique-digital-acceleration-project-second-restructuring-paper
 MOZ,Data Protection Office (DPO),Data Protection Office,authority,,,,2026-01-16-worldbank-mozambique-digital-acceleration-project-second-restructuring-paper
+MOZ,Autoridade Nacional de Protecção de Dados (ANPD),Mozambique,authority,,,,2026-12-18-mozambique-digital-transformation-strategy-2027-2036
 MRT,Autorité de Protection des Données à Caractère Personnel (APD),APD,authority,,,,2026-06-30-apd-reunion-mensuelle-hebergement-donnees-an-etat-homologation-datacenter
 MRT,Loi n° 2017-020 relative à la protection des données à caractère personnel,Loi 2017-020 of 22 July 2017,other,,,,2026-06-30-apd-reunion-mensuelle-hebergement-donnees-an-etat-homologation-datacenter
 MRT,Autorité de Protection des Données à Caractère Personnel (APD),APD,authority,,,,2026-05-06-mauritania-apd-site-institutionnel
@@ -410,6 +413,8 @@ MUS,Data Protection Office,Mauritius,authority,,,,2026-01-16-mus-des-prochains-a
 MUS,Data Protection Commissioner,"Data Protection Office, Mauritius",authority,,,,2026-10-29-mus-financial-sector-urged-to-strengthen-data-protection-and-cybersecurity
 MUS,Data Protection Office,Mauritius,other,e-DPO,Data Protection Office,,2024-01-01-mus-data-protection-commissioner-interview-bdo-newsletter-2024
 MUS,Data Protection Office,Mauritius,authority,,,,2025-11-01-mus-decisions-on-complaints-by-year
+MUS,Data Protection Office,Data Protection Office,authority,,,,2026-12-18-mus-deenoo-digital-evidence-child-protection
+MUS,Data Protection Office,Mauritius,authority,,Data Protection Commissioner,,2026-12-18-mus-industry-responds-dpo-regulations
 MWI,"Data Protection Act, 2024","Data Protection Act, 2024",other,,,national,2026-07-16-macra-data-protection-registration-compliance-malawi24
 MWI,Data Protection Authority,Data Protection Authority,authority,,Malawi Communications Regulatory Authority (MACRA),national,2026-07-16-macra-data-protection-registration-compliance-malawi24
 MWI,Data Protection Authority,Data Protection Authority (DPA),authority,,Malawi Communications Regulatory Authority (MACRA),national,2026-07-15-macra-consults-stakeholders-on-proposed-data-protection-registration-fees
@@ -531,6 +536,7 @@ SEN,CDP,Senegal,authority,,,,2026-11-30-sen-cdp-senegal-atelier-plan-strategique
 SEN,Commission de protection des donnees personnelles (CDP),Senegal,authority,,State,,2026-08-10-sen-cdp-qui-a-reellement-le-droit-d-utiliser-nos-donnees-au-senegal
 SEN,Commission de Protection des Donnees Personnelles (CDP),Senegal,authority,,,,2026-12-03-sen-cdp-president-ousmane-thiongane-interview-data-protection-approach
 SEN,National Media Regulatory Council (CNRM),Senegal,other,,,,2026-03-31-sen-senegal-s-media-overhaul-sparks-concern
+SEN,Commission de protection des données personnelles (CDP),CDP,authority,,,,2026-12-18-sen-cdp-namibia-parliament-delegation
 SLE,Right to Access Information Commission,Sierra Leone,other,,,,2026-11-15-raic-blows-whistle-on-data-protection-bill
 SOM,Data Protection Act,Data Protection Act,other,,Somalia,,2026-06-02-somalia-dpa-enforces-data-compliance-registration
 SOM,Data Protection Authority,Data Protection Authority,authority,,Federal Government of Somalia,,2026-06-02-somalia-dpa-enforces-data-compliance-registration
@@ -704,6 +710,7 @@ ZAF,Information Regulator,South Africa,authority,,Information Regulator,,2026-12
 ZAF,Information Regulator,ZAF,authority,,,,2026-12-11-zaf-information-regulator-stats-sa-mou-linkedin
 ZAF,Information Regulator,ZAF,authority,,,,2026-12-14-pick-n-pay-suspends-online-shopping-amid-security-incident-probe
 ZAF,Information Regulator,Information Regulator,authority,,,,2026-12-15-zaf-pick-n-pay-asap-offline
+ZAF,Information Regulator,South Africa,authority,,State,,2026-12-18-zaf-curro-parents-banking-details-exposed-in-amplifin-cyber-attack
 ZMB,Data Protection Commission of Zambia,Data Protection Commission (DPC),authority,,,,2026-08-10-zambia-dzap-data-protection-compliance-system
 ZMB,Data Protection Act No. 3 of 2021,Data Protection Act No. 3 of 2021,other,,,,2026-08-10-zambia-dzap-data-protection-guidelines-consultancy
 ZMB,Data Protection Commission of Zambia,Data Protection Commission (DPC),authority,,,,2026-08-10-zambia-dzap-data-protection-guidelines-consultancy
