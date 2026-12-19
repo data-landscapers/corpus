@@ -247,9 +247,10 @@ Mauritius's Data Protection Act 2017 governs transfers; the Office authorised 11
 
 ### Mozambique: 2 Nascent
 
-Mozambique's Council of Ministers approved a data protection bill with transfer rules in March 2026; it ratified the Malabo Convention in 2019.
+Mozambique's Assembly passed a data protection bill with transfer rules in detail in December 2026, final vote pending; Malabo was ratified in 2019.
 
 - INTIC reports the Council of Ministers approved on 3 March 2026 the Personal Data Protection Bill for submission to the Assembly of the Republic, which sets strict rules for international transfers of personal data, allowed only where equivalent protection is assured ([source, 2026-03-03](https://intic.gov.mz/proposta-de-lei-de-proteccao-de-dados-pessoais-segue-para-debate-na-assembleia-da-republica/)).
+- INTIC states that the Assembly passed the Personal Data Protection Bill in detail on 18 December 2026, with a final overall vote to come, and that the bill includes rules for transferring personal data to other countries ([source, 2026-12-18](https://intic.gov.mz/parlamento-aprova-na-especialidade-proposta-de-lei-de-proteccao-de-dados-pessoais/)).
 
 ### Namibia: 2 Nascent
 

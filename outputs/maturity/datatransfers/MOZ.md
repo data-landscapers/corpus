@@ -2,9 +2,9 @@
 
 ## Rule on sending data abroad
 
-**Protected when sent abroad.** Not yet in force. [INTIC reports](<https://intic.gov.mz/proposta-de-lei-de-proteccao-de-dados-pessoais-segue-para-debate-na-assembleia-da-republica/>) that the Council of Ministers approved a Personal Data Protection Bill on 3 March 2026 for the Assembly of the Republic. International transfers are allowed only where equivalent protection is assured.
+**Protected when sent abroad.** Not yet in force. [INTIC reports](<https://intic.gov.mz/proposta-de-lei-de-proteccao-de-dados-pessoais-segue-para-debate-na-assembleia-da-republica/>) that the Council of Ministers approved a Personal Data Protection Bill on 3 March 2026 for the Assembly of the Republic. [The Assembly passed it in detail on 18 December 2026, with a final overall vote still to come](<https://intic.gov.mz/parlamento-aprova-na-especialidade-proposta-de-lei-de-proteccao-de-dados-pessoais/>). International transfers are allowed only where equivalent protection is assured.
 
-**Open without permission each time.** Not answered. The [bill](<https://intic.gov.mz/proposta-de-lei-de-proteccao-de-dados-pessoais-segue-para-debate-na-assembleia-da-republica/>) is not in force, so no rule on which transfers need permission applies. Until the Assembly passes it, no transfer condition binds controllers.
+**Open without permission each time.** Not answered. The [bill](<https://intic.gov.mz/proposta-de-lei-de-proteccao-de-dados-pessoais-segue-para-debate-na-assembleia-da-republica/>) is not in force, so no rule on which transfers need permission applies. Until it is enacted, no transfer condition binds controllers.
 
 **Published way to send data without asking.** None found. No list of countries, model terms or general authorisation was found. The nearest fact is the [2026 bill](<https://intic.gov.mz/proposta-de-lei-de-proteccao-de-dados-pessoais-segue-para-debate-na-assembleia-da-republica/>).
 
