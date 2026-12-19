@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-19
+period: 2026-11-01 to 2026-12-19
 place: ZAF
-ledger_rows: 159
+ledger_rows: 163
 not_held: 14
-record: f429624fcd5a
+record: c8246292e629
 ---
 
 # News, Nov – Dec 2026
@@ -305,6 +305,28 @@ South Africa's communications regulator, ICASA, has delayed its amended data rol
 **[Pick n Pay took asap! offline after a cyber incident, and it is far from the only one](https://www.businessbagel.com/pick-n-pay-asap-offline-cyber-incident/)** — Business Bagel, 15 December 2026
 
 Pick n Pay took its asap! online grocery platform offline after identifying attempts to access its systems on 11 December 2026. It reported that the personal information of 34 customers was accessed. It said it would notify the Information Regulator. The Regulator received 472 breach notifications in November, against a usual 250 or so a month.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Communications Amendment Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Telecoms giants clash over proposed laws as MTN, Telkom demand withdrawal](https://sundayworld.co.za/business/telecoms-giants-clash-over-proposed-laws-as-mtn-telkom-demand-withdrawal/)** — Sunday World, 15 December 2026
+
+MTN and Telkom want the ECA Amendment Bill withdrawn; Vodacom cites property rights; Cell C backs it.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google, Rain, Liquid raise concerns over South Africa’s proposed telecoms shake-up](https://sundayworld.co.za/business/google-rain-liquid-raise-concerns-over-south-africas-proposed-telecoms-shake-up/)** — Sunday World, 18 December 2026
+
+Operators and Google tell MPs the amendment Bill risks spectrum certainty and stretches Icasa's mandate.
 
 </div>
 
@@ -1322,6 +1344,22 @@ Transnet Port Terminals says its container terminals have resumed operations aft
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[No data compromised during Transnet cyber threat](https://www.sanews.gov.za/south-africa/no-data-compromised-during-transnet-cyber-threat)** — SAnews, 18 December 2026
+
+Force majeure lifted and customer links restored; investigators still seek entry point and root cause.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Transnet clears the ports, but cyber mystery lingers](https://www.itweb.co.za/article/transnet-clears-the-ports-but-cyber-mystery-lingers/Gb3Bw7WaZNZq2k6V)** — ITWeb South Africa, 18 December 2026
+
+Force majeure lifted for container customers; no customer data compromised; hackers' entry point still unknown.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2040,6 +2078,20 @@ Gauteng's roads department is piloting traffic lights with steerable cameras, mi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">eThekwini adaptation of Hamburg's HANS SDG analysis tool</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[HANS travels south - AI-Powered Municipal SDG Intelligence Partnership between Hamburg and eThekwini, South Africa](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=DE-1-202649218-118275)** — Federal Ministry for Economic Cooperation and Development (BMZ), 15 December 2026
+
+US$30,763 commitment: BMZ grant for an AI tool extracting SDG information from eThekwini municipal data.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -2359,6 +2411,20 @@ Le Shift Lab, an incubator set up by the French embassy with Wits University's T
 **[Six cohorts in, Visa Accelerator start-ups have combined portfolio value of $1.5bn](https://www.itweb.co.za/article/six-cohorts-in-visa-accelerator-start-ups-have-combined-portfolio-value-of-15bn/j5alrMQAXDGMpYQk)** — ITWeb South Africa, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 The Visa Africa Fintech Accelerator's sixth cohort, 21 start-ups from nine countries, closed with a demo day in Cape Town in late November. The 125 firms across six cohorts have raised more than $150 million since taking part. Their combined portfolio value is put at over $1.5 billion.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PocketCare digital healthcare platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[A father’s late-night worry inspired Matthew Rolls to build PocketCare](https://techcabal.com/2026/12/18/matthew-rolls-pocketcare-healthcare-sa/)** — TechCabal, 18 December 2026
+
+Self-funded telehealth platform launched October 2026, now courting employers to pay for staff access.
 
 </div>
 
@@ -2717,6 +2783,20 @@ South Africa's Parliament launched an online e-Petitions system on 30 November 2
 **[South Africans turn smartphones into income-generating tools](https://www.itweb.co.za/article/south-africans-turn-smartphones-into-income-generating-tools/nWJadvbNW4avbjO1)** — ITWeb South Africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
 An Opera survey of its own users found 38% of South African respondents had been paid from abroad for work or business in the past year. Some 26% said they had earned money from content they posted.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jobjack recruitment platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Jobjack facilitates 65 000 hires as platform scales](https://www.itweb.co.za/article/jobjack-facilitates-65-000-hires-as-platform-scales/mQwkoM6YxKZ73r9A)** — ITWeb South Africa, 18 December 2026
+
+Recruitment platform reports 5.5 million registered job seekers and over 65,000 hires.
 
 </div>
 
