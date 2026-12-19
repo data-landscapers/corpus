@@ -3,9 +3,9 @@ title: Cameroon — News, Nov – Dec 2026
 compiled: 2026-12-19
 period: 2026-11-01 to 2026-12-19
 place: CMR
-ledger_rows: 58
+ledger_rows: 59
 not_held: 4
-record: 120e856e3cfd
+record: 97650d617358
 ---
 
 # News, Nov – Dec 2026
@@ -694,6 +694,14 @@ The ransomware group Hyflock claimed in November 2026 to hold more than six mill
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Cameroon's Ministry of Defense data goes public: 175.54 GB with millions of personnel records, per DDoSecrets](https://darkeye.io/blog/cameroon-ministry-of-defense-leak-ddosecrets-hyflock)** — DarkEye, 17 December 2026
+
+Hyflock listed the ministry on 9 Nov 2026, 37 days before release; no ministry statement found by 17 Dec.
+
+</div>
+
 </div>
 
 ## DPI
@@ -925,6 +933,20 @@ Ethiopian Airlines has linked its FlyGate booking platform to Ecobank's payment 
 **[Fintech : dLocal rachète le camerounais Mint Code Solutions dans une opération globale de 13,2 milliards de FCFA](https://www.wearetech.africa/fr/fils/breves/breves-simple/fintech-dlocal-rachete-le-camerounais-mint-code-solutions-dans-une-operation-globale-de-13-2-milliards-de-fcfa)** — wearetech.africa, 14 December 2026
 
 Payments company dLocal bought Cameroon's Mint Code Solutions in February 2026, its accounts to September show. The USD 23.7 million deal extinguished debt and also covered assets of AZA Finance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile money accounts and activity rate</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Forum fintech de Douala : comment mesurer l’usage réel du mobile money](https://onlybenki.com/cemac-fintech-forum-douala-paiements-marchands-2026/)** — ONLY BENKI, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+Cameroon: 41.5% of 45.3 million mobile money accounts active, merchant use not measured.
 
 </div>
 
