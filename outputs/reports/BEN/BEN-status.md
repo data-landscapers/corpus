@@ -1,12 +1,12 @@
 ---
 title: Benin: status report
-compiled: 2026-12-19
+compiled: 2026-12-20
 place: BEN
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 9
-sources_cited: 300
+sources_cited: 302
 sections_written: 39
 not_established: 0
 acquire_lines: 41
@@ -242,7 +242,7 @@ In education, a [ministerial letter of February 2026 ordered every school direct
 
 [The World Bank's 2025 assessment records a transactional online public service portal, accessible across channels and designed with citizen and business involvement](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [It records no government mobile app for public services](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [A 2024 evaluation found only 21 of the 757 calls published on it in 2023 had reached the automatic contract stage](https://armp.bj/le-benin-franchit-une-nouvelle-etape-dans-la-dematerialisation-de-la-commande-publique/). [In December 2025 the treasury announced a new e-Procurement platform to replace it](https://www.tresorbenin.bj/actualite/seizieme-edition-du-vendredi-des-reformes-a-la-dgtcp-ce-19-decembre-2025). [The June 2025 international tender to build it was declared unsuccessful, and recruitment of an integrator continued in 2026](https://armp.bj/wp-content/uploads/2026/05/rapport-dactivites-au-31-decembre-2025-version-def.pdf).
 
-[In 2025 the financial management system covered treasury operations and budget preparation for central government only](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [The treasury single account was only partly used by ministries, departments and agencies](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset), and [no interface linked the system to central bank systems](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [There was no public investment management system](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset).
+[In 2025 the financial management system covered treasury operations and budget preparation for central government only](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [The treasury single account was only partly used by ministries, departments and agencies](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset), and [no interface linked the system to central bank systems](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [There was no public investment management system](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [In December 2026 public bodies reported recurring slowdowns on eTBénin, the treasury platform they must use before any cheque they issue is cashed](https://lepotentiel.bj/?p=91413). [They said the delays held up payments to suppliers and purchases of medicines](https://lepotentiel.bj/?p=91413).
 
 [In the UN E-Government Survey of November 2026 Benin's index rose from 0.4578 in 2024 to 0.5594, placing it 142nd of 194](https://desapublications.un.org/file/23141/download). [Public Administration was its most improved IIAG sub-category over 2014-2023, up 17.6 points to 69.3 out of 100 and 7th of 54](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bj.pdf).
 
@@ -358,7 +358,7 @@ The cash-out network and the merchant acceptance network moved in opposite direc
 ### National statistics
 <!-- data.statistics -->
 
-[Over the ten years to 2023 Benin ran no agricultural survey and no business or establishment survey, two of the five survey types the World Bank tracks](https://www.worldbank.org/en/programs/statistical-performance-indicators). [In 2023 data sources was the weakest of the statistical system's five pillars, in the 20-49 per cent band](https://www.worldbank.org/en/programs/statistical-performance-indicators). [Data use scores above 89 per cent, data products 70-89 per cent, and data services and infrastructure 50-69 per cent](https://www.worldbank.org/en/programs/statistical-performance-indicators) (2023).
+[In the World Bank's Statistical Performance Indicators released on 18 December 2026, Benin scored 65.65 of 100 on 2025 data, sixth of the eight WAEMU members](https://bifinances.com/en/actualites/waemu-benin-statistical-performance-2025-world-bank). [Data sources was its weakest pillar at 49.31, against 72.58 for data products, 71.37 for data services, 70 for data use and 65 for infrastructure](https://bifinances.com/en/actualites/waemu-benin-statistical-performance-2025-world-bank). [Over the ten years to 2023 Benin ran no agricultural survey and no business or establishment survey, two of the five survey types the World Bank tracks](https://www.worldbank.org/en/programs/statistical-performance-indicators).
 
 [A population census and an agricultural census were both run within the ten years to 2023](https://www.worldbank.org/en/programs/statistical-performance-indicators). [Household and health surveys were each run three or more times over that period, with two labour force surveys](https://www.worldbank.org/en/programs/statistical-performance-indicators). [INStaD's third general business census was in the field in 2023-24](https://instad.bj/images/docs/insae-statistiques/enquetes-recensements/Recensement-General-des-Entreprises/RGE3/Rapport_Preliminaire_RGE3.pdf). [Mapping for the fifth population and housing census began in the remaining 74 communes on 19 March 2024 after a three-commune pilot](https://www.banouto.bj/societe/article/20240323-recensement-general-de-la-population-au-benin-rgph5-demarrage-de-la-cartographie-principale-dans-74-communes). No enumeration result has been found.
 
