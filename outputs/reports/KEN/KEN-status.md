@@ -1,12 +1,12 @@
 ---
 title: Kenya: status report
-compiled: 2026-12-19
+compiled: 2026-12-20
 place: KEN
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 14
-sources_cited: 419
+sources_cited: 418
 sections_written: 39
 not_established: 0
 acquire_lines: 63
@@ -42,7 +42,7 @@ From [7 September 2026](https://techcabal.com/2026/08/13/kenya-says-cyber-cafes-
 
 [On 13 May 2026 the High Court found evidence of a systemic compromise of subscriber data at a telecommunications operator](https://www.the-star.co.ke/news/2026-08-03-gra-probes-licensed-betting-firms-over-alleged-data-breach-claims). [It awarded each of eleven subscribers KES 900,000](https://www.the-star.co.ke/news/2026-08-03-gra-probes-licensed-betting-firms-over-alleged-data-breach-claims). [By 3 August 2026 the Gambling Regulatory Authority was investigating betting operators named as recipients of the data](https://www.the-star.co.ke/news/2026-08-03-gra-probes-licensed-betting-firms-over-alleged-data-breach-claims).
 
-[The Data Protection Act 2019 establishes the Office of the Data Protection Commissioner as an independent regulator](https://new.kenyalaw.org/akn/ke/act/2019/24/eng@2022-12-31). [By November 2026 it had handled more than 13,000 complaints, issued 459 determinations and taken 206 enforcement and penalty actions](https://techtrendske.co.ke/2026/11/13/kenya-data-protection-law-ai-regulation/). [About 28,000 controllers and processors had registered with it](https://techtrendske.co.ke/2026/11/13/kenya-data-protection-law-ai-regulation/). [In November 2026 the President nominated Lydia Sitienei, legal director of the Communications Authority, as the second data commissioner](https://techafricanews.com/2026/11/10/kenya-nominates-lydia-sitienei-second-data-commissioner/), and [Parliament approved her appointment, as reported on 2 December 2026](https://allafrica.com/stories/202612020167.html). [In November 2026 the High Court set aside a KSh1.25m compensation award by the ODPC, finding that the Act does not expressly empower the Commissioner to award damages](https://techtrendske.co.ke/2026/11/15/odpc-compensation-powers/).
+[The Data Protection Act 2019 establishes the Office of the Data Protection Commissioner as an independent regulator](https://new.kenyalaw.org/akn/ke/act/2019/24/eng@2022-12-31). [By November 2026 it had handled more than 13,000 complaints, issued 459 determinations and taken 206 enforcement and penalty actions](https://techtrendske.co.ke/2026/11/13/kenya-data-protection-law-ai-regulation/). [About 28,000 controllers and processors had registered with it](https://techtrendske.co.ke/2026/11/13/kenya-data-protection-law-ai-regulation/). [On 18 December 2026 the President appointed Lydia Chelagat Sitieinei, legal director of the Communications Authority, as the second Data Commissioner for a single six-year term](https://the-star.co.ke/news/2026-12-19-ruto-appoints-lydia-sitieinei-as-new-data-commissioner). [In November 2026 the High Court set aside a KSh1.25m compensation award by the ODPC, finding that the Act does not expressly empower the Commissioner to award damages](https://techtrendske.co.ke/2026/11/15/odpc-compensation-powers/).
 
 [The ODPC published guidance notes on cross-border data transfers in September 2026](https://www.odpc.go.ke/wp-content/uploads/2026/09/ODPC-%E2%80%93-Guidance-Notes-for-Cross-border-Data-Transfers.pdf). [Personal data processed for the "strategic interest of the state" must be processed in Kenya, or have at least one serving copy stored there](https://www.odpc.go.ke/wp-content/uploads/2026/09/ODPC-%E2%80%93-Guidance-Notes-for-Cross-border-Data-Transfers.pdf). [That interest covers identity, elections, public finance, protected computer systems, education and healthcare](https://www.odpc.go.ke/wp-content/uploads/2026/09/ODPC-%E2%80%93-Guidance-Notes-for-Cross-border-Data-Transfers.pdf). In November 2026 the ODPC issued final guidance notes on [artificial intelligence](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf), [emerging technologies](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-EMERGING-TECHNOLOGIES.pdf) and [privacy-enhancing technologies](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-PRIVACY-ENHANCING-TECHNOLOGIES.pdf). [Transfers of personal data to offshore AI processors need a lawful transfer basis and a documented adequacy assessment](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf). [Controllers must notify the ODPC of a notifiable breach within 72 hours](https://bowmanslaw.com/insights/kenya-a-few-insights-on-navigating-data-breaches-in-kenya-under-the-kenyan-data-protection-law/).
 
