@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: KEN
-ledger_rows: 194
+ledger_rows: 195
 not_held: 5
-record: 3c64f2f46a7b
+record: 9f11354c74df
 ---
 
 # News, Nov – Dec 2026
@@ -319,6 +319,14 @@ Kenya's nominee for Data Commissioner, Lydia Sitienei Chelagat, appeared for vet
 **[Kenya: Parliament Approves Lydia Sitieinei's Appointment As Data Commissioner](https://allafrica.com/stories/202612020167.html)** — Capital FM (via allAfrica), 2 December 2026
 
 Kenya's Parliament has approved Lydia Sitienei as the new Data Commissioner. She will head the Office of the Data Protection Commissioner, which regulates the processing of personal data and investigates privacy complaints.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ruto appoints Lydia Sitieinei as new data commissioner](https://the-star.co.ke/news/2026-12-19-ruto-appoints-lydia-sitieinei-as-new-data-commissioner)** — The Star (Kenya), 19 December 2026
+
+Lydia Sitieinei named Data Commissioner, single six-year term, Gazette Notice 19485 of 18 Dec 2026; succeeds Kassait.
 
 </div>
 
@@ -2566,6 +2574,14 @@ Kenya is building a locally developed Single Window platform that gives civil se
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Govt to Launch New Unified Digital Platform Amid eCitizen Concerns](https://www.kenyans.co.ke/news/130406-govt-launch-taifa-one-platform-unify-all-govt-systems)** — Kenyans.co.ke, 18 December 2026
+
+Taifa One single sign-in with second factor; ICTA shared service; announced as eCitizen security claims circulate.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3181,6 +3197,20 @@ The University of Nairobi and China's Fujian University of Technology ran a two-
 **[Smart Africa Partners Kenya School of Government to Train 500 Public Officials](https://techafricanews.com/2026/12/14/smart-africa-kenya-school-government-train-500-public-officials/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Smart Africa's Digital Academy and the Kenya School of Government signed a five-year agreement in Nairobi in December 2026. They plan to train 500 public officials in 2027, in areas including digital public infrastructure and artificial intelligence.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI-supported digital skills training standards (UK grant to the African Telecommunications Union)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UK Grant Puts Africa’s Telecoms Union To Work On AI Training](https://cioafrica.co/uk-grant-puts-africas-telecoms-union-to-work-on-ai-training/)** — CIO Africa, 20 December 2026
+
+FCDO grant to ATU-led consortium for AI-supported digital-skills training in Kenya; value undisclosed, ends 31 Mar 2027.
 
 </div>
 
