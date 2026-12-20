@@ -1,6 +1,6 @@
 # Statistics legislation: statistics law
 
-*As at 2026-09-30.*
+*As at 2026-12-20.*
 
 ## The norm
 
@@ -14,7 +14,7 @@ The African Charter on Statistics (2009) obliges its parties to bring national l
 | 2 Preparing | Yes to 1: a bill or draft, and no law in force |
 | 3 Establishing | Yes to 1 and 2: a law in force |
 | 4 Operating | Yes to 1, 2 and 3: rules made under it |
-| 5 Mature | Yes to all four: the law applied in the last three years |
+| 5 Mature | Yes to all four: in the last three years, an act under the law other than the making of a rule |
 
 ## Countries by stage
 
@@ -32,10 +32,10 @@ The African Charter on Statistics (2009) obliges its parties to bring national l
 
 ### Burkina Faso: 5 Mature
 
-Burkina Faso's 2021 statistics law is in force; an August 2025 decree under it reorganised the statistics council, and the statistics fund's rules are awaited.
+Burkina Faso's 2021 statistics law is in force with decrees under it, and its statistics council bodies granted survey visas over 2021 to 2024.
 
+- The SDS5 evaluation of 2021-2024 says the organs of the national statistics council worked satisfactorily, including granting statistical visas, which the 2021 law requires for surveys; the period is 2021-2024 and no single date is given ([source, 2024](https://www.insd.bf/sites/default/files/2026-04/%5BSDS5-BF%5D_SDS-2026-2030.pdf)).
 - The SDS5 says three application decrees of the 2021 statistics law are available, while texts on the statistics development fund are still awaited; the decrees are undated here, so the document's own date (December 2025) is used ([source, 2025-12](https://www.insd.bf/sites/default/files/2026-04/%5BSDS5-BF%5D_SDS-2026-2030.pdf)).
-- The INSD page says decree No. 2025-1095/PF/PRIM/MEF, dated 26 August 2025 per the source note, sets the attributions, organisation and operation of the national statistical system and its national statistics council (CNS), with a named chair, bureau and membership; the page itself does not name the 2021 law ([source, 2025-08-26](https://www.insd.bf/Coordination-statistiques/cns)).
 - The SDS5 states Burkina Faso adopted a new statistics law, Loi n°036-2021/AN of 6 December 2021 on the organisation and regulation of statistical activities, and uses it as the framework defining the national statistical system's mission ([source, 2021-12-06](https://www.insd.bf/sites/default/files/2026-04/%5BSDS5-BF%5D_SDS-2026-2030.pdf)).
 
 ### Burundi: 5 Mature
@@ -161,13 +161,14 @@ Botswana's 2009 Statistics Act is in force and its board was constituted in 2023
 Cabo Verde's 2019 statistics law is in force and its statistics institute invoked it in 2026; no source found reports rules made under it.
 
 - Cabo Verde's INE board says it asserts its technical independence under the Lei de Bases do Sistema Estatistico Nacional (SEN), which the article treats as the law in force; the law's own date is not given, so the article's publication date is used ([source, 2026-06-01](https://expressodasilhas.cv/pais/2026/06/01/ine-rejeita-acusacoes-de-manipulacao-de-dados-e-reafirma-independencia-tecnica/)).
-- The Boletim Oficial of 19 February 2019 carries the text of Lei n.º 48/IX/2019, which sets the principles, norms and structure of the National Statistical System (SEN); the law is dated 19 February 2019, the document's published date ([source, 2019-02-19](https://boe.incv.cv/Bulletins/View/40755)).
+- INE Portugal's COOPSTAT n.º 25 says its mission supported revision of the current Law of the National Statistical System of Cabo Verde, which establishes how the system functions ([source, 2024](https://www.ine.pt/ine_novidades/Coopstat_n25/13/)).
 
 ### Central African Republic: 3 Established
 
 Central African Republic's 2001 statistics law is in force, and a replacement draft was validated in April 2026; no source found names rules under it.
 
-- This document is the text of Law No. 01.008 regulating statistical activities, promulgated at Bangui on 16 July 2001 and in force from promulgation (art. 34); it creates the national statistical system, the Conseil National de la Statistique and ICASEES ([source, 2001-07-16](https://web.archive.org/web/20090802011918/http://unstats.un.org:80/unsd/dnss/docViewer.aspx?docID=2170)).
+- ICASEES's draft dissemination policy, validated 24-25 November 2026, rests on law no. 01.008 of 16 July 2001 organising statistical activity, treated as the existing statistics law ([source, 2026-11-24](https://icasees.org/actualites/438-icasees-politique-de-diffusion-des-donnees-et-procedure-d-anonymisation-soumises-a-la-validation-du-ssn)).
+- ICASEES's director general stressed UNDP support for the process of updating the existing statistics law (actualisation de la loi statistique), in a 23 July 2026 ICASEES release ([source, 2026-07-23](https://www.icasees.org/index.php/actualites/389-icasees-le-directeur-general-de-licasees-recoit-une-mission-devaluation-des-activites-du-pnud)).
 
 ### Comoros: 3 Established
 
@@ -187,6 +188,7 @@ Congo's 2018 law on official statistics is in force; no source found reports rul
 
 The Democratic Republic of the Congo's first statistics law was signed as an ordonnance-loi in September 2026; no source found reports rules under it.
 
+- The Senate ratified unanimously of those voting (73 of 109 senators) ordonnance-loi n° 26/015 of 7 September 2026 organising statistical activity, a 95-article text presented by Vice-Prime Minister Guyllain Nyembo that sets the institutional framework and provides sanctions for breaches of statistical secrecy ([source, 2026-10-21](https://actualite.cd/2026/10/22/rdc-le-senat-ratifie-lunanimite-lordonnance-loi-portant-organisation-de-lactivite)).
 - The ACP reports that the President signed the ordonnance-loi organising statistical activity, as read from the minutes of the 98th Council of Ministers; no signing date is given, so the publication date is used ([source, 2026-09-12](https://acp.cd/nation/le-president-tshisekedi-fixe-les-conditions-dorganisation-de-lactivite-statistique-en-rdc/)).
 
 ### Egypt: 3 Established
@@ -206,27 +208,29 @@ Equatorial Guinea's 2020 statistics law is in force, replacing one of 2001; no d
 
 Eswatini's 1967 Statistics Act is in force; no source found reports rules made under it.
 
+- Principal Statistician Hanson Dlamini says the Economic Census exercise operates under the Statistics Act, which provides a legal framework protecting confidential statistical information, including against tax authorities ([source, 2026-10-13](https://eswatinipositivenews.online/economic-census-to-shape-business-growth-and-job-creation-in-eswatini/)).
 - This document is the text of the Statistics Act, 1967 (Act 14 of 1967), consolidated at 1 December 1998 and stated to be the latest version, which commenced on 27 October 1967 ([source, 1967-10-27](https://eswatinilii.org/akn/sz/act/1967/14/eng@1998-12-01)).
 
 ### Ethiopia: 3 Established
 
 Ethiopia's 2005 statistics proclamation is in force; parliament approved its successor in June 2026, and no source found says whether that is published.
 
+- President Taye Atske Selassie said Ethiopia has reformed its statistical legislation and established an independent statistical service ([source, 2026-10-21](https://www.ena.et/web/eng/w/eng_9786837)).
 - The document is the text of the Central Statistics Authority Establishment Proclamation No. 442/2005, published in the Federal Negarit Gazeta on 20 April 2005, which sets up the Authority and governs statistical activities ([source, 2005-04-20](https://www.lawethiopia.com/images/federal_proclamation/proclamations_by_number/442.pdf)).
 
 ### Gambia: 3 Established
 
 The Gambia's 2005 Statistics Act is in force and a 2019 replacement bill has not passed; no source found reports rules under the Act.
 
+- The Gambia Bureau of Statistics' Deputy Statistician-General Alieu Saho said the Statistics Act of 2005 governs official statistics and is outdated, calling for its review so a revised law can be in place next year ([source, 2026-11-18](https://alkambatimes.com/gambias-20-year-old-statistics-law-cant-handle-ai-and-data-revolution-gbos-warns/)).
 - The document is the text of the Statistics Act, 2005 of The Gambia, held as an image-only scan with no readable body, dated by the year in its short title because no assent or gazette date is readable ([source, 2005](https://www.gbosdata.org/downloads-file/167-statistics-act-2005)).
-- GBoS's NSDS III says the 2005 Statistics Act governs statistical activities in The Gambia, provides for the national statistical system and establishes GBoS as its supervisory authority; the strategy was published 2023-09 ([source, 2005](https://www.gbosdata.org/downloads-file/526-national-strategy-for-the-development-of-stati)).
 
 ### Ghana: 3 Established
 
 Ghana's 2019 Statistical Service Act is in force, and a replacement bill went to consultation in July 2026; no source found names rules under it.
 
+- The Global Partnership account says Ghana's statistics law gives Ghana Statistical Service a mandate to request administrative data ([source, 2026-11-11](https://www.data4sdgs.org/blog/why-africas-data-future-depends-nso-leadership)).
 - The Ghana Statistical Service's own page reproduces the operative text of the Statistical Service Act (Act 1003) as the governing law; the page is undated, so the year is the Act's, 2019 ([source, 2019](https://statsghana.gov.gh/about/statistical-service-act)).
-- This is the text of the Statistical Service Act, 2019 (Act 1003), assented to 24 September 2019 and commenced 27 September 2019 ([source, 2019-09-27](https://ghalii.org/akn/gh/act/2019/1003)).
 
 ### Kenya: 3 Established
 
@@ -246,8 +250,8 @@ Lesotho's 2001 statistics act is in force, and a fourth replacement bill was exp
 
 Liberia's 2004 statistics act is in force and is cited in 2024 surveys; no source found reports rules made under it.
 
+- The LISGIS open data licence says it is governed by the laws of Liberia and the National Statistics and Geo-Information Act of 2004, which names the act as in force in 2026 ([source, 2026-06-08](https://liberia.opendataforafrica.org/atrwrfc)).
 - The LISGIS microdata catalogue entry for the Liberia Annual Agricultural Survey 2024 says respondent confidentiality is guaranteed by the National Statistics and Geo-Information Act of Liberia, enacted in 2004 ([source, 2004](https://microdata.lisgislr.org/index.php/catalog/43)).
-- The LISGIS microdata catalogue entry for the Women's Empowerment and Nutrition Survey 2024 says respondent confidentiality is guaranteed by the National Statistics and Geo-Information Act of Liberia, enacted in 2004 ([source, 2004](https://microdata.lisgislr.org/index.php/catalog/41/study-description)).
 
 ### Libya: 3 Established
 
@@ -339,6 +343,7 @@ Sierra Leone's 2002 Statistics Act is in force and is cited in 2023 and 2024 sur
 
 Somalia's 2020 National Statistics Law is in force, replacing one of 1970; no source found reports rules made under it.
 
+- Somalia's return to UNESCO's SDG 16.10.2 survey 2024 names the Somali Statistics Law as existing primary legislation that guarantees access to information ([source, 2024-11](https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/Somalia_SDG16102_2024.pdf)).
 - The Somali National Bureau of Statistics says the enactment of Law No. 24, the National Statistics Law of the Federal Republic of Somalia, mandated the Bureau's establishment and repealed Statistical Law No. 35 of 1970; the page gives no date, so this is dated to the document's published date, 2020-02-24 ([source, 2020-02-24](https://nbs.gov.so/about-us/)).
 
 ### South Africa: 3 Established
@@ -346,7 +351,7 @@ Somalia's 2020 National Statistics Law is in force, replacing one of 1970; no so
 South Africa's 1999 Statistics Act is in force and its 2024 amendment took effect in October 2025; no source found reports regulations under it.
 
 - The Deputy Minister in The Presidency told the Portfolio Committee that the Statistics Amendment Act, No. 29 of 2024, was proclaimed for implementation on 1 October 2025, strengthening coordination of statistical production across government ([source, 2025-10-01](https://www.gov.za/news/speeches/deputy-minister-nonceba-mhauli-stats-sa-202526-q3-report-portfolio-committee-planning)).
-- This document is the text of the Statistics Amendment Act, 2024 (Act 29 of 2024), which amends the Statistics Act, 1999; the President assented on 10 December 2024 and it was published in Government Gazette 51805 on 20 December 2024 ([source, 2024-12-20](https://www.gov.za/sites/default/files/gcis_document/202501/51805-statisticsamendmentact29of2024.pdf)).
+- Proclamation Notice 6692 (GG 53452) sets 1 October 2025 as the date the Statistics Amendment Act 29 of 2024 comes into operation ([source, 2025-10-01](https://www.acts.co.za/statistics-act-1999/pn6692_proclamation_notice_669)).
 
 ### South Sudan: 3 Established
 
@@ -366,8 +371,8 @@ Sudan's 2003 Statistics Act was in force and judged outdated in 2021; no source 
 
 Tanzania's 2015 Statistics Act is in force and is cited in a 2025 survey; no source found reports rules made under it.
 
+- The Daily News says that under the Statistics Act CAP 351 the National Bureau of Statistics is responsible for producing, coordinating and disseminating official statistics ([source, 2025-07-17](https://dailynews.co.tz/tanzania-approves-the-2nd-phase-of-the-statistical-master-plan/)).
 - The NBS catalogue page for the 2025 Integrated Labour Force Survey states that survey information is collected under the Statistics Act, Cap. 351, Revised Edition 2019, so the Act is treated as in force; the page gives no date of making, so the revised edition year is used ([source, 2019](https://microdata.nbs.go.tz/index.php/catalog/65)).
-- The NBS Dissemination Policy (September 2024), signed by the Statistician General, says NBS operates as an autonomous public institution under the Ministry of Finance in accordance with the Statistics Act No. 9 of 2015 (R.E. 2019), which establishes it as Cap. 351 ([source, 2015](https://www.nbs.go.tz/uploads/documents/en-1741674437-NBS%20Dissemination%20Policy%202024%20.pdf)).
 
 ### Tunisia: 3 Established
 
@@ -380,8 +385,8 @@ Tunisia's 1999 statistics law is in force and the ministry is preparing a new bi
 
 Uganda's 1998 statistics act is in force and its board chairman invoked it in August 2026; no source found reports rules made under it.
 
+- UBOS says the Uganda Bureau of Statistics Act 1998 (Cap 333) makes UBOS the principal agency for collecting, coordinating, monitoring and supervising the National Statistical System, per The Independent ([source, 2026-10-21](https://www.independent.co.ug/ubos-rejects-new-national-data-strategy-labels-ict-ministry-launch-illegal-and-redundant/)).
 - The chairman of the UBOS Board, speaking to the Finance Minister, said UBOS was established under the Uganda Bureau of Statistics Act, 1998 and continues to coordinate the National Statistical System under it (Ministry of Finance report of 7 August 2026) ([source, 1998](https://www.finance.go.ug/media-center/news-and-updates/finance-minister-calls-stronger-evidence-based-statistics-support)).
-- The document is the text of the Uganda Bureau of Statistics Act (Chapter 310), which establishes the Bureau and the national statistical system and commenced on 11 June 1998 ([source, 1998-06-11](https://ulii.org/akn/ug/act/1998/12/eng@2000-12-31/source)).
 
 ### Zambia: 3 Established
 
@@ -394,8 +399,8 @@ Zambia's 2018 Statistics Act is in force and its release calendar was issued in 
 
 Zimbabwe's Census and Statistics Act has been in force since 2009 and was called outdated in 2025; no source found names rules under it.
 
+- ZIMSTAT's acting director-general said the October 2026 listing exercise is conducted in terms of the Census and Statistics Act, which mandates ZIMSTAT to collect official statistics ([source, 2026-10](https://www.heraldonline.co.zw/zimstat-targets-households-businesses-in-financial-inclusion-drive/)).
 - ZimStat's spokesperson said the existing Census and Statistics Act is regarded as outdated and does not adequately support an effective national statistical system or big-data and administrative-data sharing; the Act is in force (no date of the Act given, so the article's published date is used) ([source, 2025-10-22](https://www.newsday.co.zw/local-news/article/200047510/outdated-laws-hinder-delivery-of-statistics-zimstat)).
-- ZIMSTAT states that official statistics in Zimbabwe are carried out on the basis of the Census and Statistics Act from 2007, which sets up the Zimbabwe National Statistics Agency and its Board (no event date given, so the page's published date is used) ([source, 2025-03-25](https://zimstat.co.zw/national-statistical-system/)).
 
 ### Eritrea: 2 Nascent
 

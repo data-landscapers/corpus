@@ -1,16 +1,17 @@
 {
- "iso3": "ERI",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "2",
-   "standing": "draft",
-   "reach": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "ERI-001",
-   "gaps": "No source found says a statistics law is in force.",
-   "note": "Counted from the four questions by study-ladder-statisticslaw.py."
-  }
- ]
+  "iso3": "ERI",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "2",
+      "standing": "draft",
+      "reach": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "ERI-001",
+      "gaps": "No source found says a statistics law is in force.",
+      "note": "Counted from the four questions by study-ladder-statisticslaw.py.",
+      "as_at": "2026-12-20"
+    }
+  ]
 }

@@ -31,7 +31,7 @@ Asked in order. Each is answered with a date and a link.
 | 1 | Is there a statistics law, or a draft of one? | A bill or draft published, validated, out for consultation, before cabinet or parliament, or passed, or a law made. A law only announced or planned is not a yes |
 | 2 | Is that law in force? | A law, ordinance or decree with the force of law in force that governs official statistics or sets up the national statistics office. A bill or draft is not a yes |
 | 3 | Have rules been made under it to put it to work? | A dated decree, regulation or order made under the law: setting up or organising the statistics office, the statistics council or the board, or on how surveys are approved and data kept confidential |
-| 4 | Has it been applied in the last three years? | A dated act beyond a decree that a source says was done under the law: the council or board it sets up appointed or meeting, the head of the office appointed under it, a standard, release calendar, statistical visa or survey approval issued under it, or a penalty. A decree, regulation or order made under the law answers question 3 only |
+| 4 | Has it been applied in the last three years? | A dated act that a source says was done under the law and that makes no rule: the council, board or head of the office it creates appointed, the council or board meeting, a standard, release calendar, statistical visa or survey approval issued under it, or a penalty |
 
 ## 3. The ladders
 
@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Preparing | Yes to 1: a bill or draft, and no law in force |
 | 3 Establishing | Yes to 1 and 2: a law in force |
 | 4 Operating | Yes to 1, 2 and 3: rules made under it |
-| 5 Mature | Yes to all four: the law applied in the last three years |
+| 5 Mature | Yes to all four: in the last three years, an act under the law other than the making of a rule |
 
 - **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114)*: a council appointed under the law no longer shows the law is in force.
 - **Questions 1 to 3 have no time limit**; a law stands, with its year, until a dated source says it is repealed or replaced.
@@ -52,10 +52,10 @@ Asked in order. Each is answered with a date and a link.
 - **A statistics office set up by an ordinary decree, with no statistics law behind it, is a yes to question 1 and no further.** A legislative decree, decree-law or ordinance with the force of law is a law.
 - **A law promulgated but not yet in effect is a yes to question 2**, and the summary gives the date it starts. One passed by parliament and not yet promulgated is a yes to question 1 only.
 - **A census or survey carried out is not a yes to question 4**, nor is a strategy, a plan or a budget. The question asks for an act a source ties to the law.
-- **A decree made under the law is not the law applied** *(Bill, 2026-12-14, message 223)*: a decree, regulation or order answers question 3 only, however recent. Angola, Côte d'Ivoire and Gabon, each at 5 on a recent decree alone, fall to 4; restaged `--kind ruling`.
+- **Making a rule is question 3, using the law is question 4** *(Bill, message 223; rewritten 2026-12-20)*. A decree, regulation or order that creates, organises or sets rules for the office, the council or board, surveys or confidentiality answers question 3 only, however recent. An appointment of named people to the council, board or head post the law creates is the law applied, whatever instrument makes it. A notice that only brings the law or an amendment into force is neither.
 - **What the law covers is taken from what a source says of it**, never from reading its text for the purpose.
 - **How good the law is is not judged**, nor whether it matches the African Charter on Statistics. A reported criticism, and a peer review's call for a new law, are noted.
-- **Changes from the row as it stands.** Its stages 4 and 5 ask whether the act writes in independence, coordination, confidentiality and funding, and conforms to the Charter and the model law. That needs the text read and judged, which is why 50 countries sit together at stage 3.
+- **Changes from the row as it stood.** Its stages 4 and 5 judged the act's text against the Charter and the model law, which left 50 countries together at stage 3.
 
 `study.json` holds this as two aspects: `standing` (`in-force`, `draft`, `none`) for questions 1 and 2, and `reach` (`applied`, `rules`, `none`) for 3 and 4.
 
