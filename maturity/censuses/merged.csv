@@ -2,6 +2,7 @@ iso3,source_slug,read,merged_on
 AGO,2022-03-25-wb-ago-002-angola-strengthening-statistical-capacity,,2026-10-19
 AGO,2023-01-21-registadas-83-mil-empresas-em-angola,,2026-10-19
 AGO,2024-01-01-ago-anuario-de-estatisticas-sociais-2017-2022,,2026-10-19
+AGO,2024-01-17-ago-ia-reuniao-plenaria-extraordinaria-do-conselho-nacional-de-estatistica,,2026-12-20
 AGO,2025-01-01-ago-anuario-estatistico-da-educacao-2022-2023-med,,2026-10-19
 AGO,2025-07-21-crs-1601-2025013289-01-2025-emergency-support-to-stabilize-the-dhs-program-gpp,,2026-12-14
 AGO,2025-07-21-open-data-inventory-odin-2026-11-10,,2026-11-11
@@ -20,6 +21,7 @@ AGO,2026-02-24-angop-luanda-censo-relatorio-provincial,,2026-10-19
 AGO,2026-07-02-ine-lanca-portal-do-censo-2024-e-aplicacao-movel,,2026-10-19
 AGO,2026-08-01-xaf-uneca-synopsis-key-development-statistics-population,,2026-10-25
 AGO,2026-09-25-ago-implementation-status-results-report-angola-strengthening-statistical,,2026-11-15
+AGO,2026-10-02-ago-ine-realca-consulta-publica-na-melhoria-da-lei-do-sistema-estatistico,,2026-12-20
 AGO,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 AGO,2026-10-09-ago-inconsistencias-estatisticas-ditam-ruptura-entre-ine-e-ministerio-da-i,,2026-11-28
 BDI,2024-01-01-crs-932-2024000843-2024-appui-a-la-preparation-du-recensement-general-de-l,,2026-11-06
@@ -60,11 +62,13 @@ BEN,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
 BEN,2026-01-01-xwa-harmonized-improved-population-statistics-west-and-central-africa-hisw,,2026-10-25
 BEN,2026-01-22-instad-bj-ehcvm2-indicateurs,,2026-10-19
 BEN,2026-03-31-instad-bj-enbt1-2023-tableaux,,2026-10-19
+BEN,2026-04-07-ben-l-instad-renforce-la-gouvernance-statistique-et-environnementale-du-be,,2026-12-20
 BEN,2026-08-31-iati-xm-dac-41301-762022-benin-agricultural-census,,2026-10-19
 BEN,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 BEN,2026-11-06-ben-benin-develops-national-action-plan-to-strengthen-education-data-produ,,2026-11-15
 BEN,2026-12-10-ben-preuve-de-vie-fnrb-dernier-jour,,2026-12-13
 BEN,2026-12-18-ben-ecosysteme-medias-gouvernance-numerique,,2026-12-19
+BEN,2026-12-19-ben-statistics-benin-trails-five-waemu-countries-in-world-bank-assessment,,2026-12-20
 BFA,2013-01-01-iati-se-0-se-6-51200020-continous-multipurpose-household-survey,,2026-10-19
 BFA,2022-06-01-insd-rgph-2019-resultats-definitifs,,2026-10-19
 BFA,2024-01-01-bfa-estimation-des-rendements-fourragers-des-paturages-dans-les-espaces-cl,,2026-11-24
@@ -113,8 +117,10 @@ CAF,2025-07-21-open-data-inventory-odin-2026-11-10,,2026-11-11
 CAF,2025-08-14-caf-150-000-children-in-the-central-african-republic-to-benefit-from-birth,,2026-10-25
 CAF,2025-09-01-caf-education-annuaire-statistique-2023-2024,,2026-11-28
 CAF,2025-09-08-jointdatacenter-displaced-stateless-populations-car,,2026-10-19
+CAF,2025-09-09-caf-icasees-troisieme-point-de-presse-avec-les-journalistes-sur-la-formati,,2026-12-20
 CAF,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
 CAF,2025-12-22-caf-rgph-4-presentation-des-resultats-de-la-mission-de-suivi-independant-d,,2026-10-25
+CAF,2026-02-07-caf-icasees-mission-de-revue-de-la-banque-mondiale-a-bangui,,2026-12-20
 CAF,2026-05-04-caf-icasees-ateliers-d-apurement-des-donnees-du-quatrieme-recensement-gene,,2026-10-25
 CAF,2026-07-14-caf-icasees-atelier-national-de-mise-a-jour-des-indicateurs-odin-et-d-actu,,2026-11-12
 CAF,2026-07-23-car-icasees-ehcvm-2026-household-survey,,2026-10-19
@@ -134,6 +140,7 @@ CAF,2026-12-16-caf-icasees-pre-validation-du-plan-daction-des-peuples-autochton,
 CAF,2026-12-16-caf-republique-centrafricaine-communique-de-l-ambassade-relatif-a-la-prolo,,2026-12-19
 CAF,2026-12-18-caf-icasees-atelier-de-formation-sur-lextension-de-la-base-de-lihpc-et-le,,2026-12-19
 CIV,2024-05-17-civ-institut-national-de-la-statistique-une-enquete-demontre-une-forte-ame,,2026-11-01
+CIV,2024-06-13-civ-systeme-statistique-national-l-institut-national-de-la-statistique-ins,,2026-12-20
 CIV,2024-09-25-civ-enquete-de-la-mesure-de-la-societe-de-l-information-cas-de-la-cote-d-i,,2026-11-01
 CIV,2025-02-13-civ-expanding-the-property-tax-base-innovations-in-property-identification,,2026-11-12
 CIV,2025-06-07-recensement-general-entreprises-etablissements-rgee-ci,,2026-10-19
@@ -166,6 +173,7 @@ CMR,2024-09-24-cmr-enregistrement-des-naissances-seules-135-communes-sur-les-374
 CMR,2024-11-04-cmr-cameroon-squares-up-to-its-payroll-fraud-conundrum-with-biometric-veri,,2026-10-28
 CMR,2025-07-21-open-data-inventory-odin-2026-11-10,,2026-11-11
 CMR,2025-11-01-cmr-cameroon-tests-an-innovative-census-strategy-in-crisis-zones,,2026-10-21
+CMR,2025-11-14-cmr-systeme-dinformation-statistique-le-cameroun-franchit-le-cap-de-la-mod,,2026-12-20
 CMR,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
 CMR,2026-01-01-xwa-harmonized-improved-population-statistics-west-and-central-africa-hisw,,2026-10-25
 CMR,2026-03-11-leconomie-census-2026-digital-satellite-data-collection,,2026-10-19
@@ -238,6 +246,7 @@ COG,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 COG,2026-11-08-congo-ins-mtn-digitalise-national-statistics,,2026-11-12
 COM,2025-07-21-open-data-inventory-odin-2026-11-10,,2026-11-11
 COM,2025-08-05-com-e-shiyo-et-e-msomo-deux-plateformes-pour-transformer-l-education-grace,,2026-11-15
+COM,2025-10-01-com-plan-de-mobilisation-des-parties-prenantes-pmpp-version-mise-a-jour-oc,,2026-12-20
 COM,2025-12-03-com-le-comite-de-pilotage-du-projet-amecc-ii,,2026-11-15
 COM,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
 COM,2026-04-14-comoros-advanced-gis-training-rcmrd-techreviewafrica,,2026-10-19
@@ -269,6 +278,7 @@ CPV,2026-12-11-cpv-inforpress-ine-microdados-master-data,,2026-12-13
 DJI,2023-12-25-dji-instad-formation-et-denombrement-pilote-avant-le-rgh-3,,2026-10-25
 DJI,2024-04-08-dji-decret-n-2024-070-pr-mefi-fixant-la-date-de-lancement-et-la-duree-du-d,,2026-10-25
 DJI,2024-09-25-dji-instad-evaluation-du-ssn-une-etape-cle-pour-le-renforcement-des-capaci,,2026-11-15
+DJI,2024-09-25-dji-instad-tenue-de-la-6eme-reunion-du-comite-de-programme-statistique-et,,2026-12-20
 DJI,2024-09-29-dji-instad-tenue-de-la-6eme-reunion-du-comite-de-programme-statistique-et,,2026-11-15
 DJI,2025-02-06-dji-unhcr-operational-update-djibouti-06-february-2025,,2026-11-15
 DJI,2025-04-07-dji-djibouti-putting-grf-pledges-into-action-through-including-refugees-an,,2026-10-25
@@ -358,6 +368,7 @@ GAB,2026-07-21-gabonreview-recensement-gabonais-economiquement-faibles,,2026-10-
 GAB,2026-08-21-gabonreview-rgpl-cour-constitutionnelle-verification-chiffres,,2026-10-19
 GAB,2026-08-27-gab-rgpl-2026-le-gabon-compte-desormais-3-518-621-habitants,,2026-10-25
 GAB,2026-09-22-gab-gabon-fonction-publique-l-operation-d-assainissement-du-fichier-solde,,2026-11-08
+GAB,2026-09-24-gab-linstat-gabon-tient-son-premier-conseil-dadministration,,2026-12-20
 GAB,2026-10-05-gab-snds-2027-2030-l-instat-gabon-renforce-les-capacites-des-acteurs-du-sy,,2026-11-15
 GAB,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 GAB,2026-10-21-gab-rgpl-2026-apres-la-proclamation-des-resultats-les-gabonais-reclament-l,,2026-10-25
@@ -425,6 +436,7 @@ GIN,2026-10-23-gin-ministere-de-lelevage-alpha-bacar-barry-presente-la-plateform
 GIN,2026-11-04-gin-recensement-des-contribuables-et-digitalisation-la-nouvelle-offensive,,2026-11-12
 GMB,2024-02-08-gmb-gbos-commences-training-for-2024-pilot-census,,2026-10-25
 GMB,2024-09-17-gmb-unfpa-launch-2024-census-preliminary-report,,2026-10-19
+GMB,2024-11-26-gmb-gbos-commemorates-african-statistics-day,,2026-12-20
 GMB,2025-05-05-gmb-from-data-to-impact-the-digital-transformation-of-the-gambia-s-social,,2026-11-15
 GMB,2025-07-21-open-data-inventory-odin-2026-11-10,,2026-11-11
 GMB,2025-08-29-gmb-how-the-gambia-is-modernizing-education-data-insights-from-the-2nd-kix,,2026-10-19
@@ -567,17 +579,20 @@ LSO,2025-10-01-lso-aapam-lesotho-digital-transformation-case-study,,2026-12-04
 LSO,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
 LSO,2026-01-01-lso-lesotho-bureau-of-statistics,,2026-11-30
 LSO,2026-01-01-lso-terms-of-reference-n06-assessment-of-gender-inclusive-and-disaggregate,,2026-11-15
+LSO,2026-01-13-lso-publicity-committee-gears-up-for-the-2026-census,,2026-12-20
 LSO,2026-01-22-mdg-the-data-revolution-and-the-nsds-evolution-how-have-25-years-of-strate,,2026-11-15
 LSO,2026-02-02-lso-bos-gearing-up-for-census,,2026-10-25
 LSO,2026-03-13-statistics-south-africa-handed-over-gadgets,,2026-10-19
 LSO,2026-04-12-lso-census-kick-starts-in-four-districts,,2026-10-25
 LSO,2026-06-05-lesotho-completed-2026-census-enumeration,,2026-10-19
+LSO,2026-06-12-lso-from-lipitso-to-pixels-why-lesothos-2026-digital-census-needs-an-acces,,2026-12-20
 LSO,2026-08-08-lesotho-statistics-boss-suspended,,2026-10-19
 LSO,2026-09-13-lso-finmark-gis-financial-access-points-mapping-phase2-tor,,2026-10-19
 LSO,2026-09-17-lso-publiceye-census-lgbtiq-national-data,,2026-10-19
 LSO,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 LSO,2026-12-06-xsa-chiwenga-child-online-protection-maseru,,2026-12-08
 LSO,2026-12-17-lso-census-2-09-million-digital,,2026-12-18
+LSO,2026-12-20-lso-census-results-maseru-grows-south-empties,,2026-12-20
 MAR,2018-04-06-hcp-direction-de-la-statistique-missions,,2026-10-19
 MAR,2024-11-01-mar-le-ministere-de-l-education-nationale-lance-le-processus-global-de-rec,,2026-11-04
 MAR,2024-11-07-population-legale-rgph-2024,,2026-10-19
@@ -600,6 +615,7 @@ MAR,2026-12-15-mar-hcp-forum-data-territoires-speech,,2026-12-17
 MDG,2017-01-01-fcdo-reg-012-geo-referenced-infrastructure-and-demographic-data-for,,2026-10-19
 MDG,2023-12-21-mdg-implementation-status-and-results-report-digital-governance-and-identi,,2026-11-12
 MDG,2024-01-01-crs-932-2024002982-2024-assistance-technique-pour-la-preparation-et-execut,,2026-11-06
+MDG,2024-06-07-mdg-learning-and-moving-forward-madagascars-journey-to-a-statistics-cultur,,2026-12-20
 MDG,2024-09-30-iati-xm-dac-41301-753951-assistance-technique-pour-la-preparation-et-execution-du-rec,,2026-11-06
 MDG,2024-12-11-mdg-si-le-taux-denregistrement-des-naissances-progresse-regulierement-a-le,,2026-11-07
 MDG,2025-07-21-open-data-inventory-odin-2026-11-10,,2026-11-11
@@ -745,6 +761,7 @@ NAM,2026-07-27-namibia-bon-eid-administrative-data-sharing-census-costs,,2026-10
 NAM,2026-07-30-namibia-bon-nsa-statistics-awareness-day-admin-records-ai,,2026-10-19
 NAM,2026-08-05-nam-nsa-releases-2023-census-public-use-microdata-sample-pums-for-public-a,,2026-11-12
 NAM,2026-08-09-namibia-statistics-agency-data-portals-microdata-catalogue,,2026-10-19
+NAM,2026-09-30-nam-nsa-board-extends-statistician-general-alex-shimuafenis-term-to-2031,,2026-12-20
 NAM,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 NAM,2026-10-21-nam-amutse-sets-80-electricity-access-target,,2026-11-15
 NAM,2026-11-17-nam-powercom-seeks-n-375m-to-roll-out-fibre-network-to-75-000-homes,,2026-11-21
@@ -782,6 +799,7 @@ NGA,2025-01-01-nga-transparency-and-accountability-as-trust-builders-in-the-afri
 NGA,2025-02-24-nga-nigeria-moves-closer-to-fresh-census-president-tinubu-to-set-up-commit,,2026-10-25
 NGA,2025-03-08-nigerias-first-biometric-census,,2026-10-19
 NGA,2025-04-22-nga-npc-bagudu-presidential-census-committee,,2026-10-25
+NGA,2025-05-22-nga-stakeholders-convene-in-katsina-for-first-bi-annual-meeting-of-the-nat,,2026-12-20
 NGA,2025-07-18-nga-court-orders-npc-to-release-procurement-records-under-foi-act,,2026-11-24
 NGA,2025-07-21-crs-1601-2025013289-08-2025-emergency-support-to-stabilize-the-dhs-program-gpp,,2026-12-14
 NGA,2025-07-21-open-data-inventory-odin-2026-11-10,,2026-11-11
@@ -799,6 +817,7 @@ NGA,2026-07-08-nga-npc-harps-on-credible-technology-driven-population-housing-ce
 NGA,2026-08-01-nga-nigeria-s-postponed-census-gets-n219bn-budget-allocation,,2026-10-25
 NGA,2026-08-01-xaf-uneca-synopsis-key-development-statistics-population,,2026-10-25
 NGA,2026-08-12-nga-the-ai-adviser-who-supported-a-ministry-to-build-their-own-tool,,2026-10-23
+NGA,2026-08-26-nga-nbs-convenes-1st-bi-annual-nccs-meeting-in-kano-calls-for-data-driven,,2026-12-20
 NGA,2026-08-28-vanguard-katsina-data-driven-governance,,2026-10-19
 NGA,2026-09-12-us-h1b-visa-fee-african-tech-hiring-techcabal,,2026-10-19
 NGA,2026-09-17-xaf-worldbank-blog-agricultural-surveys-ai,,2026-10-19
@@ -881,6 +900,7 @@ SLE,2024-01-01-crs-21-2024000309-2024-data-protection-policy-bill-and-regulation
 SLE,2024-02-06-sle-statssl-proactive-publication-scheme,,2026-10-19
 SLE,2024-10-01-sle-africa-regional-forum-on-data-governance-and-digital-government,,2026-11-11
 SLE,2025-01-01-iati-xm-dac-21-1-2025000348b1sierraoc4gov-statistics-sierra-leone-digital-census-mapping,,2026-10-19
+SLE,2025-01-27-sle-stats-sl-council-management-chart-2025-path-at-njala-university-retrea,,2026-12-20
 SLE,2025-05-01-sle-press-release-status-update-on-the-2026-decennial-population-and-housi,,2026-10-25
 SLE,2025-05-23-sle-sltelegraph-apc-digital-census,,2026-10-19
 SLE,2025-07-21-open-data-inventory-odin-2026-11-10,,2026-11-11
@@ -892,6 +912,7 @@ SLE,2026-01-01-sierra-leone-mbsse-emis-education-management-information-system,,
 SLE,2026-01-01-xwa-harmonized-improved-population-statistics-west-and-central-africa-hisw,,2026-10-25
 SLE,2026-02-11-sle-stats-sl-proactive-publication-scheme,,2026-11-30
 SLE,2026-04-07-sierra-leone-mbsse-dhis2-national-education-data-hub,,2026-10-19
+SLE,2026-04-20-sle-statistics-sierra-leone-council-approves-key-committees-advances-censu,,2026-12-20
 SLE,2026-06-22-sle-penn-today-healthcare-logistics-ai,,2026-10-19
 SLE,2026-08-04-sierra-leone-launch-2026-demographic-and-health-survey,,2026-10-19
 SLE,2026-09-07-gdn-dpi-inclusivity-survey-deployment-linkedin,,2026-10-19
@@ -917,6 +938,7 @@ SLE,2026-12-05-sle-census-2026-apc-raises-alarm-over-2-551-unvisited-enumeration
 SLE,2026-12-12-sle-apc-digital-census-recovery-plan,,2026-12-14
 SLE,2026-12-13-sle-kamara-census-warning,,2026-12-14
 SLE,2026-12-16-sle-statistics-sl-chief-reports-97-listing-and-89-enumeration-co,,2026-12-17
+SLE,2026-12-20-sle-official-press-statement-by-the-chief-census-officer-statistician-general-on-the,,2026-12-20
 SOM,2024-01-22-som-somalia-energy-and-electricity,,2026-11-15
 SOM,2024-06-01-som-somalia-egriss,,2026-11-15
 SOM,2024-08-16-iati-dac-1601-inv-070843-enumeration-support-for-somalia,,2026-11-06
@@ -999,6 +1021,7 @@ SWZ,2026-01-01-swz-documents,,2026-11-30
 SWZ,2026-01-08-swz-eswatini-launches-preparations-for-2027-population-and-housing-census,,2026-10-25
 SWZ,2026-01-19-e2-8m-study-signals-bright-2026-digital-outlook,,2026-10-19
 SWZ,2026-07-24-cbe-launches-survey-financial-inclusion-eswatini,,2026-10-19
+SWZ,2026-08-04-swz-population-census-key-to-eswatini-youth-employment-opportunities-proje,,2026-12-20
 SWZ,2026-09-10-swz-positivenews-finscope-2026-financial-inclusion-survey,,2026-10-19
 SWZ,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 SWZ,2026-10-13-swz-economic-census-to-shape-business-growth-and-job-creation-in-eswatini,,2026-11-15
@@ -1063,10 +1086,12 @@ TGO,2025-01-01-gpe-kix-togo-emis-dhis2-schools-districts,,2026-10-19
 TGO,2025-01-01-togo-rna5-land-security-smallholder-households,,2026-10-19
 TGO,2025-02-11-tgo-etat-civil-les-maires-pries-de-transmettre-les-chiffres-de-2019-a-2024,,2026-10-19
 TGO,2025-07-21-open-data-inventory-odin-2026-11-10,,2026-11-11
+TGO,2025-07-23-tgo-un-nouveau-directeur-general-par-interim-a-la-tete-de-linseed-akoly-ge,,2026-12-20
 TGO,2025-08-29-tgo-togo-vers-une-modernisation-du-systeme-de-collecte-des-statistiques-d,,2026-10-19
 TGO,2025-09-25-tgo-recensement-biometrique-des-fonctionnaires-et-agents-de-l-etat,,2026-11-08
 TGO,2025-11-03-tgo-inclusion-financiere-une-enquete-nationale-sur-l-acces-aux-services-de,,2026-11-13
 TGO,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
+TGO,2026-01-01-tgo-systeme-statistique-national-ssn-production-de-donnees-socio-demograph,,2026-12-20
 TGO,2026-01-01-xwa-harmonized-improved-population-statistics-west-and-central-africa-hisw,,2026-10-25
 TGO,2026-02-09-togofirst-ehcvm-3e-edition,,2026-10-19
 TGO,2026-03-20-inseed-lancement-edst-iv,,2026-10-19
@@ -1080,6 +1105,7 @@ TGO,2026-10-15-tgo-foncier-apres-la-nomination-de-son-dg-l-andf-face-au-defi-de-
 TGO,2026-12-16-d-centralisation-golfe-2-digitalise-ses-services-municipaux-pour-faciliter-les-d,,2026-12-17
 TUN,2024-01-01-tun-mics-resume-enregistrement-des-naissances,,2026-10-25
 TUN,2024-02-12-tun-publication-des-resultats-de-lenquete-nationale-par-grappe-a-indicateu,,2026-10-25
+TUN,2025-02-26-tun-conseil-national-de-la-statistique-lamia-boujnah-zribi-demise-de-ses-f,,2026-12-20
 TUN,2025-05-17-tun-resultats-du-recensement-general-de-la-population-et-de-lhabitat-2024,,2026-10-25
 TUN,2025-05-30-tun-marhp-cnct-geospatial-cooperation-framework,,2026-12-09
 TUN,2025-07-21-open-data-inventory-odin-2026-11-10,,2026-11-11
@@ -1091,8 +1117,10 @@ TUN,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
 TUN,2026-05-15-tunisie-ins-flash-projection-population-2025-2054,,2026-10-19
 TUN,2026-07-24-int-tunisie-synthese-enquete-internet-competences-numeriques-2026,,2026-10-19
 TUN,2026-07-24-tunisie-int-enquete-internet-competences-numeriques-2026,,2026-10-19
+TUN,2026-07-27-tun-prise-de-fonction-de-mouna-zgolli-a-la-tete-du-conseil-national-de-la,,2026-12-20
 TUN,2026-07-27-tunisie-enquete-int-2026-usage-internet-competences-numeriques,,2026-10-19
 TUN,2026-07-28-tunisie-enquete-observatoire-int-2026-ia-achats-en-ligne,,2026-10-19
+TUN,2026-09-18-tun-national-statistics-council-session-on-institute-development-strategy,,2026-12-20
 TUN,2026-10-01-tun-lechotunisien-int-barometre-usages-tic-85-9,,2026-10-19
 TUN,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 TUN,2026-10-16-tun-leconomistemaghrebin-int-barometre-numerique-2026-ia,,2026-10-19
@@ -1201,6 +1229,7 @@ ZWE,2024-01-01-crs-932-2024002447-2024-technical-assistance-on-the-preparation-o
 ZWE,2024-04-19-zwe-unicef-zimstat-census-data-profiles,,2026-10-19
 ZWE,2024-07-31-zwe-si-137-2024-economic-census-period-notice,,2026-11-15
 ZWE,2024-09-30-iati-xm-dac-41301-753658-technical-assistance-on-the-preparation-of-national-agricult,,2026-11-06
+ZWE,2024-10-19-zwe-tafadzwa-bandama-appointed-zimstat-director-general,,2026-12-20
 ZWE,2025-01-22-zwe-zdhs-2023-24,,2026-10-19
 ZWE,2025-03-25-zimstat-national-statistical-system,,2026-10-19
 ZWE,2025-05-22-zwe-digital-inclusivity-leaving-no-place-no-person-behind,,2026-11-02
@@ -1209,6 +1238,7 @@ ZWE,2025-07-21-open-data-inventory-odin-2026-11-10,,2026-11-11
 ZWE,2025-07-21-zimbabwe-climate-smart-school-census,,2026-10-19
 ZWE,2025-07-24-zimbabwenow-76-percent-businesses-unregistered,,2026-10-19
 ZWE,2025-10-22-zimstat-outdated-laws-hinder-delivery-of-statistics,,2026-10-19
+ZWE,2025-12-03-zwe-zimstat-rallies-partners-to-strengthen-data-systems-as-zimbabwe-prepar,,2026-12-20
 ZWE,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
 ZWE,2026-01-01-zwe-human-settlement-and-environmental-health-report-2025,,2026-11-24
 ZWE,2026-04-29-potraz-abridged-sector-performance-report-q4-2025,,2026-10-19

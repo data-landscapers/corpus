@@ -2,37 +2,37 @@ iso3,stage,use,bodies,rules,stage_sources
 AGO,4,inservice,several,,AGO-006
 BDI,no evidence,,,,
 BEN,4,inservice,several,,BEN-003
-BFA,2,underway,,,BFA-001;BFA-004
-BWA,unplaced,,,,
+BFA,3,inservice,,,BFA-006;BFA-005
+BWA,2,underway,,,BWA-002
 CAF,no evidence,,,,
 CIV,3,inservice,,,CIV-002;CIV-001
 CMR,4,inservice,several,,CMR-002
-COD,2,underway,,,COD-002
+COD,3,inservice,,,COD-003
 COG,3,inservice,,,COG-002
-COM,no evidence,,,,
-CPV,3,inservice,,,CPV-004
+COM,1,none,,,COM-001
+CPV,4,inservice,several,,CPV-005
 DJI,2,underway,,,DJI-001
 DZA,4,inservice,several,,DZA-002
 EGY,4,inservice,several,,EGY-007;EGY-002
 ERI,no evidence,,,,
-ETH,3,inservice,,,ETH-002
+ETH,4,inservice,several,,ETH-004
 GAB,3,inservice,,,GAB-001
 GHA,4,inservice,several,,GHA-003
 GIN,unplaced,,,,
 GMB,3,inservice,,,GMB-003;GMB-002
-GNB,no evidence,,,,
+GNB,3,inservice,,,GNB-001
 GNQ,3,inservice,,,GNQ-001
 KEN,4,inservice,several,,KEN-009
-LBR,3,inservice,,,LBR-001
-LBY,2,underway,,,LBY-001;LBY-002
+LBR,4,inservice,several,,LBR-004
+LBY,3,inservice,,,LBY-005
 LSO,3,inservice,,,LSO-002
 MAR,4,inservice,several,,MAR-007
 MDG,4,inservice,several,,MDG-003
 MLI,no evidence,,,,
-MOZ,3,inservice,,,MOZ-001
+MOZ,3,inservice,,,MOZ-002;MOZ-003
 MRT,4,inservice,several,,MRT-003
 MUS,3,inservice,,,MUS-002;MUS-009
-MWI,no evidence,,,,
+MWI,2,underway,,,MWI-001
 NAM,3,inservice,,,NAM-001;NAM-002
 NER,no evidence,,,,
 NGA,4,inservice,several,,NGA-006;NGA-008
@@ -40,14 +40,14 @@ RWA,4,inservice,several,,RWA-003
 SDN,3,inservice,,,SDN-001
 SEN,3,inservice,,,SEN-003
 SLE,3,inservice,,,SLE-002;SLE-003
-SOM,no evidence,,,,
+SOM,2,underway,,,SOM-001
 SSD,no evidence,,,,
 STP,no evidence,,,,
 SWZ,2,underway,,,SWZ-001
 SYC,3,inservice,,,SYC-002
 TCD,no evidence,,,,
-TGO,3,inservice,,,TGO-002
-TUN,3,inservice,,,TUN-003
+TGO,4,inservice,several,,TGO-004
+TUN,4,inservice,several,,TUN-007
 TZA,4,inservice,several,,TZA-003
 UGA,4,inservice,several,,UGA-005
 ZAF,4,inservice,several,,ZAF-011

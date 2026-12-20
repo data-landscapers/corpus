@@ -1,55 +1,55 @@
 iso3,stage,register,national,online,stage_sources
 AGO,4,inservice,nationwide,,AGO-003
 BDI,3,inservice,,,BDI-002;BDI-006
-BEN,3,inservice,,,BEN-001;BEN-005
-BFA,3,inservice,,,BFA-009;BFA-001
-BWA,2,underway,,,BWA-003;BWA-002
-CAF,2,underway,,,CAF-001;CAF-002
+BEN,3,inservice,,,BEN-007;BEN-001
+BFA,3,inservice,,,BFA-010;BFA-009
+BWA,4,inservice,nationwide,,BWA-005
+CAF,2,underway,,,CAF-003;CAF-001
 CIV,3,inservice,,,CIV-002
-CMR,2,underway,,,CMR-004;CMR-001
-COD,2,underway,,,COD-002;COD-003
+CMR,2,underway,,,CMR-005;CMR-004
+COD,2,underway,,,COD-009;COD-008
 COG,no evidence,,,,
-COM,no evidence,,,,
-CPV,2,underway,,,CPV-001
+COM,2,underway,,,COM-001
+CPV,3,inservice,,,CPV-004
 DJI,no evidence,,,,
-DZA,5,inservice,nationwide,online,DZA-005
-EGY,3,inservice,,,EGY-003;EGY-002
+DZA,5,inservice,nationwide,online,DZA-008;DZA-010
+EGY,3,inservice,,,EGY-004;EGY-003
 ERI,unplaced,,,,
-ETH,5,inservice,nationwide,online,ETH-002
-GAB,2,underway,,,GAB-003;GAB-001
-GHA,3,inservice,,,GHA-002;GHA-004
-GIN,2,underway,,,GIN-001
-GMB,2,underway,,,GMB-001
+ETH,3,inservice,,,ETH-008;ETH-001
+GAB,2,underway,,,GAB-005;GAB-008
+GHA,3,inservice,,,GHA-005;GHA-006
+GIN,3,inservice,,,GIN-002
+GMB,2,underway,,,GMB-004;GMB-005
 GNB,no evidence,,,,
 GNQ,no evidence,,,,
 KEN,3,inservice,,,KEN-001;KEN-004
-LBR,2,underway,,,LBR-002;LBR-001
-LBY,2,underway,,,LBY-001
-LSO,unplaced,,,,
-MAR,3,inservice,,,MAR-007
+LBR,2,underway,,,LBR-003;LBR-002
+LBY,2,underway,,,LBY-003;LBY-001
+LSO,1,none,,,LSO-002
+MAR,5,inservice,nationwide,online,MAR-005;MAR-012
 MDG,3,inservice,,,MDG-003
-MLI,no evidence,,,,
-MOZ,3,inservice,,,MOZ-001
+MLI,3,inservice,,,MLI-001
+MOZ,3,inservice,,,MOZ-003;MOZ-001
 MRT,3,inservice,,,MRT-005;MRT-006
-MUS,no evidence,,,,
-MWI,3,inservice,,,MWI-002
-NAM,3,inservice,,,NAM-001
-NER,2,underway,,,NER-004;NER-001
-NGA,2,underway,,,NGA-002
-RWA,3,inservice,,,RWA-001
-SDN,no evidence,,,,
-SEN,3,inservice,,,SEN-005
-SLE,2,underway,,,SLE-002;SLE-001
-SOM,no evidence,,,,
+MUS,3,inservice,,,MUS-003;MUS-001
+MWI,3,inservice,,,MWI-007;MWI-005
+NAM,3,inservice,,,NAM-001;NAM-002
+NER,2,underway,,,NER-006;NER-004
+NGA,3,inservice,,,NGA-005;NGA-008
+RWA,5,inservice,nationwide,online,RWA-004
+SDN,3,inservice,,,SDN-001;SDN-002
+SEN,2,underway,,,SEN-002;SEN-001
+SLE,2,underway,,,SLE-002;SLE-007
+SOM,3,inservice,,,SOM-001
 SSD,2,underway,,,SSD-002;SSD-004
 STP,unplaced,,,,
 SWZ,3,inservice,,,SWZ-001
 SYC,no evidence,,,,
-TCD,3,inservice,,,TCD-003
+TCD,3,inservice,,,TCD-004;TCD-003
 TGO,3,inservice,,,TGO-003
 TUN,5,inservice,nationwide,online,TUN-006;TUN-009
-TZA,3,inservice,,,TZA-001
-UGA,3,inservice,,,UGA-002;UGA-004
+TZA,3,inservice,,,TZA-006;TZA-007
+UGA,3,inservice,,,UGA-002;UGA-008
 ZAF,3,inservice,,,ZAF-001
-ZMB,3,inservice,,,ZMB-001;ZMB-003
-ZWE,3,inservice,,,ZWE-008
+ZMB,3,inservice,,,ZMB-006;ZMB-004
+ZWE,3,inservice,,,ZWE-006;ZWE-014

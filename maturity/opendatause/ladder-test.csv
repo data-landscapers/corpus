@@ -1,55 +1,55 @@
 iso3,stage,access,breadth,stage_sources
 AGO,2,published,,AGO-001;AGO-002
 BDI,3,licensed,,BDI-002
-BEN,2,published,,BEN-001
-BFA,5,licensed,many,BFA-007
-BWA,2,published,,BWA-001
-CAF,3,licensed,,CAF-007;CAF-003
-CIV,2,published,,CIV-001
-CMR,2,published,,CMR-001
-COD,2,published,,COD-002;COD-001
-COG,2,published,,COG-001
+BEN,4,licensed,several,BEN-005;BEN-006
+BFA,5,licensed,many,BFA-007;BFA-005
+BWA,2,published,,BWA-002;BWA-001
+CAF,4,licensed,several,CAF-006;CAF-018
+CIV,2,published,,CIV-003;CIV-006
+CMR,2,published,,CMR-003;CMR-002
+COD,5,licensed,many,COD-004;COD-008
+COG,4,licensed,several,COG-001;COG-004
 COM,2,published,,COM-003;COM-001
-CPV,2,published,,CPV-001;CPV-002
-DJI,2,published,,DJI-001
-DZA,unplaced,,,
+CPV,2,published,,CPV-003;CPV-001
+DJI,2,published,,DJI-002;DJI-001
+DZA,2,published,,DZA-002
 EGY,no evidence,,,
 ERI,no evidence,,,
-ETH,2,published,,ETH-003
-GAB,no evidence,,,
-GHA,2,published,,GHA-001;GHA-002
+ETH,2,published,,ETH-005;ETH-003
+GAB,2,published,,GAB-001
+GHA,2,published,,GHA-001;GHA-005
 GIN,2,published,,GIN-003
 GMB,2,published,,GMB-001;GMB-002
-GNB,4,licensed,several,GNB-002;GNB-005
+GNB,2,published,,GNB-006;GNB-001
 GNQ,no evidence,,,
-KEN,unplaced,,,
-LBR,4,licensed,several,LBR-003
-LBY,5,licensed,many,LBY-003
+KEN,2,published,,KEN-003;KEN-004
+LBR,5,licensed,many,LBR-008;LBR-012
+LBY,5,licensed,many,LBY-003;LBY-006
 LSO,2,published,,LSO-001
-MAR,2,published,,MAR-002;MAR-006
-MDG,3,licensed,,MDG-002
-MLI,3,licensed,,MLI-002
+MAR,2,published,,MAR-015;MAR-010
+MDG,4,licensed,several,MDG-003;MDG-002
+MLI,4,licensed,several,MLI-006;MLI-002
 MOZ,3,licensed,,MOZ-002
-MRT,2,published,,MRT-001
+MRT,2,published,,MRT-003;MRT-001
 MUS,2,published,,MUS-001;MUS-002
-MWI,2,published,,MWI-001
-NAM,2,published,,NAM-001
+MWI,2,published,,MWI-005;MWI-008
+NAM,2,published,,NAM-003;NAM-001
 NER,3,licensed,,NER-002
-NGA,unplaced,,,
-RWA,2,published,,RWA-002;RWA-001
-SDN,no evidence,,,
-SEN,4,licensed,several,SEN-004
-SLE,2,published,,SLE-006
+NGA,2,published,,NGA-002;NGA-006
+RWA,2,published,,RWA-003;RWA-002
+SDN,2,published,,SDN-001
+SEN,4,licensed,several,SEN-004;SEN-006
+SLE,2,published,,SLE-008;SLE-007
 SOM,3,licensed,,SOM-002
 SSD,3,licensed,,SSD-002
 STP,no evidence,,,
 SWZ,no evidence,,,
 SYC,2,published,,SYC-001
-TCD,no evidence,,,
-TGO,5,licensed,many,TGO-003
-TUN,no evidence,,,
-TZA,2,published,,TZA-002;TZA-003
-UGA,2,published,,UGA-003;UGA-004
-ZAF,3,licensed,,ZAF-003
-ZMB,4,licensed,several,ZMB-002
-ZWE,2,published,,ZWE-002;ZWE-001
+TCD,2,published,,TCD-003;TCD-002
+TGO,5,licensed,many,TGO-003;TGO-006
+TUN,2,published,,TUN-003;TUN-002
+TZA,4,licensed,several,TZA-002;TZA-005
+UGA,4,licensed,several,UGA-006;UGA-008
+ZAF,5,licensed,many,ZAF-004;ZAF-008
+ZMB,2,published,,ZMB-001;ZMB-003
+ZWE,2,published,,ZWE-004;ZWE-002
