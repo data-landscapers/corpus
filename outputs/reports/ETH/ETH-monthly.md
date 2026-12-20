@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: ETH
-ledger_rows: 70
+ledger_rows: 73
 not_held: 5
-record: 36d371fdcb6a
+record: 01a5c574a3ea
 ---
 
 # News, Nov – Dec 2026
@@ -1255,6 +1255,48 @@ Ethiopia's Ministry of National Strategy reported in November 2026 that rebasing
 **[Ethiopia’s GDP Rebase Captures Growth in Digital Financial Services](https://techafricanews.com/2026/11/09/ethiopia-gdp-rebase-captures-growth-in-digital-financial-services/)** — Tech Africa News, 9 November 2026
 
 Ethiopia's rebased national accounts put 2024/25 GDP at 24.03 trillion birr, against 15.09 trillion under the previous series, Tech Africa News reported on 9 November 2026. The reference year moved from 2015/16 to 2024/25 with IMF technical assistance, and digital financial services and ride-hailing platforms entered the count. Preliminary 2025/26 GDP is 31.86 trillion birr.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Integrated Household Survey (NIHS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Project Appraisal Document on a Proposed Credit to the Federal Democratic Republic of Ethiopia for a Modernizing Ethiopia's Statistical System Project](https://documents1.worldbank.org/curated/en/099111826134042877/pdf/BOSIB-6ed54105-72b0-4f7d-a4fb-5eeb757d2156.pdf)** — World Bank, 16 November 2026
+
+IDA credit SDR 36.9m (US$50m) to modernise Ethiopia's statistical system; cites Statistics Proclamation 1435/2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistical Business Register</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Project Appraisal Document on a Proposed Credit to the Federal Democratic Republic of Ethiopia for a Modernizing Ethiopia's Statistical System Project](https://documents1.worldbank.org/curated/en/099111826134042877/pdf/BOSIB-6ed54105-72b0-4f7d-a4fb-5eeb757d2156.pdf)** — World Bank, 16 November 2026
+
+Summarised under [National statistics](#national-statistics).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistical release calendar</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Project Appraisal Document on a Proposed Credit to the Federal Democratic Republic of Ethiopia for a Modernizing Ethiopia's Statistical System Project](https://documents1.worldbank.org/curated/en/099111826134042877/pdf/BOSIB-6ed54105-72b0-4f7d-a4fb-5eeb757d2156.pdf)** — World Bank, 16 November 2026
+
+Summarised under [National statistics](#national-statistics).
 
 </div>
 
