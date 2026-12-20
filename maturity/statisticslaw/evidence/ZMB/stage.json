@@ -8,9 +8,9 @@
       "reach": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZMB-001;ZMB-003",
+      "stage_sources": "ZMB-007;ZMB-009",
       "gaps": "No source found names a decree, regulation or order made under the law.",
-      "note": "Counted from the four questions by study-ladder-statisticslaw.py.",
+      "note": "The 2018 Act is in force (ZMB-007, ZMB-009). The board announced a new Statistician-General effective 26 March 2026 (ZMB-010), but no decree, regulation or order made under the Act is held, so 3.",
       "as_at": "2026-12-20"
     }
   ]

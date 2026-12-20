@@ -8,9 +8,9 @@
       "reach": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TZA-006;TZA-003",
+      "stage_sources": "TZA-007;TZA-006",
       "gaps": "No source found names a decree, regulation or order made under the law.",
-      "note": "Counted from the four questions by study-ladder-statisticslaw.py.",
+      "note": "The Act is in force (TZA-007). The third Management Board was inaugurated on 23 February 2026 (TZA-008), but no decree, regulation or order made under the Act is held, so 3.",
       "as_at": "2026-12-20"
     }
   ]

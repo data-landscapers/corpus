@@ -10,7 +10,7 @@
       "flags": "",
       "stage_sources": "CPV-002;CPV-004",
       "gaps": "No source found names a decree, regulation or order made under the law.",
-      "note": "Counted from the four questions by study-ladder-statisticslaw.py.",
+      "note": "The 2019 law is in force (CPV-002). The National Statistics Council met on 27 September 2025 to assess its application (CPV-006), but no decree, regulation or order made under it is held, so 3.",
       "as_at": "2026-12-20"
     }
   ]

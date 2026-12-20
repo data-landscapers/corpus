@@ -8,9 +8,9 @@
       "reach": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "NAM-006;NAM-002",
+      "stage_sources": "NAM-010;NAM-006",
       "gaps": "No source found names a decree, regulation or order made under the law.",
-      "note": "Counted from the four questions by study-ladder-statisticslaw.py.",
+      "note": "The 2011 Act is in force (NAM-010). The board extended the Statistician-General's term on 30 September 2026 under section 23 (NAM-011), but no decree, regulation or order made under the Act is held, so 3.",
       "as_at": "2026-12-20"
     }
   ]

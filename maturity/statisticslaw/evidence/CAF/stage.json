@@ -3,14 +3,14 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "3",
+      "stage": "4",
       "standing": "in-force",
-      "reach": "",
+      "reach": "rules",
       "cap": "",
       "flags": "",
-      "stage_sources": "CAF-007;CAF-004",
-      "gaps": "No source found names a decree, regulation or order made under the law.",
-      "note": "Counted from the four questions by study-ladder-statisticslaw.py.",
+      "stage_sources": "CAF-010;CAF-007",
+      "gaps": "No source found dates an act done under the law in the last three years beyond a decree: its council or board appointed or meeting, a standard, calendar or statistical visa issued, or a penalty.",
+      "note": "Decree 24.032 of 10 February 2024 approved the statutes of ICASEES, the body the 2001 law creates (CAF-010), a rule made under it, so 4. No act under the law in the last three years is held.",
       "as_at": "2026-12-20"
     }
   ]

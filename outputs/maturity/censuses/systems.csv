@@ -12,6 +12,7 @@ AGO,RGPH 2024,RGPH 2024,census,,INE Angola,,2026-02-24-ago-apenas-6-dos-agregado
 AGO,Inquérito de Indicadores Múltiplos e de Saúde 2015-16,IIMS 2015-16,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 AGO,Integrated household survey (IHS) 2008/09,IHS 2008/09,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 AGO,Business Census (REMPE),REMPE,other,,INE,,2026-09-25-ago-implementation-status-results-report-angola-strengthening-statistical
+AGO,RGPH 2024,RGPH 2024,census,,Instituto Nacional de Estatistica,,2024-01-17-ago-ia-reuniao-plenaria-extraordinaria-do-conselho-nacional-de-estatistica
 BDI,RGPHAE 2024,RGPHAE 2024,census,digital enumeration,INSBU,,2026-08-28-bdi-gnq-cooperation-sud-sud-recensement-numerique
 BDI,RGPHAE 2024,RGPHAE 2024,census,,INSBU,,2025-03-27-bdi-insbu-rgphae-2024-tableaux-resultats
 BDI,RGPHAE 2024,RGPHAE 2024,census,,Bureau Central du Recensement / INSBU,,2025-03-27-burundi-decret-100-032-resultats-preliminaires-rgphae-2024
@@ -92,6 +93,8 @@ CAF,Population census 2003,Census 2003,census,,,,2025-12-09-statistical-performa
 CAF,RGPH-4,RGPH-4,census,tablets,ICASEES,,2025-09-01-caf-education-annuaire-statistique-2023-2024
 CAF,RGPH-4,RGPH-4,census,,ICASEES,,2026-12-09-xca-icasees-atelier-odp2-sdmx-cemac
 CAF,RGPH-4,RGPH-4 2025-2026,census,CAPI tablet collection,ICASEES,national,2026-12-12-caf-rgph4-resultats-6-millions-icasees
+CAF,RGPH-4,RGPH-4 2026,census,,ICASEES,,2026-02-07-caf-icasees-mission-de-revue-de-la-banque-mondiale-a-bangui
+CAF,EHCVM2,EHCVM2 2026,census,,ICASEES,,2026-02-07-caf-icasees-mission-de-revue-de-la-banque-mondiale-a-bangui
 CIV,MICS 2026,MICS 2026,survey,,ANStat with UNICEF,,2026-05-11-cote-divoire-mics-2026-phase-nationale-collecte-anstat-unicef
 CIV,MICS 2026,MICS 2026,survey,,ANStat with UNICEF,,2026-05-11-unicef-civ-2026-mics-2026-equipment
 CIV,RGEE-CI,RGEE-CI 2025,other,,ANStat,,2025-06-07-recensement-general-entreprises-etablissements-rgee-ci
@@ -122,6 +125,7 @@ CMR,Malaria Indicator Survey 2020-2021,MIS 2020-21,other,,,,2026-10-08-world-dev
 CMR,Population census 2005,Census 2005,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
 CMR,ECAM5 2021-2022,ECAM5 2021-2022,census,,Institut National de la Statistique,,2024-04-30-cmr-resultats-de-la-5eme-enquete-camerounaise-aupres-des-menages-ecam5-com
 CMR,4th General Population and Housing Census,4th General Population and Housing Census 2026,census,,,,2026-10-08-cmr-protection-factsheet-unhcr-cameroon-multi-country-office-mco-jan-aug-2
+CMR,RGPH-4,RGPH-4 (collection planned 2026),census,,,,2025-11-14-cmr-systeme-dinformation-statistique-le-cameroun-franchit-le-cap-de-la-mod
 COD,RGPH-2,RGPH-2 2026,census,,"Institut national de la statistique, Bureau central de recensement; Ministry of Plan",,2026-10-01-cod-recensement-identification-et-enrolement-en-rdc-ce-quil-faut
 COD,RGPH-2,RGPH-2 2026,census,,"Institut national de la statistique, Bureau central de recensement; Ministry of Plan",,2026-09-01-cod-cartographie-recensement-numerique-okapi
 COD,RGPH-2,RGPH-2 2026,census,,"Institut national de la statistique, Bureau central de recensement; Ministry of Plan",,2026-07-11-rgph-2-donnees-fiables-planification-actualite
@@ -189,6 +193,7 @@ DJI,Population census 2009,Census 2009,census,,,,2026-10-08-world-development-in
 DJI,COVID-19 National Panel Phone Survey 2021,Phone panel 2021,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 DJI,Priority survey 2017,Priority survey 2017,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 DJI,Population census 2009,Census 2009,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
+DJI,3rd RGPH,RGPH-3,census,,INSTAD,,2024-09-25-dji-instad-tenue-de-la-6eme-reunion-du-comite-de-programme-statistique-et
 DZA,Population census 2022,Census 2022,census,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 DZA,MICS 2018-2019,MICS 2018-2019,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 DZA,Integrated household survey 2011,IHS 2011,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
@@ -272,6 +277,7 @@ GMB,Gambia Labour Force Survey (GLFS),GLFS 2023-2026,survey,,Gambia Bureau of St
 GMB,2024 Digital Population and Housing Census,Census 2024,census,digital data collection,Gambia Bureau of Statistics,,2024-09-17-gmb-unfpa-launch-2024-census-preliminary-report
 GMB,GBoS Microdata Catalog,GBoS Microdata Catalog (microdata.gbosdata.org),other,NADA,Gambia Bureau of Statistics,,2026-07-02-gmb-gbos-microdata-catalog
 GMB,Integrated household survey (IHS) 2015,IHS 2015,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
+GMB,Gambia census 2024,Population and Housing Census 2024,census,,Gambia Bureau of Statistics,,2024-11-26-gmb-gbos-commemorates-african-statistics-day
 GNB,RGPH-4 2026,RGPH-4 2026,census,CAPI tablets,INE Guinea-Bissau,,2026-07-24-ang-rgph4-banco-mundial-capacidade-estatistica
 GNB,RGPH-4 2026,RGPH-4 2026,census,CAPI tablets,INE Guinea-Bissau,,2026-07-23-ang-rgph4-resultados-preliminares-ine
 GNB,RGPH-4 2026,RGPH-4 2026,census,CAPI tablets,INE Guinea-Bissau,,2026-07-23-guinea-bissau-rgph4-first-fully-digital-census-preliminary-results
@@ -352,6 +358,9 @@ LSO,Expenditure survey/budget survey 2010,Lesotho,survey,,,,2026-10-08-world-dev
 LSO,2016 population census,Lesotho,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
 LSO,Lesotho Population and Housing Census 2026,Census 2026; LFS 2024,census,https://www.bos.gov.ls/,Lesotho Bureau of Statistics,,2026-01-01-lso-lesotho-bureau-of-statistics
 LSO,2026 Population and Housing Census,Census 2026,census,digital enumeration,Bureau of Statistics,,2026-12-17-lso-census-2-09-million-digital
+LSO,Lesotho census 2026,Lesotho census 2026,census,,Lesotho Bureau of Statistics,,2026-12-20-lso-census-results-maseru-grows-south-empties
+LSO,2026 Population and Housing Census,Census 2026,census,hand-held tablets,Lesotho Bureau of Statistics,,2026-06-12-lso-from-lipitso-to-pixels-why-lesothos-2026-digital-census-needs-an-acces
+LSO,Lesotho census 2026,Population and Housing Census 2026,census,,Bureau of Statistics,,2026-01-13-lso-publicity-committee-gears-up-for-the-2026-census
 MAR,EMO2026,EMO2026,survey,,HCP,,2026-05-04-emo2026-marche-travail-t1-2026
 MAR,RGPH 2024,RGPH 2024,census,,HCP,,2026-05-04-emo2026-marche-travail-t1-2026
 MAR,ENET 2026-2027,ENET 2026-2027,survey,,HCP,,2026-04-02-hcp-enquete-emploi-du-temps-2026-2027
@@ -496,6 +505,7 @@ NAM,Demographic and Health Survey 2013,Namibia,survey,,,,2026-10-08-world-develo
 NAM,Expenditure survey/budget survey (ES/BS) 2015,Namibia,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 NAM,2023 Population and Housing Census,Census 2023,census,,Namibia Statistics Agency,,2026-08-05-nam-nsa-releases-2023-census-public-use-microdata-sample-pums-for-public-a
 NAM,Population and Housing Census,Census 2023,census,,,,2026-10-21-nam-amutse-sets-80-electricity-access-target
+NAM,Namibia PHC 2023,Population and Housing Census 2023,census,,Namibia Statistics Agency,,2026-09-30-nam-nsa-board-extends-statistician-general-alex-shimuafenis-term-to-2031
 NER,5e RGPH,RGPH-5,census,,Institut National de la Statistique,,2026-07-29-lesahel-diffa-chefs-traditionnels-5e-rgph
 NER,5e RGPH,RGPH-5,census,,Institut National de la Statistique,,2025-10-09-niger-lesahel-synpis-congres-recensement
 NER,5e RGPH,RGPH-5,census,,Institut National de la Statistique,,2025-09-24-ins-niger-regen-rapport-general
@@ -522,6 +532,7 @@ NGA,Nigeria Labour Force Survey Q1 2024,NLFS Q1 2024,census,NBS microdata catalo
 NGA,DHS 2023-24,DHS 2023-24,census,,,,2026-06-01-nga-a-statistical-profile-of-birth-registration-in-nigeria
 NGA,Multiple Indicator Cluster Survey 2021,Nigeria,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 NGA,Integrated household survey (IHS) 2009/10,Nigeria,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
+NGA,MICS7,MICS7 2026,census,,National Bureau of Statistics,,2026-08-26-nga-nbs-convenes-1st-bi-annual-nccs-meeting-in-kano-calls-for-data-driven
 RWA,Foreign Private Capital Census 2025,Foreign Private Capital Census 2025,other,,NISR,,2026-02-17-foreign-private-capital-census-2025
 RWA,RDHS 2025,DHS 2025,survey,,NISR,,2026-01-06-seventh-rdhs-released
 RWA,RPHC5 2022,RPHC5 2022,census,,NISR,,2023-02-01-rphc5-main-indicators-report
@@ -587,6 +598,8 @@ SLE,2026 Population and Housing Census,Census 2026,census,digital tablets (first
 SLE,2026 Population and Housing Census,Census 2026,census,digitised enumeration maps,Statistics Sierra Leone,,2026-12-04-sle-chief-minister-hails-2026-census-says-government-funded-95-of-exercise
 SLE,2026 Population and Housing Census,Population and Housing Census 2026,census,tablet collection,Statistics Sierra Leone,national,2026-12-12-sle-apc-digital-census-recovery-plan
 SLE,2026 Population and Housing Census,2026 Population and Housing Census,census,offline tablets,Statistics Sierra Leone,,2026-12-16-sle-statistics-sl-chief-reports-97-listing-and-89-enumeration-co
+SLE,2026 Population and Housing Census,2026 Population and Housing Census,census,"Census tablets, offline capture",Statistics Sierra Leone,,2026-12-20-sle-official-press-statement-by-the-chief-census-officer-statistician-general-on-the
+SLE,Population and Housing Census,Population and Housing Census,census,,Statistics Sierra Leone,,2026-04-20-sle-statistics-sierra-leone-council-approves-key-committees-advances-censu
 SOM,MICS-7,MICS-7 2026,survey,,"SNBS with World Bank, UNICEF, WHO",,2026-03-26-snbs-mics-7-launch
 SOM,Somali Population and Housing Census (SPHC),SPHC,census,,SNBS,,2025-09-21-somalia-population-housing-census-programme
 SOM,Somalia Demographic and Health Survey,DHS 2020,survey,,,,2026-03-02-somali-women-financial-inclusion-digital-divide-study
@@ -638,6 +651,7 @@ SWZ,FinScope Eswatini 2026 Consumer Survey,FinScope 2026,survey,,"Central Bank o
 SWZ,FinScope Eswatini 2026 Consumer Survey,FinScope 2026,survey,,"Central Bank of Eswatini with CSO, ESEPARC, FinMark Trust",,2026-07-24-cbe-launches-survey-financial-inclusion-eswatini
 SWZ,Expenditure survey/budget survey 2009/10,ES/BS 2009/10,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 SWZ,2025 Labour Force Survey,Labour Force Survey 2025,survey,,,,2026-12-17-swz-ai-answer-to-unemployment-opinion
+SWZ,Population and Housing Census 2026,Population and Housing Census 2026,census,,Central Statistical Office,,2026-08-04-swz-population-census-key-to-eswatini-youth-employment-opportunities-proje
 SYC,Census of Economic Activities,CEA 2026-27,other,,National Bureau of Statistics,,2026-04-01-nbs-seychelles-linkedin-census-economic-activities-second-pilot
 SYC,Census of Economic Activities,CEA 2026-27,other,,National Bureau of Statistics,,2025-11-11-nation-sc-census-economic-activities-pilot
 SYC,Population and Housing Census 2022,PHC 2022,census,digital,National Bureau of Statistics,,2024-03-01-nbs-seychelles-population-housing-census-2022-main-report
@@ -680,6 +694,9 @@ TGO,Annual school census (StatEduc),School census,other,StatEduc; DHIS2,Ministry
 TGO,RNA-5 (5th National Agricultural Census),RNA-5,other,,,,2025-01-01-togo-rna5-land-security-smallholder-households
 TGO,Multiple Indicator Cluster Survey 2017,MICS 2017,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 TGO,Core Welfare Indicator Questionnaire Survey 2015,CWIQ 2015,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
+TGO,RGPH-5,RGPH-5 2022,census,,INSEED,,2026-01-01-tgo-systeme-statistique-national-ssn-production-de-donnees-socio-demograph
+TGO,EHCVM-2,EHCVM-2 2021-2022,census,,INSEED,,2026-01-01-tgo-systeme-statistique-national-ssn-production-de-donnees-socio-demograph
+TGO,EDST-IV,EDST-IV 2026,census,,INSEED,,2026-01-01-tgo-systeme-statistique-national-ssn-production-de-donnees-socio-demograph
 TUN,RGPH 2024,RGPH 2024,census,,INS Tunisia,,2026-05-15-tunisie-ins-flash-projection-population-2025-2054
 TUN,RGPH 2024,RGPH 2024,census,,INS Tunisia,,2025-09-01-ins-flash-logements-rgph2024-electrification
 TUN,RGPH 2024,RGPH 2024,census,,INS Tunisia,,2025-09-01-ins-protection-sociale-rgph-2024-administrative

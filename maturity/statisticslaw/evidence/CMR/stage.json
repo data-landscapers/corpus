@@ -3,14 +3,14 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "4",
+      "stage": "5",
       "standing": "in-force",
-      "reach": "rules",
+      "reach": "applied",
       "cap": "",
       "flags": "",
-      "stage_sources": "CMR-001;CMR-002",
-      "gaps": "No source found dates an act done under the law in the last three years beyond a decree: its council or board appointed or meeting, a standard, calendar or statistical visa issued, or a penalty.",
-      "note": "Counted from the four questions by study-ladder-statisticslaw.py.",
+      "stage_sources": "CMR-006;CMR-005;CMR-002",
+      "gaps": "Nothing on the four questions.",
+      "note": "Decree 2021/690 (CMR-001) and decree 2025/00534/PM (CMR-005) are rules made under the 2020 law (CMR-002). The National Statistical Information Council, part of the system the law sets up, held its first session on 13 November 2025 (CMR-006), an act under the law inside three years, so 5.",
       "as_at": "2026-12-20"
     }
   ]

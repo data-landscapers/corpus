@@ -10,7 +10,7 @@
       "flags": "",
       "stage_sources": "ZWE-004;ZWE-001",
       "gaps": "No source found names a decree, regulation or order made under the law.",
-      "note": "Counted from the four questions by study-ladder-statisticslaw.py.",
+      "note": "The Act is in force (ZWE-001, ZWE-004). The board appointed a Director-General on 17 October 2024 under section 9 (ZWE-007), but no decree, regulation or order made under the Act is held, so 3.",
       "as_at": "2026-12-20"
     }
   ]
