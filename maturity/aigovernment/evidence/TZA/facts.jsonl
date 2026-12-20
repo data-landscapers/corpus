@@ -104,3 +104,5 @@
 {"n": 388, "slug": "2026-12-15-xaf-accountability-lab-eight-lessons", "facts": [], "systems": [], "note": "Nothing stated."}
 {"n": 389, "slug": "2026-12-17-regional-ca-kenya-atu-leadership", "facts": [], "systems": [], "note": "The document states nothing the study asks for this country."}
 {"n": 390, "slug": "2026-12-17-tza-closing-the-circle-digital4tanzania-at-the-2nd-tanzania-ai-forum-2026", "facts": [], "systems": [], "note": "No government body is said to use or test an AI system."}
+{"n": 392, "slug": "2026-12-18-tza-citizen-latra-ai-cameras-buses", "facts": [], "systems": [{"system": "telematics", "country_label": "Tanzania", "class": "other", "platform": "", "owner": "Land Transport Regulatory Authority (Latra)", "tiers": ""}], "note": "The AI camera system belongs to transport sector management, not general public administration."}
+{"n": 393, "slug": "2026-12-18-xaf-orf-ai-diffusion-india-africa", "facts": [], "systems": [], "note": "No government use of AI stated."}

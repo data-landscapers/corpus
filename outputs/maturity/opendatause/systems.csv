@@ -19,6 +19,7 @@ BEN,Open Data portal of the National Statistical System,BEN (INStaD),open,SDMX 2
 BEN,data.gouv.bj,data.gouv.bj,open,,ASIN,,2025-01-01-ben-transformer-les-donnees-geospatiales-du-benin-en-levier-de-politique-p
 BEN,SIG ODD,SIG ODD (sigodd.gouv.bj/fr/download),open,,Ministry of Development and Coordination of Government Action,,2024-01-01-ben-telecharger-les-donnees-des-ministeres-de-2024
 BEN,J'aime ma langue,J'aime ma langue dataset on Hugging Face (https://lnkd.in/eVrU8tDn),open,Hugging Face,Government of Benin,,2026-12-02-ben-695-hours-of-fongbe-speech-2-420-contributors-all-12-departments-of-be
+BEN,INStaD Open Data portal,INStaD Open Data portal,open,NADA,INStaD,,2026-04-07-ben-l-instad-renforce-la-gouvernance-statistique-et-environnementale-du-be
 BFA,Initiative Open Data du Burkina (BODI),"Burkina Open Data Initiative (BODI), project of the digital economy ministry executed by ANPTIC",other,central data platform (planned in the order),Ministry of Digital Economy and Posts; ANPTIC,,2015-11-10-bfa-mdenp-arrete-bodi-open-data-initiative
 BFA,Burkina Open Data Initiative (BODI) platform,Burkina Open Data Initiative (BODI) open data platform,open,,Ministry of Economy and Finance; ANPTIC,,2014-06-05-bfa-burkina24-open-data-platform-launch
 BFA,Burkina Open Data Initiative (BODI),Burkina Open Data Initiative (BODI) project,other,,ANPTIC,,2026-08-02-100-visages-du-burkina-digital-michael-folane
@@ -160,6 +161,7 @@ GHA,Fisheries Information System,"Fisheries Information System (online, no addre
 GHA,StatsBank,StatsBank (statsbank.statsghana.gov.gh),open,,Ghana Statistical Service,,2025-05-27-gha-ghana-and-morocco-advance-in-open-data
 GHA,Bank of Ghana Database Portal,Ghana Bank of Ghana https://app.datawarehousepro.com/go/bog/,open,,Bank of Ghana,,2024-02-05-gha-press-release-launch-of-a-beta-version-of-bank-of-ghana-s-macroeconomi
 GHA,MoFA SRID datasets,srid.mofa.gov.gh/datasets,open,,Ministry of Food and Agriculture,,2025-12-17-gha-mofa-srid-datasets
+GHA,Ghana Air Quality Data Hub,national air quality data hub (online platform),other,online platform,Environmental Protection Authority,,2026-12-19-gha-national-air-quality-data-hub
 GIN,"Government sites of the Ministry of Mines, CPDM, SOGUIPAMI, Chambre des Mines and BCRG",www.mines.gov.gn; www.cpdm.org; www.soguipami-gn.com; www.chambredesmines.gn.org,open,,"Ministry of Mines, CPDM, SOGUIPAMI, Chambre des Mines, BCRG",,2017-01-01-itie-guinee-politique-gmp-donnees-ouvertes
 GIN,Contrats miniers Guinee,www.contratsminiersguinee.com,open,,,,2017-01-01-itie-guinee-politique-gmp-donnees-ouvertes
 GIN,ITIE-Guinee website (Excel and PDF publication),ITIE-Guinee website,other,,ITIE-Guinee steering committee,,2017-01-01-itie-guinee-politique-gmp-donnees-ouvertes

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "hmis",
-      "stage": "no evidence",
-      "system": "",
+      "stage": "2",
+      "system": "underway",
       "linked": "",
       "completeness": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found says whether health reporting runs through a national information system.",
-      "note": "No evidence row is held on the sub-indicator.",
-      "as_at": "2026-11-05"
+      "stage_sources": "MUS-001",
+      "gaps": "No source found since October 2023 says: is a national one in service.",
+      "note": "The health minister told the National Assembly on 18 December 2026 that the e-Health project has been extended four times to March 2027 and its system still awaits validation, so under way. Nothing shows facilities reporting through it.",
+      "as_at": "2026-12-20"
     }
   ]
 }

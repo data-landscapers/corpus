@@ -319,9 +319,10 @@ Guinea-Bissau's draft access to information law was validated in April 2024 and 
 
 ### Lesotho: 2 Nascent
 
-Lesotho's Access and Receipt of Information Bill of 2000 had not been passed by 2021; no law is in force.
+Lesotho had no access to information law in June 2026; a bill drafted in 2021 was still before parliament in 2024.
 
-- The SBC4D/IREX assessment for MCC and LMDA (September 2021) says Lesotho has no real freedom of information law, and that the Access and Receipt of Information Bill of 2000, drafted by the Law Reform Commission, has not been passed by Parliament despite civil society campaigns ([source, 2021-09](https://pub.sbc4d.com/2022/lesotho_full_final.pdf)).
+- MISA Lesotho states that Lesotho has no access to information law, and that an Access to Information Bill initiated in 2021 by the National Reforms Authority is still awaiting parliament's approval ([source, 2024-09-29](https://lesotho.misa.org/2024/09/29/media-statement-on-commemoration-of-the-international-day-for-universal-access-to-information-iduai-in-lesotho/)).
+- The Minister of Information, Communications, Science, Technology and Innovation confirmed on 10 October 2024 that the Access to Information Bill remains a national reform priority under the National Reforms Transition Office ([source, 2024-10-10](https://monitor.civicus.org/explore/csos-denounce-proposed-cyber-law-lack-of-access-to-information-law/)).
 
 ### Libya: 2 Nascent
 

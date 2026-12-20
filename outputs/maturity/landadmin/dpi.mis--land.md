@@ -23,10 +23,10 @@ The AU Framework and Guidelines on Land Policy asks for a computerised land info
 | 5 Mature | 5 |
 | 4 Operating | 4 |
 | 3 Established | 15 |
-| 2 Nascent | 17 |
+| 2 Nascent | 18 |
 | 1 Absent | 1 |
 | Unplaced | 5 |
-| No evidence | 7 |
+| No evidence | 6 |
 
 ## Countries
 
@@ -220,6 +220,12 @@ A land information system was under way in 2025; none in service is on record.
 
 - Afrique-sur7 reports that the DRC relaunched its land cadastre digitisation project, e-Foncier, with Dubai firm Oxinus after the 2022 eProseed contract failed, and that a meeting led to e-Foncier being integrated into the country's land management ([source, 2025-02-04](https://www.afrique-sur7.fr/rdc-projet-de-numerisation-du-foncier-relance)).
 
+### Gabon: 2 Nascent
+
+A land and cadastral database was agreed with a company in 2026; no system in service is known.
+
+- Ecofin Agency reports Gabon's Ministry of Housing signed a memorandum with SNEDAI Group in September 2026 for a land and cadastral database to move cadastral services to digital, and held talks on 16 December 2026 with Tahaluf-National Pulse on linking ANUTTC's land systems ([source, 2026-09](https://www.ecofinagency.com/news-digital/1812-61978-gabon-holds-talks-with-uae-group-to-digitize-land-administration)).
+
 ### Gambia: 2 Nascent
 
 A land information system was under way in 2026; none in service is on record.
@@ -344,12 +350,6 @@ Nothing found names a land information system or says there is none, so no stage
 Not established: Nothing found says how land transactions are processed.
 
 ### Equatorial Guinea: No evidence
-
-Nothing found names a land information system or says there is none, so no stage is set.
-
-Not established: Nothing found says how land transactions are processed.
-
-### Gabon: No evidence
 
 Nothing found names a land information system or says there is none, so no stage is set.
 

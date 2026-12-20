@@ -8,10 +8,10 @@
       "reach": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LSO-001",
+      "stage_sources": "LSO-002;LSO-004",
       "gaps": "No source found says an access to information law is in force.",
-      "note": "Counted from the four questions by study-ladder-accesstoinformationlaw.py.",
-      "as_at": "2026-12-07"
+      "note": "MISA Lesotho said in June 2026 that the country has no specific access to information law, and the bill of 2021 was still before parliament in 2024. A draft is on record, so stage 2.",
+      "as_at": "2026-12-20"
     }
   ]
 }

@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "SEN-004;SEN-001",
       "gaps": "Nothing found says registration gives one number shared with tax or social security; the RCCM records beneficial owners, with an extract of 262 companies, but nothing found says the register holds the beneficial owners of every company.",
-      "note": "Restaged on the rewritten rung 5 (Bill, 2026-10-25): beneficial owners of every company recorded, with question 3 shown by its own evidence; the held filings fall short of every company.",
-      "as_at": "2026-10-25"
+      "note": "Senegal had a digital NINEA platform in January 2025 and a company-creation office, and plans an online e-BCE platform for 29 December 2026. Beneficial owners are held for 262 companies, not every company, so stage 3.",
+      "as_at": "2026-12-20"
     }
   ]
 }

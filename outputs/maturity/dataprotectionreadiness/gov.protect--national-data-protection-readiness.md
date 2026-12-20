@@ -85,12 +85,12 @@ Ghana's commission registered 2,575 data controllers in 2026 and referred a clin
 
 ### Kenya: 5 Mature
 
-A data protection law is in force and the authority has ruled since 2022, 459 determinations by 2026; its first commissioner leaves in November 2026.
+A data protection law is in force and the authority has issued 459 determinations since 2020; a commissioner was appointed in December 2026.
 
 - Kassait says the ODPC took enforcement actions against the Ministry of Agriculture and Migori County Assembly, and issued 459 determinations in six years ([source, 2026-11-13](https://techtrendske.co.ke/2026/11/13/kenya-data-protection-law-ai-regulation/)).
 - The update states Kenya's data protection authority had over 110 decisions in 2025 and began 2026 with a firm stance against violations ([source, 2025](https://www.techhiveadvisory.africa/insights/bimonthly-update-on-privacy-in-africa-january-february-2026)).
 - Kassait says the ODPC has issued a guidance note on AI use for data controllers ([source, 2026-11-13](https://www.kbc.co.ke/kassait-calls-for-reforms-central-data-pool-as-she-exits-data-protection-office/)).
-- The report says Immaculate Kassait has headed the ODPC for six years, leaving on 16 November 2026 ([source, 2026-11-13](https://www.kbc.co.ke/kassait-calls-for-reforms-central-data-pool-as-she-exits-data-protection-office/)).
+- President Ruto appointed Lydia Chelagat Sitieinei Data Commissioner by Gazette Notice No. 19485 of 18 December 2026, taking effect that day ([source, 2026-12-18](https://the-star.co.ke/news/2026-12-19-ruto-appoints-lydia-sitieinei-as-new-data-commissioner)).
 
 ### Mali: 5 Mature
 

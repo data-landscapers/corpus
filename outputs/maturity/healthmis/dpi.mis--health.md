@@ -23,10 +23,10 @@ The Africa CDC Digital Transformation Strategy asks for national digital health 
 | 5 Mature | 11 |
 | 4 Operating | 6 |
 | 3 Established | 25 |
-| 2 Nascent | 7 |
+| 2 Nascent | 8 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
-| No evidence | 4 |
+| No evidence | 3 |
 
 ## Countries
 
@@ -346,6 +346,12 @@ A health information system was under way in 2026; a national one in service is 
 
 - FHI 360 EpiC Lesotho's June 2026 request for proposal has the consultant coordinate integration and interoperability of project systems (LEAD, Infolink, DHIS2 Tracker) with the national DHIS2 platform, supporting MoH and DHMTs in project-supported districts ([source, 2026-06-19](https://selibeng.com/epic-lesotho-consultancy-digital-health-and-data-analytics/)).
 
+### Mauritius: 2 Nascent
+
+A national health information system was still awaiting validation in December 2026; one in service is not on record.
+
+- Health minister Anil Bachoo told the National Assembly on 18 December 2026 that the e-Health project, a contract awarded on 10 January 2024 and extended four times to 15 March 2027, has cost Rs 563 million since 2022 and the system is still awaiting validation ([source, 2026-12-18](https://www.lemauricien.com/actualites/politique/pnq-projet-e-health-rs-563-millions-depensees-et-une-quatrieme-prolongation-du-contrat-jusquau-15-mars-2027/726079/)).
+
 ### South Africa: Unplaced
 
 Nothing found since 2023 names a national health information system, so no stage is set.
@@ -353,12 +359,6 @@ Nothing found since 2023 names a national health information system, so no stage
 Not established: Nothing found since October 2023 says whether a health information system is under way or in service.
 
 ### Algeria: No evidence
-
-Nothing found names a national health information system or says there is none, so no stage is set.
-
-Not established: Nothing found says whether health reporting runs through a national information system.
-
-### Mauritius: No evidence
 
 Nothing found names a national health information system or says there is none, so no stage is set.
 

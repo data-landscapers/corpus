@@ -208,3 +208,11 @@
 {"n": 576, "slug": "2026-12-17-egy-eset-efinance-mou-cairo-ict", "facts": [], "systems": [], "note": "No government body is said to use AI."}
 {"n": 577, "slug": "2026-12-17-egy-ict-minister-new-valley-digital-projects", "facts": [], "systems": [], "note": "Only AI training for government staff; no AI system in use."}
 {"n": 578, "slug": "2026-12-17-egypt-mcit-new-valley-digital-agreements", "facts": [], "systems": [], "note": "An MoU plans to build governorate bodies' capacity to use AI; no system is tendered, piloted or in use."}
+{"n": 580, "slug": "2026-12-17-egy-draft-law-digital-healthcare-telehealth", "facts": [], "systems": [], "note": "The only AI use mentioned is in health surgery, a sector system, not general public administration."}
+{"n": 581, "slug": "2026-12-18-xaf-orf-ai-diffusion-india-africa", "facts": [], "systems": [], "note": "No government use of AI stated."}
+{"n": 582, "slug": "2026-12-17-xaf-eca-innovation-cafe-afigf", "facts": [], "systems": [], "note": "DevisionX is described as designed for government deployment, but no government user is named."}
+{"n": 583, "slug": "2026-12-17-xna-las-arabic-digital-ai-mou", "facts": [], "systems": [], "note": "No Egyptian government body's use of AI is stated; Egyptian ministers only attended the event."}
+{"n": 584, "slug": "2026-12-17-xna-las-escwa-mou-ai-governance-cybersecurity", "facts": [], "systems": [], "note": "Nothing on AI use in Egypt's public administration."}
+{"n": 598, "slug": "2026-12-20-egy-capmas-codgs20-african-statistics-charter", "facts": [], "systems": [], "note": "No government AI system stated."}
+{"n": 599, "slug": "2026-12-20-egy-capmas-unified-data-exchange-platform", "facts": [{"sub_indicator": "govai", "aspect": "use", "value": "underway", "fact": "CAPMAS head Akram El-Gohary said at an ESCWA workshop in Cairo that the agency's development plan includes expanding its use of AI techniques and big data analysis in statistical work.", "as_of": "2026-12-20", "date_precision": "day", "system": "CAPMAS statistical work AI", "class": "govai"}], "systems": [], "note": ""}
+{"n": 600, "slug": "2026-12-20-egy-digital-education-ai-bill-referred-joint-committee", "facts": [], "systems": [], "note": "A bill on AI in education is not a government AI system in use."}

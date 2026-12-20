@@ -277,8 +277,8 @@ A digital business register was under way in 2026; online registration is not on
 
 A digital business register was under way in 2026; online registration is not on record.
 
-- ANIE says it has set up a digital platform for company creation and formalisation at its Guichet Unique de Création d'Entreprise, and the Moov Money convention of 18 September 2026 adds electronic payment of the fees ([source, 2026-09-18](https://tchadinfos.com/2026/09/18/tchad-lanie-et-moov-money-sallient-pour-digitaliser-les-paiements-lies-a-la-creation-dentreprises/)).
-- ANIE opened a technical workshop on 18 February 2026 to validate the digitalisation of the Guichet Unique de Création d'Entreprise, described as a technical review of the platform ([source, 2026-02-18](https://lendjampost.com/creation-dentreprise-au-tchad-lanie-mise-sur-le-numerique-pour-simplifier-les-demarches/)).
+- Le Pays Tchad reports that the US$100 million World Bank MSME project, launched in N'Djamena on 17 December 2026, plans to digitise business creation formalities ([source, 2026-12-17](https://www.lepaystchad.com/tchad-la-banque-mondiale-finance-deux-projets-de-250-millions-de-dollars-pour-lagriculture-et-les-entreprises/)).
+- Chad's Minister of Commerce and Industry presided on 17 December 2026 over the official launch of the process of setting up a digital one-stop shop for company creation, presented by the investment agency ANIE, cutting the steps from 19 to four ([source, 2026-12-17](https://portail.td/tchad-le-guichet-unique-digital-pour-la-creation-dentreprise-officiellement-lance/)).
 
 ### Comoros: 2 Nascent
 

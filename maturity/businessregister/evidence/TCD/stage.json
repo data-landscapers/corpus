@@ -1,17 +1,18 @@
 {
- "iso3": "TCD",
- "cells": [
-  {
-   "sub_indicator": "business",
-   "stage": "2",
-   "registration": "underway",
-   "shared": "",
-   "owners": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "TCD-001;TCD-002",
-   "gaps": "No source found since October 2023 says: can firms register online.",
-   "note": "First pass: counted from the four questions by study-ladder-businessregister.py."
-  }
- ]
+  "iso3": "TCD",
+  "cells": [
+    {
+      "sub_indicator": "business",
+      "stage": "2",
+      "registration": "underway",
+      "shared": "",
+      "owners": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "TCD-004;TCD-005",
+      "gaps": "No source found since October 2023 says: can firms register online.",
+      "note": "Chad launched the process of setting up a digital one-stop shop for company creation on 17 December 2026, with a platform said to be set up in September 2026. No source says firms can register online, so stage 2.",
+      "as_at": "2026-12-20"
+    }
+  ]
 }

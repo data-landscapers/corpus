@@ -15,3 +15,5 @@
 {"n": 70, "slug": "2026-03-30-zmb-zambia-seeks-international-system-integrator-for-mosip-based-digital-i", "facts": [], "systems": [], "note": "Nothing on statistics from administrative records."}
 {"n": 84, "slug": "2026-11-11-xaf-gpsdd-statcom-10-nso-leadership", "facts": [], "systems": [], "note": "Nothing stated."}
 {"n": 94, "slug": "2026-12-11-zmb-verbal-autopsy-case-management-system", "facts": [], "systems": [{"system": "SRS-VS / Verbal Autopsy Case Management System", "country_label": "VACMS", "class": "other", "platform": "CIDRZ", "owner": "Zambia National Public Health Institute", "tiers": "sentinel communities"}], "note": "Findings come from sample-based community surveillance, not from administrative records."}
+{"n": 95, "slug": "2026-12-17-zmb-institutionalising-artificial-intelligence-in-tax-administration-the-c", "facts": [], "systems": [], "note": "Digitalisation is said to generate administrative data across Africa; no statistics work or publication is stated for Zambia."}
+{"n": 96, "slug": "2026-12-18-statafric-20th-codgs-abuja", "facts": [], "systems": [], "note": "Zambia is named only as host of a 2027 statistics congress."}
