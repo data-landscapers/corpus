@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: NGA
-ledger_rows: 205
+ledger_rows: 209
 not_held: 7
-record: e5038d63094a
+record: 94fb180cb9ac
 ---
 
 # News, Nov – Dec 2026
@@ -30,6 +30,8 @@ record: e5038d63094a
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
@@ -131,6 +133,28 @@ Nigeria's national council on communications and digital economy approved e-Gove
 **[Nigeria Deepens Digital Connectivity Drive to Accelerate Inclusive Economic Growth](https://nitda.gov.ng/media/news/nigeria-digital-connectivity-inclusive-growth)** — NITDA, 18 December 2026
 
 Nigeria's National Council on Communications, Innovation and Digital Economy held its 14th regular meeting in Abuja on meaningful connectivity. Communications minister Bosun Tijani said the information and communication sector grew 13.53% in the third quarter of 2026. NITDA reported the meeting on 18 December.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Permanent coordination platform for federal heads of ICT</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NITDA Moves to End Fragmented ICT Projects Across Federal MDAs](https://techeconomy.ng/nitda-moves-to-end-fragmented-ict-projects)** — Techeconomy, 19 December 2026
+
+NITDA proposes permanent voluntary council of federal MDA ICT heads, NITDA as secretariat, to curb duplicated systems.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NITDA Moves To Establish Permanent ICT Coordination Platform Across MDAs](https://www.cyberera.com.ng/nitda-moves-to-establish-permanent-ict-coordination-platform-across-mdas/)** — Cyberera, 20 December 2026
+
+NITDA proposes a permanent coordination committee of federal MDA ICT heads, with itself as secretariat.
 
 </div>
 
@@ -1315,6 +1339,20 @@ Nigeria's telecoms regulator said at an Abuja briefing on 15 December 2026 that 
 **[Nigeria Approves 42 Digital Economy Policy Proposals](https://von.gov.ng/nigeria-approves-42-digital-economy-policy-proposals/)** — Voice of Nigeria, 19 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN Nigeria infrastructure investment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN Nigeria eyes up to N1.5trn infrastructure push in 2027](https://businessday.ng/technology/article/mtn-nigeria-eyes-up-to-n1-5trn-infrastructure-push-in-2027/)** — BusinessDay, 19 December 2026
+
+MTN Nigeria: record ~N1.3trn capex in 2026; 2027 outlay up 10-15 percent, to as much as N1.5trn.
 
 </div>
 
@@ -3467,6 +3505,8 @@ Sightsavers announced a four-and-a-half-year programme to give digital and entre
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#open-data">Open data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
 
@@ -3519,6 +3559,22 @@ The Central Bank of Nigeria is moving its Sub-National Fiscal Survey of the 36 s
 **[CBN: Weak States’ Fiscal Data Undermine Inflation Fight](https://www.thisdaylive.com/2026/12/15/cbn-weak-states-fiscal-data-undermine-inflation-fight/)** — ThisDay, 15 December 2026
 
 The Central Bank of Nigeria expects its digital survey of subnational finances to be operational in the first quarter of 2027. Some preparations are still outstanding. It has engaged all 36 states, the capital territory and 774 local governments and councils.
+
+</div>
+
+</div>
+
+### Open data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Development Cooperation Dashboard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Development Bank and IATI convene seven African countries to improve development finance data](https://iatistandard.org/en/news/african-development-bank-and-iati-convene-seven-african-countries-to-improve-development-finance-data/)** — International Aid Transparency Initiative, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
+
+IATI Africa Dialogue Workshop, Pretoria 15-16 Dec 2026: seven countries set data needs; IATI quality dashboard due 2027.
 
 </div>
 
@@ -3621,6 +3677,28 @@ The Nigerian Meteorological Agency and GeoSphere Austria signed a cooperation me
 **[EOI - Nigeria - Expression of Interest to establish a GIS lab for NEDC - IBSDLEIP](https://www.afdb.org/fr/documents/eoi-nigeria-expression-interest-establish-gis-lab-99389)** — African Development Bank Group, 14 December 2026
 
 Nigeria's North East Development Commission is seeking consultants to establish a GIS laboratory under an AfDB-listed programme. The lab would help target and monitor projects in the North-East. The notice of 14 December 2026 states no amount.
+
+</div>
+
+</div>
+
+## Geopolitics
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#eu-activities">EU activities</a>
+</nav>
+
+### EU activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EU-Nigeria Strategic Comprehensive Partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EU eyes bigger investment role in Nigeria, seeks strategic partnership](https://guardian.ng/business-services/eu-eyes-bigger-investment-role-in-nigeria-seeks-strategic-partnership/)** — The Guardian Nigeria, 18 December 2026
+
+EU proposes Strategic Comprehensive Partnership with Nigeria; talks expected 2027; EUR 1.156bn MIP 2021-2027 mapped.
 
 </div>
 
