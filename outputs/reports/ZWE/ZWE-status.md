@@ -1,12 +1,12 @@
 ---
 title: Zimbabwe: status report
-compiled: 2026-12-19
+compiled: 2026-12-20
 place: ZWE
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 7
-sources_cited: 268
+sources_cited: 269
 sections_written: 39
 not_established: 0
 acquire_lines: 37
@@ -417,7 +417,7 @@ Five of the 86 external digital financing commitments recorded for Zimbabwe come
 ### India activities
 <!-- geopol.india -->
 
-[In October 2026 the Reserve Bank of Zimbabwe was negotiating with India's payments corporation to build a real-time payments system on UPI technology](https://www.moneycontrol.com/news/business/zimbabwe-eyes-india-s-upi-tech-for-national-payments-network-npci-talks-may-wrap-by-october-31-14045247.html). [On 26 October the governor said no agreement had been reached, with 31 October set as the deadline](https://www.heraldonline.co.zw/rbz-to-introduce-a-new-platform-for-digital-payments/). No signed agreement had been found by November 2026. [India's April 2026 bilateral brief names a defence cooperation memorandum signed at Aero India 2025, a joint commission agreement of 1987 and an air services agreement of 2014](https://www.mea.gov.in/Portal/ForeignRelation/India-Zimbabwe-April-2026.pdf). None of them covers digital transformation, information technology or data. [On 26 January 2026 the two countries reaffirmed support for each other's bids for non-permanent Security Council seats](https://indemb-harare.gov.in/public_files/assets/pdf/77th_Republic_Day_of_India-26Jan2026.pdf).
+[In October 2026 the Reserve Bank of Zimbabwe was negotiating with India's payments corporation to build a real-time payments system on UPI technology](https://www.moneycontrol.com/news/business/zimbabwe-eyes-india-s-upi-tech-for-national-payments-network-npci-talks-may-wrap-by-october-31-14045247.html). [On 26 October the governor said no agreement had been reached, with 31 October set as the deadline](https://www.heraldonline.co.zw/rbz-to-introduce-a-new-platform-for-digital-payments/). [In December 2026 the governor said the bank was working with NPCI International and would begin deploying the system in January 2027](https://www.zimbabwesituation.com/news/rbz-brings-banks-mobile-money-under-one-payment-system/). [He put the first public use case in June 2027 and full deployment by June 2028](https://www.zimbabwesituation.com/news/rbz-brings-banks-mobile-money-under-one-payment-system/). No signed agreement had been found by December 2026. [India's April 2026 bilateral brief names a defence cooperation memorandum signed at Aero India 2025, a joint commission agreement of 1987 and an air services agreement of 2014](https://www.mea.gov.in/Portal/ForeignRelation/India-Zimbabwe-April-2026.pdf). None of them covers digital transformation, information technology or data. [On 26 January 2026 the two countries reaffirmed support for each other's bids for non-permanent Security Council seats](https://indemb-harare.gov.in/public_files/assets/pdf/77th_Republic_Day_of_India-26Jan2026.pdf).
 
 ### Digital sovereignty
 <!-- geopol.sovereignty -->
