@@ -1,11 +1,11 @@
 ---
 title: Somalia — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: SOM
-ledger_rows: 35
+ledger_rows: 36
 not_held: 1
-record: 79ad2a85045c
+record: 8e7d6919053e
 ---
 
 # News, Nov – Dec 2026
@@ -396,6 +396,14 @@ The fourth Somali Banking Association conference met in Mogadishu on 2 December 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Somalia's Mobile Money Hits $13.37 Billion, Nearly Matching GDP](https://www.dawan.africa/news/somalias-mobile-money-hits-dollar1337-billion-nearly-matching-gdp)** — Dawan Africa, 20 December 2026
+
+Central bank governor: 1.09bn transactions in 2025, about 3m a day averaging USD 12; 87% use mobile money.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -509,6 +517,20 @@ The director general of the Mogadishu Port Authority argued in December 2026 tha
 **[Somalia’s parliament embraces digital technology to improve transparency](https://www.trtafrika.com/english/article/3afaba563bda)** — TRT Afrika, 18 December 2026
 
 Somalia's lower house has introduced electronic voting, microphones at members' seats and unified live-streaming of proceedings. TRT Afrika reported the changes on 18 December 2026 as part of the Speaker's first 100 days. Members previously voted by raising their hands.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital systems linking police stations and command</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia to Expand Digital Police Systems Nationwide to Curb Abuses](https://www.dawan.africa/news/somalia-to-expand-digital-police-systems-nationwide-to-curb-abuses)** — Dawan Africa, 20 December 2026
+
+Somalia's president wants police digital systems extended nationwide to track operations and abuses.
 
 </div>
 
