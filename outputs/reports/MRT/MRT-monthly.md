@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: MRT
-ledger_rows: 40
+ledger_rows: 41
 not_held: 2
-record: 0944d302aacd
+record: e8136a16e980
 ---
 
 # News, Nov – Dec 2026
@@ -531,6 +531,20 @@ Mauritania renewed its Microsoft licence contract by direct award for three year
 **[L’AN-ETAT présente une plateforme de suivi des recommandations des organes de contrôle](https://lequotidien.mr/lan-etat-presente-une-plateforme-de-suivi-des-recommandations-des-organes-de-controle/)** — Le Quotidien de Nouakchott, 9 December 2026
 
 Mauritania's digital agency AN-ETAT presented a platform for tracking the recommendations of oversight bodies to the steering committee of the anti-corruption strategy, chaired by the Prime Minister. It provides digital follow-up, coordination between departments and execution indicators.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital consular services platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Abidjan : l'ambassade de Mauritanie lance deux plateformes numériques pour les services consulaires et la diaspora](https://fr.madar.mr/actualites/mauritanie/mauritania-embassy-abidjan-two-digital-platforms-consular-services-diaspora-khadamati-20261218)** — Madar, 18 December 2026
+
+Mauritania embassy in Abidjan: two Khadamati platforms for consular services and diaspora from 1 January 2027.
 
 </div>
 
