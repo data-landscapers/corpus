@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: ZAF
-ledger_rows: 165
+ledger_rows: 168
 not_held: 14
-record: d8e079dfb827
+record: 7f856ad44c80
 ---
 
 # News, Nov – Dec 2026
@@ -109,6 +109,34 @@ South Africa's redrafted National AI Policy will set out costs, funding and resp
 **[Sars warns influencers: Declare all income, including free products and gifts](https://www.citizen.co.za/business/sars-warns-influencers-declare-all-income-including-free-products-gifts/)** — The Citizen, 15 December 2026
 
 The South African Revenue Service has warned social media influencers and content creators to declare all income, including free products and gifts. The warning follows its latest guide for the creator economy.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Science, Technology and Innovation Pact</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2026 End of the year message by the Minister of Science, Technology and Innovation, Prof Blade Nzimande](https://www.dsti.gov.za/media/news/2026-end-of-the-year-message-by-the-minister-of-science-technology-and-innovation-prof-blade-nzimande)** — Department of Science, Technology and Innovation, South Africa, 18 December 2026
+
+Nzimande year-end message: GERD near 0.6% of GDP against a 1.5% target; eight 2027 priorities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Report of the Ministerial Working Group on Science, Technology and Innovation Funding</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2026 End of the year message by the Minister of Science, Technology and Innovation, Prof Blade Nzimande](https://www.dsti.gov.za/media/news/2026-end-of-the-year-message-by-the-minister-of-science-technology-and-innovation-prof-blade-nzimande)** — Department of Science, Technology and Innovation, South Africa, 18 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -1523,6 +1551,20 @@ South African financial services firm Amplifin disclosed that an unknown attacke
 **[Sportsmans Warehouse reports data breach](https://www.enca.com/business-top-stories/sportsmans-warehouse-reports-data-breach)** — eNCA, 17 December 2026
 
 Sportsmans Warehouse disclosed on 17 December 2026 that an unauthorised party accessed its third-party Yotpo review system on 13 December. The party downloaded customer names, emails, phone numbers, delivery addresses and order details. Payment, bank and ID data were not shared with Yotpo.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity weaknesses in the Auditor-General's national and provincial audit findings</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattacks raise questions over South Africa's public and private sector preparedness](https://thenational.co.za/news/2026-12-20-cyberattacks-raise-questions-over-south-africa-s-public-and-private-sector-preparedness/)** — The National, 20 December 2026
+
+Experts blame governance for SA cyber incidents; Auditor-General found weaknesses at 45 of 70 institutions.
 
 </div>
 
