@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: BEN
-ledger_rows: 77
+ledger_rows: 80
 not_held: 5
-record: 945e7c0de7ef
+record: edb1ffa188d1
 ---
 
 # News, Nov – Dec 2026
@@ -291,6 +291,20 @@ The eight councillors of Benin's Personal Data Protection Authority (APDP) were 
 **[Travaux budgétaires à l’Assemblée nationale : L'Apdp réclame 785 millions F Cfa supplémentaires](https://www.lanation.bj/actualites/travaux-budgetaires-a-lassemblee-nationale-lapdp-reclame-785-millions-f-cfa-supplementaires)** — La Nation, 1 December 2026
 
 Benin's data protection authority, the Apdp, presented its 2027 budget to the National Assembly's budget committee. The framework letter allows FCFA 1,077,277,000, while the authority puts its needs at FCFA 1,862,348,000. It asked deputies for the FCFA 785,071,000 difference to fund a nine-axis 2027 strategic plan.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cotonou city hall website privacy policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Politique de confidentialité | Mairie de Cotonou](https://cotonou.mairie.bj/politique-de-confidentialite)** — Commune de Cotonou, 18 December 2026
+
+Cotonou city hall privacy notice (18 Dec 2026) under the digital code: no cookies, 1-year archive, APDP complaints.
 
 </div>
 
@@ -892,6 +906,20 @@ President Wadagni told Benin's deputies in December 2026 that an automated platf
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">eTBénin treasury platform for public bodies' payments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Panne dans la délivrance des services publics : eTBénin : quand une plateforme du Trésor public ralentit des procédures dans l’administration](https://lepotentiel.bj/?p=91413)** — Le Potentiel, 18 December 2026
+
+Public bodies report weeks of eTBenin Treasury platform slowdowns delaying cheques; latest complaints 16 Dec 2026.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1315,6 +1343,20 @@ MTN Mobile Money Bénin held its first customer dialogue in Cotonou on 10 Decemb
 **[Elevage de ruminants en Afrique de l’Ouest et au Sahel: Vers une collecte harmonisée des données sur les performances du cheptel](https://lanation.bj/economie/elevage-de-ruminants-en-afrique-de-louest-et-au-sahel-vers-une-collecte-harmonisee-des-donnees-sur-les-performances-du-cheptel)** — La Nation, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 Livestock services from West Africa and the Sahel met at Grand-Popo in Benin on 15 December 2026. They met to validate a common FAO protocol for collecting herd performance data. The protocol was piloted in Borgou and Mono across nearly 6,000 households.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistical Performance Indicators score</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Statistics: Benin trails five WAEMU countries in World Bank assessment](https://bifinances.com/en/actualites/waemu-benin-statistical-performance-2025-world-bank)** — BI Finances, 19 December 2026
+
+World Bank SPI 2025: Benin 65.65, sixth of eight WAEMU members; Senegal leads at 82.94.
 
 </div>
 
