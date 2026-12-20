@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: SDN
-ledger_rows: 52
+ledger_rows: 53
 not_held: 5
-record: 727a5739c993
+record: 372fefa1964d
 ---
 
 # News, Nov – Dec 2026
@@ -614,6 +614,20 @@ MTN Sudan's financial technology arm relaunched its MoMo mobile money service in
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Isali / Eisali (electronic government-collection system)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Finance Ministry Connects Gulf Bank to “E-Sadad” Electronic Payment System](https://sudanhorizon.com/finance-ministry-connects-gulf-bank-to-e-sadad-electronic-payment-system/)** — Sudan Horizon, 20 December 2026
+
+Gulf Bank signs onto Sudan's E-Sadad government payment platform, the 39th bank or telco to connect.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -867,6 +881,22 @@ North Kordofan's revenue agency signed with several banks on 14 December 2026 to
 **[حكومة الخرطوم تقرر إيقاف التراسل الورقي واعتماد النظام الإلكتروني مطلع العام المقبل](https://almasarnews.com/59006-2/)** — Al Masar News, 10 December 2026
 
 Khartoum State's secretary-general has ordered all state units to stop paper correspondence from the start of 2027. Networked messaging and electronic archiving are to replace it.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[صحة الخرطوم تدشن نظام التراسل الإلكتروني إيذاناً ببدء التحول الرقمي بالوزارة.. - المسار نيوز | الأخبار من مصادرها](https://almasarnews.com/546565-4/)** — Al Masar News, 18 December 2026
+
+Khartoum State health ministry launches an electronic correspondence system to replace paper letters.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[586 Electronic Correspondence Issued During the First Week of the Trial in Khartoum State](https://sudanhorizon.com/586-electronic-correspondence-issued-during-the-first-week-of-the-trial-in-khartoum-state/)** — Sudan Horizon, 19 December 2026
+
+Khartoum State e-correspondence pilot: 586 items from 56 units in week one; paperless target 1 January.
 
 </div>
 
