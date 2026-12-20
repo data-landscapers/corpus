@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: MUS
-ledger_rows: 53
+ledger_rows: 54
 not_held: 6
-record: b467202c5730
+record: 1c91192fed43
 ---
 
 # News, Nov – Dec 2026
@@ -551,6 +551,20 @@ L'Express interviewed Mauritius's land transport minister on 16 December 2026, t
 **[Ile Maurice: Des réformes engagées, des échéances en 2027](https://fr.allafrica.com/stories/202612130091.html)** — L'Express (allAfrica), 13 December 2026
 
 Mauritius's social security minister reports that about six million of 10.5 million archive pages have been digitised. A new online estimator for the State Age Pension has also drawn more than 700,000 visits.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Health Company Ltd</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PNQ – Projet e-Health : Rs 563 millions dépensées, quatre prolongations et un système toujours en attente de validation](https://www.lemauricien.com/actualites/politique/pnq-projet-e-health-rs-563-millions-depensees-et-une-quatrieme-prolongation-du-contrat-jusquau-15-mars-2027/726079/)** — Le Mauricien, 18 December 2026
+
+Mauritius e-Health: Rs 563m spent since 2022, fourth extension to 15 March 2027, UNDP still manages the contract.
 
 </div>
 
