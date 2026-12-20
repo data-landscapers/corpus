@@ -1,11 +1,11 @@
 ---
 title: Congo — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: COG
-ledger_rows: 30
+ledger_rows: 31
 not_held: 6
-record: f961cb32cb3d
+record: 2ed333fc4374
 ---
 
 # News, Nov – Dec 2026
@@ -373,6 +373,20 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 **[Congo Expands Digital Monitoring to New Areas of Commercial Activity](https://www.ecofinagency.com/news-digital/1012-61698-congo-expands-digital-monitoring-to-new-areas-of-commercial-activity)** — Ecofin Agency, 10 December 2026
 
 Congo's trade ministry set out plans on 8 December 2026 for five digital platforms, including a traders' register, an import-export counter and price monitoring. No date was given for them to start operating.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Land transport directorate digital hub and national vehicle-registration file</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Direction générale des transports terrestres : consolider les acquis](https://www.adiac-congo.com/content/direction-generale-des-transports-terrestres-consolider-les-acquis-172870)** — Les Dépêches de Brazzaville, 19 December 2026
+
+Outgoing DGTT head lists Brazzaville licence and registration hub, zero-cash payments, national vehicle register.
 
 </div>
 
