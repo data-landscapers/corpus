@@ -1,11 +1,11 @@
 ---
 title: Lesotho — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: LSO
-ledger_rows: 19
+ledger_rows: 20
 not_held: 4
-record: d506d75e1c8d
+record: 34d62f67cc6f
 ---
 
 # News, Nov – Dec 2026
@@ -363,6 +363,20 @@ The IMF's 2026 Article IV statement on Lesotho followed a staff visit from 25 No
 **[Census puts Lesotho's population at 2.09 million](https://lestimes.com/?p=92244)** — Lesotho Times, 17 December 2026
 
 The Lesotho Times reported on 17 December 2026 that the preliminary 2026 census counted 2,094,164 people, with growth of 0.41 percent against 0.67 percent for 2006 to 2016. The minister acknowledged problems with the country's first digital census.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Third National Strategy for the Development of Statistics (NSDS III)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital transformation and artificial intelligence readiness assessment (H/F)](https://expertise-france.gestmax.fr/16953/1/digital-transformation-and-artificial-intelligence-readiness-assessment-h-f/fr_FR)** — Expertise France, 18 December 2026
+
+15-day expert call on Lesotho statistics system digital and AI readiness for NSDS III; closes 18 Jan 2027.
 
 </div>
 
