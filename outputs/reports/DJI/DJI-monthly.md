@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: DJI
-ledger_rows: 30
+ledger_rows: 31
 not_held: 10
-record: 91251daa4f52
+record: 155ea54316b8
 ---
 
 # News, Nov – Dec 2026
@@ -83,6 +83,14 @@ Djibouti's president opened the second African Official Gazettes Forum on 16 Dec
 **[Journaux officiels : Djibouti appelle l’Afrique à reprendre la main sur sa mémoire juridique face à l’IA](https://www.adi.dj/article/139213)** — Agence Djiboutienne d’Information (ADI), 16 December 2026
 
 Djibouti opened the second African Official Gazettes Forum on 16 December 2026. Delegations were given a draft cooperation charter, a Djibouti Declaration and a proposed permanent African secretariat. A 2027-2029 roadmap on publication standards, interoperability and a shared gazette database is to follow.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Clôture du Forum africain des journaux officiels 2026 : Sous le signe d’une information juridique moderne, accessible à tous](https://www.lanation.dj/cloture-du-forum-africain-des-journaux-officiels-2026-sous-le-signe-dune-information-juridique-moderne-accessible-a-tous/)** — La Nation, 20 December 2026
+
+29 countries, Djibouti Declaration, continental charter still in consultation; pooled data-centre and skills proposals.
 
 </div>
 
@@ -227,6 +235,20 @@ DataReportal published its Digital 2027 report for Djibouti on 5 November 2026. 
 **[Djibouti étend la fibre optique pour connecter administrations, écoles et hôpitaux](https://www.wearetech.africa/fr/fils/actualites/tech/djibouti-etend-la-fibre-optique-pour-connecter-administrations-ecoles-et-hopitaux)** — wearetech.africa, 24 November 2026
 
 Djibouti plans to connect 104 more public sites to fibre by December 2026, among them Peltier hospital, schools and administrative buildings, after a 33-site pilot. The work falls under the IDA-funded US$10m Djibouti Digital Foundations project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wholesale internet bandwidth price</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Djibouti Telecom Still Has the Mobile Market to Itself 12 Years After Reform Talks Began](https://www.ecofinagency.com/news/2012-62035-djibouti-telecom-still-has-the-mobile-market-to-itself-12-years-after-reform-talks-began)** — Ecofin Agency, 20 December 2026
+
+Three new ISP licences, Djibouti Telecom still sole mobile operator; wholesale bandwidth USD 4/Mbps, twice Mombasa.
 
 </div>
 
