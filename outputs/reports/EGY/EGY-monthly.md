@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: EGY
-ledger_rows: 130
+ledger_rows: 133
 not_held: 27
-record: 7c2a228699d2
+record: 1d3d1f3357e5
 ---
 
 # News, Nov – Dec 2026
@@ -508,6 +508,20 @@ At its third ordinary session in Doha on 26 November 2026, the Council of Arab C
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revision of the African Charter on Statistics, Egypt's position</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مصر تفوز بمنصب النائب الثالث لرئيس مكتب الدورة العشرين للجنة المديرين العامين للمكاتب الإحصائية الوطنية في أفريقيا](https://www.capmas.gov.eg/mediaLanding/news/13587)** — Central Agency for Public Mobilization and Statistics, 20 December 2026
+
+Egypt elected third vice-chair of CoDGs 20 bureau; backs African Statistics Charter update with five safeguards.
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -591,6 +605,20 @@ Egypt's planning minister discussed with eFinance how digital tools could suppor
 **[Governments across MENA weaponize authoritarian practices to entrench grip on power](https://www.amnesty.org/en/latest/news/2026/12/mena-governments-weaponize-authoritarian-practices-to-entrench-their-grip-on-power/)** — Amnesty International, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
 
 Amnesty International's review of 2026 reports deepening repression across the Middle East and North Africa, including internet shutdowns and surveillance. In Egypt, it says, staff of the fact-checking site Matsada'ash were detained. A court ordered the news outlet Mada Masr closed in October.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Single platform pooling citizen-complaint channels</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[التنمية المحلية : منظومة أو منصة واحدة تجمع كل وسائل تلقي الشكاوى](https://www.elbalad.news/7224242)** — El Balad, 20 December 2026
+
+Local Development Minister studies one platform merging the government complaints system, Soutak Masmou, WhatsApp lines.
 
 </div>
 
@@ -1079,6 +1107,20 @@ Egypt's statistics agency CAPMAS and the National Council for Human Rights met o
 **[الحكومة المصرية تستهدف ربط منصات «العمل» و«تطوير التعليم» إلكترونيًا لتأهيل الشباب للعمل بالخارج](https://www.fintechgate.net/260471)** — FinTech Gate, 17 December 2026
 
 Egypt's labour ministry and Education Development Fund agreed on 17 December 2026 to link their platforms and share databases under data-protection rules. A joint committee will draft a memorandum of understanding.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistics agency unified data-exchange platform with government bodies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الإحصاء: إنشاء منصة موحدة لتبادل البيانات مع الجهات الحكومية](https://www.vetogate.com/5795289)** — VetoGate, 20 December 2026
+
+CAPMAS plans unified data-exchange platform with government bodies; 4th SDG report covers about 60% of indicators.
 
 </div>
 
