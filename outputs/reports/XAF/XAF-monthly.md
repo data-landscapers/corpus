@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: XAF
-ledger_rows: 184
+ledger_rows: 185
 not_held: 3
-record: 23df854df8ee
+record: dc5f1845f652
 ---
 
 # News, Nov – Dec 2026
@@ -3207,6 +3207,20 @@ The EBRD has pledged up to US$75 million to the Helios Investors V fund, which a
 **[Connectivité en Afrique : Casa Finance City au cœur d’un projet de 550 millions de dollars](https://aujourdhui.ma/economie/connectivite-en-afrique-casa-finance-city-au-coeur-dun-projet-de-550-millions-de-dollars)** — Aujourd'hui le Maroc, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
 
 A project company at Casablanca Finance City announced a plan in December 2026 to raise USD 550 million for African telecom networks. Financing would go through Arrow Securities. No countries or commitments have been named.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Investment Facility (Data Governance in Africa Initiative)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Closing the gap between a good idea and a bankable project](https://haus.fi/en/topical/closing-the-gap-between-a-good-idea-and-a-bankable-project/)** — HAUS Finnish Institute of Public Management, 18 December 2026
+
+Digital Investment Facility closes: EUR 4.47bn of projects engaged, 8 bankable, EUR 86m mobilised.
 
 </div>
 
