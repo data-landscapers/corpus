@@ -1,11 +1,11 @@
 ---
 title: Namibia — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: NAM
-ledger_rows: 60
+ledger_rows: 62
 not_held: 8
-record: 5a537a7e4259
+record: 7ccd2d6e96b9
 ---
 
 # News, Nov – Dec 2026
@@ -834,6 +834,20 @@ Namibia's National Archives has digitised 130 of 188 boxes of its Administrator-
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jobseekers registered on the employment information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Namibia does not need to build a hiring system. It needs to switch one on](https://thebrief.com.na/2026/12/namibia-does-not-need-to-build-a-hiring-system-it-needs-to-switch-one-on/)** — The Brief, 18 December 2026
+
+Opinion: meet 31 March 2027 public-vacancy deadline on an existing platform linked to NIEIS (227,319 jobseekers, 2025).
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -861,6 +875,8 @@ Swakopmund launched a municipal camera network with number plate reading at the 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-industry">ICT Industry</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
@@ -875,6 +891,22 @@ Swakopmund launched a municipal camera network with number plate reading at the 
 **[Namibia Could Gain US$219 Million from AI, but Youth Face Readiness Challenges - Namibia Daily News](https://namibiadailynews.info/namibia-could-gain-us219-million-from-ai-but-youth-face-readiness-challenges/)** — Namibia Daily News, 10 November 2026
 
 The Ayre Think Tank's 2026 Commonwealth Youth AI Readiness Index ranks Namibia 36th of 56 countries, with 42.7 out of 100, Namibia Daily News reported on 10 November 2026. The index estimates AI could add US$219m to GDP over ten years in a moderate scenario. It records youth unemployment of 47% and electricity access of 59.3%.
+
+</div>
+
+</div>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Information and communication sector growth</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Don’t just consume, create and spark Namibia’s tech boom](https://neweralive.na/dont-just-consume-create-and-spark-namibias-tech-boom/)** — New Era, 18 December 2026
+
+Opinion by a Namibian software firm manager: use public ICT procurement to build local IP, ICT sector grew 10.7% (2025).
 
 </div>
 
