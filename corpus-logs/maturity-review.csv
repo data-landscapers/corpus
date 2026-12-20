@@ -109,7 +109,7 @@ socialexchange,exchange,dpi.exchange--interoperability-of-social-protection-syst
 socialprotection,socialmis,dpi.mis--social-protection,2026-11-13,75,4800000,119,,0
 socialregistry,social,dpi.registry--social-protection-register,2026-11-13,70,4500000,92,100,0
 startups,startuppolicy,tech.innovate--tech-startup-ecosystem,2026-11-13,89,6.3,192,100,1
-statisticslaw,law,gov.legislate--statistics-legislation,2026-12-20,43,82.9,129,90,0
+statisticslaw,law,gov.legislate--statistics-legislation,2026-12-20,43,82.9,129,100,0
 statisticsstrategy,strategy,data.statistics--national-strategy-for-development-of-statistics,2026-11-13,100,5.3,134,90,0
 stemgraduates,graduates,capacity.training--dt-related-university-facilities-and-qualifications,2026-11-13,45,5.8,104,100,0
 taxadmin,taxsystem,dpi.mis--tax,2026-12-17,60,17.3,104,60,0
