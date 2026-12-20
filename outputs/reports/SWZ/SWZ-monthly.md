@@ -1,11 +1,11 @@
 ---
 title: Eswatini — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: SWZ
-ledger_rows: 36
+ledger_rows: 38
 not_held: 3
-record: 723da9175248
+record: 99d7cb8d0206
 ---
 
 # News, Nov – Dec 2026
@@ -30,12 +30,16 @@ record: 723da9175248
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -69,6 +73,22 @@ Eswatini's Ministry of Health launched a Health Strategic Information Strategy a
 **[SADC urges stronger migration cooperation](https://theafricandaily.com/322121/migration/sadc-urges-stronger-migration-cooperation/)** — The African Daily, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 A Southern African Development Community dialogue on migration opened in Ezulwini, where e-visas, digital ID and integrated border platforms were raised. Eswatini said it is preparing to launch a National Migration Policy.
+
+</div>
+
+</div>
+
+### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Value Added Tax (Amendment) Act, 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Eswatini mandates e-invoicing & real-time VAT reporting](https://www.vatcalc.com/eswatini/eswatini-mandates-e-invoicing-real-time-vat-reporting/)** — VATCalc, 18 December 2026
+
+VAT Amendment Act No. 12 of 2026 mandates e-invoicing; in force 27 Nov 2026; start date unconfirmed.
 
 </div>
 
@@ -711,6 +731,28 @@ UN DESA's Statistics Division and Eurostat released TDT, an open-source platform
 **[SADC urges stronger migration cooperation](https://theafricandaily.com/322121/migration/sadc-urges-stronger-migration-cooperation/)** — The African Daily, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+## Geopolitics
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
+</nav>
+
+### US / hyperscaler activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nvidia data-centre agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[‘Google political rift almost cost us Nvidia deal’](https://www.eswatiniobserver.com/eswatini-google-dispute-nvidia-investment-khumalo/)** — Eswatini Observer, 20 December 2026
+
+Eswatini minister says the Google MoU row made Nvidia ask whether it would be treated alike.
 
 </div>
 
