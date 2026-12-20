@@ -619,6 +619,7 @@ DZA,national data centre,Algeria,other,,,,2026-11-19-dza-dzwatch-crcc-huawei-290
 DZA,Centre national de reprise informatique,Algeria,other,,Haut-Commissariat a la numerisation,,2026-11-21-dza-algerie-eco-290-millions-centre-reprise-informatique
 DZA,Icosnet data centres (Algiers and Oran),datacenters à Alger et Oran,datacentre,,Icosnet,,2026-04-27-dza-icosnet-lance-gpu-as-a-service-l-algerie-entre-dans-l-ere-du-calcul-ha
 DZA,"Centre de données dédié à l'intelligence artificielle, Oran",Algeria,datacentre,,,,2026-12-14-dza-echo-souverainete-numerique-centres-de-donnees
+DZA,Ayrad,Algeria,other,sovereign cloud,Ayrad,,2026-12-17-xaf-agis-algiers-ai-sovereignty-cloud-cost
 EGY,Hassan Allam Digital Infrastructure data center,,other,,Hassan Allam Holding and A15,,2026-10-07-egy-enterpriseam-data-center-equity-consortium
 EGY,Kemet data centre (Sokhna),,other,,INTRO Investment Holding,planned Tier 3,2026-09-23-egy-ahramonline-kemet-data-centre-intro-holding
 EGY,"National data hub, Ain Sokhna",,other,,State,,2026-09-23-egy-ahramonline-kemet-data-centre-intro-holding
@@ -1280,6 +1281,7 @@ MAR,Oracle Casablanca cloud region,Morocco,datacentre,Oracle Cloud,Oracle,,2026-
 MAR,"Nexus Core Systems AI factory, Nouaceur",Morocco,other,,Nexus Core Systems,,2026-12-09-mar-nexus-core-aleria-80mw-nouaceur-ai-factory
 MAR,N+ONE Datacenters,Maroc,datacentre,OneCloud managed services,N+ONE Datacenters,,2026-01-07-mar-n-one-et-onecloud-annoncent-la-mise-en-service-dinfrastructures-gpu-au
 MAR,Igoudar Numerique de Dakhla,"Dakhla green data-centre campus, target 500 MW",other,,,,2026-12-15-mar-igoudar-dakhla-data-centre-committee
+MAR,Oracle Cloud Infrastructure Casablanca region,Morocco,datacentre,public cloud region,Oracle,,2026-12-20-xaf-businessday-africa-in-the-cloud-ownership
 MDG,PRODIGY Tsimbazaza primary data centre,Data Center principal Tsimbazaza,other,,UGD / PRODIGY (state),,2026-04-21-publication-documents-gres-prodigy-datacenters
 MDG,PRODIGY Iavoloha secondary data centre,Data Center secondaire Iavoloha,other,,UGD / PRODIGY (state),,2026-04-21-publication-documents-gres-prodigy-datacenters
 MDG,STELLARIX data centres (Galaxy Andraharo; Analakely),Nos Datacenters,datacentre,,STELLARIX,"described as Tier III ready, not certified",2025-12-11-stellarix-colocation-housing-antananarivo
@@ -1778,6 +1780,11 @@ NGA,Africa Data Centres Eko Atlantic facility,"Eko Atlantic facility, Lagos",dat
 NGA,Rack Centre,Rack Centre,datacentre,,Rack Centre,,2026-12-15-africa-data-centre-talent-gap
 NGA,MTN Nigeria data centres,Nigeria,datacentre,,MTN Nigeria,,2026-12-16-nga-moonshot-telcos-digital-infrastructure
 NGA,MTN Lagos data centre,Nigeria,other,data centre being built,MTN Nigeria,,2026-12-17-nga-at-moonshot-mtn-ceo-says-home-fibre-could-become-30-of-revenue
+NGA,Kasi Cloud LOS1,Nigeria,datacentre,,Kasi Cloud,,2026-12-18-nga-kasi-cloud-los1-initial-capacity
+NGA,MTN Dabengwa,Nigeria,datacentre,,MTN,,2026-12-18-nga-kasi-cloud-los1-initial-capacity
+NGA,Ntra by Airtel,Nigeria,datacentre,,Airtel,,2026-12-18-nga-kasi-cloud-los1-initial-capacity
+NGA,21CTL Ikeja Data Centre,Nigeria,datacentre,,21CTL,,2026-12-18-nga-kasi-cloud-los1-initial-capacity
+NGA,AWS Lagos Local Zone,Nigeria,other,local zone of AWS Cape Town region,Amazon Web Services,,2026-12-20-xaf-businessday-africa-in-the-cloud-ownership
 RWA,"AOS data centre, Kigali","AOS data centre, Kigali",other,,AOS,,2026-03-19-water-policy-data-centres-newtimes
 RWA,"Africa Data Centres Kigali (2MW, planned)","Africa Data Centres Kigali (2MW, planned)",other,,Africa Data Centres (Cassava Technologies),,2022-11-28-africa-data-centres-kigali-2mw-data-centre
 RWA,Strettch Cloud,Strettch Cloud,other,,Strettch,,2026-08-26-four-african-cloud-startups-to-watch-2026
@@ -1827,6 +1834,8 @@ SDN,Sudatel data centre,Sudan,datacentre,co-location,Sudatel,,2025-02-16-sdn-pro
 SDN,Red Sea University data centre,Sudan,other,,Red Sea University,,2024-08-23-sdn-sudren-university-network-restored-from-red-sea-university
 SDN,State data centre,State data centre (Khartoum),other,,Ministry of Digital Transformation and Communications,,2025-10-13-sdn-cabinet-approves-cybercrime-amendment-state-data-centre-restored
 SDN,Tax and customs data centre,مركز بيانات خاص بالضرائب والجمارك,other,,state,,2026-12-08-sdn-tax-chamber-baladna-einvoicing-2027-budget
+SDN,Sudan Customs data centre,Sudan,other,,Sudan Customs,,2026-05-24-sdn-sudan-customs-war-resilience-digital-transformation
+SDN,"Sudani temporary data centre, Port Sudan",Sudan,other,,Sudani (government-owned),,2024-02-12-sdn-sudan-internet-partially-restored
 SEN,STELLARIX Senegal data centre,STELLARIX Senegal,datacentre,,STELLARIX (AXIAN Group),,2026-10-02-sen-techafricanews-stellarix-data-centre-expansion
 SEN,Sovereign cloud project (with Alibaba Cloud),cloud souverain,other,Alibaba Cloud,Senegalese State,,2026-08-03-afrique-data-centers-souverainete-donnees
 SEN,"STELLARIX Senegal data centre, Diamniadio",datacenter tiers 3 Stellarix,datacentre,,Stellarix Senegal (Axian),,2025-10-27-aps-stellarix-senegal-datacenter-diamniadio
@@ -2499,6 +2508,10 @@ ZAF,Google Cloud,South Africa,datacentre,,,,2026-12-12-zaf-sahrc-data-centre-inq
 ZAF,Microsoft Azure,South Africa,datacentre,,,,2026-12-12-zaf-sahrc-data-centre-inquiry-subpoenas
 ZAF,Chartwell data centre campus,ZAF,other,,Maccon Investment Holdings,,2026-12-15-zaf-chartwell-data-centre-late-appeals
 ZAF,Chartwell data centre campus,ZAF,other,,Maccon Investment Holdings,,2026-12-14-zaf-chartwell-data-centre-environmental-authorisation
+ZAF,Microsoft Azure Johannesburg and Cape Town regions,South Africa,datacentre,public cloud region,Microsoft,,2026-12-20-xaf-businessday-africa-in-the-cloud-ownership
+ZAF,AWS Cape Town region,South Africa,datacentre,public cloud region,Amazon Web Services,,2026-12-20-xaf-businessday-africa-in-the-cloud-ownership
+ZAF,Oracle Cloud Johannesburg region,South Africa,datacentre,public cloud region,Oracle,,2026-12-20-xaf-businessday-africa-in-the-cloud-ownership
+ZAF,Google Cloud Johannesburg region,South Africa,datacentre,public cloud region,Google,,2026-12-20-xaf-businessday-africa-in-the-cloud-ownership
 ZMB,Planned national data center (Huawei co-investment),national data center,other,,Government of Zambia / Huawei,,2026-06-08-zambia-huawei-ai-sovereignty-partnership
 ZMB,National Data Centre,National Data Centre,other,,Infratel,,2025-07-01-data-centre-market-brief-zambia
 ZMB,Liquid/ADC facility,Liquid/ADC facility,other,,Liquid Intelligent Technologies,,2025-07-01-data-centre-market-brief-zambia

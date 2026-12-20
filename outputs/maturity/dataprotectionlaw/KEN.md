@@ -2,7 +2,7 @@
 
 ## General law
 
-**Authority.** The Office of the Data Protection Commissioner was [established under the Data Protection Act, 2019](<https://techtrendske.co.ke/2026/09/30/kenya-data-protection-commissioner-shortlist/>). [Capital FM reported on 10 November 2026 that its first commissioner, Immaculate Kassait, is leaving after six years](<https://capitalfm.africa/kassait-making-data-protection-a-national-conversation-was-my-key-achievement/>).
+**Authority.** The Office of the Data Protection Commissioner was [established under the Data Protection Act, 2019](<https://techtrendske.co.ke/2026/09/30/kenya-data-protection-commissioner-shortlist/>). [Capital FM reported in November 2026 that its first commissioner, Immaculate Kassait, was leaving](<https://capitalfm.africa/kassait-making-data-protection-a-national-conversation-was-my-key-achievement/>). [A new Data Commissioner was appointed on 18 December 2026](<https://the-star.co.ke/news/2026-12-19-ruto-appoints-lydia-sitieinei-as-new-data-commissioner>).
 
 **Standing.** The ICT Cabinet Secretary told the Senate in May 2026 that [the Act is being enforced](<https://nation.africa/kenya/news/register-or-face-shutdown-kabogo-to-betting-firms-with-children-s-data-5458126>), and the office has [issued fines under it since 2022](<https://www.cadmuscyber.com/public/insight/kenyan-businesses-fined-over-kes-26-million-for-data-privacy-violations>).
 

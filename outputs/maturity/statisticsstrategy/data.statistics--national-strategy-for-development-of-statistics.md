@@ -21,9 +21,9 @@ The African Charter on Statistics (2009) and the Strategy for the Harmonisation 
 | Stage | Countries |
 |---|---|
 | 5 Mature | 2 |
-| 4 Operating | 3 |
-| 3 Established | 29 |
-| 2 Nascent | 12 |
+| 4 Operating | 4 |
+| 3 Established | 27 |
+| 2 Nascent | 13 |
 | 1 Absent | 0 |
 | Unplaced | 6 |
 | No evidence | 2 |
@@ -45,6 +45,13 @@ SDS IV was reviewed in 2026 and the plan before it was evaluated in 2025; formal
 - INSTAT reports that two specialised commissions of the National Statistics Council validated the final evaluation report of the third Schema Directeur de la Statistique (SDS 2020-2024) on 6-7 February 2025 ([source, 2025-02-07](https://www.instat-mali.org/fr/actualites-et-evenements/atelier-de-validation-du-rapport-devaluation-du-3eme-schema-directeur-de-la-statistique-sds-2020-2024)).
 - INSTAT held the 17th technical session of the annual review of the Schema Directeur de la Statistique on 13-14 August 2026 in Bamako, assessing statistical activities and the implementation of the 2025 review's recommendations ([source, 2026-08-13](https://instat-mali.org/fr/actualites-et-evenements/dix-septieme-session-technique-de-la-revue-annuelle-du-schema-directeur-de-la-statistique)).
 - INSTAT describes the Schema Directeur de la Statistique (SDS IV) as the roadmap guiding the national statistical system, in force in February 2026; the document gives no period ([source, 2026-02-17](https://instat-mali.org/fr/actualites-et-evenements/session-ordinaire-du-conseil-national-de-la-statistique-cns-)).
+
+### Cameroon: 4 Operating
+
+The SNDS 2020-2030 is current and its implementation report was validated in 2025; no recent evaluation is known.
+
+- The National Statistical Information Council examined and validated the annual report on SNDS30 implementation for 2025 at its session of 13 November 2025 ([source, 2025-11-13](https://minepat.gov.cm/2025/11/14/systeme-dinformation-statistique-le-cameroun-franchit-le-cap-de-la-modernisation/)).
+- Cameroon Tribune reports the HISWACA project steering committee met to support implementation of the Statistics Development Strategy 2020-2030, which is thus in force; the article gives no adoption date, so the article date is used ([source, 2026-02-26](https://www.cameroon-tribune.cm/article.html/75463/en.html/statistiques-le-cameroun-mise-sur-la-qualite)).
 
 ### Central African Republic: 4 Operating
 
@@ -83,14 +90,6 @@ The Schema directeur de la statistique 2026-2030 is current; no review of its pr
 
 - At the 11 September 2026 session of the Conseil national de la statistique, the INSD director general described the 2026-2030 schema directeur de la statistique as the new framework governing statistical activities, and the 2027 national statistical programme as aligned with it ([source, 2026-09-11](https://lefaso.net/spip.php?article149178)).
 - PARIS21's January 2026 NSDS status table lists the strategy as implementing (adopted): SDS 2026-2030 ([source, 2026-01](https://www.paris21.org/sites/default/files/media/document/2026-02/nsds_summary_table_2026.pdf)).
-
-### Cameroon: 3 Established
-
-The SNDS 2020-2030 is current; no review of its progress since 2023 is known.
-
-- The INS says the third-generation SNDS was adopted in 2021, with a five-year action plan costed at about FCFA 63 billion for 2021-2025, presented to technical and financial partners at a workshop on 6 April 2022 ([source, 2021](https://ins-cameroun.cm/en/the-financing-of-the-snds30-in-question-in-yaounde/)).
-- EcoMatin reported on 26 June 2024 that the SNDS30 financing plan sets a budget of FCFA 166.5 billion for 2024-2028, with FCFA 68.9 billion from the state, 63.3 billion from the World Bank and a 34.1 billion gap ([source, 2024-06-26](https://ecomatin.net/cameroun-le-gouvernement-veut-mobiliser-166-milliards-de-fcfa-sur-05-ans-pour-developper-son-activite-statistique)).
-- PARIS21's January 2026 NSDS status table lists the strategy as implementing (adopted): SNDS 2021-2030 ([source, 2026-01](https://www.paris21.org/sites/default/files/media/document/2026-02/nsds_summary_table_2026.pdf)).
 
 ### Cape Verde: 3 Established
 
@@ -154,7 +153,7 @@ The KSDS 2023-2028 is current; no review of its progress since 2023 is known.
 
 ### Lesotho: 3 Established
 
-The NSDS 2022/23-2026/27 is current; no review of its progress since 2023 is known.
+The NSDS 2022/23-2026/27 is current and a third strategy is in preparation; no review of its progress since 2023 is known.
 
 - The Lesotho Bureau of Statistics lists the National Strategy for the Development of Statistics (NSDS) 2022/23-2026/27 among its current strategic documents; the page carries no date, so the published date 2026-08-29 is used ([source, 2026-08-29](http://www.bos.gov.ls/about_bos.htm)).
 - A Bureau of Statistics presentation dated 9 July 2024 lists NSDS II for 2022-2026/27 and a funding strategy drawn up in 2022, and names activities it funded, among them a review of the 2001 Statistics Act supported by PARIS21 and UNICEF ([source, 2024-07-09](https://archive.uneca.org/archive2/eca-events/sites/default/files/resources/documents/acs/sixth-africa-gender-statistics-forum/7._nsds-ii_funding_strategy_of_lesotho.pdf)).
@@ -264,12 +263,6 @@ The NSDS 2023-2027 is current; no review of its progress since 2023 is known.
 - PARIS21's January 2026 NSDS status table lists the strategy as implementing (adopted): NSDS 2023-2027 ([source, 2026-01](https://www.paris21.org/sites/default/files/media/document/2026-02/nsds_summary_table_2026.pdf)).
 - The Minister of Finance and National Planning's foreword, dated July 2023, presents the Second National Strategy for the Development of Statistics (NSDS2) for 2023-2027 as the national strategy for Zambia's statistical system ([source, 2023-07](https://www.zamstats.gov.zm/wp-content/uploads/2023/12/SECOND-NATIONAL-STRATEGY-FOR-THE-DEVELOPMENT-OF-STATISTICS-2023-2027.pdf)).
 
-### Zimbabwe: 3 Established
-
-The NSDS IV is current; no review of its progress since 2023 is known.
-
-- The DFDI Technical Working Group meeting in Harare is described as held amid the implementation of NSDS IV; no period or adoption date is given, so the article's published date is used ([source, 2025-12-05](https://www.newsday.co.zw/local-news/article/200049318/zimstat-un-team-up-to-boost-data-driven-development)).
-
 ### Algeria: 2 Nascent
 
 Algeria was still drawing up its national statistics strategy in 2025, after the 2015-2025 one; whether a new one is adopted is not known.
@@ -290,9 +283,10 @@ A national statistics strategy was being prepared in 2026; none adopted is known
 
 ### Egypt: 2 Nascent
 
-A national statistics strategy was being prepared in 2024; none adopted is known to be current.
+A national statistics strategy was being prepared in 2025; none adopted is known to be current.
 
-- The Ministry of Planning and Economic Development states the national strategy for developing Egypt's statistical system has been in preparation for nearly two years with 18 ministries and government and research entities, with the first draft expected the following month ([source, 2024-06-10](https://mped.gov.eg/singlenews?id=5528&lang=en)).
+- Amwal Al Ghad reports CAPMAS's head saying the national strategy for developing the statistical system was in its final stages of announcement and is planned for launch before the end of 2025 ([source, 2025-02-17](https://amwalalghad.com/2025/02/17/%D8%AE%D9%8A%D8%B1%D8%AA-%D8%A8%D8%B1%D9%83%D8%A7%D8%AA-%D9%86%D8%AE%D8%B7%D8%B7-%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7/)).
+- PARIS21's September 2024 table lists Egypt's 2017-21 NSDS as expired and its next NSDS as being finalised ([source, 2024-09](https://www.paris21.org/sites/default/files/media/document/2025-03/nsds-summary-table-2024.pdf)).
 
 ### Eswatini: 2 Nascent
 
@@ -346,6 +340,13 @@ A second national statistics strategy, for 2026-2030, went to validation in Marc
 A national statistics strategy was being prepared in 2026; none adopted is known to be current.
 
 - Diwan FM reports the national strategy for the development of statistics 2026-2030 is being prepared, in parallel with a draft new statistics law, and will work alongside the coming development plan ([source, 2026-06-05](https://diwanfm.net/news/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/%D8%AA%D9%88%D9%86%D8%B3-%D8%AA%D8%AA%D8%AC%D9%87-%D9%86%D8%AD%D9%88-%D8%A5%D9%82%D8%B1%D8%A7%D8%B1-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%85%D9%88%D8%A7%D9%83%D8%A8%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%88%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AD%D9%88%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA)).
+
+### Zimbabwe: 2 Nascent
+
+NSDS IV (2026-2030) was being prepared in 2026; no adopted strategy is known to be current.
+
+- An NSDS IV orientation workshop was held on Tuesday 5 May 2026, following ZimStat's renewed efforts to develop the fourth National Strategy for the Development of Statistics for 2026-2030 ([source, 2026-05-05](https://www.zimbabwesituation.com/news/zim-needs-data-systems-overhaul-to-lure-investors/)).
+- The DFDI Technical Working Group meeting in Harare is described as held amid the implementation of NSDS IV; no period or adoption date is given, so the article's published date is used ([source, 2025-12-05](https://www.newsday.co.zw/local-news/article/200049318/zimstat-un-team-up-to-boost-data-driven-development)).
 
 ### Benin: Unplaced
 

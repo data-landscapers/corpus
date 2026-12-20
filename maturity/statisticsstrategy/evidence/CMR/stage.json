@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "strategy",
-      "stage": "3",
+      "stage": "4",
       "standing": "adopted",
-      "review": "",
+      "review": "reviewed",
       "evaluation": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "CMR-004;CMR-006;CMR-003",
-      "gaps": "No source found dates a review of progress on SNDS30 since November 2023; its 2022 evaluation is older than three years.",
-      "note": "SNDS30 2021-2030, adopted in 2021 (CMR-004), is current, and its 2024-2028 financing plan is costed at FCFA 166.5 billion (CMR-006), so 3. The 2022 evaluation (CMR-005) is older than three years and no later review is found, so not 4.",
-      "as_at": "2026-11-14"
+      "stage_sources": "CMR-007;CMR-002",
+      "gaps": "No source found reports an evaluation of the strategy completed in the last three years; the 2022 evaluation is older.",
+      "note": "SNDS30 2021-2030 is current (CMR-002, CMR-004), and the National Statistical Information Council validated its annual implementation report on 13 November 2025 (CMR-007), so 4. The 2022 evaluation (CMR-005) is older than three years, so not 5.",
+      "as_at": "2026-12-20"
     }
   ]
 }

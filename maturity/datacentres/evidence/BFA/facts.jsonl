@@ -43,3 +43,4 @@
 {"n": 174, "slug": "2026-12-07-xwa-pi-spi-securite-fraude-critique", "facts": [], "systems": [], "note": "No data centre for hire."}
 {"n": 176, "slug": "2025-11-20-bfa-semaine-du-numerique-2025-infrastructures-et-souverainete-des-donnees", "facts": [], "systems": [{"system": "ANPTIC shared cloud data centre", "country_label": "data center cloud mutualisé", "class": "other", "platform": "", "owner": "ANPTIC", "tiers": ""}], "note": "Public data centres exclude the private sector, and the telecom operators' data centre is not said to rent to others."}
 {"n": 181, "slug": "2026-01-05-bfa-burkina-faso-s-ministry-of-digital-transition-reports-78-activity-comp", "facts": [], "systems": [], "note": "Five new data centers installed, with no statement that they rent space or computing to others."}
+{"n": 182, "slug": "2026-12-17-xaf-agis-algiers-ai-sovereignty-cloud-cost", "facts": [], "systems": [], "note": "No data centre is stated."}

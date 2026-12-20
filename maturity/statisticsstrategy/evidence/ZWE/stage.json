@@ -1,17 +1,18 @@
 {
- "iso3": "ZWE",
- "cells": [
-  {
-   "sub_indicator": "strategy",
-   "stage": "3",
-   "standing": "adopted",
-   "review": "",
-   "evaluation": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "ZWE-002",
-   "gaps": "No source found dates a review of progress on the strategy in the last three years.",
-   "note": "Counted from the four questions by study-ladder-statisticsstrategy.py."
-  }
- ]
+  "iso3": "ZWE",
+  "cells": [
+    {
+      "sub_indicator": "strategy",
+      "stage": "2",
+      "standing": "preparing",
+      "review": "",
+      "evaluation": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "ZWE-001;ZWE-002",
+      "gaps": "No source found shows an adopted strategy whose period is still running.",
+      "note": "NSDS III 2021-2025 has ended. NSDS IV 2026-2030 was still being developed in May 2026 (ZWE-001) and was described as being prepared for implementation in December 2025 (ZWE-002, ZWE-006); no adoption is on record, so 2.",
+      "as_at": "2026-12-20"
+    }
+  ]
 }

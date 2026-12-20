@@ -1,17 +1,18 @@
 {
- "iso3": "EGY",
- "cells": [
-  {
-   "sub_indicator": "strategy",
-   "stage": "2",
-   "standing": "preparing",
-   "review": "",
-   "evaluation": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "EGY-001",
-   "gaps": "No source found shows an adopted strategy whose period is still running.",
-   "note": "Counted from the four questions by study-ladder-statisticsstrategy.py."
-  }
- ]
+  "iso3": "EGY",
+  "cells": [
+    {
+      "sub_indicator": "strategy",
+      "stage": "2",
+      "standing": "preparing",
+      "review": "",
+      "evaluation": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "EGY-003;EGY-002",
+      "gaps": "No source found shows an adopted strategy whose period is still running.",
+      "note": "The newest source, of February 2025 (EGY-003), says the strategy was in its final stages and due for launch before the end of 2025; no adoption is on record, so 2.",
+      "as_at": "2026-12-20"
+    }
+  ]
 }
