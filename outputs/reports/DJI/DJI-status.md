@@ -1,12 +1,12 @@
 ---
 title: Djibouti: status report
-compiled: 2026-12-19
+compiled: 2026-12-20
 place: DJI
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-01
 intersections_read: 25
-sources_cited: 260
+sources_cited: 261
 sections_written: 39
 not_established: 0
 acquire_lines: 21
@@ -67,7 +67,7 @@ Most of the digital strategy instruments sitting beneath Vision 2035 are at cons
 <!-- derived -->
 Djibouti hosted two regional digital-policy convenings on its own territory within three months, an IGAD cyber-resilience workshop at Arta in October 2025 and the African Union's 16th Private Sector Forum in December 2025.
 
-[On 16 December 2026 the second African Forum of Official Journals opened in Djibouti](https://www.adi.dj/article/139213). [Delegations were presented a draft cooperation charter, a Djibouti Declaration and a proposed permanent African secretariat](https://www.adi.dj/article/139213). [A 2027-2029 roadmap on common publication standards, interoperability of national platforms and a shared gazette database is to follow](https://www.adi.dj/article/139213).
+[On 17 December 2026 the second African Forum of Official Journals closed in Djibouti with 29 countries and a Djibouti Declaration](https://www.lanation.dj/cloture-du-forum-africain-des-journaux-officiels-2026-sous-le-signe-dune-information-juridique-moderne-accessible-a-tous/). [Its draft cooperation charter is still in consultation](https://www.lanation.dj/cloture-du-forum-africain-des-journaux-officiels-2026-sous-le-signe-dune-information-juridique-moderne-accessible-a-tous/). [A 2027-2029 roadmap on common publication standards, interoperability of national platforms and a shared gazette database is to follow](https://www.adi.dj/article/139213).
 
 [In December 2026 IGAD ministers meeting in Djibouti adopted four regional instruments on spectrum, licensing, cybersecurity law and threat information-sharing](https://www.adi.dj/article/139181). [Each member state is to transpose them into national law under a 2027-2029 roadmap](https://www.adi.dj/article/139181). [Djibouti launched its national AfCFTA roadmap in December 2026, with digitising customs among its three priorities](https://adi.dj/article/139201).
 
