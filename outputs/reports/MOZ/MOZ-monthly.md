@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: MOZ
-ledger_rows: 75
+ledger_rows: 76
 not_held: 15
-record: 9b2d1448e99a
+record: 46227219e425
 ---
 
 # News, Nov – Dec 2026
@@ -1333,6 +1333,20 @@ President Chapo spoke in Maputo on 4 December 2026. He said Mozambique had compl
 **[Governo Avalia Parceria Com Machel Fidus Para Levar Tecnologia a Um Milhão de Estudantes](https://www.diarioeconomico.co.mz/2026/12/10/desenvolvimento-2/governo-avalia-parceria-com-machel-fidus-para-levar-tecnologia-a-um-milhao-de-estudantes/)** — Diário Económico, 10 December 2026
 
 Mozambique's Education Ministry discussed a partnership with the Machel Fidus association on 9 December 2026. The aim is to bring computers, IT rooms and internet to at least one million students. Both sides are willing to formalise it in a memorandum.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Education ministry and Vodacom agreement on teachers' digital access</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Governo e Vodacom estabelecem cooperação para ampliar acesso dos professores às tecnologias digitais](https://integritymagazine.co.mz/arquivos/76956)** — Integrity Magazine, 19 December 2026
+
+Education ministry-Vodacom deal: subsidised smartphones and data for teachers; 8-12 week pilot before rollout.
 
 </div>
 
