@@ -35,3 +35,5 @@
 {"n": 141, "slug": "2026-12-14-can-zimbabwe-build-a-digital-economy-everyone-can-use", "facts": [], "systems": [], "note": "DataReportal's 38.4% and a POTRAZ penetration rate are not usable figures under the study."}
 {"n": 142, "slug": "2026-12-15-xaf-accountability-lab-eight-lessons", "facts": [], "systems": [], "note": "Nothing stated."}
 {"n": 143, "slug": "2025-01-01-zwe-analysis-of-the-2024-fourth-quarter-q4-statutory-report-for-the-minist", "facts": [], "systems": [{"system": "Internet penetration rate (ministry report)", "country_label": "83.52 against a target of 70", "class": "other", "platform": "", "owner": "Ministry of ICT, Postal and Courier Services", "tiers": ""}], "note": "The 83.52 internet penetration rate is a ministry performance figure not stated as a share of people using the internet."}
+{"n": 144, "slug": "2026-12-17-zwe-telone-legacy-debt-warehousing", "facts": [], "systems": [], "note": "No share of people using the internet."}
+{"n": 145, "slug": "2026-12-09-zwe-econet-500m-4g-5g-migration", "facts": [], "systems": [], "note": "Only an operator's share of its customers on 4G and 5G, not a share of people using the internet."}

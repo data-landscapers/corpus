@@ -8,7 +8,7 @@
    "rulings": "",
    "cap": "",
    "flags": "",
-   "stage_sources": "BDI-003;BDI-001",
+   "stage_sources": "BDI-005;BDI-003",
    "gaps": "No source found says the authority's head or members have been appointed.",
    "note": "Counted from the four questions by study-ladder-dataprotectionauthority.py."
   }

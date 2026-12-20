@@ -1,14 +1,14 @@
 iso3,sub_indicator,rung,instrument,standing,period,text,plan,reporting,governance,flags,stopped_by
 AGO,national,no evidence,,,,,,,,,nothing found on a national strategy
 BDI,national,2,Politique Nationale du Numérique,adopted,,,,,,text unpublished,"adopted, and no public text has been found"
-BEN,national,2,Stratégie numérique du Bénin 2031,drafting,,,,,,advancing,"drafting, not adopted"
+BEN,national,2,Pacte pour le numérique et l'intelligence artificielle 2026-2033,announced,to:2033,,,,,advancing,"announced, not adopted"
 BFA,national,2,SN@DEN 2018-2027,adopted,to:2027,,actions,,,text unpublished,"adopted, and no public text has been found"
 BWA,national,2,SmartBots Digital Transformation Strategy,adopted,to:2026,,,,body:mandated;finance:domestic;finance:donor,text unpublished,"adopted, and no public text has been found"
 CAF,national,2,Plan National Stratégique Centrafrique Digitale 2025,drafting,to:2025,,,,finance:donor,,"drafting, not adopted"
 CIV,national,2,Stratégie nationale de développement du numérique,adopted,,,,,,text unpublished,"adopted, and no public text has been found"
 CMR,national,2,draft national strategy for the development of Cameroon's digital economy,drafting,,,,,,lapsed,"drafting, not adopted"
 COD,national,2,Plan national du numérique,adopted,,,,activity,body:mandated,text unpublished,"adopted, and no public text has been found"
-COG,national,2,Stratégie numérique 2030,drafting,to:2030,,,,finance:donor,lapsed;advancing,"drafting, not adopted"
+COG,national,2,Stratégie numérique 2030,drafting,to:2030,,,,finance:donor,lapsed,"drafting, not adopted"
 COM,national,3,Comores Numérique 2028,adopted,to:2028,public,costed,,body:mandated,,no published reporting
 CPV,national,2,Agenda Digital de Cabo Verde 2035,adopted,to:2035,,,,body:mandated,text unpublished;advancing,"adopted, and no public text has been found"
 DJI,national,2,Djibouti Smart Nation: Feuille de Route pour l'Economie Numérique,announced,,,,,,,"announced, not adopted"
@@ -26,13 +26,13 @@ KEN,national,3,Kenya National Digital Master Plan 2022-2032,adopted,to:2032,publ
 LBR,national,3,National Digital Strategy 2025-2029,adopted,to:2029,public,costed,,body:mandated;body:none;finance:not-stated,,no published reporting
 LBY,national,3,National Strategy for Government Digital Transformation,adopted,to:2030,public,actions,activity,,,"reporting is of activity, not against the strategy's targets"
 LSO,national,3,National Digital Policy 2024-2035,adopted,to:2035,public,actions,,body:mandated,,no published reporting
-MAR,national,2,Maroc Digital 2030,adopted,to:2030,,costed,activity,body:mandated;finance:domestic;finance:donor,text unpublished;advancing,"adopted, and no public text has been found"
+MAR,national,2,Morocco Digital 2030,adopted,to:2030,,,,,text unpublished,"adopted, and no public text has been found"
 MDG,national,2,Plan Stratégique Numérique 2023-2028,announced,to:2028,,costed,,body:mandated;finance:not-stated,,"announced, not adopted"
 MLI,national,2,Politique nationale de développement de l'économie numérique (PNDEN),validated,to:2034,,actions,,,,"validated, not adopted"
 MOZ,national,3,Plano Estratégico para a Sociedade de Informação 2019-2028,adopted,to:2028,public,,,body:mandated;body:none;finance:donor,,no delivery plan stated
-MRT,national,2,Agenda nationale de transformation numérique 2030,drafting,,,,,finance:donor,lapsed;advancing,"drafting, not adopted"
+MRT,national,2,Agenda nationale de transformation numérique 2030,drafting,,,,,finance:donor,lapsed,"drafting, not adopted"
 MUS,national,3,Digital Transformation Blueprint 2025-2029,adopted,to:2029,public,actions,activity,body:mandated;finance:not-stated,,"reporting is of activity, not against the strategy's targets"
-MWI,national,2,Digital Economy Strategy,adopted,to:2026,,actions,,,text unpublished,"adopted, and no public text has been found"
+MWI,national,2,National Digitalization Policy (2023-2028),adopted,to:2028,,,,,text unpublished,"adopted, and no public text has been found"
 NAM,national,3,National Digital Strategy 2025-2029,announced,to:2029,public,,,body:mandated,advancing,no delivery plan stated
 NER,national,2,Politique nationale de développement du numérique 2026-2035,validated,to:2035,,actions,,,advancing,"validated, not adopted"
 NGA,national,3,National Digital Economy Policy and Strategy 2020-2030,adopted,to:2030,public,actions,activity,body:mandated;finance:not-stated,,"reporting is of activity, not against the strategy's targets"
@@ -44,7 +44,7 @@ SOM,national,2,Inclusive Digital Policy,adopted,,,,,,text unpublished,"adopted, 
 SSD,national,2,Digital Development Road Map and Master Plan,drafting,,,,,,,"drafting, not adopted"
 STP,national,3,Digital transformation strategy (2020),adopted,,public,,,,,no stated period: an open strategy stops at stage 3
 SWZ,national,no evidence,,,,,,,,,nothing found on a national strategy
-SYC,national,2,National Digital & AI Strategy 2026-2031,validated,to:2031,,,,,,"validated, not adopted"
+SYC,national,2,Digital and Artificial Intelligence Strategy 2026-2031,announced,to:2031,,,,,,"announced, not adopted"
 TCD,national,2,Stratégie Nationale de Transformation Digitale,drafting,,,,,,,"drafting, not adopted"
 TGO,national,2,Togo Digital 2025-2030,drafting,to:2030,,,,,lapsed,"drafting, not adopted"
 TUN,national,2,national digital transformation strategy,adopted,,,,,,text unpublished,"adopted, and no public text has been found"

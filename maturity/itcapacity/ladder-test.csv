@@ -1,55 +1,55 @@
 iso3,stage,inhouse,agency,built,own,stage_sources
-AGO,4,yes,,live,,AGO-002;AGO-001
-BDI,3,,operating,,,BDI-001
-BEN,3,yes,operating,,,BEN-002;BEN-001
-BFA,5,yes,operating,live,entire,BFA-009;BFA-010;BFA-011
-BWA,3,,operating,,,BWA-001
-CAF,no evidence,,,,,
-CIV,3,,operating,,,CIV-004
-CMR,no evidence,,,,,
-COD,no evidence,,,,,
-COG,3,,operating,,,COG-001
-COM,no evidence,,,,,
-CPV,5,yes,operating,live,entire,CPV-037;CPV-036;CPV-038
-DJI,3,,operating,,,DJI-002
-DZA,5,yes,,,entire,DZA-004;DZA-006;DZA-005
+AGO,5,yes,operating,live,entire,AGO-006;AGO-007;AGO-008;AGO-002;AGO-004;AGO-001
+BDI,unplaced,,operating,,,
+BEN,5,yes,operating,live,entire,BEN-017;BEN-016;BEN-015;BEN-006;BEN-010;BEN-008
+BFA,5,yes,operating,live,entire,BFA-029;BFA-030;BFA-031;BFA-026;BFA-033;BFA-032
+BWA,4,yes,operating,live,,BWA-003;BWA-001;BWA-002
+CAF,1,outsourced,,,,CAF-001
+CIV,5,yes,operating,live,entire,CIV-016;CIV-018;CIV-019;CIV-015;CIV-004;CIV-029
+CMR,2,yes,,,,CMR-001
+COD,2,yes,,live,,COD-001
+COG,3,yes,operating,,,COG-001;COG-003
+COM,1,outsourced,,,,COM-001
+CPV,5,yes,operating,live,entire,CPV-054;CPV-037;CPV-036;CPV-011;CPV-024;CPV-052
+DJI,3,yes,operating,,,DJI-007;DJI-004
+DZA,5,yes,operating,live,entire,DZA-004;DZA-006;DZA-005;DZA-008;DZA-007;DZA-001
 EGY,2,yes,,,,EGY-001
 ERI,no evidence,,,,,
-ETH,3,yes,operating,,,ETH-003;ETH-002
-GAB,5,yes,operating,,entire,GAB-022;GAB-023;GAB-024
-GHA,3,,operating,,,GHA-002
-GIN,unplaced,,,,,
-GMB,no evidence,,,,,
+ETH,5,yes,operating,live,entire,ETH-012;ETH-010;ETH-011;ETH-006;ETH-008;ETH-005
+GAB,5,yes,operating,live,entire,GAB-049;GAB-025;GAB-022;GAB-011;GAB-060;GAB-054
+GHA,4,yes,operating,live,,GHA-005;GHA-002;GHA-008
+GIN,2,yes,,live,,GIN-002
+GMB,2,yes,,,,GMB-002
 GNB,unplaced,,,,,
-GNQ,3,yes,operating,,,GNQ-004;GNQ-003
-KEN,3,yes,operating,,,KEN-001;KEN-002
-LBR,4,yes,,live,,LBR-002;LBR-001
-LBY,2,yes,,,,LBY-001
+GNQ,4,yes,operating,live,,GNQ-008;GNQ-005;GNQ-003
+KEN,5,yes,operating,live,entire,KEN-016;KEN-005;KEN-013;KEN-015;KEN-001;KEN-014
+LBR,2,yes,,live,,LBR-006
+LBY,2,yes,,live,,LBY-001
 LSO,no evidence,,,,,
-MAR,no evidence,,,,,
-MDG,3,,operating,,,MDG-001
-MLI,3,,operating,,,MLI-001
+MAR,2,yes,,live,entire,MAR-003
+MDG,4,yes,operating,live,,MDG-004;MDG-001;MDG-003
+MLI,5,yes,operating,live,entire,MLI-029;MLI-010;MLI-021;MLI-009;MLI-028;MLI-027
 MOZ,3,yes,operating,,,MOZ-002;MOZ-004
-MRT,4,,,live,,MRT-001
-MUS,3,yes,operating,,,MUS-001;MUS-002
-MWI,no evidence,,,,,
-NAM,1,outsourced,,,,NAM-003
-NER,no evidence,,,,,
-NGA,4,yes,operating,live,,NGA-004;NGA-001;NGA-013
-RWA,3,,operating,,,RWA-001
-SDN,no evidence,,,,,
-SEN,5,yes,operating,live,entire,SEN-018;SEN-019;SEN-020
-SLE,3,yes,operating,,,SLE-001;SLE-002
-SOM,5,,,live,entire,SOM-002;SOM-003;SOM-004
+MRT,4,yes,operating,live,,MRT-004;MRT-003;MRT-002
+MUS,5,yes,operating,live,entire,MUS-009;MUS-010;MUS-008;MUS-007;MUS-012;MUS-011
+MWI,2,yes,,live,,MWI-001
+NAM,2,yes,,live,,NAM-006
+NER,4,yes,operating,live,,NER-002;NER-001;NER-002
+NGA,5,yes,operating,live,entire,NGA-029;NGA-027;NGA-030;NGA-026;NGA-035;NGA-025
+RWA,3,yes,operating,,,RWA-007;RWA-006
+SDN,2,yes,,live,,SDN-004
+SEN,5,yes,operating,live,entire,SEN-024;SEN-027;SEN-028;SEN-008;SEN-030;SEN-029
+SLE,3,yes,operating,,,SLE-003;SLE-007
+SOM,2,yes,,live,entire,SOM-005
 SSD,unplaced,,,,,
 STP,no evidence,,,,,
-SWZ,1,outsourced,,,,SWZ-001
+SWZ,2,yes,,,,SWZ-002
 SYC,3,yes,operating,,,SYC-003;SYC-002
-TCD,2,yes,,,,TCD-001
-TGO,3,,operating,,,TGO-001
+TCD,5,yes,operating,live,entire,TCD-010;TCD-011;TCD-009;TCD-004;TCD-007;TCD-006
+TGO,unplaced,,operating,,,
 TUN,3,yes,operating,,,TUN-003;TUN-004
-TZA,5,yes,operating,live,entire,TZA-011;TZA-012;TZA-010
-UGA,5,yes,operating,,entire,UGA-025;UGA-028;UGA-027
-ZAF,3,yes,operating,,,ZAF-007;ZAF-003
-ZMB,5,yes,operating,live,entire,ZMB-029;ZMB-030;ZMB-027
+TZA,5,yes,operating,live,entire,TZA-013;TZA-011;TZA-012;TZA-007;TZA-018;TZA-034
+UGA,5,yes,operating,live,entire,UGA-025;UGA-028;UGA-037;UGA-035;UGA-047;UGA-040
+ZAF,5,yes,operating,live,entire,ZAF-021;ZAF-025;ZAF-020;ZAF-024;ZAF-007;ZAF-031
+ZMB,5,yes,operating,live,entire,ZMB-029;ZMB-030;ZMB-040;ZMB-044;ZMB-046;ZMB-045
 ZWE,3,yes,operating,,,ZWE-002;ZWE-001

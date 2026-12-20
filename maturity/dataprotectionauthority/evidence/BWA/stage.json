@@ -8,7 +8,7 @@
    "rulings": "ruled",
    "cap": "",
    "flags": "",
-   "stage_sources": "BWA-001;BWA-003;BWA-002",
+   "stage_sources": "BWA-001;BWA-003;BWA-007",
    "gaps": "No count of the authority's decisions, fines or complaints settled, for a period ending in the last two years, is held.",
    "note": "Counted from the four questions by study-ladder-dataprotectionauthority.py."
   }

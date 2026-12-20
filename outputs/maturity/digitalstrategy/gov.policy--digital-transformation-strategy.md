@@ -129,7 +129,7 @@ Mauritius launched a national digital transformation blueprint for 2025 to 2029 
 
 ### Mozambique: 3 Established
 
-Mozambique approved a new digital strategy for 2027-2036 in December 2026, with targets to 2031; its text is unknown, and the 2019-2028 plan stands.
+Mozambique approved a new digital strategy for 2027-2036 in December 2026, with targets to 2031; its text is unpublished, and the 2019-2028 plan stands.
 
 *Advancing.*
 
@@ -462,7 +462,7 @@ The government of São Tomé and Príncipe had launched a national digital trans
 
 ### Seychelles: 2 Nascent
 
-Seychelles validated a 2026-2031 digital and AI strategy in July 2026; no source found reports its adoption and text.
+Seychelles validated a 2026-2031 digital and AI strategy in July 2026 and launched it in December; no source found reports its adoption and text.
 
 *Advancing.*
 

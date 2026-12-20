@@ -142,7 +142,7 @@ Botswana's national AI policy was a draft submitted to Parliament in 2026; no so
 
 Burkina Faso's draft national AI roadmap for 2026 to 2030 went to a validation workshop in June 2026; no source found reports its adoption.
 
-- A validation workshop held 17 June 2026 by the Ministry of Digital Transition reviewed the draft National AI Roadmap 2026-2030; the source says it is expected to guide AI efforts once adopted ([source, 2026-06-17](https://techafricanews.com/2026/06/17/burkina-faso-validates-national-ai-roadmap-2026-2030-to-accelerate-digital-transformation/)).
+- Burkina Faso's national AI roadmap 2026-2030 was validated on 19 June 2026 after ten months of work, and its official publication is still awaited, according to Dr Yaya Traore of the digital-transition ministry ([source, 2026-06-19](https://lefaso.net/?id_article=150234&page=impression)).
 
 ### Burundi: 2 Nascent
 

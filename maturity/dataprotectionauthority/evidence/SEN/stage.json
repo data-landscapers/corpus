@@ -8,7 +8,7 @@
    "rulings": "reported",
    "cap": "",
    "flags": "",
-   "stage_sources": "SEN-001;SEN-009;SEN-012",
+   "stage_sources": "SEN-024;SEN-001;SEN-008;SEN-031",
    "gaps": "Nothing on the four questions.",
    "note": "Counted from the four questions by study-ladder-dataprotectionauthority.py."
   }

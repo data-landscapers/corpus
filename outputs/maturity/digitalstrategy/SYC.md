@@ -4,7 +4,7 @@
 
 **Governance and finance.** The [World Bank says](<https://openknowledge.worldbank.org/entities/publication/9264a4f5-29c4-40ff-903b-9891303c089a>) the Inter-Ministerial Digital and AI Coordination Committee and the Department of Information and Communications Technology are mandated to lead the digital transformation agenda. No budget line is stated.
 
-**Standing.** A consultant on the drafting team says the [National Digital & AI Strategy 2026-2031 passed its national validation workshop by July 2026](<https://www.linkedin.com/posts/baidy-s-91972228_digitaltransformation-ai-digitalgovernment-activity-7481275398413152257-B36W>). No adoption is recorded.
+**Standing.** A consultant on the drafting team says the [National Digital & AI Strategy 2026-2031 passed its national validation workshop by July 2026](<https://www.linkedin.com/posts/baidy-s-91972228_digitaltransformation-ai-digitalgovernment-activity-7481275398413152257-B36W>). No adoption is recorded. The strategy was [officially launched at a ceremony in December 2026](<https://www.nation.sc/articles/33668/seychelles-launches-five-year-roadmap-to-drive-smart-island-nation-vision>), the Seychelles Nation reports.
 
 **Text.** The same [consultant's account](<https://www.linkedin.com/posts/baidy-s-91972228_digitaltransformation-ai-digitalgovernment-activity-7481275398413152257-B36W>) describes its scope: infrastructure, government services, AI, skills, innovation and the digital economy.
 

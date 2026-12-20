@@ -8,7 +8,7 @@
    "rulings": "",
    "cap": "",
    "flags": "",
-   "stage_sources": "LSO-001;LSO-002",
+   "stage_sources": "LSO-003;LSO-001",
    "gaps": "No source found says the authority's head or members have been appointed.",
    "note": "Counted from the four questions by study-ladder-dataprotectionauthority.py."
   }

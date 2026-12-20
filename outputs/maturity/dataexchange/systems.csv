@@ -105,6 +105,7 @@ COG,Data Center National,Congo,other,,MPTEN,,2026-09-02-mpten-architecture-numer
 COG,Portail e-Citizen,Congo,other,,MPTEN,,2026-09-02-mpten-architecture-numerique-nationale-digital-public-infrastructure-dpi
 COG,plateforme d'échange de données entre les administrations,Congo,exchange,,Ministry of digital economy,,2026-07-28-cg-feuille-de-route-numerique-tribune
 COG,SIVL (Système informatisé de vérification de la légalité de bois),Congo,other,,Ministry of Forest Economy; Ministry of Finance IT directorate,,2025-12-05-cog-module-fiscalite-sivl-mfbpp
+COG,DGTT digital hub,Congo,other,data exchange between the applications of the land transport directorate,Direction générale des transports terrestres,,2026-12-19-cog-dgtt-hub-fichier-national-immatriculations
 COM,plateforme d'interopérabilité et d'échange de données,Comoros,exchange,,ANADEN,,2026-03-12-com-bid-avis-general-passation-marches-e-gouvernement-anaden
 COM,plateforme d'administration numérique (portail gouvernemental),Comoros,other,,ANADEN,,2026-03-12-com-bid-avis-general-passation-marches-e-gouvernement-anaden
 COM,système de paiement numérique de l'administration,Comoros,other,,ANADEN,,2026-03-12-com-bid-avis-general-passation-marches-e-gouvernement-anaden
@@ -175,6 +176,7 @@ EGY,Libya-Egypt labour ministries electronic link,Egypt,other,,Ministry of Labou
 EGY,digital hub,Egypt,exchange,,,,2026-11-23-egy-aboheshima-senate-ai-economy-study-data-governance
 EGY,Comprehensive National Data System,Egypt,exchange,six platforms,"Prime Minister's office, committee chaired by the Information and Decision Support Center",,2026-11-27-egy-egypts-comprehensive-national-data-system-how-will-it-integrate-govern
 EGY,Government digital switch (G2G),المحول الرقمي الحكومي (G2G),exchange,G2G,,,2026-06-27-egy-mohesr-digital-transformation-fy-2025-2026
+EGY,CAPMAS unified data exchange platform,CAPMAS unified data exchange platform,exchange,,CAPMAS,,2026-12-20-egy-capmas-unified-data-exchange-platform
 ERI,ASYCUDA World,Eritrea,other,UNCTAD ASYCUDA World,Government of Eritrea (customs),,2026-01-08 Eritrea launches ASYCUDA World digital customs system
 ETH,national data exchange platform,Ethiopia,exchange,,Government of Ethiopia,,2026-07-25-birrmetrics-mesob-meets-the-monster-it-was-built-to-kill
 ETH,MESOB,Ethiopia,other,,Federal MESOB service,,2026-07-25-birrmetrics-mesob-meets-the-monster-it-was-built-to-kill

@@ -8,7 +8,7 @@
    "rulings": "",
    "cap": "",
    "flags": "",
-   "stage_sources": "MRT-001;MRT-002",
+   "stage_sources": "MRT-013;MRT-001",
    "gaps": "No ruling of the authority against a named organisation in the last three years has been found.",
    "note": "Counted from the four questions by study-ladder-dataprotectionauthority.py."
   }

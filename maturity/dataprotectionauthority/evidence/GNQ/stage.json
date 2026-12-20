@@ -8,7 +8,7 @@
    "rulings": "",
    "cap": "",
    "flags": "",
-   "stage_sources": "GNQ-002;GNQ-001",
+   "stage_sources": "GNQ-004;GNQ-003",
    "gaps": "No source found says the authority's head or members have been appointed.",
    "note": "Counted from the four questions by study-ladder-dataprotectionauthority.py."
   }

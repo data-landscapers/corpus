@@ -212,7 +212,7 @@ A government data exchange platform was under way in 2026; none in service is on
 
 ### Gabon: 2 Nascent
 
-A government data exchange platform was under way in 2026; none in service is on record.
+A government data exchange platform was under way in 2026, with a builder being negotiated in December; none in service is on record.
 
 - Tech Africa News reports Gabon is developing an interoperability platform meant to let government information systems securely exchange data, reviewed at the sixth e-Gabon-SIS and Gabon Digital steering committee; no live connections or figures are given ([source, 2026-09-08](https://techafricanews.com/2026/09/09/gabon-four-digital-projects-modernise-public-services/)).
 - The World Bank's Digital Gabon ISR (Dec 2024) sets a closing-2026 target of 5 government entities exchanging data on the government interoperability platform, with the actual at baseline 0, and the loan only 1.92% disbursed ([source, 2024-12-19](https://documents.worldbank.org/curated/en/099121924052032986/pdf/P175987-0914ff29-7941-4230-8202-16cca6789388.pdf)).

@@ -4,10 +4,10 @@
   {
    "sub_indicator": "use",
    "stage": "1",
-   "users": "estimate:15.6",
+   "users": "estimate:23",
    "cap": "",
    "flags": "",
-   "stage_sources": "NER-004",
+   "stage_sources": "NER-006",
    "gaps": "",
    "note": "Counted from the four questions by study-ladder-internetusage.py."
   }

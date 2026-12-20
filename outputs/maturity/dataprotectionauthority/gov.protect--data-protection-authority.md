@@ -1,6 +1,6 @@
 # Data protection authority: supervisory authority
 
-*As at 2026-11-21.*
+*As at 2026-12-20.*
 
 ## The norm
 
@@ -51,9 +51,10 @@ Mali has an authority, the APDP, which fined a clinic and published figures for 
 
 Senegal has an authority, created in 2008. It has ruled against organisations, in 2024 and 2026, and publishes quarterly figures.
 
+- The CDP's third-quarter 2026 report, as given by APS, counts 214 files treated between July and September, 139 declarations and 75 authorisation requests, and 13 complaints examined ([source, 2026-09](https://aps.sn/la-cdp-mise-sur-la-formation-et-la-sensibilisation-pour-promouvoir-la-protection-des-donnees-personnelles/)).
 - The CDP published its quarterly opinion for April-June 2026: 195 files handled (154 declarations, 41 authorisation requests), 153 declaration receipts and 39 authorisations issued, 2 decisions deferred, 1 processing rejected, 2 controllers heard, and 8 complaints and 1 report received and handled ([source, 2026-06](https://www.seneweb.com/fr/news/Societe/donnees-personnelles-plus-de-190-dossiers-traites-par-la-cdp-entre-avril-et-juin_n_503047.html)).
-- The CDP's quarterly report, sent to APS, gives its January to March 2026 figures: 317 files (286 declarations, 31 authorisation requests), 200 of 283 video-surveillance receipts issued, nine complaints and one report handled ([source, 2026-03](https://aps.sn/plus-de-300-dossiers-traites-par-la-commission-de-protection-des-donnees-personnelles-au-premier-trimestre-2026-officiel/)).
-- The CDP, through its permanent secretary Mouhamed Diop, spoke on 16 September 2026 of joint interoperability work with the DAF and two options put to the authorities for arbitration ([source, 2026-09-16](https://www.pressafrik.com/Protection-des-donnees-la-CDP-et-la-DAF-s-unissent-pour-securiser-les-donnees-d-identite-des-Senegalais_a311700.html)).
+- After a complaint, the CDP on a plenary decision carried out an unannounced inspection of Digicommunication International on 12 March 2026 and ordered the total uninstallation of the meeting-room camera, per APS ([source, 2026-03-12](https://aps.sn/plus-de-300-dossiers-traites-par-la-commission-de-protection-des-donnees-personnelles-au-premier-trimestre-2026-officiel/)).
+- Senegal's data protection commission (CDP) reports that its President, Ousmane Thiongane, received a Namibian parliamentary delegation and that its directorates presented its work of regulating and protecting personal data ([source, 2026-12-17](https://www.cdp.sn/actualites/7dd82864-fa67-4021-bb99-7f55e676dd26)).
 
 ### South Africa: 5 Mature
 
@@ -78,7 +79,7 @@ Botswana has an authority, and in July 2026 it ruled against a government body; 
 
 - Mmegi reports that the Information and Data Protection Commission issued a determination and enforcement order finding the DPSM E-Payslip portal not fully compliant with the Data Protection Act No. 18 of 2024, and DPSM suspended the portal on 22 July 2026 ([source, 2026-07-22](https://www.mmegi.bw/news/govt-e-payslip-fails-data-protection-compliance-test/news)).
 - In a public notice dated 17 July 2026 the Information and Data Protection Commission issued a Determination and an Enforcement Notice against DPSM for contraventions of the Data Protection Act No. 18 of 2024, ordering the ePayslip portal suspended and a DPIA and revised privacy notice submitted within one month, with an administrative fine possible for non-compliance ([source, 2026-07-17](https://na.co.bw/data-commission-orders-suspension-of-dpsm-epayslip-portal-over-privacy-law-breaches/)).
-- The Information and Data Protection Commission is acting: it reviewed the E-Payslip portal, issued a determination and enforcement order, and guided DPSM through compliance in July 2026 ([source, 2026-07](https://www.mmegi.bw/news/govt-e-payslip-fails-data-protection-compliance-test/news)).
+- The Lesotho Times, citing a SADC Parliamentary Forum and Equality Now brief, says Botswana has a data protection regulator that handles privacy complaints ([source, 2026-10](https://lestimes.com/?p=91977)).
 
 ### Cote d'Ivoire: 4 Operating
 
@@ -101,8 +102,9 @@ Eswatini has a data protection authority and issued enforcement notices to three
 
 Gabon has an authority and fined a bank 90 million FCFA in 2024. No published figures are known.
 
+- ACTPOL says Gabon's Law No. 025/2023 of 12 July 2023 created the APDPVP, whose president in December 2025 demanded the immediate suspension of a data-sharing operation between the national social security fund, the national health insurance fund and the national digital infrastructure agency launched without referral to it ([source, 2025-12-10](https://www.actpol.org/research/central-africa-laws-before-regulators-cameroon)).
 - The APDPVP plenary, by deliberation n°073 of 25 April 2024 on a complaint of 27 November 2023, imposed a pecuniary sanction of 90,000,000 FCFA on Citibank Gabon S.A. for diverting employee data from its declared purpose and processing ethnic-origin data, with a two-month formal notice ([source, 2024-04-25](https://www.apdpvp.ga/wp-content/uploads/2024/11/SANCTION-CITIBANK-25-AVRIL-2024.pdf)).
-- In an interview published 4 September 2026 the APDPVP's president, Joel Dominique Ledaga, speaks as the sitting head of the authority and describes its powers to give reasoned opinions, self-refer, hear companies and inspect installations ([source, 2026-09-04](https://union.sonapresse.com/fr/joel-dominique-ledaga-pour-echanger-directement-avec-meta-tiktok-ou-instagram-il-faut-une-reponse)).
+- TV+ Afrique reports that Gabon's data protection authority, the APDPVP, opened a stakeholder consultation workshop in Libreville on 1 December 2026 ahead of adopting new norms ([source, 2026-12-01](https://www.tvplusafrique.com/a/vS8Xvgsr)).
 
 ### Ghana: 4 Operating
 
@@ -163,7 +165,7 @@ Burkina Faso's merged regulator took office in December 2026; no ruling against 
 Cabo Verde has an operating data protection commission in 2025, but no published figures; no ruling against an organisation is known.
 
 - Techhive Advisory reports that the head of Cabo Verde's data protection authority was among the DPA heads of 61 countries who signed the Global Privacy Assembly enforcement group's joint statement on AI-generated imagery on 23 February 2026 ([source, 2026-02-23](https://www.techhiveadvisory.africa/insights/bimonthly-update-on-privacy-in-africa-january-february-2026)).
-- The CNPD, headed by president Faustino Varela, held an international conference on personal data protection in the AI era for its 10th anniversary, with the Prime Minister opening it ([source, 2025-03-19](https://expressodasilhas.cv/pais/2025/03/19/presidente-da-cnpd-defende-dialogo-entre-os-ecossistemas-de-governanca-de-dados-para-equilibrar-regulacao-da-ia/96153)).
+- Cabo Verde's National Commission of Data Protection (CNPD) co-signed the 23 February 2026 joint statement, signed by its President Faustino Varela Monteiro ([source, 2026-02-23](https://www.priv.gc.ca/en/opc-news/speeches-and-statements/2026/js-dc_20260223_ai/)).
 
 ### Chad: 3 Established
 
@@ -189,14 +191,15 @@ The DRC's authority is not set up in 2026; the telecoms regulator does its work.
 
 Egypt has a data protection authority in 2026, still led by an acting chief; no ruling against an organisation or published figures are known.
 
-- A 7 August 2026 report says the Personal Data Protection Centre, affiliated to the ICT ministry, is acting under Law 151 of 2020 (executive regulations issued November 2025, compliance deadline November 2026), with an acting chief executive, Susan El-Okbawy, who described its licensing and breach-handling role ([source, 2026-08-07](https://gate.ahram.org.eg/Massai/News/5884624.aspx)).
-- A 7 August 2026 report says the Personal Data Protection Centre, affiliated to the ICT ministry, is acting under Law 151 of 2020 (executive regulations issued November 2025, compliance deadline November 2026), with an acting chief executive, Susan El-Okbawy, who described its licensing and breach-handling role ([source, 2026-08-07](https://www.youm7.com/story/2026/8/7/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B6%D8%A7%D9%85%D9%86-%D8%AA%D9%86%D8%B8%D9%85-%D9%88%D8%B1%D8%B4%D8%A9-%D8%B9%D9%85%D9%84-%D8%AD%D9%88%D9%84-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/7505610)).
+- GSMA reports that Egypt's data protection authority took part, for the first time, in its closed-door session of 13 data protection authorities in Lagos on mobile money scam prevention ([source, 2026-12-17](https://www.gsma.com/solutions-and-impact/connectivity-for-good/public-policy/from-lagos-to-brussels-building-trust-between-regulators-and-industry/)).
+- The Personal Data Protection Centre, under the Ministry of Communications and Information Technology, organised the second cohort of its data protection officer capacity-building programme on 29-30 November 2026 in Giza, with GIZ support ([source, 2026-11-30](https://www.youm7.com/story/2026/12/1/%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%83%D9%88%D8%A7%D8%AF%D8%B1-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A9-%D9%84%D8%AF%D8%B9%D9%85-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/7639168)).
 
 ### Ethiopia: 3 Established
 
 Ethiopia has an authority, the Communications Authority, in 2025. No ruling against an organisation or published figures are known.
 
-- The Ethiopian Communications Authority, whose mandate was extended from telecom regulation to data protection, is described as enforcing the law, with its Director General Balcha Reba saying data processors and collectors now need the Authority's permission and that staffing and technical capacity are being expanded (date is the article's published date) ([source, 2025-11-15](https://shega.co/news/one-year-on-ethiopia-s-personal-data-protection-law-faces-a-slow-path-to-enforcement)).
+- Addis Fortune reports that Ethiopia's data protection law, in force since July 2024, names the Ethiopian Communications Authority as regulator, and its deputy director general said the Authority was notified of the Ethiopian Airlines ShebaMiles breach and was following the matter ([source, 2026-11-17](https://addisfortune.news/shebamiles-breach-tests-ethiopias-72-hour-data-rule)).
+- Ethiopian News Agency reports that the Ethiopian Communications Authority, under Personal Data Protection Proclamation 1321/2016 EC, held a stakeholder consultation on its implementation, with Director General Balcha Reba saying it protects personal data under its legal mandate ([source, 2026-05-13](https://www.ena.et/web/amh/w/amh_8835545)).
 
 ### Gambia: 3 Established
 
@@ -222,15 +225,15 @@ Madagascar's authority, the CMIL, was sworn in during 2025; no ruling against an
 
 Malawi's regulator MACRA has acted as its data protection authority since 2024; no ruling against an organisation or published figures are known.
 
-- GIZ ran a three-day training-of-trainers programme with Malawi's Data Protection Authority in Lilongwe on 14-16 September 2026 and is supporting its work on audits and investigations (reported 2026-09-18) ([source, 2026-09-14](https://techreviewafrica.com/news/7293/giz-supports-malawi-data-protection-authority-with-training-of-trainers-programme)).
-- MACRA, through its Head of Data Protection Daniel Chiwoni, runs the consultation on the draft rules, and organisations are to register with the Data Protection Authority; the article gives no separate appointment of the Authority's head or members (published date used, as the article gives none for the status) ([source, 2026-07-16](https://malawi24.com/2026/07/16/macra-targets-stronger-data-protection-compliance/)).
+- MACRA, as the designated Data Protection Authority, ran a stakeholder validation workshop in Blantyre on proposed registration fees, per the authority itself ([source, 2026-11-11](https://www.dpa.mw/dpa-reviews-proposed-data-protection-registration-fees/)).
+- CIPESA names Dan Chiwoni as Head of the Malawi Data Protection Authority at the 14-17 September 2026 programme ([source, 2026-09](https://www.cipesa.org/2026/12/strengthening-institutional-capacity-for-effective-data-protection-in-malawi/)).
 
 ### Mauritania: 3 Established
 
 Mauritania has a data protection authority, in session in 2026; no ruling against an organisation and no published figures are known.
 
+- The president of Mauritania's personal data protection authority, Mohamed Lemine Sidi, was sworn in for a second term before the Supreme Court in Nouakchott on Wednesday 2026-10-07, with the authority's secretary general present (AMI, republished by RIM Web 2026-10-08) ([source, 2026-10-07](https://rimweb.net/2026/10/08/le-president-de-lautorite-de-protection-des-donnees-a-caractere-personnel-prete-serment-pour-un-second-mandat/)).
 - The APD held its ordinary monthly session on 30 June 2026 under its president, with its members and the Government Commissioner present ([source, 2026-06-30](https://www.apd.mr/fr/reunion-mensuelle-ordinaire-de-lautorite-de-protection-des-donnees-a-caractere-personnel-18/)).
-- The APD's institutional site lists its ordinary monthly meetings of 25 March, 29 April and 6 May 2026 ([source, 2026-05-06](https://www.apd.mr/fr/)).
 
 ### Mauritius: 3 Established
 
@@ -243,8 +246,8 @@ Mauritius's Data Protection Office was issuing guidance in 2026; a ruling agains
 
 Morocco has an authority, the CNDP, active in 2026; no ruling against an organisation or published figures are known.
 
-- The CNDP informed political parties and then citizens of the personal-data rules for the 23 September 2026 elections and opened a 3020 public line (MAP, 2026-08-29) ([source, 2026-08-29](https://maroc.ma/fr/actualites/elections-legislatives-la-cndp-fixe-les-imperatifs-respecter-dans-le-traitement-des-donnees-caractere)).
-- The CNDP issued a communiqué dated 2026-08-28 to political parties and voters on their duties under Law 09-08 for the 23 September 2026 legislative elections, and opened a 3020 information line ([source, 2026-08-28](https://fr.walaw.press/country/cirdi/QWSP/articles/legislatives_2026_la_cndp_encadre_l_usage_des_donnees_personnelles_et_de_l_ia_pendant_la_campagne/GPFLSXGWQQFM)).
+- Mohamed El Bakri, head of expertise and control at the National Commission for the Control of Personal Data Protection (CNDP), said on 17 December 2026 that the commission, on learning of a personal data leak directly or indirectly, summons the parties concerned ([source, 2026-12-17](https://ti9atouna.ma/11554.html)).
+- A Médias24 column reports that the Commission Nationale de contrôle de la protection des Données à caractère Personnel (CNDP) announced on 7 December 2026 the publication of deliberation 788 bis of 23 October 2026 on onboard cameras in fuel trucks ([source, 2026-12-07](https://medias24.com/chronique/dash-cams-maroc-jusqu-ou-filmer/)).
 
 ### Rwanda: 3 Established
 
@@ -271,8 +274,8 @@ Seychelles has an authority, active since 2023; no ruling against an organisatio
 
 Somalia has an authority, inaugurated in 2024. No ruling against an organisation or published figures are known.
 
-- The Data Protection Authority issued an official notice and said it had begun accepting registration applications from controllers and processors, so it was acting by 2 June 2026 ([source, 2026-06-02](https://techafricanews.com/2026/06/02/somalia-data-protection-authority-enforces-nationwide-data-compliance-rules/)).
-- The Somalia Data Protection Authority's own service page, dated 2 June 2026, says organisations processing personal data must register with the Authority under Article 10 of Data Protection Act No. 005 (2023), and it lists the registration forms it issues, showing a body named in law and operating ([source, 2026-06-02](https://dpa.gov.so/services/registration-licensing/)).
+- Halmeel's director general says the Somalia Data Protection Authority provides guidelines on how public and private institutions should use data, and Halmeel is working with it ([source, 2026-10-19](https://www.biometricupdate.com/202610/somalia-plans-unified-digital-government-platform-built-around-national-id)).
+- The Data Protection Authority runs a breach notification service, which it published on its site on 3 June 2026 ([source, 2026-06-03](https://dpa.gov.so/services/data-breach-notification/)).
 
 ### Togo: 3 Established
 
@@ -306,8 +309,8 @@ Zimbabwe has an authority, acting in 2026; no ruling against an organisation and
 
 Burundi's 2026 law creates an authority, but no appointment, ruling or published figure is known.
 
+- Burundi Times reports that Law No. 1/03 of 10 March 2026 establishes an Agency for the Protection of Personal Data, whose operational arrangements are still being developed, and that the Council of Ministers approved a draft decree on the agency on 18 November 2026 subject to adjustments ([source, 2026-11-18](https://www.burunditimes.com/burundi-faces-data-protection-test-as-eac-advances-regional-rules/)).
 - The law establishes an independent administrative authority to oversee data protection; the article does not say the authority has been constituted. Law promulgated 10 March 2026 ([source, 2026-03-10](https://communityvoice.bi/1489-2/)).
-- The adopted law creates an independent administrative data-protection authority responsible for enforcement; the document does not say it has been constituted ([source, 2026-01-15](https://www.wearetech.africa/en/fils-uk/news/tech/burundi-lawmakers-approve-data-protection-framework-as-digitalisation-accelerates)).
 
 ### Cameroon: 2 Nascent
 
@@ -335,28 +338,28 @@ Comoros law creates a data protection authority, but it was not yet operating in
 Djibouti's 2025 Digital Code creates a data protection authority; no ruling against an organisation or published figures are known.
 
 - TechHive Advisory states that the Digital Code's data-protection regime creates the National Commission for the Protection of Personal Data (CNDP), independent with administrative and financial autonomy; it does not say the commission has been constituted or its members appointed (date is the document's published date, 2025-11-05) ([source, 2025-11-05](https://www.techhiveadvisory.africa/insights/review-of-djiboutis-data-protection-law)).
-- Jones Day reports that the Code's embedded data-protection regime establishes the CNDP; the document does not say it has been constituted, and frames the competent authorities as still to be operationalised (date is the Assembly's vote) ([source, 2025-06-30](https://www.jonesday.com/en/insights/2025/07/national-assembly-of-the-republic-of-djibouti-approves-digital-code)).
+- Djibouti's Journal Officiel carries law 019/AN/23 adopting the Digital Code, promulgated on 6 July 2025; the Code creates the CNDP, and the page names no member ([source, 2025-07-06](https://www.journalofficiel.dj/texte-juridique/loi-n019-an-23-9eme-l-portant-code-numerique/)).
 
 ### Equatorial Guinea: 2 Nascent
 
 Equatorial Guinea's 2016 law creates an authority, but by 2022 it was not appointed; no ruling against an organisation or published figures are known.
 
-- Data Protection Africa (ALT Advisory) states that Law No. 1/2016 creates the Governing Body for the Protection of Personal Data as the data protection authority, but that the authority is not yet appointed or operational; no date is given for the statement, so the document's published date is used ([source, 2022-05-23](https://dataprotection.africa/equatorial-guinea/)).
-- Articles 15 and 29 name the Órgano Rector de Protección de Datos Personales as the supervisory body, with a Secretaría Técnica and a Registro General under it, but state that it is to be created by a decree that will fix its structure ([source, 2016-07-22](https://blog.africadataprotection.org/wp-content/uploads/2024/10/Guinee-equatoriale-ley-1-2.016-de-proteccion-de-datos.pdf)).
+- Law Lab Africa says Law No. 1/2016 provides for the Organo Rector for the Protection of Personal Data, which has never been constituted or operational ([source, 2026-10-23](https://research.lawlab.africa/equatorial-guinea/)).
+- ACTPOL says Equatorial Guinea adopted a data protection law in 2016 whose authority was reported as not yet operational in 2022 ([source, 2022](https://www.actpol.org/research/central-africa-laws-before-regulators-cameroon)).
 
 ### Guinea: 2 Nascent
 
 Guinea's 2016 law provides for a data protection authority, but none is known to be in place, to have ruled, or to publish figures.
 
-- The CNT reported that on 20 June 2024 its commissions debated a bill to establish the Autorité de Protection des Données à caractère Personnel, an authority the 2016 cybersecurity and personal data protection law provides for, with members' designation and mandates still contested and plenary adoption pending ([source, 2024-06-20](https://cnt.gov.gn/apdp/)).
-- The law defines an Autorité de Protection and gives it functions (declarations and authorisations, transfer approval, investigation, guidelines) but has processing declarations go to the competent authority 'designated by regulation' (Art. 5); it names no constituted body or appointed members (document published 2016-07) ([source, 2016-07](https://web.archive.org/web/20250404232702/https://assembleeguinee.org/loi-ndeg-l-2016-relative-la-cybersecurite-et-la-protection-des-donnees-caractere-personnel-en)).
+- The workshop reviewed the forthcoming operationalisation of the Authority for the Protection of Personal Data, which is not yet working ([source, 2026-11-30](https://www.africaguinee.com/souverainete-numerique-la-guinee-pose-les-bases-de-sa-gouvernance-des-donnees/)).
+- The strategy's consultant urged operationalising the authority in charge of personal data protection so it can carry out its mission, which implies it exists but is not yet working ([source, 2026-11-30](https://agpguinee.com/guinee-fin-des-travaux-de-validation-de-la-strategie-nationale-de-gouvernance-des-donnees/)).
 
 ### Lesotho: 2 Nascent
 
 Lesotho's 2012 law creates a commission, unappointed in 2025; no ruling against an organisation or published figures are known.
 
+- The Data Protection Act 2011 mandates a Data Protection Commission, which the article by Letsatsi Lekhooa for Digital Rights Alliance Africa says had still not been established almost fifteen years later ([source, 2026-03-27](https://digitalrightsalliance.africa/exploring-the-data-protection-and-data-governance-challenges-and-opportunities-in-lesotho/)).
 - Cenfri says the Data Protection Commission under Lesotho's Data Protection Act has remained unappointed; no date for the statement is given, so the document's published date of 2026-03-23 is used ([source, 2026-03-23](https://cenfri.org/articles/african-data-governance-reform-in-an-era-of-reform/)).
-- The law firm Z. Mayet and Associates states that the Data Protection Act (Act 5 of 2012) establishes a Data Protection Commission, but that the Commission and its Commissioner have not been appointed, so the regulator does not exist in practice; no event date is given, so this is as at the document's publication date of 2025-10-31 ([source, 2025-10-31](https://web.archive.org/web/20260207105849/https://zmayetlaw.co.ls/lesothos-outdated-data-protection-act-no-commissioner-no-teeth-what-should-change-next/)).
 
 ### Eritrea: 1 Absent
 

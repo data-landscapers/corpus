@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GAB-001;GAB-002",
-      "gaps": "No source found since October 2023 says the platform is in service.",
-      "note": "Rebuild 2026-10-28: the platform is being developed under Digital Gabon, with no entity exchanging data at the last World Bank count. Nothing says it is in service.",
-      "as_at": "2026-10-28"
+      "gaps": "No source found since October 2023 says the platform is in service; in December 2026 the Council of Ministers only authorised negotiation with a consortium to build it (GAB-004, GAB-005).",
+      "note": "Rebuild 2026-10-28: the platform is being developed under Digital Gabon, with no entity exchanging data at the last World Bank count. In December 2026 the Council of Ministers authorised direct negotiation to build it and the single portal; nothing says it is in service, so stage 2 holds.",
+      "as_at": "2026-12-20"
     }
   ]
 }

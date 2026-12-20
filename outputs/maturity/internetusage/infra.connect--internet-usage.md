@@ -34,7 +34,7 @@ The African Union's second ten-year plan for Agenda 2063 asks that 80 per cent o
 
 In 2024, 82 per cent of the population used the internet, by an international estimate.
 
-- 82 per cent of the population of Libya used the internet in 2024, an estimate by the International Telecommunication Union ([source, 2024](https://unstats.un.org/sdgs/dataportal)).
+- Libya's news agency LANA, relaying the communications authority's reading of the ITU's ICT Development Index 2025, says internet use among individuals exceeds 80 per cent against a world average of 74.6 per cent; no exact figure is given ([source, 2025](https://lana.gov.ly/post.php?id=336761&lang=ar)).
 
 ### Morocco: 4 Operating
 
@@ -322,7 +322,7 @@ In 2024, 20.5 per cent of the population used the internet, by an international 
 
 In 2024, 15.6 per cent of the population used the internet, by an international estimate.
 
-- 15.6 per cent of the population of Niger used the internet in 2024, an estimate by the International Telecommunication Union ([source, 2024](https://unstats.un.org/sdgs/dataportal)).
+- HiiL's slide deck gives Niger's internet penetration as around 23 per cent, citing World Bank data, with no year stated ([source, 2025-11](https://api.oecd.ai/storage/policy-initiatives/Nov2026/f7qzmr1arjmwjcjbf2-niger-ai-companion-deck.pptx.pdf)).
 
 ### South Sudan: 1 Absent
 
