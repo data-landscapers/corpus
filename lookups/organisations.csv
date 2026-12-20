@@ -133,7 +133,7 @@ ada-lovelace-institute,ada-lovelace-institute,Ada Lovelace Institute,GBR,other,a
 adamawa-state-government,adamawa-state-government,Adamawa State Government,NGA,other,auto
 adc-tchad,adc-tchad,ADC,TCD,other,auto
 add-morocco,add-morocco,L’ADD,MAR,other,auto
-addinn,addinn,ADDINN,COG,other,auto
+addinn,addinn,ADDINN,COD,other,auto
 addis-ababa-city-administration,addis-ababa-city-administration,Addis Ababa City Administration,ETH,other,auto
 addis-ababa-civil-registration-resident-services-agency,addis-ababa-civil-registration-resident-services-agency,Addis Ababa Civil Registration and Residency Services Agency,ETH,other,auto
 addis-ababa-finance-bureau,addis-ababa-finance-bureau,Finance Bureau,ETH,other,auto
@@ -404,6 +404,7 @@ agence-ivoirienne-de-presse,agence-ivoirienne-de-presse,Agence Ivoirienne de Pre
 agence-mauritanienne-dinformation,agence-mauritanienne-dinformation,Agence Mauritanienne d'Information,MRT,other,auto
 agence-meteorologique-nationale-djibouti,agence-meteorologique-nationale-djibouti,National Meteorological Agency,DJI,other,auto
 agence-nationale-cybersecurite-togo,agence-nationale-cybersecurite-togo,Agence nationale de la cybersécurité,TGO,other,auto
+agence-nationale-de-la-statistique-cote-divoire,agence-nationale-de-la-statistique-cote-divoire,Agence Nationale de la Statistique de Côte d’Ivoire,CIV,other,auto
 agence-nationale-de-lutte-contre-la-corruption-guinee,agence-nationale-de-lutte-contre-la-corruption-guinee,Agence nationale de lutte contre la corruption,GIN,other,auto
 agence-nationale-des-frequences-tunisie,agence-nationale-des-frequences-tunisie,Agence Nationale des Fréquences,TUN,other,auto
 agence-nationale-enregistrement-identification-niger,agence-nationale-enregistrement-identification-niger,Agence nationale d’enregistrement et d’identification des personnes physiques du Niger,NER,other,auto
@@ -775,7 +776,7 @@ apif-cote-divoire,apif-cote-divoire,APIF CI,CIV,other,auto
 apim-mauritania,apim-mauritania,APIM MF,MRT,other,auto
 apimud-cabo-verde,apimud-cabo-verde,Associação Cabo-Verdiana de Promoção e inclusão das Mulheres com Deficiência (Apimud),CPV,other,auto
 apis-partners,apis-partners,Apis Partners,MUS,other,auto
-apix-senegal,apix-senegal,APIX,SEN,other,auto
+apix-senegal,apix-senegal,Production APIX,SEN,other,auto
 apme-cameroon,apme-cameroon,APME,CMR,other,auto
 apmf,apmf,L'APMF,MDG,other,auto
 apni,apni,Under APNI,TUN,other,auto
@@ -2756,6 +2757,7 @@ edugato,edugato,EduGato,DZA,other,auto
 eduspots,eduspots,EduSpots,GHA,other,auto
 edward-francis-small-centre-for-rights-and-justice-gambia,edward-francis-small-centre-for-rights-and-justice-gambia,Edward Francis Small Centre for Rights and Justice,GMB,other,auto
 edward-francis-small-teaching-hospital,edward-francis-small-teaching-hospital,Edward Francis Small Teaching Hospital,GMB,other,auto
+eeas,eeas,European External Action Service,GMB,other,auto
 eed-advisory,eed-advisory,EED Advisory,SSD,other,auto
 eehc-egypt,eehc-egypt,Egyptian Electricity Holding Company,EGY,other,auto
 ef2c-congo,ef2c-congo,EF2C,COG,other,auto
@@ -3014,7 +3016,6 @@ european-business-institute-luxembourg,european-business-institute-luxembourg,Eu
 european-central-bank,european-central-bank,European Central Bank,MAR,other,auto
 european-commission,european-commission,European Commission,BEL,other,auto
 european-data-protection-board,european-data-protection-board,European Data Protection Board,XGL,other,auto
-european-external-action-service,european-external-action-service,European External Action Service,SYC,other,auto
 european-investment-bank,eib,European Investment Bank,,other,auto
 european-journals-publications,european-journals-publications,European Journals Publications,GBR,other,auto
 european-scientific-journal,european-scientific-journal,European Scientific Journal,MKD,other,auto
@@ -3670,6 +3671,7 @@ grassroots-disability-agenda-kenya,grassroots-disability-agenda-kenya,Grassroots
 greater-internet-freedom,greater-internet-freedom,Greater Internet Freedom,USA,other,auto
 green-economy-partnership,green-economy-partnership,Green Economy Partnership,MWI,other,auto
 green-enterprise-solutions,green-enterprise-solutions,Green Enterprise Solutions,NAM,other,auto
+green-enterprise-solutions-pty-ltd,green-enterprise-solutions-pty-ltd,Green Enterprise Solutions (Pty) Ltd,,other,auto
 green-giraffe,green-giraffe,Green Giraffe,ZMB,other,auto
 green-pay,green-pay,GREEN-PAY,CIV,other,auto
 greencape,greencape,GreenCape,ZAF,other,auto
@@ -4093,7 +4095,7 @@ industrial-modernisation-centre-egypt,industrial-modernisation-centre-egypt,Indu
 industrial-parks-development-corporation-ethiopia,industrial-parks-development-corporation-ethiopia,Industrial Parks Development Corporation,ETH,other,auto
 industries-du-maroc,industries-du-maroc,Industries du Maroc,MAR,other,auto
 industry-press-sierra-leone,industry-press-sierra-leone,Industry Press Sierra Leone,SLE,other,auto
-ine-angola,ine-angola,INE Angola,AGO,other,auto
+ine-angola,ine-angola,Instituto Nacional de Estati,AGO,other,auto
 ine-cabo-verde,ine-cabo-verde,Instituto Nacional de Estatística,CPV,other,auto
 ine-guinea-bissau,ine-guinea-bissau,INE-GB,GNB,other,auto
 ine-mozambique,ine-mozambique,August. The INE,MOZ,other,auto
@@ -4264,7 +4266,7 @@ interfil-algerie,interfil-algerie,Interfil Algérie,DZA,other,auto
 intergovernmental-authority-on-development,igad,Intergovernmental Authority on Development,XEA,other,auto
 internal-audit-agency-liberia,internal-audit-agency-liberia,Internal Audit Agency,LBR,other,auto
 internal-trade-development-authority-egypt,internal-trade-development-authority-egypt,Internal Trade Development Authority,EGY,other,auto
-international-aid-transparency-initiative,international-aid-transparency-initiative,International Aid Transparency Initiative,XAF,other,auto
+international-aid-transparency-initiative,international-aid-transparency-initiative,International Aid Transparency Initiative,,other,auto
 international-association-for-educational-assessment,international-association-for-educational-assessment,International Association for Educational Assessment,ZMB,other,auto
 international-bar-association,international-bar-association,International Bar Association,GBR,other,auto
 international-budget-partnership,international-budget-partnership,International Budget Partnership,XGL,other,auto
@@ -4320,6 +4322,7 @@ international-telecommunication-union,itu,International Telecommunication Union,
 international-telecommunications-satellite-organization,international-telecommunications-satellite-organization,International Telecommunications Satellite Organization,XAF,other,auto
 international-trade-centre,international-trade-centre,International Trade Centre,XGL,other,auto
 international-union-against-tuberculosis-and-lung-disease,international-union-against-tuberculosis-and-lung-disease,International Union Against Tuberculosis and Lung Disease,CAF,other,auto
+international-youth-foundation,international-youth-foundation,International Youth Foundation,XGL,other,auto
 internet-archive,internet-archive,Internet Archive,USA,other,auto
 internet-governance-forum,internet-governance-forum,Internet Governance Forum,XGL,other,auto
 internet-governance-project,internet-governance-project,Internet Governance Project,USA,other,auto
@@ -5754,7 +5757,7 @@ ministerio-modernizacao-estado-administracao-publica-cabo-verde,ministerio-moder
 ministerio-mulher-familia-solidariedade-social-guine-bissau,ministerio-mulher-familia-solidariedade-social-guine-bissau,"Ministry of Women, Family and Social Solidarity, Guinea-Bissau",GNB,government,auto
 ministerio-obras-publicas-habitacao-urbanismo-guine-bissau,ministerio-obras-publicas-habitacao-urbanismo-guine-bissau,Ministério das Obras Públicas Habitação e Urbanismo da Guiné-Bissau,GNB,government,auto
 ministerio-planificacao-desenvolvimento-mozambique,ministerio-planificacao-desenvolvimento-mozambique,"Ministério da Planificação e Desenvolvimento, Mozambique",MOZ,government,auto
-ministry-communication-algeria,ministry-communication-algeria,"Ministry of Communication, Algeria",DZA,government,auto
+ministry-communication-algeria,ministry-communication-algeria,"Ministère de la Communication, Algeria",DZA,government,auto
 ministry-communications-digital-economy-gambia,ministry-communications-digital-economy-gambia,"Ministry of Communications and Digital Economy, Gambia",GMB,government,auto
 ministry-communications-innovation-digital-economy-nigeria,nigeria-ministry-communications-innovation-digital-economy,"Ministry of Communications, Innovation and Digital Economy, Nigeria",NGA,government,auto
 ministry-digital-economy-cabo-verde,ministry-digital-economy-cabo-verde,"Ministério da Economia Digital, Cape Verde",CPV,government,auto
@@ -5784,6 +5787,7 @@ ministry-of-agriculture-and-food-security-south-sudan,ministry-of-agriculture-an
 ministry-of-agriculture-and-irrigation-somalia,ministry-of-agriculture-and-irrigation-somalia,"Ministry of Agriculture and Irrigation, Somalia",SOM,government,auto
 ministry-of-agriculture-and-land-reclamation-egypt,ministry-of-agriculture-and-land-reclamation-egypt,"Ministry of Agriculture and Land Reclamation, Egypt",EGY,government,auto
 ministry-of-agriculture-and-livestock-development-kenya,ministry-of-agriculture-and-livestock-development-kenya,Kenya Ministry of Agriculture and Livestock Development,KEN,government,auto
+ministry-of-agriculture-and-livestock-niger,ministry-of-agriculture-and-livestock-niger,"Ministry of Agriculture and Livestock, Niger",NER,government,auto
 ministry-of-agriculture-climate-change-and-environment-seychelles,ministry-of-agriculture-climate-change-and-environment-seychelles,"Climate Change and Environment The Ministry for Agriculture, Seychelles",SYC,government,auto
 ministry-of-agriculture-environment-and-fisheries-mozambique,ministry-of-agriculture-environment-and-fisheries-mozambique,"Ministry of Agriculture, Environment and Fisheries, Mozambique",MOZ,government,auto
 ministry-of-agriculture-eswatini,ministry-of-agriculture-eswatini,"Ministry of Agriculture, Eswatini",SWZ,government,auto
@@ -5813,7 +5817,7 @@ ministry-of-commerce-and-industry-somalia,ministry-of-commerce-and-industry-soma
 ministry-of-commerce-central-african-republic,ministry-of-commerce-central-african-republic,"Ministère du Commerce et de l'Industrie, Central African Republic",CAF,government,auto
 ministry-of-commerce-equatorial-guinea,ministry-of-commerce-equatorial-guinea,"Ministry of Commerce, Equatorial Guinea",GNQ,government,auto
 ministry-of-commerce-eswatini,ministry-of-commerce-eswatini,"Ministry of Commerce, Industry and Trade, Eswatini",SWZ,government,auto
-ministry-of-commerce-industry-and-trade-eswatini,ministry-of-commerce-industry-and-trade-eswatini,"Ministry of Commerce Industry and Trade, Eswatini",SWZ,government,auto
+ministry-of-commerce-industry-and-trade-eswatini,ministry-of-commerce-industry-and-trade-eswatini,"Ministry of Commerce, Industry and Trade, Eswatini",SWZ,government,auto
 ministry-of-commerce-senegal,ministry-of-commerce-senegal,"Ministry of Commerce, Senegal",SEN,government,auto
 ministry-of-commerce-trade-and-industry-zambia,ministry-of-commerce-trade-and-industry-zambia,"Ministry of Commerce, Trade and Industry, Zambia",ZMB,government,auto
 ministry-of-commerce-tunisia,ministry-of-commerce-tunisia,"Ministère du Commerce et du Développement des exportations, Tunisia",TUN,government,auto
@@ -7717,6 +7721,7 @@ protean-egov-technologies,protean-egov-technologies,Protean eGov Technologies,XG
 protectionweb,protectionweb,ProtectionWeb,ZAF,other,auto
 protei,protei,Protei,XAF,other,auto
 proto,proto,Proto,NAM,other,auto
+province-of-gitega,province-of-gitega,Province of Gitega,BDI,other,auto
 proxylan,proxylan,EPE Proxylan SPA,DZA,other,auto
 prudential-authority-south-africa,prudential-authority-south-africa,Prudential Authority,ZAF,other,auto
 prudential-bank,prudential-bank,Prudential Bank,GHA,other,auto
@@ -7741,6 +7746,7 @@ public-procurement-authority-ghana,public-procurement-authority-ghana,Public Pro
 public-procurement-regulatory-authority-botswana,public-procurement-regulatory-authority-botswana,Public Procurement Regulatory Authority,BWA,other,auto
 public-procurement-regulatory-authority-tanzania,ppra-tanzania,Public Procurement Regulatory Authority,TZA,other,auto
 public-prosecution-morocco,public-prosecution-morocco,Public Prosecution,MAR,other,auto
+public-review-newspaper,public-review-newspaper,Public Review Newspaper,SLE,other,auto
 public-service-commission-kenya,public-service-commission-kenya,Public Service Commission,KEN,other,auto
 public-service-commission-south-africa,public-service-commission-south-africa,Public Service Commission,ZAF,other,auto
 public-service-management-division-zambia,public-service-management-division-zambia,Public Service Management Division,ZMB,other,auto
@@ -8623,6 +8629,7 @@ sunbird-ai,sunbird-ai,Sunbird AI,UGA,other,auto
 sunday-standard,sunday-standard,Sunday Standard,BWA,other,auto
 sunday-times-mauritius,sunday-times-mauritius,Sunday Times Mauritius,MUS,other,auto
 sunday-world,sunday-world,Sunday World,ZAF,other,auto
+sundiata-post,sundiata-post,Sundiata Post,,other,auto
 sunvi-media,sunvi-media,Sunvi Media,,other,auto
 super-times,super-times,Super Times,NGA,other,auto
 supreme-council-of-universities-egypt,supreme-council-of-universities-egypt,Supreme Council of Universities,EGY,other,auto
@@ -9025,6 +9032,7 @@ the-watch-newspaper,the-watch-newspaper,The Watch Newspaper,SLE,other,auto
 the-whistler,the-whistler,The Whistler,NGA,other,auto
 the-witness,the-witness,The Witness,ZAF,other,auto
 the-zambian-economist,the-zambian-economist,The Zambian Economist,ZMB,other,auto
+the-zimbabwean,the-zimbabwean,The Zimbabwean,ZWE,other,auto
 thecable,thecable,TheCable,NGA,other,auto
 thefact-daily,thefact-daily,TheFact Daily,NGA,other,auto
 theniche,theniche,TheNiche,NGA,other,auto
@@ -9093,7 +9101,7 @@ touchnet,touchnet,TouchNet,ZMB,other,auto
 toumai-web-medias,toumai-web-medias,Toumaï Web Médias,TCD,other,auto
 tout-afrique,tout-afrique,Tout Afrique,XAF,other,auto
 touwensa,touwensa,Touwensa,TUN,other,auto
-tplf,tplf,TPLF,ETH,other,auto
+tplf,tplf,Once the TPLF,ETH,other,auto
 trace-reporters,trace-reporters,Trace Reporters,NGA,other,auto
 trade-modernisation-project-nigeria,trade-modernisation-project-nigeria,Trade Modernisation Project,NGA,other,auto
 trade-treasury-payments,trade-treasury-payments,Trade Treasury Payments,GBR,other,auto
