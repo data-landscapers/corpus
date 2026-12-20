@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: MLI
 ledger_rows: 42
 not_held: 1
-record: b6bc5eed45c0
+record: 9a496b5502e1
 ---
 
 # News, Nov – Dec 2026
@@ -389,6 +389,14 @@ Mali's Ministry of Economy and Finance handed over 545 tablets on 16 November 20
 **[Paiements numériques en Commune IV : des avancées, des centres encore à la peine](https://www.maliweb.net/economie/developpement/paiements-numeriques-en-commune-iv-des-avancees-des-centres-encore-a-3121931.html)** — Maliweb, 26 November 2026
 
 Eight civil registry centres visited in Commune IV of Bamako have been using digital payment since Decree 2024-0429, with the switch dated 5 August 2024. Maliweb reports one payment terminal, power cuts and kiosks that still handle payments.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Contraventions de police : interdiction formelle du paiement en espèces](https://bamada.net/contraventions-de-police-interdiction-formelle-du-paiement-en-especes)** — Bamada.net (Ministère de la Sécurité et de la Protection civile, communiqué), 18 December 2026
+
+Mali bans cash payment of police fines; Orange Money, Moov Money and TresorPay only, under 2024 decree.
 
 </div>
 
