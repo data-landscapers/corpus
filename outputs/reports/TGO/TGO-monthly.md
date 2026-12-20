@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: TGO
-ledger_rows: 64
+ledger_rows: 65
 not_held: 12
-record: b1477764b99d
+record: 4d19574bb80d
 ---
 
 # News, Nov – Dec 2026
@@ -240,6 +240,14 @@ Togo's data protection authority, the IPDCP, opened a three-day workshop in Blit
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Protection des données personnelles au Togo : Un guide pratique à l’usage des acteurs de l’état civil validé](https://atop.tg/protection-des-donnees-personnelles-au-togo-un-guide-pratique-a-lusage-des-acteurs-de-letat-civil-valide/)** — Agence Togolaise de Presse, 18 December 2026
+
+Civil-registration data protection guide validated at Blitta-Gare workshop, 15-17 Dec 2026.
+
+</div>
+
 </div>
 
 ### Standards
@@ -395,6 +403,20 @@ Togo's Lomé Data Center is 45% occupied, according to a digital ministry progre
 **[Togo’s Incoming International Mobile Call Traffic Drops 45% in One Year](https://www.togofirst.com/en/telecom/1512-20971-togo-s-incoming-international-mobile-call-traffic-drops-45-in-one-year)** — Togo First, 15 December 2026
 
 Incoming international call traffic on Togo's mobile networks fell 45.4% in the year to the third quarter of 2026, to 34.08 million minutes. Average daily mobile data use per subscriber rose 67% to 142 MB. The figures come from the regulator, ARCEP.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public contract for digital infrastructure in five cities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Infrastructures numériques : Yas décroche un gros contrat](https://www.republicoftogo.com/toutes-les-rubriques/high-tech/infrastructures-numeriques-yas-decroche-un-gros-contrat)** — République Togolaise, 19 December 2026
+
+Yas Togo with Engelvin and Teolis wins share of EUR 78.8m digital infrastructure contract in five cities.
 
 </div>
 
