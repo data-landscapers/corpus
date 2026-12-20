@@ -1,11 +1,11 @@
 ---
 title: Equatorial Guinea — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: GNQ
-ledger_rows: 24
+ledger_rows: 26
 not_held: 6
-record: f27803d42a24
+record: ae8afa93a4da
 ---
 
 # News, Nov – Dec 2026
@@ -130,6 +130,8 @@ The Senate president of Equatorial Guinea closed the parliamentary session in a 
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#technical-capacity">Technical Capacity</a>
 </nav>
 
 ### Connectivity
@@ -193,6 +195,22 @@ Equatorial Guinea restored direct access to Facebook and TikTok on 30 November 2
 **[Trasna deploys its Consumer eSIM platform for GETESA in Equatorial Guinea](https://www.einpresswire.com/article/962922045/trasna-deploys-its-consumer-esim-platform-for-getesa-in-equatorial-guinea)** — EIN Presswire (Trasna release), 16 December 2026
 
 GETESA in Equatorial Guinea now offers consumer eSIMs on a cloud platform from Trasna. Trasna's release, dated 4 December 2026, says the service is live and available in all GETESA shops.
+
+</div>
+
+</div>
+
+### Technical Capacity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National centre for computerising the public administration (CNIAPGE)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CNIAPGE celebra su último Consejo de Administración del año](https://www.guineaecuatorialpress.com/noticias/cniapge_celebra_su_ultimo_consejo_de_administracion_del_a%C3%B1o)** — Oficina de Información y Prensa de Guinea Ecuatorial, 19 December 2026
+
+CNIAPGE board: 2015-19 phase cost EUR 14.9m; e-government reactivation plan 2027-2031 after funding lapse since 2019.
 
 </div>
 
@@ -407,6 +425,20 @@ Russia's Grupo Shimco proposed a central road-traffic control system, with camer
 **[El Primer Ministro recibe a Afitech para examinar un proyecto de modernización fiscal y transformación digital de la Administración](https://www.guineaecuatorialpress.com/noticias/el_primer_ministro_recibe_a_afitech_para_examinar_un_proyecto_de_modernizacion_fiscal_y_transformacion_digital_de_la_administracion)** — Oficina de Información y Prensa de Guinea Ecuatorial, 10 December 2026
 
 French firm Afitech has proposed an integrated tax system to Equatorial Guinea that would link government departments and track revenue and spending. The two sides agreed to hold a technical meeting with the vice-minister responsible for taxes.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Strategic Plan to Reactivate and Consolidate E-Government 2027-2031</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[CNIAPGE celebra su último Consejo de Administración del año](https://www.guineaecuatorialpress.com/noticias/cniapge_celebra_su_ultimo_consejo_de_administracion_del_a%C3%B1o)** — Oficina de Información y Prensa de Guinea Ecuatorial, 19 December 2026
+
+Summarised under [Technical Capacity](#technical-capacity).
 
 </div>
 
