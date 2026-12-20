@@ -1,6 +1,6 @@
 # AI legislation / regulations: AI law or binding rule
 
-*As at 2026-10-17.*
+*As at 2026-12-20.*
 
 ## The norm
 
@@ -11,7 +11,7 @@ The African Union's Continental AI Strategy, adopted in 2024, asks member states
 | Stage | Answers |
 |---|---|
 | 1 Absent | A dated source says the country has no law or regulation on AI and no draft of one |
-| 2 Preparing | Yes to 1: a bill or draft, and no binding rule in force |
+| 2 Preparing | Yes to 1: a bill or draft text exists, whether a ministry is writing or holding it, it is published, or it is before cabinet or parliament, and no binding rule is in force |
 | 3 Establishing | Yes to 1 and 2: a binding rule on AI in force, for one sector or one use |
 | 4 Operating | Yes to 1, 2 and 3: a law on AI itself in force |
 | 5 Mature | Yes to all four: that law has been applied in the last three years |
@@ -24,9 +24,9 @@ The African Union's Continental AI Strategy, adopted in 2024, asks member states
 | 4 Operating | 0 |
 | 3 Established | 8 |
 | 2 Nascent | 15 |
-| 1 Absent | 23 |
+| 1 Absent | 20 |
 | Unplaced | 0 |
-| No evidence | 8 |
+| No evidence | 11 |
 
 ## Countries
 
@@ -55,13 +55,14 @@ An ordinance of April 2026 governs AI-generated content and bans deepfakes; ther
 Regulations in force since March 2026 govern AI in higher education; there is no law on AI itself.
 
 - The Higher Education (Use of Artificial Intelligence) Regulations 2026 (GN No. 39 of 2026), made by the Minister on 3 April 2026 under the Higher Education Act 2017, apply to AI use in the higher education sector and oblige higher education institutions to adopt AI policies and require disclosure of AI tool use, coming into operation on 31 March 2026 ([source, 2026-03-31](https://supremecourt.govmu.org/downloadPDF/legislation/18106230)).
+- Orison Legal says the Financial Services Commission made the Financial Services (Robotic and Artificial Intelligence Enabled Advisory Services) Rules in 2021, which apply to licensees providing investment and portfolio management through AI-enabled algorithms ([source, 2021](https://www.orisonlegal.com/ai-legislation-for-mauritius/)).
 
 ### Morocco: 3 Established
 
 The electoral law revised for the 2026 elections makes AI-made falsehoods a crime; a general AI bill of 2025 has not passed.
 
 - A Hespress interview with academic Adel Ben Hamza (published 2026-07-30) says Morocco's legislator wrote into the revised electoral framework for the 2026 legislative elections provisions that criminalise use of AI and digital means to alter the truth or harm the private lives of individuals and candidates, and excluded electoral offences from alternative penalties; it names no law or article, and the date is the publication date ([source, 2026-07-30](https://www.hespress.com/%d8%a8%d9%86-%d8%ad%d9%85%d8%b2%d8%a9-%d8%aa%d8%ac%d8%b1%d9%8a%d9%85-%d8%a7%d9%84%d8%aa%d8%b6%d9%84%d9%8a%d9%84-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7-1784231.html)).
-- EuroMedAI says Organic Law No. 53.25, promulgated on 16 January 2026, names artificial intelligence tools among the means by which electoral offences can be committed ([source, 2026-01-16](https://euromedai.org/en/ai-morocco-2026-elections-legal-framework/)).
+- The Leveraged Years says CSCA decision 50-26, article 6, binds licensed Moroccan radio and television to refrain from broadcasting misleading AI-generated or AI-transformed election content; it does not reach online platforms ([source, 2026-06-16](https://www.theleveragedyears.com/ai-regulation-news/morocco-haca-decision-50-26-electoral-ai-content-2026)).
 
 ### Niger: 3 Established
 
@@ -92,8 +93,8 @@ Deputies registered a bill to regulate AI in parliament in 2024; no rule on AI i
 
 A draft AI law was out for public consultation in 2026; no rule on AI is in force.
 
+- Minister Mario Oliveira told the ITU PP-26 plenary that the Artificial Intelligence Law is in preparation, with no completion deadline given ([source, 2026-11-10](https://pti.ao/angola-apresenta-a-uit-projectos-de-fibra-optica-satelite-e-cloud/)).
 - The MINTTICS public consultation portal lists the Proposta de Lei Sobre a Inteligencia Artificial as a document under consultation and records 18 contributions from companies, 18 from specialists and 5 from the general public; the portal is undated, so the capture date of 2026-08-27 is used ([source, 2026-08-27](https://consultapublica.minttics.gov.ao/)).
-- TechHive Advisory reviews a draft Artificial Intelligence law introduced in Angola, a comprehensive framework for the development, supply and use of AI with a risk-based approach and extraterritorial reach; the document gives no date for the draft, so its published date of 2025-12-29 is used ([source, 2025-12-29](https://www.techhiveadvisory.africa/insights/review-of-angolas-proposed-law-on-artificial-intelligence)).
 
 ### Congo: 2 Nascent
 
@@ -117,8 +118,8 @@ A draft AI law was tabled by 2026; no binding rule on AI is known in force.
 
 A draft information technology bill of 2026 would regulate AI among other technologies; no rule on AI is in force.
 
+- The Bank of Ghana governor told the Ghana Association of Banks' AGM that the Bank is developing a directive to regulate the use of AI in the financial sector; the date of the speech (Thursday before 2026-10-11) is inferred as 2026-10-08 ([source, 2026-10-08](https://www.myjoyonline.com/bog-develops-ai-rules-for-financial-sector/)).
 - MyJoyOnline reported on 26 May 2026 that the proposed National Information Technology Authority Draft Bill, to overhaul the 2008 ICT law, includes regulation of emerging technologies such as AI and blockchain ([source, 2026-05](https://www.myjoyonline.com/what-are-they-hiding-tech-consultant-questions-rush-for-15-digital-bills/)).
-- Ghana News Agency reports the Data Protection Commission's bill, covering AI, automated decision-making and cross-border transfers, was set to be presented to Parliament, per committee chairman Abednego Bandim Azumah and Commissioner Dr Arnold Kavaarpuo ([source, 2026-03-09](https://gna.org.gh/2026/03/committee-chairman-pushes-for-law-update-to-tackle-tech-challenges/)).
 
 ### Kenya: 2 Nascent
 
@@ -240,6 +241,7 @@ A review of June 2026 says Eritrea has no AI law and no AI-specific legislation;
 
 An assessment of June 2026 says The Gambia has no legislation on AI and none proposed.
 
+- The author, a cyber security practitioner, says The Gambia has no law written specifically for AI ([source, 2026-11-19](https://alkambatimes.com/ai-is-arriving-in-the-gambia-are-we-ready-for-the-risks/)).
 - The Oxford Institute of Technology and Justice assessment states that as at June 2026 there is no dedicated legislation regulating the use of AI in The Gambia and no proposed legislation on AI ([source, 2026-06](https://www.techandjustice.bsg.ox.ac.uk/thegambia-3447303d-c9d6-4476-963c-02898588dc35)).
 
 ### Guinea: 1 Absent
@@ -248,34 +250,17 @@ A ministry official said in October 2025 that Guinea has no AI law or framework;
 
 - The secretary-general of the Ministry of Posts, Telecommunications and Digital Economy said at the opening of an AI diagnostic workshop that Guinea lacks a legislative and regulatory framework on AI and has not yet adopted a specific AI law ([source, 2025-10-14](https://lepunch.net/2025/10/14/intelligence-artificielle-la-guinee-sengage-vers-une-strategie-nationale-via-un-atelier-diagnostic/)).
 
-### Liberia: 1 Absent
-
-In 2026 Liberia had no guardrails on AI in law; no draft is named.
-
-- Oracle News Daily reports Abdullah Kamara's memorandum saying Liberia lacks clear guardrails on AI and recommending legislation to regulate high-risk AI applications ([source, 2026-03-29](https://oraclenewsdaily.com/2026/03/29/liberia-tech-expert-issues-early-warning-as-ai-threatens-liberias-job-market-security/)).
-
-### Libya: 1 Absent
-
-In 2025 Libya had a legislative vacuum on AI; no draft is named.
-
-- The Journal of the Academic Forum article abstract says Libya has a legislative vacuum on AI-related crimes and that Libyan legislation needs updating to cover them ([source, 2025-11-01](https://journals.asmarya.edu.ly/jaf/index.php/jaf/article/view/803)).
-
 ### Malawi: 1 Absent
 
 In 2025 Malawi had passed no dedicated AI law; an AI bill is announced but no draft is known.
 
 - Higher Education Minister Jessie Kabwila acknowledged that Malawi has not yet passed a dedicated AI law ([source, 2025-06-25](https://www.maravipost.com/malawis-higher-education-minister-dr-kabwila-reaffirms-govt-commitment-on-ethical-inclusive-ai-development/)).
 
-### Mali: 1 Absent
-
-Mali's data protection authority said in 2026 that AI-specific legislation is still needed; no draft of one is known.
-
-- The president of Mali's data protection authority (APDP), Mamoudou Samassekou, says the 2013 personal data law appears insufficient for emerging technologies and that the legal framework must be completed by AI-specific legislation ([source, 2026-12-14](https://amap.ml/2026/12/14/protection-des-donnees-personnelles-lapdp-plaide-pour-une-loi-specifique-sur-lintelligence-artificielle/)).
-
 ### Rwanda: 1 Absent
 
 A review of September 2026 says Rwanda has no AI act and relies on its 2023 AI policy; no draft is named.
 
+- Op-ed writer Moses Mugisha says Rwanda has no binding AI rules and calls for a standalone AI Act, with no draft mentioned ([source, 2026-11-11](https://www.newtimes.co.rw/article/40360/opinions/rwandas-skills-first-path-to-ai-governance)).
 - CIPIT (Strathmore) states there is no AI Act in Rwanda, whose AI framework rests on the National AI Policy of April 2023 with personal data and privacy laws as supplementary support; the article gives no date for the statement, so its published date 2026-09-15 is used ([source, 2026-09-15](https://cipit.strathmore.edu/artificial-intelligence-in-east-africas-public-sector-ai-adoption-and-regulatory-preparedness-within-east-africa/)).
 
 ### Sao Tome and Principe: 1 Absent
@@ -308,15 +293,15 @@ A May 2026 analysis reports Somalia has no national AI law and no dedicated AI l
 
 Two sources of August 2026 say South Africa has no law or regulations on AI; national rules are expected in 2027.
 
-- Bruce von Maltitz, chief executive of 1Stream, writes that South Africa currently has no law governing artificial intelligence, and that national rules are expected in 2027 ([source, 2026-08-28](https://www.timeslive.co.za/news/sci-tech/2026-08-28-bruce-von-maltitz-sas-ai-rules-wont-land-until-2027-waiting-is-a-choice/)).
-- Bruce von Maltitz, chief executive of 1Stream, writes that South Africa currently has no law governing artificial intelligence, and that national rules are expected in 2027 ([source, 2026-08-21](https://it-online.co.za/2026/08/21/sas-ai-rules-wont-land-until-2027-waiting-for-them-is-a-choice/)).
+- Explain says South Africa does not yet have a dedicated AI Act ([source, 2026-12-15](https://explain.co.za/2026/12/15/ai-is-making-decisions-about-your-life-can-you-fight-back/)).
+- TechCentral reports that South Africa has no AI-specific law ([source, 2026-12-10](https://techcentral.co.za/microsofts-copilot-data-offshore/289391/)).
 
 ### Uganda: 1 Absent
 
 A review of September 2026 says Uganda has no AI laws in place; a 2025 government assessment found the same.
 
 - CIPIT (Strathmore University) states that Uganda has no AI laws in place and uses data protection laws in place of a dedicated framework; no event date is given, so the document's published date is used ([source, 2026-09-15](https://cipit.strathmore.edu/artificial-intelligence-in-east-africas-public-sector-ai-adoption-and-regulatory-preparedness-within-east-africa/)).
-- The Ministry of ICT and National Guidance and ITU assessment lists a lack of AI policy, legal and regulatory framework among its major findings and recommends Uganda develop one; the document gives only its year, 2025, as its date ([source, 2025](https://www.itu.int/dms_pub/itu-d/opb/uga/D-UGA-NAAILA-2025-PDF-E.pdf)).
+- UNESCO reports the Lead National Expert as saying Uganda lacks a comprehensive AI-specific legal framework ([source, 2026-05-26](https://www.unesco.org/en/articles/uganda-convenes-national-stakeholders-dialogue-strengthen-ethical-ai-governance)).
 
 ### Zimbabwe: 1 Absent
 
@@ -354,7 +339,25 @@ Nothing found names a law or binding rule on AI, or a draft of one, or says ther
 
 Not established: Nothing found names a law or binding rule on AI, or a draft of one, or says there is none.
 
+### Liberia: No evidence
+
+Nothing found names a law or binding rule on AI, or a draft of one, or says there is none, so no stage is set.
+
+Not established: Nothing found names a law or binding rule on AI, or a draft of one, or says there is none.
+
+### Libya: No evidence
+
+Nothing found names a law or binding rule on AI, or a draft of one, or says there is none, so no stage is set.
+
+Not established: Nothing found names a law or binding rule on AI, or a draft of one, or says there is none.
+
 ### Madagascar: No evidence
+
+Nothing found names a law or binding rule on AI, or a draft of one, or says there is none, so no stage is set.
+
+Not established: Nothing found names a law or binding rule on AI, or a draft of one, or says there is none.
+
+### Mali: No evidence
 
 Nothing found names a law or binding rule on AI, or a draft of one, or says there is none, so no stage is set.
 

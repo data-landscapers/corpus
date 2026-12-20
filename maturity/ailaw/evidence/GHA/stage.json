@@ -1,16 +1,17 @@
 {
- "iso3": "GHA",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "2",
-   "standing": "draft",
-   "reach": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "GHA-002;GHA-004",
-   "gaps": "No source found says a law, decree or regulation that sets a rule for AI is in force.",
-   "note": "Counted from the four questions by study-ladder-ailaw.py."
-  }
- ]
+  "iso3": "GHA",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "2",
+      "standing": "draft",
+      "reach": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "GHA-001;GHA-002",
+      "gaps": "No source found says a law, decree or regulation that sets a rule for AI is in force.",
+      "note": "Counted from the four questions by study-ladder-ailaw.py.",
+      "as_at": "2026-12-20"
+    }
+  ]
 }

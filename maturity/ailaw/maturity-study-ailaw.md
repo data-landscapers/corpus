@@ -2,8 +2,8 @@
 type: task
 reader: cc
 title: maturity-study-ailaw.md — the twenty-third maturity study: the law or binding rule on artificial intelligence, in four questions
-last_reviewed: 2026-11-27
-status: run on Bill's word of 2026-10-12; staged, written and on the soft-launch map as at 2026-09-30; ruling 171 applied 2026-11-27
+last_reviewed: 2026-12-20
+status: run on Bill's word of 2026-10-12; staged, written and on the soft-launch map as at 2026-09-30; ruling 171 applied 2026-11-27; ladder rewritten 2026-12-20
 ---
 
 # Maturity study: ailaw
@@ -28,7 +28,7 @@ Asked in order. Each is answered with a date and a link.
 
 | # | Question | A yes is |
 |---|---|---|
-| 1 | Is there a law or binding rule on AI, or a draft of one? | A bill, draft decree or draft regulation begun in a ministry, published, before parliament or cabinet, or passed, or a law, decree or regulation made. A stated intention to legislate, with no draft begun, is not a yes |
+| 1 | Is there a law or binding rule on AI, or a draft of one? | A bill, draft decree or draft regulation that a source says is being written, drafted, prepared or finalised in a ministry, or that a ministry holds, or that is published, before parliament or cabinet, or passed; or a law, decree or regulation made. A plan or promise to legislate, or work said to have begun on a legal framework with no text, is not a yes |
 | 2 | Is a binding rule on AI in force? | A law, decree or regulation in force that names AI and sets a rule for it, in one sector or for one use or across all. A bill or draft is not a yes |
 | 3 | Is there a law in force on AI itself, and not only for one sector or one use? | An AI act, decree or regulation in force that applies to AI across sectors |
 | 4 | Has that law been applied in the last three years? | A dated regulation or order made under it, or a dated registration, licence, decision or penalty by the body it names |
@@ -40,7 +40,7 @@ Asked in order. Each is answered with a date and a link.
 | Stage | Answers |
 |---|---|
 | 1 Absent | A dated source says the country has no law or regulation on AI and no draft of one |
-| 2 Preparing | Yes to 1: a bill or draft, and no binding rule in force |
+| 2 Preparing | Yes to 1: a bill or draft text exists, whether a ministry is writing or holding it, it is published, or it is before cabinet or parliament, and no binding rule is in force |
 | 3 Establishing | Yes to 1 and 2: a binding rule on AI in force, for one sector or one use |
 | 4 Operating | Yes to 1, 2 and 3: a law on AI itself in force |
 | 5 Mature | Yes to all four: that law has been applied in the last three years |
@@ -52,7 +52,8 @@ Asked in order. Each is answered with a date and a link.
 - **A rule for one sector or one use is a yes to question 2 and no more**: AI in higher education, in broadcasting, in elections, in banking. It must name AI.
 - **A data protection law's rule on automated decisions places nothing**, and is noted: it is the data protection law row's. This is one change from the row as it stands, which places Cabo Verde at stage 3 on one.
 - **A strategy, a policy or ethics guidelines place nothing**, however detailed: they are the AI strategy row's. A strategy that sets out a timetable for a law is not a draft. This is a second change: the row's stage 2 counts guidance without legal effect, and places Libya and Guinea at stage 3 on a strategy and a summit.
-- **A text begun in a ministry is a draft** *(Bill, message 171)*: a law or regulation a source says is being written, drafted, prepared or finalised, or a draft the ministry holds, is a yes to question 1 though it is not yet published, out for consultation or before cabinet. A plan or promise to legislate, or work said to have begun on a legal framework with no text, is still not a yes.
+- **A text begun in a ministry is a draft** *(Bill, message 171; folded into question 1 and rung 2, 2026-12-20)*: it is a yes to question 1 though not yet published, out for consultation or before cabinet. Mozambique, Namibia and Lesotho stand at 2 on it.
+- **A statement that the country needs or lacks a law is not a statement of none** *(2026-12-20)*: a body saying legislation is needed, or that there are no guardrails, a vacuum or an insufficient law, does not say there is no rule and no draft. Rung 1 needs the dated statement of absence. Liberia, Libya and Mali are restaged to no evidence, as Cabo Verde was.
 - **A consultation or a gap analysis is a yes to question 1 only where a draft text is named.**
 - **A private member's bill counts as a bill** while it is before parliament.
 - **A law passed but not yet in effect is a yes to question 2**, and the summary gives the date it starts.

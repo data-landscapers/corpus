@@ -1,16 +1,17 @@
 {
- "iso3": "MUS",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "3",
-   "standing": "in-force",
-   "reach": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MUS-002",
-   "gaps": "No source found says a law on AI itself, applying across sectors, is in force.",
-   "note": "Counted from the four questions by study-ladder-ailaw.py."
-  }
- ]
+  "iso3": "MUS",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "3",
+      "standing": "in-force",
+      "reach": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MUS-002;MUS-004",
+      "gaps": "No source found says a law on AI itself, applying across sectors, is in force.",
+      "note": "Counted from the four questions by study-ladder-ailaw.py.",
+      "as_at": "2026-12-20"
+    }
+  ]
 }

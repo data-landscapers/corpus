@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "1",
-      "standing": "none",
+      "stage": "no evidence",
+      "standing": "",
       "reach": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MLI-001",
-      "gaps": "",
-      "note": "The president of the data protection authority said in December 2026 that the 2013 law must be completed by legislation on AI. No draft of one and no binding rule on AI is on record.",
-      "as_at": "2026-12-14"
+      "stage_sources": "",
+      "gaps": "Nothing found names a law or binding rule on AI, or a draft of one, or says there is none.",
+      "note": "Counted from the four questions by study-ladder-ailaw.py.",
+      "as_at": "2026-12-20"
     }
   ]
 }

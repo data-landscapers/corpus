@@ -1,16 +1,17 @@
 {
- "iso3": "RWA",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "1",
-   "standing": "none",
-   "reach": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "RWA-001",
-   "gaps": "",
-   "note": "Counted from the four questions by study-ladder-ailaw.py."
-  }
- ]
+  "iso3": "RWA",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "1",
+      "standing": "none",
+      "reach": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "RWA-003;RWA-001",
+      "gaps": "",
+      "note": "Counted from the four questions by study-ladder-ailaw.py.",
+      "as_at": "2026-12-20"
+    }
+  ]
 }
