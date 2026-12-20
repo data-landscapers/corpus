@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: CIV
-ledger_rows: 93
+ledger_rows: 95
 not_held: 9
-record: b225c8652f3c
+record: 57a05f0cb9e7
 ---
 
 # News, Nov – Dec 2026
@@ -882,6 +882,20 @@ The African Development Bank approved €182.08 million in budget support to Cô
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SIGESCOM public-property accounting system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP/ Administration publique: le déploiement du SIGESCOM franchit une nouvelle étape avec le suivi des biens](https://www.aip.ci/cote-divoire-aip-administration-publique-le-deploiement-du-sigescom-franchit-une-nouvelle-etape-avec-le-suivi-des-biens/)** — Agence Ivoirienne de Presse, 18 December 2026
+
+SIGESCOM asset-tracking module training closed 18 Dec 2026; outflows module due 2027; UEMOA Directive 03/2012 basis.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -1035,6 +1049,20 @@ Côte d'Ivoire's decentralisation directorate launched SIKA LOCAL in December 20
 **[#AUTONOMIEFINANCIÈRE DES COLLECTIVITÉS | LA DGDDL LANCE LE PROJET SIKA LOCAL](http://dgddl.gouv.ci/affiche_actualite?actu=529)** — DGDDL, 14 December 2026
 
 Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SIGCOT integrated local-authority management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : le Trésor prépare la refonte de la comptabilité des collectivités](https://bifinances.com/actualites/cote-ivoire-tresor-refonte-comptabilite-collectivites-sigcot-decembre-2026)** — BI Finances, 18 December 2026
+
+Treasury workshop at Grand-Bassam from 16 Dec 2026 revises local-authority accounting rules and the SIGCOT software.
 
 </div>
 
