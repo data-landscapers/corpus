@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: LBY
-ledger_rows: 49
+ledger_rows: 50
 not_held: 3
-record: b572f664d444
+record: e103215000f8
 ---
 
 # News, Nov – Dec 2026
@@ -271,6 +271,20 @@ A delegation of the Tripoli government held talks in Washington. They discussed 
 **[Hackers target 71 Libyan government sites in mass defacement campaign](https://us.imago.com.ar/en/tecnologia/153610)** — Imago Argentina, 18 December 2026
 
 A monitoring alert from VECERT Analyzer reported 71 defacements across 68 Libyan government domains on 18 December 2026. Sites of parliament and the Government of National Unity were among them. Libyan authorities had not confirmed the attacks, and no data theft had been shown.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyberattack on Libya Telecom and Technology database servers, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الهيئة الوطنية للأمن وسلامة المعلومات تكشف عن رصد هجوم سيبراني](https://lana.gov.ly/post.php?id=372546&lang=ar)** — Libyan News Agency (LANA), 20 December 2026
+
+Authority warns of cyberattack on Libya Telecom and Technology servers via Oracle Database flaws.
 
 </div>
 
