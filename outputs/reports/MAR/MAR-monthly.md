@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: MAR
-ledger_rows: 101
+ledger_rows: 102
 not_held: 12
-record: d1fa998ae070
+record: ce40159a3cc8
 ---
 
 # News, Nov – Dec 2026
@@ -1802,6 +1802,8 @@ Morocco's national meteorology directorate has put out an open tender. The tende
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
 <a href="#eu-activities">EU activities</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#india-activities">India activities</a>
 </nav>
 
 ### EU activities
@@ -1815,6 +1817,22 @@ Morocco's national meteorology directorate has put out an open tender. The tende
 **[Maroc-Union européenne : Financement, numérique et décarbonation au cœur d’une coopération renforcée](https://aujourdhui.ma/economie/maroc-union-europeenne-financement-numerique-et-decarbonation-au-coeur-dune-cooperation-renforcee)** — Aujourd’hui Le Maroc, 10 December 2026
 
 The EU Delegation set out a digital roadmap with Morocco running to 2031, at a media briefing on 8 December 2026. It includes a EUR 20 million support programme for 2027 to 2031 covering infrastructure, regulation, research and start-ups.
+
+</div>
+
+</div>
+
+### India activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Indian cooperation on instant payments and digital identity (UPI and Aadhaar)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Paiements numériques : le Maroc étudie le modèle indien UPI](https://www.lodj.ma/Paiements-numeriques-le-Maroc-etudie-le-modele-indien-UPI_a197793.html)** — L'ODJ, 20 December 2026
+
+Morocco explores India's UPI and Aadhaar at New Delhi trade talks; exploratory stage only.
 
 </div>
 
