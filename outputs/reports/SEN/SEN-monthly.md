@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: SEN
-ledger_rows: 91
+ledger_rows: 94
 not_held: 2
-record: fa0a89492769
+record: fce140d1f233
 ---
 
 # News, Nov – Dec 2026
@@ -894,6 +894,14 @@ Senegal's Justice Minister, Moussa Sarr, agreed on 10 November 2026 to deploy AP
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Senegal Digitizes Business Registration, Investment Approvals and Land Access](https://www.ecofinagency.com/news-digital/1812-61987-senegal-digitizes-business-registration-investment-approvals-and-land-access)** — Ecofin Agency, 18 December 2026
+
+Senegal launches e-BCE online business registration 29 Dec 2026 in four regions; registrations fell 31,051 (2023) to.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -961,6 +969,20 @@ A Senegalese decree of 4 December 2026 creates a Directorate General of State La
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Entretien avec… Matar Ndao, Directeur général de l’Agence nationale de l’état civil (Anec) : «Notre ambition est d’atteindre 100% de digitalisation des centres d’état civil»](https://lequotidien.sn/entretien-avec-matar-ndao-directeur-general-de-lagence-nationale-de-letat-civil-anec-notre-ambition-est-datteindre-100-de-digitalisation-des-centres-d/)** — Le Quotidien, 10 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GUFI one-stop shop for investment land</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Senegal Digitizes Business Registration, Investment Approvals and Land Access](https://www.ecofinagency.com/news-digital/1812-61987-senegal-digitizes-business-registration-investment-approvals-and-land-access)** — Ecofin Agency, 18 December 2026
 
 Summarised under [Registries](#registries).
 
@@ -1073,6 +1095,34 @@ Senegal trained armed forces staff on APPEL, its electronic public procurement p
 **[SODAV sets up an advisory council and two digital platforms](https://lequotidien.sn/pour-etre-plus-moderne-et-plus-proche-des-acteurs-culturels-la-sodav-se-dote-dun-conseil-consultatif-et-de-deux-plateformes-numeriques/)** — Le Quotidien, 12 December 2026
 
 SODAV, Senegal's copyright collecting society, presented one platform for managing private-copying payments and another for membership, work declarations, licences and fees. The private-copying levy was not yet in force when this was reported in December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">e-Agrément online investment-approval platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Senegal Digitizes Business Registration, Investment Approvals and Land Access](https://www.ecofinagency.com/news-digital/1812-61987-senegal-digitizes-business-registration-investment-approvals-and-land-access)** — Ecofin Agency, 18 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sunu CSU health-coverage enrolment platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lancement de la plateforme ”Sunu CSU” pour faciliter l’enrôlement à la couverture maladie universelle - APS](https://aps.sn/lancement-de-la-plateforme-sunu-csu-pour-faciliter-lenrolement-a-la-couverture-maladie-universelle/)** — Agence de Presse Sénégalaise, 20 December 2026
+
+Senegal's health coverage agency launches Sunu CSU app for phone self-enrolment and a virtual card.
 
 </div>
 
