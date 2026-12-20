@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: GHA
-ledger_rows: 135
+ledger_rows: 138
 not_held: 9
-record: 37c78e9e352a
+record: 773fed0aa769
 ---
 
 # News, Nov – Dec 2026
@@ -573,6 +573,34 @@ MyJoyOnline reported on 17 December 2026 that Ghana accepted all nine recommenda
 **[Why Ghana’s internet keeps asking if you are a robot](https://www.myjoyonline.com/why-ghanas-internet-keeps-asking-if-you-are-a-robot/)** — MyJoyOnline, 19 December 2026
 
 A MyJoyOnline opinion article puts Ghana's IPv6 adoption at 1.8% in October 2026, citing APNIC Labs. It says MTN, Telecel and AT measure zero, leaving many users to share internet addresses and face repeated security checks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dominant operator's mobile market share</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[A seven-layer forensic diagnostic of Ghana’s telecommunications sector and performance governance](https://www.myjoyonline.com/a-seven-layer-forensic-diagnostic-of-ghanas-telecommunications-sector-and-performance-governance/)** — MyJoyOnline, 20 December 2026
+
+IMANI brief on Ghana telecoms: MTN 73.67% share, GH¢518bn mobile money in Aug 2026, five governance fixes.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nationwide 5G live test</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government begins one-month nationwide 5G test ahead of 2027 rollout](https://www.ghanaweb.com/GhanaHomePage/business/Government-begins-one-month-nationwide-5G-test-ahead-of-2027-rollout-2066815)** — GhanaWeb, 20 December 2026
+
+Minister George orders NCA one-month live 5G test on all networks, directive issued 18 Dec; full rollout 2027.
 
 </div>
 
@@ -2215,6 +2243,8 @@ The internet governance forum's Policy Network on Digital Inclusion met in Nairo
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#open-data">Open data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
 
@@ -2257,6 +2287,22 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[GSS targets more accurate picture of Ghana’s economy through rebasing](https://www.myjoyonline.com/gss-targets-more-accurate-picture-of-ghanas-economy-through-rebasing/)** — MyJoyOnline, 11 December 2026
 
 The Ghana Statistical Service said it is rebasing gross domestic product from 2013 to 2025. It expects to finish by mid-2027.
+
+</div>
+
+</div>
+
+### Open data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Air Quality Data Hub</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana launches national air quality data hub to tackle pollution](https://gna.org.gh/2026/12/ghana-launches-national-air-quality-data-hub-to-tackle-pollution/)** — Ghana News Agency, 19 December 2026
+
+National air quality data hub launched by EPA and KNUST, Clean Air Fund-funded; 2025 regulations mandate national system.
 
 </div>
 
