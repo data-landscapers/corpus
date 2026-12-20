@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: SLE
-ledger_rows: 52
+ledger_rows: 53
 not_held: 4
-record: 6297a250ff34
+record: 1db8c29ada50
 ---
 
 # News, Nov – Dec 2026
@@ -407,6 +407,20 @@ Africell's chief executive told Semafor on 30 November 2026 that the company pla
 **[Bank Governor Outlines Five Priorities for Sierra Leone's FinTech Growth](https://sierraloaded.sl/news/bank-sierra-leone-governor-innova-financial/)** — SierraLoaded, 4 December 2026
 
 The Governor of the Bank of Sierra Leone set out five fintech priorities at Innovation Spotlight 2026, reported on 4 December 2026. They include risk-based regulation, investment, consumer protection and cybersecurity. He said the bank's regulatory sandbox had received more than 50 applications and graduated about 10 businesses.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Taxpayer trust in electronic tax payment systems (National Taxpayer Perception Survey)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2026 National Taxpayer Perception Survey: 87.8% Trust NRA, but Only 39.3% Believe Tax Revenue Is Used Responsibly](https://truthmedia.sl/2026-national-taxpayer-perception-survey-87-8-trust-nra-but-only-39-3-believe-tax-revenue-is-used-responsibly/)** — Truth Media, 18 December 2026
+
+Sierra Leone taxpayer survey: 87.8% of 2,600+ businesses trust the NRA, 39.3% think revenue is used responsibly.
 
 </div>
 
