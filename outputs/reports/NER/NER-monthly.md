@@ -1,11 +1,11 @@
 ---
 title: Niger — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: NER
-ledger_rows: 25
+ledger_rows: 26
 not_held: 1
-record: 61832995729f
+record: bb10a7cde558
 ---
 
 # News, Nov – Dec 2026
@@ -273,8 +273,26 @@ Niger's information systems agency, ANSI, is seeking firms to draft a 2027-2031 
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 </nav>
+
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Centralised soil-fertility data platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Making Soil Fertility Data More Accessible to Farmers](https://ifdc.org/2026/12/18/niger-validates-national-roadmap/)** — International Fertilizer Development Center (IFDC), 18 December 2026
+
+Niger validates soil-fertility roadmap in Zinder (3 Dec 2026); central data-sharing platform still at planning stage.
+
+</div>
+
+</div>
 
 ### Digital Payments and Fintech
 
