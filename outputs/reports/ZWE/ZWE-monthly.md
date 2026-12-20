@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: ZWE
-ledger_rows: 68
+ledger_rows: 71
 not_held: 5
-record: 251e82b5d3de
+record: 1fb036dae024
 ---
 
 # News, Nov – Dec 2026
@@ -612,6 +612,48 @@ EcoCash has deployed an AI fraud-management system, reported on 11 December 2026
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EcoPay open platform on EcoCash</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EcoCash to open its platform to banks, fintechs and developers | ZiFM Stereo](https://zifmstereo.co.zw/ecocash-to-open-its-platform-to-banks-fintechs-and-developers/)** — ZiFM Stereo, 20 December 2026
+
+EcoCash plans to open its EcoPay APIs and Super App to banks, fintechs and developers by mid-2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Point-of-sale terminals</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RBZ brings banks, mobile money under one payment system - Zimbabwe Situation](https://www.zimbabwesituation.com/news/rbz-brings-banks-mobile-money-under-one-payment-system/)** — Zimbabwe Situation, 20 December 2026
+
+RBZ starts building UPI-based national payments rail Jan 2027; first use case June 2027, full rollout June 2028.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Real-time payments system on India's UPI technology</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[RBZ brings banks, mobile money under one payment system - Zimbabwe Situation](https://www.zimbabwesituation.com/news/rbz-brings-banks-mobile-money-under-one-payment-system/)** — Zimbabwe Situation, 20 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -769,6 +811,14 @@ ICT minister Tatenda Mavetera set targets for Zimbabwe's postal operator at its 
 **[Motorists set for one-stop vehicle compliance disc in major shake-up](https://newshour.co.zw/motorists-set-for-one-stop-vehicle-compliance-disc-in-major-shake-up/)** — News Hour, 13 December 2026
 
 Zimbabwe's road administration, ZINARA, plans one disc with a QR code for vehicle licence, insurance and radio licence, paid through its own e-wallet. Rollout is expected by March 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zinara Unified Vehicle Disc Launched | The Times Zim](https://thetimeszim.com/article/zinara-unified-vehicle-compliance-disc-licence-insurance-radio)** — The Times Zim, 18 December 2026
+
+Zinara unveils one disc for licence, insurance and ZBC radio, with QR verification; start date disputed.
 
 </div>
 
