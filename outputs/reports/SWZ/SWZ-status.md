@@ -1,12 +1,12 @@
 ---
 title: Eswatini: status report
-compiled: 2026-12-19
+compiled: 2026-12-20
 place: SWZ
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 7
-sources_cited: 270
+sources_cited: 272
 sections_written: 39
 not_established: 1
 acquire_lines: 57
@@ -33,7 +33,7 @@ acquire_lines: 57
 
 [All four of the ICT Acts of 2022 were tabled with certificates of urgency, which shortened the time for public input](https://www.apc.org/en/news/risk-human-rights-infringement-eswatini-rushes-regulate-ict-sector). [In August 2025 the government said bills on cybersecurity, critical infrastructure, e-commerce, and the governance of AI, robotics and satellite activity were in preparation](https://techafricanews.com/2025/08/04/eswatini-ramps-up-tech-reform-with-new-legislation-5g-rollout-and-coding-training-for-all/). [In 2025 a right to information bill was in draft](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset), and [in September 2026 the country still had no access to information law](https://www.southernafricalitigationcentre.org/wp-content/uploads/2026/09/A-SITUATIONAL-ANALYSIS-OF-THE-STATE-OF-HUMAN-RIGHTS-IN-ESWATINI.pdf). [On 19 October 2026 the Senate adopted its ICT committee's report on the Critical Infrastructure Protection Bill, backing fines of up to E5 million for companies and ten years' imprisonment for individuals](https://independentnews.co.sz/49620/news/politics/senators-back-e5m-fines-10-year-jail-terms-for-critical-infrastructure-offences/).
 
-[In August 2026 the ICT ministry told Parliament it had completed Online Media Publishing Guidelines, which require online publishers to register](https://times.co.sz/40740/news/new-regulations-to-crack-whip-on-online-media/). [The guidelines bind publishers to accuracy, corrections, privacy, safeguards for children and the responsible use of AI](https://times.co.sz/40740/news/new-regulations-to-crack-whip-on-online-media/). [An immigration bill before Parliament in September 2026 would let a system-generated communication bar a foreign national's entry, at a cost put at about E6 million](https://times.co.sz/43339/news/new-proposed-law-to-screen-foreigners-entering-country/).
+[In August 2026 the ICT ministry told Parliament it had completed Online Media Publishing Guidelines, which require online publishers to register](https://times.co.sz/40740/news/new-regulations-to-crack-whip-on-online-media/). [The guidelines bind publishers to accuracy, corrections, privacy, safeguards for children and the responsible use of AI](https://times.co.sz/40740/news/new-regulations-to-crack-whip-on-online-media/). [An immigration bill before Parliament in September 2026 would let a system-generated communication bar a foreign national's entry, at a cost put at about E6 million](https://times.co.sz/43339/news/new-proposed-law-to-screen-foreigners-entering-country/). [The Value Added Tax (Amendment) Act 2026, in force from 27 November 2026, makes electronic invoicing mandatory for specified suppliers](https://www.vatcalc.com/eswatini/eswatini-mandates-e-invoicing-real-time-vat-reporting/). [No commencement date for the requirement had been published by December 2026](https://www.vatcalc.com/eswatini/eswatini-mandates-e-invoicing-real-time-vat-reporting/).
 
 ### Data protection
 <!-- gov.protect -->
@@ -383,7 +383,7 @@ In 2020 [urban households had electricity at rates well above rural ones](https:
 ### US / hyperscaler activities
 <!-- geopol.usa -->
 
-[In August 2026 a health-funding memorandum with the United States worth more than E3.24 billion, about US$195 million, was announced](https://von.gov.ng/eswatini-joins-18-african-states-in-us-health-funding-deal/). [In January 2025 Eswatini announced a partnership with Google covering Workspace for public servants, artificial intelligence, digital addressing and youth digital skills](https://www.insidebiz.co.sz/eswatini-partners-with-google-to-drive-digital-transformation/). [Google Cloud fronted the engagement, with its Africa lead on the record at the launch](https://itweb.africa/article/google-works-with-eswatini-to-accelerate-digital-economy/Gb3BwMWankAv2k6V). [In April 2026 Prime Minister Russell Dlamini first dismissed the Google memorandum as a national-security threat](https://independentnews.co.sz/42282/business/former-minister-defends-google-mou-calls-for-calm-in-cabinet/). [He then acknowledged in writing that Cabinet had approved it](https://independentnews.co.sz/42282/business/former-minister-defends-google-mou-calls-for-calm-in-cabinet/).
+[In August 2026 a health-funding memorandum with the United States worth more than E3.24 billion, about US$195 million, was announced](https://von.gov.ng/eswatini-joins-18-african-states-in-us-health-funding-deal/). [In January 2025 Eswatini announced a partnership with Google covering Workspace for public servants, artificial intelligence, digital addressing and youth digital skills](https://www.insidebiz.co.sz/eswatini-partners-with-google-to-drive-digital-transformation/). [Google Cloud fronted the engagement, with its Africa lead on the record at the launch](https://itweb.africa/article/google-works-with-eswatini-to-accelerate-digital-economy/Gb3BwMWankAv2k6V). [In April 2026 Prime Minister Russell Dlamini first dismissed the Google memorandum as a national-security threat](https://independentnews.co.sz/42282/business/former-minister-defends-google-mou-calls-for-calm-in-cabinet/). [He then acknowledged in writing that Cabinet had approved it](https://independentnews.co.sz/42282/business/former-minister-defends-google-mou-calls-for-calm-in-cabinet/). [In December 2026 the ICT minister said the government had signed an agreement with Nvidia to upgrade the national data centre](https://www.eswatiniobserver.com/eswatini-google-dispute-nvidia-investment-khumalo/). [The commerce minister said the Google dispute had nearly cost the kingdom that partnership](https://www.eswatiniobserver.com/eswatini-google-dispute-nvidia-investment-khumalo/).
 
 ### China activities
 <!-- geopol.china -->
