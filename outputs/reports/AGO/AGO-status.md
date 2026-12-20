@@ -1,12 +1,12 @@
 ---
 title: Angola: status report
-compiled: 2026-12-19
+compiled: 2026-12-20
 place: AGO
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-04
 intersections_read: 12
-sources_cited: 328
+sources_cited: 329
 sections_written: 39
 not_established: 0
 acquire_lines: 47
@@ -366,7 +366,7 @@ Education is [Angola's worst-scoring sub-category in the 2024 Ibrahim Index of A
 
 [The statistics institute's social statistics yearbook for 2017-2022 warns that national coverage of administrative information is still too thin to compute many indicators](https://www.ine.gov.ao/publicacoes/detalhes/MzczMzA%3D). [In 2021 civil registration's paper records were traced to the absence of registration infrastructure in rural areas](https://idl-bnc-idrc.dspacedirect.org/server/api/core/bitstreams/4e7ec6da-8d4c-4c97-a89b-1f98b279ba86/content). [INE's business census counted around 83,700 enterprises, roughly two thirds of them formal](https://estamosjuntos.co.ao/registadas-83-mil-empresas-em-angola/) (2019–20). The share of businesses on the tax register has not been found. [A UNESCO readiness assessment scored the country's data governance at 47 out of 100](https://pti.ao/unesco-conclui-que-angola-esta-preparada-para-adopcao-etica-e-inclusiva-da-ia/) (June 2026). [A World Bank programme running to 2027](https://projects.worldbank.org/en/projects-operations/project-detail/P178043) is funding modernisation of the statistical system. [Its first component covers an inventory and evaluation of the administrative data the public administration already keeps](https://www.ine.pt/ine_novidades/Coopstat_n28/7/). [In a technical note reported in October 2026, INE stopped using the industry ministry's portal data for its manufacturing production index, used since July 2025, after finding inconsistencies](https://expansao.co.ao/economia/detalhe/inconsistencias-estatisticas-ditam-ruptura-entre-ine-e-ministerio-da-industria-75232.html). [It returned to direct collection from 183 industrial units and revised the series](https://expansao.co.ao/economia/detalhe/inconsistencias-estatisticas-ditam-ruptura-entre-ine-e-ministerio-da-industria-75232.html).
 
-[Presidential Decree 43/26 of 10 March 2026 re-establishes INE as the national statistical authority, with technical, administrative and financial autonomy](https://lex.ao/docs/presidente-da-republica/2026/decreto-presidencial-n-o-43-26-de-10-de-marco/). [It writes technical independence, impartiality and confidentiality into the text](https://lex.ao/docs/presidente-da-republica/2026/decreto-presidencial-n-o-43-26-de-10-de-marco/). [INE put a revision of the statistics law and a draft statistics strategy for 2026 to 2032 to public consultation from 29 September to 2 October 2026](https://angop.ao/noticias/economia/ine-inicia-recolha-de-contribuicoes-para-nova-lei-estatistica/).
+[Presidential Decree 43/26 of 10 March 2026 re-establishes INE as the national statistical authority, with technical, administrative and financial autonomy](https://lex.ao/docs/presidente-da-republica/2026/decreto-presidencial-n-o-43-26-de-10-de-marco/). [It writes technical independence, impartiality and confidentiality into the text](https://lex.ao/docs/presidente-da-republica/2026/decreto-presidencial-n-o-43-26-de-10-de-marco/). [INE put a revision of the statistics law and a draft statistics strategy for 2026 to 2032 to public consultation from 29 September to 2 October 2026](https://angop.ao/noticias/economia/ine-inicia-recolha-de-contribuicoes-para-nova-lei-estatistica/). [When it closed, INE said the consolidated texts would go to the government's economic coordination team, then to the Council of Ministers and the National Assembly](https://www.angop.ao/noticias/economia/ine-realca-consulta-publica-na-melhoria-da-lei-do-sistema-estatistico-nacional/).
 
 ### Open data
 <!-- data.open -->
