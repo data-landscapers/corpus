@@ -20,15 +20,29 @@ The AfCFTA Protocol on Trade in Goods asks for customs automation, a single wind
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 4 |
-| 4 Operating | 29 |
-| 3 Established | 20 |
+| 5 Mature | 8 |
+| 4 Operating | 27 |
+| 3 Established | 18 |
 | 2 Nascent | 1 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
 | No evidence | 0 |
 
 ## Countries
+
+### Benin: 5 Mature
+
+Customs is automated beside a single window, and 8,269 transit documents were issued for Benin through West Africa's system in 2019 to 2023.
+
+- Togo's revenue office (OTR) reports that through SIGMAT, the ECOWAS interconnected customs transit system, 8,269 T1 transit documents were issued for Benin from April 2019 to December 2023, with 8,244 exits and 857 arrivals recorded ([source, 2023-12-31](https://tfadatabase.org/en/uploads/thematicdiscussiondocument/presentation_sigmat_experience_du_togo.pdf)).
+- Webb Fontaine's Benin director lists the foreign trade single window (GUCE) among the operational solutions deployed in Benin ([source, 2025-04-30](https://web.archive.org/web/20250724143448/https://lepotentiel.bj/2025/04/30/interview-avec-anicet-houngbo-acteur-cle-de-la-transformation-numerique-le-benin-un-modele-numerique-pour-lafrique-de-louest/)).
+
+### Burkina Faso: 5 Mature
+
+Customs is automated beside a single window, and 315,722 transit documents were issued through West Africa's system in 2019 to 2023.
+
+- Togo's revenue office (OTR) reports that through SIGMAT, the ECOWAS interconnected customs transit system, 315,722 T1 transit documents were issued for Burkina Faso from April 2019 to December 2023, with 314,597 exits and 306,560 arrivals recorded ([source, 2023-12-31](https://tfadatabase.org/en/uploads/thematicdiscussiondocument/presentation_sigmat_experience_du_togo.pdf)).
+- ECOWAS says Burkina Faso was connected to the SIGMAT goods-in-transit data exchange system for its customs administration in July 2024 ([source, 2024-07](https://www.ecowas.int/for-better-knowledge-and-understanding-of-the-interconnected-system-for-the-management-of-goods-in-transit-sigmat/)).
 
 ### Cote d'Ivoire: 5 Mature
 
@@ -52,6 +66,20 @@ Customs exchanged data electronically with another country in 2025.
 - Business Daily says under the EAC single customs territory, the importing country's revenue authority submits import documents electronically and the exporting country's authority issues a road manifest against them ([source, 2025-08-25](https://www.businessdailyafrica.com/bd/economy/kra-in-major-customs-income-tax-systems-upgrade-after-snags-5167392)).
 - A KRA officer writing in WCO News says the EAC Single Customs Territory Centralized Platform, built for Burundi, Kenya, Rwanda, Uganda, Tanzania and South Sudan, has shared customs declarations and scanned-cargo images since July 2024, with Kenya sending over 20,000 images to Uganda ([source, 2024-07](https://mag.wcoomd.org/magazine/wco-news-106-issue-1-2025/kenya-uganda-exchanging-images-scanned-cargo/)).
 
+### Niger: 5 Mature
+
+Niger customs is automated beside a single window, and 25,782 transit documents were issued through West Africa's system in 2019 to 2023.
+
+- Togo's revenue office (OTR) reports that through SIGMAT, the ECOWAS interconnected customs transit system, 25,782 T1 transit documents were issued for Niger from April 2019 to December 2023, with 25,382 exits and 23,390 arrivals recorded ([source, 2023-12-31](https://tfadatabase.org/en/uploads/thematicdiscussiondocument/presentation_sigmat_experience_du_togo.pdf)).
+- ECOWAS says Niger was connected to the SIGMAT goods-in-transit data exchange system for its customs administration in July 2024 ([source, 2024-07](https://www.ecowas.int/for-better-knowledge-and-understanding-of-the-interconnected-system-for-the-management-of-goods-in-transit-sigmat/)).
+
+### Togo: 5 Mature
+
+Togo's customs is automated, with a foreign-trade single window, and it exchanged transit documents through West Africa's transit system up to 2025.
+
+- Togo's revenue office (OTR) reports that through SIGMAT, the ECOWAS interconnected customs transit system, 351,146 T1 transit documents were issued from April 2019 to December 2023 for Burkina Faso, Niger, Benin and Ghana, with 349,579 exits and 330,832 arrivals recorded ([source, 2023-12-31](https://tfadatabase.org/en/uploads/thematicdiscussiondocument/presentation_sigmat_experience_du_togo.pdf)).
+- Interministerial order 011 of 14 October 2026 treats the GUCE foreign-trade single window as Togo's current principal system for goods formalities, with the GUFORD maritime single window beside it, until a Port Community System replaces both ([source, 2026-10-14](https://jo-togo.darkaa.com/pdf/276c685934b81a97bb4a3505ef600423866f472505389054f82a695dcf4a0bf0.pdf)).
+
 ### Uganda: 5 Mature
 
 Customs has shared declarations with East African partners through a regional platform since 2024, beside a single window joining 22 agencies.
@@ -66,19 +94,12 @@ A single window joined customs and the trade ministry in 2026; no source found r
 - TSA Algerie reports a customs notice of 18 August 2026 saying the electronic single window module of ALCES was put in service, with Commerce Ministry authorisations now filed through it in parallel with paper and several other bodies to be covered ([source, 2026-08-18](https://www.tsa-algerie.com/importations-les-douanes-algeriennes-lancent-le-guichet-electronique-unique-ce-qui-change/)).
 - Finance Minister Abdelkrim Bouzred says the customs information system launched in early November 2023 is generalised to all customs offices, with electronic processing of customs files at all land, sea and air centres, and 23,402 traders registered by end March 2025 ([source, 2025-05-25](https://algerie-eco.com/2025/05/25/douanes-plus-de-23-000-inscrits-sur-le-systeme-dinformation/)).
 
-### Benin: 4 Operating
+### Botswana: 4 Operating
 
-Since 2025 customs and a single window clear goods electronically at every border; transit messages exchanged with West African partners are not known.
+BURS took customs declarations and ran a single window in 2024; exchange through a system open to the region is not known.
 
-- Webb Fontaine's Benin director lists the foreign trade single window (GUCE) among the operational solutions deployed in Benin ([source, 2025-04-30](https://web.archive.org/web/20250724143448/https://lepotentiel.bj/2025/04/30/interview-avec-anicet-houngbo-acteur-cle-de-la-transformation-numerique-le-benin-un-modele-numerique-pour-lafrique-de-louest/)).
-- Webb Fontaine's Benin director says Customs Webb is operational in all 49 of 49 customs offices, having processed 91,000 declarations as at 14 April 2025 ([source, 2025-04-14](https://web.archive.org/web/20250724143448/https://lepotentiel.bj/2025/04/30/interview-avec-anicet-houngbo-acteur-cle-de-la-transformation-numerique-le-benin-un-modele-numerique-pour-lafrique-de-louest/)).
-
-### Burkina Faso: 4 Operating
-
-A single window joining other agencies was relaunched in 2025 and customs connected to West Africa's transit exchange in 2024; messages exchanged are not known.
-
-- The Direction generale des douanes and SOGESY launched Sylvie 2 on 17 February 2025, the electronic single window for import and export clearance, running since 2016 and collecting documents from technical administrations and private bodies ([source, 2025-02-17](https://jumelages-partenariats.com/actualites.php?n=22833)).
-- Sylvie 2 improves interfacing with SYDONIA, the automated customs system, and facilitates customs clearance operations, per the customs director general ([source, 2025-02-17](https://jumelages-partenariats.com/actualites.php?n=22833)).
+- A BURS general manager said the BURS Single Window System provides a single point to submit standardised information and documents to meet import, export and customs-transit requirements ([source, 2024-04-29](https://dailynews.gov.bw/news-detail/79286)).
+- A Botswana Unified Revenue Service (BURS) general manager said the BURS Single Window System was created to process customs clearance of traded goods and that travellers can use it to process documents before reaching the port of entry ([source, 2024-04-29](https://dailynews.gov.bw/news-detail/79286)).
 
 ### Burundi: 4 Operating
 
@@ -188,13 +209,6 @@ Customs clearance ran through an electronic single window in 2025, with breakdow
 - The Centro de Integridade Pública says the current Janela Unica Electronica (electronic single window), implemented by MCNet under a concession, is in operation, though with frequent breakdowns and hybrid digital and paper procedures ([source, 2025-11-24](https://www.cipmoz.org/wp-content/uploads/2025/11/Ajuste-Directo-da-JUE-Estaria-o-Governo-a-Legitimar-Carteis-que-Lesam-o-Estado-2.pdf)).
 - Mozambique's economy and finance minister told parliament in March 2024 that MCNET is concessionaire of the single electronic system for customs clearance (Janela Unica Electronica), operating since 2010 ([source, 2024-03](https://clubofmozambique.com/news/mozambique-state-collected-2-billion-meticais-from-kudumba-since-2006-carta/)).
 
-### Niger: 4 Operating
-
-Niger's customs is automated and its single window joins customs and ministries in 2026; transit messages exchanged with West African partners are not known.
-
-- Webb Fontaine says the GUCE-Niger single window, launched in 2022, connects Customs, the finance, trade, agriculture, livestock and health ministries and the chamber of commerce on one platform with banks and trade operators ([source, 2026-07](https://webbfontaine.com/fr/success-stories-niger-is-transforming-foreign-trade-procedures-with-webb-single-window)).
-- The national statistics institute's 2024 trade bulletin says the customs directorate enters declarations and receipts in its automated customs system, SYDONIA, from which the trade figures are built ([source, 2025-10](https://www.stat-niger.org/wp-content/uploads/annuaire_bulletin/bulletin/Bulletin_des_Statistiques_annuelles_definitives_2024_VF.pdf)).
-
 ### Nigeria: 4 Operating
 
 A trade single window joined customs and other agencies in 2026; no source found reports electronic exchange with other countries.
@@ -209,6 +223,13 @@ Rwanda's customs is automated with an electronic single window in 2025; data exc
 - The guide says digital submission of the import declaration through the Electronic Single Window is mandatory, and that it centralises agency notifications and electronic document verification ([source, 2026-03-18](https://www.trade.gov/country-commercial-guides/rwanda-import-requirements-and-documentation)).
 - The Rwanda Revenue Authority's 2025 Tax Handbook says it facilitates trade through the Rwanda electronic Single Window (ReSW) system, one-stop border posts and electronic cargo tracking ([source, 2025](https://www.rra.gov.rw/fileadmin/Folder_for_2025/RRA_Tax_Handbook_2025_Final.pdf)).
 - UNCTAD describes ASYCUDA World as Rwanda's system for processing international trade transactions ([source, 2024](https://unctad.org/project/amplifying-digital-opportunities-cross-border-trade)).
+
+### Sao Tome and Principe: 4 Operating
+
+Customs is automated and, the ASYCUDA Programme said in 2026, has a single window; exchange with the region is not known.
+
+- The ASYCUDA Programme states that Sao Tome and Principe's customs operations are supported by an ASYCUDA-based Single Window that strengthens inter-agency coordination ([source, 2026-02-24](https://asycuda.org/pt/asycuda-and-cplp-sign-mou-to-strengthen-trade-digitalization-cooperation-pt/)).
+- The General Customs Authority (AGA) officially launched Sydonia World 4.4.0 on 23 May 2025, a customs management system implemented simultaneously across the national territory, financed by the AfDB under the CAPEM project with UNCTAD technical support ([source, 2025-05-23](https://rstp.st/2025/05/27/autoridade-geral-aduaneira-avanca-na-reforma-digital-com-nova-versao-do-sydonia-world/)).
 
 ### Senegal: 4 Operating
 
@@ -238,13 +259,6 @@ Tanzania's customs is automated and a single window joined the port and regulato
 - Daily News reports the Tanzania Ports Authority saying the port and TRA systems are fully connected through the TANESW single window, which links TRA, TBS, TMDA and GCLA on one platform ([source, 2025-09](https://dailynews.co.tz/port-customs-system-upgrade-speed-up-cargo-clearance/)).
 - The Tanzania Revenue Authority's delegation head says Tansis is the software used in Tanzania for declaring and clearing goods, with its data shared directly to the TECTS and RECTS cargo tracking systems ([source, 2026-09-22](https://www.obr.bi/index.php/en/actualites/2617-l-interfacage-des-systemes-de-suivi-electronique-des-cargos-pour-la-securite-et-la-surete-des-biens-ou-des-marchandises)).
 
-### Togo: 4 Operating
-
-Togo's customs is automated and its foreign-trade single window handled manifests from 2025; transit messages exchanged with West African partners are not known.
-
-- Interministerial order 011 of 14 October 2026 treats the GUCE foreign-trade single window as Togo's current principal system for goods formalities, with the GUFORD maritime single window beside it, until a Port Community System replaces both ([source, 2026-10-14](https://jo-togo.darkaa.com/pdf/276c685934b81a97bb4a3505ef600423866f472505389054f82a695dcf4a0bf0.pdf)).
-- An OTR notice says customs declarations (DDU) are entered in SYDONIA, where a blocking field now requires the certificate of origin to be uploaded for preferential-tariff codes ([source, 2025-09-12](https://web.archive.org/web/20251011032050/https://otr.tg/index.php/fr/blog/avis-communiques/1489-avis-aux-operateurs-economiques-n-013-2025-otr-cg-cddi-relatif-a-la-creation-d-un-pour-champ-bloquant-pour-toute-utilisation-d-un-code-additionnel-donnant-droit-aux-tarifs-preferentiels-dans-sydonia.html)).
-
 ### Zambia: 4 Operating
 
 A trade single window joined customs and other agencies in 2026; no source found reports exchange open to the whole regional community.
@@ -263,12 +277,6 @@ Customs declarations were processed electronically in 2026; a single window is n
 
 - UNCTAD's ASYCUDA Programme reports Angola launched ASY5 operationally on 5 January 2026 in Lobito, with a shipping agent lodging a cargo manifest and a customs broker lodging the first export declaration in the live system ([source, 2026-01-05](https://asycuda.org/en/angola-marks-the-operational-launch-of-asy5-the-5th-generation-of-asycuda-customs-management-software/)).
 - AGT's customs department says Angola uses the Sistema Automatizado de Procedimentos Aduaneiros, run on ASYCUDA World, from cargo manifest submission to release from temporary storage, including payments and refunds ([source, 2024-06](https://www.ucm.minfin.gov.ao/cs/groups/public/documents/document/aw40/mziw/~edisp/minfin4320326.pdf)).
-
-### Botswana: 3 Established
-
-Customs declarations were processed electronically in 2024; a single window is not on record.
-
-- Finance minister Peggy Serame said BURS continues to optimise e-services including online customs declarations ([source, 2024-02](https://dailynews.gov.bw/news-detail/77665)).
 
 ### Cape Verde: 3 Established
 
@@ -351,13 +359,6 @@ Customs declarations were processed electronically in 2026; a single window is n
 - NamRA upgraded and rolled out ASYCUDAWorld version 4.4.1 on 5 May 2026, and Commissioner Sam Shivute says it processed N$18 billion of goods between 5 and 17 May and handles all trade-related transactions, with declarations submitted online ([source, 2026-05-05](https://observer24.com.na/namra-says-old-customs-system-was-11-versions-behind/)).
 - NamRA, reported by New Era on 2026-05-05, put the upgraded ASYCUDAWorld 4.4.1 into effect that day, with transit, warehousing, export and similar declarations accepted online only ([source, 2026-05-05](https://neweralive.na/namra-upgrades-asycudaworld-system-and-implements-new-procedures/)).
 
-### Sao Tome and Principe: 3 Established
-
-Customs declarations were processed electronically in 2025; a single window is not on record.
-
-- The General Customs Authority (AGA) officially launched Sydonia World 4.4.0 on 23 May 2025, a customs management system implemented simultaneously across the national territory, financed by the AfDB under the CAPEM project with UNCTAD technical support ([source, 2025-05-23](https://rstp.st/2025/05/27/autoridade-geral-aduaneira-avanca-na-reforma-digital-com-nova-versao-do-sydonia-world/)).
-- UNCTAD's ASYCUDA Programme reports that STP Customs completed migration to ASYCUDAWorld 4.4, live on 1 May 2025, replacing ASYCUDAWorld 4.2 in use since 2011 ([source, 2025-05-01](https://asycuda.org/en/sao-tome-and-principe-leverages-asycuda-to-enhance-customs-efficiency-and-compliance/)).
-
 ### Seychelles: 3 Established
 
 Customs declarations were processed electronically in 2026; a single window is not on record.
@@ -393,7 +394,7 @@ Declarations were lodged and cleared through TradeNet and SINDA in 2025 while SI
 
 ### Libya: 2 Nascent
 
-Libya announced the full launch of its automated customs system in 2025; no source found reports its use at the main ports.
+Libya's customs system had started at Tripoli port and Mitiga airport by 2025; a start date for electronic declarations was still pending in 2026.
 
-- Libya's Customs Authority announced on 21 August 2025 the full launch of the ASYCUDA customs system early the following month, after a two-week expert visit for the Customs Procedures Automation Project reviewed infrastructure readiness and implementation progress ([source, 2025-08-21](https://libyaherald.com/2025/08/customs-authority-announces-full-launch-of-asycuda-system-next-month)).
-- The IMF METAC says its August-September 2024 mission helped Libya Customs develop a National Standard Operating Procedure documenting the new automated clearing process using ASYCUDA World ([source, 2024-09](https://www.imfmetac.org/content/dam/METAC/Countries-Activities/FY25/Libya.pdf)).
+- The Libyan Customs Authority states that the ASYCUDA system has started operating at the Tripoli seaport customs centre and the Mitiga airport cargo customs centre, ahead of full adoption and the dropping of paper transactions in the near future ([source, 2025-08-10](https://customs.gov.ly/%d9%85%d8%b5%d9%84%d8%ad%d8%a9-%d8%a7%d9%84%d8%ac%d9%85%d8%a7%d8%b1%d9%83-%d8%aa%d8%b9%d8%b2%d8%b2-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%ad%d9%88%d8%b3%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%ac%d8%b1%d8%a7/)).
+- The Libyan News Agency reports, citing the Ministry of Economy and Trade, that a Tripoli port meeting discussed setting a start date for the electronic customs declaration system and linking shipping agencies to the electronic system in a first phase ([source, 2026-05-21](https://lana.gov.ly/post.php?id=357996&lang=ar)).

@@ -20,8 +20,8 @@ The African Charter on Statistics (2009) and SHaSA 2 ask each country to produce
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 15 |
-| 4 Operating | 13 |
+| 5 Mature | 16 |
+| 4 Operating | 12 |
 | 3 Established | 15 |
 | 2 Nascent | 9 |
 | 1 Absent | 1 |
@@ -45,6 +45,14 @@ The 2021 census figures were in published use in 2026, and household survey resu
 - The national statistics institute (INS) said results of its household and enterprise ICT survey, run at the end of 2023 with Expertise France and Afristat under the Datafid project, were presented on 23 April 2024 ([source, 2024-04-23](https://www.fratmat.info/article/239660/economie/institut-national-de-la-statistique/institut-national-de-la-statistique-une-enquete-demontre-une-forte-amelioration-de-lutilisation-des-tic-par-les-menages-et-entreprises-en-cote-divoire)).
 - The 2021 census results are in published use, giving 16,500,081 inhabitants for the 201 communes and 29,646,061 for the 31 regions; the article does not say whether the figures are preliminary or final ([source, 2026-12-14](https://www.fratmat.info/article/2647222/politique/finances-locales-la-cote-divoire-se-dote-de-son-premier-annuaire-statistique-des-collectivites-territoriales)).
 - The report says the clean cooking access figure for Cote d'Ivoire is based on data from the latest RGPH 2021, implying a population and housing census was counted in 2021; no enumeration date or results status is given ([source, 2021](https://www.worldbank.org/content/dam/theworldbankgroupasset/document/2026/m300-energy-compacts/progress-reports/cote-divoire-(en)_mission-300_compact-progress-report-_q12026.pdf)).
+
+### Eswatini: 5 Mature
+
+The 2017 census results are out, and the 2025 Labour Force Survey put unemployment at 33.5%.
+
+- The Ministry of Economic Planning and Development's documents page lists 'The 2017 Population and Housing Census Volume 3' among its publications, a report volume of the 2017 census; the page gives no release date, so the page's 2026 date is used ([source, 2026](https://web.archive.org/web/20260124171726/https://www.gov.sz/index.php/news-and-events-sp-12117351)).
+- The minister said the last population and housing census was conducted in 2017 and was the country's first digital census ([source, 2017](https://times.co.sz/27831/news/ministry-unfpa-launch-population-housing-economic-census/)).
+- A Times of Eswatini column reports that the 2025 Labour Force Survey put Eswatini's overall unemployment at 33.5 per cent, down from 35.4 per cent in 2023, and youth unemployment at 26.8 per cent ([source, 2025](https://times.co.sz/50822/comments/ai-answer-to-unemployment-strange-times-were-in/)).
 
 ### Gambia: 5 Mature
 
@@ -168,13 +176,6 @@ Main results of the census counted in 2025 and 2026 were presented in December 2
 Final results of the RGPH-3 2024 were published in 2026; no household survey published since 2023 is known.
 
 - UNFPA Djibouti lists the 73-page definitive-results report of the third census (RGPH-3) as published; the site's date reads 1 January 2026 and may be a system default ([source, 2026-01](https://djibouti.unfpa.org/fr/publications/le-rapport-des-r%C3%A9sultats-d%C3%A9finitifs-du-troisi%C3%A8me-recensement-g%C3%A9n%C3%A9ral-de-la-population)).
-
-### Eswatini: 4 Operating
-
-The 2017 census's third report volume is published; no national household survey with results since 2023 is known.
-
-- The Ministry of Economic Planning and Development's documents page lists 'The 2017 Population and Housing Census Volume 3' among its publications, a report volume of the 2017 census; the page gives no release date, so the page's 2026 date is used ([source, 2026](https://web.archive.org/web/20260124171726/https://www.gov.sz/index.php/news-and-events-sp-12117351)).
-- The minister said the last population and housing census was conducted in 2017 and was the country's first digital census ([source, 2017](https://times.co.sz/27831/news/ministry-unfpa-launch-population-housing-economic-census/)).
 
 ### Ghana: 4 Operating
 

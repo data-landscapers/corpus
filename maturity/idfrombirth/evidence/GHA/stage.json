@@ -9,10 +9,10 @@
       "complete": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GHA-003;GHA-001;GHA-004",
+      "stage_sources": "GHA-003;GHA-001;GHA-004;GHA-008",
       "gaps": "No source found since October 2023 says children receive a number when their birth is registered. The Ghana Card number at birth launched in March 2024 was suspended after a technical fault.",
-      "note": "Rebuild: the number at birth launched in March 2024 was suspended, and in August to October 2026 the NIA was testing a renewed system and preparing to start, so stage 2 from 3. The newest facts stand over the 2024 launch.",
-      "as_at": "2026-11-07"
+      "note": "The number at birth launched in March 2024 was suspended, and in December 2026 the NIA was preparing a nationwide registration of children aged 0-5 for 2027, so stage 2. System testing does not show children receiving the number at birth registration.",
+      "as_at": "2026-12-19"
     }
   ]
 }

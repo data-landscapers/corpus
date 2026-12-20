@@ -252,3 +252,12 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-19,ZAF,dpi.mis--customs,ladder,3,3,ZAF-007,"Ladder rewritten 2026-12-19, question 4 takes data shown passing. Stage 3 stands."
 2026-12-19,ZMB,dpi.mis--customs,ladder,4,4,ZMB-005,"Ladder rewritten 2026-12-19, question 4 takes data shown passing. Stage 4 stands."
 2026-12-19,ZWE,dpi.mis--customs,ladder,4,4,ZWE-004,"Ladder rewritten 2026-12-19, question 4 takes data shown passing. Stage 4 stands."
+2026-12-19,TGO,dpi.mis--customs,fact,4,5,TGO-013;TGO-008,"Togo's revenue office reports 351,146 transit documents issued through the ECOWAS transit system, SIGMAT, from April 2019 to December 2023."
+2026-12-19,BFA,dpi.mis--customs,fact,4,5,BFA-012;BFA-008,"Togo's revenue office reports 315,722 transit documents issued for Burkina Faso through the ECOWAS transit system, SIGMAT, from April 2019 to December 2023."
+2026-12-19,NER,dpi.mis--customs,fact,4,5,NER-013;NER-006,"Togo's revenue office reports 25,782 transit documents issued for Niger through the ECOWAS transit system, SIGMAT, from April 2019 to December 2023."
+2026-12-19,BWA,dpi.mis--customs,fact,3,4,BWA-007;BWA-006,"The revenue service said in April 2024 that its Single Window System is a single point for import, export and transit requirements."
+2026-12-19,STP,dpi.mis--customs,fact,3,4,STP-004;STP-002,The ASYCUDA Programme said in February 2026 that a single window supports customs operations and coordination between agencies.
+2026-12-19,LBY,dpi.mis--customs,fact,2,2,LBY-009;LBY-008,The customs authority said in 2025 that ASYCUDA had started at Tripoli seaport and Mitiga airport; full adoption was still ahead.
+2026-12-19,ZAF,dpi.mis--customs,fact,3,3,ZAF-007,The revenue service describes its own Single Window Portal; the National Single Window was still being phased in in September 2026.
+2026-12-19,BEN,dpi.mis--customs,fact,4,5,BEN-025;BEN-018,"Togo's revenue office reports 8,269 transit documents issued for Benin through the ECOWAS transit system, SIGMAT, from April 2019 to December 2023."
+2026-12-19,GHA,dpi.mis--customs,fact,5,5,GHA-010;GHA-003;GHA-011,"Togo's revenue office reports 1,373 transit documents issued for Ghana through SIGMAT from April 2019 to December 2023."

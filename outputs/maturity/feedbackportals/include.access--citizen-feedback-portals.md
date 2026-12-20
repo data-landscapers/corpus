@@ -196,9 +196,10 @@ A digital channel for complaints about public services was under way in 2026; on
 
 ### Madagascar: 2 Nascent
 
-A digital channel for complaints about public services was under way in 2024; one in service is not on record.
+Customs launched an online channel for corruption reports and grievances in December 2026; no count of cases received is on record.
 
 - Madagascar's Justice ministry launched on 26 February 2024 the website Fitsarana valio ny tarainako for complaints from users of justice and prison services, filed for 500 ar after registration with the national identification number, with no count of complaints given ([source, 2024-02-26](https://2424.mg/reclamation-le-ministere-de-la-justice-lance-un-site-internet-de-doleances/)).
+- L'Express de Madagascar reports that the customs platform e-Lazao, officially launched on 16 December 2026 and operational since 26 November, takes reports of corruption and grievances, which users can file anonymously and track by a unique code ([source, 2026-12-16](https://www.lexpress.mg/2026/12/modernisation-la-douane-renforce-la.html)).
 
 ### Malawi: 2 Nascent
 

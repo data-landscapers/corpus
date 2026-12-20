@@ -97,10 +97,11 @@ A figure for revenue paid electronically was reported in 2026.
 
 ### Morocco: 5 Mature
 
-In 2025, 91.4% of tax revenue was paid electronically; whether customs duties are paid electronically is not known.
+In 2025, 91.4% of tax revenue was paid electronically, and customs duties can be paid online.
 
 - The DGI 2025 activity report, as reported by le360, puts the share of tax revenue paid by tele-payment at 91.4% in 2025 (91.2% in 2024) ([source, 2025](https://fr.le360.ma/economie/impots-914-des-recettes-fiscales-encaissees-par-telepaiement-en-2025_UYH2TYM6ENA5HCQIPRGMWZML44/)).
 - The DGI figures show 91.1% of 2023 receipts were paid online (telepayee) ([source, 2023](https://aujourdhui.ma/economie/e-services-la-dgi-etoffe-son-systeme-simpl)).
+- LesEco.ma reports that the customs administration's multichannel payment system takes payments by bank card, e-banking, m-banking, ATM and partner networks such as Barid Bank, with duties and taxes payable online through B@DR ([source, 2025-10-16](https://leseco.ma/maroc/administration-des-douanes-et-impots-indirects-la-dynamique-4-0-bien-amorcee.html)).
 
 ### Togo: 5 Mature
 

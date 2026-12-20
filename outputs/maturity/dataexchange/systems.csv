@@ -280,6 +280,7 @@ MAR,plateforme nationale d'échange de données entre administrations,MAR,exchan
 MAR,plateforme nationale de facturation électronique,Morocco,other,national e-invoicing clearance platform between firms and the tax directorate,Direction générale des impôts (DGI),,2026-12-10-mar-dgi-einvoicing-platform-awaits-decree
 MAR,platform for data exchange between administrations,Morocco,exchange,interconnection platform,,,2026-12-17-mar-maroc-diplomatique-documents-administratifs
 MAR,health insurance bodies' electronic data interchange (EDI) platforms and portals,Morocco,other,EDI portals,compulsory health insurance bodies,,2026-12-16-mar-nichan-labs-manual-entry-health-insurance
+MAR,Fibre interconnection of Rabat-Salé-Kénitra health group facilities with the new Ibn Sina hospital,Morocco,other,,Groupement sanitaire territorial Rabat-Salé-Kénitra,,2026-12-18-mar-hespress-ibn-sina-hospital-fibre-contract
 MDG,Rahaka,Madagascar,exchange,X-Road,UGD (Unite de gouvernance digitale),,2026-04-29-newsmada-rahaka-interoperability-platform-launch
 MDG,national interoperability platform,Madagascar,exchange,X-Road (or equivalent) required of bidders,"Digital Governance Unit (UGD), PRODIGY project",,2025-08-28 Madagascar seeks firm to expand digital interoperability platform
 MDG,Orinasa interoperable ecosystem,Madagascar,exchange,,Digital Governance Unit (UGD),,2022-11-14-ugd-cadre-interoperabilite
@@ -353,6 +354,7 @@ MWI,Data Exchange System,Malawi,exchange,ESB,Ministry of Information and Digital
 MWI,Data Sharing App for the Malawi Social Registry,Malawi,other,app,Ministry of Finance,,2026-05-20-mwi-malawi-launches-data-sharing-app-for-social-registry
 MWI,Enterprise Service Bus (ESB),Malawi,exchange,Digital Malawi Project,,,2025-01-01-mwi-promotion-of-digital-literacy-rights-and-inclusion-mw0018
 MWI,Government Service Bus,Government Service Bus,other,,Government of Malawi,,2026-12-14-mwi-wfp-early-warning-social-protection-interoperability
+MWI,SADC electronic Certificate of Origin (e-CoO),Malawi,other,,SADC,,2025-03-06-mwi-sadc-strengthen-the-implementation-of-e-certificate-of-origin-to-facil
 NAM,Nam-X,Namibia,exchange,Cybernetica Unified eXchange Platform (UXP),"Office of the Prime Minister, Department of Public Service e-Government Management",,2024-01-01-namibia-governmental-interoperability-framework-nam-x
 NAM,National Data Exchange Service Bus,Namibia,exchange,,,,2020-01-24 Namibia Case Study Highlights Importance of Data Policy Alignment for SDG 16.9
 NAM,National Population Registration System (NPRS),Namibia,other,,,,2020-01-24 Namibia Case Study Highlights Importance of Data Policy Alignment for SDG 16.9
@@ -430,6 +432,7 @@ SDN,Baladna platform,Sudan,exchange,,Digital Transformation Authority,,2026-10-1
 SDN,Baldna,Sudan,exchange,web platform,Ministry of Digital Transformation and Communications,federal and Khartoum state,2026-11-11-sdn-baldna-portal-home-and-login-national-id-sudapass
 SDN,Baladna,Sudan,other,national unified platform for government data exchange and transactions,Ministry of Digital Transformation and Telecommunications,,2026-10-30-sdn-from-paper-files-to-platforms-can-sudan-build-a-digital-government
 SDN,Baldna (بلدنا),SDN,other,Baldna,Ministry of Digital Transformation and Communications,,2026-12-15-sdn-baldna-platform-humanitarian-aid-commission-services
+SDN,Electronic conformity assessment certificate system,Sudan,exchange,,Customs Authority and Sudanese Standards and Metrology Organization,,2025-12-11-sdn-customs-standards-electronic-conformity-certificate
 SEN,Data exchange interoperability platform,Senegal,exchange,,MCTN,,2025-09-19-techafricanews-interoperability-update
 SEN,Interministerial interoperable data exchange platform,Senegal,exchange,,MCTN,,2025-04-22-lesoleil-interoperability-platform
 SEN,PINS (Plateforme d'Interopérabilité Nationale du Sénégal),Senegal,exchange,,MCTN,,2026-09-24-sen-guindima-pins-interoperability-tender

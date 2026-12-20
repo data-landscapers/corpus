@@ -1,0 +1,15 @@
+{
+ "slug": "2026-05-24-sdn-sudan-customs-war-resilience-digital-transformation",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Sudan Customs data centre",
+   "country_label": "Sudan",
+   "class": "other",
+   "platform": "",
+   "owner": "Sudan Customs",
+   "tiers": ""
+  }
+ ],
+ "note": "Only Sudan Customs' own restored data centre is mentioned; it is not for hire, and no hosting with a national provider is stated."
+}

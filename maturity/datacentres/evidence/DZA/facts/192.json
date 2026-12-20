@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-17-xaf-agis-algiers-ai-sovereignty-cloud-cost",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Ayrad",
+   "country_label": "Algeria",
+   "class": "other",
+   "platform": "sovereign cloud",
+   "owner": "Ayrad",
+   "tiers": ""
+  }
+ ],
+ "note": "Ayrad is called a sovereign cloud operator listed in Algiers, but no data centre or cloud region in the country is stated."
+}

@@ -66,3 +66,5 @@
 {"n": 230, "slug": "2026-12-15-xaf-accountability-lab-eight-lessons", "facts": [], "systems": [], "note": "Nothing stated."}
 {"n": 231, "slug": "2026-12-17-regional-afdb-iati-africa-dialogue-workshop", "facts": [], "systems": [], "note": "The document states nothing this study asks for this country; it is a development finance data workshop with no country-specific fact."}
 {"n": 232, "slug": "2026-12-18-mwi-times-ai-special-needs-education", "facts": [], "systems": [{"system": "AutLearn", "country_label": "AutLearn", "class": "other", "platform": "AI tutor application", "owner": "Student developers", "tiers": ""}], "note": "AutLearn is a learning tool piloted at a foundation; the education ministry says it has not been presented to it."}
+{"n": 233, "slug": "2025-03-06-mwi-sadc-strengthen-the-implementation-of-e-certificate-of-origin-to-facil", "facts": [], "systems": [], "note": "No AI tool in a sector system stated."}
+{"n": 234, "slug": "2026-12-17-xsa-sadc-hazard-watch-early-warning-data", "facts": [], "systems": [], "note": "No AI tool is stated for the country; AI appears only as a regional Phase II plan."}

@@ -22,8 +22,8 @@ The African Union's interoperability framework and the African ministers respons
 |---|---|
 | 5 Mature | 2 |
 | 4 Operating | 3 |
-| 3 Established | 27 |
-| 2 Nascent | 17 |
+| 3 Established | 26 |
+| 2 Nascent | 18 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
 | No evidence | 5 |
@@ -124,12 +124,6 @@ The births and deaths database shared a platform with identity management in 202
 The civil register and the ID system were linked one way or for one event in 2026.
 
 - The Vital Strategies/UNHCR study says Eswatini, with eight other Southern African countries, already operates an integrated identity system model linking civil registration and national identity systems ([source, 2026-04](https://www.vitalstrategies.org/wp-content/uploads/UNHCR_Birth-Registration_Citizenship.pdf)).
-
-### Ghana: 3 Established
-
-The civil register and the ID system were linked one way or for one event in 2024.
-
-- The Ghana Card Number at Birth system, launched by the Vice President, integrates the Births and Deaths Registry, Ghana Health Service and National Identification Authority systems so a newborn's birth notification goes to the registry, which returns a birth registration number, and the child receives a unique ID number linked to the mother's identity ([source, 2024-03-14](https://gna.org.gh/2024/03/dr-bawumia-launches-ghana-card-number-at-birth-to-enhance-public-services/)).
 
 ### Guinea: 3 Established
 
@@ -291,6 +285,12 @@ A link between the civil register and the ID system was under way in 2025.
 
 - President Barrow said in the 2025 State of the Nation Address that ID cards will be integrated with the Electronic Civil Registration and Vital Statistics system, passport and other databases into a unified digital ID system ([source, 2025-06-20](https://thepoint.gm/africa/gambia/headlines/govt-to-integrate-id-cards-with-electronic-civil-registration)).
 - The Ministries of Health and Interior signed an MoU on 22 March 2024 to harmonise and integrate the National Identity System run by the Immigration Department and the eCRVS run by the Registry of Births and Deaths, with unified NIN generation and sharing between them ([source, 2024-03-22](https://thepoint.gm/africa/gambia/headlines/health-ministry-signs-mou-with-interior-to-harmonize-nis)).
+
+### Ghana: 2 Nascent
+
+In 2026 the ID authority was preparing to link birth registration from 2027, after a 2024 pilot failed; no working link is known.
+
+- The National Identification Authority said it is preparing to register children aged 0 to 5 for Ghana Card PINs in 2027 to integrate birth registration with the national ID system, after a 2024 pilot failed on technical challenges and with more than 200 newborns registered in system testing in North-East Region ([source, 2026-12-19](https://www.myjoyonline.com/nia-prepares-to-register-children-aged-0-5-for-ghana-card-pins-in-2027/)).
 
 ### Guinea-Bissau: 2 Nascent
 

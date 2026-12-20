@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-CMR,centralbank,mandate,coverage,licensing,2023-11,CMR-007,,nothing dated since 2023-12-14
-CMR,centralbank,switch,coverage,overseen,2026-12-13,CMR-006;CMR-008;CMR-010;CMR-012;CMR-015,,
+CMR,centralbank,mandate,coverage,licensing,2023-11,CMR-007,,nothing dated since 2023-12-19
+CMR,centralbank,switch,coverage,overseen,2026-12-17,CMR-006;CMR-008;CMR-010;CMR-012;CMR-015;CMR-017,,
 CMR,centralbank,regional,coverage,regional,2026-12-13,CMR-001;CMR-003;CMR-009;CMR-011;CMR-016,CMR-013=joined;CMR-002=joined;CMR-004=joined;CMR-005=joined;CMR-014=joined,

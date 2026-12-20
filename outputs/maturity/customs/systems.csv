@@ -11,10 +11,15 @@ AGO,ASYCUDA World,Angola,customs,ASYCUDA World,AGT,,2026-05-21-ago-tfad-angola-a
 AGO,ASY5,Angola,customs,ASYCUDA,AGT,,2026-05-21-ago-tfad-angola-article-7-4-risk-management
 AGO,ASYCUDA World v5 (ASY5),Angola,customs,ASYCUDA,AGT,,2024-12-20-ago-agt-anuncia-migracao-para-novo-sistema-de-processamento-aduaneiro
 AGO,ASY5,Angola,customs,ASYCUDA (UNCTAD),AGT,,2026-06-29-ago-angop-agt-asy5-porto-luanda-ia
+AGO,National Single Window for International Trade,Angola,customs,,,,2026-05-21-ago-angola-10-4-single-window
+AGO,ASY5,Angola,customs,ASYCUDA,customs authorities,,2026-02-24-stp-asycuda-e-cplp-assinam-memorando-de-entendimento-para-reforcar-a-coope
+AGO,ASY5,Angola,customs,,,,2026-01-01-ago-art-8-angola-brazil-exchange
+AGO,Single Window for Foreign Trade (JUCE),Angola,customs,,,,2026-01-01-ago-art-8-angola-brazil-exchange
 BDI,Guichet Unique Electronique (GUE),Burundi,customs,,Office Burundais des Recettes (OBR),national,2026-02-19-burundi-guichet-unique-importation-wearetech
 BDI,ASYCUDA,Burundi,customs,ASYCUDA World,Office Burundais des Recettes (OBR),national,2026-02-19-burundi-guichet-unique-importation-wearetech
 BDI,Systeme de Suivi et Inspection Electronique des Cargos,Burundi,other,,Office Burundais des Recettes,,2026-09-22-bdi-l-interfacage-des-systemes-de-suivi-electronique-des-cargos-pour-la-se
 BDI,ABREMA electronic single window,ABREMA module,customs,,Office Burundais des Recettes,,2026-02-17-bdi-migration-du-guichet-unique-electronique-de-l-abrema-vers-une-platefor
+BDI,SYDONIA World,SYDONIA World,customs,SYDONIA World,Office Burundais des Recettes,,2024-01-01-bdi-le-module-asyval-en-pleine-integration-dans-sydonia-word-pour-un-contr
 BEN,Webb Customs,Benin,customs,Webb Fontaine,Benin customs,"ports, airports, land borders",2025-04-15-ben-webbfontaine-national-rollout-customs-system
 BEN,Guichet Unique du Commerce Extérieur,Benin,customs,Webb Fontaine,,,2025-04-15-ben-webbfontaine-national-rollout-customs-system
 BEN,GUCE Benin,Benin,customs,Webb Fontaine,Government of Benin / Customs,,2023-07-21-ben-douanes-official-delivery-guce-benin
@@ -33,15 +38,24 @@ BEN,Customs Webb,Benin,customs,Webb Fontaine,Benin customs,,2025-04-30-ben-inter
 BEN,GUCE,Benin,customs,Webb Fontaine,,,2025-04-30-ben-interview-avec-anicet-houngbo-le-benin-un-modele-numerique-pour-l-afri
 BEN,Customs Web,Benin,customs,,Direction Générale des Douanes,,2026-12-02-ben-cooperation-douaniere-internationale-le-secretaire-general-de-l-omd-sa
 BEN,Customs Webb,Benin,customs,,Direction générale des Douanes,,2026-12-15-ben-14e-forum-des-agents-des-douanes-de-luemoa-a-cotonou-la-mode
+BEN,SIGMAT,"interconnected transit goods management system, link with Nigeria launched 19 May 2025",customs,SIGMAT,,,2026-12-18-ben-la-cedeao-accelere-linterconnexion-des-douanes-autour-du-benin
+BEN,Customs Webb,Customs Webb,customs,,Direction générale des Douanes,,2026-11-28-ben-douanes-beninoises-des-reformes-au-service-de-la-competitivite
+BEN,Guichet Unique du Commerce Extérieur (GUCE),GUCE,customs,,SEGUB (operator),,2026-11-28-ben-douanes-beninoises-des-reformes-au-service-de-la-competitivite
+BEN,Customs Webb,Bénin,customs,,,,2026-03-09-ben-note-de-deploiement-dapplication
+BEN,E-Release,Bénin,other,,GUCE Bénin,,2026-03-09-ben-note-de-deploiement-dapplication
 BFA,Sydonia World,Burkina Faso,customs,ASYCUDA World,Direction generale des douanes,,2018-05-16-bfa-otr-togo-burkina-transit-interconnection
 BFA,Sydonia World,Burkina Faso,customs,ASYCUDA World,Direction generale des douanes,,2019-11-25-bfa-economistefaso-sydonia-world-online
 BFA,Sylvie 2,Burkina Faso,customs,,Direction generale des douanes / SOGESY,,2025-02-18-bfa-jumelages-sylvie-2-launch
 BFA,SYDONIA,Burkina Faso,customs,,Direction generale des douanes,,2025-02-18-bfa-jumelages-sylvie-2-launch
 BFA,SYDONIA,SYDONIA,customs,ASYCUDA,Direction Generale des Douanes,,2024-08-16-bfa-formalites-de-dedouanement-au-burkina-faso-entree-en-vigueur-de-la-dig
 BFA,SIGMAT,SIGMAT,customs,,ECOWAS Commission,,2025-12-11-bfa-sigmat-connecting-corridors-unlocking-futures
+BFA,SIGMAT,Burkina Faso,customs,,,,2025-01-15-ner-systemes-informatiques-douaniers-des-pays-de-laes-et-du-togo-les-acteu
+BFA,Interconnection of AES and Togo customs IT systems,BFA,customs,,Customs administrations of the AES states and Togo,,2025-10-03-mli-reunion-des-douanes-de-laes-et-du-togo-a-bamako-vers-une-interconnexio
 BWA,National Single Window,Botswana,customs,,BURS,"implementation commenced, expected December 2027",2024-02-05-bwa-dailynews-burs-ebilling-single-window
 BWA,Customs Management System (CMS),Botswana,customs,,Botswana Unified Revenue Service,"declaration processing, single window OGA module",2022-02-24-bwa-wco-burs-data-driven-customs
 BWA,Unique Consignment Reference (UCR) system,Botswana,other,,Botswana Unified Revenue Service,,2024-11-22-bwa-new-cargo-clearing-system-causes-botswana-border-backlog
+BWA,BURS Single Window System,BWA,customs,,Botswana Unified Revenue Service,,2024-04-29-bwa-ministry-automates-systems-to-improve-efficiency
+BWA,BURS Customs Management System,Botswana,customs,,Botswana Unified Revenue Service,,2026-08-04-bwa-botswana-makes-pre-border-customs-declaration-mandatory
 CAF,SYDONIA World,Central African Republic,customs,SYDONIA World,customs,,2026-04-22-caf-guardianpost-cemac-transit-sigmat-sydonia
 CAF,SIGMAT,Central African Republic,other,,CEMAC,,2026-04-22-caf-guardianpost-cemac-transit-sigmat-sydonia
 CAF,Sydonia World,CAF,customs,ASYCUDA World,Direction Generale des Douanes et des Droits Indirects,national,2024-06-24-caf-mfb-discours-ministre-digitalisation-ecadastre
@@ -58,6 +72,8 @@ CAF,SYDONIA World,Central African Republic customs,other,ASYCUDA,,,2026-09-04-ca
 CAF,Sydonia,Central African Republic,customs,,,,2025-03-27-caf-centrafrique-malgre-la-mauvaise-connectivite-du-pays-les-autorites-opt
 CAF,Sydonia World,Central African Republic,customs,,DGID,,2025-01-27-caf-rca-les-paiements-digitaux-des-taxes-et-impots-s-imposent
 CAF,Guichet unique de Beloko,Beloko single window,customs,,Direction Generale des Douanes RCA,,2026-04-07-caf-facilitation-du-transit-les-lianes-de-la-cooperation-douaniere-entre-l
+CAF,SYDONIA++,RCA,customs,ASYCUDA,DGDDI,,2025-01-01-caf-renforcement-des-capacites-des-informaticiens-et-cadres-douaniers-sur
+CAF,SYDONIA World,RCA,customs,ASYCUDA,DGDDI,,2025-01-01-caf-renforcement-des-capacites-des-informaticiens-et-cadres-douaniers-sur
 CIV,GUCE CI (Guichet Unique du Commerce Extérieur),Côte d'Ivoire,other,,"GUCE CI, state body",,2026-05-12-guce-connect-digitalisation-commerce-exterieur-linfodrome
 CIV,Port Community System (PCS),Côte d'Ivoire,other,GUCE CI platform,GUCE CI,,2026-05-12-guce-connect-digitalisation-commerce-exterieur-linfodrome
 CIV,GUCE-CI platform,Côte d'Ivoire,other,,GUCE-CI,,2025-12-23-guce-ci-dgi-echange-donnees-fratmat
@@ -76,6 +92,12 @@ CIV,GUCE-CI,GUCE 2.0,customs,,GUCE-CI,,2026-06-09-civ-aip-guce-connect-2026-deux
 CIV,Guichet unique maritime,GUM,other,,GUCE-CI,,2026-06-09-civ-aip-guce-connect-2026-deux-outils-strategiques-pour-faire-de-la-cote-d
 CIV,SIGMAT,SIGMAT,customs,,ECOWAS Commission,,2025-12-11-bfa-sigmat-connecting-corridors-unlocking-futures
 CIV,GUCE,GUCE-CI platform,customs,,GUCE-CI,,2026-11-19-civ-ministere-du-commerce-les-exportations-de-produits-vivriers-entrent-da
+CIV,Guichet unique du commerce extérieur,"foreign-trade single window, working on a paperless AfCFTA certificate of origin",customs,,,,2026-12-17-civ-zlecaf-le-secretaire-general-wamkele-mene-en-visite-de-travail-au-mini
+CIV,Guichet unique du commerce extérieur (GUCE CI),Côte d'Ivoire,customs,,GUCE CI,,2026-03-02-civ-pcs-apres-le-gain-de-temps-la-communaute-portuaire-ivoirienne-accelere
+CIV,Port Community System (PCS),Côte d'Ivoire,other,,GUCE CI,,2026-03-02-civ-pcs-apres-le-gain-de-temps-la-communaute-portuaire-ivoirienne-accelere
+CIV,Guichet unique maritime,Côte d'Ivoire,other,,GUCE CI,,2026-03-02-civ-pcs-apres-le-gain-de-temps-la-communaute-portuaire-ivoirienne-accelere
+CIV,SYDAM World,SYDAM World,customs,,Direction Générale des Douanes,,2026-06-05-civ-circulaire-n2405-demarrage-du-sydam-world-plus-sw-dans-les-bureaux-de
+CIV,SYDAM World Plus,SYDAM World Plus (SW+),customs,,Direction Générale des Douanes,,2026-06-05-civ-circulaire-n2405-demarrage-du-sydam-world-plus-sw-dans-les-bureaux-de
 CMR,Guce (Guichet unique des opérations du commerce extérieur),Cameroon,customs,,,,2026-07-30-cameroon-audit-chamber-forests-mines-customs-single-window-do-not-interoperate
 CMR,CAMCIS,Cameroon,customs,CAMCIS,Cameroon Customs,,2026-04-22-caf-guardianpost-cemac-transit-sigmat-sydonia
 CMR,SIGMAT,Cameroon,other,,CEMAC,,2026-04-22-caf-guardianpost-cemac-transit-sigmat-sydonia
@@ -94,6 +116,8 @@ CMR,CIVIC,Cameroon,other,,Directorate General of Customs,,2026-12-04-cmr-vehicle
 CMR,CAMCIS (Cameroon Customs Information System),Cameroon,customs,CAMCIS,Cameroon Customs,,2026-06-23-cmr-scanner-inspection-of-containers-developments-technological-innovation
 CMR,Single Window for External Trade,Cameroon,customs,,,,2026-06-23-cmr-scanner-inspection-of-containers-developments-technological-innovation
 CMR,Guichet unique des opérations du commerce extérieur (GUCE),Cameroon,customs,,,,2026-12-08-cmr-dgi-liaisons-satellitaires-kfw
+CMR,CAMSIS,Cameroon,customs,,,,2026-05-19-tcd-tchad-cameroun-les-douanes-s-allient-pour-securiser-le-corridor-douala
+CMR,CAMCIS,Cameroun,customs,,,,2025-07-15-cmr-avis-a-manifestation-dinteret-n005-ami-mint-pcdn-ugp-2025-du-15-juille
 COD,SYDONIA World,COD,customs,SYDONIA World,DGDA,,2026-09-17-cod-desknews-paluku-omc-dematerialisation-commerce-exterieur
 COD,Guichet unique intégral du commerce extérieur,COD,customs,,,,2026-09-17-cod-desknews-paluku-omc-dematerialisation-commerce-exterieur
 COD,SYDONIA World,COD,customs,SYDONIA World,DGDA,,2026-01-09-rdc-guce-dgda-transmission-electronique-obligatoire
@@ -111,6 +135,9 @@ COD,Electronic Cargo Tracking System (ECTS),DRC,other,,DGDA,,2025-03-18-cod-trad
 COD,Guichet unique integral du commerce exterieur,SEGUCE / S-ONE,customs,,SEGUCE,,2026-01-03-cod-commerce-exterieur-le-guichet-unique-integral-en-rdc-operationnel-dans
 COD,Sydonia World,Sydonia World,customs,ASYCUDA,DGDA,,2025-12-29-cod-rdc-la-transmission-electronique-comme-seule-voie-d-exploitation-des-d
 COD,S-ONE,S-ONE (SEGUCE),customs,,SEGUCE,,2025-12-29-cod-rdc-la-transmission-electronique-comme-seule-voie-d-exploitation-des-d
+COD,Integrated Single Window for Foreign Trade (GUICE),COD,customs,,SEGUCE RDC (public-private partnership),,2026-01-01-cod-the-operating-company-for-the-integrated-single-window-for-foreign-tra
+COD,SYDONIA,COD,customs,SYDONIA,,,2026-01-01-cod-the-operating-company-for-the-integrated-single-window-for-foreign-tra
+COD,ASYPM (Performance Measurement System),D.R. Congo,other,ASYCUDA,Directorate General of Customs and Excise (DGDA),,2025-12-01-cod-d-r-congo-unctad-supports-customs-in-implementing-asypm-system-for-mod
 COG,Sydonia,Sydonia,customs,,"Ministere des Finances, du Budget et du Portefeuille public",,2026-08-03-leconomie-congo-paiement-impots-taxes-en-ligne
 COG,Fouta,Fouta national switch,other,,"Ministere des Finances, du Budget et du Portefeuille public",,2026-08-03-leconomie-congo-paiement-impots-taxes-en-ligne
 COG,Guichet unique des operations transfrontalieres (GUOT),Congo,customs,,"Ministere des finances, du budget et du portefeuille public",,2025-07-04-cog-visite-du-guichet-unique-des-operations-transfrontalieres-guot
@@ -136,6 +163,10 @@ COM,Guichet Unique du Commerce Exterieur,Guichet Unique,customs,,Direction Gener
 COM,ASYCUDAWorld,ASYCUDAWorld,customs,ASYCUDA,Direction Generale des Douanes,,2025-11-07-com-the-economics-of-trust-comoros-and-the-un-s-digital-trade-model
 COM,ASYCUDA Single Window,Single Window,customs,ASYCUDA,Direction Generale des Douanes,,2025-11-07-com-the-economics-of-trust-comoros-and-the-un-s-digital-trade-model
 COM,SYDONIA,Comoros,other,,Customs,,2025-10-29-com-une-mission-du-fmi-en-sejour-a-moroni-du-27-octobre-au-7-novembre-2025
+COM,ASYCUDA World,Comoros,customs,ASYCUDA,Direction générale des douanes,,2026-04-17-com-customs-performance-contracts
+COM,Guichet Unique,Comoros,customs,,,,2025-09-27-com-integration-de-langd-au-guichet-unique
+COM,Sydonia,Comoros,customs,Sydonia,Direction des Douanes,,2025-09-27-com-integration-de-langd-au-guichet-unique
+COM,customs single window,Comoros,customs,,,,2025-01-01-com-tfaf-supports-comoros-post-accession-work-on-the-tfa-jan-march-2025
 CPV,SYDONIA World,Cabo Verde,customs,SYDONIA World 4.4.0 (UNCTAD),DGA / DNRE,,2026-07-09-cabo-verde-ugpe-upgrade-sydonia-world-4-4-0-modernizacao-aduaneira
 CPV,Single Window for Foreign Trade,Cabo Verde,customs,,,,2026-07-09-cabo-verde-ugpe-upgrade-sydonia-world-4-4-0-modernizacao-aduaneira
 CPV,ASYCUDAWorld,ASYCUDAWorld with ASYVAL valuation control module,customs,ASYCUDAWorld,Cabo Verde customs,,2025-03-01-cpv-cabo-verde-embraces-asyval-to-strengthen-trade-integrity-and-revenue-m
@@ -143,6 +174,8 @@ CPV,SIGMAT,Cabo Verde,customs,ECOWAS,ECOWAS Commission,,2024-11-27-cpv-direcao-g
 CPV,Plataforma do Comercio Externo,Foreign Trade Portal (launched 17 November 2023),other,,Government of Cabo Verde,,2023-11-18-cpv-o-desenvolvimento-da-plataforma-do-comercio-externo-representa-o-cumpr
 CPV,ASYCUDAWorld,ASYCUDAWorld,customs,ASYCUDA,Direcao Nacional das Receitas de Estado,,2025-07-21-cpv-cabo-verde-fortalece-integridade-comercial-com-a-implementacao-do-modu
 CPV,Sistema de informação aduaneira,Cabo Verde,customs,,Direcção-Geral das Alfândegas,,2025-10-13-cpv-cabo-verde-quer-liderar-modernizacao-tecnologica-das-alfandegas-no-esp
+CPV,ASYCUDAWorld,Cabo Verde,customs,ASYCUDA,,,2026-02-24-stp-asycuda-e-cplp-assinam-memorando-de-entendimento-para-reforcar-a-coope
+CPV,Sydonia World,Cabo Verde,customs,Sydonia World,Direção Geral das Alfândegas,,2026-08-05-cpv-cabo-verde-7-7-authorized-operators
 DJI,Sydonia World,Djibouti,customs,Sydonia World,DGDDI,,2025-02-01-dji-dgddi-plan-strategique-2025-2029
 DJI,SYDONIAWorld,Djibouti,customs,ASYCUDA,Direction Générale des Douanes et Droits Indirects,,2025-08-31-dji-module-de-prepaiement
 DJI,DPCS,Djibouti Port Community Systems,customs,port community system and Maritime Single Window,Autorite des Ports et des Zones Franches de Djibouti (DPFZA),,2026-11-16-dji-lanation-dpcs-world-bank-port-digitalisation-course
@@ -150,6 +183,7 @@ DJI,Guichet unique électronique,Djibouti electronic single window,other,,Djibou
 DJI,SydoniaWorld,SydoniaWorld (ASYCUDA World),customs,ASYCUDA World,Direction Générale des Douanes et Droits Indirects,,2024-12-17-dji-la-douane-djiboutienne-souveraine-de-son-destin-numerique
 DJI,Djibouti Port Community System (DPCS),Djibouti,customs,,Djibouti Ports and Free Zones Authority,,2025-12-09-dji-chairman-participates-in-round-table-on-trade-facilitation-reforms
 DJI,SYDONIA World,Djibouti customs clearance information system,customs,ASYCUDA,Direction Generale des Douanes,,2024-04-28-dji-parole-d-expert-douane-djiboutienne-la-vision-du-futur-a-travers-un-pl
+DJI,SYDONIA World,Djibouti,customs,ASYCUDA,,,2026-01-18-dji-projet-de-contrat-par-entente-directe-pour-l-assistance-technique-du-l
 DZA,Sigad,Algeria,customs,,Douanes algeriennes,,2026-09-10-dza-elwatan-tebboune-guichet-unique-numerisation
 DZA,guichet electronique unique for foreign-trade authorisations,Algeria,other,,Douanes algeriennes,,2026-09-10-dza-elwatan-tebboune-guichet-unique-numerisation
 DZA,AAPI investment guichet unique,Algeria,other,,AAPI,,2026-09-10-dza-elwatan-tebboune-guichet-unique-numerisation
@@ -172,8 +206,11 @@ EGY,Nafeza,Egypt,customs,,Egyptian Customs Authority,,2026-11-16-egy-egypt-china
 EGY,Nafeza,Egypt,customs,electronic platform,Egyptian Customs Authority,,2025-07-19-egy-customs-authority-targets-two-day-release-time
 EGY,NAFEZA,Egypt,customs,single-window electronic platform,Ministry of Finance / Egyptian Customs Authority,,2025-11-02-egy-minister-of-finance-in-a-new-step-toward-strengthening-the-partnership
 EGY,Advance Cargo Information (ACI),Egypt,customs,,Egyptian Customs Authority,,2025-11-02-egy-minister-of-finance-in-a-new-step-toward-strengthening-the-partnership
+EGY,Advance Cargo Information (ACI) system,Egypt,other,,Egyptian Customs Authority,,2025-12-31-egy-finance-minister-with-mandatory-air-cargo-aci-rollout-starting-tomorro
 ERI,ASYCUDA World,Eritrea,customs,ASYCUDA World (UNCTAD),Government of Eritrea,national,2026-01-08 Eritrea launches ASYCUDA World digital customs system
 ERI,ASYCUDA World,Eritrea,customs,ASYCUDA World (UNCTAD),Eritrean Customs Department,all customs stations,2026-01-08-undp-eritrea-asycuda-world-digital-customs
+ERI,ASYCUDA World,Eritrea,customs,ASYCUDA World,,,2026-04-09-eri-eritrea-s-digital-customs-progress
+ERI,ASYCUDAWorld,Eritrea,customs,ASYCUDA,,,2025-01-24-eri-within-the-context-of-the-implementation-of-asycudaworld-in-eritrea-as
 ETH,Electronic Single Window (ESW),Ethiopia,customs,,Ethiopian Customs Commission,national,2026-02-25-ethiopian-customs-commission-fully-digitalized
 ETH,Smart Border Custom Management System,Ethiopia,customs,AI-enabled cameras,Ethiopian Customs Commission,border stations,2026-02-25-ethiopian-customs-commission-fully-digitalized
 ETH,Customs Electronic Single Window (eSW),Ethiopia,customs,,Ethiopia Customs Commission,national,2026-07-17-nbe-streamlines-account-number-customs-single-window
@@ -181,6 +218,8 @@ ETH,Webb Customs eCMS,Webb Customs eCMS,customs,Webb Fontaine eCMS,Ethiopian Cus
 ETH,Customs Electronic Single Window,eSW,customs,,Ethiopian Customs Commission,,2026-07-17-eth-nbe-account-numbers-issued-through-customs-esw
 ETH,eCMS,Ethiopian electronic Customs Management System,customs,,Ethiopian Customs Commission,,2026-01-06-eth-customs-commission-to-enhance-use-of-technologies-under-digital-ethiop
 ETH,IFMIS,Ethiopia,other,,Ministry of Finance,,2026-01-14-eth-gambella-university-launches-ifmis
+ETH,Electronic Single Window (ESW),Ethiopia,customs,,Ethiopian Customs Commission,,2026-06-18-eth-customs-electronic-single-window-disruption-importers
+ETH,Ethiopia's Electronic Single Window,ETH,customs,,,,2026-03-01-eth-ease-of-doing-business
 GAB,e-DIEBS,Gabon,customs,Sydonia World,Direction Generale des Douanes et Droits Indirects (DGDDI),pilot at Libreville customs region,2026-03-20-douanes-gabonaises-plateforme-e-diebs-sydonia-world
 GAB,SYDONIA World,Gabon,customs,SYDONIA World,DGDDI,,2025-01-30-gab-gabon-vers-une-modernisation-des-douanes-pour-faciliter-le-commerce-et
 GAB,SYDONIAWorld,SYDONIAWorld,customs,ASYCUDA,DGDDI,,2024-12-09-gab-la-dgddi-accueille-une-mission-afritac-centre-fmi
@@ -204,6 +243,7 @@ GHA,Integrated Customs Management System (ICUMS),Ghana,customs,,Ghana Revenue Au
 GHA,SIGMAT,SIGMAT,customs,,ECOWAS Commission,,2025-12-11-bfa-sigmat-connecting-corridors-unlocking-futures
 GHA,Integrated Customs Management System (ICUMS),Ghana,customs,,Ghana Revenue Authority,,2024-02-12-gha-ghana-revenue-authority-completes-study-on-ghana-s-port-clearance
 GHA,Integrated Customs Management System (ICUMS),Ghana,customs,,Ghana Revenue Authority,,2026-03-30-gha-customs-ai-rakes-in-millions-a-day-revenue-projected-to-increase-with
+GHA,Integrated Customs Management System (ICUMS),GHA,customs,ICUMS,operated by Ghana Link Network Services,,2025-11-18-gha-icums-undergoing-major-upgrade-ghana-link
 GIN,GUCEG,Guinean Single Window for Foreign Trade,customs,,,,2026-06-26-guceg-impact-360-sept-ans-guichet-unique
 GIN,Port Community System (PCS),Port Community System,other,,,,2026-06-26-guceg-impact-360-sept-ans-guichet-unique
 GIN,SIGMAT,Interconnected System for the Management of Goods in Transit,customs,,ECOWAS Commission,,2025-11-05-ecowas-sigmat-cote-divoire-guinea-liberia
@@ -237,6 +277,8 @@ GMB,ASYCUDA World,Gambia,customs,ASYCUDA,Gambia Revenue Authority,,2026-12-14-gm
 GMB,Gambia National Single Window,Gambia,customs,,Gambia Revenue Authority,,2026-12-14-gmb-gra-commissioner-warns-clearing-agents
 GMB,ASYCUDA World,The Gambia,customs,ASYCUDA,Gambia Revenue Authority,,2026-12-12-gmb-gra-darboe-clearing-agents-digital-customs
 GMB,Gambia National Single Window,The Gambia,customs,,,,2026-12-12-gmb-gra-darboe-clearing-agents-digital-customs
+GMB,Gambia National Single Window System,Gambia,customs,,Gambia Revenue Authority,,2024-03-26-gmb-stakeholder-engagement-on-second-phase-of-gambia-national-single-windo
+GMB,smart customs systems,The Gambia,customs,,,,2026-12-18-lbr-gmb-revenue-assurance-benchmark-mobile-operators
 GNB,SYDONIA World,GNB,customs,ASYCUDA World,Direccao-Geral das Alfandegas,,2026-10-13-gnb-alfandegas-dga-bad-pagap-sydonia-world
 GNB,SYDONIA++,GNB,customs,ASYCUDA++,Direccao-Geral das Alfandegas,,2026-10-13-gnb-alfandegas-dga-bad-pagap-sydonia-world
 GNB,ASYCUDAWorld,GNB,customs,ASYCUDA World,Guinea-Bissau customs,,2026-01-26-unctad-guinea-bissau-launches-asycudaworld
@@ -245,6 +287,8 @@ GNB,SYDONIA World,SYDONIA World,customs,ASYCUDA World,Direcao-Geral das Alfandeg
 GNB,SYDONIA World,SYDONIA World,customs,ASYCUDA World,Direcao-Geral das Alfandegas,,2026-04-30-gnb-ordem-de-servico-gdga-10-26-modulo-asyval-de-controlo-do-valor-aduanei
 GNB,SYDONIA World,Guinea-Bissau,customs,ASYCUDA,Direcção Geral das Alfândegas,,2025-06-03-gnb-guine-bissau-adota-sistema-sydonia-world-para-modernizar-controlo-adua
 GNB,SYDONIA++,Guinea-Bissau,customs,,,,2025-12-18-worldbank-govtech-dataset-dec2025
+GNB,ASYCUDAWorld,Guinea-Bissau,customs,ASYCUDA,,,2026-02-24-stp-asycuda-e-cplp-assinam-memorando-de-entendimento-para-reforcar-a-coope
+GNB,SYDONIA World,Guinea-Bissau,customs,SYDONIA World,Direção-Geral das Alfândegas,,2026-02-05-gnb-primeira-reuniao-do-conselho-de-administracao-aduaneiro-de-2026-analis
 GNQ,SYDONIA,Equatorial Guinea,customs,SYDONIA,General Directorate of Customs (DGA),"Malabo; phase II to Bata, Mongomo, Ebebiyin, Corisco, Aconibe, Cogo, Rio Campo",2026-09-15-pamfp-mobilization-of-non-oil-revenues
 GNQ,SAGE,Equatorial Guinea,other,SAGE,State Treasury,,2026-09-15-pamfp-mobilization-of-non-oil-revenues
 GNQ,ASYCUDAWorld,ASYCUDAWorld,customs,ASYCUDA,Direccion General de Aduanas,national,2025-06-01-gnq-equatorial-guinea-completes-nationwide-rollout-of-asycudaworld
@@ -255,6 +299,7 @@ GNQ,Ventanilla Unica de Comercio Exterior (VUCE),VUCE,other,,Government of Equat
 GNQ,Ventanilla Unica Empresarial,Ventanilla Unica Empresarial (Bata),other,,Ministry of Commerce,,2024-02-27-gnq-roka-botey-senala-que-la-ventanilla-unica-tiene-que-funcionar-este-ano
 GNQ,SIDUNEA,Equatorial Guinea,customs,,Direccion General de Aduanas,,2026-03-17-gnq-el-cndes-se-reune-con-los-directos-de-sidunea-de-cara-a-la-elaboracion
 GNQ,VUMAR,Equatorial Guinea,other,,,,2026-12-04-gnq-guineaecuatorialpress-consejo-ministros-leyes-digitales
+GNQ,ASYCUDAWorld,Equatorial Guinea,customs,ASYCUDA,,,2026-02-24-stp-asycuda-e-cplp-assinam-memorando-de-entendimento-para-reforcar-a-coope
 KEN,RECTS,Kenya,other,,Kenya Revenue Authority,,2026-09-16-xea-thestar-rects-multi-vendor-cargo-tracking
 KEN,Regional Electronic Cargo Tracking System (RECTS),KEN,other,,Kenya Revenue Authority,,2026-09-11-ken-kra-public-notice-approved-vendors-rects-multi-vendor-eseals
 KEN,iCMS,Integrated Customs Management System,customs,,Kenya Revenue Authority,,2025-08-25-ken-businessdaily-kra-itax-icms-upgrade
@@ -274,6 +319,12 @@ KEN,iCMS,Integrated Customs Management System,customs,,Kenya Revenue Authority,,
 KEN,KenTrade Trade Facilitation Platform,KenTrade,other,,,,2024-11-14-ken-kra-system-downtimes-irke-traders-demand-improvement
 KEN,iCMS,Integrated Customs Management System,customs,,Kenya Revenue Authority,,2024-11-06-ken-mombasa-port-operations-hit-by-kra-system-outage
 KEN,Integrated Customs Management System (ICMS),KEN,customs,,Kenya Revenue Authority,,2025-11-08-ken-explainer-how-kra-will-use-ai-tools-to-validate-taxes-detect-fraudulen
+KEN,Integrated Customs Management System (iCMS),Kenya,customs,iCMS,Kenya Revenue Authority,,2026-06-12-ken-gateway-guardians-how-kra-keeps-east-africa-s-busiest-port-moving-and
+KEN,Regional Electronic Cargo Tracking System (RECTS),Kenya,other,RECTS,Kenya Revenue Authority,,2026-06-12-ken-gateway-guardians-how-kra-keeps-east-africa-s-busiest-port-moving-and
+KEN,KWATOS,Kenya,other,KWATOS,Kenya Ports Authority,,2026-06-12-ken-gateway-guardians-how-kra-keeps-east-africa-s-busiest-port-moving-and
+KEN,Integrated Customs Management System (iCMS),KEN,customs,iCMS,Kenya Revenue Authority,,2025-11-24-ken-brilliant-borders-kenya-s-customs-goes-digital
+KEN,eCUSTOMS app,KEN,customs,eCUSTOMS,Kenya Revenue Authority,,2025-11-24-ken-brilliant-borders-kenya-s-customs-goes-digital
+KEN,Regional Electronic Cargo Tracking System (RECTS),KEN,other,RECTS,EAC customs administrations,,2025-11-24-ken-brilliant-borders-kenya-s-customs-goes-digital
 LBR,ASYCUDA,Automated System for Customs Data,customs,ASYCUDA 4.4,Liberia Revenue Authority,major customs and border locations,2026-05-20-mfdp-lra-cbl-joint-press-conference-gac-revenue-collection-audit
 LBR,LITAS,Liberia Integrated Tax Administration System,other,,Liberia Revenue Authority,regional tax offices,2026-05-20-mfdp-lra-cbl-joint-press-conference-gac-revenue-collection-audit
 LBR,ASYCUDA World,Liberia,customs,ASYCUDA World,,,2026-08-27-liberianinvestigator-liberia-launches-digital-collateral-registry-to-curb-duplicate
@@ -298,6 +349,8 @@ LBR,ASYCUDA (upgraded),LBR,customs,ASYCUDA,Liberia Revenue Authority,,2026-12-03
 LBR,National Single Window,National Single Window,customs,,Liberia Revenue Authority,,2026-12-08-lbr-lra-tax-exemptions-digital-revenue-systems
 LBR,National Single Window,Liberia,other,,Ministry of Commerce and Industry,,2026-12-16-lbr-gmb-digital-reforms-revenue-single-window
 LBR,ASYCUDA (upgraded),Liberia,customs,ASYCUDA,Liberia Revenue Authority,national,2026-12-17-lbr-lra-revenue-iips-onboarding
+LBR,National Single Window,Liberia,customs,,Ministry of Commerce and Industry with the Liberia Revenue Authority,,2026-12-18-lbr-gmb-revenue-assurance-benchmark-mobile-operators
+LBR,Interconnected System for the Management of Goods in Transit (SIGMAT),Liberia,customs,SIGMAT,ECOWAS,,2026-11-30-lbr-ecowas-field-visit-sigmat-transit-system-borders
 LBY,ASYCUDA,Libya,customs,UNCTAD ASYCUDA,Customs Authority,,2025-08-25-lby-libyaherald-asycuda-full-launch
 LBY,ASYCUDA World,ASYCUDA World,customs,ASYCUDA World,Libyan Customs Authority,,2025-01-01-lby-metac-fy25-capacity-development-customs-asycuda
 LBY,customs declaration e-portal,Libya,customs,,Customs Authority,,2023-09-21-lby-libyaherald-customs-declaration-e-portal-pilot
@@ -310,6 +363,12 @@ LBY,e-Trade Portal System (PTS),Libya,other,,Ministry of Economy and Trade,,2026
 LBY,ASYCUDA World,Libya,customs,,,,2025-12-18-worldbank-govtech-dataset-dec2025
 LBY,National Trade Facilitation Enquiry Point (LTFU),Libya,other,,Ministry of Economy and Trade,,2026-11-10-lby-launch-of-national-trade-facilitation-enquiry-platform
 LBY,ASYCUDA World,ASYCUDA World,customs,ASYCUDA,Customs Authority,,2026-07-18-lby-customs-eubam-discuss-asycuda-world-training
+LBY,منظومة الإقرار الجمركي الإلكتروني (electronic customs declaration system),Libya,customs,,,,2026-05-21-lby-tripoli-port-electronic-customs-declaration-follow-up
+LBY,PTS,Libya,other,,,,2026-05-21-lby-tripoli-port-electronic-customs-declaration-follow-up
+LBY,Libyan Ports Company electronic window,Libya,other,,Libyan Ports Company,,2026-05-21-lby-tripoli-port-electronic-customs-declaration-follow-up
+LBY,ASYCUDA,منظومة الأسيكودا,customs,ASYCUDA,Libyan Customs Authority,,2025-08-10-lby-customs-asycuda-project-foreign-technical-support
+LBY,ASYCUDA,LBY,customs,ASYCUDA,Libyan Customs Authority,,2024-09-25-lby-customs-launches-asycuda-at-mitiga-airport
+LBY,ASYCUDA,LBY,customs,ASYCUDA,Libyan Customs,,2024-08-01-lby-eubam-visits-tripoli-customs-computerisation-project
 LSO,Lesotho National Single Window (LNSW),Lesotho,customs,,Revenue Services Lesotho,national,2026-09-27-lso-ppd-forum-lnsw-reforms-stalled
 LSO,OBFC business registration portal,Lesotho,other,,One-Stop Business Facilitation Centre,national,2026-09-27-lso-ppd-forum-lnsw-reforms-stalled
 LSO,Lesotho National Single Window,Lesotho,customs,,Revenue Services Lesotho,national,2026-08-25-swazi24-lesotho-national-single-window-launch
@@ -332,6 +391,8 @@ MAR,BADR,Morocco,customs,,Directorate General of Customs and Indirect Taxes,,202
 MAR,BADR,Morocco,customs,,ADII,,2025-08-25-mar-adii-2024-plus-de-recettes-plus-de-fluidite-plus-de-technologie
 MAR,BADR,Morocco,customs,,,,2025-12-18-worldbank-govtech-dataset-dec2025
 MAR,PortNet,Morocco,customs,,Agence Nationale des Ports and partners,,2026-06-14-mar-le-nouveau-portnet-une-avancee-majeure-dans-la-transformation-digitale
+MAR,B@DR,Morocco,customs,,Administration des Douanes et Impôts Indirects,,2025-10-16-mar-administration-des-douanes-et-impots-indirects-la-dynamique-4-0-bien-a
+MAR,PortNet,Morocco,customs,,,,2025-10-16-mar-administration-des-douanes-et-impots-indirects-la-dynamique-4-0-bien-a
 MDG,Maritime Single Window,Madagascar,other,,APMF,,2026-08-07-madagascar-maritime-single-window-indonesia-financing
 MDG,Maritime Single Window,Madagascar,other,,APMF,,2026-07-27-indo-aid-mdg-2026-maritime-single-window
 MDG,Sydonia++,Madagascar,customs,UNCTAD ASYCUDA,Direction Générale des Douanes,,2020-12-22-mdg-douanes-nouvelle-technologie-sydonia-tradenet
@@ -347,6 +408,7 @@ MDG,Safi,Madagascar,other,,Ministère de l'Économie et des Finances,,2025-10-07
 MDG,Guichet Unique Maritime,Maritime Single Window (APMF),other,,APMF,,2026-11-09-mdg-madagascar-lapmf-lance-une-nouvelle-phase-du-programme-integ
 MDG,ASYCUDA++ / TradeNet,Madagascar,customs,,,,2025-12-18-worldbank-govtech-dataset-dec2025
 MDG,SYDONIA,Madagascar customs clearance platform,customs,ASYCUDA,Douane Malagasy,,2025-04-01-mdg-media-brief-avril-2025
+MDG,TradeNet,TradeNet,customs,TradeNet,,,2026-06-02-mdg-port-de-toamasina-la-spat-numerise-les-droits-de-port-via-tradenet
 MLI,Sydonia World,Mali,customs,ASYCUDA World,Direction generale des douanes du Mali,,2018-12-31-mli-douanes-migration-sydoniaworld
 MLI,SYGOCE,Mali,other,,Primature,,2025-05-27-mli-apanews-quatre-plateformes-numeriques
 MLI,SYDONIAWorld,SYDONIAWorld,customs,ASYCUDA World,Direction Generale des Douanes du Mali,,2026-02-23-mli-allocution-de-monsieur-le-directeur-general-des-douanes-a-loccasion-de
@@ -356,6 +418,8 @@ MLI,SIGMAT,SIGMAT,customs,,ECOWAS Commission,,2025-12-11-bfa-sigmat-connecting-c
 MLI,SYDONIA,SYDONIA,customs,ASYCUDA,Direction Generale des Douanes,,2026-08-26-mli-partenariat-apex-mali-et-douanes-maliennes-vers-l-interconnexion-des-s
 MLI,APEX-Mali e-certificate of origin platform,APEX-Mali platform,other,,APEX-Mali with CCIM,,2026-08-26-mli-partenariat-apex-mali-et-douanes-maliennes-vers-l-interconnexion-des-s
 MLI,ASYCUDA World 5,Sydonia / ASY5,customs,ASYCUDA,Direction Generale des Douanes,,2025-06-20-mli-mission-douaniere-a-geneve
+MLI,SIGMAT,Mali,customs,,,,2025-01-15-ner-systemes-informatiques-douaniers-des-pays-de-laes-et-du-togo-les-acteu
+MLI,Interconnection of AES and Togo customs IT systems,MLI,customs,,Customs administrations of the AES states and Togo,,2025-10-03-mli-reunion-des-douanes-de-laes-et-du-togo-a-bamako-vers-une-interconnexio
 MOZ,Janela Unica Electronica (JUE),Mozambique,customs,,MCNet,,2013-01-31-moz-mcnet-balanco-jue-2012
 MOZ,Janela Unica Electronica (JUE),Mozambique,customs,,Alfandegas de Mocambique,,2012-09-03-moz-verdade-jue-obrigatoria
 MOZ,Janela Unica Electronica (JUE),JUE electronic single window,customs,,"MCNet concession (state 20%, CTA 20%, Escopil and SGS 60%)",,2025-11-24-moz-ajuste-directo-da-jue-estaria-o-governo-a-legitimar-carteis-que-lesam
@@ -363,6 +427,8 @@ MOZ,Janela Unica Electronica (JUE),Mozambique,customs,,Government of Mozambique,
 MOZ,Janela Unica Eletronica (JUE),Mocambique,customs,,,,2025-07-09-moz-integracao-da-ia-na-janela-unica-eletronica-inovacao-tecnologica-na-ge
 MOZ,Janela Única Electrónica (JUE) / MCNet + CMS,Mozambique,customs,,,,2025-12-18-worldbank-govtech-dataset-dec2025
 MOZ,Janela Unica Electronica,Janela Unica Electronica,customs,,MCNet,,2025-08-26-moz-facim-2025-mcnet-destaca-avancos-e-desafios-da-janela-unica-electronic
+MOZ,eCITES,Mozambique,other,ASYCUDA,,,2026-02-24-stp-asycuda-e-cplp-assinam-memorando-de-entendimento-para-reforcar-a-coope
+MOZ,Janela Única Electrónica (JUE),Mozambique,customs,,,,2025-05-26-moz-facilitacao-do-comercio-relatorio-de-meio-termo-destaca-reformas-estru
 MRT,SYDONIA World,Mauritanie,customs,ASYCUDA World (UNCTAD),Direction Generale des Douanes,,2026-01-01-mrt-douanes-guide-procedures-dedouanement
 MRT,ASYCUDA,Mauritania,other,,Direction Generale des Douanes,,2025-01-01-mrt-tfad-trade-facilitation-agreement-database-mauritania-article-10-4-sin
 MRT,SYDONIA,Mauritania,customs,,,,2025-12-18-worldbank-govtech-dataset-dec2025
@@ -390,12 +456,17 @@ MWI,SPSIS,Malawi,other,,Ministry of Agriculture,,2026-05-22-mwi-malawi-unveils-d
 MWI,National Single Window,National Single Window,customs,,"Ministry of Industrialisation, Business, Trade and Tourism",,2026-09-21-mwi-national-single-window-cuts-processing-time-to-three-days
 MWI,ASYCUDA World,ASYCUDA World,customs,ASYCUDA,Malawi Revenue Authority,,2024-03-18-mwi-sadc-assists-malawi-in-promoting-efficient-and-compliant-cross-border
 MWI,National Single Window,NSW,customs,,Ministry of Trade and Industry,,2024-03-18-mwi-sadc-assists-malawi-in-promoting-efficient-and-compliant-cross-border
+MWI,Malawi National Single Window,Malawi,customs,,"Ministry of Industrialisation, Business, Trade and Tourism",,2026-09-17-mwi-malawi-hands-over-ict-equipment-to-mdas-as-national-single-window-driv
+MWI,National Single Window (NSW),Malawi,customs,,"Ministry of Industrialisation, Business, Trade and Tourism",,2026-04-02-mwi-national-single-window-key-to-unlocking-trade
+MWI,ASYCUDA World,MWI,customs,ASYCUDA World,Malawi Revenue Authority,,2025-12-01-mwi-press-release-we-have-automated-the-validation-of-tax-clearance-certif
+MWI,Malawi National Single Window,Malawi,customs,,"Ministry of Industrialisation, Business, Trade and Tourism",,2025-12-08-mwi-ministry-tough-on-smuggling
 NAM,ASYCUDAWorld 4.4.1,ASYCUDAWorld,customs,UNCTAD ASYCUDA,Namibia Revenue Agency,,2026-05-19-nam-observer-namra-customs-11-versions-behind
 NAM,ASYCUDAWorld 4.4.1,ASYCUDAWorld,customs,ASYCUDA,Namibia Revenue Agency,,2026-05-05-nam-newera-namra-asycudaworld-upgrade
 NAM,Trade Verification System,Namibia,other,,Bank of Namibia and NamRA,,2023-10-30-nam-bon-trade-verification-system
 NAM,National Single Window,Namibia,other,,new agency,,2026-07-20-nam-tfad-namibia-article-10-4-single-window
 NAM,ASYCUDAWorld,Namibia,customs,ASYCUDAWorld 4.4.1,Namibia Revenue Agency,,2026-04-01-nam-asycudaworld-upgrade-go-live-date-extension
 NAM,Trade Verification System,Namibia,,,,,2025-12-18-worldbank-govtech-dataset-dec2025
+NAM,National Single Window,Namibia,customs,,,,2026-11-30-nam-port-of-walvis-bay-operating-below-container-terminal-capacity
 NER,GUCE-Niger,Niger,customs,,,,2026-06-12-lesahel-dvt-lancement-campagne
 NER,Dossier virtuel de transaction (DVT),Niger,customs,GUCE-Niger,Direction générale des douanes,,2026-06-12-lesahel-dvt-lancement-campagne
 NER,GUCE-Niger,Niger,customs,Webb Fontaine LPCO 2,,,2025-10-09-anp-webbfontaine-guce-progres
@@ -405,6 +476,9 @@ NER,ASYCUDA++,Niger,customs,,,,2025-12-18-worldbank-govtech-dataset-dec2025
 NER,SYDONIA,Niger,customs,SYDONIA,Direction Generale des Douanes,,2026-03-31-ner-point-de-presse-a-la-direction-generale-des-douanes-les-operations-de
 NER,GUCE-Niger,Niger,customs,Webb Fontaine,"Ministry of Finance (PPP, decree 2021-210)",,2023-12-15-ner-guichet-unique-du-commerce-exterieur-au-niger-les-procedures-dimport-e
 NER,SIGMAT,SIGMAT,customs,,ECOWAS Commission,,2025-12-11-bfa-sigmat-connecting-corridors-unlocking-futures
+NER,SIGMAT,Niger,customs,,,,2025-01-15-ner-systemes-informatiques-douaniers-des-pays-de-laes-et-du-togo-les-acteu
+NER,SYDONIAWorld,Niger,customs,SYDONIAWorld,Direction Générale des Douanes du Niger,,2026-01-01-ner-renforcement-des-capacites-douanieres-en-m-de-gestion-des-risques
+NER,Interconnection of AES and Togo customs IT systems,NER,customs,,Customs administrations of the AES states and Togo,,2025-10-03-mli-reunion-des-douanes-de-laes-et-du-togo-a-bamako-vers-une-interconnexio
 NGA,National Single Window,Nigeria,customs,,National Single Window Secretariat,,2026-09-03-fg-gives-mdas-november-deadline-to-remove-export-barriers
 NGA,National Single Window,Nigeria,customs,,National Single Window Secretariat,,2026-08-07-nigeria-national-single-window-customs-dispute
 NGA,ASYCUDA,Nigeria,customs,ASYCUDA,Nigeria Customs Service,,2025-03-10-wto-ncs-digitalization-in-nigeria-customs-service-2025-03-12-pdf
@@ -429,6 +503,7 @@ NGA,B'Odogwu,Unified Customs Management System,customs,,Nigeria Customs Service,
 NGA,B'Odogwu,B'Odogwu Unified Customs Management System,customs,,Nigeria Customs Service,,2025-05-05-nga-nigeria-customs-service-pilots-form-m-process-on-b-odogwu-trade-portal
 NGA,National Single Window,National Single Window,customs,,state,,2026-12-10-nga-us-nigeria-cip-review-ustda-data-centre-feasibility-grant
 NGA,National Single Window,National Single Window,customs,,,,2026-12-15-nga-national-single-window-export-phase-launch
+NGA,SIGMAT,"interconnected transit goods management system, link with Benin launched 19 May 2025",customs,SIGMAT,,,2026-12-18-ben-la-cedeao-accelere-linterconnexion-des-douanes-autour-du-benin
 RWA,Rwanda Electronic Single Window System (Single Transaction Portal),Rwanda,customs,,Rwanda Revenue Authority,,2026-02-24-rra-customs-appeals-electronic-stp
 RWA,ASYCUDA World,Rwanda,customs,ASYCUDA,Rwanda Revenue Authority,,2024-12-12-rra-tax-ai-digitalization
 RWA,E-Tax,Rwanda,other,,Rwanda Revenue Authority,,2024-12-12-rra-tax-ai-digitalization
@@ -446,12 +521,18 @@ SDN,Electronic container tracking system,Sudan,other,GPS/SIM,Sudan Customs Autho
 SDN,unified electronic payment channel,Sudan,other,,Ministry of Finance and Economic Planning,,2025-04-10-sdn-customs-electronic-payment-unified-government-channel
 SDN,ASYCUDA,Sudan,customs,,Sudan Customs,,2026-10-07-sdn-call-to-scrap-sudan-customs-advance-import-declaration-system
 SDN,Advance Cargo Declaration (ACD) system,Sudan,customs,,run with a UAE-based company,,2026-10-07-sdn-call-to-scrap-sudan-customs-advance-import-declaration-system
+SDN,ASYCUDA World,Sudan,customs,ASYCUDA World,Sudan Customs,,2026-05-24-sdn-sudan-customs-war-resilience-digital-transformation
+SDN,ASYCUDA World,SDN,customs,ASYCUDA,Sudan Customs,,2025-09-30-sdn-state-finance-minister-briefed-customs-digital-plans
+SDN,ASYCUDA World,الأسيكودا العالمي,customs,ASYCUDA World,Sudan Customs,,2025-09-02-sdn-customs-restores-asycuda-khartoum-stations
+SDN,"Export and import single window, Atbara dry port",Sudan,other,,River Nile State,,2025-10-07-sdn-atbara-dry-port-export-import-single-window
 SEN,Guichet unique portuaire électronique,Senegal,customs,,Port Autonome de Dakar,,2025-11-07-lesoleil-port-dakar-guichet-unique-bons-a-delivrer
 SEN,GAINDE 2000,Senegal,customs,,Direction générale des Douanes,,2025-11-07-lesoleil-port-dakar-guichet-unique-bons-a-delivrer
 SEN,GAINDE,Senegal,customs,GAINDE,Senegalese Customs,,2026-07-20-thepoint-gra-senegal-customs-ict-transit
 SEN,SIGMAT,Senegal,other,,,,2026-07-20-thepoint-gra-senegal-customs-ict-transit
 SEN,Guichet unique (ORBUS INFINITY),Guichet unique,customs,ORBUS INFINITY,GAINDE 2000,,2025-06-03-sen-modernisation-et-digitalisation-des-procedures-la-douane-et-le-port-au
 SEN,Gaindé,Senegal,customs,,Direction générale des Douanes,,2023-12-26-sen-douanes-senegalaises-lancement-le-1er-janvier-2024-de-la-dematerialisa
+SEN,GAINDE,Senegal,customs,,Douanes sénégalaises,,2026-06-15-sen-douanes
+SEN,SIGMAT,Senegal,customs,SIGMAT,,,2026-06-15-sen-douanes
 SLE,ASYCUDA World,Sierra Leone,customs,ASYCUDA World,National Revenue Authority,,2026-10-06-sle-sierraloaded-nra-asycuda-world-jendema-consultations
 SLE,ASYCUDA World,Sierra Leone,customs,ASYCUDA World,National Revenue Authority,,2026-08-17-sierra-leone-nra-asycuda-audit-integrity-failure
 SLE,ASYCUDA World,Sierra Leone,customs,ASYCUDA World,National Revenue Authority,,2026-07-10-sierra-leone-acc-report-nra-asycuda-part1
@@ -471,6 +552,8 @@ SLE,ASYCUDA World,Sierra Leone customs management system,customs,ASYCUDA World,N
 SOM,SOMCAS,Somalia,customs,,Mogadishu Customs,,2024-01-01-som-mof-somali-customs-strategic-plan-2024-27
 SOM,PCMIS,Somalia,customs,,Mogadishu Customs,,2024-01-01-som-mof-somali-customs-strategic-plan-2024-27
 SOM,SOMCAS,Somalia,customs,,Ministry of Finance,,2025-08-07-som-shabelle-mof-uk-visit-mogadishu-port-somcas
+SOM,Somali Customs Automated System (SOMCAS),Somalia,customs,,,,2026-12-06-som-beyond-ports-building-a-productive-economy-in-somalia
+SOM,customs automation,customs automation,customs,,,,2026-08-03-som-somalia-takes-on-the-barriers-between-producers-and-regional-markets
 SSD,E-Customs,E-Customs,customs,,South Sudan Revenue Authority,national,2025-09-26-ssra-pushes-digital-reforms-transparency-efficiency
 SSD,e-Customs,e-Customs,customs,,South Sudan Revenue Authority,,2026-10-15-ssd-ssra-zambian-delegation-digital-tax
 SSD,SSCAFFA,SSCAFFA,other,,South Sudan Revenue Authority,,2026-10-15-ssd-ssra-zambian-delegation-digital-tax
@@ -479,9 +562,13 @@ SSD,Electronic Cargo Tracking Note,South Sudan,other,Invesco Uganda Limited,Sout
 SSD,RECTS (Regional Electronic Cargo Tracking System),South Sudan,other,,South Sudan Revenue Authority with Uganda Revenue Authority,,2025-04-01-ssd-south-sudan-joins-regional-cargo-tracking-system
 SSD,E-permit system,South Sudan,other,,South Sudan Revenue Authority,,2025-04-01-ssd-south-sudan-joins-regional-cargo-tracking-system
 SSD,e-Customs,South Sudan,customs,,South Sudan Revenue Authority,,2025-12-11-ssd-south-sudan-revenue-authority-hosts-tax-education-session-on-e-tax-and
+SSD,E-Customs and E-Permit Systems,South Sudan,customs,,South Sudan Revenue Authority,,2026-01-23-ssd-south-sudan-and-tanzania-strengthen-customs-cooperation
 STP,ASYCUDAWorld 4.4,STP,customs,ASYCUDAWorld,Customs Directorate,,2025-06-01-stp-asycuda-asycudaworld-4-4-migration
 STP,Sydonia World 4.4.0,Sao Tome and Principe,customs,ASYCUDA World (UNCTAD),Autoridade Geral Aduaneira,,2025-05-27-stp-rstp-aga-sydonia-world-4-4
 STP,SIGE,São Tomé e Príncipe,other,,,,2026-04-01-sao-tome-afap-consultoria-implementacao-sige
+STP,ASYCUDAWorld,São Tomé e Príncipe,customs,ASYCUDA,,,2026-02-24-stp-asycuda-e-cplp-assinam-memorando-de-entendimento-para-reforcar-a-coope
+STP,Janela Única,São Tomé e Príncipe,customs,ASYCUDA,,,2026-02-24-stp-asycuda-e-cplp-assinam-memorando-de-entendimento-para-reforcar-a-coope
+STP,SIDONIA World,São Tomé and Príncipe,customs,SIDONIA World,Autoridade Geral Aduaneira,,2025-12-30-stp-gti-bank-e-autoridade-geral-aduaneira-lancam-sistema-de-pagamento-elec
 SWZ,ASYCUDA,Eswatini,customs,ASYCUDA,Eswatini Revenue Service,,2026-06-20-ers-fnb-complete-real-time-customs-payment-integration
 SWZ,ASYCUDA,Eswatini,customs,ASYCUDA,,,2024-01-01-eswatini-tin-registration-procedure
 SWZ,ASYCUDA,Eswatini,customs,ASYCUDA,Eswatini Revenue Service,,2026-06-12-swz-ers-integrated-payment-solution-fnb
@@ -496,6 +583,9 @@ SYC,Port Victoria Management Information System,Seychelles,customs,,,,2026-02-23
 SYC,ASYCUDA World,ASYCUDA World 4.3.2,customs,ASYCUDA World (UNCTAD),Seychelles Revenue Commission,,2025-08-12-syc-seychelles-article-10-4-single-window-technical-assistance-projects
 SYC,ASYCUDA,ASYCUDA,customs,ASYCUDA,Seychelles Revenue Commission,,2026-01-27-syc-src-hosts-annual-forum-with-traders-to-strengthen-trade-procedures-and
 SYC,Port Victoria Management Information System,PVMIS,other,,Seychelles Ports Authority,,2026-01-27-syc-src-hosts-annual-forum-with-traders-to-strengthen-trade-procedures-and
+SYC,ASYCUDA World,Seychelles,customs,ASYCUDA World,,,2026-04-29-syc-trade-facilitation-committees-convene
+SYC,National Single Window,Seychelles,customs,,,,2026-04-29-syc-trade-facilitation-committees-convene
+SYC,Port Victoria Management Information System (PVMIS),Seychelles,other,,,,2026-04-29-syc-trade-facilitation-committees-convene
 TCD,SYDONIA World,Chad,customs,SYDONIA World,customs,,2026-04-22-caf-guardianpost-cemac-transit-sigmat-sydonia
 TCD,SIGMAT,Chad,other,,CEMAC,,2026-04-22-caf-guardianpost-cemac-transit-sigmat-sydonia
 TCD,SYDONIA World,SYDONIA World,customs,ASYCUDA,DGDDI Tchad,,2025-10-30-tcd-historique-des-douanes-tchadiennes
@@ -508,6 +598,9 @@ TCD,SYDONIA World,Chad,customs,ASYCUDA World,Direction generale des douanes et d
 TCD,SYDONIA World,SYDONIA World,customs,ASYCUDA,DGDDI,,2025-12-09-tcd-le-coc-tchad-et-la-dgddi-signent-un-protocole-d-accord
 TCD,BESC,Bordereau Electronique de Suivi des Cargaisons,other,,COC-Tchad,,2025-12-09-tcd-le-coc-tchad-et-la-dgddi-signent-un-protocole-d-accord
 TCD,SIPT,Chad,other,CREDOP,Ministry of Public Security and Immigration,,2025-01-01-tchad-le-sipt-en-phase-finale-pour-renforcer-la-securite-interieure-et-regionale
+TCD,SYDONIA,Chad,customs,SYDONIA,,,2026-05-19-tcd-tchad-cameroun-les-douanes-s-allient-pour-securiser-le-corridor-douala
+TCD,SYDONIA World Transit,Tchad,customs,ASYCUDA,,,2025-07-15-cmr-avis-a-manifestation-dinteret-n005-ami-mint-pcdn-ugp-2025-du-15-juille
+TCD,SYDONIA World,Chad,customs,SYDONIA World,Direction Générale des Douanes et Droits Indirects,,2026-01-25-tcd-modernisation-numerique-20-cadres-des-douanes-tchadiennes-maitrisent-l
 TGO,SYDONIA,Togo,customs,SYDONIA,OTR,,2025-10-01 Togo Launches Online Platform for Tax Exemptions and Waivers
 TGO,Gest-exo,Togo,other,,OTR,,2025-10-01 Togo Launches Online Platform for Tax Exemptions and Waivers
 TGO,SYDONIA,Togo,customs,SYDONIA,OTR,,2025-09-30-togo-otr-plateforme-gest-exo-exonerations-douanieres
@@ -527,10 +620,17 @@ TGO,SIGMAT,SIGMAT e-Hub Lome,customs,,ECOWAS Commission,,2024-06-20-tgo-unlockin
 TGO,GUCE,GUCE,customs,,Ministry of Trade,,2026-08-26-tgo-reformes-pour-la-facilitation-des-echanges-commerciaux-le-ministere-de
 TGO,Togo Trade Portal,Trade Portal,other,,Ministry of Trade,,2026-08-26-tgo-reformes-pour-la-facilitation-des-echanges-commerciaux-le-ministere-de
 TGO,Sydonia World,Sydonia World,customs,ASYCUDA,OTR,,2025-03-14-tgo-douanes-la-phase-pilote-de-l-interconnexion-des-systemes-entre-le-togo
+TGO,SIGMAT,Togo,customs,,,,2025-01-15-ner-systemes-informatiques-douaniers-des-pays-de-laes-et-du-togo-les-acteu
+TGO,SIGMAT (Système Interconnecté de Gestion des Marchandises en Transit),TGO,customs,SIGMAT,"Office Togolais des Recettes, Commissariat des Douanes et Droits Indirects",,2024-01-01-tgo-presentation-sur-le-cadre-de-partenariat-privilegie-cpp-systeme-interc
+TGO,Interconnection of AES and Togo customs IT systems,TGO,customs,,Customs administrations of the AES states and Togo,,2025-10-03-mli-reunion-des-douanes-de-laes-et-du-togo-a-bamako-vers-une-interconnexio
+TGO,SYDONIA,SYDONIA,customs,SYDONIA,Office togolais des recettes,,2025-09-30-tgo-douanes-les-demandes-dexonerations-et-franchises-desormais-digitalisee
+TGO,Gest-exo,Gest-exo,other,,Office togolais des recettes,,2025-09-30-tgo-douanes-les-demandes-dexonerations-et-franchises-desormais-digitalisee
+TGO,SYDONIA World,TGO,customs,SYDONIA World,Office Togolais des Recettes,,2024-11-06-tgo-togo-lotr-digitalise-les-formalites-douanieres-dimmatriculation-des-ve
 TUN,nouveau système d'information douanier,Tunisie,customs,,Ministry of Finance / Customs,,2023-02-17-tun-decret-2023-160-ugpo-systeme-douanier
 TUN,SINDA 2,Tunisia,customs,,Tunisian Customs,,2025-11-12-tun-lapresse-sinda-2-operationnel-2026
 TUN,SINDA 2,SINDA 2,customs,,Tunisian Customs,,2026-12-06-tun-la-douane-tunisienne-celebre-70-ans-de-tunisification-et-accelere-sa-transition-numerique
 TUN,Tunisie TradeNet (TTN),Tunisie TradeNet,customs,,,,2025-10-14-tun-trade-policy-review-report-by-the-secretariat-tunisia-revision-wt-tpr
+TUN,SINDA 2 online services platform,customs platform issuing authorisations and administrative decisions,other,SINDA 2,Directorate General of Customs,,2026-12-16-tun-douane-sinda-2-plateforme-de-services-en-ligne
 TZA,Zanzibar Single Window System,Tanzania (Zanzibar),customs,,Tanzania Revenue Authority,Zanzibar,2026-06-05-tra-zanzibar-single-window-launch
 TZA,Tanzania Electronic Single Window System,Tanzania (Mainland),customs,,,Mainland,2026-06-05-tra-zanzibar-single-window-launch
 TZA,Criminal Justice Single Window System,Tanzania,other,,Ministry of Constitution and Legal Affairs,,2026-04-24-criminal-justice-single-window-system
@@ -544,6 +644,9 @@ TZA,TeSWS,Tanzania Electronic Single Window System,customs,,"e-GA with TRA, TPA,
 TZA,TANCIS,Tanzania Customs Integrated System,customs,,Tanzania Revenue Authority,,2025-01-01-tza-tfad-tanzania-10-4-single-window
 TZA,TeSWS,Tanzania Electronic Single Window System,customs,,Tanzania Revenue Authority,,2025-01-01-tza-tfad-tanzania-10-4-single-window
 TZA,TANOGA,Tanzania Other Government Agencies,customs,,Tanzania Revenue Authority,,2026-02-23-tza-tanoga-single-window-cargo-control-fake-goods
+TZA,TANCIS,Tanzania,customs,,Tanzania Revenue Authority,,2026-01-23-ssd-south-sudan-and-tanzania-strengthen-customs-cooperation
+TZA,Tanzania Customs Integrated System (TANCIS),Tanzania,customs,UNI-PASS,Tanzania Revenue Authority,,2026-11-30-tza-tanzania-strengthens-customs-cooperation-with-china-and-south-korea-to
+TZA,Zanzibar single window,Tanzania,customs,,,,2026-11-30-tza-tanzania-strengthens-customs-cooperation-with-china-and-south-korea-to
 UGA,ASYCUDA World,Uganda,customs,ASYCUDA World,Uganda Revenue Authority,,2024-06-24-ura-asycudaworld
 UGA,URA customs system,Uganda,customs,,Uganda Revenue Authority,,2026-06-01-uga-ask-ura-commissioner-general-19
 UGA,ASYCUDA,Uganda,customs,,Uganda Revenue Authority,,2025-05-19-uga-ura-trains-customs-agents-ahead-of-export-fiscalisation-roll-out
@@ -557,6 +660,8 @@ UGA,ASYCUDA World,Uganda,customs,ASYCUDA World,Uganda Revenue Authority,,2023-09
 UGA,Uganda Electronic Single Window (UeSW),Uganda,customs,,Uganda Revenue Authority,,2023-09-01-uga-ura-newsletter-july-september-2023
 UGA,Regional Electronic Cargo Tracking System (RECTS),Uganda,other,,Uganda Revenue Authority,,2023-09-01-uga-ura-newsletter-july-september-2023
 UGA,Automated System for Customs Data (ASYCUDA),Uganda,customs,ASYCUDA,Uganda Revenue Authority,,2026-12-03-uga-customs-agents-ura-licensing-digital-compliance
+UGA,ASYCUDA,Uganda,customs,ASYCUDA,Uganda Revenue Authority,,2026-09-07-uga-ura-asycuda-validation-requirements-vehicle-plate-container-numbers
+UGA,ASYCUDA,Uganda,customs,ASYCUDA,Uganda Revenue Authority,,2026-09-01-uga-the-uganda-revenue-authority-has-implemented-enhancements-in-asycuda-u
 ZAF,Single Window Portal,South Africa,customs,,SARS,,2023-10-05-zaf-sars-customs-single-window-solution
 ZAF,SARS customs management system,South Africa,customs,,SARS,,2013-08-22-zaf-sars-customs-modernisation-implementation
 ZAF,Vehicle Targeting System (VTS),South Africa,other,International Vehicle Identification Desk application,Border Management Authority,,2026-10-19-zaf-bma-vehicle-targeting-system-digital-border
@@ -564,6 +669,7 @@ ZAF,National Single Window,South Africa,customs,,SARS,,2026-09-08-zaf-no-complet
 ZAF,SARS Customs Connectivity programme,South Africa,customs,,South African Revenue Service,,2026-11-23-zaf-sars-advances-connected-customs-corridor-to-accelerate-trade-across-souther
 ZAF,National Border Targeting Centre,National Border Targeting Centre (NBTC),other,,Border Management Authority,,2026-12-07-zaf-home-affairs-bma-national-border-targeting-centre
 ZAF,Electronic Movement Control System,Electronic Movement Control System (EMCS),other,,,,2026-12-07-zaf-home-affairs-bma-national-border-targeting-centre
+ZAF,Single Window Portal,South Africa,customs,,South African Revenue Service,,2026-12-04-zaf-updated-guide-single-window-portal
 ZMB,ASYCUDAWorld,Zambia,customs,ASYCUDAWorld (UNCTAD),Zambia Revenue Authority,,2025-12-16-zmb-tma-asycudaworld-upgrade-agreement
 ZMB,ASYCUDA World,Zambia,customs,ASYCUDA World,Zambia Revenue Authority,,2026-06-23-zmb-wco-integrity-customs-modernization
 ZMB,Zambia Electronic Single Window (ZESW),Zambia,customs,,Zambia Revenue Authority,,2026-06-23-zmb-wco-integrity-customs-modernization
@@ -574,6 +680,8 @@ ZMB,ASY5,Zambia,customs,ASYCUDA,Zambia Revenue Authority,,2026-10-20-zmb-zambia-
 ZMB,Zambia Revenue Authority customs system,Zambia,customs,,Zambia Revenue Authority,,2025-12-24-mwi-zambia-and-malawi-live-customs-data-exchange-to-speed-up-trade-and-str
 ZMB,ASYCUDAWorld,ASYCUDAWorld,customs,ASYCUDA,Zambia Revenue Authority,,2024-05-30-zmb-zra-pilots-asycuda-advanced-cargo-information-airports
 ZMB,ASYCUDA,Zambia,customs,ASYCUDA,Zambia Revenue Authority,,2026-10-22-zmb-smarter-customs-management-in-zambia-building-from-learnings-in-paragu
+ZMB,Zambia Electronic Single Window (ZeSW),ZMB,customs,,,,2026-05-06-zmb-users-report-system-gaps-in-zambia-electronic-single-window-zesw-platf
+ZMB,Automated System for Customs Data (ASYCUDA),ASYCUDA,customs,ASYCUDA,Zambia Revenue Authority,,2026-07-17-zmb-zambia-intensifies-trade-facilitation-efforts
 ZWE,COMESA Electronic Single Window System,Zimbabwe,other,,COMESA,,2026-04-01-zwe-comesa-trade-customs-division
 ZWE,COMESA Electronic Certificate of Origin (e-CO),Zimbabwe,other,,COMESA,,2026-04-01-zwe-comesa-trade-customs-division
 ZWE,Zimbabwe Electronic Single Window,Zimbabwe,customs,,ZIMRA,,2023-01-01-zwe-zimra-electronic-single-window-system

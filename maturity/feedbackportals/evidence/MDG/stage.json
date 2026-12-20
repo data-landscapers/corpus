@@ -9,10 +9,10 @@
       "results": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MDG-001",
-      "gaps": "No source found since October 2023 says: is one in service with cases on record.",
-      "note": "The justice ministry's complaints website, launched in February 2024, answers question 1. No case count is held, so it stops at 2.",
-      "as_at": "2026-11-04"
+      "stage_sources": "MDG-001;MDG-002",
+      "gaps": "No number of complaints or cases received or handled by either channel has been found, and neither reaches most ministries or local governments.",
+      "note": "The justice ministry's complaints website (2024) and Customs' e-Lazao platform (launched December 2026) take complaints. No case count is held, so stage 3 is not met.",
+      "as_at": "2026-12-19"
     }
   ]
 }

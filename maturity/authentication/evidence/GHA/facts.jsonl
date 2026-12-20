@@ -145,3 +145,6 @@
 {"n": 573, "slug": "2024-06-21-gha-refugees-in-ghana-decry-difficulty-in-obtaining-national-id-cards", "facts": [], "systems": [], "note": "Concerns issuance of non-citizen ID cards to refugees; no electronic authentication service is mentioned."}
 {"n": 579, "slug": "2026-12-15-xwa-ecowas-biometric-id-travel-document-liberia", "facts": [], "systems": [], "note": "Card chip allows electronic checks by design, no service said to be in use."}
 {"n": 586, "slug": "2026-12-16-gha-gov-t-sets-december-2026-deadline-for-public-institutions-to-migrate-w", "facts": [], "systems": [], "note": "The document states nothing on authentication services."}
+{"n": 588, "slug": "2026-12-19-gha-nia-prepares-to-register-children-aged-05-for-ghana-card-pins-in-2027", "facts": [], "systems": [], "note": "No electronic identity authentication service is mentioned."}
+{"n": 589, "slug": "2026-12-18-gha-beverage-consumers-and-bar-owners-association-introduces-drinkingtech", "facts": [], "systems": [], "note": "A private association's proposed bar-side Ghana Card check by eye; no authentication service the state accepts is described."}
+{"n": 590, "slug": "2026-12-18-gha-cyber-risk-and-financial-system-resilience-in-ghana", "facts": [], "systems": [], "note": "Digital authentication systems are mentioned only generically, as a dependency and a stress-test scenario."}

@@ -21,8 +21,8 @@ The TADAT framework asks for every taxpayer to hold one unique identifier in one
 | Stage | Countries |
 |---|---|
 | 5 Mature | 2 |
-| 4 Operating | 17 |
-| 3 Established | 19 |
+| 4 Operating | 18 |
+| 3 Established | 18 |
 | 2 Nascent | 2 |
 | 1 Absent | 0 |
 | Unplaced | 8 |
@@ -119,6 +119,13 @@ Taxpayers were registered on computer in 2025 and companies get a taxpayer numbe
 
 - The Kenya Revenue Authority's November/December 2025 release notes describe the iTax Taxpayer Registration Module in service, with PIN application, PIN checker, profile amendment and obligation registration online, via the portal, M-Service app and USSD ([source, 2025-12](https://www.kra.go.ke/images/publications/ITAX-ENHANCEMENTS-NOV-DEC-2025.pdf)).
 - Companies registered through the Business Registration Service on the e-citizen portal are issued PINs automatically ([source, 2025-06](https://web.archive.org/web/20250716094524/https://www.kra.go.ke/images/publications/iTax-Enhancements---June-2025.pdf)).
+
+### Malawi: 4 Operating
+
+Customs checked certificates against the taxpayer number from December 2025; a current tie to the national ID is not known.
+
+- The Tax Administration (Electronic System) Rules, 2025, made 4 August 2025 by the Commissioner General, require taxpayers to be registered electronically and the Commissioner General to keep an electronic register of taxpayers ([source, 2025-08-04](https://media.malawilii.org/media/legislation/15001/source_file/0deaa96755badce1/tax-administration-electronic-system-rules-2025.pdf)).
+- The Malawi Revenue Authority says the customs system ASYCUDA World verifies Tax Clearance Certificates in real time against a taxpayer's TIN from 1 December 2025 ([source, 2025-12-01](https://www.linkedin.com/posts/malawi-revenue-authority_press-release-we-have-automated-the-validation-activity-7401184017347149824-_BWT)).
 
 ### Mauritania: 4 Operating
 
@@ -221,12 +228,6 @@ Taxpayers were registered on computer in 2026; no source found reports a number 
 Taxpayers were registered on computer in 2026; no source found reports a number shared with business registration or customs.
 
 - The Direction Generale des Impots page says applicants for a NIF (taxpayer identification number) fill in an online registration form on NIFONLINE, get a reference, then present originals at their tax office ([source, 2026-10-17](https://web.archive.org/web/20260214215556/https://hetraonline.impots.mg/Accueil/papier_inscri)).
-
-### Malawi: 3 Established
-
-Taxpayers were registered on computer in 2025; no source found reports a number shared with business registration or customs.
-
-- The Tax Administration (Electronic System) Rules, 2025, made 4 August 2025 by the Commissioner General, require taxpayers to be registered electronically and the Commissioner General to keep an electronic register of taxpayers ([source, 2025-08-04](https://media.malawilii.org/media/legislation/15001/source_file/0deaa96755badce1/tax-administration-electronic-system-rules-2025.pdf)).
 
 ### Morocco: 3 Established
 

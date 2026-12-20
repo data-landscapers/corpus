@@ -42,6 +42,7 @@ BEN,Population census 2023,Census 2023,census,,,,2026-10-08-world-development-in
 BEN,Enquête Démographique et de Santé 2017-2018,EDS 2017-18,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 BEN,Core Welfare Indicator Questionnaire Survey (CWIQ) 2015,CWIQ 2015,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 BEN,Population census 2023,Census 2023,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
+BEN,Recensement général des entreprises,Recensement général des entreprises 2023,other,,INStaD,,2026-12-18-ben-ecosysteme-medias-gouvernance-numerique
 BFA,Recensement general des entreprises (RGE) 2024,RGE 2024,other,,INSD,,2026-05-07-recensement-general-des-entreprises-burkina-faso
 BFA,5e RGPH,RGPH-5 2019,census,smartphones for data collection,INSD,,2022-06-01-insd-rgph-2019-resultats-definitifs
 BFA,Enquete Multisectorielle Continue,EMC (continuous multipurpose household survey),survey,,INSD,,2013-01-01-iati-se-0-se-6-51200020-continous-multipurpose-household-survey
@@ -168,6 +169,7 @@ COM,Integrated household survey 2013,IHS 2013,survey,,,,2026-10-08-world-develop
 COM,RGPH-5,RGPH-5 2027,census,tablets,,,2026-12-04-com-alwatwan-rgph5-phase-pilote-denombrement-2027
 COM,recensement général de la population et de l'habitat,RGPH 2027,census,,,,2026-12-07-com-codes-postaux-moheli-adressage
 COM,RGPH-5,RGPH-5 2027,census,,INSEED,,2026-12-14-com-inseed-rgph5-formation-recensement-pilote
+COM,Recensement général de la population et de l'habitat (Rgph5),RGPH-5 (pilot 2026),census,CSPro,Inseed,,2026-12-18-com-recensement-general-de-la-population-et-de-l-habitat-rgph-i-dix-jours
 CPV,VI Recenseamento Geral da Agricultura,RGA 2025,other,,Ministry of Agriculture and Environment,,2025-07-25-lancado-vi-recenseamento-geral-agricultura
 CPV,IV IDRF 2022-2023,IDRF 2022-2023,survey,,INE Cabo Verde,,2026-07-25-anacao-banco-mundial-ine-pobreza-estatisticas
 CPV,III IDRF 2015,IDRF 2015,survey,,INE Cabo Verde,,2026-07-25-anacao-banco-mundial-ine-pobreza-estatisticas
@@ -635,6 +637,7 @@ SWZ,DHS 2006-07,DHS 2006-07,survey,,,,2019-08-01-swz-eswatini-his-indicators
 SWZ,FinScope Eswatini 2026 Consumer Survey,FinScope 2026,survey,,"Central Bank of Eswatini with CSO, ESEPARC, FinMark Trust",,2026-09-10-swz-positivenews-finscope-2026-financial-inclusion-survey
 SWZ,FinScope Eswatini 2026 Consumer Survey,FinScope 2026,survey,,"Central Bank of Eswatini with CSO, ESEPARC, FinMark Trust",,2026-07-24-cbe-launches-survey-financial-inclusion-eswatini
 SWZ,Expenditure survey/budget survey 2009/10,ES/BS 2009/10,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
+SWZ,2025 Labour Force Survey,Labour Force Survey 2025,survey,,,,2026-12-17-swz-ai-answer-to-unemployment-opinion
 SYC,Census of Economic Activities,CEA 2026-27,other,,National Bureau of Statistics,,2026-04-01-nbs-seychelles-linkedin-census-economic-activities-second-pilot
 SYC,Census of Economic Activities,CEA 2026-27,other,,National Bureau of Statistics,,2025-11-11-nation-sc-census-economic-activities-pilot
 SYC,Population and Housing Census 2022,PHC 2022,census,digital,National Bureau of Statistics,,2024-03-01-nbs-seychelles-population-housing-census-2022-main-report

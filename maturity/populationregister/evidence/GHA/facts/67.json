@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-19-gha-nia-prepares-to-register-children-aged-05-for-ghana-card-pins-in-2027",
+ "facts": [],
+ "systems": [
+  {
+   "system": "GHS E-Tracker Population Register",
+   "country_label": "Ghana",
+   "class": "other",
+   "platform": "E-Tracker",
+   "owner": "Ghana Health Service",
+   "tiers": ""
+  }
+ ],
+ "note": "The Population Register named is a module of a health service platform, not a government register of the whole population."
+}

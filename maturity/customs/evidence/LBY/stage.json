@@ -9,9 +9,9 @@
       "exchange": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBY-001;LBY-002",
-      "gaps": "No source found since October 2023 shows declarations lodged and processed in ASYCUDA World at a main port or border post.",
-      "note": "The newest fact, August 2025, has the full launch of ASYCUDA still to come, and the 2024 IMF mission documented the new process rather than showing it in use, so stage 2. No source shows declarations processed in the system at a main port.",
+      "stage_sources": "LBY-009;LBY-008",
+      "gaps": "No source found since October 2023 shows customs declarations routinely lodged and processed in ASYCUDA World at a main port or border post: operation began at the Tripoli seaport and Mitiga airport centres, with full adoption still ahead.",
+      "note": "The customs authority said in August 2025 that ASYCUDA had started at the Tripoli seaport and Mitiga airport centres ahead of full adoption, and in May 2026 a start date for electronic declarations was still to be set, so stage 2.",
       "as_at": "2026-12-19"
     }
   ]

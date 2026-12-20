@@ -35,3 +35,4 @@
 {"n": 108, "slug": "2026-12-14-dfc-strategy-africa-value-chains-infrastructure", "facts": [], "systems": [], "note": "Mauritius is named only as a financial hub; nothing on cables there."}
 {"n": 110, "slug": "2024-01-19-mus-guidelines-on-payment-of-usf-contribution-icta-usf-1-2024", "facts": [], "systems": [], "note": "The document states nothing the study asks for this country."}
 {"n": 111, "slug": "2026-12-17-xaf-ustda-dfc-briefing-aid-to-trade-pipeline", "facts": [], "systems": [], "note": "Nothing on international fibre routes."}
+{"n": 113, "slug": "2026-12-18-xaf-cca-africa-digital-single-market", "facts": [], "systems": [{"system": "Google-led submarine cable", "country_label": "Mauritius", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Mauritius Telecom and rivals are said to have co-invested in and joined a new Google-led cable; it is not stated to be in service."}

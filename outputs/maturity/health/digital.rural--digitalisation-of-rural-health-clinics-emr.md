@@ -414,13 +414,14 @@ One health centre digitised its records in 2022, and 12 centres were chosen in 2
 
 ### Mauritius: 2 Nascent
 
-A shared electronic patient record was piloted at about thirty public facilities in two regions in 2026; how many are primary clinics is not known.
+A shared patient record was still a pilot in December 2026, with 46 of about 150 facilities equipped; primary clinic numbers are not known.
 
 *Advancing.*
 
 - Le Defi Media reports E-Health is in pilot in about thirty public health facilities of the East and Centre, with over 150,000 patients registered ([source, 2026-10-27](https://defimedia.info/dossier-medical-numerique-e-health-plus-de-150000-patients-deja-enregistres)).
 - L'Express reports the health minister saying the e-Health system is already operational at New Flacq Hospital, where testing began on 23 August 2025, and in several primary health care structures of the same region, which the article neither names nor counts; the statement is undated, so the article's published date is used ([source, 2026-05](https://lexpress.mu/node/557690)).
 - Le Defi Media reports, quoting Ministry of Health adviser Keshav Jokhun, that E-Health holds one national electronic record per patient, found by national identity card and consulted by staff at any other connected public facility ([source, 2026-10-27](https://defimedia.info/dossier-medical-numerique-e-health-plus-de-150000-patients-deja-enregistres)).
+- L'Express reports that the e-Health project remains in its pilot phase, with only 46 of about 150 health facilities equipped more than two years after launch ([source, 2026-12-18](https://lexpress.mu/s/e-health-le-deploiement-national-repousse-a-mars-2027-565980)).
 
 ### Mozambique: 2 Nascent
 

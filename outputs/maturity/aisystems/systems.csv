@@ -72,6 +72,8 @@ CMR,CamSpoken,CMR,localai,Hugging Face,LAB 237,,2026-11-01-cmr-dataset-card-for-
 CMR,Centre national de calcul à haute performance,Cameroon,localai,,,,2026-07-31-cmr-intelligence-artificielle-le-virage-a-ne-pas-manquer
 CMR,Plateforme nationale de données scientifiques souveraines,Cameroon,other,,,,2026-07-31-cmr-intelligence-artificielle-le-virage-a-ne-pas-manquer
 CMR,Camer-Hate-FR,CMR,localai,Mendeley Data,University of Yaoundé I,,2025-12-04-cmr-camer-hate-fr-an-annotated-dataset-for-hate-speech-detection-in-camero
+CMR,ALERTE,Cameroon,localai,GitHub,RAGnarok,,2026-12-18-mrt-cmr-ai-for-good-lab-hackathon-winners
+CMR,AgricFresh,Cameroon,localai,AI-enabled market-linkage platform with solar-powered cold storage,Afopezi Moses,,2026-12-17-xaf-eca-innovation-cafe-afigf
 COD,Lingala linguistic data collection project,DRC,localai,,Ministry of Digital Economy with UNDP,,2026-08-07-drc-digital-code-public-awareness-campaign-launched
 COD,correction automatisée de l'Examen d'État,DR Congo,localai,,Ministry of National Education and New Citizenship,,2025-12-21-cod-1ere-edition-des-casp-raissa-malu-presente-l-ia-comme-un-outil-d-effic
 COD,Lofoyi,DR Congo,localai,"150 TFLOPS, InfiniBand 100 Gbps, hybrid architecture",Universite Nouveaux Horizons (UNH),,2026-06-27-cod-unh-inaugure-son-supercalculateur
@@ -151,6 +153,8 @@ EGY,معمل الحواسب فائقة السرعة (Fayoum University high-spee
 EGY,Cassava national AI Factory (Egypt),Egypt,localai,GPU-as-a-Service,Cassava Technologies with Vodafone Business,,2026-12-09-zaf-cassava-interview-live-gpus-ahmed-el-beheiry
 EGY,Ericsson RAN Processor 6672,"AI-capable radio access network processor deployed by Vodafone Egypt, September 2026",other,Ericsson,Vodafone Egypt,,2026-12-15-vodafone-egypt-egp18bn-technotime
 EGY,Karnak,Karnak,localai,,"Applied Innovation Center, MCIT",,2026-12-14-egy-mcit-national-ai-ecosystem
+EGY,AI Factory,Egypt,localai,NVIDIA,Cassava Technologies,,2026-12-18-xaf-orf-ai-diffusion-india-africa
+EGY,DevisionX,Egypt,localai,"AI platform for computer vision, document intelligence and workflow automation",Mahmoud AbdelAziz,,2026-12-17-xaf-eca-innovation-cafe-afigf
 ERI,Dahlak LMs,Eritrea,localai,research.geezlab.com,GeezLab (GLaRe),,2026-01-01-eri-geezlab-glare-eritrean-language-ai-research
 ERI,Tigrigna speech to text,Eritrea,localai,speech recognition model,EIT Mai-Nefhi graduates,,2021-11-06-eri-shabait-tigrigna-speech-to-text-ai
 ERI,DESTA-1B,DESTA-1B,localai,Hugging Face,mewaeltsegay,,2026-01-01-eri-desta-1b-dedicated-eritrean-semitic-text-autoregressor
@@ -174,6 +178,7 @@ ETH,Leyu,Ethiopia,localai,,Giro Solutions,,2026-11-06-eth-bbc-amharic-aau-ai-eig
 ETH,ZERGAW Cloud,Ethiopia,localai,GPU servers,ZERGAW Cloud Service Provider,,2025-12-17-eth-gpu-workloads-are-now-running-on-zergaw-cloud
 ETH,Mella Agent,Ethiopia,localai,,Ethiopian Artificial Intelligence Institute,,2026-12-13-eth-ai-institute-language-data-sovereignty
 ETH,local-language datasets (five languages),Ethiopia,localai,,Ethiopian Artificial Intelligence Institute,,2026-12-13-eth-ai-institute-language-data-sovereignty
+ETH,Hasab AI,Ethiopia,localai,,Hasab AI,,2026-12-18-xaf-orf-ai-diffusion-india-africa
 GAB,Obone AI,Obone AI,localai,,CSGR-IA,,2026-07-07-gab-institutions-consultatives-le-csgr-ia-recu-en-audience-par-le-2eme-vic
 GAB,ST Digital Nkok sovereign data centre,Gabon,localai,data centre,ST Digital,"Tier III design, certification pending",2026-07-01-gab-jean-francis-ahanda-la-souverainete-numerique-et-l-etat
 GAB,OBONE AI,Gabon,localai,Fang-language AI with translation from French and English,CSGR-IA,,2026-11-09-gab-diplomatie-culturelle-obone-ai-valorise-la-langue-fang-a-loif
@@ -266,6 +271,9 @@ KEN,Paza ASR models,KEN,other,,Microsoft Research,,2026-02-04-ken-paza-introduci
 KEN,Satlyt software,Kenya,other,in-orbit satellite data processing,Satlyt,,2026-12-09-gha-google-blog-accra-ai-centre-applied-ai-lab-demo-day
 KEN,Kenya AI Accelerator Programme,KEN,other,,,,2026-12-12-ken-kenya-ai-accelerator-programme-showcases-20-ai-use-cases-to-drive-loca
 KEN,National AI computing infrastructure at the Technopolis Development Authority,Kenya,localai,,Technopolis Development Authority,,2026-12-14-undp-kenyan-partners-showcase-15-home-grown-ai-innovations-at-accelerator-impact
+KEN,Dholuo voice-data collection,Kenya,localai,,Maseno University,,2026-12-18-xaf-community-data-governance-ai-bargaining-power
+KEN,AI Factory,Kenya,localai,NVIDIA,Cassava Technologies,,2026-12-18-xaf-orf-ai-diffusion-india-africa
+KEN,AI Barabara,Kenya,localai,AI road-condition assessment from road imagery,Dr John Mwangi Wandeto,,2026-12-17-xaf-eca-innovation-cafe-afigf
 LBR,CJ Lewis,Liberia,localai,Liblaw,Liblaw,,2026-08-03-liblaw-cj-lewis-legal-ai-liberia
 LBR,Palava Innovations platform,Liberia,localai,"mobile app, SMS/USSD","Palava Innovations, Inc",,2026-04-27-lbr-ai-powered-digital-health-education-civic-empowerment-platform-for-lib
 LBY,LIBIGPT,Libya,localai,generative AI model,Smart Co for Technology Projects and Artificial Intelligence,,2025-10-28-libigpt-first-generative-ai-launched-libyaherald
@@ -320,6 +328,7 @@ MAR,OneCloud GPU infrastructure,Maroc,localai,Nvidia Enterprise; Oracle partners
 MAR,"Nexus Core Systems AI factory, Nouaceur",Morocco,localai,liquid-cooled GPU infrastructure,Nexus Core Systems,,2026-12-09-mar-nexus-core-aleria-80mw-nouaceur-ai-factory
 MAR,Cluster IA de l'INPT,MAR,localai,HPC cluster,INPT,,2025-01-01-mar-un-cluster-ia-au-sein-de-linpt
 MAR,GPU as a Service,Morocco,localai,,APEBI,,2026-12-18-laayoune-apebi-ai-public-procurement
+MAR,AI Factory,Morocco,localai,NVIDIA,Cassava Technologies,,2026-12-18-xaf-orf-ai-diffusion-india-africa
 MDG,Technopole Madagascar,Madagascar,other,,Technopole Madagascar,,2026-01-01-mdg-technopole-madagascar-entrepreneuriat-numerique
 MDG,NVIDIA DGX Spark,MDG,localai,NVIDIA GB10 Grace Blackwell,Ingedata,,2025-11-06-mdg-ingedata-revolutionne-l-ia-a-madagascar-et-dans-l-ocean-indien
 MDG,ABIDI v1,MDG,localai,text-to-speech model,Artifisialy,,2025-11-04-mdg-lancement-dabidi-v1-alpha-publique
@@ -351,6 +360,7 @@ MRT,Hassaniya Read Speech v1; Hassaniya Speech Test v1,Mauritania,localai,Huggin
 MRT,URSIA computing platform (two NVIDIA DGX Spark stations),MRT,localai,NVIDIA DGX Spark,SupNum,,2026-10-31-mrt-lunite-de-recherche-ursia-officiellement-habilitee
 MRT,Hassaniya machine translator and public chatbot,Mauritania,other,Fine-tuned MADLAD-400 3B,,,2026-10-25-mrt-make-it-work-then-make-it-better-building-a-hassaniya-machine-translat
 MRT,ADPPCGPT assistant on the SIGAR platform,Mauritania,localai,SIGAR,Inland fisheries and aquaculture development agency,,2026-12-14-mrt-sigar-platform-tablets-inland-fisheries-undp
+MRT,LexCivis,Mauritania,localai,GitHub,SANAD-MR,,2026-12-18-mrt-cmr-ai-for-good-lab-hackathon-winners
 MUS,Kevin AI,Mauritius,localai,Mauritian Creole voice and language model,Mauritius Telecom,,2026-08-16-mauritius-telecom-ceo-aws-partnership-interview
 MUS,myt learn,Mauritius,other,education platform,Mauritius Telecom with Ministry of Education,,2026-08-16-mauritius-telecom-ceo-aws-partnership-interview
 MUS,MyTGPT,Mauritius,localai,AI model service,Mauritius Telecom,,2026-07-16-mauritius-telecom-allmyt-keynote-sovereign-ai-platformafrica
@@ -424,6 +434,8 @@ NGA,Go4AI,Nigeria,localai,GPU marketplace,Telcables (Angola Cables),,2026-07-08-
 NGA,UniCloud GPU-as-a-Service (GPUaaS),Nigeria,localai,OADC Lagos campus,UniCloud Africa,,2026-04-21-cod-uca-and-oadc-strengthens-digital-sovereignty-across-africa
 NGA,CultureSEEDS,Bayero University Kano (Nigeria),localai,,Bayero University Kano,,2026-12-15-google-org-cultureseeds-ai-evaluations
 NGA,National Data Park and Compute Infrastructure,National Data Park and Compute Infrastructure (Egbin),localai,,Federal Government with Egbin Power operators (proposed PPP),Tier III and IV (proposed),2026-12-15-nga-egbin-national-data-park
+NGA,Kasi Cloud LOS1,Nigeria,other,,Kasi Cloud,,2026-12-18-nga-kasi-cloud-los1-initial-capacity
+NGA,CI Tracker,Nigeria,other,AI-powered application,Convexity Technologies,,2026-12-17-nga-nigerias-pioneer-naira-backed-stablecoin-hits-n980bn
 RWA,NISR survey coding model,Rwanda,localai,machine learning model trained on NISR coded survey data since 2017; Android app for enumerators exists,National Institute of Statistics of Rwanda (NISR),national,2026-10-01-cenfri-award-winner-ngirinshuti-ai-model-rwanda-statistical-analysis
 RWA,UNDP country-hosted AI compute,Rwanda,localai,GPU,UNDP programme,,2026-09-17-xaf-undp-local-ai-compute-infrastructure-africa-six-countries
 RWA,Kinyarwanda voice dataset on Common Voice,Rwanda,localai,Mozilla Common Voice,Digital Umuganda; Mozilla Foundation,,2024-05-24-rwa-voice-technology-infrastructure-for-artificial-intelligence-engine-in
@@ -498,11 +510,13 @@ STP,DireitosAoPovo,DireitosAoPovo,localai,AI-augmented access-to-justice platfor
 SWZ,siSwati language models and generative AI,Eswatini,localai,,Royal Science and Technology Park of Eswatini; University of Eswatini; Institute for AI of Serbia,,2024-10-19-swz-ivi-serbia-siswati-ai-mou
 SWZ,AI Safety and Standards Research and Testing Laboratory,Eswatini,other,,ESWASA and AICE Africa,,2026-11-02-swz-eswatini-standards-authority-and-aice-africa-launch-ai-safety-and-standards
 SWZ,AfriBERTa-siSwati,SWZ,localai,Hugging Face,AI Eswatini,,2026-01-01-swz-afriberta-siswati
+SWZ,SolarShare,Eswatini,localai,community energy platform monitoring solar systems and matching surplus power with demand (prototype),Nolwazi Siphesihle Dlamini,,2026-12-17-xaf-eca-innovation-cafe-afigf
 TCD,LIDIA (Laboratoire InterDisciplinaire de recherche en Intelligence Artificielle),Chad,localai,,Centre National de Recherche pour le Developpement (CNRD),,2026-08-04-tchad-cree-laboratoire-interdisciplinaire-recherche-ia-lidia-cnrd
 TCD,Corpus of Chadian languages,Chad,localai,GitHub,Chad AI Network,,2025-01-08-tcd-corpus-of-chadian-languages-corpus-des-langues-tchadiennes
 TCD,infrastructure publique nationale de calcul dédiée à l'IA,TCD,localai,,,,2026-11-17-tcd-intelligence-artificielle-le-tchad-sollicite-lappui-de-luit-pour-se-do
 TCD,AI for Good Lab-Tchad,TCD,localai,,,,2026-11-17-tcd-intelligence-artificielle-le-tchad-sollicite-lappui-de-luit-pour-se-do
 TCD,PestControl+,TCD,localai,mobile app,Théophile Dessenbe,,2025-02-09-tcd-tchad-une-application-permet-de-lutter-contre-les-ravageurs
+TCD,Data-Low,Tchad,localai,,,,2026-12-17-tcd-mouaz-mikail-ia-frugale-bac-tchadien
 TGO,Togo AI Lab,Togo,localai,,Ministry of Public Service Efficiency and Digital Transformation with CEGA,,2026-09-10-togofirst-togo-ai-lab-public-sector-ai-technical-lead
 TGO,Togo AI Lab,Togo,localai,open-source language data collection platform,Ministry of Public Service Efficiency and Digital Transformation,national,2026-07-14-togo-langues-nationales-ia
 TGO,Togo Data Lab,Togo,localai,high performance computer clusters at the Universities of Lomé and Kara,CEGA and the Ministry of Public Service Efficiency and Digital Transformation,,2025-12-03-togo-data-lab-expansion-google-org-cega
@@ -598,6 +612,7 @@ ZAF,UniCloud GPU-as-a-Service (GPUaaS),South Africa,localai,OADC facilities,UniC
 ZAF,Lengau (HPC Cluster) and its GPU cluster,South Africa,localai,30 NVIDIA V100 GPUs,Centre for High Performance Computing (CHPC),,2025-01-01-zaf-nicis-4-year-business-plan-overview
 ZAF,Cassava AI Factory (Cape Town),South Africa,localai,"GPU-as-a-Service, bare metal, PaaS, CAIMEx",Cassava Technologies,,2026-12-09-zaf-cassava-interview-live-gpus-ahmed-el-beheiry
 ZAF,Mufungi supercomputer,South Africa,localai,NVIDIA GPUs,Cassava AI,,2026-12-14-zwe-masiyiwa-yamurai-ai-maths-science
+ZAF,AI Factory,South Africa,localai,NVIDIA,Cassava Technologies,,2026-12-18-xaf-orf-ai-diffusion-india-africa
 ZMB,UNDP country-hosted AI compute,Zambia,localai,GPU,UNDP programme,,2026-09-17-xaf-undp-local-ai-compute-infrastructure-africa-six-countries
 ZMB,AI/ML GPU-accelerated server platform,Zambia,localai,GPU-accelerated servers with 150TB storage engines,INFRATEL Corporation Limited,national,2026-06-01-infratel-150tb-storage-aiml-tender
 ZMB,"timbuktoo EDGE node, University of Zambia AI UniPod",Zambia,localai,sovereign AI compute node,"UNDP timbuktoo EDGE, University of Zambia",,2026-10-14-zmb-undp-lusaka-water-ai-non-revenue-water-pilot

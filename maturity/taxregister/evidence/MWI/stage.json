@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "taxpayers",
-      "stage": "3",
+      "stage": "4",
       "register": "inservice",
-      "shared": "",
+      "shared": "shared",
       "nationalid": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MWI-003",
-      "gaps": "No source found since November 2023 says the taxpayer number is shared with business registration or customs.",
-      "note": "Rebuild: the 2025 electronic system rules require electronic registration and an electronic register of taxpayers (MWI-003); the 2019 national ID requirement (MWI-002) is older than three years, so 3 holds.",
-      "as_at": "2026-11-13"
+      "stage_sources": "MWI-003;MWI-004",
+      "gaps": "No source found since October 2023 says the taxpayer number is tied to the national ID.",
+      "note": "From 1 December 2025 customs checks tax clearance certificates against the taxpayer number (MWI-004), one number for both. The national ID requirement (MWI-002) dates from 2019, so not 5.",
+      "as_at": "2026-12-19"
     }
   ]
 }

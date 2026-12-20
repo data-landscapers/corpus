@@ -176,6 +176,7 @@ RWA,Rwanda Development Board digital business registration platform,Rwanda,busin
 RWA,RDB registration portal,Rwanda,business,businessprocedures.rdb.rw,"Office of the Registrar General, Rwanda Development Board",national,2026-01-01-rwanda-tax-registration-de-registration
 RWA,RDB One Stop Centre,Rwanda,business,Irembo account login,Rwanda Development Board,,2026-01-09-rwa-watch-a-step-by-step-guide-to-accessing-business-and-investor-services
 SDN,Baladna platform,Sudan,business,Baladna,Sudan commercial registrar,,2026-10-18-sdn-sudandawn-commercial-registry-baladna-outage
+SDN,Commercial registrar,Sudan,business,,,,2026-01-15-sdn-baladna-platform-electronic-trade-promise-risks
 SEN,NINEA digital platform,Senegal,business,,Ministry of Economy; ANSD,,2025-02-04-ninea-business-registration-platform
 SEN,Registre des bénéficiaires effectifs (secteur extractif),Senegal,other,,,,2025-08-27-sen-decret-2025-1354-registre-beneficiaires-effectifs-extractif
 SEN,commercial register (RCCM),Senegal,business,,,,2026-03-01-sen-eiti-country-page-senegal
@@ -190,6 +191,7 @@ SOM,SBRS,Somalia,business,,,,2026-04-10-somalia-women-msmes-digital-registration
 SOM,NIRA digital ID,Somalia,other,,National Identification and Registration Authority (NIRA),,2026-04-10-somalia-women-msmes-digital-registration-worldbank
 SOM,eBusiness,Galmudug eBusiness,business,,Galmudug State government,state,2026-12-05-som-galmudug-launches-ebusiness-system-to-streamline-business-registration-and-licen
 SOM,Somalia Business Registration System,SBRS,business,,Ministry of Commerce and Industry,,2025-04-02-som-somalia-capacity-advancement-livelihoods-and-entrepreneurship-through
+SOM,online business registration,business registration,business,,,,2026-08-03-som-somalia-takes-on-the-barriers-between-producers-and-regional-markets
 SSD,Business Registration Service (BRS),South Sudan,business,brs.eservices.gov.ss,Ministry of Justice and Constitutional Affairs,national,2025-01-01-business-registration-service-south-sudan
 SSD,eServices.gov.ss,South Sudan,other,www.eservices.gov.ss,,national,2025-01-01-business-registration-service-south-sudan
 SSD,Ministry of Justice - New E-Business Portal,New E-Business Portal,business,eServices portal,Ministry of Justice,,2026-11-11-ssd-eservices-portal-ministries-and-services-catalogue
@@ -234,6 +236,8 @@ TZA,BRELA Online Registration System (ORS),Tanzania,business,,BRELA,,2026-01-01-
 TZA,BRELA Online Service (BOS),Tanzania,business,,BRELA,,2026-05-28-tza-brela-rolls-out-an-upgraded-online-system-to-speed-up-company-registra
 TZA,BRELA beneficial ownership system,Tanzania,business,,BRELA,,2026-01-06-tza-brela-taarifa-kwa-umma-umiliki-manufaa-kampuni
 TZA,BRELA online services,Tanzania,business,,BRELA,,2026-10-28-tza-tanzanias-push-toward-paperless-public-services-hits-heights-in-six-do
+TZA,Huduma Pamoja,Tanzania,other,one-stop centres in post offices,Tanzania Posts Corporation,,2026-12-18-tza-tanzania-expands-digital-public-services-with-five-new-huduma-pamoja-c
+TZA,BPRA business registration,Tanzania (Zanzibar),other,,Business and Property Registration Agency,,2026-12-17-tza-digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar
 UGA,Non-Individual Register (NIR),Uganda,business,,Uganda Registration Services Bureau,,2026-05-08-ursb-non-individual-register-launch
 UGA,e-Registry,Uganda,business,,Uganda Registration Services Bureau,,2026-06-30-ursb-e-registry-replaces-obrs
 UGA,Online Business Registration System (OBRS),Uganda,business,,Uganda Registration Services Bureau,,2026-06-30-ursb-e-registry-replaces-obrs
@@ -244,6 +248,7 @@ UGA,eRegistry,URSB eRegistry,business,,URSB,,2026-11-05-uga-ursb-launches-mobile
 UGA,URSB Connect,URSB Connect app 2026,business,mobile app,URSB,,2026-11-05-uga-ursb-launches-mobile-app-for-business-registration-services
 UGA,OBRS (Online Business Registration System),Uganda,business,,URSB,,2026-11-11-uga-ursb-defends-system-failures-data-exposure-as-mps-probe-shs1bn-fin
 UGA,URSB online services,Uganda,business,,Uganda Registration Services Bureau,,2026-11-25-uga-finance-minister-tasks-ursb-to-make-formalisation-attractive-to-businesses
+UGA,MTIC e-services portal,Uganda,other,eservices.mtic.go.ug,"Ministry of Trade, Industry and Cooperatives",,2026-12-18-uga-ministry-of-trade-launches-e-services-portal-to-cut-paperwork-for-trad
 ZAF,Beneficial Ownership Disclosure Module,South Africa,business,,Companies and Intellectual Property Commission,,2026-09-29-zaf-new-tools-from-cipc-to-strengthen-sa-s-fight
 ZAF,Optimized Beneficial Ownership Declaration,South Africa,business,,Companies and Intellectual Property Commission,,2025-09-04-cipc-optimised-beneficial-ownership-declaration
 ZAF,CIPC e-Services,South Africa,business,,Companies and Intellectual Property Commission,,2026-03-31-cipc-external-company-registration

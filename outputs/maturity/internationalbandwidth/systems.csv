@@ -182,6 +182,7 @@ CIV,MainOne,Cote d'Ivoire,route,submarine cable,MainOne,,2025-08-19-civ-cote-d-i
 CIV,Maroc Telecom West Africa cable,Cote d'Ivoire,route,submarine cable,Maroc Telecom,,2025-08-19-civ-cote-d-ivoire-cote-d-ivoire-s-international-bandwidth-surpasses-1-tbps
 CIV,2Africa,Cote d'Ivoire,other,submarine cable,Bayobab (MTN),,2024-10-11-civ-telecom-rupture-de-cables-internet-mtn-ci-annonce-l-arrivee-du-cable-s
 CIV,2Africa submarine cable,Côte d'Ivoire,route,,,,2026-05-13-civ-public-first-meta-cote-divoire-digital-economy
+CIV,Moov Africa cable,Côte d'Ivoire,route,,Moov Africa,,2026-12-17-xwa-tribune-pi-spi-le-cens-de-linstant
 CMR,SAIL,SAIL,route,,Camtel,,2025-12-10-ecofinagency-cameroon-medusa-africa-submarine-cable-mou
 CMR,WACS,WACS,route,,Camtel,,2025-12-10-ecofinagency-cameroon-medusa-africa-submarine-cable-mou
 CMR,SAT-3,SAT-3,route,,Camtel,,2025-12-10-ecofinagency-cameroon-medusa-africa-submarine-cable-mou
@@ -237,6 +238,11 @@ COD,WACS,West Africa Cable System,route,,,,2026-11-19-cog-wacs-subsea-cable-retu
 COD,Paratus Mombasa-Goma route,DR Congo,route,,Paratus,,2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre
 COD,Muanda landing station,COD,route,,,,2026-12-12-cod-socof-ttcl-kalemie-kigoma-fibre
 COD,WACS,DRC,route,submarine cable,,,2026-01-30-cod-mediacongo-irhambi-katana-coupure
+COD,2Africa,COD,route,,,,2026-12-18-cod-muanda-landing-unreachable-40min
+COD,West Africa Cable System (WACS),COD,route,,,,2026-12-18-cod-muanda-landing-unreachable-40min
+COD,2Africa,COD,route,,,,2026-12-17-cod-muanda-landing-unreachable-2h
+COD,West Africa Cable System (WACS),COD,route,,,,2026-12-17-cod-muanda-landing-unreachable-2h
+COD,West Africa Cable System (WACS),COD,route,,,,2026-02-01-cod-rdc-wacs-retour-a-la-normale-travaux
 COG,WACS,WACS,route,,consortium,,2026-01-20-congo-seeks-new-subsea-cable-wacs-failures-connectingafrica
 COG,new unnamed cable,new unnamed cable,other,,ARPCE (planned connection),,2026-01-20-congo-seeks-new-subsea-cable-wacs-failures-connectingafrica
 COG,Dow Africa,Dow Africa,other,,,,2026-01-20-congo-seeks-new-subsea-cable-wacs-failures-connectingafrica
@@ -851,6 +857,7 @@ MUS,T3,T3,route,,,,2026-12-08-mus-ecofin-maac-new-link
 MUS,Mauritius Africa-Asia Cable (MAAC),MAAC,other,America-India Connect,Mauritius Telecom and Emtel (equal shares of financing and build),,2026-12-08-mus-ecofin-maac-new-link
 MUS,Mauritius Africa-Asia Cable (MAAC),Mauritius Africa-Asia Cable (MAAC),other,,Mauritius Telecom and Emtel,,2026-12-08-mus-emtel-gpt-maac-hub
 MUS,Mauritius Africa-Asia Cable (MAAC),Mauritius,route,,Mauritius Telecom and Emtel,,2026-12-10-mus-us-africa-summit-commitments-follow-through
+MUS,Google-led submarine cable,Mauritius,other,,,,2026-12-18-xaf-cca-africa-digital-single-market
 MWI,Umoja,Umoja,other,,,,2026-09-03-itweb-africa-east-africa-inland-digital-future
 MWI,2Africa,2Africa,other,,,,2026-09-03-itweb-africa-east-africa-inland-digital-future
 MWI,Airtel Malawi Tanzania protection link,"Additional protection capacity on its fibre link from Tanzania, to be completed by end January 2025",other,,Airtel Malawi,,2025-01-20-mwi-techafrica-airtel-international-fibre-links
@@ -918,6 +925,7 @@ NER,National Backbone Fiber Optic Cable Network,,other,,SONITEL,,2014-01-02-exim
 NER,Algeria-Niger fibre link at Assamaka (Dorsale transsaharienne),Niger,route,,,,2026-12-08-tcd-fibre-optique-au-tchad-face-aux-limites-de-qualite-de-service-chez-camtel-n
 NER,Niger's national fiber-optic network,Niger,route,,Niger Telecoms (helps run it),,2026-12-07-ner-niger-telecoms-turnaround
 NER,Trans-Saharan fibre backbone,Niger,route,,,,2026-12-14-trans-saharan-fibre-backbone-six-new-countries
+NER,fibre link through Burkina Faso to Benin,Niger,route,,,,2026-12-17-xwa-tribune-pi-spi-le-cens-de-linstant
 NGA,2Africa,2Africa,other,,,,2026-08-18-wiocc-ring-protected-ip-transit
 NGA,Equiano,Equiano,other,,,,2026-08-18-wiocc-ring-protected-ip-transit
 NGA,WACS,WACS,other,,,,2026-08-18-wiocc-ring-protected-ip-transit
@@ -1050,6 +1058,8 @@ NGA,2Africa,Nigeria (landed Lagos),route,submarine cable,2Africa consortium; Bay
 NGA,Equiano,Equiano landing at OADC Lagos,other,,Google,,2025-03-21-nga-wuzup-oadc-lagos-dedicated-transmission-line
 NGA,Equiano,Equiano,route,,,,2026-07-13-ben-csquared-adds-2africa-west-capacity-to-strengthen-regional-internet-re
 NGA,subsea cable infrastructure,Nigeria,route,,,,2026-12-05-nga-akamai-makes-quiet-entry-into-nigeria-with-lagos-data-centre-deploymen
+NGA,Equiano,Nigeria,route,,,,2026-12-18-nga-kasi-cloud-los1-initial-capacity
+NGA,2Africa,Nigeria,route,,,,2026-12-18-nga-kasi-cloud-los1-initial-capacity
 RWA,Seacom 2.0,Seacom 2.0,other,,Seacom,,"2026-07-09 Seacom plans 25,000km subsea cable from France to Singapore and South Africa"
 RWA,Umoja,Umoja,other,,Google,,2025-09-22 Google plans to build four subsea cable connectivity hubs for Africa
 RWA,Umoja,Umoja,other,Liquid Intelligent Technologies overland route,Google,,2024-05-28 Google invests in terrestrial-subsea cable linking Kenya to Australia
@@ -1088,6 +1098,7 @@ SDN,Horizon Fiber,Horizon Fiber,other,,"Ethio telecom, Djibouti Telecom, Sudatel
 SDN,Horizon Fiber,Horizon Fiber,other,,"Ethio telecom, Djibouti Telecom, Sudatel",,2026-02-05-horizon-fiber-binding-agreement-connectingafrica
 SDN,Horizon Fiber,Horizon Fiber,other,,"Ethio telecom, Djibouti Telecom, Sudatel",,2026-02-04-horizon-fiber-tripartite-deal-techafricanews
 SDN,HORIZON FIBER Initiative,Sudan,other,terrestrial fibre corridor Djibouti-Ethiopia-Sudan,"Djibouti Telecom, Ethio telecom, Sudatel",,2026-09-09-sdn-horizon-advances-through-pre-commercialisation-workshop-in-addis-ababa
+SDN,one Gigabit dedicated undersea cable,Sudan,route,,,,2024-10-03-sdn-etc-sudan-teleconference-16
 SEN,Via Africa,Via Africa,other,,Orange-led consortium,,"2026-05-23 Orange-backed subsea cable to connect Nigeria, 19 other countries"
 SEN,2Africa,2Africa,route,,Consortium; Senegal landing station owned by Sonatel,,2026-02-23-techafricanews-sonatel-2africa-cable
 SEN,WACS,WACS,route,,,,2026-07-23-update-on-wacs-2africa-outages

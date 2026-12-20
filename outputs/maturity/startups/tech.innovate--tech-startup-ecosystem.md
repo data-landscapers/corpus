@@ -123,10 +123,11 @@ Djibouti's Startup Act, presented to parliament in 2025, is listed as in force i
 
 ### Ethiopia: 3 Established
 
-A startup law was passed in 2025; startups labelled under it are not on record.
+A startup law passed in 2025 and designation rules were signed in 2026; no designated startup is on record.
 
 - Africa Legal reports Ethiopia's Parliament unanimously approved the Startup Proclamation, which still needed gazetting in the Federal Negarit Gazette and Council of Ministers regulations ([source, 2025-07](https://www.africa-legal.com/news/ethiopia-shifts-towards-innovation-driven-economy-with-passage-of-startup-proclamation/122380)).
 - Minister Tamru said eligible startups would benefit from incentives and support under the country's ratified Startup Proclamation ([source, 2026-11-10](https://techreviewafrica.com/news/8212/x)).
+- The Reporter reports that Ethiopia's Minister of Innovation and Technology signed a directive in October 2026 setting out designation rules for startups and ecosystem builders, under which designation is the gateway to the support provided by the Startup Proclamation ([source, 2026-10](https://www.thereporterethiopia.com/54146/)).
 
 ### Libya: 3 Established
 

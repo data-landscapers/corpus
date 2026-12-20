@@ -29,6 +29,7 @@ BEN,Starlink,STARLINK,satellite,,,,2026-05-01-arcep-bj-observatoire-internet-t1-
 BEN,Starlink,Starlink,satellite,,SpaceX,,2026-06-16 Who Owns Africa's Sky
 BEN,Starlink,Starlink,satellite,low-orbit satellite,Starlink,,2025-10-01-ben-arcep-observatoire-internet-juin-2025
 BEN,Starlink,Starlink Benin SARL,satellite,low-orbit satellite,Starlink Benin SARL,"national, all 77 communes",2025-09-30-ben-liste-des-fournisseurs-d-acces-a-internet-autorises-au-benin
+BEN,Starlink,Benin,satellite,Starlink,,,2026-12-17-ben-sbin-partial-outage
 BFA,Starlink,Starlink,satellite,LEO constellation (SpaceX),SpaceX,,2026-07-26-burkina-faso-zero-data-abroad-120-platforms
 BFA,Starlink,Starlink,satellite,LEO constellation (SpaceX),SpaceX,,2024-03-20-burkina-arcep-communique-commercialisation-irreguliere-starlink
 BFA,Starlink,Starlink,satellite,LEO constellation (SpaceX),SpaceX,,2026-08-31-starlink-16-nouveaux-marches-africains-agenceecofin
@@ -233,6 +234,7 @@ GHA,Amazon Leo,Amazon Leo,other,LEO satellite constellation,Amazon,"talks only w
 GHA,Starlink,Ghana,satellite,low-orbit satellite,Starlink,"Standard, Priority, Mobile, Mobile Priority",2024-11-01-gha-frequently-asked-questions-starlink-ghana
 GHA,Starlink,Ghana,satellite,low-orbit,SpaceX,,2023-12-07-gha-starlink-operations-are-illegal-in-ghana
 GHA,Starlink,Ghana,satellite,LEO,SpaceX Starlink GH LTD,,2026-06-17-tza-ghana-and-tanzania-communication-authorities-deepen-collaboration-on-s
+GHA,Starlink,Ghana,satellite,,,,2026-12-19-gha-why-ghanas-internet-keeps-asking-if-you-are-a-robot
 GIN,Starlink,Guinea,satellite,satellite,Starlink,,2024-04-03-gin-guinee-le-regulateur-telecoms-menace-de-sanctionner-les-utilisateurs-d
 GMB,Starlink,Starlink,satellite,,SpaceX,,2026-05-24-gambia-starlink-licence-delayed
 GMB,Starlink,Starlink,satellite,,SpaceX,,2026-05-18-starlink-gambia-future-economic-fear-thepoint
@@ -473,6 +475,7 @@ NAM,Starlink,Namibia,satellite,low-orbit satellite,Starlink Internet Services Na
 NAM,Starlink,Namibia,satellite,LEO satellite,,,2026-12-07-xaf-africas-telecom-industry-faces-growing-pressure-as-satellite-internet
 NAM,Twoobii-OneWeb Smart Satellite Services,NAM,other,Eutelsat OneWeb LEO,Q-KON,,2026-12-09-nam-mtc-oneweb-leo-satellite-backhaul
 NAM,Twoobii-OneWeb Smart Satellite Services (MTC mobile backhaul),NAM,other,Eutelsat OneWeb LEO,Q-KON,,2026-12-10-nam-mtc-adds-satellite-capacity-through-q-kon
+NAM,OneWeb LEO backhaul for MTC,Twoobii-OneWeb Smart Satellite Services,other,OneWeb,,,2026-12-18-nam-eutelsat-oneweb-mtc-backhaul
 NER,Starlink by Airtel,Starlink by Airtel,satellite,,Airtel Niger / SpaceX,,2026-01-18-airtel-niger-starlink-by-airtel-launch-actuniger
 NER,Starlink,Starlink,satellite,,SpaceX,,2025-09-09-arcep-crackdown-pirate-starlink-wifi-zones-actuniger
 NER,Starlink,Starlink,satellite,,SpaceX; distributor NINETEC,,2025-05-06-ninetec-nine-starlink-kit-distribution-lesahel
@@ -573,6 +576,10 @@ SDN,Starlink,Sudan,satellite,satellite,SpaceX,,2026-04-15-sdn-shutdown-sudan-int
 SDN,Starlink,Starlink,satellite,low-orbit satellite,SpaceX,,2026-02-05-sdn-starlink-on-the-ruins-of-sudans-networks
 SDN,Starlink,Starlink,other,satellite,,,2026-12-07-sdn-sudanechoes-nyala-communications-blackout
 SDN,Starlink,Sudan,satellite,,,,2026-11-07-sdn-darfur24-rsf-starlink-nuhud
+SDN,Starlink,Sudan,satellite,Starlink,,,2026-12-08-sdn-nyala-curfew-starlink-confiscation
+SDN,Starlink,Sudan,satellite,Starlink,,,2026-12-18-sdn-sudan-starlink-share-darfur-cut
+SDN,Starlink,Sudan,satellite,Starlink,,,2024-10-03-sdn-etc-sudan-teleconference-16
+SDN,Starlink,Sudan,satellite,Starlink,,,2024-02-13-sdn-sudani-network-restored
 SEN,Starlink,Starlink Senegal,satellite,,SpaceX / Starlink Senegal Suarl,,2026-09-09-sonatel-starlink-senegal-licence-suspension
 SEN,"Eutelsat OneWeb gateway, Gandoul teleport",,other,,Sonatel,,2026-07-10-techafricanews-sonatel-gandoul-oneweb
 SEN,Starlink,Starlink Senegal,other,,State programme,,2026-04-11-lesoleil-alioune-sall-kolda-starlink

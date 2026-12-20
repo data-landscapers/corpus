@@ -73,3 +73,5 @@
 {"n": 288, "slug": "2026-12-16-ner-sako-diaspora-transfers-fintech", "facts": [], "systems": [], "note": "Document is about diaspora transfers by one fintech; it states no national mobile money service status."}
 {"n": 289, "slug": "2024-01-01-ner-mission-de-lagefau-a-lansi-au-niger", "facts": [], "systems": [], "note": "Document states nothing on mobile money or retail payments."}
 {"n": 290, "slug": "2026-12-17-ner-mcnti-niger-tech-horizon", "facts": [], "systems": [], "note": "Access to digital financial services is a stated aim; no service is stated."}
+{"n": 292, "slug": "2026-12-17-xwa-africabriefing-papss-eco", "facts": [], "systems": [], "note": "The BCEAO instant payment platform is given for the eight WAEMU countries, none named as served by it."}
+{"n": 293, "slug": "2026-12-17-xwa-tribune-pi-spi-le-cens-de-linstant", "facts": [], "systems": [], "note": "PI-SPI figures are union-wide and the country is not named in connection with it."}

@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-18-tza-citizen-latra-ai-cameras-buses",
+ "facts": [],
+ "systems": [
+  {
+   "system": "telematics",
+   "country_label": "Tanzania",
+   "class": "other",
+   "platform": "",
+   "owner": "Land Transport Regulatory Authority (Latra)",
+   "tiers": ""
+  }
+ ],
+ "note": "The AI camera system belongs to transport sector management, not general public administration."
+}

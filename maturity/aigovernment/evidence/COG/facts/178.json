@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-19-cog-hopital-blanche-gomes-un-portail-numerique-pour-faciliter-l-acces-des",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Blanche-Gomes hospital digital portal (dashboard with AI assistant)",
+   "country_label": "Congo",
+   "class": "other",
+   "platform": "hopital-blanchegomes.cg",
+   "owner": "Hôpital spécialisé mère-enfant Blanche-Gomes",
+   "tiers": ""
+  }
+ ],
+ "note": "The AI assistant sits inside one hospital's management portal, which the study classes as other (AI inside a health management system)."
+}

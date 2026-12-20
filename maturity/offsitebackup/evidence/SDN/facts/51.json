@@ -1,0 +1,15 @@
+{
+ "slug": "2024-02-12-sdn-sudan-internet-partially-restored",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Disaster Recovery Center, Port Sudan",
+   "country_label": "Sudan",
+   "class": "other",
+   "platform": "",
+   "owner": "Sudani (government-owned)",
+   "tiers": ""
+  }
+ ],
+ "note": "The recovery site is a state-owned company's own redundancy, not a public body's backup site."
+}

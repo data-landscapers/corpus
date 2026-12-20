@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "link",
-      "stage": "3",
-      "link": "inservice",
+      "stage": "2",
+      "link": "underway",
       "events": "",
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GHA-001",
-      "gaps": "No source found since October 2023 says births enrol people in the ID system and deaths retire their numbers.",
-      "note": "Rebuild: since 2024 a newborn's birth registration returns a Ghana Card number; retiring numbers on death is still planned (2026). So deaths do not yet pass.",
-      "as_at": "2026-10-22"
+      "stage_sources": "GHA-008",
+      "gaps": "No working link between birth registration and the ID system is shown: a March 2024 launch announced one, and in December 2026 the ID authority said the 2024 pilot had failed.",
+      "note": "In December 2026 the National Identification Authority said the 2024 pilot had failed to register children and that it was preparing registration for 2027. A link is planned and tested, not in service, so not 3.",
+      "as_at": "2026-12-19"
     }
   ]
 }

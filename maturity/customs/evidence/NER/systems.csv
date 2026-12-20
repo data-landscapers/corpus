@@ -8,3 +8,6 @@ NER,ASYCUDA++,Niger,customs,,,,2025-12-18-worldbank-govtech-dataset-dec2025
 NER,SYDONIA,Niger,customs,SYDONIA,Direction Generale des Douanes,,2026-03-31-ner-point-de-presse-a-la-direction-generale-des-douanes-les-operations-de
 NER,GUCE-Niger,Niger,customs,Webb Fontaine,"Ministry of Finance (PPP, decree 2021-210)",,2023-12-15-ner-guichet-unique-du-commerce-exterieur-au-niger-les-procedures-dimport-e
 NER,SIGMAT,SIGMAT,customs,,ECOWAS Commission,,2025-12-11-bfa-sigmat-connecting-corridors-unlocking-futures
+NER,SIGMAT,Niger,customs,,,,2025-01-15-ner-systemes-informatiques-douaniers-des-pays-de-laes-et-du-togo-les-acteu
+NER,SYDONIAWorld,Niger,customs,SYDONIAWorld,Direction Générale des Douanes du Niger,,2026-01-01-ner-renforcement-des-capacites-douanieres-en-m-de-gestion-des-risques
+NER,Interconnection of AES and Togo customs IT systems,NER,customs,,Customs administrations of the AES states and Togo,,2025-10-03-mli-reunion-des-douanes-de-laes-et-du-togo-a-bamako-vers-une-interconnexio

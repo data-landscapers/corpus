@@ -10,8 +10,8 @@
       "cap": "",
       "flags": "",
       "stage_sources": "ZAF-007",
-      "gaps": "No source found since October 2023 says a trade single window is in service; SARS's National Single Window was still being phased in with no completion date in September 2026.",
-      "note": "Stage 3: the government told the 2025 GovTech survey that customs online services take registrations and declarations (I-23.2 = 1). The National Single Window is still being phased in with no completion date (ZAF-005), so not 4.",
+      "gaps": "No source found since October 2023 says a trade single window joining other agencies is in service; SARS runs a Single Window Portal of its own, and its National Single Window was still being phased in, with no completion date, in September 2026.",
+      "note": "Declarations are processed online, so stage 3. SARS describes its Single Window Portal as a single entry point, but said in September 2026 that the National Single Window was still being phased in, so not stage 4.",
       "as_at": "2026-12-19"
     }
   ]

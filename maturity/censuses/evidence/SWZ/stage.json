@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "census",
-      "stage": "4",
+      "stage": "5",
       "census": "taken",
       "results": "final",
-      "survey": "",
+      "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "SWZ-007;SWZ-001",
-      "gaps": "No source found reports a national household survey with results published in the last three years; the latest on record are MICS5 of 2014 and the 2006-2007 DHS. The release date of the 2017 census's third volume is not given.",
-      "note": "Stage 4c 2026-11-30: the planning ministry's documents page lists the third volume of the 2017 Population and Housing Census, so results of a census counted in the last ten years are out. The page is dated 2026 by year and read as published by the as-at, under the stager brief; no household survey is shown published in three years, so not 5.",
-      "as_at": "2026-11-30"
+      "stage_sources": "SWZ-007;SWZ-001;SWZ-009",
+      "gaps": "The release date of the 2025 Labour Force Survey results and of the third census volume are not given.",
+      "note": "The 2017 census's results are out (SWZ-007), and the 2025 Labour Force Survey's unemployment figures are published (SWZ-009), so every rung to 5 is met.",
+      "as_at": "2026-12-19"
     }
   ]
 }

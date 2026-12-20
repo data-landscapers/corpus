@@ -72,6 +72,7 @@ CIV,PI-SPI,Cote d'Ivoire,crossborder,instant payment platform,BCEAO,,2026-11-03-
 CIV,PI-SPI (Plateforme Interopérable du Système de Paiement Instantané),Cote d'Ivoire,crossborder,,,,2026-11-06-dpi-map-2026-11-12
 CIV,PI-SPI,UEMOA (all eight states),crossborder,"interoperable instant payment platform, 24/7",BCEAO,,2026-01-01-bceao-services-financiers-numeriques-uemoa-2024
 CIV,PI-SPI,Côte d'Ivoire,crossborder,PI-SPI,BCEAO,,2026-12-04-xwa-bceao-pi-spi-activity-175-participants
+CIV,PI-SPI,Côte d'Ivoire,crossborder,PI-SPI,BCEAO,,2026-12-19-civ-paiement-instantane-dans-l-uemoa-la-capi-veut-accelerer-la-revolution
 CMR,REasy,Cameroon,crossborder,REasy payment infrastructure (CFA franc to yuan),REasy,,2026-10-06-cmr-businesstechafrica-reasy-agl-pilot-china-imports
 CMR,PAPSS,Cameroon,crossborder,pan-African payment and settlement system,Afreximbank,,2026-08-25-africtelegraph-papss-cemac-cameroun
 CMR,PAPSS,Cameroon,crossborder,Pan-African Payment and Settlement System,PAPSS,"Extended Network, inbound only",2026-06-01-papss-payments-network-coverage-june-2026
@@ -92,6 +93,7 @@ CMR,GIMACPAY,Cameroon,crossborder,interoperable merchant payment,GIMAC,,2026-07-
 CMR,GIMACPAY,CEMAC (Cameroon),crossborder,,GIMAC,,2025-08-25-cmr-africanenda-gimac-building-an-inclusive-payment-ecosystem-in-central-a
 CMR,dLocal and Western Union partnership,International transfers paid into mobile payment accounts in Cameroon,crossborder,dLocal,dLocal; Western Union,,2026-12-14-dlocal-rachete-mint-code-solutions
 CMR,GIMACPAY,GIMACPAY,crossborder,GIMAC,,,2026-12-13-cmr-cash-tax-payment-sovereignty
+CMR,GIMAC (GIMACPAY),Cameroun,crossborder,GIMACPAY,"GIMAC, under BEAC mandate",,2026-12-17-cmr-forum-fintech-douala-usage-mobile-money
 COD,"Visa, M-PESA Africa and Onafriq stablecoin pilot",DR Congo,crossborder,stablecoin,"Visa, M-PESA Africa, Onafriq",,2026-07-06-visa-mpesa-onafriq-stablecoin-pilot-drc-techafricanews
 COD,Visa Pay,DR Congo,crossborder,Onafriq API,Visa,,2026-07-02 Visa tests stablecoins in DRC for cross-border payments (The EastAfrican)
 COD,PAPSS,Democratic Republic of the Congo,crossborder,,Afreximbank,,2026-09-22-cod-standard-drc-joins-papss
@@ -219,6 +221,7 @@ GHA,Project DESFT,Digital Economy Semi-Fungible Token,crossborder,,Bank of Ghana
 GHA,GhanaPay/ GIPS,Ghana,crossborder,,,,2026-11-06-dpi-map-2026-11-12
 GHA,eCedi (CBDC),Ghana,other,,,,2026-11-06-dpi-map-2026-11-12
 GHA,PAPSS,Ghana,crossborder,,,,2026-12-16-xwa-bawumia-ecowas-momo-interoperability-papss
+GHA,PAPSS,PAPSS,crossborder,,,,2026-12-18-gha-mohammed-zakou-writes-the-economics-of-confusion-when-momo-become-mone
 GIN,PAPSS,Guinea,other,,,possible future link,2026-07-28-guinea-ecofin-nimbapay-national-instant-payment-system
 GIN,NimbaPay,Guinea,crossborder,Mojaloop,BCRG,,2026-07-24-guinee-nimbapay-inclusion-financiere-infrastructure-numerique
 GIN,Orange Money,Orange Money,crossborder,USSD *144# and app,Orange Finances Mobiles Guinée,,2022-12-12-gin-guineematin-orange-money-transfert-international
@@ -398,6 +401,8 @@ NGA,Clea,Nigeria,crossborder,stablecoin-powered infrastructure,Clea,,2026-12-09-
 NGA,PAPSS,Nigeria,other,Pan-African Payment and Settlement System,Afreximbank,,2026-12-09-nga-firstbank-brings-papss-to-its-apps
 NGA,Flutterwave Nigeria-China payment corridor,NGA,crossborder,Flutterwave,Flutterwave,,2026-12-15-flutterwave-asia-nuvion-techmoran
 NGA,Flutterwave,Nigeria,crossborder,payment processor,Flutterwave,,2026-12-17-nga-at-moonshot-mtn-ceo-says-home-fibre-could-become-30-of-revenue
+NGA,PAPSS,Nigeria,crossborder,,,,2026-12-18-nga-campusbusiness-opay-palmpay-papss
+NGA,cNGN,Nigeria,other,naira-backed stablecoin,consortium including Convexity Technologies,,2026-12-17-nga-nigerias-pioneer-naira-backed-stablecoin-hits-n980bn
 RWA,Licence Passporting Framework,Rwanda,other,,Bank of Ghana and National Bank of Rwanda,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 RWA,CIPS (Cross-Border Interbank Payment System),China,crossborder,RMB clearing and settlement,People's Bank of China oversight,direct and indirect participants,2026-09-22-rwa-ktpress-bank-kigali-cips
 RWA,SWIFT,global,other,payment messaging network,,,2026-09-22-rwa-ktpress-bank-kigali-cips
@@ -529,6 +534,8 @@ UGA,Xend,UGA,crossborder,wallet interoperability network,TerraPay,,2026-12-16-ai
 UGA,PAPSS,Uganda,crossborder,,Afreximbank,,2026-12-16-regional-kcb-uganda-papss-launch
 UGA,Lipa Kama Kawaida,Uganda,crossborder,TerraPay Xend,Safaricom,,2026-12-17-tza-safaricom-extends-m-pesa-merchant-payments-to-uganda-rwanda-and-tanzan
 UGA,Xend,Uganda,crossborder,Airtel Money,TerraPay,,2026-12-16-zmb-airtel-money-partners-with-terrapay-to-simplify-cross-border-payments
+UGA,Pan-African Payment and Settlement System (PAPSS),Uganda,crossborder,,,,2026-12-17-uga-ecofin-kcb-uganda-papss
+UGA,PayPal integration with Equity Mobile App and Equity Business Online,Uganda,crossborder,PayPal,Equity Bank Uganda,,2026-12-17-uga-nilepost-equity-bank-paypal-partnership
 ZAF,CIPS,South Africa,crossborder,,CIPS,,2025-11-21-itweb-standard-bank-cips-live-sarb
 ZAF,CIPS,South Africa,crossborder,,CIPS,,2025-11-20-cips-goes-live-standard-bank-sarb-inauguration
 ZAF,CIPS,South Africa,crossborder,,China,,2025-06-19-standard-bank-first-african-bank-cips-access

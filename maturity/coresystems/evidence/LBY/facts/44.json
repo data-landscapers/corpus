@@ -1,0 +1,15 @@
+{
+ "slug": "2025-08-10-lby-customs-asycuda-project-foreign-technical-support",
+ "facts": [],
+ "systems": [
+  {
+   "system": "ASYCUDA",
+   "country_label": "منظومة الأسيكودا",
+   "class": "other",
+   "platform": "ASYCUDA",
+   "owner": "Libyan Customs Authority",
+   "tiers": ""
+  }
+ ],
+ "note": "Only a customs system is described; customs is outside the core government systems class."
+}

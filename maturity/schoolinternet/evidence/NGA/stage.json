@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "schools",
-      "stage": "no evidence",
+      "stage": "unplaced",
       "internet": "",
-      "curriculum": "",
+      "curriculum": "compulsory",
       "cap": "",
       "flags": "",
       "stage_sources": "",
-      "gaps": "Nothing found gives secondary schools with internet for teaching.",
-      "note": "Rebuild: no row on secondary schools with internet for teaching or on the curriculum is held. Nothing sets a rung.",
-      "as_at": "2026-11-13"
+      "gaps": "No figure for 2023 or later has been found for secondary schools with internet for teaching.",
+      "note": "Digital literacy and coding are compulsory for junior secondary pupils from 2025/2026, but with no figure for internet in schools no stage is set.",
+      "as_at": "2026-12-19"
     }
   ]
 }

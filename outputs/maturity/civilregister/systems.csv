@@ -86,6 +86,7 @@ CMR,digital civil registration programme,Cameroon,civil,,,,2026-11-23-cmr-promot
 COD,DHIS2,Masina civil status pilot,civil,DHIS2,UN joint project with Masina municipal civil status office,commune,2025-08-18-rdc-masina-digitalisation-etat-civil
 COD,Afritech/Idemia ID card and civil registration contract,RDC,other,,ONIP,,2024-09-04-cod-actualite-contrat-carte-identite-annule
 COD,Fichier général de la population (FGP),COD,other,,ONIP,,2026-12-09-cod-carte-identite-onip-souverainete-donnees
+COD,registre de naissance (Etat civil),RDC,civil,,,,2026-12-17-cod-rdc-le-nord-kivu-sans-acte-de-naissance-depuis-plus-d-une-annee-enfant
 COG,SIFEC (Système intégré des faits d'état civil),Congo,civil,software built by ACSI,Direction générale de l'administration du territoire / ACSI,,2026-09-23-cog-adiac-sifec-etat-civil-operationnalisation
 COG,SIFEC (Système intégré des faits d'état civil),Congo,civil,software built by ACSI,Direction générale de l'administration du territoire / ACSI,,2026-09-23-cog-adiac-sifec-etat-civil-operationnalisation
 COG,Système intégré de gestion de l'état civil,Congo,civil,,Ministry of Interior and Decentralisation,,2026-08-08-congo-civil-status-fraud-network-investigation
@@ -144,6 +145,7 @@ GAB,e.CNSS,Gabon,other,e.cnss.ga,CNSS,,2026-09-17-gab-gabonclic-cnss-revolution-
 GAB,Centre national d'état civil,Centre national d'état civil,civil,,Ministère de l'Intérieur,,2026-09-28-gab-etat-civil-le-gabon-engage-une-reforme-structurelle-pour-moderniser-so
 GHA,Births and Deaths Registry digital registration,Ghana,civil,,Births and Deaths Registry,regional and district registrars,2026-09-25-gha-unicef-bdr-and-kuami-eugene-push-for-improved-birth-registration-in-be
 GHA,Harmonised Births and Deaths Registry Portal,Ghana,civil,,Births and Deaths Registry,,2026-08-10-ghana-crvs-decade-architecture-of-visibility
+GHA,GHS E-Tracker (Birth Notification),Ghana,other,E-Tracker,Ghana Health Service,,2026-12-19-gha-nia-prepares-to-register-children-aged-05-for-ghana-card-pins-in-2027
 GIN,digital birth certificate system,Guinea,civil,"data centre moved from the Maison centrale to a new site, run by a contracted company",civil registry offices (communes),communes,2026-09-02-guinee-penurie-actes-naissance-numeriques
 GIN,Registre national des personnes physiques (RNPP),Guinee,other,,ONECI,,2026-07-25-guinee-oneci-ng-tech-innovation-identification-etat-civil
 GIN,Registre National de l'État Civil,Guinea,civil,,PN-RAVEC,,2026-01-17-ravec-kindia-atelier-textes-application-etat-civil-identification

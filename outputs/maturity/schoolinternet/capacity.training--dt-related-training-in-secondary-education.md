@@ -25,8 +25,8 @@ The AU Digital Education Strategy asks for half of institutions connected by 202
 | 3 Established | 3 |
 | 2 Nascent | 6 |
 | 1 Absent | 5 |
-| Unplaced | 11 |
-| No evidence | 19 |
+| Unplaced | 12 |
+| No evidence | 18 |
 
 ## Countries
 
@@ -236,6 +236,12 @@ No figure for secondary schools with internet for teaching has been found for 20
 
 Not established: No figure for 2023 or later has been found for secondary schools with internet for teaching.
 
+### Nigeria: Unplaced
+
+No figure for secondary schools with internet for teaching has been found for 2023 or later, so no stage is set.
+
+Not established: No figure for 2023 or later has been found for secondary schools with internet for teaching.
+
 ### Uganda: Unplaced
 
 A 2026 assessment counts secondary schools with any internet but not internet for teaching, so no stage is set.
@@ -309,12 +315,6 @@ No figure for secondary schools with internet for teaching has been found for 20
 Not established: Nothing found gives secondary schools with internet for teaching.
 
 ### Mozambique: No evidence
-
-No figure for secondary schools with internet for teaching has been found for 2023 or later, so no stage is set.
-
-Not established: Nothing found gives secondary schools with internet for teaching.
-
-### Nigeria: No evidence
 
 No figure for secondary schools with internet for teaching has been found for 2023 or later, so no stage is set.
 

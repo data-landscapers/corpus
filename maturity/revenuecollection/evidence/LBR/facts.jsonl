@@ -85,3 +85,5 @@
 {"n": 331, "slug": "2026-12-18-lbr-kanacash-first-fintech-live-pay-na-na", "facts": [], "systems": [], "note": "Nothing on electronic tax or fee payment."}
 {"n": 332, "slug": "2026-12-17-undp-seoul-msme-digital-ai-liberia", "facts": [], "systems": [], "note": "No electronic tax or fee payment."}
 {"n": 333, "slug": "2026-12-16-lbr-cbl-neps-participation-agreements-official", "facts": [], "systems": [], "note": "Improved revenue collection is only an expected benefit of NEPS."}
+{"n": 334, "slug": "2026-12-18-lbr-gmb-revenue-assurance-benchmark-mobile-operators", "facts": [], "systems": [{"system": "Revenue Assurance System for Mobile Network Operators", "country_label": "Liberia", "class": "other", "platform": "", "owner": "Liberia Revenue Authority", "tiers": ""}], "note": "Revenue assurance monitoring and IMEI tracking are not electronic payment of taxes or fees."}
+{"n": 335, "slug": "2026-12-17-gsma-lagos-to-brussels-data-protection-trust", "facts": [], "systems": [], "note": "Nothing on paying taxes or fees."}

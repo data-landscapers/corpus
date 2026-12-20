@@ -49,6 +49,7 @@ BEN,service-public.bj,Benin,eservices,web,,,2026-11-27-ben-la-cnss-impose-les-de
 BEN,national public services portal,Benin,eservices,service-public.bj,,,2026-11-30-ecofin-benin-cnss-certificate-applications-online
 BEN,CUSTOMS WEBB,Benin,other,web,Benin customs administration,,2026-11-27-ben-la-douane-fait-declarer-en-ligne-les-grosses-sommes-en-especes
 BEN,Service Public Benin,Benin,eservices,service-public.bj,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
+BEN,Customs Webb,Customs Webb,eservices,,Direction générale des Douanes,,2026-11-28-ben-douanes-beninoises-des-reformes-au-service-de-la-competitivite
 BFA,Service Public BF,Burkina Faso,eservices,service-public.gov.bf,Government of Burkina Faso,national,2026-05-07-burkina-faso-central-portal-e-services
 BFA,Lanaya and e-BDT,Burkina Faso,other,,Public treasury,national,2026-05-07-burkina-faso-central-portal-e-services
 BFA,Service Public BF,Burkina Faso,eservices,service-public.gov.bf,Government of Burkina Faso,national,2026-02-20-service-public-bf-lancement-portail-v2
@@ -347,6 +348,8 @@ KEN,eCitizen,Kenya,eservices,,,,2026-12-11-ken-kenya-airways-everest-ransomware-
 KEN,eCitizen,eCitizen,eservices,,Government of Kenya,,2026-12-15-kenya-allemagne-numerique
 KEN,eCitizen,Kenya,eservices,,Government of Kenya,,2026-12-14-ken-ict-ps-german-delegation-digital-cooperation
 KEN,JKIA e-gates,Kenya,other,airport immigration gates,Directorate of Immigration / KAA,,2026-12-17-ken-jkia-e-gates-clearance
+KEN,National Transport and Safety Authority portals,Kenya,eservices,,National Transport and Safety Authority,,2026-12-19-ken-court-orders-ntsa-portals-reinstated
+KEN,eCitizen portal,Kenya,eservices,,,,2026-12-19-ken-court-orders-ntsa-portals-reinstated
 LBR,LRA eServices,Liberia,other,,Liberia Revenue Authority,,2026-04-07-liberia-lra-adjustment-goods-and-services-tax-rates
 LBR,LITAS,Liberia,other,,,,2025-11-06-liberia-great-project-implementation-status-results-report-seq3
 LBR,e-GP,Liberia,other,,PPCC,,2025-11-06-liberia-great-project-implementation-status-results-report-seq3
@@ -376,6 +379,7 @@ LBY,Dawlati,Libya,eservices,,Government of National Unity,,2026-12-14-lby-lana-d
 LBY,Dawlati,Libya,eservices,,Government of National Unity,,2026-12-16-lby-dawlati-831-economic-registration-numbers
 LBY,دولتي (Dawlati),ليبيا,eservices,,حكومة الوحدة الوطنية الموقتة,,2026-12-17-lby-dawlati-civil-documents-final-form
 LBY,Dawlati (دولتي),Libya,eservices,,,,2026-12-17-lby-labour-ministry-data-linkage-dawlati
+LBY,NAVIS N4 Terminal Operating System,NAVIS N4,other,NAVIS N4,Julyana Free Zone,,2026-12-19-lby-julyana-free-zone-navis-n4-terminal-system
 LSO,RSL eServices (eForms),Lesotho,eservices,,Revenue Services Lesotho,,2026-10-16-lso-rsl-individual-taxpayer-registration-form
 LSO,integrated online services platform,Lesotho,eservices,,"Ministry of Information, Communications, Science, Technology and Innovation",,2026-05-14-lso-lestimes-moorosi-digitisation-interview
 LSO,E-Service Outlet Model,Lesotho,eservices,internet and print shops and mobile money agents,"Ministry of Information, Communications, Science, Technology and Innovation with UNDP",,2024-06-03-lso-undp-e-service-outlet-model
@@ -425,6 +429,7 @@ MDG,TradeNet,TradeNet,eservices,TradeNet,Customs with GasyNet SA,,2026-12-04-mdg
 MDG,"National Police website, online passport application services",Madagascar,eservices,,Police nationale,,2026-12-12-mdg-cyberattacks-platforms-offline-passport-services
 MDG,BASY EKY,BASY EKY,other,mobile app,Association TAVANDRA; adopted by the Ministry of Population and Solidarity,,2026-12-11-mdg-basy-eky-application-signalement-vbg
 MDG,SAFI,Madagascar,other,,Direction Générale des Impôts,,2025-09-24-mdg-direction-generale-des-impots-de-madagascar-accueil
+MDG,e-Lazao,e-Lazao,other,e-Lazao,Customs administration,,2026-12-18-mdg-lexpress-douane-toamasina-controles-numeriques
 MLI,Sigtas / E-Impot,Mali,other,DGI tax management system with teleservices module,Direction generale des impots,,2025-11-26-mali-dgi-recettes-electroniques
 MLI,SIF/GUF,Mali,eservices,,Primature,,2025-05-27-mli-apanews-quatre-plateformes-numeriques
 MLI,SYGOCE,Mali,other,,,,2025-05-27-mli-apanews-quatre-plateformes-numeriques
@@ -581,6 +586,7 @@ SDN,Baladna,Sudan,eservices,government data and transactions exchange platform,M
 SDN,Baladna,SDN,eservices,,,,2026-08-07-sdn-mof-state-minister-nazaha-launch-imminent
 SDN,Baldna (بلدنا),SDN,eservices,Baldna,Ministry of Digital Transformation and Communications,,2026-12-15-sdn-baldna-platform-humanitarian-aid-commission-services
 SDN,إيصالي (electronic collection and payment system),السودان,other,,وزارة المالية,,2026-12-16-sdn-sudani-tax-chamber-bulk-sms
+SDN,Baladna,Sudan,eservices,Baladna,Ministry of Digital Transformation and Communications,,2026-01-15-sdn-baladna-platform-electronic-trade-promise-risks
 SEN,e-Senegal,Senegal,eservices,web portal,Presidency / Prime Minister,national,2026-03-27-biometricupdate-e-senegal-portal
 SEN,ETAX,Senegal,other,web application,DGID,national,2026-09-03-dgid-e-dgid-plateformes-teleprocedures
 SEN,MON ESPACE PERSO,Senegal,other,web platform,DGID,national,2026-09-03-dgid-e-dgid-plateformes-teleprocedures
@@ -729,6 +735,9 @@ TUN,TUNEPS,Tunisia,other,TUNEPS,,,2025-12-28-tun-tuneps
 TUN,Tuneps II,Tunisia,other,Tuneps,Haicop,,2024-06-05-tun-tunisie-tuneps-ii-met-a-jour-la-passation-des-marches-publics-en-ligne
 TUN,TEJ,Tunisia,eservices,login-tej.finances.gov.tn,Ministry of Finance,,2024-09-20-tun-la-digitalisation-fiscale-atteint-un-nouveau-cap-avec-la-plateforme-te
 TUN,SINDA 2 online services platform,customs online services at services.douane.gov.tn,other,SINDA 2,Directorate General of Customs,,2026-12-16-tun-douane-sinda-2-plateforme-de-services-en-ligne
+TUN,Rokhsati,Tunisia,eservices,,General Directorate of Customs,,2026-05-12-tun-2-2026
+TUN,Amtiaati,Tunisia,eservices,,General Directorate of Customs,,2026-05-12-tun-2-2026
+TUN,Sinda 2,Tunisia,other,,General Directorate of Customs,,2026-05-12-tun-2-2026
 TZA,Ajira Portal,Tanzania,eservices,,,,2026-01-26 Tanzania's GovTech success raises bar for East Africa's digital states
 TZA,NeST,Tanzania,eservices,,,,2026-01-26 Tanzania's GovTech success raises bar for East Africa's digital states
 TZA,GovESB,Tanzania,other,,,,2026-01-26 Tanzania's GovTech success raises bar for East Africa's digital states

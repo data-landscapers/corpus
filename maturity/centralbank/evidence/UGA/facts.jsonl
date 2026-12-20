@@ -134,3 +134,8 @@
 {"n": 714, "slug": "2026-12-18-uga-ministry-of-trade-launches-e-services-portal-to-cut-paperwork-for-trad", "facts": [], "systems": [], "note": "Nothing on the central bank."}
 {"n": 715, "slug": "2026-12-18-xaf-norfund-budget-increase-75-percent", "facts": [], "systems": [], "note": "Nothing on a central bank."}
 {"n": 716, "slug": "2026-11-12-eac-expertise-france-tor-cybersecurity-expert-deep", "facts": [], "systems": [], "note": "Nothing on the central bank."}
+{"n": 719, "slug": "2026-12-17-uga-ecofin-kcb-uganda-papss", "facts": [{"sub_indicator": "centralbank", "aspect": "regional", "value": "live", "fact": "Ecofin Agency reports that five Ugandan banks, including KCB Bank Uganda, can send and receive payments through PAPSS.", "as_of": "2026-12-16", "date_precision": "day", "system": "Pan-African Payment and Settlement System (PAPSS)", "class": "oversight"}], "systems": [{"system": "Pan-African Payment and Settlement System (PAPSS)", "country_label": "Uganda", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": ""}
+{"n": 720, "slug": "2026-12-18-uga-nilepost-why-nira-matters-op-ed", "facts": [], "systems": [], "note": "No central bank role in payments is stated."}
+{"n": 721, "slug": "2026-12-18-uga-pawapay-mtn-degradation", "facts": [], "systems": [], "note": "Nothing on the central bank, its licensing, a switch or PAPSS."}
+{"n": 722, "slug": "2026-12-17-uga-nilepost-equity-bank-paypal-partnership", "facts": [], "systems": [], "note": "No central bank role is mentioned."}
+{"n": 723, "slug": "2026-05-06-ssd-complaint-ntb-001-360", "facts": [], "systems": [], "note": "No mention of the central bank or payment systems."}

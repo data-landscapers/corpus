@@ -109,6 +109,7 @@ EGY,Locust early-warning system,Egypt,sectorai,,Ministry of Agriculture and Land
 EGY,Senna,Senna,sectorai,,"Applied Innovation Center, MCIT",,2026-12-14-egy-mcit-national-ai-ecosystem
 EGY,Karnak Legal / intelligent judicial assistant,Karnak Legal,other,,"Applied Innovation Center, MCIT",,2026-12-14-egy-mcit-national-ai-ecosystem
 EGY,Remote diagnostic units,Presidential Initiative for Remote Diagnostics,other,Telemedicine,Ministry of Communications and Information Technology,,2026-12-17-egy-ict-minister-new-valley-digital-projects
+EGY,Robots and AI in surgical operations,Egypt,sectorai,,Ministry of Health,,2026-12-17-egy-draft-law-digital-healthcare-telehealth
 ERI,CAD4TB,CAD4TB,sectorai,offline software,Thirona and Delft Imaging,,2020-03-06-eri-delft-cad4tb-moh-tb-screening
 ERI,CAD4TB,Eritrea,sectorai,Delft Light,Ministry of Health,,2026-01-01-eri-delft-imaging-impact-eritrea-cad4tb
 ETH,national monitoring and evaluation platform,Ethiopia,sectorai,"unified digital platform ('One Plan, One Report')",Ministry of Planning and Development,national,2026-05-18-ethiopia-data-sovereignty-ai-monitoring-platform
@@ -299,6 +300,7 @@ NGA,Lagos State Smart Health Information Platform (SHIP),Nigeria,other,SHIP,Lago
 NGA,LexScript AI court transcription,Nigeria,sectorai,,LexScript AI (vendor); Akwa Ibom State Judiciary,state court,2026-12-11-nga-ai-in-nigerian-courts
 NGA,Nigeria AI Scaling Hub,Nigeria,other,,,,2025-11-19-crs-1601-2025014510-01-2025-nigeria-ai-scaling-hub-implementation
 NGA,Farmer.Chat,Nigeria,other,,Digital Green,,2025-11-11-crs-1601-2025014349-03-2025-ai-advisory-digital-green-farmer-chat
+NGA,CI Tracker,Nigeria,other,AI-powered application,Convexity Technologies,,2026-12-17-nga-nigerias-pioneer-naira-backed-stablecoin-hits-n980bn
 RWA,Horizon1000,Rwanda,sectorai,,Gates Foundation and OpenAI,primary healthcare clinics,2026-01-22 Gates Foundation and OpenAI Commit $50m to AI-Powered Health Systems in Africa
 RWA,Kubaka.gov.rw,Rwanda,other,national building permits platform,MININFRA and Rwanda Housing Authority,,2025-11-05-rwa-yesterday-our-team-at-the-rwanda-ministry-of-infrastructure-mininfra-a
 RWA,Chidi,Rwanda,sectorai,Anthropic Claude model,ALX,pilot with educators and higher learning institutions,2025-11-18-rwa-alx-anthropic-and-the-government-of-rwanda-launch-landmark-ai-learning
@@ -389,6 +391,7 @@ TZA,AI diabetic retinopathy screening trial,Tanzania,sectorai,,,,2026-11-06-why-
 TZA,NeST,Tanzania,sectorai,,PPRA,,2026-05-11-tza-from-bureaucracy-to-bytes-digitalization-reshaping-tanzania-s-procurem
 TZA,AI at Muhimbili Orthopaedic Institute,TZA,sectorai,,Muhimbili Orthopaedic Institute,,2026-02-02-tza-moi-yaanzisha-huduma-ya-upasuaji-kwa-kutumia-akili-unde
 TZA,Jamii LLM,Jamii LLM,other,,Government of Tanzania,,2026-12-07-tza-mazana-ict-ai-east-africa-digital-leaders-forum
+TZA,telematics,Tanzania,sectorai,,Land Transport Regulatory Authority (Latra),,2026-12-18-tza-citizen-latra-ai-cameras-buses
 UGA,GAINAfrica crop-disease app,Uganda,sectorai,,GAINAfrica project,,2026-08-25-aimnews-gainafrica-generative-ai-pilot
 UGA,CAD4TB,Uganda,sectorai,"AI-assisted digital chest X-ray, computer-aided diagnosis",TB screening programme,,2025-11-24-uga-cad4tb-s-precision-play-threshold-45-optimizes-tb-screening-in-westnil
 UGA,VectorCam,Uganda,sectorai,smartphone app; posts data to DHIS2,"Makerere University, Johns Hopkins University, Ministry of Health",,2025-09-09-uga-vectorcam-project-makerere-johns-hopkins-and-moh-to-scale-up-ai-powere

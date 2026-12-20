@@ -29,3 +29,8 @@ COD,WACS,West Africa Cable System,route,,,,2026-11-19-cog-wacs-subsea-cable-retu
 COD,Paratus Mombasa-Goma route,DR Congo,route,,Paratus,,2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre
 COD,Muanda landing station,COD,route,,,,2026-12-12-cod-socof-ttcl-kalemie-kigoma-fibre
 COD,WACS,DRC,route,submarine cable,,,2026-01-30-cod-mediacongo-irhambi-katana-coupure
+COD,2Africa,COD,route,,,,2026-12-18-cod-muanda-landing-unreachable-40min
+COD,West Africa Cable System (WACS),COD,route,,,,2026-12-18-cod-muanda-landing-unreachable-40min
+COD,2Africa,COD,route,,,,2026-12-17-cod-muanda-landing-unreachable-2h
+COD,West Africa Cable System (WACS),COD,route,,,,2026-12-17-cod-muanda-landing-unreachable-2h
+COD,West Africa Cable System (WACS),COD,route,,,,2026-02-01-cod-rdc-wacs-retour-a-la-normale-travaux

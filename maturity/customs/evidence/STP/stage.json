@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "customs",
-      "stage": "3",
+      "stage": "4",
       "system": "inservice",
-      "window": "",
+      "window": "window",
       "exchange": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "STP-002;STP-001",
-      "gaps": "No source found since October 2023 says a trade single window is in service.",
-      "note": "ASYCUDA World 4.4 went live across the national territory in May 2025, so stage 3. No source describes a trade single window.",
+      "stage_sources": "STP-004;STP-002",
+      "gaps": "No source found since October 2023 says customs exchanges data through a system open to its whole regional community.",
+      "note": "The UN's ASYCUDA Programme said in February 2026 that an ASYCUDA-based single window supports customs operations and strengthens coordination between agencies, so stage 4. No exchange with the regional community has been found.",
       "as_at": "2026-12-19"
     }
   ]

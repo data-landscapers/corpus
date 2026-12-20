@@ -42,6 +42,7 @@ KEN,705,2026-12-11-ken-kictanet-warns-against-blanket-child-social-media-bans,ge
 KEN,707,2026-12-11-ken-kenya-airways-everest-ransomware-claim,general,standing,in-force,2026-12-11,"Data Protection Act, 2019",KEN-054,system,2026-12-13
 KEN,717,2026-12-15-ken-kictanet-toto-tech-festival-childrens-declaration-ai,general,authority,constituted,2026-12-13,Office of the Data Protection Commissioner,KEN-086,system,2026-12-16
 KEN,744,2026-12-18-ken-vellum-2026-unpacked-digital-policies,general,authority,constituted,2026,Office of the Data Protection Commissioner,KEN-086,system,2026-12-19
+KEN,747,2026-12-18-ken-kictanet-cross-platform-online-scams,general,authority,constituted,2026-12-16,Office of the Data Protection Commissioner,KEN-086,system,2026-12-19
 LBR,142,2026-11-02-lbr-concerns-mount-over-nir-us-52m-biometric-id-concession-jeopardizing-jo,general,standing,enacted,2026-03,Personal Data Protection and Privacy Act,LBR-139,source,2026-11-08
 MAR,139,2026-07-28-mar-morocco-s-answer-on-ai-election-content-the-prohibition-is-the-rule-th,general,application,activity,2026-07-28,CNDP communique on AI and personal data,,"ruled: classed `authority`, not `general` (housekeeping 29); restates application `activity`, held as MAR-006",2026-10-23
 MAR,139,2026-07-28-mar-morocco-s-answer-on-ai-election-content-the-prohibition-is-the-rule-th,general,authority,constituted,2026-07-28,CNDP,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as MAR-005",2026-10-23
@@ -108,6 +109,7 @@ NGA,742,2026-12-16-nga-plpg-legal-trains-lawyers-data-protection-ai-governance,g
 NGA,742,2026-12-16-nga-plpg-legal-trains-lawyers-data-protection-ai-governance,general,standing,in-force,2026-12-16,Nigeria Data Protection Act 2023,NGA-142,unrecovered,2026-12-18
 NGA,746,2026-12-18-nga-national-digital-cloud-policy-analysis,general,standing,in-force,2026-12-18,Nigeria Data Protection Act 2023,NGA-142,unrecovered,2026-12-19
 NGA,747,2026-12-16-nga-nitda-scale-framework-digital-commerce,general,standing,enacted,2026-12-16,Nigeria Data Protection Act,NGA-121,system,2026-12-19
+NGA,750,2026-12-17-gsma-lagos-to-brussels-data-protection-trust,general,authority,constituted,2026-12-17,Nigeria Data Protection Commission,NGA-120,system,2026-12-19
 SEN,332,2026-11-30-sen-cdp-senegal-atelier-plan-strategique-2026-2028,general,authority,constituted,2026-11-30,CDP,SEN-030,system,2026-12-02
 TGO,239,2026-12-01-tgo-ipdcp-rendez-vous-du-droit-et-de-la-tech-cotonou-sector-guides,general,authority,constituted,2026-12-01,IPDCP,TGO-053,"ruled: restates the IPDCP acting, already held (4c 2026-12-02)",2026-12-02
 TGO,240,2026-12-01-tgo-ipdcp-tgo-ecommerce-strategy,general,authority,constituted,2026-12-01,Instance de Protection des Donnees a Caractere Personnel (IPDCP),TGO-055,"ruled: restates the IPDCP acting, already held (4c 2026-12-02)",2026-12-02
@@ -146,6 +148,7 @@ ZAF,529,2026-04-09-xaf-strathclyde-digital-health-sovereignty-dataset-workbook,g
 ZAF,550,2026-12-08-zaf-national-assembly-recommends-advocate-lebogang-stroom-to-chair-information,general,standing,in-force,2026-12-08,"Protection of Personal Information Act, 2013",ZAF-067,system,2026-12-11
 ZAF,563,2026-12-11-zaf-information-regulator-stats-sa-mou-linkedin,general,standing,in-force,2026-12-11,POPIA,ZAF-063,system,2026-12-16
 ZAF,581,2026-12-18-zaf-google-rain-liquid-telecoms-bill-spectrum,general,standing,in-force,2026-12-18,Protection of Personal Information Act (POPIA),ZAF-111,system,2026-12-19
+ZAF,582,2026-12-18-zaf-sportsmans-warehouse-yotpo-breach,general,standing,in-force,2026-12-18,Protection of Personal Information Act (Popia),ZAF-111,system,2026-12-19
 ZWE,285,2026-12-01-zwe-ictworks-zwe-health-records,general,authority,constituted,2026-12-01,POTRAZ,ZWE-078,system,2026-12-02
 ZWE,285,2026-12-01-zwe-ictworks-zwe-health-records,general,standing,in-force,2022-03,Cyber and Data Protection Act,ZWE-086,system,2026-12-02
 ZWE,294,2026-12-07-zwe-starlink-point-of-presence-data-sovereignty,general,standing,in-force,2026-12-07,Cyber and Data Protection Act,ZWE-086,system,2026-12-08
