@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-20
+period: 2026-11-01 to 2026-12-20
 place: COD
-ledger_rows: 65
+ledger_rows: 66
 not_held: 5
-record: 8f1fd3239516
+record: 45d077c1527e
 ---
 
 # News, Nov – Dec 2026
@@ -526,6 +526,14 @@ The DRC began work on a National Trade Hub at a Kinshasa workshop on 18 December
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[RDC-Tunisie : signature d’un mémorandum d’entente portant sur l’instauration du Hub national du commerce](https://acp.cd/economie/rdc-tunisie-signature-dun-memorandum-dentente-portant-sur-linstauration-du-hub-national-du-commerce/)** — Agence Congolaise de Presse, 19 December 2026
+
+MoU with Tunisia's Addinn for a National Trade Hub and Observatory; to enter DR Congo's Commercial Code, AfCFTA-linked.
+
+</div>
+
 </div>
 
 ### Digital Identity and CRVS
@@ -943,6 +951,20 @@ The Assembly's president launched the "Horizon 2030" paperless programme on 15 D
 **[RDC : l’Assemblée nationale reçoit 780 ordinateurs pour accélérer sa transformation numérique à l’horizon 2030](https://acp.cd/nation/rdc-lassemblee-nationale-recoit-780-ordinateurs-pour-accelerer-sa-transformation-numerique-a-lhorizon-2030/)** — Agence Congolaise de Presse (ACP), 16 December 2026
 
 The National Assembly of the DR Congo launched a digitisation programme on 15 December 2026, aiming to work without paper by 2030. It received 780 of 1,000 planned computers and saw a demonstration of the Plenum sitting platform.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National mechanism for monitoring and evaluating government actions (MeSAG)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guylain Nyembo réceptionne des équipements avec l’UNICEF pour lancer le MeSAG](https://www.journaldekinshasa.com/guylain-nyembo-receptionne-des-equipements-avec-lunicef-pour-lancer-le-mesag/)** — Journal de Kinshasa, 18 December 2026
+
+MeSAG government results-monitoring mechanism gets UNICEF-backed IT equipment; feeds SISAG data and PPBSE cycle.
 
 </div>
 
