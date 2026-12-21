@@ -3,9 +3,9 @@ title: Seychelles — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: SYC
-ledger_rows: 25
+ledger_rows: 26
 not_held: 6
-record: a323de281524
+record: 7ba7d2cf28c7
 ---
 
 # News, Nov – Dec 2026
@@ -293,6 +293,8 @@ Summarised under [Connectivity](#connectivity).
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
@@ -323,6 +325,22 @@ Seychelles' Department of Blue Economy signed two open-ended data-sharing memora
 **[MECENR and NBS strengthen collaboration on climate and environmental data](https://www.nation.sc/articles/33377/mecenr-and-nbs-strengthen-collaboration-on-climate-and-environmental-data)** — Seychelles Nation, 27 November 2026
 
 Seychelles' environment, climate and energy ministry and the National Bureau of Statistics signed a memorandum of understanding on climate, environmental and energy data, reported on 27 November 2026. It sets a framework for timely and secure data sharing between them. The signing date is not stated.
+
+</div>
+
+</div>
+
+### Digital Payments and Fintech
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Virtual asset service provider regime</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Seychelles grants first virtual asset licences to Bybit and eToro](https://www.seychellesnewsagency.com/articles/22853/seychelles-grants-first-virtual-asset-licences-to-bybit-and-etoro)** — Seychelles News Agency, 21 December 2026
+
+Bybit and eToro licensed 17 Dec 2026, first under the VASP Act; other applications still under assessment.
 
 </div>
 
