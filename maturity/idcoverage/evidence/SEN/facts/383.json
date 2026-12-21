@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-20-sen-lancement-de-la-plateforme-sunu-csu-pour-faciliter-lenrolement-a-la-couverture-m",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Sunu CSU",
+   "country_label": "Sunu CSU",
+   "class": "other",
+   "platform": "app",
+   "owner": "SNCSU",
+   "tiers": ""
+  }
+ ],
+ "note": "Sunu CSU is a health coverage enrolment app, a sectoral ID with no count of people enrolled in the national ID."
+}

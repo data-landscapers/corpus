@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-18-ken-taifa-one-unified-government-platform",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Taifa One",
+   "country_label": "Kenya",
+   "class": "other",
+   "platform": "",
+   "owner": "ICTA shared service for the Ministry of ICT and the Digital Economy",
+   "tiers": "announced, not launched"
+  }
+ ],
+ "note": "Taifa One is announced, not launched, and its second factor is a staff sign-in, not a check of a person's ID."
+}
