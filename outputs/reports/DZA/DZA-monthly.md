@@ -3,9 +3,9 @@ title: Algeria — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: DZA
-ledger_rows: 60
+ledger_rows: 62
 not_held: 6
-record: b4bab5809730
+record: 543e90227593
 ---
 
 # News, Nov – Dec 2026
@@ -175,6 +175,14 @@ Algeria's data protection authority, the ANPDP, announced its deliberation numbe
 **[الجزائر تدافع عن ذكاء اصطناعي مسؤول وأخلاقي وشامل](https://www.ech-chaab.com/new/2026/12/19/%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1-%d8%aa%d8%af%d8%a7%d9%81%d8%b9-%d8%b9%d9%86-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%85%d8%b3%d8%a4%d9%88%d9%84-%d9%88%d8%a3/)** — El Chaab (الشعب), 19 December 2026
 
 Algeria told the World AI Cooperation Organisation in Shanghai in December 2026 that AI governance should not rest on unilateral choices or big-company monopoly. It asked for fair geographic representation in the secretariat and decisions by consensus.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Ten African founder states named; council elects Ma Zhaoxu chair and Chen Jie secretary-general.
 
 </div>
 
@@ -1020,6 +1028,20 @@ Huawei Algeria and the GAAN, a grouping of Algerian digital companies, signed a 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Felah Linx farm platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[“فلاح لينكس”… منصة رقمية لربط الفلاحين بالخبراء والأسواق والذكاء الاصطناعي](https://www.echoroukonline.com/%d9%81%d9%84%d8%a7%d8%ad-%d9%84%d9%8a%d9%86%d9%83%d8%b3-%d9%85%d9%86%d8%b5%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d9%84%d8%b1%d8%a8%d8%b7-%d8%a7%d9%84%d9%81%d9%84%d8%a7%d8%ad%d9%8a%d9%86-%d8%a8)** — Echorouk El Yawmi, 20 December 2026
+
+Founder profile: proposed platform linking smallholders to experts, suppliers and markets, with an AI dashboard.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -1047,6 +1069,20 @@ The African Development Bank posted contract awards on 17 November 2026 for two 
 **[Contract Awards - Study 2: Development of Hybrid Transversal Skills Modules and Operational Preparation of a Multi-Centre Pilot in Algeria - AHHD](https://www.afdb.org/en/documents/contract-awards-study-2-development-hybrid-98630)** — African Development Bank Group, 17 November 2026
 
 The African Development Bank posted a contract award on 17 November 2026 for a study on hybrid transversal-skills modules for Algeria. The study also prepares the operational framework for a multi-centre digital vocational training pilot. It is the second of two studies, described with the first in the Algeria vocational training entry.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Senior technician diploma in cybersecurity (vocational training ministry)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تخرج أول دفعة من التقنيين السامين في الأمن السيبراني](https://www.echoroukonline.com/%d8%aa%d8%ae%d8%b1%d8%ac-%d8%a3%d9%88%d9%84-%d8%af%d9%81%d8%b9%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%aa%d9%82%d9%86%d9%8a%d9%8a%d9%86-%d8%a7%d9%84%d8%b3%d8%a7%d9%85%d9%8a%d9%86-%d9%81%d9%8a-%d8%a7%d9%84)** — Echorouk El Yawmi, 21 December 2026
+
+First senior cybersecurity technicians graduate; training now in 22 wilayas and 47 institutions, 3,171 enrolled.
 
 </div>
 
