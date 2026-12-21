@@ -3,9 +3,9 @@ title: Kenya — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: KEN
-ledger_rows: 195
+ledger_rows: 206
 not_held: 5
-record: ffda8e363da2
+record: ecc6135ed75c
 ---
 
 # News, Nov – Dec 2026
@@ -257,6 +257,20 @@ The Communications Authority of Kenya is developing a regulatory framework for A
 **[Kenya moves to strengthen fight against online fraud as Parliament approves cybercrime treaty](https://www.pulse.co.ke/story/kenya-approves-budapest-convention-on-cybercrime-as-parliament-clears-accession-2026121207102511845)** — Pulse Kenya, 12 December 2026
 
 Kenya's National Assembly has approved accession to the Budapest Convention on Cybercrime, as reported in December 2026. The government must still deposit the instrument of accession, and the treaty takes effect for Kenya three months later.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Persons with Disabilities Act 2025</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Starting on the Right Track: What Africa’s Persons with Disabilities Want from AI](https://www.kictanet.or.ke/starting-on-the-right-track-what-africas-persons-with-disabilities-want-from-ai/)** — KICTANet, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+IGF 2026 disability session wants AI impact assessments and accessibility conditions on government contracts.
 
 </div>
 
@@ -728,6 +742,20 @@ Kenya handed over the secretary-generalship of the African Telecommunications Un
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Iran-Kenya joint committee on ICT</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Iran, Kenya agree to set up joint committee to boost ties in ICT](https://www.tehrantimes.com/news/533336/Iran-Kenya-agree-to-set-up-joint-committee-to-boost-ties-in)** — Tehran Times, 20 December 2026
+
+Iranian state account of IGF Nairobi talks: joint ICT committee, e-government and start-up links.
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -785,6 +813,20 @@ The Eastleigh Voice reported on 3 December 2026 that analysts warn of a risk. Th
 **[Gachagua vows January protests over proposed 2027 elections technology](https://www.standardmedia.co.ke/politics/article/2001563759/gachagua-vows-january-protests-over-proposed-2027-elections-technology)** — The Standard, 6 December 2026
 
 Rigathi Gachagua, leader of Kenya's Democracy for the Citizens Party, vowed on 6 December 2026 to organise street protests in January 2027. The aim is to stop Miru Systems technology being used in the 2027 General Election. He alleged that the technology had been associated with electoral manipulation in other countries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trustori Public Truth Engine</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Truth as a casualty of politics](https://nation.africa/kenya/blogs-opinion/opinion/truth-as-a-casualty-of-politics-11256030)** — Daily Nation, 21 December 2026
+
+KHRC board member on AI-era disinformation before 2027 poll and the limits of automated truth tools.
 
 </div>
 
@@ -1368,6 +1410,14 @@ Kenya's National Cybersecurity Agency Board, chaired by Martin Koyabe, was inaug
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Murkomen on cyber attacks, why he’d gladly meet Sebo again, lessons from two years as Interior CS](https://nation.africa/kenya/weekly-review/murkomen-cyber-attacks-sebo-lessons-two-years-interior-cs-11255264)** — Daily Nation, 20 December 2026
+
+Police CCTV and digital OB procurement closing; cyber agency under acting CEO after KAA and e-Citizen attacks.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1517,6 +1567,70 @@ An IGF session on 16 December 2026 heard that Kenya's government has endorsed th
 **[UPU conducts cyber resilience workshop for Posta Kenya](https://www.techreviewafrica.com/news/8851/upu-conducts-cyber-resilience-workshop-for-posta-kenya)** — Tech Review Africa, 16 December 2026
 
 The Universal Postal Union ran a cyber resilience workshop with Posta Kenya in Nairobi. It drew 35 participants from 13 departmental groupings. A Cyber Resilience Action Plan is the expected outcome.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bank losses to fraud</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenyan Bank Loses Kshs6.48 Million In 17 Minutes](https://cioafrica.co/kenyan-bank-loses-kshs6-48-million-in-17-minutes/)** — CIO Africa, 20 December 2026
+
+CBK letter counts 21 bank cyber incidents in Q4 to 17 December against eight in Q3; vendors to be held to account.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank cyber-control instructions to lenders, December 2026</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenyan Bank Loses Kshs6.48 Million In 17 Minutes](https://cioafrica.co/kenyan-bank-loses-kshs6-48-million-in-17-minutes/)** — CIO Africa, 20 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity incidents reported by commercial banks</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenyan Bank Loses Kshs6.48 Million In 17 Minutes](https://cioafrica.co/kenyan-bank-loses-kshs6-48-million-in-17-minutes/)** — CIO Africa, 20 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unauthorised access attempt on Bank of India's Kenya mobile app</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenyan Bank Loses Kshs6.48 Million In 17 Minutes](https://cioafrica.co/kenyan-bank-loses-kshs6-48-million-in-17-minutes/)** — CIO Africa, 20 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bank of India reports second cyber incident in overseas operations in three days](https://www.cnbctv18.com/business/companies/bank-of-india-reports-second-cyber-incident-in-overseas-operations-in-three-days-20058384.htm)** — CNBC TV18, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+Unauthorised access attempt on Uganda mobile banking app, days after a similar one in Kenya.
 
 </div>
 
@@ -1948,6 +2062,22 @@ Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom and Airtel link mobile money networks to open three million merchants across six markets](https://fintechmagazine.africa/2026/12/19/safaricom-and-airtel-link-mobile-money-networks-to-open-three-million-merchants-across-six-markets/)** — Fintech Magazine Africa, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Rival wallets open to each other across six markets over TerraPay; over three million merchants, no extra customer fee.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom Expands M-PESA Cross-Border Payments to Tanzania, Uganda and Rwanda](https://techafricanews.com/2026/12/21/safaricom-mpesa-cross-border-payments-tanzania-uganda-rwanda/)** — Tech Africa News, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Merchant fee free below KES 500, else 0.55% capped at KES 200; over 5,000 transactions within hours of launch.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1973,6 +2103,20 @@ Summarised under [Connectivity](#connectivity).
 **[KCB M-PESA announces service disruption affecting mobile banking](https://peopledaily.digital/news/kcb-m-pesa-announces-service-disruption-affecting-mobile-banking)** — People Daily, 18 December 2026
 
 KCB M-PESA told customers on 18 December 2026 of a temporary service disruption. It gave no cause, scale or restoration time.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">M-PESA service disruptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Kenya M-Pesa services](https://status.pawapay.io/incidents/qr9q73bqh47d)** — pawaPay (status page), 21 December 2026
+
+M-Pesa deposit degradation logged 13 December, fix posted 21 December.
 
 </div>
 
@@ -2264,6 +2408,20 @@ Kenya's new tertiary education funding law requires a central database of schola
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social Health Authority centralised provider onboarding</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SHA: Hospitals without new contracts to stop admitting patients in January](https://nation.africa/kenya/health/sha-hospitals-without-new-contracts-to-stop-admitting-patients-in-january-11256858)** — Daily Nation, 21 December 2026
+
+No new SHA-funded admissions from 1 January 2027 at facilities yet to sign 2026-2029 contracts.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -2379,6 +2537,14 @@ Kenya's electoral commission chair, Erastus Ethekon, confirmed that Miru Systems
 **[Why Smartmatic wants IEBC to cancel Sh1.12bn voter kits tender](https://nation.africa/kenya/news/politics/why-smartmatic-wants-iebc-to-cancel-sh1-12bn-voter-kits-tender-11247126)** — Daily Nation, 12 December 2026
 
 Smartmatic has asked Kenya's procurement review board to suspend the award of a voter identification kit tender to South Korea's Miru for 2027. It says Miru's price is abnormally low and was not investigated.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IEBC, Miru defend Sh14.3bn election technology tender, cite Sh1.57bn cost advantage](https://nation.africa/kenya/news/iebc-miru-defend-sh14-3bn-election-technology-tender-cite-sh1-57bn-cost-advantage-11255792)** — Daily Nation, 20 December 2026
+
+Laxton priced 50,000 biometric devices against 60,000 required, IEBC says; review board hearing 22 December.
 
 </div>
 
@@ -2543,6 +2709,14 @@ An opinion article of 10 December 2026 asks Kenya's MPs to stop a revenue assura
 **[Kenyans to report crimes via digital OB system from January 2027](https://www.kenyanews.go.ke/kenyans-to-report-crimes-via-digital-ob-system-from-january-2027/)** — Kenya News Agency, 14 December 2026
 
 Kenya's Interior Cabinet Secretary said in December 2026 that the public will be able to file police Occurrence Book reports by mobile phone from January 2027. A police command and control centre is nearing completion.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Murkomen on cyber attacks, why he’d gladly meet Sebo again, lessons from two years as Interior CS](https://nation.africa/kenya/weekly-review/murkomen-cyber-attacks-sebo-lessons-two-years-interior-cs-11255264)** — Daily Nation, 20 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
 
 </div>
 
@@ -3078,6 +3252,14 @@ Kenya's ICT ministry presented its digital programmes at an event during the 202
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Looks To China And Britain For AI Skills](https://cioafrica.co/kenya-looks-to-china-and-britain-for-ai-skills/)** — CIO Africa, 20 December 2026
+
+Four asks of China-led WAICO set beside British-funded AI training project; 144,704 trained under Jitume.
+
+</div>
+
 </div>
 
 ### Training and skills
@@ -3172,6 +3354,14 @@ Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenya Looks To China And Britain For AI Skills](https://cioafrica.co/kenya-looks-to-china-and-britain-for-ai-skills/)** — CIO Africa, 20 December 2026
+
+Summarised under [Literacy](#literacy).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3227,6 +3417,20 @@ A consortium led by the African Telecommunications Union won a UK Foreign, Commo
 **[Rongo University awarded UNESCO chair on ethical artificial intelligence](https://www.standardmedia.co.ke/health/tech-innovation/article/2001562593/rongo-university-awarded-unesco-chair-on-ethical-artificial-intelligence)** — The Standard, 19 November 2026
 
 Rongo University was awarded a UNESCO Chair on Ethical Artificial Intelligence for 2027 to 2031, reported on 19 November 2026. It will run the chair with Germany's RWTH Aachen University under the UNESCO/UNITWIN programme. Prof Fredrick Ogenga is chairholder. Research covers ethical AI for climate action and digital peacebuilding.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Research on alternative media and election misinformation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Truth as a casualty of politics](https://nation.africa/kenya/blogs-opinion/opinion/truth-as-a-casualty-of-politics-11256030)** — Daily Nation, 21 December 2026
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
 
 </div>
 
@@ -3328,6 +3532,20 @@ Summarised under [Connectivity](#connectivity).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Samsung smartphones sold on credit</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Revealed: Over two million Samsung phones bought on credit as Lipa Pole Pole appetite grows](https://nation.africa/kenya/business/revealed-over-two-million-samsung-phones-bought-on-credit-as-lipa-pole-pole-appetite-grows-11255840)** — Daily Nation, 20 December 2026
+
+Samsung says credit is 65% of its Kenya mobile sales; Knox Guard locks phones of late payers.
+
+</div>
+
+</div>
+
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
@@ -3403,6 +3621,30 @@ Kenya's ICT Cabinet Secretary William Kabogo and Chinese Ambassador Guo Haiyan d
 **[Kenya seeks Chinese support for digital economy and AI development](https://www.kbc.co.ke/kenya-seeks-chinese-support-for-digital-economy-and-ai-development/)** — Kenya Broadcasting Corporation, 5 November 2026
 
 Summarised under [China activities](#china-activities).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenya Looks To China And Britain For AI Skills](https://cioafrica.co/kenya-looks-to-china-and-britain-for-ai-skills/)** — CIO Africa, 20 December 2026
+
+Summarised under [Literacy](#literacy).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya joins founding members of World AI Cooperation Organisation at inaugural meeting in Shanghai](https://techreviewafrica.com/news/8930/kenya-joins-founding-members-of-world-ai-cooperation-organisation-at-inaugural-meeting-in-shanghai)** — Tech Review Africa, 21 December 2026
+
+Names ten African founding members; Ma Zhaoxu chairs council, Chen Jie is Secretary-General.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Ten African founder states named; council elects Ma Zhaoxu chair and Chen Jie secretary-general.
 
 </div>
 
