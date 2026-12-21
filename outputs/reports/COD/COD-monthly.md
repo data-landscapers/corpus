@@ -3,9 +3,9 @@ title: DR Congo — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: COD
-ledger_rows: 66
+ledger_rows: 67
 not_held: 5
-record: 036f81b6f743
+record: ac9241e33326
 ---
 
 # News, Nov – Dec 2026
@@ -371,6 +371,20 @@ Deutsche Welle reported on 15 December 2026 that residents of Fizi territory in 
 **[Sud-Kivu: le territoire de Fizi privé de téléphone et d'internet depuis plus de cinq mois](https://kivumedia.com/sud-kivu-le-territoire-de-fizi-prive-de-telephone-et-d-internet-depuis-plus-de-cinq-mois/)** — KivuMedia, 16 December 2026
 
 Fizi territory in South Kivu has been without phone and internet for more than five months, according to KivuMedia on 16 December 2026. Reporters Without Borders dates the cut to 3 July 2026 and attributes it to the Congolese army. The local administrator ties restoration to security.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile-network disruption in Bunia, Ituri</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les perturbations des réseaux de téléphonie mobile compliquent le quotidien des habitants de Bunia](https://www.radiookapi.net/2026/12/20/actualite/societe/les-perturbations-des-reseaux-de-telephonie-mobile-compliquent-le)** — Radio Okapi, 20 December 2026
+
+Dropped calls, weak internet and stalled money transfers since early December; operators silent.
 
 </div>
 
