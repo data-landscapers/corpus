@@ -1,11 +1,11 @@
 ---
 title: South Sudan — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: SSD
-ledger_rows: 25
+ledger_rows: 30
 not_held: 9
-record: 4d30280e194a
+record: 956bd05dfe61
 ---
 
 # News, Nov – Dec 2026
@@ -70,6 +70,20 @@ South Sudan has cut regional voice call rates under the EAC One Network Area to 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Connection to the East African Payment System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Sudan Strengthens Capacity as is Prepares to Join the East African Payment System](https://www.eac.int/press-releases/145-financial-sector/3718-south-sudan-strengthens-capacity-as-is-prepares-to-join-the-east-african-payment-system)** — East African Community, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Juba central bankers train in Dar es Salaam ahead of joining the regional payment system.
+
+</div>
+
+</div>
+
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -112,6 +126,20 @@ Bayobab, an MTN Group company, said on 22 October 2026 that civil works and fibr
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">MTN service in Yambio, Western Equatoria</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BUSINESS: Yambio business community calls for improved MTN networking system](https://www.onecitizendaily.com/index.php/2026/11/20/business-yambio-business-community-calls-for-improved-mtn-networking-system/)** — One Citizen Daily Newspaper, 20 November 2026
+
+Traders complain of poor, costly service; MTN cites Mundri backbone faults and peak congestion.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">MTN South Sudan customer base</p>
 
 <div class="bulletin-item" markdown="1">
@@ -147,6 +175,20 @@ South Sudan's National Communication Authority held a forum with stakeholders to
 **[South Sudan faces digital readiness test as EAC launches regional AI strategy](https://informereastafrica.com/index.php/east-africa/south-sudan-faces-digital-readiness-test-as-eac-launches-regional-ai-strategy)** — Informer East Africa, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 The East African Community's new digital and AI strategies raise questions about South Sudan's readiness. A March 2026 national report estimated internet use at 13.2% and mobile coverage at 45.3%. It put a 5 GB monthly data package at 22.8% of average income.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Geostationary orbital slots</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Sudan steps up efforts to develop its space sector](https://www.wearetech.africa/fr/fils/actualites/tech/le-soudan-du-sud-accelere-ses-efforts-pour-developper-son-secteur-spatial)** — wearetech.africa, 21 December 2026
+
+Signed 18 December; regulator's 2025-2029 plan also foresees a space law, agency and ground station.
 
 </div>
 
@@ -235,6 +277,20 @@ South Sudan's National Communication Authority opened a two-day workshop in Juba
 **[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
 UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Simprints research on face recognition for young children</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Simprints gets OpenAI Foundation grant for biometric child ID and malnutrition research](https://www.biometricupdate.com/202612/simprints-gets-openai-foundation-grant-for-biometric-child-id-and-malnutrition-research)** — Biometric Update, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+
+Three-year study of offline AI child face ID and malnutrition screening; 25,000 children; grant size undisclosed.
 
 </div>
 
@@ -501,6 +557,20 @@ South Sudan's Ministry of Finance and Planning lists 130 documents on its report
 **[Weekly Weather Outlook, Monitoring and Forecast, 04 - 11 November 2026](https://meteosouthsudan.com.ss/documents/95/South_Sudan_Weekly_Outlook___04_-_11_November_2026.pdf)** — South Sudan Meteorological Service, 1 November 2026
 
 The South Sudan Meteorological Service published a weekly outlook covering 4 to 11 November 2026. It reports rainfall observed between 24 and 31 October, gives county forecasts, and warns of heat stress on 4 and 5 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Satellite data receiving station, University of Juba</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[South Sudan steps up efforts to develop its space sector](https://www.wearetech.africa/fr/fils/actualites/tech/le-soudan-du-sud-accelere-ses-efforts-pour-developper-son-secteur-spatial)** — wearetech.africa, 21 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
