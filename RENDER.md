@@ -163,7 +163,7 @@ python scripts/dataset-shutdowns.py   # -> site/datasets/internet-shutdowns/
 python scripts/incident-slides.py
 ```
 
-Any `-SLIDES: held` or `-CHARTS: held` line: a housekeeping job.
+`-SLIDES: held`, `-CHARTS: held`: housekeeping jobs.
 
 The Datasets pages publish maintained tables (`documentation/datasets.md`): an edition is cut only when a master under `outputs/datasets/` has changed. Institution Hosting is the exception: its source is `R&D/Hyperscaler-dependence/institution-hosting.csv`, rewritten by `hyperscaler-combine.py` after a rescan.
 
