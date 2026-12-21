@@ -3,9 +3,9 @@ title: Ethiopia — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: ETH
-ledger_rows: 73
+ledger_rows: 76
 not_held: 5
-record: 9a8e30807f6b
+record: 549ccf984fe7
 ---
 
 # News, Nov – Dec 2026
@@ -626,6 +626,20 @@ UNHCR's October 2026 update says Sudan began issuing refugee identity cards in W
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Simprints research on face recognition for young children</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Simprints gets OpenAI Foundation grant for biometric child ID and malnutrition research](https://www.biometricupdate.com/202612/simprints-gets-openai-foundation-grant-for-biometric-child-id-and-malnutrition-research)** — Biometric Update, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
+
+Three-year study of offline AI child face ID and malnutrition screening; 25,000 children; grant size undisclosed.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -821,6 +835,20 @@ The ILO and the Ethiopian Horticulture Producer Exporters Association aim to mov
 **[Dashen Bank, Ethio Telecom SC and Mastercard advance digital payments through virtual prepaid cards and Pay Local](https://dashenbanksc.com/dashen-bank-ethio-telecom-sc-and-mastercard-advance-digital-payments-through-virtual-prepaid-cards-and-eemeas-first-pay-local-merchant-acceptance-solution-in-ethiopia/)** — Dashen Bank, 15 December 2026
 
 Dashen Bank, Ethio Telecom and Mastercard launched a virtual prepaid card inside the telebirr SuperApp for international payments, plus Mastercard Pay Local for visitors. Dashen Bank said on 15 December 2026 that telebirr has more than 63.5 million customers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Commercial Bank of Ethiopia mobile banking</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Commercial Bank of Ethiopia Mobile Banking Disruption](https://borkena.com/commercial-bank-of-ethiopia-mobile-banking-disruption/)** — Borkena, 20 December 2026
+
+Hours-long mobile banking outage blamed on system upgrade, with no advance notice to clients apparent.
 
 </div>
 
@@ -1379,6 +1407,20 @@ The Hong Kong-listed company reports third-quarter 2026 revenue of about RMB 344
 **[Chinese AI Firm Unisound Eyes Ethiopia for Overseas Expansion](https://www.thereporterethiopia.com/53820/)** — The Reporter, 2 December 2026
 
 The Chinese AI company Unisound said in a voluntary filing on its third-quarter 2026 results that it plans an AI token resource site in Ethiopia. The filing gave no capital outlay, Ethiopian partners or timeline. It also lists overseas sites planned in Malaysia and elsewhere.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Artificial Intelligence Cooperation Organization membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Ten African founder states named; council elects Ma Zhaoxu chair and Chen Jie secretary-general.
 
 </div>
 
