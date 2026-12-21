@@ -1,0 +1,230 @@
+{
+ "schema": 4,
+ "written_utc": "2026-12-21 22:39",
+ "pass": "sweep cycle",
+ "head": "5ad5bb900864a9024e5dbea6f7d171dde447ac00",
+ "head_committed_utc": "2026-12-21 22:35",
+ "collection": {
+  "last_admission": "2026-12-21 21:42",
+  "sweep_closed": "2026-12-21 21:22",
+  "ingest_started": "2026-12-21 21:22"
+ },
+ "rotation": {
+  "days": 2,
+  "newest_close": {
+   "day": "1",
+   "jobs": [
+    "SWEEP-NEWSPAPERS",
+    "SWEEP-JOURNALS",
+    "SWEEP-THINKTANKS",
+    "SWEEP-REGIONAL",
+    "SWEEP-INCIDENTS"
+   ],
+   "start": "2026-12-21 21:03",
+   "end": "2026-12-21 22:35",
+   "duration": "1:32",
+   "skipped": false,
+   "in_progress": false
+  },
+  "in_progress": []
+ },
+ "counts": {
+  "items_in": 458,
+  "admitted": 398,
+  "dropped": 69,
+  "screened": 865,
+  "screen_dropped": 540,
+  "pages_over_line": 160,
+  "awaiting_ingest": 0,
+  "raw_sources": 59920
+ },
+ "usage": {
+  "start": {
+   "time_utc": "2026-12-21 21:03",
+   "seven_day": 46.0,
+   "five_hour": null
+  },
+  "sweep": {
+   "time_utc": "2026-12-21 21:22",
+   "seven_day": 47.0,
+   "five_hour": null
+  },
+  "ingest": {
+   "time_utc": "2026-12-21 21:42",
+   "seven_day": 48.0,
+   "five_hour": null
+  },
+  "lint": {
+   "time_utc": "2026-12-21 22:34",
+   "seven_day": 49.0,
+   "five_hour": null
+  },
+  "close": {
+   "time_utc": "2026-12-21 22:36",
+   "seven_day": 49.0,
+   "five_hour": null
+  },
+  "end": {
+   "time_utc": "2026-12-21 22:39",
+   "seven_day": 49.0,
+   "five_hour": null
+  }
+ },
+ "drops": {
+  "night": "2026-12-21",
+  "ingest_coded": true,
+  "sweeps": {
+   "citations": {
+    "sweep": {
+     "no-mention": 12,
+     "social-reshare": 2
+    },
+    "ingest": {},
+    "admitted": 0,
+    "ingest_drop_rate": null
+   },
+   "daily": {
+    "sweep": {
+     "no-development": 24,
+     "off-place": 17,
+     "off-topic": 8,
+     "fails-record-test": 1
+    },
+    "ingest": {
+     "already-held": 8
+    },
+    "admitted": 31,
+    "ingest_drop_rate": 0.205
+   },
+   "drop-audit": {
+    "sweep": {},
+    "ingest": {
+     "no-value": 2
+    },
+    "admitted": 1,
+    "ingest_drop_rate": 0.667
+   },
+   "incidents": {
+    "sweep": {
+     "already-seen": 43,
+     "fails-record-test": 36,
+     "already-held": 17,
+     "inadmissible-origin": 7,
+     "syndicated-copy": 7,
+     "out-of-window": 3,
+     "not-this-slice": 2,
+     "headline-only-stub": 1,
+     "off-topic": 1
+    },
+    "ingest": {
+     "no-value": 5,
+     "already-held": 2
+    },
+    "admitted": 68,
+    "ingest_drop_rate": 0.093
+   },
+   "journals": {
+    "sweep": {
+     "off-place": 4,
+     "headline-only-stub": 3,
+     "already-seen": 1
+    },
+    "ingest": {},
+    "admitted": 1,
+    "ingest_drop_rate": 0.0
+   },
+   "newspapers": {
+    "sweep": {
+     "off-topic": 61,
+     "already-seen": 40,
+     "no-development": 28,
+     "already-held": 19,
+     "off-place": 15,
+     "headline-only-stub": 7,
+     "fails-record-test": 3,
+     "out-of-window": 3,
+     "syndicated-copy": 3,
+     "url-dead": 1
+    },
+    "ingest": {
+     "already-held": 9,
+     "already-seen": 1,
+     "no-development": 1
+    },
+    "admitted": 101,
+    "ingest_drop_rate": 0.098
+   },
+   "off-list": {
+    "sweep": {
+     "already-held": 29,
+     "off-place": 11,
+     "already-seen": 7,
+     "no-development": 6,
+     "out-of-window": 5,
+     "inadmissible-origin": 2,
+     "off-topic": 1,
+     "syndicated-copy": 1,
+     "url-dead": 1
+    },
+    "ingest": {
+     "already-held": 1
+    },
+    "admitted": 14,
+    "ingest_drop_rate": 0.067
+   },
+   "regional": {
+    "sweep": {
+     "already-seen": 32,
+     "inadmissible-origin": 19,
+     "already-held": 9,
+     "syndicated-copy": 9,
+     "no-development": 7,
+     "out-of-window": 7,
+     "date-unestablished": 5,
+     "fails-record-test": 5,
+     "headline-only-stub": 5,
+     "off-topic": 5,
+     "not-this-slice": 2
+    },
+    "ingest": {
+     "already-held": 7,
+     "no-value": 7,
+     "no-development": 3,
+     "syndicated-copy": 1
+    },
+    "admitted": 56,
+    "ingest_drop_rate": 0.243
+   },
+   "research-random": {
+    "sweep": {},
+    "ingest": {
+     "already-held": 6,
+     "inadmissible-origin": 2
+    },
+    "admitted": 0,
+    "ingest_drop_rate": 1.0
+   },
+   "thinktanks": {
+    "sweep": {
+     "off-topic": 4,
+     "off-place": 3,
+     "already-seen": 1,
+     "url-dead": 1
+    },
+    "ingest": {},
+    "admitted": 10,
+    "ingest_drop_rate": 0.0
+   }
+  },
+  "admitted": 282,
+  "already_held_share": 0.6
+ },
+ "hygiene": {
+  "housekeeping_next": 293,
+  "trims_rows": 9209,
+  "housekeeping_registered": 3,
+  "words_trimmed": 450,
+  "pages_rewritten": 105,
+  "since": "2026-12-20 22:31"
+ }
+}
