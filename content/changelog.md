@@ -1,3 +1,7 @@
+## 21 December 2026
+
+- The [home page](/) now lists Shutdowns & Outages among the datasets. Its Finance box opens the combined table; the state and non-state tables are in the menu under Finance.
+
 ## 18 December 2026
 
 - Data centres has a [slides page](/datasets/data-centres/slides/): eleven charts on where facilities are, what is planned, capacity, control by facility and by power, the hyperscalers, Chinese involvement and whether a backup can stay in the country. Each is redrawn whenever the table changes, and free to reuse.

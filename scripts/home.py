@@ -294,6 +294,7 @@ def topic_grid(by_topic: dict[str, int]) -> str:
 # stat bar and the run of section intros; the Corpus nav row stays above it.
 # The sample links (Algeria's news, Angola's status) are Bill's choice; Benin's progress card
 # became Benin's maturity page when Progress retired (R164, 2026-11-29).
+# Each Datasets description fits on one line (Bill, 2026-12-21).
 TEMPLATE = """<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -366,26 +367,25 @@ TEMPLATE = """<!DOCTYPE html>
 
       <section class="col" aria-labelledby="col-data">
         <h2 class="col__title" id="col-data">Datasets</h2>
-        <div class="card">
-          <a class="card__name" href="{base}/finance/all/">Finance</a>
-          <span class="card__text">The financing of digital transformation, by country and topic.</span>
-          <span class="chips">
-            <a href="{base}/finance/budgets/">State</a>
-            <a href="{base}/finance/">Non-state</a>
-            <a href="{base}/finance/all/">Combined</a>
-          </span>
-        </div>
+        <a class="card" href="{base}/finance/all/">
+          <span class="card__name">Finance</span>
+          <span class="card__text">The financing of digital transformation.</span>
+        </a>
         <a class="card" href="{base}/datasets/data-centres/">
           <span class="card__name">Data centres</span>
-          <span class="card__text">Who operates and controls Africa&rsquo;s data centres.</span>
+          <span class="card__text">Who operates and controls them.</span>
         </a>
         <a class="card" href="{base}/datasets/cyber-incidents/">
           <span class="card__name">Cyber incidents</span>
-          <span class="card__text">Who was hit, what happened and what officials did.</span>
+          <span class="card__text">Who was hit, how, and what officials did.</span>
+        </a>
+        <a class="card" href="{base}/datasets/internet-shutdowns/">
+          <span class="card__name">Shutdowns &amp; Outages</span>
+          <span class="card__text">Where, when, why and who ordered them.</span>
         </a>
         <a class="card" href="{base}/datasets/institution-hosting/">
           <span class="card__name">Hosting</span>
-          <span class="card__text">Where Africa&rsquo;s state institutions host their websites, email and name servers.</span>
+          <span class="card__text">Where state websites and email are hosted.</span>
         </a>
       </section>
 

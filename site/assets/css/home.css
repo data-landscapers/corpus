@@ -45,12 +45,8 @@ body { background: var(--paper); }
   transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s; }
 a.card:hover, a.card:focus-visible { border-color: var(--map-mid); border-left-color: var(--green); box-shadow: 0 3px 12px rgba(42,107,58,0.14); transform: translateY(-1px); }
 .card__name { font-family: var(--serif); font-weight: 700; color: var(--map-deep); font-size: clamp(0.88em, 2vh, 1.05em); line-height: 1.2; border: none; text-decoration: none; }
-a.card:hover .card__name, a.card__name:hover { color: var(--accent); }
+a.card:hover .card__name { color: var(--accent); }
 .card__text { margin: 0.2em 0 0; color: var(--ink-light); font-size: clamp(0.72em, 1.65vh, 0.88em); line-height: 1.35; }
-.chips { display: flex; flex-wrap: wrap; gap: 0.3em; margin-top: 0.45em; }
-.chips a { font-size: clamp(0.66em, 1.45vh, 0.78em); padding: 0.12em 0.6em; border-radius: 999px;
-  background: var(--map-tint); color: var(--map-deep); border: 1px solid var(--map-line); text-decoration: none; white-space: nowrap; }
-.chips a:hover { background: var(--green); color: var(--paper); border-color: var(--green); }
 
 .map__foot { margin: 0; text-align: center; color: var(--ink-light); font-style: italic; font-size: clamp(0.8em, 1.9vh, 1em); }
 

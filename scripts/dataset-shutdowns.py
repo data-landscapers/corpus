@@ -6,7 +6,7 @@
                                              and site/metadata/internet-shutdowns-metadata.csv
 
 The Cyber incidents page with this dataset's columns, through dataset-cyber.py's `publish()`.
-In the dataset navigation since 2026-12-17 as *Shutdowns & Outages* (Bill); not on the home page.
+In the dataset navigation since 2026-12-17 as *Shutdowns & Outages* (Bill), and on the home page since 2026-12-21.
 """
 import importlib.util, pathlib
 
