@@ -1,12 +1,12 @@
 ---
 title: Sudan: status report
-compiled: 2026-12-20
+compiled: 2026-12-21
 place: SDN
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-25
 intersections_read: 7
-sources_cited: 248
+sources_cited: 251
 sections_written: 39
 not_established: 3
 acquire_lines: 49
@@ -152,11 +152,11 @@ Sudan [launched SUDAPASS, a unified national digital identity credential, on 21 
 
 In August 2026 the Central Bank of Sudan [named it as the tool for the compulsory update of bank customer data](https://www.fananews.com/language/en/central-bank-of-sudan-extends-deadline-for-bank-clients-to-update-their-data-until-year-end/). [Omdurman National Bank became the first bank to switch the link on](https://www.suna.sd/posts/bnk-am-drman-alotny-aol-bnk-ytyh-thdyth-byanat-alaamlaaa-rkmya-bastkhdam-sodabas) (September 2026).
 
-[In February 2026 the registry authority resumed issuing identity cards at all centres in safe states, after restoring the civil fingerprint system](https://suda.news/46425). In November 2026 the registry [said its database had been fully restored](https://alwatannewssd.com/79500/). [It said electronic applications to register young children had begun inside Sudan and abroad](https://sudanow-magazine.net/page.php?Id=2229&subId=31). [That month its acting director reviewed with the German firm Mühlbauer a project to develop the identity card into a smart card](https://almasarnews.com/39227-2/). [On 30 November 2026 the prime minister opened an e-passport production centre at the embassy in Doha, which also processes the national number for nationals abroad](https://sudan.gov.sd/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d9%8a%d8%af%d8%b4%d9%86-%d9%85%d8%b1%d9%83%d8%b2-%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d8%a7%d9%84%d8%ac%d9%88%d8%a7%d8%b2-%d8%a7%d9%84/). Sudan's civil registration score [fell 50 points over 2014–2023 to 25.0 of 100, 50th of 54 African states](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-sd.pdf). [On 1 December 2026 Kassala State's social development minister said more than 70% of citizens in a number of villages and peripheral areas lacked identity documents, chiefly birth certificates and the national number](https://www.suna.sd/posts/orsh-mshtrk-bksla-hol-alhoy-oalhmay-alagtmaaay).
+[In February 2026 the registry authority resumed issuing identity cards at all centres in safe states, after restoring the civil fingerprint system](https://suda.news/46425). In November 2026 the registry [said its database had been fully restored](https://alwatannewssd.com/79500/). [It said electronic applications to register young children had begun inside Sudan and abroad](https://sudanow-magazine.net/page.php?Id=2229&subId=31). [That month its acting director reviewed with the German firm Mühlbauer a project to develop the identity card into a smart card](https://almasarnews.com/39227-2/). [On 30 November 2026 the prime minister opened an e-passport production centre at the embassy in Doha](https://sudan.gov.sd/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d9%8a%d8%af%d8%b4%d9%86-%d9%85%d8%b1%d9%83%d8%b2-%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d8%a7%d9%84%d8%ac%d9%88%d8%a7%d8%b2-%d8%a7%d9%84/). Sudan's civil registration score [fell 50 points over 2014–2023 to 25.0 of 100, 50th of 54 African states](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-sd.pdf). [On 1 December 2026 Kassala State's social development minister said more than 70% of citizens in some villages and outlying areas lacked identity documents](https://www.suna.sd/posts/orsh-mshtrk-bksla-hol-alhoy-oalhmay-alagtmaaay). [On 21 December 2026 two ministers agreed to accept the verified national number for entry by returnees, notably from Uganda, whose authorities accept it in place of a travel document](https://www.suna.sd/posts/ozar-almoard-albshry-oalraaay-alagtmaaayaaatmad-alrkm-alotny-mstnda-lldkhol-alblad).
 
 [In May 2026 the Commission for Refugees said it was reactivating a separate Foreign Number system for refugees](https://www.fananews.com/language/en/refugees-commission-announces-foreign-number-system-to-strengthen-national-security/). [In November 2026 the Commission began printing more than 2,800 asylum cards for White Nile refugees given numbers in August](https://almasarnews.com/33203-2/). [More than 140,000 refugees and asylum-seekers were awaiting registration nationwide at 30 June 2026](https://reliefweb.int/attachments/b84d6b22-d8c2-5b8e-b9d3-afd63f1d3df2/Sudan_CRRP_Mid-Year_Report_2026_FINAL.pdf). The national number is [required to open a bank account and for know-your-customer checks](https://migrantmoney.uncdf.org/wp-content/uploads/2023/05/Sudan-Infrastructure-Assessment-Report-ENG.pdf), and [SIM registration requires the national identity card or number](https://migrantmoney.uncdf.org/wp-content/uploads/2023/05/Sudan-Infrastructure-Assessment-Report-ENG.pdf).
 
-In October 2026 the [TASIS-backed administration, which governs territory outside the Port Sudan authorities' control, announced plans for a national smart identity card](https://thesudantimes.com/sudan/tasis-outlines-governance-plans-for-24-million-sudanese/). No issuer, technology, budget or date was stated.
+In October 2026 the [TASIS-backed administration, which governs territory outside the Port Sudan authorities' control, announced plans for a national smart identity card](https://thesudantimes.com/sudan/tasis-outlines-governance-plans-for-24-million-sudanese/).
 
 ### Digital Payments and Fintech
 <!-- dpi.pay -->
@@ -329,7 +329,7 @@ Sudan's [Accountability & Transparency score fell 7.5 points over the decade to 
 ### China activities
 <!-- geopol.china -->
 
-[In 2026 China's foreign ministry recorded Sudan's digital transformation minister attending the opening of a digital cooperation centre with China](https://www.fmprc.gov.cn/eng/gjhdq_665435/2913_665441/2883_663766/). No agreement text or financing for it has been found. No Chinese-financed digital infrastructure had been found as at August 2026. Nor had any Chinese network equipment for a Sudanese operator, or a government system on a Chinese platform.
+[In 2026 China's foreign ministry recorded Sudan's digital transformation minister attending the opening of a digital cooperation centre with China](https://www.fmprc.gov.cn/eng/gjhdq_665435/2913_665441/2883_663766/). No agreement text or financing for it has been found. [On 31 July 2026 Sudan signed the founding agreement of the World Artificial Intelligence Cooperation Organization in Beijing](https://www.sudanakhbar.com/1820072). [Its ambassador to China led the delegation to the organisation's first council meeting, in Shanghai from 17 to 20 December 2026](https://www.suna.sd/posts/sudan-participates-in-first-meeting-of-world-ai-cooperation-organization-council-in-shanghai). No Chinese-financed digital infrastructure had been found as at August 2026. Nor had any Chinese network equipment for a Sudanese operator, or a government system on a Chinese platform.
 
 ### EU activities
 <!-- geopol.eu -->
