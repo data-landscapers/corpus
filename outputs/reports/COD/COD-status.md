@@ -6,7 +6,7 @@ region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 6
-sources_cited: 329
+sources_cited: 330
 sections_written: 39
 not_established: 1
 acquire_lines: 50
@@ -136,7 +136,7 @@ DR Congo's digital estate has drawn 156 external commitments, worth about US$2.9
 ### Connectivity
 <!-- infra.connect -->
 
-[Fizi territory and Baraka in South Kivu were still without phone and internet on 16 December 2026, more than five months after a cut that Reporters Without Borders dates to 3 July and attributes to the army](https://kivumedia.com/sud-kivu-le-territoire-de-fizi-prive-de-telephone-et-d-internet-depuis-plus-de-cinq-mois/). [The territory administrator says the connection will return when the state judges the security situation improved](https://kivumedia.com/sud-kivu-le-territoire-de-fizi-prive-de-telephone-et-d-internet-depuis-plus-de-cinq-mois/). [Rutshuru and Masisi in North Kivu had no mobile network from 19 January to 17 February 2026](https://actualite.cd/2026/02/18/les-territoires-de-rutshuru-et-masisi-de-nouveau-connectes-aux-reseaux-airtel-et-orange).
+[Fizi territory and Baraka in South Kivu were still without phone and internet on 16 December 2026, after a cut that Reporters Without Borders dates to 3 July and attributes to the army](https://kivumedia.com/sud-kivu-le-territoire-de-fizi-prive-de-telephone-et-d-internet-depuis-plus-de-cinq-mois/). [The territory administrator says the connection will return when the state judges the security situation improved](https://kivumedia.com/sud-kivu-le-territoire-de-fizi-prive-de-telephone-et-d-internet-depuis-plus-de-cinq-mois/). [Rutshuru and Masisi in North Kivu had no mobile network from 19 January to 17 February 2026](https://actualite.cd/2026/02/18/les-territoires-de-rutshuru-et-masisi-de-nouveau-connectes-aux-reseaux-airtel-et-orange).
 
 [Mobile service in Bunia, Ituri, has been disrupted since early December 2026, slowing mobile-money transfers](https://www.radiookapi.net/2026/12/20/actualite/societe/les-perturbations-des-reseaux-de-telephonie-mobile-compliquent-le). [Bukavu lost calls, internet and mobile money for about a week in June 2026](https://kivuavenir.com/bukavu-apres-une-semaine-de-perturbations-les-reseaux-de-telephonie-mobile-retrouvent-progressivement-leur-fonctionnement/). [Vodacom said an intrusion at its Goma technical centre on 26 January 2026 cost it control of its North Kivu network](https://kivumorningpost.com/2026/01/27/goma-vodacom-signale-une-intrusion-et-une-perte-de-controle-de-son-reseau/).
 
@@ -146,9 +146,9 @@ DR Congo's digital estate has drawn 156 external commitments, worth about US$2.9
 
 [In August 2026 the country had 7,000 km of fibre, which the state programme is to take above 18,500 km by 2030](https://deskeco.com/2026/08/03/transformation-numerique-en-rdc-encore-11500-km-de-fibre-optique-deployer-pour-atteindre-un-total-de). [A memorandum with China's Genew Technologies covers about 2,100 km of fibre along the Congo River](https://www.connectingafrica.com/fiber-networking/drc-plans-1-5b-fiber-optic-project-along-congo-river). In September 2026 the government [planned to add 11,600 km through four 20-year concessions let by international tender](https://theppppost.com/congo-fibre-concession-programme-11600km-ppp/). [A 620 km World Bank-funded link from Muanda to Kinshasa went live in March 2023](https://paratus.africa/drc/blog/fast-congo-drc-fiber-highway-goes-live/). [The Kinshasa exchange point moved into a carrier-neutral Tier III data centre in August 2026](https://tech.africa/kinix-raxio-kinshasa-exchange/).
 
-[ARPTC granted Starlink an internet service provider licence in May 2025, reversing its March 2024 position that its terminals were illegal](https://actualite.cd/2025/05/02/rdc-starlink-obtient-une-licence-officielle-pour-operer-comme-fournisseur-dacces). In August 2026 Airtel and Starlink [commercially launched satellite-to-mobile service in DR Congo](https://www.connectingafrica.com/connectivity/airtel-africa-starlink-launch-satellite-to-mobile-service-in-drc).
+[ARPTC granted Starlink an internet service provider licence in May 2025, reversing its March 2024 position that its terminals were illegal](https://actualite.cd/2025/05/02/rdc-starlink-obtient-une-licence-officielle-pour-operer-comme-fournisseur-dacces). In August 2026 Airtel and Starlink [commercially launched satellite-to-mobile service](https://www.connectingafrica.com/connectivity/airtel-africa-starlink-launch-satellite-to-mobile-service-in-drc).
 
-The posts and telecommunications minister [presented the commercial launch of 5G to the Council of Ministers on 9 October 2026, starting in urban areas, with no operator or date stated](https://7sur7.cd/2026/10/11/rdc-le-gouvernement-annonce-le-lancement-commercial-de-la-5g).
+The telecommunications minister [presented the commercial launch of 5G to the Council of Ministers on 9 October 2026, starting in urban areas, with no operator or date stated](https://7sur7.cd/2026/10/11/rdc-le-gouvernement-annonce-le-lancement-commercial-de-la-5g).
 
 ### Data Storage
 <!-- infra.store -->
