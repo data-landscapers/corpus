@@ -3,9 +3,9 @@ title: Mozambique — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: MOZ
-ledger_rows: 76
-not_held: 15
-record: 69646b32087f
+ledger_rows: 80
+not_held: 13
+record: 843def951e0d
 ---
 
 # News, Nov – Dec 2026
@@ -318,6 +318,14 @@ Mozambique's Assembly passed the Personal Data Protection Bill at detail stage o
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique bill treats everyone under 18 as a child for data consent](https://ppc.land/mozambique-bill-treats-everyone-under-18-as-a-child-for-data-consent/)** — PPC Land, 20 December 2026
+
+Bill text: under-18 parental consent, officer in every organisation, ICT regulator as authority, fines unset.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -579,6 +587,34 @@ Mozambique's communications regulator set out targets of 900 5G and 225 4G base 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Mozambique advances 5G, 4G and rural connectivity expansion with major infrastructure investments in 2026](https://techreviewafrica.com/news/8723/mozambique-advances-5g-4g-and-rural-connectivity-expansion-with-major-infrastructure-investments-in-2026)** — Tech Review Africa, 7 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Emergency Communication Centre and Integrated Emergency Communication System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique begins national roaming trials in five provinces](https://clubofmozambique.com/news/mozambique-begins-national-roaming-trials-in-five-provinces/)** — Club of Mozambique, 21 December 2026
+
+National roaming trials in five provinces; each 5G licensee must build 2,150 base stations.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National roaming between mobile operators</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Mozambique begins national roaming trials in five provinces](https://clubofmozambique.com/news/mozambique-begins-national-roaming-trials-in-five-provinces/)** — Club of Mozambique, 21 December 2026
 
 Summarised under [Connectivity](#connectivity).
 
@@ -1160,6 +1196,20 @@ Summarised under [Rural digital data capture](#rural-digital-data-capture).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Artificial Intelligence Cooperation Organization membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Ten African founder states named; council elects Ma Zhaoxu chair and Chen Jie secretary-general.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -1347,6 +1397,20 @@ Mozambique's Education Ministry discussed a partnership with the Machel Fidus as
 **[Governo e Vodacom estabelecem cooperação para ampliar acesso dos professores às tecnologias digitais](https://integritymagazine.co.mz/arquivos/76956)** — Integrity Magazine, 19 December 2026
 
 Mozambique's Ministry of Education and Culture signed a cooperation agreement with Vodacom, reported on 19 December 2026, covering connectivity, device purchase, financial services and benefits for teachers. An eight to 12 week pilot comes before any national roll-out.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public digital squares with free internet access</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Mozambique begins national roaming trials in five provinces](https://clubofmozambique.com/news/mozambique-begins-national-roaming-trials-in-five-provinces/)** — Club of Mozambique, 21 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
