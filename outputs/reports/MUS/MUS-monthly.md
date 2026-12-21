@@ -3,9 +3,9 @@ title: Mauritius — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: MUS
-ledger_rows: 54
+ledger_rows: 55
 not_held: 6
-record: 2ca0a2ec67a5
+record: 54695c397525
 ---
 
 # News, Nov – Dec 2026
@@ -371,6 +371,20 @@ Backers of the planned Mauritius Africa-Asia submarine cable have not disclosed 
 **[US-Africa Business Summit: MAAC cable agreement marks new phase in Mauritius’s digital connectivity](https://gis.govmu.org/gis/?page_id=4042&id=3251)** — Government Information Service (Mauritius), 8 December 2026
 
 Mauritius announced that a commercial agreement for the Mauritius Africa-Asia Cable was signed on 7 December 2026. Mauritius Telecom and Emtel are to invest as equal partners. The subsea cable will connect the island to Google's America-India Connect network.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Satellite broadband authorisation regime</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Technologie — Internet à haut débit par satellite](https://www.lemauricien.com/actualites/societe/technologie-internet-a-haut-debit-par-satellite/726212/)** — Le Mauricien, 20 December 2026
+
+ICTA weighing NGSO satellite licence applications; operators must base infrastructure in Mauritius.
 
 </div>
 
