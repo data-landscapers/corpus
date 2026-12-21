@@ -3,9 +3,9 @@ title: Sudan — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: SDN
-ledger_rows: 53
+ledger_rows: 57
 not_held: 5
-record: 1fd5285ccf27
+record: 26dd2b2d1d70
 ---
 
 # News, Nov – Dec 2026
@@ -432,6 +432,20 @@ On 16 November 2026, Sudan's higher committee on economic performance ordered a 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic link between the health ministry and the Medical Council</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الصحة يبحث مع رئيس المجلس الطبي التنسيق المشترك لتسهيل إجراءات الأطباء والربط الإلكتروني](https://www.suna.sd/posts/ozyr-alsh-ybhth-maa-ryys-almgls-altby-altnsyk-almshtrk-ltshyl-agraaaat-alatbaaa-oalrbt-alalktrony)** — Sudan News Agency (SUNA), 21 December 2026
+
+Electronic link between Medical Council and health ministry, electronic certificates, backed by digital ministry.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -507,6 +521,34 @@ Sudan's news agency reported on 1 December 2026 that over 70% of residents in so
 **[Sudanhorizon Opens the File on SIM Card Powers of Attorney](https://sudanhorizon.com/sudanhorizon-opens-the-file-on-sim-card-powers-of-attorney-an-understanding-between-the-sudanese-bar-association-and-the-telecommunications-regulatory-authority-companies-deny-receiving-any-decision/)** — Sudanhorizon, 9 December 2026
 
 Sudan's telecoms regulator and the Bar Association agreed on 2 December 2026 to restore lawyer-notarised powers of attorney for SIM card transactions. The regulator had revoked them in August. An operator source said on 9 December that no written decision had reached companies.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fee exemption for displaced people reissuing lost national numbers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة الموارد البشرية: اعتماد الرقم الوطني مستنداً للدخول للبلاد](https://www.suna.sd/posts/ozar-almoard-albshry-oalraaay-alagtmaaayaaatmad-alrkm-alotny-mstnda-lldkhol-alblad)** — Sudan News Agency (SUNA), 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+Verified national number to admit returnees, notably from Uganda; free civil-registry issue in camps.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National number as an entry document for returnees</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[وزارة الموارد البشرية: اعتماد الرقم الوطني مستنداً للدخول للبلاد](https://www.suna.sd/posts/ozar-almoard-albshry-oalraaay-alagtmaaayaaatmad-alrkm-alotny-mstnda-lldkhol-alblad)** — Sudan News Agency (SUNA), 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
@@ -935,6 +977,20 @@ The governor of Sudan's Kassala state laid foundation stones on 17 December 2026
 **[بنية تحتية لتعزيز تطوير قدرات الذكاء الاصطناعي السودانية](https://www.suna.sd/posts/bny-thty-ltaazyz-lttoyr-kdrat-althkaaa-alastnaaay-alsodany)** — Sudan News Agency (SUNA), 19 November 2026
 
 Sudan's Data and Artificial Intelligence Authority is building a shared AI laboratory for students and researchers, SUNA reported on 19 November 2026. It will run offline on infrastructure hosted in Sudan and serve about 100 users at once. Operation is expected in about three months.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Artificial Intelligence Cooperation Organization membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sudan Participates in First Meeting of World AI Cooperation Organization Council in Shanghai](https://www.suna.sd/posts/sudan-participates-in-first-meeting-of-world-ai-cooperation-organization-council-in-shanghai)** — Sudan News Agency (SUNA), 21 December 2026
+
+Ambassador Omar Issa Ahmed led Sudan delegation; council adopted statutes and named first Secretary-General.
 
 </div>
 
