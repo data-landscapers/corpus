@@ -4,7 +4,7 @@ compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: include.access
 places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GHA; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; SSD; TZA; TUN; UGA; ZMB; ZWE
-record: 59bb490d12a9
+record: 02e5b2375d42
 ---
 
 # News, Nov – Dec 2026
@@ -881,6 +881,20 @@ MTN Rwanda, the emergency management ministry and UNHCR handed out 1,000 phones 
 **[UNHCR, MTN partner to connect refugees, host communities in Rwanda's Mahama refugee camp](https://www.unhcr.org/africa/news/press-releases/unhcr-mtn-partner-connect-refugees-host-communities-rwandas-mahama-refugee-camp)** — UNHCR, 17 December 2026
 
 MTN Rwanda and UNHCR launched a connectivity programme at Mahama refugee camp on 17 December 2026. It offers 1,000 subsidised 4G smartphones at RWF 22,240, each with a 12-month connectivity package. Rwanda is among the first three markets for the wider MTN Group and UNHCR partnership.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Accessibility Coalition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Persons with Disabilities in Rwanda are Claiming their Place in a Digital Society](https://cipesa.org/2026/12/how-persons-with-disabilities-in-rwanda-are-claiming-their-place-in-a-digital-society/)** — CIPESA, 21 December 2026
+
+A guest article by the disability group OIPPA, published by CIPESA on 21 December 2026, describes barriers disabled people face in Rwanda's online services. These include Irembo and other state portals. A coalition for digital accessibility has formed.
 
 </div>
 

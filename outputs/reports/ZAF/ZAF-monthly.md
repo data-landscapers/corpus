@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: ZAF
 ledger_rows: 174
 not_held: 14
-record: 85a8ec8c1938
+record: 51c3c1975a74
 ---
 
 # News, Nov – Dec 2026
@@ -368,7 +368,7 @@ Rain, Liquid Intelligent Technologies and Google have raised concerns with MPs a
 
 **[Malatsi names four candidates for key Icasa council posts, parliament to decide](https://www.citizen.co.za/news/malatsi-names-candidates-key-icasa-council-posts-parliament-decide/)** — The Citizen, 21 December 2026
 
-Ramohlola, Jenkins, Mushi and Sithole put to National Assembly; 151 nominations, 23 first shortlisted.
+South Africa's communications minister recommended Selelo Ramohlola, Charis Jenkins, Dikeledi Mushi and Ntombiza Sithole for the ICASA council on 21 December 2026. The National Assembly must approve the appointments.
 
 </div>
 
@@ -376,7 +376,7 @@ Ramohlola, Jenkins, Mushi and Sithole put to National Assembly; 151 nominations,
 
 **[Malatsi puts forward four names for ICASA council](https://www.itweb.co.za/article/malatsi-puts-forward-four-names-for-icasa-council/PmxVE7KExX8qQY85)** — ITWeb South Africa, 21 December 2026
 
-Candidate profiles for Malatsi’s ICASA recommendations; National Assembly approval pending.
+South Africa's communications minister, Solly Malatsi, has recommended four candidates for vacancies on the council of the regulator ICASA. His department announced on 21 December 2026 that the names are before the National Assembly.
 
 </div>
 
@@ -384,7 +384,7 @@ Candidate profiles for Malatsi’s ICASA recommendations; National Assembly appr
 
 **[South Africa Recommends Four Candidates for ICASA Council Vacancies](https://techafricanews.com/2026/12/21/south-africa-recommends-four-candidates-icasa-council-vacancies/)** — Tech Africa News, 21 December 2026
 
-Malatsi names four nominees for ICASA Council; appointment awaits National Assembly approval under ICASA Act.
+South Africa's communications ministry said on 21 December 2026 that four nominees for the ICASA council have gone to the National Assembly. Their fields include competition regulation, telecommunications infrastructure, ICT policy and communications.
 
 </div>
 
@@ -398,7 +398,7 @@ Malatsi names four nominees for ICASA Council; appointment awaits National Assem
 
 **[ICASA executes court order and seizes Jozi FM broadcasting equipment](https://www.icasa.org.za/news/2026/icasa-executes-court-order-and-seizes-jozi-fm-broadcasting-equipment)** — Independent Communications Authority of South Africa, 21 December 2026
 
-ICASA seized Jozi FM's broadcasting equipment under a court order; the licence stays valid to 27 October 2030.
+South Africa's regulator ICASA seized Jozi FM's broadcasting equipment under a court order on 21 December 2026. The station had not stopped broadcasting by 11 December as directed. Its licence has not been revoked and runs to 27 October 2030.
 
 </div>
 
@@ -406,7 +406,7 @@ ICASA seized Jozi FM's broadcasting equipment under a court order; the licence s
 
 **[Icasa seizes Jozi FM equipment in compliance crackdown](https://www.timeslive.co.za/tshisa-live/2026-12-21-icasa-seizes-jozi-fm-equipment-in-compliance-crackdown/)** — TimesLIVE (Sunday Times), 21 December 2026
 
-Court order of 18 Dec executed after station ignored 11 Dec switch-off; licence not revoked.
+ICASA seized Jozi FM's equipment on 21 December 2026, using a court order obtained on 18 December. The regulator had announced on 12 December that it would act over continuing compliance failures. The station keeps its licence.
 
 </div>
 
@@ -556,7 +556,7 @@ Nine southern African countries signed the Maseru Declaration on protecting chil
 
 **[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Ten African founder states named; council elects Ma Zhaoxu chair and Chen Jie secretary-general.
+Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
 
 </div>
 
@@ -1610,7 +1610,7 @@ South African financial services firm Amplifin disclosed that an unknown attacke
 
 **[Amplifin breach reaches debit-order customers beyond Curro](https://satechnews.co.za/article/amplifin-debit-order-breach-curro-sakeliga-december-2026)** — SA Tech News, 20 December 2026
 
-Sakeliga confirms its debit-order processor was hit; intrusion 6-10 Dec; reaches beyond Curro families.
+Sakeliga confirmed on 18 December 2026 that its debit order processor, Amplifin, had been breached, so the incident reaches beyond Curro families. Amplifin says an intruder copied personal information between 6 and 10 December.
 
 </div>
 
@@ -1632,7 +1632,7 @@ Sportsmans Warehouse disclosed on 17 December 2026 that an unauthorised party ac
 
 **[Hackers steal Mr Price customer data](https://mybroadband.co.za/news/security/683867-hackers-steal-mr-price-customer-data.html)** — MyBroadband, 20 December 2026
 
-Mr Price confirms names, emails and mobile numbers downloaded via review vendor Yotpo.
+Mr Price told customers that order information had been downloaded through a breach at Yotpo, a review and survey provider, MyBroadband reported on 20 December 2026. Yotpo's specialists confirmed on 14 December that the incident was contained.
 
 </div>
 
@@ -1660,7 +1660,7 @@ Experts quoted on 20 December 2026 blamed weak governance for cyber incidents at
 
 **[Old Mutual Rewards informs members of third-party data security incident](https://novuspressbulletin.co.za/blog/old-mutual-rewards-informs-members-of-third-party-data-security-incident)** — Novus Group Press Bulletin (Old Mutual Rewards release), 21 December 2026
 
-Members’ personal and rewards data reached through provider AZOZA, formerly Europ Assistance.
+Old Mutual Rewards told affected members on 21 December 2026 of unauthorised access at AZOZA, a provider of some benefits. Members' personal and rewards information was affected. Old Mutual said its own systems were not compromised.
 
 </div>
 
@@ -1674,7 +1674,7 @@ Members’ personal and rewards data reached through provider AZOZA, formerly Eu
 
 **[Truecaller data shows South Africa gets 108 million spam calls a day](https://techcabal.com/2026/12/21/sa-108-million-spam-calls-truecaller/)** — TechCabal, 21 December 2026
 
-108m spam calls a day in Oct-Nov 2026; sales calls jump to 61% from under 5% a year earlier.
+Truecaller reported on 14 December 2026 that South Africans received an average of 108 million spam calls a day in October and November. Users blocked 2.5 billion calls, up 17.6 per cent on a year earlier.
 
 </div>
 
@@ -2590,7 +2590,7 @@ A study estimated that content piracy cost South Africa R643 million in lawful r
 
 **[How the celebrated MTN Iran investment became a liability](https://www.citizen.co.za/business/how-the-celebrated-mtn-iran-investment-became-a-liability/)** — The Citizen, 21 December 2026
 
-Irancell carried at R10.5bn after R3.9bn impairment; R886m trapped; R20bn market value lost on 17 Dec.
+The Citizen traced on 21 December 2026 how MTN's 49 per cent stake in Irancell became a liability. MTN bought the stake in 2005. It began with an equity payment of about $85 million. There was also a €300 million licence fee.
 
 </div>
 

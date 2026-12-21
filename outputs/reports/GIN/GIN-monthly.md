@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: GIN
 ledger_rows: 42
 not_held: 2
-record: 43246c7e432a
+record: 8a3e8b244936
 ---
 
 # News, Nov – Dec 2026
@@ -376,7 +376,7 @@ Orange announced a sixfold increase in capacity on its Djoliba terrestrial fibre
 
 **[Guinea advances fibre optic deployment with thousands of FTTH connections planned for Greater Conakry](https://techreviewafrica.com/news/8947/guinea-advances-fibre-optic-deployment-with-thousands-of-ftth-connections-planned-for-greater-conakry)** — Tech Review Africa, 21 December 2026
 
-Bpifrance-funded GFO build reaches handover visit; thousands of home links planned.
+Guinea's fibre project funded by Bpifrance has reached a handover visit, with thousands of home connections planned in Greater Conakry, Tech Review Africa reported on 21 December 2026. No connection count, cost or completion date was given.
 
 </div>
 
@@ -480,7 +480,7 @@ Mobile-money agents and users in Guinea formed an association, AVIMEG, in Decemb
 
 **[Guinea Post modernises services with inauguration of Almamya showroom](https://techreviewafrica.com/news/8932/guinea-post-modernises-services-with-inauguration-of-almamya-showroom)** — Tech Review Africa, 21 December 2026
 
-Postal Bank announced; 11 motorcycles handed over with Universal Postal Union support.
+Guinea's digital economy minister opened a refitted, connected post office showroom at Almamya, Kaloum, on 18 December 2026. It puts mail, parcels, postal financial services, local administrative counters and digital services in one place. A Postal Bank was also announced.
 
 </div>
 
@@ -688,7 +688,7 @@ Guinea's media regulator, the Haute Autorité de la Communication (HAC), signed 
 
 **[Sénatoriales du 20 décembre : la HAC fixe les règles de la campagne médiatique](https://guineenews.org/2026/12/02/senatoriales-du-20-decembre-la-hac-fixe-les-regles-de-la-campagne-mediatique/)** — Guinéenews, 2 December 2026
 
-Senate campaign rules bar uncontrolled use of AI to manipulate candidates' words.
+Guinea's media authority, the HAC, adopted campaign coverage rules on 1 December 2026 for the 20 December Senate elections. They ban manipulating candidates' words or information through uncontrolled use of artificial intelligence. Penalties can include immediate suspension from the campaign.
 
 </div>
 

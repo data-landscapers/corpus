@@ -4,7 +4,7 @@ compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: ad875a5a173b
+record: c3c613c743c3
 ---
 
 # News, Nov – Dec 2026
@@ -114,6 +114,20 @@ The African Development Bank posted contract awards on 17 November 2026 for two 
 **[Contract Awards - Study 2: Development of Hybrid Transversal Skills Modules and Operational Preparation of a Multi-Centre Pilot in Algeria - AHHD](https://www.afdb.org/en/documents/contract-awards-study-2-development-hybrid-98630)** — African Development Bank Group, 17 November 2026
 
 The African Development Bank posted a contract award on 17 November 2026 for a study on hybrid transversal-skills modules for Algeria. The study also prepares the operational framework for a multi-centre digital vocational training pilot. It is the second of two studies, described with the first in the Algeria vocational training entry.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Senior technician diploma in cybersecurity (vocational training ministry)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تخرج أول دفعة من التقنيين السامين في الأمن السيبراني](https://www.echoroukonline.com/%d8%aa%d8%ae%d8%b1%d8%ac-%d8%a3%d9%88%d9%84-%d8%af%d9%81%d8%b9%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%aa%d9%82%d9%86%d9%8a%d9%8a%d9%86-%d8%a7%d9%84%d8%b3%d8%a7%d9%85%d9%8a%d9%86-%d9%81%d9%8a-%d8%a7%d9%84)** — Echorouk El Yawmi, 21 December 2026
+
+Algeria awarded diplomas on 21 December 2026 to its first senior technicians in cybersecurity. The vocational training minister said 3,171 people are now enrolled at 47 public and private institutions in 22 wilayas.
 
 </div>
 
@@ -532,6 +546,21 @@ Egypt's ICT ministry has signed a memorandum with the Elsewedy Technical Academy
 **[الاتصالات: تدريب الكوادر المعنية على مواجهة العنف الإلكتروني ضد النساء والفتيات](https://www.youm7.com/story/2026/12/9/%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D9%83%D9%88%D8%A7%D8%AF%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D9%86%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B9%D9%86%D9%81-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%B6%D8%AF-%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1/7649374)** — Youm7, 9 December 2026
 
 Egypt's communications ministry joined a UN Population Fund workshop on 3 December 2026. It adopted adapted training guides on technology-facilitated violence against women and girls. They are meant for service providers, including women's support units and clinics.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Telecommunication Institute programmes in New Valley</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt’s NTI Trains 558 Citizens in Digital Skills and AI Programmes](https://techafricanews.com/2026/12/21/egypts-nti-trains-558-citizens-in-digital-skills-and-ai-programmes/)** — Tech Africa News, 21 December 2026
+
+Egypt's National Telecommunication Institute has trained 558 people in New Valley Governorate in digital skills and AI awareness, Tech Africa News reported on 21 December 2026. It also signed cooperation protocols with two local universities.
 
 </div>
 
@@ -1459,6 +1488,20 @@ New Horizons Nigeria, for the Africa–Taiwan Semiconductor Initiatives, signed 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PTDF vocational training in computer hardware and software maintenance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG targets to improve oil production with use of AI, lead African revolution in infrastructure](https://www.vanguardngr.com/2026/12/fg-targets-to-improve-oil-production-with-use-of-ai-lead-african-revolution-in-infrastructure/)** — Vanguard, 19 December 2026
+
+Nigeria's government aims to use AI to raise oil output and protect pipelines, Vanguard reported on 19 December 2026. It also wants to lead Africa in that use. The statement came as 230 youths graduated from training in Port Harcourt.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -1630,6 +1673,20 @@ Senegal's education ministry has designed DELLUSIL, a digital and offline route 
 **[Lignes directrices à l'intention des demandeurs, BEL25003-10007: Accès et rétention des jeunes filles dans les STEM au Sénégal (Women Leadership in public ICT sector)](https://www.enabel.be/app/uploads/2026/12/BEL25003-10007-lignes-directrices-1.pdf)** — Enabel, 11 December 2026
 
 Enabel has opened a call for proposals for one grant, with an indicative EUR 100,000, to widen girls' access to science and technology studies in Senegal. Work starts in Kaolack, Fatick, Kaffrine and Tambacounda. Proposals are due on 26 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sonatel and Schneider Electric energy-trades training</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[1 500 jeunes à former aux métiers de l’énergie, les femmes en première ligne](https://lesoleil.sn/actualites/arts-et-culture/1-500-jeunes-a-former-aux-metiers-de-lenergie-les-femmes-en-premiere-ligne/)** — Le Soleil, 20 December 2026
+
+Sonatel and Schneider Electric agreed in Dakar on 18 December 2026 to train young Senegalese in energy trades. They plan 500 trainees this year and 1,000 next year, aiming for equal numbers of women and men.
 
 </div>
 

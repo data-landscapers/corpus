@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: SOM
 ledger_rows: 38
 not_held: 1
-record: 557072459369
+record: c83df9ba5f04
 ---
 
 # News, Nov – Dec 2026
@@ -140,7 +140,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Somalia Quietly Rewired Money, Now Joins Global Payments](https://www.dawan.africa/news/somalia-quietly-rewired-money-now-joins-global-payments)** — Dawan Africa, 21 December 2026
 
-Mobile wallets still have no published date to join the instant switch; banks align with HALMEEL.
+Dawan Africa reviewed Somalia's payment systems on 21 December 2026, including its March entry to the Pan-African Payment and Settlement System. It reported that the instant payment system moved $276.42 million between January and November. Banks are also working with HALMEEL, a government service centre, on digital payments and verified identity.
 
 </div>
 

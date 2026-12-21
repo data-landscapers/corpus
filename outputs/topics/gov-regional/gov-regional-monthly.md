@@ -3,8 +3,8 @@ title: Regional collaboration — News, November – December 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: gov.regional
-places: DZA; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: e102e96a4643
+places: DZA; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
+record: 3d5574626ff2
 ---
 
 # News, Nov – Dec 2026
@@ -58,6 +58,8 @@ record: e102e96a4643
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritania">Mauritania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
@@ -106,6 +108,14 @@ record: e102e96a4643
 **[الجزائر تدافع عن ذكاء اصطناعي مسؤول وأخلاقي وشامل](https://www.ech-chaab.com/new/2026/12/19/%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1-%d8%aa%d8%af%d8%a7%d9%81%d8%b9-%d8%b9%d9%86-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%85%d8%b3%d8%a4%d9%88%d9%84-%d9%88%d8%a3/)** — El Chaab (الشعب), 19 December 2026
 
 Algeria told the World AI Cooperation Organisation in Shanghai in December 2026 that AI governance should not rest on unilateral choices or big-company monopoly. It asked for fair geographic representation in the secretariat and decisions by consensus.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
 
 </div>
 
@@ -174,6 +184,20 @@ A Maseru Declaration on child online protection, dated 5 December 2026, lists ni
 **[Children call on Southern African leaders to make the digital world safer at regional children's rights gathering](https://www.unicef.org/esa/press-releases/children-call-southern-african-leaders-make-digital-world-safer-regional-childrens)** — UNICEF Eastern and Southern Africa, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 UNICEF said children from seven Southern African countries presented recommendations in the Maseru Declaration at a regional gathering in Lesotho on 4 and 5 December 2026. They called for stronger safeguards against online harm, ways to report abuse without blame, and a say in policies and technologies that affect them. They also raised the possible misuse of AI.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Accession to the Council of Europe Convention on Cybercrime (Budapest Convention)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bolstering international cybercrime collaboration: Critical insights for Botswana](https://www.mmegi.bw/ampArticle/125090)** — Mmegi, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+In a Mmegi opinion piece on 21 December 2026, Dr Uko Ogba urges Botswana to ratify the Budapest Convention on cybercrime. The author also seeks stronger regional cooperation, updated laws and public-private partnerships.
 
 </div>
 
@@ -293,6 +317,20 @@ Subscribers of the four main mobile operators in Gabon and Cameroon have paid lo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">WAICO founding membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
+
+</div>
+
+</div>
+
 ## Central African Republic
 
 <div class="monthly-story" markdown="1">
@@ -380,6 +418,20 @@ Six Central African states signed the Brazzaville Declaration on AI in higher ed
 **[Les enjeux de l’IA dans l’enseignement supérieur : les États d’Afrique centrale adoptent un cadre commun pour une intégration responsable](http://www.adiac-congo.com/node/172672)** — Les Depeches de Brazzaville, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
 
 Six Central African states adopted a declaration on AI in higher education in December 2026. The Brazzaville Declaration has a roadmap running to 2029. Signatories agree to draw up national policies and add AI training to courses. They also plan a regional academic network.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Artificial Intelligence Cooperation Organization (founding membership)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
 
 </div>
 
@@ -995,6 +1047,20 @@ Kenya handed over the secretary-generalship of the African Telecommunications Un
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Iran-Kenya joint committee on ICT</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Iran, Kenya agree to set up joint committee to boost ties in ICT](https://www.tehrantimes.com/news/533336/Iran-Kenya-agree-to-set-up-joint-committee-to-boost-ties-in)** — Tehran Times, 20 December 2026
+
+Iran and Kenya agreed to set up a joint committee on ICT cooperation, Tehran Times reported on 20 December 2026. Iran's Information Technology Organization and Kenya's ICT ministry made the agreement. They met at the Internet Governance Forum in Nairobi and highlighted e-government and start-ups.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -1248,6 +1314,22 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft digital a
 **[L'AES se dotent d’un cadre commun de coopération dans le Numérique et les Postes](https://www.wakatsera.com/laes-se-dotent-dun-cadre-commun-de-cooperation-dans-le-numerique-et-les-postes/)** — Wakat Séra, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 The digital ministers of Burkina Faso, Mali and Niger approved a draft framework convention on digital and postal cooperation in Ouagadougou on 27 November 2026; the heads of state are still to sign it. It covers shared digital infrastructure, connectivity, cybersecurity, e-government, AI and training. It also covers postal network interconnection and the PosTransfer money-transfer platform. A technical committee of the Alliance of Sahel States is to prepare implementing conventions.
+
+</div>
+
+</div>
+
+## Mauritania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Partnership agreement with Morocco's education council</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La Mauritanie et le Maroc renforcent leur coopération dans les domaines de l'éducation, de la formation et de la transformation numérique](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209573-La-Mauritanie-et-le-Maroc-renforcent-leur-coop%C3%A9ration-dans-les-domaines-de-l'%C3%A9du)** — Agence Mauritanienne d'Information (AMI), 21 December 2026
+
+The heads of the Mauritanian and Moroccan education councils met in Rabat on 21 December 2026. Morocco presented its council's information system, AI platforms, databases and e-Majlis digital platform.
 
 </div>
 
@@ -1777,6 +1859,22 @@ Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Founding membership of a global AI cooperation body</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
+
+</div>
+
+</div>
+
 ## Sierra Leone
 
 <div class="monthly-story" markdown="1">
@@ -1923,6 +2021,20 @@ Nine southern African countries signed the Maseru Declaration on protecting chil
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Artificial Intelligence Cooperation Organization (founding membership)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -1934,6 +2046,20 @@ Nine southern African countries signed the Maseru Declaration on protecting chil
 **[South Sudanese lawmakers call for harmonized EAC mobile voice and data tariffs](https://eyeradio.org/south-sudanese-lawmakers-call-for-harmonized-eac-mobile-voice-and-data-tariffs/)** — Eye Radio, 5 December 2026
 
 South Sudan has cut regional voice call rates under the EAC One Network Area to 10 US cents a minute. It has also removed charges on incoming roaming calls. South Sudanese members of the East African Legislative Assembly called for harmonised voice and data tariffs.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Connection to the East African Payment System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Sudan Strengthens Capacity as is Prepares to Join the East African Payment System](https://www.eac.int/press-releases/145-financial-sector/3718-south-sudan-strengthens-capacity-as-is-prepares-to-join-the-east-african-payment-system)** — East African Community, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Nine Bank of South Sudan officials completed four days of training at the Bank of Tanzania, the East African Community said on 21 December 2026. It prepares South Sudan to join the East African Payment System for cross-border payments.
 
 </div>
 

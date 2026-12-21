@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: SYC
 ledger_rows: 26
 not_held: 6
-record: 7ba7d2cf28c7
+record: 13b2230a257f
 ---
 
 # News, Nov – Dec 2026
@@ -340,7 +340,7 @@ Seychelles' environment, climate and energy ministry and the National Bureau of 
 
 **[Seychelles grants first virtual asset licences to Bybit and eToro](https://www.seychellesnewsagency.com/articles/22853/seychelles-grants-first-virtual-asset-licences-to-bybit-and-etoro)** — Seychelles News Agency, 21 December 2026
 
-Bybit and eToro licensed 17 Dec 2026, first under the VASP Act; other applications still under assessment.
+Seychelles' Financial Services Authority licensed Bybit Technology and eToro Seychelles on 17 December 2026. They are the first virtual asset service providers licensed under a 2024 law in force since 1 September 2024.
 
 </div>
 

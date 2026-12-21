@@ -3,8 +3,8 @@ title: Digital Payments and Fintech — News, November – December 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: dpi.pay
-places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: bd092d0f5713
+places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 016b732a2d3e
 ---
 
 # News, Nov – Dec 2026
@@ -87,6 +87,8 @@ record: bd092d0f5713
 <a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#seychelles">Seychelles</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -615,6 +617,68 @@ Only 41.5% of Cameroon's 45.3 million mobile money accounts were active in the t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN and Orange mobile-money service disruptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Incident affecting ORANGE in CAMEROON 🇨🇲](https://status.rafiki.com/incidents/01MA6Z3R9F3DHE45R5GP47ZSA6)** — Rafiki (status page), 19 December 2026
+
+The payments firm Rafiki reported on 19 December 2026 that an incident affecting Orange in Cameroon was resolved. It gave the cause only as other and asked clients to resume transactions.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Cameroon MTN services](https://status.pawapay.io/incidents/hthtq4rgjqy5)** — pawaPay (status page), 19 December 2026
+
+The payments firm pawaPay reported instability in MTN Cameroon services from 22:14 UTC on 18 December 2026 and escalated it to the operator. It marked the incident resolved at midnight.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Cameroon MTN services](https://status.pawapay.io/incidents/0h0zn5d94k44)** — pawaPay (status page), 20 December 2026
+
+pawaPay reported an outage of MTN Cameroon services at 21:28 UTC on 20 December 2026 and said it was investigating. The captured status page shows no resolution.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Incident affecting ORANGE in CAMEROON 🇨🇲](https://status.rafiki.com/incidents/01MA9Y9D7FX71TVT8YESS447G8)** — Rafiki (status page), 21 December 2026
+
+Rafiki's status page recorded an incident affecting Orange transactions in Cameroon, published on 21 December 2026. It gave a telecoms outage as the cause and marked the incident resolved.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Cameroon Orange services](https://status.pawapay.io/incidents/9d8mlq5sv0kd)** — pawaPay (status page), 21 December 2026
+
+pawaPay reported disruption to Orange mobile money deposits and payouts in Cameroon from 19 December 2026. Its payout gateway was still partly out at 20:11 UTC on 21 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation of MTN Cashin/Depot services](https://smobilpay.statuspage.io/incidents/q9md2tj5xl46)** — Smobilpay (status page), 21 December 2026
+
+Smobilpay reported unstable MTN cash-in and deposit services in Cameroon from 15:56 UTC on 20 December 2026. The incident was marked resolved at 08:30 UTC on 21 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance Degradation of Orange Services](https://smobilpay.statuspage.io/incidents/fgld9wz6xydb)** — Smobilpay (status page), 21 December 2026
+
+Smobilpay reported unstable Orange services in Cameroon from 11:15 UTC on 21 December 2026. It marked the incident resolved at 13:10 UTC.
+
+</div>
+
+</div>
+
 ## Cape Verde
 
 <div class="monthly-story" markdown="1">
@@ -826,6 +890,21 @@ Ecobank Ghana and Mobile Money Fintech Limited launched a cross-border service o
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile payment at the Thomasset and Bouaflé toll gates</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Péages de Thomasset et Bouaflé : Les automobilistes passeront au paiement mobile dès janvier 2027](https://www.linfodrome.com/societe/129043-peages-de-thomasset-et-bouafle-les-automobilistes-passeront-au-paiement-mobile-des-janvier-2027)** — Linfodrome, 21 December 2026
+
+Drivers in Côte d'Ivoire should be able to pay by mobile money, including Wave, at the Thomasset and Bouaflé toll gates from January 2027. Toll cashiers told Linfodrome this on 19 December 2026.
+
+</div>
+
+</div>
+
 ## Djibouti
 
 <div class="monthly-story" markdown="1">
@@ -865,6 +944,20 @@ UnionPay International and East Africa Bank launched the first locally issued Un
 **[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Djibouti FinTech Forum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Djibouti FinTech Forum opens in Djibouti City with cross-border payments under AfCFTA in focus](https://fintechmagazine.africa/2026/12/21/djibouti-fintech-forum-opens-in-djibouti-city-with-cross-border-payments-under-afcfta-in-focus/)** — Fintech Magazine Africa, 21 December 2026
+
+Djibouti opened its third FinTech Forum on 20 December 2026, with three days of talks on cross-border payments and trade under the African Continental Free Trade Area. Sessions cover linking national payment systems, costs and financial inclusion.
 
 </div>
 
@@ -1114,6 +1207,21 @@ The Central Bank of Eswatini launched its Retail Bond Programme on 27 November 2
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Credit-bureau listing of mobile-money loan defaulters (TransUnion)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mobile money debts can get you listed – TransUnion warns](https://times.co.sz/50982/business/mobile-money-debts-can-get-you-listed-transunion-warns/)** — Times of Eswatini, 21 December 2026
+
+TransUnion warned mobile money borrowers in Eswatini that even small unpaid debts can damage their credit records. The Times of Eswatini reported that a planned 2025 listing of mobile money defaulters was put on hold.
+
+</div>
+
+</div>
+
 ## Ethiopia
 
 <div class="monthly-story" markdown="1">
@@ -1184,6 +1292,20 @@ The ILO and the Ethiopian Horticulture Producer Exporters Association aim to mov
 **[Dashen Bank, Ethio Telecom SC and Mastercard advance digital payments through virtual prepaid cards and Pay Local](https://dashenbanksc.com/dashen-bank-ethio-telecom-sc-and-mastercard-advance-digital-payments-through-virtual-prepaid-cards-and-eemeas-first-pay-local-merchant-acceptance-solution-in-ethiopia/)** — Dashen Bank, 15 December 2026
 
 Dashen Bank, Ethio Telecom and Mastercard launched a virtual prepaid card inside the telebirr SuperApp for international payments, plus Mastercard Pay Local for visitors. Dashen Bank said on 15 December 2026 that telebirr has more than 63.5 million customers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Commercial Bank of Ethiopia mobile banking</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Commercial Bank of Ethiopia Mobile Banking Disruption](https://borkena.com/commercial-bank-of-ethiopia-mobile-banking-disruption/)** — Borkena, 20 December 2026
+
+Commercial Bank of Ethiopia's mobile banking service was disrupted for several hours, Borkena reported on 20 December 2026. The bank linked the fault to system upgrade work and later said it was resolved.
 
 </div>
 
@@ -1566,6 +1688,20 @@ Mobile-money agents and users in Guinea formed an association, AVIMEG, in Decemb
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Postal Bank (La Poste Guinéenne)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinea Post modernises services with inauguration of Almamya showroom](https://techreviewafrica.com/news/8932/guinea-post-modernises-services-with-inauguration-of-almamya-showroom)** — Tech Review Africa, 21 December 2026
+
+Guinea's digital economy minister opened a refitted, connected post office showroom at Almamya, Kaloum, on 18 December 2026. It puts mail, parcels, postal financial services, local administrative counters and digital services in one place. A Postal Bank was also announced.
+
+</div>
+
+</div>
+
 ## Guinea-Bissau
 
 <div class="monthly-story" markdown="1">
@@ -1880,6 +2016,22 @@ Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom and Airtel link mobile money networks to open three million merchants across six markets](https://fintechmagazine.africa/2026/12/19/safaricom-and-airtel-link-mobile-money-networks-to-open-three-million-merchants-across-six-markets/)** — Fintech Magazine Africa, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Safaricom and Airtel connected their mobile money networks for merchant payments across Kenya, Uganda, Tanzania, Rwanda, Malawi and Zambia, reported on 19 December 2026. The link runs on TerraPay's Xend network, with no added customer fee beyond currency conversion.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom Expands M-PESA Cross-Border Payments to Tanzania, Uganda and Rwanda](https://techafricanews.com/2026/12/21/safaricom-mpesa-cross-border-payments-tanzania-uganda-rwanda/)** — Tech Africa News, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Safaricom has launched a service letting M-PESA customers in Kenya pay merchants in Tanzania, Uganda and Rwanda. Customers pay a 5 per cent charge on the exchange rate. Merchants pay nothing below KES 500 and 0.55 per cent above, capped at KES 200.
+
+</div>
+
 </div>
 
 
@@ -1892,6 +2044,20 @@ Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, 
 **[KCB M-PESA announces service disruption affecting mobile banking](https://peopledaily.digital/news/kcb-m-pesa-announces-service-disruption-affecting-mobile-banking)** — People Daily, 18 December 2026
 
 KCB M-PESA told customers on 18 December 2026 of a temporary service disruption. It gave no cause, scale or restoration time.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">M-PESA service disruptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Kenya M-Pesa services](https://status.pawapay.io/incidents/qr9q73bqh47d)** — pawaPay (status page), 21 December 2026
+
+pawaPay reported degraded M-Pesa services in Kenya from 13 December 2026, with USSD deposits still affected on 15 December. It posted the incident as resolved on 21 December.
 
 </div>
 
@@ -2085,6 +2251,36 @@ Libya's state telecommunications holding company, LPTIC, announced Sadad Libya i
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Full Pay fuel payment service (Libyana and Oil Libya)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«ليبيانا» و«نفط ليبيا» توقعان مذكرة تفاهم لإطلاق الدفع الإلكتروني بمحطات الوقود](https://alwasat.ly/news/489067)** — Alwasat (Bawabat Al-Wasat), 19 December 2026
+
+Libyana and Oil Libya signed a memorandum on 19 December 2026 to let drivers pay for fuel electronically at petrol stations. The initiative is called Full Pay.
+
+</div>
+
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Berniq Airways and Visa digital payments partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Berniq Airways signs strategic partnership with VISA card services to advance global digital payments services](https://libyaherald.com/2026/12/berniq-airways-signs-strategic-partnership-with-visa-card-services-to-advance-global-digital-payments-services/)** — Libya Herald, 21 December 2026
+
+Berniq Airways, a private carrier based in Benghazi, announced a partnership with Visa on digital payments on 21 December 2026. No terms or launch dates were published.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -2247,13 +2443,21 @@ An opinion column of 28 November 2026 reports figures the Reserve Bank of Malawi
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
+<p class="monthly-story__name">Airtel Money cross-border wallet and merchant payments through TerraPay's Xend network</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom and Airtel link mobile money networks to open three million merchants across six markets](https://fintechmagazine.africa/2026/12/19/safaricom-and-airtel-link-mobile-money-networks-to-open-three-million-merchants-across-six-markets/)** — Fintech Magazine Africa, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Safaricom and Airtel connected their mobile money networks for merchant payments across Kenya, Uganda, Tanzania, Rwanda, Malawi and Zambia, reported on 19 December 2026. The link runs on TerraPay's Xend network, with no added customer fee beyond currency conversion.
 
 </div>
 
@@ -2938,6 +3142,20 @@ Paystack is piloting a wallet for employees who spend their employer's money. Ch
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bullion Banking business accounts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From currencies to fundraising: Joshua Afolabi centralises business finance](https://www.wearetech.africa/fr/fils/tech-stars/des-devises-aux-levees-de-fonds-joshua-afolabi-centralise-la-finance-des-entreprises)** — wearetech.africa, 21 December 2026
+
+WeAreTech profiled Joshua Afolabi, the Nigerian founder of Bullion Banking, set up in 2024. The fintech offers businesses dollar and local currency accounts, payments, expense cards and a single view of their cash.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -3022,13 +3240,21 @@ The National Bank of Rwanda plans to add Request to Pay and interoperable QR cod
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
+<p class="monthly-story__name">Airtel Money cross-border wallet and merchant payments through TerraPay's Xend network</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom and Airtel link mobile money networks to open three million merchants across six markets](https://fintechmagazine.africa/2026/12/19/safaricom-and-airtel-link-mobile-money-networks-to-open-three-million-merchants-across-six-markets/)** — Fintech Magazine Africa, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Safaricom and Airtel connected their mobile money networks for merchant payments across Kenya, Uganda, Tanzania, Rwanda, Malawi and Zambia, reported on 19 December 2026. The link runs on TerraPay's Xend network, with no added customer fee beyond currency conversion.
 
 </div>
 
@@ -3043,6 +3269,14 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 **[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, and to the UAE, TechCabal reported on 17 December 2026. The service uses MTN, Mobile Money Rwanda and Vodacom networks linked through TerraPay and carries a 5% foreign-exchange markup. Merchant uptake was not disclosed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom Expands M-PESA Cross-Border Payments to Tanzania, Uganda and Rwanda](https://techafricanews.com/2026/12/21/safaricom-mpesa-cross-border-payments-tanzania-uganda-rwanda/)** — Tech Africa News, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+Safaricom has launched a service letting M-PESA customers in Kenya pay merchants in Tanzania, Uganda and Rwanda. Customers pay a 5 per cent charge on the exchange rate. Merchants pay nothing below KES 500 and 0.55 per cent above, capped at KES 200.
 
 </div>
 
@@ -3153,6 +3387,52 @@ Senegal's state development bank, BNDE, has launched Sama BNDE, a digital bankin
 **[Mobile money : comment Wave veut renforcer la sécurité de ses 10 millions de clients](https://www.seneweb.com/fr/news/Economie/mobile-money-comment-wave-veut-renforcer-la-securite-de-ses-10-millions-de-clients_n_999006873.html)** — Seneweb, 19 December 2026
 
 Wave said at Dakar's SIPEN event that it has nearly 10 million users in Senegal. It called for stronger cybersecurity and resilience in digital payments, citing the central bank's business continuity requirements.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange and Wave payment service disruptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Senegal Orange services](https://status.pawapay.io/incidents/1wdfc2y8tjzs)** — pawaPay (status page), 20 December 2026
+
+pawaPay reported an outage in its Orange gateways in Senegal in the early hours of 20 December 2026. It marked the incident resolved at 12:56 UTC that day.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Senegal Orange services](https://status.pawapay.io/incidents/m6g0w1vvzdq4)** — pawaPay (status page), 21 December 2026
+
+pawaPay reported an outage of Orange services in Senegal from 00:37 UTC on 21 December 2026. It marked the incident resolved at 10:34 UTC.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Senegal Wave services](https://status.pawapay.io/incidents/858bg88vjqvq)** — pawaPay (status page), 21 December 2026
+
+pawaPay reported an outage of Wave services in Senegal from 12:09 UTC on 21 December 2026. It marked the incident resolved at 21:03 UTC.
+
+</div>
+
+</div>
+
+## Seychelles
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Virtual asset service provider regime</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Seychelles grants first virtual asset licences to Bybit and eToro](https://www.seychellesnewsagency.com/articles/22853/seychelles-grants-first-virtual-asset-licences-to-bybit-and-etoro)** — Seychelles News Agency, 21 December 2026
+
+Seychelles' Financial Services Authority licensed Bybit Technology and eToro Seychelles on 17 December 2026. They are the first virtual asset service providers licensed under a 2024 law in force since 1 September 2024.
 
 </div>
 
@@ -3619,13 +3899,21 @@ Airtel Tanzania has launched financing for Airtel Money agents who run short of 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
+<p class="monthly-story__name">Airtel Money cross-border wallet and merchant payments through TerraPay's Xend network</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom and Airtel link mobile money networks to open three million merchants across six markets](https://fintechmagazine.africa/2026/12/19/safaricom-and-airtel-link-mobile-money-networks-to-open-three-million-merchants-across-six-markets/)** — Fintech Magazine Africa, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Safaricom and Airtel connected their mobile money networks for merchant payments across Kenya, Uganda, Tanzania, Rwanda, Malawi and Zambia, reported on 19 December 2026. The link runs on TerraPay's Xend network, with no added customer fee beyond currency conversion.
 
 </div>
 
@@ -3643,6 +3931,14 @@ Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom Expands M-PESA Cross-Border Payments to Tanzania, Uganda and Rwanda](https://techafricanews.com/2026/12/21/safaricom-mpesa-cross-border-payments-tanzania-uganda-rwanda/)** — Tech Africa News, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Safaricom has launched a service letting M-PESA customers in Kenya pay merchants in Tanzania, Uganda and Rwanda. Customers pay a 5 per cent charge on the exchange rate. Merchants pay nothing below KES 500 and 0.55 per cent above, capped at KES 200.
+
+</div>
+
 </div>
 
 
@@ -3655,6 +3951,104 @@ Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, 
 **[Yas highlights digital access gap despite wider network coverage](https://www.thecitizen.co.tz/tanzania/business/yas-highlights-digital-access-gap-despite-wider-network-coverage-11254776)** — The Citizen (Tanzania), 18 December 2026
 
 Yas Tanzania says its network reaches about 96% of the population. Its 2025 sustainability report shows that only about 52% of its subscribers used mobile data that year. The Citizen reported the findings on 18 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile-money service disruptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Airtel services](https://status.pawapay.io/incidents/6jmjdg8ff26n)** — pawaPay (status page), 19 December 2026
+
+pawaPay reported an outage in its Airtel Tanzania gateways early on 19 December 2026. The incident opened at 01:10 UTC and was marked resolved at 01:41 UTC.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Airtel services](https://status.pawapay.io/incidents/brhf8sqzvtrp)** — pawaPay (status page), 19 December 2026
+
+pawaPay reported an outage of Airtel Tanzania services from 22:29 UTC on 18 December 2026. It marked the incident resolved at 00:01 UTC on 19 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Yas services](https://status.pawapay.io/incidents/p1st61fwqrsy)** — pawaPay (status page), 19 December 2026
+
+pawaPay reported degraded performance in Yas Tanzania services from 21:13 UTC on 19 December 2026. It marked the incident resolved at 23:48 UTC.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Airtel services](https://status.pawapay.io/incidents/h7x5wkt9cz5t)** — pawaPay (status page), 21 December 2026
+
+pawaPay reported an outage of Airtel services in Tanzania from 22:43 UTC on 20 December 2026. It was resolved at 00:24 UTC on 21 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Halotel services](https://status.pawapay.io/incidents/6q683wlf26vy)** — pawaPay (status page), 21 December 2026
+
+pawaPay reported instability in Halotel services in Tanzania from 11:35 UTC on 21 December 2026. It escalated the fault to the mobile money operator and marked it resolved at 13:25 UTC.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Vodacom services](https://status.pawapay.io/incidents/10wvtmj3qpp2)** — pawaPay (status page), 21 December 2026
+
+pawaPay reported an outage of Vodacom services in Tanzania from 21:09 UTC on 20 December 2026. It said Vodacom had deployed a fix, and marked the incident resolved at 00:23 UTC on 21 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Yas services](https://status.pawapay.io/incidents/yr1fvm0bzlm7)** — pawaPay (status page), 21 December 2026
+
+pawaPay reported degraded Yas services in Tanzania from 15:35 UTC on 21 December 2026. It marked the incident resolved at 17:42 UTC, without giving a cause.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Yas/Vodacom services](https://status.pawapay.io/incidents/5jwkjsvnmkhv)** — pawaPay (status page), 21 December 2026
+
+pawaPay reported an outage of Yas and Vodacom services in Tanzania from 14:45 UTC on 20 December 2026. It marked the incident resolved at 00:23 UTC on 21 December, without giving a cause.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central Electronic Ticketing System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Latra yafichua wizi wa nauli mabasi ya mikoani](https://www.mwananchi.co.tz/mw/habari/biashara/latra-yafichua-wizi-wa-nauli-mabasi-ya-mikoani-11256880)** — Mwananchi, 21 December 2026
+
+Tanzania's land transport regulator, LATRA, said some online bus ticketing providers, including OTTAP and Bus Bora, took part in unlawful fare increases. Mwananchi reported the findings from a surprise inspection on 21 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dar es Salaam rapid-transit fare cards</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kadi za mwendokasi zarejea, wananchi walalamikia bei](https://www.mwananchi.co.tz/mw/habari/biashara/kadi-za-mwendokasi-zarejea-wananchi-walalamikia-bei-11257212)** — Mwananchi, 21 December 2026
+
+Fare cards for Dar es Salaam's rapid transit buses are on sale again at TSh10,000, up from TSh1,000. Buyers now need a national ID. Mwananchi reported public complaints about the price on 21 December 2026.
 
 </div>
 
@@ -3872,6 +4266,14 @@ MTN Mobile Money Uganda launched cross-border merchant payments on 8 December 20
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom Expands M-PESA Cross-Border Payments to Tanzania, Uganda and Rwanda](https://techafricanews.com/2026/12/21/safaricom-mpesa-cross-border-payments-tanzania-uganda-rwanda/)** — Tech Africa News, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Safaricom has launched a service letting M-PESA customers in Kenya pay merchants in Tanzania, Uganda and Rwanda. Customers pay a 5 per cent charge on the exchange rate. Merchants pay nothing below KES 500 and 0.55 per cent above, capped at KES 200.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3890,13 +4292,21 @@ Uganda says it is in advanced stages of procuring a switch to connect mobile mon
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay Xend</p>
+<p class="monthly-story__name">Airtel Money cross-border wallet and merchant payments through TerraPay's Xend network</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom and Airtel link mobile money networks to open three million merchants across six markets](https://fintechmagazine.africa/2026/12/19/safaricom-and-airtel-link-mobile-money-networks-to-open-three-million-merchants-across-six-markets/)** — Fintech Magazine Africa, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Safaricom and Airtel connected their mobile money networks for merchant payments across Kenya, Uganda, Tanzania, Rwanda, Malawi and Zambia, reported on 19 December 2026. The link runs on TerraPay's Xend network, with no added customer fee beyond currency conversion.
 
 </div>
 
@@ -3947,6 +4357,28 @@ KCB Bank Uganda launched the Pan-African Payment and Settlement System for its c
 **[Equity Bank, PayPal Partner to Connect Ugandan Creatives to Global Markets](https://nilepost.co.ug/business/395624/equity-bank-paypal-partner-to-connect-ugandan-creatives-to-global-markets)** — Nile Post, 17 December 2026
 
 Equity Bank Uganda and PayPal launched a service in December 2026 that lets customers link PayPal accounts to the bank's app and business platform. It is meant for receiving earnings from abroad.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN Uganda mobile-money service disruptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Uganda MTN services](https://status.pawapay.io/incidents/p1y50mqxqb4h)** — pawaPay (status page), 19 December 2026
+
+pawaPay reported instability in MTN Uganda services from 23:04 UTC on 18 December 2026. MTN Uganda deployed a fix, and the incident was marked resolved at 01:00 UTC on 19 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Uganda MTN services](https://status.pawapay.io/incidents/4pw8mmj9l59b)** — pawaPay (status page), 21 December 2026
+
+pawaPay reported instability in MTN services in Uganda from 17:26 UTC on 21 December 2026. It marked the incident resolved at 20:10 UTC.
 
 </div>
 
@@ -4070,13 +4502,35 @@ Zambia's Zanaco and Hong Kong's RD Technologies signed a term sheet to explore s
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
+<p class="monthly-story__name">Airtel Money cross-border wallet and merchant payments through TerraPay's Xend network</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom and Airtel link mobile money networks to open three million merchants across six markets](https://fintechmagazine.africa/2026/12/19/safaricom-and-airtel-link-mobile-money-networks-to-open-three-million-merchants-across-six-markets/)** — Fintech Magazine Africa, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
+
+Safaricom and Airtel connected their mobile money networks for merchant payments across Kenya, Uganda, Tanzania, Rwanda, Malawi and Zambia, reported on 19 December 2026. The link runs on TerraPay's Xend network, with no added customer fee beyond currency conversion.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Contactless E-Tag toll payments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NRFA to roll out contactless E-Tag toll payments nationwide](https://diggers.news/local/2026/12/21/nrfa-to-roll-out-contactless-e-tag-toll-payments-nationwide/)** — News Diggers, 21 December 2026
+
+Zambia's National Road Fund Agency plans contactless E-Tag payment at all toll gates, News Diggers reported on 21 December 2026. It would add to cash, mobile money and electronic toll cards.
 
 </div>
 

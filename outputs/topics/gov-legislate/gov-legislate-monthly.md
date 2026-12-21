@@ -4,7 +4,7 @@ compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: gov.legislate
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 767200acd521
+record: 61a97f969a2c
 ---
 
 # News, Nov – Dec 2026
@@ -773,6 +773,14 @@ The Senate's economic and finance committee approved, with amendments, the gover
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[الشيوخ يوافق على مشروع قانون جديد لتنظيم التبادل الدولى للمعلومات الضريبية](https://www.youm7.com/story/2026/12/21/%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%89-%D9%84%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA/7663504)** — Youm7, 21 December 2026
+
+Egypt's Senate approved in principle on 21 December 2026 a bill on international exchange of information for tax purposes. It includes confidentiality safeguards and penalties aimed at keeping the information accurate and protected.
+
+</div>
+
 </div>
 
 
@@ -1206,6 +1214,20 @@ Kenya's National Assembly has approved accession to the Budapest Convention on C
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Persons with Disabilities Act 2025</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Starting on the Right Track: What Africa’s Persons with Disabilities Want from AI](https://www.kictanet.or.ke/starting-on-the-right-track-what-africas-persons-with-disabilities-want-from-ai/)** — KICTANet, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+KICTANet reported on 21 December 2026 on its Internet Governance Forum session about AI and African persons with disabilities. It called for compulsory algorithmic impact assessments before public bodies deploy AI. It also sought accessibility standards in public procurement.
+
+</div>
+
+</div>
+
 ## Libya
 
 <div class="monthly-story" markdown="1">
@@ -1515,6 +1537,8 @@ Morocco's government council adopted draft law 52-26 on the integrated national 
 
 </div>
 
+
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Government artificial-intelligence framework bill</p>
@@ -1574,6 +1598,14 @@ Morocco's Government Council approved Bill 62.26 on 10 December 2026. It makes a
 **[المجلس الوزاري يمرّر تعديلات انتخابية](https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%a7%d8%b1%d9%8a-%d9%8a%d9%85%d8%b1%d9%91%d8%b1-%d8%aa%d8%b9%d8%af%d9%8a%d9%84%d8%a7%d8%aa-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d9%8a-1855833.html)** — Hespress, 14 December 2026
 
 Morocco's Council of Ministers adopted five draft organic laws on 14 December 2026. They would regulate modern technology in election campaigns and extend digital handling to parts of the voting process.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[لفتيت يكشف إصلاح انتخابات المستشارين .. شروط مشددة ومساطر رقمية](https://www.hespress.com/%d9%84%d9%81%d8%aa%d9%8a%d8%aa-%d9%8a%d9%83%d8%b4%d9%81-%d8%a5%d8%b5%d9%84%d8%a7%d8%ad-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d8%a7%d8%b1%d9%8a%d9%86-1859356.html)** — Hespress, 21 December 2026
+
+Morocco's interior minister presented a draft organic law on House of Councillors elections to a parliamentary committee on 21 December 2026. It would allow candidacies to be filed online and polling minutes to be sent digitally between counting committees. It also tightens the conditions for standing.
 
 </div>
 
@@ -1960,6 +1992,14 @@ A Federal High Court in Abuja will give judgment on 22 January 2027 in the Cyber
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[NHRC Raises Alarm Over Arrests of Journalists, Warns Against Use of Cybercrimes Law to Silence Critics](https://www.thisdaylive.com/2026/12/20/nhrc-raises-alarm-over-arrests-of-journalists-warns-against-use-of-cybercrimes-law-to-silence-critics/)** — ThisDay, 20 December 2026
+
+Nigeria's National Human Rights Commission said police and other agencies use the Cybercrimes Act against criticism and journalism. ThisDay reported this on 20 December 2026. The commission asked the Attorney-General to review pending prosecutions. It also wants his consent required for Section 24 charges.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2029,6 +2069,20 @@ Nigeria's telecoms regulator has published a draft framework to stop constructio
 **[NCC Seeks Stakeholder Input on Framework to Protect Fibre Infrastructure in Nigeria](https://techafricanews.com/2026/12/16/ncc-stakeholder-input-fibre-infrastructure-protection-framework/)** — Tech Africa News, 16 December 2026
 
 Nigeria's telecoms regulator has published a draft framework on protecting fibre infrastructure, mainly from damage during building and road works. Written comments are due by 8 January 2027. A virtual stakeholder forum follows on 14 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FCCPC competition probe of platforms and AI firms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AZU ISHIEKWENE: Big Tech Took Our Content, Audiences, Now NPO Is Seeking Redress](https://www.thisdaylive.com/2026/12/21/azu-ishiekwene-big-tech-took-our-content-audiences-now-npo-is-seeking-redress/)** — ThisDay, 21 December 2026
+
+The competition commission is running a market inquiry on the Nigerian Press Organisation's complaint against big technology platforms. Publisher Azu Ishiekwene gave an interview published on 21 December 2026. He said advertising revenue had fallen by 60 to 70 per cent in some cases.
 
 </div>
 
@@ -2268,6 +2322,21 @@ Somalia's communications minister presented an Electronic Transactions Bill to t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Payment System Law</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia Quietly Rewired Money, Now Joins Global Payments](https://www.dawan.africa/news/somalia-quietly-rewired-money-now-joins-global-payments)** — Dawan Africa, 21 December 2026
+
+Dawan Africa reviewed Somalia's payment systems on 21 December 2026, including its March entry to the Pan-African Payment and Settlement System. It reported that the instant payment system moved $276.42 million between January and November. Banks are also working with HALMEEL, a government service centre, on digital payments and verified identity.
+
+</div>
+
+</div>
+
 ## South Africa
 
 <div class="monthly-story" markdown="1">
@@ -2455,6 +2524,58 @@ South Africa's mobile operators are split over the Electronic Communications Ame
 **[Google, Rain, Liquid raise concerns over South Africa’s proposed telecoms shake-up](https://sundayworld.co.za/business/google-rain-liquid-raise-concerns-over-south-africas-proposed-telecoms-shake-up/)** — Sunday World, 18 December 2026
 
 Rain, Liquid Intelligent Technologies and Google have raised concerns with MPs about South Africa's Electronic Communications Amendment Bill, 2026. They cite risks to investment certainty and spectrum rights, and question Icasa's powers. Sunday World reported this on 18 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Appointment of four ICASA councillors</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malatsi names four candidates for key Icasa council posts, parliament to decide](https://www.citizen.co.za/news/malatsi-names-candidates-key-icasa-council-posts-parliament-decide/)** — The Citizen, 21 December 2026
+
+South Africa's communications minister recommended Selelo Ramohlola, Charis Jenkins, Dikeledi Mushi and Ntombiza Sithole for the ICASA council on 21 December 2026. The National Assembly must approve the appointments.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malatsi puts forward four names for ICASA council](https://www.itweb.co.za/article/malatsi-puts-forward-four-names-for-icasa-council/PmxVE7KExX8qQY85)** — ITWeb South Africa, 21 December 2026
+
+South Africa's communications minister, Solly Malatsi, has recommended four candidates for vacancies on the council of the regulator ICASA. His department announced on 21 December 2026 that the names are before the National Assembly.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africa Recommends Four Candidates for ICASA Council Vacancies](https://techafricanews.com/2026/12/21/south-africa-recommends-four-candidates-icasa-council-vacancies/)** — Tech Africa News, 21 December 2026
+
+South Africa's communications ministry said on 21 December 2026 that four nominees for the ICASA council have gone to the National Assembly. Their fields include competition regulation, telecommunications infrastructure, ICT policy and communications.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICASA enforcement against Jozi FM</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASA executes court order and seizes Jozi FM broadcasting equipment](https://www.icasa.org.za/news/2026/icasa-executes-court-order-and-seizes-jozi-fm-broadcasting-equipment)** — Independent Communications Authority of South Africa, 21 December 2026
+
+South Africa's regulator ICASA seized Jozi FM's broadcasting equipment under a court order on 21 December 2026. The station had not stopped broadcasting by 11 December as directed. Its licence has not been revoked and runs to 27 October 2030.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Icasa seizes Jozi FM equipment in compliance crackdown](https://www.timeslive.co.za/tshisa-live/2026-12-21-icasa-seizes-jozi-fm-equipment-in-compliance-crackdown/)** — TimesLIVE (Sunday Times), 21 December 2026
+
+ICASA seized Jozi FM's equipment on 21 December 2026, using a court order obtained on 18 December. The regulator had announced on 12 December that it would act over continuing compliance failures. The station keeps its licence.
 
 </div>
 

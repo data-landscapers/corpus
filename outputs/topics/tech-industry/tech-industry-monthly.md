@@ -4,7 +4,7 @@ compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: tech.industry
 places: DZA; BEN; BWA; CMR; CPV; CIV; EGY; GNQ; SWZ; GMB; GIN; KEN; MDG; MAR; NAM; NGA; RWA; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
-record: 75751f015ea2
+record: 80378173b5ed
 ---
 
 # News, Nov – Dec 2026
@@ -164,6 +164,20 @@ The Budget Support Group, co-chaired by Cabo Verde and Luxembourg, held a missio
 **[Monétisation des contenus en Côte d'Ivoire : coup d'envoi prévu début 2027](https://www.linfodrome.com/economie/128677-monetisation-des-contenus-en-cote-d-ivoire-coup-d-envoi-prevu-debut-2027)** — Linfodrome, 11 December 2026
 
 Côte d'Ivoire's culture minister said a content monetisation agreement with Meta was being finalised. A launch ceremony is due in early 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Omni business-to-business commerce platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers](https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/)** — TechCabal, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Omni, a business-to-business commerce company in Nigeria, Ghana and Côte d'Ivoire, has bought Lagos startup Pika Insights for an undisclosed sum. Pika's tools record sales by informal retailers. The deal was announced on 21 December 2026.
 
 </div>
 
@@ -490,6 +504,20 @@ Korea's PANTECH EMS and the African-Korean Economic Development Association have
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Omni acquisition of Pika Insights</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers](https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/)** — TechCabal, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Omni, a business-to-business commerce company in Nigeria, Ghana and Côte d'Ivoire, has bought Lagos startup Pika Insights for an undisclosed sum. Pika's tools record sales by informal retailers. The deal was announced on 21 December 2026.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -640,6 +668,20 @@ Waltons and Taxi Connect are testing stationery orders by WhatsApp, delivered by
 **[Content piracy costs SA R643m in lost lawful revenue](https://www.itweb.co.za/article/content-piracy-costs-sa-r643m-in-lost-lawful-revenue/VgZeyvJl2V9MdjX9)** — ITWeb South Africa, 15 December 2026
 
 A study estimated that content piracy cost South Africa R643 million in lawful revenue in 2025. It covered audio-visual, recorded music and book publishing. The Bureau of Market Research carried it out for Partners Against Piracy.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Turkcell consortium's damages claim against MTN over the Irancell licence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How the celebrated MTN Iran investment became a liability](https://www.citizen.co.za/business/how-the-celebrated-mtn-iran-investment-became-a-liability/)** — The Citizen, 21 December 2026
+
+The Citizen traced on 21 December 2026 how MTN's 49 per cent stake in Irancell became a liability. MTN bought the stake in 2005. It began with an equity payment of about $85 million. There was also a €300 million licence fee.
 
 </div>
 

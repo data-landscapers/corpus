@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: NGA
 ledger_rows: 223
 not_held: 7
-record: 857b5c5d5431
+record: 8dbd06eee125
 ---
 
 # News, Nov – Dec 2026
@@ -330,7 +330,7 @@ A Federal High Court in Abuja will give judgment on 22 January 2027 in the Cyber
 
 **[NHRC Raises Alarm Over Arrests of Journalists, Warns Against Use of Cybercrimes Law to Silence Critics](https://www.thisdaylive.com/2026/12/20/nhrc-raises-alarm-over-arrests-of-journalists-warns-against-use-of-cybercrimes-law-to-silence-critics/)** — ThisDay, 20 December 2026
 
-NHRC asks Attorney-General to review Cybercrimes Act prosecutions and require consent for Section 24 charges.
+Nigeria's National Human Rights Commission said police and other agencies use the Cybercrimes Act against criticism and journalism. ThisDay reported this on 20 December 2026. The commission asked the Attorney-General to review pending prosecutions. It also wants his consent required for Section 24 charges.
 
 </div>
 
@@ -416,7 +416,7 @@ Nigeria's telecoms regulator has published a draft framework on protecting fibre
 
 **[AZU ISHIEKWENE: Big Tech Took Our Content, Audiences, Now NPO Is Seeking Redress](https://www.thisdaylive.com/2026/12/21/azu-ishiekwene-big-tech-took-our-content-audiences-now-npo-is-seeking-redress/)** — ThisDay, 21 December 2026
 
-Publishers put ad revenue losses at up to 60-70%; FCCPC market inquiry has asked platforms and AI firms to respond.
+The competition commission is running a market inquiry on the Nigerian Press Organisation's complaint against big technology platforms. Publisher Azu Ishiekwene gave an interview published on 21 December 2026. He said advertising revenue had fallen by 60 to 70 per cent in some cases.
 
 </div>
 
@@ -832,7 +832,7 @@ NITDA is consulting on licensing guidelines for Compliance Assurance Firms to as
 
 **[No new tax on mobile phones, NCC tells Nigerians](https://www.vanguardngr.com/2026/12/no-new-tax-on-mobile-phones-ncc-tells-nigerians/)** — Vanguard, 21 December 2026
 
-NCC denies dealers may bill buyers IMEI fees; over 9m connected devices onboarded free.
+Nigeria's communications regulator denied telling phone dealers to charge buyers for verifying device identity (IMEI) numbers. Vanguard reported the denial on 21 December 2026. The regulator said manufacturers, importers and suppliers pay before sale.
 
 </div>
 
@@ -948,7 +948,7 @@ Nigeria's Guild of Editors and the rights group SERAP plan to challenge the Cybe
 
 **[Nigeria: who holds its internet addresses, and who had a vote at AFRINIC?](https://nrs.help/insights/afrinic-election-nigeria/)** — Number Resource Society, 18 December 2026
 
-NRS: Airtel held 32.7% of Nigeria's IPv4 addresses and had no vote in AFRINIC's September 2025 Board election.
+Airtel holds 32.7% of Nigeria's internet addresses but had no vote in AFRINIC's September 2025 board election. The Number Resource Society reported this on 18 December 2026. Globacom and the central bank were also off the voter register.
 
 </div>
 
@@ -956,7 +956,7 @@ NRS: Airtel held 32.7% of Nigeria's IPv4 addresses and had no vote in AFRINIC's 
 
 **[AFRINIC election excludes holders of 57% of Nigeria's internet addresses](https://itpulse.com.ng/afrinic-election-excludes-holders-of-57-of-nigerias-internet-addresses/)** — ITPulse.com.ng, 19 December 2026
 
-Number Resource Society: holders of 57% of Nigeria's IP addresses missing from 2025 AFRINIC voter register.
+Seventeen of Nigeria's 26 largest internet address holders could not vote in AFRINIC's September 2025 board election, ITPulse reported on 19 December 2026. The Number Resource Society analysis says they hold 57% of the country's addresses. Airtel was the largest absentee, while MTN voted.
 
 </div>
 
@@ -1252,7 +1252,7 @@ Work began in Bauchi on the North-East phase of Nigeria's Project BRIDGE fibre p
 
 **[9Mobile - INC-20261130-00000001 Major outage](https://ncc.gov.ng/node/7775)** — Nigerian Communications Commission, 30 November 2026
 
-NCC register: vandalism outage hit 9mobile voice, SMS, USSD and data across states; marked resolved.
+The Nigerian Communications Commission logged a major 9mobile outage, dated 30 November 2026, which it attributed to vandalism. Voice, SMS, USSD and data services were affected in locations across the country, and the incident is marked resolved.
 
 </div>
 
@@ -1260,7 +1260,7 @@ NCC register: vandalism outage hit 9mobile voice, SMS, USSD and data across stat
 
 **[9Mobile - INC-20261221-00000009 ---- Nationwide data network downtime](https://ncc.gov.ng/node/7928)** — Nigerian Communications Commission, 21 December 2026
 
-Power outage hits USSD and data in all states; status 'identified', not resolved, at capture.
+Nigeria's communications regulator logged a major 9mobile outage on 21 December 2026, caused by a power failure. It affected USSD and data services in all states. The entry showed the fault as identified, not resolved.
 
 </div>
 
@@ -1268,7 +1268,7 @@ Power outage hits USSD and data in all states; status 'identified', not resolved
 
 **[Nigeria’s NCC Logs 23 Telecom Incident Records for 14 to 20 December](https://www.okaynews.com/nigeria-telecom-outage-report-december-14-20-2026/)** — Okay News, 21 December 2026
 
-Outage portal shows 23 incident records for 14-20 December; eight BCN Abuja cases left open.
+Okay News counted 23 incident records on the Nigerian regulator's outage portal starting between 14 and 20 December 2026. Eight, all for Backbone Connectivity Network in Abuja, had no confirmed end time on 21 December. The figures count portal entries, not verified separate outages.
 
 </div>
 
@@ -1340,7 +1340,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Telecom regulator reallocates idle spectrum to MTN, Airtel, Glo](https://punchng.com/telecom-regulator-reallocates-idle-spectrum-to-mtn-airtel-glo/)** — The Punch, 21 December 2026
 
-NCC provisionally approves NATCOM and Mafab spectrum moves to Airtel and MTN; Glo gets Megatech block.
+Nigeria's communications regulator gave provisional approval for Airtel to acquire NATCOM's spectrum rights and MTN to acquire Mafab's, it said on 21 December 2026. It had earlier assigned spectrum held by Megatech, whose lease had expired, to Globacom.
 
 </div>
 
@@ -1462,7 +1462,7 @@ MTN Nigeria's chief executive told Vice President Shettima that infrastructure s
 
 **[INEC to NCC: ‘Ensure no polling unit result is delayed due to network failure’](https://www.vanguardngr.com/2026/12/inec-to-ncc-ensure-no-polling-unit-result-is-delayed-due-to-network-failure/)** — Vanguard, 21 December 2026
 
-Amupitan asks for rural coverage, election-day priority bandwidth, power resilience and a joint escalation desk.
+Nigeria's electoral commission asked the communications regulator on 21 December 2026 to guarantee network coverage for the 2027 elections. It sought rural coverage, priority bandwidth on election days and a joint desk for handling outages. National polls are set for 16 January 2027.
 
 </div>
 
@@ -2212,7 +2212,7 @@ Paystack is piloting a wallet for employees who spend their employer's money. Ch
 
 **[From currencies to fundraising: Joshua Afolabi centralises business finance](https://www.wearetech.africa/fr/fils/tech-stars/des-devises-aux-levees-de-fonds-joshua-afolabi-centralise-la-finance-des-entreprises)** — wearetech.africa, 21 December 2026
 
-Profile of Nigerian founder's multi-currency business banking platform with AI reporting.
+WeAreTech profiled Joshua Afolabi, the Nigerian founder of Bullion Banking, set up in 2024. The fintech offers businesses dollar and local currency accounts, payments, expense cards and a single view of their cash.
 
 </div>
 
@@ -2480,7 +2480,7 @@ A Nigeria Revenue Service director argues that e-invoicing can widen the tax bas
 
 **[Food: FG, ADPs, AGRA back nationwide digital agric extension platform](https://www.vanguardngr.com/2026/12/food-fg-adps-agra-back-nationwide-digital-agric-extension-platform/)** — Vanguard, 21 December 2026
 
-CASE agent-search platform to join the national e-extension platform, expected accessible in Q1 2027.
+Nigeria's agriculture ministry, state agricultural programmes and AGRA have backed national expansion of CASE, a platform linking extension agents with agribusinesses. It is to join the national electronic extension platform, expected in the first quarter of 2027.
 
 </div>
 
@@ -2840,7 +2840,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[CITN, Mazars unveil one-platform tax compliance system for Nigerian SMEs](https://www.vanguardngr.com/2026/12/citn-mazars-unveil-one-platform-tax-compliance-system-for-nigerian-smes/)** — Vanguard, 20 December 2026
 
-CITN and Mazars sign MoU for ZACCH, one platform for SME taxes, pension and statutory returns.
+Nigeria's Chartered Institute of Taxation and Mazars Innovation Technologies signed a memorandum and unveiled ZACCH. Vanguard reported it on 20 December 2026. The platform should let small firms manage federal and state taxes in one place. It also covers pensions and statutory returns.
 
 </div>
 
@@ -3116,7 +3116,7 @@ A UNESCO-backed project will map the risks AI poses to 13- to 17-year-olds in Ni
 
 **[Dataphyte debuts KolaBit to help African publishers track AI crawlers](https://www.vanguardngr.com/2026/12/dataphyte-debuts-kolabit-to-help-african-publishers-track-ai-crawlers/)** — Vanguard, 20 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Tool logs AI bot visits to publisher sites as evidence for copyright claims and licensing talks.
+Dataphyte Foundation launched KolaBit, a tool that records automated crawler visits to African publishers' websites, Vanguard reported on 20 December 2026. The records are intended to support copyright claims and licensing talks with AI developers.
 
 </div>
 
@@ -3174,7 +3174,7 @@ Korea's PANTECH EMS and the African-Korean Economic Development Association have
 
 **[Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers](https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/)** — TechCabal, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
-Undisclosed deal adds informal-retailer sales data to a B2B distribution and embedded-finance platform.
+Omni, a business-to-business commerce company in Nigeria, Ghana and Côte d'Ivoire, has bought Lagos startup Pika Insights for an undisclosed sum. Pika's tools record sales by informal retailers. The deal was announced on 21 December 2026.
 
 </div>
 
@@ -3310,7 +3310,7 @@ India's High Commissioner has announced an India-Nigeria Innovation Accelerator,
 
 **[Hot startup of the month: Nigeria's AuditGate](https://www.connectingafrica.com/ecommerce/hot-startup-of-the-month-nigeria-s-auditgate)** — Connecting Africa, 21 December 2026
 
-Founder Stephen Akintola on the 2026 API security start-up: OWASP coverage, fail-open proxy, hosting and data transfers.
+Connecting Africa profiled the Nigerian start-up AuditGate on 21 December 2026. Its platform helps developers find and fix security vulnerabilities in application programming interfaces before they cause incidents.
 
 </div>
 
@@ -3324,7 +3324,7 @@ Founder Stephen Akintola on the 2026 API security start-up: OWASP coverage, fail
 
 **[Nigeria: Synafare expands into electric mobility and household appliances](https://www.wearetech.africa/fr/fils/breves/breves-simple/nigeria-synafare-etend-ses-activites-a-la-mobilite-electrique-et-a-l-electromenager)** — wearetech.africa, 21 December 2026
 
-Solar finance platform adds e-mobility and appliances; 30 pilot motorbikes, 34 swap stations.
+Nigerian clean energy platform Synafare has announced a move into electric mobility and efficient appliances. It has financed 30 pilot motorbikes linked to 34 partner battery-swap stations. It aims for 1,000 active riders in the first half of 2027.
 
 </div>
 
@@ -3630,7 +3630,7 @@ New Horizons Nigeria, for the Africa–Taiwan Semiconductor Initiatives, signed 
 
 **[FG targets to improve oil production with use of AI, lead African revolution in infrastructure](https://www.vanguardngr.com/2026/12/fg-targets-to-improve-oil-production-with-use-of-ai-lead-african-revolution-in-infrastructure/)** — Vanguard, 19 December 2026
 
-Lokpobiri sets AI ambition for oil output and pipeline monitoring as PTDF graduates 230 in Port Harcourt.
+Nigeria's government aims to use AI to raise oil output and protect pipelines, Vanguard reported on 19 December 2026. It also wants to lead Africa in that use. The statement came as 230 youths graduated from training in Port Harcourt.
 
 </div>
 

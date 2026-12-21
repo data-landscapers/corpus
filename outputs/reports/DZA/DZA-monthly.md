@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: DZA
 ledger_rows: 62
 not_held: 6
-record: 543e90227593
+record: d58aadac742f
 ---
 
 # News, Nov – Dec 2026
@@ -182,7 +182,7 @@ Algeria told the World AI Cooperation Organisation in Shanghai in December 2026 
 
 **[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Ten African founder states named; council elects Ma Zhaoxu chair and Chen Jie secretary-general.
+Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
 
 </div>
 
@@ -1036,7 +1036,7 @@ Huawei Algeria and the GAAN, a grouping of Algerian digital companies, signed a 
 
 **[“فلاح لينكس”… منصة رقمية لربط الفلاحين بالخبراء والأسواق والذكاء الاصطناعي](https://www.echoroukonline.com/%d9%81%d9%84%d8%a7%d8%ad-%d9%84%d9%8a%d9%86%d9%83%d8%b3-%d9%85%d9%86%d8%b5%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d9%84%d8%b1%d8%a8%d8%b7-%d8%a7%d9%84%d9%81%d9%84%d8%a7%d8%ad%d9%8a%d9%86-%d8%a8)** — Echorouk El Yawmi, 20 December 2026
 
-Founder profile: proposed platform linking smallholders to experts, suppliers and markets, with an AI dashboard.
+Echorouk reported on 20 December 2026 on Fellah Links, a platform proposed by Amina Chaker for Algerian farmers. It would connect smallholders with experts, suppliers and markets and use artificial intelligence to help reduce risk.
 
 </div>
 
@@ -1082,7 +1082,7 @@ The African Development Bank posted a contract award on 17 November 2026 for a s
 
 **[تخرج أول دفعة من التقنيين السامين في الأمن السيبراني](https://www.echoroukonline.com/%d8%aa%d8%ae%d8%b1%d8%ac-%d8%a3%d9%88%d9%84-%d8%af%d9%81%d8%b9%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%aa%d9%82%d9%86%d9%8a%d9%8a%d9%86-%d8%a7%d9%84%d8%b3%d8%a7%d9%85%d9%8a%d9%86-%d9%81%d9%8a-%d8%a7%d9%84)** — Echorouk El Yawmi, 21 December 2026
 
-First senior cybersecurity technicians graduate; training now in 22 wilayas and 47 institutions, 3,171 enrolled.
+Algeria awarded diplomas on 21 December 2026 to its first senior technicians in cybersecurity. The vocational training minister said 3,171 people are now enrolled at 47 public and private institutions in 22 wilayas.
 
 </div>
 

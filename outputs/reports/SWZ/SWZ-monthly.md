@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: SWZ
 ledger_rows: 39
 not_held: 3
-record: 5b928e6c859e
+record: e51361ec2e68
 ---
 
 # News, Nov – Dec 2026
@@ -420,7 +420,7 @@ Summarised under [New investments](#new-investments).
 
 **[Mobile money debts can get you listed – TransUnion warns](https://times.co.sz/50982/business/mobile-money-debts-can-get-you-listed-transunion-warns/)** — Times of Eswatini, 21 December 2026
 
-TransUnion: even E500 mobile money debts can count; 2025 listing exercise for defaulters put on hold.
+TransUnion warned mobile money borrowers in Eswatini that even small unpaid debts can damage their credit records. The Times of Eswatini reported that a planned 2025 listing of mobile money defaulters was put on hold.
 
 </div>
 

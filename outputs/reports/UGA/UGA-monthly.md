@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: UGA
 ledger_rows: 105
 not_held: 10
-record: c41072c02775
+record: 2c10553e0bbc
 ---
 
 # News, Nov – Dec 2026
@@ -218,7 +218,7 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 
 **[Child online protection takes centre stage at 2026 content moderation symposium](https://www.ucc.co.ug/child-online-protection-takes-centre-stage-at-2026-content-moderation-symposium/)** — Uganda Communications Commission, 17 December 2026
 
-Deputy Chief Justice urges data-protection enforcement; panel cites UGX 50m award over a child video on TikTok.
+Uganda's Communications Commission co-hosted a content moderation symposium in Kampala, reported on 17 December 2026, on protecting children online. Deputy Chief Justice Moses Kazibwe Kawumi called for stronger enforcement of data protection laws and effective remedies.
 
 </div>
 
@@ -592,7 +592,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[Bank of India reports second cyber incident in overseas operations in three days](https://www.cnbctv18.com/business/companies/bank-of-india-reports-second-cyber-incident-in-overseas-operations-in-three-days-20058384.htm)** — CNBC TV18, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Unauthorised access attempt on Uganda mobile banking app, days after a similar one in Kenya.
+Bank of India said on 21 December 2026 that it had detected an attempt at unauthorised access to its Ugandan subsidiary's mobile banking app. It came days after a similar incident at its Kenyan operation.
 
 </div>
 
@@ -760,7 +760,7 @@ Uganda's identification authority will let refugees surrender illegally obtained
 
 **[وزارة الموارد البشرية: اعتماد الرقم الوطني مستنداً للدخول للبلاد](https://www.suna.sd/posts/ozar-almoard-albshry-oalraaay-alagtmaaayaaatmad-alrkm-alotny-mstnda-lldkhol-alblad)** — Sudan News Agency (SUNA), 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a>
 
-Verified national number to admit returnees, notably from Uganda; free civil-registry issue in camps.
+Sudan's human resources and interior ministers agreed on 21 December 2026 that a verified national number will admit voluntary returnees, notably from Uganda. Civil registry teams are also to replace lost documents free of charge in displacement camps.
 
 </div>
 
@@ -960,7 +960,7 @@ MTN Mobile Money Uganda launched cross-border merchant payments on 8 December 20
 
 **[Safaricom Expands M-PESA Cross-Border Payments to Tanzania, Uganda and Rwanda](https://techafricanews.com/2026/12/21/safaricom-mpesa-cross-border-payments-tanzania-uganda-rwanda/)** — Tech Africa News, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-Merchant fee free below KES 500, else 0.55% capped at KES 200; over 5,000 transactions within hours of launch.
+Safaricom has launched a service letting M-PESA customers in Kenya pay merchants in Tanzania, Uganda and Rwanda. Customers pay a 5 per cent charge on the exchange rate. Merchants pay nothing below KES 500 and 0.55 per cent above, capped at KES 200.
 
 </div>
 
@@ -996,7 +996,7 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 **[Safaricom and Airtel link mobile money networks to open three million merchants across six markets](https://fintechmagazine.africa/2026/12/19/safaricom-and-airtel-link-mobile-money-networks-to-open-three-million-merchants-across-six-markets/)** — Fintech Magazine Africa, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Rival wallets open to each other across six markets over TerraPay; over three million merchants, no extra customer fee.
+Safaricom and Airtel connected their mobile money networks for merchant payments across Kenya, Uganda, Tanzania, Rwanda, Malawi and Zambia, reported on 19 December 2026. The link runs on TerraPay's Xend network, with no added customer fee beyond currency conversion.
 
 </div>
 
@@ -1060,7 +1060,7 @@ Equity Bank Uganda and PayPal launched a service in December 2026 that lets cust
 
 **[Performance degradation affecting Uganda MTN services](https://status.pawapay.io/incidents/p1y50mqxqb4h)** — pawaPay (status page), 19 December 2026
 
-pawaPay reports instability on MTN Uganda mobile money on 18 December 2026, fixed by the operator overnight.
+pawaPay reported instability in MTN Uganda services from 23:04 UTC on 18 December 2026. MTN Uganda deployed a fix, and the incident was marked resolved at 01:00 UTC on 19 December.
 
 </div>
 
@@ -1068,7 +1068,7 @@ pawaPay reports instability on MTN Uganda mobile money on 18 December 2026, fixe
 
 **[Performance degradation affecting Uganda MTN services](https://status.pawapay.io/incidents/4pw8mmj9l59b)** — pawaPay (status page), 21 December 2026
 
-pawaPay reports MTN Uganda instability from 17:26 UTC on 21 December 2026, resolved by 20:10.
+pawaPay reported instability in MTN services in Uganda from 17:26 UTC on 21 December 2026. It marked the incident resolved at 20:10 UTC.
 
 </div>
 

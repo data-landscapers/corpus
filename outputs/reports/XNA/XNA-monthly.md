@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: XNA
 ledger_rows: 13
 not_held: 0
-record: acdcb83f491d
+record: 273b03b7fcf8
 ---
 
 # News, Nov – Dec 2026
@@ -46,7 +46,7 @@ A UN commission session in Tunis on 4 and 5 November 2026 discussed a second Ara
 
 **[12th Meeting of the Joint Technical Committee and Core Research and Technical Cooperation Mechanism](https://www.unescwa.org/events/12th-meeting-joint-technical-committee-and-core-research-and-technical-cooperation-mechanism)** — UN ESCWA, 21 December 2026
 
-Drafts of second Arab Digital Agenda on the table; 2027-2028 priorities and 12 January 2027 ministerial ahead.
+The UN commission ESCWA and the League of Arab States are convening a joint technical committee on digital development. It will consider early drafts of the second Arab Digital Agenda and identify priorities for 2027-2028. A ministerial roundtable is set for 12 January 2027.
 
 </div>
 

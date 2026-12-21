@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: GAB
 ledger_rows: 49
 not_held: 9
-record: e855a3453f17
+record: 633de7a32522
 ---
 
 # News, Nov – Dec 2026
@@ -72,7 +72,7 @@ On 18 December 2026 Gabon put a draft national AI strategy for 2026-2030 to a va
 
 **[Gabon IA 2030 : le pays poursuit l’élaboration de sa stratégie nationale](https://union.sonapresse.com/fr/gabon-ia-2030-le-pays-poursuit-lelaboration-de-sa-strategie-nationale)** — L'Union - Sonapresse, 21 December 2026
 
-Draft AI strategy and framework bill go to further consultation; national AI conference set for March 2027.
+Gabon's digital economy minister presented work on a 2026-2030 national AI strategy on 18 December 2026, with technical support from UNDP. The presentation covered the strategic directions, an implementation roadmap and a draft framework law to regulate AI.
 
 </div>
 
@@ -652,7 +652,7 @@ Gabon's ports authority, OPRAG, brought a vessel surveillance and traffic contro
 
 **[Port d'Owendo : un système VTS pour surveiller le trafic maritime](https://union.sonapresse.com/fr/port-dowendo-un-systeme-vts-pour-surveiller-le-trafic-maritime)** — L'Union - Sonapresse, 20 December 2026
 
-Owendo vessel-traffic system kit listed: two radars, three operator posts, tide gauge; Port-Gentil to follow.
+Gabon's ports office commissioned a vessel traffic system at Owendo port on 17 December 2026. It includes two radars and three operator posts to track ships and warn of collision or grounding risks. A similar system is planned for Port-Gentil.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: MRT
 ledger_rows: 42
 not_held: 2
-record: ec2318d9a09c
+record: 50de79c1c270
 ---
 
 # News, Nov – Dec 2026
@@ -102,7 +102,7 @@ Mauritania's national police chief announced that all gambling and betting platf
 
 **[Mauritanie : 311 plateformes bloquées, la chasse aux paris en ligne s’intensifie](https://www.linfodrome.com/international/129079-mauritanie-311-plateformes-bloquees-la-chasse-aux-paris-en-ligne-s-intensifie)** — Linfodrome, 21 December 2026
 
-Interior Ministry blocks 311 gambling platforms and 4,500-plus subdomains from 18 December 2026.
+Mauritania ordered 311 online gambling platforms closed and more than 4,500 subdomains blocked from 18 December 2026. The Interior Ministry cites youth protection and the 1983 penal code. It says new platforms will be closed as they are found.
 
 </div>
 
@@ -118,7 +118,7 @@ Interior Ministry blocks 311 gambling platforms and 4,500-plus subdomains from 1
 
 **[La Mauritanie et le Maroc renforcent leur coopération dans les domaines de l'éducation, de la formation et de la transformation numérique](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209573-La-Mauritanie-et-le-Maroc-renforcent-leur-coop%C3%A9ration-dans-les-domaines-de-l'%C3%A9du)** — Agence Mauritanienne d'Information (AMI), 21 December 2026
 
-Rabat working session on Morocco's council information system, AI platforms and e-Majlis.
+The heads of the Mauritanian and Moroccan education councils met in Rabat on 21 December 2026. Morocco presented its council's information system, AI platforms, databases and e-Majlis digital platform.
 
 </div>
 

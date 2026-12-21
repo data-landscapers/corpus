@@ -4,7 +4,7 @@ compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: include.divides
 places: AGO; BFA; CPV; CAF; CIV; COD; ERI; ETH; GHA; KEN; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; SDN; TZA; ZWE
-record: 4f99cd5f4da1
+record: 26bc9fe16272
 ---
 
 # News, Nov – Dec 2026
@@ -64,6 +64,21 @@ record: 4f99cd5f4da1
 **[Angola seeks stronger technology, investment ties with Qatar: Minister](https://thepeninsulaqatar.com/article/10/11/2026/angola-seeks-stronger-technology-investment-ties-with-qatar-minister)** — The Peninsula Qatar, 10 November 2026
 
 Angola's minister Mário Oliveira invited Qatari investors into Angola's technology sector in November 2026. He spoke in an interview at the ITU Plenipotentiary Conference in Doha, The Peninsula reported. He said the Conecta Angola programme involves 71 small internet service providers, and ANGOSAT-2 serves Mozambique, Namibia, Zambia and South Africa. He added that the SADC Shared Satellite Programme, led by Angola, has secured eight ITU orbital positions.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Satellite connectivity programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola’s GGPEN closes 2026 with over 85% activity plan execution](https://techreviewafrica.com/news/8928/angolas-ggpen-closes-2026-with-over-85-activity-plan-execution)** — Tech Review Africa, 21 December 2026
+
+Angola's space programme office, GGPEN, said on 18 December 2026 that it had carried out over 85% of its 2026 activity plan. It also reported more than 400,000 citizens connected through the ANGOSAT-2 satellite.
 
 </div>
 
@@ -288,6 +303,22 @@ The internet governance forum's Policy Network on Digital Inclusion met in Nairo
 **[From connectivity to meaningful digital inclusion in Kenya: Preliminary findings](https://researchictafrica.net/research/from-connectivity-to-meaningful-digital-inclusion-in-kenya-preliminary-findings/)** — Research ICT Africa, 14 December 2026
 
 Preliminary 2026 survey results from Research ICT Africa show 61% of Kenyan adults using the internet, up from about 27% in 2012. Among users, only 21% bank online and 29% access government services.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Samsung smartphones sold on credit</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Revealed: Over two million Samsung phones bought on credit as Lipa Pole Pole appetite grows](https://nation.africa/kenya/business/revealed-over-two-million-samsung-phones-bought-on-credit-as-lipa-pole-pole-appetite-grows-11255840)** — Daily Nation, 20 December 2026
+
+Samsung said over two million people bought its phones in Kenya on instalment plans in 2026, about two-thirds of its sales, Daily Nation reported on 20 December. The company expects the share of credit sales to grow in 2027.
 
 </div>
 

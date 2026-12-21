@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: XWA
 ledger_rows: 58
 not_held: 1
-record: 3e278a640bed
+record: 36d91e9aa4a3
 ---
 
 # News, Nov – Dec 2026
@@ -460,7 +460,7 @@ West and Central African port officials drafted port cybersecurity roadmaps at a
 
 **[SIPEN 2026 : l’UEMOA engagera en 2027 la rédaction d’une stratégie régionale de cybersécurité](https://www.socialnetlink.org/2026/12/21/sipen-2026-uemoa-strategie-cybersecurite-competences/)** — Socialnetlink, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-WAEMU Commission to start a regional cybersecurity strategy in 2027; AI strategy tender already launched.
+The West African Economic and Monetary Union Commission will begin drafting a regional cybersecurity strategy in 2027, Commissioner Paul Koffi Koffi said in Dakar on 19 December 2026. A tender for its AI strategy has already been launched.
 
 </div>
 
@@ -658,7 +658,7 @@ The BCEAO said on 2 December 2026 that it had updated its list of approved Busin
 
 **[Licences Arrived, Venture Dried Up: The New Math for WAEMU Payments Fintechs](https://launchbaseafrica.com/2026/12/21/licences-arrived-venture-dried-up-the-new-math-for-waemu-payments-fintechs/)** — Launch Base Africa, 21 December 2026
 
-Disclosed pure-payments funding under $10m in 2026; 175 PI-SPI participants and 52 certified APIs.
+Funding for pure payments companies in francophone West Africa fell between 2025 and 2026, Launch Base Africa reported on 21 December 2026. It links the fall partly to the central bank's licensing rules. It says they did not cause all of it.
 
 </div>
 
@@ -780,7 +780,7 @@ At the Next Fintech Forum on 26 November 2026, the BCEAO said PI-SPI had grown f
 
 **[Instruction n° 028-12-2026 fixant les montants et les modalités d'application des sanctions pécuniaires prononcées par la Commission Bancaire de l'UMOA](https://www.bceao.int/fr/reglementations/instruction-ndeg-028-12-2026-fixant-les-montants-et-les-modalites-dapplication-des)** — BCEAO, 1 December 2026
 
-BCEAO instruction: UMOA Banking Commission fines up to CFAF 750m (systemic banks) and 450m (banks) from 1 Jan 2027.
+The central bank BCEAO issued an instruction on 1 December 2026 setting fines that the WAEMU Banking Commission may impose. Ranges are CFAF 250 million to 750 million for regional systemic banks and 150 million to 450 million for other banks. It takes effect on 1 January 2027.
 
 </div>
 
@@ -932,7 +932,7 @@ The ECOWAS Commission launched a speech-to-text platform built on WIPO technolog
 
 **[Avis à manifestation d'intérêts n° 01/2027/UEMOA/DPE : conception et mise en place de la version 2 du système d'information régional des marchés publics (SIRMP-II)](https://www.uemoa.int/sites/default/files/opportunite_affaire/avis-manifestation-dinteret-no-01-2027-uemoa-dpe.pdf)** — Commission de l'UEMOA, 18 December 2026
 
-90-day consultancy to rebuild the regional procurement information system; bids due 18 January 2027.
+The WAEMU Commission called for expressions of interest on 18 December 2026. It wants a second version of its regional public procurement information system. The system publishes procurement notices and business opportunities. Responses are due on 18 January 2027.
 
 </div>
 
@@ -946,7 +946,7 @@ The ECOWAS Commission launched a speech-to-text platform built on WIPO technolog
 
 **[L’UEMOA et la Cedeao préparent des outils numériques pour la concurrence](https://aesnews.com/uemoa-cedeao-outils-numeriques-concurrence/)** — AES News, 20 December 2026
 
-EU-funded programme plans electronic alerts, a regional register and digital case files for competition enforcement.
+WAEMU and ECOWAS are preparing an electronic alert system, a regional register and digital case management to enforce competition rules. A steering committee of an EU-funded programme examined the plans in Ouagadougou on 18 December 2026.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: KEN
 ledger_rows: 206
 not_held: 5
-record: ecc6135ed75c
+record: 37282179ff45
 ---
 
 # News, Nov – Dec 2026
@@ -270,7 +270,7 @@ Kenya's National Assembly has approved accession to the Budapest Convention on C
 
 **[Starting on the Right Track: What Africa’s Persons with Disabilities Want from AI](https://www.kictanet.or.ke/starting-on-the-right-track-what-africas-persons-with-disabilities-want-from-ai/)** — KICTANet, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-IGF 2026 disability session wants AI impact assessments and accessibility conditions on government contracts.
+KICTANet reported on 21 December 2026 on its Internet Governance Forum session about AI and African persons with disabilities. It called for compulsory algorithmic impact assessments before public bodies deploy AI. It also sought accessibility standards in public procurement.
 
 </div>
 
@@ -750,7 +750,7 @@ Kenya handed over the secretary-generalship of the African Telecommunications Un
 
 **[Iran, Kenya agree to set up joint committee to boost ties in ICT](https://www.tehrantimes.com/news/533336/Iran-Kenya-agree-to-set-up-joint-committee-to-boost-ties-in)** — Tehran Times, 20 December 2026
 
-Iranian state account of IGF Nairobi talks: joint ICT committee, e-government and start-up links.
+Iran and Kenya agreed to set up a joint committee on ICT cooperation, Tehran Times reported on 20 December 2026. Iran's Information Technology Organization and Kenya's ICT ministry made the agreement. They met at the Internet Governance Forum in Nairobi and highlighted e-government and start-ups.
 
 </div>
 
@@ -826,7 +826,7 @@ Rigathi Gachagua, leader of Kenya's Democracy for the Citizens Party, vowed on 6
 
 **[Truth as a casualty of politics](https://nation.africa/kenya/blogs-opinion/opinion/truth-as-a-casualty-of-politics-11256030)** — Daily Nation, 21 December 2026
 
-KHRC board member on AI-era disinformation before 2027 poll and the limits of automated truth tools.
+In a Daily Nation opinion piece on 21 December 2026, Kwamchetsi Makokha discusses disinformation in the age of AI before Kenya's 2027 election. He also considers the limits of automated tools for establishing what is true.
 
 </div>
 
@@ -1414,7 +1414,7 @@ Kenya's National Cybersecurity Agency Board, chaired by Martin Koyabe, was inaug
 
 **[Murkomen on cyber attacks, why he’d gladly meet Sebo again, lessons from two years as Interior CS](https://nation.africa/kenya/weekly-review/murkomen-cyber-attacks-sebo-lessons-two-years-interior-cs-11255264)** — Daily Nation, 20 December 2026
 
-Police CCTV and digital OB procurement closing; cyber agency under acting CEO after KAA and e-Citizen attacks.
+Interior minister Kipchumba Murkomen said a police technology purchase would finish that week. It covers station CCTV and a digital occurrence book. The interview was published on 20 December 2026. He also said the new National Cyber Security Agency is recruiting a chief executive and officers.
 
 </div>
 
@@ -1580,7 +1580,7 @@ The Universal Postal Union ran a cyber resilience workshop with Posta Kenya in N
 
 **[Kenyan Bank Loses Kshs6.48 Million In 17 Minutes](https://cioafrica.co/kenyan-bank-loses-kshs6-48-million-in-17-minutes/)** — CIO Africa, 20 December 2026
 
-CBK letter counts 21 bank cyber incidents in Q4 to 17 December against eight in Q3; vendors to be held to account.
+Kenya's central bank warned lenders about cyber incidents. Commercial banks reported 21 from 1 October to 17 December 2026, against eight in the third quarter. In one case attackers took about KSh6.48 million in 17 minutes. They used a new internet banking platform.
 
 </div>
 
@@ -1630,7 +1630,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[Bank of India reports second cyber incident in overseas operations in three days](https://www.cnbctv18.com/business/companies/bank-of-india-reports-second-cyber-incident-in-overseas-operations-in-three-days-20058384.htm)** — CNBC TV18, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
-Unauthorised access attempt on Uganda mobile banking app, days after a similar one in Kenya.
+Bank of India said on 21 December 2026 that it had detected an attempt at unauthorised access to its Ugandan subsidiary's mobile banking app. It came days after a similar incident at its Kenyan operation.
 
 </div>
 
@@ -2066,7 +2066,7 @@ Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, 
 
 **[Safaricom and Airtel link mobile money networks to open three million merchants across six markets](https://fintechmagazine.africa/2026/12/19/safaricom-and-airtel-link-mobile-money-networks-to-open-three-million-merchants-across-six-markets/)** — Fintech Magazine Africa, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Rival wallets open to each other across six markets over TerraPay; over three million merchants, no extra customer fee.
+Safaricom and Airtel connected their mobile money networks for merchant payments across Kenya, Uganda, Tanzania, Rwanda, Malawi and Zambia, reported on 19 December 2026. The link runs on TerraPay's Xend network, with no added customer fee beyond currency conversion.
 
 </div>
 
@@ -2074,7 +2074,7 @@ Rival wallets open to each other across six markets over TerraPay; over three mi
 
 **[Safaricom Expands M-PESA Cross-Border Payments to Tanzania, Uganda and Rwanda](https://techafricanews.com/2026/12/21/safaricom-mpesa-cross-border-payments-tanzania-uganda-rwanda/)** — Tech Africa News, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-Merchant fee free below KES 500, else 0.55% capped at KES 200; over 5,000 transactions within hours of launch.
+Safaricom has launched a service letting M-PESA customers in Kenya pay merchants in Tanzania, Uganda and Rwanda. Customers pay a 5 per cent charge on the exchange rate. Merchants pay nothing below KES 500 and 0.55 per cent above, capped at KES 200.
 
 </div>
 
@@ -2116,7 +2116,7 @@ KCB M-PESA told customers on 18 December 2026 of a temporary service disruption.
 
 **[Performance degradation affecting Kenya M-Pesa services](https://status.pawapay.io/incidents/qr9q73bqh47d)** — pawaPay (status page), 21 December 2026
 
-M-Pesa deposit degradation logged 13 December, fix posted 21 December.
+pawaPay reported degraded M-Pesa services in Kenya from 13 December 2026, with USSD deposits still affected on 15 December. It posted the incident as resolved on 21 December.
 
 </div>
 
@@ -2416,7 +2416,7 @@ Kenya's new tertiary education funding law requires a central database of schola
 
 **[SHA: Hospitals without new contracts to stop admitting patients in January](https://nation.africa/kenya/health/sha-hospitals-without-new-contracts-to-stop-admitting-patients-in-january-11256858)** — Daily Nation, 21 December 2026
 
-No new SHA-funded admissions from 1 January 2027 at facilities yet to sign 2026-2029 contracts.
+Kenya's Social Health Authority told health facilities on 21 December 2026 to sign new contracts by 31 December. Those that do not must stop admitting new patients funded by the authority from 1 January 2027.
 
 </div>
 
@@ -2544,7 +2544,7 @@ Smartmatic has asked Kenya's procurement review board to suspend the award of a 
 
 **[IEBC, Miru defend Sh14.3bn election technology tender, cite Sh1.57bn cost advantage](https://nation.africa/kenya/news/iebc-miru-defend-sh14-3bn-election-technology-tender-cite-sh1-57bn-cost-advantage-11255792)** — Daily Nation, 20 December 2026
 
-Laxton priced 50,000 biometric devices against 60,000 required, IEBC says; review board hearing 22 December.
+Kenya's electoral commission and Miru Systems defended a KSh14.3 billion election technology award against complaints by Smartmatic and Laxton, Daily Nation reported on 20 December 2026. They cite a lower evaluated cost. The procurement review board set a hearing for 22 December.
 
 </div>
 
@@ -3256,7 +3256,7 @@ Kenya's ICT ministry presented its digital programmes at an event during the 202
 
 **[Kenya Looks To China And Britain For AI Skills](https://cioafrica.co/kenya-looks-to-china-and-britain-for-ai-skills/)** — CIO Africa, 20 December 2026
 
-Four asks of China-led WAICO set beside British-funded AI training project; 144,704 trained under Jitume.
+Kenya asked the China-led World AI Cooperation Organization for help, CIO Africa reported on 20 December 2026. It sought skills, computing power, standards and public service support. A day earlier, a senior official discussed a British-funded project on AI in digital skills training.
 
 </div>
 
@@ -3540,7 +3540,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Revealed: Over two million Samsung phones bought on credit as Lipa Pole Pole appetite grows](https://nation.africa/kenya/business/revealed-over-two-million-samsung-phones-bought-on-credit-as-lipa-pole-pole-appetite-grows-11255840)** — Daily Nation, 20 December 2026
 
-Samsung says credit is 65% of its Kenya mobile sales; Knox Guard locks phones of late payers.
+Samsung said over two million people bought its phones in Kenya on instalment plans in 2026, about two-thirds of its sales, Daily Nation reported on 20 December. The company expects the share of credit sales to grow in 2027.
 
 </div>
 
@@ -3636,7 +3636,7 @@ Summarised under [Literacy](#literacy).
 
 **[Kenya joins founding members of World AI Cooperation Organisation at inaugural meeting in Shanghai](https://techreviewafrica.com/news/8930/kenya-joins-founding-members-of-world-ai-cooperation-organisation-at-inaugural-meeting-in-shanghai)** — Tech Review Africa, 21 December 2026
 
-Names ten African founding members; Ma Zhaoxu chairs council, Chen Jie is Secretary-General.
+Kenya is one of ten African founding members of the World Artificial Intelligence Cooperation Organisation, whose council held its first plenary in Shanghai. The council elected Ma Zhaoxu as chair and appointed Chen Jie as secretary-general.
 
 </div>
 
@@ -3644,7 +3644,7 @@ Names ten African founding members; Ma Zhaoxu chairs council, Chen Jie is Secret
 
 **[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Ten African founder states named; council elects Ma Zhaoxu chair and Chen Jie secretary-general.
+Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
 
 </div>
 

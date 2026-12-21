@@ -4,7 +4,7 @@ compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: dpi.mis
 places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: ddb0a4922d8f
+record: daa18576cbf9
 ---
 
 # News, Nov – Dec 2026
@@ -906,6 +906,20 @@ Kenya's new tertiary education funding law requires a central database of schola
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social Health Authority centralised provider onboarding</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SHA: Hospitals without new contracts to stop admitting patients in January](https://nation.africa/kenya/health/sha-hospitals-without-new-contracts-to-stop-admitting-patients-in-january-11256858)** — Daily Nation, 21 December 2026
+
+Kenya's Social Health Authority told health facilities on 21 December 2026 to sign new contracts by 31 December. Those that do not must stop admitting new patients funded by the authority from 1 January 2027.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -1027,6 +1041,20 @@ Libya's health ministry in Tripoli has signed a cooperation agreement with the A
 **[وزير العمل والتأهيل يتفقد مركز المعلومات والتوثيق ويطّلع على تحديثات المنظومة الرقمية ومشروعات التحول الإلكتروني](https://labour.gov.ly/media/news/44)** — Ministry of Labour and Rehabilitation, Libya, 17 December 2026
 
 Libya's labour minister reviewed the ministry's digital systems, according to a ministry report of 17 December 2026. Plans include links to the civil, commercial and tax registries and the Dawlati platform.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Health insurance registration platform for health-sector staff</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[إطلاق منصة التأمين الصحي لموظفي القطاع](https://alwasat.ly/news/489151)** — Alwasat (Bawabat Al-Wasat), 20 December 2026
+
+Libya's Government of National Unity health ministry launched a platform on 20 December 2026 to register health staff for health insurance. Each body in the sector had to nominate a data entry officer by 23 December.
 
 </div>
 
@@ -1603,6 +1631,28 @@ Matlaboul Fawzeyni hospital in Touba has become Senegal's first level-3 hospital
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DHIS2 national health information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Brassards noirs, grève et rétention de données : le nouveau bras de fer d’And Gueusseum avec le ministère de la Santé](https://www.seneweb.com/fr/news/Sante/brassards-noirs-greve-et-retention-de-donnees-le-nouveau-bras-de-fer-dand-gueusseum-avec-le-ministere-de-la-sante_n_999006928.html)** — Seneweb, 20 December 2026
+
+Senegal's And Gueusseum health union announced a new action plan on 19 December 2026 and is continuing to withhold health and social data. It accuses the health ministry of linking contract renewals to submitting that data.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rétention des données sanitaires : le ministère de la Santé menace de ne pas renouveler des contrats](https://www.seneweb.com/fr/news/Sante/retention-des-donnees-sanitaires-le-ministere-de-la-sante-menace-de-ne-pas-renouveler-des-contrats_n_999007046.html)** — Seneweb, 21 December 2026
+
+Senegal's health ministry has given staff withholding routine health data until 24 December 2026 to send their reports. Contract staff who do not will not have their contracts renewed. Some had withheld data as part of an industrial dispute.
+
+</div>
+
+</div>
+
 ## Sierra Leone
 
 <div class="monthly-story" markdown="1">
@@ -2021,6 +2071,20 @@ A medical congress in Zaghouan, Tunisia, on 12 December 2026 discussed artificia
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">RABET public hospital linking platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«رابط».. منصّة رقمية تربط بين المستشفيات العمومية](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1129876-%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d9%86%d8%b5%d9%91%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%aa%d8%b1%d8%a8%d8%b7-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%8a%d8%a7/)** — Assabah News, 21 December 2026
+
+Tunisia's health ministry is launching RABET, reported on 21 December 2026. The platform links public hospitals through a national health identifier. A pilot joins La Rabta university hospital and six regional hospitals. Scan results will reach the treating team electronically.
+
+</div>
+
+</div>
+
 ## Uganda
 
 <div class="monthly-story" markdown="1">
@@ -2106,6 +2170,20 @@ Zambia's health insurance authority is having an integrated management informati
 **[PSMD receives ICT equipment to boost digitalisation](https://www.lusakatimes.com/2026/12/18/psmd-receives-ict-equipment-to-boost-digitalisation/)** — Lusaka Times, 18 December 2026
 
 Zambia's Public Service Management Division has received ICT equipment from German development cooperation through GIZ. It is for the human resource management system and an electronic registry. The report of 18 December 2026 gives no value.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Collaborative Surveillance ECHO programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ZNPHI launches ECHO programme](https://www.lusakatimes.com/2026/12/19/znphi-launches-echo-programme/)** — Lusaka Times, 19 December 2026
+
+Zambia's National Public Health Institute launched a collaborative surveillance ECHO programme in Lusaka, Lusaka Times reported on 19 December 2026. It aims to improve disease surveillance and information sharing, with training and expert advice for district health workers.
 
 </div>
 

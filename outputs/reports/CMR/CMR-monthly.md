@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: CMR
 ledger_rows: 61
 not_held: 4
-record: 38f49718f504
+record: c83855ef3b7f
 ---
 
 # News, Nov – Dec 2026
@@ -380,7 +380,7 @@ Subscribers of the four main mobile operators in Gabon and Cameroon have paid lo
 
 **[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Ten African founder states named; council elects Ma Zhaoxu chair and Chen Jie secretary-general.
+Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
 
 </div>
 
@@ -974,7 +974,7 @@ Only 41.5% of Cameroon's 45.3 million mobile money accounts were active in the t
 
 **[Incident affecting ORANGE in CAMEROON 🇨🇲](https://status.rafiki.com/incidents/01MA6Z3R9F3DHE45R5GP47ZSA6)** — Rafiki (status page), 19 December 2026
 
-Resolved Orange Cameroon transaction incident, cause logged as other; third in four days, 19 Dec 2026.
+The payments firm Rafiki reported on 19 December 2026 that an incident affecting Orange in Cameroon was resolved. It gave the cause only as other and asked clients to resume transactions.
 
 </div>
 
@@ -982,7 +982,7 @@ Resolved Orange Cameroon transaction incident, cause logged as other; third in f
 
 **[Performance degradation affecting Cameroon MTN services](https://status.pawapay.io/incidents/hthtq4rgjqy5)** — pawaPay (status page), 19 December 2026
 
-MTN Cameroon instability escalated to the operator, 22:14 UTC on 18 Dec to midnight.
+The payments firm pawaPay reported instability in MTN Cameroon services from 22:14 UTC on 18 December 2026 and escalated it to the operator. It marked the incident resolved at midnight.
 
 </div>
 
@@ -990,7 +990,7 @@ MTN Cameroon instability escalated to the operator, 22:14 UTC on 18 Dec to midni
 
 **[Performance degradation affecting Cameroon MTN services](https://status.pawapay.io/incidents/0h0zn5d94k44)** — pawaPay (status page), 20 December 2026
 
-MTN Cameroon outage opened 21:28 UTC on 20 Dec 2026; no resolution in the capture.
+pawaPay reported an outage of MTN Cameroon services at 21:28 UTC on 20 December 2026 and said it was investigating. The captured status page shows no resolution.
 
 </div>
 
@@ -998,7 +998,7 @@ MTN Cameroon outage opened 21:28 UTC on 20 Dec 2026; no resolution in the captur
 
 **[Incident affecting ORANGE in CAMEROON 🇨🇲](https://status.rafiki.com/incidents/01MA9Y9D7FX71TVT8YESS447G8)** — Rafiki (status page), 21 December 2026
 
-Rafiki attributes an Orange Cameroon transaction incident to a telco outage, 21 Dec 2026.
+Rafiki's status page recorded an incident affecting Orange transactions in Cameroon, published on 21 December 2026. It gave a telecoms outage as the cause and marked the incident resolved.
 
 </div>
 
@@ -1006,7 +1006,7 @@ Rafiki attributes an Orange Cameroon transaction incident to a telco outage, 21 
 
 **[Performance degradation affecting Cameroon Orange services](https://status.pawapay.io/incidents/9d8mlq5sv0kd)** — pawaPay (status page), 21 December 2026
 
-Orange Cameroon payment gateways disrupted from 19 Dec, still out at 20:11 UTC on 21 Dec.
+pawaPay reported disruption to Orange mobile money deposits and payouts in Cameroon from 19 December 2026. Its payout gateway was still partly out at 20:11 UTC on 21 December.
 
 </div>
 
@@ -1014,7 +1014,7 @@ Orange Cameroon payment gateways disrupted from 19 Dec, still out at 20:11 UTC o
 
 **[Performance degradation of MTN Cashin/Depot services](https://smobilpay.statuspage.io/incidents/q9md2tj5xl46)** — Smobilpay (status page), 21 December 2026
 
-MTN cash-in and deposit instability from 15:56 UTC on 20 Dec, resolved 08:30 next day.
+Smobilpay reported unstable MTN cash-in and deposit services in Cameroon from 15:56 UTC on 20 December 2026. The incident was marked resolved at 08:30 UTC on 21 December.
 
 </div>
 
@@ -1022,7 +1022,7 @@ MTN cash-in and deposit instability from 15:56 UTC on 20 Dec, resolved 08:30 nex
 
 **[Performance Degradation of Orange Services](https://smobilpay.statuspage.io/incidents/fgld9wz6xydb)** — Smobilpay (status page), 21 December 2026
 
-Orange services instability logged 11:15 to 13:10 UTC on 21 Dec 2026.
+Smobilpay reported unstable Orange services in Cameroon from 11:15 UTC on 21 December 2026. It marked the incident resolved at 13:10 UTC.
 
 </div>
 

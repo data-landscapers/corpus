@@ -3,8 +3,8 @@ title: Cybersecurity — News, November – December 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: infra.cybersec
-places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZMB; ZWE
-record: a90aea9254b6
+places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; UGA; ZMB; ZWE
+record: 9b22e62ee0ce
 ---
 
 # News, Nov – Dec 2026
@@ -85,6 +85,8 @@ record: a90aea9254b6
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -844,6 +846,14 @@ Kenya's National Cybersecurity Agency Board, chaired by Martin Koyabe, was inaug
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Murkomen on cyber attacks, why he’d gladly meet Sebo again, lessons from two years as Interior CS](https://nation.africa/kenya/weekly-review/murkomen-cyber-attacks-sebo-lessons-two-years-interior-cs-11255264)** — Daily Nation, 20 December 2026
+
+Interior minister Kipchumba Murkomen said a police technology purchase would finish that week. It covers station CCTV and a digital occurrence book. The interview was published on 20 December 2026. He also said the new National Cyber Security Agency is recruiting a chief executive and officers.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -998,6 +1008,24 @@ The Universal Postal Union ran a cyber resilience workshop with Posta Kenya in N
 
 </div>
 
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unauthorised access attempt on Bank of India's Kenya mobile app</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Bank of India reports second cyber incident in overseas operations in three days](https://www.cnbctv18.com/business/companies/bank-of-india-reports-second-cyber-incident-in-overseas-operations-in-three-days-20058384.htm)** — CNBC TV18, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+Bank of India said on 21 December 2026 that it had detected an attempt at unauthorised access to its Ugandan subsidiary's mobile banking app. It came days after a similar incident at its Kenyan operation.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -1046,13 +1074,43 @@ A monitoring alert from VECERT Analyzer reported 71 defacements across 68 Libyan
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Cyberattack on Libya Telecom and Technology database servers, December 2026</p>
+<p class="monthly-story__name">Cyberattack on Libya Telecom and Technology servers, December 2026</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[الهيئة الوطنية للأمن وسلامة المعلومات تكشف عن رصد هجوم سيبراني](https://lana.gov.ly/post.php?id=372546&lang=ar)** — Libyan News Agency (LANA), 20 December 2026
 
 Libya's National Information Security and Safety Authority warned on 18 December 2026 that it had detected a serious cyberattack on the servers of Libya Telecom and Technology. The attack exploited vulnerabilities in Oracle Database Server.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[هجوم سيبراني يستهدف خوادم شركة «ليبيا للاتصالات» ويعطل مواقع حكومية](https://alwasat.ly/news/489105)** — Alwasat (Bawabat Al-Wasat), 20 December 2026
+
+Libya's telecommunications and information security authorities said on 20 December 2026 that a cyberattack had hit Libya Telecom and Technology's servers since the previous day. Access to government websites was partly cut, and work to restore full service continued.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattack disrupts Libyan state websites](https://www.myjoyonline.com/cyberattack-disrupts-libyan-state-websites/)** — MyJoyOnline, 21 December 2026
+
+Libya's information security authority said a cyberattack on state telecoms company LTT on 19 December 2026 partly cut access to several government websites. An emergency plan was in operation. The attacker and the full extent of the disruption were not known.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Proposed Cybersecurity Council</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[لجنة الدفاع والأمن القومي بمجلس النواب تحذر من مخاطر التزوير في السجل المدني والهجمات السيبرانية التي تستهدف أمن الدولة](https://lana.gov.ly/post.php?id=372585&lang=ar)** — Libyan News Agency (LANA), 20 December 2026
+
+The defence committee of Libya's House of Representatives voiced concern on 20 December 2026 about tampering with civil registry data and cyberattacks on state bodies. It urged debate of a pending proposal for a Cybersecurity Council.
 
 </div>
 
@@ -1097,6 +1155,14 @@ Madagascar's economy and finance ministry suspended general internet access on h
 **[CYBERSÉCURITÉ – Le ministère de l’Économie et des Finances dit prendre des mesures pour se protéger d’une cyberattaque dont il se dit victime](https://www.2424.mg/cybersecurite-le-ministere-de-leconomie-et-des-finances-dit-prendre-des-mesures-pour-se-proteger-dune-cyberattaque-dont-il-se-dit-victime)** — 2424.mg, 10 December 2026
 
 Madagascar's Ministry of Economy and Finance confirmed a cyberattack on 10 December 2026. It said the threat had been contained and public services were not interrupted.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Réquisition au Mef: Quinze jours pour sécuriser la paie](https://newsmada.com/2026/12/19/requisition-au-mef-quinze-jours-pour-securiser-la-paie/)** — Newsmada, 19 December 2026
+
+Madagascar's finance minister requisitioned all ministry staff from 17 to 31 December 2026 to secure civil servants' salary payments, Newsmada reported. A source quoted in the coverage mentions a cyberattack.
 
 </div>
 
@@ -1193,6 +1259,20 @@ Mali's National Transitional Council voted on 19 November 2026, by 119 votes in 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyberattack on the customs computer system, September 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Douanes : Le seuil des 1.000 milliards de fcfa franchi](https://lessor.ml/posts/douanes-le-seuil-des-1000-milliards-de-fcfa-franchi-6b28fd563fb4a)** — L'Essor, 21 December 2026
+
+Mali's customs passed CFAF 1,000 billion in revenue on 30 November 2026. The annual target was CFAF 975 billion. A cyberattack hit its computer system on 21 September. That month's takings fell to CFAF 55.9 billion, the year's lowest.
+
+</div>
+
+</div>
+
 ## Mauritania
 
 <div class="monthly-story" markdown="1">
@@ -1283,6 +1363,28 @@ Morocco's information systems security directorate (DGSSI) has begun cyber-matur
 **[Infrastructures vitales : comment le Maroc se prépare à fonctionner même sous cyberattaque](https://medias24.com/2026/12/10/infrastructures-vitales-comment-le-maroc-se-prepare-a-fonctionner-meme-sous-cyberattaque-1801111/)** — Médias24, 10 December 2026
 
 Morocco's cybersecurity agency, DGSSI, has issued a directive on moving to post-quantum cryptography, an official said in Rabat on 10 December 2026. He said the agency has identified 15 sectors for tailored support.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Case against a suspected operator of the KAZU extortion group</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اختراق بيانات 100 ألف مريض بنيوزيلندا يقود إلى توقيف مغربي](https://www.hespress.com/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-100-%d8%a3%d9%84%d9%81-%d9%85%d8%b1%d9%8a%d8%b6-%d8%a8%d9%86%d9%8a%d9%88%d8%b2%d9%8a%d9%84%d9%86%d8%af%d8%a7-%d9%8a%d9%82-1855386.html)** — Hespress, 14 December 2026
+
+New Zealand police announced an arrest in a statement dated 12 December 2026. A Moroccan was held in Morocco. He is suspected of running the KAZU extortion group. The group is linked to a breach at ManageMyHealth affecting about 100,000 patients.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybercriminalité: le Maroc, les États-Unis et la Nouvelle-Zélande démantèlent un réseau de rançongiciels](https://fr.le360.ma/politique/cybercriminalite-le-maroc-les-etats-unis-et-la-nouvelle-zelande-demantelent-un-reseau-de_77BQ7YNAGRBF3LLBNBWSZSENJU/)** — Le360, 21 December 2026
+
+Moroccan authorities arrested a Moroccan suspected of helping to run an international ransomware network, Le360 reported on 21 December 2026. The operation involved Moroccan, United States and New Zealand services. New Zealand police linked the inquiry to a December 2025 attack on the Manage My Health platform.
 
 </div>
 
@@ -1466,6 +1568,20 @@ Cybers3c of Portugal won a US$160,000 contract to deploy cyber incident response
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyberattack on Banco Internacional de São Tomé e Príncipe</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BISTP sofre ataque cibernético, mas garante funcionamento dos serviços](https://rstp.st/2026/12/21/bistp-sofre-ataque-cibernetico-mas-garante-funcionamento-dos-servicos/)** — Rádio Somos Todos Primos, 21 December 2026
+
+Banco Internacional de São Tomé e Príncipe said it detected a cyberattack on 20 December 2026 and suspended its website. Cards and the mobile app were still working, and no compromise of customer data had been found.
+
+</div>
+
+</div>
+
 ## Senegal
 
 <div class="monthly-story" markdown="1">
@@ -1477,6 +1593,42 @@ Cybers3c of Portugal won a US$160,000 contract to deploy cyber incident response
 **[LA DCSSI LANCE SON NOUVEAU PORTAIL NUMÉRIQUE](https://stcc-ssi.sn/la-dcssi-lance-son-nouveau-portail-numerique/)** — Direction générale du Chiffre et de la Sécurité des Systèmes d’Information (DCSSI), 2 November 2026
 
 Senegal's cybersecurity directorate, the DCSSI, put online a new institutional portal. It incorporates the national single window for reporting cybersecurity incidents. The portal is open to administrations, businesses, organisations and citizens at jokkocyber-dcssi.sn.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Armed forces inquiry into leaked documents on military cooperation with France</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sénégal-France : l’armée ouvre une enquête sur une présumée fuite de documents militaires](https://fr.apanews.net/security/senegal-france-larmee-ouvre-une-enquete-sur-une-presumee-fuite-de-documents-militaires/)** — APAnews, 2 December 2026
+
+Senegal's armed forces opened an inquiry on 2 December 2026 into a leak of documents on military cooperation with France. Radio France Internationale had reported that the pro-Russian platform Rybar spread them on Telegram and X from 23 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Declaration of Dakar on cybersecurity (SIPEN 2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Déclaration de Dakar : le SIPEN 2026 demande un exercice de crise cyber par an dans chaque organisation](https://www.socialnetlink.org/2026/12/21/sipen-2026-declaration-de-dakar-cybersecurite/)** — Socialnetlink, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+The SIPEN 2026 Declaration of Dakar was read on 19 December 2026. It asks each organisation to run at least one cyber crisis exercise a year. It seeks closer work between WAEMU incident response teams. It also wants staff trained before any AI-related job cuts.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal’s SIPEN 2026 focuses on cybersecurity and digital trust as drivers of digital sovereignty](https://techreviewafrica.com/news/8940/senegals-sipen-2026-focuses-on-cybersecurity-and-digital-trust-as-drivers-of-digital-sovereignty)** — Tech Review Africa, 21 December 2026
+
+Senegal's ninth digital economy exhibition, SIPEN 2026, ended in Dakar on 19 December 2026. Discussions centred on cybersecurity, digital trust and cyber resilience as conditions for digital sovereignty and growth.
 
 </div>
 
@@ -1779,17 +1931,33 @@ South African financial services firm Amplifin disclosed that an unknown attacke
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Amplifin breach reaches debit-order customers beyond Curro](https://satechnews.co.za/article/amplifin-debit-order-breach-curro-sakeliga-december-2026)** — SA Tech News, 20 December 2026
+
+Sakeliga confirmed on 18 December 2026 that its debit order processor, Amplifin, had been breached, so the incident reaches beyond Curro families. Amplifin says an intruder copied personal information between 6 and 10 December.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Sportsmans Warehouse review-system breach</p>
+<p class="monthly-story__name">Yotpo review-system breach affecting South African retailers</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Sportsmans Warehouse reports data breach](https://www.enca.com/business-top-stories/sportsmans-warehouse-reports-data-breach)** — eNCA, 17 December 2026
 
 Sportsmans Warehouse disclosed on 17 December 2026 that an unauthorised party accessed its third-party Yotpo review system on 13 December. The party downloaded customer names, emails, phone numbers, delivery addresses and order details. Payment, bank and ID data were not shared with Yotpo.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hackers steal Mr Price customer data](https://mybroadband.co.za/news/security/683867-hackers-steal-mr-price-customer-data.html)** — MyBroadband, 20 December 2026
+
+Mr Price told customers that order information had been downloaded through a breach at Yotpo, a review and survey provider, MyBroadband reported on 20 December 2026. Yotpo's specialists confirmed on 14 December that the incident was contained.
 
 </div>
 
@@ -1804,6 +1972,34 @@ Sportsmans Warehouse disclosed on 17 December 2026 that an unauthorised party ac
 **[Cyberattacks raise questions over South Africa's public and private sector preparedness](https://thenational.co.za/news/2026-12-20-cyberattacks-raise-questions-over-south-africa-s-public-and-private-sector-preparedness/)** — The National, 20 December 2026
 
 Experts quoted on 20 December 2026 blamed weak governance for cyber incidents at Transnet, Pick n Pay, PSG and EasyEquities in South Africa. The Auditor-General's 2024/25 reports found cybersecurity weaknesses at 45 of 70 institutions, or 64%.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AZOZA security incident affecting Old Mutual Rewards</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Old Mutual Rewards informs members of third-party data security incident](https://novuspressbulletin.co.za/blog/old-mutual-rewards-informs-members-of-third-party-data-security-incident)** — Novus Group Press Bulletin (Old Mutual Rewards release), 21 December 2026
+
+Old Mutual Rewards told affected members on 21 December 2026 of unauthorised access at AZOZA, a provider of some benefits. Members' personal and rewards information was affected. Old Mutual said its own systems were not compromised.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Spam calls identified by Truecaller</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Truecaller data shows South Africa gets 108 million spam calls a day](https://techcabal.com/2026/12/21/sa-108-million-spam-calls-truecaller/)** — TechCabal, 21 December 2026
+
+Truecaller reported on 14 December 2026 that South Africans received an average of 108 million spam calls a day in October and November. Users blocked 2.5 billion calls, up 17.6 per cent on a year earlier.
 
 </div>
 
@@ -1942,6 +2138,34 @@ Air Tanzania is installing SITA Connect Go, a secure software-defined network, a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Claimed leak of Safiri bus-booking records</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safiri Leak Claim Puts 189,000 Booking Records in Question](https://liners.com/news/safiri-data-leak-claim-189000-booking-records)** — Liners, 20 December 2026
+
+A forum post on 19 December 2026 claimed 189,000 booking records had been taken from the ticketing platform Safiri. DarknetSearch found a small sample but said the full dataset is unverified.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SIM-registration fraud enforcement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hizi hapa mbinu mpya kuwanasa matapeli mtandaoni, mawakala watajwa](https://www.mwananchi.co.tz/mw/habari/kitaifa/hizi-hapa-mbinu-mpya-kuwanasa-matapeli-mtandaoni-mawakala-watajwa-11256906)** — Mwananchi, 21 December 2026
+
+Tanzania's government said numbers used for fraud will be traced back to the agents who registered the SIM cards. The home affairs minister set out the plan on 20 December 2026. It aims to find how criminals obtain lines using other people's details.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -1983,6 +2207,22 @@ Togo's cybersecurity agency and Cyber Defense Africa set 10 December 2026 for th
 **[Cybersécurité : le Togo lance un CERT dédié à la microfinance](https://www.republiquetogolaise.tg/gouvernance-economique/1112-12585-cybersecurite-le-togo-lance-un-cert-dedie-a-la-microfinance)** — Togo Officiel (République Togolaise), 11 December 2026
 
 Togo's cybersecurity agency and Cyber Defense Africa launched mFIN-CERT.tg in Lomé on 10 December 2026, an incident response centre for microfinance. The sector counted 4.8 million beneficiaries and 517 billion CFA francs in deposits at 30 September 2026.
+
+</div>
+
+</div>
+
+## Uganda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bank of India (Uganda) mobile banking app and the attempted intrusion of December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bank of India reports second cyber incident in overseas operations in three days](https://www.cnbctv18.com/business/companies/bank-of-india-reports-second-cyber-incident-in-overseas-operations-in-three-days-20058384.htm)** — CNBC TV18, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Bank of India said on 21 December 2026 that it had detected an attempt at unauthorised access to its Ugandan subsidiary's mobile banking app. It came days after a similar incident at its Kenyan operation.
 
 </div>
 

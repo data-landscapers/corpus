@@ -4,7 +4,7 @@ compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: gov.policy
 places: DZA; AGO; BEN; BWA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 62ef297d6d07
+record: 29fdef279206
 ---
 
 # News, Nov – Dec 2026
@@ -597,6 +597,14 @@ On 18 December 2026 Gabon put a draft national AI strategy for 2026-2030 to a va
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Gabon IA 2030 : le pays poursuit l’élaboration de sa stratégie nationale](https://union.sonapresse.com/fr/gabon-ia-2030-le-pays-poursuit-lelaboration-de-sa-strategie-nationale)** — L'Union - Sonapresse, 21 December 2026
+
+Gabon's digital economy minister presented work on a 2026-2030 national AI strategy on 18 December 2026, with technical support from UNDP. The presentation covered the strategic directions, an implementation roadmap and a draft framework law to regulate AI.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -958,6 +966,14 @@ Mauritania's digital ministry held a private-sector round table in Nouakchott on
 **[الأمن الوطني يعلن إغلاق منصات القمار والمراهنات في موريتانيا](https://madar.mr/%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D9%85%D9%86%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D9%85%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%87%D9%86%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7)** — Madar, 18 December 2026
 
 Mauritania's national police chief announced that all gambling and betting platforms would be closed from 18 December 2026. He presented the step as protecting society from harmful effects of technology.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritanie : 311 plateformes bloquées, la chasse aux paris en ligne s’intensifie](https://www.linfodrome.com/international/129079-mauritanie-311-plateformes-bloquees-la-chasse-aux-paris-en-ligne-s-intensifie)** — Linfodrome, 21 December 2026
+
+Mauritania ordered 311 online gambling platforms closed and more than 4,500 subdomains blocked from 18 December 2026. The Interior Ministry cites youth protection and the 1983 penal code. It says new platforms will be closed as they are found.
 
 </div>
 

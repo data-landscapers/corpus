@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: GNQ
 ledger_rows: 27
 not_held: 6
-record: 2c5e41b566a6
+record: abf524636781
 ---
 
 # News, Nov – Dec 2026
@@ -208,7 +208,7 @@ GETESA in Equatorial Guinea now offers consumer eSIMs on a cloud platform from T
 
 **[Caso TDT: La Fiscalía General alcanza un acuerdo extrajudicial con la empresa Wayang Technical Solutions](https://ahoraeg.com/politica/2026/12/21/caso-tdt-la-fiscalia-general-alcanza-un-acuerdo-extrajudicial-con-la-empresa-wayang-technical-solutions/)** — AHORAEG, 21 December 2026
 
-Out-of-court deal of 2 December over digital TV contract; only four of twelve stations fit for acceptance.
+Equatorial Guinea's Attorney General reached an out-of-court settlement with Wayang Technical Solutions, AHORAEG reported on 21 December 2026. It concerns alleged irregularities in the digital television project. Inspections had found only four of twelve stations fit for acceptance. Some still needed corrections.
 
 </div>
 

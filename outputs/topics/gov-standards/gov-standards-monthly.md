@@ -4,7 +4,7 @@ compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: gov.standards
 places: DZA; BEN; BWA; CMR; TCD; CIV; DJI; EGY; SWZ; GHA; KEN; LBR; MRT; MAR; NGA; RWA; SEN; ZAF; SDN; TGO; TUN; UGA; ZMB
-record: 37117a100c3d
+record: 9ca1762f089f
 ---
 
 # News, Nov – Dec 2026
@@ -586,6 +586,20 @@ Nigeria's IT agency, NITDA, held a workshop to validate a government enterprise 
 **[NITDA Calls for Stronger Governance of Public Sector Technology Projects](https://nitda.gov.ng/nitda-calls-for-stronger-governance-of-public-sector-technology-projects/10024/)** — National Information Technology Development Agency (NITDA), 11 December 2026
 
 NITDA is consulting on licensing guidelines for Compliance Assurance Firms to assure federal IT projects. It announced this at its digital governance workshop on 11 December 2026. The guidelines sit under an IT Project Governance Framework. The framework is based on Section 6 of the NITDA Act 2007.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Device Management System and Type Approval enforcement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[No new tax on mobile phones, NCC tells Nigerians](https://www.vanguardngr.com/2026/12/no-new-tax-on-mobile-phones-ncc-tells-nigerians/)** — Vanguard, 21 December 2026
+
+Nigeria's communications regulator denied telling phone dealers to charge buyers for verifying device identity (IMEI) numbers. Vanguard reported the denial on 21 December 2026. The regulator said manufacturers, importers and suppliers pay before sale.
 
 </div>
 

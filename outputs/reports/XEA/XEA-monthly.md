@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: XEA
 ledger_rows: 44
 not_held: 0
-record: a29d26b7b818
+record: 79250792b4ba
 ---
 
 # News, Nov – Dec 2026
@@ -170,7 +170,7 @@ IGAD member states endorsed the organisation's 2027 budget at an ambassadors' me
 
 **[South Sudan Strengthens Capacity as is Prepares to Join the East African Payment System](https://www.eac.int/press-releases/145-financial-sector/3718-south-sudan-strengthens-capacity-as-is-prepares-to-join-the-east-african-payment-system)** — East African Community, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-Juba central bankers train in Dar es Salaam ahead of joining the regional payment system.
+Nine Bank of South Sudan officials completed four days of training at the Bank of Tanzania, the East African Community said on 21 December 2026. It prepares South Sudan to join the East African Payment System for cross-border payments.
 
 </div>
 

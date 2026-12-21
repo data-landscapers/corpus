@@ -4,7 +4,7 @@ compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: dpi.exchange
 places: DZA; BEN; BDI; CMR; CPV; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 108baaf5bb8e
+record: f8ff1d1fed60
 ---
 
 # News, Nov – Dec 2026
@@ -1235,6 +1235,20 @@ The South African Revenue Service revised its Single Window Portal guide on 4 De
 **[اللجنة العليا للأداء الاقتصادي توجّه ببدء التشغيل التجريبي للنافذة الموحدة بالموانئ في 28 نوفمبر](https://www.atheernews.net/227475/)** — شبكة أثير نيوز الإخبارية, 16 November 2026
 
 On 16 November 2026, Sudan's higher committee on economic performance ordered a trial of the ports single window from 28 November. Formal launch is set for 1 January 2027, with airports and other bodies to follow.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic link between the health ministry and the Medical Council</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الصحة يبحث مع رئيس المجلس الطبي التنسيق المشترك لتسهيل إجراءات الأطباء والربط الإلكتروني](https://www.suna.sd/posts/ozyr-alsh-ybhth-maa-ryys-almgls-altby-altnsyk-almshtrk-ltshyl-agraaaat-alatbaaa-oalrbt-alalktrony)** — Sudan News Agency (SUNA), 21 December 2026
+
+Sudan's health minister and the head of the Medical Council met on 21 December 2026. They discussed closer electronic links between the two bodies, supported by the digital transformation ministry, and electronic certificates. Doctors' training and registration were also on the agenda.
 
 </div>
 

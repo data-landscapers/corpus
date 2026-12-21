@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: MOZ
 ledger_rows: 80
 not_held: 13
-record: 843def951e0d
+record: e2a7d179ceac
 ---
 
 # News, Nov – Dec 2026
@@ -322,7 +322,7 @@ Mozambique's Assembly passed the Personal Data Protection Bill at detail stage o
 
 **[Mozambique bill treats everyone under 18 as a child for data consent](https://ppc.land/mozambique-bill-treats-everyone-under-18-as-a-child-for-data-consent/)** — PPC Land, 20 December 2026
 
-Bill text: under-18 parental consent, officer in every organisation, ICT regulator as authority, fines unset.
+Mozambique's parliament approved a data protection bill in general and by article on 15 and 18 December 2026. A final vote is still pending. PPC Land read the government's November 2025 text. It requires parental consent under 18 and a data protection officer for every organisation.
 
 </div>
 
@@ -602,7 +602,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Mozambique begins national roaming trials in five provinces](https://clubofmozambique.com/news/mozambique-begins-national-roaming-trials-in-five-provinces/)** — Club of Mozambique, 21 December 2026
 
-National roaming trials in five provinces; each 5G licensee must build 2,150 base stations.
+President Daniel Chapo announced national roaming trials in five Mozambican provinces on 21 December 2026. Customers can use another operator's network for calls and messages where their own has no coverage. He also said each of the three operators must install at least 2,150 base stations under its 5G licence.
 
 </div>
 
@@ -1204,7 +1204,7 @@ Summarised under [Rural digital data capture](#rural-digital-data-capture).
 
 **[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Ten African founder states named; council elects Ma Zhaoxu chair and Chen Jie secretary-general.
+Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
 
 </div>
 

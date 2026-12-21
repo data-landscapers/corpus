@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: MUS
 ledger_rows: 55
 not_held: 6
-record: 54695c397525
+record: 6da2e544b4a4
 ---
 
 # News, Nov – Dec 2026
@@ -384,7 +384,7 @@ Mauritius announced that a commercial agreement for the Mauritius Africa-Asia Ca
 
 **[Technologie — Internet à haut débit par satellite](https://www.lemauricien.com/actualites/societe/technologie-internet-a-haut-debit-par-satellite/726212/)** — Le Mauricien, 20 December 2026
 
-ICTA weighing NGSO satellite licence applications; operators must base infrastructure in Mauritius.
+Mauritius's ICT authority is considering applications to offer high-speed internet by non-geostationary satellite, Le Mauricien reported on 20 December 2026. Its executive officer said operators such as Starlink and Amazon must follow local rules and base infrastructure in Mauritius.
 
 </div>
 

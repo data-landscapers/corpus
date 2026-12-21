@@ -4,7 +4,7 @@ compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: be3b9b01ddcf
+record: 870571a56249
 ---
 
 # News, Nov – Dec 2026
@@ -1430,6 +1430,20 @@ Egypt's labour ministry added three services on the Digital Egypt platform, brin
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government jobs portal (Central Agency for Organisation and Administration)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[منصة جديدة للتوظيف الحكومى](https://gate.ahram.org.eg/daily/news/205809/27/1039426/%D9%85%D8%B5%D8%B1/%D9%85%D9%86%D8%B5%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%89.aspx)** — Al-Ahram, 21 December 2026
+
+Egypt's Central Agency for Organization and Administration launched careers.gov.eg, a national platform for government job notices and online applications, Al-Ahram reported on 21 December 2026. It replaces the government jobs portal.
+
+</div>
+
+</div>
+
 ## Equatorial Guinea
 
 <div class="monthly-story" markdown="1">
@@ -1736,6 +1750,14 @@ Gabon's digital economy minister signed a memorandum with the Emirati consortium
 **[Sécurité maritime : l’OPRAG met en service un système de surveillance au port d’Owendo](https://www.gabonreview.com/securite-maritime-loprag-met-en-service-un-systeme-de-surveillance-au-port-dowendo/)** — GabonReview, 18 December 2026
 
 Gabon's ports authority, OPRAG, brought a vessel surveillance and traffic control system into service at Owendo port on 17 December 2026. It combines radar, automatic vessel identification, cameras and radio. The work falls under a July 2024 cooperation agreement with Tanger Med Engineering.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Port d'Owendo : un système VTS pour surveiller le trafic maritime](https://union.sonapresse.com/fr/port-dowendo-un-systeme-vts-pour-surveiller-le-trafic-maritime)** — L'Union - Sonapresse, 20 December 2026
+
+Gabon's ports office commissioned a vessel traffic system at Owendo port on 17 December 2026. It includes two radars and three operator posts to track ships and warn of collision or grounding risks. A similar system is planned for Port-Gentil.
 
 </div>
 
@@ -2124,6 +2146,14 @@ Smartmatic has asked Kenya's procurement review board to suspend the award of a 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[IEBC, Miru defend Sh14.3bn election technology tender, cite Sh1.57bn cost advantage](https://nation.africa/kenya/news/iebc-miru-defend-sh14-3bn-election-technology-tender-cite-sh1-57bn-cost-advantage-11255792)** — Daily Nation, 20 December 2026
+
+Kenya's electoral commission and Miru Systems defended a KSh14.3 billion election technology award against complaints by Smartmatic and Laxton, Daily Nation reported on 20 December 2026. They cite a lower evaluated cost. The procurement review board set a hearing for 22 December.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2228,6 +2258,7 @@ An opinion article of 10 December 2026 asks Kenya's MPs to stop a revenue assura
 Kenya's Interior Cabinet Secretary said in December 2026 that the public will be able to file police Occurrence Book reports by mobile phone from January 2027. A police command and control centre is nearing completion.
 
 </div>
+
 
 </div>
 
@@ -3117,6 +3148,20 @@ Morocco's public prosecution service launched Khadamat on 18 December 2026, an o
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Measures for Amazigh in public digital services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Morocco outlines administrative reform measures, allocates 2 billion dirhams for Amazigh promotion](https://techreviewafrica.com/news/8931/morocco-outlines-administrative-reform-measures-allocates-2-billion-dirhams-for-amazigh-promotion)** — Tech Review Africa, 21 December 2026
+
+Morocco's administrative reform minister told the House of Councillors on 15 December 2026 that a Dh2 billion fund supports official use of Amazigh. Measures include its use in digital services and AI-based tools. She also announced a draft decentralisation plan for 2026-2028.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -3554,6 +3599,21 @@ Nigeria's electoral commission said it will use an electronic polling unit resul
 **[FRC to Launch Digital Regulatory Management System Dec. 23](https://www.thisdaylive.com/2026/12/19/frc-to-launch-digital-regulatory-management-system-dec-23/)** — ThisDay, 19 December 2026
 
 Nigeria's Financial Reporting Council plans to launch Project OMNI on 23 December 2026. The central platform will handle registration, certification, compliance monitoring and payments.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ZACCH statutory-compliance platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CITN, Mazars unveil one-platform tax compliance system for Nigerian SMEs](https://www.vanguardngr.com/2026/12/citn-mazars-unveil-one-platform-tax-compliance-system-for-nigerian-smes/)** — Vanguard, 20 December 2026
+
+Nigeria's Chartered Institute of Taxation and Mazars Innovation Technologies signed a memorandum and unveiled ZACCH. Vanguard reported it on 20 December 2026. The platform should let small firms manage federal and state taxes in one place. It also covers pensions and statutory returns.
 
 </div>
 
@@ -4386,6 +4446,20 @@ Tanzania's Public Procurement Appeals Authority plans to record and transcribe a
 **[Tanzania expands digital public services with five new Huduma Pamoja centres](https://techreviewafrica.com/news/8901/tanzania-expands-digital-public-services-with-five-new-huduma-pamoja-centres)** — Tech Review Africa, 18 December 2026
 
 Five more Huduma Pamoja one-stop centres are due to open through Tanzania's postal network, according to a report of 18 December 2026. Japan funds the project through the Universal Postal Union. The centres are expected to reach 60,000 more people a year.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tanga water utility's prepaid meters</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Aweso aagiza mita za maji zinazolalamikiwa Tanga kuondolewa](https://www.mwananchi.co.tz/mw/habari/kitaifa/aweso-aagiza-mita-za-maji-zinazolalamikiwa-tanga-kuondolewa-11257324)** — Mwananchi, 21 December 2026
+
+Tanzania's water minister ordered the Tanga water authority to remove faulty prepaid meters that had left bills not matching use. About 2,000 meters that rely on mobile network links had been installed. The order was reported on 21 December 2026.
 
 </div>
 

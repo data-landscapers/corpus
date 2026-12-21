@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: CPV
 ledger_rows: 36
 not_held: 19
-record: e5f1d142edec
+record: 8249fdd1b843
 ---
 
 # News, Nov – Dec 2026
@@ -312,7 +312,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[Sistema interbancário movimenta mais de 29 mil milhões de escudos em Novembro](https://expressodasilhas.cv/economia/2026/12/21/sistema-interbancario-movimenta-mais-de-29-mil-milhoes-de-escudos-em-novembro/106050)** — Expresso das Ilhas, 21 December 2026
 
-Vinti4 handles 5.6 million operations in November; non-resident use up 41% on October.
+Cabo Verde's central bank reported 157,021 interbank operations worth 29,251.9 million escudos in November 2026. The Vinti4 card and mobile network processed about 5.6 million operations worth 25,552.3 million escudos.
 
 </div>
 

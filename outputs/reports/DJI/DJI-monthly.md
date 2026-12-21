@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: DJI
 ledger_rows: 32
 not_held: 10
-record: bd6072089194
+record: b1bee99dae3e
 ---
 
 # News, Nov – Dec 2026
@@ -392,7 +392,7 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 
 **[Djibouti FinTech Forum opens in Djibouti City with cross-border payments under AfCFTA in focus](https://fintechmagazine.africa/2026/12/21/djibouti-fintech-forum-opens-in-djibouti-city-with-cross-border-payments-under-afcfta-in-focus/)** — Fintech Magazine Africa, 21 December 2026
 
-Three-day forum, 20-22 December; Djibouti Telecom is technology partner; panel on payment interoperability.
+Djibouti opened its third FinTech Forum on 20 December 2026, with three days of talks on cross-border payments and trade under the African Continental Free Trade Area. Sessions cover linking national payment systems, costs and financial inclusion.
 
 </div>
 

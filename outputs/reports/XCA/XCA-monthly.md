@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: XCA
 ledger_rows: 15
 not_held: 0
-record: 1b2b56e429b3
+record: 3a7a61271226
 ---
 
 # News, Nov – Dec 2026
@@ -98,7 +98,7 @@ The board of the Bank of Central African States met in N'Djamena on 15 December 
 
 **[Gouvernance financière : L’Umac adopte plusieurs mesures pour renforcer la régulation du système financier communautaire](https://lefinancierdafrique.com/open/2026/12/21/gouvernance-financiere-lumac-adopte-plusieurs-mesures-pour-renforcer-la-regulation-du-systeme-financier-communautaire/)** — Le Financier d’Afrique, 21 December 2026
 
-N'Djamena ministers adopt payment-services and credit-default listing rules, 2027 budgets.
+Central African finance ministers met in N'Djamena on 17 December 2026. They adopted regional rules on payment services and on listing defaulting borrowers. They also approved 2027 budgets for BEAC, COSUMAF and GABAC. These are the central bank, market regulator and anti-money laundering body.
 
 </div>
 
@@ -212,7 +212,7 @@ Algeria's minister reported on progress at the second ministerial meeting of the
 
 **[Central Africa Peering Forum 2027](https://www.internetsociety.org/events/central-africa-peering-forum/capf-2027/)** — Internet Society, 21 December 2026
 
-Regional peering and IXP forum set for 28-29 April 2027, venue to be confirmed.
+The Internet Society lists the Central Africa Peering Forum for 28 and 29 April 2027, with the venue still to be confirmed. The forum covers peering, internet exchange points, network resilience and digital sovereignty.
 
 </div>
 

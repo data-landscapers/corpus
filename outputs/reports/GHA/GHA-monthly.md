@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: GHA
 ledger_rows: 146
 not_held: 9
-record: 3f0227f31163
+record: d812a1a9290e
 ---
 
 # News, Nov – Dec 2026
@@ -222,7 +222,7 @@ Six MPs on Ghana's Parliamentary Committee on Human Rights initiated a Private M
 
 **[Ghana’s Data Protection Commission records 128% growth in new registrations](https://www.citinewsroom.com/2026/12/ghanas-data-protection-commission-records-128-growth-in-new-registrations/)** — Citi Newsroom, 21 December 2026
 
-Data Protection Commission reports 128% more new registrations and plans 2027 spot checks.
+Ghana's Data Protection Commission reported provisional figures showing new registrations from January to November 2026 up 128% on all of 2025. It also built its own platform for registration and incident reporting, Citi Newsroom reported on 21 December.
 
 </div>
 
@@ -476,7 +476,7 @@ Minority Leader Alexander Afenyo-Markin called for repeal of Section 208 of Ghan
 
 **[Ghana: who holds its internet addresses, and who had a vote at AFRINIC?](https://nrs.help/insights/afrinic-election-ghana/)** — Number Resource Society, 18 December 2026
 
-NRS: MTN held 48.3% of Ghana's IPv4 addresses and had no vote in AFRINIC's September 2025 Board election.
+MTN Ghana holds 48.3% of the country's internet addresses but had no vote in AFRINIC's September 2025 board election. The Number Resource Society reported this on 18 December 2026. Telecel and the Bank of Ghana were also off the voter register. So was the communications ministry.
 
 </div>
 
@@ -484,7 +484,7 @@ NRS: MTN held 48.3% of Ghana's IPv4 addresses and had no vote in AFRINIC's Septe
 
 **[AFRINIC register included 12 Ghanaian universities but omitted MTN](https://theafricanstime.com/news/afrinic-register-included-12-ghanaian-universities-but-omitted-mtn-135162/)** — The Africanstime, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Only seven of Ghana's 25 largest address holders were on AFRINIC's voter register, the NRS says.
+Only seven of Ghana's 25 largest address holders were on the voter register for AFRINIC's 2025 board election, The Africanstime reported. It cited Number Resource Society figures of 18 December 2026. MTN, with 48.3% of addresses, was absent. Twelve universities appeared.
 
 </div>
 
@@ -498,7 +498,7 @@ Only seven of Ghana's 25 largest address holders were on AFRINIC's voter registe
 
 **[National roadmap for addressing harmful digital content: GJA, MFWA to consult stakeholders in Jan 2027](https://3news.com/news/national-roadmap-addressing-harmful-digital-content-gja-mfwa)** — 3News, 21 December 2026
 
-GJA and MFWA plan a six-month consultation on harmful online content from January 2027.
+The Ghana Journalists Association and the Media Foundation for West Africa will lead consultations on hate speech and harmful online content, they said on 21 December 2026. President Mahama asked them to develop a national roadmap. They submitted a work plan and budget to the Presidency.
 
 </div>
 
@@ -1234,7 +1234,7 @@ Ghana's National Identification Authority said on 19 December 2026 that it is pr
 
 **[Simprints gets OpenAI Foundation grant for biometric child ID and malnutrition research](https://www.biometricupdate.com/202612/simprints-gets-openai-foundation-grant-for-biometric-child-id-and-malnutrition-research)** — Biometric Update, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
 
-Three-year study of offline AI child face ID and malnutrition screening; 25,000 children; grant size undisclosed.
+Simprints won an OpenAI Foundation grant for three years of research on offline AI that recognises children and flags signs of malnutrition, reported on 21 December 2026. The study countries are Ghana, Ethiopia, South Sudan and Bangladesh.
 
 </div>
 
@@ -1996,7 +1996,7 @@ Ghana has inaugurated a 13-classroom smart block at Navrongo Senior High School.
 
 **[Afriyie-Ankrah opens Memorial ICT Centre, calls for Greater Investment In Digital Education](https://www.graphic.com.gh/news/general-news/afriyie-ankrah-opens-memorial-ict-centre-calls-for-greater-investment-in-digital-education.html)** — Graphic Online, 21 December 2026
 
-A family memorial ICT centre opens at Ahenema Kokoben to teach coding, AI and robotics.
+A memorial ICT centre funded by the Ampofo-Ankrah family and partners opened at Ahenema Kokoben in Ghana's Ashanti Region, Graphic Online reported on 21 December 2026. It will teach young people coding, AI, robotics and digital entrepreneurship.
 
 </div>
 

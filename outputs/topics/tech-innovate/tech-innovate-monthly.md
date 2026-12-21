@@ -3,8 +3,8 @@ title: Innovation ecosystem — News, November – December 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: tech.innovate
-places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; COM; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; MWI; MRT; MUS; MAR; NAM; NER; NGA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB
-record: 49bb8fea6984
+places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; MWI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB
+record: a0c9930b43ad
 ---
 
 # News, Nov – Dec 2026
@@ -23,6 +23,8 @@ record: 49bb8fea6984
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#central-african-republic">Central African Republic</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -57,6 +59,8 @@ record: 49bb8fea6984
 <a href="#niger">Niger</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -100,6 +104,20 @@ Algeria signed grant agreements for 65 agritech projects, 40 at idea stage and 2
 **[Huawei Algérie et le GAAN signent une convention de partenariat](https://algerie54.dz/huawei-algerie-et-le-gaan-signent-une-convention-de-partenariat)** — Algérie 54, 15 December 2026
 
 Huawei Algeria and the GAAN, a grouping of Algerian digital companies, signed a partnership agreement in Algiers. It covers skills transfer and digital transformation, and Huawei Algeria also joined the GAAN as a member.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Felah Linx farm platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[“فلاح لينكس”… منصة رقمية لربط الفلاحين بالخبراء والأسواق والذكاء الاصطناعي](https://www.echoroukonline.com/%d9%81%d9%84%d8%a7%d8%ad-%d9%84%d9%8a%d9%86%d9%83%d8%b3-%d9%85%d9%86%d8%b5%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d9%84%d8%b1%d8%a8%d8%b7-%d8%a7%d9%84%d9%81%d9%84%d8%a7%d8%ad%d9%8a%d9%86-%d8%a8)** — Echorouk El Yawmi, 20 December 2026
+
+Echorouk reported on 20 December 2026 on Fellah Links, a platform proposed by Amina Chaker for Algerian farmers. It would connect smallholders with experts, suppliers and markets and use artificial intelligence to help reduce risk.
 
 </div>
 
@@ -224,6 +242,22 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 **[Louma sets December 25 public release for its Bangui services app](https://techacrossafrica.com/2026/12/12/louma-sets-december-25-public-release-for-its-bangui-services-app/)** — Tech Across Africa, 12 December 2026
 
 Louma Technologies has given 25 December 2026 as the public release date for its Bangui app covering shops, restaurants, transport bookings and payments. It had earlier announced 1 December, and has published no user or merchant numbers.
+
+</div>
+
+</div>
+
+## Chad
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dary Tech startup support programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Festival Dary : dix startups accompagnées par Dary Tech pour stimuler l’innovation numérique](https://lendjampost.com/festival-dary-dix-startups-accompagnees-par-dary-tech-pour-stimuler-linnovation-numerique/)** — Le N'Djam Post, 21 December 2026
+
+Dary Tech chose ten startups from 72 applications for a support programme at Chad's eighth Festival Dary. An AI agent first narrowed the field to 20 projects, and a jury then interviewed them.
 
 </div>
 
@@ -970,6 +1004,50 @@ India's High Commissioner has announced an India-Nigeria Innovation Accelerator,
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AuditGate API security platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hot startup of the month: Nigeria's AuditGate](https://www.connectingafrica.com/ecommerce/hot-startup-of-the-month-nigeria-s-auditgate)** — Connecting Africa, 21 December 2026
+
+Connecting Africa profiled the Nigerian start-up AuditGate on 21 December 2026. Its platform helps developers find and fix security vulnerabilities in application programming interfaces before they cause incidents.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Synafare electric-mobility financing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria: Synafare expands into electric mobility and household appliances](https://www.wearetech.africa/fr/fils/breves/breves-simple/nigeria-synafare-etend-ses-activites-a-la-mobilite-electrique-et-a-l-electromenager)** — wearetech.africa, 21 December 2026
+
+Nigerian clean energy platform Synafare has announced a move into electric mobility and efficient appliances. It has financed 30 pilot motorbikes linked to 34 partner battery-swap stations. It aims for 1,000 active riders in the first half of 2027.
+
+</div>
+
+</div>
+
+## Rwanda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bisi Ecofleet live bus-tracking app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Real-time bus-tracking system rolled out in Kigali](https://www.newtimes.co.rw/article/41378/news/infrastructure/real-time-bus-tracking-system-rolled-out-in-kigali)** — The New Times, 21 December 2026
+
+Kigali bus operator Ecofleet Solutions opened live bus tracking to all passengers in December 2026 through its Bisi Ecofleet app. The app shows routes, fares and arrival estimates. Digital screens at bus stops were still on trial.
+
+</div>
+
+</div>
+
 ## Senegal
 
 <div class="monthly-story" markdown="1">
@@ -1037,6 +1115,20 @@ Dakar hosted the third West African education technology conference on 2 and 3 D
 **[Souveraineté technologique : le Sénégal ambitionne de passer de consommateur à exportateur d’innovations](https://www.seneweb.com/fr/news/Technologie/souverainete-technologique-le-senegal-ambitionne-de-passer-de-consommateur-a-exportateur-dinnovations_n_999006888.html)** — Seneweb, 19 December 2026
 
 Senegal has inaugurated its second UniPod innovation centre, at Assane Seck University in Ziguinchor, with UNDP support. The government links it to its aim of exporting technology as well as using it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SOLUGEID document-management platform (Katalysis Group)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Sénégalais Cheikh Tidiane Gueye numérise les documents et les données des entreprises](https://www.wearetech.africa/fr/fils/tech-stars/le-senegalais-cheikh-tidiane-gueye-numerise-les-documents-et-les-donnees-des-entreprises)** — wearetech.africa, 21 December 2026
+
+WeAreTech profiled Cheikh Tidiane Gueye, a Senegalese co-founder of Katalysis Group, established in 2025. Its main product, SOLUGEID, lets organisations digitise, file and retrieve documents.
 
 </div>
 
@@ -1255,6 +1347,20 @@ Zambia is to set up an AI innovation hub at the University of Zambia at a cost o
 **[INFRATEL challenges local innovators](https://www.lusakatimes.com/2026/12/15/infratel-challenges-local-innovators/)** — Lusaka Times, 15 December 2026
 
 Zambia's INFRATEL says it will incubate promising solutions from its 2026 innovation hackathon. The company shortlisted 36 innovators, and 19 reached the final demonstrations on operational problems it had set.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">J-Hub Academy (Jacaranda Hub)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government launches Jacaranda Hub Academy](https://www.lusakatimes.com/2026/12/21/government-launches-jacaranda-hub-academy/)** — Lusaka Times, 21 December 2026
+
+Jacaranda Hub has launched J-Hub Academy in Lusaka, aiming to support one million enterprises by 2028. Zambia's small enterprise minister welcomed it and said success should be judged by business performance, not registrations alone.
 
 </div>
 

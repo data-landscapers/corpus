@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: MDG
 ledger_rows: 46
 not_held: 4
-record: 21c934369fe9
+record: 6645e28246c1
 ---
 
 # News, Nov – Dec 2026
@@ -356,7 +356,7 @@ Madagascar's Ministry of Economy and Finance confirmed a cyberattack on 10 Decem
 
 **[Réquisition au Mef: Quinze jours pour sécuriser la paie](https://newsmada.com/2026/12/19/requisition-au-mef-quinze-jours-pour-securiser-la-paie/)** — Newsmada, 19 December 2026
 
-All finance ministry staff requisitioned 17-31 Dec to secure civil service pay; source mentions a cyberattack.
+Madagascar's finance minister requisitioned all ministry staff from 17 to 31 December 2026 to secure civil servants' salary payments, Newsmada reported. A source quoted in the coverage mentions a cyberattack.
 
 </div>
 

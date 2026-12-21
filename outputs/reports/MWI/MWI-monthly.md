@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: MWI
 ledger_rows: 64
 not_held: 28
-record: 3bff289e059e
+record: 78303849298a
 ---
 
 # News, Nov – Dec 2026
@@ -508,7 +508,7 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 **[Safaricom and Airtel link mobile money networks to open three million merchants across six markets](https://fintechmagazine.africa/2026/12/19/safaricom-and-airtel-link-mobile-money-networks-to-open-three-million-merchants-across-six-markets/)** — Fintech Magazine Africa, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Rival wallets open to each other across six markets over TerraPay; over three million merchants, no extra customer fee.
+Safaricom and Airtel connected their mobile money networks for merchant payments across Kenya, Uganda, Tanzania, Rwanda, Malawi and Zambia, reported on 19 December 2026. The link runs on TerraPay's Xend network, with no added customer fee beyond currency conversion.
 
 </div>
 
@@ -1098,7 +1098,7 @@ Malawi's Chichewa language data trust now holds more than 13,000 hours of licens
 
 **[Malawi University develops open-access critical minerals data portal to support mining investment](https://techreviewafrica.com/news/8933/malawi-university-develops-open-access-critical-minerals-data-portal-to-support-mining-investment)** — Tech Review Africa, 21 December 2026
 
-MUST building open portal on mineral deposits, value and uses; project includes energy-needs study.
+The Malawi University of Science and Technology is building an open-access portal on the country's critical minerals. It will cover deposits, their possible economic value and their uses. The project was discussed at a board meeting in Lilongwe on 17 December 2026.
 
 </div>
 

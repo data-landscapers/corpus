@@ -4,7 +4,7 @@ compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: digital.localgov
 places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; KEN; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; UGA
-record: 65af7a87e8d8
+record: 0558e6fdab7c
 ---
 
 # News, Nov – Dec 2026
@@ -585,6 +585,20 @@ UNDP Morocco is seeking proposals to design a governance framework for digital t
 **[Les régions veulent des données plus fines pour mieux piloter leur développement](https://lematin.ma/economie/les-regions-veulent-des-donnees-plus-fines-pour-piloter-leur-developpement/381384)** — Le Matin, 16 December 2026
 
 Speakers at a Tangier data forum on 15 December 2026 called for more detailed local statistics and regular exchanges between administrations. Bank Al-Maghrib said it is preparing an open data portal with territorial figures.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Casablanca digital transformation agreement with Casablanca Services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[رقمنة بـ10 ملايير سنتيم في الدار البيضاء](https://www.hespress.com/%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d8%a8%d9%8010-%d9%85%d9%84%d8%a7%d9%8a%d9%8a%d8%b1-%d8%b3%d9%86%d8%aa%d9%8a%d9%85-%d9%81%d9%8a-%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%a7%d9%84%d8%a8%d9%8a%d8%b6%d8%a7%d8%a1-1859045.html)** — Hespress, 21 December 2026
+
+Casablanca's council was due to vote on about Dh100 million for digital transformation over three years. Hespress reported this on 21 December 2026. The local development company Casablanca Services would run the projects. They include cybersecurity for municipal platforms.
 
 </div>
 

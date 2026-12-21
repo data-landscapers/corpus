@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: TUN
 ledger_rows: 78
 not_held: 4
-record: 52a6856e68f7
+record: 24f47b22a3e8
 ---
 
 # News, Nov – Dec 2026
@@ -708,7 +708,7 @@ A medical congress in Zaghouan, Tunisia, on 12 December 2026 discussed artificia
 
 **[«رابط».. منصّة رقمية تربط بين المستشفيات العمومية](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1129876-%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d9%86%d8%b5%d9%91%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%aa%d8%b1%d8%a8%d8%b7-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%8a%d8%a7/)** — Assabah News, 21 December 2026
 
-Tunisia pilots RABET, linking La Rabta and six regional hospitals on a national health identifier.
+Tunisia's health ministry is launching RABET, reported on 21 December 2026. The platform links public hospitals through a national health identifier. A pilot joins La Rabta university hospital and six regional hospitals. Scan results will reach the treating team electronically.
 
 </div>
 
@@ -1136,7 +1136,7 @@ The KOICA and ILO IPTIC project in Tunisia aims to create and finance 75 ICT-bas
 
 **[المدرسة الوطنية للإدارة تطلق تكوينا عن بعد لفائدة أعوان الهياكل العمومية](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1129704-%d8%a7%d9%84%d9%85%d8%af%d8%b1%d8%b3%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d9%84%d9%84%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%aa%d8%b7%d9%84%d9%82-%d8%aa%d9%83%d9%88%d9%8a%d9%86%d8%a7-%d8%b9/)** — Assabah News, 20 December 2026
 
-January-June 2027 remote courses for civil servants on cybersecurity, AI and e-administration.
+Tunisia's National School of Administration plans remote training for public bodies from January to June 2027. Courses include cybersecurity, artificial intelligence for public servants, electronic administration and open governance.
 
 </div>
 
@@ -1330,7 +1330,7 @@ Tunisia's electoral authority reviewed progress on 9 December 2026 towards a dig
 
 **[توقيع اتفاقية تعاون بين المدرسة الوطنية للإدارة والأكاديمية الوطنية الصينية للحوكمة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1129873-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a9-%d8%aa%d8%b9%d8%a7%d9%88%d9%86-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d8%af%d8%b1%d8%b3%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86/)** — Assabah News, 21 December 2026
 
-Tunisia's ENA and China's governance academy agree training and research; signed at Beijing AI seminar.
+Tunisia's National School of Administration signed a cooperation agreement with China's National Academy of Governance. It covers exchanges, training and research. The signing took place during a Beijing seminar on digital governance and AI. The seminar ran from 8 to 21 December 2026.
 
 </div>
 

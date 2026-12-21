@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: SEN
 ledger_rows: 105
 not_held: 2
-record: b9a4eaa90394
+record: 988742480e54
 ---
 
 # News, Nov – Dec 2026
@@ -276,7 +276,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Ten African founder states named; council elects Ma Zhaoxu chair and Chen Jie secretary-general.
+Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
 
 </div>
 
@@ -600,7 +600,7 @@ Senegal's cybersecurity directorate, the DCSSI, put online a new institutional p
 
 **[Sénégal-France : l’armée ouvre une enquête sur une présumée fuite de documents militaires](https://fr.apanews.net/security/senegal-france-larmee-ouvre-une-enquete-sur-une-presumee-fuite-de-documents-militaires/)** — APAnews, 2 December 2026
 
-General staff probes leak of French cooperation papers spread by pro-Russian Rybar from 23 November 2026.
+Senegal's armed forces opened an inquiry on 2 December 2026 into a leak of documents on military cooperation with France. Radio France Internationale had reported that the pro-Russian platform Rybar spread them on Telegram and X from 23 November.
 
 </div>
 
@@ -614,7 +614,7 @@ General staff probes leak of French cooperation papers spread by pro-Russian Ryb
 
 **[Déclaration de Dakar : le SIPEN 2026 demande un exercice de crise cyber par an dans chaque organisation](https://www.socialnetlink.org/2026/12/21/sipen-2026-declaration-de-dakar-cybersecurite/)** — Socialnetlink, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Six axes from 2027: yearly cyber crisis drill per organisation, UEMOA CERT alerts, retraining before AI job cuts.
+The SIPEN 2026 Declaration of Dakar was read on 19 December 2026. It asks each organisation to run at least one cyber crisis exercise a year. It seeks closer work between WAEMU incident response teams. It also wants staff trained before any AI-related job cuts.
 
 </div>
 
@@ -622,7 +622,7 @@ Six axes from 2027: yearly cyber crisis drill per organisation, UEMOA CERT alert
 
 **[Senegal’s SIPEN 2026 focuses on cybersecurity and digital trust as drivers of digital sovereignty](https://techreviewafrica.com/news/8940/senegals-sipen-2026-focuses-on-cybersecurity-and-digital-trust-as-drivers-of-digital-sovereignty)** — Tech Review Africa, 21 December 2026
 
-SIPEN 2026 recommendations to feed the digital ministry's 2027 action plan, led by cyber resilience.
+Senegal's ninth digital economy exhibition, SIPEN 2026, ended in Dakar on 19 December 2026. Discussions centred on cybersecurity, digital trust and cyber resilience as conditions for digital sovereignty and growth.
 
 </div>
 
@@ -636,7 +636,7 @@ SIPEN 2026 recommendations to feed the digital ministry's 2027 action plan, led 
 
 **[SIPEN 2026 : l’UEMOA engagera en 2027 la rédaction d’une stratégie régionale de cybersécurité](https://www.socialnetlink.org/2026/12/21/sipen-2026-uemoa-strategie-cybersecurite-competences/)** — Socialnetlink, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-WAEMU Commission to start a regional cybersecurity strategy in 2027; AI strategy tender already launched.
+The West African Economic and Monetary Union Commission will begin drafting a regional cybersecurity strategy in 2027, Commissioner Paul Koffi Koffi said in Dakar on 19 December 2026. A tender for its AI strategy has already been launched.
 
 </div>
 
@@ -966,7 +966,7 @@ Wave said at Dakar's SIPEN event that it has nearly 10 million users in Senegal.
 
 **[Performance degradation affecting Senegal Orange services](https://status.pawapay.io/incidents/1wdfc2y8tjzs)** — pawaPay (status page), 20 December 2026
 
-Orange gateway outage in Senegal from 00:42 to 12:56 UTC on 20 December 2026, then resolved.
+pawaPay reported an outage in its Orange gateways in Senegal in the early hours of 20 December 2026. It marked the incident resolved at 12:56 UTC that day.
 
 </div>
 
@@ -974,7 +974,7 @@ Orange gateway outage in Senegal from 00:42 to 12:56 UTC on 20 December 2026, th
 
 **[Performance degradation affecting Senegal Orange services](https://status.pawapay.io/incidents/m6g0w1vvzdq4)** — pawaPay (status page), 21 December 2026
 
-Orange gateway outage in Senegal from 00:37 to 10:34 UTC on 21 December 2026, then resolved.
+pawaPay reported an outage of Orange services in Senegal from 00:37 UTC on 21 December 2026. It marked the incident resolved at 10:34 UTC.
 
 </div>
 
@@ -982,7 +982,7 @@ Orange gateway outage in Senegal from 00:37 to 10:34 UTC on 21 December 2026, th
 
 **[Performance degradation affecting Senegal Wave services](https://status.pawapay.io/incidents/858bg88vjqvq)** — pawaPay (status page), 21 December 2026
 
-Wave gateway outage in Senegal from 12:09 to 21:03 UTC on 21 December 2026, then resolved.
+pawaPay reported an outage of Wave services in Senegal from 12:09 UTC on 21 December 2026. It marked the incident resolved at 21:03 UTC.
 
 </div>
 
@@ -1144,7 +1144,7 @@ Matlaboul Fawzeyni hospital in Touba has become Senegal's first level-3 hospital
 
 **[Brassards noirs, grève et rétention de données : le nouveau bras de fer d’And Gueusseum avec le ministère de la Santé](https://www.seneweb.com/fr/news/Sante/brassards-noirs-greve-et-retention-de-donnees-le-nouveau-bras-de-fer-dand-gueusseum-avec-le-ministere-de-la-sante_n_999006928.html)** — Seneweb, 20 December 2026
 
-Health union keeps withholding health and social data; 72-hour strike set for 22 to 24 December 2026.
+Senegal's And Gueusseum health union announced a new action plan on 19 December 2026 and is continuing to withhold health and social data. It accuses the health ministry of linking contract renewals to submitting that data.
 
 </div>
 
@@ -1152,7 +1152,7 @@ Health union keeps withholding health and social data; 72-hour strike set for 22
 
 **[Rétention des données sanitaires : le ministère de la Santé menace de ne pas renouveler des contrats](https://www.seneweb.com/fr/news/Sante/retention-des-donnees-sanitaires-le-ministere-de-la-sante-menace-de-ne-pas-renouveler-des-contrats_n_999007046.html)** — Seneweb, 21 December 2026
 
-Health ministry sets 24 December deadline for withheld health data, or contracts will not be renewed.
+Senegal's health ministry has given staff withholding routine health data until 24 December 2026 to send their reports. Contract staff who do not will not have their contracts renewed. Some had withheld data as part of an industrial dispute.
 
 </div>
 
@@ -1376,7 +1376,7 @@ At an Internet Governance Forum session on 17 December 2026, Senegal's represent
 
 **[Lancement d’une Plateforme frauduleuse d’investissement : PETROSEN dément et saisit la justice](https://www.seneweb.com/fr/news/Energie/lancement-dune-plateforme-frauduleuse-dinvestissement-petrosen-dement-et-saisit-la-justice_n_999007064.html)** — Seneweb, 21 December 2026
 
-PETROSEN denies AI-faked investment platform using its director's image and will take legal action.
+Senegal's state oil company PETROSEN denied any link to an investment platform promoted with AI-generated images and statements of its director general. Seneweb reported on 21 December 2026 that the company will take legal action.
 
 </div>
 
@@ -1508,7 +1508,7 @@ Senegal has inaugurated its second UniPod innovation centre, at Assane Seck Univ
 
 **[Le Sénégalais Cheikh Tidiane Gueye numérise les documents et les données des entreprises](https://www.wearetech.africa/fr/fils/tech-stars/le-senegalais-cheikh-tidiane-gueye-numerise-les-documents-et-les-donnees-des-entreprises)** — wearetech.africa, 21 December 2026
 
-Profile of Katalysis Group, a 2025 Senegalese firm whose SOLUGEID platform manages documents on client servers.
+WeAreTech profiled Cheikh Tidiane Gueye, a Senegalese co-founder of Katalysis Group, established in 2025. Its main product, SOLUGEID, lets organisations digitise, file and retrieve documents.
 
 </div>
 
@@ -1640,7 +1640,7 @@ Enabel has opened a call for proposals for one grant, with an indicative EUR 100
 
 **[1 500 jeunes à former aux métiers de l’énergie, les femmes en première ligne](https://lesoleil.sn/actualites/arts-et-culture/1-500-jeunes-a-former-aux-metiers-de-lenergie-les-femmes-en-premiere-ligne/)** — Le Soleil, 20 December 2026
 
-Sonatel and Schneider to train 500 then 1,000 young people in energy trades, half of places for women.
+Sonatel and Schneider Electric agreed in Dakar on 18 December 2026 to train young Senegalese in energy trades. They plan 500 trainees this year and 1,000 next year, aiming for equal numbers of women and men.
 
 </div>
 

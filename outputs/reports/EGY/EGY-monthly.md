@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: EGY
 ledger_rows: 135
 not_held: 27
-record: cb37d1c0e8e8
+record: b299af3e420b
 ---
 
 # News, Nov – Dec 2026
@@ -314,7 +314,7 @@ The Senate's economic and finance committee approved, with amendments, the gover
 
 **[الشيوخ يوافق على مشروع قانون جديد لتنظيم التبادل الدولى للمعلومات الضريبية](https://www.youm7.com/story/2026/12/21/%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%89-%D9%84%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA/7663504)** — Youm7, 21 December 2026
 
-Senate plenary backs tax information exchange bill in principle; penalties and confidentiality rules tightened.
+Egypt's Senate approved in principle on 21 December 2026 a bill on international exchange of information for tax purposes. It includes confidentiality safeguards and penalties aimed at keeping the information accurate and protected.
 
 </div>
 
@@ -1606,7 +1606,7 @@ Egypt's labour ministry added three services on the Digital Egypt platform, brin
 
 **[منصة جديدة للتوظيف الحكومى](https://gate.ahram.org.eg/daily/news/205809/27/1039426/%D9%85%D8%B5%D8%B1/%D9%85%D9%86%D8%B5%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%89.aspx)** — Al-Ahram, 21 December 2026
 
-careers.gov.eg replaces government jobs portal for vacancy notices, online applications, results and appeals.
+Egypt's Central Agency for Organization and Administration launched careers.gov.eg, a national platform for government job notices and online applications, Al-Ahram reported on 21 December 2026. It replaces the government jobs portal.
 
 </div>
 
@@ -2246,7 +2246,7 @@ Summarised under [Literacy](#literacy).
 
 **[Egypt’s NTI Trains 558 Citizens in Digital Skills and AI Programmes](https://techafricanews.com/2026/12/21/egypts-nti-trains-558-citizens-in-digital-skills-and-ai-programmes/)** — Tech Africa News, 21 December 2026
 
-NTI has trained 558 New Valley residents through 10 digital-skills and AI-awareness programmes.
+Egypt's National Telecommunication Institute has trained 558 people in New Valley Governorate in digital skills and AI awareness, Tech Africa News reported on 21 December 2026. It also signed cooperation protocols with two local universities.
 
 </div>
 

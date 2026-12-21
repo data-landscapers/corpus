@@ -3,8 +3,8 @@ title: Digital Identity and CRVS — News, November – December 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: dpi.id
-places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; MDG; MWI; MLI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB
-record: 2aa163ad1553
+places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB
+record: 34d071d0f19e
 ---
 
 # News, Nov – Dec 2026
@@ -43,6 +43,8 @@ record: 2aa163ad1553
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -529,6 +531,20 @@ UNHCR's October 2026 update says Sudan began issuing refugee identity cards in W
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Simprints research on face recognition for young children</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Simprints gets OpenAI Foundation grant for biometric child ID and malnutrition research](https://www.biometricupdate.com/202612/simprints-gets-openai-foundation-grant-for-biometric-child-id-and-malnutrition-research)** — Biometric Update, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
+
+Simprints won an OpenAI Foundation grant for three years of research on offline AI that recognises children and flags signs of malnutrition, reported on 21 December 2026. The study countries are Ghana, Ethiopia, South Sudan and Bangladesh.
+
+</div>
+
+</div>
+
 ## Gabon
 
 <div class="monthly-story" markdown="1">
@@ -618,6 +634,20 @@ A Ghanaian bar owners' association announced DrinkingTech in December 2026, ahea
 **[NIA prepares to register children aged 0–5 for Ghana Card PINs in 2027](https://www.myjoyonline.com/nia-prepares-to-register-children-aged-0-5-for-ghana-card-pins-in-2027/)** — MyJoyOnline, 19 December 2026
 
 Ghana's National Identification Authority said on 19 December 2026 that it is preparing to register children aged 0 to 5 in 2027. They will receive Ghana Card numbers. Testing registered more than 200 newborns in North East Region using a health service tracking system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Simprints research on face recognition for young children</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Simprints gets OpenAI Foundation grant for biometric child ID and malnutrition research](https://www.biometricupdate.com/202612/simprints-gets-openai-foundation-grant-for-biometric-child-id-and-malnutrition-research)** — Biometric Update, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
+
+Simprints won an OpenAI Foundation grant for three years of research on offline AI that recognises children and flags signs of malnutrition, reported on 21 December 2026. The study countries are Ghana, Ethiopia, South Sudan and Bangladesh.
 
 </div>
 
@@ -828,6 +858,22 @@ Liberia's House held Contec Global in contempt on 3 December 2026 and ordered a 
 **[House Imposes Stringent Punishments On Contec Global Over Alleged False Claims](https://lina.micat.gov.lr/house-imposes-stringent-punishments-on-contec-global-over-alleged-false-claims/)** — Liberia News Agency, 4 December 2026
 
 Liberia's House of Representatives imposed contempt sanctions on Contec Global on 3 December 2026 and ordered the firm to publish apologies. The House had summoned it over national-security and financial concerns about its role in processing Liberian identification and official documents. The firm had claimed it was refused entry to the chamber.
+
+</div>
+
+</div>
+
+## Libya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National ID Number</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مصلحة الأحوال المدنية تعلن عودة منظومة الرقم الوطني إلى الخدمة](https://alwasat.ly/news/489214)** — Alwasat (Bawabat Al-Wasat), 21 December 2026
+
+Libya's Civil Registry Authority said on 21 December 2026 that the national number system was working again after an update. The 12-digit number is a main proof of identity before state bodies under a 2014 law.
 
 </div>
 
@@ -1336,6 +1382,20 @@ UNHCR's October 2026 update says Sudan began issuing refugee identity cards in W
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Simprints research on face recognition for young children</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Simprints gets OpenAI Foundation grant for biometric child ID and malnutrition research](https://www.biometricupdate.com/202612/simprints-gets-openai-foundation-grant-for-biometric-child-id-and-malnutrition-research)** — Biometric Update, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+
+Simprints won an OpenAI Foundation grant for three years of research on offline AI that recognises children and flags signs of malnutrition, reported on 21 December 2026. The study countries are Ghana, Ethiopia, South Sudan and Bangladesh.
+
+</div>
+
+</div>
+
 ## Sudan
 
 <div class="monthly-story" markdown="1">
@@ -1618,6 +1678,20 @@ The Uganda Communications Commission has given SIM cards registered with refugee
 **[NIRA Gives Refugees Six Months to Surrender Illegally Obtained National IDs](https://nilepost.co.ug/news/393549/nira-gives-refugees-six-months-to-surrender-illegally-obtained-national-ids)** — Nile Post, 8 December 2026
 
 Uganda's identification authority will let refugees surrender illegally obtained national ID cards free of charge from 1 January to 30 June 2027. Each card handed in gets a cancellation notice, and the holder's registration status is reviewed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Acceptance of Sudan's national number in place of a travel document</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة الموارد البشرية: اعتماد الرقم الوطني مستنداً للدخول للبلاد](https://www.suna.sd/posts/ozar-almoard-albshry-oalraaay-alagtmaaayaaatmad-alrkm-alotny-mstnda-lldkhol-alblad)** — Sudan News Agency (SUNA), 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a>
+
+Sudan's human resources and interior ministers agreed on 21 December 2026 that a verified national number will admit voluntary returnees, notably from Uganda. Civil registry teams are also to replace lost documents free of charge in displacement camps.
 
 </div>
 

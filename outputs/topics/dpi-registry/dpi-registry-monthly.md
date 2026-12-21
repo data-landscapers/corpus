@@ -3,8 +3,8 @@ title: Registries — News, November – December 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: dpi.registry
-places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; TUN; UGA; ZWE
-record: f5f429d090ac
+places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; TUN; UGA; ZWE
+record: b9315513600d
 ---
 
 # News, Nov – Dec 2026
@@ -47,6 +47,8 @@ record: f5f429d090ac
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#lesotho">Lesotho</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -698,6 +700,22 @@ Kenya has enacted a law creating a National Qualifications Database to help veri
 **[IEC moves to harmonise voters' roll](https://lestimes.com/?p=92095)** — Lesotho Times, 20 November 2026
 
 Lesotho's Independent Electoral Commission told Parliament's Law and Justice Committee that an independent audit of the voters' roll ran from 26 October to 16 November 2026. All 582,413 records submitted passed Ministry of Home Affairs verification of identity, age and eligibility. The audit reset 1,857 records to ineligible.
+
+</div>
+
+</div>
+
+## Liberia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Sex Offender Registry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia Never Built Its Promised Sex Offender Registry. Few Rapists Have Been Convicted to Put On It](https://frontpageafricaonline.com/liberia-never-built-its-promised-sex-offender-registry-few-rapists-have-been-convicted-to-put-on-it/)** — FrontPage Africa, 21 December 2026
+
+A Liberian Justice Ministry official told FrontPage Africa that the sex offender registry promised in 2020 was never built or funded. UN bodies had since reported it as established. The account was published on 21 December 2026.
 
 </div>
 

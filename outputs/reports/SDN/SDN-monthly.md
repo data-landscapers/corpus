@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: SDN
 ledger_rows: 57
 not_held: 5
-record: 26dd2b2d1d70
+record: 8c0fc2e96ff3
 ---
 
 # News, Nov – Dec 2026
@@ -440,7 +440,7 @@ On 16 November 2026, Sudan's higher committee on economic performance ordered a 
 
 **[وزير الصحة يبحث مع رئيس المجلس الطبي التنسيق المشترك لتسهيل إجراءات الأطباء والربط الإلكتروني](https://www.suna.sd/posts/ozyr-alsh-ybhth-maa-ryys-almgls-altby-altnsyk-almshtrk-ltshyl-agraaaat-alatbaaa-oalrbt-alalktrony)** — Sudan News Agency (SUNA), 21 December 2026
 
-Electronic link between Medical Council and health ministry, electronic certificates, backed by digital ministry.
+Sudan's health minister and the head of the Medical Council met on 21 December 2026. They discussed closer electronic links between the two bodies, supported by the digital transformation ministry, and electronic certificates. Doctors' training and registration were also on the agenda.
 
 </div>
 
@@ -534,7 +534,7 @@ Sudan's telecoms regulator and the Bar Association agreed on 2 December 2026 to 
 
 **[وزارة الموارد البشرية: اعتماد الرقم الوطني مستنداً للدخول للبلاد](https://www.suna.sd/posts/ozar-almoard-albshry-oalraaay-alagtmaaayaaatmad-alrkm-alotny-mstnda-lldkhol-alblad)** — Sudan News Agency (SUNA), 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
-Verified national number to admit returnees, notably from Uganda; free civil-registry issue in camps.
+Sudan's human resources and interior ministers agreed on 21 December 2026 that a verified national number will admit voluntary returnees, notably from Uganda. Civil registry teams are also to replace lost documents free of charge in displacement camps.
 
 </div>
 
@@ -990,7 +990,7 @@ Sudan's Data and Artificial Intelligence Authority is building a shared AI labor
 
 **[Sudan Participates in First Meeting of World AI Cooperation Organization Council in Shanghai](https://www.suna.sd/posts/sudan-participates-in-first-meeting-of-world-ai-cooperation-organization-council-in-shanghai)** — Sudan News Agency (SUNA), 21 December 2026
 
-Ambassador Omar Issa Ahmed led Sudan delegation; council adopted statutes and named first Secretary-General.
+Sudan took part in the first council meeting of the World AI Cooperation Organisation. It was held in Shanghai from 17 to 20 December 2026. Sudan's ambassador to China sought a role for developing countries in AI governance. He also sought skills and technology transfer.
 
 </div>
 

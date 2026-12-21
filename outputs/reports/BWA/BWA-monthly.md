@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: BWA
 ledger_rows: 45
 not_held: 5
-record: 7e65d9367702
+record: 916d61eb0a38
 ---
 
 # News, Nov – Dec 2026
@@ -150,7 +150,7 @@ UNICEF said children from seven Southern African countries presented recommendat
 
 **[Bolstering international cybercrime collaboration: Critical insights for Botswana](https://www.mmegi.bw/ampArticle/125090)** — Mmegi, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Advocate Uko Ogba urges Botswana to ratify the Budapest Convention and formalise threat-sharing partnerships.
+In a Mmegi opinion piece on 21 December 2026, Dr Uko Ogba urges Botswana to ratify the Budapest Convention on cybercrime. The author also seeks stronger regional cooperation, updated laws and public-private partnerships.
 
 </div>
 

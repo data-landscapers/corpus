@@ -4,7 +4,7 @@ compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: gov.discourse
 places: DZA; BWA; BFA; CAF; TCD; CIV; EGY; ETH; GAB; GMB; GHA; GIN; KEN; MWI; MAR; NGA; RWA; SEN; SSD; TZA; ZMB; ZWE
-record: 6c8fcb060777
+record: 81f92096914a
 ---
 
 # News, Nov – Dec 2026
@@ -112,6 +112,14 @@ Members of Burkina Faso's new communication and data protection regulator, ARCOD
 **[Burkina : « Aujourd’hui, il n’est pas question de permettre à toute personne de se faire accepter comme un journaliste professionnel » (ministre en charge de la communication)](https://lefaso.net/Burkina-L-ALP-a-adopte-la-loi-portant-Code-de-la-presse-et-de-la-communication)** — leFaso.net, 18 December 2026
 
 Burkina Faso's transitional legislature unanimously adopted a single press and broadcasting code on 18 December 2026. It merges the laws on print, online press and broadcasting. Some press offences can now carry custodial sentences.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : les innovations majeures du nouveau Code de la presse](https://www.sidwaya.info/2026/12/21/burkina-faso-les-innovations-majeures-du-nouveau-code-de-la-presse/)** — Sidwaya, 21 December 2026
+
+Burkina Faso's Transitional Legislative Assembly adopted a new press and broadcasting code of 274 articles on 18 December 2026. It requires experience in a recognised outlet to practise journalism and requires media founders to be journalists. The text awaits promulgation.
 
 </div>
 
@@ -344,6 +352,42 @@ Minority Leader Alexander Afenyo-Markin called for repeal of Section 208 of Ghan
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ghanaian address holders on AFRINIC's 2025 voter register</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana: who holds its internet addresses, and who had a vote at AFRINIC?](https://nrs.help/insights/afrinic-election-ghana/)** — Number Resource Society, 18 December 2026
+
+MTN Ghana holds 48.3% of the country's internet addresses but had no vote in AFRINIC's September 2025 board election. The Number Resource Society reported this on 18 December 2026. Telecel and the Bank of Ghana were also off the voter register. So was the communications ministry.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC register included 12 Ghanaian universities but omitted MTN](https://theafricanstime.com/news/afrinic-register-included-12-ghanaian-universities-but-omitted-mtn-135162/)** — The Africanstime, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Only seven of Ghana's 25 largest address holders were on the voter register for AFRINIC's 2025 board election, The Africanstime reported. It cited Number Resource Society figures of 18 December 2026. MTN, with 48.3% of addresses, was absent. Twelve universities appeared.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Roadmap on hate speech and harmful online content</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[National roadmap for addressing harmful digital content: GJA, MFWA to consult stakeholders in Jan 2027](https://3news.com/news/national-roadmap-addressing-harmful-digital-content-gja-mfwa)** — 3News, 21 December 2026
+
+The Ghana Journalists Association and the Media Foundation for West Africa will lead consultations on hate speech and harmful online content, they said on 21 December 2026. President Mahama asked them to develop a national roadmap. They submitted a work plan and budget to the Presidency.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -437,6 +481,20 @@ The Eastleigh Voice reported on 3 December 2026 that analysts warn of a risk. Th
 **[Gachagua vows January protests over proposed 2027 elections technology](https://www.standardmedia.co.ke/politics/article/2001563759/gachagua-vows-january-protests-over-proposed-2027-elections-technology)** — The Standard, 6 December 2026
 
 Rigathi Gachagua, leader of Kenya's Democracy for the Citizens Party, vowed on 6 December 2026 to organise street protests in January 2027. The aim is to stop Miru Systems technology being used in the 2027 General Election. He alleged that the technology had been associated with electoral manipulation in other countries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trustori Public Truth Engine</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Truth as a casualty of politics](https://nation.africa/kenya/blogs-opinion/opinion/truth-as-a-casualty-of-politics-11256030)** — Daily Nation, 21 December 2026
+
+In a Daily Nation opinion piece on 21 December 2026, Kwamchetsi Makokha discusses disinformation in the age of AI before Kenya's 2027 election. He also considers the limits of automated tools for establishing what is true.
 
 </div>
 
@@ -579,6 +637,28 @@ Nigerian technologists have unveiled SheetCheck NG ahead of the 2027 general ele
 **[Falana to Lead Legal Team as NGE, SERAP Prepares to Challenge Cybercrimes Act over Threats to Journalists, Free Speech](https://www.thisdaylive.com/2026/12/18/falana-to-lead-legal-team-as-nge-serap-prepares-to-challenge-cybercrimes-act-over-threats-to-journalists-free-speech/)** — ThisDay, 18 December 2026
 
 Nigeria's Guild of Editors and the rights group SERAP plan to challenge the Cybercrimes Act, as amended in 2024, in court. They say it threatens journalists and free speech. The lawyer Femi Falana is to lead their legal team.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nigerian address holders on AFRINIC's 2025 voter register</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria: who holds its internet addresses, and who had a vote at AFRINIC?](https://nrs.help/insights/afrinic-election-nigeria/)** — Number Resource Society, 18 December 2026
+
+Airtel holds 32.7% of Nigeria's internet addresses but had no vote in AFRINIC's September 2025 board election. The Number Resource Society reported this on 18 December 2026. Globacom and the central bank were also off the voter register.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC election excludes holders of 57% of Nigeria's internet addresses](https://itpulse.com.ng/afrinic-election-excludes-holders-of-57-of-nigerias-internet-addresses/)** — ITPulse.com.ng, 19 December 2026
+
+Seventeen of Nigeria's 26 largest internet address holders could not vote in AFRINIC's September 2025 board election, ITPulse reported on 19 December 2026. The Number Resource Society analysis says they hold 57% of the country's addresses. Airtel was the largest absentee, while MTN voted.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: STP
 ledger_rows: 16
 not_held: 5
-record: 4a8a464296dc
+record: 74ee5ba8ff06
 ---
 
 # News, Nov – Dec 2026
@@ -96,7 +96,7 @@ GeoCables measurements show part of Companhia Santomense de Telecomunicações' 
 
 **[São Tomé & Príncipe: connectivity down 36% for 2 h](https://geocables.com/cable-news/sao-tome-principe-connectivity-drop-20261221)** — GeoCables, 21 December 2026
 
-Measured drop from 07:50 UTC on 21 December; cause not stated.
+GeoCables measured a 36% fall in answering networks in São Tomé and Príncipe from 07:50 UTC on 21 December 2026. Connectivity returned after about two hours.
 
 </div>
 
@@ -126,7 +126,7 @@ Cybers3c of Portugal won a US$160,000 contract to deploy cyber incident response
 
 **[BISTP sofre ataque cibernético, mas garante funcionamento dos serviços](https://rstp.st/2026/12/21/bistp-sofre-ataque-cibernetico-mas-garante-funcionamento-dos-servicos/)** — Rádio Somos Todos Primos, 21 December 2026
 
-Bank suspends website after 20 December attack; no sign so far of customer data compromise.
+Banco Internacional de São Tomé e Príncipe said it detected a cyberattack on 20 December 2026 and suspended its website. Cards and the mobile app were still working, and no compromise of customer data had been found.
 
 </div>
 

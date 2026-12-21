@@ -4,7 +4,7 @@ compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: data.statistics
 places: DZA; AGO; BEN; BWA; BFA; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: fb68fc3edbe6
+record: e9f2b3a12baa
 ---
 
 # News, Nov – Dec 2026
@@ -647,6 +647,20 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 **[Mali releases 2023–24 agricultural data under the 50x2030 Initiative](https://www.fao.org/in-action/agrisurvey/news/news-detail/mali-releases-2023-24-agricultural-data-under-the-50x2030-initiative/en)** — FAO, 3 November 2026
 
 FAO reported on 3 November 2026 that Mali published results of its 2023–24 agricultural survey, the first under the 50x2030 Initiative. The survey puts cultivated area at about 7.45 million hectares and cereal output at 8.84 million tonnes. Interactive tables are on Mali's national open data portal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Employment and training information system (ONEF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Emploi et Formation : L’ONEF au cœur des réformes](https://lessor.ml/posts/emploi-et-formation-lonef-au-coeur-des-reformes-6b2904e94dd0f)** — L'Essor, 21 December 2026
+
+The board of Mali's national employment and training observatory met to review 2026 and plan 2027, the first year of its 2027-2031 strategy. Its draft 2027 budget is CFAF 1.527 billion, 7.7 per cent below the revised 2026 figure.
 
 </div>
 

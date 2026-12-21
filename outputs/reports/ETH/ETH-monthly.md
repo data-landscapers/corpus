@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: ETH
 ledger_rows: 76
 not_held: 5
-record: 549ccf984fe7
+record: febbfcaffabc
 ---
 
 # News, Nov – Dec 2026
@@ -634,7 +634,7 @@ UNHCR's October 2026 update says Sudan began issuing refugee identity cards in W
 
 **[Simprints gets OpenAI Foundation grant for biometric child ID and malnutrition research](https://www.biometricupdate.com/202612/simprints-gets-openai-foundation-grant-for-biometric-child-id-and-malnutrition-research)** — Biometric Update, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
 
-Three-year study of offline AI child face ID and malnutrition screening; 25,000 children; grant size undisclosed.
+Simprints won an OpenAI Foundation grant for three years of research on offline AI that recognises children and flags signs of malnutrition, reported on 21 December 2026. The study countries are Ghana, Ethiopia, South Sudan and Bangladesh.
 
 </div>
 
@@ -848,7 +848,7 @@ Dashen Bank, Ethio Telecom and Mastercard launched a virtual prepaid card inside
 
 **[Commercial Bank of Ethiopia Mobile Banking Disruption](https://borkena.com/commercial-bank-of-ethiopia-mobile-banking-disruption/)** — Borkena, 20 December 2026
 
-Hours-long mobile banking outage blamed on system upgrade, with no advance notice to clients apparent.
+Commercial Bank of Ethiopia's mobile banking service was disrupted for several hours, Borkena reported on 20 December 2026. The bank linked the fault to system upgrade work and later said it was resolved.
 
 </div>
 
@@ -1420,7 +1420,7 @@ The Chinese AI company Unisound said in a voluntary filing on its third-quarter 
 
 **[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Ten African founder states named; council elects Ma Zhaoxu chair and Chen Jie secretary-general.
+Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
 
 </div>
 

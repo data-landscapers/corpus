@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: LBY
 ledger_rows: 56
 not_held: 3
-record: 06b5ab201b9a
+record: cc40864c385d
 ---
 
 # News, Nov – Dec 2026
@@ -292,7 +292,7 @@ Libya's National Information Security and Safety Authority warned on 18 December
 
 **[هجوم سيبراني يستهدف خوادم شركة «ليبيا للاتصالات» ويعطل مواقع حكومية](https://alwasat.ly/news/489105)** — Alwasat (Bawabat Al-Wasat), 20 December 2026
 
-Joint statement: attack from 19 December partly cut access to government sites; LY-CERT still restoring service.
+Libya's telecommunications and information security authorities said on 20 December 2026 that a cyberattack had hit Libya Telecom and Technology's servers since the previous day. Access to government websites was partly cut, and work to restore full service continued.
 
 </div>
 
@@ -300,7 +300,7 @@ Joint statement: attack from 19 December partly cut access to government sites; 
 
 **[Cyberattack disrupts Libyan state websites](https://www.myjoyonline.com/cyberattack-disrupts-libyan-state-websites/)** — MyJoyOnline, 21 December 2026
 
-Saturday attack on LTT servers partly cut access to government websites; emergency plan, perpetrator unknown.
+Libya's information security authority said a cyberattack on state telecoms company LTT on 19 December 2026 partly cut access to several government websites. An emergency plan was in operation. The attacker and the full extent of the disruption were not known.
 
 </div>
 
@@ -314,7 +314,7 @@ Saturday attack on LTT servers partly cut access to government websites; emergen
 
 **[لجنة الدفاع والأمن القومي بمجلس النواب تحذر من مخاطر التزوير في السجل المدني والهجمات السيبرانية التي تستهدف أمن الدولة](https://lana.gov.ly/post.php?id=372585&lang=ar)** — Libyan News Agency (LANA), 20 December 2026
 
-Committee wants pending Cybersecurity Council proposal debated; treats registry intrusions as national security.
+The defence committee of Libya's House of Representatives voiced concern on 20 December 2026 about tampering with civil registry data and cyberattacks on state bodies. It urged debate of a pending proposal for a Cybersecurity Council.
 
 </div>
 
@@ -370,7 +370,7 @@ Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a l
 
 **[مصلحة الأحوال المدنية تعلن عودة منظومة الرقم الوطني إلى الخدمة](https://alwasat.ly/news/489214)** — Alwasat (Bawabat Al-Wasat), 21 December 2026
 
-System back after update; Law 8 of 2014 number underpins identity; 315,000 unlawful numbers reported in 2025.
+Libya's Civil Registry Authority said on 21 December 2026 that the national number system was working again after an update. The 12-digit number is a main proof of identity before state bodies under a 2014 law.
 
 </div>
 
@@ -428,7 +428,7 @@ Libya's state telecommunications holding company, LPTIC, announced Sadad Libya i
 
 **[«ليبيانا» و«نفط ليبيا» توقعان مذكرة تفاهم لإطلاق الدفع الإلكتروني بمحطات الوقود](https://alwasat.ly/news/489067)** — Alwasat (Bawabat Al-Wasat), 19 December 2026
 
-Full Pay MoU signed 19 December; no start date, station count, settlement terms or fees disclosed.
+Libyana and Oil Libya signed a memorandum on 19 December 2026 to let drivers pay for fuel electronically at petrol stations. The initiative is called Full Pay.
 
 </div>
 
@@ -436,7 +436,7 @@ Full Pay MoU signed 19 December; no start date, station count, settlement terms 
 
 **[Libyana Mobile signs MoU with Oil Libya & First Gulf Bank of Libya to launch e-payment & card services at petrol stations](https://libyaherald.com/2026/12/libyana-mobile-signs-mou-with-oil-libya-first-gulf-bank-of-libya-to-launch-e-payment-card-services-at-petrol-stations/)** — Libya Herald, 20 December 2026
 
-Second MoU with First Gulf Bank of Libya adds a mobile-balance-based Libya Pay card.
+Libyana signed two memoranda on 19 December 2026: one with Oil Libya on electronic fuel payment, one with First Gulf Bank of Libya. The second covers a Libya Pay card linked to payment from mobile balances. No start date was announced.
 
 </div>
 
@@ -464,7 +464,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[Berniq Airways signs strategic partnership with VISA card services to advance global digital payments services](https://libyaherald.com/2026/12/berniq-airways-signs-strategic-partnership-with-visa-card-services-to-advance-global-digital-payments-services/)** — Libya Herald, 21 December 2026
 
-Benghazi carrier Berniq Airways announces Visa partnership on digital payments, no terms published.
+Berniq Airways, a private carrier based in Benghazi, announced a partnership with Visa on digital payments on 21 December 2026. No terms or launch dates were published.
 
 </div>
 
@@ -638,7 +638,7 @@ Libya's labour minister reviewed the ministry's digital systems, according to a 
 
 **[إطلاق منصة التأمين الصحي لموظفي القطاع](https://alwasat.ly/news/489151)** — Alwasat (Bawabat Al-Wasat), 20 December 2026
 
-Ministry IT office built it; each body must nominate a data-entry officer by 23 December.
+Libya's Government of National Unity health ministry launched a platform on 20 December 2026 to register health staff for health insurance. Each body in the sector had to nominate a data entry officer by 23 December.
 
 </div>
 

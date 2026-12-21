@@ -3,8 +3,8 @@ title: AI — News, November – December 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: tech.ai
-places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: abbd97eb3887
+places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 2e858c4672d0
 ---
 
 # News, Nov – Dec 2026
@@ -41,6 +41,8 @@ record: abbd97eb3887
 <a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#lesotho">Lesotho</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -877,6 +879,14 @@ Guinea's media regulator, the Haute Autorité de la Communication (HAC), signed 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Sénatoriales du 20 décembre : la HAC fixe les règles de la campagne médiatique](https://guineenews.org/2026/12/02/senatoriales-du-20-decembre-la-hac-fixe-les-regles-de-la-campagne-mediatique/)** — Guinéenews, 2 December 2026
+
+Guinea's media authority, the HAC, adopted campaign coverage rules on 1 December 2026 for the 20 December Senate elections. They ban manipulating candidates' words or information through uncontrolled use of artificial intelligence. Penalties can include immediate suspension from the campaign.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1050,6 +1060,22 @@ Judges at an IGF session in Nairobi on 14 December 2026 raised AI-invented citat
 **[Kenya AI Accelerator Programme showcases 20 AI use cases to drive local innovation](https://techreviewafrica.com/news/8809/kenya-ai-accelerator-programme-showcases-20-ai-use-cases-to-drive-local-innovation)** — Tech Review Africa, 12 December 2026
 
 The Kenya AI Accelerator Programme showcased 20 AI use cases from local developers at its Impact Day, reported on 12 December 2026. Next steps involve government, universities, industry and development partners helping the solutions grow.
+
+</div>
+
+</div>
+
+## Lesotho
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World AI Cooperation Organization membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
 
 </div>
 
@@ -1378,6 +1404,7 @@ Morocco's National Financial Intelligence Authority (ANRF) launched a tender, re
 
 </div>
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Judicial council circular 26/49 on AI use in courts</p>
@@ -1467,6 +1494,21 @@ A first-year review published in November 2026 describes an AI system that reads
 **[Study Projects US$324M Boost to Mozambique’s GDP from AI Over the Next Decade - Consulting.co.mz | Business Consulting, Procurement & Audit in Mozambique](https://consulting.co.mz/study-projects-us324m-boost-to-mozambiques-gdp-from-ai-over-the-next-decade/)** — Consulting.co.mz, 6 November 2026
 
 The 2026 Ayre Index, reported on 6 November 2026, ranks Mozambique 44th of 56 Commonwealth countries on youth readiness for AI. It scores 38.9 out of 100 against a threshold of 53. The study projects AI could add US$324 million to GDP over ten years. It cites electricity access of 36.9% and internet use of 35% among young people.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Artificial Intelligence Cooperation Organization membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
 
 </div>
 
@@ -1570,6 +1612,20 @@ Huawei unveiled Qore AI in Lagos on 10 December 2026, calling it Nigeria's first
 **[UNESCO-Backed Project to Map AI Risks Facing Teenagers in Nigeria and Ghana](https://iafrica.com/unesco-backed-project-to-map-ai-risks-facing-teenagers-in-nigeria-and-ghana/)** — iAfrica, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 A UNESCO-backed project will map the risks AI poses to 13- to 17-year-olds in Nigeria and Ghana. It was launched at a consultation in Abuja in December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KolaBit AI-crawler tracker</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dataphyte debuts KolaBit to help African publishers track AI crawlers](https://www.vanguardngr.com/2026/12/dataphyte-debuts-kolabit-to-help-african-publishers-track-ai-crawlers/)** — Vanguard, 20 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Dataphyte Foundation launched KolaBit, a tool that records automated crawler visits to African publishers' websites, Vanguard reported on 20 December 2026. The records are intended to support copyright claims and licensing talks with AI developers.
 
 </div>
 
@@ -1728,6 +1784,20 @@ Senegal's meteorological agency held a workshop on 24 November 2026, under a Mer
 **[How to Rule AI – Lessons from Africa \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/how-to-rule-ai-lessons-from-africa-of)** — Digital Watch Observatory (Diplo / Geneva Internet Platform), 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 At an Internet Governance Forum session on 17 December 2026, Senegal's representative said the country is updating existing laws before writing a standalone AI law. Flexible guidance applies in the meantime. A risk-based AI law is reserved for harms those laws do not cover.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PETROSEN legal action over an AI-generated investment fraud</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lancement d’une Plateforme frauduleuse d’investissement : PETROSEN dément et saisit la justice](https://www.seneweb.com/fr/news/Energie/lancement-dune-plateforme-frauduleuse-dinvestissement-petrosen-dement-et-saisit-la-justice_n_999007064.html)** — Seneweb, 21 December 2026
+
+Senegal's state oil company PETROSEN denied any link to an investment platform promoted with AI-generated images and statements of its director general. Seneweb reported on 21 December 2026 that the company will take legal action.
 
 </div>
 
@@ -1972,6 +2042,20 @@ South Sudan's education and ICT ministries signed an agreement with MTN, Zain an
 **[بنية تحتية لتعزيز تطوير قدرات الذكاء الاصطناعي السودانية](https://www.suna.sd/posts/bny-thty-ltaazyz-lttoyr-kdrat-althkaaa-alastnaaay-alsodany)** — Sudan News Agency (SUNA), 19 November 2026
 
 Sudan's Data and Artificial Intelligence Authority is building a shared AI laboratory for students and researchers, SUNA reported on 19 November 2026. It will run offline on infrastructure hosted in Sudan and serve about 100 users at once. Operation is expected in about three months.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Artificial Intelligence Cooperation Organization membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sudan Participates in First Meeting of World AI Cooperation Organization Council in Shanghai](https://www.suna.sd/posts/sudan-participates-in-first-meeting-of-world-ai-cooperation-organization-council-in-shanghai)** — Sudan News Agency (SUNA), 21 December 2026
+
+Sudan took part in the first council meeting of the World AI Cooperation Organisation. It was held in Shanghai from 17 to 20 December 2026. Sudan's ambassador to China sought a role for developing countries in AI governance. He also sought skills and technology transfer.
 
 </div>
 

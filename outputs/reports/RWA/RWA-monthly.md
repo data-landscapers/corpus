@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: RWA
 ledger_rows: 53
 not_held: 7
-record: 2403454c312f
+record: b48b99db035c
 ---
 
 # News, Nov – Dec 2026
@@ -482,7 +482,7 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 **[Safaricom and Airtel link mobile money networks to open three million merchants across six markets](https://fintechmagazine.africa/2026/12/19/safaricom-and-airtel-link-mobile-money-networks-to-open-three-million-merchants-across-six-markets/)** — Fintech Magazine Africa, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Rival wallets open to each other across six markets over TerraPay; over three million merchants, no extra customer fee.
+Safaricom and Airtel connected their mobile money networks for merchant payments across Kenya, Uganda, Tanzania, Rwanda, Malawi and Zambia, reported on 19 December 2026. The link runs on TerraPay's Xend network, with no added customer fee beyond currency conversion.
 
 </div>
 
@@ -504,7 +504,7 @@ Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, 
 
 **[Safaricom Expands M-PESA Cross-Border Payments to Tanzania, Uganda and Rwanda](https://techafricanews.com/2026/12/21/safaricom-mpesa-cross-border-payments-tanzania-uganda-rwanda/)** — Tech Africa News, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
-Merchant fee free below KES 500, else 0.55% capped at KES 200; over 5,000 transactions within hours of launch.
+Safaricom has launched a service letting M-PESA customers in Kenya pay merchants in Tanzania, Uganda and Rwanda. Customers pay a 5 per cent charge on the exchange rate. Merchants pay nothing below KES 500 and 0.55 per cent above, capped at KES 200.
 
 </div>
 
@@ -678,7 +678,7 @@ Rwanda's statistics institute reported in December 2026 that information and com
 
 **[Real-time bus-tracking system rolled out in Kigali](https://www.newtimes.co.rw/article/41378/news/infrastructure/real-time-bus-tracking-system-rolled-out-in-kigali)** — The New Times, 21 December 2026
 
-Ecofleet's Bisi app opens live bus tracking, routes and fares to Kigali passengers.
+Kigali bus operator Ecofleet Solutions opened live bus tracking to all passengers in December 2026 through its Bisi Ecofleet app. The app shows routes, fares and arrival estimates. Digital screens at bus stops were still on trial.
 
 </div>
 
@@ -898,7 +898,7 @@ MTN Rwanda and UNHCR launched a connectivity programme at Mahama refugee camp on
 
 **[How Persons with Disabilities in Rwanda are Claiming their Place in a Digital Society](https://cipesa.org/2026/12/how-persons-with-disabilities-in-rwanda-are-claiming-their-place-in-a-digital-society/)** — CIPESA, 21 December 2026
 
-OIPPA audit finds barriers on Irembo and state portals; ten groups form accessibility coalition.
+A guest article by the disability group OIPPA, published by CIPESA on 21 December 2026, describes barriers disabled people face in Rwanda's online services. These include Irembo and other state portals. A coalition for digital accessibility has formed.
 
 </div>
 
@@ -948,7 +948,7 @@ Rwanda's space agency and agriculture board began training 467 extension and sit
 
 **[Satellite data, strategic partnerships drive Rwanda’s space sector growth](https://www.newtimes.co.rw/article/41358/news/science/satellite-data-strategic-partnerships-drive-rwandas-space-sector-growth)** — The New Times, 21 December 2026
 
-Year review: Planet imagery, second Mwulire antenna, geospatial data portal in development.
+The Rwanda Space Agency is developing a portal for geospatial data held by different institutions. A year-end account published on 21 December 2026 says so. In 2026 the agency partnered with Planet Labs for satellite imagery. It also added a second ground-station antenna.
 
 </div>
 

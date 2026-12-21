@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: MAR
 ledger_rows: 110
 not_held: 12
-record: bbb018dba266
+record: 954c65155929
 ---
 
 # News, Nov – Dec 2026
@@ -176,7 +176,7 @@ Morocco's government council adopted draft law 52-26 on the integrated national 
 
 **[L'encadrement de l'IA au Maroc : ce qui a été annoncé, ce qui existe sur le papier](https://cybercloud.ma/articles/morocco-ai-law)** — CyberCloud.ma, 23 November 2026
 
-No government AI bill found in Morocco's official records; a chamber committee passed an AI agency bill 9 June 2026.
+CyberCloud.ma reported on 23 November 2026 that it found no government AI bill in the official records it consulted. A committee of the Chamber of Councillors passed a members' proposal for a national AI agency on 9 June 2026. Existing data protection and cybersecurity laws already apply.
 
 </div>
 
@@ -262,7 +262,7 @@ Morocco's Council of Ministers adopted five draft organic laws on 14 December 20
 
 **[لفتيت يكشف إصلاح انتخابات المستشارين .. شروط مشددة ومساطر رقمية](https://www.hespress.com/%d9%84%d9%81%d8%aa%d9%8a%d8%aa-%d9%8a%d9%83%d8%b4%d9%81-%d8%a5%d8%b5%d9%84%d8%a7%d8%ad-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d8%a7%d8%b1%d9%8a%d9%86-1859356.html)** — Hespress, 21 December 2026
 
-Laftit tells MPs councillor candidacies would be filed online and poll minutes emailed between counting committees.
+Morocco's interior minister presented a draft organic law on House of Councillors elections to a parliamentary committee on 21 December 2026. It would allow candidacies to be filed online and polling minutes to be sent digitally between counting committees. It also tightens the conditions for standing.
 
 </div>
 
@@ -606,7 +606,7 @@ A project company at Casablanca Finance City announced a plan in December 2026 t
 
 **[Panne d’électricité à Casablanca : la SRM invoque les intempéries, aucun délai de rétablissement annoncé](https://telquel.ma/2026/11/11/panne-delectricite-a-casablanca-la-srm-invoque-les-intemperies-aucun-delai-de-retablissement-annonce_2017785)** — TelQuel, 11 November 2026
 
-SRM blames wind and storms; no restoration estimate, traffic lights out and internet cut in places.
+The utility SRM Casablanca-Settat blamed a power cut on 11 November 2026 on wind and storms hitting very-high-voltage lines on the national grid. Some neighbourhoods also lost internet connections, and the company gave no time for full restoration.
 
 </div>
 
@@ -614,7 +614,7 @@ SRM blames wind and storms; no restoration estimate, traffic lights out and inte
 
 **[Électricité : coupure géante à Casablanca suite aux intempéries, les travaux de rétablissement sont en cours - Médias24 - Numéro un de l'information économique marocaine](https://medias24.com/2026/11/11/electricite-des-coupures-a-casa-suite-aux-intemperies-les-travaux-de-retablissement-sont-en-cours-1790060/)** — Médias24, 11 November 2026
 
-Storm Charles cuts very-high-voltage lines on 11 Nov 2026; telecom sites disrupted, power restored about 22:00.
+Bad weather cut electricity across large parts of Casablanca and its outskirts on 11 November 2026 after damaging a supply line. Médias24 reported that power was fully back at about 22:00.
 
 </div>
 
@@ -622,7 +622,7 @@ Storm Charles cuts very-high-voltage lines on 11 Nov 2026; telecom sites disrupt
 
 **[Casablanca internet drops to 67% amid a major power outage](https://krakobit.com/news/casablanca-internet-power-outage/)** — KRAKOBIT, 12 November 2026
 
-NetBlocks: connectivity fell to 67% of ordinary levels during the November 2026 power cut.
+NetBlocks recorded internet connectivity in Casablanca at 67% of ordinary levels during a major power cut, KRAKOBIT reported on 12 November 2026. The utility SRM Casablanca-Settat attributed the cut to strong winds and storms.
 
 </div>
 
@@ -820,7 +820,7 @@ Morocco's cybersecurity agency, DGSSI, has issued a directive on moving to post-
 
 **[اختراق بيانات 100 ألف مريض بنيوزيلندا يقود إلى توقيف مغربي](https://www.hespress.com/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-100-%d8%a3%d9%84%d9%81-%d9%85%d8%b1%d9%8a%d8%b6-%d8%a8%d9%86%d9%8a%d9%88%d8%b2%d9%8a%d9%84%d9%86%d8%af%d8%a7-%d9%8a%d9%82-1855386.html)** — Hespress, 14 December 2026
 
-Moroccan held over KAZU extortion group tied to New Zealand health-data breach of about 100,000 patients.
+New Zealand police announced an arrest in a statement dated 12 December 2026. A Moroccan was held in Morocco. He is suspected of running the KAZU extortion group. The group is linked to a breach at ManageMyHealth affecting about 100,000 patients.
 
 </div>
 
@@ -828,7 +828,7 @@ Moroccan held over KAZU extortion group tied to New Zealand health-data breach o
 
 **[Cybercriminalité: le Maroc, les États-Unis et la Nouvelle-Zélande démantèlent un réseau de rançongiciels](https://fr.le360.ma/politique/cybercriminalite-le-maroc-les-etats-unis-et-la-nouvelle-zelande-demantelent-un-reseau-de_77BQ7YNAGRBF3LLBNBWSZSENJU/)** — Le360, 21 December 2026
 
-US agencies' role and seizure of a domain and servers behind the ransomware group; suspect unnamed.
+Moroccan authorities arrested a Moroccan suspected of helping to run an international ransomware network, Le360 reported on 21 December 2026. The operation involved Moroccan, United States and New Zealand services. New Zealand police linked the inquiry to a December 2025 attack on the Manage My Health platform.
 
 </div>
 
@@ -1338,7 +1338,7 @@ Morocco's public prosecution service launched Khadamat on 18 December 2026, an o
 
 **[Morocco outlines administrative reform measures, allocates 2 billion dirhams for Amazigh promotion](https://techreviewafrica.com/news/8931/morocco-outlines-administrative-reform-measures-allocates-2-billion-dirhams-for-amazigh-promotion)** — Tech Review Africa, 21 December 2026
 
-Amazigh fund of Dh2bn to cover digital services and AI tools; decentralisation action plan for 2026-2028 announced.
+Morocco's administrative reform minister told the House of Councillors on 15 December 2026 that a Dh2 billion fund supports official use of Amazigh. Measures include its use in digital services and AI-based tools. She also announced a draft decentralisation plan for 2026-2028.
 
 </div>
 
@@ -1430,7 +1430,7 @@ Speakers at a Tangier data forum on 15 December 2026 called for more detailed lo
 
 **[رقمنة بـ10 ملايير سنتيم في الدار البيضاء](https://www.hespress.com/%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d8%a8%d9%8010-%d9%85%d9%84%d8%a7%d9%8a%d9%8a%d8%b1-%d8%b3%d9%86%d8%aa%d9%8a%d9%85-%d9%81%d9%8a-%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%a7%d9%84%d8%a8%d9%8a%d8%b6%d8%a7%d8%a1-1859045.html)** — Hespress, 21 December 2026
 
-Dh100m over three years for city digital projects run by Casablanca Services; council vote pending.
+Casablanca's council was due to vote on about Dh100 million for digital transformation over three years. Hespress reported this on 21 December 2026. The local development company Casablanca Services would run the projects. They include cybersecurity for municipal platforms.
 
 </div>
 

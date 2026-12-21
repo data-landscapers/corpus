@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: SSD
 ledger_rows: 30
 not_held: 9
-record: 956bd05dfe61
+record: eb6d363987d9
 ---
 
 # News, Nov – Dec 2026
@@ -78,7 +78,7 @@ South Sudan has cut regional voice call rates under the EAC One Network Area to 
 
 **[South Sudan Strengthens Capacity as is Prepares to Join the East African Payment System](https://www.eac.int/press-releases/145-financial-sector/3718-south-sudan-strengthens-capacity-as-is-prepares-to-join-the-east-african-payment-system)** — East African Community, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Juba central bankers train in Dar es Salaam ahead of joining the regional payment system.
+Nine Bank of South Sudan officials completed four days of training at the Bank of Tanzania, the East African Community said on 21 December 2026. It prepares South Sudan to join the East African Payment System for cross-border payments.
 
 </div>
 
@@ -132,7 +132,7 @@ Bayobab, an MTN Group company, said on 22 October 2026 that civil works and fibr
 
 **[BUSINESS: Yambio business community calls for improved MTN networking system](https://www.onecitizendaily.com/index.php/2026/11/20/business-yambio-business-community-calls-for-improved-mtn-networking-system/)** — One Citizen Daily Newspaper, 20 November 2026
 
-Traders complain of poor, costly service; MTN cites Mundri backbone faults and peak congestion.
+The head of Yambio's business community in South Sudan asked MTN to improve its network, One Citizen Daily reported on 20 November 2026. He said poor service disrupts trade and ordering, and complained of high voice and data prices.
 
 </div>
 
@@ -188,7 +188,7 @@ The East African Community's new digital and AI strategies raise questions about
 
 **[South Sudan steps up efforts to develop its space sector](https://www.wearetech.africa/fr/fils/actualites/tech/le-soudan-du-sud-accelere-ses-efforts-pour-developper-son-secteur-spatial)** — wearetech.africa, 21 December 2026
 
-Signed 18 December; regulator's 2025-2029 plan also foresees a space law, agency and ground station.
+South Sudan's National Communications Authority said on 18 December 2026 that it had signed an agreement with the University of Juba. They will jointly set up and run a space science laboratory for satellite technology and research.
 
 </div>
 
@@ -290,7 +290,7 @@ UNHCR's October 2026 update says Sudan began issuing refugee identity cards in W
 
 **[Simprints gets OpenAI Foundation grant for biometric child ID and malnutrition research](https://www.biometricupdate.com/202612/simprints-gets-openai-foundation-grant-for-biometric-child-id-and-malnutrition-research)** — Biometric Update, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
 
-Three-year study of offline AI child face ID and malnutrition screening; 25,000 children; grant size undisclosed.
+Simprints won an OpenAI Foundation grant for three years of research on offline AI that recognises children and flags signs of malnutrition, reported on 21 December 2026. The study countries are Ghana, Ethiopia, South Sudan and Bangladesh.
 
 </div>
 

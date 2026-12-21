@@ -4,7 +4,7 @@ compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: fe9ed65c2a17
+record: 295d587e0cf7
 ---
 
 # News, Nov – Dec 2026
@@ -860,6 +860,20 @@ Fizi territory in South Kivu has been without phone and internet for more than f
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile-network disruption in Bunia, Ituri</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les perturbations des réseaux de téléphonie mobile compliquent le quotidien des habitants de Bunia](https://www.radiookapi.net/2026/12/20/actualite/societe/les-perturbations-des-reseaux-de-telephonie-mobile-compliquent-le)** — Radio Okapi, 20 December 2026
+
+Residents of Bunia, in the Democratic Republic of the Congo, have faced serious mobile network disruption since early December 2026, Radio Okapi reported. Calls drop, internet is unstable and mobile money transfers are hampered.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -994,6 +1008,20 @@ Equatorial Guinea restored direct access to Facebook and TikTok on 30 November 2
 **[Trasna deploys its Consumer eSIM platform for GETESA in Equatorial Guinea](https://www.einpresswire.com/article/962922045/trasna-deploys-its-consumer-esim-platform-for-getesa-in-equatorial-guinea)** — EIN Presswire (Trasna release), 16 December 2026
 
 GETESA in Equatorial Guinea now offers consumer eSIMs on a cloud platform from Trasna. Trasna's release, dated 4 December 2026, says the service is live and available in all GETESA shops.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Terrestrial Television project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Caso TDT: La Fiscalía General alcanza un acuerdo extrajudicial con la empresa Wayang Technical Solutions](https://ahoraeg.com/politica/2026/12/21/caso-tdt-la-fiscalia-general-alcanza-un-acuerdo-extrajudicial-con-la-empresa-wayang-technical-solutions/)** — AHORAEG, 21 December 2026
+
+Equatorial Guinea's Attorney General reached an out-of-court settlement with Wayang Technical Solutions, AHORAEG reported on 21 December 2026. It concerns alleged irregularities in the digital television project. Inspections had found only four of twelve stations fit for acceptance. Some still needed corrections.
 
 </div>
 
@@ -1223,6 +1251,7 @@ MyJoyOnline reported on 17 December 2026 that Ghana accepted all nine recommenda
 
 </div>
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">IPv6 adoption</p>
@@ -1320,6 +1349,20 @@ Guinea's regulator ARPT recorded 205 of 3,785 neighbourhoods and districts witho
 **[Orange multiplie par six la capacité de son réseau terrestre Djoliba pour renforcer la connectivité en Afrique de l'Ouest](https://newsroom.orange.com/orange-multiplie-par-six-la-capacite-de-son-reseau-terrestre-djoliba-pour-renforcer-la-connectivite-en-afrique-de-louest/?lang=fra)** — Orange, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 Orange announced a sixfold increase in capacity on its Djoliba terrestrial fibre network, adding 2 Tbit/s to carry traffic when submarine cables fail. Extensions to Guinea-Bissau, Sierra Leone and the DRC are due in service in 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GFO metropolitan fibre networks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinea advances fibre optic deployment with thousands of FTTH connections planned for Greater Conakry](https://techreviewafrica.com/news/8947/guinea-advances-fibre-optic-deployment-with-thousands-of-ftth-connections-planned-for-greater-conakry)** — Tech Review Africa, 21 December 2026
+
+Guinea's fibre project funded by Bpifrance has reached a handover visit, with thousands of home connections planned in Greater Conakry, Tech Review Africa reported on 21 December 2026. No connection count, cost or completion date was given.
 
 </div>
 
@@ -1862,6 +1905,50 @@ Internet Society Pulse lists one active internet exchange point in Mali in Novem
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Sotelma-Malitel network in the Kidal region</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kidal : le réseau téléphonique de Sotelma-Malitel progressivement rétabli après des actes de sabotage — Le Journal Cikan](https://www.letjikan.info/unes/kidal-le-reseau-telephonique-de-sotelma-malitel-progressivement-retabli-apres-des-actes-de-sabotage)** — Le Tjikan, 12 November 2026
+
+Sotelma-Malitel was gradually restoring service in Mali's Kidal region, Le Tjikan reported on 12 November 2026. The network had been disrupted by sabotage attributed to armed groups, and calls, messages and mobile transactions were resuming.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Région de Kidal : Le réseau téléphonique Sotelma-Malitel est établi et sécurisé – Information Gouvernementale du Mali](https://gouvernement.ml/region-de-kidal-le-reseau-telephonique-sotelma-malitel-est-etabli-et-securise/)** — Government of Mali, 13 November 2026
+
+Mali's government reported on 13 November 2026 that the Sotelma-Malitel network in the Kidal region was restored, citing 7 November. It said armed groups had sabotaged the infrastructure, and defence forces and the communications ministry worked on the repair.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange Mali network in Ménaka</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[INTERROMPU DEPUIS LES ÉVÉNEMENTS DU 25 AVRIL 2026 - NOUVEL HORIZON MALI](https://nouvelhorizonmalinews.com/2026/11/24/interrompu-depuis-les-evenements-du-25-avril-2026/)** — Nouvel Horizon Mali, 24 November 2026
+
+Orange Mali's network was working again in Ménaka, Nouvel Horizon Mali reported on 24 November 2026. Service had been cut since installations were sabotaged around 25 April 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ménaka : cinq jours sans réseau orange - Studio Tamani - Informations, débats, magazines : toute l’actualité du Mali, en 5 langues](https://www.studiotamani.org/210946-menaka-cinq-jours-sans-reseau-orange)** — Studio Tamani, 1 December 2026
+
+Orange's network in Ménaka, Mali, had been down again for five days, Studio Tamani reported on 1 December 2026. The outage followed shortly after service had been restored, and no return date had been announced.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Trans-Saharan Backbone</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2024,7 +2111,51 @@ Mauritius announced that a commercial agreement for the Mauritius Africa-Asia Ca
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Satellite broadband authorisation regime</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Technologie — Internet à haut débit par satellite](https://www.lemauricien.com/actualites/societe/technologie-internet-a-haut-debit-par-satellite/726212/)** — Le Mauricien, 20 December 2026
+
+Mauritius's ICT authority is considering applications to offer high-speed internet by non-geostationary satellite, Le Mauricien reported on 20 December 2026. Its executive officer said operators such as Starlink and Amazon must follow local rules and base infrastructure in Mauritius.
+
+</div>
+
+</div>
+
 ## Morocco
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Casablanca internet connectivity during the power cut of 11 November 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Panne d’électricité à Casablanca : la SRM invoque les intempéries, aucun délai de rétablissement annoncé](https://telquel.ma/2026/11/11/panne-delectricite-a-casablanca-la-srm-invoque-les-intemperies-aucun-delai-de-retablissement-annonce_2017785)** — TelQuel, 11 November 2026
+
+The utility SRM Casablanca-Settat blamed a power cut on 11 November 2026 on wind and storms hitting very-high-voltage lines on the national grid. Some neighbourhoods also lost internet connections, and the company gave no time for full restoration.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Électricité : coupure géante à Casablanca suite aux intempéries, les travaux de rétablissement sont en cours - Médias24 - Numéro un de l'information économique marocaine](https://medias24.com/2026/11/11/electricite-des-coupures-a-casa-suite-aux-intemperies-les-travaux-de-retablissement-sont-en-cours-1790060/)** — Médias24, 11 November 2026
+
+Bad weather cut electricity across large parts of Casablanca and its outskirts on 11 November 2026 after damaging a supply line. Médias24 reported that power was fully back at about 22:00.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Casablanca internet drops to 67% amid a major power outage](https://krakobit.com/news/casablanca-internet-power-outage/)** — KRAKOBIT, 12 November 2026
+
+NetBlocks recorded internet connectivity in Casablanca at 67% of ordinary levels during a major power cut, KRAKOBIT reported on 12 November 2026. The utility SRM Casablanca-Settat attributed the cut to strong winds and storms.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2553,6 +2684,36 @@ Nigeria broke ground on 9 December 2026 on the South-West section of Project Bri
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator's Major Outages Portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[9Mobile - INC-20261130-00000001 Major outage](https://ncc.gov.ng/node/7775)** — Nigerian Communications Commission, 30 November 2026
+
+The Nigerian Communications Commission logged a major 9mobile outage, dated 30 November 2026, which it attributed to vandalism. Voice, SMS, USSD and data services were affected in locations across the country, and the incident is marked resolved.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[9Mobile - INC-20261221-00000009 ---- Nationwide data network downtime](https://ncc.gov.ng/node/7928)** — Nigerian Communications Commission, 21 December 2026
+
+Nigeria's communications regulator logged a major 9mobile outage on 21 December 2026, caused by a power failure. It affected USSD and data services in all states. The entry showed the fault as identified, not resolved.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s NCC Logs 23 Telecom Incident Records for 14 to 20 December](https://www.okaynews.com/nigeria-telecom-outage-report-december-14-20-2026/)** — Okay News, 21 December 2026
+
+Okay News counted 23 incident records on the Nigerian regulator's outage portal starting between 14 and 20 December 2026. Eight, all for Backbone Connectivity Network in Abuja, had no confirmed end time on 21 December. The figures count portal entries, not verified separate outages.
+
+</div>
+
+</div>
+
 
 
 <div class="monthly-story" markdown="1">
@@ -2569,6 +2730,20 @@ Lagos State set a target on 3 December 2026 to double the technology sector's co
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Transfer of unused spectrum and the review of underused holdings</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Telecom regulator reallocates idle spectrum to MTN, Airtel, Glo](https://punchng.com/telecom-regulator-reallocates-idle-spectrum-to-mtn-airtel-glo/)** — The Punch, 21 December 2026
+
+Nigeria's communications regulator gave provisional approval for Airtel to acquire NATCOM's spectrum rights and MTN to acquire Mafab's, it said on 21 December 2026. It had earlier assigned spectrum held by Megatech, whose lease had expired, to Globacom.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2652,6 +2827,20 @@ MTN Nigeria's chief executive told Vice President Shettima that infrastructure s
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Joint technical committee on network coverage for the 2027 elections</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[INEC to NCC: ‘Ensure no polling unit result is delayed due to network failure’](https://www.vanguardngr.com/2026/12/inec-to-ncc-ensure-no-polling-unit-result-is-delayed-due-to-network-failure/)** — Vanguard, 21 December 2026
+
+Nigeria's electoral commission asked the communications regulator on 21 December 2026 to guarantee network coverage for the 2027 elections. It sought rural coverage, priority bandwidth on election days and a joint desk for handling outages. National polls are set for 16 January 2027.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -2696,6 +2885,20 @@ Rwanda will introduce new mobile money codes from 27 January 2027, when number p
 **[São Tomé & Príncipe: 59% of the Companhia Santomense de Telecomunicacoes network went silent for 6 h](https://geocables.com/cable-news/sao-tome-principe-operator-outage-20261212)** — GeoCables, 12 December 2026
 
 GeoCables measurements show part of Companhia Santomense de Telecomunicações' network unresponsive for six hours on 12 December 2026. Of 98 addresses normally online, 58 stopped answering. The measurements give no cause.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National connectivity drops (GeoCables measurement)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[São Tomé & Príncipe: connectivity down 36% for 2 h](https://geocables.com/cable-news/sao-tome-principe-connectivity-drop-20261221)** — GeoCables, 21 December 2026
+
+GeoCables measured a 36% fall in answering networks in São Tomé and Príncipe from 07:50 UTC on 21 December 2026. Connectivity returned after about two hours.
 
 </div>
 
@@ -3302,6 +3505,20 @@ Bayobab, an MTN Group company, said on 22 October 2026 that civil works and fibr
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">MTN service in Yambio, Western Equatoria</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BUSINESS: Yambio business community calls for improved MTN networking system](https://www.onecitizendaily.com/index.php/2026/11/20/business-yambio-business-community-calls-for-improved-mtn-networking-system/)** — One Citizen Daily Newspaper, 20 November 2026
+
+The head of Yambio's business community in South Sudan asked MTN to improve its network, One Citizen Daily reported on 20 November 2026. He said poor service disrupts trade and ordering, and complained of high voice and data prices.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">MTN South Sudan customer base</p>
 
 <div class="bulletin-item" markdown="1">
@@ -3337,6 +3554,20 @@ South Sudan's National Communication Authority held a forum with stakeholders to
 **[South Sudan faces digital readiness test as EAC launches regional AI strategy](https://informereastafrica.com/index.php/east-africa/south-sudan-faces-digital-readiness-test-as-eac-launches-regional-ai-strategy)** — Informer East Africa, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 The East African Community's new digital and AI strategies raise questions about South Sudan's readiness. A March 2026 national report estimated internet use at 13.2% and mobile coverage at 45.3%. It put a 5 GB monthly data package at 22.8% of average income.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Geostationary orbital slots</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Sudan steps up efforts to develop its space sector](https://www.wearetech.africa/fr/fils/actualites/tech/le-soudan-du-sud-accelere-ses-efforts-pour-developper-son-secteur-spatial)** — wearetech.africa, 21 December 2026
+
+South Sudan's National Communications Authority said on 18 December 2026 that it had signed an agreement with the University of Juba. They will jointly set up and run a space science laboratory for satellite technology and research.
 
 </div>
 
@@ -3660,6 +3891,20 @@ Yas Togo, controlled by Axian, won a share of a EUR 78.8 million public contract
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Canalbox home-fibre network (Canal+ Telecom Togo)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Canalbox Extends Fiber Network to Kara, Launches Internet and TV Bundle](https://www.togofirst.com/en/telecom/2112-21034-canalbox-extends-fiber-network-to-kara-launches-internet-and-tv-bundle)** — Togo First, 21 December 2026
+
+Canalbox has extended its home fibre network to Kara, its third Togolese city. It also launched a 200 Mbps internet and television package at CFAF 30,000 a month, announced on 17 December 2026.
+
+</div>
+
+</div>
+
 ## Tunisia
 
 <div class="monthly-story" markdown="1">
@@ -3893,6 +4138,20 @@ Zambia's technology minister, Felix Mutati, told Parliament in December 2026 tha
 **[MTN Zambia Launches Home Fibre Broadband Service](https://techafricanews.com/2026/12/17/mtn-zambia-launches-home-fibre-broadband-service/)** — Tech Africa News, 17 December 2026
 
 MTN Zambia launched MTN Home Fibre, a fixed household broadband service, reported on 17 December 2026. The minister of Technology and Science attended the launch. The company announced uncapped data and free installation, subject to terms; prices and coverage were not given in the report.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel and Nokia dual-band Massive MIMO field trial</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nokia and Airtel Africa Achieve Global First in Mobile Network Innovation in Zambia](https://techafricanews.com/2026/12/21/nokia-airtel-africa-dual-band-massive-mimo-zambia/)** — Tech Africa News, 21 December 2026
+
+Airtel Africa and Nokia have activated dual-band FDD Massive MIMO radio equipment on a live Airtel Zambia site in Ndola, which they call a world first. Field testing will assess whether it raises capacity without extra spectrum.
 
 </div>
 

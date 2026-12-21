@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: CIV
 ledger_rows: 97
 not_held: 9
-record: e96d58421718
+record: af930adb4be2
 ---
 
 # News, Nov – Dec 2026
@@ -786,7 +786,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[Péages de Thomasset et Bouaflé : Les automobilistes passeront au paiement mobile dès janvier 2027](https://www.linfodrome.com/societe/129043-peages-de-thomasset-et-bouafle-les-automobilistes-passeront-au-paiement-mobile-des-janvier-2027)** — Linfodrome, 21 December 2026
 
-Toll cashiers say Wave and other e-money arrive at Thomasset and Bouaflé from January 2027.
+Drivers in Côte d'Ivoire should be able to pay by mobile money, including Wave, at the Thomasset and Bouaflé toll gates from January 2027. Toll cashiers told Linfodrome this on 19 December 2026.
 
 </div>
 
@@ -1168,7 +1168,7 @@ Côte d'Ivoire's culture minister said a content monetisation agreement with Met
 
 **[Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers](https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/)** — TechCabal, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-Undisclosed deal adds informal-retailer sales data to a B2B distribution and embedded-finance platform.
+Omni, a business-to-business commerce company in Nigeria, Ghana and Côte d'Ivoire, has bought Lagos startup Pika Insights for an undisclosed sum. Pika's tools record sales by informal retailers. The deal was announced on 21 December 2026.
 
 </div>
 

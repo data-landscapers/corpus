@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: LBR
 ledger_rows: 55
 not_held: 6
-record: 3620fe1c0fd6
+record: f3e6c38da800
 ---
 
 # News, Nov – Dec 2026
@@ -578,7 +578,7 @@ The UNDP Seoul Policy Centre said on 17 December 2026 that it has new Korean par
 
 **[Liberia Never Built Its Promised Sex Offender Registry. Few Rapists Have Been Convicted to Put On It](https://frontpageafricaonline.com/liberia-never-built-its-promised-sex-offender-registry-few-rapists-have-been-convicted-to-put-on-it/)** — FrontPage Africa, 21 December 2026
 
-Registry promised in 2020 and reported built by UN bodies does not exist; GBV database not yet in use.
+A Liberian Justice Ministry official told FrontPage Africa that the sex offender registry promised in 2020 was never built or funded. UN bodies had since reported it as established. The account was published on 21 December 2026.
 
 </div>
 

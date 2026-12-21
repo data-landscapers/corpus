@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: ZMB
 ledger_rows: 76
 not_held: 26
-record: 9f5cc11440b8
+record: cb4d863b82d2
 ---
 
 # News, Nov – Dec 2026
@@ -376,7 +376,7 @@ MTN Zambia launched MTN Home Fibre, a fixed household broadband service, reporte
 
 **[Nokia and Airtel Africa Achieve Global First in Mobile Network Innovation in Zambia](https://techafricanews.com/2026/12/21/nokia-airtel-africa-dual-band-massive-mimo-zambia/)** — Tech Africa News, 21 December 2026
 
-Nokia's dual-band FDD Massive MIMO goes on a live Airtel Zambia site in Ndola for field testing.
+Airtel Africa and Nokia have activated dual-band FDD Massive MIMO radio equipment on a live Airtel Zambia site in Ndola, which they call a world first. Field testing will assess whether it raises capacity without extra spectrum.
 
 </div>
 
@@ -724,7 +724,7 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 
 **[Safaricom and Airtel link mobile money networks to open three million merchants across six markets](https://fintechmagazine.africa/2026/12/19/safaricom-and-airtel-link-mobile-money-networks-to-open-three-million-merchants-across-six-markets/)** — Fintech Magazine Africa, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
 
-Rival wallets open to each other across six markets over TerraPay; over three million merchants, no extra customer fee.
+Safaricom and Airtel connected their mobile money networks for merchant payments across Kenya, Uganda, Tanzania, Rwanda, Malawi and Zambia, reported on 19 December 2026. The link runs on TerraPay's Xend network, with no added customer fee beyond currency conversion.
 
 </div>
 
@@ -738,7 +738,7 @@ Rival wallets open to each other across six markets over TerraPay; over three mi
 
 **[NRFA to roll out contactless E-Tag toll payments nationwide](https://diggers.news/local/2026/12/21/nrfa-to-roll-out-contactless-e-tag-toll-payments-nationwide/)** — News Diggers, 21 December 2026
 
-Zambia's road fund agency plans contactless E-Tag tolling at all toll gates alongside cash and mobile money.
+Zambia's National Road Fund Agency plans contactless E-Tag payment at all toll gates, News Diggers reported on 21 December 2026. It would add to cash, mobile money and electronic toll cards.
 
 </div>
 
@@ -838,7 +838,7 @@ Zambia's Public Service Management Division has received ICT equipment from Germ
 
 **[ZNPHI launches ECHO programme](https://www.lusakatimes.com/2026/12/19/znphi-launches-echo-programme/)** — Lusaka Times, 19 December 2026
 
-Platform to join lab, veterinary, environmental and facility surveillance data; Zambia has held 37 sessions.
+Zambia's National Public Health Institute launched a collaborative surveillance ECHO programme in Lusaka, Lusaka Times reported on 19 December 2026. It aims to improve disease surveillance and information sharing, with training and expert advice for district health workers.
 
 </div>
 
@@ -1140,7 +1140,7 @@ Zambia's INFRATEL says it will incubate promising solutions from its 2026 innova
 
 **[Government launches Jacaranda Hub Academy](https://www.lusakatimes.com/2026/12/21/government-launches-jacaranda-hub-academy/)** — Lusaka Times, 21 December 2026
 
-J-Hub Academy targets one million enterprises across Africa by 2028, using digital tools and AI, starting in Zambia.
+Jacaranda Hub has launched J-Hub Academy in Lusaka, aiming to support one million enterprises by 2028. Zambia's small enterprise minister welcomed it and said success should be judged by business performance, not registrations alone.
 
 </div>
 
@@ -1364,7 +1364,7 @@ Summarised under [Training and skills](#training-and-skills).
 
 **[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
 
-Ten African founder states named; council elects Ma Zhaoxu chair and Chen Jie secretary-general.
+Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
 
 </div>
 

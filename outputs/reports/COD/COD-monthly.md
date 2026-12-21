@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: COD
 ledger_rows: 67
 not_held: 5
-record: ac9241e33326
+record: e0e248c09909
 ---
 
 # News, Nov – Dec 2026
@@ -384,7 +384,7 @@ Fizi territory in South Kivu has been without phone and internet for more than f
 
 **[Les perturbations des réseaux de téléphonie mobile compliquent le quotidien des habitants de Bunia](https://www.radiookapi.net/2026/12/20/actualite/societe/les-perturbations-des-reseaux-de-telephonie-mobile-compliquent-le)** — Radio Okapi, 20 December 2026
 
-Dropped calls, weak internet and stalled money transfers since early December; operators silent.
+Residents of Bunia, in the Democratic Republic of the Congo, have faced serious mobile network disruption since early December 2026, Radio Okapi reported. Calls drop, internet is unstable and mobile money transfers are hampered.
 
 </div>
 

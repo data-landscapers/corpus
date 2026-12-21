@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: AGO
 ledger_rows: 46
 not_held: 6
-record: b770191c04e8
+record: c931282668fd
 ---
 
 # News, Nov – Dec 2026
@@ -152,7 +152,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Angola: African Development Bank to extend USD 274 million to bolster economic governance and food security](https://www.afdb.org/en/news-and-events/press-releases/angola-african-development-bank-extend-usd-274-99339)** — African Development Bank, 11 December 2026
 
-USD 273.78m loan: 164.265m budget support, 109.511m fertiliser-crisis response; procurement transparency reforms.
+The African Development Bank announced on 11 December 2026 that its board had approved a USD 273.78 million loan to Angola. It funds the second phase of an economic governance programme, covering public finances, diversification, agriculture and food security.
 
 </div>
 
@@ -160,7 +160,7 @@ USD 273.78m loan: 164.265m budget support, 109.511m fertiliser-crisis response; 
 
 **[Angola assina empréstimo de 273,8 milhões USD do BAD para governação económica e agricultura](https://www.novojornal.co.ao/economia/detalhe/angola-assina-emprestimo-de-2738-milhoes-usd-do-bad-para-governacao-economica-e-agricultura-76807.html)** — Novo Jornal, 21 December 2026
 
-Presidential order authorises signature; agriculture tranche to put a Digital Farmer Registration System into operation.
+Angola's president approved a USD 273.7 million financing agreement with the African Development Bank. He delegated signature to the finance minister, Novo Jornal reported on 21 December 2026. Part of the agriculture tranche is for a digital farmer registration system.
 
 </div>
 
@@ -738,7 +738,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Angola’s GGPEN closes 2026 with over 85% activity plan execution](https://techreviewafrica.com/news/8928/angolas-ggpen-closes-2026-with-over-85-activity-plan-execution)** — Tech Review Africa, 21 December 2026
 
-400,000+ citizens connected via ANGOSAT-2; over 85% of 2026 plan executed.
+Angola's space programme office, GGPEN, said on 18 December 2026 that it had carried out over 85% of its 2026 activity plan. It also reported more than 400,000 citizens connected through the ANGOSAT-2 satellite.
 
 </div>
 

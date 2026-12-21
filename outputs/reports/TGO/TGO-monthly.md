@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: TGO
 ledger_rows: 66
 not_held: 12
-record: 5f33919b0f6e
+record: ee084dfc1ee3
 ---
 
 # News, Nov – Dec 2026
@@ -430,7 +430,7 @@ Yas Togo, controlled by Axian, won a share of a EUR 78.8 million public contract
 
 **[Canalbox Extends Fiber Network to Kara, Launches Internet and TV Bundle](https://www.togofirst.com/en/telecom/2112-21034-canalbox-extends-fiber-network-to-kara-launches-internet-and-tv-bundle)** — Togo First, 21 December 2026
 
-Kara live 15 Dec 2026; CFAF 30,000 bundle at 200 Mbps; household fibre penetration 7.86% (Sept 2026).
+Canalbox has extended its home fibre network to Kara, its third Togolese city. It also launched a 200 Mbps internet and television package at CFAF 30,000 a month, announced on 17 December 2026.
 
 </div>
 

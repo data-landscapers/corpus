@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: BFA
 ledger_rows: 50
 not_held: 6
-record: 4c42729394b0
+record: 94d4c52799dc
 ---
 
 # News, Nov – Dec 2026
@@ -198,7 +198,7 @@ Burkina Faso's transitional legislature unanimously adopted a single press and b
 
 **[Burkina Faso : les innovations majeures du nouveau Code de la presse](https://www.sidwaya.info/2026/12/21/burkina-faso-les-innovations-majeures-du-nouveau-code-de-la-presse/)** — Sidwaya, 21 December 2026
 
-274 articles: a priori forum moderation, data anonymisation, online archiving, up to 5 years for some content.
+Burkina Faso's Transitional Legislative Assembly adopted a new press and broadcasting code of 274 articles on 18 December 2026. It requires experience in a recognised outlet to practise journalism and requires media founders to be journalists. The text awaits promulgation.
 
 </div>
 

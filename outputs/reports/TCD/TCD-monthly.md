@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: TCD
 ledger_rows: 41
 not_held: 23
-record: 28a7ee0c7db4
+record: 8d404cd27c70
 ---
 
 # News, Nov – Dec 2026
@@ -632,7 +632,7 @@ Chad's telecoms minister, Haliki Choua Mahamat, sought ITU support under its GEN
 
 **[Festival Dary : dix startups accompagnées par Dary Tech pour stimuler l’innovation numérique](https://lendjampost.com/festival-dary-dix-startups-accompagnees-par-dary-tech-pour-stimuler-linnovation-numerique/)** — Le N'Djam Post, 21 December 2026
 
-Ten of 72 applicants chosen; AI agent pre-screened 20 before jury interviews.
+Dary Tech chose ten startups from 72 applications for a support programme at Chad's eighth Festival Dary. An AI agent first narrowed the field to 20 projects, and a jury then interviewed them.
 
 </div>
 

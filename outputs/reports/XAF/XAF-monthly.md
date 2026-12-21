@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: XAF
 ledger_rows: 197
 not_held: 3
-record: 3e154f5ab322
+record: f185b48477f4
 ---
 
 # News, Nov – Dec 2026
@@ -124,7 +124,7 @@ AFRINIC said on 16 December 2026 that Cloud Innovation Ltd had appealed the Supr
 
 **[AFRINIC Interim Management Committee: Who can appoint a CEO?](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2025-interim-management-committee-three-heads)** — BTW Media, 21 December 2026
 
-Names Manic, Tamon and N'Guessan as interim department heads until a CEO is appointed.
+BTW Media reported on 21 December 2026 that AFRINIC's 2025 governance report names Nirmal Manic, Mukom Tamon and Arthur N'Guessan as interim leaders. Their joint mandate lasts until a chief executive is appointed. BTW Media argues that no body currently has authority to make that appointment.
 
 </div>
 
@@ -510,7 +510,7 @@ AUDA-NEPAD and Africa's eight regional economic communities adopted a seven-stag
 
 **[AFRINIC 2026 Budget: “Excluded” Contingency Included](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2026-budget-contingency-exclusion-gap-v3)** — BTW Media, 21 December 2026
 
-USD 100,000 contingency sits inside the USD 6.609m total labelled as excluding it.
+BTW Media reported on 21 December 2026 that AFRINIC's 2026 budget total is labelled as excluding a USD 100,000 contingency but includes it. The other cost lines add to USD 6,509,595, against a total of USD 6,609,595.
 
 </div>
 
@@ -1084,7 +1084,7 @@ CIPESA said it is drafting an AI governance framework, a risk assessment tool an
 
 **[Dataphyte debuts KolaBit to help African publishers track AI crawlers](https://www.vanguardngr.com/2026/12/dataphyte-debuts-kolabit-to-help-african-publishers-track-ai-crawlers/)** — Vanguard, 20 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Tool logs AI bot visits to publisher sites as evidence for copyright claims and licensing talks.
+Dataphyte Foundation launched KolaBit, a tool that records automated crawler visits to African publishers' websites, Vanguard reported on 20 December 2026. The records are intended to support copyright claims and licensing talks with AI developers.
 
 </div>
 
@@ -1374,7 +1374,7 @@ Telesat plans global service from its Lightspeed low-Earth orbit satellites from
 
 **[AFRINIC IPv4 statistics: a gap of 3,966,720 addresses](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ipv4-total-15595-gap)** — BTW Media, 19 December 2026
 
-AFRINIC homepage IPv4 total sits 3,966,720 addresses below the sum of its own downloadable data.
+AFRINIC's homepage total for IPv4 allocations is 3,966,720 addresses below the sum of its own downloadable data, BTW Media reported on 19 December 2026. The gap is 3.42%, and the panel gives no reporting date or counting rule.
 
 </div>
 
@@ -1388,7 +1388,7 @@ AFRINIC homepage IPv4 total sits 3,966,720 addresses below the sum of its own do
 
 **[AFRINIC MyAFRINIC v2: USD 138,405 Still in Progress](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-myafrinic-v2-138405-unchanged-2024)** — BTW Media, 19 December 2026
 
-Member portal successor still work in progress at end-2025; no delivery date, project recommenced.
+AFRINIC's 2025 audited accounts still carry USD 138,405 for MyAFRINIC v2, a member portal, as work in progress, unchanged from 2024. BTW Media reported on 19 December 2026 that the report gives no completion date.
 
 </div>
 
@@ -1410,7 +1410,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[AFRINIC 2025 Transfer Count: 8 and 1 vs 7 and 2](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2025-transfer-split-8-1-7-2)** — BTW Media, 20 December 2026
 
-AFRINIC 2025 transfers: annual report splits nine as 8 and 1, its transfer file as 7 and 2.
+AFRINIC's annual report and transfer file both record nine resource transfers in 2025. They split them differently, BTW Media reported on 20 December 2026. The report shows eight mergers or acquisitions and one policy transfer. The file shows seven and two.
 
 </div>
 
@@ -1526,7 +1526,7 @@ The Bank of Ghana has been selected to host an African cybersecurity centre for 
 
 **[AFRINIC RPKI Uptake: 33.7% With No Prior-Year Baseline](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2025-rpki-uptake-33-7)** — BTW Media, 19 December 2026
 
-AFRINIC reports 33.7% member RPKI uptake for Q4 2025 with no prior-year figure or denominator.
+AFRINIC's 2025 annual report puts member uptake of RPKI at 33.7% in the fourth quarter. RPKI is a routing security system. BTW Media noted on 19 December 2026 that the report gives no 2024 figure. It also gives no underlying numbers, so no trend can be read.
 
 </div>
 
@@ -1648,7 +1648,7 @@ PAPSS chief executive Mike Ogbalu told Capital FM on 12 November 2026 that the s
 
 **[African payment system struggles to displace foreign banks despite Africa’s push for local currency payments](https://businessday.ng/technology/article/african-payment-system-struggles-to-displace-foreign-banks-despite-africas-push-for-local-currency-payments/)** — BusinessDay, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-PAPSS reaches 37 countries but has not published totals showing its share of Africa's cross-border payments.
+BusinessDay reported on 21 December 2026 that the Pan-African Payment and Settlement System connects 37 countries but has not displaced foreign correspondent banks. An analysis it cites says no absolute totals show the system's share of Africa's cross-border payments.
 
 </div>
 
@@ -1944,7 +1944,7 @@ Onafriq announced on 15 December 2026 that it is joining the Stellar network. St
 
 **[AfricaNenda Foundation Bulletin - Issue 2](https://africanenda.org/resource/africanenda-bulletin-issue-2-digital-payments-in-africa)** — AfricaNenda, 21 December 2026
 
-39 live instant payment systems; five 2026 private-sector consultations; Liberia, Tunisia and WAEMU PI-SPI pieces.
+AfricaNenda's second bulletin, dated 21 December 2026, reports five private sector consultations with the African Union Commission on harmonising cross-border retail payment rules. It also covers instant payment systems, including pieces on Liberia, Tunisia and WAEMU.
 
 </div>
 
@@ -2240,7 +2240,7 @@ Summarised under [National statistics](#national-statistics).
 
 **[African Statistical Yearbook 2026](https://statafric.au.int/en/documents/2026-12-21/african-statistical-yearbook-2026)** — STATAFRIC (African Union), 21 December 2026
 
-Fifteenth edition, 2017-2025 economic and social series; joint AUC, AfDB and ECA publication.
+The African Union Commission, African Development Bank and UN Economic Commission for Africa have published the African Statistical Yearbook 2026. This fifteenth edition gives economic and social statistics for 2017 to 2025.
 
 </div>
 
@@ -2254,7 +2254,7 @@ Fifteenth edition, 2017-2025 economic and social series; joint AUC, AfDB and ECA
 
 **[KeyStats on African Integration – 2024 Edition](https://statafric.au.int/en/documents/2026-12-21/keystats-african-integration-2024-edition)** — STATAFRIC (African Union), 21 December 2026
 
-Four-sector statistics on the eight Regional Economic Communities; World Bank funded.
+STATAFRIC posted the 2024 edition of KeyStats on African Integration on 21 December 2026. The African Union Commission publication gives statistics on progress in the eight Regional Economic Communities.
 
 </div>
 
@@ -2284,7 +2284,7 @@ Space in Africa released its African Satellite Manufacturing and Launch Market R
 
 **[The Climate Data Gap: Why Africa Needs Better Environmental Monitoring Tech](https://techtrends.africa/the-climate-data-gap/)** — TechTrends Africa, 21 December 2026
 
-Africa least dense in weather stations; NiMet and TAHMO plan up to 1,000 automatic stations.
+TechTrends Africa examined gaps in Africa's weather and environmental monitoring on 21 December 2026. It reports that the continent has the world's least dense weather observation network, which affects forecasts, farming decisions, insurance and climate finance.
 
 </div>
 
@@ -2736,7 +2736,7 @@ Summarised under [National statistics](#national-statistics).
 
 **[Curriculum for Training on International Statistical Programs](https://statafric.au.int/en/documents/2026-12-21/curriculum-training-international-statistical-programs)** — STATAFRIC (African Union), 21 December 2026
 
-STATAFRIC curriculum on international statistical standards, training-of-trainers in English and French.
+The African Union's statistics institute, STATAFRIC, published a training curriculum on international statistical programmes on 21 December 2026. It is meant to address skill gaps in African national statistical systems.
 
 </div>
 
@@ -3426,7 +3426,7 @@ Norway's Parliament raised Norfund's allocation for 2027 by 75%, to about USD 56
 
 **[The money, exits and rules that will test African tech in 2027](https://techcabal.com/2026/12/21/africa-tech-acquisition-wave-in-2027/)** — TechCabal, 21 December 2026
 
-Ten questions for 2027: 128 acquisitions Jan-Nov 2026; early-stage funding down to $9m in H1 2026.
+TechCabal set out ten questions for African technology in 2027. They cover capital, company sales and policy. It cites its own research on early-stage startups. They raised $9 million in the first half of 2026, down from $25 million a year earlier.
 
 </div>
 

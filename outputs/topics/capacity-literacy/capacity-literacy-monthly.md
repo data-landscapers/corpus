@@ -3,8 +3,8 @@ title: Literacy — News, November – December 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: capacity.literacy
-places: BFA; CPV; COG; CIV; COD; EGY; GAB; GMB; GHA; GIN; KEN; LBR; MDG; MWI; MUS; MOZ; NGA; SEN; SLE; ZAF; SDN; TGO; UGA; ZMB
-record: b3475e4f7324
+places: BFA; CPV; COG; CIV; COD; EGY; GAB; GMB; GHA; GIN; KEN; LBR; MDG; MWI; MUS; MOZ; NGA; SEN; SLE; ZAF; SDN; TGO; TUN; UGA; ZMB
+record: a78b939f5556
 ---
 
 # News, Nov – Dec 2026
@@ -53,6 +53,8 @@ record: b3475e4f7324
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -285,6 +287,20 @@ Ghana has inaugurated a 13-classroom smart block at Navrongo Senior High School.
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">John Ampofo-Ankrah Memorial ICT Centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Afriyie-Ankrah opens Memorial ICT Centre, calls for Greater Investment In Digital Education](https://www.graphic.com.gh/news/general-news/afriyie-ankrah-opens-memorial-ict-centre-calls-for-greater-investment-in-digital-education.html)** — Graphic Online, 21 December 2026
+
+A memorial ICT centre funded by the Ampofo-Ankrah family and partners opened at Ahenema Kokoben in Ghana's Ashanti Region, Graphic Online reported on 21 December 2026. It will teach young people coding, AI, robotics and digital entrepreneurship.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -312,6 +328,14 @@ Guinea's High Authority for Communication said on 17 December 2026 that it plans
 **[Information and Communications Technology (ICT) Ministry Showcases Kenya’s Digital Transformation Achievements During Jamhuri Day Thematic Week](https://www.africa-newsroom.com/press/information-and-communications-technology-ict-ministry-showcases-kenyas-digital-transformation-achievements-during-jamhuri-day-thematic-week?lang=en)** — Ministry of Information, Communications and the Digital Economy, Kenya (APO Group), 8 December 2026
 
 Kenya's ICT ministry presented its digital programmes at an event during the 2026 Jamhuri Day thematic week. A Konza Technopolis official reported 520 digital hubs in operation and about 2.3 million people given digital skills training. The government's target is 20 million by 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Looks To China And Britain For AI Skills](https://cioafrica.co/kenya-looks-to-china-and-britain-for-ai-skills/)** — CIO Africa, 20 December 2026
+
+Kenya asked the China-led World AI Cooperation Organization for help, CIO Africa reported on 20 December 2026. It sought skills, computing power, standards and public service support. A day earlier, a senior official discussed a British-funded project on AI in digital skills training.
 
 </div>
 
@@ -597,6 +621,22 @@ UNDP published an assessment of digital financial literacy in Sudan on 5 Novembe
 **[20.000 fonctionnaires formés au numérique](https://www.republicoftogo.com/toutes-les-rubriques/developpement/20.000-fonctionnaires-formes-au-numerique)** — Republique Togolaise, 18 November 2026
 
 The government's Agence Togo Digital announced on 18 November 2026 a pilot programme to train 20,000 civil servants in basic digital skills. Training is designed to work on weak connections, so staff can learn at their own pace from the workplace. No start date is given.
+
+</div>
+
+</div>
+
+## Tunisia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Continuing digital training for civil servants at the ENA</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[المدرسة الوطنية للإدارة تطلق تكوينا عن بعد لفائدة أعوان الهياكل العمومية](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1129704-%d8%a7%d9%84%d9%85%d8%af%d8%b1%d8%b3%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d9%84%d9%84%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%aa%d8%b7%d9%84%d9%82-%d8%aa%d9%83%d9%88%d9%8a%d9%86%d8%a7-%d8%b9/)** — Assabah News, 20 December 2026
+
+Tunisia's National School of Administration plans remote training for public bodies from January to June 2027. Courses include cybersecurity, artificial intelligence for public servants, electronic administration and open governance.
 
 </div>
 

@@ -4,7 +4,7 @@ compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: data.open
 places: AGO; BWA; BFA; CAF; TCD; COD; GHA; GNB; KEN; LBR; LBY; MDG; MWI; MUS; NGA; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
-record: 1199a967a0b6
+record: eb0799ac872a
 ---
 
 # News, Nov – Dec 2026
@@ -376,6 +376,20 @@ Stanley Ndebvu of Mzuzu University has released a Chichewa speech corpus on Hugg
 **[Teaching AI Chichewa: how a language data trust unlocked 13,000 hours of audio data in Malawi](https://blogs.worldbank.org/en/opendata/teaching-ai-chichewa--how-a-language-data-trust-unlocked-13-000-)** — World Bank (Data Blog), 17 December 2026
 
 Malawi's Chichewa language data trust now holds more than 13,000 hours of licensed audio. It has 17 content agreements, the World Bank reported on 17 December 2026. Two AI developers have early access. They must release their models openly.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Critical minerals data portal (Malawi University of Science and Technology)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malawi University develops open-access critical minerals data portal to support mining investment](https://techreviewafrica.com/news/8933/malawi-university-develops-open-access-critical-minerals-data-portal-to-support-mining-investment)** — Tech Review Africa, 21 December 2026
+
+The Malawi University of Science and Technology is building an open-access portal on the country's critical minerals. It will cover deposits, their possible economic value and their uses. The project was discussed at a board meeting in Lilongwe on 17 December 2026.
 
 </div>
 

@@ -3,14 +3,16 @@ title: New investments — News, November – December 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 subject: finance.new
-places: DZA; BEN; BFA; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
-record: 981926566126
+places: DZA; AGO; BEN; BFA; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
+record: 56511c3147a6
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -80,6 +82,30 @@ record: 981926566126
 **[الجزائر في محادثات متقدمة مع البنك الدولي لتمويل الشركات الناشئة](https://asharqbusiness.com/financing-and-investment/155010/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D9%81%D9%8A-%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A7%D8%AA-%D9%85%D8%B9-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D8%A9/)** — Asharq Bloomberg (الشرق بلومبرغ), 8 November 2026
 
 Algeria is in advanced talks with the World Bank on a start-up financing initiative, minister Noureddine Ouadah told Asharq Bloomberg on 8 November 2026. Launch is planned at the African Start-up Conference in Algiers on 5–7 December. Some Algerian start-ups are to raise over US$10m each. The minister said a 2026 research levy now has implementing texts: 1% of profits for firms with revenue above DZD 2bn.
+
+</div>
+
+</div>
+
+## Angola
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Development Bank loan for the Economic Governance and Resilience Support Program, phase two</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola: African Development Bank to extend USD 274 million to bolster economic governance and food security](https://www.afdb.org/en/news-and-events/press-releases/angola-african-development-bank-extend-usd-274-99339)** — African Development Bank, 11 December 2026
+
+The African Development Bank announced on 11 December 2026 that its board had approved a USD 273.78 million loan to Angola. It funds the second phase of an economic governance programme, covering public finances, diversification, agriculture and food security.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola assina empréstimo de 273,8 milhões USD do BAD para governação económica e agricultura](https://www.novojornal.co.ao/economia/detalhe/angola-assina-emprestimo-de-2738-milhoes-usd-do-bad-para-governacao-economica-e-agricultura-76807.html)** — Novo Jornal, 21 December 2026
+
+Angola's president approved a USD 273.7 million financing agreement with the African Development Bank. He delegated signature to the finance minister, Novo Jornal reported on 21 December 2026. Part of the agriculture tranche is for a digital farmer registration system.
 
 </div>
 
