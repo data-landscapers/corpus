@@ -139,3 +139,10 @@
 {"n": 721, "slug": "2026-12-18-uga-pawapay-mtn-degradation", "facts": [], "systems": [], "note": "Nothing on the central bank, its licensing, a switch or PAPSS."}
 {"n": 722, "slug": "2026-12-17-uga-nilepost-equity-bank-paypal-partnership", "facts": [], "systems": [], "note": "No central bank role is mentioned."}
 {"n": 723, "slug": "2026-05-06-ssd-complaint-ntb-001-360", "facts": [], "systems": [], "note": "No mention of the central bank or payment systems."}
+{"n": 733, "slug": "2026-12-21-pawapay-performance-degradation-affecting-uganda-mtn-services-j9l59b", "facts": [], "systems": [], "note": "No central bank role stated."}
+{"n": 734, "slug": "2026-12-21-safaricom-expands-m-pesa-cross-border-payments-to-tanzania-uganda-and", "facts": [], "systems": [], "note": "No central bank role stated."}
+{"n": 735, "slug": "2026-12-19-pawapay-performance-degradation-affecting-uganda-mtn-services-qxqb4h", "facts": [], "systems": [], "note": "The central bank is not mentioned."}
+{"n": 736, "slug": "2026-12-19-xea-safaricom-airtel-merchant-payments-six-markets", "facts": [], "systems": [], "note": "No central bank role stated."}
+{"n": 737, "slug": "2026-07-05-allafrica-uganda-mtn-outage-disrupts-calls-internet-mobile-money", "facts": [], "systems": [], "note": "No central bank role mentioned."}
+{"n": 738, "slug": "2026-12-21-eac-south-sudan-prepares-east-african-payment-system", "facts": [{"sub_indicator": "centralbank", "aspect": "regional", "value": "regional", "fact": "The East African Community says Uganda's central bank is already operational on the East African Payment System.", "as_of": "2026-12-21", "date_precision": "day", "system": "East African Payment System", "class": "oversight"}], "systems": [{"system": "East African Payment System", "country_label": "Uganda", "class": "oversight", "platform": "", "owner": "", "tiers": ""}], "note": ""}
+{"n": 739, "slug": "2026-12-21-uga-bank-of-india-mobile-app-intrusion", "facts": [], "systems": [], "note": "No central bank role mentioned."}

@@ -134,3 +134,11 @@
 {"n": 656, "slug": "2026-12-18-xaf-norfund-budget-increase-75-percent", "facts": [], "systems": [], "note": "Nothing on a central bank."}
 {"n": 657, "slug": "2026-11-12-eac-expertise-france-tor-cybersecurity-expert-deep", "facts": [], "systems": [], "note": "Nothing on the central bank."}
 {"n": 661, "slug": "2026-12-18-xaf-orf-ai-diffusion-india-africa", "facts": [], "systems": [], "note": "Nothing on the central bank or payments."}
+{"n": 669, "slug": "2026-12-21-eac-south-sudan-prepares-east-african-payment-system", "facts": [{"sub_indicator": "centralbank", "aspect": "regional", "value": "regional", "fact": "The East African Community says Tanzania's central bank is operational on the East African Payment System, and a Bank of Tanzania director says the country has participated since its inception.", "as_of": "2026-12-21", "date_precision": "day", "system": "East African Payment System", "class": "oversight"}], "systems": [{"system": "East African Payment System", "country_label": "Tanzania", "class": "oversight", "platform": "", "owner": "", "tiers": ""}], "note": ""}
+{"n": 670, "slug": "2026-12-21-safaricom-expands-m-pesa-cross-border-payments-to-tanzania-uganda-and", "facts": [], "systems": [], "note": "No central bank role stated."}
+{"n": 671, "slug": "2026-12-21-tza-mwananchi-latra-online-ticketing-overcharge", "facts": [], "systems": [], "note": "No central bank role stated."}
+{"n": 672, "slug": "2026-12-21-tza-mwananchi-mwendokasi-fare-cards", "facts": [], "systems": [], "note": "Nothing on the central bank's payments role."}
+{"n": 673, "slug": "2026-12-19-xea-safaricom-airtel-merchant-payments-six-markets", "facts": [], "systems": [], "note": "No central bank role stated."}
+{"n": 674, "slug": "2026-12-21-yas-tanzania-releases-first-sustainability-report-highlights-2025-impa", "facts": [], "systems": [], "note": "No central bank role mentioned."}
+{"n": 675, "slug": "2026-12-19-pawapay-performance-degradation-affecting-tanzania-airtel-servi-8ff26n", "facts": [], "systems": [], "note": "The central bank is not mentioned."}
+{"n": 676, "slug": "2026-12-20-xaf-africabusiness-dpi-competitive-advantage", "facts": [], "systems": [], "note": "Nothing on the central bank."}

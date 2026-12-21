@@ -134,3 +134,8 @@
 {"n": 622, "slug": "2026-11-12-eac-expertise-france-tor-cybersecurity-expert-deep", "facts": [], "systems": [], "note": "Nothing on the central bank."}
 {"n": 623, "slug": "2026-12-19-xaf-teaching-data-literacy-in-african-schools-a-policy-imperative", "facts": [], "systems": [], "note": "Nothing on the central bank or payment systems."}
 {"n": 624, "slug": "2026-12-18-xaf-orf-ai-diffusion-india-africa", "facts": [], "systems": [], "note": "Nothing on the central bank or payments."}
+{"n": 635, "slug": "2026-12-21-safaricom-expands-m-pesa-cross-border-payments-to-tanzania-uganda-and", "facts": [], "systems": [], "note": "No central bank role stated."}
+{"n": 636, "slug": "2026-12-19-xea-safaricom-airtel-merchant-payments-six-markets", "facts": [], "systems": [], "note": "No central bank role stated."}
+{"n": 637, "slug": "2026-12-21-eac-south-sudan-prepares-east-african-payment-system", "facts": [{"sub_indicator": "centralbank", "aspect": "regional", "value": "regional", "fact": "The East African Community says Rwanda's central bank is already operational on the East African Payment System.", "as_of": "2026-12-21", "date_precision": "day", "system": "East African Payment System", "class": "oversight"}], "systems": [{"system": "East African Payment System", "country_label": "Rwanda", "class": "oversight", "platform": "", "owner": "", "tiers": ""}], "note": ""}
+{"n": 638, "slug": "2026-12-19-afdb-ilo-employment-impact-assessments-data", "facts": [], "systems": [], "note": "Nothing on the central bank or payment systems."}
+{"n": 639, "slug": "2026-12-20-xaf-africabusiness-dpi-competitive-advantage", "facts": [], "systems": [], "note": "Nothing on the central bank."}
