@@ -3,9 +3,9 @@ title: Africa — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: XAF
-ledger_rows: 185
+ledger_rows: 197
 not_held: 3
-record: bbf93d310b78
+record: 3e154f5ab322
 ---
 
 # News, Nov – Dec 2026
@@ -117,6 +117,14 @@ A Mauritius Supreme Court judgment of 14 December 2026 says AFRINIC's board must
 **[AFRINIC Communiqué: Notice of Appeal against the Supreme Court Judgment of 14 December 2026](https://www.afrinic.net/afrinic-communique-16122026)** — AFRINIC, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
 
 AFRINIC said on 16 December 2026 that Cloud Innovation Ltd had appealed the Supreme Court of Mauritius judgment of 14 December. Under Mauritian law the stay of execution keeps the Receiver in place and defers the board's takeover.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC Interim Management Committee: Who can appoint a CEO?](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2025-interim-management-committee-three-heads)** — BTW Media, 21 December 2026
+
+Names Manic, Tamon and N'Guessan as interim department heads until a CEO is appointed.
 
 </div>
 
@@ -489,6 +497,20 @@ Africa's 2026 internet governance forum had no agenda item on data access, an ac
 **[The Africa Team shifts focus to bankable infrastructure projects, targets investor capital](https://www.myjoyonline.com/the-africa-team-shifts-focus-to-bankable-infrastructure-projects-targets-investor-capital/)** — MyJoyOnline, 18 December 2026
 
 AUDA-NEPAD and Africa's eight regional economic communities adopted a seven-stage readiness scale for 80 infrastructure projects at Accra in December 2026. No cost estimate was on record for 30 of the projects.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AFRINIC 2026 budget</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC 2026 Budget: “Excluded” Contingency Included](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2026-budget-contingency-exclusion-gap-v3)** — BTW Media, 21 December 2026
+
+USD 100,000 contingency sits inside the USD 6.609m total labelled as excluding it.
 
 </div>
 
@@ -1054,6 +1076,20 @@ CIPESA said it is drafting an AI governance framework, a risk assessment tool an
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KolaBit AI-crawler monitoring tool for publishers (Dataphyte)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dataphyte debuts KolaBit to help African publishers track AI crawlers](https://www.vanguardngr.com/2026/12/dataphyte-debuts-kolabit-to-help-african-publishers-track-ai-crawlers/)** — Vanguard, 20 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Tool logs AI bot visits to publisher sites as evidence for copyright claims and licensing talks.
+
+</div>
+
+</div>
+
 ### Open data
 
 <div class="monthly-story" markdown="1">
@@ -1330,6 +1366,56 @@ Telesat plans global service from its Lightspeed low-Earth orbit satellites from
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IPv4 addresses left for allocation at AFRINIC</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC IPv4 statistics: a gap of 3,966,720 addresses](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ipv4-total-15595-gap)** — BTW Media, 19 December 2026
+
+AFRINIC homepage IPv4 total sits 3,966,720 addresses below the sum of its own downloadable data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MyAFRINIC v2 member portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC MyAFRINIC v2: USD 138,405 Still in Progress](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-myafrinic-v2-138405-unchanged-2024)** — BTW Media, 19 December 2026
+
+Member portal successor still work in progress at end-2025; no delivery date, project recommenced.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[AFRINIC 2026 Budget: “Excluded” Contingency Included](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2026-budget-contingency-exclusion-gap-v3)** — BTW Media, 21 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Internet number resource transfers recorded by AFRINIC</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC 2025 Transfer Count: 8 and 1 vs 7 and 2](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2025-transfer-split-8-1-7-2)** — BTW Media, 20 December 2026
+
+AFRINIC 2025 transfers: annual report splits nine as 8 and 1, its transfer file as 7 and 2.
+
+</div>
+
+</div>
+
 ### Energy
 
 <div class="monthly-story" markdown="1">
@@ -1427,6 +1513,20 @@ CEPA analysts argue in a piece of 30 November 2026 that Russia is using cybersec
 **[Bank of Ghana to host new Africa cybersecurity hub](https://afi-global.org/news/bank-of-ghana-to-host-new-africa-cybersecurity-hub/)** — Alliance for Financial Inclusion, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 The Bank of Ghana has been selected to host an African cybersecurity centre for the financial sector, announced in December 2026. It will share threat information among central banks and regulators. The first phase is due in the first half of 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">RPKI uptake among AFRINIC members</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC RPKI Uptake: 33.7% With No Prior-Year Baseline](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2025-rpki-uptake-33-7)** — BTW Media, 19 December 2026
+
+AFRINIC reports 33.7% member RPKI uptake for Q4 2025 with no prior-year figure or denominator.
 
 </div>
 
@@ -1541,6 +1641,14 @@ PAPSS deputy chief executive John Sebabi said on 12 November 2026 that transacti
 **[PAPSS bets on local currencies to unlock Kenya’s Africa trade](https://capitalfm.africa/papss-bets-on-local-currencies-to-unlock-kenyas-africa-trade/)** — Capital FM, 12 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 PAPSS chief executive Mike Ogbalu told Capital FM on 12 November 2026 that the system operates in 31 African countries with over 220 commercial banks and 17 payment switches. It targets 37 countries by the end of 2026 and at least 50 in 2027. Infrastructure fees average about 0.1% of value. Kenya's KCB and Equity Bank are connected; transaction volumes and trade impact have not been disclosed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[African payment system struggles to displace foreign banks despite Africa’s push for local currency payments](https://businessday.ng/technology/article/african-payment-system-struggles-to-displace-foreign-banks-despite-africas-push-for-local-currency-payments/)** — BusinessDay, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+PAPSS reaches 37 countries but has not published totals showing its share of Africa's cross-border payments.
 
 </div>
 
@@ -1828,6 +1936,20 @@ Onafriq announced on 15 December 2026 that it is joining the Stellar network. St
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Payment Systems Directive for Africa (PSDA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AfricaNenda Foundation Bulletin - Issue 2](https://africanenda.org/resource/africanenda-bulletin-issue-2-digital-payments-in-africa)** — AfricaNenda, 21 December 2026
+
+39 live instant payment systems; five 2026 private-sector consultations; Liberia, Tunisia and WAEMU PI-SPI pieces.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -2110,6 +2232,34 @@ Summarised under [National statistics](#national-statistics).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Statistical Yearbook</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Statistical Yearbook 2026](https://statafric.au.int/en/documents/2026-12-21/african-statistical-yearbook-2026)** — STATAFRIC (African Union), 21 December 2026
+
+Fifteenth edition, 2017-2025 economic and social series; joint AUC, AfDB and ECA publication.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KeyStats on African Integration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KeyStats on African Integration – 2024 Edition](https://statafric.au.int/en/documents/2026-12-21/keystats-african-integration-2024-edition)** — STATAFRIC (African Union), 21 December 2026
+
+Four-sector statistics on the eight Regional Economic Communities; World Bank funded.
+
+</div>
+
+</div>
+
 ### Geospatial data
 
 <div class="monthly-story" markdown="1">
@@ -2121,6 +2271,20 @@ Summarised under [National statistics](#national-statistics).
 **[Only USD 2 Billion of Africa's USD 7.9 Billion Satellite Pipeline Is Firmly Committed, New Space in Africa Report Finds](https://spaceinafrica.com/2026/11/02/only-usd-2-billion-of-africas-usd-7-9-billion-satellite-pipeline-is-firmly-committed-new-space-in-africa-report-finds/)** — Space in Africa, 2 November 2026
 
 Space in Africa released its African Satellite Manufacturing and Launch Market Report 2026 on 2 November. It tracks 113 satellites African operators could build and launch over the next decade, worth USD 7.94 billion. Only 21 of them, worth USD 2.00 billion, are firmly committed. Since 1998, 69 African satellites have reached orbit. None was launched from African soil.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">TAHMO weather-station network (Trans-African Hydro-Meteorological Observatory)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Climate Data Gap: Why Africa Needs Better Environmental Monitoring Tech](https://techtrends.africa/the-climate-data-gap/)** — TechTrends Africa, 21 December 2026
+
+Africa least dense in weather stations; NiMet and TAHMO plan up to 1,000 automatic stations.
 
 </div>
 
@@ -2559,6 +2723,20 @@ Summarised under [National statistics](#national-statistics).
 **[21st Session of the African Statistical Coordination Committee (ASCC), held in Abuja](https://statafric.au.int/en/news/press-releases/2026-12-18/21st-session-african-statistical-coordination-committee)** — STATAFRIC, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 Summarised under [National statistics](#national-statistics).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Curriculum for training on international statistical programmes (STATAFRIC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Curriculum for Training on International Statistical Programs](https://statafric.au.int/en/documents/2026-12-21/curriculum-training-international-statistical-programs)** — STATAFRIC (African Union), 21 December 2026
+
+STATAFRIC curriculum on international statistical standards, training-of-trainers in English and French.
 
 </div>
 
@@ -3235,6 +3413,20 @@ HAUS reported on 18 December 2026 that the Digital Investment Facility closes at
 **[Norwegian Parliament lifts Norfund funding by 75%, paving the way for more investments in Africa](https://www.mynewsdesk.com/norfund/pressreleases/norwegian-parliament-lifts-norfund-funding-by-75-percent-paving-the-way-for-more-investments-in-africa-3490472)** — Norfund, 18 December 2026
 
 Norway's Parliament raised Norfund's allocation for 2027 by 75%, to about USD 560 million, on 18 December 2026. No amount is earmarked for digital work. Africa took 70% of the fund's new investments in 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Early-stage start-up funding on the TechCabal Insights tally</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The money, exits and rules that will test African tech in 2027](https://techcabal.com/2026/12/21/africa-tech-acquisition-wave-in-2027/)** — TechCabal, 21 December 2026
+
+Ten questions for 2027: 128 acquisitions Jan-Nov 2026; early-stage funding down to $9m in H1 2026.
 
 </div>
 
