@@ -3,7 +3,7 @@ type: design-note
 reader: cc
 title: sector-systems.md — the sector management information systems dataset
 last_reviewed: 2026-12-21
-status: design; three pilot countries (Ghana, Kenya, Zambia), not published
+status: design; three countries collected (Ghana, Kenya, Zambia), not published
 ---
 
 # Sector systems
@@ -14,8 +14,8 @@ Fields: `outputs/datasets/sector-systems/metadata.csv`. Types: `lookups/system-t
 
 ## Rows
 
-- One row per named system in a country, classified by what it does there, not by product. DHIS2 doing routine statistics and a separately named DHIS2 surveillance system are two rows; one platform with modules is one row.
-- National or public-sector systems, or ones a public programme relies on across several facilities. A single private hospital's own software is out.
+- One row per named system in a country, classified by what it does there, not by product. DHIS2 doing routine statistics and a separately named DHIS2 surveillance system are two rows; one platform with modules is one row, unless a module has its own name and a different programme runs it.
+- National or public-sector systems, or ones a public programme relies on across several facilities. A single private hospital's own software is out, and so is a commercial product sold to facilities one by one, unless a public body chose it for several.
 - Blank means no source found, never "no". A missing row does not mean the country has no such system.
 - Out: births and deaths notification, immunisation registries, health information exchanges, blood banks, equipment maintenance, telemedicine and other tools that deliver care *(Bill, 2026-12-21)*.
 
@@ -28,6 +28,12 @@ Fields: `outputs/datasets/sector-systems/metadata.csv`. Types: `lookups/system-t
 - Country counts are In use plus Rolling out, with pilots beside them. A country counts for every type a row lists, so a second type goes in only at the same status.
 
 `latest_evidence` is the date the facts refer to. A strategy published in 2022 using 2020 data is 2020.
+
+`sites_connected` counts sites on the system itself, not a wider programme it belongs to.
+
+## Owner
+
+Only where a source names the owner, as a "system owner" column does. Governing, funding, using or launching a system, or a copyright line, is not owning it.
 
 ## Patient records or hospital administration
 
@@ -48,4 +54,4 @@ A lookup, not a dataset: a product joins it when a second country uses it, is co
 4. Read the record before using it, not only the matching passage. A claim goes in only if a cited source says it.
 5. Never infer the owner from the user, nor the supplier from the product's developer.
 6. Keep `prep/sector-systems/{ISO3}-checklist.md`: each of the 12 types, what was searched, what was found or not.
-7. A second pass checks each row against its sources before `--apply`.
+7. `scripts/dataset-systems-quotes.py {ISO3}` tests every quote in the evidence file against its source. A second reader opens the pages it cannot, and settles whether the words support the claim, before `--apply`.
