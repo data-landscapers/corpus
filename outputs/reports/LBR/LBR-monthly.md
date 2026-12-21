@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: LBR
-ledger_rows: 53
+ledger_rows: 55
 not_held: 6
-record: 2fcd2ead7d0e
+record: 3620fe1c0fd6
 ---
 
 # News, Nov – Dec 2026
@@ -254,6 +254,8 @@ Summarised under [Cybersecurity](#cybersecurity).
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -566,6 +568,22 @@ The UNDP Seoul Policy Centre said on 17 December 2026 that it has new Korean par
 
 </div>
 
+### Registries
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Sex Offender Registry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia Never Built Its Promised Sex Offender Registry. Few Rapists Have Been Convicted to Put On It](https://frontpageafricaonline.com/liberia-never-built-its-promised-sex-offender-registry-few-rapists-have-been-convicted-to-put-on-it/)** — FrontPage Africa, 21 December 2026
+
+Registry promised in 2020 and reported built by UN bodies does not exist; GBV database not yet in use.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -627,6 +645,20 @@ Liberia's revenue chief told senators on 7 December 2026 that tax exemptions rea
 **[LMHRA Introduces New Regulatory Reforms To Boost Medicines And Health Products In Liberia](https://frontpageafricaonline.com/lmhra-introduces-new-regulatory-reforms-to-boost-medicines-and-health-products-in-liberia/)** — FrontPage Africa, 15 December 2026
 
 Liberia's medicines regulator has set out plans for integrated regulatory and laboratory information systems. The plans also cover electronic payment and product tracing using GS1 QR codes. They were presented on 10 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gender-Based Violence Information Management System (GBVIMS)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Liberia Never Built Its Promised Sex Offender Registry. Few Rapists Have Been Convicted to Put On It](https://frontpageafricaonline.com/liberia-never-built-its-promised-sex-offender-registry-few-rapists-have-been-convicted-to-put-on-it/)** — FrontPage Africa, 21 December 2026
+
+Summarised under [Registries](#registries).
 
 </div>
 
