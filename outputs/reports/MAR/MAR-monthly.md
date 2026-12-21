@@ -3,9 +3,9 @@ title: Morocco — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: MAR
-ledger_rows: 102
+ledger_rows: 110
 not_held: 12
-record: a87b640ad17b
+record: bbb018dba266
 ---
 
 # News, Nov – Dec 2026
@@ -170,6 +170,34 @@ Morocco's government council adopted draft law 52-26 on the integrated national 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Digital X.0 framework bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L'encadrement de l'IA au Maroc : ce qui a été annoncé, ce qui existe sur le papier](https://cybercloud.ma/articles/morocco-ai-law)** — CyberCloud.ma, 23 November 2026
+
+No government AI bill found in Morocco's official records; a chamber committee passed an AI agency bill 9 June 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Private member's bill no 53 on a national artificial-intelligence agency</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[L'encadrement de l'IA au Maroc : ce qui a été annoncé, ce qui existe sur le papier](https://cybercloud.ma/articles/morocco-ai-law)** — CyberCloud.ma, 23 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Government artificial-intelligence framework bill</p>
 
 <div class="bulletin-item" markdown="1">
@@ -230,6 +258,14 @@ Morocco's Council of Ministers adopted five draft organic laws on 14 December 20
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[لفتيت يكشف إصلاح انتخابات المستشارين .. شروط مشددة ومساطر رقمية](https://www.hespress.com/%d9%84%d9%81%d8%aa%d9%8a%d8%aa-%d9%8a%d9%83%d8%b4%d9%81-%d8%a5%d8%b5%d9%84%d8%a7%d8%ad-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d8%a7%d8%b1%d9%8a%d9%86-1859356.html)** — Hespress, 21 December 2026
+
+Laftit tells MPs councillor candidacies would be filed online and poll minutes emailed between counting committees.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -271,6 +307,20 @@ Morocco's justice minister has won support for a full new penal code, according 
 **[La CNDP fait adopter une résolution internationale sur la protection de la vie privée à Bruxelles](https://fr.al3omk.com/44902.html)** — Al Oamk, 18 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 The Global Privacy Assembly adopted a resolution on privacy-enhancing technologies put forward by Morocco's CNDP at its 48th annual conference in Brussels on 17 November 2026. Nine other authorities supported it. The CNDP also joined a meeting of the NADPA-RAPDP network, whose secretariat Morocco holds, on its strategic plan and the harmonisation of national data-protection laws.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CNDP decision on artificial intelligence and personal data</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[L'encadrement de l'IA au Maroc : ce qui a été annoncé, ce qui existe sur le papier](https://cybercloud.ma/articles/morocco-ai-law)** — CyberCloud.ma, 23 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -550,6 +600,36 @@ A project company at Casablanca Finance City announced a plan in December 2026 t
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Casablanca internet connectivity during the power cut of 11 November 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Panne d’électricité à Casablanca : la SRM invoque les intempéries, aucun délai de rétablissement annoncé](https://telquel.ma/2026/11/11/panne-delectricite-a-casablanca-la-srm-invoque-les-intemperies-aucun-delai-de-retablissement-annonce_2017785)** — TelQuel, 11 November 2026
+
+SRM blames wind and storms; no restoration estimate, traffic lights out and internet cut in places.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Électricité : coupure géante à Casablanca suite aux intempéries, les travaux de rétablissement sont en cours - Médias24 - Numéro un de l'information économique marocaine](https://medias24.com/2026/11/11/electricite-des-coupures-a-casa-suite-aux-intemperies-les-travaux-de-retablissement-sont-en-cours-1790060/)** — Médias24, 11 November 2026
+
+Storm Charles cuts very-high-voltage lines on 11 Nov 2026; telecom sites disrupted, power restored about 22:00.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Casablanca internet drops to 67% amid a major power outage](https://krakobit.com/news/casablanca-internet-power-outage/)** — KRAKOBIT, 12 November 2026
+
+NetBlocks: connectivity fell to 67% of ordinary levels during the November 2026 power cut.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National roaming service</p>
 
 <div class="bulletin-item" markdown="1">
@@ -727,6 +807,28 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Infrastructures vitales : comment le Maroc se prépare à fonctionner même sous cyberattaque](https://medias24.com/2026/12/10/infrastructures-vitales-comment-le-maroc-se-prepare-a-fonctionner-meme-sous-cyberattaque-1801111/)** — Médias24, 10 December 2026
 
 Morocco's cybersecurity agency, DGSSI, has issued a directive on moving to post-quantum cryptography, an official said in Rabat on 10 December 2026. He said the agency has identified 15 sectors for tailored support.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Case against a suspected operator of the KAZU extortion group</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اختراق بيانات 100 ألف مريض بنيوزيلندا يقود إلى توقيف مغربي](https://www.hespress.com/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-100-%d8%a3%d9%84%d9%81-%d9%85%d8%b1%d9%8a%d8%b6-%d8%a8%d9%86%d9%8a%d9%88%d8%b2%d9%8a%d9%84%d9%86%d8%af%d8%a7-%d9%8a%d9%82-1855386.html)** — Hespress, 14 December 2026
+
+Moroccan held over KAZU extortion group tied to New Zealand health-data breach of about 100,000 patients.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybercriminalité: le Maroc, les États-Unis et la Nouvelle-Zélande démantèlent un réseau de rançongiciels](https://fr.le360.ma/politique/cybercriminalite-le-maroc-les-etats-unis-et-la-nouvelle-zelande-demantelent-un-reseau-de_77BQ7YNAGRBF3LLBNBWSZSENJU/)** — Le360, 21 December 2026
+
+US agencies' role and seizure of a domain and servers behind the ransomware group; suspect unnamed.
 
 </div>
 
@@ -1228,6 +1330,20 @@ Morocco's public prosecution service launched Khadamat on 18 December 2026, an o
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Measures for Amazigh in public digital services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Morocco outlines administrative reform measures, allocates 2 billion dirhams for Amazigh promotion](https://techreviewafrica.com/news/8931/morocco-outlines-administrative-reform-measures-allocates-2-billion-dirhams-for-amazigh-promotion)** — Tech Review Africa, 21 December 2026
+
+Amazigh fund of Dh2bn to cover digital services and AI tools; decentralisation action plan for 2026-2028 announced.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1306,6 +1422,20 @@ Speakers at a Tangier data forum on 15 December 2026 called for more detailed lo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Casablanca digital transformation agreement with Casablanca Services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[رقمنة بـ10 ملايير سنتيم في الدار البيضاء](https://www.hespress.com/%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d8%a8%d9%8010-%d9%85%d9%84%d8%a7%d9%8a%d9%8a%d8%b1-%d8%b3%d9%86%d8%aa%d9%8a%d9%85-%d9%81%d9%8a-%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%a7%d9%84%d8%a8%d9%8a%d8%b6%d8%a7%d8%a1-1859045.html)** — Hespress, 21 December 2026
+
+Dh100m over three years for city digital projects run by Casablanca Services; council vote pending.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -1379,6 +1509,20 @@ Morocco's digital transition ministry plans to release the country's first natio
 **[Renseignement financier : L'ANRF intègre l'IA pour améliorer son capital informationnel](https://aujourdhui.ma/economie/renseignement-financier-lanrf-integre-lia-pour-ameliorer-son-capital-informationnel)** — Aujourd'hui le Maroc, 11 November 2026
 
 Morocco's National Financial Intelligence Authority (ANRF) launched a tender, reported on 11 November 2026, for a secure AI-assistant platform. It must work in Arabic, French and English and include a legal assistant from launch. The authority wants control of its data and models, and capacity for at least 100 simultaneous users.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Capital-market authority artificial-intelligence strategy (AMMC)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[L'encadrement de l'IA au Maroc : ce qui a été annoncé, ce qui existe sur le papier](https://cybercloud.ma/articles/morocco-ai-law)** — CyberCloud.ma, 23 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
