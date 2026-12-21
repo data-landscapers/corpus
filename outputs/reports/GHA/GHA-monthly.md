@@ -3,9 +3,9 @@ title: Ghana — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: GHA
-ledger_rows: 138
+ledger_rows: 146
 not_held: 9
-record: 50e97deb31fc
+record: 3f0227f31163
 ---
 
 # News, Nov – Dec 2026
@@ -209,6 +209,48 @@ Ghana's Communications Minister Sam George said on 27 November 2026 that public 
 **[6 members of Parliament initiate private bill to tighten protection of Ghana’s health data](https://www.graphic.com.gh/news/politics/6-members-of-parliament-initiate-private-bill-to-tighten-protection-of-ghanas-health-data.html)** — Graphic Online, 30 November 2026
 
 Six MPs on Ghana's Parliamentary Committee on Human Rights initiated a Private Members' Bill on 30 November 2026. It would amend the Data Protection Act, 2012 (Act 843) and the Public Health Act, 2012 (Act 851). Identifiable medical records could not be transferred abroad without parliamentary approval.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data Protection Commission</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana’s Data Protection Commission records 128% growth in new registrations](https://www.citinewsroom.com/2026/12/ghanas-data-protection-commission-records-128-growth-in-new-registrations/)** — Citi Newsroom, 21 December 2026
+
+Data Protection Commission reports 128% more new registrations and plans 2027 spot checks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data Protection Commission digital regulatory platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ghana’s Data Protection Commission records 128% growth in new registrations](https://www.citinewsroom.com/2026/12/ghanas-data-protection-commission-records-128-growth-in-new-registrations/)** — Citi Newsroom, 21 December 2026
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ghana Privacy Seal</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ghana’s Data Protection Commission records 128% growth in new registrations](https://www.citinewsroom.com/2026/12/ghanas-data-protection-commission-records-128-growth-in-new-registrations/)** — Citi Newsroom, 21 December 2026
+
+Summarised under [Data protection](#data-protection).
 
 </div>
 
@@ -426,6 +468,42 @@ Minority Leader Alexander Afenyo-Markin called for repeal of Section 208 of Ghan
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ghanaian address holders on AFRINIC's 2025 voter register</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana: who holds its internet addresses, and who had a vote at AFRINIC?](https://nrs.help/insights/afrinic-election-ghana/)** — Number Resource Society, 18 December 2026
+
+NRS: MTN held 48.3% of Ghana's IPv4 addresses and had no vote in AFRINIC's September 2025 Board election.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC register included 12 Ghanaian universities but omitted MTN](https://theafricanstime.com/news/afrinic-register-included-12-ghanaian-universities-but-omitted-mtn-135162/)** — The Africanstime, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Only seven of Ghana's 25 largest address holders were on AFRINIC's voter register, the NRS says.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Roadmap on hate speech and harmful online content</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[National roadmap for addressing harmful digital content: GJA, MFWA to consult stakeholders in Jan 2027](https://3news.com/news/national-roadmap-addressing-harmful-digital-content-gja-mfwa)** — 3News, 21 December 2026
+
+GJA and MFWA plan a six-month consultation on harmful online content from January 2027.
+
+</div>
+
+</div>
+
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
@@ -559,6 +637,28 @@ MTN Ghana said on 14 December 2026 that it will give relief to customers affecte
 **[Government approves new digital terrestrial television framework, sets monthly channel fees at US$4,200 from 2027](https://www.myjoyonline.com/government-approves-new-digital-terrestrial-television-framework-sets-monthly-channel-fees-at-us4200-from-2027/)** — MyJoyOnline, 17 December 2026
 
 MyJoyOnline reported on 17 December 2026 that Ghana accepted all nine recommendations of its digital terrestrial television pricing committee. The monthly channel fee is US$4,200 from 2027. It rises to the full fee of about US$7,000 in 2030. Ownership of the transmission company moves to SIGA.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile data subscriptions by operator</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ghana: who holds its internet addresses, and who had a vote at AFRINIC?](https://nrs.help/insights/afrinic-election-ghana/)** — Number Resource Society, 18 December 2026
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[AFRINIC register included 12 Ghanaian universities but omitted MTN](https://theafricanstime.com/news/afrinic-register-included-12-ghanaian-universities-but-omitted-mtn-135162/)** — The Africanstime, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
 
 </div>
 
@@ -1121,6 +1221,20 @@ A Ghanaian bar owners' association announced DrinkingTech in December 2026, ahea
 **[NIA prepares to register children aged 0–5 for Ghana Card PINs in 2027](https://www.myjoyonline.com/nia-prepares-to-register-children-aged-0-5-for-ghana-card-pins-in-2027/)** — MyJoyOnline, 19 December 2026
 
 Ghana's National Identification Authority said on 19 December 2026 that it is preparing to register children aged 0 to 5 in 2027. They will receive Ghana Card numbers. Testing registered more than 200 newborns in North East Region using a health service tracking system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Simprints research on face recognition for young children</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Simprints gets OpenAI Foundation grant for biometric child ID and malnutrition research](https://www.biometricupdate.com/202612/simprints-gets-openai-foundation-grant-for-biometric-child-id-and-malnutrition-research)** — Biometric Update, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
+
+Three-year study of offline AI child face ID and malnutrition screening; 25,000 children; grant size undisclosed.
 
 </div>
 
@@ -1869,6 +1983,20 @@ The Kosmos Innovation Center and the Mastercard Foundation awarded a combined US
 **[Government inaugurates smart classroom block at NAVASCO](https://www.graphic.com.gh/news/general-news/ghana-news-government-inaugurates-smart-classroom-block-at-navasco.html)** — Graphic Online, 8 December 2026
 
 Ghana has inaugurated a 13-classroom smart block at Navrongo Senior High School. It is the country's third such block. It was built with KATON, whose country manager said all pre-tertiary students are on its learning system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">John Ampofo-Ankrah Memorial ICT Centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Afriyie-Ankrah opens Memorial ICT Centre, calls for Greater Investment In Digital Education](https://www.graphic.com.gh/news/general-news/afriyie-ankrah-opens-memorial-ict-centre-calls-for-greater-investment-in-digital-education.html)** — Graphic Online, 21 December 2026
+
+A family memorial ICT centre opens at Ahenema Kokoben to teach coding, AI and robotics.
 
 </div>
 
