@@ -20,8 +20,8 @@ The African Union's Digital Transformation Strategy asks for interoperable e-mon
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 36 |
-| 4 Operating | 10 |
+| 5 Mature | 35 |
+| 4 Operating | 11 |
 | 3 Established | 8 |
 | 2 Nascent | 0 |
 | 1 Absent | 0 |
@@ -252,13 +252,6 @@ A national switch connected mobile money wallets and bank accounts in 2025.
 
 - The Bank of Sierra Leone's national instant payment switch connects mobile money accounts and bank accounts, launched 13 February 2025 ([source, 2025-02-13](https://www.wearetech.africa/en/fils-uk/news/finance/sierra-leone-launches-national-instant-payment-system)).
 
-### Somalia: 5 Mature
-
-A national switch connected mobile money wallets and bank accounts in 2026.
-
-- Guleid Osman writes that the Central Bank of Somalia launched the Somali Payment Switch and SIPS, which it states connects banks, mobile wallets and points of sale in real time ([source, 2026-09-20](https://www.hiiraan.com/op4/2026/Sep/206320/strengthening_somalias_central_bank_and_securing_the_future_of_digital_payments.aspx)).
-- TechCabal says the Central Bank of Somalia launched the national Somalia Instant Payment System in early 2025 to link mobile wallets and the banking sector ([source, 2025](https://techcabal.com/2026/01/07/how-ethiopia-somalia-and-djibouti-building-africas-digital-powerhouses/)).
-
 ### Sudan: 5 Mature
 
 Wallet users could send money to and from all banks in 2026, over a national switch joining wallets and banks.
@@ -331,6 +324,14 @@ Bank and telecom payment apps could pay through Mauritius's instant payment syst
 - MCB reported QR payments via the Juice app, including the central bank's MAUCAS QR, grew 67% in 2025 (L'Express) ([source, 2025](https://lexpress.mu/node/553532)).
 - The National Land Transport Authority's user guide lists banks together with the telecom operators Emtel and MT as participants through which payers can pay it by Instant Payment System (MauCAS) QR scan or account transfer ([source, 2024-07](https://nlta.govmu.org/Documents/userguide/Online_MVL.pdf)).
 - A National Land Transport Authority guide lists banks together with Emtel and MT as participants through which users can pay the authority by the Instant Payment System, by QR scan or account transfer ([source, 2024-07](https://nlta.govmu.org/Documents/userguide/Payment%20Process.pdf)).
+
+### Somalia: 4 Operating
+
+A national instant payment system linked banks in 2026, but mobile money operators were not yet connected to it.
+
+- The World Bank reports that the Central Bank of Somalia's soft launch of the instant payment switch enables users of mobile wallets of connected banks to pay each other in real time ([source, 2025-04-02](https://documents1.worldbank.org/curated/en/099040225042539013/pdf/P168115-f24f5e05-9791-4f59-9511-568caee00a98.pdf)).
+- The Central Bank of Somalia says SIPS, launched January 2025, enables real-time 24/7 transfers between banks, mobile wallets and point-of-sale terminals regardless of provider ([source, 2025-01](https://centralbank.gov.so/nps/)).
+- Dawan Africa reports that mobile money wallets carry the country's largest pool of everyday transactions and have no published date for connecting to the instant payment system ([source, 2026-12-21](https://www.dawan.africa/news/somalia-quietly-rewired-money-now-joins-global-payments)).
 
 ### South Africa: 4 Operating
 
