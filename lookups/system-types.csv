@@ -1,0 +1,13 @@
+sector,system_type,includes,excludes,who_code
+health,Routine health statistics,Totals reported by facilities and compiled nationally,Records of individual patients,2.2.4|4.1
+health,Patient records,Clinical record of an individual patient. How far it can be opened is recorded in record_reach,Systems whose main job is running a hospital,2.2
+health,Hospital administration,"Admissions, beds, billing, appointments, stock inside a hospital",National supply chain,2.7.2|2.11.2|3.5.6
+health,Community health,"Tools used by community health workers, and the reporting from them",Facility reporting,2.2|2.5|2.7
+health,Disease surveillance,Case and outbreak alerts and notifications,Routine monthly totals,3.3
+health,Health workforce,"Registers, posting, training or payroll of health staff",General civil service payroll,3.1
+health,Supply chain and logistics,"Ordering, stock and delivery of medicines between levels",Stock inside one hospital,3.2.1|3.2.2|3.2.3|3.2.5
+health,Medicines regulation,"Product registration, licensing, inspection, safety reports",Supply chain,2.9.3|3.2.4|3.2.6
+health,Laboratory,"Samples, tests and results",Laboratories outside health,2.10
+health,Facility registry,Maintained official list of facilities with unique codes,A PDF list,3.7.1
+health,Health insurance and claims,"Membership, claims and payment",Billing inside one hospital,3.5
+health,Disease programme case management,"Named patients followed by one programme (TB, HIV)",Programme totals,2.2.1

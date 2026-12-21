@@ -1,0 +1,37 @@
+column,v2_name,label,type,values,derived,definition,guidance
+system_id,,ID,id,ISO3-NNN,,Permanent identifier.,Required. Next free number in the country. Never reissued.
+country,,ISO3,code,ISO3 from lookups/countries.csv,,Country where it is used.,Required.
+country_name,,Country,text,,from country,Country name.,Filled by script.
+sector,,Sector,code,sector_id from lookups/finance-sectors.csv,,Sector it serves.,Required. health for now.
+system_name,,System,text,,,Name used in the country.,"Required. The local name, not the product: ""LHIMS"". If it has none, ""[Product], [owner]""."
+other_names,,Other names,list,|-separated,,"Acronyms, former names, translations.","Include French, Portuguese and Arabic forms, since later searches depend on them."
+system_type,,Type,list,system_type from lookups/system-types.csv; |-separated,,What it does.,"Required. Main function first, by what it does here, not what the product usually does. Add a second type only if a source shows that function in use at the same status; otherwise mention it in description. A hospital system holding patient records takes Patient records|Hospital administration only if other facilities can open the records. Otherwise it is Hospital administration only, and description says that it holds patient records."
+description,,What it does,text,,,What it does and for whom.,"Plain English, at most 40 words."
+status,,Status,category,Planned; Pilot; Rolling out; In use; Discontinued; Unconfirmed,,Where it stands now.,"Required. Planned: not yet working with real data, including where a rollout has been ordered but not shown to have begun. Pilot: a trial, whatever the number of sites. Rolling out and In use: need evidence from 2020 or later that it is working with real data. Unconfirmed: it once ran, but nothing since 2020 shows it running. Discontinued: a source says it stopped; silence is not evidence. Country counts use In use plus Rolling out, with pilots shown beside them."
+latest_evidence,,Latest evidence,date,"YYYY-MM-DD, YYYY-MM or YYYY",,Date of the most recent evidence for status.,"Required. The date the facts refer to, not the publication date: a 2026 report using 2023 data is 2023. If the source does not say, use its publication date and note that in comments."
+start_year,,Started,year,YYYY,,Year first used with real data.,Not the year of the contract or launch announcement.
+end_year,,Stopped,year,YYYY,,Year it stopped.,Only with a source saying it stopped.
+replaced_by,,Replaced by,text,system_id of another row,,System that took over.,Look for a successor whenever a system stops.
+scale,,Scale,category,One site; Some sites; Most sites nationally; All intended sites,,How widely it is used.,"Reached, not targeted."
+sites_connected,,Sites connected,number,Sites,,Sites using it.,Newest dated figure. Put competing figures in comments.
+sites_date,,Sites as of,date,"YYYY-MM-DD, YYYY-MM or YYYY",,Date of sites_connected.,Needed whenever that figure is given.
+record_reach,,Record reach,category,One facility; Same network or programme; Any connected facility; Nationwide,,Where a patient's record can be opened. Patient records only.,Needs a source saying records are shared in practice. Plans do not count.
+product,,Product,list,product from lookups/system-products.csv; |-separated,,Software it is built on.,Blank if custom built or not known. A product not in the lookup may be named; it joins the lookup when a second country uses it.
+developer,,Developer,text,,from product,Who develops the product.,Filled by script from lookups/system-products.csv.
+developer_country,,Developer country,list,,from product,Country of the developer.,Filled by script from lookups/system-products.csv.
+licence_type,,Licence type,text,,from product,"Open source, proprietary or other.",Filled by script from lookups/system-products.csv.
+software_basis,,Software basis,category,Open source product; Licensed product; Custom built; Unknown,,How the software was obtained.,Filled by script where the product is in the lookup.
+hosting_type,,Hosting,list,"Government data centre; Facility servers; Commercial, in country; Commercial, abroad; Unknown",,Where the data is held.,Separate several with | if the data is split.
+hosting_country,,Hosted in,list,ISO3; |-separated,,Country holding the data.,Say in comments if this is only claimed.
+owner,,Owner,list,|-separated,,Has the legal or stated right to the system.,Do not assume it is the ministry because the ministry uses it.
+manager,,Manager,list,|-separated,,Runs it day to day.,Often a digital agency or an insurer.
+supplier,,Supplier,list,|-separated,,Provides or builds the software.,"The contracted company, not the open source community. If a former supplier matters, name it in comments with its years."
+supplier_country,,Supplier country,list,"ISO3; |-separated, in the order of supplier",,Where each supplier is registered.,Name any foreign parent in comments.
+implementer,,Implementer,list,|-separated,,Installs it and trains users.,Often an NGO or donor contractor.
+funder,,Funder,list,|-separated,,Pays for it.,"Include the state. Say in comments who pays running costs, if known."
+deal_ids,,Finance records,list,deal_id; |-separated,,Matching rows in Corpus's finance data.,"Contracts with a value belong in the finance data. Until one is there, give it in comments."
+confidence,,Confidence,category,High; Medium; Low,,How well the row is supported.,"Required. High: two independent sources, one from 2024 or later. Low: one source, or only the supplier's word. Medium: anything between."
+comments,,Comments,text,,,"Conflicts, competing figures, caveats.","Name the source of each competing figure. Contract value and currency as printed, years, and who signed."
+source_urls,,Sources,list,|-separated URLs,,Every source the row rests on.,Required. The source for latest_evidence first.
+raw_slugs,,Catalogue records,list,|-separated catalogue slugs,,Catalogue records among those sources.,
+last_checked,,Last checked,date,YYYY-MM-DD,,Date last searched for news.,Required. Change it even if nothing new was found.

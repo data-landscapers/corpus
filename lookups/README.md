@@ -40,6 +40,8 @@ One line a file, read by `scripts/inventory.py` as the file's purpose (R168). A 
 - `position-glossary.csv`: job titles in other languages and their English renderings.
 - `source-kind-rules.csv`: pattern rules that assign a source its kind.
 - `source-kinds.csv`: the source kinds, with labels and definitions.
+- `system-products.csv`: software products used by sector systems in more than one country, with developer, country and licence.
+- `system-types.csv`: the types of sector management information system, by sector.
 - `taxonomy.csv`: the chapters and topics, in order, with their labels.
 - `whos-who-deny.csv`: words that mark a sentence as unfit for a Who's Who position.
 - `whos-who-gov-stems.csv`: slug stems that mark an organisation as government.
