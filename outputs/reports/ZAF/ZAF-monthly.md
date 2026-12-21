@@ -3,9 +3,9 @@ title: South Africa — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: ZAF
-ledger_rows: 168
+ledger_rows: 174
 not_held: 14
-record: 427b159cea4a
+record: 85a8ec8c1938
 ---
 
 # News, Nov – Dec 2026
@@ -360,6 +360,58 @@ Rain, Liquid Intelligent Technologies and Google have raised concerns with MPs a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Appointment of four ICASA councillors</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malatsi names four candidates for key Icasa council posts, parliament to decide](https://www.citizen.co.za/news/malatsi-names-candidates-key-icasa-council-posts-parliament-decide/)** — The Citizen, 21 December 2026
+
+Ramohlola, Jenkins, Mushi and Sithole put to National Assembly; 151 nominations, 23 first shortlisted.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malatsi puts forward four names for ICASA council](https://www.itweb.co.za/article/malatsi-puts-forward-four-names-for-icasa-council/PmxVE7KExX8qQY85)** — ITWeb South Africa, 21 December 2026
+
+Candidate profiles for Malatsi’s ICASA recommendations; National Assembly approval pending.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africa Recommends Four Candidates for ICASA Council Vacancies](https://techafricanews.com/2026/12/21/south-africa-recommends-four-candidates-icasa-council-vacancies/)** — Tech Africa News, 21 December 2026
+
+Malatsi names four nominees for ICASA Council; appointment awaits National Assembly approval under ICASA Act.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICASA enforcement against Jozi FM</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASA executes court order and seizes Jozi FM broadcasting equipment](https://www.icasa.org.za/news/2026/icasa-executes-court-order-and-seizes-jozi-fm-broadcasting-equipment)** — Independent Communications Authority of South Africa, 21 December 2026
+
+ICASA seized Jozi FM's broadcasting equipment under a court order; the licence stays valid to 27 October 2030.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Icasa seizes Jozi FM equipment in compliance crackdown](https://www.timeslive.co.za/tshisa-live/2026-12-21-icasa-seizes-jozi-fm-equipment-in-compliance-crackdown/)** — TimesLIVE (Sunday Times), 21 December 2026
+
+Court order of 18 Dec executed after station ignored 11 Dec switch-off; licence not revoked.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -491,6 +543,20 @@ UNICEF said children from seven Southern African countries presented recommendat
 **[Maseru Declaration: nine SADC countries pledge to protect children online](https://lesothotribune.co.ls/maseru-declaration-sadc-child-online-protection/)** — Lesotho Tribune, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 Nine southern African countries signed the Maseru Declaration on protecting children online, at a meeting on 4 and 5 December 2026. It calls for stronger laws, accountable technology companies and easier ways for children to report abuse.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Artificial Intelligence Cooperation Organization (founding membership)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Ten African founder states named; council elects Ma Zhaoxu chair and Chen Jie secretary-general.
 
 </div>
 
@@ -1540,17 +1606,33 @@ South African financial services firm Amplifin disclosed that an unknown attacke
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Amplifin breach reaches debit-order customers beyond Curro](https://satechnews.co.za/article/amplifin-debit-order-breach-curro-sakeliga-december-2026)** — SA Tech News, 20 December 2026
+
+Sakeliga confirms its debit-order processor was hit; intrusion 6-10 Dec; reaches beyond Curro families.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Sportsmans Warehouse review-system breach</p>
+<p class="monthly-story__name">Yotpo review-system breach affecting South African retailers</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Sportsmans Warehouse reports data breach](https://www.enca.com/business-top-stories/sportsmans-warehouse-reports-data-breach)** — eNCA, 17 December 2026
 
 Sportsmans Warehouse disclosed on 17 December 2026 that an unauthorised party accessed its third-party Yotpo review system on 13 December. The party downloaded customer names, emails, phone numbers, delivery addresses and order details. Payment, bank and ID data were not shared with Yotpo.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hackers steal Mr Price customer data](https://mybroadband.co.za/news/security/683867-hackers-steal-mr-price-customer-data.html)** — MyBroadband, 20 December 2026
+
+Mr Price confirms names, emails and mobile numbers downloaded via review vendor Yotpo.
 
 </div>
 
@@ -1565,6 +1647,34 @@ Sportsmans Warehouse disclosed on 17 December 2026 that an unauthorised party ac
 **[Cyberattacks raise questions over South Africa's public and private sector preparedness](https://thenational.co.za/news/2026-12-20-cyberattacks-raise-questions-over-south-africa-s-public-and-private-sector-preparedness/)** — The National, 20 December 2026
 
 Experts quoted on 20 December 2026 blamed weak governance for cyber incidents at Transnet, Pick n Pay, PSG and EasyEquities in South Africa. The Auditor-General's 2024/25 reports found cybersecurity weaknesses at 45 of 70 institutions, or 64%.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AZOZA security incident affecting Old Mutual Rewards</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Old Mutual Rewards informs members of third-party data security incident](https://novuspressbulletin.co.za/blog/old-mutual-rewards-informs-members-of-third-party-data-security-incident)** — Novus Group Press Bulletin (Old Mutual Rewards release), 21 December 2026
+
+Members’ personal and rewards data reached through provider AZOZA, formerly Europ Assistance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Spam calls identified by Truecaller</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Truecaller data shows South Africa gets 108 million spam calls a day](https://techcabal.com/2026/12/21/sa-108-million-spam-calls-truecaller/)** — TechCabal, 21 December 2026
+
+108m spam calls a day in Oct-Nov 2026; sales calls jump to 61% from under 5% a year earlier.
 
 </div>
 
@@ -2467,6 +2577,20 @@ Waltons and Taxi Connect are testing stationery orders by WhatsApp, delivered by
 **[Content piracy costs SA R643m in lost lawful revenue](https://www.itweb.co.za/article/content-piracy-costs-sa-r643m-in-lost-lawful-revenue/VgZeyvJl2V9MdjX9)** — ITWeb South Africa, 15 December 2026
 
 A study estimated that content piracy cost South Africa R643 million in lawful revenue in 2025. It covered audio-visual, recorded music and book publishing. The Bureau of Market Research carried it out for Partners Against Piracy.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Turkcell consortium's damages claim against MTN over the Irancell licence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How the celebrated MTN Iran investment became a liability](https://www.citizen.co.za/business/how-the-celebrated-mtn-iran-investment-became-a-liability/)** — The Citizen, 21 December 2026
+
+Irancell carried at R10.5bn after R3.9bn impairment; R886m trapped; R20bn market value lost on 17 Dec.
 
 </div>
 
