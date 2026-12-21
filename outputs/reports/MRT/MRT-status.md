@@ -1,12 +1,12 @@
 ---
 title: Mauritania: status report
-compiled: 2026-12-19
+compiled: 2026-12-21
 place: MRT
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-20
 intersections_read: 7
-sources_cited: 251
+sources_cited: 252
 sections_written: 39
 not_established: 1
 acquire_lines: 39
@@ -38,6 +38,8 @@ Two bills were in train in 2026: one on [access to and use of public information
 [Law No. 2016-007 is the cybercrime statute](https://mtnima.gov.mr/sites/default/files/loi_2016_-_007_relative_la_cybercriminalite.pdf). [Law No. 2017-020 of 22 July 2017 protects personal data](https://mtnima.gov.mr/wp-content/uploads/2024/07/Strategie-de-donnees.pdf), but [it had not yet come into effect in May 2022](https://dataprotection.africa/mauritania/). No dedicated cross-government data-sharing law has been found. [Décret n° 2021-138 of 3 August 2021 governs the secure chip national identity card](https://citizenshiprightsafrica.org/wp-content/uploads/2022/12/Mauritanie-Decret-2021-138-du-03-aout-2021-carte-nationale-didentite.pdf). No dedicated digital-identity legislation has been found, and the digital ID rests on decree and civil-registration law (2024).
 
 [Loi n° 2024-002 P.R on technology and innovative start-ups was promulgated in January 2024](https://mtnima.gov.mr/fr/loi-de-startup/). [Its text is published in a legal database, signed at Nouakchott on 17 January 2024](https://legimauritanie.com/loi_startup_technologiques_innovantes). [A law on combating the manipulation of information prohibits spreading false or misleading information likely to distort elections, disturb public peace or harm army morale](https://lexota.org/country/mauritania/). [It also penalises montages of a person's words or images, a term the law leaves undefined](https://lexota.org/country/mauritania/).
+
+[From 18 December 2026 the authorities ordered 311 online gambling platforms closed and blocked more than 4,500 subdomains](https://www.linfodrome.com/international/129079-mauritanie-311-plateformes-bloquees-la-chasse-aux-paris-en-ligne-s-intensifie). [The Interior Ministry cites article 381 of the Penal Code, a 1983 ordinance that bans unauthorised gaming houses and lotteries](https://www.linfodrome.com/international/129079-mauritanie-311-plateformes-bloquees-la-chasse-aux-paris-en-ligne-s-intensifie).
 
 ### Data protection
 <!-- gov.protect -->
