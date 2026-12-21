@@ -1,11 +1,11 @@
 ---
 title: Central Africa — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: XCA
-ledger_rows: 13
+ledger_rows: 15
 not_held: 0
-record: 7385762c7188
+record: 1b2b56e429b3
 ---
 
 # News, Nov – Dec 2026
@@ -77,6 +77,28 @@ The Bank of Central African States (BEAC) is holding the second CEMAC Fintech Fo
 **[Gabon crypto day 2026 : banques et régulateurs à la table de la blockchain](https://www.echosdeleco.com/articles/gabon-crypto-day-2026-banques-et-regulateurs-a-la-table-de-la-blockchain)** — Les Échos de l’Éco, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a>
 
 Central Africa's financial market regulator, COSUMAF, and the banks BGFIBank Gabon and UBA Gabon attended a crypto-asset event in Libreville on 5 December 2026. The regional Banking Commission has barred credit and payment institutions from holding crypto-assets since May 2022. The report records no new decision.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CEMAC regulation on listing clients who default on credit</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué de presse de la session ordinaire du Conseil d'Administration de la BEAC du 15 décembre 2026](https://www.beac.int/wp-content/uploads/2016/10/Communiqué-de-presse-CA-du-15-décembre-2026_.pdf)** — BEAC, 17 December 2026
+
+The board of the Bank of Central African States met in N'Djamena on 15 December 2026. It cleared new regional payment services regulations to go to the Monetary Union's Ministerial Committee for adoption. It also approved the bank's 2027 draft budget.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gouvernance financière : L’Umac adopte plusieurs mesures pour renforcer la régulation du système financier communautaire](https://lefinancierdafrique.com/open/2026/12/21/gouvernance-financiere-lumac-adopte-plusieurs-mesures-pour-renforcer-la-regulation-du-systeme-financier-communautaire/)** — Le Financier d’Afrique, 21 December 2026
+
+N'Djamena ministers adopt payment-services and credit-default listing rules, 2027 budgets.
 
 </div>
 
@@ -182,6 +204,20 @@ Algeria's minister reported on progress at the second ministerial meeting of the
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central Africa Peering Forum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Central Africa Peering Forum 2027](https://www.internetsociety.org/events/central-africa-peering-forum/capf-2027/)** — Internet Society, 21 December 2026
+
+Regional peering and IXP forum set for 28-29 April 2027, venue to be confirmed.
+
+</div>
+
+</div>
+
 ### Cybersecurity
 
 <div class="monthly-story" markdown="1">
@@ -226,11 +262,19 @@ The Bank of Central African States (BEAC) issued a pre-selection notice on 12 No
 
 <p class="monthly-story__name">CEMAC Regulation 04/18 on payment services</p>
 
-<div class="bulletin-item" markdown="1">
+<div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Communiqué de presse de la session ordinaire du Conseil d'Administration de la BEAC du 15 décembre 2026](https://www.beac.int/wp-content/uploads/2016/10/Communiqué-de-presse-CA-du-15-décembre-2026_.pdf)** — BEAC, 17 December 2026
 
-The board of the Bank of Central African States met in N'Djamena on 15 December 2026. It cleared new regional payment services regulations to go to the Monetary Union's Ministerial Committee for adoption. It also approved the bank's 2027 draft budget.
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Gouvernance financière : L’Umac adopte plusieurs mesures pour renforcer la régulation du système financier communautaire](https://lefinancierdafrique.com/open/2026/12/21/gouvernance-financiere-lumac-adopte-plusieurs-mesures-pour-renforcer-la-regulation-du-systeme-financier-communautaire/)** — Le Financier d’Afrique, 21 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
