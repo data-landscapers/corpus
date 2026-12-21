@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: AGO
-ledger_rows: 43
+ledger_rows: 46
 not_held: 6
-record: 6c810c2c3d9d
+record: b770191c04e8
 ---
 
 # News, Nov – Dec 2026
@@ -14,6 +14,8 @@ record: 6c810c2c3d9d
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -129,6 +131,36 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#new-investments">New investments</a>
+</nav>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Development Bank loan for the Economic Governance and Resilience Support Program, phase two</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola: African Development Bank to extend USD 274 million to bolster economic governance and food security](https://www.afdb.org/en/news-and-events/press-releases/angola-african-development-bank-extend-usd-274-99339)** — African Development Bank, 11 December 2026
+
+USD 273.78m loan: 164.265m budget support, 109.511m fertiliser-crisis response; procurement transparency reforms.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola assina empréstimo de 273,8 milhões USD do BAD para governação económica e agricultura](https://www.novojornal.co.ao/economia/detalhe/angola-assina-emprestimo-de-2738-milhoes-usd-do-bad-para-governacao-economica-e-agricultura-76807.html)** — Novo Jornal, 21 December 2026
+
+Presidential order authorises signature; agriculture tranche to put a Digital Farmer Registration System into operation.
 
 </div>
 
@@ -273,6 +305,8 @@ An academic at Agostinho Neto University says Angola is not ready to respond to 
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
@@ -389,6 +423,22 @@ PayPay Africa presented a project on 14 December 2026 to put KWiK QR payment cod
 **[KWiK supera 17,7 milhões de operações em Novembro com mais consultas do que transferências](https://fintechs.ao/kwik-supera-177-milhoes-de-operacoes-em-novembro-com-mais-consultas-do-que-transferencias/)** — FinTechs.ao, 16 December 2026
 
 Angola's KWiK instant-payment system cleared 5.09 million transfers in November 2026, worth 139.24 billion kwanzas. The figures come from EMIS, published on 14 December. The value was 18.0% lower than in November 2025. The count was 3.1% lower than in October.
+
+</div>
+
+</div>
+
+### Registries
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Farmer Registration System (Sistema Digital de Registo de Agricultores)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Angola assina empréstimo de 273,8 milhões USD do BAD para governação económica e agricultura](https://www.novojornal.co.ao/economia/detalhe/angola-assina-emprestimo-de-2738-milhoes-usd-do-bad-para-governacao-economica-e-agricultura-76807.html)** — Novo Jornal, 21 December 2026
+
+Summarised under [New investments](#new-investments).
 
 </div>
 
@@ -675,6 +725,20 @@ Angola's minister Mário Oliveira invited Qatari investors into Angola's technol
 **[Conecta Angola: Governo projecta aumentar para 146 o número de sites activos até 2027](https://pti.ao/conecta-angola-governo-projecta-aumentar-para-146-o-numero-de-sites-activos-ate-2027/)** — Portal de T.I., 10 December 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Satellite connectivity programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola’s GGPEN closes 2026 with over 85% activity plan execution](https://techreviewafrica.com/news/8928/angolas-ggpen-closes-2026-with-over-85-activity-plan-execution)** — Tech Review Africa, 21 December 2026
+
+400,000+ citizens connected via ANGOSAT-2; over 85% of 2026 plan executed.
 
 </div>
 
