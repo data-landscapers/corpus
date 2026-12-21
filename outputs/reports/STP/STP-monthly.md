@@ -1,11 +1,11 @@
 ---
 title: Sao Tome and Principe — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: STP
-ledger_rows: 14
+ledger_rows: 16
 not_held: 5
-record: d3607f0776f1
+record: 4a8a464296dc
 ---
 
 # News, Nov – Dec 2026
@@ -88,6 +88,20 @@ GeoCables measurements show part of Companhia Santomense de Telecomunicações' 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National connectivity drops (GeoCables measurement)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[São Tomé & Príncipe: connectivity down 36% for 2 h](https://geocables.com/cable-news/sao-tome-principe-connectivity-drop-20261221)** — GeoCables, 21 December 2026
+
+Measured drop from 07:50 UTC on 21 December; cause not stated.
+
+</div>
+
+</div>
+
 ### Cybersecurity
 
 <div class="monthly-story" markdown="1">
@@ -99,6 +113,20 @@ GeoCables measurements show part of Companhia Santomense de Telecomunicações' 
 **[Contract Award: Technical Assistance for the Deployment and Configuration of CSIRT Tools (Digital Sao Tome and Principe)](https://projects.bancomundial.org/es/projects-operations/procurement-detail/OP00487982)** — World Bank, 16 December 2026
 
 Cybers3c of Portugal won a US$160,000 contract to deploy cyber incident response tools in São Tomé and Príncipe and train users. The award under a World Bank-financed project was notified on 10 December 2026 and runs eight months.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyberattack on Banco Internacional de São Tomé e Príncipe</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BISTP sofre ataque cibernético, mas garante funcionamento dos serviços](https://rstp.st/2026/12/21/bistp-sofre-ataque-cibernetico-mas-garante-funcionamento-dos-servicos/)** — Rádio Somos Todos Primos, 21 December 2026
+
+Bank suspends website after 20 December attack; no sign so far of customer data compromise.
 
 </div>
 
