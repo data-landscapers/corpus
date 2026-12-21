@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: RWA
-ledger_rows: 49
+ledger_rows: 53
 not_held: 7
-record: 0dcfb8a87960
+record: 2403454c312f
 ---
 
 # News, Nov – Dec 2026
@@ -468,13 +468,21 @@ The National Bank of Rwanda plans to add Request to Pay and interoperable QR cod
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
+<p class="monthly-story__name">Airtel Money cross-border wallet and merchant payments through TerraPay's Xend network</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom and Airtel link mobile money networks to open three million merchants across six markets](https://fintechmagazine.africa/2026/12/19/safaricom-and-airtel-link-mobile-money-networks-to-open-three-million-merchants-across-six-markets/)** — Fintech Magazine Africa, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Rival wallets open to each other across six markets over TerraPay; over three million merchants, no extra customer fee.
 
 </div>
 
@@ -489,6 +497,14 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 **[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, and to the UAE, TechCabal reported on 17 December 2026. The service uses MTN, Mobile Money Rwanda and Vodacom networks linked through TerraPay and carries a 5% foreign-exchange markup. Merchant uptake was not disclosed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom Expands M-PESA Cross-Border Payments to Tanzania, Uganda and Rwanda](https://techafricanews.com/2026/12/21/safaricom-mpesa-cross-border-payments-tanzania-uganda-rwanda/)** — Tech Africa News, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+Merchant fee free below KES 500, else 0.55% capped at KES 200; over 5,000 transactions within hours of launch.
 
 </div>
 
@@ -574,6 +590,8 @@ The Institute of Engineering Rwanda set out plans in December 2026. It would lin
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-industry">ICT Industry</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
 ### AI
@@ -645,6 +663,22 @@ The African Youth Survey 2026 found that 57 per cent of young Rwandans use AI da
 **[GDP National Accounts, Quarter 3, 2026](https://statistics.gov.rw/sites/default/files/documents/2026-12/GDP%20National%20Accounts%202026%20Q3.pdf)** — National Institute of Statistics of Rwanda, 15 December 2026
 
 Rwanda's statistics institute reported in December 2026 that information and communication services grew 21% year on year in the third quarter. GDP as a whole grew 8.6%.
+
+</div>
+
+</div>
+
+### Innovation ecosystem
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bisi Ecofleet live bus-tracking app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Real-time bus-tracking system rolled out in Kigali](https://www.newtimes.co.rw/article/41378/news/infrastructure/real-time-bus-tracking-system-rolled-out-in-kigali)** — The New Times, 21 December 2026
+
+Ecofleet's Bisi app opens live bus tracking, routes and fares to Kigali passengers.
 
 </div>
 
@@ -856,6 +890,20 @@ MTN Rwanda and UNHCR launched a connectivity programme at Mahama refugee camp on
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Accessibility Coalition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Persons with Disabilities in Rwanda are Claiming their Place in a Digital Society](https://cipesa.org/2026/12/how-persons-with-disabilities-in-rwanda-are-claiming-their-place-in-a-digital-society/)** — CIPESA, 21 December 2026
+
+OIPPA audit finds barriers on Irembo and state portals; ten groups form accessibility coalition.
+
+</div>
+
+</div>
+
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
@@ -887,6 +935,34 @@ The Rwanda Space Agency has presented an early version of an application that us
 **[RSA-RAB : Renforcement de la planification agricole](https://lecanape.rw/rsa-rab-renforcement-de-la-planification-agricole/)** — Le Canapé, 17 December 2026
 
 Rwanda's space agency and agriculture board began training 467 extension and site staff on 17 December 2026 on a digital monitoring system. It combines a geospatial platform, a field data app and a dashboard. Digital reporting starts on 200 priority food-production sites with the 2027A season.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Geospatial Data Portal (Rwanda Space Agency)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Satellite data, strategic partnerships drive Rwanda’s space sector growth](https://www.newtimes.co.rw/article/41358/news/science/satellite-data-strategic-partnerships-drive-rwandas-space-sector-growth)** — The New Times, 21 December 2026
+
+Year review: Planet imagery, second Mwulire antenna, geospatial data portal in development.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mwulire teleport satellite ground station</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Satellite data, strategic partnerships drive Rwanda’s space sector growth](https://www.newtimes.co.rw/article/41358/news/science/satellite-data-strategic-partnerships-drive-rwandas-space-sector-growth)** — The New Times, 21 December 2026
+
+Summarised under [Geospatial data](#geospatial-data).
 
 </div>
 
