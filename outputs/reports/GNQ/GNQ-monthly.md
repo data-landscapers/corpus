@@ -3,9 +3,9 @@ title: Equatorial Guinea — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: GNQ
-ledger_rows: 26
+ledger_rows: 27
 not_held: 6
-record: 68b2883aeab5
+record: 2c5e41b566a6
 ---
 
 # News, Nov – Dec 2026
@@ -195,6 +195,20 @@ Equatorial Guinea restored direct access to Facebook and TikTok on 30 November 2
 **[Trasna deploys its Consumer eSIM platform for GETESA in Equatorial Guinea](https://www.einpresswire.com/article/962922045/trasna-deploys-its-consumer-esim-platform-for-getesa-in-equatorial-guinea)** — EIN Presswire (Trasna release), 16 December 2026
 
 GETESA in Equatorial Guinea now offers consumer eSIMs on a cloud platform from Trasna. Trasna's release, dated 4 December 2026, says the service is live and available in all GETESA shops.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Terrestrial Television project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Caso TDT: La Fiscalía General alcanza un acuerdo extrajudicial con la empresa Wayang Technical Solutions](https://ahoraeg.com/politica/2026/12/21/caso-tdt-la-fiscalia-general-alcanza-un-acuerdo-extrajudicial-con-la-empresa-wayang-technical-solutions/)** — AHORAEG, 21 December 2026
+
+Out-of-court deal of 2 December over digital TV contract; only four of twelve stations fit for acceptance.
 
 </div>
 
