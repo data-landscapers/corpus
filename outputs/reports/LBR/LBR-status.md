@@ -1,12 +1,12 @@
 ---
 title: Liberia: status report
-compiled: 2026-12-19
+compiled: 2026-12-21
 place: LBR
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 8
-sources_cited: 278
+sources_cited: 279
 sections_written: 39
 not_established: 2
 acquire_lines: 60
@@ -234,10 +234,12 @@ The August 2026 schedule turns regressive above its US$2,000 break: the US$25 ca
 
 [Liberia ran biometric voter registration nationwide for the October 2023 elections](https://eccliberiacom.org/technical-report-of-the-biometric-voter-registration-process-related-to-the-2023-presidential-and-legislative-elections-in-liberia/), [producing a roll of 2,471,617 voters](https://www.eisa.org/importance-of-invalid-votes-on-the-2023-liberian-elections-insights-and-remedial-measures/). [On 21 October 2026 the commission chair proposed a fresh biometric registration for January to March 2028, in place of updating the 2023 roll](https://www.thenewdawnliberia.com/nec-seeks-us72m-for-2029-elections/). [The Elections Commission and the identity registry keep separate databases](https://doi.org/10.22271/allresearch.2025.v11.i6d.12680) (2025). [In July 2025 the Commission handed more than 500 biometric registration kits to the registry](https://liberianinvestigator.com/featured/nec-transfers-biometric-kits-to-nir/). [The Household Social Registry has enrolled over 250,000 households and serves three social protection programmes](https://blogs.worldbank.org/en/africacan/a-strong-foundation-for-adaptive-social-protection-in-liberia) (May 2024). [It issues its own scannable household ID cards](https://blogs.worldbank.org/en/africacan/a-strong-foundation-for-adaptive-social-protection-in-liberia). [A household identifier drawing on biometrics, national ID or voter cards was listed as work to come](https://www.liberiasp.gov.lr/?p=986) (2023).
 
+In December 2026 [a justice ministry official said the National Sex Offender Registry, promised by the President in September 2020, was never established or funded](https://frontpageafricaonline.com/liberia-never-built-its-promised-sex-offender-registry-few-rapists-have-been-convicted-to-put-on-it/). [A 2021 Spotlight Initiative report and a June 2023 UNDP article had described it as established](https://frontpageafricaonline.com/liberia-never-built-its-promised-sex-offender-registry-few-rapists-have-been-convicted-to-put-on-it/).
+
 ### Sectoral management information systems
 <!-- dpi.mis -->
 
-[The gender ministry launched an upgraded gender-based violence information system for incident reporting, case management and referrals in October 2026](https://www.liberianobserver.com/news/govt-launches-upgraded-gbv-information-system-to-strengthen-survivor-services/article_95c91077-4acf-47df-9300-fb0810de1998.html). [A community health information system to replace paper-based community reporting was put out to tender in January 2026](https://liberiahrjobs.com/job/request-for-proposal/). [On 30 October 2026 the water, sanitation and hygiene commission signed a memorandum with the US nonprofit WaterStep to build a system cataloguing the country's water points](https://spectrumnews1.com/ky/louisville/news/2026/10/30/waterstep-liberia-app). A [DHIS2-based immunisation registry was piloted at 19 facilities in three counties from December 2023](https://www.mdpi.com/2076-393X/14/4/323), with national rollout described as planned.
+[The gender ministry launched an upgraded gender-based violence information system for incident reporting, case management and referrals in October 2026](https://www.liberianobserver.com/news/govt-launches-upgraded-gbv-information-system-to-strengthen-survivor-services/article_95c91077-4acf-47df-9300-fb0810de1998.html). [In December 2026 the deputy gender minister said it was not yet in use](https://frontpageafricaonline.com/liberia-never-built-its-promised-sex-offender-registry-few-rapists-have-been-convicted-to-put-on-it/). [A community health information system to replace paper-based community reporting was put out to tender in January 2026](https://liberiahrjobs.com/job/request-for-proposal/). [On 30 October 2026 the water, sanitation and hygiene commission signed a memorandum with the US nonprofit WaterStep to build a system cataloguing the country's water points](https://spectrumnews1.com/ky/louisville/news/2026/10/30/waterstep-liberia-app). A [DHIS2-based immunisation registry was piloted at 19 facilities in three counties from December 2023](https://www.mdpi.com/2076-393X/14/4/323), with national rollout described as planned.
 
 The Ministry of Labour [launched LiberiaWorks in October 2025 to link employers, jobseekers, universities and government](https://gnnliberia.com/labour-ministry-launches-liberiaworks-platform/). [The Judiciary's case management system, piloted in Montserrado's 14 magisterial courts from 2021, reached the other 14 counties through clerk training in 2023](https://www.undp.org/sites/g/files/zskgke326/files/2024-05/UNDP%20LIBERIA%20ANNUAL%20REPORT_2023.pdf). [A 2026-2030 judicial plan ties backlog reduction to an electronic case management system in all circuit courts](https://informernewspaperliberia.com/ngafuan-hails-sovereign-ownership-of-pmtp-as-govt-funds-90-of-magistrate-training/) (July 2026).
 
