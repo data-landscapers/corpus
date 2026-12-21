@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: ZMB
-ledger_rows: 71
+ledger_rows: 76
 not_held: 26
-record: 476244f85ca4
+record: 9f5cc11440b8
 ---
 
 # News, Nov – Dec 2026
@@ -368,6 +368,20 @@ MTN Zambia launched MTN Home Fibre, a fixed household broadband service, reporte
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel and Nokia dual-band Massive MIMO field trial</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nokia and Airtel Africa Achieve Global First in Mobile Network Innovation in Zambia](https://techafricanews.com/2026/12/21/nokia-airtel-africa-dual-band-massive-mimo-zambia/)** — Tech Africa News, 21 December 2026
+
+Nokia's dual-band FDD Massive MIMO goes on a live Airtel Zambia site in Ndola for field testing.
+
+</div>
+
+</div>
+
 ### Cybersecurity
 
 <div class="monthly-story" markdown="1">
@@ -696,13 +710,35 @@ Zambia's Zanaco and Hong Kong's RD Technologies signed a term sheet to explore s
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
+<p class="monthly-story__name">Airtel Money cross-border wallet and merchant payments through TerraPay's Xend network</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom and Airtel link mobile money networks to open three million merchants across six markets](https://fintechmagazine.africa/2026/12/19/safaricom-and-airtel-link-mobile-money-networks-to-open-three-million-merchants-across-six-markets/)** — Fintech Magazine Africa, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
+
+Rival wallets open to each other across six markets over TerraPay; over three million merchants, no extra customer fee.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Contactless E-Tag toll payments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NRFA to roll out contactless E-Tag toll payments nationwide](https://diggers.news/local/2026/12/21/nrfa-to-roll-out-contactless-e-tag-toll-payments-nationwide/)** — News Diggers, 21 December 2026
+
+Zambia's road fund agency plans contactless E-Tag tolling at all toll gates alongside cash and mobile money.
 
 </div>
 
@@ -789,6 +825,20 @@ Zambia's health insurance authority is having an integrated management informati
 **[PSMD receives ICT equipment to boost digitalisation](https://www.lusakatimes.com/2026/12/18/psmd-receives-ict-equipment-to-boost-digitalisation/)** — Lusaka Times, 18 December 2026
 
 Zambia's Public Service Management Division has received ICT equipment from German development cooperation through GIZ. It is for the human resource management system and an electronic registry. The report of 18 December 2026 gives no value.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Collaborative Surveillance ECHO programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ZNPHI launches ECHO programme](https://www.lusakatimes.com/2026/12/19/znphi-launches-echo-programme/)** — Lusaka Times, 19 December 2026
+
+Platform to join lab, veterinary, environmental and facility surveillance data; Zambia has held 37 sessions.
 
 </div>
 
@@ -1082,6 +1132,20 @@ Zambia's INFRATEL says it will incubate promising solutions from its 2026 innova
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">J-Hub Academy (Jacaranda Hub)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government launches Jacaranda Hub Academy](https://www.lusakatimes.com/2026/12/21/government-launches-jacaranda-hub-academy/)** — Lusaka Times, 21 December 2026
+
+J-Hub Academy targets one million enterprises across Africa by 2028, using digital tools and AI, starting in Zambia.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -1279,6 +1343,28 @@ USNN World News analysed released USAID correspondence on funding sought for inf
 **[ZAMBIA AND CHINA DEEPEN COOPERATION IN ARTIFICIAL INTELLIGENCE AND DIGITAL TECHNOLOGY](https://www.mots.gov.zm/?p=8085)** — Zambia Ministry of Technology and Science, 9 November 2026
 
 Zambia's Ministry of Technology and Science asked China, including Huawei, to help build an AI-enabled data centre on 9 November 2026. It said existing Chinese-built data centres were designed for storage. The two sides agreed to meet again within weeks on a roadmap.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Artificial Intelligence Cooperation Organization (founding membership)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The AI Confucius Institute: A New Chapter in Chinese Language and Digital-Intelligence Education in Zambia](https://zm.china-embassy.gov.cn/eng/dshdyjh/202611/t20261116_12060498.htm)** — Embassy of the People’s Republic of China in Zambia, 16 November 2026
+
+Summarised under [Training and skills](#training-and-skills).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
+
+Ten African founder states named; council elects Ma Zhaoxu chair and Chen Jie secretary-general.
 
 </div>
 
