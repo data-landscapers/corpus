@@ -3,9 +3,9 @@ title: Cote d'Ivoire — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: CIV
-ledger_rows: 95
+ledger_rows: 97
 not_held: 9
-record: 739ffff9ca9e
+record: e96d58421718
 ---
 
 # News, Nov – Dec 2026
@@ -778,6 +778,20 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile payment at the Thomasset and Bouaflé toll gates</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Péages de Thomasset et Bouaflé : Les automobilistes passeront au paiement mobile dès janvier 2027](https://www.linfodrome.com/societe/129043-peages-de-thomasset-et-bouafle-les-automobilistes-passeront-au-paiement-mobile-des-janvier-2027)** — Linfodrome, 21 December 2026
+
+Toll cashiers say Wave and other e-money arrive at Thomasset and Bouaflé from January 2027.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1141,6 +1155,20 @@ Côte d'Ivoire's agricultural research and advisory fund, FIRCA, signed a partne
 **[Monétisation des contenus en Côte d'Ivoire : coup d'envoi prévu début 2027](https://www.linfodrome.com/economie/128677-monetisation-des-contenus-en-cote-d-ivoire-coup-d-envoi-prevu-debut-2027)** — Linfodrome, 11 December 2026
 
 Côte d'Ivoire's culture minister said a content monetisation agreement with Meta was being finalised. A launch ceremony is due in early 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Omni business-to-business commerce platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers](https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/)** — TechCabal, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Undisclosed deal adds informal-retailer sales data to a B2B distribution and embedded-finance platform.
 
 </div>
 
