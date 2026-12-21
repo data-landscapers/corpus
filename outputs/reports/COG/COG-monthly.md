@@ -3,9 +3,9 @@ title: Congo — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: COG
-ledger_rows: 31
+ledger_rows: 32
 not_held: 6
-record: 7528131f0d63
+record: 5829eb02088c
 ---
 
 # News, Nov – Dec 2026
@@ -119,6 +119,20 @@ Six Central African states signed the Brazzaville Declaration on AI in higher ed
 **[Les enjeux de l’IA dans l’enseignement supérieur : les États d’Afrique centrale adoptent un cadre commun pour une intégration responsable](http://www.adiac-congo.com/node/172672)** — Les Depeches de Brazzaville, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
 
 Six Central African states adopted a declaration on AI in higher education in December 2026. The Brazzaville Declaration has a roadmap running to 2029. Signatories agree to draw up national policies and add AI training to courses. They also plan a regional academic network.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Artificial Intelligence Cooperation Organization (founding membership)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Ten African founder states named; council elects Ma Zhaoxu chair and Chen Jie secretary-general.
 
 </div>
 
