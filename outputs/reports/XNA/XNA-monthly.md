@@ -1,11 +1,11 @@
 ---
 title: North Africa — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: XNA
-ledger_rows: 12
+ledger_rows: 13
 not_held: 0
-record: 3ba59cc0ff00
+record: acdcb83f491d
 ---
 
 # News, Nov – Dec 2026
@@ -39,6 +39,14 @@ record: 3ba59cc0ff00
 **[Numérique : les pays arabes misent sur la coopération pour réduire les écarts](https://www.wearetech.africa/fr/fils/actualites/gestion-publique/numerique-les-pays-arabes-misent-sur-la-cooperation-pour-reduire-les-ecarts)** — wearetech.africa, 5 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
 A UN commission session in Tunis on 4 and 5 November 2026 discussed a second Arab Digital Agenda. Plans include a mid-term review by 2028, a regional digital-development report and an Arab observatory. ESCWA's executive secretary said networks cover about 95% of the Arab population, but only 70% use the internet.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[12th Meeting of the Joint Technical Committee and Core Research and Technical Cooperation Mechanism](https://www.unescwa.org/events/12th-meeting-joint-technical-committee-and-core-research-and-technical-cooperation-mechanism)** — UN ESCWA, 21 December 2026
+
+Drafts of second Arab Digital Agenda on the table; 2027-2028 priorities and 12 January 2027 ministerial ahead.
 
 </div>
 
@@ -123,6 +131,20 @@ The League of Arab States and ESCWA have signed a cooperation memorandum, announ
 **[League celebrates World Arabic Language Day calls for concerted efforts to preserve cultural identity](http://www.lasportal.org/en/news/Pages/NewsDetails.aspx?RID=4389)** — League of Arab States, 17 December 2026
 
 The League of Arab States signed a memorandum with Saudi Arabia's King Salman Global Academy for Arabic Language on 17 December 2026. The two plan joint projects on Arabic in the digital sphere and artificial intelligence.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Arab Digital Development Report, third edition</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[12th Meeting of the Joint Technical Committee and Core Research and Technical Cooperation Mechanism](https://www.unescwa.org/events/12th-meeting-joint-technical-committee-and-core-research-and-technical-cooperation-mechanism)** — UN ESCWA, 21 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
