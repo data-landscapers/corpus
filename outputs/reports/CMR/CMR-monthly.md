@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: CMR
-ledger_rows: 59
+ledger_rows: 61
 not_held: 4
-record: 50441b3a0e97
+record: 38f49718f504
 ---
 
 # News, Nov – Dec 2026
@@ -367,6 +367,20 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 **[Fin des surtaxes d’itinérance : le Gabon donne l’exemple à ses voisins](https://actu241ga.com/fin-des-surtaxes-ditinerance-le-gabon-donne-lexemple-a-ses-voisins/)** — Actu241, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
 
 Subscribers of the four main mobile operators in Gabon and Cameroon have paid local rates across the border since 10 November 2026. Actu241 reports the change. Regional regulators had counted only two of 213 planned operator links across the Central African economic community in April 2024.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">WAICO founding membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Ten African founder states named; council elects Ma Zhaoxu chair and Chen Jie secretary-general.
 
 </div>
 
@@ -947,6 +961,68 @@ Payments company dLocal bought Cameroon's Mint Code Solutions in February 2026, 
 **[Forum fintech de Douala : comment mesurer l’usage réel du mobile money](https://onlybenki.com/cemac-fintech-forum-douala-paiements-marchands-2026/)** — ONLY BENKI, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
 
 Only 41.5% of Cameroon's 45.3 million mobile money accounts were active in the third quarter of 2025. The figure comes from the economic report annexed to the 2027 draft budget, as reported by ONLY BENKI.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN and Orange mobile-money service disruptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Incident affecting ORANGE in CAMEROON 🇨🇲](https://status.rafiki.com/incidents/01MA6Z3R9F3DHE45R5GP47ZSA6)** — Rafiki (status page), 19 December 2026
+
+Resolved Orange Cameroon transaction incident, cause logged as other; third in four days, 19 Dec 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Cameroon MTN services](https://status.pawapay.io/incidents/hthtq4rgjqy5)** — pawaPay (status page), 19 December 2026
+
+MTN Cameroon instability escalated to the operator, 22:14 UTC on 18 Dec to midnight.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Cameroon MTN services](https://status.pawapay.io/incidents/0h0zn5d94k44)** — pawaPay (status page), 20 December 2026
+
+MTN Cameroon outage opened 21:28 UTC on 20 Dec 2026; no resolution in the capture.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Incident affecting ORANGE in CAMEROON 🇨🇲](https://status.rafiki.com/incidents/01MA9Y9D7FX71TVT8YESS447G8)** — Rafiki (status page), 21 December 2026
+
+Rafiki attributes an Orange Cameroon transaction incident to a telco outage, 21 Dec 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Cameroon Orange services](https://status.pawapay.io/incidents/9d8mlq5sv0kd)** — pawaPay (status page), 21 December 2026
+
+Orange Cameroon payment gateways disrupted from 19 Dec, still out at 20:11 UTC on 21 Dec.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation of MTN Cashin/Depot services](https://smobilpay.statuspage.io/incidents/q9md2tj5xl46)** — Smobilpay (status page), 21 December 2026
+
+MTN cash-in and deposit instability from 15:56 UTC on 20 Dec, resolved 08:30 next day.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance Degradation of Orange Services](https://smobilpay.statuspage.io/incidents/fgld9wz6xydb)** — Smobilpay (status page), 21 December 2026
+
+Orange services instability logged 11:15 to 13:10 UTC on 21 Dec 2026.
 
 </div>
 
