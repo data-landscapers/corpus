@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "eparticipation",
-      "stage": "3",
-      "online": "standing",
+      "stage": "2",
+      "online": "asked",
       "published": "",
       "required": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MAR-002",
-      "gaps": "No source found since October 2023 says the government published what it was told in an online consultation.",
-      "note": "First pass: counted from the four questions by study-ladder-eparticipation.py.",
-      "as_at": "2026-11-11"
+      "stage_sources": "MAR-001",
+      "gaps": "No source found since October 2023 says a portal takes comments online on more than one draft.",
+      "note": "A government's yes in the GovTech survey does not count where the site it names does not show the channel (Bill, message 229). eparticipation.ma, opened 2026-12-21, has petition forms, but the newest national petition listed was answered in 2021 and its public consultation page is under construction, so it is not shown in use since October 2023. The draft on the government secretariat's site answers question 1, so 2.",
+      "as_at": "2026-12-21"
     }
   ]
 }

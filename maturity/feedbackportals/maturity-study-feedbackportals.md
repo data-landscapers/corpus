@@ -51,6 +51,8 @@ Asked in order. Each is answered with a date and a link.
 
 **A phone hotline or contact centre that also takes email counts as a digital channel** *(Bill, 2026-11-04, messages-for-bill 76)*. ZAF stays at 5, LSO at 2.
 
+**A GovTech survey yes does not count where the site it names does not show the channel** *(Bill, 2026-12-21, message 229)*: Botswana is unplaced; Burundi and Angola stay at no evidence.
+
 ## 4. The norm
 
 The AU Charter on Decentralisation asks that ICT be used so residents can give feedback to their representatives; the UN E-Participation Index ranks e-information, e-consultation and e-decision-making. This study asks the four questions above; it does not measure a country against the norm.

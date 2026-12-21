@@ -22,8 +22,8 @@ The African Charter on Democracy, Elections and Governance asks for citizen part
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 1 |
-| 3 Established | 10 |
-| 2 Nascent | 23 |
+| 3 Established | 7 |
+| 2 Nascent | 26 |
 | 1 Absent | 0 |
 | Unplaced | 6 |
 | No evidence | 14 |
@@ -41,12 +41,6 @@ The telecoms regulator published a 2026 fibre consultation summary and a nationa
 The ICT ministry's consultation portal took public contributions on draft laws in 2025 and 2026; whether what was received is published is not known.
 
 - MINTTICS describes its Consulta Publica portal as a tool for the public to take part in drafting the sector's guiding documents, listing documents in consultation and contributions received ([source, 2026-08-27](https://consultapublica.minttics.gov.ao/)).
-
-### Cape Verde: 3 Established
-
-The government told a 2025 World Bank survey it runs a national platform for policy participation; whether it publishes what it receives is not known.
-
-- The government told the World Bank's GovTech survey (2025) that Cape Verde has a national platform for citizens to take part in policy decision-making, linking eparticipa.gov.cv; the line gives no year, so the survey round's year is used ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
 
 ### Egypt: 3 Established
 
@@ -80,24 +74,12 @@ The National Assembly's portal took citizen contributions on several bills in 20
 
 - The National Assembly's Consultations Publiques portal lists several citizen consultations open to contributions, including the Electoral Code reform (13 February to 13 March 2026) and an environment bill ([source, 2026-10-17](https://parlement.mg/consultations/)).
 
-### Morocco: 3 Established
-
-The World Bank's 2025 GovTech survey records a national platform for policy participation in Morocco; whether the government publishes what it receives is not known.
-
-- The World Bank's GovTech survey (2025) records a national platform for citizen participation in policy decision-making in Morocco, linked as www.eparticipation.ma; the survey round's year is used as the date ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
-
 ### South Africa: 3 Established
 
 Parliament launched an online petitions system for the public on 30 November 2026; published answers to online comments are not known.
 
 - South Africa's Parliament launched an online e-Petitions system on 30 November 2026 through which the public lodges petitions on policy or service delivery matters on its website ([source, 2026-11-30](https://www.itweb.co.za/article/public-gets-direct-online-route-to-parliament/WnxpEv4Ywke7V8XL)).
 - Home Affairs Minister Leon Schreiber published the Draft Revised White Paper on Citizenship, Immigration and Refugee Protection for public comment from 12 December 2025 to 31 January 2026, available on the Department's website with written comments accepted by email ([source, 2025-12-12](https://www.gov.za/news/speeches/minister-leon-schreiber-invites-public-comment-draft-revised-white-paper-citizenship)).
-
-### Tunisia: 3 Established
-
-The government told a 2025 World Bank survey it runs a national platform for policy participation; whether it publishes what it receives is not known.
-
-- Tunisia's government told the World Bank's GovTech survey (2025) that e-people.gov.tn is a national platform allowing citizens to take part in policy decision-making; the year is the survey round's, the record gives none ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
 
 ### Algeria: 2 Nascent
 
@@ -123,6 +105,14 @@ Botswana posted a draft cybersecurity bill online for comment by email in 2025; 
 Cameroon's posts ministry put a draft data protection decree online for public comment in 2026; a portal taking comments online is not known.
 
 - OBS-CC says a 13-page draft implementing decree for the data protection authority is online on the Ministry of Posts and Telecommunications site among texts submitted to public consultation under PATNUC ([source, 2026-09-14](https://obs-cc.org/gouvernance-donnees-afrique-centrale-apdp/)).
+
+### Cape Verde: 2 Nascent
+
+The regulator and central bank put drafts online for comment in 2025 and 2026; a portal taking comments on several drafts is not known.
+
+- The regulator ARME posted online a draft regulation on identifying and signposting fixed radiocommunication stations for public consultation from 9 December 2026 to 9 January 2027, with contributions preferably by email ([source, 2026-12-09](https://www.arme.cv/index.php/noticia-geral/1442-arme-coloca-em-consulta-publica-proposta-de-regulamento-de-identificacao-e-sinalizacao-de-estacoes-fixas-de-radiocomunicacoes)).
+- ARME, Cape Verde's multisectoral regulator, launched a public consultation on a proposed regulatory framework for satellite communication networks and services, with submissions open until 31 August 2026 ([source, 2026-08-05](https://spaceinafrica.com/2026/08/05/cape-verde-opens-public-consultation-on-new-satellite-communications-regulatory-framework/)).
+- The Banco de Cabo Verde opened a public consultation on 18 August 2025 on draft decree-laws amending the payment services decrees, accessible through a link and open to 15 October 2025 ([source, 2025-08-18](https://www.bcv.cv/pt/O%20Banco/Sala%20de%20Imprensa/Arquivo/Paginas/Revis%C3%A3o.aspx)).
 
 ### Chad: 2 Nascent
 
@@ -180,6 +170,12 @@ Mauritius took views online on cannabis policy in 2026; a portal taking comments
 
 - The Government of Mauritius launched a public consultation on 10 April 2025 on a draft report on child online safety, posted on the ministry website, with views taken by email or the MAIA+ chatbot from 15 April 2025 ([source, 2025-04-10](https://www.govmu.org/EN/newsgov/SitePages/Government-launches-public-consultation-to-beef-up-online-safety-of-children.aspx)).
 
+### Morocco: 2 Nascent
+
+A draft climate and carbon market law was online for consultation in 2026; a portal taking comments on several drafts is not known.
+
+- Aujourd'hui le Maroc reported on 2026-09-16 that avant-projet de loi n. 62.25 on climate change and regulation of the carbon market is currently under public consultation on the website of the Secretariat general du gouvernement ([source, 2026-09-16](https://aujourdhui.ma/societe/un-avant-projet-de-loi-soumis-au-sgg-le-maroc-encadre-le-marche-carbone)).
+
 ### Mozambique: 2 Nascent
 
 Mozambique posted its draft AI strategy online for comment by email in 2026; a portal taking comments online is not known.
@@ -234,6 +230,13 @@ Somalia opened a digital platform for views on proposed constitutional amendment
 The finance ministry takes public views on tax online each December, as of 2025; a portal taking comments on several drafts is not known.
 
 - Tanzania's Ministry of Finance says its Maoni Portal is open to the public and that each December it opens a digital consultation window on improving the tax system ([source, 2025-06-23](https://www.therespondents.co.tz/2025/06/tanzania-invites-public-input-on-tax.html)).
+
+### Tunisia: 2 Nascent
+
+The government ran an online survey on open data in 2025; a portal taking comments on several drafts is not known.
+
+- Tunisia's E-Government Unit, with the PAGOF programme, ran an online questionnaire for the public from 19 March to 20 April 2025 on the national strategy for opening and reusing public data ([source, 2025-03-19](http://www.ogptunisie.gov.tn/fr/index.php/2025/03/19/lancement-de-lenquete-publique-en-ligne-sur-lelaboration-de-la-strategie-nationale-de-promotion-de-louverture-et-de-la-reutilisation-des-donnees-publiques/)).
+- The Instance Nationale des Telecommunications (INT) opened a second public consultation on fibre access infrastructure sharing from 6 March to 2 April 2026, posted on its website with questions and responses accepted by email ([source, 2026-03-06](https://www.intt.tn/fr/index.php?actu=1060&typeactu=89)).
 
 ### Zambia: 2 Nascent
 

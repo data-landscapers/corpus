@@ -100,7 +100,7 @@ The first reading, on 2026-11-10, found three patterns:
 **Four rules the pass settled**, each now in the drafter prompt or `screen`:
 - **A database's "no" is never a fact.** Rung 1 needs a dated absence of the thing and of work towards it.
 - **A primary outranks a database.** A round's year stands for its last day, so a survey's answer would otherwise outrank an earlier dated launch.
-- **A "yes" must link the thing asked about.** A statistics office, a third-party platform or a home page does not count.
+- **A "yes" must link the thing asked about.** A statistics office, a third-party platform, a home page or a site that does not show the channel *(Bill, 2026-12-21)* does not count.
 - **A GovTech code can change its question between rounds.** I-8.9 asked in 2022 whether customs governance was published, and asks in 2025 whether the system works. Read a number only through its own round's labels: `lookups/gtmi-2025-questions.csv` and `gtmi-2022-changed.csv`.
 - **A mapping marked `partial` is read against the ladder.** ITU's regulator duty to consult is not a consultation held. GovTech's pensions system is not social assistance.
 

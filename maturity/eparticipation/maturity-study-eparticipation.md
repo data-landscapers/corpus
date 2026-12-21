@@ -51,6 +51,8 @@ Asked in order. Each is answered with a date and a link.
 
 **Questions 1 and 3 need a consultation shown to have run online** *(Bill, 2026-11-03, messages-for-bill 72)*: putting a report of the comments online is not enough. Senegal stays unplaced.
 
+**A GovTech survey yes does not count where the site it names does not show the channel** *(Bill, 2026-12-21, message 229)*: Cape Verde, Morocco and Tunisia go to 2; Kenya's site lists bills open for comment and stays at 3.
+
 ## 4. The norm
 
 The African Charter on Democracy, Elections and Governance asks for citizen participation in the development process; the UN E-Participation Index measures it online. This study asks the four questions above; it does not measure a country against the norm.

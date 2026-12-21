@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "feedback",
-      "stage": "2",
-      "channel": "underway",
+      "stage": "unplaced",
+      "channel": "",
       "reach": "",
       "results": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BWA-002",
-      "gaps": "No source found since October 2023 says: is one in service with cases on record.",
-      "note": "First pass: counted from the four questions by study-ladder-feedbackportals.py.",
-      "as_at": "2026-11-11"
+      "stage_sources": "",
+      "gaps": "Nothing found since October 2023 says whether a digital channel for complaints about public services is under way or in service.",
+      "note": "A government's yes in the GovTech survey does not count where the site it names does not show the channel (Bill, message 229). botswanaspeaks.gov.bw is Parliament's platform for raising issues with MPs; the site did not open on 2026-12-21, and its archived page of May 2024 shows no channel for complaints about public services. BWA-001 dates from 2022, before the window. Nothing answers question 1.",
+      "as_at": "2026-12-21"
     }
   ]
 }

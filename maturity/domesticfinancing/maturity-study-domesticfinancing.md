@@ -51,12 +51,12 @@ Asked in order. Each is answered with a date and a link.
 - **A fall in the latest budget is a no to question 2 and stops the count, whatever comes after.**
 - **Published spending does not answer the questions before it.** Each of questions 2 and 3 is answered on its own evidence. A yes to question 3 answers question 1 and never question 2.
 - **A statement with no act is noted and is not a yes; nor is an act with no statement**, except a fund, levy or tax assigned by law.
-- **A fund in an old law counts as the act only where a dated source from the last three years has it collecting money or paying for a project.** The row as it stands puts South Sudan at stage 4 on its 2012 Act alone.
+- **A fund in an old law counts as the act only where a dated source from the last three years has it collecting money or paying for a project.**
 - **A fund abolished, or whose law is repealed, is no longer an act from that date.** Cameroon's telecommunications fund was abolished in 2024 and Mauritania's decree repealed in July 2026.
 - **A statement about raising taxes or domestic revenue in general is not a yes.** It has to name digital transformation, the digital sector or a named digital programme.
 - **A line the source says is paid wholly by a loan or grant is not a yes to question 1.**
 - **The rise is not adjusted for inflation; how much was spent is not judged.**
-- **Where a source gives the digital ministry's budget for both years, that sets question 2**; otherwise the lines the tables hold in both years, added up. A country with no line in both years is not answered.
+- **Where one source gives the digital ministry's budget for both years, that sets question 2** *(one source: Bill, 2026-12-21, message 231; CIV stays at 2)*; otherwise the lines the tables hold in both years, added up. A country with no line in both years is not answered.
 - **A fall the source puts down to a mandate moving between budget heads is not a fall where both heads are held and together rose.** *(Added in the run.)*
 - **Only the whole digital ministry's budget for both years sets question 2** *(Bill, 2026-11-03, messages-for-bill 64)*: a rise or fall for one programme, project or agency does not override the budget tables, and nor does a ministry figure with no amount for the year before. AGO, DJI 2→3; KEN 2→5; CIV 5→2; MRT 3→2.
 - **A levy-fed fund seen paying answers question 3 without a statement** *(Bill, 2026-12-14, message 220)*: a fund fed by a levy assigned by law, shown paying in the last three years, is commitment and act at once. Angola stays at 4.
