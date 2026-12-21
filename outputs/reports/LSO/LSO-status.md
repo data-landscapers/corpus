@@ -1,12 +1,12 @@
 ---
 title: Lesotho: status report
-compiled: 2026-12-19
+compiled: 2026-12-21
 place: LSO
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 8
-sources_cited: 268
+sources_cited: 269
 sections_written: 39
 not_established: 0
 acquire_lines: 31
@@ -396,7 +396,7 @@ Starlink [received the country's first satellite internet licence in April 2025]
 ### China activities
 <!-- geopol.china -->
 
-Lesotho's [Minister of Foreign Affairs signed the agreement establishing the World Artificial Intelligence Cooperation Organization in Shanghai on 20 July 2026](https://www.gov.ls/ict/lesotho-joins-the-founding-members-of-waico/). Lesotho is one of its 29 founding member countries. The foreign ministry signed, not the ICT ministry.
+Lesotho's [Minister of Foreign Affairs signed the agreement establishing the World Artificial Intelligence Cooperation Organization in Shanghai on 20 July 2026](https://www.gov.ls/ict/lesotho-joins-the-founding-members-of-waico/). Lesotho is one of its 29 founding member countries. The foreign ministry signed, not the ICT ministry. [The organisation's council closed its first plenary in Shanghai on 19 December 2026, having elected a chair and appointed a secretary-general](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/). No Lesotho contribution or programme of work under it has been found.
 
 ### EU activities
 <!-- geopol.eu -->
