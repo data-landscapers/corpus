@@ -3,9 +3,9 @@ title: Chad — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: TCD
-ledger_rows: 40
+ledger_rows: 41
 not_held: 23
-record: e696ed7e05f0
+record: 28a7ee0c7db4
 ---
 
 # News, Nov – Dec 2026
@@ -588,6 +588,8 @@ Chad's Ouaddai provincial council opened a workshop in Abeche on 17 November 202
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
 ### AI
@@ -615,6 +617,22 @@ Chad began drafting a National Digital Transformation Strategy on 4 November 202
 **[Chad Eyes ITU-Backed AI Lab to Build Local Capacity](https://www.ecofinagency.com/news-digital/2411-61140-chad-eyes-itu-backed-ai-lab-to-build-local-capacity)** — Ecofin Agency, 24 November 2026
 
 Chad's telecoms minister, Haliki Choua Mahamat, sought ITU support under its GENIE.AI initiative to set up an AI for Good Lab-Tchad. The plan includes a developer sandbox, public-sector AI computing and a backup at the national data centre. He raised it with incoming BDT director Nele Leosk at PP-26 in Doha, in the week before 24 November 2026.
+
+</div>
+
+</div>
+
+### Innovation ecosystem
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dary Tech startup support programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Festival Dary : dix startups accompagnées par Dary Tech pour stimuler l’innovation numérique](https://lendjampost.com/festival-dary-dix-startups-accompagnees-par-dary-tech-pour-stimuler-linnovation-numerique/)** — Le N'Djam Post, 21 December 2026
+
+Ten of 72 applicants chosen; AI agent pre-screened 20 before jury interviews.
 
 </div>
 
