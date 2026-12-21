@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: CPV
-ledger_rows: 35
+ledger_rows: 36
 not_held: 19
-record: 015de8fc7d2a
+record: e5f1d142edec
 ---
 
 # News, Nov – Dec 2026
@@ -308,6 +308,14 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Sistema interbancário movimenta mais de 29 mil milhões de escudos em Novembro](https://expressodasilhas.cv/economia/2026/12/21/sistema-interbancario-movimenta-mais-de-29-mil-milhoes-de-escudos-em-novembro/106050)** — Expresso das Ilhas, 21 December 2026
+
+Vinti4 handles 5.6 million operations in November; non-resident use up 41% on October.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -333,6 +341,20 @@ Banco Cabo-verdiano de Negócios launched account opening over WhatsApp on 7 Dec
 **[BVC lança nova plataforma de investimento em títulos da dívida pública](https://expressodasilhas.cv/economia/2026/12/09/bvc-lanca-nova-plataforma-de-investimento-em-titulos-da-divida-publica/105886)** — Expresso das Ilhas, 9 December 2026
 
 Cabo Verde's stock exchange presented a new auction platform for government debt on 9 December 2026. It is due to start in January 2027 and will let individual savers bid from mobile devices.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rede vinti4 national retail payment switch</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Sistema interbancário movimenta mais de 29 mil milhões de escudos em Novembro](https://expressodasilhas.cv/economia/2026/12/21/sistema-interbancario-movimenta-mais-de-29-mil-milhoes-de-escudos-em-novembro/106050)** — Expresso das Ilhas, 21 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
