@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: XWA
-ledger_rows: 54
+ledger_rows: 58
 not_held: 1
-record: a9dcdb21c772
+record: 3e278a640bed
 ---
 
 # News, Nov – Dec 2026
@@ -452,6 +452,20 @@ West and Central African port officials drafted port cybersecurity roadmaps at a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UEMOA regional cybersecurity strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SIPEN 2026 : l’UEMOA engagera en 2027 la rédaction d’une stratégie régionale de cybersécurité](https://www.socialnetlink.org/2026/12/21/sipen-2026-uemoa-strategie-cybersecurite-competences/)** — Socialnetlink, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+WAEMU Commission to start a regional cybersecurity strategy in 2027; AI strategy tender already launched.
+
+</div>
+
+</div>
+
 ### Data Exchange
 
 <div class="monthly-story" markdown="1">
@@ -640,6 +654,14 @@ The BCEAO said on 2 December 2026 that it had updated its list of approved Busin
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Licences Arrived, Venture Dried Up: The New Math for WAEMU Payments Fintechs](https://launchbaseafrica.com/2026/12/21/licences-arrived-venture-dried-up-the-new-math-for-waemu-payments-fintechs/)** — Launch Base Africa, 21 December 2026
+
+Disclosed pure-payments funding under $10m in 2026; 175 PI-SPI participants and 52 certified APIs.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -745,6 +767,20 @@ Wave had 25 million active accounts as at November 2026, its regional public pol
 **[Fintech : L’interopérabilité à l’épreuve des usages](https://cadreco.media/innovation-technologie/2026/fintech-linteroperabilite-a-lepreuve-des-usages)** — CADRECO, 28 November 2026
 
 At the Next Fintech Forum on 26 November 2026, the BCEAO said PI-SPI had grown from 45 to about 175 participants. Regional interoperability is expected on 1 June 2027. The rules provide for single-licence passporting, and a central complaints platform is being set up.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BCEAO instruction on Banking Commission fines (028-12-2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Instruction n° 028-12-2026 fixant les montants et les modalités d'application des sanctions pécuniaires prononcées par la Commission Bancaire de l'UMOA](https://www.bceao.int/fr/reglementations/instruction-ndeg-028-12-2026-fixant-les-montants-et-les-modalites-dapplication-des)** — BCEAO, 1 December 2026
+
+BCEAO instruction: UMOA Banking Commission fines up to CFAF 750m (systemic banks) and 450m (banks) from 1 Jan 2027.
 
 </div>
 
@@ -883,6 +919,34 @@ ECOWAS member-state immigration, visa and IT officials reviewed the prototype EC
 **[ECOWAS Commission launches speech-to-text platform to modernise conference management and multilingual services](https://www.ecowas.int/ecowas-commission-launches-speech-to-text-platform-to-modernise-conference-management-and-multilingual-services/)** — ECOWAS Commission, 1 December 2026
 
 The ECOWAS Commission launched a speech-to-text platform built on WIPO technology on 30 November 2026. It runs on ECOWAS servers in Abuja. It transcribes, translates and summarises in English, French and Portuguese.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UEMOA regional public procurement information system, version 2 (SIRMP-II)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Avis à manifestation d'intérêts n° 01/2027/UEMOA/DPE : conception et mise en place de la version 2 du système d'information régional des marchés publics (SIRMP-II)](https://www.uemoa.int/sites/default/files/opportunite_affaire/avis-manifestation-dinteret-no-01-2027-uemoa-dpe.pdf)** — Commission de l'UEMOA, 18 December 2026
+
+90-day consultancy to rebuild the regional procurement information system; bids due 18 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UEMOA and ECOWAS digital tools for competition enforcement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’UEMOA et la Cedeao préparent des outils numériques pour la concurrence](https://aesnews.com/uemoa-cedeao-outils-numeriques-concurrence/)** — AES News, 20 December 2026
+
+EU-funded programme plans electronic alerts, a regional register and digital case files for competition enforcement.
 
 </div>
 
