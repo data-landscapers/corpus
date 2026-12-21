@@ -3,9 +3,9 @@ title: Libya — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: LBY
-ledger_rows: 50
+ledger_rows: 56
 not_held: 3
-record: 8a15ce945d39
+record: 06b5ab201b9a
 ---
 
 # News, Nov – Dec 2026
@@ -278,7 +278,7 @@ A monitoring alert from VECERT Analyzer reported 71 defacements across 68 Libyan
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Cyberattack on Libya Telecom and Technology database servers, December 2026</p>
+<p class="monthly-story__name">Cyberattack on Libya Telecom and Technology servers, December 2026</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -288,12 +288,44 @@ Libya's National Information Security and Safety Authority warned on 18 December
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[هجوم سيبراني يستهدف خوادم شركة «ليبيا للاتصالات» ويعطل مواقع حكومية](https://alwasat.ly/news/489105)** — Alwasat (Bawabat Al-Wasat), 20 December 2026
+
+Joint statement: attack from 19 December partly cut access to government sites; LY-CERT still restoring service.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattack disrupts Libyan state websites](https://www.myjoyonline.com/cyberattack-disrupts-libyan-state-websites/)** — MyJoyOnline, 21 December 2026
+
+Saturday attack on LTT servers partly cut access to government websites; emergency plan, perpetrator unknown.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Proposed Cybersecurity Council</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[لجنة الدفاع والأمن القومي بمجلس النواب تحذر من مخاطر التزوير في السجل المدني والهجمات السيبرانية التي تستهدف أمن الدولة](https://lana.gov.ly/post.php?id=372585&lang=ar)** — Libyan News Agency (LANA), 20 December 2026
+
+Committee wants pending Cybersecurity Council proposal debated; treats registry intrusions as national security.
+
+</div>
+
 </div>
 
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -323,6 +355,22 @@ Libya's labour minister, Ali al-Abed, said on 19 November 2026 that he and his E
 **[وزير العمل: ربط إلكتروني وقاعدة بيانات مشتركة لتنظيم تشغيل العمالة المصرية في ليبيا](https://www.youm7.com/story/2026/11/20/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B1%D8%A8%D8%B7-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%88%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9/7625973)** — Youm7, 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
 Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a labour agreement in Cairo on 19 November. It provides for a shared database of Egyptian workers in Libya and for reactivating the electronic link between the two labour ministries. Egypt is preparing labour offices in Tripoli and Benghazi, and one in Dubai.
+
+</div>
+
+</div>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National ID Number</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مصلحة الأحوال المدنية تعلن عودة منظومة الرقم الوطني إلى الخدمة](https://alwasat.ly/news/489214)** — Alwasat (Bawabat Al-Wasat), 21 December 2026
+
+System back after update; Law 8 of 2014 number underpins identity; 315,000 unlawful numbers reported in 2025.
 
 </div>
 
@@ -367,6 +415,56 @@ The Central Bank of Libya called commercial bank managers to discuss the 2027 ho
 **[LPTIC Launches Sadad Libya E-Services Platform at Taqnya 2026](https://libyaherald.com/2026/12/lptic-launches-sadad-libya-e-services-at-taqnya-2026-show)** — Libya Herald, 14 December 2026
 
 Libya's state telecommunications holding company, LPTIC, announced Sadad Libya in December 2026. It is an electronic transaction platform for citizens and institutions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Full Pay fuel payment service (Libyana and Oil Libya)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«ليبيانا» و«نفط ليبيا» توقعان مذكرة تفاهم لإطلاق الدفع الإلكتروني بمحطات الوقود](https://alwasat.ly/news/489067)** — Alwasat (Bawabat Al-Wasat), 19 December 2026
+
+Full Pay MoU signed 19 December; no start date, station count, settlement terms or fees disclosed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Libyana Mobile signs MoU with Oil Libya & First Gulf Bank of Libya to launch e-payment & card services at petrol stations](https://libyaherald.com/2026/12/libyana-mobile-signs-mou-with-oil-libya-first-gulf-bank-of-libya-to-launch-e-payment-card-services-at-petrol-stations/)** — Libya Herald, 20 December 2026
+
+Second MoU with First Gulf Bank of Libya adds a mobile-balance-based Libya Pay card.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Libya Pay card (Libyana and First Gulf Bank of Libya)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Libyana Mobile signs MoU with Oil Libya & First Gulf Bank of Libya to launch e-payment & card services at petrol stations](https://libyaherald.com/2026/12/libyana-mobile-signs-mou-with-oil-libya-first-gulf-bank-of-libya-to-launch-e-payment-card-services-at-petrol-stations/)** — Libya Herald, 20 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Berniq Airways and Visa digital payments partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Berniq Airways signs strategic partnership with VISA card services to advance global digital payments services](https://libyaherald.com/2026/12/berniq-airways-signs-strategic-partnership-with-visa-card-services-to-advance-global-digital-payments-services/)** — Libya Herald, 21 December 2026
+
+Benghazi carrier Berniq Airways announces Visa partnership on digital payments, no terms published.
 
 </div>
 
@@ -527,6 +625,20 @@ Libya's health ministry in Tripoli has signed a cooperation agreement with the A
 **[وزير العمل والتأهيل يتفقد مركز المعلومات والتوثيق ويطّلع على تحديثات المنظومة الرقمية ومشروعات التحول الإلكتروني](https://labour.gov.ly/media/news/44)** — Ministry of Labour and Rehabilitation, Libya, 17 December 2026
 
 Libya's labour minister reviewed the ministry's digital systems, according to a ministry report of 17 December 2026. Plans include links to the civil, commercial and tax registries and the Dawlati platform.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Health insurance registration platform for health-sector staff</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[إطلاق منصة التأمين الصحي لموظفي القطاع](https://alwasat.ly/news/489151)** — Alwasat (Bawabat Al-Wasat), 20 December 2026
+
+Ministry IT office built it; each body must nominate a data-entry officer by 23 December.
 
 </div>
 
