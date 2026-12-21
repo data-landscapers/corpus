@@ -3,9 +3,9 @@ title: Mauritania — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: MRT
-ledger_rows: 41
+ledger_rows: 42
 not_held: 2
-record: b925267d3a87
+record: ec2318d9a09c
 ---
 
 # News, Nov – Dec 2026
@@ -36,6 +36,8 @@ record: b925267d3a87
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
 </nav>
@@ -93,6 +95,30 @@ Mauritania's digital ministry held a private-sector round table in Nouakchott on
 **[الأمن الوطني يعلن إغلاق منصات القمار والمراهنات في موريتانيا](https://madar.mr/%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D9%85%D9%86%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D9%85%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%87%D9%86%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7)** — Madar, 18 December 2026
 
 Mauritania's national police chief announced that all gambling and betting platforms would be closed from 18 December 2026. He presented the step as protecting society from harmful effects of technology.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritanie : 311 plateformes bloquées, la chasse aux paris en ligne s’intensifie](https://www.linfodrome.com/international/129079-mauritanie-311-plateformes-bloquees-la-chasse-aux-paris-en-ligne-s-intensifie)** — Linfodrome, 21 December 2026
+
+Interior Ministry blocks 311 gambling platforms and 4,500-plus subdomains from 18 December 2026.
+
+</div>
+
+</div>
+
+### Regional collaboration
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Partnership agreement with Morocco's education council</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La Mauritanie et le Maroc renforcent leur coopération dans les domaines de l'éducation, de la formation et de la transformation numérique](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209573-La-Mauritanie-et-le-Maroc-renforcent-leur-coop%C3%A9ration-dans-les-domaines-de-l'%C3%A9du)** — Agence Mauritanienne d'Information (AMI), 21 December 2026
+
+Rabat working session on Morocco's council information system, AI platforms and e-Majlis.
 
 </div>
 
