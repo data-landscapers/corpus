@@ -3,9 +3,9 @@ title: Mali — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: MLI
-ledger_rows: 42
+ledger_rows: 46
 not_held: 1
-record: 87b2a177b976
+record: f41f26afddc1
 ---
 
 # News, Nov – Dec 2026
@@ -236,6 +236,50 @@ Internet Society Pulse lists one active internet exchange point in Mali in Novem
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Sotelma-Malitel network in the Kidal region</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kidal : le réseau téléphonique de Sotelma-Malitel progressivement rétabli après des actes de sabotage — Le Journal Cikan](https://www.letjikan.info/unes/kidal-le-reseau-telephonique-de-sotelma-malitel-progressivement-retabli-apres-des-actes-de-sabotage)** — Le Tjikan, 12 November 2026
+
+Sotelma-Malitel service returning in Kidal region after sabotage; calls, SMS and mobile transactions resume.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Région de Kidal : Le réseau téléphonique Sotelma-Malitel est établi et sécurisé – Information Gouvernementale du Mali](https://gouvernement.ml/region-de-kidal-le-reseau-telephonique-sotelma-malitel-est-etabli-et-securise/)** — Government of Mali, 13 November 2026
+
+Sotelma-Malitel service back in Kidal region from 7 November after sabotage, army information service says.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange Mali network in Ménaka</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[INTERROMPU DEPUIS LES ÉVÉNEMENTS DU 25 AVRIL 2026 - NOUVEL HORIZON MALI](https://nouvelhorizonmalinews.com/2026/11/24/interrompu-depuis-les-evenements-du-25-avril-2026/)** — Nouvel Horizon Mali, 24 November 2026
+
+Orange Mali operating again in Ménaka after outage dating from the 25 April 2026 sabotage.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ménaka : cinq jours sans réseau orange - Studio Tamani - Informations, débats, magazines : toute l’actualité du Mali, en 5 langues](https://www.studiotamani.org/210946-menaka-cinq-jours-sans-reseau-orange)** — Studio Tamani, 1 December 2026
+
+Ménaka loses Orange service again for five days, with no date given for restoration.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Trans-Saharan Backbone</p>
 
 <div class="bulletin-item" markdown="1">
@@ -297,6 +341,20 @@ Mali's National Transitional Council voted on 19 November 2026, by 119 votes in 
 **[Protection des données personnelles : l’APDP plaide pour une loi spécifique sur l’intelligence artificielle](https://amap.ml/2026/12/14/protection-des-donnees-personnelles-lapdp-plaide-pour-une-loi-specifique-sur-lintelligence-artificielle/)** — AMAP, 14 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyberattack on the customs computer system, September 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Douanes : Le seuil des 1.000 milliards de fcfa franchi](https://lessor.ml/posts/douanes-le-seuil-des-1000-milliards-de-fcfa-franchi-6b28fd563fb4a)** — L'Essor, 21 December 2026
+
+Customs passes CFAF 1,000bn despite 21 September cyberattack that cut monthly takings to CFAF 55.9bn.
 
 </div>
 
@@ -795,6 +853,20 @@ Mali's education ministry handed 15,000 tablets to primary-school teachers on 3 
 **[Mali releases 2023–24 agricultural data under the 50x2030 Initiative](https://www.fao.org/in-action/agrisurvey/news/news-detail/mali-releases-2023-24-agricultural-data-under-the-50x2030-initiative/en)** — FAO, 3 November 2026
 
 FAO reported on 3 November 2026 that Mali published results of its 2023–24 agricultural survey, the first under the 50x2030 Initiative. The survey puts cultivated area at about 7.45 million hectares and cereal output at 8.84 million tonnes. Interactive tables are on Mali's national open data portal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Employment and training information system (ONEF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Emploi et Formation : L’ONEF au cœur des réformes](https://lessor.ml/posts/emploi-et-formation-lonef-au-coeur-des-reformes-6b2904e94dd0f)** — L'Essor, 21 December 2026
+
+Employment observatory's 2027-2031 plan; labour information system still needs modernising.
 
 </div>
 
