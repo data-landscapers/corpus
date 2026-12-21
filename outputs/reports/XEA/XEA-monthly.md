@@ -1,11 +1,11 @@
 ---
 title: East Africa — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: XEA
-ledger_rows: 43
+ledger_rows: 44
 not_held: 0
-record: 8cfd5f5762ca
+record: a29d26b7b818
 ---
 
 # News, Nov – Dec 2026
@@ -157,6 +157,20 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[Press Release: IGAD Committee of Ambassadors Endorses 2027 Budget and Advances Institutional Reform Agenda](https://igad.int/press-release-igad-committee-of-ambassadors-endorses-2027-budget-and-advances-institutional-reform-agenda/)** — IGAD, 14 December 2026
 
 IGAD member states endorsed the organisation's 2027 budget at an ambassadors' meeting in Djibouti. The executive secretary noted that the new IGAD Treaty entered into force on 16 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EAC currency convertibility and repatriation framework (2014 MoU) and the East African Payment System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Sudan Strengthens Capacity as is Prepares to Join the East African Payment System](https://www.eac.int/press-releases/145-financial-sector/3718-south-sudan-strengthens-capacity-as-is-prepares-to-join-the-east-african-payment-system)** — East African Community, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+Juba central bankers train in Dar es Salaam ahead of joining the regional payment system.
 
 </div>
 
