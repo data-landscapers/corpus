@@ -160,9 +160,10 @@ python scripts/datasets.py        # -> site/datasets/ + data-centres-{edition}.c
 python scripts/data-centres-slides.py  # -> site/datasets/data-centres/slides/
 python scripts/dataset-cyber.py   # -> site/datasets/cyber-incidents/
 python scripts/dataset-shutdowns.py   # -> site/datasets/internet-shutdowns/
+python scripts/incident-slides.py
 ```
 
-**`FINANCE-SLIDES: held`**, **`DC-SLIDES: held`**: housekeeping jobs.
+Any `-SLIDES: held` or `-CHARTS: held` line: a housekeeping job.
 
 The Datasets pages publish maintained tables (`documentation/datasets.md`): an edition is cut only when a master under `outputs/datasets/` has changed. Institution Hosting is the exception: its source is `R&D/Hyperscaler-dependence/institution-hosting.csv`, rewritten by `hyperscaler-combine.py` after a rescan.
 

@@ -121,7 +121,7 @@ PAGE = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>All finance: slides — Data Landscapers</title>
+<title>All finance: charts — Data Landscapers</title>
 <meta name="description" content="Charts of all digital finance in Africa, from the Data Landscapers all finance table, redrawn whenever the data changes.">
 <meta name="source-digest" content="{digest}">
 <link rel="canonical" href="{base}/finance/all/slides/">
@@ -156,7 +156,7 @@ PAGE = """<!DOCTYPE html>
     <a href="../">All finance</a>
     </nav>
 
-    <div class="byline">Slides &nbsp;·&nbsp; {n} charts &nbsp;·&nbsp; data to {day}</div>
+    <div class="byline">{n} charts &nbsp;·&nbsp; data to {day}</div>
 
     <div class="fs-intro">
 {intro}

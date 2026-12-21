@@ -1,6 +1,7 @@
 ## 21 December 2026
 
 - The [home page](/) now lists Shutdowns & Outages among the datasets. Its Finance box opens the combined table; the state and non-state tables are in the menu under Finance.
+- [Cyber incidents](/datasets/cyber-incidents/charts/) and [Shutdowns & Outages](/datasets/internet-shutdowns/charts/) now have charts pages, five charts each, free to reuse. The slides pages of the other datasets are now called charts too, at the same addresses.
 
 ## 18 December 2026
 

@@ -74,6 +74,7 @@ def template() -> str:
         ("{facilities} rows", "{records} rows"),
         ("No facility matches", "No incident matches"),
         ('data-sort="last_updated:desc"', 'data-sort="date:desc"'),
+        ('href="slides/">Charts', 'href="charts/">Charts'),
         ("../metadata/#data-centres", "../metadata/#cyber-incidents"),
         (", its allowed values, and how the derived columns are worked out", " and its allowed values"),
     ):

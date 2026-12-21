@@ -292,7 +292,7 @@ DC_PAGE = """<!DOCTYPE html>
         <span class="dt-title">Africa &mdash; data centres</span>
         <span class="dt-count">{facilities} rows</span>
         <a class="btn btn--sm" href="{csv_name}" download>&darr; CSV</a>
-        <a class="btn btn--sm" href="slides/">Slides</a>
+        <a class="btn btn--sm" href="slides/">Charts</a>
         <a class="btn btn--sm" href="../metadata/#data-centres">Metadata</a>
       </div>
       <noscript>
