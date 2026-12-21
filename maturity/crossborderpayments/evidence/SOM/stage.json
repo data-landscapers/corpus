@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "crossborder",
-      "stage": "2",
-      "corridor": "underway",
+      "stage": "3",
+      "corridor": "inservice",
       "regional": "",
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SOM-001",
-      "gaps": "No source found since October 2023 says: is a corridor in service.",
-      "note": "PAPSS lists Somalia as live soon (SOM-001), so a link is under way. No corridor in service has been found, so not 3.",
-      "as_at": "2026-11-30"
+      "stage_sources": "SOM-003",
+      "gaps": "No source found since October 2023 says the country takes part in PAPSS or a regional payment system in service; it joined PAPSS in March 2026 and the switch link is not reported as live (SOM-002).",
+      "note": "Somalis abroad wire money home through PaySii, partnered with the owner of EVC (SOM-003), a corridor in service. PAPSS listed Somalia as live soon in June 2026 (SOM-001) and no live participation is reported, so not 4.",
+      "as_at": "2026-12-21"
     }
   ]
 }

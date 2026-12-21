@@ -118,3 +118,10 @@
 {"n": 451, "slug": "2026-12-18-xaf-norfund-budget-increase-75-percent", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
 {"n": 452, "slug": "2026-12-17-xaf-digital-ids-mean-little-without-better-services", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
 {"n": 453, "slug": "2026-12-18-xaf-orf-ai-diffusion-india-africa", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 458, "slug": "2026-12-21-zmb-diggers-nrfa-contactless-etag", "facts": [], "systems": [], "note": "Nothing cross-border stated."}
+{"n": 459, "slug": "2026-12-19-xea-safaricom-airtel-merchant-payments-six-markets", "facts": [{"sub_indicator": "crossborder", "aspect": "corridor", "value": "inservice", "fact": "Fintech Magazine Africa reports that Safaricom and Airtel connected mobile money networks over TerraPay's Xend network so that customers can pay merchants across six markets including Zambia.", "as_of": "2026-12-19", "date_precision": "day", "system": "TerraPay Xend", "class": "crossborder"}], "systems": [{"system": "TerraPay Xend", "country_label": "Zambia", "class": "crossborder", "platform": "Xend", "owner": "TerraPay", "tiers": ""}], "note": ""}
+{"n": 460, "slug": "2026-12-21-pawapay-performance-degradation-affecting-zambia-nfs-services-7ytmrp", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 461, "slug": "2026-12-20-pawapay-performance-degradation-affecting-zambia-nfs-services-bjwdyh", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 462, "slug": "2026-12-19-afdb-ilo-employment-impact-assessments-data", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 463, "slug": "2026-12-19-pawapay-performance-degradation-affecting-zambia-mtn-services-5076sk", "facts": [], "systems": [], "note": "No cross-border payment is mentioned."}
+{"n": 464, "slug": "2026-12-19-pawapay-performance-degradation-affecting-zambia-nfs-services-bh4hm7", "facts": [], "systems": [], "note": "Nothing on a cross-border corridor or regional system."}

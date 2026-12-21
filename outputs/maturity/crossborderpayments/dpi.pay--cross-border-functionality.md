@@ -22,8 +22,8 @@ The African Union's Digital Transformation Strategy and the Pan-African Payment 
 |---|---|
 | 5 Mature | 26 |
 | 4 Operating | 11 |
-| 3 Established | 10 |
-| 2 Nascent | 4 |
+| 3 Established | 11 |
+| 2 Nascent | 3 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
 | No evidence | 3 |
@@ -371,6 +371,12 @@ A cross-border digital payment corridor was in service in 2025; no source found 
 - Thunes says members of its Direct Global Network can now make real-time cross-border payouts in Moroccan Dirham to bank accounts in Morocco ([source, 2025-09-09](https://www.thunes.com/news/thunes-launches-real-time-payments-into-morocco/)).
 - Tranglo says it launched real-time bank account transfers into Morocco in Moroccan dirhams, adding to its existing cash pickup corridor ([source, 2024-10-03](https://tranglo.com/press/tranglo-launches-bank-account-transfers-in-morocco/)).
 
+### Somalia: 3 Established
+
+Money from abroad reached Somalia digitally in 2026; taking part in a working regional system is not on record.
+
+- Puntland Post reports that Somalis in the diaspora wire money to Somalia through PaySii, which is partnered with Hormuud, the owner of the EVC mobile money service ([source, 2026-09-02](https://puntlandpost.net/2026/09/02/evc-outage-disrupts-payments-across-somalia/)).
+
 ### South Sudan: 3 Established
 
 A cross-border digital payment corridor was in service in 2025; no source found reports a regional payment system link.
@@ -396,12 +402,6 @@ A cross-border digital payment corridor was under way in 2026; none in service i
 A Mauritius-Seychelles payment link was announced in 2026 and a regional system settled 46 payments in December 2025; no corridor in service is known.
 
 - Mauritius Telecom's CEO announced at the AllMyT Summit the launch of cross-border payment capabilities between Mauritius and Seychelles, in partnership with Seychelles fintech Eboo, as the first of a series of Indian Ocean regional payment announcements ([source, 2026-07-16](https://platformafrica.com/2026/07/16/from-connectivity-to-intelligence-how-mauritius-telecom-is-building-the-intelligent-layer-of-everyday-mauritius/)).
-
-### Somalia: 2 Nascent
-
-A cross-border digital payment corridor was under way in 2026; none in service is on record.
-
-- PAPSS lists Somalia as 'live soon' as a participant country, not yet in service ([source, 2026-06](https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf)).
 
 ### Sudan: 2 Nascent
 
