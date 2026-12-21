@@ -163,6 +163,10 @@ def apply(dry):
         r["source_urls"] = " | ".join(dict.fromkeys(urls))
         r["raw_slugs"] = " | ".join(dict.fromkeys(slug_of[norm(x)] for x in urls if norm(x) in slug_of))
         r["country_name"], r["last_updated"] = names.get(r["country"], ""), today
+    for r in rows:      # a source cited before it was ingested gets its catalogue link once it is in raw/
+        found = [slug_of[norm(x)] for x in r["source_urls"].split("|") if norm(x) in slug_of]
+        held = [x.strip() for x in r["raw_slugs"].split("|") if x.strip()]
+        r["raw_slugs"] = " | ".join(dict.fromkeys(held + found))
     for i in dec.get("checked", []):
         if i in by and "response_checked" in cols:
             by[i]["response_checked"] = today
