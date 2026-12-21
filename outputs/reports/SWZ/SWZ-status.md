@@ -1,12 +1,12 @@
 ---
 title: Eswatini: status report
-compiled: 2026-12-20
+compiled: 2026-12-21
 place: SWZ
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 7
-sources_cited: 272
+sources_cited: 273
 sections_written: 39
 not_established: 1
 acquire_lines: 57
@@ -150,7 +150,7 @@ In June 2025 [the regulator decided to switch off 2G by 31 December 2028 and 3G 
 ### Energy
 <!-- infra.energy -->
 
-[In 2024 nearly three in five Eswatini firms reported electrical outages, at around 1.2 a month](https://espanol.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Eswatini-2024.pdf). [In February 2025 the remaining 12% of the population was still without electricity](https://www.worldbank.org/en/news/press-release/2025/02/13/world-bank-expands-support-to-electrify-rural-afe-eswatini-reaching-200-000-people). [Access to energy scored 65.5 out of 100 in 2023, twelfth of 54 African states and up 11.2 points over the decade](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-sz.pdf).
+[In 2024 nearly three in five Eswatini firms reported electrical outages, at around 1.2 a month](https://espanol.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Eswatini-2024.pdf). [Between July and September 2026 Cloudflare recorded internet disruption in Eswatini linked to planned load-shedding](https://blog.cloudflare.com/q3-2026-internet-disruption-summary/). [In February 2025 the remaining 12% of the population was still without electricity](https://www.worldbank.org/en/news/press-release/2025/02/13/world-bank-expands-support-to-electrify-rural-afe-eswatini-reaching-200-000-people). [Access to energy scored 65.5 out of 100 in 2023, twelfth of 54 African states and up 11.2 points over the decade](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-sz.pdf).
 
 [In 2020 urban access stood at 92.2% against 75.8% in rural areas](https://www.indexmundi.com/facts/eswatini/indicator/EG.ELC.ACCS.UR.ZS). [In February 2025 the World Bank expanded its support for an off-grid and rural electrification programme reaching 200,000 people](https://www.worldbank.org/en/news/press-release/2025/02/13/world-bank-expands-support-to-electrify-rural-afe-eswatini-reaching-200-000-people). [In 2026/27 the energy regulator prices a subsidised lifeline block, the first 75 kWh a month, at E1.5685 per kWh](https://www.esera.org.sz/tariffs/structure/). [Domestic supply above it costs E2.8624 per kWh, and small commercial supply E3.3920](https://www.esera.org.sz/tariffs/structure/).
 
