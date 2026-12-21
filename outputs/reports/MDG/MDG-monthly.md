@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-21
 place: MDG
 ledger_rows: 46
 not_held: 4
-record: 6eb7931ac00f
+record: 21c934369fe9
 ---
 
 # News, Nov – Dec 2026
@@ -349,6 +349,14 @@ Madagascar's economy and finance ministry suspended general internet access on h
 **[CYBERSÉCURITÉ – Le ministère de l’Économie et des Finances dit prendre des mesures pour se protéger d’une cyberattaque dont il se dit victime](https://www.2424.mg/cybersecurite-le-ministere-de-leconomie-et-des-finances-dit-prendre-des-mesures-pour-se-proteger-dune-cyberattaque-dont-il-se-dit-victime)** — 2424.mg, 10 December 2026
 
 Madagascar's Ministry of Economy and Finance confirmed a cyberattack on 10 December 2026. It said the threat had been contained and public services were not interrupted.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Réquisition au Mef: Quinze jours pour sécuriser la paie](https://newsmada.com/2026/12/19/requisition-au-mef-quinze-jours-pour-securiser-la-paie/)** — Newsmada, 19 December 2026
+
+All finance ministry staff requisitioned 17-31 Dec to secure civil service pay; source mentions a cyberattack.
 
 </div>
 
