@@ -27,7 +27,8 @@ only; nothing of OSINT's beyond the mirror freshness lint already reads.
 one is a reason the next cycle may not run or the site may be stale: a close owed and not yet
 claimed, a cycle the trigger cannot judge, `corpus-logs/.hold-cycle` up, a build sentinel left
 behind, the newest BUILD or RENDER line `errored`, a deploy stuck, the OSINT mirror stale, the
-Corpus backup stale, the laptop up more than 36 hours *(Bill reboots daily, 2026-12-05: the
+Corpus backup stale, the laptop started more than 36 hours ago, by the boot event so a Shut down
+counts *(Bill, 2026-12-21)* *(Bill reboots daily, 2026-12-05: the
 kernel pools grow until the low-memory reaper kills the render; housekeeping 240)*. **No gate
 open is the normal reading.**
 
@@ -124,7 +125,18 @@ def newest(job: str) -> str:
 
 
 def uptime_hours() -> float | None:
-    """Hours since Windows booted, from GetTickCount64; None where that is not to hand."""
+    """Hours since the laptop last started, from the newest Kernel-Boot event 27 (boot type 0x0
+    full or 0x1 fast startup), so a Shut down with Fast Startup counts as a start, as a Restart
+    does; falls back to GetTickCount64, which only a Restart resets. None where neither is to hand."""
+    try:
+        code, xml = run("wevtutil", "qe", "System", "/q:*[System[Provider[@Name='Microsoft-Windows-Kernel-Boot'] and EventID=27]]",
+                        "/c:1", "/rd:true", "/f:xml")
+        m = re.search(r"SystemTime='([^']+)'", xml) if code == 0 else None
+        if m:
+            t = dt.datetime.fromisoformat(m.group(1).rstrip("Z")[:26]).replace(tzinfo=dt.timezone.utc)
+            return (dt.datetime.now(dt.timezone.utc) - t).total_seconds() / 3600
+    except (ValueError, OSError):
+        pass
     try:
         import ctypes
         k = ctypes.windll.kernel32
@@ -142,7 +154,7 @@ def gates() -> list[str]:
     up = uptime_hours()
     if up is not None and up > REBOOT_HOURS:
         booted = dt.datetime.now() - dt.timedelta(hours=up)
-        out.append(f"no reboot in {up:.0f} hours (booted {booted:%d %b %H:%M}) — reboot the laptop")
+        out.append(f"no start in {up:.0f} hours (started {booted:%d %b %H:%M}) — reboot the laptop")
     code, line = py("osint-cycle-ready.py")
     line = line.splitlines()[-1] if line else ""
     if code == 0:
