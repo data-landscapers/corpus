@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: GIN
-ledger_rows: 40
+ledger_rows: 42
 not_held: 2
-record: 40e4a29e6fe9
+record: 43246c7e432a
 ---
 
 # News, Nov – Dec 2026
@@ -368,6 +368,20 @@ Orange announced a sixfold increase in capacity on its Djoliba terrestrial fibre
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GFO metropolitan fibre networks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinea advances fibre optic deployment with thousands of FTTH connections planned for Greater Conakry](https://techreviewafrica.com/news/8947/guinea-advances-fibre-optic-deployment-with-thousands-of-ftth-connections-planned-for-greater-conakry)** — Tech Review Africa, 21 December 2026
+
+Bpifrance-funded GFO build reaches handover visit; thousands of home links planned.
+
+</div>
+
+</div>
+
 ### Cybersecurity
 
 <div class="monthly-story" markdown="1">
@@ -453,6 +467,20 @@ Guineenne de Monetique shareholders met on 25 November 2026. They heard that Nim
 **[Guinée : l’AVIMEG lance officiellement ses activités pour renforcer la sécurité des transactions électroniques](https://www.influencesnews.com/2026/12/12/guinee-lavimeg-lance-officiellement-ses-activites-pour-renforcer-la-securite-des-transactions-electroniques/)** — Influencesnews, 12 December 2026
 
 Mobile-money agents and users in Guinea formed an association, AVIMEG, in December 2026 to counter fraud such as fake text messages. It plans certified points of sale and a route for recovering mistaken transfers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Postal Bank (La Poste Guinéenne)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinea Post modernises services with inauguration of Almamya showroom](https://techreviewafrica.com/news/8932/guinea-post-modernises-services-with-inauguration-of-almamya-showroom)** — Tech Review Africa, 21 December 2026
+
+Postal Bank announced; 11 motorcycles handed over with Universal Postal Union support.
 
 </div>
 
@@ -653,6 +681,14 @@ Guinea's postal operator opened a modernised showroom at its Almamya main branch
 **[Guinea Introduces Restrictions on AI Use in Election Media Coverage](https://apva.africa/guinea-introduces-restrictions-on-ai-use-in-election-media-coverage/)** — APVA, 16 November 2026
 
 Guinea's media regulator, the Haute Autorité de la Communication (HAC), signed election coverage rules on 6 November 2026. They bar irresponsible use of AI to distort information or manipulate candidates' statements. The rules cover the regional polls of 29 November and senatorial elections of 20 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sénatoriales du 20 décembre : la HAC fixe les règles de la campagne médiatique](https://guineenews.org/2026/12/02/senatoriales-du-20-decembre-la-hac-fixe-les-regles-de-la-campagne-mediatique/)** — Guinéenews, 2 December 2026
+
+Senate campaign rules bar uncontrolled use of AI to manipulate candidates' words.
 
 </div>
 
