@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: BFA
 ledger_rows: 50
 not_held: 6
-record: 6ce371c6290e
+record: 4c42729394b0
 ---
 
 # News, Nov – Dec 2026
@@ -191,6 +191,14 @@ Members of Burkina Faso's new communication and data protection regulator, ARCOD
 **[Burkina : « Aujourd’hui, il n’est pas question de permettre à toute personne de se faire accepter comme un journaliste professionnel » (ministre en charge de la communication)](https://lefaso.net/Burkina-L-ALP-a-adopte-la-loi-portant-Code-de-la-presse-et-de-la-communication)** — leFaso.net, 18 December 2026
 
 Burkina Faso's transitional legislature unanimously adopted a single press and broadcasting code on 18 December 2026. It merges the laws on print, online press and broadcasting. Some press offences can now carry custodial sentences.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : les innovations majeures du nouveau Code de la presse](https://www.sidwaya.info/2026/12/21/burkina-faso-les-innovations-majeures-du-nouveau-code-de-la-presse/)** — Sidwaya, 21 December 2026
+
+274 articles: a priori forum moderation, data anonymisation, online archiving, up to 5 years for some content.
 
 </div>
 
