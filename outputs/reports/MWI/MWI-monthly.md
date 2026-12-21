@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: MWI
-ledger_rows: 63
+ledger_rows: 64
 not_held: 28
-record: af0c6f290e1e
+record: 3bff289e059e
 ---
 
 # News, Nov – Dec 2026
@@ -494,13 +494,21 @@ An opinion column of 28 November 2026 reports figures the Reserve Bank of Malawi
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
+<p class="monthly-story__name">Airtel Money cross-border wallet and merchant payments through TerraPay's Xend network</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom and Airtel link mobile money networks to open three million merchants across six markets](https://fintechmagazine.africa/2026/12/19/safaricom-and-airtel-link-mobile-money-networks-to-open-three-million-merchants-across-six-markets/)** — Fintech Magazine Africa, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Rival wallets open to each other across six markets over TerraPay; over three million merchants, no extra customer fee.
 
 </div>
 
@@ -1077,6 +1085,20 @@ Stanley Ndebvu of Mzuzu University has released a Chichewa speech corpus on Hugg
 **[Teaching AI Chichewa: how a language data trust unlocked 13,000 hours of audio data in Malawi](https://blogs.worldbank.org/en/opendata/teaching-ai-chichewa--how-a-language-data-trust-unlocked-13-000-)** — World Bank (Data Blog), 17 December 2026
 
 Malawi's Chichewa language data trust now holds more than 13,000 hours of licensed audio. It has 17 content agreements, the World Bank reported on 17 December 2026. Two AI developers have early access. They must release their models openly.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Critical minerals data portal (Malawi University of Science and Technology)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malawi University develops open-access critical minerals data portal to support mining investment](https://techreviewafrica.com/news/8933/malawi-university-develops-open-access-critical-minerals-data-portal-to-support-mining-investment)** — Tech Review Africa, 21 December 2026
+
+MUST building open portal on mineral deposits, value and uses; project includes energy-needs study.
 
 </div>
 
