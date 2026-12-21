@@ -1,12 +1,12 @@
 ---
 title: Congo: status report
-compiled: 2026-12-19
+compiled: 2026-12-21
 place: COG
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 4
-sources_cited: 230
+sources_cited: 232
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -75,7 +75,7 @@ An [ARPCE survey over July and August 2025 found SIM cards being sold with no id
 
 [The finance minister presented the digitalisation of the revenue agencies as a demand the president set out in his March 2026 election campaign](https://www.finances.gouv.cg/fr/articles/ouverture-du-copil-de-la-transformation-num%C3%A9rique-de-la-gestion-des-finances-publiques). [The minister said so when opening the committee steering the digital transformation of public finances](https://www.finances.gouv.cg/fr/articles/ouverture-du-copil-de-la-transformation-num%C3%A9rique-de-la-gestion-des-finances-publiques). [None of the governance index's public-perception indicators, which draw on Afrobarometer surveys, carry data for Congo](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-cg.pdf). [A government minister said in October 2025 that the prerequisites for biometric voter registration had not been met](https://societe.cg/actualites/gouvernance-electorale-reduire-les-couts-des-frais-de-participation-aux-differents-scrutins/).
 
-[Network measurements logged a nation-scale internet outage on the 15 March 2026 presidential election day, after a three-day blackout around the 2021 vote](https://www.telecoms.com/telecoms-law/internet-goes-down-in-congo-in-time-for-the-election). [The telecoms regulator made no statement on it](https://www.telecoms.com/telecoms-law/internet-goes-down-in-congo-in-time-for-the-election). [In December 2026 the communication minister told the Senate the government would answer online disinformation with a 2022 law extending the press council's remit to social media, public education, and reporting channels with Facebook and TikTok](https://www.adiac-congo.com/content/questions-orales-avec-debat-au-senat-le-gouvernement-rassure-face-aux-interpellations-172853).
+[Internet traffic from Congo fell to near zero for about 60 hours from 15 March 2026, the presidential election day, on Cloudflare's measurements](https://blog.cloudflare.com/q1-2026-internet-disruption-summary/). [A three-day blackout had accompanied the 2021 vote](https://www.telecoms.com/telecoms-law/internet-goes-down-in-congo-in-time-for-the-election). [The authorities gave no official explanation for the 2026 cut](https://blog.cloudflare.com/q1-2026-internet-disruption-summary/), and [the telecoms regulator made no statement on it](https://www.telecoms.com/telecoms-law/internet-goes-down-in-congo-in-time-for-the-election). [In December 2026 the communication minister told the Senate the government would answer online disinformation with a 2022 law extending the press council's remit to social media, public education, and reporting channels with Facebook and TikTok](https://www.adiac-congo.com/content/questions-orales-avec-debat-au-senat-le-gouvernement-rassure-face-aux-interpellations-172853).
 
 ## Finance
 
@@ -388,7 +388,7 @@ In April 2022 [implementation was still under way](https://www.dropbox.com/s/wav
 
 In August 2025 Airtel Congo and Wing Wah, a subsidiary of China's Southernpec, [agreed to deploy Congo's first private industrial telecom network, serving the Banga Kayo oil field](https://www.connectingafrica.com/connectivity/airtel-congo-wing-wah-to-deploy-private-telecom-network). In February 2026 talks on modernising the Congo-Ocean Railway turned to [bringing in China's BeiDou satellite navigation system, with pilot projects proposed](https://techafricanews.com/2026/03/04/congo-modernizes-cfco-with-satellite-technology-in-partnership-with-china/).
 
-[On 25 November 2026 the Council of Ministers heard that the digital minister had signed, on a mission to China, the founding convention of the World Artificial Intelligence Cooperation Organization](https://sgg.cg/ccm/compte-rendu-cm-25-novembre-2026.pdf).
+[On 25 November 2026 the Council of Ministers heard that the digital minister had signed, on a mission to China, the founding convention of the World Artificial Intelligence Cooperation Organization](https://sgg.cg/ccm/compte-rendu-cm-25-novembre-2026.pdf). [The organisation's council closed its first plenary in Shanghai on 19 December 2026, and Kenya's government lists Congo among its ten African founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/).
 
 ### EU activities
 <!-- geopol.eu -->
