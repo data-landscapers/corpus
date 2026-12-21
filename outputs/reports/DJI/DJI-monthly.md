@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: DJI
 ledger_rows: 31
 not_held: 10
-record: 155ea54316b8
+record: 91ddbd91e7eb
 ---
 
 # News, Nov – Dec 2026
@@ -90,7 +90,7 @@ Djibouti opened the second African Official Gazettes Forum on 16 December 2026. 
 
 **[Clôture du Forum africain des journaux officiels 2026 : Sous le signe d’une information juridique moderne, accessible à tous](https://www.lanation.dj/cloture-du-forum-africain-des-journaux-officiels-2026-sous-le-signe-dune-information-juridique-moderne-accessible-a-tous/)** — La Nation, 20 December 2026
 
-29 countries, Djibouti Declaration, continental charter still in consultation; pooled data-centre and skills proposals.
+Djibouti's second African Official Gazettes Forum closed on Thursday 17 December 2026 with delegations from 29 countries. It produced a Djibouti Declaration, and a draft continental charter remains in consultation.
 
 </div>
 
@@ -248,7 +248,7 @@ Djibouti plans to connect 104 more public sites to fibre by December 2026, among
 
 **[Djibouti Telecom Still Has the Mobile Market to Itself 12 Years After Reform Talks Began](https://www.ecofinagency.com/news/2012-62035-djibouti-telecom-still-has-the-mobile-market-to-itself-12-years-after-reform-talks-began)** — Ecofin Agency, 20 December 2026
 
-Three new ISP licences, Djibouti Telecom still sole mobile operator; wholesale bandwidth USD 4/Mbps, twice Mombasa.
+A World Bank and IFC diagnostic from 2026 found that Djibouti Telecom remained in December the only mobile operator and the main supplier of internet transit. Wholesale bandwidth costs about USD 4 per Mbps a month, twice the USD 2 charged in Mombasa. Three internet providers have been newly licensed.
 
 </div>
 

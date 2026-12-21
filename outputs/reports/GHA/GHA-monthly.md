@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: GHA
 ledger_rows: 138
 not_held: 9
-record: 773fed0aa769
+record: 50e97deb31fc
 ---
 
 # News, Nov – Dec 2026
@@ -586,7 +586,7 @@ A MyJoyOnline opinion article puts Ghana's IPv6 adoption at 1.8% in October 2026
 
 **[A seven-layer forensic diagnostic of Ghana’s telecommunications sector and performance governance](https://www.myjoyonline.com/a-seven-layer-forensic-diagnostic-of-ghanas-telecommunications-sector-and-performance-governance/)** — MyJoyOnline, 20 December 2026
 
-IMANI brief on Ghana telecoms: MTN 73.67% share, GH¢518bn mobile money in Aug 2026, five governance fixes.
+IMANI Africa's policy brief says Ghana's telecoms regulation lacks verifiable performance data. It cites MTN Ghana's market share of 73.67 per cent, GH¢518 billion in mobile money transactions in August 2026 and GH¢15.07 billion in sector taxes and fees in 2025. It proposes open performance reporting, a Dig-Once law and audits of GIFEC. Only a summary of the brief was captured.
 
 </div>
 
@@ -600,7 +600,7 @@ IMANI brief on Ghana telecoms: MTN 73.67% share, GH¢518bn mobile money in Aug 2
 
 **[Government begins one-month nationwide 5G test ahead of 2027 rollout](https://www.ghanaweb.com/GhanaHomePage/business/Government-begins-one-month-nationwide-5G-test-ahead-of-2027-rollout-2066815)** — GhanaWeb, 20 December 2026
 
-Minister George orders NCA one-month live 5G test on all networks, directive issued 18 Dec; full rollout 2027.
+Ghana's communications minister, Samuel Nartey George, said on 19 December 2026 that he had directed the National Communications Authority the day before to run a one-month live 5G test across all networks. A full rollout is planned for 2027.
 
 </div>
 
@@ -2302,7 +2302,7 @@ The Ghana Statistical Service said it is rebasing gross domestic product from 20
 
 **[Ghana launches national air quality data hub to tackle pollution](https://gna.org.gh/2026/12/ghana-launches-national-air-quality-data-hub-to-tackle-pollution/)** — Ghana News Agency, 19 December 2026
 
-National air quality data hub launched by EPA and KNUST, Clean Air Fund-funded; 2025 regulations mandate national system.
+Ghana's Environmental Protection Agency launched a national air quality data hub on 19 December 2026, built with KNUST and funded by the Clean Air Fund. It consolidates monitoring data from institutions across the country and opens it to the public. Regulations of 2025 require a national system.
 
 </div>
 

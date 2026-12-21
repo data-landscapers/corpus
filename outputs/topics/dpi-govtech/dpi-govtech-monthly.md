@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 109523afe4a8
+record: be3b9b01ddcf
 ---
 
 # News, Nov – Dec 2026
@@ -577,6 +577,20 @@ President Wadagni told Benin's deputies in December 2026 that an automated platf
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">eTBénin treasury platform for public bodies' payments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Panne dans la délivrance des services publics : eTBénin : quand une plateforme du Trésor public ralentit des procédures dans l’administration](https://lepotentiel.bj/?p=91413)** — Le Potentiel, 18 December 2026
+
+Le Potentiel reported on 18 December 2026 that public bodies have complained for weeks of slowdowns on the Treasury's eTBenin platform. It must be used before a cheque is cashed. Delayed payments to suppliers and medicine purchases are among the effects. The latest complaints date from 16 December.
+
+</div>
+
+</div>
+
 ## Botswana
 
 <div class="monthly-story" markdown="1">
@@ -855,6 +869,22 @@ Chad's state mining company SONEMIC handed servers, interconnection equipment an
 **[Tchad : le ministère des Télécommunications équipe la DGCMP en matériel informatique](https://traceinfos.com/tchad-le-ministere-des-telecommunications-equipe-la-dgcmp-en-materiel-informatique/)** — TraceInfos, 15 December 2026
 
 Chad's telecoms ministry handed IT equipment to the public procurement control directorate on 15 December 2026, under the World Bank-financed PATN project. The directorate says the institutional framework for electronic procurement is final. Equipment, platform interconnection and training remain before the system operates.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fully online business creation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : le guichet unique digital pour la création d’entreprise officiellement lancé - Portail de la Renaissance du Tchad](https://portail.td/tchad-le-guichet-unique-digital-pour-la-creation-dentreprise-officiellement-lance/)** — Portail de la Renaissance du Tchad, 18 December 2026
+
+Chad started setting up a digital one-stop shop for company creation on 17 December 2026. Registration will be wholly online and the steps fall from 19 to four. The investment agency ANIE presented it during the Tchad Connexion 2030 plan week.
 
 </div>
 
@@ -1174,6 +1204,20 @@ The Assembly's president launched the "Horizon 2030" paperless programme on 15 D
 **[RDC : l’Assemblée nationale reçoit 780 ordinateurs pour accélérer sa transformation numérique à l’horizon 2030](https://acp.cd/nation/rdc-lassemblee-nationale-recoit-780-ordinateurs-pour-accelerer-sa-transformation-numerique-a-lhorizon-2030/)** — Agence Congolaise de Presse (ACP), 16 December 2026
 
 The National Assembly of the DR Congo launched a digitisation programme on 15 December 2026, aiming to work without paper by 2030. It received 780 of 1,000 planned computers and saw a demonstration of the Plenum sitting platform.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National mechanism for monitoring and evaluating government actions (MeSAG)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guylain Nyembo réceptionne des équipements avec l’UNICEF pour lancer le MeSAG](https://www.journaldekinshasa.com/guylain-nyembo-receptionne-des-equipements-avec-lunicef-pour-lancer-le-mesag/)** — Journal de Kinshasa, 18 December 2026
+
+The Democratic Republic of the Congo's Planning Ministry received IT equipment from UNICEF on 18 December 2026 to start the MeSAG mechanism for monitoring government action. MeSAG draws on the SISAG information system.
 
 </div>
 
@@ -2200,6 +2244,14 @@ Kenya is building a locally developed Single Window platform that gives civil se
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Govt to Launch New Unified Digital Platform Amid eCitizen Concerns](https://www.kenyans.co.ke/news/130406-govt-launch-taifa-one-platform-unify-all-govt-systems)** — Kenyans.co.ke, 18 December 2026
+
+Kenya's ICT ministry announced Taifa One on 18 December 2026, a unified government platform with one sign-in and a second factor. Access can be withdrawn across systems within minutes, and the ICT Authority will run it as a shared service. The announcement came as claims about eCitizen security were circulating.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2547,6 +2599,14 @@ Madagascar's Ministry of Higher Education and Scientific Research has put its e-
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[E-COURRIER eto amin’ny MESUPRES : Mitohy ny fampiofanana](https://www.mesupres.gov.mg/actualites/detail/659)** — Ministère de l'Enseignement Supérieur et de la Recherche Scientifique (MESUPRES), 18 December 2026
+
+Madagascar's higher-education ministry trained university staff on its e-Courrier document platform from 11 to 18 December 2026. Anosy University is next.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2857,6 +2917,20 @@ Mauritania renewed its Microsoft licence contract by direct award for three year
 **[L’AN-ETAT présente une plateforme de suivi des recommandations des organes de contrôle](https://lequotidien.mr/lan-etat-presente-une-plateforme-de-suivi-des-recommandations-des-organes-de-controle/)** — Le Quotidien de Nouakchott, 9 December 2026
 
 Mauritania's digital agency AN-ETAT presented a platform for tracking the recommendations of oversight bodies to the steering committee of the anti-corruption strategy, chaired by the Prime Minister. It provides digital follow-up, coordination between departments and execution indicators.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital consular services platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Abidjan : l'ambassade de Mauritanie lance deux plateformes numériques pour les services consulaires et la diaspora](https://fr.madar.mr/actualites/mauritanie/mauritania-embassy-abidjan-two-digital-platforms-consular-services-diaspora-khadamati-20261218)** — Madar, 18 December 2026
+
+Mauritania's embassy in Abidjan announced two platforms on the Khadamati app on 18 December 2026, one for consular services and one for diaspora associations. They serve nationals in Côte d'Ivoire, Ghana, Liberia and Sierra Leone from 1 January 2027.
 
 </div>
 
@@ -3174,6 +3248,20 @@ Namibia's Prime Minister, Elijah Ngurare, asked government executive directors t
 **[Young Archivists with UNESCO’s Support Bring Namibia’s History into the Digital Age](https://www.unesco.org/en/articles/young-archivists-unescos-support-bring-namibias-history-digital-age)** — UNESCO, 16 December 2026
 
 Namibia's National Archives has digitised 130 of 188 boxes of its Administrator-General Collection, UNESCO reported on 16 December 2026. UNESCO supplied computers and scanners for the work.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jobseekers registered on the employment information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Namibia does not need to build a hiring system. It needs to switch one on](https://thebrief.com.na/2026/12/namibia-does-not-need-to-build-a-hiring-system-it-needs-to-switch-one-on/)** — The Brief, 18 December 2026
+
+A commentator in The Brief argued on 18 December 2026 that the Prime Minister's deadline of 31 March 2027 to fill funded public vacancies should be met on an existing recruitment platform. He would link it to the national jobseeker database, NIEIS. It had 227,319 registered by February 2025.
 
 </div>
 
@@ -3641,6 +3729,21 @@ SODAV, Senegal's copyright collecting society, presented one platform for managi
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sunu CSU health-coverage enrolment platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lancement de la plateforme ”Sunu CSU” pour faciliter l’enrôlement à la couverture maladie universelle - APS](https://aps.sn/lancement-de-la-plateforme-sunu-csu-pour-faciliter-lenrolement-a-la-couverture-maladie-universelle/)** — Agence de Presse Sénégalaise, 20 December 2026
+
+Senegal's universal health coverage agency, SNCSU, launched the Sunu CSU app on 19 December 2026. People can enrol themselves by phone, pay contributions and receive a virtual card.
+
+</div>
+
+</div>
+
 ## Seychelles
 
 <div class="monthly-story" markdown="1">
@@ -3837,6 +3940,20 @@ The director general of the Mogadishu Port Authority argued in December 2026 tha
 **[Somalia’s parliament embraces digital technology to improve transparency](https://www.trtafrika.com/english/article/3afaba563bda)** — TRT Afrika, 18 December 2026
 
 Somalia's lower house has introduced electronic voting, microphones at members' seats and unified live-streaming of proceedings. TRT Afrika reported the changes on 18 December 2026 as part of the Speaker's first 100 days. Members previously voted by raising their hands.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital systems linking police stations and command</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia to Expand Digital Police Systems Nationwide to Curb Abuses](https://www.dawan.africa/news/somalia-to-expand-digital-police-systems-nationwide-to-curb-abuses)** — Dawan Africa, 20 December 2026
+
+On 20 December 2026 President Hassan Sheikh Mohamud called for digital systems linking police stations and command centres to be extended across the country. He said they would let operations be monitored and officers held to account.
 
 </div>
 
@@ -4753,6 +4870,14 @@ ICT minister Tatenda Mavetera set targets for Zimbabwe's postal operator at its 
 **[Motorists set for one-stop vehicle compliance disc in major shake-up](https://newshour.co.zw/motorists-set-for-one-stop-vehicle-compliance-disc-in-major-shake-up/)** — News Hour, 13 December 2026
 
 Zimbabwe's road administration, ZINARA, plans one disc with a QR code for vehicle licence, insurance and radio licence, paid through its own e-wallet. Rollout is expected by March 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zinara Unified Vehicle Disc Launched | The Times Zim](https://thetimeszim.com/article/zinara-unified-vehicle-compliance-disc-licence-insurance-radio)** — The Times Zim, 18 December 2026
+
+Zinara unveiled a Unified Compliance Disc in Masvingo on 17 December 2026. It combines the vehicle licence, motor insurance and ZBC radio licence, with QR verification. Reports differ on whether it applies at once or from 2027.
 
 </div>
 

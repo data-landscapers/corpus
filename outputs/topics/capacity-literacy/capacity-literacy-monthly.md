@@ -1,10 +1,10 @@
 ---
 title: Literacy — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: capacity.literacy
 places: BFA; CPV; COG; CIV; COD; EGY; GAB; GMB; GHA; GIN; KEN; LBR; MDG; MWI; MUS; MOZ; NGA; SEN; SLE; ZAF; SDN; TGO; UGA; ZMB
-record: 042ddaecce58
+record: b3475e4f7324
 ---
 
 # News, Nov – Dec 2026

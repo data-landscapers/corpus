@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: dpi.registry
 places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; TUN; UGA; ZWE
-record: fac8fe8e9c90
+record: f5f429d090ac
 ---
 
 # News, Nov – Dec 2026
@@ -368,6 +368,20 @@ Comoros' investment promotion agency presented an online business-registration w
 **[Congo Expands Digital Monitoring to New Areas of Commercial Activity](https://www.ecofinagency.com/news-digital/1012-61698-congo-expands-digital-monitoring-to-new-areas-of-commercial-activity)** — Ecofin Agency, 10 December 2026
 
 Congo's trade ministry set out plans on 8 December 2026 for five digital platforms, including a traders' register, an import-export counter and price monitoring. No date was given for them to start operating.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Land transport directorate digital hub and national vehicle-registration file</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Direction générale des transports terrestres : consolider les acquis](https://www.adiac-congo.com/content/direction-generale-des-transports-terrestres-consolider-les-acquis-172870)** — Les Dépêches de Brazzaville, 19 December 2026
+
+On 19 December 2026 the outgoing head of the Republic of the Congo's road transport directorate listed its achievements. They are the Brazzaville licence and registration hub, zero-cash payments and a national vehicle register.
 
 </div>
 
@@ -1112,6 +1126,7 @@ Nigeria's maritime agency NIMASA will end manual ship registration for new appli
 Senegal's Justice Minister, Moussa Sarr, agreed on 10 November 2026 to deploy APIX's online company-creation platform in the courts, APAnews reports. The court registries that keep the RCCM trade and movable-credit register would be interconnected with other agencies, so that a company can be created in hours. He asked for a governance framework that brings together the institutions involved.
 
 </div>
+
 
 </div>
 

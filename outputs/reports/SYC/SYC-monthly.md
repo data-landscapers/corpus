@@ -1,11 +1,11 @@
 ---
 title: Seychelles — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: SYC
 ledger_rows: 25
 not_held: 6
-record: 8be67080b30d
+record: a323de281524
 ---
 
 # News, Nov – Dec 2026
@@ -86,7 +86,7 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 **[Seychelles launches five-year roadmap to drive ‘Smart Island Nation’ vision](https://www.nation.sc/articles/33668/seychelles-launches-five-year-roadmap-to-drive-smart-island-nation-vision)** — Seychelles Nation, 19 December 2026
 
-Seychelles launches Digital and AI Strategy 2026-2031 with World Bank Group; free lede only.
+Seychelles launched its Digital and Artificial Intelligence Strategy 2026-2031 in the week to 19 December 2026. The five-year roadmap was prepared with the World Bank Group.
 
 </div>
 

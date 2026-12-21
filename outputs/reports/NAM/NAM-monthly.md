@@ -1,11 +1,11 @@
 ---
 title: Namibia — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: NAM
 ledger_rows: 62
 not_held: 8
-record: 7ccd2d6e96b9
+record: 166f2e9f936a
 ---
 
 # News, Nov – Dec 2026
@@ -842,7 +842,7 @@ Namibia's National Archives has digitised 130 of 188 boxes of its Administrator-
 
 **[Namibia does not need to build a hiring system. It needs to switch one on](https://thebrief.com.na/2026/12/namibia-does-not-need-to-build-a-hiring-system-it-needs-to-switch-one-on/)** — The Brief, 18 December 2026
 
-Opinion: meet 31 March 2027 public-vacancy deadline on an existing platform linked to NIEIS (227,319 jobseekers, 2025).
+A commentator in The Brief argued on 18 December 2026 that the Prime Minister's deadline of 31 March 2027 to fill funded public vacancies should be met on an existing recruitment platform. He would link it to the national jobseeker database, NIEIS. It had 227,319 registered by February 2025.
 
 </div>
 
@@ -906,7 +906,7 @@ The Ayre Think Tank's 2026 Commonwealth Youth AI Readiness Index ranks Namibia 3
 
 **[Don’t just consume, create and spark Namibia’s tech boom](https://neweralive.na/dont-just-consume-create-and-spark-namibias-tech-boom/)** — New Era, 18 December 2026
 
-Opinion by a Namibian software firm manager: use public ICT procurement to build local IP, ICT sector grew 10.7% (2025).
+In an opinion piece of 18 December 2026 in New Era, a Namibian software manager argued that public ICT procurement should buy local capability. He cited growth of 10.7% in the information and communication sector in 2025. The economy grew 1.7%.
 
 </div>
 

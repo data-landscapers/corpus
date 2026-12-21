@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: NGA
 ledger_rows: 209
 not_held: 7
-record: 94fb180cb9ac
+record: 67db0ead83a5
 ---
 
 # News, Nov – Dec 2026
@@ -146,7 +146,7 @@ Nigeria's National Council on Communications, Innovation and Digital Economy hel
 
 **[NITDA Moves to End Fragmented ICT Projects Across Federal MDAs](https://techeconomy.ng/nitda-moves-to-end-fragmented-ict-projects)** — Techeconomy, 19 December 2026
 
-NITDA proposes permanent voluntary council of federal MDA ICT heads, NITDA as secretariat, to curb duplicated systems.
+Nigeria's NITDA proposed a permanent, voluntary and advisory platform for the heads of ICT in federal ministries, departments and agencies, reported on 19 December 2026. NITDA would act as secretariat. The platform would cover cybersecurity, IT project clearance, cloud and interoperability.
 
 </div>
 
@@ -154,7 +154,7 @@ NITDA proposes permanent voluntary council of federal MDA ICT heads, NITDA as se
 
 **[NITDA Moves To Establish Permanent ICT Coordination Platform Across MDAs](https://www.cyberera.com.ng/nitda-moves-to-establish-permanent-ict-coordination-platform-across-mdas/)** — Cyberera, 20 December 2026
 
-NITDA proposes a permanent coordination committee of federal MDA ICT heads, with itself as secretariat.
+Nigeria's NITDA proposed in December 2026 a permanent platform for heads of ICT departments in federal ministries, departments and agencies. NITDA would act as secretariat, with the aim of curbing fragmented digital-government initiatives.
 
 </div>
 
@@ -1352,7 +1352,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[MTN Nigeria eyes up to N1.5trn infrastructure push in 2027](https://businessday.ng/technology/article/mtn-nigeria-eyes-up-to-n1-5trn-infrastructure-push-in-2027/)** — BusinessDay, 19 December 2026
 
-MTN Nigeria: record ~N1.3trn capex in 2026; 2027 outlay up 10-15 percent, to as much as N1.5trn.
+MTN Nigeria's chief executive told Vice President Shettima that infrastructure spending will rise 10 to 15 percent in 2027, to as much as N1.5 trillion. This was reported on 19 December 2026. Spending in 2026 was a record of about N1.3 trillion. Most of the 2027 total goes to fibre and coverage.
 
 </div>
 
@@ -3574,7 +3574,7 @@ The Central Bank of Nigeria expects its digital survey of subnational finances t
 
 **[African Development Bank and IATI convene seven African countries to improve development finance data](https://iatistandard.org/en/news/african-development-bank-and-iati-convene-seven-african-countries-to-improve-development-finance-data/)** — International Aid Transparency Initiative, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
 
-IATI Africa Dialogue Workshop, Pretoria 15-16 Dec 2026: seven countries set data needs; IATI quality dashboard due 2027.
+The African Development Bank and the International Aid Transparency Initiative met officials from seven African countries in Pretoria on 15 and 16 December 2026. The countries set out what they need from published development-finance data. IATI expects its data quality dashboard in 2027.
 
 </div>
 
@@ -3698,7 +3698,7 @@ Nigeria's North East Development Commission is seeking consultants to establish 
 
 **[EU eyes bigger investment role in Nigeria, seeks strategic partnership](https://guardian.ng/business-services/eu-eyes-bigger-investment-role-in-nigeria-seeks-strategic-partnership/)** — The Guardian Nigeria, 18 December 2026
 
-EU proposes Strategic Comprehensive Partnership with Nigeria; talks expected 2027; EUR 1.156bn MIP 2021-2027 mapped.
+The European Union proposed a Strategic Comprehensive Partnership with Nigeria in Abuja on 18 December 2026, with formal negotiations expected in 2027. It cited EUR 1.156 billion mapped under the 2021-2027 indicative programme and EUR 1.438 billion in EIB facilities. Technology is one of several listed areas, and no digital allocation is stated.
 
 </div>
 

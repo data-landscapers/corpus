@@ -1,10 +1,10 @@
 ---
 title: Innovation ecosystem — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: tech.innovate
 places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; COM; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; MWI; MRT; MUS; MAR; NAM; NER; NGA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB
-record: 515d568a8379
+record: 49bb8fea6984
 ---
 
 # News, Nov – Dec 2026

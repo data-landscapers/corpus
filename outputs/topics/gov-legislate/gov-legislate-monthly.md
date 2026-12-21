@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: gov.legislate
-places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 858c7bafd41f
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 767200acd521
 ---
 
 # News, Nov – Dec 2026
@@ -37,6 +37,8 @@ record: 858c7bafd41f
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#equatorial-guinea">Equatorial Guinea</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -818,6 +820,22 @@ Equatorial Guinea's Chamber of Deputies unanimously passed a digital communicati
 **[Discurso de Efua Asangono en la clausura del Segundo Periodo Ordinario de Sesiones del Parlamento 2026](https://www.guineaecuatorialpress.com/noticias/discurso_de_efua_asangono_en_la_clausura_del_segundo_periodo_ordinario_de_sesiones_del_parlamento_2026)** — Oficina de Información y Prensa de Guinea Ecuatorial, 1 December 2026
 
 The Senate president of Equatorial Guinea closed the parliamentary session in a speech reported on 1 December 2026. She urged training young people in artificial intelligence to protect cultural and linguistic sovereignty. She said the Senate unanimously passed the 2027 budget and hydrocarbons, mining and press freedom bills.
+
+</div>
+
+</div>
+
+## Eswatini
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Value Added Tax (Amendment) Act, 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Eswatini mandates e-invoicing & real-time VAT reporting](https://www.vatcalc.com/eswatini/eswatini-mandates-e-invoicing-real-time-vat-reporting/)** — VATCalc, 18 December 2026
+
+Eswatini enacted mandatory e-invoicing for specified suppliers through five tax amendment Acts assented on 10 November 2026. The VAT Amendment Act (No. 12 of 2026) and the ERS Amendment Act (No. 13 of 2026) are in force from 27 November 2026. The start date for e-invoicing is unconfirmed.
 
 </div>
 

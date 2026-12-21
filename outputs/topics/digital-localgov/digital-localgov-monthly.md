@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: digital.localgov
 places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; KEN; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; UGA
-record: 0b2b0a1aab20
+record: 65af7a87e8d8
 ---
 
 # News, Nov – Dec 2026
@@ -185,6 +185,22 @@ Comoros's finance ministry began network cabling of its 23 sites across the thre
 **[Un applicatif numérique annoncé pour faciliter les démarches administratives des populations à Bondoukou](https://www.aip.ci/cote-divoire-aip-un-applicatif-numerique-annonce-pour-faciliter-les-demarches-administratives-des-populations-a-bondoukou/)** — Agence Ivoirienne de Presse, 12 December 2026
 
 Bondoukou's mayor announced on 11 December 2026 a planned municipal app. It would take requests for documents such as birth extracts, accept payments to the Treasury and receive reports of local problems. No launch date was given.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SIGCOT integrated local-authority management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : le Trésor prépare la refonte de la comptabilité des collectivités](https://bifinances.com/actualites/cote-ivoire-tresor-refonte-comptabilite-collectivites-sigcot-decembre-2026)** — BI Finances, 18 December 2026
+
+Côte d'Ivoire's Treasury opened a three-day workshop at Grand-Bassam on 16 December 2026 to revise local-authority accounting rules and update the SIGCOT software. The decree on the local-government chart of accounts has not yet been signed.
 
 </div>
 
@@ -841,6 +857,22 @@ North Kordofan's revenue agency signed with several banks on 14 December 2026 to
 **[حكومة الخرطوم تقرر إيقاف التراسل الورقي واعتماد النظام الإلكتروني مطلع العام المقبل](https://almasarnews.com/59006-2/)** — Al Masar News, 10 December 2026
 
 Khartoum State's secretary-general has ordered all state units to stop paper correspondence from the start of 2027. Networked messaging and electronic archiving are to replace it.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[صحة الخرطوم تدشن نظام التراسل الإلكتروني إيذاناً ببدء التحول الرقمي بالوزارة.. - المسار نيوز | الأخبار من مصادرها](https://almasarnews.com/546565-4/)** — Al Masar News, 18 December 2026
+
+Khartoum State's health ministry launched an electronic correspondence system on 18 December 2026, ending paper letters under a state government directive. The first official letter has been sent through it.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[586 Electronic Correspondence Issued During the First Week of the Trial in Khartoum State](https://sudanhorizon.com/586-electronic-correspondence-issued-during-the-first-week-of-the-trial-in-khartoum-state/)** — Sudan Horizon, 19 December 2026
+
+Khartoum State's pilot electronic correspondence and archiving system issued 586 items from 56 units in its first week, reported on 19 December 2026. The state aims for electronic transactions from 1 January.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: gov.protect
 places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; TZA; TGO; TUN; UGA; ZMB
-record: b64ae1f1d44d
+record: fe63f898e80f
 ---
 
 # News, Nov – Dec 2026
@@ -130,6 +130,20 @@ The eight councillors of Benin's Personal Data Protection Authority (APDP) were 
 **[Travaux budgétaires à l’Assemblée nationale : L'Apdp réclame 785 millions F Cfa supplémentaires](https://www.lanation.bj/actualites/travaux-budgetaires-a-lassemblee-nationale-lapdp-reclame-785-millions-f-cfa-supplementaires)** — La Nation, 1 December 2026
 
 Benin's data protection authority, the Apdp, presented its 2027 budget to the National Assembly's budget committee. The framework letter allows FCFA 1,077,277,000, while the authority puts its needs at FCFA 1,862,348,000. It asked deputies for the FCFA 785,071,000 difference to fund a nine-axis 2027 strategic plan.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cotonou city hall website privacy policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Politique de confidentialité | Mairie de Cotonou](https://cotonou.mairie.bj/politique-de-confidentialite)** — Commune de Cotonou, 18 December 2026
+
+Cotonou city hall published a privacy notice on 18 December 2026 under Benin's digital code. It states that the site uses no cookies and keeps data for one year, and it sends complaints to the data protection authority, APDP.
 
 </div>
 
@@ -589,6 +603,14 @@ Kenya's nominee for Data Commissioner, Lydia Sitienei Chelagat, appeared for vet
 **[Kenya: Parliament Approves Lydia Sitieinei's Appointment As Data Commissioner](https://allafrica.com/stories/202612020167.html)** — Capital FM (via allAfrica), 2 December 2026
 
 Kenya's Parliament has approved Lydia Sitienei as the new Data Commissioner. She will head the Office of the Data Protection Commissioner, which regulates the processing of personal data and investigates privacy complaints.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ruto appoints Lydia Sitieinei as new data commissioner](https://the-star.co.ke/news/2026-12-19-ruto-appoints-lydia-sitieinei-as-new-data-commissioner)** — The Star (Kenya), 19 December 2026
+
+Kenya's President appointed Lydia Sitieinei as Data Commissioner for a single six-year term in Gazette Notice 19485 of 18 December 2026. She succeeds Immaculate Kassait, the first commissioner, who was appointed in November 2020.
 
 </div>
 
@@ -1409,6 +1431,14 @@ Togo's identification agency, ANID, published a data protection policy in force 
 **[État civil : l'IPDCP soumet son guide pratique de protection des données à caractère personnel à la validation des acteurs](https://ipdcp.tg/etat-civil-lipdcp-soumet-son-guide-pratique-de-protection-des-donnees-a-caractere-personnel-a-la-validation-des-acteurs/)** — Instance de Protection des Données à Caractère Personnel, 15 December 2026
 
 Togo's data protection authority, the IPDCP, opened a three-day workshop in Blitta-Gare on 15 December 2026. The workshop is to validate a data protection guide for civil registry offices. The draft sets out Law 2019-014 and good practice. Adoption and nationwide distribution follow.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Protection des données personnelles au Togo : Un guide pratique à l’usage des acteurs de l’état civil validé](https://atop.tg/protection-des-donnees-personnelles-au-togo-un-guide-pratique-a-lusage-des-acteurs-de-letat-civil-valide/)** — Agence Togolaise de Presse, 18 December 2026
+
+Togo's data protection authority, IPDCP, and the civil-registration agency ANFCT validated a personal-data guide for civil-registration actors at a workshop in Blitta-Gare. The workshop ran on 15 to 17 December 2026. The guide has two parts: the legal and institutional framework, and data processing in civil registration.
 
 </div>
 

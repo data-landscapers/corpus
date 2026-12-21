@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: TCD
 ledger_rows: 40
 not_held: 23
-record: fcf8acc9b32b
+record: e696ed7e05f0
 ---
 
 # News, Nov – Dec 2026
@@ -556,7 +556,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[Tchad : le guichet unique digital pour la création d’entreprise officiellement lancé - Portail de la Renaissance du Tchad](https://portail.td/tchad-le-guichet-unique-digital-pour-la-creation-dentreprise-officiellement-lance/)** — Portail de la Renaissance du Tchad, 18 December 2026
 
-Digital company-creation one-stop shop launched 17 Dec 2026; steps cut from 19 to four.
+Chad started setting up a digital one-stop shop for company creation on 17 December 2026. Registration will be wholly online and the steps fall from 19 to four. The investment agency ANIE presented it during the Tchad Connexion 2030 plan week.
 
 </div>
 

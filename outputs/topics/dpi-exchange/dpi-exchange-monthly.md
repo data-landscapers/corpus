@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: dpi.exchange
-places: DZA; BEN; BDI; CMR; CPV; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 5d28f3aa342c
+places: DZA; BEN; BDI; CMR; CPV; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; ZMB; ZWE
+record: 108baaf5bb8e
 ---
 
 # News, Nov – Dec 2026
@@ -59,6 +59,8 @@ record: 5d28f3aa342c
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#namibia">Namibia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#niger">Niger</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -419,6 +421,14 @@ The DRC began work on a National Trade Hub at a Kinshasa workshop on 18 December
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[RDC-Tunisie : signature d’un mémorandum d’entente portant sur l’instauration du Hub national du commerce](https://acp.cd/economie/rdc-tunisie-signature-dun-memorandum-dentente-portant-sur-linstauration-du-hub-national-du-commerce/)** — Agence Congolaise de Presse, 19 December 2026
+
+The Democratic Republic of the Congo's foreign trade minister signed a memorandum with Tunisia's Addinn Group on 19 December 2026. It sets up a National Trade Hub and a National Trade Observatory. They connect existing digital trade platforms. The arrangement is to be written into the Commercial Code.
+
+</div>
+
 </div>
 
 ## Egypt
@@ -518,6 +528,20 @@ Egypt's statistics agency CAPMAS and the National Council for Human Rights met o
 **[الحكومة المصرية تستهدف ربط منصات «العمل» و«تطوير التعليم» إلكترونيًا لتأهيل الشباب للعمل بالخارج](https://www.fintechgate.net/260471)** — FinTech Gate, 17 December 2026
 
 Egypt's labour ministry and Education Development Fund agreed on 17 December 2026 to link their platforms and share databases under data-protection rules. A joint committee will draft a memorandum of understanding.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistics agency unified data-exchange platform with government bodies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الإحصاء: إنشاء منصة موحدة لتبادل البيانات مع الجهات الحكومية](https://www.vetogate.com/5795289)** — VetoGate, 20 December 2026
+
+The head of Egypt's statistics agency CAPMAS spoke at an ESCWA regional workshop in Cairo that opened on 20 December 2026. He said the agency is building a unified platform for exchanging data with government bodies.
 
 </div>
 
@@ -875,6 +899,22 @@ Namibia's works and transport minister told parliament that Walvis Bay's contain
 **[GIPF and NamRA to develop secure digital interface for pension and tax data](https://technews.com.na/2026/12/09/gipf-and-namra-to-develop-secure-digital-interface-for-pension-and-tax-data/)** — TechNews Namibia, 9 December 2026
 
 Namibia's government pension fund and revenue agency agreed on 9 December 2026 to build a secure link between their systems. It will replace manual exchange of tax and pension records; no cost, timeline or data protection measures were disclosed.
+
+</div>
+
+</div>
+
+## Niger
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Centralised soil-fertility data platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Making Soil Fertility Data More Accessible to Farmers](https://ifdc.org/2026/12/18/niger-validates-national-roadmap/)** — International Fertilizer Development Center (IFDC), 18 December 2026
+
+Niger's agriculture ministry and the IFDC-led Soil Values programme validated a national soil-fertility roadmap in Zinder on 3 December 2026. Its fourth priority is a central soil-data platform and a national coordination mechanism. The platform is still at the planning stage.
 
 </div>
 

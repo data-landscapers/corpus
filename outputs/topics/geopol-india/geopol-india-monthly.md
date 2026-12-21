@@ -1,16 +1,18 @@
 ---
 title: India activities — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: geopol.india
-places: MUS
-record: b778f563e14f
+places: MUS; MAR
+record: 870f6316b8e2
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#mauritius">Mauritius</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#morocco">Morocco</a>
 </nav>
 
 ## Mauritius
@@ -41,6 +43,22 @@ Mauritius and India signed a memorandum on 10 December 2026 for a disaster early
 **[Situations d’urgence : Des alertes sur téléphone portable bientôt opérationnelles](https://lexpress.mu/s/des-alertes-sur-telephone-portable-bientot-operationnelles-565760)** — L'Express (Maurice), 12 December 2026
 
 Mauritius is testing a cell broadcast system that sends emergency alerts to all mobile phones in an area. The test messages are in English and French.
+
+</div>
+
+</div>
+
+## Morocco
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Indian cooperation on instant payments and digital identity (UPI and Aadhaar)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Paiements numériques : le Maroc étudie le modèle indien UPI](https://www.lodj.ma/Paiements-numeriques-le-Maroc-etudie-le-modele-indien-UPI_a197793.html)** — L'ODJ, 20 December 2026
+
+Morocco expressed interest in India's UPI instant-payment system and Aadhaar digital identity at talks in New Delhi in December 2026. The stage is exploratory and no deployment has been announced.
 
 </div>
 

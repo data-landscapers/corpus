@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: MOZ
 ledger_rows: 76
 not_held: 15
-record: 46227219e425
+record: 69646b32087f
 ---
 
 # News, Nov – Dec 2026
@@ -1346,7 +1346,7 @@ Mozambique's Education Ministry discussed a partnership with the Machel Fidus as
 
 **[Governo e Vodacom estabelecem cooperação para ampliar acesso dos professores às tecnologias digitais](https://integritymagazine.co.mz/arquivos/76956)** — Integrity Magazine, 19 December 2026
 
-Education ministry-Vodacom deal: subsidised smartphones and data for teachers; 8-12 week pilot before rollout.
+Mozambique's Ministry of Education and Culture signed a cooperation agreement with Vodacom, reported on 19 December 2026, covering connectivity, device purchase, financial services and benefits for teachers. An eight to 12 week pilot comes before any national roll-out.
 
 </div>
 

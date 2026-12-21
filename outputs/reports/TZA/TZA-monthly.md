@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: TZA
 ledger_rows: 86
 not_held: 4
-record: c93e38ce73ca
+record: d683d655e659
 ---
 
 # News, Nov – Dec 2026
@@ -1558,7 +1558,7 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 **[Building STEM Pathways from School to DIGITAL and Innovation Ecosystems for Girls in Kigoma Tanzania - Enabel - Belgian Agency for International Cooperation](https://www.enabel.be/grants/building-stem-pathways-in-kigoma/)** — Enabel, 18 December 2026
 
-Enabel call for proposals: EUR 50,000-75,000 grants, girls' digital STEM pathways in Kigoma; closes 18 Feb 2027.
+Enabel opened a call for proposals for grants of EUR 50,000 to 75,000 for girls' digital STEM pathways in Kigoma, Tanzania. Proposals close on 18 February 2027.
 
 </div>
 

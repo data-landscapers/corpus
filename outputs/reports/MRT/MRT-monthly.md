@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: MRT
 ledger_rows: 41
 not_held: 2
-record: e8136a16e980
+record: b925267d3a87
 ---
 
 # News, Nov – Dec 2026
@@ -544,7 +544,7 @@ Mauritania's digital agency AN-ETAT presented a platform for tracking the recomm
 
 **[Abidjan : l'ambassade de Mauritanie lance deux plateformes numériques pour les services consulaires et la diaspora](https://fr.madar.mr/actualites/mauritanie/mauritania-embassy-abidjan-two-digital-platforms-consular-services-diaspora-khadamati-20261218)** — Madar, 18 December 2026
 
-Mauritania embassy in Abidjan: two Khadamati platforms for consular services and diaspora from 1 January 2027.
+Mauritania's embassy in Abidjan announced two platforms on the Khadamati app on 18 December 2026, one for consular services and one for diaspora associations. They serve nationals in Côte d'Ivoire, Ghana, Liberia and Sierra Leone from 1 January 2027.
 
 </div>
 

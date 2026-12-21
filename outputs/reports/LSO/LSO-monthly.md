@@ -1,11 +1,11 @@
 ---
 title: Lesotho — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: LSO
 ledger_rows: 20
 not_held: 4
-record: 34d62f67cc6f
+record: 5344a0ed8c8a
 ---
 
 # News, Nov – Dec 2026
@@ -376,7 +376,7 @@ The Lesotho Times reported on 17 December 2026 that the preliminary 2026 census 
 
 **[Digital transformation and artificial intelligence readiness assessment (H/F)](https://expertise-france.gestmax.fr/16953/1/digital-transformation-and-artificial-intelligence-readiness-assessment-h-f/fr_FR)** — Expertise France, 18 December 2026
 
-15-day expert call on Lesotho statistics system digital and AI readiness for NSDS III; closes 18 Jan 2027.
+Expertise France posted a call on 18 December 2026 for an expert to assess the digital and AI readiness of Lesotho's statistical system over 15 days. The work feeds the third national statistics strategy. Applications close on 18 January 2027.
 
 </div>
 

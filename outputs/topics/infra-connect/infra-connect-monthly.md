@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 85eb479332c1
+record: fe9ed65c2a17
 ---
 
 # News, Nov – Dec 2026
@@ -750,6 +750,20 @@ Djibouti plans to connect 104 more public sites to fibre by December 2026, among
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wholesale internet bandwidth price</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Djibouti Telecom Still Has the Mobile Market to Itself 12 Years After Reform Talks Began](https://www.ecofinagency.com/news/2012-62035-djibouti-telecom-still-has-the-mobile-market-to-itself-12-years-after-reform-talks-began)** — Ecofin Agency, 20 December 2026
+
+A World Bank and IFC diagnostic from 2026 found that Djibouti Telecom remained in December the only mobile operator and the main supplier of internet transit. Wholesale bandwidth costs about USD 4 per Mbps a month, twice the USD 2 charged in Mombasa. Three internet providers have been newly licensed.
+
+</div>
+
+</div>
+
 ## DR Congo
 
 <div class="monthly-story" markdown="1">
@@ -1218,6 +1232,34 @@ MyJoyOnline reported on 17 December 2026 that Ghana accepted all nine recommenda
 **[Why Ghana’s internet keeps asking if you are a robot](https://www.myjoyonline.com/why-ghanas-internet-keeps-asking-if-you-are-a-robot/)** — MyJoyOnline, 19 December 2026
 
 A MyJoyOnline opinion article puts Ghana's IPv6 adoption at 1.8% in October 2026, citing APNIC Labs. It says MTN, Telecel and AT measure zero, leaving many users to share internet addresses and face repeated security checks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dominant operator's mobile market share</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[A seven-layer forensic diagnostic of Ghana’s telecommunications sector and performance governance](https://www.myjoyonline.com/a-seven-layer-forensic-diagnostic-of-ghanas-telecommunications-sector-and-performance-governance/)** — MyJoyOnline, 20 December 2026
+
+IMANI Africa's policy brief says Ghana's telecoms regulation lacks verifiable performance data. It cites MTN Ghana's market share of 73.67 per cent, GH¢518 billion in mobile money transactions in August 2026 and GH¢15.07 billion in sector taxes and fees in 2025. It proposes open performance reporting, a Dig-Once law and audits of GIFEC. Only a summary of the brief was captured.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nationwide 5G live test</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government begins one-month nationwide 5G test ahead of 2027 rollout](https://www.ghanaweb.com/GhanaHomePage/business/Government-begins-one-month-nationwide-5G-test-ahead-of-2027-rollout-2066815)** — GhanaWeb, 20 December 2026
+
+Ghana's communications minister, Samuel Nartey George, said on 19 December 2026 that he had directed the National Communications Authority the day before to run a one-month live 5G test across all networks. A full rollout is planned for 2027.
 
 </div>
 
@@ -2595,6 +2637,21 @@ Nigeria's telecoms regulator said at an Abuja briefing on 15 December 2026 that 
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN Nigeria infrastructure investment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN Nigeria eyes up to N1.5trn infrastructure push in 2027](https://businessday.ng/technology/article/mtn-nigeria-eyes-up-to-n1-5trn-infrastructure-push-in-2027/)** — BusinessDay, 19 December 2026
+
+MTN Nigeria's chief executive told Vice President Shettima that infrastructure spending will rise 10 to 15 percent in 2027, to as much as N1.5 trillion. This was reported on 19 December 2026. Spending in 2026 was a record of about N1.3 trillion. Most of the 2027 total goes to fibre and coverage.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -3584,6 +3641,20 @@ Togo's Lomé Data Center is 45% occupied, according to a digital ministry progre
 **[Togo’s Incoming International Mobile Call Traffic Drops 45% in One Year](https://www.togofirst.com/en/telecom/1512-20971-togo-s-incoming-international-mobile-call-traffic-drops-45-in-one-year)** — Togo First, 15 December 2026
 
 Incoming international call traffic on Togo's mobile networks fell 45.4% in the year to the third quarter of 2026, to 34.08 million minutes. Average daily mobile data use per subscriber rose 67% to 142 MB. The figures come from the regulator, ARCEP.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public contract for digital infrastructure in five cities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Infrastructures numériques : Yas décroche un gros contrat](https://www.republicoftogo.com/toutes-les-rubriques/high-tech/infrastructures-numeriques-yas-decroche-un-gros-contrat)** — République Togolaise, 19 December 2026
+
+Yas Togo, controlled by Axian, won a share of a EUR 78.8 million public contract for digital infrastructure in five Togolese cities. Engelvin and Teolis share it. The report is dated 19 December 2026 and does not state the award date.
 
 </div>
 

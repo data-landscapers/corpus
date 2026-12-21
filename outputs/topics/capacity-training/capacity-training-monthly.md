@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: cb124fc2be9a
+record: ad875a5a173b
 ---
 
 # News, Nov – Dec 2026
@@ -872,6 +872,20 @@ The University of Nairobi and China's Fujian University of Technology ran a two-
 **[Smart Africa Partners Kenya School of Government to Train 500 Public Officials](https://techafricanews.com/2026/12/14/smart-africa-kenya-school-government-train-500-public-officials/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Smart Africa's Digital Academy and the Kenya School of Government signed a five-year agreement in Nairobi in December 2026. They plan to train 500 public officials in 2027, in areas including digital public infrastructure and artificial intelligence.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI-supported digital skills training standards (UK grant to the African Telecommunications Union)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UK Grant Puts Africa’s Telecoms Union To Work On AI Training](https://cioafrica.co/uk-grant-puts-africas-telecoms-union-to-work-on-ai-training/)** — CIO Africa, 20 December 2026
+
+A consortium led by the African Telecommunications Union won a UK Foreign, Commonwealth and Development Office grant, signed in November 2026, to set standards for AI-supported digital-skills training in Kenya. The value has not been disclosed and the work ends on 31 March 2027. Training will run through Kenya's national, county and community digital hubs.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: data.statistics
 places: DZA; AGO; BEN; BWA; BFA; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: 8278c1e14e81
+record: fb68fc3edbe6
 ---
 
 # News, Nov – Dec 2026
@@ -130,6 +130,20 @@ Expertise France opened recruitment on 30 November 2026 for a transport data ana
 **[Elevage de ruminants en Afrique de l’Ouest et au Sahel: Vers une collecte harmonisée des données sur les performances du cheptel](https://lanation.bj/economie/elevage-de-ruminants-en-afrique-de-louest-et-au-sahel-vers-une-collecte-harmonisee-des-donnees-sur-les-performances-du-cheptel)** — La Nation, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 Livestock services from West Africa and the Sahel met at Grand-Popo in Benin on 15 December 2026. They met to validate a common FAO protocol for collecting herd performance data. The protocol was piloted in Borgou and Mono across nearly 6,000 households.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistical Performance Indicators score</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Statistics: Benin trails five WAEMU countries in World Bank assessment](https://bifinances.com/en/actualites/waemu-benin-statistical-performance-2025-world-bank)** — BI Finances, 19 December 2026
+
+Benin scored 65.65 out of 100 in the World Bank's 2025 Statistical Performance Indicators, released on 18 December 2026, sixth of eight WAEMU members. Senegal led with 82.94, and Benin's lowest pillar was data sources at 49.31.
 
 </div>
 
@@ -429,6 +443,9 @@ Ethiopia's rebased national accounts put 2024/25 GDP at 24.03 trillion birr, aga
 
 </div>
 
+
+
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">World Bank Modernizing Ethiopia's Statistical System project (P513304)</p>
@@ -524,6 +541,20 @@ Guinea opened a workshop on 9 December 2026 to validate an ILO-supported diagnos
 **[Census puts Lesotho's population at 2.09 million](https://lestimes.com/?p=92244)** — Lesotho Times, 17 December 2026
 
 The Lesotho Times reported on 17 December 2026 that the preliminary 2026 census counted 2,094,164 people, with growth of 0.41 percent against 0.67 percent for 2006 to 2016. The minister acknowledged problems with the country's first digital census.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Third National Strategy for the Development of Statistics (NSDS III)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital transformation and artificial intelligence readiness assessment (H/F)](https://expertise-france.gestmax.fr/16953/1/digital-transformation-and-artificial-intelligence-readiness-assessment-h-f/fr_FR)** — Expertise France, 18 December 2026
+
+Expertise France posted a call on 18 December 2026 for an expert to assess the digital and AI readiness of Lesotho's statistical system over 15 days. The work feeds the third national statistics strategy. Applications close on 18 January 2027.
 
 </div>
 

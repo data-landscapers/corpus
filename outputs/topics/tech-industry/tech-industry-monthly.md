@@ -1,10 +1,10 @@
 ---
 title: ICT Industry — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: tech.industry
-places: DZA; BEN; BWA; CMR; CPV; CIV; EGY; GNQ; SWZ; GMB; GIN; KEN; MDG; MAR; NGA; RWA; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
-record: b50ca664b537
+places: DZA; BEN; BWA; CMR; CPV; CIV; EGY; GNQ; SWZ; GMB; GIN; KEN; MDG; MAR; NAM; NGA; RWA; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
+record: 75751f015ea2
 ---
 
 # News, Nov – Dec 2026
@@ -37,6 +37,8 @@ record: b50ca664b537
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#namibia">Namibia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -437,6 +439,22 @@ Yas Group has signed Whale Cloud to modernise its operations and business suppor
 **[Présentation du projet de budget sectoriel 2027 du ministère de l’Intelligence artificielle, de la Transformation numérique et de la Réforme de l’administration devant la Chambre des conseillers](https://mmsp.gov.ma/fr/actualites/pr%C3%A9sentation-du-projet-de-budget-sectoriel-2027-du-minist%C3%A8re-de-l%E2%80%99intelligence-artificielle-de-la-transformation-num%C3%A9rique-et-de-la-r%C3%A9forme-de-l%E2%80%99administration-devant-la-chambre-des-conseillers)** — Ministère de l'Intelligence artificielle, de la Transformation numérique et de la Réforme de l'Administration, 24 November 2026
 
 On 24 November 2026, Morocco's AI and digital ministry presented its 2027 budget to the House of Councillors. Its 2027 plans include open-source national language models, more Jazari institutes and a 'Cloud First' policy. It put 2025 offshoring export receipts at MAD 27.08 billion, with 167,000 jobs.
+
+</div>
+
+</div>
+
+## Namibia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Information and communication sector growth</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Don’t just consume, create and spark Namibia’s tech boom](https://neweralive.na/dont-just-consume-create-and-spark-namibias-tech-boom/)** — New Era, 18 December 2026
+
+In an opinion piece of 18 December 2026 in New Era, a Namibian software manager argued that public ICT procurement should buy local capability. He cited growth of 10.7% in the information and communication sector in 2025. The economy grew 1.7%.
 
 </div>
 

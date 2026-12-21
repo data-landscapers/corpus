@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: MAR
 ledger_rows: 102
 not_held: 12
-record: ce40159a3cc8
+record: a87b640ad17b
 ---
 
 # News, Nov – Dec 2026
@@ -1832,7 +1832,7 @@ The EU Delegation set out a digital roadmap with Morocco running to 2031, at a m
 
 **[Paiements numériques : le Maroc étudie le modèle indien UPI](https://www.lodj.ma/Paiements-numeriques-le-Maroc-etudie-le-modele-indien-UPI_a197793.html)** — L'ODJ, 20 December 2026
 
-Morocco explores India's UPI and Aadhaar at New Delhi trade talks; exploratory stage only.
+Morocco expressed interest in India's UPI instant-payment system and Aadhaar digital identity at talks in New Delhi in December 2026. The stage is exploratory and no deployment has been announced.
 
 </div>
 

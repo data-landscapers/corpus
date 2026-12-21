@@ -1,11 +1,11 @@
 ---
 title: Congo — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: COG
 ledger_rows: 31
 not_held: 6
-record: 2ed333fc4374
+record: 7528131f0d63
 ---
 
 # News, Nov – Dec 2026
@@ -386,7 +386,7 @@ Congo's trade ministry set out plans on 8 December 2026 for five digital platfor
 
 **[Direction générale des transports terrestres : consolider les acquis](https://www.adiac-congo.com/content/direction-generale-des-transports-terrestres-consolider-les-acquis-172870)** — Les Dépêches de Brazzaville, 19 December 2026
 
-Outgoing DGTT head lists Brazzaville licence and registration hub, zero-cash payments, national vehicle register.
+On 19 December 2026 the outgoing head of the Republic of the Congo's road transport directorate listed its achievements. They are the Brazzaville licence and registration hub, zero-cash payments and a national vehicle register.
 
 </div>
 

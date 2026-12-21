@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: dpi.mis
 places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 1a89e9a96215
+record: ddb0a4922d8f
 ---
 
 # News, Nov – Dec 2026
@@ -379,6 +379,20 @@ The African Development Bank approved a €119.75 million budget-support loan to
 **[Côte d'Ivoire: African Development Bank Group approves €182 million to support agriculture and drinking water services amid global energy and fertiliser crisis](https://www.afdb.org/en/news-and-events/press-releases/cote-divoire-african-development-bank-group-99546)** — African Development Bank, 18 December 2026
 
 The African Development Bank approved €182.08 million in budget support to Côte d'Ivoire on 16 December 2026. The measures include a digital system for targeting aid to vulnerable smallholders. No separate amount is stated for the system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SIGESCOM public-property accounting system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP/ Administration publique: le déploiement du SIGESCOM franchit une nouvelle étape avec le suivi des biens](https://www.aip.ci/cote-divoire-aip-administration-publique-le-deploiement-du-sigescom-franchit-une-nouvelle-etape-avec-le-suivi-des-biens/)** — Agence Ivoirienne de Presse, 18 December 2026
+
+Côte d'Ivoire finished training asset managers on the asset-tracking module of SIGESCOM, its public-property accounting system, on 18 December 2026. It is the second of three modules, and the outflows module is due in 2027.
 
 </div>
 
@@ -1221,6 +1235,20 @@ Mauritania's rural development company, SONADER, signed a memorandum with the Di
 **[Ile Maurice: Des réformes engagées, des échéances en 2027](https://fr.allafrica.com/stories/202612130091.html)** — L'Express (allAfrica), 13 December 2026
 
 Mauritius's social security minister reports that about six million of 10.5 million archive pages have been digitised. A new online estimator for the State Age Pension has also drawn more than 700,000 visits.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Health Company Ltd</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PNQ – Projet e-Health : Rs 563 millions dépensées, quatre prolongations et un système toujours en attente de validation](https://www.lemauricien.com/actualites/politique/pnq-projet-e-health-rs-563-millions-depensees-et-une-quatrieme-prolongation-du-contrat-jusquau-15-mars-2027/726079/)** — Le Mauricien, 18 December 2026
+
+Mauritius's health minister told the National Assembly on 18 December 2026 that the e-Health project has cost Rs 563 million since 2022. The contract has been extended a fourth time, to 15 March 2027, and UNDP still manages it. USD 1,694,484 is withheld until delivery, and the Digital Health Agency, with 30 staff, has not yet taken over.
 
 </div>
 

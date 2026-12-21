@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: SLE
 ledger_rows: 53
 not_held: 4
-record: 1db8c29ada50
+record: 15a606224775
 ---
 
 # News, Nov – Dec 2026
@@ -420,7 +420,7 @@ The Governor of the Bank of Sierra Leone set out five fintech priorities at Inno
 
 **[2026 National Taxpayer Perception Survey: 87.8% Trust NRA, but Only 39.3% Believe Tax Revenue Is Used Responsibly](https://truthmedia.sl/2026-national-taxpayer-perception-survey-87-8-trust-nra-but-only-39-3-believe-tax-revenue-is-used-responsibly/)** — Truth Media, 18 December 2026
 
-Sierra Leone taxpayer survey: 87.8% of 2,600+ businesses trust the NRA, 39.3% think revenue is used responsibly.
+Sierra Leone's Budget Advocacy Network launched its 2026 National Taxpayer Perception Survey on 17 December 2026. Of more than 2,600 businesses, 87.8% trust the revenue authority and 39.3% believe revenue is used responsibly. Over 40% have low or no trust in electronic payment systems.
 
 </div>
 

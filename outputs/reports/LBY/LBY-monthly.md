@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: LBY
 ledger_rows: 50
 not_held: 3
-record: e103215000f8
+record: 8a15ce945d39
 ---
 
 # News, Nov – Dec 2026
@@ -284,7 +284,7 @@ A monitoring alert from VECERT Analyzer reported 71 defacements across 68 Libyan
 
 **[الهيئة الوطنية للأمن وسلامة المعلومات تكشف عن رصد هجوم سيبراني](https://lana.gov.ly/post.php?id=372546&lang=ar)** — Libyan News Agency (LANA), 20 December 2026
 
-Authority warns of cyberattack on Libya Telecom and Technology servers via Oracle Database flaws.
+Libya's National Information Security and Safety Authority warned on 18 December 2026 that it had detected a serious cyberattack on the servers of Libya Telecom and Technology. The attack exploited vulnerabilities in Oracle Database Server.
 
 </div>
 

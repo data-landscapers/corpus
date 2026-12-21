@@ -1,11 +1,11 @@
 ---
 title: Niger — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: NER
 ledger_rows: 26
 not_held: 1
-record: bb10a7cde558
+record: 06ae8a3149f9
 ---
 
 # News, Nov – Dec 2026
@@ -288,7 +288,7 @@ Niger's information systems agency, ANSI, is seeking firms to draft a 2027-2031 
 
 **[Making Soil Fertility Data More Accessible to Farmers](https://ifdc.org/2026/12/18/niger-validates-national-roadmap/)** — International Fertilizer Development Center (IFDC), 18 December 2026
 
-Niger validates soil-fertility roadmap in Zinder (3 Dec 2026); central data-sharing platform still at planning stage.
+Niger's agriculture ministry and the IFDC-led Soil Values programme validated a national soil-fertility roadmap in Zinder on 3 December 2026. Its fourth priority is a central soil-data platform and a national coordination mechanism. The platform is still at the planning stage.
 
 </div>
 

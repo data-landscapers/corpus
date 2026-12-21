@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 45fc2354c6a5
+record: bd092d0f5713
 ---
 
 # News, Nov – Dec 2026
@@ -2329,6 +2329,14 @@ Eight civil registry centres visited in Commune IV of Bamako have been using dig
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Contraventions de police : interdiction formelle du paiement en espèces](https://bamada.net/contraventions-de-police-interdiction-formelle-du-paiement-en-especes)** — Bamada.net (Ministère de la Sécurité et de la Protection civile, communiqué), 18 December 2026
+
+Mali's security ministry banned cash payment of police fines on 18 December 2026. Only Orange Money, Moov Money and TresorPay are allowed, under Decree 2024-0429 on digitalising public-service payments.
+
+</div>
+
 </div>
 
 ## Mauritania
@@ -3180,6 +3188,20 @@ The Governor of the Bank of Sierra Leone set out five fintech priorities at Inno
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Taxpayer trust in electronic tax payment systems (National Taxpayer Perception Survey)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2026 National Taxpayer Perception Survey: 87.8% Trust NRA, but Only 39.3% Believe Tax Revenue Is Used Responsibly](https://truthmedia.sl/2026-national-taxpayer-perception-survey-87-8-trust-nra-but-only-39-3-believe-tax-revenue-is-used-responsibly/)** — Truth Media, 18 December 2026
+
+Sierra Leone's Budget Advocacy Network launched its 2026 National Taxpayer Perception Survey on 17 December 2026. Of more than 2,600 businesses, 87.8% trust the revenue authority and 39.3% believe revenue is used responsibly. Over 40% have low or no trust in electronic payment systems.
+
+</div>
+
+</div>
+
 ## Somalia
 
 <div class="monthly-story" markdown="1">
@@ -3205,6 +3227,14 @@ Somalia's House of the People approved the federal government's 2025 audited acc
 **[Somali Banks Handle $2.4bn as Mobile Money Hits $13bn, Conference Hears](https://www.dawan.africa/news/somali-banks-handle-dollar24bn-as-mobile-money-hits-dollar13bn-conference-hears)** — Dawan Africa, 2 December 2026
 
 The fourth Somali Banking Association conference met in Mogadishu on 2 December 2026. Figures presented there showed that 14 banks handled $2.4 billion between January and June 2026. Mobile money services processed $13 billion over the year. Of that, $6.8 billion was remittances from abroad.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia's Mobile Money Hits $13.37 Billion, Nearly Matching GDP](https://www.dawan.africa/news/somalias-mobile-money-hits-dollar1337-billion-nearly-matching-gdp)** — Dawan Africa, 20 December 2026
+
+The governor of the Central Bank of Somalia wrote in December 2026 that mobile money platforms processed over 1.09 billion transactions in 2025. They were worth about USD 13.37 billion, against a GDP of under USD 14 billion. He put mobile money use above 87% and bank account ownership below 20%.
 
 </div>
 
@@ -3502,6 +3532,20 @@ Sudan's Ministry of Federal Governance and Rural Development opened a workshop i
 **[State finance minister attends relaunch of MTN MoMo service](https://suna.sd/posts/ozyr-aldol-balmaly-yshark-fy-aaaad-atlak-khdm-momo-momo-mn-shrk-mtn-alsodan-fntk-lldfaa-aabr-almobayl)** — Sudan News Agency (SUNA), 14 December 2026
 
 MTN Sudan's financial technology arm relaunched its MoMo mobile money service in Khartoum on 14 December 2026. It works over USSD, so users need neither internet access nor a smartphone.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Isali / Eisali (electronic government-collection system)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Finance Ministry Connects Gulf Bank to “E-Sadad” Electronic Payment System](https://sudanhorizon.com/finance-ministry-connects-gulf-bank-to-e-sadad-electronic-payment-system/)** — Sudan Horizon, 20 December 2026
+
+Sudan's Ministry of Finance connected Gulf Bank to the state's E-Sadad electronic payment system on 20 December 2026. The banks and telecoms signed to the platform now number 39.
 
 </div>
 
@@ -4078,6 +4122,20 @@ Zimbabwe's Financial Intelligence Unit registered Wiremit as the country's first
 **[EcoCash deploys AI system to combat fraud, illegal forex trading](https://newsday.co.zw/article/ecocash-deploys-ai-system-to-combat-fraud-illegal-forex-trading)** — NewsDay, 11 December 2026
 
 EcoCash has deployed an AI fraud-management system, reported on 11 December 2026. Running on a GPU supercomputer, it monitors transactions across the agent network in real time to flag suspicious activity, illegal forex trading and regulatory breaches.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EcoPay open platform on EcoCash</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EcoCash to open its platform to banks, fintechs and developers | ZiFM Stereo](https://zifmstereo.co.zw/ecocash-to-open-its-platform-to-banks-fintechs-and-developers/)** — ZiFM Stereo, 20 December 2026
+
+EcoCash announced on 20 December 2026 that it will open its platform to banks, fintechs and developers through EcoPay APIs and Super App mini-apps. Partners will be onboarded and certified, with a target of mid-2027.
 
 </div>
 

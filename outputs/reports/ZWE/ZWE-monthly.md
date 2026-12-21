@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: ZWE
 ledger_rows: 71
 not_held: 5
-record: 1fb036dae024
+record: a22fd535389a
 ---
 
 # News, Nov – Dec 2026
@@ -620,7 +620,7 @@ EcoCash has deployed an AI fraud-management system, reported on 11 December 2026
 
 **[EcoCash to open its platform to banks, fintechs and developers | ZiFM Stereo](https://zifmstereo.co.zw/ecocash-to-open-its-platform-to-banks-fintechs-and-developers/)** — ZiFM Stereo, 20 December 2026
 
-EcoCash plans to open its EcoPay APIs and Super App to banks, fintechs and developers by mid-2027.
+EcoCash announced on 20 December 2026 that it will open its platform to banks, fintechs and developers through EcoPay APIs and Super App mini-apps. Partners will be onboarded and certified, with a target of mid-2027.
 
 </div>
 
@@ -634,7 +634,7 @@ EcoCash plans to open its EcoPay APIs and Super App to banks, fintechs and devel
 
 **[RBZ brings banks, mobile money under one payment system - Zimbabwe Situation](https://www.zimbabwesituation.com/news/rbz-brings-banks-mobile-money-under-one-payment-system/)** — Zimbabwe Situation, 20 December 2026
 
-RBZ starts building UPI-based national payments rail Jan 2027; first use case June 2027, full rollout June 2028.
+On 20 December 2026 the Reserve Bank of Zimbabwe's governor, John Mushayavanhu, said the bank will start implementing a UPI-based National Payments Digital Public Infrastructure in January 2027. Users would pay by phone number, email or national ID, or through one shared QR code, using NIPL technology. The first public use case is set for June 2027. Full deployment is set for June 2028.
 
 </div>
 
@@ -818,7 +818,7 @@ Zimbabwe's road administration, ZINARA, plans one disc with a QR code for vehicl
 
 **[Zinara Unified Vehicle Disc Launched | The Times Zim](https://thetimeszim.com/article/zinara-unified-vehicle-compliance-disc-licence-insurance-radio)** — The Times Zim, 18 December 2026
 
-Zinara unveils one disc for licence, insurance and ZBC radio, with QR verification; start date disputed.
+Zinara unveiled a Unified Compliance Disc in Masvingo on 17 December 2026. It combines the vehicle licence, motor insurance and ZBC radio licence, with QR verification. Reports differ on whether it applies at once or from 2027.
 
 </div>
 

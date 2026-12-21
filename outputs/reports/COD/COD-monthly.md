@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: COD
 ledger_rows: 66
 not_held: 5
-record: 45d077c1527e
+record: 036f81b6f743
 ---
 
 # News, Nov – Dec 2026
@@ -530,7 +530,7 @@ The DRC began work on a National Trade Hub at a Kinshasa workshop on 18 December
 
 **[RDC-Tunisie : signature d’un mémorandum d’entente portant sur l’instauration du Hub national du commerce](https://acp.cd/economie/rdc-tunisie-signature-dun-memorandum-dentente-portant-sur-linstauration-du-hub-national-du-commerce/)** — Agence Congolaise de Presse, 19 December 2026
 
-MoU with Tunisia's Addinn for a National Trade Hub and Observatory; to enter DR Congo's Commercial Code, AfCFTA-linked.
+The Democratic Republic of the Congo's foreign trade minister signed a memorandum with Tunisia's Addinn Group on 19 December 2026. It sets up a National Trade Hub and a National Trade Observatory. They connect existing digital trade platforms. The arrangement is to be written into the Commercial Code.
 
 </div>
 
@@ -964,7 +964,7 @@ The National Assembly of the DR Congo launched a digitisation programme on 15 De
 
 **[Guylain Nyembo réceptionne des équipements avec l’UNICEF pour lancer le MeSAG](https://www.journaldekinshasa.com/guylain-nyembo-receptionne-des-equipements-avec-lunicef-pour-lancer-le-mesag/)** — Journal de Kinshasa, 18 December 2026
 
-MeSAG government results-monitoring mechanism gets UNICEF-backed IT equipment; feeds SISAG data and PPBSE cycle.
+The Democratic Republic of the Congo's Planning Ministry received IT equipment from UNICEF on 18 December 2026 to start the MeSAG mechanism for monitoring government action. MeSAG draws on the SISAG information system.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: gov.discourse
 places: DZA; BWA; BFA; CAF; TCD; CIV; EGY; ETH; GAB; GMB; GHA; GIN; KEN; MWI; MAR; NGA; RWA; SEN; SSD; TZA; ZMB; ZWE
-record: 1a88ca5978b4
+record: 6c8fcb060777
 ---
 
 # News, Nov – Dec 2026
@@ -233,6 +233,20 @@ Egypt's planning minister discussed with eFinance how digital tools could suppor
 **[Governments across MENA weaponize authoritarian practices to entrench grip on power](https://www.amnesty.org/en/latest/news/2026/12/mena-governments-weaponize-authoritarian-practices-to-entrench-their-grip-on-power/)** — Amnesty International, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
 
 Amnesty International's review of 2026 reports deepening repression across the Middle East and North Africa, including internet shutdowns and surveillance. In Egypt, it says, staff of the fact-checking site Matsada'ash were detained. A court ordered the news outlet Mada Masr closed in October.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Single platform pooling citizen-complaint channels</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[التنمية المحلية : منظومة أو منصة واحدة تجمع كل وسائل تلقي الشكاوى](https://www.elbalad.news/7224242)** — El Balad, 20 December 2026
+
+Egypt's Minister of Local Development said on 20 December 2026 that a single platform combining all channels for citizen complaints is being studied. The channels include the unified government complaints system, the Soutak Masmou initiative, citizen service centres, social media and WhatsApp lines. He spoke after a meeting with directors of governorate services.
 
 </div>
 

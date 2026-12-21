@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: MLI
 ledger_rows: 42
 not_held: 1
-record: 9a496b5502e1
+record: 87b2a177b976
 ---
 
 # News, Nov – Dec 2026
@@ -396,7 +396,7 @@ Eight civil registry centres visited in Commune IV of Bamako have been using dig
 
 **[Contraventions de police : interdiction formelle du paiement en espèces](https://bamada.net/contraventions-de-police-interdiction-formelle-du-paiement-en-especes)** — Bamada.net (Ministère de la Sécurité et de la Protection civile, communiqué), 18 December 2026
 
-Mali bans cash payment of police fines; Orange Money, Moov Money and TresorPay only, under 2024 decree.
+Mali's security ministry banned cash payment of police fines on 18 December 2026. Only Orange Money, Moov Money and TresorPay are allowed, under Decree 2024-0429 on digitalising public-service payments.
 
 </div>
 

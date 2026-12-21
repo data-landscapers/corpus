@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: TGO
 ledger_rows: 65
 not_held: 12
-record: 4d19574bb80d
+record: cb6c57fe6287
 ---
 
 # News, Nov – Dec 2026
@@ -244,7 +244,7 @@ Togo's data protection authority, the IPDCP, opened a three-day workshop in Blit
 
 **[Protection des données personnelles au Togo : Un guide pratique à l’usage des acteurs de l’état civil validé](https://atop.tg/protection-des-donnees-personnelles-au-togo-un-guide-pratique-a-lusage-des-acteurs-de-letat-civil-valide/)** — Agence Togolaise de Presse, 18 December 2026
 
-Civil-registration data protection guide validated at Blitta-Gare workshop, 15-17 Dec 2026.
+Togo's data protection authority, IPDCP, and the civil-registration agency ANFCT validated a personal-data guide for civil-registration actors at a workshop in Blitta-Gare. The workshop ran on 15 to 17 December 2026. The guide has two parts: the legal and institutional framework, and data processing in civil registration.
 
 </div>
 
@@ -416,7 +416,7 @@ Incoming international call traffic on Togo's mobile networks fell 45.4% in the 
 
 **[Infrastructures numériques : Yas décroche un gros contrat](https://www.republicoftogo.com/toutes-les-rubriques/high-tech/infrastructures-numeriques-yas-decroche-un-gros-contrat)** — République Togolaise, 19 December 2026
 
-Yas Togo with Engelvin and Teolis wins share of EUR 78.8m digital infrastructure contract in five cities.
+Yas Togo, controlled by Axian, won a share of a EUR 78.8 million public contract for digital infrastructure in five Togolese cities. Engelvin and Teolis share it. The report is dated 19 December 2026 and does not state the award date.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: SDN
 ledger_rows: 53
 not_held: 5
-record: 372fefa1964d
+record: 1fd5285ccf27
 ---
 
 # News, Nov – Dec 2026
@@ -622,7 +622,7 @@ MTN Sudan's financial technology arm relaunched its MoMo mobile money service in
 
 **[Finance Ministry Connects Gulf Bank to “E-Sadad” Electronic Payment System](https://sudanhorizon.com/finance-ministry-connects-gulf-bank-to-e-sadad-electronic-payment-system/)** — Sudan Horizon, 20 December 2026
 
-Gulf Bank signs onto Sudan's E-Sadad government payment platform, the 39th bank or telco to connect.
+Sudan's Ministry of Finance connected Gulf Bank to the state's E-Sadad electronic payment system on 20 December 2026. The banks and telecoms signed to the platform now number 39.
 
 </div>
 
@@ -888,7 +888,7 @@ Khartoum State's secretary-general has ordered all state units to stop paper cor
 
 **[صحة الخرطوم تدشن نظام التراسل الإلكتروني إيذاناً ببدء التحول الرقمي بالوزارة.. - المسار نيوز | الأخبار من مصادرها](https://almasarnews.com/546565-4/)** — Al Masar News, 18 December 2026
 
-Khartoum State health ministry launches an electronic correspondence system to replace paper letters.
+Khartoum State's health ministry launched an electronic correspondence system on 18 December 2026, ending paper letters under a state government directive. The first official letter has been sent through it.
 
 </div>
 
@@ -896,7 +896,7 @@ Khartoum State health ministry launches an electronic correspondence system to r
 
 **[586 Electronic Correspondence Issued During the First Week of the Trial in Khartoum State](https://sudanhorizon.com/586-electronic-correspondence-issued-during-the-first-week-of-the-trial-in-khartoum-state/)** — Sudan Horizon, 19 December 2026
 
-Khartoum State e-correspondence pilot: 586 items from 56 units in week one; paperless target 1 January.
+Khartoum State's pilot electronic correspondence and archiving system issued 586 items from 56 units in its first week, reported on 19 December 2026. The state aims for electronic transactions from 1 January.
 
 </div>
 

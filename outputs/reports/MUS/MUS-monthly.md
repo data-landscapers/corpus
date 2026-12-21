@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: MUS
 ledger_rows: 54
 not_held: 6
-record: 1c91192fed43
+record: 2ca0a2ec67a5
 ---
 
 # News, Nov – Dec 2026
@@ -564,7 +564,7 @@ Mauritius's social security minister reports that about six million of 10.5 mill
 
 **[PNQ – Projet e-Health : Rs 563 millions dépensées, quatre prolongations et un système toujours en attente de validation](https://www.lemauricien.com/actualites/politique/pnq-projet-e-health-rs-563-millions-depensees-et-une-quatrieme-prolongation-du-contrat-jusquau-15-mars-2027/726079/)** — Le Mauricien, 18 December 2026
 
-Mauritius e-Health: Rs 563m spent since 2022, fourth extension to 15 March 2027, UNDP still manages the contract.
+Mauritius's health minister told the National Assembly on 18 December 2026 that the e-Health project has cost Rs 563 million since 2022. The contract has been extended a fourth time, to 15 March 2027, and UNDP still manages it. USD 1,694,484 is withheld until delivery, and the Digital Health Agency, with 30 staff, has not yet taken over.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Technical Capacity — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: infra.capacity
-places: BFA; BDI; TCD; CIV; GHA; KEN; RWA; ZAF
-record: 098ad9377372
+places: BFA; BDI; TCD; CIV; GNQ; GHA; KEN; RWA; ZAF
+record: 08ba15a61ee2
 ---
 
 # News, Nov – Dec 2026
@@ -17,6 +17,8 @@ record: 098ad9377372
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#equatorial-guinea">Equatorial Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -86,6 +88,22 @@ Chad's finance law authorises the recruitment of 95 technology specialists by co
 **[Intelligence artificielle : sous-exploité depuis 2018, le supercalculateur ivoirien à 7 milliards de FCFA est-il déjà dépassé ?](https://connectionivoirienne.net/2026/11/27/intelligence-artificielle-sous-exploite-depuis-2018-le-supercalculateur-ivoirien-a-7-milliards-de-fcfa-est-il-deja-depasse/)** — Connection Ivoirienne, 27 November 2026
 
 Côte d'Ivoire's supercomputer, installed in 2018 at a cost of about 7 billion CFA francs, still has the 322.56 teraflops announced then. Its director put utilisation at 18 per cent in December 2022. Connectionivoirienne asks what the investment has produced for researchers and companies.
+
+</div>
+
+</div>
+
+## Equatorial Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National centre for computerising the public administration (CNIAPGE)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CNIAPGE celebra su último Consejo de Administración del año](https://www.guineaecuatorialpress.com/noticias/cniapge_celebra_su_ultimo_consejo_de_administracion_del_a%C3%B1o)** — Oficina de Información y Prensa de Guinea Ecuatorial, 19 December 2026
+
+Equatorial Guinea's CNIAPGE board reviewed a plan to reactivate e-government for 2027 to 2031, reported on 19 December 2026. The first phase, 2015 to 2019, cost EUR 14.9 million and lost continuity from 2019 for want of maintenance funding and licences. The new plan runs from stabilisation in 2027 to consolidation in 2030 and 2031.
 
 </div>
 

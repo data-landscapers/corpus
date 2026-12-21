@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: ETH
 ledger_rows: 73
 not_held: 5
-record: 01a5c574a3ea
+record: 9a8e30807f6b
 ---
 
 # News, Nov – Dec 2026
@@ -1268,7 +1268,7 @@ Ethiopia's rebased national accounts put 2024/25 GDP at 24.03 trillion birr, aga
 
 **[Project Appraisal Document on a Proposed Credit to the Federal Democratic Republic of Ethiopia for a Modernizing Ethiopia's Statistical System Project](https://documents1.worldbank.org/curated/en/099111826134042877/pdf/BOSIB-6ed54105-72b0-4f7d-a4fb-5eeb757d2156.pdf)** — World Bank, 16 November 2026
 
-IDA credit SDR 36.9m (US$50m) to modernise Ethiopia's statistical system; cites Statistics Proclamation 1435/2026.
+The World Bank's appraisal document of November 2026 proposes an IDA credit of SDR 36.9 million (US$50 million) to modernise Ethiopia's statistical system. It cites Statistics Proclamation 1435/2026.
 
 </div>
 

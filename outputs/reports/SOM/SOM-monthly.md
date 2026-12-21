@@ -1,11 +1,11 @@
 ---
 title: Somalia — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: SOM
 ledger_rows: 36
 not_held: 1
-record: 8e7d6919053e
+record: 17679e40c2c7
 ---
 
 # News, Nov – Dec 2026
@@ -400,7 +400,7 @@ The fourth Somali Banking Association conference met in Mogadishu on 2 December 
 
 **[Somalia's Mobile Money Hits $13.37 Billion, Nearly Matching GDP](https://www.dawan.africa/news/somalias-mobile-money-hits-dollar1337-billion-nearly-matching-gdp)** — Dawan Africa, 20 December 2026
 
-Central bank governor: 1.09bn transactions in 2025, about 3m a day averaging USD 12; 87% use mobile money.
+The governor of the Central Bank of Somalia wrote in December 2026 that mobile money platforms processed over 1.09 billion transactions in 2025. They were worth about USD 13.37 billion, against a GDP of under USD 14 billion. He put mobile money use above 87% and bank account ownership below 20%.
 
 </div>
 
@@ -530,7 +530,7 @@ Somalia's lower house has introduced electronic voting, microphones at members' 
 
 **[Somalia to Expand Digital Police Systems Nationwide to Curb Abuses](https://www.dawan.africa/news/somalia-to-expand-digital-police-systems-nationwide-to-curb-abuses)** — Dawan Africa, 20 December 2026
 
-Somalia's president wants police digital systems extended nationwide to track operations and abuses.
+On 20 December 2026 President Hassan Sheikh Mohamud called for digital systems linking police stations and command centres to be extended across the country. He said they would let operations be monitored and officers held to account.
 
 </div>
 

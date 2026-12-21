@@ -1,10 +1,10 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: gov.regional
 places: DZA; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 33d520546b2a
+record: e102e96a4643
 ---
 
 # News, Nov – Dec 2026
@@ -509,6 +509,14 @@ Djibouti opened the second African Official Gazettes Forum on 16 December 2026. 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Clôture du Forum africain des journaux officiels 2026 : Sous le signe d’une information juridique moderne, accessible à tous](https://www.lanation.dj/cloture-du-forum-africain-des-journaux-officiels-2026-sous-le-signe-dune-information-juridique-moderne-accessible-a-tous/)** — La Nation, 20 December 2026
+
+Djibouti's second African Official Gazettes Forum closed on Thursday 17 December 2026 with delegations from 29 countries. It produced a Djibouti Declaration, and a draft continental charter remains in consultation.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -578,6 +586,20 @@ Egypt's communications ministry is taking part in a COMESA workshop in Nairobi f
 **[مصر تشارك في الدورة العادية الثالثة لمجلس وزراء الأمن السيبراني العرب - اليوم السابع](https://www.youm7.com/story/2026/12/2/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A/7640606)** — Youm7, 2 December 2026
 
 At its third ordinary session in Doha on 26 November 2026, the Council of Arab Cybersecurity Ministers adopted Arab programmes for cyber skills and awareness. It also adopted guidance on national cybersecurity governance, national strategy and sharing of threat information. Egypt took part and proposed joint Arab cyber exercises.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revision of the African Charter on Statistics, Egypt's position</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مصر تفوز بمنصب النائب الثالث لرئيس مكتب الدورة العشرين للجنة المديرين العامين للمكاتب الإحصائية الوطنية في أفريقيا](https://www.capmas.gov.eg/mediaLanding/news/13587)** — Central Agency for Public Mobilization and Statistics, 20 December 2026
+
+Egypt's statistics agency CAPMAS won the post of third vice-chair of the bureau of the 20th Committee of Directors General of African national statistics offices. The session was held in Abuja on 14-16 December 2026. CAPMAS also backed updating the African Charter on Statistics on five conditions. They include documentation of AI models and human checks of their outputs.
 
 </div>
 

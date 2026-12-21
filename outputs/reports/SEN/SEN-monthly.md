@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: SEN
 ledger_rows: 94
 not_held: 2
-record: fce140d1f233
+record: a79ed53c00cd
 ---
 
 # News, Nov – Dec 2026
@@ -898,7 +898,7 @@ Senegal's Justice Minister, Moussa Sarr, agreed on 10 November 2026 to deploy AP
 
 **[Senegal Digitizes Business Registration, Investment Approvals and Land Access](https://www.ecofinagency.com/news-digital/1812-61987-senegal-digitizes-business-registration-investment-approvals-and-land-access)** — Ecofin Agency, 18 December 2026
 
-Senegal launches e-BCE online business registration 29 Dec 2026 in four regions; registrations fell 31,051 (2023) to.
+Senegal's investment agency APIX plans to launch the e-BCE online business-registration platform on 29 December 2026 in Dakar, Thiès, Diourbel and Kaolack. The Ministry of Justice and Orbus Digital Services built it. An investment-approval service (e-Agrément) and the GUFI land one-stop shop are to follow.
 
 </div>
 
@@ -1122,7 +1122,7 @@ Summarised under [Registries](#registries).
 
 **[Lancement de la plateforme ”Sunu CSU” pour faciliter l’enrôlement à la couverture maladie universelle - APS](https://aps.sn/lancement-de-la-plateforme-sunu-csu-pour-faciliter-lenrolement-a-la-couverture-maladie-universelle/)** — Agence de Presse Sénégalaise, 20 December 2026
 
-Senegal's health coverage agency launches Sunu CSU app for phone self-enrolment and a virtual card.
+Senegal's universal health coverage agency, SNCSU, launched the Sunu CSU app on 19 December 2026. People can enrol themselves by phone, pay contributions and receive a virtual card.
 
 </div>
 

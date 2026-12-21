@@ -1,10 +1,10 @@
 ---
 title: EU activities — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: geopol.eu
-places: EGY; KEN; MAR; SEN; TZA
-record: 2ecd2537c1fd
+places: EGY; KEN; MAR; NGA; SEN; TZA
+record: 891937041f07
 ---
 
 # News, Nov – Dec 2026
@@ -15,6 +15,8 @@ record: 2ecd2537c1fd
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -80,6 +82,22 @@ Kenya's ICT Principal Secretary expects technical talks on an EU data-adequacy d
 **[Maroc-Union européenne : Financement, numérique et décarbonation au cœur d’une coopération renforcée](https://aujourdhui.ma/economie/maroc-union-europeenne-financement-numerique-et-decarbonation-au-coeur-dune-cooperation-renforcee)** — Aujourd’hui Le Maroc, 10 December 2026
 
 The EU Delegation set out a digital roadmap with Morocco running to 2031, at a media briefing on 8 December 2026. It includes a EUR 20 million support programme for 2027 to 2031 covering infrastructure, regulation, research and start-ups.
+
+</div>
+
+</div>
+
+## Nigeria
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EU-Nigeria Strategic Comprehensive Partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EU eyes bigger investment role in Nigeria, seeks strategic partnership](https://guardian.ng/business-services/eu-eyes-bigger-investment-role-in-nigeria-seeks-strategic-partnership/)** — The Guardian Nigeria, 18 December 2026
+
+The European Union proposed a Strategic Comprehensive Partnership with Nigeria in Abuja on 18 December 2026, with formal negotiations expected in 2027. It cited EUR 1.156 billion mapped under the 2021-2027 indicative programme and EUR 1.438 billion in EIB facilities. Technology is one of several listed areas, and no digital allocation is stated.
 
 </div>
 

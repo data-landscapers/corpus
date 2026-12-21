@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: EGY
 ledger_rows: 133
 not_held: 27
-record: 1d3d1f3357e5
+record: 96695eebe469
 ---
 
 # News, Nov – Dec 2026
@@ -516,7 +516,7 @@ At its third ordinary session in Doha on 26 November 2026, the Council of Arab C
 
 **[مصر تفوز بمنصب النائب الثالث لرئيس مكتب الدورة العشرين للجنة المديرين العامين للمكاتب الإحصائية الوطنية في أفريقيا](https://www.capmas.gov.eg/mediaLanding/news/13587)** — Central Agency for Public Mobilization and Statistics, 20 December 2026
 
-Egypt elected third vice-chair of CoDGs 20 bureau; backs African Statistics Charter update with five safeguards.
+Egypt's statistics agency CAPMAS won the post of third vice-chair of the bureau of the 20th Committee of Directors General of African national statistics offices. The session was held in Abuja on 14-16 December 2026. CAPMAS also backed updating the African Charter on Statistics on five conditions. They include documentation of AI models and human checks of their outputs.
 
 </div>
 
@@ -618,7 +618,7 @@ Amnesty International's review of 2026 reports deepening repression across the M
 
 **[التنمية المحلية : منظومة أو منصة واحدة تجمع كل وسائل تلقي الشكاوى](https://www.elbalad.news/7224242)** — El Balad, 20 December 2026
 
-Local Development Minister studies one platform merging the government complaints system, Soutak Masmou, WhatsApp lines.
+Egypt's Minister of Local Development said on 20 December 2026 that a single platform combining all channels for citizen complaints is being studied. The channels include the unified government complaints system, the Soutak Masmou initiative, citizen service centres, social media and WhatsApp lines. He spoke after a meeting with directors of governorate services.
 
 </div>
 
@@ -1120,7 +1120,7 @@ Egypt's labour ministry and Education Development Fund agreed on 17 December 202
 
 **[الإحصاء: إنشاء منصة موحدة لتبادل البيانات مع الجهات الحكومية](https://www.vetogate.com/5795289)** — VetoGate, 20 December 2026
 
-CAPMAS plans unified data-exchange platform with government bodies; 4th SDG report covers about 60% of indicators.
+The head of Egypt's statistics agency CAPMAS spoke at an ESCWA regional workshop in Cairo that opened on 20 December 2026. He said the agency is building a unified platform for exchanging data with government bodies.
 
 </div>
 

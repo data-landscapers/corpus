@@ -1,11 +1,11 @@
 ---
 title: Eswatini — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: SWZ
 ledger_rows: 38
 not_held: 3
-record: 99d7cb8d0206
+record: 1d8f64623db9
 ---
 
 # News, Nov – Dec 2026
@@ -88,7 +88,7 @@ A Southern African Development Community dialogue on migration opened in Ezulwin
 
 **[Eswatini mandates e-invoicing & real-time VAT reporting](https://www.vatcalc.com/eswatini/eswatini-mandates-e-invoicing-real-time-vat-reporting/)** — VATCalc, 18 December 2026
 
-VAT Amendment Act No. 12 of 2026 mandates e-invoicing; in force 27 Nov 2026; start date unconfirmed.
+Eswatini enacted mandatory e-invoicing for specified suppliers through five tax amendment Acts assented on 10 November 2026. The VAT Amendment Act (No. 12 of 2026) and the ERS Amendment Act (No. 13 of 2026) are in force from 27 November 2026. The start date for e-invoicing is unconfirmed.
 
 </div>
 
@@ -752,7 +752,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[‘Google political rift almost cost us Nvidia deal’](https://www.eswatiniobserver.com/eswatini-google-dispute-nvidia-investment-khumalo/)** — Eswatini Observer, 20 December 2026
 
-Eswatini minister says the Google MoU row made Nvidia ask whether it would be treated alike.
+Eswatini's commerce minister, Manqoba Khumalo, said on 20 December 2026 that the dispute over the Google agreement nearly cost the country its Nvidia partnership. Nvidia's representatives asked whether they would be treated the same way. A week earlier the ICT minister had said an agreement with Nvidia to upgrade the national data centre was signed.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: infra.cybersec
 places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZMB; ZWE
-record: dabd7c747c51
+record: a90aea9254b6
 ---
 
 # News, Nov – Dec 2026
@@ -1044,6 +1044,20 @@ A monitoring alert from VECERT Analyzer reported 71 defacements across 68 Libyan
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyberattack on Libya Telecom and Technology database servers, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الهيئة الوطنية للأمن وسلامة المعلومات تكشف عن رصد هجوم سيبراني](https://lana.gov.ly/post.php?id=372546&lang=ar)** — Libyan News Agency (LANA), 20 December 2026
+
+Libya's National Information Security and Safety Authority warned on 18 December 2026 that it had detected a serious cyberattack on the servers of Libya Telecom and Technology. The attack exploited vulnerabilities in Oracle Database Server.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -1776,6 +1790,20 @@ South African financial services firm Amplifin disclosed that an unknown attacke
 **[Sportsmans Warehouse reports data breach](https://www.enca.com/business-top-stories/sportsmans-warehouse-reports-data-breach)** — eNCA, 17 December 2026
 
 Sportsmans Warehouse disclosed on 17 December 2026 that an unauthorised party accessed its third-party Yotpo review system on 13 December. The party downloaded customer names, emails, phone numbers, delivery addresses and order details. Payment, bank and ID data were not shared with Yotpo.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity weaknesses in the Auditor-General's national and provincial audit findings</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattacks raise questions over South Africa's public and private sector preparedness](https://thenational.co.za/news/2026-12-20-cyberattacks-raise-questions-over-south-africa-s-public-and-private-sector-preparedness/)** — The National, 20 December 2026
+
+Experts quoted on 20 December 2026 blamed weak governance for cyber incidents at Transnet, Pick n Pay, PSG and EasyEquities in South Africa. The Auditor-General's 2024/25 reports found cybersecurity weaknesses at 45 of 70 institutions, or 64%.
 
 </div>
 

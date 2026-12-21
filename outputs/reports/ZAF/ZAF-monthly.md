@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: ZAF
 ledger_rows: 168
 not_held: 14
-record: 7f856ad44c80
+record: 427b159cea4a
 ---
 
 # News, Nov – Dec 2026
@@ -122,7 +122,7 @@ The South African Revenue Service has warned social media influencers and conten
 
 **[2026 End of the year message by the Minister of Science, Technology and Innovation, Prof Blade Nzimande](https://www.dsti.gov.za/media/news/2026-end-of-the-year-message-by-the-minister-of-science-technology-and-innovation-prof-blade-nzimande)** — Department of Science, Technology and Innovation, South Africa, 18 December 2026
 
-Nzimande year-end message: GERD near 0.6% of GDP against a 1.5% target; eight 2027 priorities.
+South Africa's science minister set eight priorities for 2027 in a year-end message of 18 December 2026. The first is to raise R&D spending towards the 1.5% target. It was about 0.6% of GDP in the 2025 indicators report. The list includes sovereign AI and African-language datasets.
 
 </div>
 
@@ -1564,7 +1564,7 @@ Sportsmans Warehouse disclosed on 17 December 2026 that an unauthorised party ac
 
 **[Cyberattacks raise questions over South Africa's public and private sector preparedness](https://thenational.co.za/news/2026-12-20-cyberattacks-raise-questions-over-south-africa-s-public-and-private-sector-preparedness/)** — The National, 20 December 2026
 
-Experts blame governance for SA cyber incidents; Auditor-General found weaknesses at 45 of 70 institutions.
+Experts quoted on 20 December 2026 blamed weak governance for cyber incidents at Transnet, Pick n Pay, PSG and EasyEquities in South Africa. The Auditor-General's 2024/25 reports found cybersecurity weaknesses at 45 of 70 institutions, or 64%.
 
 </div>
 

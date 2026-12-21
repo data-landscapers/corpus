@@ -1,10 +1,10 @@
 ---
 title: Open data — News, November – December 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 subject: data.open
-places: AGO; BWA; BFA; CAF; TCD; COD; GNB; KEN; LBR; LBY; MDG; MWI; MUS; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
-record: c7b0908b3f50
+places: AGO; BWA; BFA; CAF; TCD; COD; GHA; GNB; KEN; LBR; LBY; MDG; MWI; MUS; NGA; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
+record: 1199a967a0b6
 ---
 
 # News, Nov – Dec 2026
@@ -22,6 +22,8 @@ record: c7b0908b3f50
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#guinea-bissau">Guinea-Bissau</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
@@ -35,6 +37,8 @@ record: c7b0908b3f50
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -215,6 +219,22 @@ The Democratic Republic of the Congo's environment ministry runs an open data pa
 
 </div>
 
+## Ghana
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Air Quality Data Hub</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana launches national air quality data hub to tackle pollution](https://gna.org.gh/2026/12/ghana-launches-national-air-quality-data-hub-to-tackle-pollution/)** — Ghana News Agency, 19 December 2026
+
+Ghana's Environmental Protection Agency launched a national air quality data hub on 19 December 2026, built with KNUST and funded by the Clean Air Fund. It consolidates monitoring data from institutions across the country and opens it to the public. Regulations of 2025 require a national system.
+
+</div>
+
+</div>
+
 ## Guinea-Bissau
 
 <div class="monthly-story" markdown="1">
@@ -372,6 +392,22 @@ Malawi's Chichewa language data trust now holds more than 13,000 hours of licens
 **[Programme 2025-2029 : ces grandes promesses pas encore tenues](https://defimedia.info/programme-2025-2029-ces-grandes-promesses-pas-encore-tenues)** — Defimedia, 10 November 2026
 
 Defi Media listed commitments in the Mauritian government's 2025-2029 programme that it says are unmet at November 2026. They include a Freedom of Information Act and a law on political party financing. Another is a stronger legal basis for appointing the Independent Broadcasting Authority's members. It reported that the Constitutional Review Commission was set up over six months late.
+
+</div>
+
+</div>
+
+## Nigeria
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Development Cooperation Dashboard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Development Bank and IATI convene seven African countries to improve development finance data](https://iatistandard.org/en/news/african-development-bank-and-iati-convene-seven-african-countries-to-improve-development-finance-data/)** — International Aid Transparency Initiative, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
+
+The African Development Bank and the International Aid Transparency Initiative met officials from seven African countries in Pretoria on 15 and 16 December 2026. The countries set out what they need from published development-finance data. IATI expects its data quality dashboard in 2027.
 
 </div>
 

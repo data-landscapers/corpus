@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: MDG
 ledger_rows: 46
 not_held: 4
-record: 26b05a3ffccf
+record: 6eb7931ac00f
 ---
 
 # News, Nov – Dec 2026
@@ -584,7 +584,7 @@ Madagascar's Ministry of Higher Education and Scientific Research has put its e-
 
 **[E-COURRIER eto amin’ny MESUPRES : Mitohy ny fampiofanana](https://www.mesupres.gov.mg/actualites/detail/659)** — Ministère de l'Enseignement Supérieur et de la Recherche Scientifique (MESUPRES), 18 December 2026
 
-Higher-education ministry trains university staff on e-Courrier platform, 11-18 Dec; Anosy next.
+Madagascar's higher-education ministry trained university staff on its e-Courrier document platform from 11 to 18 December 2026. Anosy University is next.
 
 </div>
 

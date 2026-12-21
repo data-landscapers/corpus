@@ -1,11 +1,11 @@
 ---
 title: Equatorial Guinea — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: GNQ
 ledger_rows: 26
 not_held: 6
-record: ae8afa93a4da
+record: 68b2883aeab5
 ---
 
 # News, Nov – Dec 2026
@@ -210,7 +210,7 @@ GETESA in Equatorial Guinea now offers consumer eSIMs on a cloud platform from T
 
 **[CNIAPGE celebra su último Consejo de Administración del año](https://www.guineaecuatorialpress.com/noticias/cniapge_celebra_su_ultimo_consejo_de_administracion_del_a%C3%B1o)** — Oficina de Información y Prensa de Guinea Ecuatorial, 19 December 2026
 
-CNIAPGE board: 2015-19 phase cost EUR 14.9m; e-government reactivation plan 2027-2031 after funding lapse since 2019.
+Equatorial Guinea's CNIAPGE board reviewed a plan to reactivate e-government for 2027 to 2031, reported on 19 December 2026. The first phase, 2015 to 2019, cost EUR 14.9 million and lost continuity from 2019 for want of maintenance funding and licences. The new plan runs from stabilisation in 2027 to consolidation in 2030 and 2031.
 
 </div>
 

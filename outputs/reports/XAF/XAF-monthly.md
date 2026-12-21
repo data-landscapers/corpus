@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: XAF
 ledger_rows: 185
 not_held: 3
-record: dc5f1845f652
+record: bbf93d310b78
 ---
 
 # News, Nov – Dec 2026
@@ -3220,7 +3220,7 @@ A project company at Casablanca Finance City announced a plan in December 2026 t
 
 **[Closing the gap between a good idea and a bankable project](https://haus.fi/en/topical/closing-the-gap-between-a-good-idea-and-a-bankable-project/)** — HAUS Finnish Institute of Public Management, 18 December 2026
 
-Digital Investment Facility closes: EUR 4.47bn of projects engaged, 8 bankable, EUR 86m mobilised.
+HAUS reported on 18 December 2026 that the Digital Investment Facility closes at the end of 2026. It engaged digital-infrastructure investments worth over EUR 4.47 billion. It took eight projects to bankable status and contributed to EUR 86 million mobilised.
 
 </div>
 

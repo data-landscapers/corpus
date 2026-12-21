@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: BEN
 ledger_rows: 80
 not_held: 5
-record: edb1ffa188d1
+record: 960edb3ed3d3
 ---
 
 # News, Nov – Dec 2026
@@ -304,7 +304,7 @@ Benin's data protection authority, the Apdp, presented its 2027 budget to the Na
 
 **[Politique de confidentialité | Mairie de Cotonou](https://cotonou.mairie.bj/politique-de-confidentialite)** — Commune de Cotonou, 18 December 2026
 
-Cotonou city hall privacy notice (18 Dec 2026) under the digital code: no cookies, 1-year archive, APDP complaints.
+Cotonou city hall published a privacy notice on 18 December 2026 under Benin's digital code. It states that the site uses no cookies and keeps data for one year, and it sends complaints to the data protection authority, APDP.
 
 </div>
 
@@ -914,7 +914,7 @@ President Wadagni told Benin's deputies in December 2026 that an automated platf
 
 **[Panne dans la délivrance des services publics : eTBénin : quand une plateforme du Trésor public ralentit des procédures dans l’administration](https://lepotentiel.bj/?p=91413)** — Le Potentiel, 18 December 2026
 
-Public bodies report weeks of eTBenin Treasury platform slowdowns delaying cheques; latest complaints 16 Dec 2026.
+Le Potentiel reported on 18 December 2026 that public bodies have complained for weeks of slowdowns on the Treasury's eTBenin platform. It must be used before a cheque is cashed. Delayed payments to suppliers and medicine purchases are among the effects. The latest complaints date from 16 December.
 
 </div>
 
@@ -1356,7 +1356,7 @@ Livestock services from West Africa and the Sahel met at Grand-Popo in Benin on 
 
 **[Statistics: Benin trails five WAEMU countries in World Bank assessment](https://bifinances.com/en/actualites/waemu-benin-statistical-performance-2025-world-bank)** — BI Finances, 19 December 2026
 
-World Bank SPI 2025: Benin 65.65, sixth of eight WAEMU members; Senegal leads at 82.94.
+Benin scored 65.65 out of 100 in the World Bank's 2025 Statistical Performance Indicators, released on 18 December 2026, sixth of eight WAEMU members. Senegal led with 82.94, and Benin's lowest pillar was data sources at 49.31.
 
 </div>
 

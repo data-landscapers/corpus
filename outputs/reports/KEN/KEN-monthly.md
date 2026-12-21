@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: KEN
 ledger_rows: 195
 not_held: 5
-record: 9f11354c74df
+record: ffda8e363da2
 ---
 
 # News, Nov – Dec 2026
@@ -326,7 +326,7 @@ Kenya's Parliament has approved Lydia Sitienei as the new Data Commissioner. She
 
 **[Ruto appoints Lydia Sitieinei as new data commissioner](https://the-star.co.ke/news/2026-12-19-ruto-appoints-lydia-sitieinei-as-new-data-commissioner)** — The Star (Kenya), 19 December 2026
 
-Lydia Sitieinei named Data Commissioner, single six-year term, Gazette Notice 19485 of 18 Dec 2026; succeeds Kassait.
+Kenya's President appointed Lydia Sitieinei as Data Commissioner for a single six-year term in Gazette Notice 19485 of 18 December 2026. She succeeds Immaculate Kassait, the first commissioner, who was appointed in November 2020.
 
 </div>
 
@@ -2578,7 +2578,7 @@ Kenya is building a locally developed Single Window platform that gives civil se
 
 **[Govt to Launch New Unified Digital Platform Amid eCitizen Concerns](https://www.kenyans.co.ke/news/130406-govt-launch-taifa-one-platform-unify-all-govt-systems)** — Kenyans.co.ke, 18 December 2026
 
-Taifa One single sign-in with second factor; ICTA shared service; announced as eCitizen security claims circulate.
+Kenya's ICT ministry announced Taifa One on 18 December 2026, a unified government platform with one sign-in and a second factor. Access can be withdrawn across systems within minutes, and the ICT Authority will run it as a shared service. The announcement came as claims about eCitizen security were circulating.
 
 </div>
 
@@ -3210,7 +3210,7 @@ Smart Africa's Digital Academy and the Kenya School of Government signed a five-
 
 **[UK Grant Puts Africa’s Telecoms Union To Work On AI Training](https://cioafrica.co/uk-grant-puts-africas-telecoms-union-to-work-on-ai-training/)** — CIO Africa, 20 December 2026
 
-FCDO grant to ATU-led consortium for AI-supported digital-skills training in Kenya; value undisclosed, ends 31 Mar 2027.
+A consortium led by the African Telecommunications Union won a UK Foreign, Commonwealth and Development Office grant, signed in November 2026, to set standards for AI-supported digital-skills training in Kenya. The value has not been disclosed and the work ends on 31 March 2027. Training will run through Kenya's national, county and community digital hubs.
 
 </div>
 

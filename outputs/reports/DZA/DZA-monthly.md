@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-20
-period: 2026-11-01 to 2026-12-20
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: DZA
 ledger_rows: 60
 not_held: 6
-record: 1abbad076d2e
+record: b4bab5809730
 ---
 
 # News, Nov – Dec 2026
@@ -70,7 +70,7 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 **[APN: Bouslimani présente les principaux programmes et projets du secteur devant la commission spécialisée](https://news.radioalgerie.dz/fr/node/101725)** — Radio Algérienne, 18 December 2026
 
-Communication minister briefs APN committee on 2027 priorities; unified public-communication platform planned.
+Algeria's communication minister briefed a committee of the National People's Assembly on 18 December 2026 about the sector's programmes and 2027 priorities. A unified public-communication platform is planned.
 
 </div>
 
