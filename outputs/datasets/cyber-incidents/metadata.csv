@@ -5,7 +5,7 @@ country_name,,Country,text,,from country,Country name.,From lookups/countries.cs
 organisation,,Organisation,text,,,The organisation or service attacked.,"Use its own name. Where the source withholds it, describe it (an unnamed Cell C supplier)."
 sector,,Sector,category,Government; State utility or company; Finance; Telecoms; Technology provider; Health; Transport; Education and research; Other business; Civil society and media,,What kind of organisation.,Central banks are Government. A state-owned bank is Finance.
 date,,Date,date,YYYY-MM-DD or YYYY-MM,,"When it happened, or the nearest known date.",Month only where no source gives a day.
-date_basis,,Date shows,category,Occurred; Detected; Disclosed; Reported,,What the date records.,"Take the earliest of these a source establishes, in this order."
+date_basis,,Date shows,category,Occurred; Detected; Disclosed; Reported,,What the date records.,"Take the earliest of these a source establishes, in this order. If the incident began before 2026, use the date it first became public: Disclosed or Reported."
 incident_type,,Type,category,"Ransomware; Data breach; Accidental exposure; Service disruption; Fraud or theft; Account or website takeover; Intrusion, method not stated",,What happened.,Choose Ransomware only if a confirming source says so.
 summary,,What happened,text,,,"Plain-English account, at most 40 words.","No jargon, no attacker claims unless marked as claims."
 confirmed_by,,Confirmed by,category,Organisation; Government; Regulator; Police or court; Press,,The strongest confirmation held.,"Strength: Police or court, Regulator, Government, Organisation, Press. A state body speaking about its own breach is Organisation."

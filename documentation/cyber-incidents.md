@@ -2,7 +2,7 @@
 type: design-note
 reader: cc
 title: cyber-incidents.md — the cyber incidents dataset
-last_reviewed: 2026-12-03
+last_reviewed: 2026-12-21
 status: built and published; updated nightly (DATASET-UPDATE.md)
 ---
 
@@ -21,7 +21,7 @@ A row needs all four.
 3. **Confirmed:** by the organisation, government, a regulator, police or a court; or by press reporting that shows its own evidence, or two independent outlets that do not rely on the attacker.
 4. **Harm, confirmed or possible, to the public, government or a business:** personal data exposed; a service or an organisation's own operations disrupted; money lost, public or private; government or business information or systems compromised. Harm to government counts even where the public feels nothing. A website or official account being taken over counts.
 
-Incidents from 1 January 2026, dated by when they happened or first came to light.
+**Dates.** An incident is in if it happened on or after 1 January 2026, or first became public on or after that day. One that began earlier but first became public in 2026 goes in, dated by when it was disclosed or reported, with the earlier dates in the effect. One already public before 2026 stays out, whatever arrest, trial or fine follows in 2026. So a record is never rejected for an early start alone: check first whether the incident was public before 2026.
 
 ## Exclusions
 
