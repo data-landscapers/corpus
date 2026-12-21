@@ -3,9 +3,9 @@ title: Djibouti — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: DJI
-ledger_rows: 31
+ledger_rows: 32
 not_held: 10
-record: 91ddbd91e7eb
+record: bd6072089194
 ---
 
 # News, Nov – Dec 2026
@@ -379,6 +379,20 @@ UnionPay International and East Africa Bank launched the first locally issued Un
 **[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Djibouti FinTech Forum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Djibouti FinTech Forum opens in Djibouti City with cross-border payments under AfCFTA in focus](https://fintechmagazine.africa/2026/12/21/djibouti-fintech-forum-opens-in-djibouti-city-with-cross-border-payments-under-afcfta-in-focus/)** — Fintech Magazine Africa, 21 December 2026
+
+Three-day forum, 20-22 December; Djibouti Telecom is technology partner; panel on payment interoperability.
 
 </div>
 
