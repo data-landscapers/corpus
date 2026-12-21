@@ -1,11 +1,11 @@
 ---
 title: Botswana — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-21
+period: 2026-11-01 to 2026-12-21
 place: BWA
-ledger_rows: 44
-not_held: 4
-record: 3341e9d2d0d1
+ledger_rows: 45
+not_held: 5
+record: 7e65d9367702
 ---
 
 # News, Nov – Dec 2026
@@ -137,6 +137,20 @@ A Maseru Declaration on child online protection, dated 5 December 2026, lists ni
 **[Children call on Southern African leaders to make the digital world safer at regional children's rights gathering](https://www.unicef.org/esa/press-releases/children-call-southern-african-leaders-make-digital-world-safer-regional-childrens)** — UNICEF Eastern and Southern Africa, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 UNICEF said children from seven Southern African countries presented recommendations in the Maseru Declaration at a regional gathering in Lesotho on 4 and 5 December 2026. They called for stronger safeguards against online harm, ways to report abuse without blame, and a say in policies and technologies that affect them. They also raised the possible misuse of AI.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Accession to the Council of Europe Convention on Cybercrime (Budapest Convention)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bolstering international cybercrime collaboration: Critical insights for Botswana](https://www.mmegi.bw/ampArticle/125090)** — Mmegi, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Advocate Uko Ogba urges Botswana to ratify the Budapest Convention and formalise threat-sharing partnerships.
 
 </div>
 
