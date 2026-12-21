@@ -3,9 +3,9 @@ title: Tanzania — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: TZA
-ledger_rows: 86
+ledger_rows: 92
 not_held: 4
-record: d683d655e659
+record: 7895986d50b9
 ---
 
 # News, Nov – Dec 2026
@@ -678,6 +678,34 @@ Air Tanzania is installing SITA Connect Go, a secure software-defined network, a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Claimed leak of Safiri bus-booking records</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safiri Leak Claim Puts 189,000 Booking Records in Question](https://liners.com/news/safiri-data-leak-claim-189000-booking-records)** — Liners, 20 December 2026
+
+Unverified forum claim of 189,000 Safiri booking records, with a sample naming Tanzanian bus firms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SIM-registration fraud enforcement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hizi hapa mbinu mpya kuwanasa matapeli mtandaoni, mawakala watajwa](https://www.mwananchi.co.tz/mw/habari/kitaifa/hizi-hapa-mbinu-mpya-kuwanasa-matapeli-mtandaoni-mawakala-watajwa-11256906)** — Mwananchi, 21 December 2026
+
+Minister Katambi says fraudulent SIMs will be traced to the registering agent; TCRA counts 9,816 attempts.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -870,13 +898,21 @@ Airtel Tanzania has launched financing for Airtel Money agents who run short of 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
+<p class="monthly-story__name">Airtel Money cross-border wallet and merchant payments through TerraPay's Xend network</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Airtel Money and TerraPay Launch Cross-Border Transfers Across Six African Markets](https://techafricanews.com/2026/12/16/airtel-money-terrapay-cross-border-transfers-six-african-markets/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Airtel Money and TerraPay launched cross-border wallet transfers between Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya. The service runs on TerraPay's Xend interoperability network, which the company says covers thirty corridors through one integration.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom and Airtel link mobile money networks to open three million merchants across six markets](https://fintechmagazine.africa/2026/12/19/safaricom-and-airtel-link-mobile-money-networks-to-open-three-million-merchants-across-six-markets/)** — Fintech Magazine Africa, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Rival wallets open to each other across six markets over TerraPay; over three million merchants, no extra customer fee.
 
 </div>
 
@@ -891,6 +927,14 @@ Airtel Money and TerraPay launched cross-border wallet transfers between Uganda,
 **[Safaricom taps MTN, Vodacom networks to expand M-PESA payments](https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/)** — TechCabal, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, and to the UAE, TechCabal reported on 17 December 2026. The service uses MTN, Mobile Money Rwanda and Vodacom networks linked through TerraPay and carries a 5% foreign-exchange markup. Merchant uptake was not disclosed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom Expands M-PESA Cross-Border Payments to Tanzania, Uganda and Rwanda](https://techafricanews.com/2026/12/21/safaricom-mpesa-cross-border-payments-tanzania-uganda-rwanda/)** — Tech Africa News, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Merchant fee free below KES 500, else 0.55% capped at KES 200; over 5,000 transactions within hours of launch.
 
 </div>
 
@@ -919,6 +963,104 @@ Summarised under [Data Exchange](#data-exchange).
 **[Yas highlights digital access gap despite wider network coverage](https://www.thecitizen.co.tz/tanzania/business/yas-highlights-digital-access-gap-despite-wider-network-coverage-11254776)** — The Citizen (Tanzania), 18 December 2026
 
 Yas Tanzania says its network reaches about 96% of the population. Its 2025 sustainability report shows that only about 52% of its subscribers used mobile data that year. The Citizen reported the findings on 18 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile-money service disruptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Airtel services](https://status.pawapay.io/incidents/6jmjdg8ff26n)** — pawaPay (status page), 19 December 2026
+
+pawaPay reports an Airtel Tanzania gateway outage early on 19 December 2026, resolved within the hour.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Airtel services](https://status.pawapay.io/incidents/brhf8sqzvtrp)** — pawaPay (status page), 19 December 2026
+
+pawaPay logs an Airtel Tanzania outage from 22:29 UTC on 18 December 2026, resolved by 00:01.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Yas services](https://status.pawapay.io/incidents/p1st61fwqrsy)** — pawaPay (status page), 19 December 2026
+
+pawaPay reports degraded Yas Tanzania services on 19 December 2026, resolved within three hours.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Airtel services](https://status.pawapay.io/incidents/h7x5wkt9cz5t)** — pawaPay (status page), 21 December 2026
+
+pawaPay logs an Airtel Tanzania outage late on 20 December 2026, resolved early on 21 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Halotel services](https://status.pawapay.io/incidents/6q683wlf26vy)** — pawaPay (status page), 21 December 2026
+
+pawaPay reports instability on Halotel Tanzania on 21 December 2026, resolved the same day.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Vodacom services](https://status.pawapay.io/incidents/10wvtmj3qpp2)** — pawaPay (status page), 21 December 2026
+
+Vodacom Tanzania outage on pawaPay, 20 Dec 2026, 21:09 to 00:23 UTC; no cause given.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Yas services](https://status.pawapay.io/incidents/yr1fvm0bzlm7)** — pawaPay (status page), 21 December 2026
+
+Degraded Yas Tanzania services on pawaPay, 21 Dec 2026, about two hours; no cause given.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Yas/Vodacom services](https://status.pawapay.io/incidents/5jwkjsvnmkhv)** — pawaPay (status page), 21 December 2026
+
+Yas and Vodacom Tanzania outage on pawaPay from 14:45 UTC on 20 Dec 2026; resolved after midnight.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central Electronic Ticketing System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Latra yafichua wizi wa nauli mabasi ya mikoani](https://www.mwananchi.co.tz/mw/habari/biashara/latra-yafichua-wizi-wa-nauli-mabasi-ya-mikoani-11256880)** — Mwananchi, 21 December 2026
+
+OTTAP and Bus Bora ticketing providers implicated in overcharging; online sales up 71.7% to TSh13.70bn.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dar es Salaam rapid-transit fare cards</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kadi za mwendokasi zarejea, wananchi walalamikia bei](https://www.mwananchi.co.tz/mw/habari/biashara/kadi-za-mwendokasi-zarejea-wananchi-walalamikia-bei-11257212)** — Mwananchi, 21 December 2026
+
+Dar rapid-transit fare cards return at TSh10,000, up from TSh1,000, and require a national ID.
 
 </div>
 
@@ -1227,6 +1369,20 @@ Tanzania's Public Procurement Appeals Authority plans to record and transcribe a
 **[Tanzania expands digital public services with five new Huduma Pamoja centres](https://techreviewafrica.com/news/8901/tanzania-expands-digital-public-services-with-five-new-huduma-pamoja-centres)** — Tech Review Africa, 18 December 2026
 
 Five more Huduma Pamoja one-stop centres are due to open through Tanzania's postal network, according to a report of 18 December 2026. Japan funds the project through the Universal Postal Union. The centres are expected to reach 60,000 more people a year.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tanga water utility's prepaid meters</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Aweso aagiza mita za maji zinazolalamikiwa Tanga kuondolewa](https://www.mwananchi.co.tz/mw/habari/kitaifa/aweso-aagiza-mita-za-maji-zinazolalamikiwa-tanga-kuondolewa-11257324)** — Mwananchi, 21 December 2026
+
+Water minister orders faulty prepaid meters out; about 2,000 failed where mobile signal was weak.
 
 </div>
 
