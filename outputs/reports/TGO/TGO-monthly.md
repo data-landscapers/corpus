@@ -3,9 +3,9 @@ title: Togo — News, Nov – Dec 2026
 compiled: 2026-12-21
 period: 2026-11-01 to 2026-12-21
 place: TGO
-ledger_rows: 65
+ledger_rows: 66
 not_held: 12
-record: cb6c57fe6287
+record: 5f33919b0f6e
 ---
 
 # News, Nov – Dec 2026
@@ -417,6 +417,20 @@ Incoming international call traffic on Togo's mobile networks fell 45.4% in the 
 **[Infrastructures numériques : Yas décroche un gros contrat](https://www.republicoftogo.com/toutes-les-rubriques/high-tech/infrastructures-numeriques-yas-decroche-un-gros-contrat)** — République Togolaise, 19 December 2026
 
 Yas Togo, controlled by Axian, won a share of a EUR 78.8 million public contract for digital infrastructure in five Togolese cities. Engelvin and Teolis share it. The report is dated 19 December 2026 and does not state the award date.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Canalbox home-fibre network (Canal+ Telecom Togo)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Canalbox Extends Fiber Network to Kara, Launches Internet and TV Bundle](https://www.togofirst.com/en/telecom/2112-21034-canalbox-extends-fiber-network-to-kara-launches-internet-and-tv-bundle)** — Togo First, 21 December 2026
+
+Kara live 15 Dec 2026; CFAF 30,000 bundle at 200 Mbps; household fibre penetration 7.86% (Sept 2026).
 
 </div>
 
