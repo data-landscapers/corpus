@@ -124,3 +124,4 @@
 {"n": 551, "slug": "2026-12-17-xaf-linkedin-kariuki-beyond-ai-race-part-iii-who-owns", "facts": [], "systems": [], "note": "The document states nothing the study asks for this country."}
 {"n": 552, "slug": "2026-12-17-xaf-digital-ids-mean-little-without-better-services", "facts": [], "systems": [], "note": "MESOB's one login is named, with no check of identity or e-signature service stated."}
 {"n": 553, "slug": "2026-12-19-eth-ethiopia-opens-startup-designation-to-foreign-players-under-tighter-ru", "facts": [], "systems": [{"system": "Fayda ID", "country_label": "Ethiopia", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Fayda ID is named only as what foreign applicants replace with a passport; no authentication service is stated."}
+{"n": 565, "slug": "2026-12-21-biometricupdate-simprints-openai-foundation-grant", "facts": [], "systems": [], "note": "Child face recognition for health records is research, not a state-accepted service."}
