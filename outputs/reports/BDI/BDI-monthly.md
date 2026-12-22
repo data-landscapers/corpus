@@ -1,11 +1,11 @@
 ---
 title: Burundi — News, Nov – Dec 2026
-compiled: 2026-12-17
-period: 2026-11-01 to 2026-12-17
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: BDI
-ledger_rows: 24
+ledger_rows: 26
 not_held: 6
-record: 723e558b128a
+record: a7f51de4f28a
 ---
 
 # News, Nov – Dec 2026
@@ -125,12 +125,30 @@ Burundi's finance and digital economy ministry signed a memorandum with Russia's
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
+<a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#energy">Energy</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technical-capacity">Technical Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
+
+### Data Storage
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Reinforcement of SETIC hosting infrastructure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burundi Digital Foundations Project — Invitation for Bids OP00477452: Acquisition des équipements pour le renforcement de l'infrastructure d'hébergement du SETIC](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477452)** — World Bank (procurement notice issued by PAFEN / SETIC, Burundi), 7 December 2026
+
+Deadline moved to 4 Jan 2027 for IDA-funded equipment to reinforce SETIC's government hosting infrastructure.
+
+</div>
+
+</div>
 
 ### Energy
 
@@ -165,6 +183,20 @@ Burundi's finance ministry validated the installation of a new integrated public
 </div>
 
 ### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National computer incident response team</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burundi Digital Foundations Project — Invitation for Bids OP00479796: ARCT: Acquisition des équipements, applications, matériel et logiciels pour le CERT national afin de permettre des capacités de renseignement sur les menaces, de prévention, d'atténuation, de défense et de réponse](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479796)** — World Bank (procurement notice issued by PAFEN / SETIC, Burundi), 8 November 2026
+
+IDA-funded three-lot bid for national CERT/SOC kit and power works; 5-year operationalisation; deadline 21 Dec 2026.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
