@@ -65,3 +65,7 @@
 {"n": 363, "slug": "2026-12-14-rwa-satellite-smart-irrigation-platform", "facts": [], "systems": [], "note": "No hub, incubator or park stated."}
 {"n": 364, "slug": "2024-06-03-rwa-strengthening-public-procurement-in-africa-a-conversation-with-joyeuse", "facts": [], "systems": [], "note": "No hub, incubator or park named."}
 {"n": 369, "slug": "2026-12-18-xaf-orf-ai-diffusion-india-africa", "facts": [], "systems": [], "note": "The AI Scaling Hub scales proven solutions; no incubation or acceleration of startups is stated."}
+{"n": 375, "slug": "2026-12-21-rwa-real-time-bus-tracking-system-rolled-out-in-kigali", "facts": [], "systems": [], "note": "Nothing on a hub or technology park."}
+{"n": 376, "slug": "2026-12-21-cipesa-how-persons-with-disabilities-in-rwanda-are-claiming-their-place", "facts": [{"sub_indicator": "hub", "aspect": "hubs", "value": "underway", "fact": "OIPPA states that the tech hub kLab was among ten initiatives that formed a Digital Accessibility Coalition on 30 October 2026.", "as_of": "2026-10-30", "date_precision": "day", "system": "kLab", "class": "hub"}], "systems": [{"system": "kLab", "country_label": "Rwanda", "class": "hub", "platform": "", "owner": "", "tiers": ""}], "note": ""}
+{"n": 377, "slug": "2026-12-21-rwa-satellite-data-strategic-partnerships-drive-rwandas-space-sector-growt", "facts": [], "systems": [], "note": "GeoHub is a geospatial project, not a startup hub."}
+{"n": 378, "slug": "2026-12-19-afdb-ilo-employment-impact-assessments-data", "facts": [], "systems": [], "note": "Nothing on technology hubs."}
