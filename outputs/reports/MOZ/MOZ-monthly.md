@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: MOZ
-ledger_rows: 80
+ledger_rows: 84
 not_held: 13
-record: e2a7d179ceac
+record: da2b2808cf45
 ---
 
 # News, Nov – Dec 2026
@@ -42,6 +42,8 @@ record: e2a7d179ceac
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -91,6 +93,20 @@ The head of Mozambique's information technology institute, INTIC, presented the 
 **[Mozambique: Cabinet approves PPP concession for the Integrated System for Tax Administration](https://clubofmozambique.com/news/mozambique-cabinet-approves-ppp-concession-for-the-integrated-system-for-tax-administration/)** — Club of Mozambique, 1 December 2026
 
 Mozambique's Council of Ministers approved the terms of a public-private partnership concession for the Integrated System for Tax Administration. It did so at its 35th ordinary session on 1 December 2026. It also approved regulations for the e-government interoperability framework. It also approved a Data Governance Policy with an implementation strategy.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Parliament's Strategic Plan 2026-2035</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Parlamento Digital: AR vai criar TV e adoptar IA até 2035](https://maputoagora.com/article/parlamento-digital-ar-vai-criar-tv-e-adoptar-ia-ate-2035)** — Maputo Agora, 4 December 2026
+
+2026-35 plan: AR-Cidadao platform for consultations and petitions, supervised AI, parliament TV.
 
 </div>
 
@@ -416,6 +432,22 @@ Mozambique attended the UN Global Mechanism's first thematic meetings on ICT sec
 
 </div>
 
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AR-Cidadão parliamentary participation platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Parlamento Digital: AR vai criar TV e adoptar IA até 2035](https://maputoagora.com/article/parlamento-digital-ar-vai-criar-tv-e-adoptar-ia-ate-2035)** — Maputo Agora, 4 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
@@ -617,6 +649,20 @@ President Daniel Chapo announced national roaming trials in five Mozambican prov
 **[Mozambique begins national roaming trials in five provinces](https://clubofmozambique.com/news/mozambique-begins-national-roaming-trials-in-five-provinces/)** — Club of Mozambique, 21 December 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Base stations in the President's 2026 state of the nation address</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pode uma IA combater pragas na machamba? Conheça o "Olá Produtor", proposta do Governo para ajudar o camponês](https://integritymagazine.co.mz/arquivos/77140)** — Integrity Magazine, 22 December 2026
+
+Questions how the AI farm adviser will work; Chapo also announced 86 antennas, 951 4G and 340 5G base stations.
 
 </div>
 
@@ -1085,6 +1131,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[PENAS ALTERNATIVAS À PRISÃO: Uso de pulseira electrónica na fase-piloto](https://www.jornalnoticias.co.mz/destaque/penas-alternativas-a-prisao-uso-de-pulseira-electronica-na-fase-piloto/)** — Jornal Noticias, 18 December 2026
 
 Mozambique began piloting electronic bracelets for alternative sentences on 17 December 2026, starting with 15 convicts. Up to 3,000 are to be covered in stages. Prisons hold about 23,000 people in space meant for 8,000.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic visa platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digitalização do Estado: Plataforma de Vistos Electrónicos Gerou Receitas de 8,9 M$ em 44 Semanas](https://www.diarioeconomico.co.mz/2026/12/21/desenvolvimento-2/digitalizacao-do-estado-plataforma-de-vistos-electronicos-gerou-receitas-de-89-m-em-44-semanas/)** — Diário Económico, 21 December 2026
+
+President reports 75,838 e-visas approved and about USD 8.9m raised in 44 weeks.
 
 </div>
 
