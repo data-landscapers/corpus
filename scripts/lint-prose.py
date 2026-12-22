@@ -135,7 +135,7 @@ MOOD = [re.compile(p, re.I) for p in (
 CONTRAST = re.compile(r"\brather than\b", re.I)
 SURVEY = re.compile(r"\[([^\]]*)\]\(<?https://datacatalog\.worldbank\.org/search/dataset/0037889")
 UNPUBLISHED = re.compile(r"(?i)\b(?:kept|held|stay\w*|is|are|was|were|and|its|exists?) (?:\w+ )?internal(?:ly)?\b|\bunpublished\b"
-                         r"|\b(?:not|never|neither|no\w*)\b[^.;]{0,80}\bpublish(?:ed|es)?\b(?! (?:tender|to the Open|in line|(?:its |any )?citizen[- ]engagement))")
+                         r"|\b(?:not|never|neither|nor|no|none|nothing|nowhere)\b[^.;]{0,80}\bpublish(?:ed|es)?\b(?! (?:tender|to the Open|in line|(?:its |any )?citizen[- ]engagement))")
 
 
 # --- text ---------------------------------------------------------------------------------------

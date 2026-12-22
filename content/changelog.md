@@ -1,3 +1,7 @@
+## 22 December 2026
+
+- The 54 country status reports now cite the 2026 Ibrahim Index of African Governance in place of the 2024 edition. Scores and ranks are for 2025 and changes run from 2016 to 2025, and sentences the new figures no longer support were rewritten or cut.
+
 ## 21 December 2026
 
 - The [home page](/) now lists Shutdowns & Outages among the datasets. Its Finance box opens the combined table; the state and non-state tables are in the menu under Finance.
