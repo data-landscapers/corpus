@@ -1,12 +1,12 @@
 ---
 title: Mauritania: status report
-compiled: 2026-12-21
+compiled: 2026-12-22
 place: MRT
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-20
 intersections_read: 7
-sources_cited: 252
+sources_cited: 253
 sections_written: 39
 not_established: 1
 acquire_lines: 39
@@ -87,7 +87,7 @@ On 9 and 10 April 2026 [the police Cybercrime Unit arrested two opposition membe
 
 [Disclosure of public records is among the country's ten worst measures in the 2026 Ibrahim Index](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-mr_EN.pdf). [Rural representation and participation rose 1.0 point over 2016–2025 to 59.4 of 100](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-mr_EN.pdf).
 
-In September 2023 [a consultation run alongside drafting of the Startup Act found most respondents rating the existing regulatory framework poorly and the draft bill well](https://mtnima.gov.mr/sites/default/files/Pr%C3%A9sentation%20du%20projet%20de%20loi%20Startup%20ACT%20Mauritanie.pdf.pdf). In August 2026 [the Inspection Générale d'État put the financial impact of irregularities in its 2024–2025 exercises at over two billion ouguiyas, against more than thirty billion audited](https://ladepeche.mr/?p=23767). [It stated the sum as recovered](https://ladepeche.mr/?p=23767). [Its other findings were internal-control failures, fictitious competition and unjustified direct awards, with public procurement the domain most exposed to risk](https://ladepeche.mr/?p=23767).
+[The digital ministry's analysis of its public consultation on the draft Startup Act, dated 9 May 2023, drew on 81 respondents, 33 of them start-ups](https://mtnima.gov.mr/sites/default/files/Start-up%20Act%20Mauritanie%20-Consultation%20Publique.pdf). [They rated the existing legal framework 2.59 out of 5 and the draft bill 4 out of 5](https://mtnima.gov.mr/sites/default/files/Start-up%20Act%20Mauritanie%20-Consultation%20Publique.pdf). In August 2026 [the Inspection Générale d'État put the financial impact of irregularities in its 2024–2025 exercises at over two billion ouguiyas, against more than thirty billion audited](https://ladepeche.mr/?p=23767). [It stated the sum as recovered](https://ladepeche.mr/?p=23767). [Its other findings were internal-control failures, fictitious competition and unjustified direct awards, with public procurement the domain most exposed to risk](https://ladepeche.mr/?p=23767).
 
 ## Finance
 
