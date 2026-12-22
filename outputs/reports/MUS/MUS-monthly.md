@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: MUS
-ledger_rows: 55
+ledger_rows: 60
 not_held: 6
-record: 6da2e544b4a4
+record: 25afecfb3dfa
 ---
 
 # News, Nov – Dec 2026
@@ -53,6 +53,34 @@ record: 6da2e544b4a4
 **[Highlights of Cabinet Meeting, Friday 11 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20-%20Friday%2011%20December%20%202026.pdf)** — Prime Minister's Office, Republic of Mauritius, 11 December 2026
 
 The Mauritius Cabinet agreed on 11 December 2026 to promulgate regulations setting the form of a digital driving licence. They accompany a road traffic amendment taking effect on 1 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mauritius Vision 2050</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Highlights of Cabinet Meeting, Friday 18 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2018%20December%202026.pdf)** — Prime Minister's Office, Mauritius, 18 December 2026
+
+Cabinet notes a cybersecurity and AI-safeguards task force for critical infrastructure, with other decisions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Development Plan 2035</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Highlights of Cabinet Meeting, Friday 18 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2018%20December%202026.pdf)** — Prime Minister's Office, Mauritius, 18 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -313,6 +341,8 @@ Cassava Technologies and Mauritius Telecom signed a memorandum of understanding 
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#energy">Energy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
@@ -388,6 +418,28 @@ Mauritius's ICT authority is considering applications to offer high-speed intern
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Internet satellitaire : Starlink actuellement en discussion avec l’ICTA](https://defimedia.info/internet-satellitaire-starlink-actuellement-en-discussion-avec-licta)** — Le Défi Media, 22 December 2026
+
+No licence application yet; Agalega LEO connectivity tender closes 29 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Agalega low-orbit satellite connectivity tender</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Internet satellitaire : Starlink actuellement en discussion avec l’ICTA](https://defimedia.info/internet-satellitaire-starlink-actuellement-en-discussion-avec-licta)** — Le Défi Media, 22 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
 </div>
 
 ### Data Storage
@@ -409,6 +461,22 @@ Mauritius Telecom's chief executive Veemal Gungadin said the operator is committ
 **[U.S.-Africa Business Summit 2026: Questions à… Veemal Gungadin: «Renforcer la résilience de notre connectivité et le positionnement de Maurice entre les continents»](https://lexpress.mu/node/565446)** — L'Express (Maurice), 4 December 2026
 
 Mauritius Telecom's chief executive, Veemal Gungadin, told L'Express on 4 December 2026 of a Rs 20 billion, three-year investment programme. It covers submarine cables, fibre, 5G-Advanced, AI compute, sovereign cloud and start-ups. New submarine-cable investment is a priority for 2027.
+
+</div>
+
+</div>
+
+### Energy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electricity (Licensing, Registration and Fees) (Amendment) Regulations 2026</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Highlights of Cabinet Meeting, Friday 18 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2018%20December%202026.pdf)** — Prime Minister's Office, Mauritius, 18 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -491,6 +559,28 @@ Mauritius launched Cyber@86999, a cybercrime reporting platform and hotline that
 **[Avinash Ramtohul, ministre des TIC : « Nous ne pouvons pas combattre les crimes de demain avec les outils d’hier »](https://www.lemauricien.com/le-mauricien/avinash-ramtohul-ministre-des-tic-nous-ne-pouvons-pas-combattre-les-crimes-de-demain-avec-les-outils-dhier/725341/)** — Le Mauricien, 10 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity task force for critical infrastructure</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Highlights of Cabinet Meeting, Friday 18 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2018%20December%202026.pdf)** — Prime Minister's Office, Mauritius, 18 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybersécurité à Maurice : une task force face aux menaces](https://www.inside.news/maurice-task-force-cybersecurite-ia-infrastructures/)** — Inside News, 21 December 2026
+
+Cabinet of 18 December: advisory group on critical infrastructure threats, information sharing and AI safeguards.
 
 </div>
 
