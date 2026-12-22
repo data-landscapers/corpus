@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: XAF
-ledger_rows: 197
+ledger_rows: 201
 not_held: 3
-record: f185b48477f4
+record: 4ce509274758
 ---
 
 # News, Nov – Dec 2026
@@ -2278,6 +2278,20 @@ Space in Africa released its African Satellite Manufacturing and Launch Market R
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Map Africa initiative (Space42, Microsoft and Esri)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Space42 deal addresses satcoms mapping in UAE and Africa](https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21304-space42-deal-addresses-satcoms-mapping-in-uae-and-africa.html)** — Developing Telecoms, 21 December 2026
+
+Exploratory MoU covers digital map creation and updates under the 54-country Map Africa initiative.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">TAHMO weather-station network (Trans-African Hydro-Meteorological Observatory)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2467,6 +2481,28 @@ The US Government's American SI Exports Program page, accessed on 19 November 20
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
 
 A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Export Controls Modernization Act of 2026 (United States)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[S. 6088: Export Controls Modernization Act of 2026 (Passed the Senate version)](https://www.govtrack.us/congress/bills/119/s6088/text/es)** — GovTrack.us (Government Publishing Office text), 20 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Senate-passed S.6088 requires licences for advanced AI chip exports to countries of concern, bars general licences.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI Chip Export Controls: What the US-China Fight Means for Africa](https://innovation-village.com/ai-chip-export-controls-what-the-us-china-fight-means-for-africa/)** — Innovation Village, 21 December 2026
+
+US House passes chip-export bill 331-0; analysis of what tighter control over compute means for African AI.
 
 </div>
 
@@ -2737,6 +2773,20 @@ Summarised under [National statistics](#national-statistics).
 **[Curriculum for Training on International Statistical Programs](https://statafric.au.int/en/documents/2026-12-21/curriculum-training-international-statistical-programs)** — STATAFRIC (African Union), 21 December 2026
 
 The African Union's statistics institute, STATAFRIC, published a training curriculum on international statistical programmes on 21 December 2026. It is meant to address skill gaps in African national statistical systems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AMET AI Impact Hub (Meta)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Meta announces US$700,000 in AI grants and programmes for Africa, Middle East and Türkiye in 2027](https://techreviewafrica.com/news/8962/meta-announces-us-700-000-in-ai-grants-and-programmes-for-africa-middle-east-and-t-rkiye-in-2027)** — Tech Review Africa, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Names seven grant winners, including Kenya's Neural Labs Africa, whose NeuralSight is used in Murang'a hospitals.
 
 </div>
 
@@ -3413,6 +3463,20 @@ HAUS reported on 18 December 2026 that the Digital Investment Facility closes at
 **[Norwegian Parliament lifts Norfund funding by 75%, paving the way for more investments in Africa](https://www.mynewsdesk.com/norfund/pressreleases/norwegian-parliament-lifts-norfund-funding-by-75-percent-paving-the-way-for-more-investments-in-africa-3490472)** — Norfund, 18 December 2026
 
 Norway's Parliament raised Norfund's allocation for 2027 by 75%, to about USD 560 million, on 18 December 2026. No amount is earmarked for digital work. Africa took 70% of the fund's new investments in 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BluePeak Private Capital Fund II</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BluePeak Private Capital Fund II Reaches US$ 153 Million as DEG and Norfund Join and BII Increases Commitment](https://africaimpactreview.com/sme-finance/bluepeak-private-capital-fund-ii-reaches-us-153-million-as-deg-and-norfund-join-and-bii-increases-commitment/)** — Africa Impact Review, 21 December 2026
+
+DEG USD 20m, Norfund USD 15m, BII up to USD 35m; Fund II at USD 153m of a USD 250m target.
 
 </div>
 
