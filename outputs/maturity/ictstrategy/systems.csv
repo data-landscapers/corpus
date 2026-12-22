@@ -144,6 +144,7 @@ GHA,National Artificial Intelligence Strategy,"Ghana's National Artificial Intel
 GHA,Ghana ICT for Accelerated Development (ICT4AD) Policy,ICT4AD Policy,sector,,Government of Ghana; Ministry of Communications and Technology,,2003-01-01-gha-the-ghana-ict-for-accelerated-development-ict4ad-policy
 GHA,Ghana Information and Communications Technology Directorate (GICTeD),GICTeD,,,Ministry of Communications and Technology,,2003-01-01-gha-the-ghana-ict-for-accelerated-development-ict4ad-policy
 GHA,National Telecommunications Policy,"National Telecommunications Policy (Ministry of Communications, 2005)",sector,,Ministry of Communications,national,2005-01-10-gha-moc-national-telecommunications-policy
+GHA,National Telecommunications Policy,Ghana,sector,,,,2026-12-21-gha-nca30-telecom-growth-national-achievement
 GIN,Politique et stratégie nationales de développement des TIC (2010),Politique et stratégie nationales de développement des TIC,sector,,"Ministère des Postes, des Télécommunications et des nouvelles Technologies de l'Information",national,2023-05-18-unesco-peer-guinee-technologie
 GIN,Plan de développement de l'infrastructure nationale d'information et de communication 2001-2004,plan de développement de l'infrastructure nationale d'information et de communication,sector,,,national,2023-05-18-unesco-peer-guinee-technologie
 GIN,Vision 2040 pour une Guinée émergente et prospère,Vision 2040,development-plan,,,national,2023-05-18-unesco-peer-guinee-technologie
@@ -211,6 +212,7 @@ KEN,Kenya AI Strategy 2025-2030,Kenya AI Strategy (2025-2030),subsector,,"Minist
 KEN,National ICT Policy,"National ICT Policy, 2019 (2006 policy, revised)",sector,,,,2022-01-01-kenya-digital-literacy-programme-review
 KEN,National ICT in Education and Training Policy Framework,National ICT in Education and Training Policy Framework,subsector,,,education sector,2022-01-01-kenya-digital-literacy-programme-review
 KEN,Digital Economy Blueprint 2019,"Digital Economy Blueprint, 2019",national,,,,2022-01-01-kenya-digital-literacy-programme-review
+KEN,National Communications Policy,Kenya,sector,,,,2026-12-18-ken-vellum-2026-unpacked-digital-policies
 LBR,Liberia Telecommunications Authority Strategic Plan 2025-2029,LTA Strategic Plan 2025-2029,institution-plan,,Liberia Telecommunications Authority,,2025-01-01-liberia-lta-strategic-plan-2025-2029
 LBR,Information and Communications Technology (ICT) Policy (2019-2024),National ICT Policy (2019-2024),sector,,Ministry of Posts and Telecommunications,,2026-03-01-liberia-national-data-governance-policy
 LBR,National Digital Strategy (2025-2029),National Digital Strategy (2025-2029),national,,Ministry of Posts and Telecommunications,,2026-03-01-liberia-national-data-governance-policy
@@ -441,6 +443,7 @@ SYC,National Artificial Intelligence in Education Framework 2026-2030,National A
 SYC,gov.sc,Government Portal,,,Government of Seychelles,,2026-06-23-nation-sc-revamped-govsc-portal
 SYC,National ICT Policy (NICTP),National ICT Policy,sector,,National ICT Consultative Committee,,2024-01-01-what-african-countries-can-learn-from-the-continent-s-top-performers-in-e-govern
 SYC,Institutional Strategic Plan of DICT,Institutional Strategic Plan of DICT,institution-plan,,Department of Information and Communication Technologies,,2024-01-01-what-african-countries-can-learn-from-the-continent-s-top-performers-in-e-govern
+SYC,Digital and Artificial Intelligence Strategy 2026-2031,National digital and AI strategy launched December 2026,national,,Department of Information Communications Technology,,2026-12-19-syc-seychelles-launches-five-year-roadmap-to-drive-smart-island-nation-vis
 TCD,Déclaration de politique sectorielle de développement des Postes et des Télécommunications,Déclaration de politique sectorielle de développement des Postes et des Télécommunications,sector,,Government of Chad,,2019-01-01-tcd-discours-du-ministre-des-postes-et-des-ntic-a-l-ouverture-du-forum-tch
 TCD,Plan Tchad Numérique 2017-2021,Plan Tchad Numérique 2017-2021,sector,,Ministry of Telecommunications and Digital Economy,,2023-02-27-worldbank-chad-digital-transformation-project-pid
 TCD,Plan Stratégique de Développement du Numérique et des Postes 2021-2030,Plan Stratégique de Développement du Numérique et des Postes 2021-2030,sector,,Ministry of Telecommunications and Digital Economy (MTEN),,2023-02-27-worldbank-chad-digital-transformation-project-pid
@@ -615,3 +618,5 @@ ZWE,National Broadband Plan,National Broadband Plan,,,,national,2023-10-12-zwe-g
 ZWE,Smart Zimbabwe Master Plan,Smart Zimbabwe Master Plan,,,,national,2023-10-12-zwe-govt-develops-new-ict-policy
 ZWE,Smart Zimbabwe 2030 Master Plan,ZWE,national,,"Ministry of ICT, Postal and Courier Services",,2024-03-08-zwe-mavetera-launches-ict-policies
 ZWE,National ICT Policy (2022-2027),National ICT Policy (2022-2027),sector,,Government of Zimbabwe,,2026-07-13-zwe-digital-inclusion-the-next-frontier-for-disability-rights-in-zimbabwe
+ZWE,National ICT Policy 2022-2027,Zimbabwe,sector,,,,2025-05-07-zwe-ai-governance-in-zimbabwe
+ZWE,Smart Zimbabwe 2030 Master Plan,Zimbabwe,national,,,,2025-05-07-zwe-ai-governance-in-zimbabwe
