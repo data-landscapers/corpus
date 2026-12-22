@@ -22,8 +22,8 @@ The Malabo Convention, chapter III, asks each party for a national cybersecurity
 |---|---|
 | 5 Mature | 4 |
 | 4 Operating | 5 |
-| 3 Established | 12 |
-| 2 Nascent | 32 |
+| 3 Established | 13 |
+| 2 Nascent | 31 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
 | No evidence | 0 |
@@ -131,6 +131,15 @@ The national cyber body responded to an incident or issued an alert in 2025; no 
 
 - ESCCOM, which its chief executive calls the National Cybersecurity Agency, launched investigations into ransomware attacks on public entities including the Eswatini Water Services Corporation, after an alert from its threat intelligence tools ([source, 2025-07](https://times.co.sz/24234/news/hacking-on-rise-water-services-halts-digital-payments/)).
 - ESCCOM's Cybersecurity Agency, called the National Cybersecurity Agency, is stated to operate nationally, with a Cybersecurity Incident Response Officer and a proof of concept of an incident response and information sharing platform (IRIS); the date 2026-10-05 is inferred by the source's metadata from a Monday event reported on 2026-10-08 ([source, 2026-10-05](https://swazibridge.com/article/index.php?iywtrre=eFWv)).
+
+### Libya: 3 Established
+
+A national body responded to a cyberattack on the state telecoms company in December 2026; no critical infrastructure designation is known.
+
+- A meeting chaired by the minister of state on 2026-09-20 was attended by the head of the General Authority for Cybersecurity and Digital Sovereignty, and by the head of the National Authority for Information Security and Safety, both stated as existing national bodies; the meeting discussed drawing up an integrated national cybersecurity plan ([source, 2026-09-20](https://lana.gov.ly/post.php?id=365878&lang=ar)).
+- MyJoyOnline reports that the National Information Security and Safety Authority said an attack on Libya Telecommunications and Technology Company, which partly disrupted government websites, triggered an emergency response plan to contain it ([source, 2026-12-19](https://www.myjoyonline.com/cyberattack-disrupts-libyan-state-websites/)).
+- Alwasat reports a joint statement saying the National Information Security and Safety Authority and Libya Telecom detected an attack on the company's servers, after which the incident response plan was activated and the national team LY-CERT worked with the company to contain it ([source, 2026-12-20](https://alwasat.ly/news/489105)).
+- LANA reports that the National Information Security and Safety Authority issued a security warning about a serious cyberattack targeting Libya Telecom and Technology's servers through Oracle Database Server vulnerabilities ([source, 2026-12-18](https://lana.gov.ly/post.php?id=372546&lang=ar)).
 
 ### Malawi: 3 Established
 
@@ -304,12 +313,6 @@ The country had a national cyber body by 2026; no incident response by a nationa
 The country had a cybersecurity strategy by 2026; no incident response by a national body is known since 2023.
 
 - The March 2026 National Data Governance Policy lists the National Cybersecurity Strategy (2024-2029) among the policy instruments Liberia has adopted; no adoption date is given, so as_of is the document's published date (2026-03) ([source, 2026-03](https://web.archive.org/web/20260519193620/https://mopt.gov.lr/wp-content/uploads/2022/06/2026-Liberia-Data-Governance-Policy-REVISED-CIPESA-1.pdf)).
-
-### Libya: 2 Nascent
-
-The country had a national cyber body by 2026; no incident response by a national body is known since 2023.
-
-- A meeting chaired by the minister of state on 2026-09-20 was attended by the head of the General Authority for Cybersecurity and Digital Sovereignty, and by the head of the National Authority for Information Security and Safety, both stated as existing national bodies; the meeting discussed drawing up an integrated national cybersecurity plan ([source, 2026-09-20](https://lana.gov.ly/post.php?id=365878&lang=ar)).
 
 ### Madagascar: 2 Nascent
 
