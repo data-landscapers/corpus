@@ -93,3 +93,4 @@
 {"n": 287, "slug": "2026-12-10-xea-eu-eac-single-digital-market-op-ed", "facts": [], "systems": [], "note": "No data centre in the country named."}
 {"n": 296, "slug": "2026-12-17-tza-digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar", "facts": [], "systems": [{"system": "ZICTIA data centre", "country_label": "Tanzania (Zanzibar)", "class": "other", "platform": "", "owner": "Zanzibar ICT Infrastructure Agency", "tiers": ""}], "note": "ZICTIA provides government data centre services; no renting to other organisations is stated."}
 {"n": 298, "slug": "2026-12-18-xaf-orf-ai-diffusion-india-africa", "facts": [], "systems": [], "note": "No data centre stated."}
+{"n": 308, "slug": "2026-07-28-cloudflare-q2-2026-internet-disruption-summary", "facts": [], "systems": [], "note": "No data centre mentioned."}
