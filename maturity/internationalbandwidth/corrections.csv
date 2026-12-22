@@ -65,3 +65,4 @@ MRT,011,routes,one,not a second route,As MRT-010 (housekeeping 270)
 MRT,013,routes,one,not a second route,As MRT-010 (housekeeping 270)
 NER,007,routes,one,not a second route,"Ecofin names Niger's own network and neighbours' links, none of them, not a second route abroad (housekeeping 270)"
 NER,011,routes,one,not a second route,The source says the link through Burkina Faso to Benin only appears to have preserved communications in March 2024 (stage 4c 2026-12-19)
+TCD,017,routes,one,removed,"The source says traffic crosses neighbouring countries to reach the cables, not that there is one route (stage 4c 2026-12-21)"

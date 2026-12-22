@@ -10,3 +10,4 @@
 {"n": 41, "slug": "2025-10-14-xaf-starlink-expanding-in-africa", "facts": [], "systems": [], "note": "Nothing stated for this country."}
 {"n": 46, "slug": "2026-11-01-gnb-guinea-bissau-pp-26-policy-statement", "facts": [{"sub_indicator": "routes", "aspect": "routes", "value": "one", "fact": "The Minister says Guinea-Bissau connected to the ACE submarine cable in 2022.", "as_of": "2022", "date_precision": "year", "system": "ACE submarine cable", "class": "route"}], "systems": [{"system": "ACE submarine cable", "country_label": "Guinea-Bissau", "class": "route", "platform": "", "owner": "", "tiers": ""}], "note": ""}
 {"n": 53, "slug": "2026-12-15-orange-djoliba-capacite-terrestre", "facts": [], "systems": [], "note": "Extension due in 2027; no route in service stated."}
+{"n": 56, "slug": "2026-12-18-xaf-data-landscapers-africa-data-centres-update", "facts": [], "systems": [], "note": "Document states nothing on fibre routes."}
