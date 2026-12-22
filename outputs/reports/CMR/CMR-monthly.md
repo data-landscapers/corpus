@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: CMR
-ledger_rows: 61
+ledger_rows: 65
 not_held: 4
-record: c83855ef3b7f
+record: 77533e9cb263
 ---
 
 # News, Nov – Dec 2026
@@ -286,6 +286,14 @@ Cameroon's Prime Minister presented the government's 2027 programme to the Natio
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Commande publique: Contours et enjeux du tout digital](https://www.cameroon-tribune.cm/article.html/83766/en.html/commande-publique-contours-enjeux-du-tout-digital)** — Cameroon Tribune, 22 December 2026
+
+Minister delegate: from 2027 every contracting authority awards all contracts online via Coleps.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -430,6 +438,20 @@ Cameroon won a new three-year term in October 2026 on the board of ICAO's Public
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecoms regulator's equipment type-approval laboratory, Yaoundé-Nkomo</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TRB Board Approves 2027 Budget at Sangmelima Meeting](https://art.cm/en/node/247083)** — Telecommunications Regulatory Board (ART), Cameroon, 22 December 2026
+
+CFAF 80.6bn budget, 47.6bn passed on; 93 breaches, CFAF 18.6bn penalty exposure; CAMTEL fibre audit damning.
+
+</div>
+
+</div>
+
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
@@ -493,6 +515,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecoms regulator's annual budget</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[TRB Board Approves 2027 Budget at Sangmelima Meeting](https://art.cm/en/node/247083)** — Telecommunications Regulatory Board (ART), Cameroon, 22 December 2026
+
+Summarised under [Standards](#standards).
 
 </div>
 
@@ -940,6 +976,28 @@ Ethiopian Airlines has linked its FlyGate booking platform to Ecobank's payment 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Tax on money transfers and withdrawals (0.2%)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Senegal swaps 0.5% e-money levies for an 8-10% operator turnover contribution as BCEAO mandates free small transfers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Mint Code Solutions payment licence (dLocal)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1365,8 +1423,26 @@ Cameroon's civil service minister and South Korea's ambassador discussed delays 
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regional Transport Observatory for Central Africa (ORT-AC), successor to the abnormal-practices observatory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Expert indépendant en architecture des données et bases de données](https://cm.jobiglo.com/emploi-expert-independant-en-architecture-des-donnees-et-bases-de-donnees-j-6b28a192277c938c70026d3c)** — Jobiglo, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+28-day data-architecture consultancy for a Central African transport observatory moving from OPA-AC to ORT-AC.
+
+</div>
+
+</div>
 
 ### Geospatial data
 
