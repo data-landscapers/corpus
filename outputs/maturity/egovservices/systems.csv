@@ -84,6 +84,7 @@ CIV,Guichet unique numerique du tourisme (SGAT component),Cote d'Ivoire,eservice
 CIV,servicepublic.gouv.ci,Cote d'Ivoire,other,,,,2026-11-10-civ-wb-padci-barometre-service-public
 CIV,APE module on GUCE,Autorisation prealable d'exportation module,eservices,GUCE,"Ministry of Commerce, OCPV, GUCE-CI",,2026-11-19-civ-ministere-du-commerce-les-exportations-de-produits-vivriers-entrent-da
 CIV,Guichet Citoyen Unique,Cote d'Ivoire,eservices,,,,2026-11-09-civ-gilles-thierry-beugre-dg-de-l-ansut-chaque-franc-engage-doit-produire
+CIV,Guichet unique automobile,Guichet unique automobile (GUA),other,,Direction du Guichet unique automobile,,2026-12-17-civ-cote-d-ivoire-guichet-unique-automobile-plus-de-200-000-vehicules-imma
 CMR,Tresor Pay,Cameroon,eservices,www.tresorpublic.cm,Ministry of Finance,,2023-08-08-cmr-cna-tresor-pay-platform
 CMR,Cameroon Online E-Procurement System (Coleps),Coleps,other,,Ministry of Public Contracts,,2025-12-04-cmr-ecomatin-coleps-attribution-en-ligne
 CMR,servicepublic.gov.cm,Cameroon,other,web portal and mobile app,MINFOPRA,,2026-10-20-cmr-servicepublic-gov-cm-minfopra-seeks-homepage-redesign-and-new-portal-id
@@ -229,6 +230,8 @@ EGY,Digital Egypt portal,EGY,eservices,Digital Egypt portal,,,2026-12-12-egy-you
 EGY,Digital Egypt platform,Egypt,eservices,,,,2026-12-14-egy-data-centre-strategy-q1-2027
 EGY,Local services portal (lgs.gov.eg),بوابة خدمات المحليات,eservices,web portal,"Ministry of Local Development, with the Ministry of Planning and Economic Development",local,2026-12-14-egy-local-development-minister-52-online-services
 EGY,Digital Egypt platform,Egypt,eservices,Digital Egypt,State,,2026-12-18-egy-labour-ministry-six-digital-services
+EGY,National Platform for Government Qualification and Recruitment (careers.gov.eg),Egypt,eservices,careers.gov.eg,Central Agency for Organization and Administration,,2026-12-21-egy-caoa-national-government-recruitment-platform
+EGY,Etamen,اطمن,other,,National Telecom Regulatory Authority,,2026-12-20-egy-ntra-luxor-digital-awareness-campaign
 ERI,Consular Affairs Processing System (CAPS),Eritrea,eservices,,Ministry of Foreign Affairs,,2024-09-24-eri-embassy-us-launch-caps-online-consular
 ERI,Consular Affairs Processing System (CAPS) online portal,Eritrea,eservices,CAPS,"Consulate General of Eritrea, Frankfurt",consular,2026-12-07-eri-consulate-frankfurt-caps-notices-passport-id-card
 ETH,National Rural Land Administration Information System (NRLAIS),ETH,other,,Ministry of Agriculture,,2024-05-30-moa-e-services-nrlais
@@ -353,6 +356,7 @@ KEN,National Transport and Safety Authority portals,Kenya,eservices,,National Tr
 KEN,eCitizen portal,Kenya,eservices,,,,2026-12-19-ken-court-orders-ntsa-portals-reinstated
 KEN,Taifa One,Kenya,other,,ICTA shared service for the Ministry of ICT and the Digital Economy,"announced, not launched",2026-12-18-ken-taifa-one-unified-government-platform
 KEN,"KDEAP marriage, divorce and adoption platform",KDEAP integrated platform,eservices,integrated digital platform,Office of the Attorney General,,2026-12-20-ken-digitise-marriage-divorce-adoption-world-bank-project
+KEN,e-Citizen,e-Citizen,eservices,,,,2026-12-20-ken-murkomen-cyber-attacks-interview
 LBR,LRA eServices,Liberia,other,,Liberia Revenue Authority,,2026-04-07-liberia-lra-adjustment-goods-and-services-tax-rates
 LBR,LITAS,Liberia,other,,,,2025-11-06-liberia-great-project-implementation-status-results-report-seq3
 LBR,e-GP,Liberia,other,,PPCC,,2025-11-06-liberia-great-project-implementation-status-results-report-seq3
@@ -445,6 +449,7 @@ MLI,Sigui-Dolo,Sigui-Dolo,eservices,,Direction générale des Transports,,2025-0
 MLI,DGDC portail électronique des services aux usagers,DGDC portal,eservices,,Direction générale des domaines et du cadastre,,2026-11-28-mli-abdoulaye-imrane-toure-sur-la-modernisation-de-l-administration-domani
 MLI,Sigi Dolo,Mali,eservices,,Direction générale des Transports,,2026-12-15-mli-sigi-dolo-vehicle-registration-app
 MLI,E-Impôt,Mali,other,,Direction Générale des Impôts,,2026-12-08-mli-extension-des-fonctionnalites-de-e-impot-au-paiement-des-impots-droits
+MLI,e-Vérif,e-Vérif,other,,Agence des technologies de l'information et de la communication,,2026-12-18-mli-e-verif-authenticite-documents
 MOZ,Portal do Cidadão,Mozambique,eservices,national citizen portal,ATDI,national,2026-09-04-mozambique-atdi-portal-do-cidadao-launch
 MOZ,Portal do Cidadão,Mozambique,eservices,national citizen portal,ATDI,national,2026-09-04-mznews-mozambique-portal-cidadao-atdi
 MOZ,Portal do Cidadão,Mozambique,eservices,national citizen portal,ATDI,national,2026-09-03-atdi-portal-do-cidadao-mocambique
@@ -574,6 +579,9 @@ RWA,Irembo,Rwanda,eservices,,RISA,,2026-12-08-un-e-government-survey-2026-member
 RWA,Irembo,Rwanda,eservices,,Government of Rwanda,,2024-03-01-rwa-undp-leveraging-digitalisation-transformational-governance
 RWA,IremboGov,Rwanda,eservices,IremboGov,,,2026-12-10-rwa-how-rwanda-could-benefit-from-a-2-48bn-regional-digital-push
 RWA,Joget-based low-code platform,Rwanda,other,Joget,government,,2026-12-11-rwa-kfw-tender-low-code-egovernment-platform
+RWA,Irembo,Rwanda,eservices,Irembo,,,2026-12-21-cipesa-how-persons-with-disabilities-in-rwanda-are-claiming-their-place
+RWA,RRA e-Services,Rwanda,eservices,,Rwanda Revenue Authority,,2026-12-21-cipesa-how-persons-with-disabilities-in-rwanda-are-claiming-their-place
+RWA,Irembo,RWA,eservices,Irembo,,,2026-12-20-xaf-africabusiness-dpi-competitive-advantage
 SDN,Baldna,Sudan,eservices,Baldna platform,Ministry of Digital Transformation and Communications,,2026-10-01-sdn-alghad-baladna-new-commercial-legal-services-investment
 SDN,Baldna,Sudan,eservices,Baldna platform,Ministry of Digital Transformation and Communications,,2026-01-01-baldna-e-government-services
 SDN,"Ministry of Culture, Information, Tourism and Antiquities website",ministry website,eservices,,"Ministry of Culture, Information, Tourism and Antiquities",,2026-10-17-sdn-alawdanews-culture-ministry-website-launch-opinion
@@ -657,6 +665,7 @@ STP,Portal Único do Cidadão,São Tomé e Príncipe,eservices,,INIC / Governmen
 STP,Tribunal de Contas electronic accounts system,Sao Tome and Principe,other,,Tribunal de Contas,,2026-11-03-stp-tribunal-de-contas-vai-lancar-em-2027-o-sistema-digital-de-prestacao-de-contas-s
 STP,SYDOC-PASS,SYDOC-PASS,other,,MNECC,,2026-11-06-stp-mnecc-launches-sydoc-document-management-and-sydoc-pass-platforms
 STP,SYDOC,SYDOC,other,,"MNECC, built by AGA",,2026-11-06-stp-mnecc-launches-sydoc-document-management-and-sydoc-pass-platforms
+STP,ASYCUDAWorld and ASYCUDA-based single window,Janela Única baseada no ASYCUDA,other,ASYCUDA,,,2026-02-24-stp-asycuda-e-cplp-assinam-memorando-de-entendimento-para-reforcar-a-coope
 SWZ,Government in Your Hand,Eswatini,eservices,,Ministry of ICT,,2026-09-24-swz-times-national-data-centre-incident
 SWZ,National Data Centre,Eswatini,other,,Royal Science and Technology Park,,2026-09-24-swz-times-national-data-centre-incident
 SWZ,Health Information Exchange,Eswatini,other,HL7/FHIR,Ministry of Health,,2026-05-21-critical-state-information-at-risk-in-9-govt-ministries
