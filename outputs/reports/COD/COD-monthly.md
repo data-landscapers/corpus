@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: COD
-ledger_rows: 67
+ledger_rows: 69
 not_held: 5
-record: e0e248c09909
+record: 291f5434b0ad
 ---
 
 # News, Nov – Dec 2026
@@ -874,6 +874,28 @@ DR Congo's health minister told provincial authorities that money under the five
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">LOGIRAD non-tax revenue software (DGRAD)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DGRAD : pose de la première pierre pour la construction d’un bâtiment administratif au Lualaba](https://acp.cd/business/dgrad-pose-de-la-premiere-pierre-pour-la-construction-dun-batiment-administratif-au-lualaba/)** — Agence Congolaise de Presse, 21 December 2026
+
+Kolwezi LOGIRAD centre opened 14 December; 70% of covered revenue through the platform to end-October.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : la DGRAD dépasse de 1,25% ses assignations budgétaires pour l’exercice 2026](https://acp.cd/business/rdc-la-dgrad-depasse-de-125-ses-assignations-budgetaires-pour-lexercice-2026/)** — Agence Congolaise de Presse, 22 December 2026
+
+CDF 5,543bn collected, 101.25% of 2026 target before year-end; about 70% passed through Logirad to October.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -1047,6 +1069,8 @@ Kinshasa's provincial government is introducing electronic payment of city taxes
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-industry">ICT Industry</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
@@ -1085,6 +1109,22 @@ DR Congo's land-affairs ministry launched MIMPA, an AI virtual assistant on land
 **[RDC : plus de 1,8 million de dossiers fonciers identifiés, seulement 14,8 % numérisés](https://www.congojournal.com/articles/13827/rdc-plus-de-1-8-million-de-dossiers-fonciers-identifies-seulement-14-8-numerises)** — Congo Journal, 23 November 2026
 
 Summarised under [Registries](#registries).
+
+</div>
+
+</div>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MoyoPhone phone assembly plant, Maluku</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kinshasa : le gouvernement approuve le projet de construction d’une usine d’assemblage de téléphones à Maluku](https://7sur7.cd/2026/12/21/kinshasa-le-gouvernement-approuve-le-projet-de-construction-dune-usine-dassemblage-de)** — 7sur7.cd, 21 December 2026
+
+Council of Ministers backs MoyoPhone plant in Maluku zone; cost, capacity and timetable not stated.
 
 </div>
 
