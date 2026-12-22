@@ -1,11 +1,11 @@
 ---
 title: Central Africa — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: XCA
-ledger_rows: 15
+ledger_rows: 16
 not_held: 0
-record: 3a7a61271226
+record: 0f113428f7c1
 ---
 
 # News, Nov – Dec 2026
@@ -321,6 +321,20 @@ The CEMAC Commission held a technical meeting in Djibloho, Equatorial Guinea, fr
 **[CEMAC : la bataille de la donnée économique pour mieux anticiper les mutations de la sous-région](https://afrique-infos.africa/%f0%9f%87%a8%f0%9f%87%b2%f0%9f%87%ac%f0%9f%87%a6%f0%9f%87%a8%f0%9f%87%ab%f0%9f%87%ac%f0%9f%87%b6%f0%9f%87%a8%f0%9f%87%ac%f0%9f%87%b9%f0%9f%87%a9cemac-la-bataille-de-la-donnee-economique-pour-mieux-a/)** — Afrique - infos, 14 December 2026
 
 The Central African economic community gathered experts in Douala from 14 to 18 December 2026 to validate quarterly economic reports. The Commission wants comparable data across its six member states to guide regional policy.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regional Transport Observatory for Central Africa (ORT-AC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Expert indépendant en architecture des données et bases de données](https://cm.jobiglo.com/emploi-expert-independant-en-architecture-des-donnees-et-bases-de-donnees-j-6b28a192277c938c70026d3c)** — Jobiglo, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+28-day data-architecture consultancy for a Central African transport observatory moving from OPA-AC to ORT-AC.
 
 </div>
 
