@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: ZMB
-ledger_rows: 76
+ledger_rows: 80
 not_held: 26
-record: cb4d863b82d2
+record: 94e873569962
 ---
 
 # News, Nov – Dec 2026
@@ -744,6 +744,20 @@ Zambia's National Road Fund Agency plans contactless E-Tag payment at all toll g
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KCB Group acquisition of a stake in Pesapal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KCB Group Completes Minority Stake Acquisition in Pesapal](https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/)** — Tech Africa News, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Regulatory approvals received and conditions met; completion announced 22 December 2026, price not stated.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -839,6 +853,20 @@ Zambia's Public Service Management Division has received ICT equipment from Germ
 **[ZNPHI launches ECHO programme](https://www.lusakatimes.com/2026/12/19/znphi-launches-echo-programme/)** — Lusaka Times, 19 December 2026
 
 Zambia's National Public Health Institute launched a collaborative surveillance ECHO programme in Lusaka, Lusaka Times reported on 19 December 2026. It aims to improve disease surveillance and information sharing, with training and expert advice for district health workers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">TaxOnline integrated tax administration system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia pushes for home-grown digital solutions](https://www.zambiamonitor.com/zambia-pushes-for-home-grown-digital-solutions/)** — Zambia Monitor, 20 December 2026
+
+SMART Zambia head urges home-built technology; ZRA's TaxOnline 2 collected K135.3bn, 72.9% of gross revenue, in 2025.
 
 </div>
 
@@ -1134,6 +1162,20 @@ Zambia's INFRATEL says it will incubate promising solutions from its 2026 innova
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">ZRA-Zamtel Innovation Challenge</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Zambia pushes for home-grown digital solutions](https://www.zambiamonitor.com/zambia-pushes-for-home-grown-digital-solutions/)** — Zambia Monitor, 20 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">J-Hub Academy (Jacaranda Hub)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1303,6 +1345,20 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 **[Zambia launches digital system to uncover causes of community deaths](https://soundofafrica.rw/zambia-launches-digital-system-to-uncover-causes-of-community-deaths/)** — Sound of Africa, 11 December 2026
 
 Zambia launched a public website for its digital verbal autopsy system on 10 December 2026, with preliminary mortality findings. Community surveillance runs in four provinces, with expansion to the other six under way.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Balance of Payments Statistical Committee memorandum and charter</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Governor's Remarks at the Signing Ceremony of the BoPSC MoU](https://www.publicnow.com/view/4E58C6528F548F34891C6F395DE5F6AF7C1E74CF?1797925611=)** — Bank of Zambia, 22 December 2026
+
+Multi-institution MoU and charter formalise data sharing and quarterly reconciliation for external-sector statistics.
 
 </div>
 
