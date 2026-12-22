@@ -6,8 +6,8 @@
 
 **Delivered.** GPE reports that [the Rwanda Basic Education Board had recorded 96 edutainment episodes by September 2024](<https://www.globalpartnership.org/results/country-journeys/rwanda-education-goes-digital>). They carry sign language for deaf children and audio for blind children. They are broadcast on radio and TV and online. [In March 2025 a deck on Rwanda's social programmes said 5,943 people had received devices from the Assistive Devices programme led by the National Council of People with Disabilities](<https://spdci.org/wp-content/uploads/2025/03/Talking-Interoperability-18-Rwanda_vFinal_Updated.pdf>).
 
-**Audited.** No published audit of how accessible public websites or digital services are has been found since October 2023. The nearest fact found is [RISA's websites guideline](<https://guidelines.risa.gov.rw/books/government-of-rwanda-websites-guideline/page/accessibility>), which sets the WCAG 2.2 test.
+**Audited.** In 2026 the disability organisation OIPPA [commissioned an accessibility audit of Irembo, the public-service recruitment portal and the revenue authority's e-services](<https://cipesa.org/2026/12/how-persons-with-disabilities-in-rwanda-are-claiming-their-place-in-a-digital-society/>) against the WCAG 2.1 standard. The published results report barriers, including platforms that do not work with assistive devices.
 
 ***Also on file***. None found.
 
-***Not found***. No published audit of public websites or digital services since October 2023 has been found.
+***Not found***. No government audit of public websites or digital services has been found.
