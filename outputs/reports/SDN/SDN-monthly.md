@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: SDN
-ledger_rows: 57
+ledger_rows: 61
 not_held: 5
-record: 8c0fc2e96ff3
+record: d90704e2f8f9
 ---
 
 # News, Nov – Dec 2026
@@ -129,6 +129,34 @@ The Sudanese Journalists' Syndicate counted 673 violations against journalists f
 **[مجلس الوزراء يدين الاعتداءات المتكررة على المنشآت الخدمية عبر المسيرات التي تنطلق دولة إثيوبيا](https://suna.sd/posts/mgls-alozraaa-ydyn-alaaatdaaaat-almtkrr-aal-almnshat-alkhdmy-aabr-almsyrat-alty-tntlk-mn-dakhl-dol-athyobya)** — Sudan News Agency (SUNA), 1 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Security Act 2010, as amended in 2020</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Global Information Society Watch 2026 Special edition: Decoding the technologies of violence: Women human rights defenders and the continuum of harm in the Global South](https://giswatch.org/sites/default/files/GW2026-SfV.pdf)** — Association for Progressive Communications, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Seven thematic and 13 country reports on digital repression of women human rights defenders in the Global South.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Banking Business (Organisation) Act 2004, customer secrecy provision</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«من الأزمة إلى الحل» بروح الفريق الواحد.. والحياة سنتها الاختلاف: من يملك مفاتيح بياناتنا المصرفية؟](https://www.altaghyeer.info/ar/2026/12/20/%d9%85%d9%86-%d8%a7%d9%84%d8%a3%d8%b2%d9%85%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%ad%d9%84-%d8%a8%d8%b1%d9%88%d8%ad-%d8%a7%d9%84%d9%81%d8%b1%d9%8a%d9%82-%d8%a7%d9%84%d9%88%d8%a7%d8%ad/)** — صحيفة التغيير, 20 December 2026
+
+Analyst asks who controls Sudan's payment data under the instant-payment contract, absent a data law.
 
 </div>
 
@@ -293,6 +321,20 @@ Al Sahafa reported in December 2026 that Rapid Support Forces leaders ordered a 
 **[تفاصيل الزيادة الجديدة على باقات الإنترنت](https://rtmediasd.net/2026/11/09/%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84-%d8%a7%d9%84%d8%b2%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%b9%d9%84%d9%89-%d8%a8%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%86/)** — ارتي ميديا, 9 November 2026
 
 Rtmediasd reported on 9 November 2026 that Zain, Sudani and MTN raised internet bundle prices in Sudan. The companies cite the rising dollar and the cost of fuel for towers. Zain's 100 GB bundle went from 68,900 to 115,000 pounds, up 67%, and its 300 GB bundle from 93,000 to 137,000, up 47%. Zain increases range from 44% to 130%.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Restriction on WhatsApp voice and video calls</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Global Information Society Watch 2026 Special edition: Decoding the technologies of violence: Women human rights defenders and the continuum of harm in the Global South](https://giswatch.org/sites/default/files/GW2026-SfV.pdf)** — Association for Progressive Communications, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Summarised under [Data protection](#data-protection).
 
 </div>
 
@@ -939,6 +981,28 @@ Khartoum State's health ministry launched an electronic correspondence system on
 **[586 Electronic Correspondence Issued During the First Week of the Trial in Khartoum State](https://sudanhorizon.com/586-electronic-correspondence-issued-during-the-first-week-of-the-trial-in-khartoum-state/)** — Sudan Horizon, 19 December 2026
 
 Khartoum State's pilot electronic correspondence and archiving system issued 586 items from 56 units in its first week, reported on 19 December 2026. The state aims for electronic transactions from 1 January.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الخرطوم تستكمل ربط 56 نقطة لنظام التراسل الشبكي والأرشفة الإلكترونية تمهيداً للتشغيل الكامل](https://omdertimes.com/?p=180210)** — أمدر تايمز, 22 December 2026
+
+Khartoum State links 56 e-correspondence nodes; e-document accreditation due before cabinet by 1 January.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">White Nile State digital transformation programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[النيل الأبيض تضع حجر الأساس للحوكمة الذكية - مجلس الحكومة يبحث معالم التحول الرقمي تمهيداً للتدشين المرتقب](https://almasarnews.com/5767-3/)** — المسار نيوز, 21 December 2026
+
+White Nile cabinet workshop readies state digital transformation; awaits federal guidelines before launch.
 
 </div>
 
