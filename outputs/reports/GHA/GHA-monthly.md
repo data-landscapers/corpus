@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: GHA
-ledger_rows: 146
+ledger_rows: 149
 not_held: 9
-record: d812a1a9290e
+record: b0a6919807a9
 ---
 
 # News, Nov – Dec 2026
@@ -1598,6 +1598,20 @@ The payments platform Pesa said on 18 December 2026 that the Bank of Ghana had a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ecobank Ghana tokenised contactless payment with Visa and Swoo Pay</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ecobank, Visa roll out new digital payment solution in Ghana](https://www.ghanaweb.com/GhanaHomePage/business/Ecobank-Visa-roll-out-new-digital-payment-solution-in-Ghana-2067161)** — GhanaWeb, 22 December 2026
+
+Tokenised tap-to-pay for Ecobank Visa cards on Android and HarmonyOS via the Swoo Pay wallet.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1946,6 +1960,20 @@ Google said its AI Community Centre in Accra received more than 11,000 visitors 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Amaneɛbɔ parliamentary records search</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KNUST Unveils AI-Powered Platform to Search Ghana’s Parliamentary Records](https://www.knust.edu.gh/news/news-items/knust-unveils-ai-powered-platform-search-ghanas-parliamentary-records)** — Kwame Nkrumah University of Science and Technology, 21 December 2026
+
+Prototype searches Ghana's Hansard by text or voice in English, Twi, Ga and Ewe, with citations.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -1957,6 +1985,20 @@ Google said its AI Community Centre in Accra received more than 11,000 visitors 
 **[Ghana Awards $100,000 to Ten Agritech Startups to Expand Agricultural Businesses](https://www.businesstechafrica.co.za/article/ghana-awards-100-000-to-ten-agritech-startups-to-expand-agricultural-businesses)** — Business Tech Africa, 9 November 2026
 
 The Kosmos Innovation Center and the Mastercard Foundation awarded a combined US$100,000 in seed funding to ten Ghanaian agribusinesses in the 2026 AgriTech Challenge Pro. The winners were chosen from 15 finalists at a pitching event on 29 October 2026. They now enter the centre's incubation programme.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ladder personal finance platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[With Ladder, Maame Abrema Quarm centralises and plans finances with AI](https://www.wearetech.africa/fr/fils/tech-stars/avec-ladder-maame-abrema-quarm-centralise-et-planifie-les-finances-par-l-ia)** — wearetech.africa, 22 December 2026
+
+Ghanaian fintech links bank and mobile-money accounts; AI assistant builds personal financial plans.
 
 </div>
 
