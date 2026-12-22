@@ -1,11 +1,11 @@
 ---
 title: Seychelles — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: SYC
-ledger_rows: 26
+ledger_rows: 28
 not_held: 6
-record: 13b2230a257f
+record: 7a912b25f42c
 ---
 
 # News, Nov – Dec 2026
@@ -242,6 +242,20 @@ Airtel Africa launched Starlink satellite-to-mobile service commercially in Seyc
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Starlink Seychelles (satellite ISP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pillay R Group partners with SpaceX to launch Starlink kits in Seychelles](https://www.nation.sc/articles/33683/pillay-r-group-partners-with-spacex-to-launch-starlink-kits-in-seychelles)** — Seychelles Nation, 21 December 2026
+
+Itech Computer Services, Pillay R Group's IT division, starts distributing Starlink hardware in the islands.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -296,6 +310,8 @@ Summarised under [Connectivity](#connectivity).
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
@@ -357,6 +373,22 @@ Seychelles' Financial Services Authority licensed Bybit Technology and eToro Sey
 **[National Addressing System Bill, 2026 (Bill No. 25 of 2026)](https://www.gazette.sc/sites/default/files/2026-11/Bill%20No.%2025%20-%20National%20Addressing%20System%20Bill%202026.pdf)** — Official Gazette, Republic of Seychelles, 30 November 2026
 
 Seychelles gazetted the National Addressing System Bill on 30 November 2026. It would create a national addressing framework and a department in the local government ministry. The bill covers post codes and an address database. It says the country has no standard framework for assigning official addresses.
+
+</div>
+
+</div>
+
+### Sectoral management information systems
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tailored Intelligence for Actionable Early Warning Systems (TIAEWS) project and its disaster risk information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Seychelles seeks to accelerate China-funded early warning systems project with UNDP](https://www.seychellesnewsagency.com/public/articles/22858/seychelles-seeks-to-accelerate-china-funded-early-warning-systems-project-with-undp)** — Seychelles News Agency, 22 December 2026
+
+China-funded $2.05m early warning system delayed by procurement; timeline extended to May 2027.
 
 </div>
 
