@@ -106,3 +106,13 @@
 {"n": 205, "slug": "2026-11-25-mar-refugies-au-maroc-analyse-des-derniers-chiffres-du-hcr-maroc", "facts": [], "systems": [], "note": "Nothing on police station records."}
 {"n": 208, "slug": "2026-12-16-mar-hcp-forum-data-territoires-report", "facts": [], "systems": [], "note": "Nothing on police records."}
 {"n": 209, "slug": "2026-12-15-mar-hcp-forum-data-territoires-speech", "facts": [], "systems": [], "note": "Nothing on police."}
+{"n": 211, "slug": "2026-12-18-cndp-data-leak-risk-practices", "facts": [], "systems": [], "note": "Nothing on police records."}
+{"n": 212, "slug": "2026-12-18-mar-medi1-khadamat-launch", "facts": [], "systems": [], "note": "A prosecution-service request portal for the public; nothing on how police stations record reports."}
+{"n": 213, "slug": "2026-12-18-mar-telquel-khadamat-ministere-public", "facts": [], "systems": [], "note": "A prosecutor's office public request platform; nothing on police stations recording reports or cases."}
+{"n": 214, "slug": "2026-12-16-mar-lematin-data-territoires-regions-finer-data", "facts": [], "systems": [], "note": "Nothing on police station records."}
+{"n": 216, "slug": "2026-12-19-mar-assabah-journalism-and-ai-ameri", "facts": [], "systems": [], "note": "Nothing on police or station records."}
+{"n": 217, "slug": "2026-12-18-mar-monsieur-ahmed-rahhou-a-pris-part-a-la-ceremonie-de-lancement-officiel", "facts": [], "systems": [{"system": "KHADAMAT", "country_label": "Morocco", "class": "public", "platform": "khadamat.pmp.ma", "owner": "Presidence du ministere public with Agence de Developpement du Digital", "tiers": ""}], "note": "KHADAMAT is a public portal for requesting prosecution documents, not a station record system."}
+{"n": 218, "slug": "2025-10-20-mar-stimuler-le-changement-grace-a-des-statistiques-et-des-donnees-de-qual", "facts": [], "systems": [], "note": "Nothing on police records stated."}
+{"n": 219, "slug": "2026-12-21-mar-arrestation-reseau-rancongiciel-kazu", "facts": [], "systems": [], "note": "A ransomware arrest; nothing on station records."}
+{"n": 220, "slug": "2026-12-21-mar-assabah-64", "facts": [], "systems": [], "note": "A company warning about a fake app; nothing on police."}
+{"n": 221, "slug": "2026-12-21-mar-hespress-245", "facts": [], "systems": [], "note": "Nothing on police station records."}

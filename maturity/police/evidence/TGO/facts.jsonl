@@ -70,3 +70,5 @@
 {"n": 125, "slug": "2026-11-10-tgo-politique-de-protection-des-donnees", "facts": [], "systems": [], "note": "Nothing on police station records."}
 {"n": 127, "slug": "2026-06-12-tgo-sanguera-trois-presumes-cybercriminels-interpelles-le-chef-du-reseau-t", "facts": [], "systems": [], "note": "A gendarmerie brigade's arrests; nothing on how stations record reports or cases."}
 {"n": 129, "slug": "2025-04-10-tgo-suivi-des-actions-sociales-la-ministre-kossiwa-zinsou-klassou-en-visit", "facts": [], "systems": [], "note": "Nothing on police station records."}
+{"n": 134, "slug": "2026-12-18-tgo-bilan-securitaire-2026-cybercriminalite", "facts": [], "systems": [{"system": "Centre national de commandement unifié", "country_label": "Togo", "class": "surveillance", "platform": "", "owner": "ministère de la Sécurité", "tiers": ""}], "note": "Nothing on stations making a digital record of reports or cases; the command centre is surveillance."}
+{"n": 135, "slug": "2024-01-01-tgo-presentation-sur-le-cadre-de-partenariat-privilegie-cpp-systeme-interc", "facts": [], "systems": [], "note": "Customs transit presentation; nothing on police station records."}
