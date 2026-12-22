@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: DJI
-ledger_rows: 32
+ledger_rows: 35
 not_held: 10
-record: b1bee99dae3e
+record: 1fb7a0f0fa1f
 ---
 
 # News, Nov – Dec 2026
@@ -20,6 +20,8 @@ record: b1bee99dae3e
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -398,6 +400,20 @@ Djibouti opened its third FinTech Forum on 20 December 2026, with three days of 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MERAS payment service provider authorisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MERAS/SantimPay : un partenariat stratégique pour conquérir le marché régional](https://www.lanation.dj/meras-santimpay-un-partenariat-strategique-pour-conquerir-le-marche-regional/)** — La Nation, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+
+Djibouti's MERAS and Ethiopia's SantimPay open a payment-terminal assembly line in Addis Ababa.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -472,6 +488,28 @@ Djibouti's state daily La Nation is testing eNation, a digital platform for the 
 
 </div>
 
+## Technology
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
+<a href="#ict-industry">ICT Industry</a>
+</nav>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MERAS and SantimPay payment-terminal assembly line, Addis Ababa</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[MERAS/SantimPay : un partenariat stratégique pour conquérir le marché régional](https://www.lanation.dj/meras-santimpay-un-partenariat-strategique-pour-conquerir-le-marche-regional/)** — La Nation, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -539,6 +577,28 @@ The steering committee of Djibouti's E-Skills project met for the first time on 
 **[Le chef de l’Etat préside les travaux de la 17e séance du Conseil des ministres](https://www.adi.dj/article/139179)** — Agence Djiboutienne d’Information, 8 December 2026
 
 Djibouti's cabinet heard that the second African Official Gazettes Forum will meet there on 16 and 17 December 2026. Its themes include digitisation, artificial intelligence and the security of official publications. The disability agency also plans biometric enrolment of persons with disabilities in 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[2ème édition du Forum africain des Journaux officiels : l’ANPH plaide pour un Journal officiel accessible à tous](https://www.lanation.dj/2eme-edition-du-forum-africain-des-journaux-officiels-lanph-plaide-pour-un-journal-officiel-accessible-a-tous/)** — La Nation, 22 December 2026
+
+Djibouti disability agency seeks accessible e-gazette; APPSIGNE, case-tracking app and Braille service desk.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Djiboutian sign-language dictionary app</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2ème édition du Forum africain des Journaux officiels : l’ANPH plaide pour un Journal officiel accessible à tous](https://www.lanation.dj/2eme-edition-du-forum-africain-des-journaux-officiels-lanph-plaide-pour-un-journal-officiel-accessible-a-tous/)** — La Nation, 22 December 2026
+
+Summarised under [Access to services](#access-to-services).
 
 </div>
 
