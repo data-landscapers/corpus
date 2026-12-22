@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: CIV
-ledger_rows: 97
+ledger_rows: 102
 not_held: 9
-record: af930adb4be2
+record: ea063e63c12a
 ---
 
 # News, Nov – Dec 2026
@@ -315,6 +315,20 @@ Côte d'Ivoire's frequency management agency, AIGF, set out on 18 December 2026 
 **[L’ANP et l’ANSSI s’accordent sur une feuille de route contre la désinformation](https://www.aip.ci/cote-divoire-aip-lanp-et-lanssi-saccordent-sur-une-feuille-de-route-contre-la-desinformation/)** — Agence Ivoirienne de Presse, 4 November 2026
 
 Côte d'Ivoire's press regulator ANP and cybersecurity agency ANSSI agreed on 21 October 2026 to prepare a joint roadmap against disinformation and digital threats. It covers prevention capacity and the protection of the ANP's information systems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Civil-society digital rights and online safety initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d'Ivoire-AIP/ Un consortium de dix OSC lance à Abidjan une initiative pour promouvoir les droits numériques du citoyen](https://www.aip.ci/cote-divoire-aip-un-consortium-de-dix-osc-lance-a-abidjan-une-initiative-pour-promouvoir-les-droits-numeriques-du-citoyen/)** — Agence Ivoirienne de Presse, 22 December 2026
+
+Ten-group consortium starts two-month campaign; advocacy meetings with ANSSI, ARTCI and others due January 2027.
 
 </div>
 
@@ -752,6 +766,44 @@ A coalition to promote the West African central bank's PI-SPI instant payment pl
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Homologated PI-SPI business APIs in Côte d'Ivoire</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liste des API Business PI-SPI homologuées par la BCEAO (novembre 2026)](https://www.bceao.int/sites/default/files/2026-11/liste_des_api-business_pi-spi_homologuees_Nov_2026-11-09.pdf)** — BCEAO, 9 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+The Central Bank of West African States listed 34 participants with homologated Business APIs on the PI-SPI platform. The list was updated on 9 November 2026. Côte d'Ivoire and Senegal have 11 each. Burkina Faso, Mali and Niger have three each, and Benin, Guinea-Bissau and Togo have one each.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liste des API Business PI-SPI homologuées par la BCEAO (décembre 2026)](https://www.bceao.int/sites/default/files/2026-12/liste_des_api-business_pi-spi_homologuees_2%20D%C3%A9c%202026.pdf)** — BCEAO, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+The BCEAO's list of Business APIs approved for the PI-SPI instant payment platform, updated on 1 December 2026, names 43 participants. Côte d'Ivoire has 14, Senegal 13, Burkina Faso, Mali and Niger four each, Togo two, and Benin and Guinea-Bissau one each. Entries include banks, mobile money operators and fintechs.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liste des API Business PI-SPI homologuées par la BCEAO au 15 décembre 2026](https://www.bceao.int/sites/default/files/2026-12/Liste_des_api-business_pi-spi_homologuees_15%20D%C3%A9c%202026.pdf)** — BCEAO, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+52 homologated Business APIs at 15 December, up from 43 on 1 December; Côte d'Ivoire 16, Senegal 14.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[PI-SPI : 52 API homologuées, dont 30 en Côte d’Ivoire et au Sénégal](https://app.bankfinancemag.com/articles/pi-spi-52-api-business/)** — Bank Finance Mag, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+52 homologated PI-SPI business APIs at 15 December 2026; Côte d'Ivoire 16, Senegal 14.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Ecobank Rapid Transfer corridor into Ghanaian mobile money wallets</p>
 
 <div class="bulletin-item" markdown="1">
@@ -787,6 +839,28 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 **[Péages de Thomasset et Bouaflé : Les automobilistes passeront au paiement mobile dès janvier 2027](https://www.linfodrome.com/societe/129043-peages-de-thomasset-et-bouafle-les-automobilistes-passeront-au-paiement-mobile-des-janvier-2027)** — Linfodrome, 21 December 2026
 
 Drivers in Côte d'Ivoire should be able to pay by mobile money, including Wave, at the Thomasset and Bouaflé toll gates from January 2027. Toll cashiers told Linfodrome this on 19 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax deductibility of business payments by mobile money</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP/ Fiscalité du mobile money : un journaliste économiste dénonce une charge persistante sur les utilisateurs](https://www.aip.ci/cote-divoire-aip-fiscalite-du-mobile-money-un-journaliste-economiste-denonce-une-charge-persistante-sur-les-utilisateurs/)** — Agence Ivoirienne de Presse, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Journalist: scrapping mobile-money taxes need not cut user costs; Senegal shifts levy to operators at 8-10%.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+Senegal swaps 0.5% e-money levies for an 8-10% operator turnover contribution as BCEAO mandates free small transfers.
 
 </div>
 
@@ -1155,6 +1229,34 @@ Côte d'Ivoire's agricultural research and advisory fund, FIRCA, signed a partne
 **[Monétisation des contenus en Côte d'Ivoire : coup d'envoi prévu début 2027](https://www.linfodrome.com/economie/128677-monetisation-des-contenus-en-cote-d-ivoire-coup-d-envoi-prevu-debut-2027)** — Linfodrome, 11 December 2026
 
 Côte d'Ivoire's culture minister said a content monetisation agreement with Meta was being finalised. A launch ceremony is due in early 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-commerce market</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fin d’année Côte d’Ivoire : Ruée vers les vitrines numériques, 248 milliards FCFA sur le marché du e-commerce](https://digitalmag.ci/fin-dannee-cote-divoire-ruee-vers-les-vitrines-numeriques-248-milliards-fcfa-sur-le-marche-du-e-commerce/)** — Digital Mag Côte d’Ivoire, 21 December 2026
+
+Trade ministry official puts market at CFA 248bn, seen near CFA 275bn by 2030.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT circular-economy business support grant (Enabel, EU-CERC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Call for proposals to implement a business development programme to support enterprises in adopting, improving or scaling up circular economy business models and practices in ICT, electronics and battery value chains](https://www.enabel.be/grants/call-for-proposals-circular-economy-business-models-and-practices/)** — Enabel, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+EUR 200,000 call for e-waste business hubs: Nigeria or Ghana, Senegal or Côte d'Ivoire; closes 29 January 2027.
 
 </div>
 
@@ -1641,6 +1743,14 @@ DigiFemmes Côte d'Ivoire presented SafeHER Digital on 16 December 2026, a progr
 **[Education nationale : Le MENAET renforce les capacités de 320 agents en analyse des données statistiques](https://www.linfodrome.com/societe/128406-education-nationale-le-menaet-renforce-les-capacites-de-320-agents-en-analyse-des-donnees-statistiques)** — Linfodrome, 5 December 2026
 
 Côte d'Ivoire's education ministry is training 320 staff in education statistics in Yamoussoukro from 23 November to 18 December 2026. The national statistics school certifies the course. It forms part of a data programme run by ADEA and the Mastercard Foundation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[320 cadres ivoiriens du secteur de l’éducation acquièrent de nouvelles compétences en matière de données à l’issue d’un mois de formation encadrée](https://www.adeanet.org/fr/actualites/320-cadres-ivoiriens-secteur-education-acquierent-nouvelles-competences-matiere-donnees)** — ADEA, 22 December 2026
+
+320 education-ministry staff trained in data collection and analysis; one month of mentored field projects follows.
 
 </div>
 
