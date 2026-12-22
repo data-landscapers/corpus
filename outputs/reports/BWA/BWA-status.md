@@ -1,12 +1,12 @@
 ---
 title: Botswana: status report
-compiled: 2026-12-21
+compiled: 2026-12-22
 place: BWA
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-02
 intersections_read: 10
-sources_cited: 252
+sources_cited: 254
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -79,14 +79,14 @@ Most of the digital-governance statute book has been written since 2024, and it 
 
 [Public perception of freedom of speech in Botswana rose 1.2 points over 2016-2025, to 74.4 out of 100](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-bw_EN.pdf) (2025). [Over the same decade media freedom rose 3.3 points to 64.6](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-bw_EN.pdf). [Freedom of expression and belief stood at 84.8](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-bw_EN.pdf) (2025).
 
-[The Constitution (Amendment) Bill No. 14 of 2025 was gazetted on 4 July 2025](https://eusee.hivos.org/alert/lack-of-civil-society-inclusion-and-participation-in-botswanas-constitution-review-process/). [The civil-society umbrella BOCONGO formally rejected it and demanded a people-driven Constitutional Review Act instead](https://eusee.hivos.org/alert/lack-of-civil-society-inclusion-and-participation-in-botswanas-constitution-review-process/). Government has since [consulted on a proposed Constitutional Court, casting trade unions as strategic partners](https://gov.bw/trade-unions-strategic-partners-constitutional-court-consultations).
+[The Constitution (Amendment) Bill No. 14 of 2025 was gazetted on 4 July 2025](https://eusee.hivos.org/alert/lack-of-civil-society-inclusion-and-participation-in-botswanas-constitution-review-process/). [The civil-society umbrella BOCONGO formally rejected it and demanded a people-driven Constitutional Review Act instead](https://eusee.hivos.org/alert/lack-of-civil-society-inclusion-and-participation-in-botswanas-constitution-review-process/). Government has since [consulted on a proposed Constitutional Court, casting trade unions as strategic partners](https://gov.bw/trade-unions-strategic-partners-constitutional-court-consultations). [In October 2024 an online survey for a draft diaspora policy sought the views of Batswana abroad and returnees](https://www.linkedin.com/posts/dikosha-dikosha-83264295_fill-survey-of-botswanas-diaspora-activity-7247511329601716226-aR6S). [From 26 February to 28 March 2025 the Gambling Authority took public comments on an impact assessment of the 2002 gaming and gambling policy](https://gamblingauthority.co.bw/gaming-gambling-policy-2002-ria-report/). No published result of either exercise has been found.
 
 The [Local Government Act, 2012 establishes district, urban, village and ward Development Committees](https://www.cofc.gov.bw/wp-content/uploads/2025/06/LOCAL-GOVERNMENT-ACT-18-OF-2012-1.pdf). The [National Planning Act, 2024 places a statutory duty of liaison with civil society on the National Planning Commission](https://www.npc.gov.bw/sites/default/files/resources/NATIONAL%20PLANNING%20ACT%202024.pdf). [Parliament runs Botswana Speaks, with its uSpeak and Speak4Yourself feedback channels](https://botswanaspeaks.gov.bw/about). The [Budget Pitso consults stakeholders on the national budget before it goes to Parliament](https://dailynews.gov.bw/news-detail/89722).
 
 <!-- derived -->
 None of the country's documented channels for citizen participation publishes a figure for its reach or its uptake.
 
-[No body was identified as accountable for the stalled national public key infrastructure at a Public Accounts Committee hearing](https://weekendpost.co.bw/p420-million-digital-bombshell/) (July 2026). [The responsible ministry's permanent secretary pointed the committee on to the Directorate of Intelligence and Security](https://weekendpost.co.bw/p420-million-digital-bombshell/). [Lawmakers' demands to know how the investment would be recovered, and who would be held responsible, went unanswered](https://weekendpost.co.bw/p420-million-digital-bombshell/). Absa Botswana's managing director used the [Directorate of Public Service Management's 2026 leadership conference to argue that government should simplify processes before digitising them](https://businessweekly.co.bw/companies-markets/absas-barclays-separation-offers-lessons-for-botswanas-public-service-reform). [The same address urged government to stop asking citizens for information it already holds](https://businessweekly.co.bw/companies-markets/absas-barclays-separation-offers-lessons-for-botswanas-public-service-reform).
+[No body was identified as accountable for the stalled national public key infrastructure at a Public Accounts Committee hearing](https://weekendpost.co.bw/p420-million-digital-bombshell/) (July 2026). [The responsible ministry's permanent secretary pointed the committee on to the Directorate of Intelligence and Security](https://weekendpost.co.bw/p420-million-digital-bombshell/). Absa Botswana's managing director used the [Directorate of Public Service Management's 2026 leadership conference to argue that government should simplify processes before digitising them](https://businessweekly.co.bw/companies-markets/absas-barclays-separation-offers-lessons-for-botswanas-public-service-reform).
 
 [The 2025 LONDA digital rights index scored Botswana 35 of 60, up from 28, and recorded no internet shutdowns](https://paradigmhq.org/londa2025/countries/botswana.html). [In March 2026 the High Court granted bail to Tshepo Sethibe, who runs the Moeladilotlhoko News Boiler Facebook page and is charged with offensive electronic communication over a post accusing a headman](https://dailynews.gov.bw/news-detail/90602). [In December 2026 the government told Parliament that no law requires verification of social media accounts, and that police enforce the 2018 Cybercrime Act against anonymous accounts](https://dailynews.gov.bw/news-detail/94384).
 
