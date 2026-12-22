@@ -43,3 +43,5 @@
 {"n": 240, "slug": "2026-12-13-nga-cbn-virtual-asset-office-inaugurated", "facts": [], "systems": [], "note": "A national virtual asset coordination office; no shared African legal text is named."}
 {"n": 245, "slug": "2026-12-15-nga-tinubu-virtual-assets-council-efcc-police-nia", "facts": [], "systems": [], "note": "No shared African digital legal text is named."}
 {"n": 246, "slug": "2026-12-17-xaf-odugu-the-new-geopolitics-of-africas-digital-economy", "facts": [], "systems": [], "note": "Nothing stated."}
+{"n": 252, "slug": "2026-12-21-xaf-businessday-papss-struggles-displace-foreign-banks", "facts": [], "systems": [], "note": "No shared legal text tied to Nigeria."}
+{"n": 253, "slug": "2026-12-19-nga-abdulrauf-constitutional-right-data-protection", "facts": [{"sub_indicator": "harmonisation", "aspect": "accepted", "value": "signed", "fact": "Professor AbdulRauf says Nigeria signed the Malabo Convention in January 2024 and has yet to ratify it.", "as_of": "2024-01", "date_precision": "month", "system": "Malabo Convention", "class": "harmonisation"}], "systems": [], "note": ""}
