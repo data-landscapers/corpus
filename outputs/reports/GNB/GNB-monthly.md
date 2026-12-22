@@ -1,11 +1,11 @@
 ---
 title: Guinea-Bissau — News, Nov – Dec 2026
-compiled: 2026-12-18
-period: 2026-11-01 to 2026-12-18
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: GNB
-ledger_rows: 10
+ledger_rows: 13
 not_held: 2
-record: b3f8155d9a10
+record: f712ae9cf047
 ---
 
 # News, Nov – Dec 2026
@@ -28,6 +28,10 @@ record: b3f8155d9a10
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Legislation and regulation
@@ -63,6 +67,52 @@ Guinea-Bissau's Council of Ministers approved an Electronic Transactions bill, w
 **[Conselho de Ministros aprova proposta do OGE para 2027 no valor de 543,6 mil milhões de francos CFA](https://ang.gw/conselho-de-ministros-aprova-proposta-do-oge-para-2027-no-valor-de-5436-mil-milhoes-de-francos-cfa/)** — Agência de Notícias da Guiné, 24 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ratification of the cybercrime and data protection conventions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Presidente de transição preside sessão ordinária do Conselho de Ministros](https://conosaba.blogspot.com/2026/12/presidente-de-transicao-preside-sessao.html)** — Conosaba do Porto, 22 December 2026
+
+AU cybersecurity and data protection convention put to the Council of Ministers for adoption; outcome not reported.
+
+</div>
+
+</div>
+
+### Regional collaboration
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Convention of the international alliance against telecommunications fraud</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Presidente de transição preside sessão ordinária do Conselho de Ministros](https://conosaba.blogspot.com/2026/12/presidente-de-transicao-preside-sessao.html)** — Conosaba do Porto, 22 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public consultation on the Air Code amendments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[consulta pública do projeto de alterações ao Código Aéreo da Guiné-Bissau](https://www.aacgb.gw/artigo.php?id=22)** — Autoridade de Aviação Civil da Guiné-Bissau, 11 November 2026
+
+Amendments to the Air Code open to suggestions for 15 working days from 11 November 2026.
 
 </div>
 
