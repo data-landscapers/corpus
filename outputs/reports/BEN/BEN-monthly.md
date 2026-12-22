@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: BEN
-ledger_rows: 80
+ledger_rows: 82
 not_held: 5
-record: 960edb3ed3d3
+record: 113254c0dba8
 ---
 
 # News, Nov – Dec 2026
@@ -740,6 +740,28 @@ Benin and the World Bank Group held an agricultural technology day in Cotonou on
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated HR and payroll system (SIGRHP) and its payroll-procedure decree</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Administration publique : Le gouvernement prépare la généralisation du SIGRH-P au 1er janvier 2027](https://www.gouv.bj/article/3803/administration-publique-gouvernement-prepare-generalisation-sigrh-janvier-2027/)** — Gouvernement de la République du Bénin, 21 December 2026
+
+HR-and-payroll system SIGRH-P goes administration-wide 1 January 2027, from recruitment to pensions.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fonction publique au Bénin : l'administration mise sur le numérique pour moderniser la gestion de la paie et des carrières](https://lepotentiel.bj/?p=91512)** — Le Potentiel, 21 December 2026
+
+SIGRH-P's five modules and decree 2026-094 duties for finance directorates ahead of 1 January switchover.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -915,6 +937,20 @@ President Wadagni told Benin's deputies in December 2026 that an automated platf
 **[Panne dans la délivrance des services publics : eTBénin : quand une plateforme du Trésor public ralentit des procédures dans l’administration](https://lepotentiel.bj/?p=91413)** — Le Potentiel, 18 December 2026
 
 Le Potentiel reported on 18 December 2026 that public bodies have complained for weeks of slowdowns on the Treasury's eTBenin platform. It must be used before a cheque is cashed. Delayed payments to suppliers and medicine purchases are among the effects. The latest complaints date from 16 December.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MPRO-Finance advances and cash-management platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dépenses publiques : La plateforme MPRO-Finance actualisée pour une gestion plus transparente](https://www.gouv.bj/article/3804/depenses-publiques-plateforme-mpro-finance-actualisee-gestion-plus-transparente/)** — Gouvernement de la République du Bénin, 21 December 2026
+
+Cash and advances platform in use since 2021 being upgraded over interoperability, security and traceability gaps.
 
 </div>
 
