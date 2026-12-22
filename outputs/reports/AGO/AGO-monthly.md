@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: AGO
-ledger_rows: 46
+ledger_rows: 49
 not_held: 6
-record: c931282668fd
+record: 03f601f5efbb
 ---
 
 # News, Nov – Dec 2026
@@ -121,6 +121,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 </div>
 
 ### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Capital-markets regulator's online consultation system (SICCP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[COMUNICADO](https://www.cmc.ao/pt-pt/node/2615)** — Comissão do Mercado de Capitais, 1 November 2026
+
+Derivatives and trade-repository rules, 24 Nov-18 Dec 2026; comments only through the SICCP online system.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -428,6 +442,20 @@ Angola's KWiK instant-payment system cleared 5.09 million transfers in November 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Housing fund direct-debit collection (FFH)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fundo de Fomento Habitacional inova sistema de cobrança das prestações das habitações](https://minfin.gov.ao/sala-de-imprensa/noticias/noticia/fundo-de-fomento-habitacional-inova-sistema-de-cobranca-das-prestacoes-das-habitacoes)** — Ministério das Finanças de Angola, 20 December 2026
+
+Angola's housing fund moves state-home instalments to direct debit, targeting 42,000 contracts by 2027.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -695,6 +723,20 @@ Angola's higher education ministry lists 900 accredited university courses for 2
 **[Governo prevê aumentar para 391 os pontos de acesso gratuito à Internet até 2027](https://pti.ao/governo-preve-aumentar-para-391-os-pontos-de-acesso-gratuito-a-internet-ate-2027/)** — Portal de T.I., 25 November 2026
 
 Angola's 2027 budget proposal would raise its Angola Online free internet points from 182 to 391, Portal de T.I. reported on 25 November 2026. The points sit under a Kz 45.7 billion line for the National Broadband Network project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ping zero-rated messaging and calling app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MINTTICS lança plataformas InfosiDrive, Observa+ Comercial e rede social Ping](https://topangola.com/sociedade/minttics-lanca-plataformas-infosidrive-observa-comercial-e-rede-social-ping)** — TopAngola, 20 December 2026
+
+Angola's InfosiDrive cloud storage, Observa+ Comercial imagery and zero-data Ping app set out.
 
 </div>
 
