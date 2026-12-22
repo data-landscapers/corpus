@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: BFA
-ledger_rows: 50
+ledger_rows: 52
 not_held: 6
-record: 94d4c52799dc
+record: d19ad9182768
 ---
 
 # News, Nov – Dec 2026
@@ -271,6 +271,20 @@ Burkina Faso's Council of Ministers adopted two decrees on 5 November 2026. One 
 **[Semaine du numérique : Le Burkina Faso place la souveraineté technologique au cœur de la 21e édition](https://lefaso.net/spip.php?article151010=)** — leFaso.net, 24 November 2026
 
 Burkina Faso's Prime Minister opened the 21st Semaine du numérique in Ouagadougou on 24 November 2026, under a technological-sovereignty theme. He named control of infrastructure and data, simpler public services and secure, inclusive digitalisation as government priorities. He put internet subscriptions in Q2 2026 at 328,764 fixed and 20,439,942 mobile.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public-access professional mobile radio (PAMR) networks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué : Consultation publique sur l’opportunité et les conditions de mise en place des réseaux de radiocommunications mobiles professionnelles à accès public au Burkina Faso (communément appelés réseaux de talkies-walkies)](https://www.arcep.bf/communique-consultation-publique-sur-lopportunite-et-les-conditions-de-mise-en-place-des-reseaux-de-radiocommunications-mobiles-professionnelles-a-acces-public-au-burkina-faso-communement-appeles/)** — ARCEP, 9 December 2026
+
+ARCEP seeks comment in 45 days on whether and how to license public-access mobile radio (PAMR) networks.
 
 </div>
 
@@ -671,6 +685,20 @@ Burkina Faso's Ministry of Construction de la Patrie launched three online platf
 **[Burkina Faso : Un projet pour rapprocher la justice des populations et renforcer la cohésion sociale](https://lefaso.net/Burkina-Faso-Un-projet-pour-rapprocher-la-justice-des-populations-et-renforcer)** — leFaso.net, 17 December 2026
 
 Terre des hommes plans to help Burkina Faso's authorities pilot a digital system for remote court hearings. The system forms part of a community justice project. Stakeholders met in Ouagadougou on 17 December 2026 to validate the project document.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mines ministry online platforms (Sɛbɛndisira portal, mining lists, local content)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mines : Six nouvelles plateformes lancées pour accélérer la dématérialisation de l’administration](https://burkina24.com/2026/12/22/mines-six-nouvelles-plateformes-lancees-pour-accelerer-la-dematerialisation-de-ladministration/)** — Burkina24, 22 December 2026
+
+Four new Sɛbɛndisira procedures, a mining exemption-list platform joining Customs, and a local-content portal.
 
 </div>
 
