@@ -3,9 +3,9 @@ title: Rwanda — News, Nov – Dec 2026
 compiled: 2026-12-22
 period: 2026-11-01 to 2026-12-22
 place: RWA
-ledger_rows: 60
+ledger_rows: 64
 not_held: 7
-record: b18de8794e3d
+record: c88a91593be5
 ---
 
 # News, Nov – Dec 2026
@@ -166,6 +166,20 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile and fixed network quality-of-service regulation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Annual Report for the Year 2025-2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Annual_reports/Annual_Report_for_the_Year_2025-2026.pdf)** — Rwanda Utilities Regulatory Authority, 8 December 2026
+
+RURA annual report FY2025/26: ICT, energy, water, transport sector status; ICT market performance, enforcement.
+
+</div>
+
+</div>
+
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -241,6 +255,8 @@ Rwanda's Chamber of Deputies approved loan agreements on 3 December 2026. Two fu
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#energy">Energy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technical-capacity">Technical Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
@@ -286,6 +302,78 @@ Rwanda will introduce new mobile money codes from 27 January 2027, when number p
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fixed broadband subscriptions</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annual Report for the Year 2025-2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Annual_reports/Annual_Report_for_the_Year_2025-2026.pdf)** — Rwanda Utilities Regulatory Authority, 8 December 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">International internet bandwidth</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annual Report for the Year 2025-2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Annual_reports/Annual_Report_for_the_Year_2025-2026.pdf)** — Rwanda Utilities Regulatory Authority, 8 December 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile and internet subscriptions</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annual Report for the Year 2025-2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Annual_reports/Annual_Report_for_the_Year_2025-2026.pdf)** — Rwanda Utilities Regulatory Authority, 8 December 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecommunication tower sites</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annual Report for the Year 2025-2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Annual_reports/Annual_Report_for_the_Year_2025-2026.pdf)** — Rwanda Utilities Regulatory Authority, 8 December 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
+### Energy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electricity supply interruptions</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annual Report for the Year 2025-2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Annual_reports/Annual_Report_for_the_Year_2025-2026.pdf)** — Rwanda Utilities Regulatory Authority, 8 December 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
 ### Technical Capacity
 
 <div class="monthly-story" markdown="1">
@@ -297,6 +385,20 @@ Rwanda will introduce new mobile money codes from 27 January 2027, when number p
 **[Consulting, Upgrading and Standardizing a Low Code Platform (E-Government)](https://www.gtai.de/en/trade/rwanda/tenders/consulting-upgrading-and-standardizing-a-low-code-platform-e-government--2050184)** — Germany Trade & Invest, 11 December 2026
 
 A KfW-financed request for expressions of interest seeks a firm to upgrade and standardise Rwanda's low-code government platform, built on Joget. The platform is to support digitising more than 120 priority public services. Submissions close on 14 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National public key infrastructure upgrade</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Specific Procurement Notice – PKI Upgrade](https://www.risa.gov.rw/publications/tenders/tender-details/specific-procurement-notice-pki-upgrade)** — Rwanda Information Society Authority, 21 December 2026
+
+World Bank-funded tender to upgrade national digital ID PKI; proposals due 26 January 2027.
 
 </div>
 
@@ -343,6 +445,20 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 **[timbuktoo Africa develops policy roadmap to accelerate digital health innovation in Rwanda](https://techreviewafrica.com/news/8478/timbuktoo-africa-develops-policy-roadmap-to-accelerate-digital-health-innovation)** — Tech Review Africa, 25 November 2026
 
 The timbuktoo HealthTech Hub said in November 2026 that it is drafting a policy action roadmap for Rwanda's digital health systems, through roundtables with firms, hubs, academics, development partners and public bodies. The roadmap covers how health products connect to national systems, use health data, gain approval, run pilots and enter public procurement. No completion date was given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social registry interoperability</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Taking large cash transfers nationwide in Rwanda and what we’ll learn along the way](https://www.givedirectly.org/rwanda-national-scale)** — GiveDirectly, 20 December 2026
+
+Social registry covering 97% of Rwandans targets $1,100 transfers to 750,000 families; AI coaching chatbots piloted.
 
 </div>
 
@@ -468,6 +584,20 @@ The National Bank of Rwanda plans to add Request to Pay and interoperable QR cod
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Active mobile money accounts</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annual Report for the Year 2025-2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Annual_reports/Annual_Report_for_the_Year_2025-2026.pdf)** — Rwanda Utilities Regulatory Authority, 8 December 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Airtel Money cross-border wallet and merchant payments through TerraPay's Xend network</p>
 
 <div class="bulletin-item" markdown="1">
@@ -505,6 +635,34 @@ Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, 
 **[Safaricom Expands M-PESA Cross-Border Payments to Tanzania, Uganda and Rwanda](https://techafricanews.com/2026/12/21/safaricom-mpesa-cross-border-payments-tanzania-uganda-rwanda/)** — Tech Africa News, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
 Safaricom has launched a service letting M-PESA customers in Kenya pay merchants in Tanzania, Uganda and Rwanda. Customers pay a 5 per cent charge on the exchange rate. Merchants pay nothing below KES 500 and 0.55 per cent above, capped at KES 200.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GiveDirectly cash transfers with the government (Habwa Wigire)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Taking large cash transfers nationwide in Rwanda and what we’ll learn along the way](https://www.givedirectly.org/rwanda-national-scale)** — GiveDirectly, 20 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KCB Group acquisition of a stake in Pesapal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KCB Group Completes Minority Stake Acquisition in Pesapal](https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/)** — Tech Africa News, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Regulatory approvals received and conditions met; completion announced 22 December 2026, price not stated.
 
 </div>
 
