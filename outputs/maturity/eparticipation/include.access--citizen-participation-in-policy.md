@@ -1,6 +1,6 @@
 # Citizen participation in policy: online participation in policy
 
-*As at 2026-11-11.*
+*As at 2026-12-22.*
 
 ## The norm
 
@@ -21,20 +21,14 @@ The African Charter on Democracy, Elections and Governance asks for citizen part
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 1 |
-| 3 Established | 7 |
+| 4 Operating | 0 |
+| 3 Established | 8 |
 | 2 Nascent | 26 |
 | 1 Absent | 0 |
 | Unplaced | 6 |
 | No evidence | 14 |
 
 ## Countries
-
-### Senegal: 4 Operating
-
-The telecoms regulator published a 2026 fibre consultation summary and a national platform is listed; a rule requiring drafts online is not known.
-
-- ARTP published on its website a synthesis report of the twenty-one contributions to the FTTx consultation, setting out points of convergence and the range of positions expressed ([source, 2026-08-10](https://artp.sn/partage-infrastructures/fttx)).
 
 ### Angola: 3 Established
 
@@ -73,6 +67,12 @@ The government told a 2025 World Bank survey it runs a national platform for pol
 The National Assembly's portal took citizen contributions on several bills in 2026; whether what was received is published is not known.
 
 - The National Assembly's Consultations Publiques portal lists several citizen consultations open to contributions, including the Electoral Code reform (13 February to 13 March 2026) and an environment bill ([source, 2026-10-17](https://parlement.mg/consultations/)).
+
+### Senegal: 3 Established
+
+The national Jubbanti platform took contributions on the digital strategy in 2024; whether answers from an online consultation are published is not known.
+
+- The World Bank's GovTech record (2025) lists the Jubbanti platform at jubbanti.sec.gouv.sn as a Senegalese national platform allowing citizens to take part in policy decision-making; the year is the survey round's, the record gives none ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
 
 ### South Africa: 3 Established
 

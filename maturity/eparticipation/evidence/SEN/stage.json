@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "eparticipation",
-      "stage": "4",
+      "stage": "3",
       "online": "standing",
-      "published": "published",
+      "published": "",
       "required": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SEN-002",
-      "gaps": "No source found since October 2023 says a rule requires drafts to be put online for public comment.",
-      "note": "First pass: counted from the four questions by study-ladder-eparticipation.py.",
-      "as_at": "2026-11-11"
+      "stage_sources": "SEN-003",
+      "gaps": "No source found since October 2023 says the government published what it was told in an online consultation.",
+      "note": "The Jubbanti platform took contributions online on the digital strategy and is listed as the national participation platform. ARTP published a synthesis of a fibre consultation that nothing shows ran online.",
+      "as_at": "2026-12-22"
     }
   ]
 }

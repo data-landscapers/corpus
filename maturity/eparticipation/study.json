@@ -59,7 +59,7 @@
    "criteria": [
     "A source from the past three years says laws and policies are adopted with no public consultation and no way for citizens to take part.",
     "A ministry, parliament or regulator posted a named draft law, policy or regulation online for public comment, or ran an online consultation or survey on one.",
-    "A government consultation portal, e-petition system or online platform for comments on drafts is in service and open to the public for more than one draft.",
+    "A government portal or e-petition system open to the public takes comments or petitions on the site itself, on more than one draft or question; comment by email does not count.",
     "The government published the comments it received in an online consultation, a report of one, or its answer to them.",
     "A consultation was held online because a law, decree or published procedure requires drafts to be put online for public comment."
    ],
@@ -114,7 +114,8 @@
   }
  ],
  "flags": [],
- "searched": "2026-11-03",
+ "searched": "2026-12-22",
+ "ladder_rewritten": "2026-12-22",
  "ladder": {
   "counter": "first",
   "sub": "eparticipation",
