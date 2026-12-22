@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: ZAF
-ledger_rows: 174
+ledger_rows: 177
 not_held: 14
-record: 51c3c1975a74
+record: 0fe9d543c3c8
 ---
 
 # News, Nov – Dec 2026
@@ -445,6 +445,14 @@ Parliament's justice committee recommended three candidates for the Information 
 **[National Assembly Recommends Advocate Lebogang Stroom to Chair Information Regulator](https://www.parliament.gov.za/press-releases/media-statement-national-assembly-recommends-advocate-lebogang-stroom-chair-information-regulator)** — Parliament of the Republic of South Africa, 8 December 2026
 
 South Africa's National Assembly recommended Lebogang Stroom to chair the Information Regulator on 8 December 2026, with two other members. The President makes the appointments. The previous chair, Pansy Tlakula, ended her second term on 30 November.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ramaphosa appoints Stroom to chair Information Regulator](https://techcentral.co.za/ramaphosa-appoints-stroom-information-regulator-chair/)** — TechCentral, 22 December 2026
+
+Stroom appointed Information Regulator chair; Hlongwa full-time, Lefothane part-time members.
 
 </div>
 
@@ -1640,6 +1648,28 @@ Mr Price told customers that order information had been downloaded through a bre
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Forensic audit of consultant access to SASSA systems</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Report of the Public Protector No. 44 of 2026/2027: allegations of corruption, maladministration and irregular appointments at the South African Social Security Agency](https://storage.googleapis.com/sagov-ppsa-prod-cms-media/uploads/PPSA_Report_No_44_of_2026_2027_SASSA_2a184f4fe0/PPSA_Report_No_44_of_2026_2027_SASSA_2a184f4fe0.pdf)** — Public Protector South Africa, 18 December 2026
+
+Finds two FinMark consultants deployed to SASSA in 2021 before an MoU or security vetting; other claims fail.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Public Protector orders forensic audit after unvetted consultants accessed SASSA data systems](https://www.ewn.co.za/2026/12/21/public-protector-orders-forensic-audit-after-unvetted-consultants-accessed-sassa-data-systems)** — Eyewitness News, 21 December 2026
+
+Unvetted consultants had access to SASSA beneficiary systems in 2021; forensic audit and inquiry ordered.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Cybersecurity weaknesses in the Auditor-General's national and provincial audit findings</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2506,6 +2536,20 @@ President Ramaphosa met OpenAI's Sam Altman by video on 11 December 2026. They d
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lwazi, the SARS AI assistant</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lwazi on WhatsApp: Help with tax debt for selected taxpayers](https://www.sars.gov.za/latest-news/lwazi-on-whatsapp-help-with-tax-debt-for-selected-taxpayers/)** — South African Revenue Service, 21 December 2026
+
+Lwazi opens WhatsApp chats with selected taxpayers on income tax debt, payment and six-month arrangements.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -2635,6 +2679,20 @@ The Visa Africa Fintech Accelerator's sixth cohort, 21 start-ups from nine count
 **[A father’s late-night worry inspired Matthew Rolls to build PocketCare](https://techcabal.com/2026/12/18/matthew-rolls-pocketcare-healthcare-sa/)** — TechCabal, 18 December 2026
 
 TechCabal profiled Matthew Rolls, founder of PocketCare, a South African platform connecting patients with medical professionals, on 18 December 2026. The self-funded service launched in October 2026. It is now asking employers to pay for staff access.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google for Startups Accelerator: South Africa, 2026 cohort</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Celebrating South Africa's AI founders to close 2026](https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/celebrating-south-africas-ai-founders-to-close-2026/)** — Google Africa, 21 December 2026
+
+15 start-ups graduate third South African cohort; 1,000+ applicants; up to R1 million each, equity-free.
 
 </div>
 
