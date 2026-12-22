@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: MLI
-ledger_rows: 46
+ledger_rows: 48
 not_held: 1
-record: 3b09750b24b9
+record: 97e13f0d430f
 ---
 
 # News, Nov – Dec 2026
@@ -460,6 +460,20 @@ Mali's security ministry banned cash payment of police fines on 18 December 2026
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">e-Vignette et Timbre online payment platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Présentation de la plateforme de paiement en ligne de la vignette automobile et des timbres fiscaux « e-Vignette et Timbre »](https://www.dgi.gouv.ml/presentation-de-la-plateforme-de-paiement-en-ligne-de-la-vignette-automobile-et-des-timbres-fiscaux-e-vignette-et-timbre/)** — Direction Générale des Impôts du Mali, 21 December 2026
+
+Online car tax and fiscal stamp platform presented 17 December; rollout planned 1 January 2027.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -499,6 +513,20 @@ Mali's land and cadastre directorate launched a website and an online services p
 **[Sécurisation de l’état civil : le Ministre Coulibaly ouvre la première session du Conseil d’administration de l’ANSAEC](https://matd.gouv.ml/securisation-de-letat-civil-le-ministre-coulibaly-ouvre-la-premiere-session-du-conseil-dadministration-de-lansaec)** — Ministère de l’Administration territoriale et de la Décentralisation (Mali), 4 December 2026
 
 Mali's minister of territorial administration opened the first board session of ANSAEC, the civil-registration security agency, on 3 December 2026. He named three priorities: secure procedures and information systems, digitised services, and coordination with local authorities. The board had the 2027 budget, the agency's organisational framework and an own-revenue plan before it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SIF/GUF land information system and one-stop land office</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mali : Le Guichet unique du foncier désormais en ligne, suivez votre titre à distance](https://www.linfodrome.com/international/129119-mali-le-guichet-unique-du-foncier-desormais-en-ligne-suivez-votre-titre-a-distance)** — Linfodrome, 22 December 2026
+
+SIFGUF portal takes land-title applications and tracks files online across nine circles and Bamako.
 
 </div>
 
