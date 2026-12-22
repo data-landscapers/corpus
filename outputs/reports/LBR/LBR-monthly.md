@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: LBR
-ledger_rows: 55
+ledger_rows: 57
 not_held: 6
-record: f3e6c38da800
+record: 08d3e3f28fcd
 ---
 
 # News, Nov – Dec 2026
@@ -483,6 +483,34 @@ Liberia's Customs Commissioner says digital customs payments through the Nationa
 **[Nat’l Transit Authority to Introduce Cashless Payment](https://elbcnews.com/2026/12/08/natl-transit-authority-to-introduce-cashless-payment/)** — Liberia Broadcasting System, 8 December 2026
 
 Liberia's National Transit Authority announced cashless fares paid with transit cards linked to each registered user's personal information. It has begun recruiting vendors to sell the cards at bus stations and terminals.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Directive on mandatory participation in the National Electronic Payment System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Directive on Mandatory Participation in, and the Routing of Payment Transactions through, the National Electronic Payment System (NEPS)](https://cbl.org.lr/sites/default/files/documents/Directive%20on%20Mandatory%20Participation%20-%20NEPS.pdf)** — Central Bank of Liberia, 16 December 2026
+
+Every covered institution must join NEPS; routing dates by notice; revokes Directive 002/2025; in force 16 December.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Directive on routing government payments through the national switch</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Directive on Mandatory Participation in, and the Routing of Payment Transactions through, the National Electronic Payment System (NEPS)](https://cbl.org.lr/sites/default/files/documents/Directive%20on%20Mandatory%20Participation%20-%20NEPS.pdf)** — Central Bank of Liberia, 16 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
