@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: GAB
-ledger_rows: 49
+ledger_rows: 52
 not_held: 9
-record: 633de7a32522
+record: f61f75ad17d6
 ---
 
 # News, Nov – Dec 2026
@@ -510,6 +510,20 @@ Gabon's agriculture and digital-economy ministries signed a cooperation protocol
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fichier unique de reference (FUR) civil-service HR and payroll system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Optimisation du FUR : Laurence Ndong fait le point sur les travaux avant le déploiement](https://fonction-publique.gouv.ga/optimisation-du-fur-laurence-ndong-fait-le-point-sur-les-travaux-avant-le-deploiement/)** — Ministère de la Fonction publique du Gabon, 21 December 2026
+
+Career and recruitment modules technically complete; optimised civil-service file to deploy 22 December.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -866,6 +880,20 @@ In Gabon, 110 young people received network and cybersecurity certificates on 15
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">INPTIC, the national institute for posts and ICT</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon/Numérique : l'INPTIC structure sa gouvernance](https://agpgabon.ga/gabon-numerique-linptic-structure-sa-gouvernance/)** — Agence Gabonaise de Presse, 22 December 2026
+
+First board meeting of the posts and ICT institute, created in 2010, sets governance and development directions.
+
+</div>
+
+</div>
+
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -905,6 +933,20 @@ Gabon's social affairs minister met World Bank representatives in Libreville on 
 **[SNDS 2026-2030 : Deuxième mission de l'expert international Alain Brilleau à l'INSTAT Gabon](https://new.instatgabon.org/fr/actualite/snds-2026-2030-deuxieme-mission-de-l-expert-international-alain-brilleau-a-l-instat-gabon)** — INSTAT Gabon, 1 November 2026
 
 International expert Alain Brilleau held a second mission at Gabon's statistics institute in Libreville from 1 to 13 November 2026. It prepares three documents: an evaluation of the 2023-2025 strategy, a diagnosis of the national statistical system, and strategic orientations for 2026-2030. The work falls under the World Bank-financed regional statistics project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated water and energy sector data system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Eau et énergie, le Gabon veut bâtir ses politiques publiques sur des données fiables](https://www.tvplusafrique.com/a/7rHY8Gwy)** — TV+ Afrique, 21 December 2026
+
+Water and energy ministry workshop to diagnose missing data and design an integrated sector information system.
 
 </div>
 
