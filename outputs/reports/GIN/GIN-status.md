@@ -1,12 +1,12 @@
 ---
 title: Guinea: status report
-compiled: 2026-12-21
+compiled: 2026-12-22
 place: GIN
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 8
-sources_cited: 271
+sources_cited: 274
 sections_written: 39
 not_established: 0
 acquire_lines: 45
@@ -73,7 +73,7 @@ Guinea [scores 41.2 of 100 for overall governance in the 2026 Ibrahim Index (202
 
 [In 2025 disclosure of public records was among Guinea's ten worst Ibrahim Index indicators](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-gn_EN.pdf). [The July 2026 memorandum on the security of the national identity register was announced with no value or duration](https://mediaguinee.com/2026/07/identite-numerique-loneci-et-ng-tech-innovation-scellent-un-partenariat-strategique-pour-le-rnpp/). [In August 2026 registry officials named information gaps and material constraints as barriers to obtaining civil-status documents](https://www.guinee360.com/10/08/2026/guinee-manque-dinformations-contraintes-materielles-les-freins-a-lacces-a-letat-civil/).
 
-[Before the 2025 referendum a platform gave the draft constitution in national languages, with lawyers answering questions within 48 hours](https://www.wearetech.africa/fr/fils/actualites/tech/guinee-une-plateforme-numerique-pour-preparer-le-referendum-constitutionnel). [The Secretariat-General of Government posts draft laws online for comment, the revised labour code bill among them](https://sgg.gov.gn/document/textecom/1). [Comments on them run to single figures](https://sgg.gov.gn/document/textecom/1). [The government's Guinée Connect app takes citizens' questions to ministers and runs a monthly thematic consultation](https://guineegouv.com/).
+[In 2024 the National Transition Council took comments on the preliminary draft constitution through an online platform and a freephone call centre](https://cnt.gov.gn/wp-content/uploads/2026/02/Rapport-du-CNT_2022-2025-VFF.pdf). [Before the 2025 referendum a platform gave the draft constitution in national languages, with lawyers answering questions within 48 hours](https://www.wearetech.africa/fr/fils/actualites/tech/guinee-une-plateforme-numerique-pour-preparer-le-referendum-constitutionnel). [The Secretariat-General of Government posts draft laws online for comment, the revised labour code bill among them](https://sgg.gov.gn/document/textecom/1). [Comments on them run to single figures](https://sgg.gov.gn/document/textecom/1). [The government's Guinée Connect app takes citizens' questions to ministers and runs a monthly thematic consultation](https://guineegouv.com/).
 
 ## Finance
 
@@ -213,7 +213,7 @@ Guinea [scored 56.55 of 100 on the ITU Global Cybersecurity Index, up from 20.53
 ### Other GovTech and e-Gov
 <!-- dpi.govtech -->
 
-[In 2025 thirty-nine public service applications were deployed and passport issuance was fully digitised](https://www.wearetech.africa/en/fils-uk/news/tech/guinea-reviews-2025-digital-sector-gains-targets-faster-rollout-in-2026). [The government portal offers online civil registration, identity card, passport and driving licence services](https://service-public.gov.gn/). [In 2024 Guinea scored 0.4006 on the UN E-Government Development Index](https://publicadministration.un.org/egovkb/en-us/Data/Compare-Countries).
+[In 2025 thirty-nine public service applications were deployed and passport issuance was fully digitised](https://www.wearetech.africa/en/fils-uk/news/tech/guinea-reviews-2025-digital-sector-gains-targets-faster-rollout-in-2026). [The government portal offers online civil registration, identity card, passport and driving licence services](https://service-public.gov.gn/). [In December 2026 the security ministry closed a validation workshop on an online platform for passport applications, which its contractor is to finalise before opening it to users](https://www.guineequotidien.com/2026/12/20/guinee-securite-cap-sur-la-dematerialisation-des-passeports-biometriques-apres-trois-jours-de-travaux-a-maferinyah/). [In 2024 Guinea scored 0.4006 on the UN E-Government Development Index](https://publicadministration.un.org/egovkb/en-us/Data/Compare-Countries).
 
 <!-- derived -->
 At least seven distinct government digital platforms entered service or procurement between June 2025 and August 2026 — the digital legal gazette, the online social contributions platform, a vehicle-attestation platform, LANDAYA, TELEMO, GEME and GEDA.
@@ -232,6 +232,8 @@ At least seven distinct government digital platforms entered service or procurem
 [Full digitalisation of the general land cadastre became a ministerial priority in February 2026](https://www.visionguinee.info/le-ministre-de-lurbanisme-annonce-la-digitalisation-integrale-du-cadastre-foncier-pour-garantir-la-transparence-dans-la-gestion-des-titres-fonciers/). [In 2025 the government was piloting digital addressing with the start-up FindMe](https://www.wearetech.africa/en/fils-uk/news/tech/lack-of-digital-addresses-slows-africa-s-shift-to-an-inclusive-digital-economy).
 
 [On 25 March 2025 a revenue-management tool tested in Benin was presented for Conakry's 13 urban communes, Coyah and Kindia](https://guineematin.com/2025/03/25/guinee-vers-une-digitalisation-des-services-communaux-de-conakry-coyah-et-kindia/). [Financing for the pilot was still to be found](https://guineematin.com/2025/03/25/guinee-vers-une-digitalisation-des-services-communaux-de-conakry-coyah-et-kindia/).
+
+[On 22 December 2026 the government held a validation workshop on a guide for raising communes' own revenue, to be tested in 100 communes from 2027](https://guinee360.com/22/12/2026/guinee-100-communes-vont-experimenter-un-nouveau-dispositif-de-mobilisation-des-recettes-locales/). [The digital payment platforms TrésorPay and e-Tax are among the options for securing receipts](https://guinee360.com/22/12/2026/guinee-100-communes-vont-experimenter-un-nouveau-dispositif-de-mobilisation-des-recettes-locales/). [The territorial administration minister put collection at about 37 per cent of potential, with a target of 60 per cent by 2029](https://guinee360.com/22/12/2026/guinee-100-communes-vont-experimenter-un-nouveau-dispositif-de-mobilisation-des-recettes-locales/).
 
 ### Rural digital data capture
 <!-- digital.rural -->
