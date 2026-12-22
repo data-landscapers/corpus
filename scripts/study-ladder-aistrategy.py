@@ -61,6 +61,13 @@ def last_day(as_of: str) -> dt.date:
     return dt.date(*p)
 
 
+def revalued(row: dict, action: str) -> dict:
+    """The row under a `revalued:` action: `revalued: draft` sets the value, and
+    `revalued: standing, draft` the aspect and the value."""
+    to = [p.strip() for p in action.split(": ", 1)[1].split(",")]
+    return {**row, "value": to[0]} if len(to) == 1 else {**row, "aspect": to[0], "value": to[1]}
+
+
 def correct(rows: list[dict], fixes: list[dict]) -> tuple[list[dict], int]:
     by_id = {f"{f['iso3']}-{f['n']}": f for f in fixes}
     out, changed = [], 0
@@ -69,8 +76,8 @@ def correct(rows: list[dict], fixes: list[dict]) -> tuple[list[dict], int]:
         if f and f["action"] == "removed":
             changed += 1
             continue
-        if f and f["action"].startswith("revalued: ") and r["value"] != f["action"].split(": ", 1)[1]:
-            r, changed = {**r, "value": f["action"].split(": ", 1)[1]}, changed + 1
+        if f and f["action"].startswith("revalued: ") and revalued(r, f["action"]) != r:
+            r, changed = revalued(r, f["action"]), changed + 1
         out.append(r)
     return out, changed
 

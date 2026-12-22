@@ -22,7 +22,10 @@ country; `whos-who-orgs.py` and `whos-who-people.py` read them beside the cache.
 - **Wire copy** whose catalogue `publisher` ends *(Xinhua)* is placed at Xinhua.
 - **Repositories and platforms.** A copy on `doi.org`, PubMed Central or the like is placed
   at the journal the catalogue's `publisher` names (`journal`); a post on LinkedIn or Medium
-  or a paper on ACL Anthology gets no default row, since *Author* there reads as staff.
+  or a paper on ACL Anthology or arXiv gets no default row, since *Author* there reads as
+  staff; nor does a copy whose `publisher` names only the repository (`ARCHIVE_NAME`).
+- **A signature is not authorship.** On a `government` source, a name closing the text beside
+  an office (`signatory`) issued the record and gets no default row.
 - **A contributed piece is not staff work** *(Bill, 2026-12-08)*. A *Journalist* default
   row is listed in `contributed.csv`, and the page shows it as *Contributing author*, when the
   piece passes one of three tests: its URL sits in an opinion section (`SECTION`); its last
@@ -80,8 +83,19 @@ REPOSITORIES = {"doi.org", "nih.gov", "researchgate.net", "ssrn.com", "zenodo.or
 # Platforms where anyone posts: *Author* at LinkedIn reads as an employee, so no default row.
 PLATFORMS = {"linkedin.com", "medium.com", "youtube.com", "scribd.com", "x.com", "twitter.com",
              "facebook.com", "substack.com", "instagram.com", "tiktok.com",
-             # A paper archive: its authors work elsewhere (claim audit 2026-12-16, 6f9ad33aee).
-             "aclanthology.org"}
+             # Paper archives: their authors work elsewhere (claim audits 2026-12-16, 6f9ad33aee,
+             # and 2026-12-22; housekeeping 293).
+             "aclanthology.org", "arxiv.org", "bcu.ac.uk", "ngfrepository.org.ng", "repository.mu"}
+# What a repository copy's `publisher` says when it names the repository and no journal.
+ARCHIVE_NAME = re.compile(r"\b(?:arxiv|ssrn|zenodo|hal|figshare|osf|medrxiv|biorxiv|preprints?|"
+                          r"researchgate|academia\.edu|semantic scholar|repository)\b", re.I)
+# The office under a signature closing a government record: *Le Secrétaire Général du
+# Gouvernement, Wilson GAKPETOR*. The signatory issued the record and is not its author.
+OFFICE = re.compile(r"secr[ée]taire g[ée]n[ée]ral|secret[áa]rio[- ]geral|secretary[- ]general|"
+                    r"porte-parole|porta-voz|spokesperson|executive director|director[- ]general|"
+                    r"directeur g[ée]n[ée]ral|diret?c?tor[- ]geral|permanent secretary|"
+                    r"special adviser|commissioner|\bminist(?:er|re|ro)\b|president|pr[ée]sident|"
+                    r"issued by|governor|gouverneur|governador", re.I)
 # A contributed piece: an opinion section in the URL, an opinion desk's tag line, or a closing
 # line describing the author in a post that is not the press's. *Blog*, *analysis* and
 # *features* are left out: news sites file reporting under them.
@@ -180,6 +194,27 @@ def contributed_test(url: str, path: str, name: str) -> str:
     return "bio" if bio_line(tail, name) else ""
 
 
+def signatory(path: str, name: str) -> bool:
+    """The text closes on a line opening with the name, with an office on that line or on a
+    short line within two of it: a signature. A name inside a closing sentence is not one."""
+    if OFFICE.search(name):          # *Gilbert Ouedraogo, Porte-parole du Gouvernement*
+        return True
+    try:
+        text = (MIRROR / path).read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return False
+    body = re.sub(r"(?s)<!--.*?-->", "", text.split("\n---\n", 1)[-1])
+    tail = [re.sub(r"^.*issued by:?\s*", "issued by ", W.fold(ln).strip(" *_>|#"))
+            for ln in body.strip().splitlines() if ln.strip()][-TAIL_LINES - 2:]
+    who = W.fold(name)
+    for i, ln in enumerate(tail):
+        if ln.startswith(("issued by " + who, who)):
+            near = [x for x in tail[max(0, i - 2):i + 3] if len(x.split()) <= 12]
+            if OFFICE.search(" ".join([ln[:120], *near])):
+                return True
+    return False
+
+
 def author_fault(pos: str) -> str | None:
     """The cache's position test without its role word: the roles list is officeholders',
     and a piece's *Business Editor* or *Senior Lecturer* is the post it states (Bill: a
@@ -257,9 +292,13 @@ def build(dry: bool = False) -> int:
             outlet, place = pub["publication"], pub["country"]
             if pub["domain"] in REPOSITORIES:
                 outlet, place = journal(item.get("publisher") or ""), ""
-                if not outlet:
+                if not outlet or ARCHIVE_NAME.search(outlet):
                     drops["repository copy with no journal named"] += 1
                     continue
+            if pub["kind"] == "government" and not SECTION.search(url) and signatory(item.get("path") or "", name):
+                drops["signed a government record, not its author"] += 1
+                print(f"  signatory: {name} - {item.get('path')}")
+                continue
             # A wire story carried by an outlet, *The Star (Xinhua)*: its bylines are the
             # wire's, not the outlet's (claim audit 2026-12-11, 4b107b7906).
             if (item.get("publisher") or "").endswith("(Xinhua)"):

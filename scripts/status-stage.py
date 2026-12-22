@@ -30,8 +30,10 @@ import argparse
 import csv
 import datetime as dt
 import io
+import json
 import os
 import re
+import subprocess
 import sys
 import unicodedata
 import urllib.parse as up
@@ -90,19 +92,48 @@ def screen(url: str, held: dict, rejected: dict) -> tuple[str, str] | None:
     return None
 
 
+PDF_SECONDS = 180    # a sound PDF of 1,000 pages reads in well under a minute
+# Run in a child process, because a thread stuck inside MuPDF cannot be stopped from Python.
+PDF_CHILD = """
+import io, json, sys
+import pymupdf
+try:
+    doc = pymupdf.open(stream=sys.stdin.buffer.read(), filetype="pdf")
+except Exception:      # a 403 page served as a PDF: empty, so the caller reads it as unfetchable
+    out = ["", ""]
+else:
+    out = ["\\n\\n".join(p.get_text() for p in doc).strip(), ((doc.metadata or {}).get("title") or "").strip()]
+sys.stdout.buffer.write(json.dumps(out).encode("ascii"))
+"""
+
+
+class ExtractionTimeout(Exception):
+    """A PDF whose text did not come out inside `PDF_SECONDS`."""
+
+
+def pdf_text(data: bytes, seconds: float | None = None) -> tuple[str, str]:
+    """(text, the PDF's own title), or `ExtractionTimeout` *(housekeeping 289: one PDF held a
+    study run for 30 minutes)*. A child that dies on the file gives empty text."""
+    seconds = seconds or PDF_SECONDS
+    try:
+        p = subprocess.run([sys.executable, "-I", "-c", PDF_CHILD], input=data,
+                           capture_output=True, timeout=seconds)
+    except subprocess.TimeoutExpired:
+        raise ExtractionTimeout(f"PDF extraction timed out after {seconds:g}s") from None
+    if p.returncode:
+        return "", ""
+    body, title = json.loads(p.stdout)
+    return body, title
+
+
 def extract(resp: requests.Response, url: str) -> tuple[str, str, str]:
     """(body, kind, the page's own title). PDF text page by page; HTML through trafilatura,
     tables kept, unless the page's own `<main>`/`<article>` holds twice as much text - a
     fact-sheet laid out as label/value pairs is what trafilatura reads as boilerplate."""
     kind = resp.headers.get("content-type", "").lower()
     if "pdf" in kind or resp.content[:5] == b"%PDF-":
-        import pymupdf  # noqa: PLC0415
-        try:
-            doc = pymupdf.open(stream=resp.content, filetype="pdf")
-        except Exception:   # a 403 page served as a PDF: empty, so the caller reads it as unfetchable
-            return "", "pdf", ""
-        title = (doc.metadata or {}).get("title") or ""
-        return "\n\n".join(p.get_text() for p in doc).strip(), "pdf", title.strip()
+        body, title = pdf_text(resp.content)
+        return body, "pdf", title
     import trafilatura  # noqa: PLC0415
     from bs4 import BeautifulSoup  # noqa: PLC0415
     html = resp.text
@@ -145,6 +176,8 @@ def fetch(url: str) -> tuple:
             why = f"HTTP {r.status_code}"
     except requests.RequestException as e:
         why = type(e).__name__
+    except ExtractionTimeout as e:   # the archive holds the same bytes: skip, do not wait twice
+        return None, str(e), "", ""
     try:
         a = requests.get("https://archive.org/wayback/available", params={"url": url},
                          headers={"User-Agent": UA}, timeout=30)
@@ -158,7 +191,7 @@ def fetch(url: str) -> tuple:
                 if body:
                     return body, snap["url"], kind, title
         why += "; no usable Wayback capture"
-    except (requests.RequestException, ValueError) as e:
+    except (requests.RequestException, ValueError, ExtractionTimeout) as e:
         why += f"; Wayback {type(e).__name__}"
     return None, why, "", ""
 

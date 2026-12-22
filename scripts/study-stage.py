@@ -197,6 +197,8 @@ def second_route(url: str) -> tuple:
                 tried.append(f"{label}: thin or empty")
             else:
                 tried.append(f"{label}: HTTP {r.status_code}")
+        except ss.ExtractionTimeout as e:   # every route serves the same file
+            return None, "; ".join([*tried, f"{label}: {e}"]), "", "", ""
         except requests.RequestException as e:
             tried.append(f"{label}: {type(e).__name__}")
     for wait in (0, 20, 60):
@@ -215,7 +217,7 @@ def second_route(url: str) -> tuple:
                         return body, snap["url"], kind, title, "Wayback"
             tried.append("Wayback: no usable capture")
             break
-        except (requests.RequestException, ValueError) as e:
+        except (requests.RequestException, ValueError, ss.ExtractionTimeout) as e:
             tried.append(f"Wayback {type(e).__name__}")
             break
     else:

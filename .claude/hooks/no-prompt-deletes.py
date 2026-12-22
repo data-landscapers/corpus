@@ -26,6 +26,10 @@ Claude Code asked, and the night sat until Bill answered at 05:42.
 paragraph-writer ran a relative delete through `..` after a `cd` into the scratchpad at 23:18;
 the hook passed it as relative, Claude Code asked, and the agent waited all night.
 
+**The roots are normalised as the paths are** *(2026-12-22, housekeeping 285)*: Claude Code may set
+`CLAUDE_PROJECT_DIR` with forward slashes, and compared raw it matched nothing, so every delete a
+sweep tab made in its own tree was refused from 18 December.
+
 Exit 0 always; the decision is the JSON on stdout.
 """
 from __future__ import annotations
@@ -59,7 +63,8 @@ def norm(p: str) -> str:
 
 def inside(p: str) -> bool:
     n = norm(p)
-    return any(n == r.lower() or n.startswith(r.lower().rstrip("\\") + "\\") for r in ROOTS)
+    roots = [norm(r) for r in ROOTS]
+    return any(n == r or n.startswith(r.rstrip("\\") + "\\") for r in roots)
 
 
 def absolute(p: str) -> bool:
