@@ -1,12 +1,12 @@
 ---
 title: Congo: status report
-compiled: 2026-12-21
+compiled: 2026-12-22
 place: COG
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 4
-sources_cited: 232
+sources_cited: 233
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -69,7 +69,7 @@ An [ARPCE survey over July and August 2025 found SIM cards being sold with no id
 ### Public debate and participation in policymaking
 <!-- gov.discourse -->
 
-[Congo has no national platform allowing citizens to take part in policy decision-making](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset) (2025). [Petitions cannot be submitted, anonymous feedback cannot be given and there is no multi-channel access](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [There is no platform for complaints, compliments, suggestions or information requests about service delivery](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [Service standards such as response times are not made available to the public, and there is no accessibility support for users with disabilities](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [There is no right to information law](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [Disclosure of public records scores 17.2 out of 100 and accessibility of public records 19.4](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-cg_EN.pdf) (2025).
+[Congo has no national platform allowing citizens to take part in policy decision-making](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset) (2025). [Petitions cannot be submitted, anonymous feedback cannot be given and there is no multi-channel access](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [The government does not normally make draft bills or regulations available for public comment](https://www.state.gov/reports/2025-investment-climate-statements/republic-of-the-congo), the US State Department reported in 2025. [There is no platform for complaints, compliments, suggestions or information requests about service delivery](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [Service standards such as response times are not made available to the public, and there is no accessibility support for users with disabilities](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [There is no right to information law](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [Disclosure of public records scores 17.2 out of 100 and accessibility of public records 19.4](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-cg_EN.pdf) (2025).
 
 [Civil society space is the country's most deteriorated governance measure over 2016-2025, down 31.7 points to 13.0 out of 100](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-cg_EN.pdf). [Freedom of association and assembly fell 12.5 points to 0.0](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-cg_EN.pdf). [Media freedom rose 3.4 points to 57.5, while freedom of expression and belief fell 10.7 points to 50.8](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-cg_EN.pdf). [Deliberative and participatory governance is its strongest participation measure, at 47.8, and rose 3.0 points over the same decade](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-cg_EN.pdf). [Political pluralism also rose, while democratic elections fell 4.8 points](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-cg_EN.pdf).
 
