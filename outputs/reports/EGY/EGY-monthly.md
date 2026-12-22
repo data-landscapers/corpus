@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: EGY
-ledger_rows: 135
+ledger_rows: 147
 not_held: 27
-record: b299af3e420b
+record: 0931c15bae1d
 ---
 
 # News, Nov – Dec 2026
@@ -105,6 +105,20 @@ Youm7 reported on 20 November 2026 a plan to raise Digital Egypt from 250 to 300
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Smart Cities Strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt launches smart cities accreditation system in partnership with ITU](https://egyptian-gazette.com/egypt/egypt-launches-smart-cities-accreditation-system-in-partnership-with-itu/)** — Egyptian Gazette, 21 December 2026
+
+NTRA-ITU silver, gold and platinum ratings for smart-city telecoms; first platinum for a New Capital tower.
 
 </div>
 
@@ -546,6 +560,20 @@ On 19 November 2026 the Egyptian Exchange announced board approval of its first 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator's smart and sustainable cities assessment and accreditation system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Egypt launches smart cities accreditation system in partnership with ITU](https://egyptian-gazette.com/egypt/egypt-launches-smart-cities-accreditation-system-in-partnership-with-itu/)** — Egyptian Gazette, 21 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -620,6 +648,20 @@ Amnesty International's review of 2026 reports deepening repression across the M
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Environment ministry unified contact centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt accelerates digital environmental services, plans nationwide pollution map](https://dailynewsegypt.com/2026/12/20/egypt-accelerates-digital-environmental-services-plans-nationwide-pollution-map/)** — Daily News Egypt, 20 December 2026
+
+Egypt pushes digital environmental services, from impact assessments to a national pollution map.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Single platform pooling citizen-complaint channels</p>
 
 <div class="bulletin-item" markdown="1">
@@ -651,6 +693,20 @@ Egypt's Minister of Local Development said on 20 December 2026 that a single pla
 **[Minister of Communications Attends Graduation of 20 Startups under “WE Innovate Star” Program](https://egyptinnovate.com/en/news/minister-of-communications-attends-graduation-of-20-startups-under-we-innovate-star-program)** — EgyptInnovate, 8 November 2026
 
 Telecom Egypt and e-finance signed a memorandum at Cairo ICT 2026, held from 7 to 10 November. It covers joint telecoms, cloud and digital services for government and companies. At the same event, 20 cybersecurity and AI startups graduated from Telecom Egypt's WE Innovate Star programme. The programme is run with the telecoms regulator's EG-CERT.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital trade and e-commerce agreement between GIZ and the Federation of Chambers of Commerce</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[إطلاق برنامج لتطوير التجارة الرقمية والإلكترونية في مصر](https://www.vetogate.com/5795986)** — VetoGate, 21 December 2026
+
+GIZ and Egypt's chambers federation sign digital-trade programme; data protection is one of five tracks.
 
 </div>
 
@@ -926,6 +982,20 @@ GPX Global Systems agreed to sell its Egyptian data centre business to Raya Data
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank classification of bank data for cloud use</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Microsoft’s regional boss asks the central bank to speed up data classification so banks can use the cloud](https://enterpriseam.com/egypt/2026/12/22/microsofts-regional-boss-asks-the-central-bank-to-speed-up-data-classification-so-banks-can-use-the-cloud/)** — EnterpriseAM Egypt, 22 December 2026
+
+Microsoft's Mirna Arif: classify bank data first, then decide where it is hosted.
+
+</div>
+
+</div>
+
 ### Energy
 
 <div class="monthly-story" markdown="1">
@@ -1134,6 +1204,20 @@ The head of Egypt's statistics agency CAPMAS spoke at an ESCWA regional workshop
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Healthcare Authority national health information exchange platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt expands digital transformation in healthcare](https://egyptian-gazette.com/egypt/egypt-expands-digital-transformation-in-healthcare/)** — Egyptian Gazette, 22 December 2026
+
+Cabinet think-tank report: 4.22m unified medical records and a national health exchange.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -1288,6 +1372,14 @@ A Cairo ICT 2026 panel on 9 November 2026 discussed medical AI in Egypt. Health 
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Egypt expands digital transformation in healthcare](https://egyptian-gazette.com/egypt/egypt-expands-digital-transformation-in-healthcare/)** — Egyptian Gazette, 22 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1332,6 +1424,20 @@ Egypt's Ministry of Communications and Information Technology and the National P
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Environment ministry Project Information Management System (PIMS)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Egypt accelerates digital environmental services, plans nationwide pollution map](https://dailynewsegypt.com/2026/12/20/egypt-accelerates-digital-environmental-services-plans-nationwide-pollution-map/)** — Daily News Egypt, 20 December 2026
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -1343,6 +1449,14 @@ Egypt's Ministry of Communications and Information Technology and the National P
 **[Egypt launches digital environmental impact assessment system, ends paper-based applications](https://sis.gov.eg/en/media-center/news/egypt-launches-digital-environmental-impact-assessment-system-ends-paper-based-applications/)** — State Information Service (Egypt), 1 November 2026
 
 Egypt made its digital environmental impact assessment system, IDEIA, mandatory from 1 November 2026. Paper applications have ended, and all files must be submitted and tracked on the platform. Minister Manal Awad presented it as the response to investor complaints about delays and about not knowing a file's status.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Egypt accelerates digital environmental services, plans nationwide pollution map](https://dailynewsegypt.com/2026/12/20/egypt-accelerates-digital-environmental-services-plans-nationwide-pollution-map/)** — Daily News Egypt, 20 December 2026
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
 
 </div>
 
@@ -1593,6 +1707,34 @@ At an Internet Governance Forum session in Nairobi on 14 December 2026, an Egypt
 **[6 خدمات إلكترونية ووحدات متنقلة.. وزارة العمل تطور منظومة تقديم الخدمات للعمال وأصحاب الأعمال](https://www.youm7.com/story/2026/12/18/6-خدمات-إلكترونية-ووحدات-متنقلة-وزارة-العمل-تطور-منظومة-تقديم/7658695)** — Youm7, 18 December 2026
 
 Egypt's labour ministry added three services on the Digital Egypt platform, bringing its total there to six (reported 18 December 2026). It also launched two mobile units. They handle work certificates, contract filing and authenticated resignations at work sites.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital protected areas portal and online booking</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Egypt accelerates digital environmental services, plans nationwide pollution map](https://dailynewsegypt.com/2026/12/20/egypt-accelerates-digital-environmental-services-plans-nationwide-pollution-map/)** — Daily News Egypt, 20 December 2026
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EcoHub environmental services platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Egypt accelerates digital environmental services, plans nationwide pollution map](https://dailynewsegypt.com/2026/12/20/egypt-accelerates-digital-environmental-services-plans-nationwide-pollution-map/)** — Daily News Egypt, 20 December 2026
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
 
 </div>
 
@@ -2316,6 +2458,34 @@ Summarised under [Digitalisation of sub-national government](#digitalisation-of-
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ismailia virtual hospital</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Egypt expands digital transformation in healthcare](https://egyptian-gazette.com/egypt/egypt-expands-digital-transformation-in-healthcare/)** — Egyptian Gazette, 22 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Remote-diagnosis units and consultations</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Egypt expands digital transformation in healthcare](https://egyptian-gazette.com/egypt/egypt-expands-digital-transformation-in-healthcare/)** — Egyptian Gazette, 22 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
@@ -2333,6 +2503,20 @@ Summarised under [Digitalisation of sub-national government](#digitalisation-of-
 **[تدير 4 أقمار صناعية وتراقب المحاصيل والمدن الجديدة بدقة 70 سم.. كيف توظف وكالة الفضاء المصرية التكنولوجيا لدعم التنمية؟](https://www.elbalad.news/7202181)** — صدى البلد, 2 December 2026
 
 An Egyptian Space Agency official said the agency runs four satellites and uses their imagery to monitor farmland, crop condition and new cities. He said it offers African states imagery at resolutions down to 70 centimetres. It is also developing a satellite with several of them for farm and climate monitoring.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National environmental load map</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Egypt accelerates digital environmental services, plans nationwide pollution map](https://dailynewsegypt.com/2026/12/20/egypt-accelerates-digital-environmental-services-plans-nationwide-pollution-map/)** — Daily News Egypt, 20 December 2026
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
 
 </div>
 
