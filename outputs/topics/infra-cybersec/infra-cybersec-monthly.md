@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 subject: infra.cybersec
 places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; UGA; ZMB; ZWE
-record: 9b22e62ee0ce
+record: 3ae20ce6f840
 ---
 
 # News, Nov – Dec 2026

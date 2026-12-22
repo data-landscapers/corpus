@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 subject: dpi.mis
 places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: daa18576cbf9
+record: 615fe06f84b5
 ---
 
 # News, Nov – Dec 2026

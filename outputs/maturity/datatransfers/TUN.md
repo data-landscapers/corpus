@@ -6,7 +6,7 @@
 
 **Open without permission each time.** No. The [same law](<https://legislation-securite.tn/latest-laws/loi-organique-n-2004-63-du-27-juillet-2004-portant-sur-la-protection-des-donnees-a-caractere-personnel/>) requires prior authorisation of the authority, INPDP, in every case, decided within one month. No replacement law had been adopted at its 2026 retrieval.
 
-**Published way to send data without asking.** No. [DIAL wrote on 15 June 2026](<https://dial.global/africas-digital-future-seamless-data-flows/>) that Tunisia's 2018 adequacy list names only five African countries. Authorisation is still required for each transfer.
+**Published way to send data without asking.** No. [A DIAL expert comment of 15 June 2026 says](<https://dial.global/africas-digital-future-seamless-data-flows/>) that Tunisia's 2018 adequacy list names only five African countries. Authorisation is still required for each transfer.
 
 **Open to African partners.** Not yet. [The African Union status list of 2 February 2026](<https://au.int/sites/default/files/treaties/29560-sl-AFRICAN_UNION_CONVENTION_ON_CYBER_SECURITY_AND_PERSONAL_DATA_PROTECTION_0.pdf>) records that Tunisia signed the Malabo Convention on 23 April 2019 and has not ratified.
 

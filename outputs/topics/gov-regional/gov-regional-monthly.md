@@ -1,10 +1,10 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 subject: gov.regional
 places: DZA; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 3d5574626ff2
+record: d9c749c44086
 ---
 
 # News, Nov – Dec 2026
@@ -1932,6 +1932,20 @@ The EU committed €20 million in Addis Ababa on 25 November 2026 to a four-year
 **[IGAD Strengthens Regional Digital Integration Through the Horn of Africa Digital Market Integration Project](https://igad.int/igad-strengthens-regional-digital-integration-through-the-horn-of-africa-digital-market-integration-project/)** — IGAD, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 IGAD's steering committee for the Horn of Africa digital market project met in Mogadishu on 3 and 4 December 2026. It reviewed progress, an African Development Bank mid-term review and the 2027 work plan. The project covers Djibouti, Ethiopia, Somalia and South Sudan.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Accession to the African Continental Free Trade Area</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Beyond Ports: Building a productive economy in Somalia](https://www.hiiraan.com/op4/2026/Dec/206940/beyond_ports_building_a_productive_economy_in_somalia.aspx)** — Hiiraan Online, 6 December 2026
+
+The director general of the Mogadishu Port Authority argued in December 2026 that Somalia's ports need productive industries around them. Goods exports covered 17% of imports in 2025. He wrote that the Somali Customs Automated System has been in full use at the port and airport since May 2025.
 
 </div>
 

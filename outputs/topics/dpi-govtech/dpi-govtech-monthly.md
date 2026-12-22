@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 870571a56249
+record: aadfdd01e6ab
 ---
 
 # News, Nov – Dec 2026
@@ -3977,19 +3977,6 @@ Somalia's civil aviation authority launched the first phase of SOFIA, an online 
 
 </div>
 
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Somali Customs Automated System (SOMCAS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Beyond Ports: Building a productive economy in Somalia](https://www.hiiraan.com/op4/2026/Dec/206940/beyond_ports_building_a_productive_economy_in_somalia.aspx)** — Hiiraan Online, 6 December 2026
-
-The director general of the Mogadishu Port Authority argued in December 2026 that Somalia's ports need productive industries around them. Goods exports covered 17% of imports in 2025. He wrote that the Somali Customs Automated System has been in full use at the port and airport since May 2025.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
