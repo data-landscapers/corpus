@@ -17,7 +17,10 @@ fetches every profile and reads the country name out of the PDF's own header bef
 the lookup. The lookup is data in the repo, checked in and re-verifiable, rather than a rule in
 someone's head; `status_lib.iiag_urls()` reads it and check A's held set includes it.
 
-Re-run when the Foundation publishes a new IIAG year, with `--year`.
+Re-run when the Foundation publishes a new IIAG year, with `--year`. **The 2026 edition calls the
+document a scorecard** and serves it elsewhere *(housekeeping 294, 2026-12-22)*: score and rank for
+2025 and the change over 2016-2025. The lookup keeps every edition; the newest is the one a
+status report cites.
 """
 
 import argparse
@@ -35,6 +38,7 @@ import status_lib as S  # noqa: E402
 
 OSINT_COUNTRIES = r"C:\OSINT\lookups\countries.csv"
 URL = "https://assets.iiag.online/{year}/profiles/{year}-IIAG-profile-{iso2}.pdf"
+SCORECARD = "https://assets.iiag.online/{year}/scorecards/EN/{year}-IIAG-scorecard-{iso2}_EN.pdf"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) corpus-status-init/1.0"
 
 # ISO 3166-1 alpha-2 for the 54, keyed by the alpha-3 `lookups/countries.csv` uses. Every one of
@@ -53,6 +57,16 @@ ISO2 = {
 
 # The profile's own cover line, which is what proves the URL resolved to the country asked for.
 PROFILE = re.compile(r"PROPROFILE:FILE:(.{2,40}?)mo\.ibrahim")
+
+
+def scorecard_name(pdf):
+    """The country a 2026-style scorecard names in its first line, or None."""
+    import io
+
+    import pdfplumber                                                       # noqa: PLC0415
+    with pdfplumber.open(io.BytesIO(pdf)) as doc:
+        hit = re.search(r"IIAG Scorecard - (.+)", doc.pages[0].extract_text() or "")
+    return hit.group(1).strip() if hit else None
 
 
 def profile_name(pdf):
@@ -81,10 +95,8 @@ def profile_url(iso3):
     if not os.path.exists(S.IIAG_CSV):
         return None
     with open(S.IIAG_CSV, encoding="utf-8-sig", newline="") as fh:
-        for row in csv.DictReader(fh):
-            if row["iso3"].upper() == iso3.upper():
-                return row["url"]
-    return None
+        held = [r for r in csv.DictReader(fh) if r["iso3"].upper() == iso3.upper()]
+    return max(held, key=lambda r: r["year"])["url"] if held else None
 
 
 def profile_text(iso3, path):
@@ -92,7 +104,7 @@ def profile_text(iso3, path):
 
     The URL alone would let the report cite an IIAG score without anyone having read the thing it
     is published in, which is the citation-without-evidence the whole process is built to avoid.
-    The profile carries each of the 96 indicators' 2023 score, its rank of 54 and its ten-year
+    The document carries each indicator's score, its rank of 54 and its ten-year
     change — reportable material, where a dataset value code is not."""
     import pdfplumber                                                       # noqa: PLC0415
 
@@ -111,7 +123,7 @@ def profile_text(iso3, path):
                 pages.append(f"--- page {n} ---\n{text}")
     os.remove(tmp)
     with open(path, "w", encoding="utf-8", newline="\n") as fh:
-        fh.write(f"# 2024 IIAG country profile\n# source: {url}\n\n" + "\n\n".join(pages) + "\n")
+        fh.write(f"# IIAG country profile\n# source: {url}\n\n" + "\n\n".join(pages) + "\n")
     return url
 
 
@@ -123,7 +135,7 @@ def countries():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--year", default="2024", help="the IIAG edition to resolve")
+    ap.add_argument("--year", default="2026", help="the IIAG edition to resolve")
     ap.add_argument("--check", action="store_true", help="verify only; write nothing")
     ap.add_argument("--text", metavar="ISO3",
                     help="write one country's profile out as text and stop")
@@ -146,11 +158,12 @@ def main():
         return 0
 
     rows, bad = [], []
+    pattern, name_of = (URL, profile_name) if args.year < "2026" else (SCORECARD, scorecard_name)
     for iso3, name in countries():
-        url = URL.format(year=args.year, iso2=ISO2[iso3])
+        url = pattern.format(year=args.year, iso2=ISO2[iso3])
         try:
             pdf = fetch(url)
-            got = profile_name(pdf)
+            got = name_of(pdf)
         except (urllib.error.URLError, OSError) as exc:                     # noqa: BLE001
             got, pdf = None, b""
             print(f"  ! {iso3} {url} — {exc}")
@@ -176,12 +189,17 @@ def main():
 
     os.makedirs(os.path.join(S.REPO, "lookups"), exist_ok=True)
     out = os.path.join(S.REPO, "lookups", "iiag-profiles.csv")
+    kept = []
+    if os.path.exists(out):
+        with open(out, encoding="utf-8-sig", newline="") as fh:
+            kept = [r for r in list(csv.reader(fh))[1:] if r and r[5] != args.year]
     with open(out, "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(["iso3", "iso2", "country", "profile_name", "url", "year", "verified"])
         today = datetime.date.today().isoformat()
         for row in rows:
             w.writerow(list(row) + [args.year, today])
+        w.writerows(kept)
     print(f"wrote {out}")
     return 0 if not bad else 1
 
