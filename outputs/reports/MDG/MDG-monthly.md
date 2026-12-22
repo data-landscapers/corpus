@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: MDG
 ledger_rows: 46
 not_held: 4
-record: 6645e28246c1
+record: b973fbc7f798
 ---
 
 # News, Nov – Dec 2026
@@ -701,6 +701,14 @@ Madagascar's customs service runs an e-Tariff platform and a round-the-clock cha
 **[Madagascar et l’OMCIA : un engagement renforcé dans le développement de l’intelligence artificielle](https://www.assemblee-nationale.mg/fr/article/madagascar-et-lomcia-un-engagement-renforce-dans-le-developpement-de-lintelligence-artificielle/)** — Assemblée nationale de Madagascar, 8 December 2026
 
 Madagascar's National Assembly passed a bill on 8 December 2026 authorising ratification of the agreement founding the World AI Cooperation Organization. China initiated the body, and 29 countries signed the agreement in Shanghai on 16 July 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[TECHNOLOGIE – Madagascar plaide pour une participation des pays en développement à la conception de l’intelligence artificielle et pas seulement à sa seule utilisation](https://www.2424.mg/technologie-madagascar-plaide-pour-une-participation-des-pays-en-developpement-a-la-conception-de-lintelligence-artificielle-et-pas-seulement-a-sa-seule-utilisation)** — 2424.mg, 21 December 2026
+
+At WAICO council, interim minister asks for developing-country say in AI design, skills and broadband.
 
 </div>
 
