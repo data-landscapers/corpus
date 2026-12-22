@@ -98,6 +98,7 @@ KEN,Smartmatic system software,KEN,electoral,Smartmatic,Independent Electoral an
 KEN,Kenya Integrated Election Management System (KIEMS),KEN,electoral,Smartmatic (2017 and 2022),IEBC,,2026-12-05-ken-ethekon-defends-election-technology-tender
 KEN,Integrated Election Management System (IEMS),Kenya,electoral,Miru Systems,IEBC,,2026-12-16-ken-iebc-miru-2027-election-technology
 KEN,integrated electronic electoral system,Kenya,electoral,,Independent Electoral and Boundaries Commission,,2026-12-18-ken-court-iebc-technology-policy-manual-voting
+KEN,Integrated Electoral Management System (IEMS),Integrated Electoral Management System (IEMS),electoral,,Independent Electoral and Boundaries Commission (IEBC),,2026-12-20-ken-iebc-miru-defend-sh14-3bn-election-technology-tender-cite-sh1-57bn-cos
 LBR,NEC voter registration system,Liberia,electoral,biometric voter registration,National Elections Commission,,2025-06-01-nir-relevance-national-special-elections
 LBR,National Identification Registry (NIR),Liberia,other,biometric national ID,National Identification Registry,,2025-06-01-nir-relevance-national-special-elections
 LBR,Biometric voter registry,Liberia,electoral,Laxton and Neurotechnology,National Elections Commission,,2024-11-11-lbr-liberia-eyes-biometrics-for-voter-authentication
@@ -173,6 +174,9 @@ NGA,Voters' register,voters' register,electoral,,INEC,national,2026-12-15-nigeri
 NGA,Bimodal Voter Accreditation System (BVAS),BVAS,other,device,INEC,,2026-12-15-nigeria-election-tech-2027
 NGA,Result Viewing Portal (IReV),IReV,other,web portal,INEC,,2026-12-15-nigeria-election-tech-2027
 NGA,Bimodal Voter Accreditation System (BVAS),Nigeria,electoral,,Independent National Electoral Commission (INEC),,2026-12-19-nga-inec-insists-on-e-ec8a-for-2027-polls-despite-legal-objections
+NGA,Bimodal Voter Accreditation System (BVAS),Bimodal Voter Accreditation System (BVAS),other,,INEC,,2026-12-21-nga-inec-to-ncc-ensure-no-polling-unit-result-is-delayed-due-to-network-fa
+NGA,CVR database,Continuous Voter Registration (CVR),electoral,,Independent National Electoral Commission (INEC),,2026-06-04-blueprint-inec-database-leak-police-dss-probe
+NGA,Continuous Voter Registration (CVR) database,Continuous Voter Registration (CVR),electoral,,Independent National Electoral Commission (INEC),,2026-06-03-thisday-inec-probes-cvr-database-access
 RWA,amatora.nec.gov.rw,Rwanda,electoral,,National Electoral Commission,,2024-05-18-rwa-rwandainnigeria-diaspora-voter-registration
 RWA,voter register,Rwanda,electoral,,National Electoral Commission,,2024-06-30-rwa-9-7-mln-people-eligible-to-vote-in-rwanda-election-electoral-body
 SEN,ECOWAS biometric ID card,Senegal,other,,,,2025-02-18 Senegal targets 3M ECOWAS biometric ID holders for voter registration
