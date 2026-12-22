@@ -1,11 +1,11 @@
 ---
 title: Niger — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: NER
 ledger_rows: 26
 not_held: 1
-record: 06ae8a3149f9
+record: 95dc73e309ca
 ---
 
 # News, Nov – Dec 2026
@@ -305,6 +305,14 @@ Niger's agriculture ministry and the IFDC-led Soil Values programme validated a 
 **[COMMUNIQUÉ | iMoney est désormais connecté à PI-SPI BCEAO](https://fr.linkedin.com/posts/i-futur_imoney-ifutur-pispi-activity-7524048900295450625-CH76)** — iFUTUR, 5 November 2026
 
 iFUTUR announced that its iMoney services have been connected to the BCEAO instant payment platform PI-SPI since 2 November 2026. Users of the iMoney Finance app can send money to bank accounts and mobile money wallets in Niger and across the eight UEMOA countries. Person-to-person transfers carry no fee, and users create an alias in the app.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Monnaie électronique : avec Coris Money, la gratuité est sans limite sur les transferts via PI-SPI de la BCEAO](https://www.actuniger.com/societe/monnaie-electronique-avec-coris-money-la-gratuite-est-sans-limite-sur-les-transferts-via-pi-spi-de-la-bceao.html)** — ActuNiger, 21 December 2026
+
+Coris Money drops all fees on PI-SPI transfers, below the BCEAO's 0.8% cap; e-money ceilings doubled.
 
 </div>
 
