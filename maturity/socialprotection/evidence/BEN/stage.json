@@ -1,18 +1,18 @@
 {
-  "iso3": "BEN",
-  "cells": [
-    {
-      "sub_indicator": "socialmis",
-      "stage": "3",
-      "system": "inservice",
-      "payments": "",
-      "integrated": "",
-      "cap": "",
-      "flags": "",
-      "stage_sources": "BEN-001",
-      "gaps": "No source found since October 2023 says the programme's system pays beneficiaries electronically.",
-      "note": "First pass: counted from the four questions by study-ladder-socialprotection.py.",
-      "as_at": "2026-10-18"
-    }
-  ]
+ "iso3": "BEN",
+ "cells": [
+  {
+   "sub_indicator": "socialmis",
+   "stage": "3",
+   "system": "inservice",
+   "payments": "",
+   "integrated": "",
+   "cap": "",
+   "flags": "",
+   "stage_sources": "BEN-001",
+   "gaps": "No source found since October 2023 says the programme's system pays beneficiaries electronically.",
+   "note": "First pass: counted from the four questions by study-ladder-socialprotection.py. Kept 2026-12-22 (housekeeping 284): the ARCH insurance is social assistance, because the state pays the extreme poor's premium in full and half of it for other poor households.",
+   "as_at": "2026-10-18"
+  }
+ ]
 }

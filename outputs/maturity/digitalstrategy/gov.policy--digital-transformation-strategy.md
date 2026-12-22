@@ -462,11 +462,11 @@ The government of São Tomé and Príncipe had launched a national digital trans
 
 ### Seychelles: 2 Nascent
 
-Seychelles validated a 2026-2031 digital and AI strategy in July 2026 and launched it in December; no source found reports its adoption and text.
+The Cabinet approved a 2026-2031 digital and AI strategy in October 2026 and it was launched in December; its text has not been found published.
 
 *Advancing.*
 
-- A consultant on the team drafting Seychelles' National Digital & AI Strategy 2026-2031 says the national validation workshop concluded in the two weeks before 10 July 2026, with no adoption stated; the strategy covers digital infrastructure, government services, AI, skills, innovation and the digital economy ([source, 2026-07](https://www.linkedin.com/posts/baidy-s-91972228_digitaltransformation-ai-digitalgovernment-activity-7481275398413152257-B36W)).
+- State House says the Cabinet approved the Seychelles Digital & AI Strategy 2026-2031 on 28 October 2026 as the national framework for the country's digital transformation through 2031 ([source, 2026-10-28](https://statehouse.gov.sc/news/7318/cabinet-business-wednesday-28-october-2026)).
 - The strategy under development is titled National Digital & AI Strategy 2026-2031, per the consultant's post of 10 July 2026 ([source, 2026-07](https://www.linkedin.com/posts/baidy-s-91972228_digitaltransformation-ai-digitalgovernment-activity-7481275398413152257-B36W)).
 
 ### Somalia: 2 Nascent

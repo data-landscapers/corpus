@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "socialmis",
-      "stage": "2",
-      "system": "underway",
+      "stage": "unplaced",
+      "system": "",
       "payments": "",
       "integrated": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GMB-003",
-      "gaps": "No source found since October 2023 says: is a programme run on one.",
-      "note": "Stage 4c 2026-11-29: SSHFC built its informal-sector system in-house and field-tested it in April 2026, with pilots still to launch, so it is under way. No source says a programme is run on it, so not 3.",
-      "as_at": "2026-11-29"
+      "stage_sources": "",
+      "gaps": "Nothing found since October 2023 says whether a social programme runs on an information system.",
+      "note": "Restaged 2026-12-22 (housekeeping 284): the only system found since October 2023 is SSHFC's for Taye Sama, a contributory social security scheme, which this study does not assess, as documentation/external-datasets.md rules for GovTech's pensions system. The Nafa Quick facts (GMB-001, GMB-002) are of 2020, outside the window.",
+      "as_at": "2026-12-22"
     }
   ]
 }

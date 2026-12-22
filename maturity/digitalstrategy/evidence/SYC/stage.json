@@ -5,7 +5,7 @@
       "sub_indicator": "national",
       "stage": "2",
       "governance": "body:mandated",
-      "standing": "validated",
+      "standing": "adopted",
       "text": "",
       "period": "to:2031",
       "plan": "",
@@ -13,10 +13,10 @@
       "last12": "advancing",
       "cap": "",
       "flags": "advancing",
-      "stage_sources": "SYC-003;SYC-004",
-      "gaps": "The National Digital & AI Strategy 2026-2031 completed its national validation workshop by July 2026 and was reported launched at a ceremony in December 2026 (SYC-005); no source in this study states its adoption, public text, delivery plan or reporting, and finance is not stated.",
-      "note": "Instrument: National Digital & AI Strategy 2026-2031, validated and reported launched in December 2026 with no adoption stated, so stage 2. Stage 3 needs adoption and a public text.",
-      "as_at": "2026-12-20"
+      "stage_sources": "SYC-007;SYC-004",
+      "gaps": "No source found gives the strategy's public text, delivery plan or reporting. Its cost is put at US$50 million over five years, with no budget line named.",
+      "note": "Restaged 2026-12-22 (housekeeping 290): the Cabinet approved the 2026-2031 strategy on 28 October 2026, before its December launch. An adopted strategy with no public text is stage 2; a search on 2026-12-22 found no published text.",
+      "as_at": "2026-12-22"
     }
   ]
 }
