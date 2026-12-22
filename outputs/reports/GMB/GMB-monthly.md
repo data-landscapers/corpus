@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: GMB
-ledger_rows: 30
+ledger_rows: 31
 not_held: 2
-record: 86d1ac72b5c4
+record: 8537486caab2
 ---
 
 # News, Nov – Dec 2026
@@ -16,6 +16,8 @@ record: 86d1ac72b5c4
 <a href="#governance">Governance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#finance">Finance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -119,6 +121,28 @@ The African Development Bank posted an expression of interest on 6 November 2026
 **[EOI - Gambia - Digital Literacy Policy and Strategy Formulation - DIGEST](https://www.afdb.org/en/documents/eoi-gambia-digital-literacy-policy-strategy-98330)** — African Development Bank, 6 November 2026
 
 The African Development Bank posted an expression of interest on 6 November 2026 for a consultancy to formulate a National Digital Literacy Policy and a five-year strategy plan for the Gambia, covering 2027 to 2032. The scope includes an implementation roadmap, a financing plan and a monitoring framework. No award has been announced.
+
+</div>
+
+</div>
+
+## ICT Infrastructure
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
+<a href="#cybersecurity">Cybersecurity</a>
+</nav>
+
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Cybersecurity Awareness Week</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Drammeh Identifies Human Factor as Major Cybersecurity Challenge as Gambia Marks Awareness Week](https://www.kerrfatou.com/drammeh-identifies-human-factor-as-major-cybersecurity-challenge-as-gambia-marks-awareness-week/)** — Kerr Fatou Online Media House, 21 December 2026
+
+Gambia cybersecurity director names human behaviour the weak point after 16-19 December awareness week.
 
 </div>
 
