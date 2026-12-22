@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: ETH
-ledger_rows: 76
+ledger_rows: 78
 not_held: 5
-record: febbfcaffabc
+record: 1fa98624d341
 ---
 
 # News, Nov – Dec 2026
@@ -774,6 +774,14 @@ Summarised under [Data Exchange](#data-exchange).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[EthSwitch hires Deloitte to review organizational structure](https://capitalethiopia.com/2026/12/22/ethswitch-hires-deloitte-to-review-organizational-structure/)** — Capital Ethiopia, 22 December 2026
+
+Ethiopia's national switch brings in Deloitte to rebuild its organisation.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -849,6 +857,20 @@ Dashen Bank, Ethio Telecom and Mastercard launched a virtual prepaid card inside
 **[Commercial Bank of Ethiopia Mobile Banking Disruption](https://borkena.com/commercial-bank-of-ethiopia-mobile-banking-disruption/)** — Borkena, 20 December 2026
 
 Commercial Bank of Ethiopia's mobile banking service was disrupted for several hours, Borkena reported on 20 December 2026. The bank linked the fault to system upgrade work and later said it was resolved.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">M-PESA Ethiopia</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[M-PESA Ethiopia Launches Interoperable QR Code Payments with Zero Extra Fees](https://www.2merkato.com/news/banking-and-finance/9065-m-pesa-ethiopia-launches-interoperable-qr-code-payments-with-zero-extra-fees)** — 2merkato, 22 December 2026
+
+M-PESA merchant QR codes open to every bank app and wallet, fee-free.
 
 </div>
 
@@ -1025,6 +1047,8 @@ Ethiopia's Agricultural Transformation Institute has enrolled nearly one million
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-industry">ICT Industry</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
@@ -1103,6 +1127,22 @@ A UNDP assessment, commissioned with the Ethiopian AI Institute, scores Ethiopia
 **[Ethiopia Artificial Intelligence Landscape Assessment (AILA), full report](https://www.undp.org/sites/g/files/zskgke326/files/2026-12/ethiopia_artificial_intelligence_landscape_assessment_report_undp_dec_14_2026_0.pdf)** — United Nations Development Programme, 15 December 2026
 
 This is the full report of the UNDP assessment of Ethiopia's artificial intelligence landscape, commissioned by UNDP and dated 2026. Its summary is given under the shorter publication of the same assessment.
+
+</div>
+
+</div>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MERAS and SantimPay payment-terminal assembly line, Addis Ababa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MERAS/SantimPay : un partenariat stratégique pour conquérir le marché régional](https://www.lanation.dj/meras-santimpay-un-partenariat-strategique-pour-conquerir-le-marche-regional/)** — La Nation, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
+
+Djibouti's MERAS and Ethiopia's SantimPay open a payment-terminal assembly line in Addis Ababa.
 
 </div>
 
@@ -1421,6 +1461,14 @@ The Chinese AI company Unisound said in a voluntary filing on its third-quarter 
 **[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia participates in inaugural world AI cooperation organisation council meeting in Shanghai](https://techreviewafrica.com/news/8954/ethiopia-participates-in-inaugural-world-ai-cooperation-organisation-council-meeting-in-shanghai)** — Tech Review Africa, 22 December 2026
+
+Ethiopia sets out its AI ecosystem at WAICO's first council meeting.
 
 </div>
 
