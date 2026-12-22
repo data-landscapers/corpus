@@ -347,6 +347,7 @@ GHA,Ghana Card,GHA,idsystem,,National Identification Authority,,2026-12-08-cod-m
 GHA,Ghana Card,Ghana,idsystem,,National Identification Authority,,2026-03-21-gha-identity-before-connectivity-why-ghanas-sim-registration-will-succeed
 GHA,non-citizen identification card,GHA,idsystem,,,,2024-06-21-gha-refugees-in-ghana-decry-difficulty-in-obtaining-national-id-cards
 GHA,ECOWAS National Biometric Identity Card (ENBIC),Ghana,idsystem,,,,2026-12-15-xwa-ecowas-biometric-id-travel-document-liberia
+GHA,Ghana Card,Ghana,idsystem,,National Identification Authority,,2026-12-21-gha-nia-ghana-card-fees-fake-officials-warning
 GIN,FUGAS,Guinea,other,,Ministry of Labour,,2025-11-30 Guinea Claims $26.9M Saved Since 2024 with Biometric Audit of Public Workforce (FUGAS)
 GIN,Etat civil biometrique,Guinea,idsystem,,,,2026-07-28-guinee-mgg-denonce-racket-etat-civil-biometrique
 GIN,Registre national des personnes physiques (RNPP),Guinea,idsystem,,ONECI / MATD,,2026-03-29-plfi-2026-matd-commission-des-lois-cnt
@@ -462,6 +463,7 @@ LBY,National digital identity,Libya,idsystem,,,,2026-11-06-dpi-map-2026-11-12
 LBY,Civil Status Authority link for wife-and-children grant,Libya,other,,Ministry of Social Affairs,,2025-02-10-lby-lana-social-affairs-civil-registry-data-link
 LBY,البطاقة الإلكترونية (electronic card),LBY,idsystem,,Passports and Nationality Authority,,2023-12-18-lby-dbeibah-orders-e-passport-e-id-card-system
 LBY,جواز السفر الإلكتروني - البيومترية (biometric e-passport),LBY,other,,Passports and Nationality Authority,,2023-12-18-lby-dbeibah-orders-e-passport-e-id-card-system
+LBY,National number system,Libya,idsystem,,Civil Registry Authority,,2026-12-21-lby-alwasat-489214
 LSO,National identity management system (National Identity and Civil Registry),Lesotho,idsystem,,Ministry of Home Affairs,,2026-06-29-lesotho-home-affairs-digital-id-modernization
 LSO,Digital/service identification system,Lesotho,idsystem,,MICSTI,,2026-03-25-lesotho-digital-service-id-pilot-govls
 LSO,integrated national digital ID,Lesotho,idsystem,MOSIP,MICSTI,,2026-03-03-lesotho-unicef-mosip-national-id-biometricupdate
@@ -477,6 +479,7 @@ LSO,National digital identity,Lesotho,idsystem,,,,2026-11-06-dpi-map-2026-11-12
 LSO,national ID cards,Lesotho,idsystem,,National Identity and Civil Registry Office,,2025-05-20-lso-home-affairs-on-id-emergency-mode
 LSO,ID (Department of National Identity and Civil Registration),Lesotho,idsystem,,Department of National Identity and Civil Registration,,2024-10-11-lso-qachas-nek-residents-navigate-the-id-renewal-maze
 LSO,national identity cards,LSO,idsystem,,Ministry of Home Affairs,,2024-11-08-lso-minister-seeks-more-time-to-implement-digital-ids
+LSO,Digital ID,LSO,idsystem,,,,2026-12-21-world-bank-reviews-lesothos-digital-transformation-progress-prioritise
 MAR,National biometric digital ID,Morocco,idsystem,,DGSN,,2025-05-05 Morocco boosts digital ID for government services (DGSN–Ministry partnership)
 MAR,national identity card,Morocco,idsystem,,DGSN,,2026-07-15-biometricupdate-morocco-biometric-passport-legal-framework
 MAR,national electronic identity card,Morocco,idsystem,,General Directorate of National Security,,2026-07-10-en-hespress-morocco-new-biometric-passport-amazigh
@@ -676,6 +679,7 @@ NGA,National Identification Number (NIN),Nigeria,idsystem,Automated Biometric Id
 NGA,National Identity Database (NIN),NGA,idsystem,,NIMC,,2026-06-14-nga-nimc-dismisses-claims-nigeria-lacks-functional-national-identity-datab
 NGA,National Identification Number (NIN),NIN,idsystem,,,,2024-07-01-nga-financial-exclusion-of-forcibly-displaced-persons-in-nigeria
 NGA,National Identification Number (NIN),Nigeria,idsystem,,National Identity Management Commission (NIMC),,2026-12-19-nga-nimc-bags-three-servicom-awards-moves-to-build-ai-driven-identity-mana
+NGA,NIN,Nigeria,idsystem,,NIMC,,2026-12-19-nga-abdulrauf-constitutional-right-data-protection
 RWA,National digital ID,Rwanda,idsystem,,NIDA,,2026-06-09-accelerates-biometric-enrollment-biometricupdate
 RWA,Single Digital ID (SDID),Rwanda,idsystem,,,,2026-05-26-new-digital-id-you-control-everything-ktpress
 RWA,Single Digital ID (SDID),Rwanda,idsystem,,National Identification Agency (NIDA),"SDIN, token, SDID card",2026-03-26-govt-sets-2027-deadline-digital-id-newtimes
@@ -718,6 +722,7 @@ SDN,national number and national ID card,SDN,idsystem,,,,2026-02-16-sdn-khartoum
 SDN,national ID number,SDN,idsystem,,,,2026-12-09-sdn-sudanhorizon-opens-the-file-on-sim-card-powers-of-attorney
 SDN,national identification number,Sudan,idsystem,,Civil Registry,,2026-01-07-sdn-sudan-exempts-idps-from-fees-for-reissuing-lost-national-numbers
 SDN,National number,SDN,idsystem,,,,2026-12-17-sdn-kassala-civil-registry-centre-foundation
+SDN,National number,Sudan,idsystem,,Ministry of Interior,,2026-12-21-sdn-national-number-accepted-as-entry-document
 SEN,ECOWAS biometric identity card,Senegal,idsystem,Malaysian contractor,Ministry of Interior (DAF),,2026-09-30-sen-vipeoples-passports-id-cards-national-expertise
 SEN,DAF national identity card files,Senegal,idsystem,,Direction de l'automatisation des fichiers (Interior Ministry),,2026-09-24-sen-beninwebtv-daf-cyberattack-data-intact
 SEN,carte nationale d'identite,Senegal,idsystem,,DAF,,2026-04-07-aps-daf-reprise-production-cni
@@ -918,6 +923,7 @@ TZA,NIDA national ID,Tanzania,idsystem,,NIDA,,2026-11-22-zmb-tanzania-s-smart-id
 TZA,National eID card (NIDA),Tanzania,idsystem,EMPTECH,National Identification Authority (NIDA),,2026-11-30-tanzania-unveils-next-generation-national-eid-and-nida-wallet
 TZA,Biometric Registration Assistant (BRA) HIV fingerprint registry,Tanzania,other,BRA integrated with facility CTC2 databases,"Ministry of Health, National AIDS, STI and Hepatitis Program","3,271 health facilities",2026-12-10-tza-tanzania-expands-fingerprint-identification-for-hiv-care-to-3271-facil
 TZA,ZAN ID,Tanzania (Zanzibar),other,,Zanzibar Civil Status Registration Agency,,2026-12-17-tza-digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar
+TZA,NIDA identification number,Tanzania,idsystem,,National Identification Authority (NIDA),,2026-12-20-tza-citizen-nida-ids-street-youth
 UGA,Uganda new national ID card,Uganda,idsystem,,NIRA,,2026-09-11-business-focus-nira-new-national-ids-fail-services
 UGA,National Identification Register / national ID card,UGA,idsystem,,NIRA,,2026-08-22-independent-new-id-rollout-qr-code-verification-hurdle
 UGA,NIRA national identity platform on MOSIP,Uganda,idsystem,MOSIP,NIRA,,2026-02-19-mosip-brownfield-sierra-leone-migration
