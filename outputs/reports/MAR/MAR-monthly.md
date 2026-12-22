@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: MAR
-ledger_rows: 110
+ledger_rows: 115
 not_held: 12
-record: 954c65155929
+record: 83999ebab17b
 ---
 
 # News, Nov – Dec 2026
@@ -839,6 +839,8 @@ Moroccan authorities arrested a Moroccan suspected of helping to run an internat
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
@@ -859,6 +861,96 @@ Moroccan authorities arrested a Moroccan suspected of helping to run an internat
 **[Protection sociale : la CMR et trois mutuelles s’allient pour simplifier les démarches des bénéficiaires](https://lenew.ma/protection-sociale-cmr-mutuelles-simplification-demarches/)** — LeNew.ma, 26 November 2026
 
 Morocco's civil pension fund CMR signed agreements with three mutual insurers under ACAPS supervision. Beneficiary data will pass directly between them, so members no longer need to supply a pension certificate. Services start in March 2027.
+
+</div>
+
+</div>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic national identity card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bilan annuel de la Direction Générale de la Sûreté Nationale au titre de l’année 2026](https://www.mapexpress.ma/actualite/societe-et-regions/bilan-annuel-direction-generale-surete-nationale-au-titre-lannee-2026/)** — MAP Express, 22 December 2026
+
+DGSN 2026 report: 3,122,786 e-ID cards, remote renewal built, digital-ID suite used by 10 institutions.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Carte d’identité électronique : la DGSN prépare le lancement du renouvellement à distance](https://lematin.ma/nation/carte-didentite-electroniquela-dgsn-prepare-le-renouvellement-a-distance/382505)** — Le Matin, 22 December 2026
+
+DGSN: remote renewal of e-ID card built, digital CNIE in final phase; 3.12m cards produced in 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mon e-ID digital identity application</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Bilan annuel de la Direction Générale de la Sûreté Nationale au titre de l’année 2026](https://www.mapexpress.ma/actualite/societe-et-regions/bilan-annuel-direction-generale-surete-nationale-au-titre-lannee-2026/)** — MAP Express, 22 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Carte d’identité électronique : la DGSN prépare le lancement du renouvellement à distance](https://lematin.ma/nation/carte-didentite-electroniquela-dgsn-prepare-le-renouvellement-a-distance/382505)** — Le Matin, 22 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online identity-card renewal</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Bilan annuel de la Direction Générale de la Sûreté Nationale au titre de l’année 2026](https://www.mapexpress.ma/actualite/societe-et-regions/bilan-annuel-direction-generale-surete-nationale-au-titre-lannee-2026/)** — MAP Express, 22 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Carte d’identité électronique : la DGSN prépare le lancement du renouvellement à distance](https://lematin.ma/nation/carte-didentite-electroniquela-dgsn-prepare-le-renouvellement-a-distance/382505)** — Le Matin, 22 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trusted third-party identity verification platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Bilan annuel de la Direction Générale de la Sûreté Nationale au titre de l’année 2026](https://www.mapexpress.ma/actualite/societe-et-regions/bilan-annuel-direction-generale-surete-nationale-au-titre-lannee-2026/)** — MAP Express, 22 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Carte d’identité électronique : la DGSN prépare le lancement du renouvellement à distance](https://lematin.ma/nation/carte-didentite-electroniquela-dgsn-prepare-le-renouvellement-a-distance/382505)** — Le Matin, 22 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
@@ -1112,6 +1204,22 @@ Morocco's General Directorate of National Security opened its Epolice portal on 
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Bilan annuel de la Direction Générale de la Sûreté Nationale au titre de l’année 2026](https://www.mapexpress.ma/actualite/societe-et-regions/bilan-annuel-direction-generale-surete-nationale-au-titre-lannee-2026/)** — MAP Express, 22 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Carte d’identité électronique : la DGSN prépare le lancement du renouvellement à distance](https://lematin.ma/nation/carte-didentite-electroniquela-dgsn-prepare-le-renouvellement-a-distance/382505)** — Le Matin, 22 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1339,6 +1447,28 @@ Morocco's public prosecution service launched Khadamat on 18 December 2026, an o
 **[Morocco outlines administrative reform measures, allocates 2 billion dirhams for Amazigh promotion](https://techreviewafrica.com/news/8931/morocco-outlines-administrative-reform-measures-allocates-2-billion-dirhams-for-amazigh-promotion)** — Tech Review Africa, 21 December 2026
 
 Morocco's administrative reform minister told the House of Councillors on 15 December 2026 that a Dh2 billion fund supports official use of Amazigh. Measures include its use in digital services and AI-based tools. She also announced a draft decentralisation plan for 2026-2028.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Police online services and reporting portals</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Bilan annuel de la Direction Générale de la Sûreté Nationale au titre de l’année 2026](https://www.mapexpress.ma/actualite/societe-et-regions/bilan-annuel-direction-generale-surete-nationale-au-titre-lannee-2026/)** — MAP Express, 22 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Carte d’identité électronique : la DGSN prépare le lancement du renouvellement à distance](https://lematin.ma/nation/carte-didentite-electroniquela-dgsn-prepare-le-renouvellement-a-distance/382505)** — Le Matin, 22 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
@@ -1907,6 +2037,14 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rabat: Coup d’envoi de la 3ème édition du Hackathon Open Data sous le signe de l’innovation à fort impact](https://maroc.ma/fr/actualites/rabat-coup-denvoi-de-la-3eme-edition-du-hackathon-open-data-sous-le-signe-de-linnovation-fort-impact)** — Maroc.ma, 21 December 2026
+
+ADD reports 1,900+ datasets from 51 public bodies and 230,000+ downloads on data.gov.ma.
 
 </div>
 
