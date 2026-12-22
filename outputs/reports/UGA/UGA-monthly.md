@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: UGA
-ledger_rows: 105
+ledger_rows: 109
 not_held: 10
-record: 2c10553e0bbc
+record: e929d25678d2
 ---
 
 # News, Nov – Dec 2026
@@ -598,6 +598,20 @@ Bank of India said on 21 December 2026 that it had detected an attempt at unauth
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Think First, Click Safe cybersecurity awareness campaign</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DLCG expands cybersecurity awareness to overlooked audiences](https://pctechmag.com/2026/12/dlcg-expands-cybersecurity-awareness-to-overlooked-audiences/)** — PC Tech Magazine, 21 December 2026
+
+October campaign: 1,007,546 TikTok views; about 41% of in-person participants deaf, blind, low vision or older.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -1074,6 +1088,20 @@ pawaPay reported instability in MTN services in Uganda from 17:26 UTC on 21 Dece
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KCB Group acquisition of a stake in Pesapal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KCB Group Completes Minority Stake Acquisition in Pesapal](https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/)** — Tech Africa News, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Regulatory approvals received and conditions met; completion announced 22 December 2026, price not stated.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1137,6 +1165,28 @@ At the annual coffee and cocoa stakeholders meeting in Kampala, reported on 16 D
 **[IGG Participates In Justice Sector Leadership Meeting On Digital Transformation And Access To Justice](https://www.igg.go.ug/updates/news/igg-participates-in-justice-sector-leadership-meeting-on-digital-transformation-and-access-to-justice/)** — Inspectorate of Government (Uganda), 18 December 2026
 
 Uganda's Chief Justice said on 17 December 2026 that the electronic court case management system was working in 56 courts. He called for an integrated justice information system so that institutions can share data.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Judiciary performed in 2026](https://www.monitor.co.ug/uganda/news/national/how-judiciary-performed-in-2026-11257868)** — Daily Monitor, 22 December 2026
+
+ECCMIS filings rise to 120,758; case disposal time down to 508 days from 935.5 on Judiciary's scorecard.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Court and prison video-conferencing links</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[How Judiciary performed in 2026](https://www.monitor.co.ug/uganda/news/national/how-judiciary-performed-in-2026-11257868)** — Daily Monitor, 22 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
 
 </div>
 
@@ -1669,6 +1719,20 @@ Standard Bank has expanded its financing partnership with M-KOPA, as reported on
 **[News: Jinja city to get one-stop government service centre](https://www.newvision.co.ug/category/news/jinja-city-to-get-one-stop-government-service-NV_245962_122026)** — New Vision, 17 December 2026
 
 Uganda's Ministry of Public Service plans a Service Uganda Centre in Jinja, an official said at a council meeting on 15 December 2026. Jinja is one of 19 locations earmarked under a Cabinet reform approved in 2019. The centre is to offer services such as identity registration, passport applications and business registration in one place.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT for Persons with Disabilities programme (UCUSAF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[High cost hampers digital inclusion for persons with disabilities – UCC](https://pmldaily.com/news/world/2026/12/high-cost-hampers-digital-inclusion-for-persons-with-disabilities-ucc.html)** — PML Daily, 22 December 2026
+
+Device costs stall PWD digital skills; observatory at about 161,000 profiles, 1,599 trained in 28 districts.
 
 </div>
 
