@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: TUN
-ledger_rows: 78
+ledger_rows: 79
 not_held: 4
-record: 24f47b22a3e8
+record: d81285620d53
 ---
 
 # News, Nov – Dec 2026
@@ -44,6 +44,8 @@ record: 24f47b22a3e8
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -205,6 +207,22 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 **[تونس: جاهزية الربط الإلكتروني مع مصر لتبادل شهادات المطابقة وتيسير حركة التجارة](https://amwalalghad.com/2026/12/01/%D8%AA%D9%88%D9%86%D8%B3-%D8%AC%D8%A7%D9%87%D8%B2%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%85%D8%B9-%D9%85%D8%B5%D8%B1-%D9%84%D8%AA/)** — Amwal Al Ghad, 1 December 2026
 
 Tunisia's national standards body INNORPI said on 1 December 2026 that its electronic link with Egypt's export and import control authority is ready and has been trialled. The link exchanges conformity certificates, exporter data and shipment data under a mutual-recognition memorandum. Certificates are valid for one year.
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill no. 27/2023 on associations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tunisia Civic Freedom Monitor](https://www.icnl.org/resources/civic-freedom-monitor/tunisia)** — International Center for Not-for-Profit Law, 14 November 2026
+
+Decree-Law 54 amended September 2026; no official channel for civil society to comment on bills.
 
 </div>
 
