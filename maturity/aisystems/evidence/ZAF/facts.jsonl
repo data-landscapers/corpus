@@ -217,3 +217,13 @@
 {"n": 917, "slug": "2026-12-18-xaf-orf-ai-diffusion-india-africa", "facts": [{"sub_indicator": "localai", "aspect": "build", "value": "underway", "fact": "An Observer Research Foundation commentary says Cassava Technologies is deploying an NVIDIA-powered AI Factory in South Africa.", "as_of": "2026-12-18", "date_precision": "day", "system": "AI Factory", "class": "localai"}], "systems": [{"system": "AI Factory", "country_label": "South Africa", "class": "localai", "platform": "NVIDIA", "owner": "Cassava Technologies", "tiers": ""}], "note": ""}
 {"n": 918, "slug": "2026-12-17-xaf-eca-innovation-cafe-afigf", "facts": [], "systems": [], "note": "No AI model, dataset or computing is placed in South Africa."}
 {"n": 919, "slug": "2025-03-06-mwi-sadc-strengthen-the-implementation-of-e-certificate-of-origin-to-facil", "facts": [], "systems": [], "note": "No AI model, dataset or computing stated."}
+{"n": 937, "slug": "2026-12-18-zaf-2026-end-of-the-year-message-by-the-minister-of-science-technology-and", "facts": [], "systems": [], "note": "Sovereign AI and African-language datasets are a 2027 funding priority only, with no builder or site."}
+{"n": 938, "slug": "2026-12-20-xaf-businessday-africa-in-the-cloud-ownership", "facts": [], "systems": [], "note": "Document states nothing on AI built in the country."}
+{"n": 941, "slug": "2026-06-12-zaf-withdrawal-of-the-draft-south-africa-national-artificial-intelligence", "facts": [], "systems": [], "note": "No AI model, dataset or computing is stated."}
+{"n": 942, "slug": "2026-12-21-meatechwatch-waico-council-african-founders", "facts": [], "systems": [], "note": "No AI model, dataset or computing stated."}
+{"n": 943, "slug": "2026-06-05-zaf-cabinet-approves-withdrawal-of-ai-policy", "facts": [], "systems": [], "note": "No AI model, dataset or computing is stated."}
+{"n": 944, "slug": "2026-12-21-techcabal-money-exits-rules-african-tech-2027", "facts": [], "systems": [], "note": "Local developers are discussed in general with no model, dataset or computing placed in the country."}
+{"n": 945, "slug": "2026-12-21-the-children-southern-africa-must-listen-to", "facts": [], "systems": [], "note": "No AI model, dataset or computing named."}
+{"n": 946, "slug": "2026-12-21-xaf-ishengoma-right-to-explanation-digital-government", "facts": [], "systems": [], "note": "No AI model, dataset or computing named."}
+{"n": 947, "slug": "2026-12-20-nga-dataphyte-debuts-kolabit-to-help-african-publishers-track-ai-crawlers", "facts": [], "systems": [], "note": "No AI model, dataset or computing stated."}
+{"n": 948, "slug": "2026-12-19-newsghana-cybersecurity-government-leadership", "facts": [], "systems": [], "note": "No AI model, dataset or computing stated."}

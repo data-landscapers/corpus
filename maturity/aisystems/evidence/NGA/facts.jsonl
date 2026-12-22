@@ -256,3 +256,12 @@
 {"n": 1038, "slug": "2026-12-18-nga-gha-unesco-adolescent-ai-safety-mapping", "facts": [], "systems": [], "note": "No AI model, dataset or computing is stated."}
 {"n": 1039, "slug": "2026-12-18-nga-kasi-cloud-los1-initial-capacity", "facts": [], "systems": [{"system": "Kasi Cloud LOS1", "country_label": "Nigeria", "class": "other", "platform": "", "owner": "Kasi Cloud", "tiers": ""}], "note": "LOS1 is described as an AI-ready data centre not yet operating; no GPUs or other AI computing, model or dataset is named."}
 {"n": 1040, "slug": "2026-12-17-nga-nigerias-pioneer-naira-backed-stablecoin-hits-n980bn", "facts": [], "systems": [{"system": "CI Tracker", "country_label": "Nigeria", "class": "other", "platform": "AI-powered application", "owner": "Convexity Technologies", "tiers": ""}], "note": "An AI-powered application is named, but no AI model, AI dataset or AI computing."}
+{"n": 1059, "slug": "2026-12-20-nga-nitda-moves-to-establish-permanent-ict-coordination-platform-across-mdas", "facts": [], "systems": [], "note": "No AI model, dataset or compute stated."}
+{"n": 1060, "slug": "2026-12-19-nga-nitda-end-fragmented-ict-projects", "facts": [], "systems": [], "note": "No AI model, dataset or compute stated."}
+{"n": 1061, "slug": "2026-12-19-nga-nitda-warns-mdas-cyberattacks", "facts": [], "systems": [], "note": "Nothing the study asks is stated."}
+{"n": 1062, "slug": "2026-12-18-bwa-african-development-bank-and-iati-convene-seven-african-countries-to-i", "facts": [], "systems": [], "note": "Nothing stated."}
+{"n": 1063, "slug": "2026-12-20-xaf-businessday-africa-in-the-cloud-ownership", "facts": [], "systems": [], "note": "Document states nothing on AI built in the country."}
+{"n": 1065, "slug": "2026-12-21-nga-azu-ishiekwene-big-tech-took-our-content-audiences-now-npo-is-seeking", "facts": [], "systems": [], "note": "No AI model, dataset or computing mentioned."}
+{"n": 1066, "slug": "2026-12-21-wearetech-joshua-afolabi-bullion-banking", "facts": [], "systems": [], "note": "A company dashboard using AI; no model, dataset or computing stated, and no base in Nigeria stated."}
+{"n": 1068, "slug": "2026-12-20-nga-dataphyte-debuts-kolabit-to-help-african-publishers-track-ai-crawlers", "facts": [], "systems": [], "note": "KolaBit logs crawlers and is not an AI model; Nubia AI is only listed by name."}
+{"n": 1070, "slug": "2026-12-19-nga-fg-targets-to-improve-oil-production-with-use-of-ai-lead-african-revol", "facts": [], "systems": [], "note": "No AI model, dataset or computing named."}
