@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: DZA
-ledger_rows: 62
+ledger_rows: 73
 not_held: 6
-record: d58aadac742f
+record: c5f25f1417cd
 ---
 
 # News, Nov – Dec 2026
@@ -351,6 +351,90 @@ Algeria's telecommunications ministry said the Medusa submarine cable to Europe 
 **[Algeria: New Submarine Cable to Open Additional Internet Route to Europe by 2027](https://www.ecofinagency.com/news-digital/1412-61831-algeria-new-submarine-cable-to-open-additional-internet-route-to-europe-by-2027)** — Ecofin Agency, 14 December 2026
 
 Algeria expects a new submarine cable link to Europe, through the Medusa system, by the end of June 2027. The telecommunications ministry says marine surveys are complete. The cable will land at Algiers and Collo.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">"All Fiber" national fibre programme (copper phase-out)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Téléphonie mobile : lancement d'un projet visant à couvrir 3 000 zones supplémentaires à travers le territoire national](https://news.radioalgerie.dz/fr/node/102127)** — Radio Algérienne, 22 December 2026
+
+Minister sets 3,000 more mobile zones by 2028 and a first AI data centre.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">5G — three commercial licences (Mobilis, Djezzy, Ooredoo)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Téléphonie mobile : lancement d'un projet visant à couvrir 3 000 zones supplémentaires à travers le territoire national](https://news.radioalgerie.dz/fr/node/102127)** — Radio Algérienne, 22 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Backup site for space telecommunications, Boughezoul</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Téléphonie mobile : lancement d'un projet visant à couvrir 3 000 zones supplémentaires à travers le territoire national](https://news.radioalgerie.dz/fr/node/102127)** — Radio Algérienne, 22 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cell-broadcast early-warning system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Téléphonie mobile : lancement d'un projet visant à couvrir 3 000 zones supplémentaires à travers le territoire national](https://news.radioalgerie.dz/fr/node/102127)** — Radio Algérienne, 22 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National equipment-authentication database</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Téléphonie mobile : lancement d'un projet visant à couvrir 3 000 zones supplémentaires à travers le territoire national](https://news.radioalgerie.dz/fr/node/102127)** — Radio Algérienne, 22 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Programme to end out-of-network zones</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Téléphonie mobile : lancement d'un projet visant à couvrir 3 000 zones supplémentaires à travers le territoire national](https://news.radioalgerie.dz/fr/node/102127)** — Radio Algérienne, 22 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -722,6 +806,20 @@ Algeria's national property directorate, DGDN, launched a new version of the Fad
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public register of beneficial owners</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CNRC : nouvelle fonctionnalité numérique pour la confirmation de l’authenticité des informations des bénéficiaires effectifs](https://news.radioalgerie.dz/fr/node/102109)** — Radio Algérienne, 22 December 2026
+
+Beneficial-owner confirmation now online via SIDJILCOM; deadline extended to 31 January 2027.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -789,6 +887,20 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 **[La numérisation du dossier médical, une "nécessité incontournable"](https://news.radioalgerie.dz/fr/node/101366)** — Radio Algérienne, 13 December 2026
 
 Algeria's health minister told health establishments in December 2026 to put the electronic medical record into everyday use. A central dashboard ranks how far each uses it, and a second assessment is due on 15 March 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National household-waste facilities platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Environment: Launch of Digital Platform to Strengthen Local Authorities' Household Waste Management Capacities](https://news.radioalgerie.dz/fr/node/102123)** — Radio Algérienne, 22 December 2026
+
+National platform tracks waste facility status, saturation and fire incidents in real time.
 
 </div>
 
@@ -867,6 +979,36 @@ Algeria's High Commission for Digitalization put 14 CASNOS services on the Dzair
 **[Transport par tramway : 6 nouveaux services intégrés à Dzair Digital Services](https://www.horizons.dz/2026/12/transport-par-tramway-6-nouveaux-services-integres-a-dzair-digital-services/)** — Horizons, 2 December 2026
 
 Algeria's High Commission for Digitalisation added six services of the tramway operator SETRAM to the Dzair Digital Services portal, announced on 2 December 2026. They include online purchase and renewal of subscriptions, electronic payment and online complaints.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nouveauté sur le portail numérique gouvernemental](https://www.elkhabar.com/fr/nation/nouveaute-sur-le-portail-numerique-gouvernemental-266197)** — El Khabar, 22 December 2026
+
+Youth council elections move onto the Dzair Digital Services portal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Government Development Index position</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[United Nations E-Government Survey 2026: From Digital Government to Agentic Government (25th Anniversary Edition)](https://desapublications.un.org/file/23141/download)** — United Nations Department of Economic and Social Affairs, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The UN Department of Economic and Social Affairs published the full 2026 E-Government Survey report on 19 November 2026. It finds 151 of 194 countries in the high or very high groups of the E-Government Development Index and 1.95 billion people in countries below the global average. It has a chapter on agentic government.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الجزائر المنتصرة.. مؤشّرات خضراء للجاهزية الرقمية](https://www.ech-chaab.com/2026/12/20/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B5%D8%B1%D8%A9-%D9%85%D8%A4%D8%B4%D9%91%D8%B1%D8%A7%D8%AA-%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1-%D9%84%D9%84%D8%AC%D8%A7%D9%87/)** — Ech Chaab, 20 December 2026
+
+Algerian researcher reads the 2026 UN e-government index: online services up, rank near static.
 
 </div>
 
@@ -1086,6 +1228,14 @@ Algeria awarded diplomas on 21 December 2026 to its first senior technicians in 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Cybersécurité : lancement de nouveaux cycles de formation à la prochaine rentrée de la formation professionnelle](https://news.radioalgerie.dz/fr/node/102009)** — Radio Algérienne, 22 December 2026
+
+New cybersecurity courses with international diplomas due next intake; first distance apprentices; 26 graduates.
+
+</div>
+
 </div>
 
 ### Research institutions
@@ -1108,6 +1258,8 @@ Summarised under [ICT Industry](#ict-industry).
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
 <a href="#access-to-services">Access to services</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-divides">Digital divides</a>
 </nav>
 
 ### Access to services
@@ -1121,6 +1273,36 @@ Summarised under [ICT Industry](#ict-industry).
 **[Convention-cadre entre Djezzy et Nesda pour promouvoir l'inclusion numérique des microentreprises](https://news.radioalgerie.dz/fr/node/101484)** — Radio Algérienne, 14 December 2026
 
 Algeria's operator Djezzy and the entrepreneurship agency NESDA signed a framework agreement on 14 December 2026. It offers microenterprises connectivity and cloud services, and access to Djezzy's subcontracting.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Universal-service tender for mobile coverage of underserved areas</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Téléphonie mobile : lancement d'un projet visant à couvrir 3 000 zones supplémentaires à travers le territoire national](https://news.radioalgerie.dz/fr/node/102127)** — Radio Algérienne, 22 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+### Digital divides
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Universal-service mobile coverage awards for low-density localities</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Téléphonie mobile : lancement d'un projet visant à couvrir 3 000 zones supplémentaires à travers le territoire national](https://news.radioalgerie.dz/fr/node/102127)** — Radio Algérienne, 22 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
