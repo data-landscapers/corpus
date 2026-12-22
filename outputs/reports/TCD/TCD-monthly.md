@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: TCD
-ledger_rows: 41
+ledger_rows: 42
 not_held: 23
-record: 8d404cd27c70
+record: 024854375b70
 ---
 
 # News, Nov – Dec 2026
@@ -153,6 +153,20 @@ Internet restrictions in Chad's Lac province are disrupting work and access to i
 **[IGF 2026 à Nairobi : le Tchad porte sa voix dans la gouvernance mondiale de l’Internet](https://lendjampost.com/igf-2026-a-nairobi-le-tchad-porte-sa-voix-dans-la-gouvernance-mondiale-de-linternet/)** — Le N'Djam Post, 16 December 2026
 
 A delegation from IGF Tchad and Youth IGF Tchad is attending the Internet Governance Forum in Nairobi from 14 to 18 December 2026. It is presenting the 24 recommendations from Chad's national forum on artificial intelligence, held in N'Djamena on 23 and 24 September 2026. The report records no decision or commitment.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Disinformation-resilience project for the media (Fondation Hirondelle and the European Union)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : la Fondation Hirondelle et l'UE dotent des médias d'équipements contre la désinformation](https://www.alwihdainfo.com/tchad-la-fondation-hirondelle-et-lue-dotent-des-medias-dequipements-contre-la-desinformation/)** — Alwihda Info, 22 December 2026
+
+Chad newsrooms get computers and mobile journalism kits under a €2.7m Chad and central Sahel project.
 
 </div>
 
