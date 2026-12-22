@@ -187,10 +187,11 @@ The 2025 Cyber Crimes Act is in force; a 2024 data-access charge under its prede
 
 ### Zimbabwe: 4 Operating
 
-Cybercrime offences in the criminal code are in force, and courts convicted two people of cyber offences in 2026; regular use is not known.
+Cybercrime offences in the criminal code are in force and were used in three cyber cases in 2026; regular use is not known.
 
 - An Inyathi magistrate convicted a woman of cyber-bullying and harassment under Section 164B of the Cyber and Data Protection Act for abusive WhatsApp messages sent on 29 July to a hospital nurse aide, and fined her US$300, The Herald reported; the conviction is dated by the article's published date ([source, 2026-10-20](https://www.heraldonline.co.zw/inyathi-woman-fined-us300-for-whatsapp-harassment/)).
 - NewZimbabwe reports a Bindura magistrate jailed a man who unlawfully entered his former partner's social media accounts and posted obscene content there ([source, 2026-03-07](https://www.newzimbabwe.com/dont-weaponise-social-media-to-settle-personal-scores-court-tells-man-for-cyberbullying-ex-girlfriend/)).
+- allAfrica reports that a university student appeared before the Harare Magistrates Court on a charge of hacking the computer systems of the building society CABS, with alleged losses of US$1,136,179 ([source, 2026-08](https://allafrica.com/stories/202608310200.html)).
 - POTRAZ's Director General stated on 24 January 2026 that Zimbabwe has no standalone cyber crimes act, and that cybercrime offences (hacking, data interference, cyber-bullying, child abuse material and others, ss.163-168) are in force in Part VIII of the Criminal Law (Codification and Reform) Act [Chapter 9:23], as amended in 2021 ([source, 2026-01-24](https://news.pindula.co.zw/2026/01/25/there-is-no-separate-cyber-crimes-act-in-zimbabwe-potraz/)).
 
 ### Botswana: 3 Established

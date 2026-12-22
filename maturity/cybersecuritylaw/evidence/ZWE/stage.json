@@ -8,10 +8,10 @@
       "use": "used",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZWE-008;ZWE-006;ZWE-001",
+      "stage_sources": "ZWE-008;ZWE-006;ZWE-013;ZWE-001",
       "gaps": "No source shows the law in regular use to protect people or systems in the last two years.",
-      "note": "The law is in force, and two convictions protecting people are on record in 2026: for entering another person's accounts in March and for WhatsApp harassment reported in October. Two cases are not regular use, so not 5.",
-      "as_at": "2026-12-14"
+      "note": "The law is in force, and three cases protecting people or systems are on record in 2026: a conviction in March, a charge of hacking a building society in August and a harassment conviction in October. Three cases are not regular use, so not 5.",
+      "as_at": "2026-12-21"
     }
   ]
 }
