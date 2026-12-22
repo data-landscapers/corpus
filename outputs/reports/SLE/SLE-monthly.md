@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: SLE
-ledger_rows: 53
+ledger_rows: 54
 not_held: 4
-record: 15a606224775
+record: ac8eba3be8da
 ---
 
 # News, Nov – Dec 2026
@@ -1027,6 +1027,20 @@ Statistics Sierra Leone said its digital census had reached 97% of structure and
 **[RAIC Partners with Institute for Development to Improve Public Access to Information in Sierra Leone](https://salonemessengers.com/raic-ifd-public-access-information-sierra-leone/)** — Salone Messenger, 13 November 2026
 
 Sierra Leone's Right to Access Information Commission signed a memorandum of understanding with the Institute for Development, which runs the Sabi Salone platform. The partnership aims to widen public access to laws, policies, development strategies and research reports.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Information requests recorded by the Right to Access Information Commission</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RAIC Launches 7th Annual Report, as Dr. Seaga Shaw Donates Diagnostic Analyser to Police Hospital](https://thecalabashnewspaper.com/archives/67233)** — The Calabash Newspaper, 21 December 2026
+
+53,126 information requests in 2025, against 15,860 in 2024; commission warns bill threatens its independence.
 
 </div>
 
