@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: XWA
 ledger_rows: 58
 not_held: 1
-record: 36d91e9aa4a3
+record: 2b303f7602eb
 ---
 
 # News, Nov – Dec 2026
@@ -656,9 +656,25 @@ The BCEAO said on 2 December 2026 that it had updated its list of approved Busin
 
 <div class="bulletin-item" markdown="1">
 
+**[Liste des API Business PI-SPI homologuées par la BCEAO au 15 décembre 2026](https://www.bceao.int/sites/default/files/2026-12/Liste_des_api-business_pi-spi_homologuees_15%20D%C3%A9c%202026.pdf)** — BCEAO, 15 December 2026
+
+52 homologated Business APIs at 15 December, up from 43 on 1 December; Côte d'Ivoire 16, Senegal 14.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Licences Arrived, Venture Dried Up: The New Math for WAEMU Payments Fintechs](https://launchbaseafrica.com/2026/12/21/licences-arrived-venture-dried-up-the-new-math-for-waemu-payments-fintechs/)** — Launch Base Africa, 21 December 2026
 
 Funding for pure payments companies in francophone West Africa fell between 2025 and 2026, Launch Base Africa reported on 21 December 2026. It links the fall partly to the central bank's licensing rules. It says they did not cause all of it.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[PI-SPI : 52 API homologuées, dont 30 en Côte d’Ivoire et au Sénégal](https://app.bankfinancemag.com/articles/pi-spi-52-api-business/)** — Bank Finance Mag, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+52 homologated PI-SPI business APIs at 15 December 2026; Côte d'Ivoire 16, Senegal 14.
 
 </div>
 
