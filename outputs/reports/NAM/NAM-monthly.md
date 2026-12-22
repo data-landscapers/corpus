@@ -1,11 +1,11 @@
 ---
 title: Namibia — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: NAM
-ledger_rows: 62
+ledger_rows: 63
 not_held: 8
-record: 166f2e9f936a
+record: 89dcabfb5d60
 ---
 
 # News, Nov – Dec 2026
@@ -603,6 +603,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[GIPF and NamRA to develop secure digital interface for pension and tax data](https://technews.com.na/2026/12/09/gipf-and-namra-to-develop-secure-digital-interface-for-pension-and-tax-data/)** — TechNews Namibia, 9 December 2026
 
 Namibia's government pension fund and revenue agency agreed on 9 December 2026 to build a secure link between their systems. It will replace manual exchange of tax and pension records; no cost, timeline or data protection measures were disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IATA Cargo-XML module in the customs system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Public Notice - Implementation of IATA Module- 22 Dec 2026](https://www.namra.org.na/announcements/article/public-notice--implementation-of-iata-module-22-dec-2026)** — Namibia Revenue Agency, 22 December 2026
+
+Electronic air cargo manifests in ASYCUDAWorld become mandatory from 1 March 2027.
 
 </div>
 
