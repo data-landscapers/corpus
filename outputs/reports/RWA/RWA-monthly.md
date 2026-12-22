@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: RWA
-ledger_rows: 53
+ledger_rows: 60
 not_held: 7
-record: b48b99db035c
+record: b18de8794e3d
 ---
 
 # News, Nov – Dec 2026
