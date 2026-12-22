@@ -86,3 +86,4 @@
 {"n": 244, "slug": "2026-12-18-dza-refus-documents-numeriques-mecanisme", "facts": [{"sub_indicator": "revenue", "aspect": "payment", "value": "inservice", "fact": "Algérie360 reports that the State has deployed electronic payment on the Dzair Digital Services government portal.", "as_of": "2026-12-18", "date_precision": "day", "system": "Dzair Digital Services", "class": "revenue"}], "systems": [], "note": ""}
 {"n": 245, "slug": "2026-12-19-dza-banques-generalisation-paiement-electronique", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes, duties or fees."}
 {"n": 246, "slug": "2026-12-16-dza-jo-87-decret-26-396-paiements-scripturaux", "facts": [], "systems": [], "note": "Covers private purchases and insurance; nothing on paying taxes, duties or fees."}
+{"n": 247, "slug": "2026-12-20-dza-fellah-linux-plateforme-agriculteurs", "facts": [], "systems": [], "note": "Nothing on tax or fee payment."}
