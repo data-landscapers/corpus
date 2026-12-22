@@ -1,11 +1,11 @@
 ---
 title: Sao Tome and Principe — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: STP
-ledger_rows: 16
+ledger_rows: 17
 not_held: 5
-record: 74ee5ba8ff06
+record: 105dfa20f1bd
 ---
 
 # News, Nov – Dec 2026
@@ -137,6 +137,8 @@ Banco Internacional de São Tomé e Príncipe said it detected a cyberattack on 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
@@ -153,6 +155,22 @@ Banco Internacional de São Tomé e Príncipe said it detected a cyberattack on 
 **[Serviços de Identificação Civil vão ser emitidos em cinco embaixadas de STP na diáspora](https://www.glebatv.st/todas-noticias/servicos-de-identificacao-civil-vao-ser-emitidos-em-cinco-embaixadas-de-stp-na-diaspora)** — Gleba TV, 13 November 2026
 
 The registry directorate handed over biometric enrolment kits for missions in Gabon, Cabo Verde, Equatorial Guinea, Morocco and China. Diaspora citizens will get ID cards and passports abroad. Installation starts in December 2026 under the World Bank-financed STP Digital project.
+
+</div>
+
+</div>
+
+### Digital Payments and Fintech
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank notice to unauthorised financial operators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Banco Central de São Tomé e Príncipe lança alerta à população sobre depósito, crédito e transferência](https://www.stp-press.st/2026/12/22/banco-central-de-sao-tome-e-principe-lanca-alerta-a-populacao/)** — STP-PRESS, 22 December 2026
+
+Central bank gives unlicensed operators, crypto intermediaries included, 48 hours to stop.
 
 </div>
 
