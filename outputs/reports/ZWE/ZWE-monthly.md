@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: ZWE
-ledger_rows: 71
+ledger_rows: 74
 not_held: 5
-record: a22fd535389a
+record: f1c394ee46a4
 ---
 
 # News, Nov – Dec 2026
@@ -169,6 +169,28 @@ POTRAZ, Zimbabwe's telecoms regulator, won the PICCASO Africa 2026 award for mos
 **[POTRAZ Puts Zimbabwe On Africa’s Digital Map](https://postonsunday.co.zw/2026/11/12/potraz-puts-zimbabwe-on-africas-digital-map/)** — Post On Sunday, 12 November 2026
 
 Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecommunications Traffic Monitoring System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Global Voice Group, Cross-Border RegTech and the Architecture of Digital Surveillance in Southern Africa](https://intelwatch.org.za/wp-content/uploads/2026/12/global_voice_group.pdf)** — Intelwatch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Contract clauses, court record and ownership trail behind GVG's monitoring deals in Lesotho and Zimbabwe.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Watchtower Next Door: How a Cape Town-run tech firm sold Lesotho and Zimbabwe the means to watch every phone user](https://intelwatch.org.za/2026/12/21/the-watchtower-next-door-how-a-cape-town-run-tech-firm-sold-lesotho-and-zimbabwe-the-means-to-watch-every-phone-user/)** — Intelwatch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+M14.5m paid offshore for an idle Lesotho system; GVG monitoring live in Zimbabwe with no procurement record.
 
 </div>
 
@@ -758,6 +780,20 @@ Zimbabwe's Judicial Service Commission said on 11 December 2026 that five courts
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Disaster Risk Information Management System (DRIMS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Design, development, testing and deployment of the DRMIS](https://www.ungm.org/Public/Notice/326365)** — United Nations Global Marketplace, 22 December 2026
+
+UNDP seeks a consultancy to build the Department of Civil Protection system; bids due 14 January 2027, no sum stated.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -894,6 +930,8 @@ Econet Group companies have connected close to 800 Zimbabwean schools and univer
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-industry">ICT Industry</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
 ### AI
@@ -1023,6 +1061,30 @@ Cassava AI is building its Yamurai platform to teach maths and science free in A
 **[Econet Zimbabwe dominance draws political scrutiny](https://www.itweb.africa/article/econet-zimbabwe-dominance-draws-political-scrutiny/lwrKx73Y61Lqmg1o)** — ITWeb Africa, 10 December 2026
 
 The spokesperson of Zimbabwe's ruling ZANU PF has threatened intervention over Econet's dominance of mobile telecoms and criticised its EcoCash service. He set out no regulatory change or enforcement step. Econet reports a 73.75% share of active mobile subscriptions.
+
+</div>
+
+</div>
+
+### Innovation ecosystem
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Securities commission regulatory sandbox</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Wiremit is now Zimbabwe's first registered crypto company. What does that actually mean for you?](https://www.techzim.co.zw/2026/12/wiremit-is-now-zimbabwes-first-registered-crypto-company-what-does-that-actually-mean-for-you/)** — Techzim, 8 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe’s Procode Platforms Raises $30,000 to Expand Blockchain-Based Securities Trading](https://www.techinafrica.com/zimbabwes-procode-platforms-raises-30000-to-expand-blockchain-based-securities-trading/)** — Tech In Africa, 21 December 2026
+
+USD 30,000 pre-seed from unnamed bank chief executive for securities tokenisation in SEC sandbox.
 
 </div>
 
