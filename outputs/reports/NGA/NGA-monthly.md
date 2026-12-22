@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: NGA
-ledger_rows: 223
+ledger_rows: 231
 not_held: 7
-record: 8dbd06eee125
+record: 62f82d3c8ec5
 ---
 
 # News, Nov – Dec 2026
@@ -229,6 +229,14 @@ The Central Bank of Nigeria published FAQs on 11 November 2026 on its data local
 **[CBN Reiterates January Date For Data Localisation Directive](https://newtelegraphng.com/cbn-reiterates-january-date-for-data-localisation-directive/)** — New Telegraph, 12 November 2026
 
 New Telegraph reported that the Central Bank of Nigeria's FAQ document of 11 November 2026 confirms the 1 January 2027 date for its data localisation directive. The bank said phased, risk-based compliance is not permitted and that the circular provides no automatic grace period. It also set out the datasets in scope, including production databases, backups and disaster-recovery environments.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBN, NITDA, NIBSS assess local data centres ahead of January 1 deadline](https://thesun.ng/cbn-nitda-nibss-assess-local-data-centres-ahead-of-january-1-deadline/)** — The Sun (Nigeria), 22 December 2026
+
+Regulator says capacity suffices and 1 January 2027 date stands; wider localisation planned for public bodies.
 
 </div>
 
@@ -1562,6 +1570,34 @@ Kasi Cloud expects its LOS1 data centre in Lagos to begin initial operations in 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Extension of data localisation to public institutions</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[CBN, NITDA, NIBSS assess local data centres ahead of January 1 deadline](https://thesun.ng/cbn-nitda-nibss-assess-local-data-centres-ahead-of-january-1-deadline/)** — The Sun (Nigeria), 22 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National digital infrastructure backbone linking data centres</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[CBN, NITDA, NIBSS assess local data centres ahead of January 1 deadline](https://thesun.ng/cbn-nitda-nibss-assess-local-data-centres-ahead-of-january-1-deadline/)** — The Sun (Nigeria), 22 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
 ### Cybersecurity
 
 <div class="monthly-story" markdown="1">
@@ -2846,6 +2882,20 @@ Nigeria's Chartered Institute of Taxation and Mazars Innovation Technologies sig
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Federal government website scorecard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Defence Ministry tops FG’s 2026 website rankings as 291 MDAs fall below established standard](https://thenationonlineng.net/defence-ministry-tops-fgs-2026-website-rankings-as-291-mdas-fall-below-established-standard/)** — The Nation, 22 December 2026
+
+291 of 324 federal bodies miss the bar; about 66% score zero on data protection; national average 47.38 of 100.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -2977,6 +3027,20 @@ Lagos State plans to fully automate school quality assurance in 2027. About 13,0
 **[Cross River State Takes Its Digital Transformation Agenda to the Global Stage at GovTech AI Bootcamp in South Korea](https://news.crossriverstate.gov.ng/cross-river-state-takes-its-digital-transformation-agenda-to-the-global-stage-at-govtech-ai-bootcamp-in-south-korea/)** — Cross River State Ministry of Information, 18 December 2026
 
 Nigeria's Cross River State attended a World Bank GovTech AI bootcamp in Seoul from 7 to 11 December 2026. It plans to pilot its 360 Gov AI programme in the revenue service and lands ministry. A first milestone is set for February 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nigeria Digital Governance Index of the 36 states</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lagos, Oyo, Abia lead 2026 digital governance index](https://www.thecable.ng/lagos-oyo-abia-lead-2026-digital-governance-index/)** — TheCable, 21 December 2026
+
+36 states scored on four pillars: only Lagos and Oyo reach top tier; every state scores zero on citizen engagement.
 
 </div>
 
@@ -3636,6 +3700,34 @@ Nigeria's government aims to use AI to raise oil output and protect pipelines, V
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AGILE digital literacy training for Kano teachers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AGILE begins five-day digital literacy training for 360 Kano teachers](https://kanofocus.com/2026/12/20/agile-begins-five-day-digital-literacy-training-for-360-kano-teachers/)** — Kano Focus, 20 December 2026
+
+World Bank-assisted AGILE project; 360 teachers from 180 schools to cascade skills to at least 120,000 students.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SheCan Digital Initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NITDA Trains 5,000 Women Across Five Nigerian States in Digital Skills](https://techafricanews.com/2026/12/22/nitda-trains-5000-women-digital-skills-five-nigerian-states/)** — Tech Africa News, 22 December 2026
+
+Two-week SheCan programme with TechBridge Foundation reaches Katsina, Jigawa, Adamawa, Zamfara and Bauchi.
+
+</div>
+
+</div>
+
 ### Research institutions
 
 <div class="monthly-story" markdown="1">
@@ -3816,6 +3908,20 @@ The African Development Bank and the International Aid Transparency Initiative m
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NITDA and National Library digitisation workstream</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria Moves to Digitise National Heritage for AI Development](https://techafricanews.com/2026/12/22/nigeria-national-library-digitise-heritage-ai-development/)** — Tech Africa News, 22 December 2026
+
+NITDA and National Library agree joint workstream on AI-ready datasets, digitisation and obsolete e-libraries.
+
+</div>
+
+</div>
+
 ### Geospatial data
 
 <div class="monthly-story" markdown="1">
@@ -3921,8 +4027,26 @@ Nigeria's North East Development Commission is seeking consultants to establish 
 ## Geopolitics
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eu-activities">EU activities</a>
 </nav>
+
+### US / hyperscaler activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NASRDA memorandum with Space Phoenix Systems</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NASRDA deepens partnership with Space Phoenix Systems](https://techreviewafrica.com/news/8960/nasrda-deepens-partnership-with-space-phoenix-systems)** — Tech Review Africa, 22 December 2026
+
+NASRDA pursues indigenous space transport with US firm under recent MoU, aiming to orbit Nigerian-built satellites.
+
+</div>
+
+</div>
 
 ### EU activities
 
