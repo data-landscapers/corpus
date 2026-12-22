@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: GIN
-ledger_rows: 42
+ledger_rows: 43
 not_held: 2
-record: 8a3e8b244936
+record: 7c5c5770ed54
 ---
 
 # News, Nov – Dec 2026
@@ -20,6 +20,8 @@ record: 8a3e8b244936
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -426,6 +428,14 @@ Guinea's Security Ministry opened a three-day workshop on 17 December 2026 to va
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Guinée / Sécurité : cap sur la dématérialisation des passeports biométriques après trois jours de travaux à Maférinyah](https://www.guineequotidien.com/2026/12/20/guinee-securite-cap-sur-la-dematerialisation-des-passeports-biometriques-apres-trois-jours-de-travaux-a-maferinyah/)** — Guinée Quotidien, 20 December 2026
+
+Workshop of 51 officials closes; Louba Services to finalise passport application platform; data protection urged.
+
+</div>
+
 </div>
 
 ### Digital Payments and Fintech
@@ -657,6 +667,28 @@ Guinea's digitalisation agency ANDE announced the GEVA platform on 17 December 2
 **[Conakry/Poste guinéenne : le ministre Fana Soumah inaugure le showroom moderne d’Almamya](https://agpguinee.com/conakry-poste-guineenne-le-ministre-fana-soumah-inaugure-le-showroom-moderne-dalmamya/)** — Agence Guinéenne de Presse, 18 December 2026
 
 Guinea's postal operator opened a modernised showroom at its Almamya main branch in Conakry on 18 December 2026. It adds digital counters and is meant to offer paperless financial and administrative services over time.
+
+</div>
+
+</div>
+
+## Digitalisation
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
+<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+</nav>
+
+### Digitalisation of sub-national government
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Own-revenue mobilisation pilot in 100 communes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : 100 communes vont expérimenter un nouveau dispositif de mobilisation des recettes locales](https://guinee360.com/22/12/2026/guinee-100-communes-vont-experimenter-un-nouveau-dispositif-de-mobilisation-des-recettes-locales/)** — Guinee360, 22 December 2026
+
+100 communes pilot from 2027; own-revenue collection to rise from 37% to 60% of potential by 2029.
 
 </div>
 
