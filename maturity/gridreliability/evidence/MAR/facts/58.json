@@ -1,0 +1,15 @@
+{
+ "slug": "2026-11-11-medias24-electricite-des-coupures-a-casa-suite-aux-intemperies-les-tr",
+ "facts": [],
+ "systems": [
+  {
+   "system": "ONEE very-high-voltage lines",
+   "country_label": "Storm-caused outage in Casablanca, 11 November 2026; no count",
+   "class": "other",
+   "platform": "",
+   "owner": "ONEE",
+   "tiers": ""
+  }
+ ],
+ "note": "A single city outage with no count."
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "2026-11-23-civ-krakobit-internet-drop-power-outage",
+ "facts": [],
+ "systems": [
+  {
+   "system": "CIE power grid",
+   "country_label": "Grid incident with power cuts, November 2026; no count",
+   "class": "other",
+   "platform": "",
+   "owner": "CIE",
+   "tiers": ""
+  }
+ ],
+ "note": "A single grid incident with no outage count."
+}

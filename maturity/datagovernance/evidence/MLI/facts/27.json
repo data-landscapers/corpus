@@ -1,0 +1,15 @@
+{
+ "slug": "2026-08-04-instat-mali-accord-licence-donnees-ouvertes",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Accord de licence de données ouvertes de l'INSTAT",
+   "country_label": "Accord de licence de données ouvertes",
+   "class": "other",
+   "platform": "",
+   "owner": "INSTAT",
+   "tiers": ""
+  }
+ ],
+ "note": "A statistics office's open data licence, which the study excludes; no national data policy is mentioned."
+}

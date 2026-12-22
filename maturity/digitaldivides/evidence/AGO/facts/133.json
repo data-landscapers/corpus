@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-21-angolas-ggpen-closes-2026-with-over-85-activity-plan-execution",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Conecta Angola",
+   "country_label": "Conecta Angola (ANGOSAT-2)",
+   "class": "other",
+   "platform": "ANGOSAT-2",
+   "owner": "GGPEN",
+   "tiers": ""
+  }
+ ],
+ "note": "More than 400,000 citizens are said to be connected through ANGOSAT-2, with nothing on rural or underserved areas."
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-21-mali-onef-systeme-information-emploi",
+ "facts": [],
+ "systems": [
+  {
+   "system": "système d'information sur l'emploi et la formation",
+   "country_label": "système d'information sur l'emploi et la formation",
+   "class": "other",
+   "platform": "",
+   "owner": "ONEF",
+   "tiers": ""
+  }
+ ],
+ "note": "ONEF produced a national employment report 2026 but it is not said to be drawn from administrative records; better administrative data collection is only named as a challenge."
+}

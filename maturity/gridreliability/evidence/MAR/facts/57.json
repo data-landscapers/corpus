@@ -1,0 +1,15 @@
+{
+ "slug": "2026-11-12-krakobit-casablanca-internet-power-outage",
+ "facts": [],
+ "systems": [
+  {
+   "system": "SRM Casablanca-Settat power supply",
+   "country_label": "Major outage in Casablanca attributed to storms; no count",
+   "class": "other",
+   "platform": "",
+   "owner": "SRM Casablanca-Settat",
+   "tiers": ""
+  }
+ ],
+ "note": "A single city outage with no count."
+}

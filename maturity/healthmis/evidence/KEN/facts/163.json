@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-21-ken-sha-hospitals-without-new-contracts-stop-admitting-patients",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Health Management Information System (new)",
+   "country_label": "Kenya",
+   "class": "other",
+   "platform": "",
+   "owner": "Digital Health Agency",
+   "tiers": ""
+  }
+ ],
+ "note": "Named only, tied to insurer contracting; no routine reporting to the health ministry described."
+}
