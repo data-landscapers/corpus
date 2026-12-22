@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "discussion",
-      "stage": "2",
+      "stage": "1",
       "debate": "criticised",
-      "connection": "",
+      "connection": "cut",
       "penalty": "punished",
       "cap": "",
       "flags": "",
-      "stage_sources": "ETH-008;ETH-007",
-      "gaps": "A person was arrested, charged or jailed, or an outlet suspended or closed, for what was said or published, inside the last twelve months, so question 2 is a no. The 2026 shutdowns in Tigray and outages in Amhara are put down to no one's order.",
-      "note": "The Reporter's editorial of 31 October 2026 criticised the authorities' treatment of the press, a yes to question 1. The Media Authority's suspension of its publisher on 2 November 2026 answers question 2 no, so stage 2.",
-      "as_at": "2026-11-12"
+      "stage_sources": "ETH-017",
+      "gaps": "The outages in Amhara and North Shewa in 2026 are put down to no one's order.",
+      "note": "Cloudflare reports a government-directed shutdown in Tigray of 10 days in the third quarter of 2026. A cut inside the twelve months places a country at stage 1 whatever else is held.",
+      "as_at": "2026-12-21"
     }
   ]
 }

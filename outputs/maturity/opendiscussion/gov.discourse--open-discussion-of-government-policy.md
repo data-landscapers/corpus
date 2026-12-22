@@ -23,8 +23,8 @@ The African Commission's Declaration of Principles on Freedom of Expression and 
 | 5 Mature | 0 |
 | 4 Operating | 0 |
 | 3 Established | 0 |
-| 2 Nascent | 30 |
-| 1 Absent | 17 |
+| 2 Nascent | 29 |
+| 1 Absent | 18 |
 | Unplaced | 7 |
 | No evidence | 0 |
 
@@ -89,13 +89,6 @@ A rights group criticised government policy in public in 2026, but a journalist 
 In April 2026 an outlet published an investigation holding the ICT ministry to account; a 2009 speech charge still stands untried.
 
 - An opinion piece in Independent News Eswatini says the Swazi Bridge outlet published an investigation on 12 April 2026 holding the ICT ministry to account for how its Google Cloud EMEA memorandum of understanding was communicated, which it calls a failure of communication ([source, 2026-04-12](https://independentnews.co.sz/42365/opinion/the-real-google-problem-in-eswatini-is-not-the-mou/)).
-
-### Ethiopia: 2 Nascent
-
-In November 2026 the regulator suspended The Reporter after its editorial criticised the authorities; who ordered the 2026 regional outages is not stated.
-
-- CPJ reports that two days before the 2 November 2026 suspension The Reporter published an editorial, 'Press Freedom Is Not A Luxury!', criticising authorities for treating independent reporting as a national security threat and calling for release of journalists held without charge ([source, 2026-10-31](https://cpj.org/2026/11/ethiopia-suspends-the-reporter-indefinitely-in-escalating-assault-on-independent-media/)).
-- CPJ reports that on 2 November 2026 the Ethiopian Media Authority suspended the registration of The Reporter's publisher indefinitely, covering its Amharic and English editions and digital platforms, for reports it said undermine national interests ([source, 2026-11-02](https://cpj.org/2026/11/ethiopia-suspends-the-reporter-indefinitely-in-escalating-assault-on-independent-media/)).
 
 ### Gambia: 2 Nascent
 
@@ -285,6 +278,12 @@ Facebook and TikTok were blocked from September to November 2026 and Annobón is
 In 2026 UNESCO states that the state runs all media and private outlets ended after a 2001 ban; no source found reports cuts and punishments.
 
 - UNESCO states that the Ministry of Information runs all television, radio and newspapers in Eritrea and that privately owned outlets effectively ceased to exist after a government ban in 2001; the document is dated 2026-01 and states the position as continuing ([source, 2001](https://upr-info.org/sites/default/files/country-document/2026-01/UNESCO_org_UPR46_ERI_E_Main.pdf)).
+
+### Ethiopia: 1 Absent
+
+The government shut down the internet in Tigray for 10 days in 2026; who ordered the outages in Amhara is not stated.
+
+- Cloudflare reports that in the third quarter of 2026 a government-directed internet shutdown in Ethiopia's Tigray region lasted 10 days, with traffic there dropping by 100 per cent ([source, 2026-09](https://blog.cloudflare.com/q3-2026-internet-disruption-summary/)).
 
 ### Gabon: 1 Absent
 
