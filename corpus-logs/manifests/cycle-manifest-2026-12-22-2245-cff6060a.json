@@ -1,0 +1,199 @@
+{
+ "schema": 4,
+ "written_utc": "2026-12-22 22:45",
+ "pass": "sweep cycle",
+ "head": "cff6060a45b2e28f93159081e48a5510db4733d5",
+ "head_committed_utc": "2026-12-22 22:45",
+ "collection": {
+  "last_admission": "2026-12-22 21:42",
+  "sweep_closed": "2026-12-22 21:16",
+  "ingest_started": "2026-12-22 21:18"
+ },
+ "rotation": {
+  "days": 2,
+  "newest_close": {
+   "day": "2",
+   "jobs": [
+    "SWEEP-FINANCIERS",
+    "SWEEP-IATI",
+    "SWEEP-COUNTRY-DEEP"
+   ],
+   "start": "2026-12-22 21:00",
+   "end": "2026-12-22 22:45",
+   "duration": "1:45",
+   "skipped": false,
+   "in_progress": false
+  },
+  "in_progress": []
+ },
+ "counts": {
+  "items_in": 451,
+  "admitted": 419,
+  "dropped": 33,
+  "screened": 688,
+  "screen_dropped": 491,
+  "pages_over_line": 137,
+  "awaiting_ingest": 0,
+  "raw_sources": 60339
+ },
+ "usage": {
+  "start": {
+   "time_utc": "2026-12-22 21:00",
+   "seven_day": 52.0,
+   "five_hour": null
+  },
+  "sweep": {
+   "time_utc": "2026-12-22 21:16",
+   "seven_day": 53.0,
+   "five_hour": null
+  },
+  "ingest": {
+   "time_utc": "2026-12-22 22:17",
+   "seven_day": 54.0,
+   "five_hour": null
+  },
+  "lint": {
+   "time_utc": "2026-12-22 22:44",
+   "seven_day": 54.0,
+   "five_hour": null
+  },
+  "close": {
+   "time_utc": "2026-12-22 22:45",
+   "seven_day": 54.0,
+   "five_hour": null
+  },
+  "end": {
+   "time_utc": "2026-12-22 22:45",
+   "seven_day": 54.0,
+   "five_hour": null
+  }
+ },
+ "drops": {
+  "night": "2026-12-22",
+  "ingest_coded": true,
+  "sweeps": {
+   "acquire": {
+    "sweep": {},
+    "ingest": {},
+    "admitted": 13,
+    "ingest_drop_rate": 0.0
+   },
+   "country-deep": {
+    "sweep": {
+     "already-seen": 86,
+     "already-held": 84,
+     "off-topic": 28,
+     "inadmissible-origin": 21,
+     "no-development": 11,
+     "syndicated-copy": 11,
+     "headline-only-stub": 5,
+     "out-of-window": 5,
+     "fails-record-test": 4,
+     "date-unestablished": 3,
+     "url-dead": 1
+    },
+    "ingest": {
+     "already-held": 10,
+     "inadmissible-origin": 1,
+     "no-value": 1
+    },
+    "admitted": 120,
+    "ingest_drop_rate": 0.091
+   },
+   "daily": {
+    "sweep": {
+     "already-seen": 46,
+     "off-place": 18,
+     "no-development": 10,
+     "off-topic": 5,
+     "already-held": 1
+    },
+    "ingest": {
+     "already-held": 8
+    },
+    "admitted": 15,
+    "ingest_drop_rate": 0.348
+   },
+   "drop-audit": {
+    "sweep": {},
+    "ingest": {},
+    "admitted": 2,
+    "ingest_drop_rate": 0.0
+   },
+   "financiers": {
+    "sweep": {
+     "already-held": 22,
+     "already-seen": 12,
+     "date-unestablished": 6,
+     "no-development": 6,
+     "off-topic": 6,
+     "duplicate-in-run": 2,
+     "inadmissible-origin": 2,
+     "off-place": 1,
+     "out-of-window": 1,
+     "syndicated-copy": 1
+    },
+    "ingest": {},
+    "admitted": 15,
+    "ingest_drop_rate": 0.0
+   },
+   "iati": {
+    "sweep": {},
+    "ingest": {},
+    "admitted": 1,
+    "ingest_drop_rate": 0.0
+   },
+   "maturity-study-eparticipation": {
+    "sweep": {},
+    "ingest": {
+     "off-topic": 6,
+     "already-held": 4
+    },
+    "admitted": 171,
+    "ingest_drop_rate": 0.055
+   },
+   "off-list": {
+    "sweep": {
+     "already-held": 19,
+     "no-development": 3,
+     "already-seen": 2,
+     "off-place": 2,
+     "out-of-window": 1
+    },
+    "ingest": {
+     "already-held": 3,
+     "already-seen": 1
+    },
+    "admitted": 23,
+    "ingest_drop_rate": 0.148
+   },
+   "reconcile": {
+    "sweep": {},
+    "ingest": {},
+    "admitted": 3,
+    "ingest_drop_rate": 0.0
+   },
+   "status-acquire": {
+    "sweep": {},
+    "ingest": {},
+    "admitted": 54,
+    "ingest_drop_rate": 0.0
+   }
+  },
+  "admitted": 417,
+  "already_held_share": 0.735
+ },
+ "classify": {
+  "records": 30,
+  "place_agree": 0.967,
+  "subject_agree": 0.433
+ },
+ "hygiene": {
+  "housekeeping_next": 295,
+  "trims_rows": 9357,
+  "housekeeping_registered": 2,
+  "words_trimmed": 1303,
+  "pages_rewritten": 148,
+  "since": "2026-12-21 22:39"
+ }
+}
