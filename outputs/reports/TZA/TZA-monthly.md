@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: TZA
-ledger_rows: 92
+ledger_rows: 94
 not_held: 4
-record: 4a0dd2c86c94
+record: 47cd366fe416
 ---
 
 # News, Nov – Dec 2026
@@ -445,6 +445,20 @@ AfriqueMatin sets out the European Investment Bank's country loans within the EU
 **[Foreign investment backs digital economy ambitions](https://www.thecitizen.co.tz/tanzania/news/national/foreign-investment-backs-digital-economy-ambitions-11242878)** — The Citizen, 8 December 2026
 
 Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KCB acquisition of a 22.23% stake in Pesapal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KCB Group Completes Minority Stake Acquisition in Pesapal](https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/)** — Tech Africa News, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Regulatory approvals received and conditions met; completion announced 22 December 2026, price not stated.
 
 </div>
 
@@ -1759,8 +1773,26 @@ Zanzibar's statistics office renewed a five-year partnership with ZRCP on 10 Dec
 ## Geopolitics
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#china-activities">China activities</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eu-activities">EU activities</a>
 </nav>
+
+### China activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Artificial Intelligence Cooperation Organization membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAZIRI BENG’I ASHIRIKI MKUTANO WA KIMATAIFA WA AKILI UNDE CHINA](https://www.mawasiliano.go.tz/news/waziri-beng-i-ashiriki-mkutano-wa-kimataifa-wa-akili-unde-china)** — Ministry of Communication and Information Technology (Tanzania), 21 December 2026
+
+Minister attends WAICO council meeting in Shanghai, 17-20 December; ministry counts 29 founding states.
+
+</div>
+
+</div>
 
 ### EU activities
 
