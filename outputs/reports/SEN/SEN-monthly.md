@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-22
+period: 2026-11-01 to 2026-12-22
 place: SEN
-ledger_rows: 105
+ledger_rows: 115
 not_held: 2
-record: 988742480e54
+record: 7fd9c22ba634
 ---
 
 # News, Nov – Dec 2026
@@ -96,6 +96,28 @@ Senegal's digital ministry presented its 2027 draft budget to the National Assem
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">2026 amending finance law (LFR 2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Décret n° 2026-2416 mettant en vigueur le projet de loi de finances rectificative pour l'année 2026](https://www.vie-publique.sn/docs/f1333d2a-06f6-434f-8fbe-ab40b26f01aa/decret-2026-2416-mise-en-vigueur-loi-finances-rectificative-lfr-2026.pdf)** — Présidence de la République du Sénégal, 19 November 2026
+
+Rejected 2026 amending finance bill put into force by decree, as deposited on 18 September.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Senegal swaps 0.5% e-money levies for an 8-10% operator turnover contribution as BCEAO mandates free small transfers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Extension of the validity of the 2016 ECOWAS biometric identity cards</p>
 
 <div class="bulletin-item" markdown="1">
@@ -117,6 +139,14 @@ SeneNews reported that a Senegalese National Assembly committee sitting on bill 
 **[Cybersécurité : publication de la loi n° 2026-20 sur la sécurité numérique](https://www.osiris.sn/cybersecurite-publication-de-la-loi-no-2026-20-sur-la-securite-numerique.html)** — OSIRIS, 27 November 2026
 
 Senegal published Law No. 2026-20 on digital security in its Journal officiel. It sets up a National Cybersecurity Authority. Operators of critical infrastructure must name information-security officers, run audits and continuity plans, and notify incidents within 24 hours. Cybersecurity providers working on critical infrastructure are to be licensed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[SIPEN 2026 : décrets sur les infrastructures critiques bientôt prêts](https://www.socialnetlink.org/2026/12/21/sipen-2026-infrastructures-critiques-decrets-dcssi/)** — SocialNetLink, 21 December 2026
+
+DCSSI says draft decrees under the critical information infrastructure law are weeks away from completion.
 
 </div>
 
@@ -277,6 +307,14 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal strengthens role in global AI governance through WAICO](https://techreviewafrica.com/news/8957/senegal-strengthens-role-in-global-ai-governance-through-waico)** — Tech Review Africa, 22 December 2026
+
+Senegal tabled drafting proposals as WAICO council adopted three founding texts on 19 December.
 
 </div>
 
@@ -524,6 +562,20 @@ Senegal's telecoms regulator ARTP called for geospatial and mobile data to feed 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EBRD network facility</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EBRD completes first loan syndication in sub-Saharan Africa](https://www.ebrd.com/home/news-and-events/news/2026/ebrd-completes-first-loan-syndication-in-sub-saharan-africa.html)** — European Bank for Reconstruction and Development, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+ILX, L&G and BCP take up the EUR 50m B loan in Yas's Senegal-Kenya package.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -644,6 +696,20 @@ The West African Economic and Monetary Union Commission will begin drafting a re
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National cybersecurity strategy (SNC2022)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rançongiciels : au SIPEN 2026, la préparation plutôt que la rançon](https://www.socialnetlink.org/2026/12/21/sipen-2026-rancongiciels-cyberresilience-panel/)** — SocialNetLink, 21 December 2026
+
+SIPEN panel, 18 Dec: no ransom by default, offline backups; firms' cyber-resilience consortium announced.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Online register of cybersecurity specialists (DCSSI)</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -651,6 +717,20 @@ The West African Economic and Monetary Union Commission will begin drafting a re
 **[SIPEN 2026 : l’UEMOA engagera en 2027 la rédaction d’une stratégie régionale de cybersécurité](https://www.socialnetlink.org/2026/12/21/sipen-2026-uemoa-strategie-cybersecurite-competences/)** — Socialnetlink, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Reform of the cybersecurity directorate's statute (DCSSI)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[SIPEN 2026 : décrets sur les infrastructures critiques bientôt prêts](https://www.socialnetlink.org/2026/12/21/sipen-2026-infrastructures-critiques-decrets-dcssi/)** — SocialNetLink, 21 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -886,6 +966,14 @@ Bank-to-Wallet and Wallet-to-Bank transfers in Senegal were switched off on 2 No
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[PI-SPI : 52 API homologuées, dont 30 en Côte d’Ivoire et au Sénégal](https://app.bankfinancemag.com/articles/pi-spi-52-api-business/)** — Bank Finance Mag, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+52 homologated PI-SPI business APIs at 15 December 2026; Côte d'Ivoire 16, Senegal 14.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -897,6 +985,66 @@ Bank-to-Wallet and Wallet-to-Bank transfers in Senegal were switched off on 2 No
 **[AFIS 2026 : la BCEAO présente ses initiatives pour améliorer les paiements transfrontaliers](https://lemarche.finance/afis-2026-la-bceao-presente-ses-initiatives-pour-ameliorer-les-paiements-transfrontaliers/)** — lemarche.finance, 10 November 2026
 
 The BCEAO governor spoke at AFIS 2026 on 4 November. He covered the regional instant-payment platform PI-SPI and a favourable Council opinion on PAPSS dated 2 October 2026. He also mentioned talks on crypto-assets.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Economic solidarity contribution on money-transfer and e-money operators</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Décret n° 2026-2416 mettant en vigueur le projet de loi de finances rectificative pour l'année 2026](https://www.vie-publique.sn/docs/f1333d2a-06f6-434f-8fbe-ab40b26f01aa/decret-2026-2416-mise-en-vigueur-loi-finances-rectificative-lfr-2026.pdf)** — Présidence de la République du Sénégal, 19 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP/ Fiscalité du mobile money : un journaliste économiste dénonce une charge persistante sur les utilisateurs](https://www.aip.ci/cote-divoire-aip-fiscalite-du-mobile-money-un-journaliste-economiste-denonce-une-charge-persistante-sur-les-utilisateurs/)** — Agence Ivoirienne de Presse, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Journalist: scrapping mobile-money taxes need not cut user costs; Senegal shifts levy to operators at 8-10%.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax on money transfers</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Décret n° 2026-2416 mettant en vigueur le projet de loi de finances rectificative pour l'année 2026](https://www.vie-publique.sn/docs/f1333d2a-06f6-434f-8fbe-ab40b26f01aa/decret-2026-2416-mise-en-vigueur-loi-finances-rectificative-lfr-2026.pdf)** — Présidence de la République du Sénégal, 19 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Côte d’Ivoire-AIP/ Fiscalité du mobile money : un journaliste économiste dénonce une charge persistante sur les utilisateurs](https://www.aip.ci/cote-divoire-aip-fiscalite-du-mobile-money-un-journaliste-economiste-denonce-une-charge-persistante-sur-les-utilisateurs/)** — Agence Ivoirienne de Presse, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -983,6 +1131,20 @@ pawaPay reported an outage of Orange services in Senegal from 00:37 UTC on 21 De
 **[Performance degradation affecting Senegal Wave services](https://status.pawapay.io/incidents/858bg88vjqvq)** — pawaPay (status page), 21 December 2026
 
 pawaPay reported an outage of Wave services in Senegal from 12:09 UTC on 21 December 2026. It marked the incident resolved at 21:03 UTC.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wave biometric customer authentication</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybercriminalité et Mobile Money : Le casse-tête de la sécurité des données face aux arnaques](https://www.lejecos.com/Cybercriminalite-et-Mobile-Money-Le-casse-tete-de-la-securite-des-donnees-face-aux-arnaques_a32077.html)** — Lejecos, 21 December 2026
+
+Wave says about 20% of rural Africans lack ID; biometric checks since February 2026 reach 80-90% certainty.
 
 </div>
 
@@ -1153,6 +1315,20 @@ Senegal's And Gueusseum health union announced a new action plan on 19 December 
 **[Rétention des données sanitaires : le ministère de la Santé menace de ne pas renouveler des contrats](https://www.seneweb.com/fr/news/Sante/retention-des-donnees-sanitaires-le-ministere-de-la-sante-menace-de-ne-pas-renouveler-des-contrats_n_999007046.html)** — Seneweb, 21 December 2026
 
 Senegal's health ministry has given staff withholding routine health data until 24 December 2026 to send their reports. Contract staff who do not will not have their contracts renewed. Some had withheld data as part of an industrial dispute.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Disso ak ANCAR agricultural advice and marketplace platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’ANCAR se dote d’une plateforme numérique pour faciliter la commercialisation et l’accès au financement](https://aps.sn/ancar-se-dote-dune-plateforme-numerique-pour-faciliter-la-commercialisation-et-lacces-au-financement/)** — APS, 21 December 2026
+
+Disso ak ANCAR merges SAIDA and Sen Louma: farm-produce sales, advisory services and data-based access to credit.
 
 </div>
 
@@ -1382,6 +1558,20 @@ Senegal's state oil company PETROSEN denied any link to an investment platform p
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Transformation Centre, Diamniadio (KOICA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Elice Inc. Wins Senegal AI Transformation Center Project, Expanding AI Business in Africa](https://elice.io/en/resources/newsroom/elice-senegal-ai-center-koica)** — Elice, 22 December 2026
+
+Elice, KPC and KAIST consortium wins KOICA consultancy for Senegal's AI Transformation Center, due by 2033.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -1423,6 +1613,20 @@ Comium Gambia's chairman defended Sonatel's purchase of a 35% stake, which the c
 **[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
 
 Yas Group has signed Whale Cloud to modernise its operations and business support systems, as reported in December 2026. The work covers Tanzania, Madagascar, Senegal, Togo and Comoros, as well as Wananchi Group. No contract value was given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT circular-economy business support grant (Enabel, EU-CERC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Call for proposals to implement a business development programme to support enterprises in adopting, improving or scaling up circular economy business models and practices in ICT, electronics and battery value chains](https://www.enabel.be/grants/call-for-proposals-circular-economy-business-models-and-practices/)** — Enabel, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+EUR 200,000 call for e-waste business hubs: Nigeria or Ghana, Senegal or Côte d'Ivoire; closes 29 January 2027.
 
 </div>
 
@@ -1495,6 +1699,14 @@ Dakar hosted the third West African education technology conference on 2 and 3 D
 **[Souveraineté technologique : le Sénégal ambitionne de passer de consommateur à exportateur d’innovations](https://www.seneweb.com/fr/news/Technologie/souverainete-technologique-le-senegal-ambitionne-de-passer-de-consommateur-a-exportateur-dinnovations_n_999006888.html)** — Seneweb, 19 December 2026
 
 Senegal has inaugurated its second UniPod innovation centre, at Assane Seck University in Ziguinchor, with UNDP support. The government links it to its aim of exporting technology as well as using it.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[À Ziguinchor, l’UniPod ouvre de nouvelles perspectives à l’innovation et à l’entrepreneuriat des jeunes](https://www.undp.org/fr/senegal/actualites/ziguinchor-lunipod-ouvre-de-nouvelles-perspectives-linnovation-et-lentrepreneuriat-des-jeunes)** — PNUD Sénégal, 22 December 2026
+
+UNDP's own account of Ziguinchor UniPod: design, prototyping, AI-robotics, green and creative labs.
 
 </div>
 
