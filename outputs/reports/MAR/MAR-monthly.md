@@ -3,9 +3,9 @@ title: Morocco — News, Nov – Dec 2026
 compiled: 2026-12-23
 period: 2026-11-01 to 2026-12-23
 place: MAR
-ledger_rows: 115
-not_held: 12
-record: 3f4b4af753ae
+ledger_rows: 128
+not_held: 11
+record: 25e14c7b9294
 ---
 
 # News, Nov – Dec 2026
@@ -363,6 +363,34 @@ Morocco's data protection commission, the CNDP, has published rules on cameras i
 **[وزارة التربية الوطنية تحذر من استغلال التلاميذ عبر منصات التواصل الاجتماعي](https://www.hespress.com/%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d8%b1%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d8%aa%d8%ad%d8%b0%d8%b1-%d9%85%d9%86-%d8%a7%d8%b3%d8%aa%d8%ba%d9%84%d8%a7%d9%84-1855865.html)** — Hespress, 14 December 2026
 
 Morocco's education ministry told staff to prevent the filming or recording of pupils. Its circular follows cases of classroom videos posted on social media. Hespress reports that it bars commercial use of pupils' images or data, citing the data protection law.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CNDP study of safeguards for AI systems using personal data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La CNDP publie un avis d’appel à manifestation d’intérêt en vue d’étudier des mécanismes de Harnais au sein des systèmes d’Intelligence Artificielle](https://www.cndp.ma/la-cndp-publie-un-avis-dappel-a-manifestation-dinteret-en-vue-detudier-des-mecanismes-de-harnais-au-sein-des-systemes-dintelligence-artificielle/)** — CNDP, 22 December 2026
+
+Unpaid partners sought on controls for LLM and agentic AI using personal data; closes 31 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smart patrol vehicles with live facial recognition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[790 ألف قضية و755 ألف موقوف.. الأمن الوطني يكشف حصيلة 2026](https://assabah.ma/972810.html)** — Assabah, 22 December 2026
+
+17,835 cybercrime cases in 2026, 721 suspects (up 73%); AI in investigations planned for 2027-2031.
 
 </div>
 
@@ -834,6 +862,56 @@ Moroccan authorities arrested a Moroccan suspected of helping to run an internat
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybercrime cases handled by police and prosecutors</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[790 ألف قضية و755 ألف موقوف.. الأمن الوطني يكشف حصيلة 2026](https://assabah.ma/972810.html)** — Assabah, 22 December 2026
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Macroprudential framework for cyber-risk surveillance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué de presse : vingt-quatrième réunion du Comité de Coordination et de Surveillance des Risques Systémiques](https://www.ammc.ma/sites/default/files/CdP_CCSRS24_Fr_0.pdf)** — Autorité Marocaine du Marché des Capitaux (AMMC), 22 December 2026
+
+Systemic-risk committee reports progress on a macroprudential cyber-risk framework; risks judged moderate.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[رغم التقلبات الدولية .. النظام المالي المغربي يحافظ على هوامش أمان مريحة](https://www.hespress.com/%d8%b1%d8%ba%d9%85-%d8%a7%d9%84%d8%aa%d9%82%d9%84%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d9%86%d8%b8%d8%a7%d9%85-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a-%d8%a7%d9%84-1860392.html)** — Hespress, 23 December 2026
+
+Committee's 24th meeting also follows up the Casablanca bourse trading-platform incident of 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Shared "security dome" for national data and applications</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Données personnelles : Rahhou promet une « coupole de sécurité », le RNI réclame d’indemniser les victimes de fuites](https://ledesk.ma/2026/12/23/donnees-personnelles-rahhou-promet-une-coupole-de-securite-le-rni-reclame-dindemniser-les-victimes-de-fuites/)** — Le Desk, 23 December 2026
+
+Minister pledges a cloud-built 'security dome' for state data; no cost or timetable; RNI asks about compensation.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -1086,6 +1164,20 @@ Morocco's digital transition ministry has tendered a platform to measure the dig
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Land under formal title</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[رقم معاملات قياسي للمحافظة العقارية](https://www.hespress.com/%d8%b1%d9%82%d9%85-%d9%85%d8%b9%d8%a7%d9%85%d9%84%d8%a7%d8%aa-%d9%82%d9%8a%d8%a7%d8%b3%d9%8a-%d9%84%d9%84%d9%85%d8%ad%d8%a7%d9%81%d8%b8%d8%a9-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-1859989.html)** — Hespress, 22 December 2026
+
+2026 turnover Dh12.2bn, 453,500 new land titles; IT master plan and cybersecurity work continue.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -1185,6 +1277,34 @@ A union of artisanal fishing boat owners in Essaouira has protested against a ne
 **["منظومة رقمية" ترصد نقص الأدوية](https://www.hespress.com/%d9%85%d9%86%d8%b8%d9%88%d9%85%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%aa%d8%b1%d8%b5%d8%af-%d9%86%d9%82%d8%b5-%d8%a7%d9%84%d8%a3%d8%af%d9%88%d9%8a%d8%a9-1853498.html)** — Hespress, 10 December 2026
 
 Morocco's medicines agency is moving towards a digital early-warning system for drug shortages. CDG Incept has put out a tender for a 12-week advisory mission to digitise the national medicines observatory, as reported on 10 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Football federation coach-training platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الجامعة تفرض الرقمنة في تكوين المدربين](https://assabah.ma/972561.html)** — Assabah, 22 December 2026
+
+Federation moves coach-course enrolment, results and QR-secured diplomas onto one platform.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GESTARR police district management system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[790 ألف قضية و755 ألف موقوف.. الأمن الوطني يكشف حصيلة 2026](https://assabah.ma/972810.html)** — Assabah, 22 December 2026
+
+Summarised under [Data protection](#data-protection).
 
 </div>
 
@@ -1458,6 +1578,14 @@ Morocco's administrative reform minister told the House of Councillors on 15 Dec
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
+**[790 ألف قضية و755 ألف موقوف.. الأمن الوطني يكشف حصيلة 2026](https://assabah.ma/972810.html)** — Assabah, 22 December 2026
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
 **[Bilan annuel de la Direction Générale de la Sûreté Nationale au titre de l’année 2026](https://www.mapexpress.ma/actualite/societe-et-regions/bilan-annuel-direction-generale-surete-nationale-au-titre-lannee-2026/)** — MAP Express, 22 December 2026
 
 Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
@@ -1469,6 +1597,20 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 **[Carte d’identité électronique : la DGSN prépare le lancement du renouvellement à distance](https://lematin.ma/nation/carte-didentite-electroniquela-dgsn-prepare-le-renouvellement-a-distance/382505)** — Le Matin, 22 December 2026
 
 Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic voting in Casablanca bar council elections</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[محامون متوجسون من التصويت الإلكتروني](https://assabah.ma/972883.html)** — Assabah, 23 December 2026
+
+Casablanca lawyers question company-run e-voting: legality, hacking risk and member data under Law 09-08.
 
 </div>
 
@@ -1577,6 +1719,34 @@ Casablanca's council was due to vote on about Dh100 million for digital transfor
 </nav>
 
 ### AI
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Morocco programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Morocco’s 2027 Finance Bill: AI moves from strategy to government action](https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335)** — TelQuel, 5 November 2026
+
+2027 finance bill: AI ministry MAD1.34bn, Cloud First circular expected, sovereign cloud, 50MW Jazari centre.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax directorate AI assistant for auditors</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Morocco’s 2027 Finance Bill: AI moves from strategy to government action](https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335)** — TelQuel, 5 November 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1733,6 +1903,50 @@ Morocco's social-support agency has tendered a WhatsApp chatbot for direct-aid b
 **[Présentation du projet de budget sectoriel 2027 du ministère de l’Intelligence artificielle, de la Transformation numérique et de la Réforme de l’administration devant la Chambre des conseillers](https://mmsp.gov.ma/fr/actualites/pr%C3%A9sentation-du-projet-de-budget-sectoriel-2027-du-minist%C3%A8re-de-l%E2%80%99intelligence-artificielle-de-la-transformation-num%C3%A9rique-et-de-la-r%C3%A9forme-de-l%E2%80%99administration-devant-la-chambre-des-conseillers)** — Ministère de l'Intelligence artificielle, de la Transformation numérique et de la Réforme de l'Administration, 24 November 2026
 
 On 24 November 2026, Morocco's AI and digital ministry presented its 2027 budget to the House of Councillors. Its 2027 plans include open-source national language models, more Jazari institutes and a 'Cloud First' policy. It put 2025 offshoring export receipts at MAD 27.08 billion, with 167,000 jobs.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maroc Telecom acquisition of Benin's state operator SBIN</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maroc Telecom annonce une alliance stratégique entre Moov Africa Bénin et SBIN](https://www.iam.ma/w/maroc-telecom-annonce-une-alliance-strat%C3%A9gique-entre-moov-africa-b%C3%A9nin-et-sbin)** — Maroc Telecom, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+State operator SBIN to be bought and absorbed by Moov Africa Bénin; Maroc Telecom takes 61%.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécom Bénin : vers une fusion entre Moov Africa et l’opérateur télécoms national](https://www.agenceecofin.com/actualites-numerique/2312-144662-telecom-benin-vers-une-fusion-entre-moov-africa-et-l-operateur-telecoms-national)** — Agence Ecofin, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+Celtiis held 33.85% of mobile subscriptions at end-September 2026; wholesale business's fate unstated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maroc Telecom acquisition of Dataprotect</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maroc Telecom renforce ses ambitions technologiques avec l'acquisition de Dataprotect, acteur de référence de la cybersécurité au Maroc](https://www.iam.ma/w/maroc-telecom-renforce-ses-ambitions-technologiques-avec-l-acquisition-de-dataprotect-acteur-de-r%C3%A9f%C3%A9rence-de-la-cybers%C3%A9curit%C3%A9-au-maroc-1)** — Maroc Telecom, 22 December 2026
+
+Release: 100% over five years; Dataprotect expects Dh340m turnover, about 45% from abroad.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[اتصالات المغرب تستحوذ على "داتابروتيكت" المتخصصة في الأمن السيبراني](https://www.hespress.com/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%aa%d8%b3%d8%aa%d8%ad%d9%88%d8%b0-%d8%b9%d9%84%d9%89-%d8%af%d8%a7%d8%aa%d8%a7%d8%a8%d8%b1%d9%88%d8%aa%d9%8a%d9%83-1860263.html)** — Hespress, 23 December 2026
+
+75% at completion, rest over five years; price undisclosed, competition-council approval pending.
 
 </div>
 
