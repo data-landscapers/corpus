@@ -3,9 +3,9 @@ title: Egypt — News, Nov – Dec 2026
 compiled: 2026-12-23
 period: 2026-11-01 to 2026-12-23
 place: EGY
-ledger_rows: 147
+ledger_rows: 152
 not_held: 27
-record: 0a9d203a1289
+record: a51dcfee13d4
 ---
 
 # News, Nov – Dec 2026
@@ -91,6 +91,14 @@ Egypt's ICT ministry has set aside USD 440,000 for a consultant to draft a natio
 **[منتدى مصر 2026 يستهدف رفع الخدمات الحكومية على منصة مصر الرقمية إلى 300 خدمة](https://www.youm7.com/story/2026/11/20/%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D9%85%D8%B5%D8%B1-2026-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%B5%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/7625919)** — Youm7, 20 November 2026
 
 Youm7 reported on 20 November 2026 a plan to raise Digital Egypt from 250 to 300 government services before 30 June 2027. It is costed at about EGP 4.2 billion. The communications ministry and other bodies are to choose services to digitise and link their databases.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الاتصالات: تنفيذ 5.5 مليون خط ألياف ضوئية](https://www.youm7.com/story/2026/12/22/وزير-الاتصالات-تنفيذ-5-5-مليون-خط-ألياف-ضوئية/7664954)** — Youm7, 22 December 2026
+
+5.5m fibre lines, 38,000 mobile towers, EGP 600bn over ten years; 300 digital services targeted by June 2027.
 
 </div>
 
@@ -294,6 +302,14 @@ Egypt's Senate referred three debate requests to committees on 8 December 2026. 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[وزارة العمل تحدد 5 مسارات لتنظيم عمل المنصات الرقمية ودمج عمال التوصيل بمنظومة التأمين الاجتماعي.. القيد بالتطبيقات الذكية في سجل رقمي موحد بالمديريات.. وربط قاعدة البيانات بـ"مصر الرقمية" والتأمينات الاجتماعية](https://www.youm7.com/story/2026/12/23/وزارة-العمل-تحدد-5-مسارات-لتنظيم-عمل-المنصات-الرقمية-ودمج/7663591)** — Youm7, 23 December 2026
+
+Delivery-worker insurance protocol covers a major firm and 44 logistics contractors; register linked to Digital Egypt.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -329,6 +345,22 @@ The Senate's economic and finance committee approved, with amendments, the gover
 **[الشيوخ يوافق على مشروع قانون جديد لتنظيم التبادل الدولى للمعلومات الضريبية](https://www.youm7.com/story/2026/12/21/%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%89-%D9%84%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA/7663504)** — Youm7, 21 December 2026
 
 Egypt's Senate approved in principle on 21 December 2026 a bill on international exchange of information for tax purposes. It includes confidentiality safeguards and penalties aimed at keeping the information accurate and protected.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[إطار تشريعي جديد لمواجهة التهرب الضريبي.. مجلس الشيوخ يوافق نهائيا على قانون تبادل المعلومات الضريبية دوليا](https://www.youm7.com/story/2026/12/22/إطار-تشريعي-جديد-لمواجهة-التهرب-الضريبي-مجلس-الشيوخ-يوافق-نهائيا/7664727)** — Youm7, 22 December 2026
+
+Senate gives final approval to tax information exchange law: tougher penalties, confidentiality breaches criminalised.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ماذا يحدث لو أخلت دولة بضمانات سرية المعلومات الضريبية؟.. الشيوخ يوضح الضوابط](https://www.youm7.com/story/2026/12/22/ماذا-يحدث-لو-أخلت-دولة-بضمانات-سرية-المعلومات-الضريبية-الشيوخ/7664709)** — Youm7, 22 December 2026
+
+Senate rejects data-protection and risk-review amendments; rapporteur says Law 151 already exempts the transfers.
 
 </div>
 
@@ -800,6 +832,20 @@ Egypt's Bokra raised a US$7.4 million pre-Series A round led by Sawari Ventures,
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public and private digital-infrastructure investment over ten years</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[وزير الاتصالات: تنفيذ 5.5 مليون خط ألياف ضوئية](https://www.youm7.com/story/2026/12/22/وزير-الاتصالات-تنفيذ-5-5-مليون-خط-ألياف-ضوئية/7664954)** — Youm7, 22 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
@@ -825,6 +871,14 @@ Egypt's Bokra raised a US$7.4 million pre-Series A round led by Sawari Ventures,
 **[6 Million New Lines and Fiber Optics Doubled: NTRA Unveils Egypt”s Internet Development Roadmap](https://www.technotime.net/18185)** — Techno Time, 2 November 2026
 
 Egypt's telecoms regulator NTRA plans to upgrade 6 million more fixed internet lines over three years. Fibre-backed lines would then pass 90% of the fixed network. Spokesperson Mohamed Ibrahim put fixed internet users above 13 million, with more than 5.5 million lines already on fibre. He gave 38,000 cell towers, with 40,000 targeted by end-2026. He said 450 MHz has been released to mobile operators.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[وزير الاتصالات: تنفيذ 5.5 مليون خط ألياف ضوئية](https://www.youm7.com/story/2026/12/22/وزير-الاتصالات-تنفيذ-5-5-مليون-خط-ألياف-ضوئية/7664954)** — Youm7, 22 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -903,6 +957,20 @@ Vodafone Group told President El-Sisi on 10 December 2026 that it plans to inves
 **[Ayman Gaber: EGP 18.1 Billion Infrastructure Investment Reinforces Vodafone Egypt's 5G Leadership and Supports AI](https://www.technotime.net/19458)** — Techno Time, 15 December 2026
 
 Vodafone Egypt's sustainability report puts infrastructure investment at EGP 18.1 billion in the 2025-26 financial year. It reports more than 4,000 5G sites and 4G coverage of 98.79% of the population.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile tower expansion programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[وزير الاتصالات: تنفيذ 5.5 مليون خط ألياف ضوئية](https://www.youm7.com/story/2026/12/22/وزير-الاتصالات-تنفيذ-5-5-مليون-خط-ألياف-ضوئية/7664954)** — Youm7, 22 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -1083,6 +1151,8 @@ ESET Middle East and e-finance Egypt signed a memorandum of understanding at Cai
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
@@ -1218,6 +1288,20 @@ A Cabinet research centre reported 4.22 million unified medical records under Eg
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bareedi registered electronic mail at the investment authority</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICT, Investment Ministers Witness Signing of GAFI, Egypt Post Cooperation Protocol](https://mcit.gov.eg/en/Media_Center/Press_Room/Press_Releases/121740)** — Ministry of Communications and Information Technology (Egypt), 23 December 2026
+
+GAFI to use Egypt Post registered e-mail service Bareedi and postal network to deliver official records.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -1325,6 +1409,22 @@ The central banks of Sudan and Egypt signed a memorandum of understanding in Cai
 **[«اقتصادية النواب» تناقش ضم عملاء البريد إلى «إنستا باى».. وتمنح مهلة أسبوع للرد النهائي](https://www.youm7.com/story/2026/12/14/«اقتصادية-النواب»-تناقش-ضم-عملاء-البريد-إلى-«إنستا-باى»-وتمنح/7655386)** — Youm7, 14 December 2026
 
 A committee of Egypt's House of Representatives asked why post office customers are excluded from the InstaPay instant payment system. It gave the central bank and Egypt Post a week to answer. An MP put those affected at about 25 million people.
+
+</div>
+
+</div>
+
+### Registries
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Irregular workers' electronic platform and database</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[وزارة العمل تحدد 5 مسارات لتنظيم عمل المنصات الرقمية ودمج عمال التوصيل بمنظومة التأمين الاجتماعي.. القيد بالتطبيقات الذكية في سجل رقمي موحد بالمديريات.. وربط قاعدة البيانات بـ"مصر الرقمية" والتأمينات الاجتماعية](https://www.youm7.com/story/2026/12/23/وزارة-العمل-تحدد-5-مسارات-لتنظيم-عمل-المنصات-الرقمية-ودمج/7663591)** — Youm7, 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -1749,6 +1849,20 @@ Summarised under [Public debate and participation in policymaking](#public-debat
 **[منصة جديدة للتوظيف الحكومى](https://gate.ahram.org.eg/daily/news/205809/27/1039426/%D9%85%D8%B5%D8%B1/%D9%85%D9%86%D8%B5%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%89.aspx)** — Al-Ahram, 21 December 2026
 
 Egypt's Central Agency for Organization and Administration launched careers.gov.eg, a national platform for government job notices and online applications, Al-Ahram reported on 21 December 2026. It replaces the government jobs portal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Work in Egypt platform (labour ministry)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[وزارة العمل تحدد 5 مسارات لتنظيم عمل المنصات الرقمية ودمج عمال التوصيل بمنظومة التأمين الاجتماعي.. القيد بالتطبيقات الذكية في سجل رقمي موحد بالمديريات.. وربط قاعدة البيانات بـ"مصر الرقمية" والتأمينات الاجتماعية](https://www.youm7.com/story/2026/12/23/وزارة-العمل-تحدد-5-مسارات-لتنظيم-عمل-المنصات-الرقمية-ودمج/7663591)** — Youm7, 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
