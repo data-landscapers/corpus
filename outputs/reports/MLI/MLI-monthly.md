@@ -3,9 +3,9 @@ title: Mali — News, Nov – Dec 2026
 compiled: 2026-12-23
 period: 2026-11-01 to 2026-12-23
 place: MLI
-ledger_rows: 48
+ledger_rows: 51
 not_held: 1
-record: c39d88c8edf2
+record: 5c5b33780f26
 ---
 
 # News, Nov – Dec 2026
@@ -157,6 +157,36 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft digital a
 **[L'AES se dotent d’un cadre commun de coopération dans le Numérique et les Postes](https://www.wakatsera.com/laes-se-dotent-dun-cadre-commun-de-cooperation-dans-le-numerique-et-les-postes/)** — Wakat Séra, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 The digital ministers of Burkina Faso, Mali and Niger approved a draft framework convention on digital and postal cooperation in Ouagadougou on 27 November 2026; the heads of state are still to sign it. It covers shared digital infrastructure, connectivity, cybersecurity, e-government, AI and training. It also covers postal network interconnection and the PosTransfer money-transfer platform. A technical committee of the Alliance of Sahel States is to prepare implementing conventions.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué final de la troisième session ordinaire du Collège des Chefs d'État de la Confédération des États du Sahel](https://aconews.net/confederation-aes-le-communique-final-de-la-troisieme-session-ordinaire-du-college-des-chefs-detat/)** — Aconews, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+
+AES adopts Year III roadmap; welcomes validated digital and postal framework convention and free roaming.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sahel confederation free roaming</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Communiqué final de la troisième session ordinaire du Collège des Chefs d'État de la Confédération des États du Sahel](https://aconews.net/confederation-aes-le-communique-final-de-la-troisieme-session-ordinaire-du-college-des-chefs-detat/)** — Aconews, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sommet de Ouagadougou : L’AES dégage 15 grandes priorités pour bâtir la fédération](https://www.linfodrome.com/international/129153-sommet-de-ouagadougou-l-aes-degage-15-grandes-priorites-pour-batir-la-federation)** — Linfodrome, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+
+Sahel confederation summit sets 15 priorities, including ending mobile roaming fees.
 
 </div>
 
@@ -557,6 +587,34 @@ Mali's tax directorate announced on 8 December 2026 that its e-Impôt service no
 **[Mali : la délivrance numérique du casier judiciaire et du certificat de nationalité annoncée](https://amap.ml/2026/12/15/mali-la-delivrance-numerique-du-casier-judiciaire-et-du-certificat-de-nationalite-annoncee/)** — AMAP, 15 December 2026
 
 Mali's Justice Minister said on 14 December 2026 that digital delivery of criminal records and nationality certificates will start soon. This is the first of two phases, with digital handling of court files to follow. Online delivery of judicial documents is listed among the 2027 prospects.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SIGOU student welfare management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cenou: Des résultats encourageants](https://lessor.ml/posts/cenou-des-resultats-encourageants-6b2903bf44a74)** — L'Essor, 21 December 2026
+
+Sigou system automates student services; 2027-2031 plan makes digitalisation a strategic axis.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Universal health insurance scheme administration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Canam : Vers l’opérationnalisation de la couverture maladie universelle](https://lessor.ml/posts/canam-vers-loperationnalisation-de-la-couverture-maladie-universelle-6b2b99006d114)** — L'Essor, 23 December 2026
+
+2027 programme envisages 304 biometric kits, digital contribution payment and a new data centre.
 
 </div>
 
