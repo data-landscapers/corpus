@@ -3,9 +3,9 @@ title: Burkina Faso — News, Nov – Dec 2026
 compiled: 2026-12-23
 period: 2026-11-01 to 2026-12-23
 place: BFA
-ledger_rows: 52
+ledger_rows: 55
 not_held: 6
-record: 2cd15c298552
+record: 83e1d5f9b0f3
 ---
 
 # News, Nov – Dec 2026
@@ -150,6 +150,14 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué final de la troisième session ordinaire du Collège des Chefs d'État de la Confédération des États du Sahel](https://aconews.net/confederation-aes-le-communique-final-de-la-troisieme-session-ordinaire-du-college-des-chefs-detat/)** — Aconews, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+
+AES adopts Year III roadmap; welcomes validated digital and postal framework convention and free roaming.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -161,6 +169,28 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 **[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
 
 Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African Republic, Senegal and Sudan onto the Trans-Saharan fibre committee. Their participation has yet to be confirmed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AES free-roaming protocol</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Communiqué final de la troisième session ordinaire du Collège des Chefs d'État de la Confédération des États du Sahel](https://aconews.net/confederation-aes-le-communique-final-de-la-troisieme-session-ordinaire-du-college-des-chefs-detat/)** — Aconews, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sommet de Ouagadougou : L’AES dégage 15 grandes priorités pour bâtir la fédération](https://www.linfodrome.com/international/129153-sommet-de-ouagadougou-l-aes-degage-15-grandes-priorites-pour-batir-la-federation)** — Linfodrome, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+
+Sahel confederation summit sets 15 priorities, including ending mobile roaming fees.
 
 </div>
 
@@ -542,6 +572,20 @@ Burkina Faso's finance ministry held a sector council session on 16 December 202
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange Money compensation for phone-malware fraud victims</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina : Orange Money annonce une compensation pour les clients victimes de fraudes sur mobile](https://lefaso.net/Burkina-Orange-Money-annonce-une-compensation-pour-les-clients-victimes-de)** — leFaso.net, 22 December 2026
+
+Orange Money Burkina to repay sums lost to phone malware, on conditions including a police complaint.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -575,6 +619,14 @@ A Burkina Faso parliamentary mission on civil registration was shown the VENEEM 
 **[Modernisation de l’état civil : À Réo, Ténado et Poa, la digitalisation face aux défis de sa mise en œuvre](https://www.assembleenationale.bf/997)** — Assemblée législative du peuple, 24 November 2026
 
 Burkina Faso's parliament reported on 24 November 2026 that the VENEEM civil-registration platform sits idle in Réo. The commune lacks reliable internet, and staff in secondary centres still work on paper. Ténado's civil-status office has three staff, and Poa's digitised registers are not yet used on any platform.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Numérisation des registres d’état civil burkinabè: une réforme majeure aux enjeux multiples](https://www.sidwaya.info/2026/12/23/numerisation-des-registres-detat-civil-burkinabe-une-reforme-majeure-aux-enjeux-multiples/)** — Sidwaya, 23 December 2026
+
+Over 12 million civil-status records secured as Burkina digitises registers in 89 communes.
 
 </div>
 
@@ -907,6 +959,20 @@ Burkina Faso's draft second national inclusive finance strategy, for 2027 to 203
 **[Burkina : 44,2 milliards de FCFA mobilisés pour atteindre 90 % d'inclusion financière en 2031](https://lefaso.net/spip.php?article150583=)** — leFaso.net, 6 November 2026
 
 Summarised under [Access to services](#access-to-services).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Complaints received by the consumer league</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Protection des consommateurs : Plus de 700 plaintes enregistrées en 2026 auprès de la Ligue des consommateurs du Burkina](https://lefaso.net/Protection-des-consommateurs-Plus-de-700-plaintes-enregistrees-en-2026-aupres)** — leFaso.net, 21 December 2026
+
+700-plus complaints in 2026, led by mobile telephony, with mobile-money fraud rising.
 
 </div>
 
