@@ -1,11 +1,11 @@
 ---
 title: South Sudan — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: SSD
-ledger_rows: 30
+ledger_rows: 31
 not_held: 9
-record: eb6d363987d9
+record: 081cf774f453
 ---
 
 # News, Nov – Dec 2026
@@ -33,6 +33,8 @@ record: eb6d363987d9
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
@@ -49,6 +51,22 @@ record: eb6d363987d9
 **[Government moves to strengthen emergency communication and disaster preparedness](https://eyeradio.org/government-moves-to-strengthen-emergency-communication-and-disaster-preparedness/)** — Eye Radio, 15 December 2026
 
 South Sudan is developing a National Emergency Telecommunication Plan with support from the ITU. A workshop reviewed and validated the draft, which is to be tied to the Early Warning for All initiative and the Common Alerting Protocol.
+
+</div>
+
+</div>
+
+### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT Authority</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICT Minister Updates President Kiir On Plans To Strengthen South Sudan’s Digital Capacity](https://ssbc.gov.ss/news-detail.php?cat=news&id=1095)** — South Sudan Broadcasting Corporation (SSBC), 30 November 2026
+
+South Sudan's caretaker ICT minister, Ateny Wek Ateny, briefed President Salva Kiir on plans for a national ICT Authority. He said talks were under way on memoranda with international organisations covering digital infrastructure and technical capacity.
 
 </div>
 
@@ -326,11 +344,11 @@ A University of Juba economist assessed South Sudan's SSIPSS payment system, lau
 
 <p class="monthly-story__name">General Electoral Register</p>
 
-<div class="bulletin-item" markdown="1">
+<div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[ICT Minister Updates President Kiir On Plans To Strengthen South Sudan’s Digital Capacity](https://ssbc.gov.ss/news-detail.php?cat=news&id=1095)** — South Sudan Broadcasting Corporation (SSBC), 30 November 2026
 
-South Sudan's caretaker ICT minister, Ateny Wek Ateny, briefed President Salva Kiir on plans for a national ICT Authority. He said talks were under way on memoranda with international organisations covering digital infrastructure and technical capacity.
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
