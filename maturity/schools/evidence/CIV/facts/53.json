@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-22-civ-adea-320-cadres-formation-donnees-education",
+ "facts": [],
+ "systems": [
+  {
+   "system": "campagne statistique annuelle",
+   "country_label": "campagne statistique annuelle",
+   "class": "census",
+   "platform": "",
+   "owner": "MENAET",
+   "tiers": ""
+  }
+ ],
+ "note": "The training concerns staff who compile school returns and support the annual statistical campaign; no learner-record system or paper-only register is stated."
+}

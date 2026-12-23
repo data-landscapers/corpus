@@ -29,6 +29,8 @@ BDI,SIGEFI,SIGEFI,core,,finance ministry,central,2024-01-11-bdi-abp-miels-sigefi
 BDI,SIGEFI,SIGEFI,other,,"Ministry of Finance, Budget and Digital Economy",,2026-11-18-bdi-digitalbusiness-nouveau-systeme-integre-gestion-finances-publiques
 BDI,Nouveau Systeme Integre de Gestion des Finances publiques,new Integrated Public Financial Management System,other,,"Ministry of Finance, Budget and Digital Economy",,2026-11-18-bdi-digitalbusiness-nouveau-systeme-integre-gestion-finances-publiques
 BEN,SIGIBe,SIGIBe (Systeme integre de gestion des impots du Benin),core,,"DGI Benin, owns source code, funded from national budget",,2026-11-19-ben-one-platform-for-all-what-benin-s-e-tax-rollout-to-small-businesses-ca
+BEN,SIGRH-P,SIGRH-P (tender/rollout to 1 January 2027),other,,Ministère de l'Économie et des Finances,,2026-12-21-ben-gouv-generalisation-sigrh-p-2027
+BEN,SIGRH-P,SIGRH-P (full switchover 1 January 2027),other,,Ministère de l'Économie et des Finances,,2026-12-21-ben-lepotentiel-sigrh-p-paie-carrieres
 BFA,CIM (Circuit Intégré de gestion des Missions de l'Administration publique),Burkina Faso,other,,,,2021-09-01-bfa-rapport-annuel-2020
 BFA,TPEE,Tableau prévisionnel des emplois et des effectifs,other,,MENAPLN,,2025-02-14-tcd-unesco-outils-gestion-enseignants-sahel
 BFA,SIGASPE,SIGASPE,core,,Ministry of the Civil Service,,2025-05-20-bfa-refonte-de-la-plateforme-sigaspe-vers-une-meilleure-integration-des-se
@@ -68,6 +70,7 @@ CIV,Système d'information budgétaire,Côte d'Ivoire,other,,Ministère des Fina
 CIV,Système d'information budgétaire (DSIB),Côte d'Ivoire,other,,Ministère des Finances et du Budget,,2024-12-18-civ-2025-322-78011202283
 CIV,Système d'information budgétaire,Côte d'Ivoire,other,,Ministère des Finances et du Budget,,2023-12-18-civ-2024-322-78011202017
 CIV,SIGFIP,Cote d'Ivoire,other,,SNDI,,2026-07-28-civ-digitalisation-des-services-publics-en-cote-d-ivoire-les-applications
+CIV,SIGESCOM,"SIGESCOM (public property accounting, modules rolling out)",other,,Ministry of Budget (DSIB),,2026-12-18-civ-cote-divoire-aip-administration-publique-le-deploiement-du-sigescom-fr
 CMR,SIGIPES,SIGIPES,other,,MINFOPRA,,2022-06-15-minfopra-camtel-convention-partenariat
 CMR,ANTILOPE,ANTILOPE,other,,MINFOPRA,,2022-06-15-minfopra-camtel-convention-partenariat
 CMR,PROBMIS,PROBMIS,core,,Ministry of Finance,all ministries connected,2020-06-01-worldbank-cameroon-digital-economy-assessment
@@ -231,6 +234,8 @@ GAB,système d'information du Budget,Gabon,core,,,,2026-12-14-gabon-sigrh-system
 GAB,Système intégré de gestion des ressources humaines (SIGRH),"Gabon (planned, operational 2027)",other,,Ministère de la Fonction publique,,2026-12-14-gabon-sigrh-systeme-numerique-agents-publics
 GAB,SIGFiP,Gabon,core,,Ministry of Economy and Finance,,2026-12-16-gab-tresorpay-gadiwa-decret-portail-unique
 GAB,Tresorpay,Gabon,other,,Ministry of Economy and Finance,,2026-12-16-gab-tresorpay-gadiwa-decret-portail-unique
+GAB,Fichier Unique de Référence (FUR),FUR (civil service file),other,,Ministère de la Fonction publique,,2026-12-21-gab-fonction-publique-fichier-unique-reference-optimisation
+GAB,integrated human resources management system,Single Master File migration to an integrated HR management system (in progress),other,,,,2026-09-09-techafricanews-gabon-four-digital-projects
 GHA,Integrated Tax Administration System (ITAS),Integrated Tax Administration System (ITAS),core,,Ghana Revenue Authority,,2026-08-20-ghana-news-gra-working-resolve-intermittent-tax-payment
 GHA,Ghana Integrated Tax Management and Information System (GITMIS),Ghana Integrated Tax Management and Information System (GITMIS),core,,Ghana Revenue Authority,,2026-08-20-ghana-news-gra-working-resolve-intermittent-tax-payment
 GHA,Integrated Customs Management System (ICUMS),Integrated Customs Management System (ICUMS),other,,Ghana Revenue Authority,,2026-08-20-ghana-news-gra-working-resolve-intermittent-tax-payment
@@ -380,6 +385,7 @@ LBY,GFMIS,Libya,other,FreeBalance,Ministry of Finance,,2025-10-08-lby-alwasat-mo
 LBY,Unified treasury account system,Unified treasury account,core,,Ministry of Finance,,2025-09-01-lby-gnu-starts-paying-public-sector-wages-through-new-treasury-system
 LBY,Financial management information system (new),new financial management information system,other,,Ministry of Finance,,2025-09-01-lby-gnu-starts-paying-public-sector-wages-through-new-treasury-system
 LBY,ASYCUDA World,ASYCUDA World (SABAQ 1),other,UNCTAD ASYCUDA,Libyan Customs Authority,,2026-07-18-lby-customs-eubam-discuss-asycuda-world-training
+LBY,ASYCUDA,منظومة الأسيكودا,other,ASYCUDA,Libyan Customs Authority,,2025-08-10-lby-customs-asycuda-project-foreign-technical-support
 LSO,"Integrated Financial Management Information System (Epicor 10.2, upgrade to Epicor Kinetic planned)",IFMIS,core,Epicor,Ministry of Finance and Development Planning,"all ministries and councils, foreign missions",2026-08-26-lesotho-mofdp-ifmis-epicor-kinetic-upgrade-tor
 LSO,"Digital Signature Service, EPM Payment Gateway, X-Road data exchange platform",MICSTI government technology stack,other,X-Road,MICSTI,,2026-08-26-lesotho-mofdp-ifmis-epicor-kinetic-upgrade-tor
 LSO,Integrated Financial Management Information System,IFMIS,core,,Ministry of Finance and Development Planning,,2023-03-06-worldbank-lesotho-public-sector-foundations-pid
@@ -782,6 +788,8 @@ ZMB,Smart Invoice,Zambia,other,e-invoicing,Zambia Revenue Authority,,2025-05-01-
 ZMB,IFMIS,Integrated Financial Management Information System,core,,,,2025-01-01-zmb-evaluating-the-usage-of-integrated-financial-management-information-sy
 ZMB,IFMIS,Zambia: e-GP being integrated with it,other,,,,2025-06-24-zmb-zppa-enhances-e-gp-system-to-boost-efficiency-and-transparency
 ZMB,SmartCare Pro,SmartCare Pro,other,,Government of Zambia with IHM Southern Africa,,2026-01-15 How Digital Public Infrastructure Is Transforming Health and Identity in Rural Zambia
+ZMB,Human Resource Management Information System,HRMIS,other,,Public Service Management Division,,2026-12-18-zmb-psmd-ict-equipment-giz
+ZMB,TaxOnline 2,TaxOnline 2,core,,Zambia Revenue Authority,,2026-12-20-zmb-home-grown-digital-solutions
 ZWE,Tax and Revenue Management System (TaRMS),TaRMS,core,,Zimbabwe Revenue Authority,,2024-09-13-zimra-public-notice-69-tarms-release-3
 ZWE,ASYCUDA,ASYCUDA,other,,,,2024-09-13-zimra-public-notice-69-tarms-release-3
 ZWE,FDMS,FDMS,other,,,,2024-09-13-zimra-public-notice-69-tarms-release-3

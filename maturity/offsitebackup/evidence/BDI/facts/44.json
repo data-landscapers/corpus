@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-07-bdi-wb-op00477452-pafen-setic-hosting-rfb",
+ "facts": [],
+ "systems": [
+  {
+   "system": "SETIC hosting infrastructure",
+   "country_label": "Burundi",
+   "class": "other",
+   "platform": "",
+   "owner": "SETIC",
+   "tiers": ""
+  }
+ ],
+ "note": "Names two sites (Kinindo and Gitega) under a tender, with no backup or disaster-recovery role stated."
+}

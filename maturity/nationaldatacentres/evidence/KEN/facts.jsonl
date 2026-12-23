@@ -149,3 +149,14 @@
 {"n": 627, "slug": "2026-12-18-ken-konza-power-water-ppp-data-centre", "facts": [], "systems": [{"system": "Konza National Data Centre", "country_label": "KEN", "class": "datacentre", "platform": "", "owner": "", "tiers": ""}], "note": "The data centre is not said to be for hire, and neither its owner nor any state hosting is stated."}
 {"n": 628, "slug": "2026-12-17-telkom-kenya-infrastructure-first-pivot", "facts": [], "systems": [], "note": "Only talks about building data centres; none nationally owned in service is stated."}
 {"n": 629, "slug": "2026-12-17-xaf-ustda-dfc-briefing-aid-to-trade-pipeline", "facts": [], "systems": [], "note": "A data centre project only; none in service or with an owner named."}
+{"n": 630, "slug": "2026-12-19-xaf-cio-africa-nairobi-igf-messages-non-binding", "facts": [], "systems": [], "note": "No nationally owned data centre in service is mentioned; green data centres are only proposed."}
+{"n": 631, "slug": "2026-12-18-xaf-cca-africa-digital-single-market", "facts": [], "systems": [], "note": "No nationally owned data centre stated in Kenya."}
+{"n": 632, "slug": "2026-12-18-xaf-orf-ai-diffusion-india-africa", "facts": [], "systems": [], "note": "No nationally owned data centre stated."}
+{"n": 667, "slug": "2026-12-18-xaf-data-landscapers-africa-data-centres-update", "facts": [], "systems": [], "note": "Ownership stated only in aggregate, not for the country."}
+{"n": 668, "slug": "2026-12-20-xaf-businessday-africa-in-the-cloud-ownership", "facts": [], "systems": [], "note": "No nationally owned data centre stated."}
+{"n": 669, "slug": "2026-12-18-xaf-haus-digital-investment-facility-bankable-project", "facts": [], "systems": [], "note": "No data centre or its ownership is stated for the country."}
+{"n": 671, "slug": "2026-12-20-ken-cioafrica-china-britain-ai-skills", "facts": [], "systems": [], "note": "No nationally owned data centre in service stated."}
+{"n": 672, "slug": "2026-12-20-ken-tehrantimes-iran-kenya-ict-committee", "facts": [], "systems": [], "note": "No data centre or its ownership is stated."}
+{"n": 673, "slug": "2026-10-27-xaf-cloudflare-q3-2026-internet-disruption-summary", "facts": [], "systems": [], "note": "No data centre mentioned."}
+{"n": 675, "slug": "2026-12-22-tivaterra-kilifi-data-centre", "facts": [], "systems": [], "note": "No nationally owned data centre in service is stated; the Kilifi campus is only proposed."}
+{"n": 676, "slug": "2026-12-21-innovation-village-ai-chip-controls-africa", "facts": [], "systems": [], "note": "No nationally owned data centre for hire in service is stated."}

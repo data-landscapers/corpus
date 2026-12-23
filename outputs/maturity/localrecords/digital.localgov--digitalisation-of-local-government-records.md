@@ -337,7 +337,7 @@ Libreville's mayor said in July 2026 the city runs its own digital revenue syste
 
 ### Guinea: 2 Nascent
 
-A donor project digitised market and taxi tax collection in one town in 2026; no commune is known to record payers outside a project.
+Taxi tax collection was digitised in Mamou and Labé by 2026; no source found shows either system is established beyond a trial.
 
 *Advancing.*
 

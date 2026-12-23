@@ -75,6 +75,7 @@ BDI,Central Bank data center,,other,,Central Bank of Burundi,,2020-01-01-world-b
 BDI,Presidency data center,,other,,Presidency,,2020-01-01-world-bank-burundi-digital-economy-assessment
 BDI,Ministry of Health data center (PNDIS II plan),,other,,Ministry of Health,,2020-01-01-world-bank-burundi-digital-economy-assessment
 BDI,National data centre (PAFEN),Burundi,other,,Government of Burundi,,2026-11-11-bdi-saudi-support-digital-id-data-centre
+BDI,SETIC hosting infrastructure,Burundi,other,,SETIC,,2026-12-07-bdi-wb-op00477452-pafen-setic-hosting-rfb
 BEN,"National data centre, Abomey-Calavi",Benin national data center,other,,SBIM (state-owned),,2026-03-27-benin-secondary-national-data-center
 BEN,Alink Telecom data centre,,other,,Alink Telecom,,2026-03-27-benin-secondary-national-data-center
 BEN,MTN Data Center,MTN Data Center,datacentre,,MTN Bénin,,2023-09-27-data-center-mtn-benin
@@ -429,6 +430,7 @@ COD,"OADC data centre, Kinshasa",Democratic Republic of Congo,datacentre,carrier
 COD,OADC Texaf - Kinshasa,"2 MW open-access, carrier-neutral data centre, Uptime Institute Tier III",datacentre,,Open Access Data Centres (WIOCC group),Tier III,2026-01-29-cod-yamify-sassocie-a-oadc-texaf-kinshasa
 COD,"Raxio data centre, Limete",COD,datacentre,"colocation, operator-neutral",Raxio,Tier III,2026-12-11-cod-conomie-numrique-augustin-kibassa-maliba-visite-le-centre-de-donnes-ra
 COD,Data Center Cloud souverain,RDC,other,,Government,,2026-12-12-cod-kibassa-formation-cloud-souverain
+COD,ONIP data centre,DR Congo; used for the ID system,other,,ONIP,,2026-12-21-biometricupdate-drc-resumes-national-id-enrolment
 COG,Data center national (planned sovereign tier 3/4 data centres),data center national,other,,State,planned,2026-07-28-cg-feuille-de-route-numerique-tribune
 COG,"Regional data centre at Cote-Matheve gas plant, Pointe-Noire (feasibility study)",,other,,CEO / Pratic,,2026-06-02-ceo-ong-pratic-souverainete-numerique-ldb
 COG,ST DIGITAL,ST DIGITAL,datacentre,,ST DIGITAL,Tier 3 / TIA-942 (operator statement),2026-03-03-st-digital-iso-27001-certification
@@ -620,6 +622,7 @@ DZA,Centre national de reprise informatique,Algeria,other,,Haut-Commissariat a l
 DZA,Icosnet data centres (Algiers and Oran),datacenters à Alger et Oran,datacentre,,Icosnet,,2026-04-27-dza-icosnet-lance-gpu-as-a-service-l-algerie-entre-dans-l-ere-du-calcul-ha
 DZA,"Centre de données dédié à l'intelligence artificielle, Oran",Algeria,datacentre,,,,2026-12-14-dza-echo-souverainete-numerique-centres-de-donnees
 DZA,Ayrad,Algeria,other,sovereign cloud,Ayrad,,2026-12-17-xaf-agis-algiers-ai-sovereignty-cloud-cost
+DZA,data centre dedicated to artificial intelligence (inauguration being prepared),Algeria,other,,,,2026-12-22-dza-zerrouki-apn-couverture-3000-zones
 EGY,Hassan Allam Digital Infrastructure data center,,other,,Hassan Allam Holding and A15,,2026-10-07-egy-enterpriseam-data-center-equity-consortium
 EGY,Kemet data centre (Sokhna),,other,,INTRO Investment Holding,planned Tier 3,2026-09-23-egy-ahramonline-kemet-data-centre-intro-holding
 EGY,"National data hub, Ain Sokhna",,other,,State,,2026-09-23-egy-ahramonline-kemet-data-centre-intro-holding

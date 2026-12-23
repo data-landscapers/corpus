@@ -23,9 +23,9 @@ The African Commission's Declaration of Principles on Freedom of Expression and 
 | 5 Mature | 0 |
 | 4 Operating | 0 |
 | 3 Established | 0 |
-| 2 Nascent | 29 |
+| 2 Nascent | 30 |
 | 1 Absent | 18 |
-| Unplaced | 7 |
+| Unplaced | 6 |
 | No evidence | 0 |
 
 ## Countries
@@ -209,6 +209,12 @@ A court sentenced Sacdiyo Macallin Xasan to three years in June 2026 for insulti
 - Defenders Coalition Somalia, a Somali civil-society group, with DefendDefenders, criticised in a joint UN review submission the Official Information Bill approved by the Council of Ministers in March 2024, for broad confidentiality and national-security exemptions, no independent oversight and drafting in secrecy; the document is dated 28 October 2025 ([source, 2025-10-28](https://defenddefenders.org/federal-republic-of-somalia-joint-submission-to-the-un-universal-periodic-review-52nd-session-of-the-upr-working-group/)).
 - Dawan reports that the Banaadir Regional Court sentenced Sacdiyo Macallin Xasan to three years in prison for insulting a political, administrative or judicial body or public institution by telecommunication, under article 269 of the Penal Code, according to her lawyer ([source, 2026-06-25](https://www.dawan.so/news/sacdiyo-bajaaj-oo-lagu-xukumay-saddex-sano-oo-xabsi-ah)).
 
+### South Africa: 2 Nascent
+
+In December 2026 a research group criticised the lack of licensing for surveillance exports; whether anyone was punished for speech is not found.
+
+- Intelwatch publicly criticises South Africa for licensing rifle exports but not surveillance systems able to monitor a neighbouring country ([source, 2026-12-21](https://intelwatch.org.za/2026/12/21/the-watchtower-next-door-how-a-cape-town-run-tech-firm-sold-lesotho-and-zimbabwe-the-means-to-watch-every-phone-user/)).
+
 ### South Sudan: 2 Nascent
 
 Rights groups criticise policy publicly; an online outlet suspended in October 2025 for what it published was ordered restored only in November 2026.
@@ -383,12 +389,6 @@ Not established: No source dated in the last three years says a newspaper, broad
 A 2024 report records free expression generally respected; no source shows government policy criticised in public, so no stage is set.
 
 Not established: No source dated in the last three years says a newspaper, broadcaster, party or group inside the country criticised a government policy in public, and none says the internet was cut in the last twelve months.
-
-### South Africa: Unplaced
-
-Parliament repealed criminal defamation in 2024, but nothing found shows policy criticised in public in the last three years, so no stage is set.
-
-Not established: Nothing found says a paper, broadcaster, party or group inside the country criticised a government policy in public in the last three years, so question 1 is not met.
 
 ### Togo: Unplaced
 

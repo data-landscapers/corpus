@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "TZA-001",
-      "gaps": "No source found since October 2023 says a portal takes comments online on more than one draft.",
-      "note": "Reassessed 2026-12-18: the government told the 2025 GovTech survey (I-30, I-30.3) that citizens take part in policy through a national platform, but the site it names, e-Dodoso, is the e-government authority's survey tool, whose 30 public surveys are tracer studies, feedback forms and registrations, none on a draft law or policy. The Maoni Portal's tax consultation (TZA-001) is the one shown, so it stays at 2.",
-      "as_at": "2026-12-22"
+      "gaps": "No source found since October 2023 shows a portal taking comments online on more than one draft.",
+      "note": "The tax proposal form on the Maoni Portal serves one recurring consultation, on tax. No portal for drafts on more than one question is shown, so it stays at 2.",
+      "as_at": "2026-12-23"
     }
   ]
 }

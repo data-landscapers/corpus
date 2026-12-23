@@ -100,6 +100,7 @@ People could prove who they are online with a digital ID in 2026.
 - Biometric Update reports that the Mon e-ID mobile app lets citizens use their digital identity, with native device biometrics for 1:1 verification and 2.5 million active users per DGSN ([source, 2025-09-24](https://www.biometricupdate.com/202509/idakto-cso-explains-moroccos-move-to-prioritize-digital-id-after-cyberattacks)).
 - Mon e-ID is already in use to let citizens carry the digital version of their national ID card, per DGSN officials ([source, 2026-05](https://www.biometricupdate.com/202606/morocco-moves-national-id-renewal-online-as-digital-identity-modernization-advances)).
 - Biometric Update reports that the ministries of Justice, Habitat and Youth, CNSS, DGI and TGR have adopted Mon e-ID, with banks and telecoms following ([source, 2025-09-24](https://www.biometricupdate.com/202509/idakto-cso-explains-moroccos-move-to-prioritize-digital-id-after-cyberattacks)).
+- The DGSN reports the 'Mon Identité Numérique' application suite in use for remote identity verification, while a digital version of the national ID card within the application has reached its final phase ([source, 2026](https://www.mapexpress.ma/actualite/societe-et-regions/bilan-annuel-direction-generale-surete-nationale-au-titre-lannee-2026/)).
 
 ### Nigeria: 5 Mature
 

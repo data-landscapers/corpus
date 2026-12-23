@@ -2,7 +2,7 @@
 
 ## Governance role of central bank
 
-**Licensing providers.** [The Banque Centrale de Djibouti's 2024 annual report says no institution may offer financial services without its licence](<https://banque-centrale.dj/wp-content/uploads/2025/09/Rapport-Annuel_-V.Definitive.pdf>). It names two e-money issuers it oversees, D-Money and WAAFI. D-Money was licensed in 2021.
+**Licensing providers.** [The Banque Centrale de Djibouti's 2024 annual report says no institution may offer financial services without its licence](<https://banque-centrale.dj/wp-content/uploads/2025/09/Rapport-Annuel_-V.Definitive.pdf>). It names two e-money issuers it oversees, D-Money and WAAFI. D-Money was licensed in 2021. In December 2026 La Nation reported that [the central bank has authorised MERAS, a Djiboutian fintech, as a payment services provider](<https://www.lanation.dj/meras-santimpay-un-partenariat-strategique-pour-conquerir-le-marche-regional/>).
 
 **Overseeing a switch.** [The same report says the central bank's automated clearing house has run since October 2022](<https://banque-centrale.dj/wp-content/uploads/2025/09/Rapport-Annuel_-V.Definitive.pdf>). It is part of the SYRAD payment system at the central bank. In 2024 it cleared 26,970 low-value transfers and 28,683 cheques. It had 13 participants.
 

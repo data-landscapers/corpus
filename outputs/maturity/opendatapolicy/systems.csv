@@ -39,6 +39,7 @@ CAF,ICASEES data dissemination policy (draft),Central African Republic,other,,IC
 CAF,car.opendataforafrica.org,CAF,other,AfDB Open Data Platform 1.0,ICASEES,,2026-12-09-xca-icasees-atelier-odp2-sdmx-cemac
 CAF,ODP 2.0,"ODP 2.0 (SDMX-native open data platform, African Development Bank)",other,ODP 2.0,African Development Bank,,2026-12-10-caf-icasees-equipe-noyau-odp2-sdmx-formation-burkina-faso
 CAF,Portail de Données Ouvertes de la RCA (car.opendataforafrica.org),Central African Republic,other,Open Data for Africa,ICASEES,,2026-12-10-caf-odin-2026-4e-afrique
+CAF,Portail Open Data RCA,Portail Open Data RCA,other,,,,2026-12-18-caf-icasees-atelier-de-formation-sur-lextension-de-la-base-de-lihpc-et-le
 CIV,portail Open Data de la Côte d'Ivoire,portail open data,policy,,,national,2025-01-01-cote-divoire-plan-daction-national-gouvernement-ouvert-2024-2026-pan5
 CIV,"Engagement 6 : promotion de l'open data (hackathons, renforcement de capacités, campagne digitale)",Engagement 6 du PAN 2024-2026,other,,"CICG (responsible), June 2026 end",national,2025-01-01-cote-divoire-plan-daction-national-gouvernement-ouvert-2024-2026-pan5
 CIV,e-mining cadastre portal,e-mining cadastre,other,Landfolio,"Ministry of Mines, Petroleum and Energy",national,2025-09-23-e-mining-cadastre-portal-wearetech
@@ -133,6 +134,8 @@ MAR,Portail national des données ouvertes (data.gov.ma),Portail national des do
 MAR,Plan d'actions Open Data,plan d'actions Open Data,other,,"ADD, with a national Open Data steering committee",national,2021-12-13-mar-add-nouveau-portail-donnees-ouvertes
 MAR,National action plan for open data development,Morocco,other,,Digital Development Agency,,2024-01-01-mar-strengthening-open-data-practices-mo0034
 MAR,data.gov.ma,Portail Open Data - Donnees ouvertes du Maroc (data.gov.ma),other,data.gov.ma,,,2026-11-13-mar-parc-de-l-internet-portail-open-data-donnees-ouvertes-du-maroc
+MAR,Bank Al-Maghrib open data portal,Morocco,other,,Bank Al-Maghrib,,2026-12-16-mar-lematin-data-territoires-regions-finer-data
+MAR,Portail national Open Data,data.gov.ma,other,,Agence de Développement du Digital,,2026-12-21-mar-rabat-3eme-hackathon-open-data
 MDG,Open Data Parlementaire (parlement.mg/opendata),Open Data - Assemblée Nationale de Madagascar,other,read-only REST API with JSON and CSV exports,Assemblée nationale de Madagascar (supported by EISA),national (parliament),2026-08-09-madagascar-assemblee-nationale-open-data-api
 MDG,INSTAT Madagascar microdata sharing platform (microdata.instat.mg),Microdonnees INSTAT Madagascar,other,,Institut National de la Statistique (INSTAT),national,2026-08-09-madagascar-instat-microdata-platform
 MDG,OpenData Madagascar (opendata.mg),MADA OPENDATA,other,Radias|IT (footer credit),not named; the page names no ministry or agency,,2026-08-09-madagascar-opendata-mg-portal

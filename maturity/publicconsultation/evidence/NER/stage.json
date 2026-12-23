@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "consultation",
-      "stage": "2",
-      "hearing": "held",
+      "stage": "3",
+      "hearing": "answered",
       "standing": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "NER-001",
-      "gaps": "No published report of a consultation on a digital law or policy, comments received or written answer to them from the last three years is held.",
-      "note": "ARCEP put its 5G spectrum transition plan out for public consultation in July 2026, a yes to question 1. Nothing found shows what was said being published.",
-      "as_at": "2026-10-18"
+      "stage_sources": "NER-004;NER-003",
+      "gaps": "No source from the last three years says a consultation on a digital law or policy was held because a law, decree or published procedure required it, or that a standing body with outside members gave a view.",
+      "note": "ARCEP published in August 2025 a summary of its spectrum reallocation consultation, with the three operators' answers, a yes to questions 1 and 2. No rule requiring the consultation is held, so not stage 4.",
+      "as_at": "2026-12-23"
     }
   ]
 }

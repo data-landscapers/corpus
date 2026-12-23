@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-20-givedirectly-rwa-cash-transfers-national-scale",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Imibereho",
+   "country_label": "social registry",
+   "class": "other",
+   "platform": "",
+   "owner": "Government of Rwanda",
+   "tiers": ""
+  }
+ ],
+ "note": "Only a social registry is named, not a programme management information system."
+}

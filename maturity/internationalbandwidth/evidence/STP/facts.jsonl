@@ -7,3 +7,4 @@
 {"n": 41, "slug": "2026-11-10-ict-regulatory-tracker-2026-11-10", "facts": [], "systems": [], "note": "ITU tracker line gives a gateway competition level only; no route or capacity sale stated.", "claims": {"itu-13cd0b51f6": "nothing: gateway competition level, not routes or capacity sold"}}
 {"n": 47, "slug": "2026-12-21-geocables-sao-tome-principe-connectivity-down-36-for-2-h", "facts": [], "systems": [], "note": "A measured connectivity drop; nothing on international fibre routes."}
 {"n": 48, "slug": "2026-12-12-stp-cst-outage-geocables", "facts": [], "systems": [], "note": "A measured operator outage; nothing on international fibre routes."}
+{"n": 49, "slug": "2026-10-01-2026-iiag-scorecard-sao-tome-and-principe", "facts": [], "systems": [], "note": "An internet score only; no cable or fibre route."}

@@ -6,8 +6,8 @@
 
 **Several programmes.** The World Bank says [Imibereho supports safety nets, economic inclusion, skills and health insurance programmes](<https://www.worldbank.org/en/results/2025/11/19/social-registries-digital-platforms-inclusive-service-delivery>). It [targets households for the Vision Umurenge Programme](<https://health.bmz.de/stories/rwandan-government-launches-imibereho-dynamic-social-registry/>) and sets payments for community health insurance, says BMZ. Over 11 million people have health insurance, the World Bank adds.
 
-**Linked to ID.** The World Bank says Rwanda [moved to a national digital platform linked to ID and administrative data](<https://www.worldbank.org/en/results/2025/11/19/social-registries-digital-platforms-inclusive-service-delivery>). BMZ says [its data are cross-checked with the National ID Agency](<https://health.bmz.de/stories/rwandan-government-launches-imibereho-dynamic-social-registry/>).
+**Linked to ID.** The World Bank says Rwanda [moved to a national digital platform linked to ID and administrative data](<https://www.worldbank.org/en/results/2025/11/19/social-registries-digital-platforms-inclusive-service-delivery>). BMZ says [its data are cross-checked with the National ID Agency](<https://health.bmz.de/stories/rwandan-government-launches-imibereho-dynamic-social-registry/>). GiveDirectly, which co-funds cash transfers with the government, says it [has sent them by mobile money for a decade and now selects families from the registry](<https://www.givedirectly.org/rwanda-national-scale>). It reports [supporting more than 100,000 families in 2026](<https://www.givedirectly.org/rwanda-national-scale>).
 
 ***Also on file***. [Ubudehe classification](<https://health.bmz.de/stories/rwandan-government-launches-imibereho-dynamic-social-registry/>).
 
-***Not found***. No source found since October 2023 says a programme drawing on Imibereho pays benefits digitally.
+***Not found***. Nothing further is asked of this indicator.

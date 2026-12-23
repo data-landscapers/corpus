@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "discussion",
-      "stage": "unplaced",
-      "debate": "",
+      "stage": "2",
+      "debate": "criticised",
       "connection": "",
       "penalty": "repealed",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found says a paper, broadcaster, party or group inside the country criticised a government policy in public in the last three years, so question 1 is not met.",
-      "note": "Parliament repealed the common-law crime of defamation in April 2024, but a later answer counts only once question 1 is met; unplaced.",
-      "as_at": "2026-11-12"
+      "stage_sources": "ZAF-002",
+      "gaps": "No source says the country went the last twelve months with no one punished for what they said or published.",
+      "note": "Stage 4c: Intelwatch, a South African research group, criticised the government on 21 December 2026 for not licensing surveillance exports, a yes to question 1. No source answers question 2, so stage 2.",
+      "as_at": "2026-12-23"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 ## Governance role of central bank
 
-**Licensing providers.** The Banco Central de São Tomé e Príncipe regulates the financial system and licenses payment institutions. In a communiqué of 20 January 2025 it [eased some documentation requirements for their licences for twelve months](<https://rstp.st/2025/01/20/comunicado-banco-central-de-sao-tome-e-principe-bcstp/>). The same communiqué says it had been easing licensing requirements for payment institutions and bureaux de change since June 2023.
+**Licensing providers.** The Banco Central de São Tomé e Príncipe regulates the financial system and licenses payment institutions. In a communiqué of 20 January 2025 it [eased some documentation requirements for their licences for twelve months](<https://rstp.st/2025/01/20/comunicado-banco-central-de-sao-tome-e-principe-bcstp/>). The same communiqué says it had been easing licensing requirements for payment institutions and bureaux de change since June 2023. In December 2026 the central bank warned that [money transfer services and electronic wallets need its prior registration and authorisation](<https://www.stp-press.st/2026/12/22/banco-central-de-sao-tome-e-principe-lanca-alerta-a-populacao/>). It told unauthorised operators to stop within 48 hours.
 
 **Overseeing a switch.** In 2026 the central bank's director of financial inclusion [told the Alliance for Financial Inclusion](<https://afi-global.org/opinion/financial-inclusion-in-sao-tome-and-principe/>) that the bank is expanding Dobra24. Dobra24 is the country's domestic interoperable retail payment network. The bank is also setting interoperability requirements for all market players.
 

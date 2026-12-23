@@ -538,6 +538,7 @@ EGY,HIS,Health Information System (Egypt Healthcare Authority),emr,,Egypt Health
 EGY,LIS,"Laboratory information system, 299 facilities",single-function,,Egypt Healthcare Authority,,2026-07-22-egy-265
 EGY,RIS/PACS,"Radiology information and archiving, 94 facilities",single-function,,Egypt Healthcare Authority,,2026-07-22-egy-265
 EGY,Unified digital platform (Health Care Authority),Egypt,emr,,Health Care Authority,,2026-11-10-egy-cairo-ict-digital-records-medical-ai-panel
+EGY,Healthcare Authority electronic medical record system,electronic medical record system,emr,,Egypt Healthcare Authority,T2;T3;T4,2026-12-22-egy-idsc-health-information-exchange-unified-records
 ERI,DHIS2,DHIS2,hmis,DHIS2,,"342 facilities including rural ones (2018), offline decentralised entry",2026-03-31 Africa we have a data problem
 ERI,DHIS2 tracker program,tracker program,tracker,DHIS2,,not stated; implementation described as unclear,2026-03-31 Africa we have a data problem
 ERI,national electronic reporting system (USSD-based),national electronic reporting system,single-function,USSD over mobile networks,Ministry of Health and Ministry of Agriculture,"not stated; recommended for development and deployment, not yet in use (August 2025)",2025-08-16-who-jee-eritrea-mission-report-2025

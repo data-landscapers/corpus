@@ -8,3 +8,4 @@
 {"n": 18, "slug": "2026-05-18-com-webinaire-souverainete-appropriation-des-systemes-de-sante-numeriques", "facts": [], "systems": [], "note": "Comoros health data sits on AWS by project choice; no rule on keeping data in the country is stated."}
 {"n": 19, "slug": "2025-06-18-com-avis-general-de-passation-de-marches-projet-d-appui-a-la-digitalisatio", "facts": [], "systems": [], "note": "A procurement notice for data centres; no rule that data must stay in the country."}
 {"n": 29, "slug": "2026-12-18-com-anaden-ecosysteme-souverainete-numerique", "facts": [], "systems": [], "note": "A state data centre for public data, but no rule that data must be kept in the country is stated."}
+{"n": 31, "slug": "2026-10-01-2026-iiag-scorecard-comoros", "facts": [], "systems": [], "note": "Index scores only; no localisation rule."}

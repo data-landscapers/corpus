@@ -43,3 +43,5 @@
 {"n": 149, "slug": "2026-12-15-lbr-gra-delegation-revenue-assurance-benchmark", "facts": [], "systems": [], "note": "Telecom revenue assurance system for MNOs is not a core finance, tax or payroll system."}
 {"n": 150, "slug": "2025-09-10-liberia-moe-au-iped-emis-modernisation-roadmap", "facts": [], "systems": [], "note": "Education EMIS roadmap only; no core, health, justice or tax system stated."}
 {"n": 151, "slug": "2026-12-17-lbr-lra-revenue-iips-onboarding", "facts": [], "systems": [{"system": "Liberia Integrated Tax Administration System (LITAS)", "country_label": "Liberia", "class": "other", "platform": "", "owner": "Liberia Revenue Authority", "tiers": "national"}], "note": "LITAS is only said to be being upgraded; no statement that a core system is in use or went live."}
+{"n": 155, "slug": "2026-12-15-iati-de-1-202649218-118275-ethekwini-hamburg-ai-sdg-tool", "facts": [], "systems": [], "note": "Liberia is not named in the document."}
+{"n": 156, "slug": "2026-12-21-lbr-liberia-never-built-its-promised-sex-offender-registry-few-rapists-hav", "facts": [], "systems": [], "note": "No government finance, tax or payroll system is mentioned."}

@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "EGY-001;EGY-002",
-      "gaps": "No source found names two health systems exchanging data in routine use: the electronic referral system is one system. No identifier linking records is reported.",
-      "note": "The electronic referral system in the insurance provinces (EGY-003) is one system, not two exchanging data, so not 3. The ministry is activating a health information exchange and has proposed a platform to share patient histories (EGY-001, EGY-002): 2.",
-      "as_at": "2026-11-05"
+      "gaps": "No source found names two health systems exchanging data in routine use: the electronic referral system is one system. A December 2026 report says the Healthcare Authority has introduced a national exchange platform (EGY-008) without naming the systems or saying it is in routine use, while in September 2026 the ministry still spoke of activating the exchange (EGY-001). No identifier linking records is reported.",
+      "note": "The platform reported as introduced names no linked systems and the newest ministry account has the exchange still to be activated, so 2 and not 3.",
+      "as_at": "2026-12-23"
     }
   ]
 }

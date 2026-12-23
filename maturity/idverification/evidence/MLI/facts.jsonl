@@ -27,3 +27,5 @@
 {"n": 74, "slug": "2026-12-15-xwa-ecowas-biometric-id-travel-document-liberia", "facts": [], "systems": [], "note": "No system checking against an ID."}
 {"n": 76, "slug": "2026-12-15-mli-digital-criminal-record-nationality-certificate", "facts": [], "systems": [], "note": "Document states nothing on ID verification."}
 {"n": 78, "slug": "2026-12-17-mli-lessor-semaine-justice-numerique", "facts": [], "systems": [], "note": "No checking against a national ID is mentioned."}
+{"n": 79, "slug": "2026-12-22-mli-guichet-unique-du-foncier-en-ligne", "facts": [], "systems": [], "note": "Applicants supply an identity document; no check against a national ID is stated."}
+{"n": 80, "slug": "2026-10-01-2026-iiag-scorecard-mali", "facts": [], "systems": [], "note": "No system checking people against a national ID mentioned."}

@@ -1,6 +1,6 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
 GIN,revenue,governance,qualifier,finance:donor,2025-11,GIN-007,GIN-002=finance:not-stated,"not stated: owner, plan"
-GIN,revenue,recorded,coverage,register,2026-08-05,GIN-004,,
+GIN,revenue,recorded,coverage,register,2026-08-05,GIN-004,GIN-008=receipts,
 GIN,revenue,held,coverage,,,,,nothing found
 GIN,revenue,last12,qualifier,advancing,2026-08-05,GIN-003;GIN-006,,
-GIN,revenue,authorities,coverage,count:1,2026-08-05,GIN-005,GIN-001=pilot,
+GIN,revenue,authorities,coverage,count:1,2026-12-22,GIN-005;GIN-009,GIN-001=pilot,

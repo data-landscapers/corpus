@@ -9,3 +9,7 @@
 {"n": 37, "slug": "2026-11-09-xaf-af-ix-african-ixp-list", "facts": [{"sub_indicator": "exchange", "aspect": "exchange", "value": "service", "fact": "The African IXP Association's undated list of exchange points, retrieved 2026-11-09, names for Mali: MLIX, Bamako.", "as_of": "2026-11-09", "date_precision": "day", "system": "MLIX", "class": "exchange"}], "systems": [], "note": ""}
 {"n": 45, "slug": "2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre", "facts": [], "systems": [], "note": "Nothing on exchange points."}
 {"n": 48, "slug": "2026-12-10-dza-transsaharan-backbone-ministerial-six-invited", "facts": [], "systems": [], "note": "No internet exchange point is mentioned."}
+{"n": 50, "slug": "2026-12-01-studio-tamani-210946-menaka-cinq-jours-sans-reseau-orange", "facts": [], "systems": [], "note": "Nothing on an internet exchange point."}
+{"n": 51, "slug": "2026-11-13-government-of-mali-region-de-kidal-le-reseau-telephonique-sotelma-malitel-est-e", "facts": [], "systems": [], "note": "Nothing on an internet exchange point."}
+{"n": 52, "slug": "2026-05-12-ocha-mali-humanitarian-situation-following-attacks-25-april-2026", "facts": [], "systems": [], "note": "Nothing on an internet exchange point."}
+{"n": 53, "slug": "2026-10-01-2026-iiag-scorecard-mali", "facts": [], "systems": [], "note": "Internet index score only; no exchange point."}

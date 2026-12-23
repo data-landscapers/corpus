@@ -83,3 +83,6 @@
 {"n": 348, "slug": "2026-12-20-zwe-rbz-brings-banks-mobile-money-under-one-payment-system-zimbabwe-situat", "facts": [], "systems": [], "note": "The RBZ switch-like rail is planned, not carrying payments; no licensing or oversight role stated."}
 {"n": 349, "slug": "2026-12-18-zwe-zinara-unified-vehicle-disc-launched-the-times-zim", "facts": [], "systems": [], "note": "Nothing on this study's question."}
 {"n": 350, "slug": "2026-12-21-ken-kictanet-disabilities-ai-right-track", "facts": [], "systems": [], "note": "No central bank role mentioned."}
+{"n": 351, "slug": "2026-12-20-zwe-rbz-national-payments-dpi", "facts": [], "systems": [{"system": "National Payments Digital Public Infrastructure (UPI-based)", "country_label": "Zimbabwe; planned, implementation from January 2027", "class": "other", "platform": "UPI (NIPL)", "owner": "Reserve Bank of Zimbabwe", "tiers": ""}], "note": "The switch is only planned; no licensing, mandate drafting or switch in service is stated."}
+{"n": 352, "slug": "2026-12-21-intelwatch-watchtower-gvg-lesotho-zimbabwe", "facts": [], "systems": [], "note": "No central bank role is mentioned."}
+{"n": 353, "slug": "2026-12-21-zwe-procode-pre-seed-tokenisation", "facts": [], "systems": [], "note": "Concerns the securities regulator's sandbox, not the central bank's payments role."}

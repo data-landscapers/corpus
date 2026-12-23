@@ -26,3 +26,5 @@
 {"n": 137, "slug": "2026-03-02-cmr-le-cameroun-impose-une-tolerance-zero-pour-le-procurement", "facts": [], "systems": [], "note": "Covers only e-procurement; no government services portal or count of online services."}
 {"n": 138, "slug": "2026-12-17-cmr-minfopra-korea-ambassador-smart-campus", "facts": [], "systems": [], "note": "A move to paperless procedures is stated only as an aim of the project."}
 {"n": 139, "slug": "2026-12-18-cmr-campus-numerique-10-000-jeunes-a-former-au-digital", "facts": [], "systems": [], "note": "No online government service or portal stated."}
+{"n": 140, "slug": "2026-12-22-cmr-tribune-commande-publique-tout-digital", "facts": [], "systems": [{"system": "Coleps", "country_label": "electronic public procurement platform", "class": "other", "platform": "", "owner": "Ministry of Public Contracts", "tiers": ""}], "note": "Procurement by contracting authorities; no service for citizens or businesses is described."}
+{"n": 141, "slug": "2026-10-01-2026-iiag-scorecard-cameroon", "facts": [], "systems": [], "note": "Index scores only; no online service stated."}

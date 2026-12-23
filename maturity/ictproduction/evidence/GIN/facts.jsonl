@@ -9,3 +9,4 @@
 {"n": 13, "slug": "2025-01-06-connectingafrica-mtn-sells-guinea-conakry-to-state", "facts": [], "systems": [], "note": "No ICT service export figure or equipment plant stated."}
 {"n": 15, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "WDI lines give goods-export shares, not ICT service exports over GDP or a plant.", "claims": {"wdi-bfe123449b": "nothing: ICT goods exports not assessed", "wdi-cf3ef5cedf": "nothing: high-tech manufactured exports not assessed"}}
 {"n": 19, "slug": "2026-11-21-sle-sierra-leones-president-julius-maada-bio-closes-west-africa-integration-and-inve", "facts": [], "systems": [], "note": "Names no ICT exports or plant for this country."}
+{"n": 22, "slug": "2026-10-01-2026-iiag-scorecard-guinea", "facts": [], "systems": [], "note": "IIAG index scores only; no ICT export figure or plant"}

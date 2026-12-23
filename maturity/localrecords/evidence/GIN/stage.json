@@ -12,9 +12,9 @@
       "cap": "",
       "flags": "advancing",
       "stage_sources": "GIN-004;GIN-005",
-      "gaps": "Mamou's digitised collection is a donor project ending in 2026, with its replication elsewhere still being studied; nothing says where its record is held, or that any commune records outside a project.",
-      "note": "Enabel's REVIS project digitised the census and collection of market and motorcycle-taxi taxes in one town, Mamou, in 2026 (GIN-004, GIN-005), a time-limited project whose replication is under study: a pilot. Its results in August 2026 are an advance inside the twelve months.",
-      "as_at": "2026-11-12"
+      "gaps": "Mamou's digitised collection is a donor project ending in 2026, with replication still being studied. Labé's is cited for one tax, motorcycle taxis, with no start date, operator or record described. Nothing says where either record is held.",
+      "note": "Mamou's is a time-limited pilot (GIN-004, GIN-005) and Labé's is one tax in one commune, cited as an example (GIN-008), so local governments recording stay at pilot scale: 2.",
+      "as_at": "2026-12-23"
     }
   ]
 }

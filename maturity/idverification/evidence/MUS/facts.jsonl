@@ -21,3 +21,5 @@
 {"n": 71, "slug": "2025-12-18-worldbank-govtech-dataset-dec2025", "facts": [], "systems": [], "note": "Database line only; it states no system checking the ID.", "claims": {"gtmi-37db338cb6": "nothing: held as MUS-001"}}
 {"n": 77, "slug": "2024-01-31-mus-banque-de-maurice-digital-currency-la-phase-pilote-lancee-avec-une-ban", "facts": [], "systems": [], "note": "Document states nothing this study asks."}
 {"n": 95, "slug": "2026-01-30-mus-speech-by-dr-priscilla-muthoora-thakoor-governor-of-the-bank-of-maurit", "facts": [], "systems": [{"system": "Central KYC system", "country_label": "Mauritius", "class": "other", "platform": "", "owner": "Bank of Mauritius", "tiers": ""}], "note": "Central KYC is described as a bridge to source databases; the national ID is not named."}
+{"n": 111, "slug": "2026-10-01-2026-iiag-scorecard-mauritius", "facts": [], "systems": [], "note": "Index scores only; no ID verification stated."}
+{"n": 112, "slug": "2026-12-22-mus-starlink-en-discussion-avec-icta", "facts": [], "systems": [], "note": "Subscriber identification is required of satellite operators, with no check against the national ID."}

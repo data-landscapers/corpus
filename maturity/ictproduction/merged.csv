@@ -7,6 +7,7 @@ AGO,2026-07-30-cyberattack-hits-unitel-during-market-debut,,2026-11-08
 AGO,2026-07-30-novojornal-unitel-recupera-servicos-15-provincias,,2026-11-08
 AGO,2026-07-30-unitel-restores-services-after-cyberattack-disrupts-mobile-network-across-angola,,2026-11-08
 AGO,2026-08-01-unitel-recupera-servicos-de-mensagens-e-venda-de-recargas,,2026-11-08
+AGO,2026-10-01-2026-iiag-scorecard-angola,,2026-12-23
 AGO,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 AGO,2026-11-09-ago-dstv-zap-e-tv-cabo-com-rival-de-peso-em-angola-chinesa-startimes-autorizada-a,,2026-11-29
 AGO,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
@@ -43,8 +44,10 @@ COD,2026-06-25-helios-towers-mining-week-connectivite-actualite,,2026-11-08
 COD,2026-07-30-rdc-strategie-nationale-ia-validation-technique,,2026-11-08
 COD,2026-09-03-cod-algerian-company-inatel-signs-strategic-agreement-for-new-ki,,2026-11-07
 COD,2026-09-04-inatel-kinshasa-kia-mona-protocole,,2026-11-07
+COD,2026-10-01-2026-iiag-scorecard-dr-congo,,2026-12-23
 COD,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 COD,2026-11-09-xaf-african-union-concludes-6th-ordinary-session-stc-education-science-technology,,2026-11-11
+COD,2026-12-21-cod-moyophone-usine-telephones-maluku,,2026-12-23
 COD,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
 COG,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 COG,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
@@ -52,7 +55,15 @@ COM,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 COM,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
 CPV,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 CPV,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
+DJI,2025-09-21-santimpay-meras-djibouti-partnership,,2026-12-23
+DJI,2025-09-30-ec-djibouti-partnership-page,,2026-12-23
+DJI,2025-12-18 Djibouti begins one-stop G2B digital platform for businesses,,2026-12-23
+DJI,2026-01-01-odpic-registre-commerce-societes,,2026-12-23
+DJI,2026-01-22-djibouti-telecom-monopoly-profile-lanation,,2026-12-23
+DJI,2026-03-22-armd-netcatonline-authorization,,2026-12-23
+DJI,2026-06-22-djibouti-china-industrial-ai-roadmap-beijing-adi,,2026-12-23
 DJI,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
+DJI,2026-12-22-dji-meras-santimpay-terminaux-paiement,,2026-12-23
 DJI,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
 DZA,2024-06-29-dza-condor-launches-smartphone-production-a-new-era-for-algerian-electroni,,2026-11-07
 DZA,2025-02-25-algerie-telecom-huawei-400g--techafricanews,,2026-11-08
@@ -84,13 +95,26 @@ EGY,2026-11-10-afdb-backs-local-tech-assembly,,2026-11-11
 EGY,2026-11-16-xaf-africa-ai-infrastructure-gap-data-centre-expansion,,2026-11-29
 EGY,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure,,2026-11-29
 EGY,2026-12-07-egy-mcit-eitesal-tech-company-competitiveness,,2026-12-13
+EGY,2026-12-21-innovation-village-ai-chip-controls-africa,,2026-12-23
 EGY,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
+ETH,2025-01-11-ethio-telecom-extends-public-offering-deadline-reporter,,2026-12-23
+ETH,2025-06-25-better-auth-5m-seed-round,,2026-12-23
+ETH,2025-09-21-santimpay-meras-djibouti-partnership,,2026-12-23
 ETH,2026-02-15-eth-jp-flsgaard-bak-building-africa-s-tech-factories-from-addis-ababa,,2026-11-07
+ETH,2026-03-09-ethio-telecom-network-expansion-mwc-barcelona-addisstandard,,2026-12-23
+ETH,2026-03-30 M-PESA Ethiopia surges 258% as EthSwitch fuels growth,,2026-12-23
+ETH,2026-05-26-eth-ethio-telecom-lists-on-ethiopian-securities-exchange,,2026-12-23
 ETH,2026-06-23-eth-ethiopia-plans-local-laptop-tablet-assembly-in-digital-sovereignty-pus,,2026-11-07
+ETH,2026-07-23-fana-ethio-telecom-215-8-billion-birr-revenue-telebirr,,2026-12-23
+ETH,2026-07-25-reporter-economic-execution-ethiopia-fintechs-tax-crackdown,,2026-12-23
+ETH,2026-08-01-ethiopia-data-overtakes-voice-ethio-telecom,,2026-12-23
+ETH,2026-08-03-safaricoms-ethiopian-unit-delivers-rapid-growth-but-mobile-money-struggles,,2026-12-23
+ETH,2026-10-01-2026-iiag-scorecard-ethiopia,,2026-12-23
 ETH,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 ETH,2026-11-09-xaf-african-union-concludes-6th-ordinary-session-stc-education-science-technology,,2026-11-11
 ETH,2026-11-10-afdb-backs-local-tech-assembly,,2026-11-11
 ETH,2026-11-16-xaf-africa-ai-infrastructure-gap-data-centre-expansion,,2026-11-29
+ETH,2026-12-22-dji-meras-santimpay-terminaux-paiement,,2026-12-23
 ETH,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
 GAB,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 GAB,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
@@ -107,6 +131,7 @@ GIN,2025-08-01-aminata-national-vehicle-attestation-platform-siin-digitech,,2026
 GIN,2025-12-11-telecoms-letat-reprend-le-controle-total-dareeba-guinee-s-a,,2026-11-11
 GIN,2026-01-12-mediaguinee-landaya-industrial-permits-platform,,2026-11-11
 GIN,2026-02-18-guinee-coris-rejoint-marche-mobile-money,,2026-11-11
+GIN,2026-10-01-2026-iiag-scorecard-guinea,,2026-12-23
 GIN,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 GIN,2026-11-21-sle-sierra-leones-president-julius-maada-bio-closes-west-africa-integration-and-inve,,2026-11-29
 GIN,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
@@ -124,6 +149,7 @@ KEN,2026-06-21-ken-safaricom-backed-firm-assembles-700-000-devices-in-a-year,,20
 KEN,2026-08-07-kenya-moves-to-boost-digital-inclusion-through-locally-assembled-devices,,2026-10-19
 KEN,2026-08-20-ai-driving-up-africa-smartphone-prices,,2026-10-19
 KEN,2026-09-28-xaf-techpolicy-ninsiima-china-africa-geopolitics-ai,,2026-10-19
+KEN,2026-10-01-2026-iiag-scorecard-kenya,,2026-12-23
 KEN,2026-10-04-xaf-digitaleconomy-fifth-layer-africa-chips,,2026-10-19
 KEN,2026-10-05-xaf-gcaig-maiti-african-smes-ai-infrastructure-layers,,2026-10-19
 KEN,2026-10-07-iati-gb-gov-1-400199-411-cross-regulatory-digital-governance-south-africa,,2026-11-07
@@ -133,6 +159,7 @@ KEN,2026-11-10-afdb-backs-local-tech-assembly,,2026-11-11
 KEN,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure,,2026-11-29
 KEN,2026-12-02-ken-government-seeks-private-sector-investment-ahead-of-2027-ict-summit,,2026-12-02
 KEN,2026-12-11-ken-joint-statement-kenya-united-states-bilateral-strategic-dialogue-bsd-iv,,2026-12-13
+KEN,2026-12-21-innovation-village-ai-chip-controls-africa,,2026-12-23
 KEN,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
 LBR,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 LBR,2026-11-21-sle-sierra-leones-president-julius-maada-bio-closes-west-africa-integration-and-inve,,2026-11-29
@@ -146,6 +173,7 @@ MAR,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 MAR,2026-11-16-xaf-africa-ai-infrastructure-gap-data-centre-expansion,,2026-11-29
 MAR,2026-11-24-mar-pr-sentation-du-projet-de-budget-sectoriel-2027-du-minist-re-de-l-inte,,2026-11-29
 MAR,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure,,2026-11-29
+MAR,2026-12-21-innovation-village-ai-chip-controls-africa,,2026-12-23
 MAR,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
 MDG,2024-05-03-mdg-commerce-une-augmentation-de-168-de-la-valeur-des-exportations-de-serv,,2026-11-08
 MDG,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
@@ -153,6 +181,7 @@ MDG,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
 MLI,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 MLI,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
 MOZ,2025-12-22-moz-msource-lanca-primeira-fabrica-de-equipamentos-electronicos-avaliada-e,,2026-11-07
+MOZ,2026-10-01-2026-iiag-scorecard-mozambique,,2026-12-23
 MOZ,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 MOZ,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
 MRT,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
@@ -175,6 +204,7 @@ NAM,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 NAM,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
 NER,2026-08-21-ner-le-niger-accelere-son-projet-d-usine-d-assemblage-d-ordinateurs-et-de,,2026-11-07
 NER,2026-08-28-lesahel-transformation-digitale-startups-niger,,2026-11-08
+NER,2026-10-01-2026-iiag-scorecard-niger,,2026-12-23
 NER,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 NER,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
 NGA,2024-11-17-nga-fg-backs-firm-to-strengthen-smartphone-manufacturing,,2026-11-07
@@ -191,7 +221,10 @@ NGA,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastruct
 NGA,2026-12-06-nga-anambra-launches-digital-skills-programme-for-1m-people,,2026-12-13
 NGA,2026-12-08-xaf-techcabal-mtn-vodacom-reshaped-telecoms-2026,,2026-12-13
 NGA,2026-12-16-nga-ncc-cost-reflective-tariffs,,2026-12-18
+NGA,2026-12-17-nga-korean-investors-plan-smartphone-factory-in-abia-target-dec-2027,,2026-12-23
 NGA,2026-12-17-zaf-mtn-s-ihs-deal-heads-into-extra-time,,2026-12-18
+NGA,2026-12-19-nga-africa-taiwan-sign-landmark-semiconductor-skills-transfer-agreement,,2026-12-23
+NGA,2026-12-21-innovation-village-ai-chip-controls-africa,,2026-12-23
 NGA,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
 RWA,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 RWA,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
@@ -214,6 +247,7 @@ STP,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
 SWZ,2024-10-17-swz-eswatini-aims-to-establish-itself-as-hub-for-ai-development-deployment,,2026-11-07
 SWZ,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 SWZ,2026-12-13-swz-swazi-bridge-maziya-digital-eswatini-eptc-loan,,2026-12-16
+SWZ,2026-12-20-swz-google-political-rift-almost-cost-us-nvidia-deal,,2026-12-23
 SWZ,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
 SYC,2024-04-22-syc-wisekey-awarded-project-by-government-of-seychelles-to-deliver-seyid-a,,2026-11-07
 SYC,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
@@ -245,6 +279,7 @@ ZAF,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastruct
 ZAF,2026-12-08-xgl-unu-ai-governance-ladder,,2026-12-13
 ZAF,2026-12-17-zaf-ihs-holding-and-mtn-extend-merger-deadline-to-january-2027,,2026-12-18
 ZAF,2026-12-17-zaf-mtn-s-ihs-deal-heads-into-extra-time,,2026-12-18
+ZAF,2026-12-21-innovation-village-ai-chip-controls-africa,,2026-12-23
 ZAF,ref:wdi-ict-service-exports-gdp@2026-07-13,,2026-10-19
 ZMB,2024-02-05-zmb-mobile-phone-factory-in-zambia-no-image-made-with-artificial-intellige,,2026-11-07
 ZMB,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11

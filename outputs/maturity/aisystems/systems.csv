@@ -7,6 +7,7 @@ AGO,Diska AI voice-agent platform,plataforma de agentes de voz,localai,,Diska AI
 AGO,Tech By Tech music AI model,AGO,localai,,Tech By Tech,,2026-05-17-ago-tech-by-tech-lanca-ep-humanos-digitais-e-demonstra-aplicacao-real-de-i
 AGO,nllb-umbundu-pt,NganaNLP,localai,Hugging Face,Robson Paulo,,2026-01-01-ago-nllb-200-fine-tuned-for-portuguese-umbundu-translation
 AGO,TECH-GEST,TECH-GEST,localai,,GGPEN,,2026-12-15-angola-space-programme-spotlight
+AGO,Observa+ Comercial,Angola,localai,,GGPEN,,2026-12-20-ago-minttics-infosidrive-observa-ping
 BDI,AgriHyphen AI,Burundi,localai,app,Hyphen Tech,,2026-02-27-global-south-world-ai-app-burundian-farmers-crop-diseases
 BDI,Kirundi Open Speech & Text Dataset / nllb-kirundi-multi,Ijwi ry'Ikirundi AI,localai,"GitHub, Hugging Face",Ijwi ry'Ikirundi AI (volunteer community),,2026-09-28-bdi-ijwi-ry-ikirundi-ai-kirundi-dataset
 BEN,Fon voice-to-voice AI model,Benin,localai,NVIDIA A100/H100 GPUs,IIDIA and ASIN,,2025-06-30-techafricanews-benin-fon-voice-ai-lab
@@ -119,6 +120,7 @@ DZA,ENSIA artificial intelligence data centre,Algeria,localai,,Ministry of Highe
 DZA,Arabic-language AI programming model (Kasdi-Merbah University of Ouargla),DZA,localai,Featherless-AI,"Mouissat Rabah Abderrahmane, Université Kasdi-Merbah d'Ouargla",,2026-06-09-dza-un-modele-d-ia-produit-de-l-universite-d-ouargla-adopte-par-une-platef
 DZA,GPU as a Service,GPU as a Service,localai,NVIDIA GPUs,Icosnet,,2026-04-27-dza-icosnet-lance-gpu-as-a-service-l-algerie-entre-dans-l-ere-du-calcul-ha
 DZA,"AI data centre, El Akid Lotfi, Oran",Algeria,localai,GPU clusters,,,2026-12-14-dza-echo-souverainete-numerique-centres-de-donnees
+DZA,data centre dedicated to artificial intelligence,Algeria,localai,,,,2026-12-22-dza-zerrouki-apn-couverture-3000-zones
 EGY,Egypt sovereign AI data centre,Egypt,localai,GPU-as-a-Service,Vodafone Business and Cassava Technologies,,2026-09-08-maspero-vodafone-elsewedy-cassava-egypt-data-centre
 EGY,Karnak,Egypt,localai,Arabic large language model,"Applied Innovation Center, Ministry of Communications and Information Technology",national,2026-08-24-ahram-egypt-mcit-minister-ai-regional-global-position
 EGY,Karnak,Egypt,localai,Arabic large language model,"Applied Innovation Center, Ministry of Communications and Information Technology",national,2026-08-24-ahram-gate-egypt-karnak-chat-llm-digital-sovereignty
@@ -214,6 +216,7 @@ GHA,Optomus,Ghana,other,Optomus,Elvis Gyasi Owusu,,2026-12-14-elvis-gyasi-owusu-
 GHA,Artificial Intelligence Computing Centre,Ghana,localai,,Government of Ghana,,2026-12-14-gha-dbg-ict-innovative-financing
 GHA,Dosely,AI pharmacy support platform,other,,Codetrain Africa students,,2026-12-17-gha-codetrain-ai-talent-accelerator-demo-day
 GHA,Small Models Lab,offline lesson-planning app,localai,Google Gemma,Fab AI,,2026-12-16-google-gates-6m-offline-ai-african-classrooms-devex
+GHA,Amaneɛbɔ,Amaneɛbɔ,localai,,KNUST,,2026-12-21-gha-knust-amanebo-parliamentary-records-ai
 GIN,projet de supercalculateur,Guinea,localai,,Cite des sciences et de l'innovation de Guinee,,2025-05-01-gin-lelynx-dounia-supercalculateur-ia
 GIN,Nma Xui,Guinée,localai,,,,2024-03-16-gin-le360-nma-xui-ia-langues-locales
 GIN,224 N'Lambé API,Guinea,localai,translation API,224 N'Lambé,,2026-09-10-gin-224-n-lambe-api-l-infrastructure-linguistique-pour-les-technologies-gu
@@ -275,6 +278,9 @@ KEN,Dholuo voice-data collection,Kenya,localai,,Maseno University,,2026-12-18-xa
 KEN,AI Factory,Kenya,localai,NVIDIA,Cassava Technologies,,2026-12-18-xaf-orf-ai-diffusion-india-africa
 KEN,AI Barabara,Kenya,localai,AI road-condition assessment from road imagery,Dr John Mwangi Wandeto,,2026-12-17-xaf-eca-innovation-cafe-afigf
 KEN,AI and cloud data project in Eldoret,Kenya,localai,,,,2026-12-20-ken-cioafrica-china-britain-ai-skills
+KEN,Terp360,Terp360,localai,,Signvrse,,2026-12-22-ken-ncg-signvrse-ai-avatar-uk-aid-critique
+KEN,NeuralSight,NeuralSight,localai,,Neural Labs Africa,,2026-12-22-meta-announces-us-700-000-in-ai-grants-and-programmes-for-africa-middle-east-and
+KEN,Holmes,Kenya,localai,,Agrails,,2026-12-22-wearetech-mwenda-mugendi-agrails
 LBR,CJ Lewis,Liberia,localai,Liblaw,Liblaw,,2026-08-03-liblaw-cj-lewis-legal-ai-liberia
 LBR,Palava Innovations platform,Liberia,localai,"mobile app, SMS/USSD","Palava Innovations, Inc",,2026-04-27-lbr-ai-powered-digital-health-education-civic-empowerment-platform-for-lib
 LBY,LIBIGPT,Libya,localai,generative AI model,Smart Co for Technology Projects and Artificial Intelligence,,2025-10-28-libigpt-first-generative-ai-launched-libyaherald

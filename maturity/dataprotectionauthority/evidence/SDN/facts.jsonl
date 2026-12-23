@@ -5,3 +5,4 @@
 {"n": 26, "slug": "2025-12-18-worldbank-govtech-dataset-dec2025", "facts": [], "systems": [], "note": "Database record only; a database's no is not a fact.", "claims": {"gtmi-76294a58c3": "nothing: a database's no"}}
 {"n": 38, "slug": "2026-05-21-sudan-sudapass-terms-and-conditions", "facts": [], "systems": [{"system": "National Electronic Authentication Authority", "country_label": "Sudan", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Document names a digital certification authority, not a data protection authority."}
 {"n": 39, "slug": "2026-02-02-au-malabo-convention-status-list", "facts": [], "systems": [], "note": "The list records Sudan's signature of the Malabo Convention only; it names no authority."}
+{"n": 43, "slug": "2026-10-01-2026-iiag-scorecard-sudan", "facts": [], "systems": [], "note": "No authority stated."}

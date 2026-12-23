@@ -6,13 +6,13 @@
       "stage": "4",
       "registration": "inservice",
       "shared": "shared",
-      "owners": "",
+      "owners": "partial",
       "cap": "",
       "flags": "",
-      "stage_sources": "DZA-002",
-      "gaps": "No source found since October 2023 says the register collects beneficial owners.",
-      "note": "First pass: counted from the four questions by study-ladder-businessregister.py.",
-      "as_at": "2026-10-18"
+      "stage_sources": "DZA-002;DZA-004",
+      "gaps": "No source found since October 2023 says the register holds the beneficial owners of all companies: in December 2026 confirmation was still open, to 31 January 2027.",
+      "note": "Registration gives a firm one number shared with tax and social security (DZA-002). Beneficial owners are being filed and confirmed (DZA-004), not complete, so not 5.",
+      "as_at": "2026-12-23"
     }
   ]
 }

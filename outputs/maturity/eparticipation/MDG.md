@@ -2,7 +2,7 @@
 
 ## Online participation in policy
 
-**Asked online.** The National Assembly [runs a public consultation portal](<https://parlement.mg/consultations/>) that takes citizens' contributions on bills. It lists the Electoral Code reform, open from 13 February to 13 March 2026. It lists a bill on the environment and natural resources, open from December 2025 to February 2026. It also lists a consultation on the 2026 budget priorities.
+**Asked online.** The National Assembly [runs a public consultation portal](<https://parlement.mg/consultations/>) that takes citizens' contributions on bills. It lists the Electoral Code reform, open from 13 February to 13 March 2026. It lists a bill on the environment and natural resources, open from December 2025 to February 2026. It also lists a consultation on the 2026 budget priorities. The Assembly website also [offers citizen petitions](<https://www.parlement.mg/consultation-citoyenne/>), showing three open in 2026. In June 2025 civil-society groups [said bills were increasingly adopted without public consultation](<https://www.rfi.fr/fr/afrique/20250617-%C3%A0-madagascar-la-soci%C3%A9t%C3%A9-civile-d%C3%A9nonce-l-opacit%C3%A9-autour-de-l-adoption-des-lois>), RFI reported.
 
 **Answers published.** The nearest fact is [the National Assembly's consultation portal](<https://parlement.mg/consultations/>). It marks each consultation as open or closed, with its dates. The Electoral Code consultation was marked closed.
 

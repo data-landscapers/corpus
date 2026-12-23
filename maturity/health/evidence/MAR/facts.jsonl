@@ -57,3 +57,4 @@
 {"n": 77, "slug": "2026-12-07-mar-lematin-proximity-digital-service-points", "facts": [], "systems": [], "note": "No health information system is mentioned."}
 {"n": 78, "slug": "2026-12-08-mar-add-sensitive-systems-homologation-tender", "facts": [], "systems": [], "note": "Nothing on health data systems."}
 {"n": 81, "slug": "2026-12-18-laayoune-apebi-ai-public-procurement", "facts": [], "systems": [{"system": "Dossier patient partagé", "country_label": "Morocco", "class": "emr", "platform": "", "owner": "", "tiers": ""}], "note": "The shared patient record is named as a building block, with nothing on its state or use."}
+{"n": 82, "slug": "2026-10-01-2026-iiag-scorecard-morocco", "facts": [], "systems": [], "note": "Index scores only; no health information system mentioned."}

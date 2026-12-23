@@ -14,3 +14,5 @@ LBY,001,exchange,inservice,classed other,"Housekeeping 73: the medicines trackin
 NAM,004,breadth,wide,removed,"Housekeeping 73: a warehouse fed by three systems is separate links into one hub (ruling 96), and the minister's 2026 remarks (NAM-001, NAM-002) leave breadth unsettled"
 NGA,001,exchange,inservice,removed,"Housekeeping 73: 7.2 million people registered on a platform is a registration count, not data exchanged between systems; the ministry's December 2025 architecture says no functional exchange exists (NGA-007)"
 NGA,002,breadth,wide,removed,"Housekeeping 73: the minister's platform figure counts people registered, and the ministry's December 2025 architecture says no national exchange exists (NGA-007), so no breadth is shown"
+EGY,008,exchange,inservice,removed,"4c 2026-12-23: a platform reported as introduced, with no linked systems named or routine use stated, while the ministry in September 2026 still spoke of activating the exchange"
+EGY,009,breadth,wide,removed,"4c 2026-12-23: the same report counts no systems linked"

@@ -6,3 +6,5 @@
 {"n": 90, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "The vulnerable-groups line leaves the people-with-disabilities field blank.", "claims": {"unegov-e72eb1f198": "nothing: disability field blank"}}
 {"n": 92, "slug": "2024-07-31-decreto-presidencial-178-24-agenda-de-transicao-digital-governo-ao-27", "facts": [], "systems": [], "note": "The decree and agenda state general digital inclusion but never mention persons with disabilities or accessibility.", "claims": {"unegov-446b47b15d": "nothing: decree says nothing on disabilities"}}
 {"n": 93, "slug": "2026-12-10-ago-conecta-angola-146-sites-2027", "facts": [], "systems": [], "note": "Satellite connectivity project with nothing on persons with disabilities."}
+{"n": 98, "slug": "2026-12-20-ago-minttics-infosidrive-observa-ping", "facts": [], "systems": [], "note": "Nothing on accessibility for persons with disabilities."}
+{"n": 99, "slug": "2026-10-01-2026-iiag-scorecard-angola", "facts": [], "systems": [], "note": "Nothing on disability access."}

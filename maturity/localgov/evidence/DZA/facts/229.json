@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-22-dza-plateforme-numerique-gestion-dechets-menagers",
+ "facts": [],
+ "systems": [
+  {
+   "system": "national digital platform for monitoring household waste treatment facilities",
+   "country_label": "Environment Ministry waste facility platform (data entered by wilaya environment directorates, monitored by walis)",
+   "class": "upper-tier",
+   "platform": "",
+   "owner": "Ministry of Environment and Quality of Life with the High Commission for Digitalisation",
+   "tiers": ""
+  }
+ ],
+ "note": "Access described for wilaya directorates, walis and the centre; no basic-tier commune office is said to be connected or to work in it."
+}

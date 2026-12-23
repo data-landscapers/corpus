@@ -300,3 +300,10 @@
 {"n": 1114, "slug": "2026-12-20-ken-cioafrica-china-britain-ai-skills", "facts": [], "systems": [], "note": "No rule, authority or enforcement on AI harms stated."}
 {"n": 1115, "slug": "2026-12-20-ken-tehrantimes-iran-kenya-ict-committee", "facts": [], "systems": [], "note": "AI governance is named only as an IGF theme; no rule, authority or enforcement stated."}
 {"n": 1116, "slug": "2026-12-20-uga-kictanet-survivor-centred-tfgbv-responses", "facts": [], "systems": [], "note": "Kenya is not named in the text."}
+{"n": 1123, "slug": "2026-12-22-ken-ai-law-court-deadline-election-no-draft", "facts": [{"sub_indicator": "aiharm", "aspect": "rule", "value": "draft", "fact": "Innovation Village reports that the Artificial Intelligence Bill, 2026, published on 19 February and still on the Senate's books, would create an AI Commissioner and make deploying unacceptable-risk systems and non-consensual synthetic media offences.", "as_of": "2026-12-22", "date_precision": "day", "system": "Artificial Intelligence Bill, 2026 (Senate Bill No. 4 of 2026)", "class": "aiharm"}], "systems": [], "note": ""}
+{"n": 1124, "slug": "2026-12-22-corporate-learning-platforms-in-africa-demand-is-outpacing-supply", "facts": [], "systems": [], "note": "Nothing on rules, authority or enforcement against AI harms."}
+{"n": 1125, "slug": "2026-12-22-icann-igf-2026-wrap-up", "facts": [], "systems": [], "note": "Kenya appears only as IGF host."}
+{"n": 1126, "slug": "2026-12-22-ken-ncg-signvrse-ai-avatar-uk-aid-critique", "facts": [], "systems": [], "note": "Critique of an avatar's unchecked quality; no rule, authority or enforcement."}
+{"n": 1127, "slug": "2026-12-22-meta-announces-us-700-000-in-ai-grants-and-programmes-for-africa-middle-east-and", "facts": [], "systems": [], "note": "No rule or authority on AI harms."}
+{"n": 1128, "slug": "2026-12-22-tivaterra-kilifi-data-centre", "facts": [], "systems": [], "note": "Nothing on rules, authority or enforcement against AI harms."}
+{"n": 1129, "slug": "2026-12-22-wearetech-mwenda-mugendi-agrails", "facts": [], "systems": [], "note": "No rule or authority on AI harms is mentioned."}

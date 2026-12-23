@@ -223,3 +223,6 @@
 {"n": 542, "slug": "2026-09-01-mar-maroc-l-emergence-d-une-exigence-de-transparence-de-l-ia-sans-loi-ia", "facts": [], "systems": [], "note": "No AI model, dataset or computing mentioned."}
 {"n": 543, "slug": "2026-12-21-techcabal-money-exits-rules-african-tech-2027", "facts": [], "systems": [], "note": "No AI model, dataset or computing stated."}
 {"n": 544, "slug": "2026-12-19-newsghana-cybersecurity-government-leadership", "facts": [], "systems": [], "note": "No AI model, dataset or computing stated."}
+{"n": 548, "slug": "2026-12-21-madar21-defi-algorithmique-fonction-publique", "facts": [], "systems": [], "note": "No model, dataset or AI computing."}
+{"n": 549, "slug": "2026-12-21-mmsp-rahhou-cybastion-delegation", "facts": [], "systems": [], "note": "No model, dataset or computing is stated; talks only."}
+{"n": 550, "slug": "2026-12-21-innovation-village-ai-chip-controls-africa", "facts": [{"sub_indicator": "localai", "aspect": "build", "value": "underway", "fact": "Innovation Village reports that Cassava Technologies has announced plans to expand its NVIDIA-powered AI Factory infrastructure into Morocco.", "as_of": "2026-12-21", "date_precision": "day", "system": "Cassava AI Factory", "class": "localai"}], "systems": [], "note": ""}

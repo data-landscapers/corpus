@@ -47,3 +47,5 @@
 {"n": 127, "slug": "2026-12-18-mus-deenoo-digital-evidence-child-protection", "facts": [], "systems": [{"system": "CERT-MU", "country_label": "CERT-MU", "class": "response", "platform": "", "owner": "", "tiers": ""}], "note": "CERT-MU is only named in a proposed coordination mechanism, with nothing on what it is or does."}
 {"n": 129, "slug": "2026-01-23-bank-of-mauritius-rogers-capital-credit-data-breach-notice", "facts": [], "systems": [], "note": "A central bank warning about one company's data breach says nothing of a national cyber body, strategy, designation or incident figures."}
 {"n": 130, "slug": "2026-12-19-newsghana-cybersecurity-government-leadership", "facts": [], "systems": [], "note": "Only an index tier and rank, which are not staged."}
+{"n": 131, "slug": "2026-12-22-mus-starlink-en-discussion-avec-icta", "facts": [], "systems": [], "note": "No national cyber body or strategy is described."}
+{"n": 132, "slug": "2026-12-21-mus-maurice-task-force-cybersecurite", "facts": [], "systems": [], "note": "An advisory task force on critical infrastructure is being set up; no strategy, response body, incident handled or designation is stated."}

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "eparticipation",
-      "stage": "2",
-      "online": "asked",
+      "stage": "3",
+      "online": "standing",
       "published": "",
       "required": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZMB-003",
-      "gaps": "No source found since October 2023 shows a portal taking comments online on more than one draft; the standards bureau's drafts are technical standards.",
-      "note": "ZICTA put its draft revised type approval guidelines online in October 2026 with an online comment form, a yes to question 1. Nothing shows a standing portal taking comments on more than one draft, so it is not stage 3.",
-      "as_at": "2026-12-22"
+      "stage_sources": "ZMB-005;ZMB-006",
+      "gaps": "No source found since October 2023 says the government published what it was told in an online consultation.",
+      "note": "A government Notice-and-Comment portal run by the Business Regulatory Review Agency takes comments on the site on drafts from several public bodies. Nothing says what was received was published.",
+      "as_at": "2026-12-23"
     }
   ]
 }

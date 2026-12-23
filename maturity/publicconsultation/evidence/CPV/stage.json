@@ -1,16 +1,17 @@
 {
- "iso3": "CPV",
- "cells": [
-  {
-   "sub_indicator": "consultation",
-   "stage": "2",
-   "hearing": "held",
-   "standing": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "CPV-001",
-   "gaps": "No published report of a consultation on a digital law or policy, comments received or written answer to them from the last three years is held.",
-   "note": "Counted from the four questions by study-ladder-publicconsultation.py."
-  }
- ]
+  "iso3": "CPV",
+  "cells": [
+    {
+      "sub_indicator": "consultation",
+      "stage": "3",
+      "hearing": "answered",
+      "standing": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "CPV-007;CPV-006",
+      "gaps": "No source from the last three years says a consultation on a digital law or policy was held because a law, decree or published procedure required it, or that a standing body with outside members gave a view.",
+      "note": "ARME approved in February 2025 its report on the consultation on draft trust service rules, a yes to questions 1 and 2. Nothing found says a rule required the consultation, so not stage 4.",
+      "as_at": "2026-12-23"
+    }
+  ]
 }

@@ -1,2 +1,4 @@
 iso3,system,country_label,class,platform,owner,tiers,sources
 BEN,SIGIBe,SIGIBe (Systeme integre de gestion des impots du Benin),core,,"DGI Benin, owns source code, funded from national budget",,2026-11-19-ben-one-platform-for-all-what-benin-s-e-tax-rollout-to-small-businesses-ca
+BEN,SIGRH-P,SIGRH-P (tender/rollout to 1 January 2027),other,,Ministère de l'Économie et des Finances,,2026-12-21-ben-gouv-generalisation-sigrh-p-2027
+BEN,SIGRH-P,SIGRH-P (full switchover 1 January 2027),other,,Ministère de l'Économie et des Finances,,2026-12-21-ben-lepotentiel-sigrh-p-paie-carrieres

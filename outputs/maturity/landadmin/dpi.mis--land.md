@@ -22,8 +22,8 @@ The AU Framework and Guidelines on Land Policy asks for a computerised land info
 |---|---|
 | 5 Mature | 5 |
 | 4 Operating | 4 |
-| 3 Established | 15 |
-| 2 Nascent | 18 |
+| 3 Established | 16 |
+| 2 Nascent | 17 |
 | 1 Absent | 1 |
 | Unplaced | 5 |
 | No evidence | 6 |
@@ -141,6 +141,12 @@ Land transactions were processed electronically in 2024; no source found reports
 - ITWeb Africa reports Malawi launched its web-based Land Information Management System in February 2024, where registered users submit documents, receive notifications and pay ground rent and application fees, while some transactions remain manual ([source, 2024-02](https://itweb.africa/article/malawi-reviews-digital-land-workflows/rW1xLv5ngAp7Rk6m)).
 - The Ministry of Lands is reviewing LIMS workflows and developing digital procedures to move the remaining manual land transactions onto the platform, per a ministry deputy director of LIMS ([source, 2026-08-04](https://itweb.africa/article/malawi-reviews-digital-land-workflows/rW1xLv5ngAp7Rk6m)).
 
+### Mali: 3 Established
+
+An online land-title application and tracking window opened in 2026; links to cadastral maps or land tax were not found.
+
+- Mali's Ministry of Urban Planning and Housing announced the one-stop land window SIFGUF in service, where land-title applications are lodged and saved in its database and tracked online in nine circles and the District of Bamako ([source, 2026-12-22](https://www.linfodrome.com/international/129119-mali-le-guichet-unique-du-foncier-desormais-en-ligne-suivez-votre-titre-a-distance)).
+
 ### Mauritania: 3 Established
 
 Land transactions were processed electronically in 2024; no source found reports a link to survey maps or valuation.
@@ -257,12 +263,6 @@ A land information system was under way in 2025; none in service is on record.
 
 - Newsmada reports the GIZ ProPFR project piloted an interconnected land information system linking topographic circumscriptions and land offices (guichets fonciers) ([source, 2025-12](https://newsmada.com/2026/01/05/propfr-giz-dix-ans-pour-instaurer-une-politique-fonciere-responsable/)).
 - The land services director general (DGSF) says a land information system, aimed at digitising and centralising land documents and data nationwide under PNF II, will be operational soon ([source, 2025-09-12](https://newsmada.com/2025/09/13/reformes-foncieres-vers-un-systeme-transparent-et-inclusif/)).
-
-### Mali: 2 Nascent
-
-A national cadastral numbering of parcels was under way in 2026; whether land transactions are processed in a system is not known.
-
-- The SPRDF announced it would digitise all parcels in Mali under the NINACAD national cadastral identifier, deployed first around Bamako, and in January 2023 claimed 648,057 parcels online ([source, 2023-01](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/2026-04/010096542.pdf)).
 
 ### Niger: 2 Nascent
 

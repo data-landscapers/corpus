@@ -68,3 +68,4 @@
 {"n": 234, "slug": "2026-12-17-nam-financial-fraud-n503m-2026", "facts": [{"sub_indicator": "retail", "aspect": "service", "value": "inservice", "fact": "New Era reports central bank figures showing N$229,000 lost to electronic money fraud in Namibia in the first half of 2026, none of it recovered.", "as_of": "2026", "date_precision": "year", "system": "electronic money", "class": "retail"}], "systems": [{"system": "electronic money", "country_label": "Namibia", "class": "retail", "platform": "", "owner": "", "tiers": ""}], "note": ""}
 {"n": 235, "slug": "2026-12-18-xaf-norfund-budget-increase-75-percent", "facts": [], "systems": [], "note": "Nothing on mobile money or switches."}
 {"n": 236, "slug": "2026-12-18-xaf-orf-ai-diffusion-india-africa", "facts": [], "systems": [], "note": "Nothing on retail digital payments."}
+{"n": 240, "slug": "2026-10-01-2026-iiag-scorecard-namibia", "facts": [], "systems": [], "note": "Nothing on digital payments."}

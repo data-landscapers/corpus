@@ -6,6 +6,7 @@ COD,113,2025-06-21-cod-activites-et-services-numeriques-en-rdc-l-arptc-lance-l-o
 EGY,296,2026-12-01-egy-ministry-trains-data-protection-officers-under-law-151-of-2020,general,authority,constituted,2026-11-30,Personal Data Protection Centre,EGY-018,system,2026-12-02
 EGY,297,2026-11-18-egy-egypt-data-protection-law-full-compliance-from-nov-2026,general,application,activity,2026-11-18,Personal Data Protection Centre,EGY-019,system,2026-12-02
 EGY,297,2026-11-18-egy-egypt-data-protection-law-full-compliance-from-nov-2026,general,authority,constituted,2026-11-18,Personal Data Protection Centre,EGY-018,system,2026-12-02
+EGY,363,2026-12-21-egy-giz-fedcoc-digital-trade-programme,general,authority,constituted,2026-12-21,Personal Data Protection Centre,EGY-018,system,2026-12-23
 ETH,247,2026-11-19-eth-ethiopian-airlines-shebamiles-breach,general,standing,in-force,2024-07,Personal Data Protection Proclamation,ETH-026,system,2026-11-22
 GHA,242,2026-10-22-gha-ghanaian-clinic-stored-patient-records-on-an-unassessed-syst,general,authority,constituted,2026-10-12,Data Protection Commission,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as GHA-047",2026-10-23
 GHA,243,2026-10-22-gha-ghanas-hospitals-are-adopting-ai-but-the-machines-were-never,general,application,activity,2026-10,Data Protection Commission,,"ruled: classed `authority`, not `general` (housekeeping 29); restates application `activity`, held as GHA-044",2026-10-23
@@ -78,6 +79,8 @@ MWI,263,2026-03-24-mwi-mps-trained-on-data-protection-and-cyber-laws,general,aut
 MWI,263,2026-03-24-mwi-mps-trained-on-data-protection-and-cyber-laws,general,standing,in-force,2026-03-24,Data Protection Act 2024,MWI-041,unrecovered,2026-12-14
 MWI,264,2026-12-12-mwi-mwapata-food-systems-dashboard-rfp,general,standing,in-force,2026-12-12,Data Protection Act 2024,MWI-041,unrecovered,2026-12-16
 MWI,266,2026-12-15-xaf-accountability-lab-eight-lessons,general,standing,enacted,2024,Data Protection Act,MWI-044,unrecovered,2026-12-17
+MWI,273,2026-07-17-mwi-call-for-written-submissions-on-proposed-registration-fees-for-data-co,general,standing,in-force,2026-07-17,Data Protection Act 2024,MWI-041,unrecovered,2026-12-23
+MWI,274,2026-07-09-mwi-public-notice-proposed-registration-fees-data-controllers,general,standing,in-force,2026-07-09,Data Protection Act 2024,MWI-041,unrecovered,2026-12-23
 NGA,381,2026-10-21-nga-businessday-udo-compliance-audit-return-model,general,authority,constituted,2026-02,Nigeria Data Protection Commission (NDPC),,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as NGA-003",2026-10-23
 NGA,381,2026-10-21-nga-businessday-udo-compliance-audit-return-model,general,regulations,issued,2025-09,General Application and Implementation Directive 2025,,"ruled: classed `regulation`, not `general` (housekeeping 29); restates regulations `issued`, held as NGA-024",2026-10-23
 NGA,550,2026-06-26-nga-ndpc-guidance-notice-cpd-dpos,general,authority,constituted,2026-06-26,Nigeria Data Protection Commission,NGA-120,system,2026-11-21
@@ -161,6 +164,7 @@ ZAF,581,2026-12-18-zaf-google-rain-liquid-telecoms-bill-spectrum,general,standin
 ZAF,582,2026-12-18-zaf-sportsmans-warehouse-yotpo-breach,general,standing,in-force,2026-12-18,Protection of Personal Information Act (Popia),ZAF-111,system,2026-12-19
 ZAF,598,2026-12-21-techcabal-truecaller-south-africa-spam-calls,general,standing,in-force,2026-12-21,Protection of Personal Information Act (POPIA),ZAF-111,system,2026-12-21
 ZAF,599,2026-04-17-itweb-polmed-probes-potential-data-breach,general,standing,in-force,2026-04-17,Protection of Personal Information Act (POPIA),ZAF-111,system,2026-12-21
+ZAF,604,2026-12-22-chikunga-safer-digital-platforms,general,standing,in-force,2026-12,Protection of Personal Information Act,ZAF-116,system,2026-12-23
 ZWE,285,2026-12-01-zwe-ictworks-zwe-health-records,general,authority,constituted,2026-12-01,POTRAZ,ZWE-078,system,2026-12-02
 ZWE,285,2026-12-01-zwe-ictworks-zwe-health-records,general,standing,in-force,2022-03,Cyber and Data Protection Act,ZWE-086,system,2026-12-02
 ZWE,294,2026-12-07-zwe-starlink-point-of-presence-data-sovereignty,general,standing,in-force,2026-12-07,Cyber and Data Protection Act,ZWE-086,system,2026-12-08
@@ -169,3 +173,4 @@ ZWE,304,2026-06-14-zwe-high-court-overturns-harare-mans-cyberbullying-conviction
 ZWE,310,2026-12-14-bridging-the-digital-divide-young-people-and-policymakers-explore-the-future-of,general,authority,constituted,2026-12-14,POTRAZ,ZWE-078,system,2026-12-17
 ZWE,310,2026-12-14-bridging-the-digital-divide-young-people-and-policymakers-explore-the-future-of,general,standing,in-force,2026-12-14,Cyber and Data Protection Act,ZWE-086,system,2026-12-17
 ZWE,319,2025-05-07-zwe-ai-governance-in-zimbabwe,general,standing,in-force,2021,Cyber and Data Protection Act,ZWE-086,system,2026-12-21
+ZWE,321,2026-12-21-intelwatch-watchtower-gvg-lesotho-zimbabwe,general,authority,constituted,2026-12-21,POTRAZ,ZWE-078,system,2026-12-23

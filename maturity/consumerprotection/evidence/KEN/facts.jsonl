@@ -215,3 +215,6 @@
 {"n": 1252, "slug": "2026-12-21-uga-bank-of-india-mobile-app-intrusion", "facts": [], "systems": [], "note": "A bank's own app suspension; no rules, complaints body or enforcement."}
 {"n": 1253, "slug": "2026-12-20-ken-cbk-letter-bank-cyber-losses", "facts": [], "systems": [], "note": "Cybersecurity instructions to institutions; no user-protection rules, complaints body or sanction."}
 {"n": 1254, "slug": "2026-12-20-ken-samsung-phones-bought-on-credit-lipa-pole-pole", "facts": [{"sub_indicator": "protection", "aspect": "rules", "value": "inforce", "fact": "The Daily Nation reports that a 2024 Central Bank of Kenya study attributed growth in the customers of instalment credit providers to the regulation of digital credit providers in Kenya.", "as_of": "2024", "date_precision": "year", "system": "Regulation of digital credit providers", "class": "protection"}], "systems": [], "note": ""}
+{"n": 1258, "slug": "2026-12-22-civ-aip-fiscalite-mobile-money-kakpo", "facts": [], "systems": [], "note": "Commentary on taxes, not consumer rules."}
+{"n": 1259, "slug": "2026-12-22-kcb-group-completes-minority-stake-acquisition-in-pesapal", "facts": [], "systems": [], "note": "Nothing on consumer protection."}
+{"n": 1260, "slug": "2026-12-22-wearetech-mwenda-mugendi-agrails", "facts": [], "systems": [], "note": "Nothing on digital financial consumer protection."}

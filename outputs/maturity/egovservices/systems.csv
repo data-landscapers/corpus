@@ -51,6 +51,7 @@ BEN,CUSTOMS WEBB,Benin,other,web,Benin customs administration,,2026-11-27-ben-la
 BEN,Service Public Benin,Benin,eservices,service-public.bj,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 BEN,Customs Webb,Customs Webb,eservices,,Direction générale des Douanes,,2026-11-28-ben-douanes-beninoises-des-reformes-au-service-de-la-competitivite
 BEN,eTBenin,eTBenin,other,Treasury platform,Direction generale du Tresor et de la Comptabilite publique,,2026-12-18-ben-panne-dans-la-delivrance-des-services-publics-etbenin-quand-une-platef
+BEN,MPRO-Finance,advances and cash management platform,other,,Ministry of Budget and Public Service,,2026-12-21-ben-gouv-mpro-finance-actualisee
 BFA,Service Public BF,Burkina Faso,eservices,service-public.gov.bf,Government of Burkina Faso,national,2026-05-07-burkina-faso-central-portal-e-services
 BFA,Lanaya and e-BDT,Burkina Faso,other,,Public treasury,national,2026-05-07-burkina-faso-central-portal-e-services
 BFA,Service Public BF,Burkina Faso,eservices,service-public.gov.bf,Government of Burkina Faso,national,2026-02-20-service-public-bf-lancement-portail-v2
@@ -69,6 +70,8 @@ BFA,justice-penal.gov.bf,BFA,eservices,web,Ministry of Justice,,2026-12-09-bfa-j
 BFA,e-Vente ANAGRASC,BFA,eservices,web,ANAGRASC,,2026-12-09-bfa-justice-three-platforms-launch
 BFA,e-Casier judiciaire,BFA,eservices,web,Ministry of Justice,,2026-12-09-bfa-justice-three-platforms-launch
 BFA,e-Burkindi,Burkina Faso,other,,DGCMEF,,2026-07-24-bfa-burkina-faso-cloture-du-34e-forum-des-controleurs-financiers-axe-sur-l
+BFA,Sɛbɛndisira,Sɛbɛndisira portal (Ministry of Mines),eservices,,"Ministry of Mines, Quarries and Energy",,2026-12-22-bfa-mines-six-plateformes-dematerialisation
+BFA,Portail d'accès aux e-services de l'Administration publique,public administration e-services portal,eservices,,"Ministry of Digital Transition, Posts and Electronic Communications",,2026-05-05-bfa-transformation-digitale-lancement-des-plateformes-de-participation-cit
 BWA,1Gov1Citizen,Botswana,eservices,integrated e-services platform,Government of Botswana,national,2026-02-10-botswana-doubles-down-on-digital-transformation-2026-budget
 BWA,National Digital Identification System,Botswana,other,,Government of Botswana,national,2026-02-10-botswana-doubles-down-on-digital-transformation-2026-budget
 BWA,1Gov,Botswana,eservices,,Ministry of Communications and Innovation (digital team),,2025-12-02-bwa-case-study-botswana-1gov-platform-assessment
@@ -93,6 +96,7 @@ CMR,registrations.dgi.cm,Cameroon,eservices,Harmony SSO,Direction Generale des I
 CMR,servicepublic.gov.cm,servicepublic.gov.cm,eservices,,MINFOPRA,,2026-11-11-cmr-servicepublic-gov-cm-cameroon-s-public-services-move-towards-a-digital
 CMR,SIGIT,Cameroon,other,,Direction Générale des Impôts,,2025-02-24-cmr-avis-d-appel-d-offres-n00005-aoir-minfi-cipm-minfi-cccm-spi-relatif-a
 CMR,COLEPS,COLEPS,other,,,,2026-12-08-cmr-connect-three-procurement-platforms
+CMR,Coleps,electronic public procurement platform,other,,Ministry of Public Contracts,,2026-12-22-cmr-tribune-commande-publique-tout-digital
 COD,DRCPass,DRC,other,blockchain digital ID,government with Trident,,2026-05-06-drc-seeks-consultant-digital-transformation-dpi-biometricupdate
 COD,DRCPass,DRC,other,blockchain digital ID,"Ministry of Posts, Telecommunications and Digital Affairs",,2025-05-06 DRC e-government initiative makes bold blockchain bet
 COD,eCitizen,Kenya,other,,Pesaflow (cited),,2026-08-12-drc-digital-registries-pesaflow-recommendation
@@ -197,6 +201,8 @@ DZA,Dzair Digital Services,Algeria,eservices,national portal of government digit
 DZA,البوابة الوطنية للخدمات الرقمية الحكومية,National portal for government digital services (auth-doc.dzds.dz),eservices,portal,,national,2026-12-06-dza-echorouk-verification-electronic-documents-education
 DZA,Government Portal of Public Services (BAWABATIC),Algeria,eservices,bawabatic.dz,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 DZA,Dzair Digital Services,Algeria,eservices,national portal,High Commission for Digitisation,,2026-12-18-dza-refus-documents-numeriques-mecanisme
+DZA,Dzair Digital Services,national portal of government digital services,eservices,,High Commission for Digitalisation,,2026-12-22-dza-portail-gouvernemental-election-conseil-superieur-jeunesse
+DZA,Dzair Digital Services,national government digital services portal,eservices,,,,2026-12-20-dza-echchaab-haji-indice-egouvernement-onu
 EGY,Digital Egypt,EGY,other,,,,2026-10-12-egy-technotime-ehab-said-digital-transformation-beyond-services
 EGY,Digital Egypt (منصة مصر الرقمية),EGY,eservices,,Ministry of Communications and Information Technology,,2026-09-20-egy-alnahar-hendy-240-services-400-by-2030
 EGY,biometric electronic-verification (digital identity) system,Egypt,other,telecom operator smartphone apps,Ministry of Communications and Information Technology,national,2026-09-18-egy-elmydan-biometric-verification-digital-identity-launch
@@ -232,6 +238,8 @@ EGY,Local services portal (lgs.gov.eg),بوابة خدمات المحليات,es
 EGY,Digital Egypt platform,Egypt,eservices,Digital Egypt,State,,2026-12-18-egy-labour-ministry-six-digital-services
 EGY,National Platform for Government Qualification and Recruitment (careers.gov.eg),Egypt,eservices,careers.gov.eg,Central Agency for Organization and Administration,,2026-12-21-egy-caoa-national-government-recruitment-platform
 EGY,Etamen,اطمن,other,,National Telecom Regulatory Authority,,2026-12-20-egy-ntra-luxor-digital-awareness-campaign
+EGY,Integrated Digital Environmental Impact Assessment (IDEIA),Egypt,eservices,,Egyptian Environmental Affairs Agency,,2026-12-20-egy-environment-digital-services-pollution-map
+EGY,digital protected areas portal,Egypt,eservices,,Ministry of Local Development and Environment,,2026-12-20-egy-environment-digital-services-pollution-map
 ERI,Consular Affairs Processing System (CAPS),Eritrea,eservices,,Ministry of Foreign Affairs,,2024-09-24-eri-embassy-us-launch-caps-online-consular
 ERI,Consular Affairs Processing System (CAPS) online portal,Eritrea,eservices,CAPS,"Consulate General of Eritrea, Frankfurt",consular,2026-12-07-eri-consulate-frankfurt-caps-notices-passport-id-card
 ETH,National Rural Land Administration Information System (NRLAIS),ETH,other,,Ministry of Agriculture,,2024-05-30-moa-e-services-nrlais
@@ -276,6 +284,7 @@ GAB,SIGRH,Système Intégré de Gestion des Ressources Humaines (SIGRH),other,,M
 GAB,portail national des services publics,Gabon,eservices,,Ministry of the Digital Economy,,2026-12-15-administration-numerique-le-gabon-engage-les-travaux-preparatoires-de
 GAB,Gabon Connect,Gabon,eservices,,Government of Gabon,,2026-12-16-gab-tresorpay-gadiwa-decret-portail-unique
 GAB,National Public Services Portal,Gabon,eservices,,"Ministry of Digital Economy, Digitalisation, Innovation and New Technologies",,2026-12-18-gab-gabon-signs-mou-with-uae-consortium-to-drive-digitalisation-of-public
+GAB,Portail national des services publics,National Public Services Portal (future; MoU signed with Tahaluf - National Pulse Group),other,,Ministry of Digital Economy,,2026-12-21-gab-ministere-mou-tahaluf-portail-services-publics
 GHA,Interior Ministry online digital services portal,Ghana,eservices,,Ministry of the Interior,,2025-12-11-interior-ministry-digital-services-portal-graphic
 GHA,Ghana.gov portal,Ghana,eservices,,,,2024-01-01-ghana-digital-economy-policy-and-strategy
 GHA,e-Payment portal,Ghana,eservices,,,,2024-01-01-ghana-digital-economy-policy-and-strategy
@@ -301,6 +310,7 @@ GIN,portail national de services publics / GUSP,Guinea,eservices,web portal,Mini
 GIN,FUGAS,Guinea,other,HR management platform,Ministry of Civil Service,,2026-05-18-gin-la-guinee-lance-neuf-chantiers-numeriques-pour-moderniser-l-administra
 GIN,Konkoe (SIGPEM),Guinea,other,,Ministry of Fisheries and Maritime Economy,,2026-11-26-gin-p-che-et-conomie-maritime-konk-vise-une-int-gration-au-dispositif-national-de-si
 GIN,service-public.gov.gn,Guinea,,service-public.gov.gn,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
+GIN,plateforme numérique de demande de passeports biométriques,biometric passport application platform,eservices,,Ministry of Security and Civil Protection,,2026-12-20-gin-passeports-biometriques-plateforme-cloture-maferinyah
 GMB,MYGOV - Digital Gambia Platform,The Gambia,eservices,,Ministry of Communications and Digital Economy,,2025-01-01-mocde-data-governance-trends-gambia
 GMB,Government Web Portal,The Gambia,other,,Ministry of Communications and Digital Economy,,2025-01-01-mocde-data-governance-trends-gambia
 GMB,one-stop-shop government service platform,Gambia,eservices,app,Government of The Gambia,,2024-09-09-gmb-standard-ceesay-govt-building-capacities
@@ -387,6 +397,8 @@ LBY,Dawlati,Libya,eservices,,Government of National Unity,,2026-12-16-lby-dawlat
 LBY,دولتي (Dawlati),ليبيا,eservices,,حكومة الوحدة الوطنية الموقتة,,2026-12-17-lby-dawlati-civil-documents-final-form
 LBY,Dawlati (دولتي),Libya,eservices,,,,2026-12-17-lby-labour-ministry-data-linkage-dawlati
 LBY,NAVIS N4 Terminal Operating System,NAVIS N4,other,NAVIS N4,Julyana Free Zone,,2026-12-19-lby-julyana-free-zone-navis-n4-terminal-system
+LBY,Comprehensive Platform app,Libya,other,mobile app,Ministry of Labour and Rehabilitation,,2026-12-21-lby-labour-ministry-comprehensive-platform-app
+LBY,Dawlati (دولتي),Dawlati platform,eservices,,,,2026-12-20-lby-gia-dawlati-ly-ndex-integration
 LSO,RSL eServices (eForms),Lesotho,eservices,,Revenue Services Lesotho,,2026-10-16-lso-rsl-individual-taxpayer-registration-form
 LSO,integrated online services platform,Lesotho,eservices,,"Ministry of Information, Communications, Science, Technology and Innovation",,2026-05-14-lso-lestimes-moorosi-digitisation-interview
 LSO,E-Service Outlet Model,Lesotho,eservices,internet and print shops and mobile money agents,"Ministry of Information, Communications, Science, Technology and Innovation with UNDP",,2024-06-03-lso-undp-e-service-outlet-model
@@ -425,6 +437,10 @@ MAR,SIMPL,SIMPL,other,online tax services portal,General Directorate of Taxes,,2
 MAR,Khadamat,Khadamat,eservices,https://khadamat.pmp.ma,Presidency of the Public Prosecution,,2026-12-18-mar-medi1-khadamat-launch
 MAR,Khadamat (khadamat.pmp.ma),Maroc,eservices,,Présidence du ministère public,,2026-12-18-mar-telquel-khadamat-ministere-public
 MAR,Idarati,Idarati,eservices,,"ministry of AI, digital transition and administrative reform",,2026-12-18-mar-public-services-digitisation-874-online-services-for-16-5-digital-inte
+MAR,E-Police,Morocco,eservices,,DGSN,,2026-12-22-mar-dgsn-renouvellement-a-distance-cnie
+MAR,Cnie.ma,"Morocco; remote ID card renewal developed, not yet launched",eservices,,DGSN,,2026-12-22-mar-dgsn-renouvellement-a-distance-cnie
+MAR,E-Police,Morocco,eservices,,DGSN,,2026-12-22-mar-map-dgsn-bilan-annuel-2026
+MAR,Cnie.ma,"Morocco; remote ID card renewal developed, not yet launched",eservices,,DGSN,,2026-12-22-mar-map-dgsn-bilan-annuel-2026
 MDG,Torolalana,Madagascar,eservices,portal,Unite de Gouvernance Digitale,,2024-05-15-mdg-ugd-torolalana-portal-releases
 MDG,Torolalana,Torolalana,eservices,"multi-channel portal (digital, telephone, post-office counter)","Digital Governance Unit, Ministry of Digital Development","digital channel, telephone channel, physical channel (Mahatoky)",2024-02-16-mdg-publicdigital-mahatoky-one-stop-counter
 MDG,Mahatoky,Mahatoky,eservices,agent-operated helpdesk in post offices,Digital Governance Unit with Paositra Malagasy,pilot in 4 post offices,2024-02-16-mdg-publicdigital-mahatoky-one-stop-counter
@@ -477,6 +493,8 @@ MOZ,Portal do Cidadão,Mozambique,eservices,,government,,2026-12-13-moz-chapo-po
 MOZ,experimental certidão negativa platform,Mozambique,eservices,,government,,2026-12-14-moz-chapo-certidao-negativa-plataforma-digital
 MOZ,Centro Pronto,Mozambique,eservices,"digital channels, kiosks, assisted counters",ATDI,,2026-12-15-moz-centro-pronto-remote-id-renewal
 MOZ,Portal do Cidadão,Mozambique,eservices,,,,2026-12-18-mozambique-digital-transformation-strategy-2027-2036
+MOZ,Portal do Cidadão,citizen portal,eservices,,,,2026-12-21-moz-plataforma-vistos-electronicos-receitas
+MOZ,Plataforma de Vistos Electrónicos,electronic visa platform,eservices,VFS Global,SENAMI,,2026-12-21-moz-plataforma-vistos-electronicos-receitas
 MRT,Houwiyeti,Mauritania,eservices,TECH5 / SmartMS,"Ministry of Digital Transition, Innovation and Public Sector Modernisation (MTNIMA)",,"2024-08-15 Mauritania Launches Digital ID for e-Services, Built on TECH5 Platform (Houwiyeti)"
 MRT,STT (Systeme de Teledeclaration et Telepaiement),Mauritania,eservices,,Direction Generale des Impots,,2026-09-16-dgi-mauritanie-teleservices
 MRT,Teleservices (tele-services.gov.mr),Mauritania,eservices,,Direction Generale des Impots,,2026-09-16-dgi-mauritanie-teleservices

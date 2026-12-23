@@ -166,6 +166,7 @@ COD,RDC-PASS,COD,authentication,RDC-PASS,Tridentity RDC,"principal registration 
 COD,Fichier général de la population (FGP),COD,authentication,,ONIP,,2026-12-09-cod-carte-identite-onip-souverainete-donnees
 COD,RDC-Pass,DRC,authentication,,,,2026-12-10-cod-rdc-pass-enrolement-medd
 COD,identity verification services (ONIP-Margins PPP),services de vérification d’identité,authentication,,ONIP; Margins ID Systems Applications Limited,,2026-12-14-cod-carte-identite-ppp-15-ans-margins
+COD,RDC Pass,DR Congo,authentication,,government with Tridentity,,2026-12-21-biometricupdate-drc-resumes-national-id-enrolment
 COG,NIU (numero d'identification unique),Congo,other,,,,2025-09-09-campagne-distribution-cni-niu-pointe-noire-ldb
 COG,CNI (carte nationale d'identite),Congo,other,,,,2025-09-09-campagne-distribution-cni-niu-pointe-noire-ldb
 COG,NIU (Numero d'identification unique),Congo,other,,"Ministere des finances, du budget et du portefeuille public",,2025-10-23-cog-relance-des-operations-de-production-de-la-carte-niu
@@ -538,6 +539,10 @@ MAR,Nationality certificate online service,Morocco,authentication,,Ministry of J
 MAR,Mon Identite Numerique,Morocco,authentication,online identity verification service,Government,,2026-11-24-mar-pr-sentation-rabat-de-e-rokhsati-une-plateforme-de-d-mat-rialisation-d
 MAR,E-ROKHSATI,Morocco,other,licence renewal platform,NARSA,,2026-11-24-mar-pr-sentation-rabat-de-e-rokhsati-une-plateforme-de-d-mat-rialisation-d
 MAR,Unified digital user account,حساب رقمي موحد للمرتفق,other,,government,,2026-12-08-mar-al3omk-ai-regulation-sovereign-platform
+MAR,Tiers de confiance national,Morocco,authentication,,DGSN,,2026-12-22-mar-dgsn-renouvellement-a-distance-cnie
+MAR,Mon identité numérique,Morocco; digital ID card version in final phase,authentication,,DGSN,,2026-12-22-mar-dgsn-renouvellement-a-distance-cnie
+MAR,Mon Identité Numérique,Morocco,authentication,,DGSN,,2026-12-22-mar-map-dgsn-bilan-annuel-2026
+MAR,Tiers de Confiance National,Morocco,authentication,,DGSN,,2026-12-22-mar-map-dgsn-bilan-annuel-2026
 MDG,IDMS,MDG,other,,Presidency / UGD (PRODIGY),,2026-03-02-ugd-idms-audit-tdr
 MDG,digital identity card,Madagascar digital identity,other,,Ministry of Digital Development,,2025-08-21-mdg-interview-with-hon-stephanie-delmotte-minister-of-digital-development
 MDG,PKI (ejbca.pki.gov.mg),Madagascar,authentication,EJBCA,,,2025-12-18-worldbank-govtech-dataset-dec2025
@@ -831,6 +836,7 @@ RWA,Irembo,Irembo,other,,,,2026-01-01-rwa-rwanda-s-transition-to-a-knowledge-bas
 RWA,Smart Africa Data Exchange,Rwanda,authentication,,Smart Africa,,2026-12-06-xaf-how-digital-infrastructure-is-holding-back-africas-cross-border-trade
 RWA,Indangamuntu y'ikoranabuhanga (digital ID),Rwanda,authentication,,NIDA,,2025-08-20-rwa-indangamuntu-zikoranabuhanga-abasaga-ibihumbi-20-bamaze-kugaragaraho-a
 RWA,Smart Africa Data Exchange Initiative,RWA,authentication,,Smart Africa Alliance,,2026-12-11-xaf-africas-private-sector-dpi-coalition-sets-priorities-for-cross-border
+RWA,Public Key Infrastructure (PKI) for the National Digital Identity System,Rwanda,authentication,,Rwanda Information Society Authority,,2026-12-21-risa-rwa-pki-upgrade-procurement
 SDN,SudaPass,Sudan,other,,Ministry of Digital Transformation and Communications,,2026-09-26-sdn-suna-omdurman-bank-sudapass-ekyc
 SDN,Omdurman National Bank digital channels,Sudan,other,,Omdurman National Bank,,2026-09-26-sdn-suna-omdurman-bank-sudapass-ekyc
 SDN,SudaPass,Sudan,other,,Ministry of Digital Transformation and Communications,,2026-08-23-sudantribune-bank-of-sudan-sudapass-data-update

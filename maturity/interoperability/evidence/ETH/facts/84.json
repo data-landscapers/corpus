@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-22-eth-mpesa-interoperable-qr-ethswitch",
+ "facts": [],
+ "systems": [
+  {
+   "system": "EthSwitch payment interoperability framework",
+   "country_label": "Ethiopia",
+   "class": "other",
+   "platform": "",
+   "owner": "EthSwitch",
+   "tiers": ""
+  }
+ ],
+ "note": "EthSwitch's framework is for payments, not data exchange between government systems."
+}

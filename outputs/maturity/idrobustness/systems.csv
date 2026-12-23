@@ -51,6 +51,7 @@ BEN,RNPP,ANIP,idsystem,,ANIP,,2025-01-01-ben-foundational-identity-4
 BEN,Carte Nationale d'Identite Biometrique (CNIB),Benin,idsystem,,ANIP,,2025-03-01-ben-anip-carte-identite-biometrique-prestations
 BEN,National Register of Persons,"National Register of Persons (RNPP), NPI",idsystem,,,,2024-12-20-idtechwire-giz-benin-digital-identity-eservices-tender
 BEN,Numéro personnel d'identification (NPI),Benin,idsystem,,,,2026-12-10-ben-wendiya-faaba-plateforme-suivi
+BEN,public digital identification systems,Benin,idsystem,,government,,2026-12-16-ben-unhcr-inclusion-numerique-refugies
 BFA,CIB-AES,Burkina Faso,idsystem,,Alliance des Etats du Sahel; ONI technical support,,2026-08-27-bfa-aib-cib-aes-arbinda
 BFA,CNIB,Burkina Faso,idsystem,,Office Nationale d'Identification (ONI),,2026-08-25-cnib-carte-nationale-identite-burkinabe
 BFA,Carte d'identité biométrique AES (CIB-AES),Burkina Faso,idsystem,,Office national d'identification (ONI),card,2025-12-02-cib-aes-lancement-traore-enrolement
@@ -180,6 +181,7 @@ COD,Carte d'Identité Nationale,Carte d'Identité Nationale,idsystem,,ONIP,,2025
 COD,National identity card,DR Congo,idsystem,Margins ID Systems Applications Limited,ONIP,,2026-12-14-cod-carte-identite-ppp-15-ans-margins
 COD,national identity card,DR Congo,idsystem,,ONIP,,2026-12-14-drc-awards-15-year-national-id-card-production-contract-to-margins-id-group
 COD,Fichier général de la population,DR Congo,idsystem,,Office national d'identification de la population,,2026-12-18-cod-rdc-les-operations-didentification-de-la-population-lancees-dans-quatr
+COD,national ID card (ONIP),DR Congo,idsystem,Margins ID Group,ONIP,,2026-12-21-biometricupdate-drc-resumes-national-id-enrolment
 COG,Carte nationale d'identite informatisee et securisee,COG,idsystem,,Ministry of Interior,,2024-11-21-decret-2024-2692-carte-nationale-identite-informatisee
 COG,passeport biometrique / titre de voyage de refugie (decret 2020-601),COG,other,,Ministry of Foreign Affairs,,2026-02-07-aci-remise-passeports-biometriques-aux-refugies
 COG,Numéro d'Identification Unique (NIU),Congo,idsystem,,Ministère des Finances,,2025-10-23 Congo relaunches NIU biometric unique-ID card production
@@ -360,6 +362,7 @@ GIN,plateforme d'immatriculation des élèves du primaire,Guinée,other,,Ministr
 GIN,RNPP,Guinea,idsystem,,ONECI,,2025-12-14-gin-etat-civil-guineen-la-refondation-en-marche-l-identification-au-cur-du
 GIN,Carte Nationale d'identite Biometrique,Guinea,idsystem,,Ministry of Security and Civil Protection,,2025-03-24-gin-arrete-conjoint-a-2025-235-fixant-les-conditions-et-modalites-d-applic
 GIN,Plateforme numérique de demande et de délivrance des passeports biométriques,Guinée,other,,Ministère de la Sécurité et de la Protection civile,,2026-12-17-gin-plateforme-numerique-demande-passeport-atelier
+GIN,passeports biométriques,biometric passport,other,,Ministry of Security and Civil Protection,,2026-12-20-gin-passeports-biometriques-plateforme-cloture-maferinyah
 GMB,Biometric National Identity Card,Gambia,idsystem,,Gambia Immigration Department,,2026-08-25-standard-gm-new-biometric-id-card-issuance-starts
 GMB,Biometric National Identity Card,The Gambia,idsystem,,Ministry of Interior; Gambia Immigration Department,,2026-08-25-thepoint-gambia-biometric-id-rollout-schedule
 GMB,National Identity Card,The Gambia,idsystem,Margins ID Group technology,Ministry of Interior,,2026-08-07-gambia-national-identity-cards-rollout
@@ -496,6 +499,8 @@ MAR,Massar,Morocco,other,,Ministry of National Education,,2024-04-23-mar-massar-
 MAR,CNIE,Morocco,idsystem,,DGSN,,2026-01-01-mar-country-playbook-maroc-souverainete-et-inclusion-numerique
 MAR,Electronic CNIE,Morocco,other,,DGSN,,2024-10-07-mar-dgsn-bank-al-maghrib-identity-verification-protocol
 MAR,carte nationale d'identité électronique,Morocco,idsystem,,,,2026-12-11-mar-telquel-digital-divide-legal-divide
+MAR,Carte nationale d'identité électronique (CNIE),Morocco,idsystem,,DGSN,,2026-12-22-mar-dgsn-renouvellement-a-distance-cnie
+MAR,Carte Nationale d'Identité Électronique (CNIE),Morocco,idsystem,,DGSN,,2026-12-22-mar-map-dgsn-bilan-annuel-2026
 MDG,IDMS,Madagascar,idsystem,,Government of Madagascar (PRODIGY/UGD),,2026-03-10-ami-idms-audit-firm-digital-gov-mg
 MDG,IDMS,MDG,idsystem,,Presidency / UGD (PRODIGY),,2026-03-02-ugd-idms-audit-tdr
 MDG,Izaho tokana,Madagascar,idsystem,,Ministry of Interior and Decentralisation,,2026-09-17-mdg-2424-izaho-tokana-2-phase-deux
@@ -699,6 +704,7 @@ RWA,Common identification system,Common identification system,idsystem,,National
 RWA,National ID system,National ID system,idsystem,,,,2025-04-21-advox-digital-id-africa-inclusion-or-privacy-threat
 RWA,Single Digital ID,Single Digital ID,idsystem,,NIDA,,2026-11-17-rwa-digital-id-registration-resumes-in-all-districts
 RWA,Indangamuntu (national ID),Rwanda,idsystem,,NIDA,,2025-08-20-rwa-indangamuntu-zikoranabuhanga-abasaga-ibihumbi-20-bamaze-kugaragaraho-a
+RWA,National Digital Identity System,Rwanda,idsystem,,government,,2026-12-21-risa-rwa-pki-upgrade-procurement
 SDN,SudaPass,Sudan,idsystem,,Ministry of Digital Transformation and Communications,,2026-09-26-sdn-suna-omdurman-bank-sudapass-ekyc
 SDN,SudaPass,SDN,idsystem,,Ministry of Communications and Digital Transformation,,2026-08-23-sudantribune-bank-of-sudan-sudapass-data-update
 SDN,SUDAPASS,Sudan,idsystem,,Ministry of Communications and Digital Transformation,,2026-08-19-sudantribune-sudapass-digital-bank-data-update-launch

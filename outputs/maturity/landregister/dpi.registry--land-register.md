@@ -169,8 +169,10 @@ A digital land register was in service for part of the country in 2024; no sourc
 
 ### Mali: 3 Established
 
-Mali opened an online land portal in 2026 and its digital cadastre covers Bamako, Kati and several towns; national coverage is not known.
+Mali put its one-stop land window online in 2026 for nine circles and Bamako; national coverage is not known.
 
+- Mali's Ministry of Urban Planning and Housing announced the SIFGUF land platform in service for land-title files in nine circles and the District of Bamako ([source, 2026-12-22](https://www.linfodrome.com/international/129119-mali-le-guichet-unique-du-foncier-desormais-en-ligne-suivez-votre-titre-a-distance)).
+- Users in nine circles and the District of Bamako can apply for a land title and follow the file online through SIFGUF, according to the ministry's announcement ([source, 2026-12-22](https://www.linfodrome.com/international/129119-mali-le-guichet-unique-du-foncier-desormais-en-ligne-suivez-votre-titre-a-distance)).
 - The Maliweb review of the Transition's land reforms says a unique cadastral number (NINACAD) has been given to over 1.5 million parcels in Bamako's six communes, Kati cercle and several towns, and the digitised documents module MoDoNum was updated at the land conservatories of Bamako and Kati ([source, 2026-07-21](https://www.maliweb.net/habitationsparcelles/gestion-fonciere-et-domaniale-le-bilan-des-reformes-phares-de-la-transition-3118561.html)).
 - The DGDC portal launched on 19 November 2026 lets users consult land-publicity notices, search public cadastral information and submit and track applications online, per the minister's launch speech ([source, 2026-11-19](https://www.maliweb.net/immobilierdomaines-fonciers/abdoulaye-imrane-toure-sur-la-modernisation-de-ladministration-3121975.html)).
 

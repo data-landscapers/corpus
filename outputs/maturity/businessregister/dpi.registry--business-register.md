@@ -1,6 +1,6 @@
 # Business register: business register
 
-*As at 2026-10-18.*
+*As at 2026-12-23.*
 
 ## The norm
 
@@ -32,9 +32,10 @@ The African Union's Digital Transformation Strategy asks for an electronic busin
 
 ### Algeria: 4 Operating
 
-A firm's registration number served the tax authority too in 2026; no source found reports a record of beneficial owners.
+A firm's registration number served the tax authority too in 2026; beneficial owners were still being confirmed for the public register.
 
 - The CNRC says the single registration gives the firm a common identification number, issued within three days of approval by CNRC, the tax directorate (DGI), CNAS, CASNOS and ONS ([source, 2026-10-17](https://sidjilcom-entreprise.cnrc.dz/acceuil)).
+- Algeria's National Centre of the Commercial Register announced an online feature on SIDJILCOM for legal persons to confirm their beneficial-owner information under executive decree 26-163 of 20 April 2026 on the public register of beneficial owners, and extended the confirmation deadline to 31 January 2027 ([source, 2026-12-22](https://news.radioalgerie.dz/fr/node/102109)).
 
 ### Cote d'Ivoire: 4 Operating
 

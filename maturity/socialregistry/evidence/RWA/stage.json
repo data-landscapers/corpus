@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "social",
-      "stage": "4",
+      "stage": "5",
       "registry": "inservice",
       "programmes": "several",
-      "linked": "linked",
+      "linked": "linked;paid",
       "cap": "",
       "flags": "",
-      "stage_sources": "RWA-004;RWA-003",
-      "gaps": "No source found says a programme drawing on Imibereho pays benefits digitally.",
-      "note": "Rebuild: Imibereho is linked to ID (RWA-004) and serves safety nets and health insurance (RWA-003), so 4; no digital payment fact, so not 5, though the shared counter reads 5.",
-      "as_at": "2026-11-13"
+      "stage_sources": "RWA-004;RWA-003;RWA-012;RWA-013;RWA-014",
+      "gaps": "Nothing on the five questions.",
+      "note": "Imibereho is linked to ID (RWA-004, RWA-013) and serves several programmes (RWA-003). Government co-funded cash transfers select families from it and are sent by mobile money (RWA-014), to more than 100,000 families in 2026, so 5.",
+      "as_at": "2026-12-23"
     }
   ]
 }

@@ -15,3 +15,5 @@
 {"n": 57, "slug": "2026-11-19-xaf-isoc-pulse-beyond-ixp-counts", "facts": [{"sub_indicator": "exchange", "aspect": "exchange", "value": "service", "fact": "Internet Society Pulse says Mozambique recorded gains in reported IXP memberships and coverage between March 2019 and March 2026 without a rise in its reported IXP count, which shows networks as members of a reported exchange.", "as_of": "2026-03", "date_precision": "month", "system": "", "class": "exchange"}], "systems": [], "note": ""}
 {"n": 60, "slug": "2026-12-02-mozambique-launches-system-to-audit-mobile-tariffs", "facts": [], "systems": [], "note": "The document is about a regulator's tariff audit system and says nothing of exchange points."}
 {"n": 63, "slug": "2026-12-07-moz-intic-digital-civic-space-debate", "facts": [], "systems": [], "note": "No exchange point mentioned."}
+{"n": 66, "slug": "2026-12-21-mozambique-begins-national-roaming-trials", "facts": [], "systems": [], "note": "Nothing on an internet exchange point."}
+{"n": 67, "slug": "2026-12-07-moz-incm-5g-4g-towers-rural-connectivity-targets", "facts": [], "systems": [], "note": "No exchange point is mentioned."}

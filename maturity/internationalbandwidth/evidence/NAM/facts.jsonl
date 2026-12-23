@@ -35,3 +35,4 @@
 {"n": 109, "slug": "2026-12-10-nam-mtc-adds-satellite-capacity-through-q-kon", "facts": [], "systems": [], "note": "Satellite backhaul inside the country only; no international fibre route is stated."}
 {"n": 112, "slug": "2026-12-14-nam-oryx-fibre-n100m-560km-wholesale", "facts": [{"sub_indicator": "routes", "aspect": "routes", "value": "two", "fact": "The Brief reports that Namibia's international internet capacity is supported by the WACS and Equiano submarine cables, both landing at Swakopmund.", "as_of": "2026-12-14", "date_precision": "day", "system": "WACS and Equiano", "class": "route"}], "systems": [], "note": ""}
 {"n": 115, "slug": "2026-06-08-allafrica-namibia-telecom-given-four-months-to-fix-network-problems", "facts": [], "systems": [], "note": "Improving international connectivity is mentioned with no route named."}
+{"n": 116, "slug": "2026-10-01-2026-iiag-scorecard-namibia", "facts": [], "systems": [], "note": "No fibre route stated."}

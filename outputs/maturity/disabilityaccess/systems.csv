@@ -13,6 +13,8 @@ DJI,Loi n°151/AN/22/8ème L,Djibouti,accessibility,,Présidence de la Républiq
 DJI,Agence Nationale des Personnes Handicapées (ANPH),Djibouti,other,,Government of Djibouti,,2022-07-18-dji-natlex-loi-151-personnes-handicapees
 DJI,Djiboutian sign language dictionary app,Djibouti,accessibility,,Agence Nationale des Personnes Handicapees,,2024-07-03-dji-anph-mieux-comprendre-l-usage-et-la-connaissance-des-langues-des-signe
 DJI,Mobile ID,DJI,accessibility,,ANPH,,2024-10-01-dji-note-conceptuelle-lancement-du-mobile-id
+DJI,SIGPH,Djibouti,accessibility,,ANPH,,2026-12-22-dji-fajo-anph-journal-officiel-accessible
+DJI,APPSIGNE,Djibouti,accessibility,,ANPH,,2026-12-22-dji-fajo-anph-journal-officiel-accessible
 EGY,الإتاحة الرقمية on mot.gov.eg,Egypt,accessibility,website,Ministry of Transport,national,2026-09-17-egy-youm7-transport-ministry-digital-accessibility
 EGY,Presidential initiative on digital accessibility of government websites,Egypt,accessibility,,National Academy of IT for Persons with Disabilities (MCIT),national,2026-08-04-egypt-mcit-website-accessibility-tools
 EGY,NTRA sign language video-call complaint service,Egypt,accessibility,website,NTRA,national,2024-12-04-tra-ntra-mobile-ewallet-people-of-determination
@@ -27,6 +29,7 @@ EGY,Egyptian National Charter and Guidelines for Responsible AI for Children,Egy
 ETH,Minch 6768,Ethiopia,other,toll-free IVR and mobile app,Ethio telecom with ECDD,,2025-05-13-ethio-telecom-disability-inclusion
 ETH,telebirr,Ethiopia,other,"IVR, USSD and app with voice-command",Ethio telecom,,2025-05-13-ethio-telecom-disability-inclusion
 ETH,Ethiopia early warning system,Ethiopia,accessibility,"radio, mobile alerts",Government of Ethiopia,,2025-10-01-eth-from-global-commitment-to-local-action-early-warnings-for-all-shows-re
+ETH,Draft Accessibility and Inclusive Provision of Financial Services to Persons with Disabilities Directive,Ethiopia,other,,National Bank of Ethiopia,,2026-01-01-eth-public-notice
 GHA,Hub for AI and Disability Inclusion (HAIDI),Ghana,other,,"Responsible AI Lab, KNUST",,2026-09-24-africa-ai-disability-data-haidi-addn
 GHA,SignTalk-Gh,Ghana,other,AI Ghanaian Sign Language translation,KNUST Responsible AI Lab,,2026-09-23-gha-knust-signtalk-gh-sign-language-ai
 GHA,Steward Vision Assistant,Ghana,other,AI smart glasses and handheld obstacle device,Private developer,,2026-08-04-steward-vision-assistant-assistive-ai-ghana
@@ -107,6 +110,7 @@ UGA,Kasese ICT Hub,Uganda,accessibility,,National Council for Persons with Disab
 UGA,Kasese ICT Hub,Uganda,accessibility,,National Council for Persons with Disabilities with IDI Uganda,,2026-08-01-new-ict-hub-in-kasese-to-empower-persons-with-disabilities-with-digital-skills
 UGA,ICT4PWD programme,Uganda,accessibility,ICT4PWD Observatory,Uganda Communications Commission (UCUSAF),,2026-02-11-uga-ucc-study-highlights-strong-impact-of-ict4pwd-programme
 UGA,Blind Assistant,Uganda,accessibility,AI text-to-speech app,"local developer, supported by e-Booster Programme",,2026-11-11-uga-itu-pp26-policy-statement-uganda
+UGA,ICT for Persons with Disabilities project,ICT for PWDs (UCC/UCUSAF),accessibility,,UCC,,2026-12-22-uga-ucc-pwd-digital-inclusion
 ZAF,Virecom,South Africa,accessibility,video remote sign language interpreting,"innovator Jabu Blose, funded via TIA",,2025-08-01-zaf-deputy-minister-nomalungelo-gina-on-innovations-to-assist-people-with
 ZMB,Inclusive ICT Support Programme,Zambia,accessibility,,ZICTA,,2025-09-01-zicta-uasf-copperbelt-northwestern
 ZMB,FISP e-Voucher,Zambia,other,electronic voucher with e-KYC and phone code,Ministry of Agriculture,national,2026-01-28-zambia-fisp-e-voucher-pdu

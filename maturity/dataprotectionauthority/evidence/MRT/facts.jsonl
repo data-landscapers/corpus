@@ -20,3 +20,4 @@
 {"n": 63, "slug": "2025-12-18-worldbank-govtech-dataset-dec2025", "facts": [], "systems": [], "note": "Database record only; its yes is held in evidence.csv.", "claims": {"gtmi-0b2ff5a03f": "nothing: held as MRT-001"}}
 {"n": 66, "slug": "2026-05-07-mrt-crise-en-mauritanie-comment-nouakchott-verrouille-la-dissidence-a-l-er", "facts": [], "systems": [{"system": "APDP", "country_label": "Mauritania", "class": "authority", "platform": "", "owner": "", "tiers": ""}], "note": "A journalist filed a complaint with the APDP; no appointment, ruling or figures stated."}
 {"n": 82, "slug": "2025-11-01-mrt-agenda-national-de-transformation-numerique-2030-projet-document-de-di", "facts": [], "systems": [], "note": "The APD is only listed as a stakeholder; its law or appointment is not stated."}
+{"n": 84, "slug": "2026-10-01-2026-iiag-scorecard-mauritania", "facts": [], "systems": [], "note": "Index scores only; no authority."}

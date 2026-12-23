@@ -1,19 +1,19 @@
 {
- "iso3": "TUN",
- "cells": [
-  {
-   "sub_indicator": "system",
-   "stage": "3",
-   "law": "in-force",
-   "treaty": "signed",
-   "authority": "appointed",
-   "practice": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "TUN-012;TUN-006",
-   "gaps": "No source dated in the last three years shows an appointed authority registering organisations, taking breach reports, issuing guidance or inspecting.",
-   "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py.",
-   "as_at": "2026-10-17"
-  }
- ]
+  "iso3": "TUN",
+  "cells": [
+    {
+      "sub_indicator": "system",
+      "stage": "3",
+      "law": "in-force",
+      "treaty": "signed",
+      "authority": "appointed",
+      "practice": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "TUN-012;TUN-006",
+      "gaps": "No source dated in the last three years shows an appointed authority registering organisations, taking breach reports, issuing guidance or inspecting.",
+      "note": "Stage 4c: a jurist wrote in December 2026 that the authority members' mandate expired in April 2024 (TUN-019). No source says all the members have left, and later sources still name the authority, so the appointment stands and stage 3 holds, as in the authority study.",
+      "as_at": "2026-12-23"
+    }
+  ]
 }

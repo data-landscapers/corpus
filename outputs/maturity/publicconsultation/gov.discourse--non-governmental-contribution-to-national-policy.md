@@ -22,11 +22,11 @@ The African Charter on Democracy, Elections and Governance, Articles 12, 27 and 
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 2 |
-| 3 Established | 8 |
-| 2 Nascent | 36 |
+| 3 Established | 10 |
+| 2 Nascent | 35 |
 | 1 Absent | 1 |
 | Unplaced | 1 |
-| No evidence | 6 |
+| No evidence | 5 |
 
 ## Countries
 
@@ -45,6 +45,13 @@ In 2026 the telecoms regulator consulted on satellite guidelines under its 2009 
 - The LTA states it ran the consultation on the draft Satellite Communications Guidelines in accordance with its published Guidelines for Consultation Process of 2009 ([source, 2026-02-23](https://lta.gov.lr/wp-content/uploads/2026/03/CONSULTATION-DOCUMENT-SATELLITE-COMMUNICATIONS-GUIDELINES-FINAL-COPY.pdf)).
 - The LTA says the consultation on the Satellite Communications Guidelines was conducted under Part III, Section 11(4) of the Telecommunications Act of 2007 and the Consultation Process Guidelines for LTA Rules, Orders and Regulations, 2009 ([source, 2026-02-23](https://www.liberianobserver.com/news/lta-signs-new-satellite-framework-targets-digital-access-across-liberia/article_e178022e-dcdf-47e5-a31b-9abefbb594c2.html)).
 - The LTA published a Consultation Report on 2026-04-03 detailing its responses to written stakeholder submissions, and says the final Satellite Communications Guidelines incorporate comments received, for example keeping the five-year NGSO landing-rights term while dropping a seven-day ESIM notice requirement ([source, 2026-04-03](https://www.liberianobserver.com/news/lta-signs-new-satellite-framework-targets-digital-access-across-liberia/article_e178022e-dcdf-47e5-a31b-9abefbb594c2.html)).
+
+### Cape Verde: 3 Established
+
+The regulator approved a report on its consultation on trust service rules in 2025; no rule requiring consultation has been found.
+
+- ARME says it approved on 19 February 2025 the preamble report of the public consultation on the draft trust service regulations ([source, 2025-02-19](https://www.arme.cv/index.php/noticia-geral/1183-arme-aprova-relatorio-de-consulta-publica-sobre-regulamentacao-de-regras-tecnicas-e-de-seguranca-para-servicos-de-confianca)).
+- ARME says its draft regulations on technical and security rules for trust service provision were open to public consultation for 30 days from 26 December 2024 to 26 January 2025 ([source, 2024-12-26](https://www.arme.cv/index.php/noticia-geral/1183-arme-aprova-relatorio-de-consulta-publica-sobre-regulamentacao-de-regras-tecnicas-e-de-seguranca-para-servicos-de-confianca)).
 
 ### Cote d'Ivoire: 3 Established
 
@@ -74,6 +81,13 @@ The regulator published its report on a 2026 consultation on spectrum fees, with
 The telecoms regulator consulted on extra mobile spectrum in 2024 and published its response; no rule requiring consultation is known.
 
 - The Information and Communication Technologies Authority lists a published "Response to Consultation Paper on making available additional Spectrum for IMT" dated 7 November 2024, following its consultation paper of 23 August 2024 ([source, 2024-11-07](https://www.icta.mu/public-consultations/)).
+
+### Niger: 3 Established
+
+The telecoms regulator published a summary of its 2025 spectrum consultation; no rule requiring consultation has been found.
+
+- ARCEP published in August 2025 a synthesis of the spectrum reallocation consultation setting out the three operators' answers and comments ([source, 2025-08](https://arcep.ne/wp-content/uploads/2025/08/Synthese-Consultation-publique-Mise-en-oeuvre-de-la-neutralite-technologique-Aout-2025.pdf)).
+- ARCEP put a document on reallocating the 900, 1800 and 2100 MHz bands and on future needs in the 700 MHz and 3.5 GHz bands to public consultation from 1 to 28 July 2025, and received contributions from Celtel Niger, Moov Niger and Niger Telecoms ([source, 2025-07](https://arcep.ne/wp-content/uploads/2025/08/Synthese-Consultation-publique-Mise-en-oeuvre-de-la-neutralite-technologique-Aout-2025.pdf)).
 
 ### Senegal: 3 Established
 
@@ -107,6 +121,7 @@ The telecoms regulator published the responses to its 2026 consultation on value
 Algeria's digital strategy of May 2025 was said to rest on broad consultation, including business; no record of what was said has been found.
 
 - Le Chiffre d'Affaires reports the digital strategy unveiled on 12 May 2025 as the result of broad consultation with ministries, experts, economic operators and digital actors ([source, 2025-05-12](https://lechiffredaffaires.dz/algerie-numerique-2030-une-strategie-ambitieuse-pour-un-virage-digital-inclusif-et-souverain/)).
+- The High Commission for Digitalisation surveyed civil society, experts, public and private economic operators and citizens from June 2024 for the National Digital Transformation Strategy and collected hundreds of proposals, Echorouk reports ([source, 2024-06](https://www.echoroukonline.com/%D9%85%D9%82%D8%AA%D8%B1%D8%AD%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D8%AE%D8%B5%D9%91-%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D9%84)).
 
 ### Angola: 2 Nascent
 
@@ -145,12 +160,6 @@ Government met companies and civil society in 2025 on its national data governan
 The telecommunications ministry put a draft decree on the data protection authority out for public consultation in 2026; no source says what was received.
 
 - OBS-CC says the Ministry of Posts and Telecommunications put a draft decree on the data protection authority among texts submitted to public consultation under PATNUC ([source, 2026-09-14](https://obs-cc.org/gouvernance-donnees-afrique-centrale-apdp/)).
-
-### Cape Verde: 2 Nascent
-
-In August 2026 the regulator opened a public consultation on satellite communications rules; no source found says who answered and whether the answers were published.
-
-- The regulator ARME opened a public consultation on a proposed regulatory framework for satellite communication networks and services, with submissions open until 31 August 2026; the date is the document's publication date, the opening date being unstated ([source, 2026-08-05](https://spaceinafrica.com/2026/08/05/cape-verde-opens-public-consultation-on-new-satellite-communications-regulatory-framework/)).
 
 ### Chad: 2 Nascent
 
@@ -221,6 +230,12 @@ The ministry sent the draft Cybersecurity Bill out for review in August 2026 and
 - The Ministry of Information, Communications, Science, Technology and Innovation circulated the draft Cybersecurity Bill 2026 for stakeholder review in August 2026, and opened a second two-day consultation workshop on it in Maseru on 2026-09-23 with the Lesotho Communications Authority and UNDP, as the Department of Information reports ([source, 2026-08](https://www.gov.ls/development/stakeholders-engage-on-cybersecurity-bill-2026/)).
 - The Lesotho Communications Authority published a public consultation document on proposed amendment rules to its licensing classification and fees rules, 2024 ([source, 2024-10-01](https://lca.org.ls/wp-content/uploads/2024/10/PROPOSED-AMENDMENT-TO-LICENSING-FRAMEWORK_public-consultation-document.pdf)).
 
+### Libya: 2 Nascent
+
+The information authority put a draft digital accessibility policy out for comment in 2024; no report of the comments has been found.
+
+- The General Information Authority put the draft National Digital Accessibility Policy out for public consultation, inviting all interested parties to comment before it is finalised ([source, 2024-06-06](https://www.linkedin.com/posts/abdulbaset-albaour-30a52b127_nationaldigitalaccessibilitypolicy-generalinformationauthority-activity-7204418678941999106-rAL9)).
+
 ### Madagascar: 2 Nascent
 
 The telecoms regulator held a workshop with operators and civil society on a draft spectrum decree in 2024; no source found says what they said.
@@ -259,12 +274,6 @@ The ICT ministry held a public meeting on the draft Cybercrime Bill in February 
 
 - The Windhoek Observer reports that consultations with industry stakeholders on the review of the national broadband framework have been completed, per the 2026/27 budget estimates ([source, 2026-03](https://observer24.com.na/cybercrime-bill-heads-to-parliament/)).
 - The Ministry of Information and Communication Technology held a public stakeholders' engagement in Windhoek on the draft Cybercrime Bill, which drew members of the public ([source, 2026-02-18](https://www.thevillager.com.na/national/2026/cybercrime-bill-in-the-pipeline-for-namibia/)).
-
-### Niger: 2 Nascent
-
-In 2026 the telecoms regulator put its 5G spectrum plan out for public consultation; no source found says whether it published the comments.
-
-- ARCEP, Niger's telecoms regulator, launched a public consultation on 20 July 2026, running to the end of August, on reorganising the spectrum plan for 5G ([source, 2026-07-20](https://developingtelecoms.com/telecom-business/telecom-regulation/20557-niger-kicks-off-public-consultation-on-5g-spectrum-plan.html)).
 
 ### Nigeria: 2 Nascent
 
@@ -370,12 +379,6 @@ Nothing found shows people outside government were asked about a digital law or 
 Not established: Nothing found says people outside government were asked for their views on a digital law or policy, or that they were not.
 
 ### Gabon: No evidence
-
-Nothing found shows people outside government were asked about a digital law or policy, so no stage is set.
-
-Not established: Nothing found says people outside government were asked for their views on a digital law or policy, or that they were not.
-
-### Libya: No evidence
 
 Nothing found shows people outside government were asked about a digital law or policy, so no stage is set.
 

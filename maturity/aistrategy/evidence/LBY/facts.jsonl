@@ -23,3 +23,5 @@
 {"n": 52, "slug": "2026-11-12-lby-zaytuna-media-conference-ai-content-monitoring-guide", "facts": [], "systems": [], "note": "States a media authority drafting an AI-use guide for media, not a national AI strategy."}
 {"n": 54, "slug": "2026-12-05-lby-lana-libya-eu-digital-transformation-ai-cooperation", "facts": [], "systems": [{"system": "National AI Strategy (2026-2030)", "country_label": "Libya", "class": "other", "platform": "", "owner": "Ministry of State for Digital Economy and AI", "tiers": ""}], "note": "The strategy is said only to have been recently launched by the ministry; a ministry launch is not adoption, and no body or funding is stated."}
 {"n": 56, "slug": "2026-12-10-xna-arabembs-responsible-ai-elections", "facts": [], "systems": [], "note": "No AI strategy is mentioned."}
+{"n": 57, "slug": "2026-12-21-lby-labour-ministry-comprehensive-platform-app", "facts": [], "systems": [], "note": "No AI strategy is mentioned."}
+{"n": 58, "slug": "2026-10-01-2026-iiag-scorecard-libya", "facts": [], "systems": [], "note": "Index scorecard: scores and ranks only, not recorded."}

@@ -20,8 +20,8 @@ The African Union's Protocol on Social Protection asks states for a social regis
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 2 |
-| 4 Operating | 18 |
+| 5 Mature | 3 |
+| 4 Operating | 17 |
 | 3 Established | 11 |
 | 2 Nascent | 15 |
 | 1 Absent | 1 |
@@ -44,6 +44,16 @@ In 2026 the social register held 15.65 million people's ID numbers, and its tran
 - NASSCO said the national identification numbers of 15,653,374 individuals had been integrated into the National Social Register by October 2026, and 11,347,989 households had at least one member with a valid NIN in it ([source, 2026-10](https://punchng.com/fg-links-15-6m-nigerians-to-nin-in-social-register/)).
 - The World Bank report says the payment mechanism for the cash transfers drawn from the Social Register is fully digital, with all payments going directly to verified, beneficiary-owned digital accounts backed by biometric identification ([source, 2025-09-03](https://documents1.worldbank.org/curated/en/099090325094525591/txt/P176935-a76b292b-0876-428f-bd15-82f5f0c9fba7.txt)).
 - The humanitarian ministry's website says relief beneficiaries, selected from verified NIN records and the National Social Register, receive a N50,000 grant into a mobile wallet ([source, 2026-11-04](https://punchng.com/how-fg-selects-beneficiaries-for-n50000-relief/)).
+
+### Rwanda: 5 Mature
+
+Programmes drew on the social registry, linked to the national ID, and cash transfers were paid by mobile money, in 2026.
+
+- The World Bank states Rwanda moved to a national digital platform linked to ID and administrative data ([source, 2025-11-19](https://www.worldbank.org/en/results/2025/11/19/social-registries-digital-platforms-inclusive-service-delivery)).
+- The World Bank states the Imibereho registry supports safety nets, economic inclusion, skills and health insurance programmes, with over 11 million people covered by health insurance ([source, 2025-11-19](https://www.worldbank.org/en/results/2025/11/19/social-registries-digital-platforms-inclusive-service-delivery)).
+- GiveDirectly states that Rwanda's social registry Imibereho, used to determine who qualifies for support, covers 97% of the population and can be updated in real time ([source, 2026-12-20](https://www.givedirectly.org/rwanda-national-scale)).
+- GiveDirectly states that Imibereho exchanges information with other government systems, including national ID ([source, 2026-12-20](https://www.givedirectly.org/rwanda-national-scale)).
+- GiveDirectly says it now selects families for its government-co-financed cash transfers, sent by mobile money, from the government's social registry ([source, 2026-12-20](https://www.givedirectly.org/rwanda-national-scale)).
 
 ### Burundi: 4 Operating
 
@@ -137,13 +147,6 @@ Two or more programmes used the social registry in 2026; no source found reports
 
 - The author says the Registre social unifié index is used in targeting beneficiaries of social programmes (plural, unnamed) ([source, 2026-10-12](https://medias24.com/chronique/droits-humains-maroc-defi-espace-numerique/)).
 - The Ministry of Interior document says the RSU is used to improve targeting of social protection programmes (plural) and that the RNP is used by social protection programmes ([source, 2024-10-23](https://aujourdhui.ma/actualite/operation-extension-de-lidentifiant-digital-civil-et-social)).
-
-### Rwanda: 4 Operating
-
-Several programmes drew on the social registry, linked to the national ID, in 2025; whether benefits are paid digitally is not known.
-
-- The World Bank states Rwanda moved to a national digital platform linked to ID and administrative data ([source, 2025-11-19](https://www.worldbank.org/en/results/2025/11/19/social-registries-digital-platforms-inclusive-service-delivery)).
-- The World Bank states the Imibereho registry supports safety nets, economic inclusion, skills and health insurance programmes, with over 11 million people covered by health insurance ([source, 2025-11-19](https://www.worldbank.org/en/results/2025/11/19/social-registries-digital-platforms-inclusive-service-delivery)).
 
 ### Sao Tome and Principe: 4 Operating
 

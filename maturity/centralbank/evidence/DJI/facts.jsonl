@@ -43,3 +43,5 @@
 {"n": 182, "slug": "2026-12-16-dji-paiement-mobile-redevances-routieres-corridor", "facts": [], "systems": [], "note": "Document states nothing on the central bank's role."}
 {"n": 189, "slug": "2026-12-20-dji-fintech-forum-dawaleh-hub-creation-valeur", "facts": [], "systems": [], "note": "Forum coverage only; no service, rule or figure stated."}
 {"n": 190, "slug": "2026-12-21-fintechmagazine-djibouti-fintech-forum", "facts": [], "systems": [], "note": "Forum coverage; no central bank role stated."}
+{"n": 191, "slug": "2026-12-22-dji-meras-santimpay-terminaux-paiement", "facts": [{"sub_indicator": "centralbank", "aspect": "mandate", "value": "licensing", "fact": "La Nation reports that MERAS SARL, a Djiboutian fintech, is authorised by the Central Bank of Djibouti as a payment services provider.", "as_of": "2026-12-22", "date_precision": "day", "system": "Central Bank of Djibouti payment services provider authorisation", "class": "oversight"}], "systems": [], "note": ""}
+{"n": 192, "slug": "2026-10-01-2026-iiag-scorecard-djibouti", "facts": [], "systems": [], "note": "Index scores only; no central bank role."}

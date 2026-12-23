@@ -56,11 +56,12 @@ All public hospitals kept electronic patient records in 2019-20, and a central s
 
 ### Egypt: 3 Established
 
-Electronic records run in 265 primary care centres in six insurance governorates (2026); the share of primary clinics nationally is not known.
+Electronic records run in 268 primary care units in insurance governorates (2026); the share of primary clinics nationally is not known.
 
 *Advancing.*
 
-- Egypt's Healthcare Authority head Ahmed El-Sobky said its health information system (HIS) is operating in 265 primary care centres and units plus 166 service facilities in the first-phase Universal Health Insurance governorates, with lab and radiology results linked to the electronic medical record ([source, 2026-07-22](https://www.almasryalyoum.com/news/details/4321204)).
+- The IDSC report counts 268 digitised primary healthcare units and family medicine centres under the Healthcare Authority by August 2026 ([source, 2026-08](https://egyptian-gazette.com/egypt/egypt-expands-digital-transformation-in-healthcare/)).
+- A Cabinet IDSC report, as reported by the Egyptian Gazette, counts 306 digitised Healthcare Authority facilities in universal health insurance governorates by August 2026: 268 primary healthcare units and family medicine centres and 38 hospitals ([source, 2026-08](https://egyptian-gazette.com/egypt/egypt-expands-digital-transformation-in-healthcare/)).
 - The Egypt Healthcare Authority said on 19 August 2024 that it runs a unified electronic medical record for patients in the governorates where the Universal Health Insurance System applies, with nearly 4.5 million electronic health files created, 42 million electronic prescriptions issued and electronic referral from primary healthcare units and centres to higher levels; its primary healthcare centres and units there are fully digitised and its hospitals work on a fully computerised system. The hospital tier is not distinguished and the statement covers only those governorates ([source, 2024-08-19](https://eha.gov.eg/en/news/highlights-transformation/)).
 - CIPIT's 2025 continental report states that Egypt has deployed AI-driven electronic health record systems, using large biomedical language models to assist record-keeping, diagnostics and treatment planning in public hospitals, citing an arXiv paper; it gives no count of hospitals, does not distinguish the hospital tier and gives no date, so the document's published date is used ([source, 2025-06-25](https://aiconference.cipit.org/documents/the-state-of-ai-in-africa-report.pdf)).
 

@@ -22,3 +22,4 @@ EGY,HIS,Health Information System (Egypt Healthcare Authority),emr,,Egypt Health
 EGY,LIS,"Laboratory information system, 299 facilities",single-function,,Egypt Healthcare Authority,,2026-07-22-egy-265
 EGY,RIS/PACS,"Radiology information and archiving, 94 facilities",single-function,,Egypt Healthcare Authority,,2026-07-22-egy-265
 EGY,Unified digital platform (Health Care Authority),Egypt,emr,,Health Care Authority,,2026-11-10-egy-cairo-ict-digital-records-medical-ai-panel
+EGY,Healthcare Authority electronic medical record system,electronic medical record system,emr,,Egypt Healthcare Authority,T2;T3;T4,2026-12-22-egy-idsc-health-information-exchange-unified-records

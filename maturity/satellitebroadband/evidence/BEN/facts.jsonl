@@ -13,3 +13,4 @@
 {"n": 59, "slug": "2026-12-02-xaf-starlink-s-expansion-across-30-african-countries-sparks-debate-over-digital-sove", "facts": [], "systems": [], "note": "Benin is listed only on Starlink's service map, which does not state a licence or sale."}
 {"n": 62, "slug": "2026-12-04-ben-meteo-benin-image-satellitaire", "facts": [], "systems": [], "note": "Nothing on satellite internet."}
 {"n": 63, "slug": "2026-12-17-ben-sbin-partial-outage", "facts": [], "systems": [{"system": "Starlink", "country_label": "Benin", "class": "satellite", "platform": "Starlink", "owner": "", "tiers": ""}], "note": "Lists Starlink with an estimated 1.8% share of users, but states nothing on licensing or sale."}
+{"n": 64, "slug": "2026-10-01-2026-iiag-scorecard-benin", "facts": [], "systems": [], "note": "Index scorecard: scores and ranks only, not recorded."}

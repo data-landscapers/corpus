@@ -32,6 +32,7 @@ BDI,Central Bank data center,,other,,Central Bank of Burundi,,2020-01-01-world-b
 BDI,Presidency data center,,other,,Presidency,,2020-01-01-world-bank-burundi-digital-economy-assessment
 BDI,Ministry of Health data center (PNDIS II plan),,other,,Ministry of Health,,2020-01-01-world-bank-burundi-digital-economy-assessment
 BDI,National data center (PAFEN),BDI,other,,,,2026-03-27-world-bank-reviews-burundi-pafen-reform-program
+BDI,SETIC hosting infrastructure,Burundi,other,,SETIC,,2026-12-07-bdi-wb-op00477452-pafen-setic-hosting-rfb
 BEN,MTN Data Center,MTN Data Center,datacentre,,MTN Bénin,,2023-09-27-data-center-mtn-benin
 BEN,MTN Data Center,service data center,datacentre,,MTN Bénin,,2019-06-17-mtn-benin-lance-son-service-data-center-ciomag
 BEN,Isocel Telecom Data Center,data center neutre,datacentre,,Isocel Telecom,,2015-07-01-isocel-data-center-pour-la-sauvegarde-de-vos-donnees-numeriques
@@ -294,6 +295,7 @@ DZA,Centre national de reprise informatique,Algeria,other,,Haut-Commissariat a l
 DZA,Icosnet data centres (Algiers and Oran),datacenters à Alger et Oran,datacentre,,Icosnet,,2026-04-27-dza-icosnet-lance-gpu-as-a-service-l-algerie-entre-dans-l-ere-du-calcul-ha
 DZA,"Centre de données dédié à l'intelligence artificielle, Oran",Algeria,datacentre,,,,2026-12-14-dza-echo-souverainete-numerique-centres-de-donnees
 DZA,Algerian National Center for Digital Services,Algeria,other,,government,,2026-12-15-dza-benmouloud-apn-digital-transformation
+DZA,Ayrad,Algeria,other,sovereign cloud,Ayrad,,2026-12-17-xaf-agis-algiers-ai-sovereignty-cloud-cost
 EGY,Telecom Egypt Regional Data Hub (RDH1),RDH1,datacentre,,Telecom Egypt,,2026-08-28-fintechgate-telecom-egypt-rdh2-data-centre
 EGY,Telecom Egypt Regional Data Hub (RDH2),RDH2,other,,Telecom Egypt,"Uptime Tier III design certificate, Nov 2024; not yet in service",2026-08-28-fintechgate-telecom-egypt-rdh2-data-centre
 EGY,Telecom Egypt Regional Data Center Hub (RDH),RDH,datacentre,,Telecom Egypt,,2026-07-17-telecom-egypt-cancels-helios-data-center-stake-sale
@@ -892,6 +894,7 @@ NGA,"AFRIDATA data centres (Lagos and Delta, proposed)",AFRIDATA,other,,,,2026-1
 NGA,OADC Lagos campus,Nigeria,datacentre,carrier-neutral facility,Open Access Data Centres,Tier III,2026-04-21-cod-uca-and-oadc-strengthens-digital-sovereignty-across-africa
 NGA,Rack Centre,Nigeria,datacentre,,,,2026-11-05-nga-nigeria-is-building-for-the-ai-boom-customers-are-slower-to-arrive
 NGA,Kasi Cloud Datacenters Lekki campus,Nigeria,datacentre,,,,2026-11-05-nga-nigeria-is-building-for-the-ai-boom-customers-are-slower-to-arrive
+NGA,Kasi Cloud LOS1,Nigeria,datacentre,,Kasi Cloud,,2026-12-18-nga-kasi-cloud-los1-initial-capacity
 RWA,Africa Data Centres,,other,,,,2026-01-01-xalam-rwanda-data-center-market-briefing
 RWA,PAIX,,other,,,,2026-01-01-xalam-rwanda-data-center-market-briefing
 RWA,Horus Labs GPU cluster,,other,,,,2026-01-01-xalam-rwanda-data-center-market-briefing
@@ -899,6 +902,7 @@ RWA,Africa Data Centres,,other,,,,2025-07-01-data-center-market-brief-rwanda
 RWA,PAIX,,other,,,,2025-07-01-data-center-market-brief-rwanda
 RWA,TrAC data centre colocation,,datacentre,,TransAfrica Communications (TrAC),,2025-07-01-aka-partners-trac-connecting-communities-press-release
 RWA,National Data Center (NDC),National Data Center,other,,Government of Rwanda,,2025-01-01-minict-rwanda-ict-sector-strategic-plan-2024-2029
+RWA,Mwulire teleport,Mwulire satellite ground station,other,,,,2026-12-21-rwa-satellite-data-strategic-partnerships-drive-rwandas-space-sector-growt
 SDN,Sudani core data centre,core data center,datacentre,,Sudani,,2026-01-07-port-sudan-digital-lifeline-cgtn
 SDN,Sudani Tier-4 data centre,Tier-4 data center,datacentre,,Sudani,Tier IV,2026-01-07-port-sudan-digital-lifeline-cgtn
 SDN,Khartoum State data centre,مركز بيانات الدولة في ولاية الخرطوم,datacentre,"cloud computing, data protection, AI application support",Ministry of Digital Transformation and Communications,,2025-10-10-khartoum-state-data-centre-restored-and-operational
@@ -913,6 +917,8 @@ SDN,Tax Authority Tower data center,Tax Authority data center,other,,Sudan Taxat
 SDN,Red Sea University data centre,Sudan,other,,Red Sea University,,2024-08-23-sdn-sudren-university-network-restored-from-red-sea-university
 SDN,State data centre,State data centre (Khartoum),other,,Ministry of Digital Transformation and Communications,,2025-10-13-sdn-cabinet-approves-cybercrime-amendment-state-data-centre-restored
 SDN,Tax and customs data centre,مركز بيانات خاص بالضرائب والجمارك,other,,state,,2026-12-08-sdn-tax-chamber-baladna-einvoicing-2027-budget
+SDN,Sudan Customs data centre,Sudan,other,,Sudan Customs,,2026-05-24-sdn-sudan-customs-war-resilience-digital-transformation
+SDN,"Sudani temporary data centre, Port Sudan",Sudan,other,,Sudani (government-owned),,2024-02-12-sdn-sudan-internet-partially-restored
 SEN,STELLARIX Senegal data centre,STELLARIX Senegal,datacentre,,STELLARIX (AXIAN Group),,2026-10-02-sen-techafricanews-stellarix-data-centre-expansion
 SEN,"STELLARIX Senegal data centre, Diamniadio",datacenter tiers 3 Stellarix,datacentre,,Stellarix Senegal (Axian),,2025-10-27-aps-stellarix-senegal-datacenter-diamniadio
 SEN,Senegal Numerique and Senegal Connect government facilities,,other,,Senegal Numerique (ex-ADIE); Senegal Connect,,2025-07-01-xalam-d4d-data-centre-market-brief-senegal-2025

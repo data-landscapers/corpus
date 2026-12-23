@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "eparticipation",
-      "stage": "no evidence",
-      "online": "",
+      "stage": "2",
+      "online": "asked",
       "published": "",
       "required": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found says whether the public takes part in making policy online.",
-      "note": "Reassessed 2026-11-03: no row on this sub-indicator is held, so no stage is set.",
-      "as_at": "2026-12-22"
+      "stage_sources": "LSO-001",
+      "gaps": "No source found since October 2023 shows a portal taking comments online on more than one draft.",
+      "note": "The finance ministry asked on the government website for views by email on a proposed accident fund policy in July 2026. No portal taking comments online is shown.",
+      "as_at": "2026-12-23"
     }
   ]
 }

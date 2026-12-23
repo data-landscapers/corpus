@@ -19,3 +19,4 @@
 {"n": 98, "slug": "2026-01-01-tza-open-data-tools-and-compute", "facts": [], "systems": [{"system": "AfriAI Lab open datasets", "country_label": "Tanzania (https://afriailab.udom.ac.tz/resources/)", "class": "other", "platform": "Data in Brief", "owner": "AfriAI Lab, University of Dodoma", "tiers": ""}], "note": "A university lab's research datasets; the page does not state that the publisher is a public body, and gives no licence."}
 {"n": 101, "slug": "2026-07-01-tza-unhcr-tanzania-operational-update-july-2026", "facts": [], "systems": [], "note": "Only the UNHCR data portal, an international body's."}
 {"n": 103, "slug": "2026-12-15-google-org-cultureseeds-ai-evaluations", "facts": [], "systems": [], "note": "No public body publishing data for download is stated."}
+{"n": 110, "slug": "2026-10-01-2026-iiag-scorecard-tanzania", "facts": [], "systems": [], "note": "IIAG index scores only; no downloadable government data stated"}

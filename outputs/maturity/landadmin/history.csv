@@ -98,3 +98,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-12,ZMB,dpi.mis--land,fact,unplaced,3,ZMB-002;ZMB-003,"ZILAS processes land documents online (March 2025) and replaced ZILMIS (2026): in service, so stage 3."
 2026-12-13,CAF,dpi.mis--land,fact,no evidence,2,CAF-001,"A framework agreement signed with the company Amini in September 2026 covers digitising the land cadastre, with a scoping mission due from January 2027. No system is yet in service."
 2026-12-20,GAB,dpi.mis--land,fact,no evidence,2,GAB-001,"Gabon's Ministry of Housing signed a memorandum in September 2026 for a land and cadastral database and held talks in December 2026 on linking land systems. The cell moves from no evidence to stage 2, a system under way."
+2026-12-23,MLI,dpi.mis--land,fact,2,3,MLI-002,"Mali's one-stop land window, announced in service in December 2026, takes and tracks land-title applications online in nine circles and Bamako."

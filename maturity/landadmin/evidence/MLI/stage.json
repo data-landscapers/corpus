@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "landmis",
-      "stage": "2",
-      "system": "underway",
+      "stage": "3",
+      "system": "inservice",
       "joined": "",
       "tax": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MLI-001",
-      "gaps": "No source in the last three years says land transactions are processed in a system in service.",
-      "note": "A 2026 peer-reviewed article describes SPRDF's NINACAD programme digitising Mali's parcels, with an online portal and survey campaigns, so stage 2, dated by the source.",
-      "as_at": "2026-11-11"
+      "stage_sources": "MLI-002",
+      "gaps": "No source found says the land window is joined to survey maps or valuation, or that land tax is paid through it.",
+      "note": "The ministry's SIFGUF window, in service in nine circles and Bamako in December 2026, takes and tracks land-title applications, so stage 3; no join with maps or valuation is shown.",
+      "as_at": "2026-12-23"
     }
   ]
 }

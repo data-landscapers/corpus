@@ -94,3 +94,8 @@
 {"n": 251, "slug": "2026-12-18-xaf-orf-ai-diffusion-india-africa", "facts": [], "systems": [], "note": "No government use of AI stated."}
 {"n": 252, "slug": "2025-03-06-mwi-sadc-strengthen-the-implementation-of-e-certificate-of-origin-to-facil", "facts": [], "systems": [], "note": "No government use of AI stated."}
 {"n": 257, "slug": "2026-12-18-moz-mozambique-10-year-digital-plan-14-commitments", "facts": [], "systems": [], "note": "Nothing the study asks is stated."}
+{"n": 259, "slug": "2026-12-21-meatechwatch-waico-council-african-founders", "facts": [], "systems": [], "note": "No government AI use stated."}
+{"n": 260, "slug": "2026-12-21-the-children-southern-africa-must-listen-to", "facts": [], "systems": [], "note": "No government use of AI stated."}
+{"n": 262, "slug": "2026-12-22-integrity-ola-produtor-ia-agricultura", "facts": [], "systems": [{"system": "Olá Produtor", "country_label": "Mozambique", "class": "other", "platform": "PROSPERA", "owner": "Government of Mozambique", "tiers": ""}], "note": "The only AI item is a farm advisory service in the agriculture sector, with no tender, pilot or test stated."}
+{"n": 263, "slug": "2026-12-04-moz-parlamento-digital-ar-vai-criar-tv-e-adoptar-ia-ate-2035", "facts": [], "systems": [], "note": "AI in parliament is only planned to 2035; nothing tendered, piloted or in service."}
+{"n": 264, "slug": "2026-04-28-moz-plataforma-cidadao-participa-quer-aproximar-cidadaos-das-decisoes-publ", "facts": [], "systems": [], "note": "A civil-society WhatsApp chatbot with no AI stated and no government user."}

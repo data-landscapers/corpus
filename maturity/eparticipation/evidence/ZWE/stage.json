@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "eparticipation",
-      "stage": "unplaced",
-      "online": "",
+      "stage": "2",
+      "online": "asked",
       "published": "",
       "required": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Mutare City Council took budget views online in 2026, but one city does not carry the country; nothing found says a ministry, parliament or regulator has asked the public for views online.",
-      "note": "Stage 4c 2026-11-12: ZWE-001 shows one city council consulting online on its budget (2026), which does not carry the country, so no rung is set.",
-      "as_at": "2026-12-22"
+      "stage_sources": "ZWE-002",
+      "gaps": "No source found since October 2023 shows a portal taking comments online on more than one draft.",
+      "note": "The environment agency and ministry released a draft national environmental plan online for comment by email in December 2025. No portal taking comments online is shown.",
+      "as_at": "2026-12-23"
     }
   ]
 }

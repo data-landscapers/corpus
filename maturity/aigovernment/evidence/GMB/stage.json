@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "govai",
-      "stage": "3",
+      "stage": "4",
       "use": "inservice",
-      "bodies": "",
+      "bodies": "several",
       "rules": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GMB-002",
-      "gaps": "No source found since October 2023 says AI is in service in two or more government bodies.",
-      "note": "Reassessed 2026-11-24: the Information Ministry's AI fact-checking line is in service. UNDP's e-Monitor Plus, launched in October 2026 with the electoral commission, is UNDP's platform and not shown as the commission's own, so one body and not stage 4.",
-      "as_at": "2026-11-24"
+      "stage_sources": "GMB-002;GMB-004",
+      "gaps": "No source found since October 2023 says the government has issued rules or a register for its own use of AI.",
+      "note": "The National Assembly's AI transcription (2025) and the Information Ministry's fact-checking line (2026) are two government bodies, a parliament counting as one, so stage 4; no rules or register, so not 5.",
+      "as_at": "2026-12-23"
     }
   ]
 }

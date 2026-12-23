@@ -4,8 +4,8 @@ EGY,hmis,tiers,coverage,,,,,nothing found
 EGY,hmis,digitised,coverage,district,2025,EGY-008,,
 EGY,hmis,last12,qualifier,,,,,nothing found
 EGY,hmis,clinics,coverage,,,,,nothing found
-EGY,emr,governance,qualifier,owner:ministry;plan:current;finance:not-stated,2026-09-14,EGY-002;EGY-012;EGY-013,EGY-011=owner:ministry,
-EGY,emr,tiers,coverage,T1;T2;T3;T4,2025-06-25,EGY-007;EGY-009,,
+EGY,emr,governance,qualifier,owner:ministry;plan:current;finance:not-stated,2026-12-22,EGY-002;EGY-012;EGY-019,EGY-013=owner:ministry;EGY-011=owner:ministry,
+EGY,emr,tiers,coverage,T1;T2;T3;T4,2026-08,EGY-007;EGY-009;EGY-017,,
 EGY,emr,digitised,coverage,shared,2026-11-09,EGY-016,EGY-014=paper,
-EGY,emr,last12,qualifier,advancing,2026-09-14,EGY-001,,
-EGY,emr,clinics,coverage,share:100%,2024-08-19,EGY-010,EGY-015=count:265;EGY-006=pilot,
+EGY,emr,last12,qualifier,advancing,2026-09-14,EGY-001;EGY-020,,
+EGY,emr,clinics,coverage,share:100%,2024-08-19,EGY-010,EGY-018=count:268;EGY-015=count:265;EGY-006=pilot,

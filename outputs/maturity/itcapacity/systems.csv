@@ -20,6 +20,7 @@ BEN,Progicom,Progicom,staff,,Mairie de Dassa-Zoumè,,2026-11-09-ben-numerique-da
 BEN,State data centre (ASIN),BEN,staff,,ASIN,,2026-08-24-ben-souverainete-tech-comment-la-sbin-s-est-fait-evincer-d-un-contrat-cle
 BEN,XROAD BJ,XROAD BJ,staff,X-Road via UXP,ASIN,,2026-08-12-ben-how-did-you-manage-to-connect-an-entire-state
 BEN,oju,oju,staff,open source,bjCSIRT,national,2025-07-31-ben-oju-plateforme-de-surveillance-concue-au-sein-de-bjcsirt
+BEN,Agence des systèmes d'information et du numérique (ASIN),Benin,other,,government,,2026-12-16-ben-unhcr-inclusion-numerique-refugies
 BFA,Bondoo,BFA,staff,,ANPTIC,,2024-01-30-anptic-nos-realisations
 BFA,TAWALE,BFA,staff,,ANPTIC,,2024-01-30-anptic-nos-realisations
 BFA,TOUMNANA (SIGED),BFA,staff,,ANPTIC,,2024-01-30-anptic-nos-realisations
@@ -101,6 +102,8 @@ COD,Portail numérique du Ministère du Portefeuille,Portail du Ministère du Po
 COD,Cloud souverain,RDC,other,,Government,,2026-12-12-cod-kibassa-formation-cloud-souverain
 COD,Plenum,DR Congo,other,,National Assembly,,2026-12-16-cod-assemblee-nationale-780-ordinateurs-ptn
 COD,Plenum,DR Congo,other,,National Assembly,,2026-12-16-cod-assemblee-nationale-aime-boji-engage-lassemblee-nationale-su
+COD,Logirad,Logirad integrated revenue management platform (DGRAD),other,,DGRAD,,2026-12-22-cod-dgrad-logirad-recettes-2026
+COD,Logirad,Logirad (DGRAD non-tax revenue software),other,,DGRAD,,2026-12-21-cod-acp-dgrad-lualaba-logirad-centre
 COG,portail e-douanes,e-douanes,other,,Direction générale des douanes et des droits indirects,,2019-02-08-dsi-douaniers-operateurs-sensibilises-e-douanes-dpi
 COG,Déclaration préalable à l'importation (DPI),DPI,other,,Direction générale des douanes et des droits indirects,,2019-02-08-dsi-douaniers-operateurs-sensibilises-e-douanes-dpi
 COG,gouvernement.cg,Congo,other,,Aden,,2024-12-30-cog-adiac-aden-documents-cadres
@@ -250,6 +253,7 @@ GAB,SIGRH,SIGRH,other,,Ministère de la Fonction Publique et du Renforcement des
 GAB,Système Intégré de Gestion des Ressources Humaines (SIGRH),SIGRH,other,,Ministère de la Fonction Publique et du Renforcement des Capacités,,2026-11-19-gab-gabon-digital-sigrh-midterm-review
 GAB,Système intégré de gestion des ressources humaines (SIGRH),SIGRH,other,,Ministère de la Fonction publique et du Renforcement des capacités,,2026-10-26-gab-fonction-publique-5-38-milliards-de-fcfa-pour-accelerer-la-modernisation-en-2027
 GAB,Infrastructure de Gestion de Clés Publiques (PKI),PKI of ANINF,staff,,ANINF,,2024-04-15-gab-cnie-le-president-de-la-republique-obtient-son-numero-d-identification
+GAB,Fichier Unique de Référence (FUR),"FUR, maintained by the civil service ministry's IT directorate",staff,,Ministère de la Fonction publique,,2026-12-21-gab-fonction-publique-fichier-unique-reference-optimisation
 GHA,Ghana Electronic Document Wallet (GEDW),Ghana Electronic Document Wallet Ecosystem,other,PKI-based digital credential layer,National Information Technology Agency (NITA),,2026-06-26-nita-gedw-stakeholder-engagement
 GHA,National Identification System,National Identification System (Ghana Card),staff,,National Identification Authority,,2025-09-21-nia-threatens-service-cut-gra-nhia-passport-debt
 GHA,National Identification System,"National Identification System (Ghana Card, National Identity Register)",staff,,National Identification Authority,,2021-10-05-nia-about-us-mandate-act-707
@@ -732,6 +736,7 @@ ZMB,Smart Office Management System,Smart Office Management System,staff,shared c
 ZMB,Government Service Bus,Government Service Bus,staff,,,,2026-12-11-zmb-zema-fully-digital-service-platform
 ZMB,eZEMA,eZEMA,other,Government Service Bus,Zambia Environmental Management Agency,,2026-12-13-zmb-zema-ezema-revenue-target-2027
 ZMB,Zambia Immigration Management System,Zambia Immigration Management System (ZIMS),other,,,,2026-12-12-zmb-zcsa-statement-immigration-system-security
+ZMB,TaxOnline 2,TaxOnline 2 (locally developed; developer not named),other,,Zambia Revenue Authority,,2026-12-20-zmb-home-grown-digital-solutions
 ZWE,ZRP ICT infrastructure,ZRP ICT infrastructure,staff,,Zimbabwe Republic Police ICT Directorate,,2024-03-14-zwe-zrp-support-sections-ict-directorate
 ZWE,Citizen Engagement and Scoring Platform,Citizen Engagement and Scoring Platform,other,,Ministry of Local Government and Public Works (launched by the President),,2026-06-19-hit-lads-africa-citizen-engagement-platform
 ZWE,Government Internet Service Provider (GISP),GISP,staff,,Government of Zimbabwe,,2026-01-01-zwe-gisp-about

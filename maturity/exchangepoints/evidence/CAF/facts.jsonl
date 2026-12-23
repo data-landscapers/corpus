@@ -10,3 +10,5 @@
 {"n": 36, "slug": "2026-03-17-starlink-commercial-launch-affordability-agenceecofin", "facts": [], "systems": [], "note": "No exchange point is mentioned."}
 {"n": 37, "slug": "2026-07-01-gab-l-arcep-gabon-a-lagos-pour-l-integration-numerique-africaine-cap-sur-l", "facts": [], "systems": [], "note": "Only a general plea to interconnect African IXPs; no exchange point named for the country."}
 {"n": 40, "slug": "2026-01-01-caf-decouvrir-le-ministere", "facts": [], "systems": [{"system": "Community IXP", "country_label": "IXP communautaire", "class": "other", "platform": "", "owner": "MENPT", "tiers": ""}], "note": "Community IXP only being set up; no exchange in service stated."}
+{"n": 41, "slug": "2026-12-21-caf-ecofin-baisse-tarifs-de-gros-internet", "facts": [], "systems": [], "note": "No exchange point is mentioned."}
+{"n": 42, "slug": "2026-10-01-2026-iiag-scorecard-central-african-republic", "facts": [], "systems": [], "note": "Index scorecard: scores and ranks only, not recorded."}

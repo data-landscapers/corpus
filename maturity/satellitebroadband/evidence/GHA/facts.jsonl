@@ -24,3 +24,4 @@
 {"n": 78, "slug": "2025-10-03-gha-gifec-boss-govt-has-released-ghs-60m-to-continue-ongoing-projects-unde", "facts": [], "systems": [], "note": "GIFEC's move from GEO to LEO for rural connectivity is not a licence or a sale to households or businesses."}
 {"n": 79, "slug": "2026-12-17-regional-ca-kenya-atu-leadership", "facts": [], "systems": [], "note": "The document states nothing the study asks for this country."}
 {"n": 80, "slug": "2026-12-19-gha-why-ghanas-internet-keeps-asking-if-you-are-a-robot", "facts": [], "systems": [{"system": "Starlink", "country_label": "Ghana", "class": "satellite", "platform": "", "owner": "", "tiers": ""}], "note": "Names Starlink only for its 46.0% IPv6 adoption in Ghana; states nothing about its licence, sale or a subscriber count."}
+{"n": 82, "slug": "2026-12-20-gha-mahama-5g-underserved-sim-registration", "facts": [], "systems": [], "note": "Low Earth orbit satellite is mentioned in general with no licence or service."}

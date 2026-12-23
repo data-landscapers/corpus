@@ -10,3 +10,4 @@
 {"n": 69, "slug": "2026-11-16-mwi-malawi24-cripc-reregistration-deadline", "facts": [], "systems": [], "note": "Document states nothing this study asks."}
 {"n": 73, "slug": "2026-12-02-mwi-lands-ministry-digitises-1-7-million-land-records", "facts": [{"sub_indicator": "land", "aspect": "register", "value": "underway", "fact": "Malawi's Minister of Lands, Housing and Urban Development, Chimwemwe Chipungu, said the ministry has digitised 1.7 million manual land records.", "as_of": "2026-12-02", "date_precision": "day", "system": "Ministry of Lands land records", "class": "land"}], "systems": [], "note": ""}
 {"n": 75, "slug": "2024-11-25-mwi-malawi-unveils-measures-to-expedite-id-issuance-for-biometric-voter-re", "facts": [], "systems": [], "note": "Nothing on land registration."}
+{"n": 80, "slug": "2026-10-01-2026-iiag-scorecard-malawi", "facts": [], "systems": [], "note": "Property Rights score only; no register."}

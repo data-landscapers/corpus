@@ -38,3 +38,5 @@
 {"n": 113, "slug": "2026-12-18-xaf-cca-africa-digital-single-market", "facts": [], "systems": [{"system": "Google-led submarine cable", "country_label": "Mauritius", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Mauritius Telecom and rivals are said to have co-invested in and joined a new Google-led cable; it is not stated to be in service."}
 {"n": 114, "slug": "2026-12-20-mus-lemauricien-icta-demandes-internet-satellitaire", "facts": [], "systems": [], "note": "Satellite links only; no fibre route mentioned."}
 {"n": 115, "slug": "2026-12-21-gha-africanstime-afrinic-register-omitted-mtn", "facts": [], "systems": [], "note": "Nothing on fibre routes abroad."}
+{"n": 116, "slug": "2026-12-22-mus-starlink-en-discussion-avec-icta", "facts": [], "systems": [], "note": "International connectivity is mentioned with no cable or route."}
+{"n": 117, "slug": "2026-10-01-2026-iiag-scorecard-mauritius", "facts": [], "systems": [], "note": "Index scores only; no international route stated."}

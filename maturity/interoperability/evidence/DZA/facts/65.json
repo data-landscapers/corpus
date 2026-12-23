@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-20-dza-echchaab-haji-indice-egouvernement-onu",
+ "facts": [],
+ "systems": [
+  {
+   "system": "المركز الوطني الجزائري للخدمات الرقمية",
+   "country_label": "National Digital Services Centre",
+   "class": "other",
+   "platform": "",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "A centre enabling exchange between sectors; no interoperability framework is named."
+}

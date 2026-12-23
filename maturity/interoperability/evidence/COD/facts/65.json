@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-22-cod-addinn-hub-national-du-commerce",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Hub national du commerce",
+   "country_label": "DR Congo",
+   "class": "other",
+   "platform": "Addinn (MoU)",
+   "owner": "Ministry of Foreign Trade",
+   "tiers": ""
+  }
+ ],
+ "note": "A trade hub to interconnect platforms is only an MoU; no government interoperability framework is mentioned."
+}

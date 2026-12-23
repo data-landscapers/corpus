@@ -38,3 +38,4 @@
 {"n": 160, "slug": "2026-12-18-tza-tanzania-expands-digital-public-services-with-five-new-huduma-pamoja-c", "facts": [], "systems": [], "note": "Birth certificates are named with no digital civil registration system."}
 {"n": 161, "slug": "2026-12-17-tza-digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar", "facts": [], "systems": [{"system": "ZCSRA digital civil registration", "country_label": "Tanzania (Zanzibar)", "class": "other", "platform": "", "owner": "Zanzibar Civil Status Registration Agency", "tiers": ""}], "note": "Digital civil registration is stated for Zanzibar only."}
 {"n": 168, "slug": "2026-12-20-tza-citizen-nida-ids-street-youth", "facts": [], "systems": [], "note": "Nothing on digital registration of births or deaths."}
+{"n": 169, "slug": "2026-10-01-2026-iiag-scorecard-tanzania", "facts": [], "systems": [], "note": "Civil Registration appears only as an index score; no digital system stated"}

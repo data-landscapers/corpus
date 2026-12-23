@@ -13,3 +13,4 @@
 {"n": 63, "slug": "2024-11-01-mdg-madagascar-sdg-16-10-2-survey-2024", "facts": [], "systems": [], "note": "No public body is said to publish data for download."}
 {"n": 64, "slug": "2026-12-07-xsa-worldbank-mobile-phone-data-official-statistics", "facts": [], "systems": [], "note": "No public data published for download is stated."}
 {"n": 67, "slug": "2026-12-12-mdg-observatoire-des-mines-plateforme-transparence", "facts": [], "systems": [{"system": "Observatoire des Mines de Madagascar", "country_label": "Madagascar, www.miningobs.mg", "class": "other", "platform": "", "owner": "TI-Madagascar and RJNM", "tiers": ""}], "note": "A civil-society platform, not a public body publishing data."}
+{"n": 70, "slug": "2026-10-01-2026-iiag-scorecard-madagascar", "facts": [], "systems": [], "note": "IIAG index scores only; no downloadable government data stated"}

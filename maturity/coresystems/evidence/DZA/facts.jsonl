@@ -23,3 +23,5 @@
 {"n": 46, "slug": "2026-08-20-dza-douanes-mis-en-service-d-un-guichet-unique-electronique", "facts": [], "systems": [{"system": "ALCES", "country_label": "ALCES", "class": "other", "platform": "", "owner": "Algerian customs", "tiers": ""}], "note": "Customs single-window module only; customs is outside the core systems."}
 {"n": 48, "slug": "2026-11-27-dza-numerisation-systemes-d-information-energie-carburants", "facts": [], "systems": [], "note": "Document covers planned fuel, electricity and gas consumption information systems only; no finance, tax or payroll system stated."}
 {"n": 50, "slug": "2026-12-13-dza-dossier-medical-electronique-evaluation", "facts": [], "systems": [], "note": "Health-sector article; nothing on finance, tax or payroll systems."}
+{"n": 51, "slug": "2026-12-22-dza-plateforme-numerique-gestion-dechets-menagers", "facts": [], "systems": [], "note": "A household waste facility monitoring platform of one ministry, not a core finance, tax or payroll system."}
+{"n": 52, "slug": "2024-07-23-dza-echorouk-digitalisation-phase-two-proposals", "facts": [], "systems": [], "note": "No finance, tax or payroll system is said to be in use."}

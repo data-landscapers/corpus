@@ -28,3 +28,4 @@
 {"n": 55, "slug": "2025-01-01-michcom-ix", "facts": [], "systems": [], "note": "Document is about an internet exchange; says nothing on satellite broadband."}
 {"n": 58, "slug": "2026-12-15-sle-natca-car16-resolutions", "facts": [], "systems": [{"system": "Starlink", "country_label": "Sierra Leone", "class": "satellite", "platform": "Starlink", "owner": "", "tiers": ""}], "note": "The regulator says it has had no issues with Starlink, but states neither a licence nor sale."}
 {"n": 59, "slug": "2026-12-15-orange-djoliba-capacite-terrestre", "facts": [], "systems": [], "note": "Nothing on satellite broadband."}
+{"n": 60, "slug": "2026-10-01-2026-iiag-scorecard-sierra-leone", "facts": [], "systems": [], "note": "Index scores only; no satellite service stated."}

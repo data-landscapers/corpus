@@ -16,3 +16,5 @@
 {"n": 77, "slug": "2026-12-04-gab-wearetech-bceg-b-cash-mobile-banking", "facts": [], "systems": [], "note": "Document states nothing this study asks for Gabon."}
 {"n": 78, "slug": "2026-12-08-gab-arcep-contribution-cto-5g-ia-confiance", "facts": [], "systems": [{"system": "Recensement général de la population", "country_label": "2013 general census, used as ARCEP's reference population", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Only a 2013 census is cited as the reference population, outside the ten-year window; no preparation, results release or survey is stated."}
 {"n": 91, "slug": "2026-09-24-gab-linstat-gabon-tient-son-premier-conseil-dadministration", "facts": [], "systems": [], "note": "Nothing on a census or survey."}
+{"n": 92, "slug": "2026-12-21-gab-eau-energie-systeme-information-statistique", "facts": [], "systems": [], "note": "Nothing on a census or household survey."}
+{"n": 93, "slug": "2026-10-01-2026-iiag-scorecard-gabon", "facts": [], "systems": [], "note": "A statistical capacity score only; no census or survey."}

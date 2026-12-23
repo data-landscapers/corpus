@@ -135,6 +135,7 @@ EGY,Max it,Egypt,other,app,Orange Egypt,,2026-11-14-orange-egypte-parquet-genera
 EGY,Orange Cash,Egypt,other,wallet app,Orange Egypt,,2026-11-14-orange-egypte-parquet-general-services-numeriques-ia
 EGY,Egyptian Tax Authority AI for real-estate disposition tax calculation and clearance,Egypt,other,,Egyptian Tax Authority,,2026-09-14-egy-eta-ai-real-estate-tax-calculation
 EGY,Digital Justice Services system,EGY,revenue,WE Pay,Ministry of Justice,,2026-12-12-egy-youm7-justice-mcit-protocols-real-estate-registry-digital-services
+EGY,environmental fines payment system,Egypt,other,,,,2026-12-20-egy-environment-digital-services-pollution-map
 ETH,Unified Government Payment Platform (UGPP),Ethiopia,revenue,EthSwitch,EthSwitch,,2026-10-01-ethswitch-unveils-unified-government-payment-platform
 ETH,Unified Government Payment Platform,Ethiopia,revenue,EthioPay CBP,"Ministry of Finance, National Bank of Ethiopia, EthSwitch",,2026-08-22-addisfortune-ethiopia-unified-government-payment-platform-health-pilot
 ETH,M-PESA Tax Payment Mini App,Ethiopia,revenue,M-PESA Super App,M-PESA Ethiopia,,2026-07-28-m-pesa-ethiopia-launches-digital-tax-payment-service-for-amhara-region
@@ -173,6 +174,8 @@ GIN,eTax,Guinea,revenue,online tax platform,government,,2026-05-18-gin-la-guinee
 GIN,JUDICALEX platform of the Tribunal de commerce de Conakry,Guinea,revenue,,Tribunal de commerce de Conakry; built by JUDICALEX,,2026-03-05-gin-modernisation-et-performances-le-tribunal-de-commerce-de-conakry-sous
 GIN,Paiement électronique des contraventions,Guinea,revenue,,Police nationale,,2026-12-08-gin-police-digitalisation-paiement-contraventions
 GIN,dispositif de paiement électronique des contraventions,GIN,revenue,Orange Money,Direction générale de la police nationale,,2026-12-09-gin-police-contraventions-orange-money-tresor
+GIN,TrésorPay,Guinea,other,,,,2026-12-22-gin-100-communes-recettes-locales-digitalisation
+GIN,E-tax,Guinea,other,,,,2026-12-22-gin-100-communes-recettes-locales-digitalisation
 GMB,SUTURA,GMB,revenue,,Nifty ICT Solutions with GAMPOST,,2026-07-20-gambia-accountant-general-sutura-digital-revenue-collection
 GMB,Accountant General integrated digital payment system,GMB,revenue,,Office of the Accountant General,,2026-07-20-gambia-accountant-general-sutura-digital-revenue-collection
 GMB,Yonna Wallet,Gambia,revenue,mobile wallet app,Yonna Group,,2026-03-02 Gambia Gov't payments now digitalised live on Yonna Wallet app
@@ -279,6 +282,7 @@ MLI,TresorPay,TresorPay,revenue,tablets,Ministère de l'Économie et des Finance
 MLI,E-Impôt,Mali,revenue,,Direction Générale des Impôts,,2026-12-08-mli-extension-des-fonctionnalites-de-e-impot-au-paiement-des-impots-droits
 MLI,TresorPay,Mali,revenue,TresorPay,,,2026-12-18-mli-amendes-police-paiement-numerique
 MLI,TresorPay,Mali,revenue,TresorPay,,,2026-12-18-mli-info360-paiement-digital-mairies-yirimadjo
+MLI,e-Vignette et Timbre,Mali,revenue,,Direction Générale des Impôts,,2026-12-21-mli-dgi-e-vignette-et-timbre
 MOZ,M-Pesa,MOZ,other,,Vodacom Mozambique,,2026-09-04-techreviewafrica-mpesa-maximo-cedsif-credit-mozambique
 MOZ,Adianta-La,MOZ,other,M-Pesa,Maximo Microbanco,,2026-09-04-techreviewafrica-mpesa-maximo-cedsif-credit-mozambique
 MOZ,e-Tributacao,Mozambique,revenue,,Autoridade Tributaria,,2016-05-01-moz-imf-fad-iva-administracao-tributaria

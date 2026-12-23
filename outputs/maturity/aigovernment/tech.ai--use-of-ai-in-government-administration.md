@@ -21,8 +21,8 @@ The Continental AI Strategy asks for AI adopted in the public sector under a gov
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 21 |
-| 3 Established | 18 |
+| 4 Operating | 22 |
+| 3 Established | 17 |
 | 2 Nascent | 5 |
 | 1 Absent | 1 |
 | Unplaced | 1 |
@@ -79,6 +79,13 @@ Ethiopia's customs commission, media authority and election board use AI, report
 - Addis Fortune reports that the Ministry of Revenues and the Ethiopian Customs Commission unveiled eight digital systems on 12 October 2025, including an AI-based Customs Chatbot ([source, 2025-10-12](https://addisfortune.news/revenue-customs-launch-eight-new-tech-systems)).
 - University World News says the Ethiopian Media Authority this year introduced the use of an AI system to try to eradicate misinformation and hate speech ([source, 2026](https://www.universityworldnews.com/post.php?story=20260420161404216)).
 - University World News names AI in use at both the Ethiopian Media Authority (misinformation monitoring) and the National Election Board (election planning and registration), two bodies in different sectors ([source, 2026](https://www.universityworldnews.com/post.php?story=20260420161404216)).
+
+### Gambia: 4 Operating
+
+The National Assembly and the Information Ministry used AI in 2025 and 2026; no government rules on AI use were found.
+
+- Permanent Secretary Cordu L. Jabang of the Ministry of Information said The Gambia had recently launched an AI-powered fact-checking and verification system, housed under the Ministry, that takes citizens' audio, video, text and voice messages, including in local languages, through a WhatsApp line and returns feedback on whether they are true ([source, 2026-04-28](https://gna.org.gh/2026/04/gna-gambian-officials-highlight-ai-digital-transformation-in-modern-journalism/)).
+- The Clerk of the National Assembly of The Gambia says the Assembly introduced an AI-assisted transcription system in 2025, under which uncorrected transcripts are produced within 24 to 48 hours of a sitting ([source, 2025](https://asgp.co/wp-content/uploads/2026/04/19-Apr-AM-Gambia-Kalipha-Mbye-Comm-ENG.pdf)).
 
 ### Ghana: 4 Operating
 
@@ -218,12 +225,6 @@ A government body used an AI system in service in 2025; AI in several bodies is 
 A government body used an AI system in service in 2025; AI in several bodies is not on record.
 
 - The Gabonese government announced on 15 July 2025 the launch of Missamou, an NLP chatbot on Facebook Messenger answering citizens' questions on official news, public services and administrative procedures 24 hours a day from official databases ([source, 2025-07-15](https://www.wearetech.africa/fr/fils/actualites/tech/le-gabon-lance-missamou-une-ia-conversationnelle-pour-moderniser-l-administration)).
-
-### Gambia: 3 Established
-
-A government body used an AI system in service in 2026; AI in several bodies is not on record.
-
-- Permanent Secretary Cordu L. Jabang of the Ministry of Information said The Gambia had recently launched an AI-powered fact-checking and verification system, housed under the Ministry, that takes citizens' audio, video, text and voice messages, including in local languages, through a WhatsApp line and returns feedback on whether they are true ([source, 2026-04-28](https://gna.org.gh/2026/04/gna-gambian-officials-highlight-ai-digital-transformation-in-modern-journalism/)).
 
 ### Guinea-Bissau: 3 Established
 

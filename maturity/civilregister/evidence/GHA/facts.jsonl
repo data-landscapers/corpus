@@ -31,3 +31,4 @@
 {"n": 158, "slug": "2026-11-26-mwi-malawi-just-relaunched-its-power-of-data", "facts": [], "systems": [], "note": "The document states nothing on this study's questions for this country."}
 {"n": 168, "slug": "2026-12-09-gha-nia-gazette-ghana-card-name-change", "facts": [], "systems": [], "note": "Nothing on civil registration."}
 {"n": 175, "slug": "2026-12-19-gha-nia-prepares-to-register-children-aged-05-for-ghana-card-pins-in-2027", "facts": [], "systems": [{"system": "GHS E-Tracker (Birth Notification)", "country_label": "Ghana", "class": "other", "platform": "E-Tracker", "owner": "Ghana Health Service", "tiers": ""}], "note": "Only a health service birth notification feature and system testing are described, not a digital civil registration system being procured, piloted or rolled out."}
+{"n": 180, "slug": "2026-10-01-2026-iiag-scorecard-ghana", "facts": [], "systems": [], "note": "Civil Registration appears only as an index score."}

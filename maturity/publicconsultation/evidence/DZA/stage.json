@@ -8,9 +8,9 @@
       "standing": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "DZA-001",
-      "gaps": "The consultation on the national digital transformation strategy is stated by the government in May 2025, with no hearing, workshop or call for comment dated or described. No published report of it, comments received or answer to them is held.",
-      "note": "The strategy unveiled in May 2025 is described as the result of broad consultation with experts, economic operators and digital actors, which meets stage 2. Stage 3 needs a published account of what was said.",
+      "stage_sources": "DZA-001;DZA-002",
+      "gaps": "No published report of the consultation on the national digital transformation strategy, comments received or written answer to them is held.",
+      "note": "The High Commission for Digitalisation surveyed outside contributors from June 2024 for the national digital transformation strategy, which meets stage 2. Stage 3 needs a published account of what was said.",
       "as_at": "2026-11-02"
     }
   ]

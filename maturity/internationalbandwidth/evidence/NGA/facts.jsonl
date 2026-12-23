@@ -112,3 +112,4 @@
 {"n": 277, "slug": "2026-12-18-xaf-data-landscapers-africa-data-centres-update", "facts": [], "systems": [], "note": "Document states nothing on fibre routes."}
 {"n": 279, "slug": "2026-12-21-techcabal-nigeria-cloud-hub-data-localisation", "facts": [{"sub_indicator": "routes", "aspect": "routes", "value": "two", "fact": "TechCabal columnist Remi Adejumo states that at least eight undersea cables land in Nigeria.", "as_of": "2026-12-21", "date_precision": "day", "system": "undersea cables", "class": "route"}], "systems": [], "note": ""}
 {"n": 280, "slug": "2026-12-19-nga-itpulse-afrinic-election-excluded-holders", "facts": [], "systems": [], "note": "Internet address holdings say nothing of submarine cables or fibre routes abroad."}
+{"n": 282, "slug": "2026-12-22-cbn-nitda-nibss-assess-local-data-centres", "facts": [], "systems": [], "note": "Past submarine cable disruptions are recalled with no cable or landing named."}

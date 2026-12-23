@@ -8,3 +8,6 @@
 {"n": 33, "slug": "2026-11-18-mar-watiqa-civil-status-portal-outage", "facts": [], "systems": [], "note": "Document states nothing on core finance, tax or payroll systems."}
 {"n": 35, "slug": "2026-11-26-mar-alraqmana-tujammid-madakhil-aljamaat", "facts": [], "systems": [{"system": "integrated expenditure and revenue management system (Treasury-General)", "country_label": "Treasury-General integrated expenditure and revenue management system", "class": "other", "platform": "", "owner": "Treasury-General", "tiers": "communes"}], "note": "The system named serves communes, not central government's own finance, tax or payroll."}
 {"n": 37, "slug": "2026-09-25-mar-kaperx-transfert-donnees-etranger-regles-cndp", "facts": [], "systems": [], "note": "The document does not mention government finance, tax or payroll systems."}
+{"n": 41, "slug": "2026-12-18-laayoune-apebi-ai-public-procurement", "facts": [], "systems": [], "note": "No government financial, tax or payroll system is mentioned."}
+{"n": 42, "slug": "2026-12-20-mar-al3omk-cndp-risques-ia-protection-donnees", "facts": [], "systems": [], "note": "No government finance, tax or payroll system or systems architecture is mentioned."}
+{"n": 43, "slug": "2026-10-01-2026-iiag-scorecard-morocco", "facts": [], "systems": [], "note": "Index scores only; no government core system mentioned."}

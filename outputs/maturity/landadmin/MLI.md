@@ -2,7 +2,7 @@
 
 ## Land
 
-**System in service.** [A 2026 study of land conflict around Bamako describes NINACAD, a programme of SPRDF, Mali's land reform secretariat](<https://horizon.documentation.ird.fr/exl-doc/pleins_textes/2026-04/010096542.pdf>). [In January 2023 SPRDF claimed 648,057 parcels online](<https://horizon.documentation.ird.fr/exl-doc/pleins_textes/2026-04/010096542.pdf>).
+**System in service.** In December 2026 the Ministry of Urban Planning and Housing [announced the one-stop land window, SIFGUF, in service](<https://www.linfodrome.com/international/129119-mali-le-guichet-unique-du-foncier-desormais-en-ligne-suivez-votre-titre-a-distance>). [Applicants lodge land-title requests online, where they are saved in its database](<https://www.linfodrome.com/international/129119-mali-le-guichet-unique-du-foncier-desormais-en-ligne-suivez-votre-titre-a-distance>), and [follow the stage their file has reached](<https://www.linfodrome.com/international/129119-mali-le-guichet-unique-du-foncier-desormais-en-ligne-suivez-votre-titre-a-distance>). [It covers nine circles and the District of Bamako](<https://www.linfodrome.com/international/129119-mali-le-guichet-unique-du-foncier-desormais-en-ligne-suivez-votre-titre-a-distance>). Separately, [SPRDF, the land reform secretariat, claimed 648,057 parcels online in January 2023](<https://horizon.documentation.ird.fr/exl-doc/pleins_textes/2026-04/010096542.pdf>) under its NINACAD programme.
 
 **Maps or valuation.** [NINACAD is a national cadastral identifier given to parcels](<https://horizon.documentation.ird.fr/exl-doc/pleins_textes/2026-04/010096542.pdf>). [SPRDF deployed it first around Bamako](<https://horizon.documentation.ird.fr/exl-doc/pleins_textes/2026-04/010096542.pdf>).
 
@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Nothing says land transactions are processed in NINACAD or in another land system.
+***Not found***. No source found says the land window is joined to survey maps or valuation, or that land tax is paid through it.

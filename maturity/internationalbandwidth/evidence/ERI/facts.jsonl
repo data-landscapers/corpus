@@ -7,3 +7,4 @@
 {"n": 25, "slug": "2023-12-01-itu-digital-development-dashboard-eritrea", "facts": [], "systems": [], "note": "Gives only bandwidth per user (8 kbit/s, 2017), which sets nothing; no fibre route is stated."}
 {"n": 27, "slug": "2026-11-10-ict-regulatory-tracker-2026-11-10", "facts": [], "systems": [], "note": "Only a gateway-competition level; states no route or capacity sale.", "claims": {"itu-6eba0f820e": "nothing: gateway licensing level, not routes or capacity sold"}}
 {"n": 29, "slug": "2025-10-14-xaf-starlink-expanding-in-africa", "facts": [], "systems": [], "note": "Nothing stated for this country."}
+{"n": 38, "slug": "2026-10-01-2026-iiag-scorecard-eritrea", "facts": [], "systems": [], "note": "Index scorecard: scores and ranks only, not recorded."}

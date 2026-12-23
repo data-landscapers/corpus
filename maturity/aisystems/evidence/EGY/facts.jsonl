@@ -224,3 +224,6 @@
 {"n": 623, "slug": "2026-12-21-techcabal-money-exits-rules-african-tech-2027", "facts": [], "systems": [], "note": "No AI model, dataset or computing stated."}
 {"n": 624, "slug": "2026-12-21-techcabal-shared-infrastructure-own-ai-future", "facts": [], "systems": [], "note": "Named only in the author's employer."}
 {"n": 625, "slug": "2026-12-19-newsghana-cybersecurity-government-leadership", "facts": [], "systems": [], "note": "No AI model, dataset or computing stated."}
+{"n": 629, "slug": "2026-12-21-egy-atwa-safe-governed-ai-use", "facts": [], "systems": [], "note": "No AI model, dataset or computing is mentioned."}
+{"n": 630, "slug": "2026-12-20-egy-environment-digital-services-pollution-map", "facts": [], "systems": [], "note": "No AI model, dataset or computing built or hosted in Egypt is mentioned."}
+{"n": 631, "slug": "2026-12-21-innovation-village-ai-chip-controls-africa", "facts": [{"sub_indicator": "localai", "aspect": "build", "value": "underway", "fact": "Innovation Village reports that Cassava Technologies has announced plans to expand its NVIDIA-powered AI Factory infrastructure into Egypt.", "as_of": "2026-12-21", "date_precision": "day", "system": "Cassava AI Factory", "class": "localai"}], "systems": [], "note": ""}
