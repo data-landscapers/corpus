@@ -3,9 +3,9 @@ title: Senegal — News, Nov – Dec 2026
 compiled: 2026-12-23
 period: 2026-11-01 to 2026-12-23
 place: SEN
-ledger_rows: 115
+ledger_rows: 119
 not_held: 2
-record: 4499138c7d82
+record: e5423b5b197d
 ---
 
 # News, Nov – Dec 2026
@@ -175,6 +175,50 @@ Senegal's Council of Ministers adopted a draft General Tax Code in December 2026
 **[Art, justice et intelligence artificielle au cœur d’un dialogue](https://lesoleil.sn/actualites/art-justice-et-intelligence-artificielle-au-coeur-dun-dialogue/)** — Le Soleil, 18 December 2026
 
 Senegal's Supreme Court held a panel on AI, art and intellectual property on 16 December 2026. Former senior court officials explained how the 2008 copyright law applies and what generative AI will ask of judges.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Advertising Code bill (22/2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Code de la publicité : ce que le ministre Bacary Sarr voulait changer dans le secteur](https://www.seneweb.com/fr/news/Politique/code-de-la-publicite-ce-que-le-ministre-bacary-sarr-voulait-changer-dans-le-secteur_n_999007229.html)** — Seneweb, 23 December 2026
+
+Bill 22/2026 to replace 1983 advertising law and cover online ads; joint committee rejected it before plenary.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Publicité au Sénégal : Les députés s’inquiètent du contrôle de Meta, Google et TikTok](https://www.seneweb.com/fr/news/Politique/publicite-au-senegal-les-deputes-sinquietent-du-controle-de-meta-google-et-tiktok_n_999007239.html)** — Seneweb, 23 December 2026
+
+Deputies ask how ad-selling platforms with no local presence can be made to pay; minister cites direct contacts.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rapport sur le projet de loi n° 22/2026 portant Code de la publicité](https://www.vie-publique.sn/docs/a701f974-77c2-4d15-9871-9f895d9a3add/null.pdf)** — Assemblée nationale du Sénégal (via Vie-Publique.sn), 23 December 2026
+
+Joint committee rejected the advertising code bill and its amendments by majority on 18 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Media regulation council</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Rapport sur le projet de loi n° 22/2026 portant Code de la publicité](https://www.vie-publique.sn/docs/a701f974-77c2-4d15-9871-9f895d9a3add/null.pdf)** — Assemblée nationale du Sénégal (via Vie-Publique.sn), 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -465,6 +509,20 @@ Senegal's telecoms ministry and Sonatel held the first follow-up committee of th
 **[Sénégal : Sonatel renforce son implication dans le New Deal Technologique](https://www.wearetech.africa/fr/fils/actualites/tech/senegal-sonatel-renforce-son-implication-dans-le-new-deal-technologique)** — wearetech.africa, 30 November 2026
 
 Senegal's Ministry of Telecommunications and Digital Affairs and Sonatel signed a three-year memorandum of understanding on 27 November 2026. It covers the four strategic axes of the New Deal Technologique and a fifth on valorising public digital assets. Sonatel is to help mobilise financing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNDP-Sonatel innovation and digital-inclusion memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP Senegal and Sonatel sign MoU to advance innovation and digital inclusion](https://techreviewafrica.com/news/8979/undp-senegal-and-sonatel-sign-mou-to-advance-innovation-and-digital-inclusion)** — Tech Review Africa, 23 December 2026
+
+Signed 22 Dec: links UniPods, ODC Clubs and Sonatel Academy; pilots to follow; no sum stated.
 
 </div>
 
@@ -1721,6 +1779,20 @@ Senegal's Assane Seck University of Ziguinchor opened a university innovation hu
 **[Le Sénégalais Cheikh Tidiane Gueye numérise les documents et les données des entreprises](https://www.wearetech.africa/fr/fils/tech-stars/le-senegalais-cheikh-tidiane-gueye-numerise-les-documents-et-les-donnees-des-entreprises)** — wearetech.africa, 21 December 2026
 
 WeAreTech profiled Cheikh Tidiane Gueye, a Senegalese co-founder of Katalysis Group, established in 2025. Its main product, SOLUGEID, lets organisations digitise, file and retrieve documents.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Innova3 Canary Islands-West Africa business project (Interreg MAC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innova3 project connects Canary Islands and West African businesses with €2.64 million](https://lavozcanaria.com/en/gran-canaria/santa-cruz-de-tenerife/innova3-project-connects-canary-islands-and-west-african-businesses-with-264-million)** — La Voz Canaria, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
+
+EUR 2.64m, 42-month Interreg MAC project; seed projects in Cape Verde, Gambia, Senegal; AI tender platform.
 
 </div>
 
