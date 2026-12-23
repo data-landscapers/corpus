@@ -3,9 +3,9 @@ title: Sudan — News, Nov – Dec 2026
 compiled: 2026-12-23
 period: 2026-11-01 to 2026-12-23
 place: SDN
-ledger_rows: 61
+ledger_rows: 64
 not_held: 5
-record: 3173f1eb8364
+record: af8c39a8b736
 ---
 
 # News, Nov – Dec 2026
@@ -83,6 +83,20 @@ Sudan's high committee for digital transformation in health held its first meeti
 **[برئاسة وزيري الصحة والتحول الرقمي اللجنة العليا للتحول الرقمي الصحي تعقد اجتماعها الأول](https://www.suna.sd/posts/bryas-ozyry-alsh-oalthol-alrkmyallgn-alaalya-llthol-alrkmy-alshy-taakd-agtmaaaha-alaol)** — Sudan News Agency (SUNA), 9 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central Bank of Sudan monetary and financing policy for 2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[بنك السودان المركزي يناقش مسودة سياساته النقدية والتمويلية للعام 2027م ،مع مديري البنوك والمؤسسات المالية](https://www.suna.sd/posts/bnk-alsodan-almrkzy-ynaksh-msod-syasath-alnkdy-oaltmoyly-llaaam-2027m-maa-mdyry-albnok-oalmossat-almaly)** — Sudan News Agency (SUNA), 23 December 2026
+
+Central Bank of Sudan consults banks on a 2027 draft policy covering inclusion, digital change and cyber security.
 
 </div>
 
@@ -584,6 +598,20 @@ Sudan's human resources and interior ministers agreed on 21 December 2026 that a
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Identity card for foreign nationals of Sudanese origin</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Identity Card for Foreign Nationals of Sudanese Origin Launched; Institute of Identity and Migration Studies Reopened](https://www.suna.sd/posts/identity-card-for-foreign-nationals-of-sudanese-origin-launched-institute-of-identity-and-migration-studies-reopened)** — Sudan News Agency (SUNA), 21 December 2026
+
+Sudan launches an identity card for foreigners of Sudanese origin and reopens its identity and migration institute.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National number as an entry document for returnees</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -830,6 +858,20 @@ Sudan's education ministry and UNESCO opened a workshop on 16 December 2026 to r
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National blood transfusion service digital system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الصحة يتسلم الوثيقة الختامية لملتقى مديري نقل الدم](https://www.suna.sd/posts/ozyr-alsh-astklal-khdmat-nkl-aldm-balolayat-khto-asasy-lttoyr-alktaaa)** — Sudan News Agency (SUNA), 21 December 2026
+
+Sudan's health minister calls for an integrated digital system for blood transfusion services.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -951,6 +993,14 @@ Khartoum State's finance ministry has signed Omdurman National Bank up to Isali,
 **[North Kordofan finance ministry activates Isali electronic revenue collection](https://suna.sd/posts/ozar-almaly-bolay-shmal-krdfan-tfaal-brnamg-aysal-balshrak-maa-albnok)** — Sudan News Agency (SUNA), 14 December 2026
 
 North Kordofan's revenue agency signed with several banks on 14 December 2026 to activate the Isali electronic collection system. The state finance ministry presented it as a resumption of reforms that the war had halted.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[اللجنة الفنية لمنع التحصيل غير القانوني تلتقي جهاز تنمية وتحصيل الإيرادات بشمال كردفان](https://www.suna.sd/posts/allgn-alfny-lmnaa-althsyl-ghyr-alkanony-tltky-ghaz-tnmy-othsyl-alayradat-bshmal-krdfan)** — Sudan News Agency (SUNA), 21 December 2026
+
+Trial launch on 21 Dec; full rollout in all locality branches set for early 2027; weak networks the main obstacle.
 
 </div>
 
