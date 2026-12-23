@@ -3,9 +3,9 @@ title: Benin — News, Nov – Dec 2026
 compiled: 2026-12-23
 period: 2026-11-01 to 2026-12-23
 place: BEN
-ledger_rows: 82
-not_held: 5
-record: 206c100af731
+ledger_rows: 85
+not_held: 4
+record: 77091f4063e6
 ---
 
 # News, Nov – Dec 2026
@@ -497,6 +497,20 @@ Benin's Minister of Digital Transformation and Innovation presented a 2027 minis
 **[Stronger Site Economics Have Not Yet Closed the Financing Gap for Rural 4G](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — Tech Africa News, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
 NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G upgrades raised pilot-site revenue by up to 40%. On 27 November 2026 the AFRIGREEN Debt Impact Fund committee approved a senior secured facility of up to EUR 10 million. It is for solar and storage at sites in Cote d'Ivoire used by MTN. Signing is targeted for January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fixed and mobile internet subscriptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécom Bénin : vers une fusion entre Moov Africa et l’opérateur télécoms national](https://www.agenceecofin.com/actualites-numerique/2312-144662-telecom-benin-vers-une-fusion-entre-moov-africa-et-l-operateur-telecoms-national)** — Agence Ecofin, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+Celtiis held 33.85% of mobile subscriptions at end-September 2026; wholesale business's fate unstated.
 
 </div>
 
@@ -1173,6 +1187,42 @@ Benin's 2027 finance law allows access to foreign digital platforms to be suspen
 **[Vote à l’unanimité du projet de loi des Finances à l’Assemblée Nationale : 4 757,029 milliards de Fcfa, premier budget, premier coup de maître pour Wadagni](https://fraternite.bj/vote-a-lunanimite-du-projet-de-loi-des-finances-a-lassemblee-nationale-4-757029-milliards-de-fcfa-premier-budget-premier-coup-de-maitre-pour-wadagni/)** — Fraternite, 9 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Moov Africa Bénin acquisition of and merger with SBIN (Celtiis)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maroc Telecom annonce une alliance stratégique entre Moov Africa Bénin et SBIN](https://www.iam.ma/w/maroc-telecom-annonce-une-alliance-strat%C3%A9gique-entre-moov-africa-b%C3%A9nin-et-sbin)** — Maroc Telecom, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+State operator SBIN to be bought and absorbed by Moov Africa Bénin; Maroc Telecom takes 61%.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Télécom Bénin : vers une fusion entre Moov Africa et l’opérateur télécoms national](https://www.agenceecofin.com/actualites-numerique/2312-144662-telecom-benin-vers-une-fusion-entre-moov-africa-et-l-operateur-telecoms-national)** — Agence Ecofin, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile telephony market shares</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Télécom Bénin : vers une fusion entre Moov Africa et l’opérateur télécoms national](https://www.agenceecofin.com/actualites-numerique/2312-144662-telecom-benin-vers-une-fusion-entre-moov-africa-et-l-operateur-telecoms-national)** — Agence Ecofin, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
