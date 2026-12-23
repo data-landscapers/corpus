@@ -102,11 +102,11 @@
       "criteria": [
         "A source from the past three years says the country has no national AI strategy and none is being written.",
         "A national AI strategy, policy or roadmap is being written or is out for consultation, or the last one has run out with no successor adopted. A task force appointed to write it counts. AI named as a priority in a digital strategy does not.",
-        "A national AI strategy is adopted and still running: approved by cabinet or formally validated by the government. No body is yet named to carry it out.",
+        "A national AI strategy is adopted and still running: approved or validated by the cabinet, parliament or government, or launched by the President or Prime Minister. A minister's or ministry's launch is not adoption. No body is yet named to carry it out.",
         "The government has named a body to carry out the strategy: a council, office, agency, committee or ministry unit set up or named for it.",
         "Public money has gone into carrying out the strategy in the past three years: a dated source names money allocated to it, or an action in it started with its funding named. How good the strategy is, is not judged."
       ],
-      "criteria_of": "e68747d17632"
+      "criteria_of": "6781af42ea5d"
     }
   ],
   "classes": [
@@ -152,7 +152,8 @@
     }
   ],
   "flags": [],
-  "searched": "2026-11-26",
+  "ladder_rewritten": "2026-12-23",
+  "searched": "2026-12-23",
  "ladder": {
   "counter": "own",
   "why": "A bespoke rule in scripts/study-ladder-aistrategy.py, not yet moved into a shared counter; it moves at the study's next whole rebuild (R172)."

@@ -1,6 +1,6 @@
 # AI strategy: national AI strategy
 
-*As at 2026-10-17.*
+*As at 2026-12-23.*
 
 ## The norm
 
@@ -12,7 +12,7 @@ The African Union's Continental AI Strategy, adopted in 2024, says member states
 |---|---|
 | 1 Absent | A dated source says the country has no national AI strategy and none is being written |
 | 2 Preparing | Yes to 1: a strategy being written, or one that has run out with no successor adopted |
-| 3 Establishing | Yes to 1 and 2: a strategy adopted and still running |
+| 3 Establishing | Yes to 1 and 2: a strategy the government has adopted, still running |
 | 4 Operating | Yes to 1, 2 and 3: a body is named to carry it out |
 | 5 Mature | Yes to all four: public money has gone into carrying it out |
 
@@ -21,12 +21,12 @@ The African Union's Continental AI Strategy, adopted in 2024, says member states
 | Stage | Countries |
 |---|---|
 | 5 Mature | 1 |
-| 4 Operating | 6 |
-| 3 Established | 5 |
-| 2 Nascent | 31 |
+| 4 Operating | 7 |
+| 3 Established | 4 |
+| 2 Nascent | 32 |
 | 1 Absent | 1 |
 | Unplaced | 5 |
-| No evidence | 5 |
+| No evidence | 4 |
 
 ## Countries
 
@@ -36,6 +36,13 @@ Zimbabwe launched a national AI strategy for 2026 to 2030 in March 2026, with an
 
 - TechnoMag reports POTRAZ's AI4I Challenge, the implementation framework for the strategy's AI Grand Challenge, offers selected teams up to USD 80,000 in milestone-based grant funding, with 16 winners considered for POTRAZ incubation ([source, 2026-06-29](https://technomag.co.zw/zimbabwe-launches-2026-ai-for-impact-challenge-ai4i-to-drive-national-innovation/)).
 - MISA Zimbabwe, in a piece published 2026-09-28, refers to the Zimbabwe National AI Strategy (2026-2030) as in place; no event date is given ([source, 2026-09-28](https://zimbabwe.misa.org/2026/09/28/access-to-information-and-information-integrity-inseparable-in-the-digital-age/)).
+
+### Benin: 4 Operating
+
+Benin adopted an AI strategy in 2023 and in 2026 gave a ministry directorate the job of carrying it out; funding is not known.
+
+- Decree 2026-396 of 1 July 2026, taken in the Council of Ministers, makes the digital ministry's Directorate for Coordination, Support and Steering of Sector Projects responsible for carrying out the National AI Strategy in State projects and programmes ([source, 2026-07-01](https://sgg.gouv.bj/doc/decret-2026-396/)).
+- A ministry representative on 16 July 2026 described the University of Abomey-Calavi's own AI strategy as in line with the national AI and big-data strategy (2023-2027), which is thereby shown as current; the university's own strategy is not the national one ([source, 2026-07-16](https://lanation.bj/numerique/intelligence-artificielle-luac-adopte-une-strategie-un-cadre-ethique-et-une-charte-dusage)).
 
 ### Egypt: 4 Operating
 
@@ -82,13 +89,6 @@ Seychelles' Cabinet adopted a digital and AI strategy to 2031 in October 2026, w
 
 - Seychelles' Cabinet approved the Seychelles Digital & AI Strategy 2026-2031 on 28 October 2026 as the national framework for digital and AI transformation through 2031 ([source, 2026-10-28](https://statehouse.gov.sc/news/7318/cabinet-business-wednesday-28-october-2026)).
 - Cabinet approved establishing an Inter-Ministerial Digital and AI Coordination Committee, chaired by the Minister responsible for ICT, with focal points in Ministries to support implementation of the strategy ([source, 2026-10-28](https://statehouse.gov.sc/news/7318/cabinet-business-wednesday-28-october-2026)).
-
-### Benin: 3 Established
-
-Benin adopted a national AI and big data strategy in 2023, running to 2027; no source found says whether a body carries it out.
-
-- A ministry representative on 16 July 2026 described the University of Abomey-Calavi's own AI strategy as in line with the national AI and big-data strategy (2023-2027), which is thereby shown as current; the university's own strategy is not the national one ([source, 2026-07-16](https://lanation.bj/numerique/intelligence-artificielle-luac-adopte-une-strategie-un-cadre-ethique-et-une-charte-dusage)).
-- The brochure refers to Benin's national AI and big-data strategy 2023-2027 as the existing national framework to which the April 2024 workshop adapted the recommendations ([source, 2025-04](https://informationdemocracy.org/wp-content/uploads/2025/04/FID_Plaquette-IA-BENIN_VDEF-1.pdf)).
 
 ### Ghana: 3 Established
 
@@ -229,6 +229,12 @@ Guinea validated a 2026 to 2035 AI roadmap at a workshop in December 2025; the s
 - Guinea's higher-education ministry and the Cité des Sciences et de l'Innovation are applying the UN Blueprint for national AI strategies, and the next steps are sector consultations and finalising the national strategy document ([source, 2026-09-23](https://www.csig.edu.gn/actualites/la-cite-des-sciences-et-de-linnovation-au-cur-du-digital-cooperation-day-la-guinee-trace-sa-voie-vers-lia-souveraine/)).
 - Guinea's ICT ministry said on 20 December 2025 that it validated a national AI roadmap for 2026-2035 after a 19 December workshop with UNDP; the source reports validation and no adoption or launch by the government ([source, 2025-12-20](https://www.ecofinagency.com/news-digital/2212-51603-guinea-validates-10-year-national-ai-roadmap)).
 
+### Liberia: 2 Nascent
+
+A committee appointed in September 2026 is drafting Liberia's first National AI Policy; none is yet adopted.
+
+- The Ministry of Posts and Telecommunications says an 11-member committee set up on 18 September 2026 is to draft Liberia's first National AI Policy (2027-2032) within six months ([source, 2026-09-18](https://www.govserv.org/LR/Monrovia/611768712185175/Ministry-of-Posts-%26-Telecommunications%2C-Republic-of-Liberia)).
+
 ### Malawi: 2 Nascent
 
 Malawi validated a draft national AI strategy in February 2026 and was finalising it in August; no source found reports its adoption.
@@ -364,12 +370,6 @@ Not established: Digital Watch's undated 2026 profile says South Sudan has no cl
 ### Equatorial Guinea: No evidence
 
 Nothing found says Equatorial Guinea has a national AI strategy, or says it has none, so no stage is set.
-
-Not established: Nothing found names a national AI strategy, or says there is none.
-
-### Liberia: No evidence
-
-Nothing found says Liberia has a national AI strategy, or says it has none, so no stage is set.
 
 Not established: Nothing found names a national AI strategy, or says there is none.
 

@@ -1,16 +1,17 @@
 {
- "iso3": "LBR",
- "cells": [
-  {
-   "sub_indicator": "strategy",
-   "stage": "no evidence",
-   "standing": "",
-   "use": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "Nothing found names a national AI strategy, or says there is none.",
-   "note": "Counted from the four questions by study-ladder-aistrategy.py."
-  }
- ]
+  "iso3": "LBR",
+  "cells": [
+    {
+      "sub_indicator": "strategy",
+      "stage": "2",
+      "standing": "draft",
+      "use": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "LBR-002",
+      "gaps": "No source found says a national AI strategy is adopted and still running.",
+      "note": "A committee appointed on 18 September 2026 is drafting the National AI Policy 2027-2032 (LBR-002), which answers question 1; nothing is yet adopted.",
+      "as_at": "2026-12-23"
+    }
+  ]
 }

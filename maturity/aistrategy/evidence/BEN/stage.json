@@ -1,16 +1,17 @@
 {
- "iso3": "BEN",
- "cells": [
-  {
-   "sub_indicator": "strategy",
-   "stage": "3",
-   "standing": "adopted",
-   "use": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "BEN-003;BEN-007",
-   "gaps": "No source found names a body set up or named to carry out the strategy: a council, office, agency, committee or ministry unit.",
-   "note": "Counted from the four questions by study-ladder-aistrategy.py."
-  }
- ]
+  "iso3": "BEN",
+  "cells": [
+    {
+      "sub_indicator": "strategy",
+      "stage": "4",
+      "standing": "adopted",
+      "use": "body",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "BEN-018;BEN-003",
+      "gaps": "No source from the last three years naming public money allocated to the strategy, or an action in it started with funding named, is held.",
+      "note": "A decree of 1 July 2026 gives a named directorate of the digital ministry the job of carrying out the strategy (BEN-018), a unit and not only the ministry responsible; no allocated money is held.",
+      "as_at": "2026-12-23"
+    }
+  ]
 }

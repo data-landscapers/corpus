@@ -29,7 +29,7 @@ Asked in order. Each is answered with a date and a link.
 | # | Question | A yes is |
 |---|---|---|
 | 1 | Is there a national AI strategy, or one being written? | A strategy, policy or roadmap for AI: being drafted, out for consultation, or adopted. A task force appointed to write it counts. A stated intention with no drafting begun is not a yes |
-| 2 | Has the government adopted it, and has it not run out? | Approved by cabinet or formally validated by the government, and not ended, replaced or withdrawn. A strategy with no end date counts |
+| 2 | Has the government adopted it, and has it not run out? | Adopted by an act named below, and not ended, replaced or withdrawn. A strategy with no end date counts |
 | 3 | Has the government named a body to carry it out? | A council, office, agency, committee or ministry unit set up or named to carry out the strategy, by an instrument or reported at work |
 | 4 | Has the government put money into carrying it out? | In the last three years: a dated source naming public money allocated to the strategy, or an action in the strategy started with funding named |
 
@@ -41,18 +41,23 @@ Asked in order. Each is answered with a date and a link.
 |---|---|
 | 1 Absent | A dated source says the country has no national AI strategy and none is being written |
 | 2 Preparing | Yes to 1: a strategy being written, or one that has run out with no successor adopted |
-| 3 Establishing | Yes to 1 and 2: a strategy adopted and still running |
+| 3 Establishing | Yes to 1 and 2: a strategy the government has adopted, still running |
 | 4 Operating | Yes to 1, 2 and 3: a body is named to carry it out |
 | 5 Mature | Yes to all four: public money has gone into carrying it out |
 
 - **Questions 1 to 3 have no time limit**: an adopted strategy stands, with its year, until its end date passes or a dated source says it has been replaced or withdrawn.
 - **A statement that there is no strategy counts for three years.**
 - **AI named as a priority in a digital strategy places nothing.** The source must say the strategy's AI part sets out the government's aims and actions for AI, or that an AI strategy is being written. This is the one change from the row as it stands, whose stage 2 counts AI as a section of a digital strategy.
-- **A draft validated at a workshop, or handed to the minister, is still a draft.** Question 2 needs approval or a launch by the government.
+- **What adopts a strategy** *(rewritten 2026-12-23, R185)*. Any one of these, whoever reports it:
+  - the Cabinet, Council of Ministers or Parliament approved, adopted or validated it;
+  - the President or Prime Minister launched or unveiled it;
+  - the Cabinet or head of government set up or named a body to carry it out;
+  - a minister told Parliament, or a government communiqué states, that the government or the country has approved or validated it.
+- **What does not adopt it, and leaves it a draft**: a minister's, ministry's or agency's launch, presentation or publication *(Bill, messages-for-bill 132, 2026-11-16)*; its own saying elsewhere that the strategy is adopted, naming no government act; a validation by a workshop, conference or experts, or a ceremony after which it is still to go to Cabinet; approval of a draft for consultation, or a government validation with Council of Ministers adoption still to come; a report that only cites it as existing, in force or being carried out.
+- **An earlier adoption stands** when a later source mentions a successor being drafted, until it is ended, replaced or withdrawn.
 - **The ministry that wrote the strategy being responsible for it in general is not a yes to question 3.** The source must name the body or unit given the job.
 - **A body counts for question 3, and money for question 4, only where the source ties it to the strategy.** An AI centre, hub or fund with no strategy behind it is noted. A donor's or company's AI project is noted.
 - **A body set up to write the strategy answers question 1, not question 3.**
-- **A launch or issue by a minister or agency is not adoption** *(Bill, messages-for-bill 132, 2026-11-16)*: question 2 needs cabinet approval or formal validation.
 - **A strategy adopted but not yet in effect is a yes to question 2**, and the summary gives the date it starts.
 - **How good the strategy is, is not judged.** The African Union's Continental AI Strategy, and whether a country's strategy says it follows it, is noted and does not change the stage. So is a UNESCO readiness assessment.
 - **A strategy that is part of a larger strategy or law** is named in the summary by that instrument's name; the digital strategy and ICT policy rows are not changed by it.
