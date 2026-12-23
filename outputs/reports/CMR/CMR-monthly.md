@@ -3,9 +3,9 @@ title: Cameroon — News, Nov – Dec 2026
 compiled: 2026-12-23
 period: 2026-11-01 to 2026-12-23
 place: CMR
-ledger_rows: 65
+ledger_rows: 67
 not_held: 4
-record: 59177f6b43eb
+record: 890cadb03aa7
 ---
 
 # News, Nov – Dec 2026
@@ -1084,6 +1084,92 @@ Smobilpay reported unstable Orange services in Cameroon from 11:15 UTC on 21 Dec
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Perfomance degradataion of Orange  money services](https://smobilpay.statuspage.io/incidents/d61b3l33l74b)** — Smobilpay (status page), 22 December 2026
+
+Orange Money instability on Smobilpay from 10:49 to 13:56 UTC on 22 Dec 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Cameroon MTN services](https://status.pawapay.io/incidents/8w443kyzxg0r)** — pawaPay (status page), 22 December 2026
+
+MTN Cameroon outage on the pawaPay gateway from 23:53 UTC on 21 Dec; operator deployed a fix.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Cameroon Orange Remittance services](https://status.pawapay.io/incidents/cbfwhyxs3z8c)** — pawaPay (status page), 22 December 2026
+
+Orange Cameroon remittance outage from 12 December 2026, posted resolved on 22 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Cameroon Orange services](https://status.pawapay.io/incidents/z5jtqpn9vdrb)** — pawaPay (status page), 23 December 2026
+
+Degraded Orange Cameroon service on 23 December 2026, 20:26 to 21:16 UTC; no cause given.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Cameroon Orange services](https://status.pawapay.io/incidents/ynyh6jw22kd6)** — pawaPay (status page), 23 December 2026
+
+Orange Cameroon outage opened at 11:55 UTC on 23 December 2026; no resolution in the notice.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Cameroon Orange services](https://status.pawapay.io/incidents/52p543m44lk3)** — pawaPay (status page), 23 December 2026
+
+Orange Cameroon deposit and payout instability from 18:02 UTC on 22 December 2026, resolved 04:36 next day.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance Degradation Affecting Orange Money Services](https://smobilpay.statuspage.io/incidents/4k6g3wr48jw3)** — Smobilpay (status page), 23 December 2026
+
+Overnight Orange Money instability, 19:49 UTC on 22 Dec to 06:58 on 23 Dec 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance Degradation of Orange Cashin/Depot Services](https://smobilpay.statuspage.io/incidents/67fpfph80qzs)** — Smobilpay (status page), 23 December 2026
+
+Orange cash-in and deposit instability from 12:41 to 16:15 UTC on 23 Dec 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation of Orange Money Disbursement](https://smobilpay.statuspage.io/incidents/k9hrkfl620jx)** — Smobilpay (status page), 23 December 2026
+
+Orange Money disbursement instability on Smobilpay, 09:03 to 09:46 UTC on 23 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Toupesu digital savings-group (tontine) platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Avec Toupesu, le Camerounais Maximilien Saffou Monkam numérise les tontines](https://www.wearetech.africa/fr/fils/tech-stars/avec-toupesu-le-camerounais-maximilien-saffou-monkam-numerise-les-tontines)** — wearetech.africa, 23 December 2026
+
+Profile: Cameroon fintech Toupesu digitises tontines, automating contributions and payouts.
+
+</div>
+
 </div>
 
 ### Registries
@@ -1339,6 +1425,20 @@ Cameroon's cocoa and coffee interprofessional council and the European Forest In
 **[Dataset Card for CamSpoken](https://huggingface.co/datasets/lab-237/camspoken)** — LAB 237, 1 November 2026
 
 LAB 237, an independent AI research lab in Cameroon, has published CamSpoken, a spoken-language dataset on Hugging Face. Version 1.0 holds 228 pilot examples for testing language inference in Cameroon Pidgin English and Camfranglais, licensed for non-commercial research.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AI strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SOMMET DU COMMONWEALTH 2026 : Le Cameroun acte son virage vers l’intelligence artificielle à Antigua](https://www.forumlibre.net/sommet-du-commonwealth-2026-le-cameroun-acte-son-virage-vers-lintelligence-artificielle-a-antigua/)** — Forum Libre, 5 November 2026
+
+PM announces adoption of national AI strategy at CHOGM; US$1.06bn ten-year added-value scenario (2026).
 
 </div>
 
