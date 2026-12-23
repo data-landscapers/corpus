@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: MRT
-ledger_rows: 42
+ledger_rows: 46
 not_held: 2
-record: 50de79c1c270
+record: 9a36b1d30ab7
 ---
 
 # News, Nov – Dec 2026
@@ -188,6 +188,58 @@ Mauritania's National Assembly adopted two bills on 16 November 2026 ratifying f
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Second reforms for inclusive and sustainable growth operation (World Bank, US$40m)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritania Second Reforms for Inclusive and Sustainable Growth Development Policy Financing: Program Document](https://documents.worldbank.org/curated/en/099120226162015298/pdf/BOSIB-cbbdfb50-4200-4025-abc8-240a313662f1.pdf)** — World Bank, 2 December 2026
+
+Program document for the US$40m operation: cadastral data repository, electronic land transactions, 2028 targets.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Supports Mauritania’s Reforms to Expand Jobs and Economic Opportunities](https://www.worldbank.org/en/news/press-release/2026/12/22/world-bank-supports-mauritania-s-reforms-to-expand-jobs-and-economic-opportunities)** — World Bank, 22 December 2026
+
+US$40 million second reform operation backs a national digital land registry and MSME, industry and energy rules.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[La Banque mondiale approuve un financement de 40 millions de dollars pour appuyer la deuxième phase des réformes économiques](https://lequotidien.mr/la-banque-mondiale-approuve-un-financement-de-40-millions-de-dollars-pour-appuyer-la-deuxieme-phase-des-reformes-economiques/)** — Le Quotidien de Nouakchott, 23 December 2026
+
+USD 40m approved 22 December; second reform operation includes a national digital land registry.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public procurement capacity project (Islamic Development Bank)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lancement d’un atelier consacré au projet de modernisation du système de la commande publique](https://ami.mr/category/Activités-gouvernementales/article/209638-Lancement-d’un-atelier-consacré-au-projet-de-modernisation-du-système-de-la-comm)** — Agence Mauritanienne d'Information (AMI), 22 December 2026
+
+Launch workshop: national certification system, published competency assessments, digitised procedures.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’ARMP lance un projet de 2,11 millions de dollars pour renforcer les capacités dans les marchés publics](https://lequotidien.mr/larmp-lance-un-projet-de-211-millions-de-dollars-pour-renforcer-les-capacites-dans-les-marches-publics/)** — Le Quotidien de Nouakchott, 23 December 2026
+
+Three years; IsDB funds USD 1.77m; strategy, training and national accreditation of procurement officials.
+
+</div>
+
+</div>
+
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
@@ -219,6 +271,22 @@ Mauritania's regulator ARE fined Mauritel, Mattel and Chinguitel a combined MRU 
 **[L’Autorité de régulation confirme des amendes de plus de 421 millions MRU à l’encontre de Mauritel, Mattel et Chinguitel](https://lequotidien.mr/?p=43284)** — Le Quotidien de Nouakchott, 18 November 2026
 
 Mauritania's regulator ARE rejected appeals by Mauritel, Mattel and Chinguitel and confirmed their MRU 421.2 million quality-of-service fines on or about 16 November 2026. It refused their offer of extra network investment in exchange for cutting the fines. Each fine is 3 per cent of turnover: about MRU 262.1 million, 108.8 million and 50.4 million respectively.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’ARE met en demeure les opérateurs mobiles (Communiqué)](https://www.cridem.org/C_Info.php?article=799627)** — Autorité de Régulation (Mauritania), communiqué via CRIDEM, 21 December 2026
+
+Mauritel, Mattel and Chinguitel given 30 days to fix voice and data quality shortfalls.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[سلطة التنظيم تنذر شركات الاتصالات الثلاث وتُمهلها 30 يوماً لتصحيح اختلالات الجودة](https://lequotidien.mr/ar/%d8%b3%d9%84%d8%b7%d8%a9-%d8%a7%d9%84%d8%aa%d9%86%d8%b8%d9%8a%d9%85-%d8%aa%d9%86%d8%b0%d8%b1-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%ab/)** — Le Quotidien de Nouakchott, 21 December 2026
+
+30 days to fix 2G-4G voice and data failures found in Nouakchott, Nouadhibou and the road between, or face sanctions.
 
 </div>
 
@@ -329,6 +397,8 @@ Mauritania's Ministry of Digital Transformation signed a memorandum of understan
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
@@ -366,6 +436,22 @@ Alakhbar reported on 26 November 2026 that a Mauritanian bank's Masrvi app has p
 
 </div>
 
+### Registries
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Referentiel national numerique des donnees foncieres et cadastrales</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Mauritania Second Reforms for Inclusive and Sustainable Growth Development Policy Financing: Program Document](https://documents.worldbank.org/curated/en/099120226162015298/pdf/BOSIB-cbbdfb50-4200-4025-abc8-240a313662f1.pdf)** — World Bank, 2 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -391,6 +477,20 @@ Université de Nouakchott launched a blockchain-based platform on 10 November 20
 **[تيكنت تحتضن ورشة لتقييم نتائج مسابقة دخول الإعدادية ومراجعة التسجيل عبر منصة «سراج»](https://ainmauritanie.net/archives/4884)** — عين موريتانيا, 11 November 2026
 
 Mauritania's education ministry opened a workshop in Tekant on 11 November 2026. It reviews the 2026 results of the entrance competition for first-year lower secondary school. It also assesses candidate registration for national exams on the Siraj platform, ahead of the 2027 round. The workshop runs until 15 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Labour market information system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Mauritania Second Reforms for Inclusive and Sustainable Growth Development Policy Financing: Program Document](https://documents.worldbank.org/curated/en/099120226162015298/pdf/BOSIB-cbbdfb50-4200-4025-abc8-240a313662f1.pdf)** — World Bank, 2 December 2026
+
+Summarised under [New investments](#new-investments).
 
 </div>
 
