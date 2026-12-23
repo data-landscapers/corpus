@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: SEN
 ledger_rows: 115
 not_held: 2
-record: 7fd9c22ba634
+record: 4499138c7d82
 ---
 
 # News, Nov – Dec 2026
@@ -102,7 +102,7 @@ Senegal's digital ministry presented its 2027 draft budget to the National Assem
 
 **[Décret n° 2026-2416 mettant en vigueur le projet de loi de finances rectificative pour l'année 2026](https://www.vie-publique.sn/docs/f1333d2a-06f6-434f-8fbe-ab40b26f01aa/decret-2026-2416-mise-en-vigueur-loi-finances-rectificative-lfr-2026.pdf)** — Présidence de la République du Sénégal, 19 November 2026
 
-Rejected 2026 amending finance bill put into force by decree, as deposited on 18 September.
+Senegal put its 2026 amending finance bill into force by presidential decree on 19 November 2026. The National Assembly had rejected the bill on 3 November, and the decree enacts the text deposited on 18 September.
 
 </div>
 
@@ -110,7 +110,7 @@ Rejected 2026 amending finance bill put into force by decree, as deposited on 18
 
 **[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
-Senegal swaps 0.5% e-money levies for an 8-10% operator turnover contribution as BCEAO mandates free small transfers.
+Croissance Afrique examines Senegal's switch from levies on mobile money transactions to a charge of 8% to 10% on operators' turnover. It asks how this fits with central bank rules requiring free small transfers across networks.
 
 </div>
 
@@ -146,7 +146,7 @@ Senegal published Law No. 2026-20 on digital security in its Journal officiel. I
 
 **[SIPEN 2026 : décrets sur les infrastructures critiques bientôt prêts](https://www.socialnetlink.org/2026/12/21/sipen-2026-infrastructures-critiques-decrets-dcssi/)** — SocialNetLink, 21 December 2026
 
-DCSSI says draft decrees under the critical information infrastructure law are weeks away from completion.
+Senegal's cybersecurity directorate said on 18 December 2026 that draft decrees under the critical information infrastructure law are weeks from completion. They are still to go to the ministry and then the private sector.
 
 </div>
 
@@ -314,7 +314,7 @@ Ten African states are founding members of the World Artificial Intelligence Coo
 
 **[Senegal strengthens role in global AI governance through WAICO](https://techreviewafrica.com/news/8957/senegal-strengthens-role-in-global-ai-governance-through-waico)** — Tech Review Africa, 22 December 2026
 
-Senegal tabled drafting proposals as WAICO council adopted three founding texts on 19 December.
+The council of the World AI Cooperation Organisation adopted its founding rules in Shanghai on 19 December 2026. Senegal helped negotiate them and pressed for financial rules that reflect developing countries' circumstances.
 
 </div>
 
@@ -570,7 +570,7 @@ Senegal's telecoms regulator ARTP called for geospatial and mobile data to feed 
 
 **[EBRD completes first loan syndication in sub-Saharan Africa](https://www.ebrd.com/home/news-and-events/news/2026/ebrd-completes-first-loan-syndication-in-sub-saharan-africa.html)** — European Bank for Reconstruction and Development, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-ILX, L&G and BCP take up the EUR 50m B loan in Yas's Senegal-Kenya package.
+The EBRD completed a €50 million loan syndication for the telecoms group Yas in December 2026, its first in sub-Saharan Africa. The money supports 4G and 5G networks in Senegal and fibre in Kenya.
 
 </div>
 
@@ -702,7 +702,7 @@ The West African Economic and Monetary Union Commission will begin drafting a re
 
 **[Rançongiciels : au SIPEN 2026, la préparation plutôt que la rançon](https://www.socialnetlink.org/2026/12/21/sipen-2026-rancongiciels-cyberresilience-panel/)** — SocialNetLink, 21 December 2026
 
-SIPEN panel, 18 Dec: no ransom by default, offline backups; firms' cyber-resilience consortium announced.
+A panel in Dakar on 18 December 2026 agreed that ransoms should not be paid as a rule and urged offline backups and recovery plans. A business consortium for cyber resilience was announced.
 
 </div>
 
@@ -970,7 +970,7 @@ Bank-to-Wallet and Wallet-to-Bank transfers in Senegal were switched off on 2 No
 
 **[PI-SPI : 52 API homologuées, dont 30 en Côte d’Ivoire et au Sénégal](https://app.bankfinancemag.com/articles/pi-spi-52-api-business/)** — Bank Finance Mag, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-52 homologated PI-SPI business APIs at 15 December 2026; Côte d'Ivoire 16, Senegal 14.
+The BCEAO's list showed 52 approved PI-SPI business interfaces at 15 December 2026. Côte d'Ivoire had 16 and Senegal 14; Burkina Faso, Mali and Niger had five each.
 
 </div>
 
@@ -1006,7 +1006,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Côte d’Ivoire-AIP/ Fiscalité du mobile money : un journaliste économiste dénonce une charge persistante sur les utilisateurs](https://www.aip.ci/cote-divoire-aip-fiscalite-du-mobile-money-un-journaliste-economiste-denonce-une-charge-persistante-sur-les-utilisateurs/)** — Agence Ivoirienne de Presse, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Journalist: scrapping mobile-money taxes need not cut user costs; Senegal shifts levy to operators at 8-10%.
+Economics journalist Fiacre Kakpo argues that removing mobile money taxes does not guarantee cheaper services. Senegal replaced its transaction levies with a charge on operators' turnover, while Kenya kept its 15% excise on transfer fees.
 
 </div>
 
@@ -1144,7 +1144,7 @@ pawaPay reported an outage of Wave services in Senegal from 12:09 UTC on 21 Dece
 
 **[Cybercriminalité et Mobile Money : Le casse-tête de la sécurité des données face aux arnaques](https://www.lejecos.com/Cybercriminalite-et-Mobile-Money-Le-casse-tete-de-la-securite-des-donnees-face-aux-arnaques_a32077.html)** — Lejecos, 21 December 2026
 
-Wave says about 20% of rural Africans lack ID; biometric checks since February 2026 reach 80-90% certainty.
+A Senegalese panel on mobile money fraud heard that police receive thousands of complaints about electronic scams. A representative of Wave said about 20% of rural Africans have no identity document.
 
 </div>
 
@@ -1328,7 +1328,7 @@ Senegal's health ministry has given staff withholding routine health data until 
 
 **[L’ANCAR se dote d’une plateforme numérique pour faciliter la commercialisation et l’accès au financement](https://aps.sn/ancar-se-dote-dune-plateforme-numerique-pour-faciliter-la-commercialisation-et-lacces-au-financement/)** — APS, 21 December 2026
 
-Disso ak ANCAR merges SAIDA and Sen Louma: farm-produce sales, advisory services and data-based access to credit.
+Senegal's farm advisory agency ANCAR launched the Disso ak ANCAR platform on 21 December 2026. It combines produce sales, farm advice and data intended to help producers obtain finance.
 
 </div>
 
@@ -1566,7 +1566,7 @@ Senegal's state oil company PETROSEN denied any link to an investment platform p
 
 **[Elice Inc. Wins Senegal AI Transformation Center Project, Expanding AI Business in Africa](https://elice.io/en/resources/newsroom/elice-senegal-ai-center-koica)** — Elice, 22 December 2026
 
-Elice, KPC and KAIST consortium wins KOICA consultancy for Senegal's AI Transformation Center, due by 2033.
+A consortium of the Korea Productivity Center, Elice and KAIST won a Korean aid consultancy contract for an AI centre in Senegal. The centre is to be set up with the higher education ministry by 2033.
 
 </div>
 
@@ -1626,7 +1626,7 @@ Yas Group has signed Whale Cloud to modernise its operations and business suppor
 
 **[Call for proposals to implement a business development programme to support enterprises in adopting, improving or scaling up circular economy business models and practices in ICT, electronics and battery value chains](https://www.enabel.be/grants/call-for-proposals-circular-economy-business-models-and-practices/)** — Enabel, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
-EUR 200,000 call for e-waste business hubs: Nigeria or Ghana, Senegal or Côte d'Ivoire; closes 29 January 2027.
+Enabel opened a EUR 200,000 call for programmes supporting circular economy businesses in ICT, electronics and batteries. Its two lots cover Nigeria or Ghana and Senegal or Côte d'Ivoire, and it closes on 29 January 2027.
 
 </div>
 
@@ -1706,7 +1706,7 @@ Senegal has inaugurated its second UniPod innovation centre, at Assane Seck Univ
 
 **[À Ziguinchor, l’UniPod ouvre de nouvelles perspectives à l’innovation et à l’entrepreneuriat des jeunes](https://www.undp.org/fr/senegal/actualites/ziguinchor-lunipod-ouvre-de-nouvelles-perspectives-linnovation-et-lentrepreneuriat-des-jeunes)** — PNUD Sénégal, 22 December 2026
 
-UNDP's own account of Ziguinchor UniPod: design, prototyping, AI-robotics, green and creative labs.
+Senegal's Assane Seck University of Ziguinchor opened a university innovation hub with the UN Development Programme on 18 December 2026. It offers young people in Casamance prototyping equipment and business support.
 
 </div>
 

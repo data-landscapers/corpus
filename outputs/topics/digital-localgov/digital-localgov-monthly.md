@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: digital.localgov
-places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; KEN; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; UGA
-record: db1d5a5d2b89
+places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GIN; KEN; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; UGA
+record: 6e2f55d7a40a
 ---
 
 # News, Nov – Dec 2026
@@ -35,6 +35,8 @@ record: db1d5a5d2b89
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -422,6 +424,22 @@ The mayor of Libreville launched a pilot digital enrolment of traders at the Mon
 
 </div>
 
+## Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Own-revenue mobilisation pilot in 100 communes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : 100 communes vont expérimenter un nouveau dispositif de mobilisation des recettes locales](https://guinee360.com/22/12/2026/guinee-100-communes-vont-experimenter-un-nouveau-dispositif-de-mobilisation-des-recettes-locales/)** — Guinee360, 22 December 2026
+
+Guinea plans to pilot a new local revenue system in 100 communes from 2027, with digital payment platforms among the options. The aim is to raise collection from about 37% of potential to 60% by 2029.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -764,6 +782,20 @@ Nigeria's Cross River State attended a World Bank GovTech AI bootcamp in Seoul f
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nigeria Digital Governance Index of the 36 states</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lagos, Oyo, Abia lead 2026 digital governance index](https://www.thecable.ng/lagos-oyo-abia-lead-2026-digital-governance-index/)** — TheCable, 21 December 2026
+
+A Nigerian index of digital governance in the 36 states, launched on 21 December 2026, ranked Lagos, Oyo and Abia first. It scores infrastructure, social media, service delivery and transparency.
+
+</div>
+
+</div>
+
 ## Somalia
 
 <div class="monthly-story" markdown="1">
@@ -887,6 +919,28 @@ Khartoum State's health ministry launched an electronic correspondence system on
 **[586 Electronic Correspondence Issued During the First Week of the Trial in Khartoum State](https://sudanhorizon.com/586-electronic-correspondence-issued-during-the-first-week-of-the-trial-in-khartoum-state/)** — Sudan Horizon, 19 December 2026
 
 Khartoum State's pilot electronic correspondence and archiving system issued 586 items from 56 units in its first week, reported on 19 December 2026. The state aims for electronic transactions from 1 January.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الخرطوم تستكمل ربط 56 نقطة لنظام التراسل الشبكي والأرشفة الإلكترونية تمهيداً للتشغيل الكامل](https://omdertimes.com/?p=180210)** — أمدر تايمز, 22 December 2026
+
+Khartoum State is completing the connection of 56 points to its electronic correspondence and archiving system, reported in December 2026. A project to give electronic documents official standing is due before the government by 1 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">White Nile State digital transformation programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[النيل الأبيض تضع حجر الأساس للحوكمة الذكية - مجلس الحكومة يبحث معالم التحول الرقمي تمهيداً للتدشين المرتقب](https://almasarnews.com/5767-3/)** — المسار نيوز, 21 December 2026
+
+White Nile State in Sudan held a cabinet workshop in Rabak on digital transformation. The governor expects work to start once central directives arrive.
 
 </div>
 

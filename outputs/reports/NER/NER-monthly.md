@@ -1,11 +1,11 @@
 ---
 title: Niger — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: NER
 ledger_rows: 26
 not_held: 1
-record: 95dc73e309ca
+record: 433282442a94
 ---
 
 # News, Nov – Dec 2026
@@ -312,7 +312,7 @@ iFUTUR announced that its iMoney services have been connected to the BCEAO insta
 
 **[Monnaie électronique : avec Coris Money, la gratuité est sans limite sur les transferts via PI-SPI de la BCEAO](https://www.actuniger.com/societe/monnaie-electronique-avec-coris-money-la-gratuite-est-sans-limite-sur-les-transferts-via-pi-spi-de-la-bceao.html)** — ActuNiger, 21 December 2026
 
-Coris Money drops all fees on PI-SPI transfers, below the BCEAO's 0.8% cap; e-money ceilings doubled.
+Coris Money in Niger said it has removed all fees on PI-SPI transfers, both sent and received. PI-SPI is the West African instant payment system.
 
 </div>
 

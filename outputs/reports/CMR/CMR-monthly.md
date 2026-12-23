@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: CMR
 ledger_rows: 65
 not_held: 4
-record: 77533e9cb263
+record: 59177f6b43eb
 ---
 
 # News, Nov – Dec 2026
@@ -290,7 +290,7 @@ Cameroon's Prime Minister presented the government's 2027 programme to the Natio
 
 **[Commande publique: Contours et enjeux du tout digital](https://www.cameroon-tribune.cm/article.html/83766/en.html/commande-publique-contours-enjeux-du-tout-digital)** — Cameroon Tribune, 22 December 2026
 
-Minister delegate: from 2027 every contracting authority awards all contracts online via Coleps.
+Cameroon's public contracts minister told Cameroon Tribune in December 2026 that electronic procurement becomes general in 2027. Contracting authorities must validate their procurement plans on the Coleps platform and then tender electronically.
 
 </div>
 
@@ -446,7 +446,7 @@ Cameroon won a new three-year term in October 2026 on the board of ICAO's Public
 
 **[TRB Board Approves 2027 Budget at Sangmelima Meeting](https://art.cm/en/node/247083)** — Telecommunications Regulatory Board (ART), Cameroon, 22 December 2026
 
-CFAF 80.6bn budget, 47.6bn passed on; 93 breaches, CFAF 18.6bn penalty exposure; CAMTEL fibre audit damning.
+Cameroon's telecoms regulator approved a budget of CFAF 80.6 billion for 2027 in December 2026. It reported 93 breaches by CAMTEL, MTN and Orange, and compliance notices that carry possible penalties of CFAF 18.6 billion.
 
 </div>
 
@@ -990,7 +990,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
-Senegal swaps 0.5% e-money levies for an 8-10% operator turnover contribution as BCEAO mandates free small transfers.
+Croissance Afrique examines Senegal's switch from levies on mobile money transactions to a charge of 8% to 10% on operators' turnover. It asks how this fits with central bank rules requiring free small transfers across networks.
 
 </div>
 
@@ -1438,7 +1438,7 @@ Cameroon's civil service minister and South Korea's ambassador discussed delays 
 
 **[Expert indépendant en architecture des données et bases de données](https://cm.jobiglo.com/emploi-expert-independant-en-architecture-des-donnees-et-bases-de-donnees-j-6b28a192277c938c70026d3c)** — Jobiglo, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
 
-28-day data-architecture consultancy for a Central African transport observatory moving from OPA-AC to ORT-AC.
+Expertise France is recruiting a data architect for 28 days to support a Central African observatory as it becomes a regional transport observatory. The consultant will be based in Cameroon.
 
 </div>
 

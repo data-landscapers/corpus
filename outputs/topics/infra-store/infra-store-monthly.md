@@ -1,10 +1,10 @@
 ---
 title: Data Storage — News, November – December 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: infra.store
-places: DZA; AGO; BEN; BWA; BFA; CMR; COM; COD; EGY; SWZ; ETH; GHA; KEN; LSO; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
-record: d8aa3b67e61c
+places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; COM; COD; EGY; SWZ; ETH; GHA; KEN; LSO; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
+record: fa66d9995da1
 ---
 
 # News, Nov – Dec 2026
@@ -19,6 +19,8 @@ record: d8aa3b67e61c
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -204,6 +206,22 @@ Digital Magazine Burkina reported on 28 November 2026 on the opening of the 21st
 
 </div>
 
+## Burundi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Reinforcement of SETIC hosting infrastructure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burundi Digital Foundations Project — Invitation for Bids OP00477452: Acquisition des équipements pour le renforcement de l'infrastructure d'hébergement du SETIC](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477452)** — World Bank (procurement notice issued by PAFEN / SETIC, Burundi), 7 December 2026
+
+Burundi moved to 4 January 2027 the deadline for bids to supply equipment for the government hosting infrastructure run by its ICT secretariat, SETIC. The purchase is financed by the World Bank's International Development Association.
+
+</div>
+
+</div>
+
 ## Cameroon
 
 <div class="monthly-story" markdown="1">
@@ -352,6 +370,20 @@ National Bank of Egypt signed an MoU with Moro Hub, a subsidiary of Digital DEWA
 **[GPX Global Systems agrees US$145m sale of its Egyptian data centre business to Raya Data Center](https://datacentresafrica.com/gpx-global-systems-agrees-us145m-sale-of-its-egyptian-data-centre-business-to-raya-data-center/)** — Data Centres Africa, 17 December 2026
 
 GPX Global Systems agreed to sell its Egyptian data centre business to Raya Data Center. The price is US$145 million, plus up to US$7 million on performance. The sale needs regulatory approval. It is expected to close in the first half of 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank classification of bank data for cloud use</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Microsoft’s regional boss asks the central bank to speed up data classification so banks can use the cloud](https://enterpriseam.com/egypt/2026/12/22/microsofts-regional-boss-asks-the-central-bank-to-speed-up-data-classification-so-banks-can-use-the-cloud/)** — EnterpriseAM Egypt, 22 December 2026
+
+Microsoft's regional general manager asked Egypt's central bank in December 2026 to speed up deciding which bank data may be stored in the cloud. She said banks need the technology to stay competitive.
 
 </div>
 
@@ -526,6 +558,20 @@ Kenya's ICT minister told Semafor the country is in advanced talks with East Afr
 **[Deputy Director Hardy Announces New Commitments in Africa](https://ustda.gov/deputy-director-hardy-announces-new-commitments-in-africa/)** — USTDA, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
 The US Trade and Development Agency announced funding for studies in four African countries. They include a data centre campus in Kenya and a power line linking Angola and the Democratic Republic of the Congo. Sierra Leone's study concerns a bridge to its main airport.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tivaterra data-centre campus, Kilifi Creek</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya set for Sh1.98 trillion regional data centre in Kilifi](https://www.the-star.co.ke/counties/coast/2026-12-22-kenya-set-for-sh198-trillion-regional-data-centre-in-kilifi)** — The Star (Kenya), 22 December 2026
+
+Tivaterra announced plans in December 2026 for a US$15.18 billion data centre campus at Kilifi, Kenya, with construction proposed from July 2027. No financiers, government endorsement or approvals are yet in place.
 
 </div>
 

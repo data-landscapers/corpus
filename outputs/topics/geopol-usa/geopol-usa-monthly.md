@@ -1,10 +1,10 @@
 ---
 title: US / hyperscaler activities — News, November – December 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: geopol.usa
-places: CPV; SWZ; GHA; MDG; ZAF; ZMB
-record: d02da583b5a4
+places: CPV; SWZ; GHA; MDG; NGA; ZAF; ZMB
+record: 59132e511f3a
 ---
 
 # News, Nov – Dec 2026
@@ -17,6 +17,8 @@ record: d02da583b5a4
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -96,6 +98,22 @@ Madagascar and the United States signed a judicial cooperation agreement against
 **[Le ministère de la Justice affirme ne pas avoir engagé de poursuites contre les cinq Africains réclamés par Washington avant la demande d’extradition](https://www.2424.mg/cyberescroquerie-le-ministere-de-la-justice-affirme-navoir-jamais-engage-de-poursuites-contre-les-cinq-africains-recherches-par-washington)** — 2424.mg, 13 November 2026
 
 Madagascar's Ministry of Justice said on 13 November 2026 that it had brought no proceedings against five Africans wanted by Washington before the extradition request. It said two had never entered the country and three arrived in January 2025. A Malaysian described as the network's leader is in prison there.
+
+</div>
+
+</div>
+
+## Nigeria
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NASRDA memorandum with Space Phoenix Systems</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NASRDA deepens partnership with Space Phoenix Systems](https://techreviewafrica.com/news/8960/nasrda-deepens-partnership-with-space-phoenix-systems)** — Tech Review Africa, 22 December 2026
+
+Nigeria's space agency said in December 2026 that it is deepening work with the US firm Space Phoenix Systems on space transport. It follows a recent memorandum of understanding.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: MoUs and other agreements — News, November – December 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: finance.mou
 places: BEN; BWA; BDI; CAF; CIV; COD; EGY; KEN; MUS; MOZ; NGA; SEN; ZAF; TZA; TUN; ZWE
-record: fcc611ae4c46
+record: d2c679492f01
 ---
 
 # News, Nov – Dec 2026
@@ -186,6 +186,20 @@ DR Congo's digital economy minister, Augustin Kibassa, closed a meeting of state
 **[Minister of Communications Attends Graduation of 20 Startups under “WE Innovate Star” Program](https://egyptinnovate.com/en/news/minister-of-communications-attends-graduation-of-20-startups-under-we-innovate-star-program)** — EgyptInnovate, 8 November 2026
 
 Telecom Egypt and e-finance signed a memorandum at Cairo ICT 2026, held from 7 to 10 November. It covers joint telecoms, cloud and digital services for government and companies. At the same event, 20 cybersecurity and AI startups graduated from Telecom Egypt's WE Innovate Star programme. The programme is run with the telecoms regulator's EG-CERT.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital trade and e-commerce agreement between GIZ and the Federation of Chambers of Commerce</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[إطلاق برنامج لتطوير التجارة الرقمية والإلكترونية في مصر](https://www.vetogate.com/5795986)** — VetoGate, 21 December 2026
+
+Germany's development agency GIZ and Egypt's chambers of commerce federation signed an agreement on digital trade and e-commerce. Data protection is one of the programme's five tracks.
 
 </div>
 

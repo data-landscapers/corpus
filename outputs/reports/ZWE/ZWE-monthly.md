@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: ZWE
 ledger_rows: 74
 not_held: 5
-record: f1c394ee46a4
+record: 2bac61ed8c3a
 ---
 
 # News, Nov – Dec 2026
@@ -182,7 +182,7 @@ Summarised under [Data protection](#data-protection).
 
 **[Global Voice Group, Cross-Border RegTech and the Architecture of Digital Surveillance in Southern Africa](https://intelwatch.org.za/wp-content/uploads/2026/12/global_voice_group.pdf)** — Intelwatch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Contract clauses, court record and ownership trail behind GVG's monitoring deals in Lesotho and Zimbabwe.
+Intelwatch published an investigation in December 2026 into Global Voice Group, a South African-based supplier of monitoring systems to regulators. It examines the company's contracts in Lesotho and Zimbabwe and the privacy risks they raise.
 
 </div>
 
@@ -190,7 +190,7 @@ Contract clauses, court record and ownership trail behind GVG's monitoring deals
 
 **[The Watchtower Next Door: How a Cape Town-run tech firm sold Lesotho and Zimbabwe the means to watch every phone user](https://intelwatch.org.za/2026/12/21/the-watchtower-next-door-how-a-cape-town-run-tech-firm-sold-lesotho-and-zimbabwe-the-means-to-watch-every-phone-user/)** — Intelwatch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-M14.5m paid offshore for an idle Lesotho system; GVG monitoring live in Zimbabwe with no procurement record.
+Intelwatch reported that Lesotho's communications regulator paid Global Voice Group more than M14.5 million for a system never switched on. It said the company's monitoring system is live in Zimbabwe, with no record of how it was procured.
 
 </div>
 
@@ -788,7 +788,7 @@ Zimbabwe's Judicial Service Commission said on 11 December 2026 that five courts
 
 **[Design, development, testing and deployment of the DRMIS](https://www.ungm.org/Public/Notice/326365)** — United Nations Global Marketplace, 22 December 2026
 
-UNDP seeks a consultancy to build the Department of Civil Protection system; bids due 14 January 2027, no sum stated.
+The UN Development Programme is seeking proposals to build a disaster risk information system for Zimbabwe's civil protection department. Bids are due on 14 January 2027.
 
 </div>
 
@@ -1084,7 +1084,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[Zimbabwe’s Procode Platforms Raises $30,000 to Expand Blockchain-Based Securities Trading](https://www.techinafrica.com/zimbabwes-procode-platforms-raises-30000-to-expand-blockchain-based-securities-trading/)** — Tech In Africa, 21 December 2026
 
-USD 30,000 pre-seed from unnamed bank chief executive for securities tokenisation in SEC sandbox.
+Zimbabwe's Procode Platforms, a member of the securities regulator's sandbox, raised US$30,000 in pre-seed funding from an unnamed bank chief executive. It is building tokenisation systems, starting with securities on the Victoria Falls Stock Exchange.
 
 </div>
 

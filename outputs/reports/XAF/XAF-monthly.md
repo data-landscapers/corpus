@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: XAF
 ledger_rows: 201
 not_held: 3
-record: 4ce509274758
+record: 48242e2aaea1
 ---
 
 # News, Nov – Dec 2026
@@ -2284,7 +2284,7 @@ Space in Africa released its African Satellite Manufacturing and Launch Market R
 
 **[Space42 deal addresses satcoms mapping in UAE and Africa](https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21304-space42-deal-addresses-satcoms-mapping-in-uae-and-africa.html)** — Developing Telecoms, 21 December 2026
 
-Exploratory MoU covers digital map creation and updates under the 54-country Map Africa initiative.
+UAE company Space42 signed an exploratory agreement with HERE Technologies on digital mapping. In Africa they will discuss creating and updating maps under the Map Africa initiative.
 
 </div>
 
@@ -2494,7 +2494,7 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 
 **[S. 6088: Export Controls Modernization Act of 2026 (Passed the Senate version)](https://www.govtrack.us/congress/bills/119/s6088/text/es)** — GovTrack.us (Government Publishing Office text), 20 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Senate-passed S.6088 requires licences for advanced AI chip exports to countries of concern, bars general licences.
+The US Senate passed the Export Controls Modernization Act on 20 December 2026. The bill requires a licence to export advanced AI chips to countries of concern.
 
 </div>
 
@@ -2502,7 +2502,7 @@ Senate-passed S.6088 requires licences for advanced AI chip exports to countries
 
 **[AI Chip Export Controls: What the US-China Fight Means for Africa](https://innovation-village.com/ai-chip-export-controls-what-the-us-china-fight-means-for-africa/)** — Innovation Village, 21 December 2026
 
-US House passes chip-export bill 331-0; analysis of what tighter control over compute means for African AI.
+The US House passed the Export Controls Modernization Act by 331 votes to nil on 21 December 2026. It sent the act to the president. Innovation Village said tighter control of computing power could affect African AI developers who rely on cloud services.
 
 </div>
 
@@ -2786,7 +2786,7 @@ The African Union's statistics institute, STATAFRIC, published a training curric
 
 **[Meta announces US$700,000 in AI grants and programmes for Africa, Middle East and Türkiye in 2027](https://techreviewafrica.com/news/8962/meta-announces-us-700-000-in-ai-grants-and-programmes-for-africa-middle-east-and-t-rkiye-in-2027)** — Tech Review Africa, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Names seven grant winners, including Kenya's Neural Labs Africa, whose NeuralSight is used in Murang'a hospitals.
+Meta announced US$700,000 in AI grants and programmes for Africa, the Middle East and Türkiye in 2027. It also launched a skills hub that aims to reach more than five million people over three years.
 
 </div>
 
@@ -3476,7 +3476,7 @@ Norway's Parliament raised Norfund's allocation for 2027 by 75%, to about USD 56
 
 **[BluePeak Private Capital Fund II Reaches US$ 153 Million as DEG and Norfund Join and BII Increases Commitment](https://africaimpactreview.com/sme-finance/bluepeak-private-capital-fund-ii-reaches-us-153-million-as-deg-and-norfund-join-and-bii-increases-commitment/)** — Africa Impact Review, 21 December 2026
 
-DEG USD 20m, Norfund USD 15m, BII up to USD 35m; Fund II at USD 153m of a USD 250m target.
+Germany's DEG committed $20 million and Norfund $15 million to BluePeak's second private capital fund, which includes digital connectivity among its targets. The fund has reached $153 million of a $250 million goal.
 
 </div>
 

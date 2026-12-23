@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: LBY
 ledger_rows: 57
 not_held: 3
-record: 1eb5999f3aee
+record: 979cd60dce77
 ---
 
 # News, Nov – Dec 2026
@@ -168,7 +168,7 @@ Libya acceded on 3 December 2026 to the UN Convention on Negotiable Cargo Docume
 
 **[ديوان المحاسبة يبحث مع محكمة الحسابات التركية تطوير العمل الرقابي والتحول الرقمي](https://lana.gov.ly/post.php?id=372681&lang=ar)** — Libyan News Agency (LANA), 21 December 2026
 
-Turkish auditors brief Libya on AI checks of procurement data; 2027 cooperation roadmap to be drafted.
+Libya's Audit Bureau and Turkey's Court of Accounts discussed data analysis and artificial intelligence in auditing on 21 December 2026, including checks on procurement data. They also discussed their cooperation roadmap.
 
 </div>
 
@@ -842,7 +842,7 @@ Libya's Ministry of Labour and Rehabilitation said on 8 November 2026 that its d
 
 **[وزارة العمل والتأهيل تطلق تطبيق «المنصة الشاملة»](https://www.labour.gov.ly/media/news/46)** — Ministry of Labour and Rehabilitation (Libya), 21 December 2026
 
-Staff leave, promotion and attendance requests move to a ministry-owned app; first phase is internal.
+Libya's labour ministry launched an app through which its staff file leave, promotion, attendance and other requests. The ministry described this as a first phase before wider digital services.
 
 </div>
 

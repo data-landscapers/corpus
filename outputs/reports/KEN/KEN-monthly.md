@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: KEN
 ledger_rows: 215
 not_held: 5
-record: 650a2a19f427
+record: c0456ab49daf
 ---
 
 # News, Nov – Dec 2026
@@ -764,7 +764,7 @@ Iran and Kenya agreed to set up a joint committee on ICT cooperation, Tehran Tim
 
 **[Nairobi AI Summit: What Could It Deliver for Cameroon and Central Africa?](https://www.bareta.news/nairobi-ai-summit-cameroon-central-africa/)** — BaretaNews, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
-AIFOD summit at UN Nairobi, 17-19 February 2027: what would Cameroon's unconnected schools get from it?
+A privately organised AI summit for developing countries is due at the UN's Nairobi offices from 17 to 19 February 2027. BaretaNews asks what it could offer Cameroonian and Central African schools that lack reliable internet or power.
 
 </div>
 
@@ -988,7 +988,7 @@ The French Development Agency's board has approved Africa Forward, a digital inv
 
 **[EBRD completes first loan syndication in sub-Saharan Africa](https://www.ebrd.com/home/news-and-events/news/2026/ebrd-completes-first-loan-syndication-in-sub-saharan-africa.html)** — European Bank for Reconstruction and Development, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-ILX, L&G and BCP take up the EUR 50m B loan in Yas's Senegal-Kenya package.
+The EBRD completed a €50 million loan syndication for the telecoms group Yas in December 2026, its first in sub-Saharan Africa. The money supports 4G and 5G networks in Senegal and fibre in Kenya.
 
 </div>
 
@@ -1002,7 +1002,7 @@ ILX, L&G and BCP take up the EUR 50m B loan in Yas's Senegal-Kenya package.
 
 **[Kenya launches Ksh. 26B digital push to modernize courts, marriage registration & prisons](https://hapakenya.com/2026/12/22/kenya-launches-ksh-26b-digital-push-to-modernize-courts-marriage-registration-prisons/)** — HapaKenya, 22 December 2026
 
-Over KSh26bn in KDEAP tenders in six months, spanning courts, marriage records, prisons and broadband.
+Kenya's World Bank-backed Digital Economy Acceleration Project has issued more than KSh26 billion in tenders over six months. They include digitising courts, marriage records and prisons.
 
 </div>
 
@@ -1414,7 +1414,7 @@ The US Trade and Development Agency announced funding for studies in four Africa
 
 **[Kenya set for Sh1.98 trillion regional data centre in Kilifi](https://www.the-star.co.ke/counties/coast/2026-12-22-kenya-set-for-sh198-trillion-regional-data-centre-in-kilifi)** — The Star (Kenya), 22 December 2026
 
-Tivaterra plans $15.18bn, up to 500MW LNG-powered Kilifi campus; backers undisclosed, approvals pending.
+Tivaterra announced plans in December 2026 for a US$15.18 billion data centre campus at Kilifi, Kenya, with construction proposed from July 2027. No financiers, government endorsement or approvals are yet in place.
 
 </div>
 
@@ -2186,7 +2186,7 @@ pawaPay reported degraded M-Pesa services in Kenya from 13 December 2026, with U
 
 **[KCB Group Completes Minority Stake Acquisition in Pesapal](https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/)** — Tech Africa News, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-Regulatory approvals received and conditions met; completion announced 22 December 2026, price not stated.
+KCB Group said on 22 December 2026 that it had completed the purchase of a minority stake in Pesapal, after regulatory approvals. No price was stated.
 
 </div>
 
@@ -2200,7 +2200,7 @@ Regulatory approvals received and conditions met; completion announced 22 Decemb
 
 **[Côte d’Ivoire-AIP/ Fiscalité du mobile money : un journaliste économiste dénonce une charge persistante sur les utilisateurs](https://www.aip.ci/cote-divoire-aip-fiscalite-du-mobile-money-un-journaliste-economiste-denonce-une-charge-persistante-sur-les-utilisateurs/)** — Agence Ivoirienne de Presse, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-Journalist: scrapping mobile-money taxes need not cut user costs; Senegal shifts levy to operators at 8-10%.
+Economics journalist Fiacre Kakpo argues that removing mobile money taxes does not guarantee cheaper services. Senegal replaced its transaction levies with a charge on operators' turnover, while Kenya kept its 15% excise on transfer fees.
 
 </div>
 
@@ -2992,7 +2992,7 @@ Kenya's High Court gave the government six months to complete a national policy 
 
 **[Kenya’s AI law has a court deadline, an election and no draft](https://innovation-village.com/kenyas-ai-law-has-a-court-deadline-an-election-and-no-draft/)** — Innovation Village, 22 December 2026
 
-Government bill to be drafted from January 2027; court deadline 13 May and August election squeeze its passage.
+Kenya's government plans to start drafting an AI bill in January 2027, Innovation Village reports. A court deadline falls on 13 May 2027, and the August election would lapse unfinished National Assembly bills.
 
 </div>
 
@@ -3208,7 +3208,7 @@ The Kenya AI Accelerator Programme showcased 20 AI use cases from local develope
 
 **[Meta announces US$700,000 in AI grants and programmes for Africa, Middle East and Türkiye in 2027](https://techreviewafrica.com/news/8962/meta-announces-us-700-000-in-ai-grants-and-programmes-for-africa-middle-east-and-t-rkiye-in-2027)** — Tech Review Africa, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Names seven grant winners, including Kenya's Neural Labs Africa, whose NeuralSight is used in Murang'a hospitals.
+Meta announced US$700,000 in AI grants and programmes for Africa, the Middle East and Türkiye in 2027. It also launched a skills hub that aims to reach more than five million people over three years.
 
 </div>
 
@@ -3222,7 +3222,7 @@ Names seven grant winners, including Kenya's Neural Labs Africa, whose NeuralSig
 
 **[Interpreted for Whom? An AI Avatar, a Diplomatic Stage, and No One Checking the Signs](https://www.novaracg.com/2026/12/22/interpreted-for-whom-an-ai-avatar-a-diplomatic-stage-and-no-one-checking-the-signs/)** — Novara Consulting Group, 22 December 2026
 
-Analyst critique: a sign-language avatar was billed as interpretation at a UK-hosted Nairobi event, unchecked.
+A Novara Consulting Group critique found no public evidence that anyone checked Signvrse's sign language avatar before presenting it as live interpretation. The event was at the British High Commission in Nairobi in December 2026.
 
 </div>
 
@@ -3566,7 +3566,7 @@ A consortium led by the African Telecommunications Union won a UK Foreign, Commo
 
 **[Corporate Learning Platforms in Africa: Demand Is Outpacing Supply](https://techtrends.africa/corporate-learning-platforms-in-africa/)** — TechTrends Africa, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-SAP survey, levy schemes and the 30 June 2026 liquidation of Nairobi trainer Zydii: why demand has not become revenue.
+A December 2026 article argues that African employers' demand for staff training is outrunning suitable supply. It points to cost, patchy connectivity and the need for local content as limits on course platforms.
 
 </div>
 

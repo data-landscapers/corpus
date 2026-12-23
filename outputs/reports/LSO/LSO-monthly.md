@@ -1,11 +1,11 @@
 ---
 title: Lesotho — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: LSO
 ledger_rows: 22
 not_held: 4
-record: a3d949cb5322
+record: 415165075cb5
 ---
 
 # News, Nov – Dec 2026
@@ -74,7 +74,7 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 
 **[Global Voice Group, Cross-Border RegTech and the Architecture of Digital Surveillance in Southern Africa](https://intelwatch.org.za/wp-content/uploads/2026/12/global_voice_group.pdf)** — Intelwatch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Contract clauses, court record and ownership trail behind GVG's monitoring deals in Lesotho and Zimbabwe.
+Intelwatch published an investigation in December 2026 into Global Voice Group, a South African-based supplier of monitoring systems to regulators. It examines the company's contracts in Lesotho and Zimbabwe and the privacy risks they raise.
 
 </div>
 
@@ -82,7 +82,7 @@ Contract clauses, court record and ownership trail behind GVG's monitoring deals
 
 **[The Watchtower Next Door: How a Cape Town-run tech firm sold Lesotho and Zimbabwe the means to watch every phone user](https://intelwatch.org.za/2026/12/21/the-watchtower-next-door-how-a-cape-town-run-tech-firm-sold-lesotho-and-zimbabwe-the-means-to-watch-every-phone-user/)** — Intelwatch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-M14.5m paid offshore for an idle Lesotho system; GVG monitoring live in Zimbabwe with no procurement record.
+Intelwatch reported that Lesotho's communications regulator paid Global Voice Group more than M14.5 million for a system never switched on. It said the company's monitoring system is live in Zimbabwe, with no record of how it was procured.
 
 </div>
 

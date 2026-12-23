@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: GIN
 ledger_rows: 43
 not_held: 2
-record: 7c5c5770ed54
+record: 6cd99541712c
 ---
 
 # News, Nov – Dec 2026
@@ -432,7 +432,7 @@ Guinea's Security Ministry opened a three-day workshop on 17 December 2026 to va
 
 **[Guinée / Sécurité : cap sur la dématérialisation des passeports biométriques après trois jours de travaux à Maférinyah](https://www.guineequotidien.com/2026/12/20/guinee-securite-cap-sur-la-dematerialisation-des-passeports-biometriques-apres-trois-jours-de-travaux-a-maferinyah/)** — Guinée Quotidien, 20 December 2026
 
-Workshop of 51 officials closes; Louba Services to finalise passport application platform; data protection urged.
+Guinean officials closed a three-day workshop on 19 December 2026 to validate a platform for biometric passport applications. The private partner, Louba Services, is to finalise it using the recommendations.
 
 </div>
 
@@ -688,7 +688,7 @@ Guinea's postal operator opened a modernised showroom at its Almamya main branch
 
 **[Guinée : 100 communes vont expérimenter un nouveau dispositif de mobilisation des recettes locales](https://guinee360.com/22/12/2026/guinee-100-communes-vont-experimenter-un-nouveau-dispositif-de-mobilisation-des-recettes-locales/)** — Guinee360, 22 December 2026
 
-100 communes pilot from 2027; own-revenue collection to rise from 37% to 60% of potential by 2029.
+Guinea plans to pilot a new local revenue system in 100 communes from 2027, with digital payment platforms among the options. The aim is to raise collection from about 37% of potential to 60% by 2029.
 
 </div>
 

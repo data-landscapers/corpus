@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: data.statistics
-places: DZA; AGO; BEN; BWA; BFA; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: e9f2b3a12baa
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
+record: 2c7cf6d49d42
 ---
 
 # News, Nov – Dec 2026
@@ -19,6 +19,8 @@ record: e9f2b3a12baa
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -217,6 +219,22 @@ Burkina Faso's statistics institute, INSD, put artisanal gold output at 32.5 ton
 
 </div>
 
+## Cameroon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regional Transport Observatory for Central Africa (ORT-AC), successor to the abnormal-practices observatory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Expert indépendant en architecture des données et bases de données](https://cm.jobiglo.com/emploi-expert-independant-en-architecture-des-donnees-et-bases-de-donnees-j-6b28a192277c938c70026d3c)** — Jobiglo, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+Expertise France is recruiting a data architect for 28 days to support a Central African observatory as it becomes a regional transport observatory. The consultant will be based in Cameroon.
+
+</div>
+
+</div>
+
 ## Cape Verde
 
 <div class="monthly-story" markdown="1">
@@ -338,6 +356,14 @@ Congo's statistics institute and MTN Congo agreed to form a joint working group,
 **[Education nationale : Le MENAET renforce les capacités de 320 agents en analyse des données statistiques](https://www.linfodrome.com/societe/128406-education-nationale-le-menaet-renforce-les-capacites-de-320-agents-en-analyse-des-donnees-statistiques)** — Linfodrome, 5 December 2026
 
 Côte d'Ivoire's education ministry is training 320 staff in education statistics in Yamoussoukro from 23 November to 18 December 2026. The national statistics school certifies the course. It forms part of a data programme run by ADEA and the Mastercard Foundation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[320 cadres ivoiriens du secteur de l’éducation acquièrent de nouvelles compétences en matière de données à l’issue d’un mois de formation encadrée](https://www.adeanet.org/fr/actualites/320-cadres-ivoiriens-secteur-education-acquierent-nouvelles-competences-matiere-donnees)** — ADEA, 22 December 2026
+
+Côte d'Ivoire's education ministry trained 320 staff in handling school data from 23 November to 18 December 2026. A mentored month of applied projects follows.
 
 </div>
 
@@ -493,6 +519,20 @@ Ethiopia's state broadcaster published a commentary in Amharic. It follows a sta
 **[SNDS 2026-2030 : Deuxième mission de l'expert international Alain Brilleau à l'INSTAT Gabon](https://new.instatgabon.org/fr/actualite/snds-2026-2030-deuxieme-mission-de-l-expert-international-alain-brilleau-a-l-instat-gabon)** — INSTAT Gabon, 1 November 2026
 
 International expert Alain Brilleau held a second mission at Gabon's statistics institute in Libreville from 1 to 13 November 2026. It prepares three documents: an evaluation of the 2023-2025 strategy, a diagnosis of the national statistical system, and strategic orientations for 2026-2030. The work falls under the World Bank-financed regional statistics project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated water and energy sector data system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Eau et énergie, le Gabon veut bâtir ses politiques publiques sur des données fiables](https://www.tvplusafrique.com/a/7rHY8Gwy)** — TV+ Afrique, 21 December 2026
+
+Gabon's water and energy ministry held a workshop towards an integrated information system for the two sectors. It cited a shortage of reliable and current statistics.
 
 </div>
 
@@ -1103,6 +1143,20 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 **[Zambia launches digital system to uncover causes of community deaths](https://soundofafrica.rw/zambia-launches-digital-system-to-uncover-causes-of-community-deaths/)** — Sound of Africa, 11 December 2026
 
 Zambia launched a public website for its digital verbal autopsy system on 10 December 2026, with preliminary mortality findings. Community surveillance runs in four provinces, with expansion to the other six under way.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Balance of Payments Statistical Committee memorandum and charter</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Governor's Remarks at the Signing Ceremony of the BoPSC MoU](https://www.publicnow.com/view/4E58C6528F548F34891C6F395DE5F6AF7C1E74CF?1797925611=)** — Bank of Zambia, 22 December 2026
+
+The Bank of Zambia and partner institutions signed an agreement in December 2026 on sharing balance of payments data. It provides for quarterly reconciliation, with the central bank as secretariat.
 
 </div>
 

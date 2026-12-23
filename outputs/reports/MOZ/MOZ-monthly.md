@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: MOZ
 ledger_rows: 84
 not_held: 13
-record: da2b2808cf45
+record: e5ef2c1d9f47
 ---
 
 # News, Nov – Dec 2026
@@ -106,7 +106,7 @@ Mozambique's Council of Ministers approved the terms of a public-private partner
 
 **[Parlamento Digital: AR vai criar TV e adoptar IA até 2035](https://maputoagora.com/article/parlamento-digital-ar-vai-criar-tv-e-adoptar-ia-ate-2035)** — Maputo Agora, 4 December 2026
 
-2026-35 plan: AR-Cidadao platform for consultations and petitions, supervised AI, parliament TV.
+Mozambique's parliament approved a strategic plan for 2026 to 2035 on 3 December 2026. It provides for a citizens' platform for participation, a parliamentary television channel and the use of artificial intelligence.
 
 </div>
 
@@ -662,7 +662,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Pode uma IA combater pragas na machamba? Conheça o "Olá Produtor", proposta do Governo para ajudar o camponês](https://integritymagazine.co.mz/arquivos/77140)** — Integrity Magazine, 22 December 2026
 
-Questions how the AI farm adviser will work; Chapo also announced 86 antennas, 951 4G and 340 5G base stations.
+Mozambique's president has announced Olá Produtor, a farm advice service combining AI with specialists. Integrity reported in December 2026 that the government has not set out how it will work.
 
 </div>
 
@@ -1144,7 +1144,7 @@ Mozambique began piloting electronic bracelets for alternative sentences on 17 D
 
 **[Digitalização do Estado: Plataforma de Vistos Electrónicos Gerou Receitas de 8,9 M$ em 44 Semanas](https://www.diarioeconomico.co.mz/2026/12/21/desenvolvimento-2/digitalizacao-do-estado-plataforma-de-vistos-electronicos-gerou-receitas-de-89-m-em-44-semanas/)** — Diário Económico, 21 December 2026
 
-President reports 75,838 e-visas approved and about USD 8.9m raised in 44 weeks.
+Mozambique's president said on 21 December 2026 that the electronic visa platform approved 75,838 applications in 44 weeks. It raised the equivalent of $8.9 million.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: aadfdd01e6ab
+record: c65e4c497149
 ---
 
 # News, Nov – Dec 2026
@@ -188,6 +188,36 @@ Algeria's High Commission for Digitalization put 14 CASNOS services on the Dzair
 **[Transport par tramway : 6 nouveaux services intégrés à Dzair Digital Services](https://www.horizons.dz/2026/12/transport-par-tramway-6-nouveaux-services-integres-a-dzair-digital-services/)** — Horizons, 2 December 2026
 
 Algeria's High Commission for Digitalisation added six services of the tramway operator SETRAM to the Dzair Digital Services portal, announced on 2 December 2026. They include online purchase and renewal of subscriptions, electronic payment and online complaints.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nouveauté sur le portail numérique gouvernemental](https://www.elkhabar.com/fr/nation/nouveaute-sur-le-portail-numerique-gouvernemental-266197)** — El Khabar, 22 December 2026
+
+Algeria added Higher Youth Council elections to its government services portal in December 2026. People aged 18 to 35 can register, stand, appeal and campaign online.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Government Development Index position</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[United Nations E-Government Survey 2026: From Digital Government to Agentic Government (25th Anniversary Edition)](https://desapublications.un.org/file/23141/download)** — United Nations Department of Economic and Social Affairs, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The UN Department of Economic and Social Affairs published the full 2026 E-Government Survey report on 19 November 2026. It finds 151 of 194 countries in the high or very high groups of the E-Government Development Index and 1.95 billion people in countries below the global average. It has a chapter on agentic government.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الجزائر المنتصرة.. مؤشّرات خضراء للجاهزية الرقمية](https://www.ech-chaab.com/2026/12/20/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B5%D8%B1%D8%A9-%D9%85%D8%A4%D8%B4%D9%91%D8%B1%D8%A7%D8%AA-%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1-%D9%84%D9%84%D8%AC%D8%A7%D9%87/)** — Ech Chaab, 20 December 2026
+
+An Algerian researcher reviewed the 2026 UN e-government survey, which ranks Algeria 117th of 194 countries. He said the online services score rose from 0.332 to 0.436.
 
 </div>
 
@@ -591,6 +621,20 @@ Le Potentiel reported on 18 December 2026 that public bodies have complained for
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MPRO-Finance advances and cash-management platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dépenses publiques : La plateforme MPRO-Finance actualisée pour une gestion plus transparente](https://www.gouv.bj/article/3804/depenses-publiques-plateforme-mpro-finance-actualisee-gestion-plus-transparente/)** — Gouvernement de la République du Bénin, 21 December 2026
+
+Benin's budget ministry began updating MPRO-Finance, its platform for cash advances in use since 2021. It cited gaps in functions, interoperability, data security and traceability.
+
+</div>
+
+</div>
+
 ## Botswana
 
 <div class="monthly-story" markdown="1">
@@ -710,6 +754,20 @@ Burkina Faso's Ministry of Construction de la Patrie launched three online platf
 **[Burkina Faso : Un projet pour rapprocher la justice des populations et renforcer la cohésion sociale](https://lefaso.net/Burkina-Faso-Un-projet-pour-rapprocher-la-justice-des-populations-et-renforcer)** — leFaso.net, 17 December 2026
 
 Terre des hommes plans to help Burkina Faso's authorities pilot a digital system for remote court hearings. The system forms part of a community justice project. Stakeholders met in Ouagadougou on 17 December 2026 to validate the project document.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mines ministry online platforms (Sɛbɛndisira portal, mining lists, local content)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mines : Six nouvelles plateformes lancées pour accélérer la dématérialisation de l’administration](https://burkina24.com/2026/12/22/mines-six-nouvelles-plateformes-lancees-pour-accelerer-la-dematerialisation-de-ladministration/)** — Burkina24, 22 December 2026
+
+Burkina Faso's mines ministry launched six digital platforms on 22 December 2026, adding to ten brought into service in 2025. They include new online procedures, equipment exemptions handled with Customs and a local content platform.
 
 </div>
 
@@ -1237,6 +1295,7 @@ Egypt made its digital environmental impact assessment system, IDEIA, mandatory 
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1429,6 +1488,8 @@ Egypt's labour ministry added three services on the Digital Egypt platform, brin
 </div>
 
 </div>
+
+
 
 <div class="monthly-story" markdown="1">
 
@@ -3040,6 +3101,8 @@ Morocco's General Directorate of National Security opened its Epolice portal on 
 
 </div>
 
+
+
 </div>
 
 
@@ -3234,6 +3297,20 @@ Mozambique's Centro Pronto document service, run by the digital agency ATDI, tak
 **[PENAS ALTERNATIVAS À PRISÃO: Uso de pulseira electrónica na fase-piloto](https://www.jornalnoticias.co.mz/destaque/penas-alternativas-a-prisao-uso-de-pulseira-electronica-na-fase-piloto/)** — Jornal Noticias, 18 December 2026
 
 Mozambique began piloting electronic bracelets for alternative sentences on 17 December 2026, starting with 15 convicts. Up to 3,000 are to be covered in stages. Prisons hold about 23,000 people in space meant for 8,000.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic visa platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digitalização do Estado: Plataforma de Vistos Electrónicos Gerou Receitas de 8,9 M$ em 44 Semanas](https://www.diarioeconomico.co.mz/2026/12/21/desenvolvimento-2/digitalizacao-do-estado-plataforma-de-vistos-electronicos-gerou-receitas-de-89-m-em-44-semanas/)** — Diário Económico, 21 December 2026
+
+Mozambique's president said on 21 December 2026 that the electronic visa platform approved 75,838 applications in 44 weeks. It raised the equivalent of $8.9 million.
 
 </div>
 
@@ -3614,6 +3691,20 @@ Nigeria's Financial Reporting Council plans to launch Project OMNI on 23 Decembe
 **[CITN, Mazars unveil one-platform tax compliance system for Nigerian SMEs](https://www.vanguardngr.com/2026/12/citn-mazars-unveil-one-platform-tax-compliance-system-for-nigerian-smes/)** — Vanguard, 20 December 2026
 
 Nigeria's Chartered Institute of Taxation and Mazars Innovation Technologies signed a memorandum and unveiled ZACCH. Vanguard reported it on 20 December 2026. The platform should let small firms manage federal and state taxes in one place. It also covers pensions and statutory returns.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Federal government website scorecard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Defence Ministry tops FG’s 2026 website rankings as 291 MDAs fall below established standard](https://thenationonlineng.net/defence-ministry-tops-fgs-2026-website-rankings-as-291-mdas-fall-below-established-standard/)** — The Nation, 22 December 2026
+
+Nigeria's 2026 scorecard of federal websites found 291 of 324 ministries and agencies below the set standard. About 66% scored zero on data protection, mostly for lacking adequate privacy notices.
 
 </div>
 

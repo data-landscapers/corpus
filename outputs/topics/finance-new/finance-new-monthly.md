@@ -1,10 +1,10 @@
 ---
 title: New investments — News, November – December 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: finance.new
 places: DZA; AGO; BEN; BFA; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
-record: 4f9dc7c954ad
+record: a79e47ed7c4a
 ---
 
 # News, Nov – Dec 2026
@@ -597,6 +597,34 @@ The French Development Agency's board has approved Africa Forward, a digital inv
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EBRD-Axian Telecom (Yas) senior loan financing, Kenya tranche</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EBRD completes first loan syndication in sub-Saharan Africa](https://www.ebrd.com/home/news-and-events/news/2026/ebrd-completes-first-loan-syndication-in-sub-saharan-africa.html)** — European Bank for Reconstruction and Development, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+The EBRD completed a €50 million loan syndication for the telecoms group Yas in December 2026, its first in sub-Saharan Africa. The money supports 4G and 5G networks in Senegal and fibre in Kenya.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenya Digital Economy Acceleration Project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya launches Ksh. 26B digital push to modernize courts, marriage registration & prisons](https://hapakenya.com/2026/12/22/kenya-launches-ksh-26b-digital-push-to-modernize-courts-marriage-registration-prisons/)** — HapaKenya, 22 December 2026
+
+Kenya's World Bank-backed Digital Economy Acceleration Project has issued more than KSh26 billion in tenders over six months. They include digitising courts, marriage records and prisons.
+
+</div>
+
+</div>
+
 ## Malawi
 
 <div class="monthly-story" markdown="1">
@@ -994,6 +1022,20 @@ AfriqueMatin sets out the European Investment Bank's country loans within the EU
 
 </div>
 
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KCB acquisition of a 22.23% stake in Pesapal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KCB Group Completes Minority Stake Acquisition in Pesapal](https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/)** — Tech Africa News, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+KCB Group said on 22 December 2026 that it had completed the purchase of a minority stake in Pesapal, after regulatory approvals. No price was stated.
+
+</div>
 
 </div>
 

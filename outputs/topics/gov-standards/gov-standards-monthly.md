@@ -1,10 +1,10 @@
 ---
 title: Standards — News, November – December 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: gov.standards
 places: DZA; BEN; BWA; CMR; TCD; CIV; DJI; EGY; SWZ; GHA; KEN; LBR; MRT; MAR; NGA; RWA; SEN; ZAF; SDN; TGO; TUN; UGA; ZMB
-record: 9ca1762f089f
+record: 1cb43a7a6ec3
 ---
 
 # News, Nov – Dec 2026
@@ -174,6 +174,20 @@ Cameroon's telecoms regulator ART and MTN Cameroon held a follow-up session in Y
 **[Sécurisation des passeports: Le Cameroun tient son rang](https://www.cameroon-tribune.cm/article.html/83311/fr.html/securisation-passeports-le-cameroun-tient-rang)** — Cameroon Tribune, 8 December 2026
 
 Cameroon won a new three-year term in October 2026 on the board of ICAO's Public Key Directory, running to 2029. The directory lets states exchange the digital certificates used to check electronic passports. The ICAO Council approved the result in November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecoms regulator's equipment type-approval laboratory, Yaoundé-Nkomo</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TRB Board Approves 2027 Budget at Sangmelima Meeting](https://art.cm/en/node/247083)** — Telecommunications Regulatory Board (ART), Cameroon, 22 December 2026
+
+Cameroon's telecoms regulator approved a budget of CFAF 80.6 billion for 2027 in December 2026. It reported 93 breaches by CAMTEL, MTN and Orange, and compliance notices that carry possible penalties of CFAF 18.6 billion.
 
 </div>
 
@@ -630,6 +644,20 @@ Rwanda's ICT ministry and RISA published the National DPI Guidelines, Version 1.
 **[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile and fixed network quality-of-service regulation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Annual Report for the Year 2025-2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Annual_reports/Annual_Report_for_the_Year_2025-2026.pdf)** — Rwanda Utilities Regulatory Authority, 8 December 2026
+
+Rwanda's utilities regulator reported on 2025/26, including the launch of 5G services. It said mobile subscriptions reached 14.5 million and its universal access fund supported 109 telecommunications sites.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: b32377d6f767
+record: 8a80bee3773e
 ---
 
 # News, Nov – Dec 2026
@@ -865,6 +865,20 @@ Google said its AI Community Centre in Accra received more than 11,000 visitors 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Amaneɛbɔ parliamentary records search</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KNUST Unveils AI-Powered Platform to Search Ghana’s Parliamentary Records](https://www.knust.edu.gh/news/news-items/knust-unveils-ai-powered-platform-search-ghanas-parliamentary-records)** — Kwame Nkrumah University of Science and Technology, 21 December 2026
+
+A team at Ghana's Kwame Nkrumah University of Science and Technology showed Amaneɛbɔ, a prototype that searches parliamentary records by text or voice. It works in English, Twi, Ga and Ewe and gives citations.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -945,6 +959,7 @@ Kenya's High Court gave the government six months to complete a national policy 
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -988,6 +1003,7 @@ The Senate's ICT committee tabled a report on 7 October 2026. It recommends that
 
 </div>
 
+
 </div>
 
 
@@ -1003,6 +1019,7 @@ The Senate's ICT committee tabled a report on 7 October 2026. It recommends that
 Comesa is drafting a regional AI strategy, model policy guidelines and a regulatory framework. They would cover its 21 member states. A workshop in Nairobi from 2 to 4 December 2026 is reviewing the drafts. They then go to Comesa's policy organs. The Star reports that Kenya's AI and Emerging Technologies Policy awaits Cabinet approval. Its launch is set for February 2027.
 
 </div>
+
 
 </div>
 
@@ -1065,6 +1082,34 @@ The Kenya AI Accelerator Programme showcased 20 AI use cases from local develope
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NeuralSight AI radiology tool</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Meta announces US$700,000 in AI grants and programmes for Africa, Middle East and Türkiye in 2027](https://techreviewafrica.com/news/8962/meta-announces-us-700-000-in-ai-grants-and-programmes-for-africa-middle-east-and-t-rkiye-in-2027)** — Tech Review Africa, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Meta announced US$700,000 in AI grants and programmes for Africa, the Middle East and Türkiye in 2027. It also launched a skills hub that aims to reach more than five million people over three years.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Signvrse Terp360 sign-language avatar</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Interpreted for Whom? An AI Avatar, a Diplomatic Stage, and No One Checking the Signs](https://www.novaracg.com/2026/12/22/interpreted-for-whom-an-ai-avatar-a-diplomatic-stage-and-no-one-checking-the-signs/)** — Novara Consulting Group, 22 December 2026
+
+A Novara Consulting Group critique found no public evidence that anyone checked Signvrse's sign language avatar before presenting it as live interpretation. The event was at the British High Commission in Nairobi in December 2026.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -1092,6 +1137,14 @@ Ten African states are founding members of the World Artificial Intelligence Coo
 **[وزارة العمل والتأهيل تستعد لتشغيل منصتها الشاملة وتوحيد بياناتها ](https://lana.gov.ly/post.php?id=369567&lang=ar)** — Libyan News Agency (LANA), 8 November 2026
 
 Libya's Ministry of Labour and Rehabilitation said on 8 November 2026 that its digital platform is ready for web use, with iOS and Android versions to follow. The minister ordered staff data registration to be completed so that the platform's unified database can go live. The implementer is Nasr Global IT.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة العمل والتأهيل تطلق تطبيق «المنصة الشاملة»](https://www.labour.gov.ly/media/news/46)** — Ministry of Labour and Rehabilitation (Libya), 21 December 2026
+
+Libya's labour ministry launched an app through which its staff file leave, promotion, attendance and other requests. The ministry described this as a first phase before wider digital services.
 
 </div>
 
@@ -1178,6 +1231,14 @@ Madagascar's customs service runs an e-Tariff platform and a round-the-clock cha
 **[Madagascar et l’OMCIA : un engagement renforcé dans le développement de l’intelligence artificielle](https://www.assemblee-nationale.mg/fr/article/madagascar-et-lomcia-un-engagement-renforce-dans-le-developpement-de-lintelligence-artificielle/)** — Assemblée nationale de Madagascar, 8 December 2026
 
 Madagascar's National Assembly passed a bill on 8 December 2026 authorising ratification of the agreement founding the World AI Cooperation Organization. China initiated the body, and 29 countries signed the agreement in Shanghai on 16 July 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[TECHNOLOGIE – Madagascar plaide pour une participation des pays en développement à la conception de l’intelligence artificielle et pas seulement à sa seule utilisation](https://www.2424.mg/technologie-madagascar-plaide-pour-une-participation-des-pays-en-developpement-a-la-conception-de-lintelligence-artificielle-et-pas-seulement-a-sa-seule-utilisation)** — 2424.mg, 21 December 2026
+
+Madagascar told the World Artificial Intelligence Cooperation Organization council in Shanghai on 19 December 2026 that developing countries should help design AI. It stressed local skills and training.
 
 </div>
 
@@ -1803,6 +1864,20 @@ Senegal's state oil company PETROSEN denied any link to an investment platform p
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Transformation Centre, Diamniadio (KOICA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Elice Inc. Wins Senegal AI Transformation Center Project, Expanding AI Business in Africa](https://elice.io/en/resources/newsroom/elice-senegal-ai-center-koica)** — Elice, 22 December 2026
+
+A consortium of the Korea Productivity Center, Elice and KAIST won a Korean aid consultancy contract for an AI centre in Senegal. The centre is to be set up with the higher education ministry by 2033.
+
+</div>
+
+</div>
+
 ## Somalia
 
 <div class="monthly-story" markdown="1">
@@ -1995,6 +2070,20 @@ Google Research is working with South Africa's Presidency and Stellenbosch Unive
 **[President Ramaphosa meets with Sam Altman, Chief Executive Officer of OpenAI](https://www.thepresidency.gov.za/president-ramaphosa-meets-sam-altman-chief-executive-officer-openai)** — The Presidency of the Republic of South Africa, 12 December 2026
 
 President Ramaphosa met OpenAI's Sam Altman by video on 11 December 2026. They discussed AI in public services and skills training, and the President pitched South Africa as an AI infrastructure hub. A working team is to take up technical talks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lwazi, the SARS AI assistant</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lwazi on WhatsApp: Help with tax debt for selected taxpayers](https://www.sars.gov.za/latest-news/lwazi-on-whatsapp-help-with-tax-debt-for-selected-taxpayers/)** — South African Revenue Service, 21 December 2026
+
+The South African Revenue Service said on 21 December 2026 that its Lwazi assistant may message selected taxpayers on WhatsApp. The messages concern income tax debt. The assistant can show the amount owed, help start payment and check eligibility for a six-month arrangement.
 
 </div>
 

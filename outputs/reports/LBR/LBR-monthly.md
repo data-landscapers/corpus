@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: LBR
 ledger_rows: 57
 not_held: 6
-record: 08d3e3f28fcd
+record: 8106008fcc8d
 ---
 
 # News, Nov – Dec 2026
@@ -496,7 +496,7 @@ Liberia's National Transit Authority announced cashless fares paid with transit 
 
 **[Directive on Mandatory Participation in, and the Routing of Payment Transactions through, the National Electronic Payment System (NEPS)](https://cbl.org.lr/sites/default/files/documents/Directive%20on%20Mandatory%20Participation%20-%20NEPS.pdf)** — Central Bank of Liberia, 16 December 2026
 
-Every covered institution must join NEPS; routing dates by notice; revokes Directive 002/2025; in force 16 December.
+The Central Bank of Liberia made joining the National Electronic Payment System mandatory for covered institutions from 16 December 2026. Dates for routing transactions through it will follow by notice.
 
 </div>
 

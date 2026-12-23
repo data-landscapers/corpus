@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: dpi.registry
 places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; TUN; UGA; ZWE
-record: b9315513600d
+record: ab1f2ed0353d
 ---
 
 # News, Nov – Dec 2026
@@ -94,6 +94,20 @@ record: b9315513600d
 **[Fadaeldjazair : livret foncier, cadastre et actes, ce que change la nouvelle version du portail](https://www.algerie360.com/fadaeldjazair-livret-foncier-cadastre-en-ligne/)** — Algérie360, 2 November 2026
 
 Algeria's national property directorate, DGDN, launched a new version of the Fadaeldjazair land geoportal on 1 November 2026. Users can request land booklets, negative certificates, copies of deeds and cadastral extracts remotely and follow requests online. The portal has existed since March 2024.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public register of beneficial owners</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CNRC : nouvelle fonctionnalité numérique pour la confirmation de l’authenticité des informations des bénéficiaires effectifs](https://news.radioalgerie.dz/fr/node/102109)** — Radio Algérienne, 22 December 2026
+
+Algeria's commercial register now lets companies confirm their beneficial owner information online through the SIDJILCOM portal. The deadline has been extended to 31 January 2027.
 
 </div>
 
@@ -629,6 +643,7 @@ Kenya's ICT Authority issued an international tender on 17 November 2026. The sy
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -923,6 +938,20 @@ Mali's land and cadastre directorate launched a website and an online services p
 **[Sécurisation de l’état civil : le Ministre Coulibaly ouvre la première session du Conseil d’administration de l’ANSAEC](https://matd.gouv.ml/securisation-de-letat-civil-le-ministre-coulibaly-ouvre-la-premiere-session-du-conseil-dadministration-de-lansaec)** — Ministère de l’Administration territoriale et de la Décentralisation (Mali), 4 December 2026
 
 Mali's minister of territorial administration opened the first board session of ANSAEC, the civil-registration security agency, on 3 December 2026. He named three priorities: secure procedures and information systems, digitised services, and coordination with local authorities. The board had the 2027 budget, the agency's organisational framework and an own-revenue plan before it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SIF/GUF land information system and one-stop land office</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mali : Le Guichet unique du foncier désormais en ligne, suivez votre titre à distance](https://www.linfodrome.com/international/129119-mali-le-guichet-unique-du-foncier-desormais-en-ligne-suivez-votre-titre-a-distance)** — Linfodrome, 22 December 2026
+
+Mali's housing ministry put its one-stop land office online on 22 December 2026. Users in nine circles and Bamako can apply for a land title and track the file remotely.
 
 </div>
 

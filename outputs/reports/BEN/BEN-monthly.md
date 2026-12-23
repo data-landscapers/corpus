@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: BEN
 ledger_rows: 82
 not_held: 5
-record: 113254c0dba8
+record: 206c100af731
 ---
 
 # News, Nov – Dec 2026
@@ -748,7 +748,7 @@ Benin and the World Bank Group held an agricultural technology day in Cotonou on
 
 **[Administration publique : Le gouvernement prépare la généralisation du SIGRH-P au 1er janvier 2027](https://www.gouv.bj/article/3803/administration-publique-gouvernement-prepare-generalisation-sigrh-janvier-2027/)** — Gouvernement de la République du Bénin, 21 December 2026
 
-HR-and-payroll system SIGRH-P goes administration-wide 1 January 2027, from recruitment to pensions.
+Benin announced the extension of its integrated human resources and payroll system on 21 December 2026. It will cover the whole public administration from 1 January 2027.
 
 </div>
 
@@ -756,7 +756,7 @@ HR-and-payroll system SIGRH-P goes administration-wide 1 January 2027, from recr
 
 **[Fonction publique au Bénin : l'administration mise sur le numérique pour moderniser la gestion de la paie et des carrières](https://lepotentiel.bj/?p=91512)** — Le Potentiel, 21 December 2026
 
-SIGRH-P's five modules and decree 2026-094 duties for finance directorates ahead of 1 January switchover.
+Benin's human resources managers met on 21 December 2026 to prepare the switch to the integrated HR and payroll system on 1 January 2027. The sessions cover its functions and the duties of each participant.
 
 </div>
 
@@ -950,7 +950,7 @@ Le Potentiel reported on 18 December 2026 that public bodies have complained for
 
 **[Dépenses publiques : La plateforme MPRO-Finance actualisée pour une gestion plus transparente](https://www.gouv.bj/article/3804/depenses-publiques-plateforme-mpro-finance-actualisee-gestion-plus-transparente/)** — Gouvernement de la République du Bénin, 21 December 2026
 
-Cash and advances platform in use since 2021 being upgraded over interoperability, security and traceability gaps.
+Benin's budget ministry began updating MPRO-Finance, its platform for cash advances in use since 2021. It cited gaps in functions, interoperability, data security and traceability.
 
 </div>
 

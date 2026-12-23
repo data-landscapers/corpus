@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: gov.legislate
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 03ed43eeca41
+record: 69764b45824f
 ---
 
 # News, Nov – Dec 2026
@@ -336,6 +336,14 @@ L'Economie reported on 3 December 2026 on Cameroon's draft 2027 finance law. It 
 **[Priorities Will Focus On Reducing Social Inequalities, Accelerating Major Projects (Government's Economic, Financial, Social and Cultural Programme for 2027)](https://www.cameroon-tribune.cm/article.html/83289/en.html/priorities-will-focus-on-reducing-social-inequalities-accelerating-major-projects)** — Cameroon Tribune, 7 December 2026
 
 Cameroon's Prime Minister presented the government's 2027 programme to the National Assembly on 3 December 2026. Reviewing 2026, he said the Unified Social Registry had reached 181 councils. He also cited an August 2026 order on the electronic management of public contracts.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Commande publique: Contours et enjeux du tout digital](https://www.cameroon-tribune.cm/article.html/83766/en.html/commande-publique-contours-enjeux-du-tout-digital)** — Cameroon Tribune, 22 December 2026
+
+Cameroon's public contracts minister told Cameroon Tribune in December 2026 that electronic procurement becomes general in 2027. Contracting authorities must validate their procurement plans on the Coleps platform and then tender electronically.
 
 </div>
 
@@ -1043,6 +1051,21 @@ Guinea-Bissau's Council of Ministers examined a draft Electronic Transactions La
 
 </div>
 
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ratification of the cybercrime and data protection conventions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Presidente de transição preside sessão ordinária do Conselho de Ministros](https://conosaba.blogspot.com/2026/12/presidente-de-transicao-preside-sessao.html)** — Conosaba do Porto, 22 December 2026
+
+Guinea-Bissau's justice minister put the African Union convention on cybersecurity and personal data protection to the Council of Ministers on 22 December 2026. The report gives no outcome.
+
+</div>
 
 </div>
 
@@ -1898,6 +1921,14 @@ New Telegraph reported that the Central Bank of Nigeria's FAQ document of 11 Nov
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[CBN, NITDA, NIBSS assess local data centres ahead of January 1 deadline](https://thesun.ng/cbn-nitda-nibss-assess-local-data-centres-ahead-of-january-1-deadline/)** — The Sun (Nigeria), 22 December 2026
+
+Nigeria's central bank, IT agency and interbank settlement company inspected Lagos data centres on 22 December 2026. The 1 January 2027 deadline for storing payment data locally stands. The IT agency plans to extend the rule to other sectors.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2152,6 +2183,28 @@ Senegal's digital ministry presented its 2027 draft budget to the National Assem
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">2026 amending finance law (LFR 2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Décret n° 2026-2416 mettant en vigueur le projet de loi de finances rectificative pour l'année 2026](https://www.vie-publique.sn/docs/f1333d2a-06f6-434f-8fbe-ab40b26f01aa/decret-2026-2416-mise-en-vigueur-loi-finances-rectificative-lfr-2026.pdf)** — Présidence de la République du Sénégal, 19 November 2026
+
+Senegal put its 2026 amending finance bill into force by presidential decree on 19 November 2026. The National Assembly had rejected the bill on 3 November, and the decree enacts the text deposited on 18 September.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Croissance Afrique examines Senegal's switch from levies on mobile money transactions to a charge of 8% to 10% on operators' turnover. It asks how this fits with central bank rules requiring free small transfers across networks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Extension of the validity of the 2016 ECOWAS biometric identity cards</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2173,6 +2226,14 @@ SeneNews reported that a Senegalese National Assembly committee sitting on bill 
 **[Cybersécurité : publication de la loi n° 2026-20 sur la sécurité numérique](https://www.osiris.sn/cybersecurite-publication-de-la-loi-no-2026-20-sur-la-securite-numerique.html)** — OSIRIS, 27 November 2026
 
 Senegal published Law No. 2026-20 on digital security in its Journal officiel. It sets up a National Cybersecurity Authority. Operators of critical infrastructure must name information-security officers, run audits and continuity plans, and notify incidents within 24 hours. Cybersecurity providers working on critical infrastructure are to be licensed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[SIPEN 2026 : décrets sur les infrastructures critiques bientôt prêts](https://www.socialnetlink.org/2026/12/21/sipen-2026-infrastructures-critiques-decrets-dcssi/)** — SocialNetLink, 21 December 2026
+
+Senegal's cybersecurity directorate said on 18 December 2026 that draft decrees under the critical information infrastructure law are weeks from completion. They are still to go to the ministry and then the private sector.
 
 </div>
 

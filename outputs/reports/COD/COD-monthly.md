@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: COD
 ledger_rows: 69
 not_held: 5
-record: 291f5434b0ad
+record: eb39832622da
 ---
 
 # News, Nov – Dec 2026
@@ -882,7 +882,7 @@ DR Congo's health minister told provincial authorities that money under the five
 
 **[DGRAD : pose de la première pierre pour la construction d’un bâtiment administratif au Lualaba](https://acp.cd/business/dgrad-pose-de-la-premiere-pierre-pour-la-construction-dun-batiment-administratif-au-lualaba/)** — Agence Congolaise de Presse, 21 December 2026
 
-Kolwezi LOGIRAD centre opened 14 December; 70% of covered revenue through the platform to end-October.
+DR Congo's non-tax revenue agency, DGRAD, opened a LOGIRAD revenue centre in Kolwezi on 14 December 2026. Its director general laid the first stone of a new provincial office there.
 
 </div>
 
@@ -890,7 +890,7 @@ Kolwezi LOGIRAD centre opened 14 December; 70% of covered revenue through the pl
 
 **[RDC : la DGRAD dépasse de 1,25% ses assignations budgétaires pour l’exercice 2026](https://acp.cd/business/rdc-la-dgrad-depasse-de-125-ses-assignations-budgetaires-pour-lexercice-2026/)** — Agence Congolaise de Presse, 22 December 2026
 
-CDF 5,543bn collected, 101.25% of 2026 target before year-end; about 70% passed through Logirad to October.
+DR Congo's non-tax revenue agency reported provisional 2026 collections of CDF 5,543.29 billion, 101.25% of its target. About 70% of the revenue it supervised to the end of October passed through its Logirad platform.
 
 </div>
 
@@ -1124,7 +1124,7 @@ Summarised under [Registries](#registries).
 
 **[Kinshasa : le gouvernement approuve le projet de construction d’une usine d’assemblage de téléphones à Maluku](https://7sur7.cd/2026/12/21/kinshasa-le-gouvernement-approuve-le-projet-de-construction-dune-usine-dassemblage-de)** — 7sur7.cd, 21 December 2026
 
-Council of Ministers backs MoyoPhone plant in Maluku zone; cost, capacity and timetable not stated.
+DR Congo's Council of Ministers approved on 18 December 2026 a project to assemble mobile phones at Maluku in Kinshasa. The report gives no cost, capacity or timetable.
 
 </div>
 

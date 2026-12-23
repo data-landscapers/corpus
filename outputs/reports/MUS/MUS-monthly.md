@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: MUS
 ledger_rows: 60
 not_held: 6
-record: 25afecfb3dfa
+record: 01b10550b7e1
 ---
 
 # News, Nov – Dec 2026
@@ -66,7 +66,7 @@ The Mauritius Cabinet agreed on 11 December 2026 to promulgate regulations setti
 
 **[Highlights of Cabinet Meeting, Friday 18 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2018%20December%202026.pdf)** — Prime Minister's Office, Mauritius, 18 December 2026
 
-Cabinet notes a cybersecurity and AI-safeguards task force for critical infrastructure, with other decisions.
+The Mauritius cabinet noted on 18 December 2026 that the technology ministry is setting up a mainly advisory task force on critical infrastructure. It will cover threat information sharing, incident preparedness and safeguards for artificial intelligence.
 
 </div>
 
@@ -422,7 +422,7 @@ Mauritius's ICT authority is considering applications to offer high-speed intern
 
 **[Internet satellitaire : Starlink actuellement en discussion avec l’ICTA](https://defimedia.info/internet-satellitaire-starlink-actuellement-en-discussion-avec-licta)** — Le Défi Media, 22 December 2026
 
-No licence application yet; Agalega LEO connectivity tender closes 29 December 2026.
+Mauritius's ICT regulator confirmed in December 2026 that it is discussing licence conditions with Starlink. The company has filed no formal application, and no launch date has been announced.
 
 </div>
 
@@ -580,7 +580,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Cybersécurité à Maurice : une task force face aux menaces](https://www.inside.news/maurice-task-force-cybersecurite-ia-infrastructures/)** — Inside News, 21 December 2026
 
-Cabinet of 18 December: advisory group on critical infrastructure threats, information sharing and AI safeguards.
+Mauritius is setting up an advisory task force on cyber threats to critical infrastructure, following a cabinet meeting on 18 December 2026. It will also consider safeguards for artificial intelligence.
 
 </div>
 

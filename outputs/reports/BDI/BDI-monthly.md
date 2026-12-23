@@ -1,11 +1,11 @@
 ---
 title: Burundi — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: BDI
 ledger_rows: 26
 not_held: 6
-record: a7f51de4f28a
+record: 63823b7e483c
 ---
 
 # News, Nov – Dec 2026
@@ -144,7 +144,7 @@ Burundi's finance and digital economy ministry signed a memorandum with Russia's
 
 **[Burundi Digital Foundations Project — Invitation for Bids OP00477452: Acquisition des équipements pour le renforcement de l'infrastructure d'hébergement du SETIC](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477452)** — World Bank (procurement notice issued by PAFEN / SETIC, Burundi), 7 December 2026
 
-Deadline moved to 4 Jan 2027 for IDA-funded equipment to reinforce SETIC's government hosting infrastructure.
+Burundi moved to 4 January 2027 the deadline for bids to supply equipment for the government hosting infrastructure run by its ICT secretariat, SETIC. The purchase is financed by the World Bank's International Development Association.
 
 </div>
 
@@ -192,7 +192,7 @@ Burundi's finance ministry validated the installation of a new integrated public
 
 **[Burundi Digital Foundations Project — Invitation for Bids OP00479796: ARCT: Acquisition des équipements, applications, matériel et logiciels pour le CERT national afin de permettre des capacités de renseignement sur les menaces, de prévention, d'atténuation, de défense et de réponse](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479796)** — World Bank (procurement notice issued by PAFEN / SETIC, Burundi), 8 November 2026
 
-IDA-funded three-lot bid for national CERT/SOC kit and power works; 5-year operationalisation; deadline 21 Dec 2026.
+Burundi invited bids, in three lots, for equipment and software for the national computer emergency response team, financed by the World Bank's International Development Association. The notice of 8 November 2026 set a deadline of 21 December.
 
 </div>
 

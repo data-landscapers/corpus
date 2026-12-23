@@ -1,10 +1,10 @@
 ---
 title: Technical Capacity — News, November – December 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: infra.capacity
 places: BFA; BDI; TCD; CIV; GNQ; GHA; KEN; RWA; ZAF
-record: 08ba15a61ee2
+record: 57fbaca5e57f
 ---
 
 # News, Nov – Dec 2026
@@ -166,6 +166,20 @@ The ICT ministry announced on 17 November 2026 that Kenya had joined the Digital
 **[Consulting, Upgrading and Standardizing a Low Code Platform (E-Government)](https://www.gtai.de/en/trade/rwanda/tenders/consulting-upgrading-and-standardizing-a-low-code-platform-e-government--2050184)** — Germany Trade & Invest, 11 December 2026
 
 A KfW-financed request for expressions of interest seeks a firm to upgrade and standardise Rwanda's low-code government platform, built on Joget. The platform is to support digitising more than 120 priority public services. Submissions close on 14 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National public key infrastructure upgrade</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Specific Procurement Notice – PKI Upgrade](https://www.risa.gov.rw/publications/tenders/tender-details/specific-procurement-notice-pki-upgrade)** — Rwanda Information Society Authority, 21 December 2026
+
+Rwanda's information society authority issued a World Bank-funded tender to upgrade the public key infrastructure for the national digital identity system. Proposals are due on 26 January 2027.
 
 </div>
 

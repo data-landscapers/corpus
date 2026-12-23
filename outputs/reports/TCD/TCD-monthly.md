@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: TCD
 ledger_rows: 42
 not_held: 23
-record: 024854375b70
+record: 00c9127f7f68
 ---
 
 # News, Nov – Dec 2026
@@ -166,7 +166,7 @@ A delegation from IGF Tchad and Youth IGF Tchad is attending the Internet Govern
 
 **[Tchad : la Fondation Hirondelle et l'UE dotent des médias d'équipements contre la désinformation](https://www.alwihdainfo.com/tchad-la-fondation-hirondelle-et-lue-dotent-des-medias-dequipements-contre-la-desinformation/)** — Alwihda Info, 22 December 2026
 
-Chad newsrooms get computers and mobile journalism kits under a €2.7m Chad and central Sahel project.
+Fondation Hirondelle and the European Union gave computer and mobile reporting equipment to Chadian partner media on 22 December 2026. The work is part of a project against disinformation in Chad and the central Sahel.
 
 </div>
 

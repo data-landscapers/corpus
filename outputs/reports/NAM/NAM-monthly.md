@@ -1,11 +1,11 @@
 ---
 title: Namibia — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: NAM
 ledger_rows: 63
 not_held: 8
-record: 89dcabfb5d60
+record: 75fa6db648df
 ---
 
 # News, Nov – Dec 2026
@@ -616,7 +616,7 @@ Namibia's government pension fund and revenue agency agreed on 9 December 2026 t
 
 **[Public Notice - Implementation of IATA Module- 22 Dec 2026](https://www.namra.org.na/announcements/article/public-notice--implementation-of-iata-module-22-dec-2026)** — Namibia Revenue Agency, 22 December 2026
 
-Electronic air cargo manifests in ASYCUDAWorld become mandatory from 1 March 2027.
+Namibia's revenue agency is introducing electronic air cargo manifests in its customs system. Their use becomes mandatory on 1 March 2027, with testing due by 28 February.
 
 </div>
 

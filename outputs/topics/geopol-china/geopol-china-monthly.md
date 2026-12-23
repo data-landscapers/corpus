@@ -1,10 +1,10 @@
 ---
 title: China activities — News, November – December 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: geopol.china
-places: AGO; DJI; ETH; GAB; KEN; RWA; TGO; TUN; ZMB
-record: 19486d8d9fc6
+places: AGO; DJI; ETH; GAB; KEN; RWA; TZA; TGO; TUN; ZMB
+record: 68d5376e4f51
 ---
 
 # News, Nov – Dec 2026
@@ -21,6 +21,8 @@ record: 19486d8d9fc6
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rwanda">Rwanda</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -94,6 +96,14 @@ The Chinese AI company Unisound said in a voluntary filing on its third-quarter 
 **[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia participates in inaugural world AI cooperation organisation council meeting in Shanghai](https://techreviewafrica.com/news/8954/ethiopia-participates-in-inaugural-world-ai-cooperation-organisation-council-meeting-in-shanghai)** — Tech Review Africa, 22 December 2026
+
+Ethiopia's AI Institute attended the first council meeting of the World AI Cooperation Organisation in Shanghai, reported in December 2026. The meeting approved rules for how the body will operate.
 
 </div>
 
@@ -188,6 +198,22 @@ Rwandan and Chinese journalists' associations signed a memorandum on 11 December
 **[China's Digital Cooperation with Uganda and Rwanda](https://www.megatrends-afrika.de/10.18449/2026MTA-PB57/)** — Megatrends Afrika (SWP), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
 A Megatrends Afrika brief from December 2026 argues that China exports no single model of digital authoritarianism. It says Chinese cooperation serves surveillance and policing in Uganda and state-led modernisation in Rwanda. China Eximbank lent about US$255.9 million to Uganda for its backbone and e-government between 2007 and 2023.
+
+</div>
+
+</div>
+
+## Tanzania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Artificial Intelligence Cooperation Organization membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAZIRI BENG’I ASHIRIKI MKUTANO WA KIMATAIFA WA AKILI UNDE CHINA](https://www.mawasiliano.go.tz/news/waziri-beng-i-ashiriki-mkutano-wa-kimataifa-wa-akili-unde-china)** — Ministry of Communication and Information Technology (Tanzania), 21 December 2026
+
+Tanzania's communications minister went to Shanghai for the World Artificial Intelligence Cooperation Organization council, held from 17 to 20 December 2026. The ministry counts Tanzania among 29 founding states.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: EGY
 ledger_rows: 147
 not_held: 27
-record: 0931c15bae1d
+record: 0a9d203a1289
 ---
 
 # News, Nov – Dec 2026
@@ -118,7 +118,7 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 **[Egypt launches smart cities accreditation system in partnership with ITU](https://egyptian-gazette.com/egypt/egypt-launches-smart-cities-accreditation-system-in-partnership-with-itu/)** — Egyptian Gazette, 21 December 2026
 
-NTRA-ITU silver, gold and platinum ratings for smart-city telecoms; first platinum for a New Capital tower.
+Egypt's telecoms regulator and the International Telecommunication Union launched an accreditation system for smart cities on 21 December 2026. It awards silver, gold and platinum levels, and a New Capital tower received the first platinum certificate.
 
 </div>
 
@@ -654,7 +654,7 @@ Amnesty International's review of 2026 reports deepening repression across the M
 
 **[Egypt accelerates digital environmental services, plans nationwide pollution map](https://dailynewsegypt.com/2026/12/20/egypt-accelerates-digital-environmental-services-plans-nationwide-pollution-map/)** — Daily News Egypt, 20 December 2026
 
-Egypt pushes digital environmental services, from impact assessments to a national pollution map.
+Egypt's environment ministry reported more than 2,500 environmental assessment studies processed in 2026 through its digital system. The minister ordered the legacy archive closed from 1 January 2027.
 
 </div>
 
@@ -706,7 +706,7 @@ Telecom Egypt and e-finance signed a memorandum at Cairo ICT 2026, held from 7 t
 
 **[إطلاق برنامج لتطوير التجارة الرقمية والإلكترونية في مصر](https://www.vetogate.com/5795986)** — VetoGate, 21 December 2026
 
-GIZ and Egypt's chambers federation sign digital-trade programme; data protection is one of five tracks.
+Germany's development agency GIZ and Egypt's chambers of commerce federation signed an agreement on digital trade and e-commerce. Data protection is one of the programme's five tracks.
 
 </div>
 
@@ -990,7 +990,7 @@ GPX Global Systems agreed to sell its Egyptian data centre business to Raya Data
 
 **[Microsoft’s regional boss asks the central bank to speed up data classification so banks can use the cloud](https://enterpriseam.com/egypt/2026/12/22/microsofts-regional-boss-asks-the-central-bank-to-speed-up-data-classification-so-banks-can-use-the-cloud/)** — EnterpriseAM Egypt, 22 December 2026
 
-Microsoft's Mirna Arif: classify bank data first, then decide where it is hosted.
+Microsoft's regional general manager asked Egypt's central bank in December 2026 to speed up deciding which bank data may be stored in the cloud. She said banks need the technology to stay competitive.
 
 </div>
 
@@ -1212,7 +1212,7 @@ The head of Egypt's statistics agency CAPMAS spoke at an ESCWA regional workshop
 
 **[Egypt expands digital transformation in healthcare](https://egyptian-gazette.com/egypt/egypt-expands-digital-transformation-in-healthcare/)** — Egyptian Gazette, 22 December 2026
 
-Cabinet think-tank report: 4.22m unified medical records and a national health exchange.
+A Cabinet research centre reported 4.22 million unified medical records under Egypt's universal health insurance by August 2026. The figure for 2021 was 2.21 million.
 
 </div>
 

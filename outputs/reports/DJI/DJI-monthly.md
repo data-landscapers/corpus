@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: DJI
 ledger_rows: 35
 not_held: 10
-record: 1fb7a0f0fa1f
+record: 27503d9c8c06
 ---
 
 # News, Nov – Dec 2026
@@ -408,7 +408,7 @@ Djibouti opened its third FinTech Forum on 20 December 2026, with three days of 
 
 **[MERAS/SantimPay : un partenariat stratégique pour conquérir le marché régional](https://www.lanation.dj/meras-santimpay-un-partenariat-strategique-pour-conquerir-le-marche-regional/)** — La Nation, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
 
-Djibouti's MERAS and Ethiopia's SantimPay open a payment-terminal assembly line in Addis Ababa.
+Djibouti's MERAS and Ethiopia's SantimPay opened an assembly line for payment terminals in Addis Ababa, reported in December 2026. The partnership also includes training for young Djiboutians.
 
 </div>
 
@@ -584,7 +584,7 @@ Djibouti's cabinet heard that the second African Official Gazettes Forum will me
 
 **[2ème édition du Forum africain des Journaux officiels : l’ANPH plaide pour un Journal officiel accessible à tous](https://www.lanation.dj/2eme-edition-du-forum-africain-des-journaux-officiels-lanph-plaide-pour-un-journal-officiel-accessible-a-tous/)** — La Nation, 22 December 2026
 
-Djibouti disability agency seeks accessible e-gazette; APPSIGNE, case-tracking app and Braille service desk.
+An African forum of official gazettes was held in Djibouti on 16 and 17 December 2026. There the national disability agency asked for legal texts that everyone can use. It welcomed the audio function on the electronic gazette and recommended further changes.
 
 </div>
 

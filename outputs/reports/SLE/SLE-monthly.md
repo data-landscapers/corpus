@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: SLE
 ledger_rows: 54
 not_held: 4
-record: ac8eba3be8da
+record: 26884e201e21
 ---
 
 # News, Nov – Dec 2026
@@ -1040,7 +1040,7 @@ Sierra Leone's Right to Access Information Commission signed a memorandum of und
 
 **[RAIC Launches 7th Annual Report, as Dr. Seaga Shaw Donates Diagnostic Analyser to Police Hospital](https://thecalabashnewspaper.com/archives/67233)** — The Calabash Newspaper, 21 December 2026
 
-53,126 information requests in 2025, against 15,860 in 2024; commission warns bill threatens its independence.
+Sierra Leone's information commission reported 53,126 information requests in 2025, against 15,860 in 2024. It warned that parts of the data protection and information bill threaten its independence.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: TZA
 ledger_rows: 94
 not_held: 4
-record: 47cd366fe416
+record: e6c5e47c8670
 ---
 
 # News, Nov – Dec 2026
@@ -458,7 +458,7 @@ Summarised under [New investments](#new-investments).
 
 **[KCB Group Completes Minority Stake Acquisition in Pesapal](https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/)** — Tech Africa News, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-Regulatory approvals received and conditions met; completion announced 22 December 2026, price not stated.
+KCB Group said on 22 December 2026 that it had completed the purchase of a minority stake in Pesapal, after regulatory approvals. No price was stated.
 
 </div>
 
@@ -1788,7 +1788,7 @@ Zanzibar's statistics office renewed a five-year partnership with ZRCP on 10 Dec
 
 **[WAZIRI BENG’I ASHIRIKI MKUTANO WA KIMATAIFA WA AKILI UNDE CHINA](https://www.mawasiliano.go.tz/news/waziri-beng-i-ashiriki-mkutano-wa-kimataifa-wa-akili-unde-china)** — Ministry of Communication and Information Technology (Tanzania), 21 December 2026
 
-Minister attends WAICO council meeting in Shanghai, 17-20 December; ministry counts 29 founding states.
+Tanzania's communications minister went to Shanghai for the World Artificial Intelligence Cooperation Organization council, held from 17 to 20 December 2026. The ministry counts Tanzania among 29 founding states.
 
 </div>
 

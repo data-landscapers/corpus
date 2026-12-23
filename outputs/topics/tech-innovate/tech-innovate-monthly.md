@@ -1,10 +1,10 @@
 ---
 title: Innovation ecosystem — News, November – December 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: tech.innovate
-places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; MWI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB
-record: a0c9930b43ad
+places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; MWI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: f55ccef3c23b
 ---
 
 # News, Nov – Dec 2026
@@ -77,6 +77,8 @@ record: a0c9930b43ad
 <a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zimbabwe">Zimbabwe</a>
 </nav>
 
 ## Algeria
@@ -670,6 +672,20 @@ The Kosmos Innovation Center and the Mastercard Foundation awarded a combined US
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ladder personal finance platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[With Ladder, Maame Abrema Quarm centralises and plans finances with AI](https://www.wearetech.africa/fr/fils/tech-stars/avec-ladder-maame-abrema-quarm-centralise-et-planifie-les-finances-par-l-ia)** — wearetech.africa, 22 December 2026
+
+Ghanaian entrepreneur Maame Abrema Quarm runs Ladder, a personal finance platform that links bank and mobile money accounts. Its AI assistant answers questions and drafts savings and investment plans.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -1118,6 +1134,14 @@ Senegal has inaugurated its second UniPod innovation centre, at Assane Seck Univ
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[À Ziguinchor, l’UniPod ouvre de nouvelles perspectives à l’innovation et à l’entrepreneuriat des jeunes](https://www.undp.org/fr/senegal/actualites/ziguinchor-lunipod-ouvre-de-nouvelles-perspectives-linnovation-et-lentrepreneuriat-des-jeunes)** — PNUD Sénégal, 22 December 2026
+
+Senegal's Assane Seck University of Ziguinchor opened a university innovation hub with the UN Development Programme on 18 December 2026. It offers young people in Casamance prototyping equipment and business support.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1217,6 +1241,20 @@ The Visa Africa Fintech Accelerator's sixth cohort, 21 start-ups from nine count
 **[A father’s late-night worry inspired Matthew Rolls to build PocketCare](https://techcabal.com/2026/12/18/matthew-rolls-pocketcare-healthcare-sa/)** — TechCabal, 18 December 2026
 
 TechCabal profiled Matthew Rolls, founder of PocketCare, a South African platform connecting patients with medical professionals, on 18 December 2026. The self-funded service launched in October 2026. It is now asking employers to pay for staff access.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google for Startups Accelerator: South Africa, 2026 cohort</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Celebrating South Africa's AI founders to close 2026](https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/celebrating-south-africas-ai-founders-to-close-2026/)** — Google Africa, 21 December 2026
+
+Google said in December 2026 that 15 South African AI start-ups had completed the third cohort of its accelerator. They were chosen from more than 1,000 applicants, with up to R1 million each in equity-free funding.
 
 </div>
 
@@ -1352,6 +1390,7 @@ Zambia's INFRATEL says it will incubate promising solutions from its 2026 innova
 
 </div>
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">J-Hub Academy (Jacaranda Hub)</p>
@@ -1361,6 +1400,23 @@ Zambia's INFRATEL says it will incubate promising solutions from its 2026 innova
 **[Government launches Jacaranda Hub Academy](https://www.lusakatimes.com/2026/12/21/government-launches-jacaranda-hub-academy/)** — Lusaka Times, 21 December 2026
 
 Jacaranda Hub has launched J-Hub Academy in Lusaka, aiming to support one million enterprises by 2028. Zambia's small enterprise minister welcomed it and said success should be judged by business performance, not registrations alone.
+
+</div>
+
+</div>
+
+## Zimbabwe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Securities commission regulatory sandbox</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe’s Procode Platforms Raises $30,000 to Expand Blockchain-Based Securities Trading](https://www.techinafrica.com/zimbabwes-procode-platforms-raises-30000-to-expand-blockchain-based-securities-trading/)** — Tech In Africa, 21 December 2026
+
+Zimbabwe's Procode Platforms, a member of the securities regulator's sandbox, raised US$30,000 in pre-seed funding from an unnamed bank chief executive. It is building tokenisation systems, starting with securities on the Victoria Falls Stock Exchange.
 
 </div>
 

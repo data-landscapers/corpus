@@ -1,11 +1,11 @@
 ---
 title: Sao Tome and Principe — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: STP
 ledger_rows: 17
 not_held: 5
-record: 105dfa20f1bd
+record: 6755d8dd5162
 ---
 
 # News, Nov – Dec 2026
@@ -170,7 +170,7 @@ The registry directorate handed over biometric enrolment kits for missions in Ga
 
 **[Banco Central de São Tomé e Príncipe lança alerta à população sobre depósito, crédito e transferência](https://www.stp-press.st/2026/12/22/banco-central-de-sao-tome-e-principe-lanca-alerta-a-populacao/)** — STP-PRESS, 22 December 2026
 
-Central bank gives unlicensed operators, crypto intermediaries included, 48 hours to stop.
+São Tomé and Príncipe's central bank ordered unauthorised financial operators, including digital asset intermediaries, to stop within 48 hours. It warned of closure and prosecution.
 
 </div>
 

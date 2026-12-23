@@ -1,11 +1,11 @@
 ---
 title: Central Africa — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: XCA
 ledger_rows: 16
 not_held: 0
-record: 0f113428f7c1
+record: e1e76480ebe7
 ---
 
 # News, Nov – Dec 2026
@@ -334,7 +334,7 @@ The Central African economic community gathered experts in Douala from 14 to 18 
 
 **[Expert indépendant en architecture des données et bases de données](https://cm.jobiglo.com/emploi-expert-independant-en-architecture-des-donnees-et-bases-de-donnees-j-6b28a192277c938c70026d3c)** — Jobiglo, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
-28-day data-architecture consultancy for a Central African transport observatory moving from OPA-AC to ORT-AC.
+Expertise France is recruiting a data architect for 28 days to support a Central African observatory as it becomes a regional transport observatory. The consultant will be based in Cameroon.
 
 </div>
 

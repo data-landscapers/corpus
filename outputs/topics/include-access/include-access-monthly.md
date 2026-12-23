@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: include.access
 places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GHA; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; SSD; TZA; TUN; UGA; ZMB; ZWE
-record: 02e5b2375d42
+record: 999e34ff4eeb
 ---
 
 # News, Nov – Dec 2026
@@ -110,6 +110,20 @@ Algeria's operator Djezzy and the entrepreneurship agency NESDA signed a framewo
 **[Governo prevê aumentar para 391 os pontos de acesso gratuito à Internet até 2027](https://pti.ao/governo-preve-aumentar-para-391-os-pontos-de-acesso-gratuito-a-internet-ate-2027/)** — Portal de T.I., 25 November 2026
 
 Angola's 2027 budget proposal would raise its Angola Online free internet points from 182 to 391, Portal de T.I. reported on 25 November 2026. The points sit under a Kz 45.7 billion line for the National Broadband Network project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ping zero-rated messaging and calling app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MINTTICS lança plataformas InfosiDrive, Observa+ Comercial e rede social Ping](https://topangola.com/sociedade/minttics-lanca-plataformas-infosidrive-observa-comercial-e-rede-social-ping)** — TopAngola, 20 December 2026
+
+Angola's communications ministry launched InfosiDrive cloud storage on 15 December 2026. It launched the Observa+ Comercial satellite imagery platform and the Ping social network on the same day.
 
 </div>
 
@@ -327,6 +341,7 @@ Côte d'Ivoire's identification office ONECI dismissed agents in Abengourou who 
 Djibouti's cabinet heard that the second African Official Gazettes Forum will meet there on 16 and 17 December 2026. Its themes include digitisation, artificial intelligence and the security of official publications. The disability agency also plans biometric enrolment of persons with disabilities in 2027.
 
 </div>
+
 
 </div>
 
@@ -1156,6 +1171,20 @@ Standard Bank has expanded its financing partnership with M-KOPA, as reported on
 **[News: Jinja city to get one-stop government service centre](https://www.newvision.co.ug/category/news/jinja-city-to-get-one-stop-government-service-NV_245962_122026)** — New Vision, 17 December 2026
 
 Uganda's Ministry of Public Service plans a Service Uganda Centre in Jinja, an official said at a council meeting on 15 December 2026. Jinja is one of 19 locations earmarked under a Cabinet reform approved in 2019. The centre is to offer services such as identity registration, passport applications and business registration in one place.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT for Persons with Disabilities programme (UCUSAF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[High cost hampers digital inclusion for persons with disabilities – UCC](https://pmldaily.com/news/world/2026/12/high-cost-hampers-digital-inclusion-for-persons-with-disabilities-ucc.html)** — PML Daily, 22 December 2026
+
+Uganda's communications regulator said in December 2026 that the cost of devices and assistive technology holds back persons with disabilities. Many trainees cannot go on practising the digital skills they learn.
 
 </div>
 

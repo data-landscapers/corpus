@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: dpi.exchange
 places: DZA; BEN; BDI; CMR; CPV; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 8eff41b9c994
+record: e9912a12282c
 ---
 
 # News, Nov – Dec 2026
@@ -547,6 +547,20 @@ The head of Egypt's statistics agency CAPMAS spoke at an ESCWA regional workshop
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Healthcare Authority national health information exchange platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt expands digital transformation in healthcare](https://egyptian-gazette.com/egypt/egypt-expands-digital-transformation-in-healthcare/)** — Egyptian Gazette, 22 December 2026
+
+A Cabinet research centre reported 4.22 million unified medical records under Egypt's universal health insurance by August 2026. The figure for 2021 was 2.21 million.
+
+</div>
+
+</div>
+
 ## Equatorial Guinea
 
 <div class="monthly-story" markdown="1">
@@ -904,6 +918,20 @@ Namibia's government pension fund and revenue agency agreed on 9 December 2026 t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IATA Cargo-XML module in the customs system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Public Notice - Implementation of IATA Module- 22 Dec 2026](https://www.namra.org.na/announcements/article/public-notice--implementation-of-iata-module-22-dec-2026)** — Namibia Revenue Agency, 22 December 2026
+
+Namibia's revenue agency is introducing electronic air cargo manifests in its customs system. Their use becomes mandatory on 1 March 2027, with testing due by 28 February.
+
+</div>
+
+</div>
+
 ## Niger
 
 <div class="monthly-story" markdown="1">
@@ -1019,6 +1047,20 @@ Nigeria's disease control centre set up a community of practice for digital publ
 **[timbuktoo Africa develops policy roadmap to accelerate digital health innovation in Rwanda](https://techreviewafrica.com/news/8478/timbuktoo-africa-develops-policy-roadmap-to-accelerate-digital-health-innovation)** — Tech Review Africa, 25 November 2026
 
 The timbuktoo HealthTech Hub said in November 2026 that it is drafting a policy action roadmap for Rwanda's digital health systems, through roundtables with firms, hubs, academics, development partners and public bodies. The roadmap covers how health products connect to national systems, use health data, gain approval, run pilots and enter public procurement. No completion date was given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social registry interoperability</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Taking large cash transfers nationwide in Rwanda and what we’ll learn along the way](https://www.givedirectly.org/rwanda-national-scale)** — GiveDirectly, 20 December 2026
+
+GiveDirectly said it is working with Rwanda's government to give one-time cash transfers to about 750,000 eligible families. The government has committed $50 million over five years, and coaching delivered by chatbot is being tested.
 
 </div>
 

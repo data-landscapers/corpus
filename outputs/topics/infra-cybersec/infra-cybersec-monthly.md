@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: infra.cybersec
-places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; UGA; ZMB; ZWE
-record: 3ae20ce6f840
+places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; UGA; ZMB; ZWE
+record: 55c7efdd51b8
 ---
 
 # News, Nov – Dec 2026
@@ -37,6 +37,8 @@ record: 3ae20ce6f840
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -256,6 +258,20 @@ Burkina Faso's security minister opened a regional anti-cybercrime unit in Bobo-
 </div>
 
 ## Burundi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National computer incident response team</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burundi Digital Foundations Project — Invitation for Bids OP00479796: ARCT: Acquisition des équipements, applications, matériel et logiciels pour le CERT national afin de permettre des capacités de renseignement sur les menaces, de prévention, d'atténuation, de défense et de réponse](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479796)** — World Bank (procurement notice issued by PAFEN / SETIC, Burundi), 8 November 2026
+
+Burundi invited bids, in three lots, for equipment and software for the national computer emergency response team, financed by the World Bank's International Development Association. The notice of 8 November 2026 set a deadline of 21 December.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -654,6 +670,22 @@ Security researcher Eaton Zveare published flaws he found in passport, visa and 
 **[Ethiopia Fixed Its E-Visa Flaw. Now It Has to Account for It.](https://informafrica.net/2026/12/12/ethiopia-evisa-flaw-accountability/)** — Inform Africa, 12 December 2026
 
 An InformAfrica commentary says the Ethiopian e-visa flaw, fixed in June 2026, raises duties under the data protection law. It points to a 72-hour duty to notify the regulator and affected people. It also says only system logs could show who else gained access.
+
+</div>
+
+</div>
+
+## Gambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Cybersecurity Awareness Week</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Drammeh Identifies Human Factor as Major Cybersecurity Challenge as Gambia Marks Awareness Week](https://www.kerrfatou.com/drammeh-identifies-human-factor-as-major-cybersecurity-challenge-as-gambia-marks-awareness-week/)** — Kerr Fatou Online Media House, 21 December 2026
+
+The Gambia's director of cybersecurity named human behaviour a major weakness. The statement followed a national awareness week held from 16 to 19 December 2026.
 
 </div>
 
@@ -1336,6 +1368,22 @@ Mauritius launched Cyber@86999, a cybercrime reporting platform and hotline that
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity task force for critical infrastructure</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybersécurité à Maurice : une task force face aux menaces](https://www.inside.news/maurice-task-force-cybersecurite-ia-infrastructures/)** — Inside News, 21 December 2026
+
+Mauritius is setting up an advisory task force on cyber threats to critical infrastructure, following a cabinet meeting on 18 December 2026. It will also consider safeguards for artificial intelligence.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -1629,6 +1677,21 @@ The SIPEN 2026 Declaration of Dakar was read on 19 December 2026. It asks each o
 **[Senegal’s SIPEN 2026 focuses on cybersecurity and digital trust as drivers of digital sovereignty](https://techreviewafrica.com/news/8940/senegals-sipen-2026-focuses-on-cybersecurity-and-digital-trust-as-drivers-of-digital-sovereignty)** — Tech Review Africa, 21 December 2026
 
 Senegal's ninth digital economy exhibition, SIPEN 2026, ended in Dakar on 19 December 2026. Discussions centred on cybersecurity, digital trust and cyber resilience as conditions for digital sovereignty and growth.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National cybersecurity strategy (SNC2022)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rançongiciels : au SIPEN 2026, la préparation plutôt que la rançon](https://www.socialnetlink.org/2026/12/21/sipen-2026-rancongiciels-cyberresilience-panel/)** — SocialNetLink, 21 December 2026
+
+A panel in Dakar on 18 December 2026 agreed that ransoms should not be paid as a rule and urged offline backups and recovery plans. A business consortium for cyber resilience was announced.
 
 </div>
 
@@ -1965,6 +2028,28 @@ Mr Price told customers that order information had been downloaded through a bre
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Forensic audit of consultant access to SASSA systems</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Report of the Public Protector No. 44 of 2026/2027: allegations of corruption, maladministration and irregular appointments at the South African Social Security Agency](https://storage.googleapis.com/sagov-ppsa-prod-cms-media/uploads/PPSA_Report_No_44_of_2026_2027_SASSA_2a184f4fe0/PPSA_Report_No_44_of_2026_2027_SASSA_2a184f4fe0.pdf)** — Public Protector South Africa, 18 December 2026
+
+South Africa's Public Protector reported in December 2026 on complaints of irregular appointments and procurement at the Social Security Agency. It found that two FinMark consultants were deployed there in 2021. No agreement or security vetting was in place at that point.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Public Protector orders forensic audit after unvetted consultants accessed SASSA data systems](https://www.ewn.co.za/2026/12/21/public-protector-orders-forensic-audit-after-unvetted-consultants-accessed-sassa-data-systems)** — Eyewitness News, 21 December 2026
+
+South Africa's Public Protector found that two FinMark Trust consultants reached the social security agency's data systems in 2021 without security vetting. Remedies recommended include a forensic audit of their access.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Cybersecurity weaknesses in the Auditor-General's national and provincial audit findings</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2223,6 +2308,20 @@ Togo's cybersecurity agency and Cyber Defense Africa launched mFIN-CERT.tg in Lo
 **[Bank of India reports second cyber incident in overseas operations in three days](https://www.cnbctv18.com/business/companies/bank-of-india-reports-second-cyber-incident-in-overseas-operations-in-three-days-20058384.htm)** — CNBC TV18, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Bank of India said on 21 December 2026 that it had detected an attempt at unauthorised access to its Ugandan subsidiary's mobile banking app. It came days after a similar incident at its Kenyan operation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Think First, Click Safe cybersecurity awareness campaign</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DLCG expands cybersecurity awareness to overlooked audiences](https://pctechmag.com/2026/12/dlcg-expands-cybersecurity-awareness-to-overlooked-audiences/)** — PC Tech Magazine, 21 December 2026
+
+Uganda's Digital Leadership and Cyber Governance Association reported on its October cybersecurity campaign. It recorded over a million TikTok views and six in-person sessions reaching more than 280 people.
 
 </div>
 

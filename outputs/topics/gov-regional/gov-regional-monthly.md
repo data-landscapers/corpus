@@ -1,10 +1,10 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: gov.regional
 places: DZA; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: d9c749c44086
+record: 98bb4819be49
 ---
 
 # News, Nov – Dec 2026
@@ -1061,6 +1061,20 @@ Iran and Kenya agreed to set up a joint committee on ICT cooperation, Tehran Tim
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI for Developing Countries Forum Africa Summit 2027, Nairobi</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nairobi AI Summit: What Could It Deliver for Cameroon and Central Africa?](https://www.bareta.news/nairobi-ai-summit-cameroon-central-africa/)** — BaretaNews, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+A privately organised AI summit for developing countries is due at the UN's Nairobi offices from 17 to 19 February 2027. BaretaNews asks what it could offer Cameroonian and Central African schools that lack reliable internet or power.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -1214,6 +1228,20 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 **[Libya accedes to UN Convention on Negotiable Cargo Documents (‘‘Accra Convention’’)](https://libyaherald.com/2026/12/libya-accedes-to-un-convention-on-negotiable-cargo-documents-accra-convention/)** — Libya Herald, 15 December 2026
 
 Libya acceded on 3 December 2026 to the UN Convention on Negotiable Cargo Documents, becoming its first State Party. The treaty provides for electronic cargo documents. It takes effect 180 days after the tenth ratification or accession.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Libya-Türkiye supreme audit cooperation roadmap</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ديوان المحاسبة يبحث مع محكمة الحسابات التركية تطوير العمل الرقابي والتحول الرقمي](https://lana.gov.ly/post.php?id=372681&lang=ar)** — Libyan News Agency (LANA), 21 December 2026
+
+Libya's Audit Bureau and Turkey's Court of Accounts discussed data analysis and artificial intelligence in auditing on 21 December 2026, including checks on procurement data. They also discussed their cooperation roadmap.
 
 </div>
 
@@ -1870,6 +1898,14 @@ Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African
 **[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal strengthens role in global AI governance through WAICO](https://techreviewafrica.com/news/8957/senegal-strengthens-role-in-global-ai-governance-through-waico)** — Tech Review Africa, 22 December 2026
+
+The council of the World AI Cooperation Organisation adopted its founding rules in Shanghai on 19 December 2026. Senegal helped negotiate them and pressed for financial rules that reflect developing countries' circumstances.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: RWA
 ledger_rows: 64
 not_held: 7
-record: c88a91593be5
+record: 9f3d70e07067
 ---
 
 # News, Nov – Dec 2026
@@ -174,7 +174,7 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 **[Annual Report for the Year 2025-2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Annual_reports/Annual_Report_for_the_Year_2025-2026.pdf)** — Rwanda Utilities Regulatory Authority, 8 December 2026
 
-RURA annual report FY2025/26: ICT, energy, water, transport sector status; ICT market performance, enforcement.
+Rwanda's utilities regulator reported on 2025/26, including the launch of 5G services. It said mobile subscriptions reached 14.5 million and its universal access fund supported 109 telecommunications sites.
 
 </div>
 
@@ -398,7 +398,7 @@ A KfW-financed request for expressions of interest seeks a firm to upgrade and s
 
 **[Specific Procurement Notice – PKI Upgrade](https://www.risa.gov.rw/publications/tenders/tender-details/specific-procurement-notice-pki-upgrade)** — Rwanda Information Society Authority, 21 December 2026
 
-World Bank-funded tender to upgrade national digital ID PKI; proposals due 26 January 2027.
+Rwanda's information society authority issued a World Bank-funded tender to upgrade the public key infrastructure for the national digital identity system. Proposals are due on 26 January 2027.
 
 </div>
 
@@ -458,7 +458,7 @@ The timbuktoo HealthTech Hub said in November 2026 that it is drafting a policy 
 
 **[Taking large cash transfers nationwide in Rwanda and what we’ll learn along the way](https://www.givedirectly.org/rwanda-national-scale)** — GiveDirectly, 20 December 2026
 
-Social registry covering 97% of Rwandans targets $1,100 transfers to 750,000 families; AI coaching chatbots piloted.
+GiveDirectly said it is working with Rwanda's government to give one-time cash transfers to about 750,000 eligible families. The government has committed $50 million over five years, and coaching delivered by chatbot is being tested.
 
 </div>
 
@@ -662,7 +662,7 @@ Summarised under [Data Exchange](#data-exchange).
 
 **[KCB Group Completes Minority Stake Acquisition in Pesapal](https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/)** — Tech Africa News, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Regulatory approvals received and conditions met; completion announced 22 December 2026, price not stated.
+KCB Group said on 22 December 2026 that it had completed the purchase of a minority stake in Pesapal, after regulatory approvals. No price was stated.
 
 </div>
 

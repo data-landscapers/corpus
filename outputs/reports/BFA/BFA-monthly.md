@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: BFA
 ledger_rows: 52
 not_held: 6
-record: d19ad9182768
+record: 2cd15c298552
 ---
 
 # News, Nov – Dec 2026
@@ -284,7 +284,7 @@ Burkina Faso's Prime Minister opened the 21st Semaine du numérique in Ouagadoug
 
 **[Communiqué : Consultation publique sur l’opportunité et les conditions de mise en place des réseaux de radiocommunications mobiles professionnelles à accès public au Burkina Faso (communément appelés réseaux de talkies-walkies)](https://www.arcep.bf/communique-consultation-publique-sur-lopportunite-et-les-conditions-de-mise-en-place-des-reseaux-de-radiocommunications-mobiles-professionnelles-a-acces-public-au-burkina-faso-communement-appeles/)** — ARCEP, 9 December 2026
 
-ARCEP seeks comment in 45 days on whether and how to license public-access mobile radio (PAMR) networks.
+Burkina Faso's communications regulator, ARCEP, opened a consultation on whether and how to set up public-access mobile radio networks, known as walkie-talkie networks. It invited comments through a questionnaire.
 
 </div>
 
@@ -698,7 +698,7 @@ Terre des hommes plans to help Burkina Faso's authorities pilot a digital system
 
 **[Mines : Six nouvelles plateformes lancées pour accélérer la dématérialisation de l’administration](https://burkina24.com/2026/12/22/mines-six-nouvelles-plateformes-lancees-pour-accelerer-la-dematerialisation-de-ladministration/)** — Burkina24, 22 December 2026
 
-Four new Sɛbɛndisira procedures, a mining exemption-list platform joining Customs, and a local-content portal.
+Burkina Faso's mines ministry launched six digital platforms on 22 December 2026, adding to ten brought into service in 2025. They include new online procedures, equipment exemptions handled with Customs and a local content platform.
 
 </div>
 

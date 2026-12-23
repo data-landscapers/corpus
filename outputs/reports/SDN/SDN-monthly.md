@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: SDN
 ledger_rows: 61
 not_held: 5
-record: d90704e2f8f9
+record: 3173f1eb8364
 ---
 
 # News, Nov – Dec 2026
@@ -142,7 +142,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Global Information Society Watch 2026 Special edition: Decoding the technologies of violence: Women human rights defenders and the continuum of harm in the Global South](https://giswatch.org/sites/default/files/GW2026-SfV.pdf)** — Association for Progressive Communications, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Seven thematic and 13 country reports on digital repression of women human rights defenders in the Global South.
+The Association for Progressive Communications published a special edition of Global Information Society Watch on digital harm to women human rights defenders in the Global South. It includes country reports on DR Congo, Nigeria and Sudan.
 
 </div>
 
@@ -156,7 +156,7 @@ Seven thematic and 13 country reports on digital repression of women human right
 
 **[«من الأزمة إلى الحل» بروح الفريق الواحد.. والحياة سنتها الاختلاف: من يملك مفاتيح بياناتنا المصرفية؟](https://www.altaghyeer.info/ar/2026/12/20/%d9%85%d9%86-%d8%a7%d9%84%d8%a3%d8%b2%d9%85%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%ad%d9%84-%d8%a8%d8%b1%d9%88%d8%ad-%d8%a7%d9%84%d9%81%d8%b1%d9%8a%d9%82-%d8%a7%d9%84%d9%88%d8%a7%d8%ad/)** — صحيفة التغيير, 20 December 2026
 
-Analyst asks who controls Sudan's payment data under the instant-payment contract, absent a data law.
+A Sudanese analyst asked who controls payment data under the national instant payment system contract, signed on 19 November 2026. The author called for publication of the contract and of who operates the system.
 
 </div>
 
@@ -988,7 +988,7 @@ Khartoum State's pilot electronic correspondence and archiving system issued 586
 
 **[الخرطوم تستكمل ربط 56 نقطة لنظام التراسل الشبكي والأرشفة الإلكترونية تمهيداً للتشغيل الكامل](https://omdertimes.com/?p=180210)** — أمدر تايمز, 22 December 2026
 
-Khartoum State links 56 e-correspondence nodes; e-document accreditation due before cabinet by 1 January.
+Khartoum State is completing the connection of 56 points to its electronic correspondence and archiving system, reported in December 2026. A project to give electronic documents official standing is due before the government by 1 January 2027.
 
 </div>
 
@@ -1002,7 +1002,7 @@ Khartoum State links 56 e-correspondence nodes; e-document accreditation due bef
 
 **[النيل الأبيض تضع حجر الأساس للحوكمة الذكية - مجلس الحكومة يبحث معالم التحول الرقمي تمهيداً للتدشين المرتقب](https://almasarnews.com/5767-3/)** — المسار نيوز, 21 December 2026
 
-White Nile cabinet workshop readies state digital transformation; awaits federal guidelines before launch.
+White Nile State in Sudan held a cabinet workshop in Rabak on digital transformation. The governor expects work to start once central directives arrive.
 
 </div>
 

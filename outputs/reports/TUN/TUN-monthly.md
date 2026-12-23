@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: TUN
 ledger_rows: 79
 not_held: 4
-record: d81285620d53
+record: 85baf1aeb857
 ---
 
 # News, Nov – Dec 2026
@@ -222,7 +222,7 @@ Tunisia's national standards body INNORPI said on 1 December 2026 that its elect
 
 **[Tunisia Civic Freedom Monitor](https://www.icnl.org/resources/civic-freedom-monitor/tunisia)** — International Center for Not-for-Profit Law, 14 November 2026
 
-Decree-Law 54 amended September 2026; no official channel for civil society to comment on bills.
+The International Center for Not-for-Profit Law updated its Tunisia civic freedom profile in November 2026. It records a September 2026 amendment to Decree-Law 54 that replaced prison terms with fines for some first false-information offences.
 
 </div>
 

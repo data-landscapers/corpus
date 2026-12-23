@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: UGA
 ledger_rows: 109
 not_held: 10
-record: e929d25678d2
+record: c2036a5828c5
 ---
 
 # News, Nov – Dec 2026
@@ -606,7 +606,7 @@ Bank of India said on 21 December 2026 that it had detected an attempt at unauth
 
 **[DLCG expands cybersecurity awareness to overlooked audiences](https://pctechmag.com/2026/12/dlcg-expands-cybersecurity-awareness-to-overlooked-audiences/)** — PC Tech Magazine, 21 December 2026
 
-October campaign: 1,007,546 TikTok views; about 41% of in-person participants deaf, blind, low vision or older.
+Uganda's Digital Leadership and Cyber Governance Association reported on its October cybersecurity campaign. It recorded over a million TikTok views and six in-person sessions reaching more than 280 people.
 
 </div>
 
@@ -1096,7 +1096,7 @@ pawaPay reported instability in MTN services in Uganda from 17:26 UTC on 21 Dece
 
 **[KCB Group Completes Minority Stake Acquisition in Pesapal](https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/)** — Tech Africa News, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-Regulatory approvals received and conditions met; completion announced 22 December 2026, price not stated.
+KCB Group said on 22 December 2026 that it had completed the purchase of a minority stake in Pesapal, after regulatory approvals. No price was stated.
 
 </div>
 
@@ -1172,7 +1172,7 @@ Uganda's Chief Justice said on 17 December 2026 that the electronic court case m
 
 **[How Judiciary performed in 2026](https://www.monitor.co.ug/uganda/news/national/how-judiciary-performed-in-2026-11257868)** — Daily Monitor, 22 December 2026
 
-ECCMIS filings rise to 120,758; case disposal time down to 508 days from 935.5 on Judiciary's scorecard.
+Uganda's judiciary said in December 2026 that its electronic case system now covers the Supreme Court, Court of Appeal and all seven High Court divisions. Cases filed through it rose from 103,169 to 120,758.
 
 </div>
 
@@ -1732,7 +1732,7 @@ Uganda's Ministry of Public Service plans a Service Uganda Centre in Jinja, an o
 
 **[High cost hampers digital inclusion for persons with disabilities – UCC](https://pmldaily.com/news/world/2026/12/high-cost-hampers-digital-inclusion-for-persons-with-disabilities-ucc.html)** — PML Daily, 22 December 2026
 
-Device costs stall PWD digital skills; observatory at about 161,000 profiles, 1,599 trained in 28 districts.
+Uganda's communications regulator said in December 2026 that the cost of devices and assistive technology holds back persons with disabilities. Many trainees cannot go on practising the digital skills they learn.
 
 </div>
 

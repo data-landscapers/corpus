@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: GMB
 ledger_rows: 31
 not_held: 2
-record: 8537486caab2
+record: 5bf2264e1940
 ---
 
 # News, Nov – Dec 2026
@@ -142,7 +142,7 @@ The African Development Bank posted an expression of interest on 6 November 2026
 
 **[Drammeh Identifies Human Factor as Major Cybersecurity Challenge as Gambia Marks Awareness Week](https://www.kerrfatou.com/drammeh-identifies-human-factor-as-major-cybersecurity-challenge-as-gambia-marks-awareness-week/)** — Kerr Fatou Online Media House, 21 December 2026
 
-Gambia cybersecurity director names human behaviour the weak point after 16-19 December awareness week.
+The Gambia's director of cybersecurity named human behaviour a major weakness. The statement followed a national awareness week held from 16 to 19 December 2026.
 
 </div>
 

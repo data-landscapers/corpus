@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: ZAF
 ledger_rows: 177
 not_held: 14
-record: 0fe9d543c3c8
+record: a9b0b6627890
 ---
 
 # News, Nov – Dec 2026
@@ -452,7 +452,7 @@ South Africa's National Assembly recommended Lebogang Stroom to chair the Inform
 
 **[Ramaphosa appoints Stroom to chair Information Regulator](https://techcentral.co.za/ramaphosa-appoints-stroom-information-regulator-chair/)** — TechCentral, 22 December 2026
 
-Stroom appointed Information Regulator chair; Hlongwa full-time, Lefothane part-time members.
+President Ramaphosa appointed Lebogang Stroom to chair South Africa's Information Regulator, the regulator said on 22 December 2026. Siya Seer Hlongwa joins full time and Keletso Lefothane part time.
 
 </div>
 
@@ -1654,7 +1654,7 @@ Mr Price told customers that order information had been downloaded through a bre
 
 **[Report of the Public Protector No. 44 of 2026/2027: allegations of corruption, maladministration and irregular appointments at the South African Social Security Agency](https://storage.googleapis.com/sagov-ppsa-prod-cms-media/uploads/PPSA_Report_No_44_of_2026_2027_SASSA_2a184f4fe0/PPSA_Report_No_44_of_2026_2027_SASSA_2a184f4fe0.pdf)** — Public Protector South Africa, 18 December 2026
 
-Finds two FinMark consultants deployed to SASSA in 2021 before an MoU or security vetting; other claims fail.
+South Africa's Public Protector reported in December 2026 on complaints of irregular appointments and procurement at the Social Security Agency. It found that two FinMark consultants were deployed there in 2021. No agreement or security vetting was in place at that point.
 
 </div>
 
@@ -1662,7 +1662,7 @@ Finds two FinMark consultants deployed to SASSA in 2021 before an MoU or securit
 
 **[Public Protector orders forensic audit after unvetted consultants accessed SASSA data systems](https://www.ewn.co.za/2026/12/21/public-protector-orders-forensic-audit-after-unvetted-consultants-accessed-sassa-data-systems)** — Eyewitness News, 21 December 2026
 
-Unvetted consultants had access to SASSA beneficiary systems in 2021; forensic audit and inquiry ordered.
+South Africa's Public Protector found that two FinMark Trust consultants reached the social security agency's data systems in 2021 without security vetting. Remedies recommended include a forensic audit of their access.
 
 </div>
 
@@ -2544,7 +2544,7 @@ President Ramaphosa met OpenAI's Sam Altman by video on 11 December 2026. They d
 
 **[Lwazi on WhatsApp: Help with tax debt for selected taxpayers](https://www.sars.gov.za/latest-news/lwazi-on-whatsapp-help-with-tax-debt-for-selected-taxpayers/)** — South African Revenue Service, 21 December 2026
 
-Lwazi opens WhatsApp chats with selected taxpayers on income tax debt, payment and six-month arrangements.
+The South African Revenue Service said on 21 December 2026 that its Lwazi assistant may message selected taxpayers on WhatsApp. The messages concern income tax debt. The assistant can show the amount owed, help start payment and check eligibility for a six-month arrangement.
 
 </div>
 
@@ -2692,7 +2692,7 @@ TechCabal profiled Matthew Rolls, founder of PocketCare, a South African platfor
 
 **[Celebrating South Africa's AI founders to close 2026](https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/celebrating-south-africas-ai-founders-to-close-2026/)** — Google Africa, 21 December 2026
 
-15 start-ups graduate third South African cohort; 1,000+ applicants; up to R1 million each, equity-free.
+Google said in December 2026 that 15 South African AI start-ups had completed the third cohort of its accelerator. They were chosen from more than 1,000 applicants, with up to R1 million each in equity-free funding.
 
 </div>
 

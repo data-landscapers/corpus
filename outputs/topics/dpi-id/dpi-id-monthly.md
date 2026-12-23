@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: dpi.id
 places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB
-record: 96a36dc2f768
+record: 9711fc410cb2
 ---
 
 # News, Nov – Dec 2026
@@ -664,6 +664,14 @@ Simprints won an OpenAI Foundation grant for three years of research on offline 
 **[Guinée/Sécurité : un atelier de validation de la plateforme numérique de demande de passeport lancé à Maférinyah](https://agpguinee.com/guinee-securite-un-atelier-de-validation-de-la-plateforme-numerique-de-demande-de-passeport-lance-a-maferinyah/)** — Agence Guinéenne de Presse, 17 December 2026
 
 Guinea's Security Ministry opened a three-day workshop on 17 December 2026 to validate an online platform for biometric passports. The platform covers applications and delivery, and Louba Services is taking part.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée / Sécurité : cap sur la dématérialisation des passeports biométriques après trois jours de travaux à Maférinyah](https://www.guineequotidien.com/2026/12/20/guinee-securite-cap-sur-la-dematerialisation-des-passeports-biometriques-apres-trois-jours-de-travaux-a-maferinyah/)** — Guinée Quotidien, 20 December 2026
+
+Guinean officials closed a three-day workshop on 19 December 2026 to validate a platform for biometric passport applications. The private partner, Louba Services, is to finalise it using the recommendations.
 
 </div>
 

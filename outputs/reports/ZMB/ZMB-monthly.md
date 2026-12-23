@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: ZMB
 ledger_rows: 80
 not_held: 26
-record: 94e873569962
+record: 29063d0a96f4
 ---
 
 # News, Nov – Dec 2026
@@ -752,7 +752,7 @@ Zambia's National Road Fund Agency plans contactless E-Tag payment at all toll g
 
 **[KCB Group Completes Minority Stake Acquisition in Pesapal](https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/)** — Tech Africa News, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-Regulatory approvals received and conditions met; completion announced 22 December 2026, price not stated.
+KCB Group said on 22 December 2026 that it had completed the purchase of a minority stake in Pesapal, after regulatory approvals. No price was stated.
 
 </div>
 
@@ -866,7 +866,7 @@ Zambia's National Public Health Institute launched a collaborative surveillance 
 
 **[Zambia pushes for home-grown digital solutions](https://www.zambiamonitor.com/zambia-pushes-for-home-grown-digital-solutions/)** — Zambia Monitor, 20 December 2026
 
-SMART Zambia head urges home-built technology; ZRA's TaxOnline 2 collected K135.3bn, 72.9% of gross revenue, in 2025.
+The head of Zambia's SMART Zambia Institute urged young people to build technology rather than only use it. The revenue authority said its locally built TaxOnline 2 system collected K135.3 billion in 2025.
 
 </div>
 
@@ -1358,7 +1358,7 @@ Zambia launched a public website for its digital verbal autopsy system on 10 Dec
 
 **[Governor's Remarks at the Signing Ceremony of the BoPSC MoU](https://www.publicnow.com/view/4E58C6528F548F34891C6F395DE5F6AF7C1E74CF?1797925611=)** — Bank of Zambia, 22 December 2026
 
-Multi-institution MoU and charter formalise data sharing and quarterly reconciliation for external-sector statistics.
+The Bank of Zambia and partner institutions signed an agreement in December 2026 on sharing balance of payments data. It provides for quarterly reconciliation, with the central bank as secretariat.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Guinea-Bissau — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: GNB
 ledger_rows: 13
 not_held: 2
-record: f712ae9cf047
+record: 85dd11cc42d3
 ---
 
 # News, Nov – Dec 2026
@@ -80,7 +80,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Presidente de transição preside sessão ordinária do Conselho de Ministros](https://conosaba.blogspot.com/2026/12/presidente-de-transicao-preside-sessao.html)** — Conosaba do Porto, 22 December 2026
 
-AU cybersecurity and data protection convention put to the Council of Ministers for adoption; outcome not reported.
+Guinea-Bissau's justice minister put the African Union convention on cybersecurity and personal data protection to the Council of Ministers on 22 December 2026. The report gives no outcome.
 
 </div>
 
@@ -112,7 +112,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[consulta pública do projeto de alterações ao Código Aéreo da Guiné-Bissau](https://www.aacgb.gw/artigo.php?id=22)** — Autoridade de Aviação Civil da Guiné-Bissau, 11 November 2026
 
-Amendments to the Air Code open to suggestions for 15 working days from 11 November 2026.
+Guinea-Bissau's civil aviation authority opened draft amendments to the Air Code for public suggestions. The period ran for 15 working days from 11 November 2026.
 
 </div>
 

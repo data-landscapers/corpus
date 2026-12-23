@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: MAR
 ledger_rows: 115
 not_held: 12
-record: 83999ebab17b
+record: 3f4b4af753ae
 ---
 
 # News, Nov – Dec 2026
@@ -876,7 +876,7 @@ Morocco's civil pension fund CMR signed agreements with three mutual insurers un
 
 **[Bilan annuel de la Direction Générale de la Sûreté Nationale au titre de l’année 2026](https://www.mapexpress.ma/actualite/societe-et-regions/bilan-annuel-direction-generale-surete-nationale-au-titre-lannee-2026/)** — MAP Express, 22 December 2026
 
-DGSN 2026 report: 3,122,786 e-ID cards, remote renewal built, digital-ID suite used by 10 institutions.
+Morocco's national police reported producing 3,122,786 new electronic identity cards in 2026. It also launched a new website and a remote request service for criminal record extracts for Moroccans abroad.
 
 </div>
 
@@ -884,7 +884,7 @@ DGSN 2026 report: 3,122,786 e-ID cards, remote renewal built, digital-ID suite u
 
 **[Carte d’identité électronique : la DGSN prépare le lancement du renouvellement à distance](https://lematin.ma/nation/carte-didentite-electroniquela-dgsn-prepare-le-renouvellement-a-distance/382505)** — Le Matin, 22 December 2026
 
-DGSN: remote renewal of e-ID card built, digital CNIE in final phase; 3.12m cards produced in 2026.
+Morocco's national police said in its 2026 annual report that it has built remote renewal of the electronic identity card, not yet open to the public. A digital version of the card is in its final phase.
 
 </div>
 
@@ -2044,7 +2044,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Rabat: Coup d’envoi de la 3ème édition du Hackathon Open Data sous le signe de l’innovation à fort impact](https://maroc.ma/fr/actualites/rabat-coup-denvoi-de-la-3eme-edition-du-hackathon-open-data-sous-le-signe-de-linnovation-fort-impact)** — Maroc.ma, 21 December 2026
 
-ADD reports 1,900+ datasets from 51 public bodies and 230,000+ downloads on data.gov.ma.
+Morocco's Digital Development Agency opened its third open data hackathon in Rabat on 21 December 2026. It reported more than 1,900 datasets from 51 public bodies on data.gov.ma.
 
 </div>
 

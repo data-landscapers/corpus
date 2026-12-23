@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: gov.protect
-places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; TZA; TGO; TUN; UGA; ZMB
-record: ac7dee6eec21
+places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 5c22540a048f
 ---
 
 # News, Nov – Dec 2026
@@ -70,6 +70,8 @@ record: ac7dee6eec21
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sudan">Sudan</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
@@ -79,6 +81,8 @@ record: ac7dee6eec21
 <a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zimbabwe">Zimbabwe</a>
 </nav>
 
 ## Algeria
@@ -817,6 +821,28 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Compliance Monitoring and Revenue Assurance Tool (C-MART)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Global Voice Group, Cross-Border RegTech and the Architecture of Digital Surveillance in Southern Africa](https://intelwatch.org.za/wp-content/uploads/2026/12/global_voice_group.pdf)** — Intelwatch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Intelwatch published an investigation in December 2026 into Global Voice Group, a South African-based supplier of monitoring systems to regulators. It examines the company's contracts in Lesotho and Zimbabwe and the privacy risks they raise.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Watchtower Next Door: How a Cape Town-run tech firm sold Lesotho and Zimbabwe the means to watch every phone user](https://intelwatch.org.za/2026/12/21/the-watchtower-next-door-how-a-cape-town-run-tech-firm-sold-lesotho-and-zimbabwe-the-means-to-watch-every-phone-user/)** — Intelwatch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Intelwatch reported that Lesotho's communications regulator paid Global Voice Group more than M14.5 million for a system never switched on. It said the company's monitoring system is live in Zimbabwe, with no record of how it was procured.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -1381,6 +1407,14 @@ South Africa's National Assembly recommended Lebogang Stroom to chair the Inform
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Ramaphosa appoints Stroom to chair Information Regulator](https://techcentral.co.za/ramaphosa-appoints-stroom-information-regulator-chair/)** — TechCentral, 22 December 2026
+
+President Ramaphosa appointed Lebogang Stroom to chair South Africa's Information Regulator, the regulator said on 22 December 2026. Siya Seer Hlongwa joins full time and Keletso Lefothane part time.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1392,6 +1426,36 @@ South Africa's National Assembly recommended Lebogang Stroom to chair the Inform
 **[Opt-out registry tweaks won’t delay direct marketing enforcement](https://www.itweb.co.za/article/opt-out-registry-tweaks-wont-delay-direct-marketing-enforcement/P3gQ2qGADrY7nRD1)** — ITWeb South Africa, 15 December 2026
 
 South Africa's National Consumer Commission has given direct marketers until the end of January 2027 to register on its opt-out registry. Enforcement still starts in April 2027, and consumer blocking in May 2027.
+
+</div>
+
+</div>
+
+## Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Security Act 2010, as amended in 2020</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Global Information Society Watch 2026 Special edition: Decoding the technologies of violence: Women human rights defenders and the continuum of harm in the Global South](https://giswatch.org/sites/default/files/GW2026-SfV.pdf)** — Association for Progressive Communications, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+The Association for Progressive Communications published a special edition of Global Information Society Watch on digital harm to women human rights defenders in the Global South. It includes country reports on DR Congo, Nigeria and Sudan.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Banking Business (Organisation) Act 2004, customer secrecy provision</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«من الأزمة إلى الحل» بروح الفريق الواحد.. والحياة سنتها الاختلاف: من يملك مفاتيح بياناتنا المصرفية؟](https://www.altaghyeer.info/ar/2026/12/20/%d9%85%d9%86-%d8%a7%d9%84%d8%a3%d8%b2%d9%85%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%ad%d9%84-%d8%a8%d8%b1%d9%88%d8%ad-%d8%a7%d9%84%d9%81%d8%b1%d9%8a%d9%82-%d8%a7%d9%84%d9%88%d8%a7%d8%ad/)** — صحيفة التغيير, 20 December 2026
+
+A Sudanese analyst asked who controls payment data under the national instant payment system contract, signed on 19 November 2026. The author called for publication of the contract and of who operates the system.
 
 </div>
 
@@ -1588,6 +1652,30 @@ A Uganda Communications Commission survey of more than 5,700 learners found that
 **[Zambia 2026, Final Report, General Elections 13 August 2026](https://zambianeye.com/wp-content/uploads/2026/11/EU-Election-Observer-Mission-Report-for-Zambia-elections-2026.pdf)** — European Union Election Observation Mission, 1 November 2026
 
 The European Union observer mission reported that rights of assembly and expression were restricted in Zambia's 13 August 2026 elections. It found growing self-censorship on social media under restrictive cyber laws, including the 2025 Cyber Crimes Act.
+
+</div>
+
+</div>
+
+## Zimbabwe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecommunications Traffic Monitoring System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Global Voice Group, Cross-Border RegTech and the Architecture of Digital Surveillance in Southern Africa](https://intelwatch.org.za/wp-content/uploads/2026/12/global_voice_group.pdf)** — Intelwatch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Intelwatch published an investigation in December 2026 into Global Voice Group, a South African-based supplier of monitoring systems to regulators. It examines the company's contracts in Lesotho and Zimbabwe and the privacy risks they raise.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Watchtower Next Door: How a Cape Town-run tech firm sold Lesotho and Zimbabwe the means to watch every phone user](https://intelwatch.org.za/2026/12/21/the-watchtower-next-door-how-a-cape-town-run-tech-firm-sold-lesotho-and-zimbabwe-the-means-to-watch-every-phone-user/)** — Intelwatch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Intelwatch reported that Lesotho's communications regulator paid Global Voice Group more than M14.5 million for a system never switched on. It said the company's monitoring system is live in Zimbabwe, with no record of how it was procured.
 
 </div>
 

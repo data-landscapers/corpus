@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: GAB
 ledger_rows: 52
 not_held: 9
-record: f61f75ad17d6
+record: 5b010f3ccf56
 ---
 
 # News, Nov – Dec 2026
@@ -518,7 +518,7 @@ Gabon's agriculture and digital-economy ministries signed a cooperation protocol
 
 **[Optimisation du FUR : Laurence Ndong fait le point sur les travaux avant le déploiement](https://fonction-publique.gouv.ga/optimisation-du-fur-laurence-ndong-fait-le-point-sur-les-travaux-avant-le-deploiement/)** — Ministère de la Fonction publique du Gabon, 21 December 2026
 
-Career and recruitment modules technically complete; optimised civil-service file to deploy 22 December.
+Gabon's civil service ministry reviewed work on its Single Reference File for public servants on 21 December 2026. The optimised version was due to be deployed on 22 December.
 
 </div>
 
@@ -888,7 +888,7 @@ In Gabon, 110 young people received network and cybersecurity certificates on 15
 
 **[Gabon/Numérique : l'INPTIC structure sa gouvernance](https://agpgabon.ga/gabon-numerique-linptic-structure-sa-gouvernance/)** — Agence Gabonaise de Presse, 22 December 2026
 
-First board meeting of the posts and ICT institute, created in 2010, sets governance and development directions.
+Gabon's posts and ICT institute, INPTIC, held its first board meeting in Libreville on 22 December 2026. The board examined the institute's situation, its operations and its development priorities.
 
 </div>
 
@@ -946,7 +946,7 @@ International expert Alain Brilleau held a second mission at Gabon's statistics 
 
 **[Eau et énergie, le Gabon veut bâtir ses politiques publiques sur des données fiables](https://www.tvplusafrique.com/a/7rHY8Gwy)** — TV+ Afrique, 21 December 2026
 
-Water and energy ministry workshop to diagnose missing data and design an integrated sector information system.
+Gabon's water and energy ministry held a workshop towards an integrated information system for the two sectors. It cited a shortage of reliable and current statistics.
 
 </div>
 

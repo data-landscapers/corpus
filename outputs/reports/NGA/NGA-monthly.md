@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: NGA
 ledger_rows: 231
 not_held: 7
-record: 62f82d3c8ec5
+record: d22ad60db903
 ---
 
 # News, Nov – Dec 2026
@@ -236,7 +236,7 @@ New Telegraph reported that the Central Bank of Nigeria's FAQ document of 11 Nov
 
 **[CBN, NITDA, NIBSS assess local data centres ahead of January 1 deadline](https://thesun.ng/cbn-nitda-nibss-assess-local-data-centres-ahead-of-january-1-deadline/)** — The Sun (Nigeria), 22 December 2026
 
-Regulator says capacity suffices and 1 January 2027 date stands; wider localisation planned for public bodies.
+Nigeria's central bank, IT agency and interbank settlement company inspected Lagos data centres on 22 December 2026. The 1 January 2027 deadline for storing payment data locally stands. The IT agency plans to extend the rule to other sectors.
 
 </div>
 
@@ -2890,7 +2890,7 @@ Nigeria's Chartered Institute of Taxation and Mazars Innovation Technologies sig
 
 **[Defence Ministry tops FG’s 2026 website rankings as 291 MDAs fall below established standard](https://thenationonlineng.net/defence-ministry-tops-fgs-2026-website-rankings-as-291-mdas-fall-below-established-standard/)** — The Nation, 22 December 2026
 
-291 of 324 federal bodies miss the bar; about 66% score zero on data protection; national average 47.38 of 100.
+Nigeria's 2026 scorecard of federal websites found 291 of 324 ministries and agencies below the set standard. About 66% scored zero on data protection, mostly for lacking adequate privacy notices.
 
 </div>
 
@@ -3040,7 +3040,7 @@ Nigeria's Cross River State attended a World Bank GovTech AI bootcamp in Seoul f
 
 **[Lagos, Oyo, Abia lead 2026 digital governance index](https://www.thecable.ng/lagos-oyo-abia-lead-2026-digital-governance-index/)** — TheCable, 21 December 2026
 
-36 states scored on four pillars: only Lagos and Oyo reach top tier; every state scores zero on citizen engagement.
+A Nigerian index of digital governance in the 36 states, launched on 21 December 2026, ranked Lagos, Oyo and Abia first. It scores infrastructure, social media, service delivery and transparency.
 
 </div>
 
@@ -3708,7 +3708,7 @@ Nigeria's government aims to use AI to raise oil output and protect pipelines, V
 
 **[AGILE begins five-day digital literacy training for 360 Kano teachers](https://kanofocus.com/2026/12/20/agile-begins-five-day-digital-literacy-training-for-360-kano-teachers/)** — Kano Focus, 20 December 2026
 
-World Bank-assisted AGILE project; 360 teachers from 180 schools to cascade skills to at least 120,000 students.
+Kano's World Bank-assisted AGILE project began five days of digital literacy training for 360 secondary school teachers on 20 December 2026. The teachers are expected to pass the skills on to at least 120,000 students.
 
 </div>
 
@@ -3722,7 +3722,7 @@ World Bank-assisted AGILE project; 360 teachers from 180 schools to cascade skil
 
 **[NITDA Trains 5,000 Women Across Five Nigerian States in Digital Skills](https://techafricanews.com/2026/12/22/nitda-trains-5000-women-digital-skills-five-nigerian-states/)** — Tech Africa News, 22 December 2026
 
-Two-week SheCan programme with TechBridge Foundation reaches Katsina, Jigawa, Adamawa, Zamfara and Bauchi.
+Nigeria's IT agency says it has trained 5,000 women in digital skills in Katsina, Jigawa, Adamawa, Zamfara and Bauchi. The two-week programme was run with the TechBridge Foundation.
 
 </div>
 
@@ -3916,7 +3916,7 @@ The African Development Bank and the International Aid Transparency Initiative m
 
 **[Nigeria Moves to Digitise National Heritage for AI Development](https://techafricanews.com/2026/12/22/nigeria-national-library-digitise-heritage-ai-development/)** — Tech Africa News, 22 December 2026
 
-NITDA and National Library agree joint workstream on AI-ready datasets, digitisation and obsolete e-libraries.
+Nigeria's IT agency and National Library agreed in December 2026 to work together on digitising heritage collections. The work also covers AI-ready datasets and restoring e-library services.
 
 </div>
 
@@ -4042,7 +4042,7 @@ Nigeria's North East Development Commission is seeking consultants to establish 
 
 **[NASRDA deepens partnership with Space Phoenix Systems](https://techreviewafrica.com/news/8960/nasrda-deepens-partnership-with-space-phoenix-systems)** — Tech Review Africa, 22 December 2026
 
-NASRDA pursues indigenous space transport with US firm under recent MoU, aiming to orbit Nigerian-built satellites.
+Nigeria's space agency said in December 2026 that it is deepening work with the US firm Space Phoenix Systems on space transport. It follows a recent memorandum of understanding.
 
 </div>
 

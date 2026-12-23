@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: dpi.mis
-places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 615fe06f84b5
+places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 71915d4a248f
 ---
 
 # News, Nov – Dec 2026
@@ -82,6 +82,8 @@ record: 615fe06f84b5
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#seychelles">Seychelles</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#somalia">Somalia</a>
@@ -151,6 +153,20 @@ Algeria's health minister told health establishments in December 2026 to put the
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National household-waste facilities platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Environment: Launch of Digital Platform to Strengthen Local Authorities' Household Waste Management Capacities](https://news.radioalgerie.dz/fr/node/102123)** — Radio Algérienne, 22 December 2026
+
+Algeria's environment ministry gave local authorities a national platform to monitor household waste treatment sites in real time, in December 2026. It was developed with the High Commission for Digitalisation.
+
+</div>
+
+</div>
+
 ## Benin
 
 <div class="monthly-story" markdown="1">
@@ -207,6 +223,28 @@ Benin launched Wendiya Faaba on 10 December 2026, a World Bank-supported platfor
 **[Journée des AgriTechs du Bénin: Numérique et financement au cœur de la transformation agricole](https://lanation.bj/actualites/journee-des-agritechs-du-benin-numerique-et-financement-au-coeur-de-la-transformation-agricole)** — La Nation, 15 December 2026
 
 Benin and the World Bank Group held an agricultural technology day in Cotonou on 14 December 2026. The agriculture ministry described AgriDigit, a project to bring digital advice, financial information and diagnostic tools together for farmers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated HR and payroll system (SIGRHP) and its payroll-procedure decree</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Administration publique : Le gouvernement prépare la généralisation du SIGRH-P au 1er janvier 2027](https://www.gouv.bj/article/3803/administration-publique-gouvernement-prepare-generalisation-sigrh-janvier-2027/)** — Gouvernement de la République du Bénin, 21 December 2026
+
+Benin announced the extension of its integrated human resources and payroll system on 21 December 2026. It will cover the whole public administration from 1 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fonction publique au Bénin : l'administration mise sur le numérique pour moderniser la gestion de la paie et des carrières](https://lepotentiel.bj/?p=91512)** — Le Potentiel, 21 December 2026
+
+Benin's human resources managers met on 21 December 2026 to prepare the switch to the integrated HR and payroll system on 1 January 2027. The sessions cover its functions and the duties of each participant.
 
 </div>
 
@@ -486,6 +524,28 @@ DR Congo's health minister told provincial authorities that money under the five
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">LOGIRAD non-tax revenue software (DGRAD)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DGRAD : pose de la première pierre pour la construction d’un bâtiment administratif au Lualaba](https://acp.cd/business/dgrad-pose-de-la-premiere-pierre-pour-la-construction-dun-batiment-administratif-au-lualaba/)** — Agence Congolaise de Presse, 21 December 2026
+
+DR Congo's non-tax revenue agency, DGRAD, opened a LOGIRAD revenue centre in Kolwezi on 14 December 2026. Its director general laid the first stone of a new provincial office there.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : la DGRAD dépasse de 1,25% ses assignations budgétaires pour l’exercice 2026](https://acp.cd/business/rdc-la-dgrad-depasse-de-125-ses-assignations-budgetaires-pour-lexercice-2026/)** — Agence Congolaise de Presse, 22 December 2026
+
+DR Congo's non-tax revenue agency reported provisional 2026 collections of CDF 5,543.29 billion, 101.25% of its target. About 70% of the revenue it supervised to the end of October passed through its Logirad platform.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -514,6 +574,7 @@ Assabah reported on 6 November 2026 that Egypt's national social registry holds 
 A Cairo ICT 2026 panel on 9 November 2026 discussed medical AI in Egypt. Health Care Authority chairman Ahmed El Sobky cited about 6.2 million electronic health files. Hospital automation in the authority exceeds 85%, the chairman said. Noha Adly of the Applied Innovation Center called for sensitive health data to stay in Egypt.
 
 </div>
+
 
 </div>
 
@@ -636,6 +697,20 @@ Ethiopia's Ministry of Revenues is expected to launch its digital excise tax sta
 **[Gabon/Agriculture : AGRI-TRACK 241, une plateforme numérique pour accompagner la filière avicole](https://agpgabon.ga/gabon-agriculture-agri-track-241-une-plateforme-numerique-pour-accompagner-la-filiere-avicole/)** — Agence Gabonaise de Presse, 7 November 2026
 
 Gabon's agriculture and digital-economy ministries signed a cooperation protocol on 3 November 2026 to deploy AGRI-TRACK 241, a platform for agricultural data. AGP reported it on 7 November 2026. Its first module, SYSTEP, will support 150 poultry farms, starting with a cohort of 79. This is ahead of a halt to broiler imports set for 1 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fichier unique de reference (FUR) civil-service HR and payroll system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Optimisation du FUR : Laurence Ndong fait le point sur les travaux avant le déploiement](https://fonction-publique.gouv.ga/optimisation-du-fur-laurence-ndong-fait-le-point-sur-les-travaux-avant-le-deploiement/)** — Ministère de la Fonction publique du Gabon, 21 December 2026
+
+Gabon's civil service ministry reviewed work on its Single Reference File for public servants on 21 December 2026. The optimised version was due to be deployed on 22 December.
 
 </div>
 
@@ -1653,6 +1728,36 @@ Senegal's health ministry has given staff withholding routine health data until 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Disso ak ANCAR agricultural advice and marketplace platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’ANCAR se dote d’une plateforme numérique pour faciliter la commercialisation et l’accès au financement](https://aps.sn/ancar-se-dote-dune-plateforme-numerique-pour-faciliter-la-commercialisation-et-lacces-au-financement/)** — APS, 21 December 2026
+
+Senegal's farm advisory agency ANCAR launched the Disso ak ANCAR platform on 21 December 2026. It combines produce sales, farm advice and data intended to help producers obtain finance.
+
+</div>
+
+</div>
+
+## Seychelles
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tailored Intelligence for Actionable Early Warning Systems (TIAEWS) project and its disaster risk information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Seychelles seeks to accelerate China-funded early warning systems project with UNDP](https://www.seychellesnewsagency.com/public/articles/22858/seychelles-seeks-to-accelerate-china-funded-early-warning-systems-project-with-undp)** — Seychelles News Agency, 22 December 2026
+
+Seychelles' US$2.05 million early warning project, funded by China, has been extended to May 2027 after procurement delays. Its steering committee discussed measures to speed delivery on 21 December 2026.
+
+</div>
+
+</div>
+
 ## Sierra Leone
 
 <div class="monthly-story" markdown="1">
@@ -2113,6 +2218,7 @@ Uganda's Chief Justice said on 17 December 2026 that the electronic court case m
 
 </div>
 
+
 </div>
 
 ## Zambia
@@ -2189,6 +2295,20 @@ Zambia's National Public Health Institute launched a collaborative surveillance 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">TaxOnline integrated tax administration system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia pushes for home-grown digital solutions](https://www.zambiamonitor.com/zambia-pushes-for-home-grown-digital-solutions/)** — Zambia Monitor, 20 December 2026
+
+The head of Zambia's SMART Zambia Institute urged young people to build technology rather than only use it. The revenue authority said its locally built TaxOnline 2 system collected K135.3 billion in 2025.
+
+</div>
+
+</div>
+
 ## Zimbabwe
 
 <div class="monthly-story" markdown="1">
@@ -2251,6 +2371,20 @@ UNDP Zimbabwe opened a request for proposals on 25 November 2026, closing 30 Nov
 **[Bulawayo courts go digital as JSC rolls out electronic case system](https://www.heraldonline.co.zw/bulawayo-courts-go-digital-as-jsc-rolls-out-electronic-case-system/)** — The Herald (Zimbabwe), 12 December 2026
 
 Zimbabwe's Judicial Service Commission said on 11 December 2026 that five courts in Bulawayo province will move to electronic case management by 31 December. The phase completes the rollout in magistrates' courts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Disaster Risk Information Management System (DRIMS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Design, development, testing and deployment of the DRMIS](https://www.ungm.org/Public/Notice/326365)** — United Nations Global Marketplace, 22 December 2026
+
+The UN Development Programme is seeking proposals to build a disaster risk information system for Zimbabwe's civil protection department. Bids are due on 14 January 2027.
 
 </div>
 

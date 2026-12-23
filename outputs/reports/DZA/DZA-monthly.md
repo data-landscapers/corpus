@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: DZA
 ledger_rows: 73
 not_held: 6
-record: c5f25f1417cd
+record: bb19010a1235
 ---
 
 # News, Nov – Dec 2026
@@ -364,7 +364,7 @@ Algeria expects a new submarine cable link to Europe, through the Medusa system,
 
 **[Téléphonie mobile : lancement d'un projet visant à couvrir 3 000 zones supplémentaires à travers le territoire national](https://news.radioalgerie.dz/fr/node/102127)** — Radio Algérienne, 22 December 2026
 
-Minister sets 3,000 more mobile zones by 2028 and a first AI data centre.
+Algeria's telecoms minister announced a project on 22 December 2026 to bring mobile coverage to 3,000 more areas by the end of 2028. He reported 4.4 million fibre households and more than 20 million 5G subscribers.
 
 </div>
 
@@ -814,7 +814,7 @@ Algeria's national property directorate, DGDN, launched a new version of the Fad
 
 **[CNRC : nouvelle fonctionnalité numérique pour la confirmation de l’authenticité des informations des bénéficiaires effectifs](https://news.radioalgerie.dz/fr/node/102109)** — Radio Algérienne, 22 December 2026
 
-Beneficial-owner confirmation now online via SIDJILCOM; deadline extended to 31 January 2027.
+Algeria's commercial register now lets companies confirm their beneficial owner information online through the SIDJILCOM portal. The deadline has been extended to 31 January 2027.
 
 </div>
 
@@ -900,7 +900,7 @@ Algeria's health minister told health establishments in December 2026 to put the
 
 **[Environment: Launch of Digital Platform to Strengthen Local Authorities' Household Waste Management Capacities](https://news.radioalgerie.dz/fr/node/102123)** — Radio Algérienne, 22 December 2026
 
-National platform tracks waste facility status, saturation and fire incidents in real time.
+Algeria's environment ministry gave local authorities a national platform to monitor household waste treatment sites in real time, in December 2026. It was developed with the High Commission for Digitalisation.
 
 </div>
 
@@ -986,7 +986,7 @@ Algeria's High Commission for Digitalisation added six services of the tramway o
 
 **[Nouveauté sur le portail numérique gouvernemental](https://www.elkhabar.com/fr/nation/nouveaute-sur-le-portail-numerique-gouvernemental-266197)** — El Khabar, 22 December 2026
 
-Youth council elections move onto the Dzair Digital Services portal.
+Algeria added Higher Youth Council elections to its government services portal in December 2026. People aged 18 to 35 can register, stand, appeal and campaign online.
 
 </div>
 
@@ -1008,7 +1008,7 @@ The UN Department of Economic and Social Affairs published the full 2026 E-Gover
 
 **[الجزائر المنتصرة.. مؤشّرات خضراء للجاهزية الرقمية](https://www.ech-chaab.com/2026/12/20/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B5%D8%B1%D8%A9-%D9%85%D8%A4%D8%B4%D9%91%D8%B1%D8%A7%D8%AA-%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1-%D9%84%D9%84%D8%AC%D8%A7%D9%87/)** — Ech Chaab, 20 December 2026
 
-Algerian researcher reads the 2026 UN e-government index: online services up, rank near static.
+An Algerian researcher reviewed the 2026 UN e-government survey, which ranks Algeria 117th of 194 countries. He said the online services score rose from 0.332 to 0.436.
 
 </div>
 
@@ -1232,7 +1232,7 @@ Algeria awarded diplomas on 21 December 2026 to its first senior technicians in 
 
 **[Cybersécurité : lancement de nouveaux cycles de formation à la prochaine rentrée de la formation professionnelle](https://news.radioalgerie.dz/fr/node/102009)** — Radio Algérienne, 22 December 2026
 
-New cybersecurity courses with international diplomas due next intake; first distance apprentices; 26 graduates.
+Algeria's vocational training minister announced new cybersecurity courses from the next training intake, in December 2026. They will be open to international professional qualifications and draw on work with the information systems security agency.
 
 </div>
 

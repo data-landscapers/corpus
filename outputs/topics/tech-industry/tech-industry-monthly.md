@@ -1,10 +1,10 @@
 ---
 title: ICT Industry — News, November – December 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: tech.industry
-places: DZA; BEN; BWA; CMR; CPV; CIV; EGY; GNQ; SWZ; GMB; GIN; KEN; MDG; MAR; NAM; NGA; RWA; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
-record: 80378173b5ed
+places: DZA; BEN; BWA; CMR; CPV; CIV; COD; EGY; GNQ; SWZ; ETH; GMB; GIN; KEN; MDG; MAR; NAM; NGA; RWA; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
+record: 8c85387b7b54
 ---
 
 # News, Nov – Dec 2026
@@ -22,11 +22,15 @@ record: 80378173b5ed
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#dr-congo">DR Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#equatorial-guinea">Equatorial Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eswatini">Eswatini</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -171,6 +175,34 @@ Côte d'Ivoire's culture minister said a content monetisation agreement with Met
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">E-commerce market</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fin d’année Côte d’Ivoire : Ruée vers les vitrines numériques, 248 milliards FCFA sur le marché du e-commerce](https://digitalmag.ci/fin-dannee-cote-divoire-ruee-vers-les-vitrines-numeriques-248-milliards-fcfa-sur-le-marche-du-e-commerce/)** — Digital Mag Côte d’Ivoire, 21 December 2026
+
+Côte d'Ivoire's director of e-commerce put the market at CFA 248 billion in early December 2026. He expected it to reach about CFA 275 billion by 2030.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT circular-economy business support grant (Enabel, EU-CERC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Call for proposals to implement a business development programme to support enterprises in adopting, improving or scaling up circular economy business models and practices in ICT, electronics and battery value chains](https://www.enabel.be/grants/call-for-proposals-circular-economy-business-models-and-practices/)** — Enabel, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+Enabel opened a EUR 200,000 call for programmes supporting circular economy businesses in ICT, electronics and batteries. Its two lots cover Nigeria or Ghana and Senegal or Côte d'Ivoire, and it closes on 29 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Omni business-to-business commerce platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -178,6 +210,22 @@ Côte d'Ivoire's culture minister said a content monetisation agreement with Met
 **[Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers](https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/)** — TechCabal, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 Omni, a business-to-business commerce company in Nigeria, Ghana and Côte d'Ivoire, has bought Lagos startup Pika Insights for an undisclosed sum. Pika's tools record sales by informal retailers. The deal was announced on 21 December 2026.
+
+</div>
+
+</div>
+
+## DR Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MoyoPhone phone assembly plant, Maluku</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kinshasa : le gouvernement approuve le projet de construction d’une usine d’assemblage de téléphones à Maluku](https://7sur7.cd/2026/12/21/kinshasa-le-gouvernement-approuve-le-projet-de-construction-dune-usine-dassemblage-de)** — 7sur7.cd, 21 December 2026
+
+DR Congo's Council of Ministers approved on 18 December 2026 a project to assemble mobile phones at Maluku in Kinshasa. The report gives no cost, capacity or timetable.
 
 </div>
 
@@ -290,6 +338,22 @@ Equatorial Guinea's national airline, CEIBA Intercontinental, has moved reservat
 **[Eswatini economy grows 6.5% as ICT sector surges 55.6%](https://apanews.net/eswatini-economy-grows-6-5-as-ict-sector-surges-55-6/)** — APAnews, 8 December 2026
 
 Eswatini's ICT activity grew by 55.6% year on year in the second quarter of 2026, while the whole economy grew by 6.5%. The figures come from the economic planning ministry's quarterly bulletin.
+
+</div>
+
+</div>
+
+## Ethiopia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MERAS and SantimPay payment-terminal assembly line, Addis Ababa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MERAS/SantimPay : un partenariat stratégique pour conquérir le marché régional](https://www.lanation.dj/meras-santimpay-un-partenariat-strategique-pour-conquerir-le-marche-regional/)** — La Nation, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
+
+Djibouti's MERAS and Ethiopia's SantimPay opened an assembly line for payment terminals in Addis Ababa, reported in December 2026. The partnership also includes training for young Djiboutians.
 
 </div>
 
@@ -575,6 +639,20 @@ Comium Gambia's chairman defended Sonatel's purchase of a 35% stake, which the c
 **[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
 
 Yas Group has signed Whale Cloud to modernise its operations and business support systems, as reported in December 2026. The work covers Tanzania, Madagascar, Senegal, Togo and Comoros, as well as Wananchi Group. No contract value was given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT circular-economy business support grant (Enabel, EU-CERC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Call for proposals to implement a business development programme to support enterprises in adopting, improving or scaling up circular economy business models and practices in ICT, electronics and battery value chains](https://www.enabel.be/grants/call-for-proposals-circular-economy-business-models-and-practices/)** — Enabel, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Enabel opened a EUR 200,000 call for programmes supporting circular economy businesses in ICT, electronics and batteries. Its two lots cover Nigeria or Ghana and Senegal or Côte d'Ivoire, and it closes on 29 January 2027.
 
 </div>
 

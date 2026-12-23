@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: MLI
 ledger_rows: 48
 not_held: 1
-record: 97e13f0d430f
+record: c39d88c8edf2
 ---
 
 # News, Nov – Dec 2026
@@ -468,7 +468,7 @@ Mali's security ministry banned cash payment of police fines on 18 December 2026
 
 **[Présentation de la plateforme de paiement en ligne de la vignette automobile et des timbres fiscaux « e-Vignette et Timbre »](https://www.dgi.gouv.ml/presentation-de-la-plateforme-de-paiement-en-ligne-de-la-vignette-automobile-et-des-timbres-fiscaux-e-vignette-et-timbre/)** — Direction Générale des Impôts du Mali, 21 December 2026
 
-Online car tax and fiscal stamp platform presented 17 December; rollout planned 1 January 2027.
+Mali's tax directorate presented a platform for paying vehicle tax and buying fiscal stamps online on 17 December 2026. It plans to deploy it on 1 January 2027.
 
 </div>
 
@@ -526,7 +526,7 @@ Mali's minister of territorial administration opened the first board session of 
 
 **[Mali : Le Guichet unique du foncier désormais en ligne, suivez votre titre à distance](https://www.linfodrome.com/international/129119-mali-le-guichet-unique-du-foncier-desormais-en-ligne-suivez-votre-titre-a-distance)** — Linfodrome, 22 December 2026
 
-SIFGUF portal takes land-title applications and tracks files online across nine circles and Bamako.
+Mali's housing ministry put its one-stop land office online on 22 December 2026. Users in nine circles and Bamako can apply for a land title and track the file remotely.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Open data — News, November – December 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: data.open
-places: AGO; BWA; BFA; CAF; TCD; COD; GHA; GNB; KEN; LBR; LBY; MDG; MWI; MUS; NGA; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
-record: 1fae5766ccf0
+places: AGO; BWA; BFA; CAF; TCD; COD; GHA; GNB; KEN; LBR; LBY; MDG; MWI; MUS; MAR; NGA; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
+record: 60291546fc48
 ---
 
 # News, Nov – Dec 2026
@@ -37,6 +37,8 @@ record: 1fae5766ccf0
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -411,6 +413,23 @@ Defi Media listed commitments in the Mauritian government's 2025-2029 programme 
 
 </div>
 
+## Morocco
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National open-data portal</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Rabat: Coup d’envoi de la 3ème édition du Hackathon Open Data sous le signe de l’innovation à fort impact](https://maroc.ma/fr/actualites/rabat-coup-denvoi-de-la-3eme-edition-du-hackathon-open-data-sous-le-signe-de-linnovation-fort-impact)** — Maroc.ma, 21 December 2026
+
+Morocco's Digital Development Agency opened its third open data hackathon in Rabat on 21 December 2026. It reported more than 1,900 datasets from 51 public bodies on data.gov.ma.
+
+</div>
+
+</div>
+
 ## Nigeria
 
 <div class="monthly-story" markdown="1">
@@ -422,6 +441,20 @@ Defi Media listed commitments in the Mauritian government's 2025-2029 programme 
 **[African Development Bank and IATI convene seven African countries to improve development finance data](https://iatistandard.org/en/news/african-development-bank-and-iati-convene-seven-african-countries-to-improve-development-finance-data/)** — International Aid Transparency Initiative, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
 
 The African Development Bank and the International Aid Transparency Initiative met officials from seven African countries in Pretoria on 15 and 16 December 2026. The countries set out what they need from published development-finance data. IATI expects its data quality dashboard in 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NITDA and National Library digitisation workstream</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria Moves to Digitise National Heritage for AI Development](https://techafricanews.com/2026/12/22/nigeria-national-library-digitise-heritage-ai-development/)** — Tech Africa News, 22 December 2026
+
+Nigeria's IT agency and National Library agreed in December 2026 to work together on digitising heritage collections. The work also covers AI-ready datasets and restoring e-library services.
 
 </div>
 
@@ -468,6 +501,20 @@ Senegal's statistics agency ANSD opened a data access centre in the Assane Seck 
 **[RAIC Partners with Institute for Development to Improve Public Access to Information in Sierra Leone](https://salonemessengers.com/raic-ifd-public-access-information-sierra-leone/)** — Salone Messenger, 13 November 2026
 
 Sierra Leone's Right to Access Information Commission signed a memorandum of understanding with the Institute for Development, which runs the Sabi Salone platform. The partnership aims to widen public access to laws, policies, development strategies and research reports.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Information requests recorded by the Right to Access Information Commission</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RAIC Launches 7th Annual Report, as Dr. Seaga Shaw Donates Diagnostic Analyser to Police Hospital](https://thecalabashnewspaper.com/archives/67233)** — The Calabash Newspaper, 21 December 2026
+
+Sierra Leone's information commission reported 53,126 information requests in 2025, against 15,860 in 2024. It warned that parts of the data protection and information bill threaten its independence.
 
 </div>
 

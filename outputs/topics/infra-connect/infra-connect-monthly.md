@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: c54c913d3a97
+record: 9b022d2136cd
 ---
 
 # News, Nov – Dec 2026
@@ -382,6 +382,20 @@ Burkina Faso's Council of Ministers adopted two decrees on 5 November 2026. One 
 **[Semaine du numérique : Le Burkina Faso place la souveraineté technologique au cœur de la 21e édition](https://lefaso.net/spip.php?article151010=)** — leFaso.net, 24 November 2026
 
 Burkina Faso's Prime Minister opened the 21st Semaine du numérique in Ouagadougou on 24 November 2026, under a technological-sovereignty theme. He named control of infrastructure and data, simpler public services and secure, inclusive digitalisation as government priorities. He put internet subscriptions in Q2 2026 at 328,764 fixed and 20,439,942 mobile.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public-access professional mobile radio (PAMR) networks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué : Consultation publique sur l’opportunité et les conditions de mise en place des réseaux de radiocommunications mobiles professionnelles à accès public au Burkina Faso (communément appelés réseaux de talkies-walkies)](https://www.arcep.bf/communique-consultation-publique-sur-lopportunite-et-les-conditions-de-mise-en-place-des-reseaux-de-radiocommunications-mobiles-professionnelles-a-acces-public-au-burkina-faso-communement-appeles/)** — ARCEP, 9 December 2026
+
+Burkina Faso's communications regulator, ARCEP, opened a consultation on whether and how to set up public-access mobile radio networks, known as walkie-talkie networks. It invited comments through a questionnaire.
 
 </div>
 
@@ -2123,6 +2137,7 @@ Mauritius's ICT authority is considering applications to offer high-speed intern
 
 </div>
 
+
 </div>
 
 ## Morocco
@@ -2255,6 +2270,24 @@ Mozambique's communications regulator announced a US$35 million telecoms infrast
 **[Debate sobre espaço cívico digital projecta serviços mais acessíveis, protecção de dados e maior participação cidadã](https://intic.gov.mz/debate-sobre-espaco-civico-digital-projecta-servicos-mais-acessiveis-proteccao-de-dados-e-maior-participacao-cidada/)** — INTIC (Mozambique), 7 December 2026
 
 A conference in Maputo on 3 December 2026 discussed digital public infrastructure, interoperability of state systems, data protection and online participation. About 80 people attended. The account cites regulator figures showing that about 35% of Mozambicans used the internet in 2025.
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Base stations in the President's 2026 state of the nation address</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pode uma IA combater pragas na machamba? Conheça o "Olá Produtor", proposta do Governo para ajudar o camponês](https://integritymagazine.co.mz/arquivos/77140)** — Integrity Magazine, 22 December 2026
+
+Mozambique's president has announced Olá Produtor, a farm advice service combining AI with specialists. Integrity reported in December 2026 that the government has not set out how it will work.
 
 </div>
 
@@ -2962,6 +2995,20 @@ Senegal's telecoms regulator ARTP called for geospatial and mobile data to feed 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EBRD network facility</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EBRD completes first loan syndication in sub-Saharan Africa](https://www.ebrd.com/home/news-and-events/news/2026/ebrd-completes-first-loan-syndication-in-sub-saharan-africa.html)** — European Bank for Reconstruction and Development, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+The EBRD completed a €50 million loan syndication for the telecoms group Yas in December 2026, its first in sub-Saharan Africa. The money supports 4G and 5G networks in Senegal and fibre in Kenya.
+
+</div>
+
+</div>
+
 ## Seychelles
 
 <div class="monthly-story" markdown="1">
@@ -3001,6 +3048,20 @@ Seychelles' Finance Minister, Pierre Laporte, delivered the 2027 Budget Address 
 **[Airtel Africa Expands Starlink Satellite-to-Mobile Service to Seychelles](https://techafricanews.com/2026/12/11/airtel-africa-expands-starlink-satellite-to-mobile-service-to-seychelles/)** — Tech Africa News, 11 December 2026
 
 Airtel Africa launched Starlink satellite-to-mobile service commercially in Seychelles on 11 December 2026. Compatible smartphones get light data access, such as messaging, maps and SMS, beyond terrestrial coverage and without a dish.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Starlink Seychelles (satellite ISP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pillay R Group partners with SpaceX to launch Starlink kits in Seychelles](https://www.nation.sc/articles/33683/pillay-r-group-partners-with-spacex-to-launch-starlink-kits-in-seychelles)** — Seychelles Nation, 21 December 2026
+
+Itech Computer Services, the IT division of Pillay R Group, began distributing Starlink satellite internet kits in Seychelles. Starlink's service was activated there earlier in 2026.
 
 </div>
 
@@ -3618,6 +3679,7 @@ Rtmediasd reported on 9 November 2026 that Zain, Sudani and MTN raised internet 
 </div>
 
 </div>
+
 
 <div class="monthly-story" markdown="1">
 

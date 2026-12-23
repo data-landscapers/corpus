@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: MDG
 ledger_rows: 46
 not_held: 4
-record: b973fbc7f798
+record: d623fb4d61fe
 ---
 
 # News, Nov – Dec 2026
@@ -708,7 +708,7 @@ Madagascar's National Assembly passed a bill on 8 December 2026 authorising rati
 
 **[TECHNOLOGIE – Madagascar plaide pour une participation des pays en développement à la conception de l’intelligence artificielle et pas seulement à sa seule utilisation](https://www.2424.mg/technologie-madagascar-plaide-pour-une-participation-des-pays-en-developpement-a-la-conception-de-lintelligence-artificielle-et-pas-seulement-a-sa-seule-utilisation)** — 2424.mg, 21 December 2026
 
-At WAICO council, interim minister asks for developing-country say in AI design, skills and broadband.
+Madagascar told the World Artificial Intelligence Cooperation Organization council in Shanghai on 19 December 2026 that developing countries should help design AI. It stressed local skills and training.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: fe3ec3eb581f
+record: 56eb17a1546a
 ---
 
 # News, Nov – Dec 2026
@@ -128,6 +128,14 @@ The African Development Bank posted a contract award on 17 November 2026 for a s
 **[تخرج أول دفعة من التقنيين السامين في الأمن السيبراني](https://www.echoroukonline.com/%d8%aa%d8%ae%d8%b1%d8%ac-%d8%a3%d9%88%d9%84-%d8%af%d9%81%d8%b9%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%aa%d9%82%d9%86%d9%8a%d9%8a%d9%86-%d8%a7%d9%84%d8%b3%d8%a7%d9%85%d9%8a%d9%86-%d9%81%d9%8a-%d8%a7%d9%84)** — Echorouk El Yawmi, 21 December 2026
 
 Algeria awarded diplomas on 21 December 2026 to its first senior technicians in cybersecurity. The vocational training minister said 3,171 people are now enrolled at 47 public and private institutions in 22 wilayas.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybersécurité : lancement de nouveaux cycles de formation à la prochaine rentrée de la formation professionnelle](https://news.radioalgerie.dz/fr/node/102009)** — Radio Algérienne, 22 December 2026
+
+Algeria's vocational training minister announced new cybersecurity courses from the next training intake, in December 2026. They will be open to international professional qualifications and draw on work with the information systems security agency.
 
 </div>
 
@@ -614,6 +622,20 @@ In Gabon, 110 young people received network and cybersecurity certificates on 15
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">INPTIC, the national institute for posts and ICT</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon/Numérique : l'INPTIC structure sa gouvernance](https://agpgabon.ga/gabon-numerique-linptic-structure-sa-gouvernance/)** — Agence Gabonaise de Presse, 22 December 2026
+
+Gabon's posts and ICT institute, INPTIC, held its first board meeting in Libreville on 22 December 2026. The board examined the institute's situation, its operations and its development priorities.
+
+</div>
+
+</div>
+
 ## Gambia
 
 <div class="monthly-story" markdown="1">
@@ -915,6 +937,20 @@ Smart Africa's Digital Academy and the Kenya School of Government signed a five-
 **[UK Grant Puts Africa’s Telecoms Union To Work On AI Training](https://cioafrica.co/uk-grant-puts-africas-telecoms-union-to-work-on-ai-training/)** — CIO Africa, 20 December 2026
 
 A consortium led by the African Telecommunications Union won a UK Foreign, Commonwealth and Development Office grant, signed in November 2026, to set standards for AI-supported digital-skills training in Kenya. The value has not been disclosed and the work ends on 31 March 2027. Training will run through Kenya's national, county and community digital hubs.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zydii corporate training platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Corporate Learning Platforms in Africa: Demand Is Outpacing Supply](https://techtrends.africa/corporate-learning-platforms-in-africa/)** — TechTrends Africa, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+A December 2026 article argues that African employers' demand for staff training is outrunning suitable supply. It points to cost, patchy connectivity and the need for local content as limits on course platforms.
 
 </div>
 
@@ -1497,6 +1533,34 @@ New Horizons Nigeria, for the Africa–Taiwan Semiconductor Initiatives, signed 
 **[FG targets to improve oil production with use of AI, lead African revolution in infrastructure](https://www.vanguardngr.com/2026/12/fg-targets-to-improve-oil-production-with-use-of-ai-lead-african-revolution-in-infrastructure/)** — Vanguard, 19 December 2026
 
 Nigeria's government aims to use AI to raise oil output and protect pipelines, Vanguard reported on 19 December 2026. It also wants to lead Africa in that use. The statement came as 230 youths graduated from training in Port Harcourt.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AGILE digital literacy training for Kano teachers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AGILE begins five-day digital literacy training for 360 Kano teachers](https://kanofocus.com/2026/12/20/agile-begins-five-day-digital-literacy-training-for-360-kano-teachers/)** — Kano Focus, 20 December 2026
+
+Kano's World Bank-assisted AGILE project began five days of digital literacy training for 360 secondary school teachers on 20 December 2026. The teachers are expected to pass the skills on to at least 120,000 students.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SheCan Digital Initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NITDA Trains 5,000 Women Across Five Nigerian States in Digital Skills](https://techafricanews.com/2026/12/22/nitda-trains-5000-women-digital-skills-five-nigerian-states/)** — Tech Africa News, 22 December 2026
+
+Nigeria's IT agency says it has trained 5,000 women in digital skills in Katsina, Jigawa, Adamawa, Zamfara and Bauchi. The two-week programme was run with the TechBridge Foundation.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Seychelles — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: SYC
 ledger_rows: 28
 not_held: 6
-record: 7a912b25f42c
+record: 157e08013ed3
 ---
 
 # News, Nov – Dec 2026
@@ -250,7 +250,7 @@ Airtel Africa launched Starlink satellite-to-mobile service commercially in Seyc
 
 **[Pillay R Group partners with SpaceX to launch Starlink kits in Seychelles](https://www.nation.sc/articles/33683/pillay-r-group-partners-with-spacex-to-launch-starlink-kits-in-seychelles)** — Seychelles Nation, 21 December 2026
 
-Itech Computer Services, Pillay R Group's IT division, starts distributing Starlink hardware in the islands.
+Itech Computer Services, the IT division of Pillay R Group, began distributing Starlink satellite internet kits in Seychelles. Starlink's service was activated there earlier in 2026.
 
 </div>
 
@@ -388,7 +388,7 @@ Seychelles gazetted the National Addressing System Bill on 30 November 2026. It 
 
 **[Seychelles seeks to accelerate China-funded early warning systems project with UNDP](https://www.seychellesnewsagency.com/public/articles/22858/seychelles-seeks-to-accelerate-china-funded-early-warning-systems-project-with-undp)** — Seychelles News Agency, 22 December 2026
 
-China-funded $2.05m early warning system delayed by procurement; timeline extended to May 2027.
+Seychelles' US$2.05 million early warning project, funded by China, has been extended to May 2027 after procurement delays. Its steering committee discussed measures to speed delivery on 21 December 2026.
 
 </div>
 

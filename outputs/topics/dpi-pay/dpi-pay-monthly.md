@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: dpi.pay
-places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 944c4c19ecfe
+places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 9b8a8b912e84
 ---
 
 # News, Nov – Dec 2026
@@ -85,6 +85,8 @@ record: 944c4c19ecfe
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rwanda">Rwanda</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sao-tome-and-principe">Sao Tome and Principe</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -337,6 +339,20 @@ Angola's KWiK instant-payment system cleared 5.09 million transfers in November 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Housing fund direct-debit collection (FFH)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fundo de Fomento Habitacional inova sistema de cobrança das prestações das habitações](https://minfin.gov.ao/sala-de-imprensa/noticias/noticia/fundo-de-fomento-habitacional-inova-sistema-de-cobranca-das-prestacoes-das-habitacoes)** — Ministério das Finanças de Angola, 20 December 2026
+
+Angola's housing fund is moving instalments on state-allocated homes to direct debit from bank accounts. It plans to cover 42,000 contracts by 2027 and 40,000 more in 2028.
+
+</div>
+
+</div>
+
 ## Benin
 
 <div class="monthly-story" markdown="1">
@@ -584,6 +600,21 @@ UBA Cameroun told customers it now applies a special charge of FCFA 4 per transa
 **[Transport aérien : Ethiopian Airlines connecte FlyGate aux canaux de paiement d’Ecobank](https://leconomie.info/article/transport-aerien-ethiopian-airlines-connecte-flygate-aux-canaux-de-paiement-decobank)** — Le quotidien L'Economie, 8 December 2026
 
 Ethiopian Airlines has linked its FlyGate booking platform to Ecobank's payment channels in Cameroon. From 7 December 2026 customers can pay for tickets in CFA francs by mobile, online or at a branch. Fees and integration costs were not disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax on money transfers and withdrawals (0.2%)</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Croissance Afrique examines Senegal's switch from levies on mobile money transactions to a charge of 8% to 10% on operators' turnover. It asks how this fits with central bank rules requiring free small transfers across networks.
 
 </div>
 
@@ -878,6 +909,44 @@ Wave announced on 6 November 2026 that its customers in Senegal and Côte d'Ivoi
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Homologated PI-SPI business APIs in Côte d'Ivoire</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liste des API Business PI-SPI homologuées par la BCEAO (novembre 2026)](https://www.bceao.int/sites/default/files/2026-11/liste_des_api-business_pi-spi_homologuees_Nov_2026-11-09.pdf)** — BCEAO, 9 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+The Central Bank of West African States listed 34 participants with homologated Business APIs on the PI-SPI platform. The list was updated on 9 November 2026. Côte d'Ivoire and Senegal have 11 each. Burkina Faso, Mali and Niger have three each, and Benin, Guinea-Bissau and Togo have one each.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liste des API Business PI-SPI homologuées par la BCEAO (décembre 2026)](https://www.bceao.int/sites/default/files/2026-12/liste_des_api-business_pi-spi_homologuees_2%20D%C3%A9c%202026.pdf)** — BCEAO, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+The BCEAO's list of Business APIs approved for the PI-SPI instant payment platform, updated on 1 December 2026, names 43 participants. Côte d'Ivoire has 14, Senegal 13, Burkina Faso, Mali and Niger four each, Togo two, and Benin and Guinea-Bissau one each. Entries include banks, mobile money operators and fintechs.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liste des API Business PI-SPI homologuées par la BCEAO au 15 décembre 2026](https://www.bceao.int/sites/default/files/2026-12/Liste_des_api-business_pi-spi_homologuees_15%20D%C3%A9c%202026.pdf)** — BCEAO, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+The Central Bank of West African States listed 52 approved business interfaces for its PI-SPI instant payment system at 15 December 2026, up from 43 on 1 December. Côte d'Ivoire had 16 and Senegal 14.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[PI-SPI : 52 API homologuées, dont 30 en Côte d’Ivoire et au Sénégal](https://app.bankfinancemag.com/articles/pi-spi-52-api-business/)** — Bank Finance Mag, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+The BCEAO's list showed 52 approved PI-SPI business interfaces at 15 December 2026. Côte d'Ivoire had 16 and Senegal 14; Burkina Faso, Mali and Niger had five each.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Ecobank Rapid Transfer corridor into Ghanaian mobile money wallets</p>
 
 <div class="bulletin-item" markdown="1">
@@ -900,6 +969,28 @@ Ecobank Ghana and Mobile Money Fintech Limited launched a cross-border service o
 **[Péages de Thomasset et Bouaflé : Les automobilistes passeront au paiement mobile dès janvier 2027](https://www.linfodrome.com/societe/129043-peages-de-thomasset-et-bouafle-les-automobilistes-passeront-au-paiement-mobile-des-janvier-2027)** — Linfodrome, 21 December 2026
 
 Drivers in Côte d'Ivoire should be able to pay by mobile money, including Wave, at the Thomasset and Bouaflé toll gates from January 2027. Toll cashiers told Linfodrome this on 19 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax deductibility of business payments by mobile money</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP/ Fiscalité du mobile money : un journaliste économiste dénonce une charge persistante sur les utilisateurs](https://www.aip.ci/cote-divoire-aip-fiscalite-du-mobile-money-un-journaliste-economiste-denonce-une-charge-persistante-sur-les-utilisateurs/)** — Agence Ivoirienne de Presse, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Economics journalist Fiacre Kakpo argues that removing mobile money taxes does not guarantee cheaper services. Senegal replaced its transaction levies with a charge on operators' turnover, while Kenya kept its 15% excise on transfer fees.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+Croissance Afrique examines Senegal's switch from levies on mobile money transactions to a charge of 8% to 10% on operators' turnover. It asks how this fits with central bank rules requiring free small transfers across networks.
 
 </div>
 
@@ -958,6 +1049,20 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 **[Djibouti FinTech Forum opens in Djibouti City with cross-border payments under AfCFTA in focus](https://fintechmagazine.africa/2026/12/21/djibouti-fintech-forum-opens-in-djibouti-city-with-cross-border-payments-under-afcfta-in-focus/)** — Fintech Magazine Africa, 21 December 2026
 
 Djibouti opened its third FinTech Forum on 20 December 2026, with three days of talks on cross-border payments and trade under the African Continental Free Trade Area. Sessions cover linking national payment systems, costs and financial inclusion.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MERAS payment service provider authorisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MERAS/SantimPay : un partenariat stratégique pour conquérir le marché régional](https://www.lanation.dj/meras-santimpay-un-partenariat-strategique-pour-conquerir-le-marche-regional/)** — La Nation, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+
+Djibouti's MERAS and Ethiopia's SantimPay opened an assembly line for payment terminals in Addis Ababa, reported in December 2026. The partnership also includes training for young Djiboutians.
 
 </div>
 
@@ -1266,6 +1371,20 @@ Abay Bank of Ethiopia launched four digital services on 5 December 2026. They ar
 
 
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EthSwitch five-year strategic plan 2026/27 to 2030/31</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[EthSwitch hires Deloitte to review organizational structure](https://capitalethiopia.com/2026/12/22/ethswitch-hires-deloitte-to-review-organizational-structure/)** — Capital Ethiopia, 22 December 2026
+
+EthSwitch, Ethiopia's national payment switch, hired Deloitte to review its structure, leadership, staffing and pay. The review supports a strategy for 2026/27 to 2030/31.
+
+</div>
+
+</div>
 
 
 
@@ -1306,6 +1425,20 @@ Dashen Bank, Ethio Telecom and Mastercard launched a virtual prepaid card inside
 **[Commercial Bank of Ethiopia Mobile Banking Disruption](https://borkena.com/commercial-bank-of-ethiopia-mobile-banking-disruption/)** — Borkena, 20 December 2026
 
 Commercial Bank of Ethiopia's mobile banking service was disrupted for several hours, Borkena reported on 20 December 2026. The bank linked the fault to system upgrade work and later said it was resolved.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">M-PESA Ethiopia</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[M-PESA Ethiopia Launches Interoperable QR Code Payments with Zero Extra Fees](https://www.2merkato.com/news/banking-and-finance/9065-m-pesa-ethiopia-launches-interoperable-qr-code-payments-with-zero-extra-fees)** — 2merkato, 22 December 2026
+
+M-PESA Ethiopia said in December 2026 that customers of any bank app or wallet can now pay its merchant QR codes at no extra fee. It reports more than 100,000 merchants equipped.
 
 </div>
 
@@ -1639,6 +1772,20 @@ Bank of Ghana Governor Johnson Asiama told Parliament on 16 December 2026 that t
 **[Pesa secures Bank of Ghana approval as International Money Transfer Operator](https://www.graphic.com.gh/business/business-news/pesa-secures-bank-of-ghana-approval-as-international-money-transfer-operator.html)** — Graphic Online, 18 December 2026
 
 The payments platform Pesa said on 18 December 2026 that the Bank of Ghana had approved it as an International Money Transfer Operator. A framework introduced in December 2025 requires inward remittance operators to register.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ecobank Ghana tokenised contactless payment with Visa and Swoo Pay</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ecobank, Visa roll out new digital payment solution in Ghana](https://www.ghanaweb.com/GhanaHomePage/business/Ecobank-Visa-roll-out-new-digital-payment-solution-in-Ghana-2067161)** — GhanaWeb, 22 December 2026
+
+Ecobank Ghana launched contactless phone payments with Visa and Swoo Pay on 21 December 2026. Holders of eligible Visa debit and prepaid cards can use them at contactless terminals.
 
 </div>
 
@@ -2063,6 +2210,34 @@ pawaPay reported degraded M-Pesa services in Kenya from 13 December 2026, with U
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KCB Group acquisition of a stake in Pesapal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KCB Group Completes Minority Stake Acquisition in Pesapal](https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/)** — Tech Africa News, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+KCB Group said on 22 December 2026 that it had completed the purchase of a minority stake in Pesapal, after regulatory approvals. No price was stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Taxes on mobile-money and payment-processing fees</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP/ Fiscalité du mobile money : un journaliste économiste dénonce une charge persistante sur les utilisateurs](https://www.aip.ci/cote-divoire-aip-fiscalite-du-mobile-money-un-journaliste-economiste-denonce-une-charge-persistante-sur-les-utilisateurs/)** — Agence Ivoirienne de Presse, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+Economics journalist Fiacre Kakpo argues that removing mobile money taxes does not guarantee cheaper services. Senegal replaced its transaction levies with a charge on operators' turnover, while Kenya kept its 15% excise on transfer fees.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -2175,6 +2350,8 @@ Liberia's National Transit Authority announced cashless fares paid with transit 
 </div>
 
 </div>
+
+
 
 
 
@@ -2543,6 +2720,20 @@ Mali's security ministry banned cash payment of police fines on 18 December 2026
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">e-Vignette et Timbre online payment platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Présentation de la plateforme de paiement en ligne de la vignette automobile et des timbres fiscaux « e-Vignette et Timbre »](https://www.dgi.gouv.ml/presentation-de-la-plateforme-de-paiement-en-ligne-de-la-vignette-automobile-et-des-timbres-fiscaux-e-vignette-et-timbre/)** — Direction Générale des Impôts du Mali, 21 December 2026
+
+Mali's tax directorate presented a platform for paying vehicle tax and buying fiscal stamps online on 17 December 2026. It plans to deploy it on 1 January 2027.
+
+</div>
+
+</div>
+
 ## Mauritania
 
 <div class="monthly-story" markdown="1">
@@ -2827,6 +3018,14 @@ Bank Windhoek said on 15 December 2026 that it has become an indirect participan
 **[COMMUNIQUÉ | iMoney est désormais connecté à PI-SPI BCEAO](https://fr.linkedin.com/posts/i-futur_imoney-ifutur-pispi-activity-7524048900295450625-CH76)** — iFUTUR, 5 November 2026
 
 iFUTUR announced that its iMoney services have been connected to the BCEAO instant payment platform PI-SPI since 2 November 2026. Users of the iMoney Finance app can send money to bank accounts and mobile money wallets in Niger and across the eight UEMOA countries. Person-to-person transfers carry no fee, and users create an alias in the app.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Monnaie électronique : avec Coris Money, la gratuité est sans limite sur les transferts via PI-SPI de la BCEAO](https://www.actuniger.com/societe/monnaie-electronique-avec-coris-money-la-gratuite-est-sans-limite-sur-les-transferts-via-pi-spi-de-la-bceao.html)** — ActuNiger, 21 December 2026
+
+Coris Money in Niger said it has removed all fees on PI-SPI transfers, both sent and received. PI-SPI is the West African instant payment system.
 
 </div>
 
@@ -3238,6 +3437,7 @@ The National Bank of Rwanda plans to add Request to Pay and interoperable QR cod
 
 </div>
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Airtel Money cross-border wallet and merchant payments through TerraPay's Xend network</p>
@@ -3282,6 +3482,37 @@ Safaricom has launched a service letting M-PESA customers in Kenya pay merchants
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KCB Group acquisition of a stake in Pesapal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KCB Group Completes Minority Stake Acquisition in Pesapal](https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/)** — Tech Africa News, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+KCB Group said on 22 December 2026 that it had completed the purchase of a minority stake in Pesapal, after regulatory approvals. No price was stated.
+
+</div>
+
+</div>
+
+## Sao Tome and Principe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank notice to unauthorised financial operators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Banco Central de São Tomé e Príncipe lança alerta à população sobre depósito, crédito e transferência](https://www.stp-press.st/2026/12/22/banco-central-de-sao-tome-e-principe-lanca-alerta-a-populacao/)** — STP-PRESS, 22 December 2026
+
+São Tomé and Príncipe's central bank ordered unauthorised financial operators, including digital asset intermediaries, to stop within 48 hours. It warned of closure and prosecution.
+
+</div>
+
+</div>
+
 ## Senegal
 
 <div class="monthly-story" markdown="1">
@@ -3320,6 +3551,14 @@ Bank-to-Wallet and Wallet-to-Bank transfers in Senegal were switched off on 2 No
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[PI-SPI : 52 API homologuées, dont 30 en Côte d’Ivoire et au Sénégal](https://app.bankfinancemag.com/articles/pi-spi-52-api-business/)** — Bank Finance Mag, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+The BCEAO's list showed 52 approved PI-SPI business interfaces at 15 December 2026. Côte d'Ivoire had 16 and Senegal 14; Burkina Faso, Mali and Niger had five each.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3335,6 +3574,8 @@ The BCEAO governor spoke at AFIS 2026 on 4 November. He covered the regional ins
 </div>
 
 </div>
+
+
 
 <div class="monthly-story" markdown="1">
 
@@ -3417,6 +3658,20 @@ pawaPay reported an outage of Orange services in Senegal from 00:37 UTC on 21 De
 **[Performance degradation affecting Senegal Wave services](https://status.pawapay.io/incidents/858bg88vjqvq)** — pawaPay (status page), 21 December 2026
 
 pawaPay reported an outage of Wave services in Senegal from 12:09 UTC on 21 December 2026. It marked the incident resolved at 21:03 UTC.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wave biometric customer authentication</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybercriminalité et Mobile Money : Le casse-tête de la sécurité des données face aux arnaques](https://www.lejecos.com/Cybercriminalite-et-Mobile-Money-Le-casse-tete-de-la-securite-des-donnees-face-aux-arnaques_a32077.html)** — Lejecos, 21 December 2026
+
+A Senegalese panel on mobile money fraud heard that police receive thousands of complaints about electronic scams. A representative of Wave said about 20% of rural Africans have no identity document.
 
 </div>
 
@@ -4384,6 +4639,20 @@ pawaPay reported instability in MTN services in Uganda from 17:26 UTC on 21 Dece
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KCB Group acquisition of a stake in Pesapal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KCB Group Completes Minority Stake Acquisition in Pesapal](https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/)** — Tech Africa News, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+KCB Group said on 22 December 2026 that it had completed the purchase of a minority stake in Pesapal, after regulatory approvals. No price was stated.
+
+</div>
+
+</div>
+
 ## Zambia
 
 <div class="monthly-story" markdown="1">
@@ -4531,6 +4800,20 @@ Safaricom and Airtel connected their mobile money networks for merchant payments
 **[NRFA to roll out contactless E-Tag toll payments nationwide](https://diggers.news/local/2026/12/21/nrfa-to-roll-out-contactless-e-tag-toll-payments-nationwide/)** — News Diggers, 21 December 2026
 
 Zambia's National Road Fund Agency plans contactless E-Tag payment at all toll gates, News Diggers reported on 21 December 2026. It would add to cash, mobile money and electronic toll cards.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KCB Group acquisition of a stake in Pesapal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KCB Group Completes Minority Stake Acquisition in Pesapal](https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/)** — Tech Africa News, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+KCB Group said on 22 December 2026 that it had completed the purchase of a minority stake in Pesapal, after regulatory approvals. No price was stated.
 
 </div>
 

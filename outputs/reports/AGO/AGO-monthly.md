@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: AGO
 ledger_rows: 49
 not_held: 6
-record: 03f601f5efbb
+record: 0d87a153a20d
 ---
 
 # News, Nov – Dec 2026
@@ -130,7 +130,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[COMUNICADO](https://www.cmc.ao/pt-pt/node/2615)** — Comissão do Mercado de Capitais, 1 November 2026
 
-Derivatives and trade-repository rules, 24 Nov-18 Dec 2026; comments only through the SICCP online system.
+Angola's Capital Markets Commission opened a consultation on a draft regulation for derivatives and trade repositories, from 24 November to 18 December 2026. Comments could be sent only through its online consultation system.
 
 </div>
 
@@ -450,7 +450,7 @@ Angola's KWiK instant-payment system cleared 5.09 million transfers in November 
 
 **[Fundo de Fomento Habitacional inova sistema de cobrança das prestações das habitações](https://minfin.gov.ao/sala-de-imprensa/noticias/noticia/fundo-de-fomento-habitacional-inova-sistema-de-cobranca-das-prestacoes-das-habitacoes)** — Ministério das Finanças de Angola, 20 December 2026
 
-Angola's housing fund moves state-home instalments to direct debit, targeting 42,000 contracts by 2027.
+Angola's housing fund is moving instalments on state-allocated homes to direct debit from bank accounts. It plans to cover 42,000 contracts by 2027 and 40,000 more in 2028.
 
 </div>
 
@@ -736,7 +736,7 @@ Angola's 2027 budget proposal would raise its Angola Online free internet points
 
 **[MINTTICS lança plataformas InfosiDrive, Observa+ Comercial e rede social Ping](https://topangola.com/sociedade/minttics-lanca-plataformas-infosidrive-observa-comercial-e-rede-social-ping)** — TopAngola, 20 December 2026
 
-Angola's InfosiDrive cloud storage, Observa+ Comercial imagery and zero-data Ping app set out.
+Angola's communications ministry launched InfosiDrive cloud storage on 15 December 2026. It launched the Observa+ Comercial satellite imagery platform and the Ping social network on the same day.
 
 </div>
 

@@ -1,16 +1,18 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 subject: gov.discourse
-places: DZA; BWA; BFA; CAF; TCD; CIV; EGY; ETH; GAB; GMB; GHA; GIN; KEN; MWI; MAR; NGA; RWA; SEN; SSD; TZA; ZMB; ZWE
-record: 81f92096914a
+places: DZA; AGO; BWA; BFA; CAF; TCD; CIV; EGY; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MWI; MAR; NGA; RWA; SEN; SSD; TZA; TUN; ZMB; ZWE
+record: 884e857cb8e1
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -34,6 +36,8 @@ record: 81f92096914a
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea-bissau">Guinea-Bissau</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
@@ -49,6 +53,8 @@ record: 81f92096914a
 <a href="#south-sudan">South Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -66,6 +72,22 @@ record: 81f92096914a
 **[Algeria: Securing civic space in the digital age](https://www.article19.org/resources/algeria-securing-civic-space-in-the-digital-age/)** — ARTICLE 19, 18 December 2026
 
 Algeria is building digital institutions without matching rights safeguards, ARTICLE 19 said in December 2026. It cites prosecutions for online posts. It also points to broad state exemptions from data protection and no full AI framework.
+
+</div>
+
+</div>
+
+## Angola
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Capital-markets regulator's online consultation system (SICCP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[COMUNICADO](https://www.cmc.ao/pt-pt/node/2615)** — Comissão do Mercado de Capitais, 1 November 2026
+
+Angola's Capital Markets Commission opened a consultation on a draft regulation for derivatives and trade repositories, from 24 November to 18 December 2026. Comments could be sent only through its online consultation system.
 
 </div>
 
@@ -171,6 +193,20 @@ A delegation from IGF Tchad and Youth IGF Tchad is attending the Internet Govern
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Disinformation-resilience project for the media (Fondation Hirondelle and the European Union)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : la Fondation Hirondelle et l'UE dotent des médias d'équipements contre la désinformation](https://www.alwihdainfo.com/tchad-la-fondation-hirondelle-et-lue-dotent-des-medias-dequipements-contre-la-desinformation/)** — Alwihda Info, 22 December 2026
+
+Fondation Hirondelle and the European Union gave computer and mobile reporting equipment to Chadian partner media on 22 December 2026. The work is part of a project against disinformation in Chad and the central Sahel.
+
+</div>
+
+</div>
+
 ## Cote d'Ivoire
 
 <div class="monthly-story" markdown="1">
@@ -182,6 +218,20 @@ A delegation from IGF Tchad and Youth IGF Tchad is attending the Internet Govern
 **[L’ANP et l’ANSSI s’accordent sur une feuille de route contre la désinformation](https://www.aip.ci/cote-divoire-aip-lanp-et-lanssi-saccordent-sur-une-feuille-de-route-contre-la-desinformation/)** — Agence Ivoirienne de Presse, 4 November 2026
 
 Côte d'Ivoire's press regulator ANP and cybersecurity agency ANSSI agreed on 21 October 2026 to prepare a joint roadmap against disinformation and digital threats. It covers prevention capacity and the protection of the ANP's information systems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Civil-society digital rights and online safety initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d'Ivoire-AIP/ Un consortium de dix OSC lance à Abidjan une initiative pour promouvoir les droits numériques du citoyen](https://www.aip.ci/cote-divoire-aip-un-consortium-de-dix-osc-lance-a-abidjan-une-initiative-pour-promouvoir-les-droits-numeriques-du-citoyen/)** — Agence Ivoirienne de Presse, 22 December 2026
+
+Ten Ivorian civil society organisations launched a two-month digital rights and online safety initiative in Abidjan on 22 December 2026. Meetings with regulators, security agencies and the digital ministry are planned for January 2027.
 
 </div>
 
@@ -241,6 +291,20 @@ Egypt's planning minister discussed with eFinance how digital tools could suppor
 **[Governments across MENA weaponize authoritarian practices to entrench grip on power](https://www.amnesty.org/en/latest/news/2026/12/mena-governments-weaponize-authoritarian-practices-to-entrench-their-grip-on-power/)** — Amnesty International, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
 
 Amnesty International's review of 2026 reports deepening repression across the Middle East and North Africa, including internet shutdowns and surveillance. In Egypt, it says, staff of the fact-checking site Matsada'ash were detained. A court ordered the news outlet Mada Masr closed in October.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Environment ministry unified contact centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt accelerates digital environmental services, plans nationwide pollution map](https://dailynewsegypt.com/2026/12/20/egypt-accelerates-digital-environmental-services-plans-nationwide-pollution-map/)** — Daily News Egypt, 20 December 2026
+
+Egypt's environment ministry reported more than 2,500 environmental assessment studies processed in 2026 through its digital system. The minister ordered the legacy archive closed from 1 January 2027.
 
 </div>
 
@@ -457,6 +521,22 @@ Guinea's media regulator banned live broadcasting of people arrested or question
 **[Réseaux sociaux : la HAC interdit la diffusion en direct d’images de personnes interpellées ou entendues par la justice](https://mediaguinee.com/2026/12/reseaux-sociaux-la-hac-interdit-la-diffusion-en-direct-dimages-de-personnes-interpellees-ou-entendues-par-la-justice/)** — Mediaguinee, 18 December 2026
 
 Guinea's media regulator banned live broadcasts of people under arrest or questioning on 18 December 2026. It warned that offending pages could be blocked nationwide. Telecoms regulators and internet providers would help.
+
+</div>
+
+</div>
+
+## Guinea-Bissau
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public consultation on the Air Code amendments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[consulta pública do projeto de alterações ao Código Aéreo da Guiné-Bissau](https://www.aacgb.gw/artigo.php?id=22)** — Autoridade de Aviação Civil da Guiné-Bissau, 11 November 2026
+
+Guinea-Bissau's civil aviation authority opened draft amendments to the Air Code for public suggestions. The period ran for 15 working days from 11 November 2026.
 
 </div>
 
@@ -785,6 +865,22 @@ Tanzania's government has filed notice of appeal against the High Court ruling o
 **[NRIs Coordination Session (IGF 2026 session report)](https://dig.watch/event/igf-2026/nris-coordination-session)** — Digital Watch Observatory, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Representatives of national and regional internet governance forums met in Nairobi on 14 December 2026, according to Diplo's AI-assisted report. They discussed how to measure the forums' policy impact and governance problems at the Chad forum. Tanzanian and Gambian speakers cited their forums' influence on data protection policy.
+
+</div>
+
+</div>
+
+## Tunisia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill no. 27/2023 on associations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tunisia Civic Freedom Monitor](https://www.icnl.org/resources/civic-freedom-monitor/tunisia)** — International Center for Not-for-Profit Law, 14 November 2026
+
+The International Center for Not-for-Profit Law updated its Tunisia civic freedom profile in November 2026. It records a September 2026 amendment to Decree-Law 54 that replaced prison terms with fines for some first false-information offences.
 
 </div>
 

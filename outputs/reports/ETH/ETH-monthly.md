@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: ETH
 ledger_rows: 78
 not_held: 5
-record: 1fa98624d341
+record: 1c79d5dcdacc
 ---
 
 # News, Nov – Dec 2026
@@ -778,7 +778,7 @@ Summarised under [Data Exchange](#data-exchange).
 
 **[EthSwitch hires Deloitte to review organizational structure](https://capitalethiopia.com/2026/12/22/ethswitch-hires-deloitte-to-review-organizational-structure/)** — Capital Ethiopia, 22 December 2026
 
-Ethiopia's national switch brings in Deloitte to rebuild its organisation.
+EthSwitch, Ethiopia's national payment switch, hired Deloitte to review its structure, leadership, staffing and pay. The review supports a strategy for 2026/27 to 2030/31.
 
 </div>
 
@@ -870,7 +870,7 @@ Commercial Bank of Ethiopia's mobile banking service was disrupted for several h
 
 **[M-PESA Ethiopia Launches Interoperable QR Code Payments with Zero Extra Fees](https://www.2merkato.com/news/banking-and-finance/9065-m-pesa-ethiopia-launches-interoperable-qr-code-payments-with-zero-extra-fees)** — 2merkato, 22 December 2026
 
-M-PESA merchant QR codes open to every bank app and wallet, fee-free.
+M-PESA Ethiopia said in December 2026 that customers of any bank app or wallet can now pay its merchant QR codes at no extra fee. It reports more than 100,000 merchants equipped.
 
 </div>
 
@@ -1142,7 +1142,7 @@ This is the full report of the UNDP assessment of Ethiopia's artificial intellig
 
 **[MERAS/SantimPay : un partenariat stratégique pour conquérir le marché régional](https://www.lanation.dj/meras-santimpay-un-partenariat-strategique-pour-conquerir-le-marche-regional/)** — La Nation, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
 
-Djibouti's MERAS and Ethiopia's SantimPay open a payment-terminal assembly line in Addis Ababa.
+Djibouti's MERAS and Ethiopia's SantimPay opened an assembly line for payment terminals in Addis Ababa, reported in December 2026. The partnership also includes training for young Djiboutians.
 
 </div>
 
@@ -1468,7 +1468,7 @@ Ten African states are founding members of the World Artificial Intelligence Coo
 
 **[Ethiopia participates in inaugural world AI cooperation organisation council meeting in Shanghai](https://techreviewafrica.com/news/8954/ethiopia-participates-in-inaugural-world-ai-cooperation-organisation-council-meeting-in-shanghai)** — Tech Review Africa, 22 December 2026
 
-Ethiopia sets out its AI ecosystem at WAICO's first council meeting.
+Ethiopia's AI Institute attended the first council meeting of the World AI Cooperation Organisation in Shanghai, reported in December 2026. The meeting approved rules for how the body will operate.
 
 </div>
 

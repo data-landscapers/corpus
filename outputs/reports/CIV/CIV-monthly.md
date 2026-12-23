@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-23
+period: 2026-11-01 to 2026-12-23
 place: CIV
 ledger_rows: 102
 not_held: 9
-record: ea063e63c12a
+record: d891f61654d9
 ---
 
 # News, Nov – Dec 2026
@@ -328,7 +328,7 @@ Côte d'Ivoire's press regulator ANP and cybersecurity agency ANSSI agreed on 21
 
 **[Côte d'Ivoire-AIP/ Un consortium de dix OSC lance à Abidjan une initiative pour promouvoir les droits numériques du citoyen](https://www.aip.ci/cote-divoire-aip-un-consortium-de-dix-osc-lance-a-abidjan-une-initiative-pour-promouvoir-les-droits-numeriques-du-citoyen/)** — Agence Ivoirienne de Presse, 22 December 2026
 
-Ten-group consortium starts two-month campaign; advocacy meetings with ANSSI, ARTCI and others due January 2027.
+Ten Ivorian civil society organisations launched a two-month digital rights and online safety initiative in Abidjan on 22 December 2026. Meetings with regulators, security agencies and the digital ministry are planned for January 2027.
 
 </div>
 
@@ -788,7 +788,7 @@ The BCEAO's list of Business APIs approved for the PI-SPI instant payment platfo
 
 **[Liste des API Business PI-SPI homologuées par la BCEAO au 15 décembre 2026](https://www.bceao.int/sites/default/files/2026-12/Liste_des_api-business_pi-spi_homologuees_15%20D%C3%A9c%202026.pdf)** — BCEAO, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-52 homologated Business APIs at 15 December, up from 43 on 1 December; Côte d'Ivoire 16, Senegal 14.
+The Central Bank of West African States listed 52 approved business interfaces for its PI-SPI instant payment system at 15 December 2026, up from 43 on 1 December. Côte d'Ivoire had 16 and Senegal 14.
 
 </div>
 
@@ -796,7 +796,7 @@ The BCEAO's list of Business APIs approved for the PI-SPI instant payment platfo
 
 **[PI-SPI : 52 API homologuées, dont 30 en Côte d’Ivoire et au Sénégal](https://app.bankfinancemag.com/articles/pi-spi-52-api-business/)** — Bank Finance Mag, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-52 homologated PI-SPI business APIs at 15 December 2026; Côte d'Ivoire 16, Senegal 14.
+The BCEAO's list showed 52 approved PI-SPI business interfaces at 15 December 2026. Côte d'Ivoire had 16 and Senegal 14; Burkina Faso, Mali and Niger had five each.
 
 </div>
 
@@ -852,7 +852,7 @@ Drivers in Côte d'Ivoire should be able to pay by mobile money, including Wave,
 
 **[Côte d’Ivoire-AIP/ Fiscalité du mobile money : un journaliste économiste dénonce une charge persistante sur les utilisateurs](https://www.aip.ci/cote-divoire-aip-fiscalite-du-mobile-money-un-journaliste-economiste-denonce-une-charge-persistante-sur-les-utilisateurs/)** — Agence Ivoirienne de Presse, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Journalist: scrapping mobile-money taxes need not cut user costs; Senegal shifts levy to operators at 8-10%.
+Economics journalist Fiacre Kakpo argues that removing mobile money taxes does not guarantee cheaper services. Senegal replaced its transaction levies with a charge on operators' turnover, while Kenya kept its 15% excise on transfer fees.
 
 </div>
 
@@ -860,7 +860,7 @@ Journalist: scrapping mobile-money taxes need not cut user costs; Senegal shifts
 
 **[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
-Senegal swaps 0.5% e-money levies for an 8-10% operator turnover contribution as BCEAO mandates free small transfers.
+Croissance Afrique examines Senegal's switch from levies on mobile money transactions to a charge of 8% to 10% on operators' turnover. It asks how this fits with central bank rules requiring free small transfers across networks.
 
 </div>
 
@@ -1242,7 +1242,7 @@ Côte d'Ivoire's culture minister said a content monetisation agreement with Met
 
 **[Fin d’année Côte d’Ivoire : Ruée vers les vitrines numériques, 248 milliards FCFA sur le marché du e-commerce](https://digitalmag.ci/fin-dannee-cote-divoire-ruee-vers-les-vitrines-numeriques-248-milliards-fcfa-sur-le-marche-du-e-commerce/)** — Digital Mag Côte d’Ivoire, 21 December 2026
 
-Trade ministry official puts market at CFA 248bn, seen near CFA 275bn by 2030.
+Côte d'Ivoire's director of e-commerce put the market at CFA 248 billion in early December 2026. He expected it to reach about CFA 275 billion by 2030.
 
 </div>
 
@@ -1256,7 +1256,7 @@ Trade ministry official puts market at CFA 248bn, seen near CFA 275bn by 2030.
 
 **[Call for proposals to implement a business development programme to support enterprises in adopting, improving or scaling up circular economy business models and practices in ICT, electronics and battery value chains](https://www.enabel.be/grants/call-for-proposals-circular-economy-business-models-and-practices/)** — Enabel, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-EUR 200,000 call for e-waste business hubs: Nigeria or Ghana, Senegal or Côte d'Ivoire; closes 29 January 2027.
+Enabel opened a EUR 200,000 call for programmes supporting circular economy businesses in ICT, electronics and batteries. Its two lots cover Nigeria or Ghana and Senegal or Côte d'Ivoire, and it closes on 29 January 2027.
 
 </div>
 
@@ -1750,7 +1750,7 @@ Côte d'Ivoire's education ministry is training 320 staff in education statistic
 
 **[320 cadres ivoiriens du secteur de l’éducation acquièrent de nouvelles compétences en matière de données à l’issue d’un mois de formation encadrée](https://www.adeanet.org/fr/actualites/320-cadres-ivoiriens-secteur-education-acquierent-nouvelles-competences-matiere-donnees)** — ADEA, 22 December 2026
 
-320 education-ministry staff trained in data collection and analysis; one month of mentored field projects follows.
+Côte d'Ivoire's education ministry trained 320 staff in handling school data from 23 November to 18 December 2026. A mentored month of applied projects follows.
 
 </div>
 
