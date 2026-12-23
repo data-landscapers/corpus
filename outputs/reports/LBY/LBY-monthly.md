@@ -3,9 +3,9 @@ title: Libya — News, Nov – Dec 2026
 compiled: 2026-12-23
 period: 2026-11-01 to 2026-12-23
 place: LBY
-ledger_rows: 57
+ledger_rows: 61
 not_held: 3
-record: 979cd60dce77
+record: f55aa7c1cea0
 ---
 
 # News, Nov – Dec 2026
@@ -374,6 +374,20 @@ Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a l
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Proposed high committee to reconcile state financial data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[قادربوه يدعو أمام مجلس النواب إلى لجنة عليا لمطابقة البيانات المالية للدولة](https://alwasat.ly/news/489466)** — Alwasat (Bawabat Al-Wasat), 23 December 2026
+
+Qadrbouh proposes committee to reconcile state financial data; cites USD 26bn versus USD 17bn oil revenue for 2024.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -479,6 +493,20 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 **[Berniq Airways signs strategic partnership with VISA card services to advance global digital payments services](https://libyaherald.com/2026/12/berniq-airways-signs-strategic-partnership-with-visa-card-services-to-advance-global-digital-payments-services/)** — Libya Herald, 21 December 2026
 
 Berniq Airways, a private carrier based in Benghazi, announced a partnership with Visa on digital payments on 21 December 2026. No terms or launch dates were published.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Masarat palm payment service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Masarat Fintech Expands Palm Payment Service to 2.5 Million Customers](https://libyaherald.com/2026/12/masarat-fintechs-contactless-palm-payment-within-reach-of-more-than-25-million-libyan-bank-customers/)** — Libya Herald, 23 December 2026
+
+Masarat says palm-vein payment reaches over 2.5 million customers of Libya's three largest banks.
 
 </div>
 
@@ -658,6 +686,20 @@ Libya's Government of National Unity health ministry launched a platform on 20 D
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National track-and-trace system for medicines and medical products</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الغوج يبحث إطلاق منظومة وطنية لتتبع الأدوية](https://alwasat.ly/news/489286)** — Alwasat (Bawabat Al-Wasat), 22 December 2026
+
+Libya weighs national medicine track-and-trace system presented by the Libyan Numbering Association.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -813,6 +855,20 @@ Libya's Dawlati platform, run by the Government of National Unity, announced tha
 **[Julyana Free Zone first to introduce NAVIS N4 Terminal Operating System to Libya](https://libyaherald.com/2026/12/julyana-free-zone-first-to-introduce-navis-n4-terminal-operating-system-to-libya/)** — Libya Herald, 19 December 2026
 
 Libya's Julyana Free Zone has introduced the NAVIS N4 terminal operating system, which it calls the first at a Libyan port. The zone says customs clearance, payment and electronic gate passes now take under ten minutes.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Single window for government services in post offices (labour ministry and Libya Post)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Libya Ministry of Labour Signs MoU for Single Window Service System](https://libyaherald.com/2026/12/ministry-of-labour-rehabilitation-and-libya-post-company-sign-mou-to-implement-single-window-system/)** — Libya Herald, 22 December 2026
+
+MoU puts labour, health, tax and passport procedures at unified service points in Libya Post offices.
 
 </div>
 
