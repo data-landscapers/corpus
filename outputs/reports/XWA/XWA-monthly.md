@@ -3,9 +3,9 @@ title: West Africa — News, Nov – Dec 2026
 compiled: 2026-12-23
 period: 2026-11-01 to 2026-12-23
 place: XWA
-ledger_rows: 58
+ledger_rows: 59
 not_held: 1
-record: edad3a3313a4
+record: 2148a00a6665
 ---
 
 # News, Nov – Dec 2026
@@ -790,6 +790,42 @@ At the Next Fintech Forum on 26 November 2026, the BCEAO said PI-SPI had grown f
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Banking Commission circular on handling customer complaints (002-2020/CB/C)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Circulaire n° 005-2026/CB/CS relative au traitement des réclamations des clients des établissements agréés dans l’UMOA](https://www.cb-umoa.org/sites/default/files/2026-12/CIRCULAIRE%20N%C2%B0%20005-2026-CB-CS%20RELATIVE%20AU%20TRAITEMENT%20DES%20RECLAMATIONS%20DES%20CLIENTS%20DES%20ETABLISSEMENTS%20AGREES%20DANS%20L%E2%80%99UMOA.pdf)** — Commission Bancaire de l'UMOA, 1 December 2026
+
+WAEMU banking circular: one month to answer client complaints, ten days for payments, from January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[La réforme prudentielle de l’UMOA](https://magazinedelafrique.com/african-banker/la-reforme-prudentielle-de-lumoa/)** — New African - Le Magazine de l’Afrique, 8 December 2026
+
+A practitioner's commentary examines the 12 circulars that the West African monetary union's Banking Commission adopted on 1 December 2026. They take effect progressively from 1 January 2027 and include a dedicated cybersecurity framework. The governance rules now expressly cover payment and electronic money institutions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Banking Commission circular on handling customer complaints (005-2026/CB/CS)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Circulaire n° 005-2026/CB/CS relative au traitement des réclamations des clients des établissements agréés dans l’UMOA](https://www.cb-umoa.org/sites/default/files/2026-12/CIRCULAIRE%20N%C2%B0%20005-2026-CB-CS%20RELATIVE%20AU%20TRAITEMENT%20DES%20RECLAMATIONS%20DES%20CLIENTS%20DES%20ETABLISSEMENTS%20AGREES%20DANS%20L%E2%80%99UMOA.pdf)** — Commission Bancaire de l'UMOA, 1 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">BCEAO instruction on Banking Commission fines (028-12-2026)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -833,20 +869,6 @@ The West African central bank, BCEAO, will let payment institutions and financia
 **[Communiqué du 4 décembre 2026 sur l’évolution de l’activité de PI-SPI suite à l’entrée en vigueur de l’Avis de la BCEAO relatif aux transactions de monnaie électronique](https://www.bceao.int/fr/communique-presse/communique-du-4-decembre-2026-sur-levolution-de-lactivite-de-pi-spi-suite-lentree)** — BCEAO, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
 
 Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Banking Commission circular on handling customer complaints (002-2020/CB/C)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[La réforme prudentielle de l’UMOA](https://magazinedelafrique.com/african-banker/la-reforme-prudentielle-de-lumoa/)** — New African - Le Magazine de l’Afrique, 8 December 2026
-
-A practitioner's commentary examines the 12 circulars that the West African monetary union's Banking Commission adopted on 1 December 2026. They take effect progressively from 1 January 2027 and include a dedicated cybersecurity framework. The governance rules now expressly cover payment and electronic money institutions.
 
 </div>
 
@@ -1143,6 +1165,14 @@ ECOWAS ran the first edition of its Women in Cybersecurity Initiative in Rabat f
 **[Let Licensed Fintechs Expand Across West Africa Without Starting Over](https://www.ecofinagency.com/insights/1611-60861-let-licensed-fintechs-expand-across-west-africa-without-starting-over)** — Ecofin Agency, 16 November 2026
 
 Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UEMOA : 296 millions de comptes de monnaie électronique en 2025](https://waramina.com/uemoa-comptes-monnaie-electronique-plus-que-double-enquete-fmi-2026)** — Waramina News, 22 December 2026
+
+IMF FAS data: 296m registered WAEMU e-money accounts in 2025, 90.7m active; Côte d'Ivoire holds 41%.
 
 </div>
 
