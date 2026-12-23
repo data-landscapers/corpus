@@ -3,9 +3,9 @@ title: Cote d'Ivoire — News, Nov – Dec 2026
 compiled: 2026-12-23
 period: 2026-11-01 to 2026-12-23
 place: CIV
-ledger_rows: 102
+ledger_rows: 105
 not_held: 9
-record: d891f61654d9
+record: ca52dc3f17be
 ---
 
 # News, Nov – Dec 2026
@@ -478,6 +478,20 @@ Côte d'Ivoire's rural connectivity programme (PNCR) and universal-service agenc
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Third-party damage to telecommunications cables</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Destruction des câbles télécoms sur des chantiers / ISOC CI interpelle les autorités](https://www.infosdivoire.net/news/post/destruction-des-cables-telecoms-sur-des-chantiers-isoc-ci-interpelle-les-autorites)** — Infos d'Ivoire, 30 November 2026
+
+Roadworks cable cuts hit 2,600-plus Angré subscribers; ISOC CI asks authorities to act.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">NuRAN Wireless rural sites for MTN</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -866,6 +880,20 @@ Croissance Afrique examines Senegal's switch from levies on mobile money transac
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Green-Pay merchant payment platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[En Côte d’Ivoire, Anouar Traboulsi développe une solution unique de paiement électronique](https://www.wearetech.africa/fr/fils/tech-stars/en-cote-d-ivoire-anouar-traboulsi-developpe-une-solution-unique-de-paiement-electronique)** — wearetech.africa, 23 December 2026
+
+Profile of Green-Pay, an Abidjan firm unifying card and mobile-money acceptance for merchants.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1087,6 +1115,20 @@ Côte d'Ivoire's single window for vehicles reported on 17 December 2026 that mo
 **[Côte d’Ivoire-AIP / La DGE forme les acteurs du vivrier marchand à l’appropriation d’une solution digitale du parcours d’activité - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-la-dge-forme-les-acteurs-du-vivrier-marchand-a-lappropriation-dune-solution-digitale-du-parcours-dactivite/)** — Agence Ivoirienne de Presse, 18 December 2026
 
 Côte d'Ivoire's employment directorate and the universal service agency ANSUT introduced food-crop traders to JULABA, a digital activity tool, on 17 December 2026. Operational deployment is due from 2027 as part of the strategy to formalise the economy.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Modernisation of La Poste under the 2026-2028 digital roadmap</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire appoints Hafou Toure as Executive Director of La Poste](https://techreviewafrica.com/news/8987/c-te-d-ivoire-appoints-hafou-toure-as-executive-director-of-la-poste)** — Tech Review Africa, 23 December 2026
+
+Hafou Toure named La Poste chief, tasked with modernisation and e-commerce under 2026–2028 roadmap.
 
 </div>
 
