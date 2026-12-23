@@ -3,9 +3,9 @@ title: Nigeria — News, Nov – Dec 2026
 compiled: 2026-12-23
 period: 2026-11-01 to 2026-12-23
 place: NGA
-ledger_rows: 231
+ledger_rows: 235
 not_held: 7
-record: d22ad60db903
+record: 56a44894fe63
 ---
 
 # News, Nov – Dec 2026
@@ -557,6 +557,20 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 **[NHRC, CSOs move to tackle digital rights violations ahead of 2027 elections](https://guardian.ng/news/nhrc-csos-move-to-tackle-digital-rights-violations-ahead-of-2027-elections/)** — The Guardian (Nigeria), 11 December 2026
 
 Nigeria's human rights commission moved to coordinate the response to digital rights violations before the 2027 elections. The plan was reported on 11 December 2026. It proposes case referrals with Hope Behind Bars Africa. It also proposes minimum guidelines on data access, surveillance and digital evidence.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lagos High Court judgment on CCTV footage as personal data (Araoye v. Adigun)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lagos court awards N10m damages over CCTV surveillance of private office](https://www.vanguardngr.com/2026/12/lagos-court-awards-n10m-damages-over-cctv-surveillance-of-private-office/)** — Vanguard, 23 December 2026
+
+Court holds identifying CCTV footage is personal data under the NDPA 2023; N10m for surveilling a private office.
 
 </div>
 
@@ -2254,6 +2268,20 @@ WeAreTech profiled Joshua Afolabi, the Nigerian founder of Bullion Banking, set 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ledig onchain foreign-exchange hedging protocol</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria: crypto start-up Ledig secures funding for its offering](https://www.wearetech.africa/fr/fils/breves/breves-simple/nigeria-la-start-up-de-cryptomonnaies-ledig-obtient-un-financement-pour-son-offre)** — wearetech.africa, 23 December 2026
+
+Undisclosed pre-seed for onchain FX hedging on Base, starting with cNGN-USDT.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -2838,6 +2866,14 @@ Nigeria's electoral commission said it will use an electronic polling unit resul
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[2027: Group asks INEC to suspend compulsory use of e-EC8A](https://www.vanguardngr.com/2026/12/2027-group-asks-inec-to-suspend-compulsory-use-of-e-ec8a/)** — Vanguard, 22 December 2026
+
+Cadrell's 20 December pre-action notice says compulsory e-EC8A validation breaches Electoral Act.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2891,6 +2927,34 @@ Nigeria's Chartered Institute of Taxation and Mazars Innovation Technologies sig
 **[Defence Ministry tops FG’s 2026 website rankings as 291 MDAs fall below established standard](https://thenationonlineng.net/defence-ministry-tops-fgs-2026-website-rankings-as-291-mdas-fall-below-established-standard/)** — The Nation, 22 December 2026
 
 Nigeria's 2026 scorecard of federal websites found 291 of 324 ministries and agencies below the set standard. About 66% scored zero on data protection, mostly for lacking adequate privacy notices.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NPF Vigilant fraud reporting app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Police introduce app to help Nigerians recover scam funds within 24 hours](https://www.vanguardngr.com/2026/12/police-introduce-app-to-help-nigerians-recover-scam-funds-within-24-hours/)** — Vanguard, 22 December 2026
+
+Police spokesperson promises scam payments reversed within 24 hours through the Vigilant app.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Simplified Customs Advance Declaration System (SCADS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Customs Unveils SCADS To Strengthen E-Commerce Oversight, Trade Security](https://kapitalfm.gov.ng/2026/12/23/customs-unveils-scads-to-strengthen-e-commerce-oversight-trade-security/)** — Kapital FM, 23 December 2026
+
+SCADS covers e-commerce parcels, baggage and SIM-device registration; baggage module drew N5bn-plus in three months.
 
 </div>
 
@@ -3269,6 +3333,14 @@ BusinessDay reported on 18 November 2026 commentary urging Nigeria to learn from
 **[FG backs eight startups through iDICE Growth Lab to access N1bn in equity funding](https://businessday.ng/news/article/fg-backs-eight-startups-through-idice-growth-lab-to-access-n1bn-in-equity-funding/)** — BusinessDay (Nigeria), 19 November 2026
 
 Nigeria's iDICE Startup Bridge began its Growth Lab with eight startups, BusinessDay reported on 19 November 2026. Each is to receive $100,000 in equity, about N134 million. The Bank of Industry implements the programme, co-financed by the African Development Bank, Agence Française de Développement and the Islamic Development Bank.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[iDICE Awards ₦66.5m Grants to Five Young Nigerian Innovators](https://techeconomy.ng/idice-awards-66-5m-grants-to-five-innovators)** — Techeconomy, 23 December 2026
+
+385 innovators through two Founders Lab cohorts; N66.5m equity-free to five; Cohort 3 applications open.
 
 </div>
 

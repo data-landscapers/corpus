@@ -3,9 +3,9 @@ title: Ghana — News, Nov – Dec 2026
 compiled: 2026-12-23
 period: 2026-11-01 to 2026-12-23
 place: GHA
-ledger_rows: 149
+ledger_rows: 158
 not_held: 9
-record: 1deba67a05f2
+record: 02dc94c8c6fa
 ---
 
 # News, Nov – Dec 2026
@@ -171,6 +171,20 @@ Ghana's Communications Ministry briefed Parliament's Select Committee on Informa
 **[Ghana Digital Bills: 15 Reforms Head to Parliament](https://techmoonshot.com/2026/12/01/ghana-digital-bills-11-of-15-reach-cabinet-mps-briefed/)** — Techmoonshot, 1 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Competition Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Build first, open later: Ghana’s digital trade gains depend on the rules it writes at home](https://thebftonline.com/article/build-first-open-later-ghana-s-digital-trade-gains-depend-on-the-rules-it-writes-at-home)** — Business & Financial Times, 22 December 2026
+
+LL.M. thesis: no cross-border data rule or competition law; stage digital trade opening behind domestic reform.
 
 </div>
 
@@ -379,6 +393,34 @@ Ghana will chair the Freedom Online Coalition in 2027, having first chaired it i
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[FOC at 15: Shaping the Next Chapter of Digital Governance \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/foc-at-15-shaping-the-next-chapter-of-digital-governance-of)** — Digital Watch Observatory, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smart Africa Data Exchange cross-border digital ID interoperability pilot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[COMMUNIQUÉ: Smart Africa Trust Alliance (SATA) Supervisory Committee — Ministerial Meeting](https://smartafrica.org/communique-smart-africa-trust-alliance-sata-supervisory-committee-ministerial-meeting/)** — Smart Africa, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+SATA ministers from 13 states set four priorities; officer-assisted ID checks at airports to be prepared.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smart Africa Trust Alliance declaration</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[COMMUNIQUÉ: Smart Africa Trust Alliance (SATA) Supervisory Committee — Ministerial Meeting](https://smartafrica.org/communique-smart-africa-trust-alliance-sata-supervisory-committee-ministerial-meeting/)** — Smart Africa, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Summarised under [Regional collaboration](#regional-collaboration).
 
@@ -626,6 +668,14 @@ MTN Ghana said on 14 December 2026 that it will give relief to customers affecte
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[MTN compensation delayed over verification of affected customers – NCA](https://gna.org.gh/2026/12/mtn-compensation-delayed-over-verification-of-affected-customers-nca/)** — Ghana News Agency, 22 December 2026
+
+Regulator wants raw data and a sound eligibility method before MTN pays outage compensation.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -690,6 +740,14 @@ IMANI Africa's policy brief says Ghana's telecoms regulation lacks verifiable pe
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Build first, open later: Ghana’s digital trade gains depend on the rules it writes at home](https://thebftonline.com/article/build-first-open-later-ghana-s-digital-trade-gains-depend-on-the-rules-it-writes-at-home)** — Business & Financial Times, 22 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -701,6 +759,34 @@ IMANI Africa's policy brief says Ghana's telecoms regulation lacks verifiable pe
 **[Government begins one-month nationwide 5G test ahead of 2027 rollout](https://www.ghanaweb.com/GhanaHomePage/business/Government-begins-one-month-nationwide-5G-test-ahead-of-2027-rollout-2066815)** — GhanaWeb, 20 December 2026
 
 Ghana's communications minister, Samuel Nartey George, said on 19 December 2026 that he had directed the National Communications Authority the day before to run a one-month live 5G test across all networks. A full rollout is planned for 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National emergency number 112</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCA plans crackdown on abuse of emergency number 112](https://www.myjoyonline.com/nca-plans-crackdown-on-abuse-of-emergency-number-112/)** — MyJoyOnline, 22 December 2026
+
+NCA weighs naming and prosecuting 112 prank callers; fire service logged 109,179 hoaxes in Q1 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Significant market power declaration on MTN Ghana</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Build first, open later: Ghana’s digital trade gains depend on the rules it writes at home](https://thebftonline.com/article/build-first-open-later-ghana-s-digital-trade-gains-depend-on-the-rules-it-writes-at-home)** — Business & Financial Times, 22 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -1235,6 +1321,28 @@ Ghana's National Identification Authority said on 19 December 2026 that it is pr
 **[Simprints gets OpenAI Foundation grant for biometric child ID and malnutrition research](https://www.biometricupdate.com/202612/simprints-gets-openai-foundation-grant-for-biometric-child-id-and-malnutrition-research)** — Biometric Update, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
 
 Simprints won an OpenAI Foundation grant for three years of research on offline AI that recognises children and flags signs of malnutrition, reported on 21 December 2026. The study countries are Ghana, Ethiopia, South Sudan and Bangladesh.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ghana Card and passport service blocks for unpaid traffic fines</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Muntaka proposes linking Traffitech offences to Ghana Card, passport services to enforce compliance](https://www.myjoyonline.com/muntaka-proposes-linking-traffitech-offences-to-ghana-card-passport-services-to-enforce-compliance/)** — MyJoyOnline, 22 December 2026
+
+Minister floats deactivating Ghana Card and passport services for unpaid fines; legal review to follow.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Traffitech to start arresting drink driving, wrong parking, road worthiness, no insurance and other offences from 2027 after successful over-speeding, red light arrests - Muntaka](https://www.graphic.com.gh/news/general-news/traffitech-to-start-arresting-drink-driving-wrong-parking-road-worthiness-no-insurance-and-other-offences-from-2027-after-successful-over-speeding-red-light-arrests-muntaka.html)** — Graphic Online, 23 December 2026
+
+Drink-driving, parking, insurance offences join from 2027; about 31% of TraffiTech fines paid.
 
 </div>
 
@@ -1856,6 +1964,20 @@ Ghana Immigration Service said in December 2026 that evisa.immigration.gov.gh is
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Police drone monitoring of crowded markets</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Police deploys drones to monitor pickpockets at Makola, Kantamanto markets](https://www.myjoyonline.com/police-deploys-drones-to-monitor-pickpockets-at-makola-kantamanto-markets/)** — MyJoyOnline, 23 December 2026
+
+Interior Minister: police testing drones over Makola and Kantamanto against pickpockets this Christmas.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -1894,6 +2016,30 @@ Ghana's interior minister told Parliament that road crashes fell 29.6% in Novemb
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Muntaka proposes linking Traffitech offences to Ghana Card, passport services to enforce compliance](https://www.myjoyonline.com/muntaka-proposes-linking-traffitech-offences-to-ghana-card-passport-services-to-enforce-compliance/)** — MyJoyOnline, 22 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mahama orders TraffiTech mobile units onto highways to clamp down on speeding ahead of Christmas](https://www.myjoyonline.com/mahama-orders-traffitech-mobile-units-onto-highways-to-clamp-down-on-speeding-ahead-of-christmas/)** — MyJoyOnline, 23 December 2026
+
+Mahama orders mobile speed cameras onto highways for the Christmas travel season.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Traffitech to start arresting drink driving, wrong parking, road worthiness, no insurance and other offences from 2027 after successful over-speeding, red light arrests - Muntaka](https://www.graphic.com.gh/news/general-news/traffitech-to-start-arresting-drink-driving-wrong-parking-road-worthiness-no-insurance-and-other-offences-from-2027-after-successful-over-speeding-red-light-arrests-muntaka.html)** — Graphic Online, 23 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1919,6 +2065,14 @@ AI Hub Ghana was launched in Accra on 24 November 2026 to connect Ghanaian AI de
 **[Giving communities a voice in Ghana's digital health future](https://afro.who.int/countries/ghana/news/giving-communities-voice-ghanas-digital-health-future)** — WHO Regional Office for Africa, 4 December 2026
 
 The WHO Africa regional office reported on 4 December 2026 that Ghana's Cyber Security Authority, with WHO and UNDP support, has held community discussions in the Western Region in 2026. The topics were digital health literacy, digital rights and responsible AI use. The sessions are part of a project on using AI to improve health outcomes.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP and WHO assess Ghana’s digital health readiness for artificial intelligence integration](https://techreviewafrica.com/news/8982/undp-and-who-assess-ghana-s-digital-health-readiness-for-artificial-intelligence-integration)** — Tech Review Africa, 23 December 2026
+
+Six-area readiness review: governance, data, infrastructure, workforce, regulation, financing.
 
 </div>
 
@@ -1969,6 +2123,20 @@ Google said its AI Community Centre in Accra received more than 11,000 visitors 
 **[KNUST Unveils AI-Powered Platform to Search Ghana’s Parliamentary Records](https://www.knust.edu.gh/news/news-items/knust-unveils-ai-powered-platform-search-ghanas-parliamentary-records)** — Kwame Nkrumah University of Science and Technology, 21 December 2026
 
 A team at Ghana's Kwame Nkrumah University of Science and Technology showed Amaneɛbɔ, a prototype that searches parliamentary records by text or voice. It works in English, Twi, Ga and Ewe and gives citations.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Speak GA language platform (Codetrain Africa)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Codetrain develops AI platform to promote Ga language](https://www.graphic.com.gh/news/general-news/codetrain-develops-ai-platform-to-promote-ga-language.html)** — Graphic Online, 21 December 2026
+
+Speak GA draws on 4,875 verified words and 363,000 example sentences, with community contributions.
 
 </div>
 
@@ -2335,6 +2503,20 @@ Standard Bank has expanded its financing partnership with M-KOPA, as reported on
 **[Korle Bu Teaching Hospital introduces QR code feedback system for patient complaints](https://www.myjoyonline.com/korle-bu-teaching-hospital-introduces-qr-code-feedback-system-for-patient-complaints/)** — MyJoyOnline, 18 December 2026
 
 Korle Bu Teaching Hospital in Ghana has placed QR codes at its service points. Patients can use them to rate services and send complaints to hospital management.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">One-Time Access Code for Free Primary Healthcare</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[One-time access code affecting Free Primary Healthcare delivery](https://www.graphic.com.gh/news/health/ghana-news-one-time-access-code-affecting-free-primary-healthcare-delivery.html)** — Graphic Online, 22 December 2026
+
+Rights group finds phone-based one-time codes delaying or blocking free primary care in Oti and Bono East.
 
 </div>
 
