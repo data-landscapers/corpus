@@ -3,9 +3,9 @@ title: Kenya — News, Nov – Dec 2026
 compiled: 2026-12-23
 period: 2026-11-01 to 2026-12-23
 place: KEN
-ledger_rows: 215
+ledger_rows: 221
 not_held: 5
-record: c0456ab49daf
+record: a5ace2e655e4
 ---
 
 # News, Nov – Dec 2026
@@ -276,6 +276,34 @@ KICTANet reported on 21 December 2026 on its Internet Governance Forum session a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Books and Newspapers (Amendment) Act 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[E-books now mandatory for publishers, copies must be filed with the Senate in new law](https://nation.africa/kenya/news/e-books-now-mandatory-for-publishers-copies-must-be-filed-with-the-senate-in-new-law-11257726)** — Daily Nation, 22 December 2026
+
+Publishers must deposit digital copies, with a six-month transition; maximum fines rise tenfold.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mumia v Central Bank of Kenya ruling on dismissal over social media posts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Court makes it harder to fire workers over social media posts](https://nation.africa/kenya/news/court-makes-it-harder-to-fire-workers-over-social-media-posts-11258710)** — Daily Nation, 23 December 2026
+
+Employer must prove authorship of social media posts before dismissal; ex-CBK employee awarded Sh1.6 million.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -478,6 +506,14 @@ Kenya's High Court voided the health cooperation framework with the United State
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Ruto seeks court intervention to revive Sh208 billion US health deal](https://www.standardmedia.co.ke/health/health-science/article/2001564715/ruto-seeks-court-intervention-to-revive-sh208-billion-us-health-deal)** — The Standard, 22 December 2026
+
+Appeal seeks to suspend High Court ruling on US health deal; government cites over USD 1.6 billion in funding.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -497,6 +533,14 @@ Summarised under [Data protection](#data-protection).
 **[Okoiti v Ministry of Foreign Affairs and International Trade: judgment in consolidated Petitions E816 of 2025, E809 of 2025 and E025 of 2026](https://katibainstitute.org/wp-content/uploads/2026/12/US-Kenya-healthdata-sharing-Judgment.pdf)** — High Court of Kenya at Nairobi (Milimani); copy posted by Katiba Institute, 8 December 2026
 
 Kenya's High Court nullified the health cooperation framework and the data sharing agreement signed with the United States in December 2025. It found that public participation had been lacking. It also held that the data agreement failed to provide for a required data protection impact assessment.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ruto seeks court intervention to revive Sh208 billion US health deal](https://www.standardmedia.co.ke/health/health-science/article/2001564715/ruto-seeks-court-intervention-to-revive-sh208-billion-us-health-deal)** — The Standard, 22 December 2026
+
+Summarised under [Data protection](#data-protection).
 
 </div>
 
@@ -841,6 +885,20 @@ Rigathi Gachagua, leader of Kenya's Democracy for the Citizens Party, vowed on 6
 **[Truth as a casualty of politics](https://nation.africa/kenya/blogs-opinion/opinion/truth-as-a-casualty-of-politics-11256030)** — Daily Nation, 21 December 2026
 
 In a Daily Nation opinion piece on 21 December 2026, Kwamchetsi Makokha discusses disinformation in the age of AI before Kenya's 2027 election. He also considers the limits of automated tools for establishing what is true.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KICTANet online gender-based violence tracker and lexicons</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Voice You Haven’t Heard: Why Kenyan Women’s Voices Are Getting Lost in Moderation](https://www.kictanet.or.ke/the-voice-you-havent-heard-why-kenyan-womens-voices-are-getting-lost-in-moderation/)** — KICTANet, 23 December 2026
+
+KICTANet tracker: 78% of 444 documented online abuse cases targeted women; only 12 reported to platforms.
 
 </div>
 
@@ -1630,6 +1688,28 @@ The Universal Postal Union ran a cyber resilience workshop with Posta Kenya in N
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">SACCO regulator cybersecurity directive, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Heightened Cyber Security Awareness, Surveillance and Monitoring During the Christmas and New Year Holidays – 2026](https://www.sasra.go.ke/download/heightened-cyber-security-awareness-surveillance-and-monitoring-during-the-christmas-and-new-year-holidays-2026/)** — Sacco Societies Regulatory Authority (SASRA), 19 December 2026
+
+Regulator directs SACCOs to run 24/7 cyber monitoring over 25–27 December and 1–3 January.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt Issues New Directive to Kenyan SACCOs Ahead of Christmas](https://www.tuko.co.ke/business-economy/industry/650689-govt-issues-directive-kenyan-saccos-christmas/)** — TUKO.co.ke, 23 December 2026
+
+SASRA orders 24/7 cyber monitoring at regulated SACCOs from 19 December 2026 to 4 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Bank losses to fraud</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1687,6 +1767,20 @@ Summarised under [Cybersecurity](#cybersecurity).
 **[Bank of India reports second cyber incident in overseas operations in three days](https://www.cnbctv18.com/business/companies/bank-of-india-reports-second-cyber-incident-in-overseas-operations-in-three-days-20058384.htm)** — CNBC TV18, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
 Bank of India said on 21 December 2026 that it had detected an attempt at unauthorised access to its Ugandan subsidiary's mobile banking app. It came days after a similar incident at its Kenyan operation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Suspension of access to Standard Chartered Kenya's SC Shilingi Funds platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[StanChart pauses SC Shilingi Funds access for security updates](https://businessradar.co.ke/sc-shilingi-funds-access-paused/)** — Business Radar, 22 December 2026
+
+StanChart Kenya paused SC Shilingi Funds access for security updates, with no restoration date.
 
 </div>
 
@@ -3375,6 +3469,20 @@ The chief executive of Konza Technopolis writes that the Kenyan smart city's fir
 **[La start-up kényane Agrails lève 3,2 millions $ pour l’assurance climatique intégrée](https://www.wearetech.africa/fr/fils/breves/breves-simple/la-start-up-kenyane-agrails-leve-3-2-millions-pour-lassurance-climatique-integree)** — wearetech.africa, 10 December 2026
 
 Kenyan start-up Agrails has raised US$3.2 million in seed funding for climate insurance built into other services. It uses weather and satellite data to trigger mobile money payments to farmers and informal workers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Agritech startups</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why young people are struggling to make a living from agritech](https://nation.africa/kenya/climate/why-young-people-are-struggling-to-make-a-living-from-agritech-11258350)** — Daily Nation, 22 December 2026
+
+Heifer study: over 60 youth-led agritech ventures mapped; USSD and SMS used by 36 per cent of enterprises.
 
 </div>
 
