@@ -222,3 +222,11 @@
 {"n": 526, "slug": "2026-12-19-newsghana-cybersecurity-government-leadership", "facts": [], "systems": [], "note": "No sectoral AI tool stated."}
 {"n": 530, "slug": "2026-12-21-madar21-defi-algorithmique-fonction-publique", "facts": [], "systems": [], "note": "No sectoral AI tool."}
 {"n": 531, "slug": "2026-12-21-mmsp-rahhou-cybastion-delegation", "facts": [], "systems": [], "note": "No sectoral AI tool is mentioned."}
+{"n": 532, "slug": "2026-12-22-mar-cndp-appel-harnais-systemes-ia", "facts": [], "systems": [], "note": "No AI tool in a sector's public system is stated."}
+{"n": 533, "slug": "2026-11-05-mar-moroccos-2027-finance-bill-ai-moves-from-strategy-to-government-action", "facts": [{"sub_indicator": "sectorai", "aspect": "use", "value": "underway", "fact": "TelQuel reports that Morocco's General Directorate of Taxes had begun developing an AI-powered system for automated fraud detection in 2026.", "as_of": "2026", "date_precision": "year", "system": "AI-powered system for automated fraud detection", "class": "sectorai"}], "systems": [{"system": "AI-powered system for automated fraud detection", "country_label": "Morocco", "class": "sectorai", "platform": "", "owner": "General Directorate of Taxes", "tiers": ""}], "note": ""}
+{"n": 534, "slug": "2026-08-13-mar-bulletin-officiel-7534-jazari-root-decision-1535-26", "facts": [], "systems": [], "note": "No AI tool in a public sector system is stated."}
+{"n": 535, "slug": "2026-12-23-mar-ledesk-rahhou-coupole-securite-donnees", "facts": [], "systems": [], "note": "No AI tool in a sector's public system is mentioned."}
+{"n": 536, "slug": "2026-12-23-mar-systemic-risk-committee-cyber-framework", "facts": [], "systems": [], "note": "No AI tool in a public sector system is stated."}
+{"n": 537, "slug": "2026-12-22-mar-ccsrs-communique-24eme-reunion", "facts": [], "systems": [], "note": "No AI tool in a public sector system is mentioned."}
+{"n": 538, "slug": "2026-12-22-mar-dgsn-2026-annual-report", "facts": [], "systems": [], "note": "Police facial recognition names no sector system of the kinds asked; AI in investigations is only planned for 2027-2031."}
+{"n": 539, "slug": "2026-12-22-mar-laftit-elections-protection-external-influence", "facts": [], "systems": [], "note": "No AI tool in a public sector system stated."}

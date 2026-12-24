@@ -46,6 +46,7 @@ CIV,AI surveillance system for national parks and reserves,CIV,sectorai,SupPlant
 CIV,AI in customs risk management,CIV,sectorai,,Direction générale des Douanes,,2026-02-02-civ-cote-d-ivoire-la-douane-appelee-a-mobiliser-3-627-89-milliards-fcfa
 CIV,intelligence artificielle (DGI),CIV,sectorai,,Direction générale des impôts,,2025-07-12-civ-les-recettes-fiscales-cote-d-ivoire-atteignent-2-511-7-milliards-fcfa
 CIV,ONECI artificial intelligence for identification,Côte d'Ivoire,other,,ONECI,,2025-01-30-civ-ago-christian-kodia-comment-loneci-utilise-lintelligence-artificielle
+CIV,Laboratoire d'intelligence artificielle et de big data,Côte d'Ivoire,other,,Gouvernement de la République de Côte d'Ivoire,,2026-04-13-civ-aao-cote-divoire-acquisition-d-equipements-du-site-du-laboratoire-d-in
 CMR,simulations générées par l'IA,Cameroun,other,,MINESEC,,2026-08-19-dba-minesec-simulation-ia-e-education
 CMR,CNPS automated pension-file processing,Cameroun,sectorai,,CNPS,,2026-02-17-digitalbusiness-africa-minpostel-atelier-ia-administrations
 CMR,CNPS AI tools,Cameroon,sectorai,MA CNPS A MOI,CNPS,,2026-02-26-cmr-at-gov-t-artificial-intelligence-workshop-cnps-director-general-showca
@@ -53,6 +54,8 @@ CMR,Machine-learning tax fraud detection system,Cameroon,sectorai,"XGBoost, Rand
 CMR,AI Doctor,Cameroon,other,AI check-up device,CNPS,,2025-06-12-cmr-visite-medicale-preventive-la-cnps-deploie-le-dispositif-ai-doctor
 CMR,D-TECT,Cameroon,sectorai,D-TECT,,,2026-06-23-cmr-scanner-inspection-of-containers-developments-technological-innovation
 CMR,ScanForm,ScanForm,sectorai,,,,2025-11-03-cmr-vih-le-cameroun-muscle-sa-riposte-avec-le-nouvel-algorithme-de-depista
+CMR,AgriConect,Cameroon,other,,University of Yaoundé I,,2026-10-21-cmr-promoting-responsible-innovation-in-artificial-intelligence-in-cameroo
+CMR,SIMPA,Cameroon,other,,GUCE,,2026-10-21-cmr-promoting-responsible-innovation-in-artificial-intelligence-in-cameroo
 COD,SnapiForm,DRC,sectorai,Telegram mini-app with DHIS2,PATH (MACEPA) with the Ministry of Health,health zone,2025-10-15-cod-path-snapiform-ai-health-data-reporting
 COD,correction automatisée de l'Examen d'État,DR Congo,sectorai,digitisation centres,Ministry of National Education and New Citizenship,,2025-12-21-cod-1ere-edition-des-casp-raissa-malu-presente-l-ia-comme-un-outil-d-effic
 COD,"National Grading Center, State Exam",DR Congo,sectorai,,Ministry of National Education and New Citizenship (MINEDU-NC),Kinshasa; Lubumbashi and Mbuji-Mayi pilot centres,2025-07-25-cod-decentralization-of-state-examination-correction-centers-a-first-in-th
@@ -127,6 +130,7 @@ ETH,AIR RAN,Ethio telecom AIR RAN,other,ZTE AIREngine,Ethio telecom,,2026-11-05-
 ETH,HealthPulse AI,Ethiopia,sectorai,eCHIS,,,2025-10-31-eth-new-study-confirms-artificial-intelligence-boosts-malaria-diagnosis-ac
 ETH,AI-powered digital X-ray system for TB screening,ETH,sectorai,,Ministry of Health,,2025-10-14-eth-ethiopia-among-pioneers-in-rolling-out-ai-powered-digital-x-ray-for-tb
 ETH,Farmer.Chat,Ethiopia,other,,Digital Green,,2025-11-11-crs-1601-2025014349-01-2025-ai-advisory-digital-green-farmer-chat
+ETH,artificial intelligence-enabled ultrasound equipment,Ethiopia,sectorai,,,,2026-12-23-xaf-fpa-mbz-foundation-us135m-health-nine-countries
 GHA,AI-enabled disease surveillance,Ghana,sectorai,,Ministry of Health and Ghana Health Service,,2026-10-12-gha-who-undp-ai-digital-health-strategy-review
 GHA,GRA AI and machine learning analytics,Ghana,sectorai,,Ghana Revenue Authority,,2025-05-22-gha-ghanaweb-gra-ai-ml-tax-leakages
 GHA,Publican AI,Ghana,sectorai,,"Ghana Revenue Authority, Customs Division (CTSB)",,2026-06-12-gha-gra-says-publican-ai-boosting-revenue-mobilisation-trade-compliance
@@ -146,6 +150,7 @@ GHA,AI Collaborative: Health (AIC:H),Ghana,other,,"Emerson Collective, Google.or
 GHA,AI tutor,GHA,other,,,,2026-12-12-xgl-world-bank-group-calls-for-ai-driven-development-that-creates-jobs-and
 GHA,MechAfrica,Ghana,other,MechAfrica,MechLink,,2026-12-14-elvis-gyasi-owusu-mechafrica-offline-farmers
 GHA,AI-enabled digital X-ray systems for tuberculosis screening,Ghana,sectorai,,Ghana Health Service,,2026-12-17-gha-communications-committee-chair-warns-ai-could-widen-africa-s-rural-urban-digital
+GHA,Speak GA,Ghana,other,www.speakga.org,Codetrain Africa,,2026-12-21-gha-codetrain-speak-ga-ai-platform
 GIN,Plateforme numerique de suivi des alertes du COU-SP,Guinee,other,,ANSS / Ministere de la Sante et de l'Hygiene publique,,2026-09-15-gin-guineejet-anss-oim-ia-urgences-sanitaires
 GMB,National Misinformation and Disinformation Response Centre (NMDRC),The Gambia,other,AI-powered platform built by Dundal Systems,Ministry of Information,,2026-04-27-grts-gambia-national-misinformation-disinformation-response-centre
 GMB,Rental Tax Compliance System (rTCS),Rental Tax Compliance System,sectorai,RippleNami ML model,Ministry of Finance and Economic Affairs / Gambia Revenue Authority,,2026-05-01-gmb-dial-rental-tax-compliance-ml-case-study
@@ -212,6 +217,7 @@ MAR,BlinkLab Dx1,MAR,sectorai,BlinkLab,Fondation Mohammed V pour la Solidarité,
 MAR,CGMS-Maroc,MAR,sectorai,machine-learning yield forecasting modules,Ministry of Agriculture,,2026-06-18-mar-cerealiculture-le-maroc-veut-developper-un-indice-composite-de-sechere
 MAR,Pôle Digital crop-mapping platform,Maroc,sectorai,,"Pôle Digital de l'Agriculture, de la Forêt et Observatoire de la Sécheresse",,2026-02-09-mar-atelier-de-formation
 MAR,AI for complaint processing and speech-to-text,Public prosecution,sectorai,,Presidency of the Public Prosecution,,2026-12-18-mar-medi1-khadamat-launch
+MAR,AI-powered system for automated fraud detection,Morocco,sectorai,,General Directorate of Taxes,,2026-11-05-mar-moroccos-2027-finance-bill-ai-moves-from-strategy-to-government-action
 MDG,Enhanced Risk Assessment (ERA),Madagascar,sectorai,,Malagasy customs,,2025-06-07-douanes-madagascar-modele-ia-cedia-midi
 MDG,EC-MADA programme civil registration digitisation,Madagascar,other,Studia Inc OCR and AI-driven indexing,,,2026-05-08-studia-ai-digitisation-civil-records-intelligentcio
 MDG,Customs AI for data analysis and risk,Madagascar,sectorai,,Madagascar Customs,,2025-08-22-mdg-newsmada-douane-univ-antananarivo-data-ai

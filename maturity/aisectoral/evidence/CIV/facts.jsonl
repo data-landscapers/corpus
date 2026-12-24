@@ -137,3 +137,7 @@
 {"n": 449, "slug": "2026-12-21-sipen-2026-luemoa-engagera-en-2027-la-redaction-dune-strategie-regiona", "facts": [], "systems": [], "note": "No sectoral AI tool is mentioned."}
 {"n": 450, "slug": "2026-12-21-techcabal-money-exits-rules-african-tech-2027", "facts": [], "systems": [], "note": "No public sector AI tool stated."}
 {"n": 453, "slug": "2024-01-01-civ-appel-a-contribution-pour-l-elaboration-de-la-strategie-nationale-de-l", "facts": [], "systems": [], "note": "No sectoral AI tool is mentioned."}
+{"n": 454, "slug": "2026-04-13-civ-aao-cote-divoire-acquisition-d-equipements-du-site-du-laboratoire-d-in", "facts": [], "systems": [{"system": "Laboratoire d'intelligence artificielle et de big data", "country_label": "Côte d'Ivoire", "class": "other", "platform": "", "owner": "Gouvernement de la République de Côte d'Ivoire", "tiers": ""}], "note": "No sectoral AI tool is mentioned."}
+{"n": 455, "slug": "2025-06-27-civ-une-task-force-ia-pour-la-mise-en-uvre-de-la-strategie-nationale-de-li", "facts": [], "systems": [], "note": "Only a plan for a first-phase AI use case in an unnamed priority sector; no tool under way."}
+{"n": 456, "slug": "2025-05-19-civ-aip-le-gouvernement-mise-sur-des-projets-structurants-pour-ancrer-lint", "facts": [], "systems": [], "note": "An agricultural data space with the Ministry of Agriculture is mentioned, with no AI tool in it."}
+{"n": 457, "slug": "2026-03-01-civ-les-grands-axes-de-priorites-budget-2026", "facts": [], "systems": [], "note": "No AI tool in a public sector system is stated."}
