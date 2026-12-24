@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: DJI
 ledger_rows: 41
 not_held: 9
-record: d6bc346f2e89
+record: 7383f6d42012
 ---
 
 # News, Nov – Dec 2026
@@ -100,7 +100,7 @@ Djibouti's second African Official Gazettes Forum closed on Thursday 17 December
 
 **[Le chef de l’Etat préside la 18ème séance du Conseil des ministres | LA NATION](https://www.lanation.dj/le-chef-de-letat-preside-la-18eme-seance-du-conseil-des-ministres-4/)** — La Nation, 23 December 2026
 
-ANSIE 2027 budget FDJ 433.8m: Datacenter back-up site, X-Road support, national interoperability platform.
+Djibouti's Council of Ministers approved a 2027 budget of FDJ 433.8 million for ANSIE, the state information systems agency, on 22 December 2026. It covers data centre licences, back-up hosting and a national platform for exchanging data.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: NGA
 ledger_rows: 235
 not_held: 7
-record: 56a44894fe63
+record: f7a4ad63edc3
 ---
 
 # News, Nov – Dec 2026
@@ -570,7 +570,7 @@ Nigeria's human rights commission moved to coordinate the response to digital ri
 
 **[Lagos court awards N10m damages over CCTV surveillance of private office](https://www.vanguardngr.com/2026/12/lagos-court-awards-n10m-damages-over-cctv-surveillance-of-private-office/)** — Vanguard, 23 December 2026
 
-Court holds identifying CCTV footage is personal data under the NDPA 2023; N10m for surveilling a private office.
+A Lagos State High Court awarded N10 million against a woman whose CCTV cameras watched a man's private office, and ordered their removal. It found breaches of his rights to privacy and dignity. The judgment was delivered on 3 December 2026.
 
 </div>
 
@@ -2276,7 +2276,7 @@ WeAreTech profiled Joshua Afolabi, the Nigerian founder of Bullion Banking, set 
 
 **[Nigeria: crypto start-up Ledig secures funding for its offering](https://www.wearetech.africa/fr/fils/breves/breves-simple/nigeria-la-start-up-de-cryptomonnaies-ledig-obtient-un-financement-pour-son-offre)** — wearetech.africa, 23 December 2026
 
-Undisclosed pre-seed for onchain FX hedging on Base, starting with cNGN-USDT.
+Ledig Technologies has closed a pre-seed funding round, with neither the amount nor the investors disclosed. The money will go to a blockchain protocol for hedging currency risk, starting with the cNGN-USDT pair.
 
 </div>
 
@@ -2870,7 +2870,7 @@ Nigeria's electoral commission said it will use an electronic polling unit resul
 
 **[2027: Group asks INEC to suspend compulsory use of e-EC8A](https://www.vanguardngr.com/2026/12/2027-group-asks-inec-to-suspend-compulsory-use-of-e-ec8a/)** — Vanguard, 22 December 2026
 
-Cadrell's 20 December pre-action notice says compulsory e-EC8A validation breaches Electoral Act.
+Cadrell Advocacy Centre has served Nigeria's electoral commission with a pre-action notice dated 20 December 2026. It demands an end to compulsory e-EC8A result validation, which it says the Electoral Act 2026 does not authorise.
 
 </div>
 
@@ -2940,7 +2940,7 @@ Nigeria's 2026 scorecard of federal websites found 291 of 324 ministries and age
 
 **[Police introduce app to help Nigerians recover scam funds within 24 hours](https://www.vanguardngr.com/2026/12/police-introduce-app-to-help-nigerians-recover-scam-funds-within-24-hours/)** — Vanguard, 22 December 2026
 
-Police spokesperson promises scam payments reversed within 24 hours through the Vigilant app.
+Nigeria's police spokesperson said on 22 December 2026 that the NPF Vigilant App would have eligible scam payments reversed within 24 hours of a report. The app launched on 1 September, and no recovery figures were given.
 
 </div>
 
@@ -2954,7 +2954,7 @@ Police spokesperson promises scam payments reversed within 24 hours through the 
 
 **[Customs Unveils SCADS To Strengthen E-Commerce Oversight, Trade Security](https://kapitalfm.gov.ng/2026/12/23/customs-unveils-scads-to-strengthen-e-commerce-oversight-trade-security/)** — Kapital FM, 23 December 2026
 
-SCADS covers e-commerce parcels, baggage and SIM-device registration; baggage module drew N5bn-plus in three months.
+Nigeria's customs service has unveiled a digital advance declaration system covering e-commerce parcels, passenger baggage and SIM-enabled devices. An official said the baggage module raised more than N5 billion from about 1,400 declarations in three months.
 
 </div>
 
@@ -3340,7 +3340,7 @@ Nigeria's iDICE Startup Bridge began its Growth Lab with eight startups, Busines
 
 **[iDICE Awards ₦66.5m Grants to Five Young Nigerian Innovators](https://techeconomy.ng/idice-awards-66-5m-grants-to-five-innovators)** — Techeconomy, 23 December 2026
 
-385 innovators through two Founders Lab cohorts; N66.5m equity-free to five; Cohort 3 applications open.
+Nigeria's iDICE programme awarded ₦66.5 million in equity-free grants to five innovators at a demo day in Abuja. It also opened applications for the third cohort of its Founders Lab.
 
 </div>
 

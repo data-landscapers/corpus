@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: dpi.registry
-places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; TUN; UGA; ZWE
-record: ab1f2ed0353d
+places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SDN; TGO; TUN; UGA; ZWE
+record: 8612fa3fb006
 ---
 
 # News, Nov – Dec 2026
@@ -69,8 +69,6 @@ record: ab1f2ed0353d
 <a href="#seychelles">Seychelles</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#south-sudan">South Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -178,6 +176,14 @@ A Burkina Faso parliamentary mission on civil registration was shown the VENEEM 
 **[Modernisation de l’état civil : À Réo, Ténado et Poa, la digitalisation face aux défis de sa mise en œuvre](https://www.assembleenationale.bf/997)** — Assemblée législative du peuple, 24 November 2026
 
 Burkina Faso's parliament reported on 24 November 2026 that the VENEEM civil-registration platform sits idle in Réo. The commune lacks reliable internet, and staff in secondary centres still work on paper. Ténado's civil-status office has three staff, and Poa's digitised registers are not yet used on any platform.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Numérisation des registres d’état civil burkinabè: une réforme majeure aux enjeux multiples](https://www.sidwaya.info/2026/12/23/numerisation-des-registres-detat-civil-burkinabe-une-reforme-majeure-aux-enjeux-multiples/)** — Sidwaya, 23 December 2026
+
+Burkina Faso's territorial administration ministry says digitisation has secured more than 12 million civil status records in 89 communes and arrondissements. It also records that 53 registry centres had been burned or destroyed by the end of 2022.
 
 </div>
 
@@ -615,6 +621,20 @@ Conakry's Gbessia commune has not issued digital birth extracts since 6 October 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Registre Social Unifie (RSU)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : le FDSI passe au crible la base de données du Registre social unifié, près de 4,6 millions de personnes recensées](https://mediaguinee.com/2026/12/guinee-le-fdsi-passe-au-crible-la-base-de-donnees-du-registre-social-unifie-pres-de-46-millions-de-personnes-recensees/)** — Mediaguinee, 23 December 2026
+
+Guinea's FDSI presented a World Bank-supported evaluation of the Unified Social Registry database at a validation workshop. The registry holds 977,610 households and 4,624,634 people and was announced as online.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -1001,6 +1021,20 @@ Morocco's digital transition ministry has tendered a platform to measure the dig
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Land under formal title</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[رقم معاملات قياسي للمحافظة العقارية](https://www.hespress.com/%d8%b1%d9%82%d9%85-%d9%85%d8%b9%d8%a7%d9%85%d9%84%d8%a7%d8%aa-%d9%82%d9%8a%d8%a7%d8%b3%d9%8a-%d9%84%d9%84%d9%85%d8%ad%d8%a7%d9%81%d8%b8%d8%a9-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-1859989.html)** — Hespress, 22 December 2026
+
+Morocco's land registry agency reported 2026 turnover of 12.2 billion dirhams, up 12%, and 453,500 new land titles. At its board meeting on 22 December, it said work on its information systems plan and cybersecurity continues.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -1273,23 +1307,6 @@ Sierra Leone's online business registration system, launched on 10 November 2026
 Sierra Leone's police have received computers to run ArmStriker, a database for registering and tracing firearms and ammunition. The Centre for Arms Violence Reduction developed the system.
 
 </div>
-
-</div>
-
-## South Sudan
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">General Electoral Register</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ICT Minister Updates President Kiir On Plans To Strengthen South Sudan’s Digital Capacity](https://ssbc.gov.ss/news-detail.php?cat=news&id=1095)** — South Sudan Broadcasting Corporation (SSBC), 30 November 2026
-
-South Sudan's caretaker ICT minister, Ateny Wek Ateny, briefed President Salva Kiir on plans for a national ICT Authority. He said talks were under way on memoranda with international organisations covering digital infrastructure and technical capacity.
-
-</div>
-
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: XWA
 ledger_rows: 59
 not_held: 1
-record: 2148a00a6665
+record: ae698aa4a9e3
 ---
 
 # News, Nov – Dec 2026
@@ -796,7 +796,7 @@ At the Next Fintech Forum on 26 November 2026, the BCEAO said PI-SPI had grown f
 
 **[Circulaire n° 005-2026/CB/CS relative au traitement des réclamations des clients des établissements agréés dans l’UMOA](https://www.cb-umoa.org/sites/default/files/2026-12/CIRCULAIRE%20N%C2%B0%20005-2026-CB-CS%20RELATIVE%20AU%20TRAITEMENT%20DES%20RECLAMATIONS%20DES%20CLIENTS%20DES%20ETABLISSEMENTS%20AGREES%20DANS%20L%E2%80%99UMOA.pdf)** — Commission Bancaire de l'UMOA, 1 December 2026
 
-WAEMU banking circular: one month to answer client complaints, ten days for payments, from January 2027.
+The WAEMU Banking Commission has adopted rules on customer complaints that take effect on 1 January 2027. Institutions must handle complaints free of charge and answer within one month. The limit is ten calendar days for payment and e-money operations.
 
 </div>
 
@@ -1172,7 +1172,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[UEMOA : 296 millions de comptes de monnaie électronique en 2025](https://waramina.com/uemoa-comptes-monnaie-electronique-plus-que-double-enquete-fmi-2026)** — Waramina News, 22 December 2026
 
-IMF FAS data: 296m registered WAEMU e-money accounts in 2025, 90.7m active; Côte d'Ivoire holds 41%.
+West African monetary union states reported about 296 million e-money accounts for 2025, 2.2 times the 2021 figure, Waramina calculates from IMF data. Only 90.7 million were active. The active share fell from 49.1% to 30.6%.
 
 </div>
 

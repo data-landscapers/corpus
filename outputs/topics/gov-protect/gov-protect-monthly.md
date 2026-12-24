@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: gov.protect
 places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 5c22540a048f
+record: 453e08cd5e44
 ---
 
 # News, Nov – Dec 2026
@@ -315,6 +315,20 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 </div>
 
 ## DR Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile network service in conflict-held eastern territories</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : des journalistes sous pression et privés d'Internet dans le territoire de Fizi](https://rsf.org/fr/rdc-des-journalistes-sous-pression-et-priv%C3%A9s-d-internet-dans-le-territoire-de-fizi)** — Reporters sans frontières, 4 December 2026
+
+The army cut internet and phone access in Fizi, South Kivu, in July 2026, Reporters Without Borders says. Access returned only briefly in October. Authorities also seized community radio stations' Starlink kits.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -732,6 +746,7 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 </div>
 
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -746,6 +761,7 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 Kenya's High Court nullified the health cooperation framework and the data sharing agreement signed with the United States in December 2025. It found that public participation had been lacking. It also held that the data agreement failed to provide for a required data protection impact assessment.
 
 </div>
+
 
 </div>
 
@@ -1010,6 +1026,34 @@ Morocco's education ministry told staff to prevent the filming or recording of p
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CNDP study of safeguards for AI systems using personal data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La CNDP publie un avis d’appel à manifestation d’intérêt en vue d’étudier des mécanismes de Harnais au sein des systèmes d’Intelligence Artificielle](https://www.cndp.ma/la-cndp-publie-un-avis-dappel-a-manifestation-dinteret-en-vue-detudier-des-mecanismes-de-harnais-au-sein-des-systemes-dintelligence-artificielle/)** — CNDP, 22 December 2026
+
+Morocco's data protection authority is seeking partners to study safeguards for AI systems that use personal data. The work is unpaid and will inform a formal ruling. Expressions of interest close on 31 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smart patrol vehicles with live facial recognition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[790 ألف قضية و755 ألف موقوف.. الأمن الوطني يكشف حصيلة 2026](https://assabah.ma/972810.html)** — Assabah, 22 December 2026
+
+Morocco's national police reported 17,835 cybercrime and online blackmail cases in 2026, with 721 suspects brought before prosecutors. Its 2027-2031 strategy provides for wider use of information systems and AI in investigations.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -1023,6 +1067,7 @@ Morocco's education ministry told staff to prevent the filming or recording of p
 Mozambique's ICT institute INTIC had registered over 300 electronic service intermediaries and platform operators by 24 November 2026. More than 50 of them hold licences. Registration began in October 2023 under Decree 59/2023, and licensing in January 2026 under Decree 44/2025.
 
 </div>
+
 
 </div>
 
@@ -1229,6 +1274,20 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 **[NHRC, CSOs move to tackle digital rights violations ahead of 2027 elections](https://guardian.ng/news/nhrc-csos-move-to-tackle-digital-rights-violations-ahead-of-2027-elections/)** — The Guardian (Nigeria), 11 December 2026
 
 Nigeria's human rights commission moved to coordinate the response to digital rights violations before the 2027 elections. The plan was reported on 11 December 2026. It proposes case referrals with Hope Behind Bars Africa. It also proposes minimum guidelines on data access, surveillance and digital evidence.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lagos High Court judgment on CCTV footage as personal data (Araoye v. Adigun)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lagos court awards N10m damages over CCTV surveillance of private office](https://www.vanguardngr.com/2026/12/lagos-court-awards-n10m-damages-over-cctv-surveillance-of-private-office/)** — Vanguard, 23 December 2026
+
+A Lagos State High Court awarded N10 million against a woman whose CCTV cameras watched a man's private office, and ordered their removal. It found breaches of his rights to privacy and dignity. The judgment was delivered on 3 December 2026.
 
 </div>
 

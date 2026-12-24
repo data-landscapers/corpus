@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: BFA
 ledger_rows: 55
 not_held: 6
-record: 83e1d5f9b0f3
+record: e7e67a75b37a
 ---
 
 # News, Nov – Dec 2026
@@ -154,7 +154,7 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 
 **[Communiqué final de la troisième session ordinaire du Collège des Chefs d'État de la Confédération des États du Sahel](https://aconews.net/confederation-aes-le-communique-final-de-la-troisieme-session-ordinaire-du-college-des-chefs-detat/)** — Aconews, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
 
-AES adopts Year III roadmap; welcomes validated digital and postal framework convention and free roaming.
+At their summit in Ouagadougou on 23 December 2026, the leaders of Mali, Burkina Faso and Niger welcomed free mobile roaming and draft instruments on ICT and postal cooperation. They urged ministers to speed their signature and ratification.
 
 </div>
 
@@ -190,7 +190,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Sommet de Ouagadougou : L’AES dégage 15 grandes priorités pour bâtir la fédération](https://www.linfodrome.com/international/129153-sommet-de-ouagadougou-l-aes-degage-15-grandes-priorites-pour-batir-la-federation)** — Linfodrome, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
 
-Sahel confederation summit sets 15 priorities, including ending mobile roaming fees.
+Burkina Faso, Mali and Niger adopted 15 priorities at the Alliance of Sahel States summit in Ouagadougou on 23 December 2026. They include ending mobile roaming charges between members, developing confederal media and acting against disinformation.
 
 </div>
 
@@ -580,7 +580,7 @@ Burkina Faso's finance ministry held a sector council session on 16 December 202
 
 **[Burkina : Orange Money annonce une compensation pour les clients victimes de fraudes sur mobile](https://lefaso.net/Burkina-Orange-Money-annonce-une-compensation-pour-les-clients-victimes-de)** — leFaso.net, 22 December 2026
 
-Orange Money Burkina to repay sums lost to phone malware, on conditions including a police complaint.
+Orange Money Burkina Faso is offering customers defrauded through phone malware a goodwill payment equal to their losses. Those eligible must meet three conditions, including reporting the fraud to the company and filing a police complaint.
 
 </div>
 
@@ -626,7 +626,7 @@ Burkina Faso's parliament reported on 24 November 2026 that the VENEEM civil-reg
 
 **[Numérisation des registres d’état civil burkinabè: une réforme majeure aux enjeux multiples](https://www.sidwaya.info/2026/12/23/numerisation-des-registres-detat-civil-burkinabe-une-reforme-majeure-aux-enjeux-multiples/)** — Sidwaya, 23 December 2026
 
-Over 12 million civil-status records secured as Burkina digitises registers in 89 communes.
+Burkina Faso's territorial administration ministry says digitisation has secured more than 12 million civil status records in 89 communes and arrondissements. It also records that 53 registry centres had been burned or destroyed by the end of 2022.
 
 </div>
 
@@ -972,7 +972,7 @@ Summarised under [Access to services](#access-to-services).
 
 **[Protection des consommateurs : Plus de 700 plaintes enregistrées en 2026 auprès de la Ligue des consommateurs du Burkina](https://lefaso.net/Protection-des-consommateurs-Plus-de-700-plaintes-enregistrees-en-2026-aupres)** — leFaso.net, 21 December 2026
 
-700-plus complaints in 2026, led by mobile telephony, with mobile-money fraud rising.
+Burkina Faso's consumer league logged more than 700 complaints in 2026, most of them about mobile telephony. Orange users reported failed transactions, poor networks and unwanted subscriptions. The league wrote to two operators on 17 December demanding stronger security and compensation.
 
 </div>
 

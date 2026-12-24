@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: XAF
 ledger_rows: 215
 not_held: 3
-record: 5e111ad1e118
+record: 93f267c2bf8e
 ---
 
 # News, Nov – Dec 2026
@@ -232,7 +232,7 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 **[AFRINIC Budget 2027](https://afrinic.net/assets/pdf/financials/2027-Approved-Budget.pdf)** — AFRINIC, 18 November 2026
 
-2027 budget: USD 7.011m revenue, USD 6.994m operating expenses with contingency, USD 16,959 surplus.
+AFRINIC's 2027 budget sets revenue at USD 7.011 million and operating expenses, including contingency, at USD 6.994 million. The planned surplus is USD 16,959.
 
 </div>
 
@@ -240,7 +240,7 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 **[AFRINIC 2027 budget: two operating totals, no reconciliation note](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2027-budget-two-totals-266)** — BTW Media, 22 December 2026
 
-AFRINIC’s 2027 budget prints two operating totals, US$100,000 apart, without a reconciliation note, BTW Media reports.
+BTW Media reports that AFRINIC's 2027 budget gives two operating totals US$100,000 apart. The gap matches the contingency line, but the appendix does not say that its subtotals leave that line out.
 
 </div>
 
@@ -484,7 +484,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Pierre, What Exactly Did ICANN Produce?](https://circleid.com/posts/pierre-what-exactly-did-icann-produce)** — CircleID, 23 December 2026
 
-Dayekh sets ICANN's disclaimer of the IG Blueprint against its VP's 'we produced' remark at IGF Nairobi.
+In a CircleID opinion piece, Amin Dayekh questions ICANN's role in Smart Africa's internet governance blueprint. ICANN's chief executive had disclaimed ownership of its content in 2025. An ICANN vice-president said in Nairobi in December 2026 that ICANN helped produce it.
 
 </div>
 
@@ -548,7 +548,7 @@ BTW Media reported on 21 December 2026 that AFRINIC's 2026 budget total is label
 
 **[AFRINIC Q3 2026: USD 140,000 Absent From CAPEX Table](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-q3-2026-capex-reallocation-271)** — BTW Media, 22 December 2026
 
-Board moved USD 140,000 from MyAFRINIC V2 to data centres, but the Q3 2026 capital table is unchanged.
+AFRINIC's board decided to move US$140,000 from a member portal project to data centre upgrades, its unaudited nine-month report shows. BTW Media reports that the approved capital table was not changed to match. The Lagos upgrade is deferred to 2027.
 
 </div>
 
@@ -556,7 +556,7 @@ Board moved USD 140,000 from MyAFRINIC V2 to data centres, but the Q3 2026 capit
 
 **[AFRINIC 2026 Budget: No Penalty Line, Q3 Reports USD 164,961](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-penalty-fees-budget-line-tm326)** — BTW Media, 23 December 2026
 
-Q3 2026 accounts book USD 164,961 in penalty fees that the approved budget never shows as a line.
+BTW Media reports that AFRINIC's accounts for the third quarter of 2026 record USD 164,961 in penalty fees. The approved 2026 budget shows no separate line for them.
 
 </div>
 
@@ -736,7 +736,7 @@ AFRINIC's IPv6 soft-landing policy draft, AFPUB-2026-v6-001-DRAFT04, closed its 
 
 **[AFRINIC-38: Two PDP Rewrites Collide Over One Rulebook](https://btw.media/en/afrinic-two-rule-reforms-back-list-2030)** — BTW Media, 22 December 2026
 
-Dashboard and IPv6 texts went to the Board on 21 Dec 2026 despite objections; PDP rewrites unmerged.
+AFRINIC's policy co-chairs advised the Board to ratify compliance dashboard and IPv6 soft-landing texts, although objectors far outnumbered supporters at Last Call. BTW Media reports that two rival rewrites of the policy process remained unmerged at 23 December 2026.
 
 </div>
 
@@ -936,7 +936,7 @@ BTW Media counted the rows in three internet registry files marked as available 
 
 **[AFRINIC IPv4 Ledger: Five Economies Hold 65.5%](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-five-economies-65-percent-ipv4-v3)** — BTW Media, 22 December 2026
 
-Five economies hold 65.5% of IPv4 addresses in AFRINIC’s 16 December 2026 statistics, BTW Media calculates.
+BTW Media calculates that five countries hold 65.5% of IPv4 addresses in AFRINIC's statistics of 16 December 2026. South Africa and Egypt lead, followed by Morocco, Seychelles and Tunisia.
 
 </div>
 
@@ -950,7 +950,7 @@ Five economies hold 65.5% of IPv4 addresses in AFRINIC’s 16 December 2026 stat
 
 **[AFRINIC IPv4 transfer policy: why Regional blocks can’t leave](https://btw.media/en/afrinic-transfer-policy-ratified-no-start-date)** — BTW Media, 23 December 2026
 
-IPv4 transfer policy ratified 4 February 2026 still had no start date on 29 November 2026.
+AFRINIC ratified a policy on moving IPv4 addresses to other regions in February 2026. BTW Media reports it still had no start date in November. Some address blocks could move to North America's registry.
 
 </div>
 
@@ -1576,7 +1576,7 @@ AFRINIC's homepage total for IPv4 allocations is 3,966,720 addresses below the s
 
 **[AFRINIC IPv4 count: 569,856 vs 550,400 in registry file](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ipv4-available-569856-dashboard-550400-296)** — BTW Media, 23 December 2026
 
-AFRINIC’s dashboard showed 569,856 free IPv4 addresses when its 22 December file listed 550,400, BTW Media finds.
+BTW Media found AFRINIC's dashboard showing 569,856 free IPv4 addresses, while its registry file of 22 December 2026 listed 550,400. It traced the gap to 24 allocations and assignments made after the dashboard's history stopped on 20 November.
 
 </div>
 
@@ -1772,7 +1772,7 @@ Nigeria's customs chief announced that Nigeria, Benin and Cameroon would sign a 
 
 **[COMMUNIQUÉ: Smart Africa Trust Alliance (SATA) Supervisory Committee — Ministerial Meeting](https://smartafrica.org/communique-smart-africa-trust-alliance-sata-supervisory-committee-ministerial-meeting/)** — Smart Africa, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-SATA ministers from 13 states set four priorities; officer-assisted ID checks at airports to be prepared.
+Ministers of the Smart Africa Trust Alliance agreed four priorities for cross-border digital ID at a meeting in Accra. They include consolidating the Benin, Ghana and Rwanda pilot and preparing legal and data protection arrangements. Nineteen states have signed the alliance's declaration.
 
 </div>
 
@@ -2462,7 +2462,7 @@ The African Union Commission, African Development Bank and UN Economic Commissio
 
 **[Guidelines for Linking Population and Housing Censuses (PHCs) with Agricultural Censuses (ACs) in Africa](https://statafric.au.int/en/documents/2026-12-21/guidelines-linking-population-and-housing-censuses)** — STATAFRIC (African Union Institute for Statistics), 21 December 2026
 
-Continental guidance on linking population and farm censuses; draws on a 42-country STATAFRIC assessment.
+STATAFRIC published continental guidelines on linking population and agricultural censuses. They draw on an assessment of 42 African countries carried out from January to March 2026.
 
 </div>
 
@@ -2534,7 +2534,7 @@ TechTrends Africa examined gaps in Africa's weather and environmental monitoring
 
 **[Les programmes spatiaux africains se développent, en mettant l’accent sur le partage et la souveraineté](https://adf-magazine.com/fr/2026/12/les-programmes-spatiaux-africains-se-developpent-en-mettant-laccent-sur-le-partage-et-la-souverainete/)** — Africa Defense Forum, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Space in Africa puts 2026 government space budgets at US$828.37m; only 22 of 69 satellites built by African teams.
+A feature in Africa Defense Forum cites Space in Africa figures putting government space budgets at US$828.37 million in 2026, up 32% on 2025. Of 69 African satellites launched since 1998, African teams built 22. It also reports calls for shared infrastructure and more control over data.
 
 </div>
 
@@ -2620,7 +2620,7 @@ South Africa's Competition Tribunal approved MTN's US$2.2 billion purchase of th
 
 **[Meta Faces COMESA Authority For Interim Measures Over Exploitation Of Publishers’ Content](https://www.legal500.com/intelligence/bahrain/antitrust-competition-law/meta-faces-comesa-authority-for-interim-measures-over-exploitation-of-publishers-content)** — Legal 500, 22 December 2026
 
-AdLegal asks COMESA regulator to suspend Meta's publisher-content terms; filed 9 November 2026, undecided.
+AdLegal asked the COMESA competition authority on 9 November 2026 to suspend Meta's new terms on using publishers' content, including for AI. Meta has paused the terms. The Commission had not yet decided.
 
 </div>
 
@@ -3036,7 +3036,7 @@ The African Union's statistics institute, STATAFRIC, published a training curric
 
 **[Host an AFRINIC Capacity Building Event in your country](https://lists.afrinic.net/pipermail/announce/2026/002634.html)** — AFRINIC, 22 December 2026
 
-Applications to host 2027 IPv6 and routing-security training close 15 January 2027; events March to November.
+AFRINIC is inviting organisations to host IPv6 and routing security training in their countries during 2027. Applications close on 15 January 2027.
 
 </div>
 
@@ -3094,7 +3094,7 @@ Summarised under [Research institutions](#research-institutions).
 
 **[ECA and African Universities Chart 2027–2030 Action Plan to Accelerate Innovation and Entrepreneurship](https://www.uneca.org/stories/eca-and-african-universities-chart-2027-2030-action-plan-accelerate-innovation-and)** — United Nations Economic Commission for Africa, 22 December 2026
 
-Proposed 2027-2030 plan: seven priorities, two university-industry pilots; Addis forum, 21-22 December.
+The Economic Commission for Africa and an alliance of entrepreneurial universities called for adoption of a costed 2027–2030 action plan. The proposal has seven priorities and two university–industry pilots.
 
 </div>
 
@@ -3454,7 +3454,7 @@ The African Telecommunications Union plans to formalise a partnership with Micro
 
 **[Cybastion and Endeavor Energy Sign MoU on Power Development for Data Centers in Africa](https://prod.cybastiontech.com/blog/newsroom-4/cybastion-and-endeavor-energy-sign-mou-on-power-development-for-data-centers-in-africa-430)** — Cybastion, 21 December 2026
 
-US firms sign MoU on 2 December to plan power for Cybastion's African data centres; no sites or sums given.
+Two US firms, Cybastion and Endeavor Energy, have signed an agreement to plan power supply for Cybastion's proposed African data centres. No sites or sums were given.
 
 </div>
 
@@ -3462,7 +3462,7 @@ US firms sign MoU on 2 December to plan power for Cybastion's African data centr
 
 **[U.S. Power Producer Endeavor, Cybastion Explore Plants for Africa's Data Centers](https://www.ecofinagency.com/news-industry/2312-62080-u-s-power-producer-endeavor-cybastion-explore-plants-for-africas-data-centers)** — Ecofin Agency, 23 December 2026
 
-African data-centre power use forecast to rise from 2.55 TWh (2025) to 12.6 TWh (2035); Endeavor hires for the market.
+Endeavor Energy and Cybastion signed a preliminary agreement in early December 2026 to explore power supply for planned African data centres. No sites, generating capacity or costs have been disclosed.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: SEN
 ledger_rows: 119
 not_held: 2
-record: e5423b5b197d
+record: b3beccbe0760
 ---
 
 # News, Nov – Dec 2026
@@ -188,7 +188,7 @@ Senegal's Supreme Court held a panel on AI, art and intellectual property on 16 
 
 **[Code de la publicité : ce que le ministre Bacary Sarr voulait changer dans le secteur](https://www.seneweb.com/fr/news/Politique/code-de-la-publicite-ce-que-le-ministre-bacary-sarr-voulait-changer-dans-le-secteur_n_999007229.html)** — Seneweb, 23 December 2026
 
-Bill 22/2026 to replace 1983 advertising law and cover online ads; joint committee rejected it before plenary.
+Senegal's draft Advertising Code went to the National Assembly plenary on 23 December 2026, after a joint committee had rejected it by majority. The bill would replace a 1983 law and extend to online advertising.
 
 </div>
 
@@ -196,7 +196,7 @@ Bill 22/2026 to replace 1983 advertising law and cover online ads; joint committ
 
 **[Publicité au Sénégal : Les députés s’inquiètent du contrôle de Meta, Google et TikTok](https://www.seneweb.com/fr/news/Politique/publicite-au-senegal-les-deputes-sinquietent-du-controle-de-meta-google-et-tiktok_n_999007239.html)** — Seneweb, 23 December 2026
 
-Deputies ask how ad-selling platforms with no local presence can be made to pay; minister cites direct contacts.
+Senegalese deputies asked how Meta, Google and TikTok can be made to pay without a local presence. The question arose on the advertising code bill. The communication minister said some platforms act on unlawful content.
 
 </div>
 
@@ -204,7 +204,7 @@ Deputies ask how ad-selling platforms with no local presence can be made to pay;
 
 **[Rapport sur le projet de loi n° 22/2026 portant Code de la publicité](https://www.vie-publique.sn/docs/a701f974-77c2-4d15-9871-9f895d9a3add/null.pdf)** — Assemblée nationale du Sénégal (via Vie-Publique.sn), 23 December 2026
 
-Joint committee rejected the advertising code bill and its amendments by majority on 18 December 2026.
+A joint committee of Senegal's National Assembly rejected the advertising code bill and the minister's amendments by majority, after meeting on 18 December 2026. The government had argued that online advertising requires a replacement for the 1983 law.
 
 </div>
 
@@ -522,7 +522,7 @@ Senegal's Ministry of Telecommunications and Digital Affairs and Sonatel signed 
 
 **[UNDP Senegal and Sonatel sign MoU to advance innovation and digital inclusion](https://techreviewafrica.com/news/8979/undp-senegal-and-sonatel-sign-mou-to-advance-innovation-and-digital-inclusion)** — Tech Review Africa, 23 December 2026
 
-Signed 22 Dec: links UniPods, ODC Clubs and Sonatel Academy; pilots to follow; no sum stated.
+UNDP Senegal and Sonatel signed an agreement on 22 December 2026 to work together on innovation and digital inclusion. It links UniPods, ODC Clubs and Sonatel Academy, with pilot projects to follow and no sum stated.
 
 </div>
 
@@ -1792,7 +1792,7 @@ WeAreTech profiled Cheikh Tidiane Gueye, a Senegalese co-founder of Katalysis Gr
 
 **[Innova3 project connects Canary Islands and West African businesses with €2.64 million](https://lavozcanaria.com/en/gran-canaria/santa-cruz-de-tenerife/innova3-project-connects-canary-islands-and-west-african-businesses-with-264-million)** — La Voz Canaria, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
 
-EUR 2.64m, 42-month Interreg MAC project; seed projects in Cape Verde, Gambia, Senegal; AI tender platform.
+The Innova3 project, led by Proexca, held its launch meeting on 17 December 2026. It has €2.64 million over 42 months and plans pilot projects in Cape Verde, Gambia and Senegal, plus an AI platform for finding tenders.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Innovation ecosystem — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: tech.innovate
 places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; MWI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: f55ccef3c23b
+record: a93ca0f3de27
 ---
 
 # News, Nov – Dec 2026
@@ -228,6 +228,20 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 **[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Innova3 Canary Islands-West Africa business project (Interreg MAC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innova3 project connects Canary Islands and West African businesses with €2.64 million](https://lavozcanaria.com/en/gran-canaria/santa-cruz-de-tenerife/innova3-project-connects-canary-islands-and-west-african-businesses-with-264-million)** — La Voz Canaria, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+The Innova3 project, led by Proexca, held its launch meeting on 17 December 2026. It has €2.64 million over 42 months and plans pilot projects in Cape Verde, Gambia and Senegal, plus an AI platform for finding tenders.
 
 </div>
 
@@ -640,6 +654,20 @@ Under Gabon's KIMBA Connect programme, the start-up Hexa Compute signed a commer
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maison des Savoirs et de l'Innovation, Oyem</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Oyem : la Maison des Savoirs et de l’Innovation officiellement inaugurée](https://www.gabonreview.com/oyem-la-maison-des-savoirs-et-de-linnovation-officiellement-inauguree/)** — GabonReview, 23 December 2026
+
+Gabon opened a House of Knowledge and Innovation in Oyem on 21 December 2026, covering science, digital skills, fabrication and entrepreneurship. It also announced that Oyem will host the first campus of the Digital University of Gabon.
+
+</div>
+
+</div>
+
 ## Gambia
 
 <div class="monthly-story" markdown="1">
@@ -651,6 +679,20 @@ Under Gabon's KIMBA Connect programme, the start-up Hexa Compute signed a commer
 **[Gambia to Open University Innovation Hub to Turn Research Into Products](https://www.ecofinagency.com/news-services/1611-60858-gambia-to-open-university-innovation-hub-to-turn-research-into-products)** — Ecofin Agency, 16 November 2026
 
 The Gambia's first National Research and Innovation Fund round gave GMD15 million to 17 of 159 applicant projects. Vice-President Jallow announced it on 29 October 2026. A UNDP-financed University Innovation Pod was due to open on 18 November 2026 at USET's Kanifing campus. It has AI, robotics and prototyping labs.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Innova3 Canary Islands-West Africa business project (Interreg MAC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innova3 project connects Canary Islands and West African businesses with €2.64 million](https://lavozcanaria.com/en/gran-canaria/santa-cruz-de-tenerife/innova3-project-connects-canary-islands-and-west-african-businesses-with-264-million)** — La Voz Canaria, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+The Innova3 project, led by Proexca, held its launch meeting on 17 December 2026. It has €2.64 million over 42 months and plans pilot projects in Cape Verde, Gambia and Senegal, plus an AI platform for finding tenders.
 
 </div>
 
@@ -794,6 +836,20 @@ Kenyan start-up Agrails has raised US$3.2 million in seed funding for climate in
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Agritech startups</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why young people are struggling to make a living from agritech](https://nation.africa/kenya/climate/why-young-people-are-struggling-to-make-a-living-from-agritech-11258350)** — Daily Nation, 22 December 2026
+
+A Heifer International Kenya study finds that a financing gap holds back youth-led agritech firms. The study mapped more than 60 such ventures.
+
+</div>
+
+</div>
+
 ## Malawi
 
 <div class="monthly-story" markdown="1">
@@ -923,6 +979,14 @@ BusinessDay reported on 18 November 2026 commentary urging Nigeria to learn from
 **[FG backs eight startups through iDICE Growth Lab to access N1bn in equity funding](https://businessday.ng/news/article/fg-backs-eight-startups-through-idice-growth-lab-to-access-n1bn-in-equity-funding/)** — BusinessDay (Nigeria), 19 November 2026
 
 Nigeria's iDICE Startup Bridge began its Growth Lab with eight startups, BusinessDay reported on 19 November 2026. Each is to receive $100,000 in equity, about N134 million. The Bank of Industry implements the programme, co-financed by the African Development Bank, Agence Française de Développement and the Islamic Development Bank.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[iDICE Awards ₦66.5m Grants to Five Young Nigerian Innovators](https://techeconomy.ng/idice-awards-66-5m-grants-to-five-innovators)** — Techeconomy, 23 December 2026
+
+Nigeria's iDICE programme awarded ₦66.5 million in equity-free grants to five innovators at a demo day in Abuja. It also opened applications for the third cohort of its Founders Lab.
 
 </div>
 
@@ -1158,6 +1222,20 @@ WeAreTech profiled Cheikh Tidiane Gueye, a Senegalese co-founder of Katalysis Gr
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Innova3 Canary Islands-West Africa business project (Interreg MAC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innova3 project connects Canary Islands and West African businesses with €2.64 million](https://lavozcanaria.com/en/gran-canaria/santa-cruz-de-tenerife/innova3-project-connects-canary-islands-and-west-african-businesses-with-264-million)** — La Voz Canaria, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
+
+The Innova3 project, led by Proexca, held its launch meeting on 17 December 2026. It has €2.64 million over 42 months and plans pilot projects in Cape Verde, Gambia and Senegal, plus an AI platform for finding tenders.
+
+</div>
+
+</div>
+
 ## Sierra Leone
 
 <div class="monthly-story" markdown="1">
@@ -1285,6 +1363,20 @@ The develoPPP Ventures call runs from 15 November to 31 December 2026 in Egypt, 
 **[Tanzania, South Korea plan joint technology programme for 2027](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-south-korea-plan-joint-technology-programme-for-2027-11249154)** — The Citizen, 13 December 2026
 
 Tanzania's science commission and South Korea's Incheon Innovation Cluster are planning a joint programme for 2027 to turn university research into products. They signed a memorandum in September 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Climate Pamoja App</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[App mpya kuwaunganisha wadau wa mazingira](https://www.mwananchi.co.tz/mw/habari/biashara/app-mpya-kuwaunganisha-wadau-wa-mazingira-11258852)** — Mwananchi, 23 December 2026
+
+Young environmental campaigners launched the Climate Pamoja app in Dar es Salaam to share information on climate meetings and decisions. UNDP and the Norwegian embassy funded it.
 
 </div>
 

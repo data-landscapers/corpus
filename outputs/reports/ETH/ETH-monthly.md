@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: ETH
 ledger_rows: 79
 not_held: 5
-record: 651f0b410224
+record: ceea65a2922f
 ---
 
 # News, Nov – Dec 2026
@@ -1140,7 +1140,7 @@ This is the full report of the UNDP assessment of Ethiopia's artificial intellig
 
 **[Mohamed bin Zayed Foundation for Humanity Announces US$135 Million Health Investment Across Africa, Liberia to Receive US$10 Million](https://frontpageafricaonline.com/mohamed-bin-zayed-foundation-for-humanity-announces-us135-million-health-investment-across-africa-liberia-to-receive-us10-million/)** — FrontPageAfrica, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
 
-Nine-country health funding announced 26 Nov 2026; Ethiopia's US$20m includes AI-enabled ultrasound.
+The Mohamed bin Zayed Foundation for Humanity announced US$135 million on 26 November 2026 for medicines and health equipment in nine African countries. Liberia is due US$10 million. Ethiopia's US$20 million includes ultrasound equipment that uses artificial intelligence.
 
 </div>
 

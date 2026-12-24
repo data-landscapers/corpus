@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: MWI
 ledger_rows: 65
 not_held: 28
-record: 9dfa4e40e661
+record: 1117f3080d2e
 ---
 
 # News, Nov – Dec 2026
@@ -768,7 +768,7 @@ Malawi's immigration department is clearing passport applications dating back to
 
 **[K3 billion for Microsoft licences, K2 billion to track cars: Inside Ace Holdings’ K9 billion ESCOM deals](https://malawi24.com/2026/12/23/escom-ace-holdings-microsoft-licences/)** — Malawi24, 23 December 2026
 
-ESCOM names Ace Holdings for K6bn Microsoft licence and network tender; licence count and terms undisclosed.
+Malawi's state power supplier ESCOM named Ace Holdings preferred bidder for about K6 billion of Microsoft licences and network systems. Its notice of 12 December 2026 gives no licence numbers or terms, Malawi24 reported.
 
 </div>
 

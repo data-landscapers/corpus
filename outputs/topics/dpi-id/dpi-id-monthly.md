@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: dpi.id
-places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB
-record: 9711fc410cb2
+places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 9d355fd4ed16
 ---
 
 # News, Nov – Dec 2026
@@ -83,6 +83,8 @@ record: 9711fc410cb2
 <a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zimbabwe">Zimbabwe</a>
 </nav>
 
 ## Angola
@@ -250,6 +252,20 @@ Cabo Verde's regulator authorised SISP to manage remote electronic signatures, a
 **[Conditions Générales d'Utilisation du Service TELCO MONEY (MVola)](https://www.mvola.km/wp-content/uploads/2026/11/Conditions-Generales-Utilisation.pdf)** — TELCO MONEY S.A., 1 November 2026
 
 Telco Money, the operator of the MVola mobile money service in the Comoros, published its general terms of use dated 1 November 2026. Checks scale with risk. Individuals provide an identity document and a phone check, and firms declare their beneficial owners. Records are kept for 10 years.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Programme national d integration du permis de conduire biometrique</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Permis de conduire : Les règles du jeu vont changer](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/permis-de-conduire-les-r%C3%A8gles-du-jeu-vont-changer-.html)** — La Gazette des Comores, 23 December 2026
+
+Comoros has issued no biometric driving licences since August 2024. The roads directorate says production will resume once the office that makes them is authorised, and gave no date.
 
 </div>
 
@@ -648,6 +664,28 @@ Ghana's National Identification Authority said on 19 December 2026 that it is pr
 **[Simprints gets OpenAI Foundation grant for biometric child ID and malnutrition research](https://www.biometricupdate.com/202612/simprints-gets-openai-foundation-grant-for-biometric-child-id-and-malnutrition-research)** — Biometric Update, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
 
 Simprints won an OpenAI Foundation grant for three years of research on offline AI that recognises children and flags signs of malnutrition, reported on 21 December 2026. The study countries are Ghana, Ethiopia, South Sudan and Bangladesh.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ghana Card and passport service blocks for unpaid traffic fines</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Muntaka proposes linking Traffitech offences to Ghana Card, passport services to enforce compliance](https://www.myjoyonline.com/muntaka-proposes-linking-traffitech-offences-to-ghana-card-passport-services-to-enforce-compliance/)** — MyJoyOnline, 22 December 2026
+
+Ghana's interior minister said the government is considering blocking Ghana Card and passport services for motorists with unpaid Traffitech fines. He said the legal issues would be examined before enforcement is tightened.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Traffitech to start arresting drink driving, wrong parking, road worthiness, no insurance and other offences from 2027 after successful over-speeding, red light arrests - Muntaka](https://www.graphic.com.gh/news/general-news/traffitech-to-start-arresting-drink-driving-wrong-parking-road-worthiness-no-insurance-and-other-offences-from-2027-after-successful-over-speeding-red-light-arrests-muntaka.html)** — Graphic Online, 23 December 2026
+
+Ghana's TraffiTech-GH system will cover drink-driving, parking, roadworthiness and insurance offences from 2027. The Interior Minister put fine payment at about 31%. He proposed withholding Ghana Cards and passports from defaulters.
 
 </div>
 
@@ -1484,6 +1522,21 @@ Sudan's telecoms regulator and the Bar Association agreed on 2 December 2026 to 
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identity card for foreign nationals of Sudanese origin</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Identity Card for Foreign Nationals of Sudanese Origin Launched; Institute of Identity and Migration Studies Reopened](https://www.suna.sd/posts/identity-card-for-foreign-nationals-of-sudanese-origin-launched-institute-of-identity-and-migration-studies-reopened)** — Sudan News Agency (SUNA), 21 December 2026
+
+Sudan's police launched an identity card for foreign nationals of Sudanese origin and reopened an institute for identity and migration studies. Police also said on 20 December 2026 that the civil registry had restored its war-damaged systems.
+
+</div>
+
+</div>
+
 ## Tanzania
 
 <div class="monthly-story" markdown="1">
@@ -1518,6 +1571,20 @@ Tanzania's National Identification Authority unveiled a next-generation national
 **[SERIKALI NA UMOJA WA ULAYA ZAJADILI UTEKELEZAJI WA MRADI WA BRIDGE - TZ](https://www.mawasiliano.go.tz/news/serikali-na-umoja-wa-ulaya-zajadili-utekelezaji-wa-mradi-wa-bridge-tz)** — Ministry of Communication and Information Technology (Tanzania), 4 December 2026
 
 Tanzania's communications ministry met the European Union and UNICEF in Dar es Salaam on the BRIDGE Tanzania project, reported on 4 December 2026. The deputy permanent secretary said the government is building one digital system for data exchange between institutions. It is also meant to help people obtain legal identity. RITA, NIDA and NECTA are among the partners.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National identity register coverage</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania government steps up oversight of religious institutions](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-government-steps-up-oversight-of-religious-institutions-11256226)** — The Citizen, 21 December 2026
+
+Tanzania's home affairs minister said on 20 December 2026 that the National Identification Authority had registered 27,968,297 people. He put this at 88.8% of adults, based on 2022 census figures.
 
 </div>
 
@@ -1716,6 +1783,22 @@ Sudan's human resources and interior ministers agreed on 21 December 2026 that a
 **[We’re bringing digital IDs in Jan to fight crime – Govt](https://diggers.news/local/2026/12/19/were-bringing-digital-ids-in-jan-to-fight-crime-govt/)** — News Diggers, 19 December 2026
 
 Zambia's Home Affairs minister told Parliament in December 2026 that his ministry aims to go digital, with national digital IDs, by January 2027. He said authorities would be able to retrieve a person's details by facial recognition.
+
+</div>
+
+</div>
+
+## Zimbabwe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National digital identity</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe eyes 2027 digital ID rollout as it builds sovereign digital infrastructure](https://www.biometricupdate.com/202612/zimbabwe-eyes-2027-digital-id-rollout-as-it-builds-sovereign-digital-infrastructure)** — Biometric Update, 23 December 2026
+
+Zimbabwe's ICT minister said on 9 December 2026 that national ID cards will become digital IDs in 2027. The rollout had been expected in 2025, and no technical specification or consent mechanism has been published.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: ZMB
 ledger_rows: 81
 not_held: 26
-record: 7ef2f4f81065
+record: 5c90bd379b7d
 ---
 
 # News, Nov – Dec 2026
@@ -766,7 +766,7 @@ KCB Group said on 22 December 2026 that it had completed the purchase of a minor
 
 **[Performance degradation affecting Zambia MTN services](https://status.pawapay.io/incidents/frs6xnb5qx56)** — pawaPay (status page), 22 December 2026
 
-pawaPay reports a short Zambia MTN mobile money disruption on 22 December 2026, resolved within the hour.
+Payment firm pawaPay reported instability in MTN Zambia's services on the morning of 22 December 2026. MTN deployed a fix and the incident was marked resolved within the hour.
 
 </div>
 
@@ -774,7 +774,7 @@ pawaPay reports a short Zambia MTN mobile money disruption on 22 December 2026, 
 
 **[Performance degradation affecting Zambia MTN services](https://status.pawapay.io/incidents/mstzxqwbc2rm)** — pawaPay (status page), 23 December 2026
 
-pawaPay reports a Zambia MTN mobile money outage on 23 December 2026, resolved after about two and a half hours.
+The payment gateway pawaPay reported an outage of MTN Zambia mobile money services from 07:02 UTC on 23 December 2026. It marked the incident resolved at 09:37.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: ZAF
 ledger_rows: 178
 not_held: 14
-record: 4f4e187b313f
+record: 153f6f63674e
 ---
 
 # News, Nov – Dec 2026
@@ -340,7 +340,7 @@ Pick n Pay took its asap! online grocery platform offline after identifying atte
 
 **[Red light flashing for data as SA breaches top 3 000 in 2026](https://www.citizen.co.za/news/south-africa/red-light-flashing-for-data-as-sa-breaches-top-3-000-in-2026/)** — The Citizen, 23 December 2026
 
-Over 3,000 breach notifications in 2026, twice last year's; financial services 1,627; Land Bank, Standard Bank probed.
+South Africa's Information Regulator says it has received more than 3,000 data breach notifications so far in 2026, double the previous year's number. Financial services account for 1,627. Land Bank and Standard Bank are under investigation.
 
 </div>
 

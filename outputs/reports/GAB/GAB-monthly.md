@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: GAB
 ledger_rows: 55
 not_held: 9
-record: c8225e941fff
+record: 68044203f280
 ---
 
 # News, Nov – Dec 2026
@@ -798,7 +798,7 @@ Under Gabon's KIMBA Connect programme, the start-up Hexa Compute signed a commer
 
 **[Oyem : la Maison des Savoirs et de l’Innovation officiellement inaugurée](https://www.gabonreview.com/oyem-la-maison-des-savoirs-et-de-linnovation-officiellement-inauguree/)** — GabonReview, 23 December 2026
 
-Oyem knowledge and innovation house opened; first campus of the Digital University of Gabon to open in the town.
+Gabon opened a House of Knowledge and Innovation in Oyem on 21 December 2026, covering science, digital skills, fabrication and entrepreneurship. It also announced that Oyem will host the first campus of the Digital University of Gabon.
 
 </div>
 
@@ -982,7 +982,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Chômage : le Gabon accélère la mise en place de son Observatoire national de l'emploi](https://www.gabonreview.com/chomage-le-gabon-accelere-la-mise-en-place-de-son-observatoire-national-de-lemploi/)** — GabonReview, 23 December 2026
 
-Vice-president chairs session to get ONEF, the jobs and training data observatory, running; timetable set.
+Gabon set a timetable on 22 December 2026 for bringing its National Employment and Training Observatory into operation. The Council of Ministers had adopted the draft decree on its statutes on 15 December.
 
 </div>
 

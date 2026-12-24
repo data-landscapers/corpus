@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: MUS
 ledger_rows: 61
 not_held: 6
-record: 80632d098467
+record: def7d71ce5f1
 ---
 
 # News, Nov – Dec 2026
@@ -232,7 +232,7 @@ Mauritius's Data Protection Commissioner said an amendment bill will go to Parli
 
 **[Mauritius National Assembly, Debate No. 37 of 2026 (unrevised), 18 December 2026: Private Notice Question on the National e-Health Project](https://mauritiusassembly.govmu.org/mauritiusassembly/index.php/download/482/2026/27574/debate-no-37-of-2026-unrevised-friday-18-december-2026.pdf)** — National Assembly of Mauritius, 18 December 2026
 
-Unrevised Hansard: minister puts e-Health spending since 2022 at Rs 557 million.
+Mauritius's health minister told the National Assembly on 18 December 2026 that his ministry has spent Rs557 million on the e-Health project since 2022. Of that, Rs273 million was transferred to UNDP, which manages the project.
 
 </div>
 
@@ -328,7 +328,7 @@ AFRINIC said on 16 December 2026 that Cloud Innovation Ltd had appealed the Supr
 
 **[Afrinic receivership suspension put on hold for now](https://www.heise.de/en/news/Afrinic-receivership-suspension-put-on-hold-for-now-11569354.html)** — heise online, 22 December 2026
 
-Cloud Innovation tells heise it has also sued over CEO appointment; receiver stays while appeal runs.
+Cloud Innovation says it has sued over AFRINIC's appointment of a chief executive, besides appealing the 14 December 2026 receivership judgment. This leaves Mike Silber's January start in doubt.
 
 </div>
 
@@ -720,7 +720,7 @@ Mauritius has pushed its national e-health rollout back to 15 March 2027 in a fo
 
 **[Santé publique : E-health : des millions dépensés, des failles de sécurité et un déploiement qui s’éternise](https://lexpress.mu/s/e-health-des-millions-depenses-des-failles-de-securite-et-un-deploiement-qui-seternise-566110)** — L'Express (Maurice), 23 December 2026
 
-Confidential audit: patient data poorly encrypted, 516 devices idle, no digital health law by September 2026.
+A confidential Mauritian audit report found that the e-Health system permits unauthorised access to patient records, L'Express reported on 23 December 2026. It also found inadequate encryption of patient data and much equipment still in stock.
 
 </div>
 

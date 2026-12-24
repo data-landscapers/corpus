@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: GIN
 ledger_rows: 44
 not_held: 2
-record: 37c6588601c1
+record: 222fe5cd92f8
 ---
 
 # News, Nov – Dec 2026
@@ -520,7 +520,7 @@ Conakry's Gbessia commune has not issued digital birth extracts since 6 October 
 
 **[Guinée : le FDSI passe au crible la base de données du Registre social unifié, près de 4,6 millions de personnes recensées](https://mediaguinee.com/2026/12/guinee-le-fdsi-passe-au-crible-la-base-de-donnees-du-registre-social-unifie-pres-de-46-millions-de-personnes-recensees/)** — Mediaguinee, 23 December 2026
 
-Evaluation covers 977,610 households and 4,624,634 people in Guinea's social registry.
+Guinea's FDSI presented a World Bank-supported evaluation of the Unified Social Registry database at a validation workshop. The registry holds 977,610 households and 4,624,634 people and was announced as online.
 
 </div>
 

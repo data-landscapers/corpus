@@ -1,10 +1,10 @@
 ---
 title: Geospatial data — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: data.geospatial
-places: DZA; AGO; BEN; BDI; CMR; CIV; COD; EGY; ETH; KEN; LBR; LBY; MLI; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SSD; TGO; TUN
-record: 219cb7b726e4
+places: DZA; AGO; BEN; BDI; CMR; CIV; COD; EGY; ETH; KEN; LBR; LBY; MDG; MLI; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SSD; TGO; TUN
+record: 4efa4493b491
 ---
 
 # News, Nov – Dec 2026
@@ -33,6 +33,8 @@ record: 219cb7b726e4
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -284,6 +286,22 @@ Liberia's agriculture minister and environment agency head told the House of Rep
 **[«العالمية للأرصاد الجوية» تعلن تركيب 5 محطات لتعزيز خدمات الطقس والإنذار المبكر في ليبيا](https://alwasat.ly/news/487680)** — Alwasat (Bawabat Al-Wasat), 7 December 2026
 
 The World Meteorological Organization announced a US$1.9 million project in Libya, funded by China's development cooperation agency. In 2027 and 2028 it is to install five automatic weather stations and 60 rain gauges. It will also build a national meteorological database and prepare an early-warning roadmap.
+
+</div>
+
+</div>
+
+## Madagascar
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Port weather-monitoring agreement (APMF and the meteorology directorate)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Coopération : Deux accords renforcent la sécurité maritime](https://www.lexpress.mg/2026/12/cooperation-deux-accords-renforcent-la.html)** — L'Express de Madagascar, 23 December 2026
+
+Madagascar's port, maritime and river agency signed two agreements on 22 December 2026. One covers information sharing with the gendarmerie; the other gives ports real-time weather data and cyclone warnings from the meteorology directorate.
 
 </div>
 

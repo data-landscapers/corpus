@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: BEN
 ledger_rows: 85
 not_held: 4
-record: 77091f4063e6
+record: 2d543afa7cee
 ---
 
 # News, Nov – Dec 2026
@@ -510,7 +510,7 @@ NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G up
 
 **[Télécom Bénin : vers une fusion entre Moov Africa et l’opérateur télécoms national](https://www.agenceecofin.com/actualites-numerique/2312-144662-telecom-benin-vers-une-fusion-entre-moov-africa-et-l-operateur-telecoms-national)** — Agence Ecofin, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
 
-Celtiis held 33.85% of mobile subscriptions at end-September 2026; wholesale business's fate unstated.
+Maroc Telecom announced an agreement with Benin for Moov Africa Benin to buy and absorb SBIN, the state operator behind the Celtiis brand. The Moroccan group would hold 61% of the combined company.
 
 </div>
 
@@ -1200,7 +1200,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Maroc Telecom annonce une alliance stratégique entre Moov Africa Bénin et SBIN](https://www.iam.ma/w/maroc-telecom-annonce-une-alliance-strat%C3%A9gique-entre-moov-africa-b%C3%A9nin-et-sbin)** — Maroc Telecom, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
 
-State operator SBIN to be bought and absorbed by Moov Africa Bénin; Maroc Telecom takes 61%.
+Maroc Telecom and the Beninese state have signed a contract for Moov Africa Bénin to acquire the state operator SBIN, with a merger to follow. Maroc Telecom would hold 61% of the combined company. The deal still needs regulatory approval.
 
 </div>
 

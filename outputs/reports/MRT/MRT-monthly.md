@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: MRT
 ledger_rows: 46
 not_held: 2
-record: 9a36b1d30ab7
+record: c63736c9801d
 ---
 
 # News, Nov – Dec 2026
@@ -196,7 +196,7 @@ Mauritania's National Assembly adopted two bills on 16 November 2026 ratifying f
 
 **[Mauritania Second Reforms for Inclusive and Sustainable Growth Development Policy Financing: Program Document](https://documents.worldbank.org/curated/en/099120226162015298/pdf/BOSIB-cbbdfb50-4200-4025-abc8-240a313662f1.pdf)** — World Bank, 2 December 2026
 
-Program document for the US$40m operation: cadastral data repository, electronic land transactions, 2028 targets.
+A World Bank programme document sets out a proposed USD 40m credit for Mauritania's second reform operation. It covers a cadastral data repository and electronic land transactions, with targets for 2028.
 
 </div>
 
@@ -204,7 +204,7 @@ Program document for the US$40m operation: cadastral data repository, electronic
 
 **[World Bank Supports Mauritania’s Reforms to Expand Jobs and Economic Opportunities](https://www.worldbank.org/en/news/press-release/2026/12/22/world-bank-supports-mauritania-s-reforms-to-expand-jobs-and-economic-opportunities)** — World Bank, 22 December 2026
 
-US$40 million second reform operation backs a national digital land registry and MSME, industry and energy rules.
+The World Bank has approved US$40 million for Mauritania's second reform support operation. Among the measures it backs is a national digital land registry to improve property identification and tax collection.
 
 </div>
 
@@ -212,7 +212,7 @@ US$40 million second reform operation backs a national digital land registry and
 
 **[La Banque mondiale approuve un financement de 40 millions de dollars pour appuyer la deuxième phase des réformes économiques](https://lequotidien.mr/la-banque-mondiale-approuve-un-financement-de-40-millions-de-dollars-pour-appuyer-la-deuxieme-phase-des-reformes-economiques/)** — Le Quotidien de Nouakchott, 23 December 2026
 
-USD 40m approved 22 December; second reform operation includes a national digital land registry.
+The World Bank approved USD 40m for the second phase of Mauritania's economic reforms. The programme provides for a national digital land registry, meant to make property easier to identify and to improve tax collection.
 
 </div>
 
@@ -226,7 +226,7 @@ USD 40m approved 22 December; second reform operation includes a national digita
 
 **[Lancement d’un atelier consacré au projet de modernisation du système de la commande publique](https://ami.mr/category/Activités-gouvernementales/article/209638-Lancement-d’un-atelier-consacré-au-projet-de-modernisation-du-système-de-la-comm)** — Agence Mauritanienne d'Information (AMI), 22 December 2026
 
-Launch workshop: national certification system, published competency assessments, digitised procedures.
+Mauritania launched a workshop on a project to modernise public procurement. The project covers a national training system, published assessments of practitioners' skills and support for oversight bodies.
 
 </div>
 
@@ -234,7 +234,7 @@ Launch workshop: national certification system, published competency assessments
 
 **[L’ARMP lance un projet de 2,11 millions de dollars pour renforcer les capacités dans les marchés publics](https://lequotidien.mr/larmp-lance-un-projet-de-211-millions-de-dollars-pour-renforcer-les-capacites-dans-les-marches-publics/)** — Le Quotidien de Nouakchott, 23 December 2026
 
-Three years; IsDB funds USD 1.77m; strategy, training and national accreditation of procurement officials.
+Mauritania's public procurement regulator launched a three-year, US$2.11 million capacity project on 22 December 2026, with US$1.77 million from the Islamic Development Bank. It covers a sustainable procurement strategy, specialist training and a national accreditation system.
 
 </div>
 
@@ -278,7 +278,7 @@ Mauritania's regulator ARE rejected appeals by Mauritel, Mattel and Chinguitel a
 
 **[L’ARE met en demeure les opérateurs mobiles (Communiqué)](https://www.cridem.org/C_Info.php?article=799627)** — Autorité de Régulation (Mauritania), communiqué via CRIDEM, 21 December 2026
 
-Mauritel, Mattel and Chinguitel given 30 days to fix voice and data quality shortfalls.
+Mauritania's regulator gave Mauritel, Mattel and Chinguitel 30 days to fix shortfalls in mobile voice and data quality. Its checks ran from 9 November to 15 December 2026 in Nouakchott, Nouadhibou and along the road between them.
 
 </div>
 
@@ -286,7 +286,7 @@ Mauritel, Mattel and Chinguitel given 30 days to fix voice and data quality shor
 
 **[سلطة التنظيم تنذر شركات الاتصالات الثلاث وتُمهلها 30 يوماً لتصحيح اختلالات الجودة](https://lequotidien.mr/ar/%d8%b3%d9%84%d8%b7%d8%a9-%d8%a7%d9%84%d8%aa%d9%86%d8%b8%d9%8a%d9%85-%d8%aa%d9%86%d8%b0%d8%b1-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%ab/)** — Le Quotidien de Nouakchott, 21 December 2026
 
-30 days to fix 2G-4G voice and data failures found in Nouakchott, Nouadhibou and the road between, or face sanctions.
+Mauritania's telecoms regulator gave Mauritel, Mattel and Chinguitel 30 days on 21 December 2026 to fix service quality failures. It may impose legal penalties if they do not comply.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: digital.localgov
 places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GIN; KEN; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; UGA
-record: 6e2f55d7a40a
+record: d4c443daa8ef
 ---
 
 # News, Nov – Dec 2026
@@ -889,6 +889,14 @@ Khartoum State's finance ministry has signed Omdurman National Bank up to Isali,
 **[North Kordofan finance ministry activates Isali electronic revenue collection](https://suna.sd/posts/ozar-almaly-bolay-shmal-krdfan-tfaal-brnamg-aysal-balshrak-maa-albnok)** — Sudan News Agency (SUNA), 14 December 2026
 
 North Kordofan's revenue agency signed with several banks on 14 December 2026 to activate the Isali electronic collection system. The state finance ministry presented it as a resumption of reforms that the war had halted.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[اللجنة الفنية لمنع التحصيل غير القانوني تلتقي جهاز تنمية وتحصيل الإيرادات بشمال كردفان](https://www.suna.sd/posts/allgn-alfny-lmnaa-althsyl-ghyr-alkanony-tltky-ghaz-tnmy-othsyl-alayradat-bshmal-krdfan)** — Sudan News Agency (SUNA), 21 December 2026
+
+North Kordofan's revenue agency began trial use of the Isali electronic collection system on 21 December 2026. It plans to use it in all locality branches from early 2027. Weak networks at remote sites are the main obstacle.
 
 </div>
 

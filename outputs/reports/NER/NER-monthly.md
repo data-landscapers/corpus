@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: NER
 ledger_rows: 27
 not_held: 1
-record: 588eb18a19cf
+record: 2635cf22625b
 ---
 
 # News, Nov – Dec 2026
@@ -138,7 +138,7 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 
 **[Communiqué final de la troisième session ordinaire du Collège des Chefs d'État de la Confédération des États du Sahel](https://aconews.net/confederation-aes-le-communique-final-de-la-troisieme-session-ordinaire-du-college-des-chefs-detat/)** — Aconews, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
 
-AES adopts Year III roadmap; welcomes validated digital and postal framework convention and free roaming.
+At their summit in Ouagadougou on 23 December 2026, the leaders of Mali, Burkina Faso and Niger welcomed free mobile roaming and draft instruments on ICT and postal cooperation. They urged ministers to speed their signature and ratification.
 
 </div>
 
@@ -174,7 +174,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Sommet de Ouagadougou : L’AES dégage 15 grandes priorités pour bâtir la fédération](https://www.linfodrome.com/international/129153-sommet-de-ouagadougou-l-aes-degage-15-grandes-priorites-pour-batir-la-federation)** — Linfodrome, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
 
-Sahel confederation summit sets 15 priorities, including ending mobile roaming fees.
+Burkina Faso, Mali and Niger adopted 15 priorities at the Alliance of Sahel States summit in Ouagadougou on 23 December 2026. They include ending mobile roaming charges between members, developing confederal media and acting against disinformation.
 
 </div>
 

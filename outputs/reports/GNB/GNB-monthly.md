@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: GNB
 ledger_rows: 13
 not_held: 2
-record: 338838e484b0
+record: 19a820184cc2
 ---
 
 # News, Nov – Dec 2026
@@ -88,7 +88,7 @@ Guinea-Bissau's justice minister put the African Union convention on cybersecuri
 
 **[Governo adopta Convenção sobre Combate à Fraude nas Telecomunicações](https://ang.gw/governo-adopta-convencao-sobre-combate-a-fraude-nas-telecomunicacoes/)** — Agencia de Noticias da Guine (ANG), 23 December 2026
 
-Council of Ministers adopts Malabo Convention and a telecom anti-fraud alliance convention.
+Guinea-Bissau's Council of Ministers adopted the African Union's Malabo Convention on cybersecurity and personal data protection on 22 December 2026. It also adopted a convention setting up an international alliance against telecom and cyber fraud.
 
 </div>
 

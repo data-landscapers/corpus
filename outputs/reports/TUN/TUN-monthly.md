@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: TUN
 ledger_rows: 81
 not_held: 4
-record: 24ac811346d8
+record: 516d0f0fc3ac
 ---
 
 # News, Nov – Dec 2026
@@ -946,7 +946,7 @@ Tunisia's order of pharmacists is to launch APOTHICARE, its official free app, o
 
 **[الرئيس المدير العام للوكالة العقارية الصناعية لـ"الصباح نيوز ": نعمل على أن تكون المناطق الصناعية ذكية ومستدامة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d8%ac%d9%87%d8%a7%d8%aa/1130022-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d9%84%d9%84%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-4/)** — Assabah News, 22 December 2026
 
-Tunisia's Industrial Land Agency plans smart zones and an online plot-acquisition platform from 2027.
+Tunisia's Industrial Land Agency says new industrial zones are to have fibre, smart lighting and surveillance cameras. An online platform for acquiring plots is due to follow from the start of 2027.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: COM
 ledger_rows: 22
 not_held: 21
-record: 482e51c2d2ae
+record: 0325596cf725
 ---
 
 # News, Nov – Dec 2026
@@ -64,7 +64,7 @@ Comoros' national digital development agency, Anaden, and UNDP launched a Digita
 
 **[Développement numérique: Said Mouniou Ahamada : « Nous avons fait le choix de faire confiance à l’expertise comorienne »](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/d%C3%A9veloppement-num%C3%A9rique-said-mouniou-ahamada-%C2%AB-nous-avons-fait-le-choix-de-faire-confiance-%C3%A0-l%E2%80%99expertise-comorienne-%C2%BB-.html)** — La Gazette des Comores, 23 December 2026
 
-ANADEN chief: government datacentre live since May 2025, home-built state email, .km modernised.
+Comoros' government datacentre now holds more than half of the administration's data, says the head of the digital agency. Local engineers also built a new state email service. The .km registry has been modernised.
 
 </div>
 
@@ -210,7 +210,7 @@ Telco Money, the operator of the MVola mobile money service in the Comoros, publ
 
 **[Permis de conduire : Les règles du jeu vont changer](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/permis-de-conduire-les-r%C3%A8gles-du-jeu-vont-changer-.html)** — La Gazette des Comores, 23 December 2026
 
-Biometric driving licences suspended since August 2024; resumption awaits authorisation of production office.
+Comoros has issued no biometric driving licences since August 2024. The roads directorate says production will resume once the office that makes them is authorised, and gave no date.
 
 </div>
 

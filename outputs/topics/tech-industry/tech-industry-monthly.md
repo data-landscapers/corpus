@@ -1,10 +1,10 @@
 ---
 title: ICT Industry — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: tech.industry
 places: DZA; BEN; BWA; CMR; CPV; CIV; COD; EGY; GNQ; SWZ; ETH; GMB; GIN; KEN; MDG; MAR; NAM; NGA; RWA; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
-record: 8c85387b7b54
+record: 5644869ff35c
 ---
 
 # News, Nov – Dec 2026
@@ -106,6 +106,22 @@ The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce pr
 Benin's 2027 finance law allows access to foreign digital platforms to be suspended over unsettled taxes. Platforms have 30 days from formal notice to comply. From 1 January 2027, operators are also liable for VAT on non-resident services.
 
 </div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Moov Africa Bénin acquisition of and merger with SBIN (Celtiis)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maroc Telecom annonce une alliance stratégique entre Moov Africa Bénin et SBIN](https://www.iam.ma/w/maroc-telecom-annonce-une-alliance-strat%C3%A9gique-entre-moov-africa-b%C3%A9nin-et-sbin)** — Maroc Telecom, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+Maroc Telecom and the Beninese state have signed a contract for Moov Africa Bénin to acquire the state operator SBIN, with a merger to follow. Maroc Telecom would hold 61% of the combined company. The deal still needs regulatory approval.
+
+</div>
+
 
 </div>
 
@@ -517,6 +533,50 @@ Yas Group has signed Whale Cloud to modernise its operations and business suppor
 **[Présentation du projet de budget sectoriel 2027 du ministère de l’Intelligence artificielle, de la Transformation numérique et de la Réforme de l’administration devant la Chambre des conseillers](https://mmsp.gov.ma/fr/actualites/pr%C3%A9sentation-du-projet-de-budget-sectoriel-2027-du-minist%C3%A8re-de-l%E2%80%99intelligence-artificielle-de-la-transformation-num%C3%A9rique-et-de-la-r%C3%A9forme-de-l%E2%80%99administration-devant-la-chambre-des-conseillers)** — Ministère de l'Intelligence artificielle, de la Transformation numérique et de la Réforme de l'Administration, 24 November 2026
 
 On 24 November 2026, Morocco's AI and digital ministry presented its 2027 budget to the House of Councillors. Its 2027 plans include open-source national language models, more Jazari institutes and a 'Cloud First' policy. It put 2025 offshoring export receipts at MAD 27.08 billion, with 167,000 jobs.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maroc Telecom acquisition of Benin's state operator SBIN</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maroc Telecom annonce une alliance stratégique entre Moov Africa Bénin et SBIN](https://www.iam.ma/w/maroc-telecom-annonce-une-alliance-strat%C3%A9gique-entre-moov-africa-b%C3%A9nin-et-sbin)** — Maroc Telecom, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+Maroc Telecom and the Beninese state have signed a contract for Moov Africa Bénin to acquire the state operator SBIN, with a merger to follow. Maroc Telecom would hold 61% of the combined company. The deal still needs regulatory approval.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécom Bénin : vers une fusion entre Moov Africa et l’opérateur télécoms national](https://www.agenceecofin.com/actualites-numerique/2312-144662-telecom-benin-vers-une-fusion-entre-moov-africa-et-l-operateur-telecoms-national)** — Agence Ecofin, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+Maroc Telecom announced an agreement with Benin for Moov Africa Benin to buy and absorb SBIN, the state operator behind the Celtiis brand. The Moroccan group would hold 61% of the combined company.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maroc Telecom acquisition of Dataprotect</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maroc Telecom renforce ses ambitions technologiques avec l'acquisition de Dataprotect, acteur de référence de la cybersécurité au Maroc](https://www.iam.ma/w/maroc-telecom-renforce-ses-ambitions-technologiques-avec-l-acquisition-de-dataprotect-acteur-de-r%C3%A9f%C3%A9rence-de-la-cybers%C3%A9curit%C3%A9-au-maroc-1)** — Maroc Telecom, 22 December 2026
+
+Maroc Telecom has signed to acquire Dataprotect, a Moroccan cybersecurity firm, taking 75% at completion and the rest over five years. The price was not disclosed, and the competition council must approve the deal.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[اتصالات المغرب تستحوذ على "داتابروتيكت" المتخصصة في الأمن السيبراني](https://www.hespress.com/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%aa%d8%b3%d8%aa%d8%ad%d9%88%d8%b0-%d8%b9%d9%84%d9%89-%d8%af%d8%a7%d8%aa%d8%a7%d8%a8%d8%b1%d9%88%d8%aa%d9%8a%d9%83-1860263.html)** — Hespress, 23 December 2026
+
+Maroc Telecom signed to buy all of Dataprotect, a Moroccan cybersecurity firm, taking 75% at completion and the rest over five years. No price was disclosed. The deal still needs approval, including from the Competition Council.
 
 </div>
 

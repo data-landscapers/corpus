@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: CPV
 ledger_rows: 37
 not_held: 19
-record: 03271c24761b
+record: 9aaea241fa7b
 ---
 
 # News, Nov – Dec 2026
@@ -566,7 +566,7 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 
 **[Innova3 project connects Canary Islands and West African businesses with €2.64 million](https://lavozcanaria.com/en/gran-canaria/santa-cruz-de-tenerife/innova3-project-connects-canary-islands-and-west-african-businesses-with-264-million)** — La Voz Canaria, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-EUR 2.64m, 42-month Interreg MAC project; seed projects in Cape Verde, Gambia, Senegal; AI tender platform.
+The Innova3 project, led by Proexca, held its launch meeting on 17 December 2026. It has €2.64 million over 42 months and plans pilot projects in Cape Verde, Gambia and Senegal, plus an AI platform for finding tenders.
 
 </div>
 

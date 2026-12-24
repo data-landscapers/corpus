@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: MLI
 ledger_rows: 51
 not_held: 1
-record: 5c5b33780f26
+record: 75c53522aa87
 ---
 
 # News, Nov – Dec 2026
@@ -164,7 +164,7 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 
 **[Communiqué final de la troisième session ordinaire du Collège des Chefs d'État de la Confédération des États du Sahel](https://aconews.net/confederation-aes-le-communique-final-de-la-troisieme-session-ordinaire-du-college-des-chefs-detat/)** — Aconews, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
 
-AES adopts Year III roadmap; welcomes validated digital and postal framework convention and free roaming.
+At their summit in Ouagadougou on 23 December 2026, the leaders of Mali, Burkina Faso and Niger welcomed free mobile roaming and draft instruments on ICT and postal cooperation. They urged ministers to speed their signature and ratification.
 
 </div>
 
@@ -186,7 +186,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Sommet de Ouagadougou : L’AES dégage 15 grandes priorités pour bâtir la fédération](https://www.linfodrome.com/international/129153-sommet-de-ouagadougou-l-aes-degage-15-grandes-priorites-pour-batir-la-federation)** — Linfodrome, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
 
-Sahel confederation summit sets 15 priorities, including ending mobile roaming fees.
+Burkina Faso, Mali and Niger adopted 15 priorities at the Alliance of Sahel States summit in Ouagadougou on 23 December 2026. They include ending mobile roaming charges between members, developing confederal media and acting against disinformation.
 
 </div>
 
@@ -600,7 +600,7 @@ Mali's Justice Minister said on 14 December 2026 that digital delivery of crimin
 
 **[Cenou: Des résultats encourageants](https://lessor.ml/posts/cenou-des-resultats-encourageants-6b2903bf44a74)** — L'Essor, 21 December 2026
 
-Sigou system automates student services; 2027-2031 plan makes digitalisation a strategic axis.
+Mali's university welfare centre, Cenou, is automating its procedures through an integrated management system. Its 2027–2031 strategic plan, presented to the board in December 2026, makes modernisation and digitalisation one of four priorities.
 
 </div>
 
@@ -614,7 +614,7 @@ Sigou system automates student services; 2027-2031 plan makes digitalisation a s
 
 **[Canam : Vers l’opérationnalisation de la couverture maladie universelle](https://lessor.ml/posts/canam-vers-loperationnalisation-de-la-couverture-maladie-universelle-6b2b99006d114)** — L'Essor, 23 December 2026
 
-2027 programme envisages 304 biometric kits, digital contribution payment and a new data centre.
+Mali's health insurance fund has a 2027 draft budget of more than FCFA 132.749 billion. It plans 304 biometric kits and digital payment of contributions. A data centre at the new headquarters is also listed.
 
 </div>
 

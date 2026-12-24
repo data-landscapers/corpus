@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: dpi.mis
 places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 71915d4a248f
+record: d22d0836c381
 ---
 
 # News, Nov – Dec 2026
@@ -1135,6 +1135,20 @@ Libya's Government of National Unity health ministry launched a platform on 20 D
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National track-and-trace system for medicines and medical products</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الغوج يبحث إطلاق منظومة وطنية لتتبع الأدوية](https://alwasat.ly/news/489286)** — Alwasat (Bawabat Al-Wasat), 22 December 2026
+
+Libya's health minister discussed a national system for tracking medicines and medical products on 21 December 2026. The recommendations are to be redrafted before adoption.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -1233,6 +1247,34 @@ Mali's Justice Minister said on 14 December 2026 that digital delivery of crimin
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SIGOU student welfare management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cenou: Des résultats encourageants](https://lessor.ml/posts/cenou-des-resultats-encourageants-6b2903bf44a74)** — L'Essor, 21 December 2026
+
+Mali's university welfare centre, Cenou, is automating its procedures through an integrated management system. Its 2027–2031 strategic plan, presented to the board in December 2026, makes modernisation and digitalisation one of four priorities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Universal health insurance scheme administration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Canam : Vers l’opérationnalisation de la couverture maladie universelle](https://lessor.ml/posts/canam-vers-loperationnalisation-de-la-couverture-maladie-universelle-6b2b99006d114)** — L'Essor, 23 December 2026
+
+Mali's health insurance fund has a 2027 draft budget of more than FCFA 132.749 billion. It plans 304 biometric kits and digital payment of contributions. A data centre at the new headquarters is also listed.
+
+</div>
+
+</div>
+
 ## Mauritania
 
 <div class="monthly-story" markdown="1">
@@ -1262,6 +1304,7 @@ Mauritania's education ministry opened a workshop in Tekant on 11 November 2026.
 </div>
 
 </div>
+
 
 <div class="monthly-story" markdown="1">
 
@@ -1361,11 +1404,20 @@ Mauritius's health minister told the National Assembly on 18 December 2026 that 
 
 <p class="monthly-story__name">E-Health electronic medical record</p>
 
+
 <div class="bulletin-item" markdown="1">
 
 **[E-Health : le déploiement national repoussé à mars 2027](https://lexpress.mu/s/e-health-le-deploiement-national-repousse-a-mars-2027-565980)** — L'Express (Maurice), 19 December 2026
 
 Mauritius has pushed its national e-health rollout back to 15 March 2027 in a fourth contract extension. The health minister told the National Assembly on 18 December 2026 that 46 of about 150 facilities are equipped.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Santé publique : E-health : des millions dépensés, des failles de sécurité et un déploiement qui s’éternise](https://lexpress.mu/s/e-health-des-millions-depenses-des-failles-de-securite-et-un-deploiement-qui-seternise-566110)** — L'Express (Maurice), 23 December 2026
+
+A confidential Mauritian audit report found that the e-Health system permits unauthorised access to patient records, L'Express reported on 23 December 2026. It also found inadequate encryption of patient data and much equipment still in stock.
 
 </div>
 
@@ -1443,6 +1495,20 @@ A union of artisanal fishing boat owners in Essaouira has protested against a ne
 **["منظومة رقمية" ترصد نقص الأدوية](https://www.hespress.com/%d9%85%d9%86%d8%b8%d9%88%d9%85%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%aa%d8%b1%d8%b5%d8%af-%d9%86%d9%82%d8%b5-%d8%a7%d9%84%d8%a3%d8%af%d9%88%d9%8a%d8%a9-1853498.html)** — Hespress, 10 December 2026
 
 Morocco's medicines agency is moving towards a digital early-warning system for drug shortages. CDG Incept has put out a tender for a 12-week advisory mission to digitise the national medicines observatory, as reported on 10 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Football federation coach-training platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الجامعة تفرض الرقمنة في تكوين المدربين](https://assabah.ma/972561.html)** — Assabah, 22 December 2026
+
+Morocco's football federation has launched a digital platform to manage coach training. It covers the process from enrolment to diplomas secured with QR codes.
 
 </div>
 
@@ -1975,6 +2041,20 @@ Sudan's Gedaref State has begun moving epidemic reporting from paper to an elect
 **[التربية تدشن ورشة تطوير نظام المعلومات التربوية بالتعاون مع اليونسكو](https://www.suna.sd/posts/altrby-tdshn-orsh-ttoyr-ntham-almaalomat-altrboy-baltaaaon-maa-alyonsko)** — Sudan News Agency (SUNA), 16 December 2026
 
 Sudan's education ministry and UNESCO opened a workshop on 16 December 2026 to redevelop the education management information system. A roadmap is due by 20 January 2027. The system is meant to be running in Red Sea, Gezira and Khartoum states by the end of 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National blood transfusion service digital system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الصحة يتسلم الوثيقة الختامية لملتقى مديري نقل الدم](https://www.suna.sd/posts/ozyr-alsh-astklal-khdmat-nkl-aldm-balolayat-khto-asasy-lttoyr-alktaaa)** — Sudan News Agency (SUNA), 21 December 2026
+
+Sudan's health minister wants one digital system for the national blood transfusion service. Work would start with a full inventory of needs and data. He was receiving recommendations from blood transfusion directors.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 9b8a8b912e84
+record: 715486b80381
 ---
 
 # News, Nov – Dec 2026
@@ -353,6 +353,34 @@ Angola's housing fund is moving instalments on state-allocated homes to direct d
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Complaints to the financial system, central bank ranking</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BNA ‘culpa’ ataque cibernético à Unitel pelo aumento expressivo das reclamações no sistema financeiro](https://valoreconomico.co.ao/artigo/bna-culpa-ataque-cibernetico-a-unitel-pelo-aumento-expressivo-das-reclamacoes-no-sistema-financeiro)** — Valor Económico, 23 December 2026
+
+Angola's central bank links a surge in financial complaints mainly to July's cyberattack on Unitel. Complaints reached 24,156 in the third quarter. That was 55% more than in the second.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public warnings on unauthorised financial activity</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BNA alerta sobre 32 aplicações ilegais de crédito e esquema de fraude com a marca Bantu Bet](https://www.novojornal.co.ao/sociedade/detalhe/bna-alerta-sobre-32-aplicacoes-ilegais-de-credito-e-esquema-de-fraude-com-a-marca-bantu-bet-76834.html)** — Novo Jornal, 23 December 2026
+
+Angola's central bank has warned the public against 32 lending apps and platforms operating without a licence. It also named a network which it says misuses the Bantu Bet betting brand.
+
+</div>
+
+</div>
+
 ## Benin
 
 <div class="monthly-story" markdown="1">
@@ -523,6 +551,20 @@ West Africa's central bank reported on its instant payment platform, PI-SPI, in 
 **[Ministère de l'Economie et des Finances : 3 717,92 milliards F CFA mobilisés au 30 novembre 2026](https://www.sidwaya.info/2026/12/16/ministere-de-leconomie-et-des-finances-3-71792-milliards-f-cfa-mobilises-au-30-novembre-2026/)** — Sidwaya, 16 December 2026
 
 Burkina Faso's finance ministry held a sector council session on 16 December 2026, themed on certified electronic invoicing. The minister reported 3,717.92 billion F CFA of own resources mobilised to 30 November. That is 102.18% of the annual forecast. He also reported a pilot production of Treasury prepaid and debit cards.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange Money compensation for phone-malware fraud victims</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina : Orange Money annonce une compensation pour les clients victimes de fraudes sur mobile](https://lefaso.net/Burkina-Orange-Money-annonce-une-compensation-pour-les-clients-victimes-de)** — leFaso.net, 22 December 2026
+
+Orange Money Burkina Faso is offering customers defrauded through phone malware a goodwill payment equal to their losses. Those eligible must meet three conditions, including reporting the fraud to the company and filing a police complaint.
 
 </div>
 
@@ -705,6 +747,92 @@ Smobilpay reported unstable MTN cash-in and deposit services in Cameroon from 15
 **[Performance Degradation of Orange Services](https://smobilpay.statuspage.io/incidents/fgld9wz6xydb)** — Smobilpay (status page), 21 December 2026
 
 Smobilpay reported unstable Orange services in Cameroon from 11:15 UTC on 21 December 2026. It marked the incident resolved at 13:10 UTC.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Perfomance degradataion of Orange  money services](https://smobilpay.statuspage.io/incidents/d61b3l33l74b)** — Smobilpay (status page), 22 December 2026
+
+Smobilpay reported unstable Orange Money services in Cameroon on 22 December 2026. The incident ran from 10:49 to 13:56 UTC.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Cameroon MTN services](https://status.pawapay.io/incidents/8w443kyzxg0r)** — pawaPay (status page), 22 December 2026
+
+Payment firm pawaPay reported an outage of MTN services in Cameroon from 23:53 UTC on 21 December 2026. A fix was deployed and the incident was resolved by 02:10 UTC on 22 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Cameroon Orange Remittance services](https://status.pawapay.io/incidents/cbfwhyxs3z8c)** — pawaPay (status page), 22 December 2026
+
+Gateway provider pawaPay reported disruption to Orange Cameroon remittances from 12 December 2026. The service was still out on 15 December, and the incident was posted as resolved on 22 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Cameroon Orange services](https://status.pawapay.io/incidents/z5jtqpn9vdrb)** — pawaPay (status page), 23 December 2026
+
+Payment gateway pawaPay reported degraded Orange services in Cameroon on the evening of 23 December 2026. The incident ran from 20:26 to 21:16 UTC, and no cause was given.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Cameroon Orange services](https://status.pawapay.io/incidents/ynyh6jw22kd6)** — pawaPay (status page), 23 December 2026
+
+Payment firm pawaPay reported an outage of Orange services in Cameroon at 11:55 UTC on 23 December 2026. The notice reported no resolution.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Cameroon Orange services](https://status.pawapay.io/incidents/52p543m44lk3)** — pawaPay (status page), 23 December 2026
+
+Orange deposits and payouts in Cameroon through pawaPay were unstable from the evening of 22 December 2026. The gateway marked the incident resolved at 04:36 UTC the next day.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance Degradation Affecting Orange Money Services](https://smobilpay.statuspage.io/incidents/4k6g3wr48jw3)** — Smobilpay (status page), 23 December 2026
+
+Smobilpay reported unstable Orange Money services in Cameroon overnight, from 19:49 UTC on 22 December 2026. It marked the fault resolved at 06:58 the next morning.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance Degradation of Orange Cashin/Depot Services](https://smobilpay.statuspage.io/incidents/67fpfph80qzs)** — Smobilpay (status page), 23 December 2026
+
+Smobilpay reported unstable Orange cash-in and deposit services in Cameroon on 23 December 2026. The incident ran from 12:41 to 16:15 UTC, when it was marked resolved.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation of Orange Money Disbursement](https://smobilpay.statuspage.io/incidents/k9hrkfl620jx)** — Smobilpay (status page), 23 December 2026
+
+Payment gateway Smobilpay reported unstable Orange Money disbursements in Cameroon on 23 December 2026. It logged the fault at 09:03 UTC and marked it resolved at 09:46.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Toupesu digital savings-group (tontine) platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Avec Toupesu, le Camerounais Maximilien Saffou Monkam numérise les tontines](https://www.wearetech.africa/fr/fils/tech-stars/avec-toupesu-le-camerounais-maximilien-saffou-monkam-numerise-les-tontines)** — wearetech.africa, 23 December 2026
+
+A profile describes Toupesu, a Cameroonian fintech founded in 2018 that runs tontines, or rotating savings groups, online. Its platform automates contributions and payouts and lets members follow their group's transactions.
 
 </div>
 
@@ -991,6 +1119,20 @@ Economics journalist Fiacre Kakpo argues that removing mobile money taxes does n
 **[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
 Croissance Afrique examines Senegal's switch from levies on mobile money transactions to a charge of 8% to 10% on operators' turnover. It asks how this fits with central bank rules requiring free small transfers across networks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Green-Pay merchant payment platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[En Côte d’Ivoire, Anouar Traboulsi développe une solution unique de paiement électronique](https://www.wearetech.africa/fr/fils/tech-stars/en-cote-d-ivoire-anouar-traboulsi-developpe-une-solution-unique-de-paiement-electronique)** — wearetech.africa, 23 December 2026
+
+WeAreTech profiles Anouar Traboulsi, who co-founded the Abidjan fintech Green-Pay in 2019. Its terminals and app let merchants accept bank cards and mobile money through one system, and also handle utility bills and money transfers.
 
 </div>
 
@@ -2268,6 +2410,20 @@ A Harare company director has been charged with laundering US$1,366,700 from an 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">M-Pesa service disruptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Lesotho M-Pesa services](https://status.pawapay.io/incidents/sgg7ygkp2tpt)** — pawaPay (status page), 23 December 2026
+
+The payment gateway pawaPay reported an outage of M-Pesa services in Lesotho on 23 December 2026. It began at 04:47 UTC and was resolved at 07:40.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -2453,6 +2609,20 @@ Libyana and Oil Libya signed a memorandum on 19 December 2026 to let drivers pay
 **[Berniq Airways signs strategic partnership with VISA card services to advance global digital payments services](https://libyaherald.com/2026/12/berniq-airways-signs-strategic-partnership-with-visa-card-services-to-advance-global-digital-payments-services/)** — Libya Herald, 21 December 2026
 
 Berniq Airways, a private carrier based in Benghazi, announced a partnership with Visa on digital payments on 21 December 2026. No terms or launch dates were published.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Masarat palm payment service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Masarat Fintech Expands Palm Payment Service to 2.5 Million Customers](https://libyaherald.com/2026/12/masarat-fintechs-contactless-palm-payment-within-reach-of-more-than-25-million-libyan-bank-customers/)** — Libya Herald, 23 December 2026
+
+Masarat FinTech says more than 2.5 million Libyan bank customers can now use its contactless palm payment. The announcement was made on 23 December 2026.
 
 </div>
 
@@ -3350,6 +3520,20 @@ Paystack is piloting a wallet for employees who spend their employer's money. Ch
 **[From currencies to fundraising: Joshua Afolabi centralises business finance](https://www.wearetech.africa/fr/fils/tech-stars/des-devises-aux-levees-de-fonds-joshua-afolabi-centralise-la-finance-des-entreprises)** — wearetech.africa, 21 December 2026
 
 WeAreTech profiled Joshua Afolabi, the Nigerian founder of Bullion Banking, set up in 2024. The fintech offers businesses dollar and local currency accounts, payments, expense cards and a single view of their cash.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ledig onchain foreign-exchange hedging protocol</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria: crypto start-up Ledig secures funding for its offering](https://www.wearetech.africa/fr/fils/breves/breves-simple/nigeria-la-start-up-de-cryptomonnaies-ledig-obtient-un-financement-pour-son-offre)** — wearetech.africa, 23 December 2026
+
+Ledig Technologies has closed a pre-seed funding round, with neither the amount nor the investors disclosed. The money will go to a blockchain protocol for hedging currency risk, starting with the cNGN-USDT pair.
 
 </div>
 
@@ -4279,6 +4463,22 @@ pawaPay reported an outage of Yas and Vodacom services in Tanzania from 14:45 UT
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Yas & Vodacom services](https://status.pawapay.io/incidents/tqswdd1vjjnm)** — pawaPay (status page), 23 December 2026
+
+Payment firm pawaPay reported an outage of Yas and Vodacom services in Tanzania at 15:18 UTC on 23 December 2026. Its notice said the fault was under investigation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Yas and Vodacom services](https://status.pawapay.io/incidents/xkb5td554tx9)** — pawaPay (status page), 23 December 2026
+
+pawaPay reported instability on Tanzania's Yas and Vodacom mobile money services from 22 December 2026. It marked the incident resolved early on 23 December.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -4304,6 +4504,20 @@ Tanzania's land transport regulator, LATRA, said some online bus ticketing provi
 **[Kadi za mwendokasi zarejea, wananchi walalamikia bei](https://www.mwananchi.co.tz/mw/habari/biashara/kadi-za-mwendokasi-zarejea-wananchi-walalamikia-bei-11257212)** — Mwananchi, 21 December 2026
 
 Fare cards for Dar es Salaam's rapid transit buses are on sale again at TSh10,000, up from TSh1,000. Buyers now need a national ID. Mwananchi reported public complaints about the price on 21 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mandatory electronic payments order</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tourism operators urged to prepare for cashless payments](https://www.thecitizen.co.tz/tanzania/news/national/tourism-operators-urged-to-prepare-for-cashless-payments-11258970)** — The Citizen, 23 December 2026
+
+Tanzania's revenue authority says every tourism transaction must be cashless from 1 January 2027. Tour operators point to patchy connectivity in national parks and want foreign visitors to be allowed limited use of cash.
 
 </div>
 
@@ -4814,6 +5028,28 @@ Zambia's National Road Fund Agency plans contactless E-Tag payment at all toll g
 **[KCB Group Completes Minority Stake Acquisition in Pesapal](https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/)** — Tech Africa News, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
 KCB Group said on 22 December 2026 that it had completed the purchase of a minority stake in Pesapal, after regulatory approvals. No price was stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN mobile-money service disruptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Zambia MTN services](https://status.pawapay.io/incidents/frs6xnb5qx56)** — pawaPay (status page), 22 December 2026
+
+Payment firm pawaPay reported instability in MTN Zambia's services on the morning of 22 December 2026. MTN deployed a fix and the incident was marked resolved within the hour.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Zambia MTN services](https://status.pawapay.io/incidents/mstzxqwbc2rm)** — pawaPay (status page), 23 December 2026
+
+The payment gateway pawaPay reported an outage of MTN Zambia mobile money services from 07:02 UTC on 23 December 2026. It marked the incident resolved at 09:37.
 
 </div>
 

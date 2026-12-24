@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: data.statistics
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: 2c7cf6d49d42
+record: 2bd101cf19d5
 ---
 
 # News, Nov – Dec 2026
@@ -519,6 +519,21 @@ Ethiopia's state broadcaster published a commentary in Amharic. It follows a sta
 **[SNDS 2026-2030 : Deuxième mission de l'expert international Alain Brilleau à l'INSTAT Gabon](https://new.instatgabon.org/fr/actualite/snds-2026-2030-deuxieme-mission-de-l-expert-international-alain-brilleau-a-l-instat-gabon)** — INSTAT Gabon, 1 November 2026
 
 International expert Alain Brilleau held a second mission at Gabon's statistics institute in Libreville from 1 to 13 November 2026. It prepares three documents: an evaluation of the 2023-2025 strategy, a diagnosis of the national statistical system, and strategic orientations for 2026-2030. The work falls under the World Bank-financed regional statistics project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Employment and Training Observatory (ONEF)</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Chômage : le Gabon accélère la mise en place de son Observatoire national de l'emploi](https://www.gabonreview.com/chomage-le-gabon-accelere-la-mise-en-place-de-son-observatoire-national-de-lemploi/)** — GabonReview, 23 December 2026
+
+Gabon set a timetable on 22 December 2026 for bringing its National Employment and Training Observatory into operation. The Council of Ministers had adopted the draft decree on its statutes on 15 December.
 
 </div>
 

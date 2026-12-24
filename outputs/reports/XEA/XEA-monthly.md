@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: XEA
 ledger_rows: 45
 not_held: 0
-record: 65ec739216dc
+record: e5789639a649
 ---
 
 # News, Nov – Dec 2026
@@ -616,7 +616,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Can IGAD’s Cyber Pillar Deliver? Assessing the 2026–2030 P/CVE Strategy’s Approach to Online Violent Extremism](https://gnet-research.org/2026/12/23/can-igads-cyber-pillar-deliver-assessing-the-2026-2030-p-cve-strategys-approach-to-online-violent-extremism/)** — Global Network on Extremism and Technology (GNET), 23 December 2026
 
-Brenda Mwale: IGAD 2026-2030 strategy leaves radicalisation and extremist content undefined for AI monitoring.
+Writing for GNET, Brenda Mwale assesses the cyber pillar in IGAD's 2026–2030 strategy against violent extremism. She finds that it leaves radicalisation and extremist content undefined for AI monitoring.
 
 </div>
 

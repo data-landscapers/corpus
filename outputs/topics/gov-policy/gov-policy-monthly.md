@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: gov.policy
 places: DZA; AGO; BEN; BWA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 2178d1affaaa
+record: 95dfd2ada431
 ---
 
 # News, Nov – Dec 2026
@@ -455,6 +455,20 @@ UNDP is recruiting a Congolese consultant on digital infrastructure, data and AI
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sectoral digital economy policy 2026-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inclusion numérique des femmes : un moteur de transformation économique, de cohésion sociale et de souveraineté nationale](http://www.adiac-congo.com/node/172915)** — Les Depeches de Brazzaville, 23 December 2026
+
+DR Congo's digital economy minister said a roadmap to 2030 for the sector's policy is being drawn up. He asked Renafin, a new women's digital inclusion network, to contribute data and recommendations.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -496,6 +510,14 @@ Egypt's ICT ministry has set aside USD 440,000 for a consultant to draft a natio
 **[منتدى مصر 2026 يستهدف رفع الخدمات الحكومية على منصة مصر الرقمية إلى 300 خدمة](https://www.youm7.com/story/2026/11/20/%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D9%85%D8%B5%D8%B1-2026-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%B5%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/7625919)** — Youm7, 20 November 2026
 
 Youm7 reported on 20 November 2026 a plan to raise Digital Egypt from 250 to 300 government services before 30 June 2027. It is costed at about EGP 4.2 billion. The communications ministry and other bodies are to choose services to digitise and link their databases.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الاتصالات: تنفيذ 5.5 مليون خط ألياف ضوئية](https://www.youm7.com/story/2026/12/22/وزير-الاتصالات-تنفيذ-5-5-مليون-خط-ألياف-ضوئية/7664954)** — Youm7, 22 December 2026
+
+Egypt's ICT minister reported about 5.5 million fibre lines and 38,000 mobile towers. He set a target of 300 digital government services by June 2027 and 400 by 2030.
 
 </div>
 
@@ -1357,6 +1379,30 @@ Senegal's ICT business grouping RESTIC called in November 2026 for an urgent rev
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National Digital and AI Strategy 2026-2031</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2027 Budget: Estimates of Revenue and Expenditure for the Fiscal Year Ending 31st December 2027, Part 1](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-1-ESTIMATES-OF-REVENUE-AND-EXPENDITURE-FOR-THE-FISCAL-YEAR-ENDING-31ST-DECEMBER-2027.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, 1 November 2026
+
+Seychelles' 2027 budget estimates propose SCR 186.4 million for the Department of Information Communications Technology. Its programme priorities include more public services online, stronger cyber defences and implementing a National Digital and AI Strategic Plan for 2027–2031.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Seychelles launches five-year roadmap to drive ‘Smart Island Nation’ vision](https://www.nation.sc/articles/33668/seychelles-launches-five-year-roadmap-to-drive-smart-island-nation-vision)** — Seychelles Nation, 19 December 2026
+
+Seychelles launched its Digital and Artificial Intelligence Strategy 2026-2031 in the week to 19 December 2026. The five-year roadmap was prepared with the World Bank Group.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">ICT department Strategic Plan, named as the national e-government strategy</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1364,20 +1410,6 @@ Senegal's ICT business grouping RESTIC called in November 2026 for an urgent rev
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Digital and AI Strategy 2026-2031</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Seychelles launches five-year roadmap to drive ‘Smart Island Nation’ vision](https://www.nation.sc/articles/33668/seychelles-launches-five-year-roadmap-to-drive-smart-island-nation-vision)** — Seychelles Nation, 19 December 2026
-
-Seychelles launched its Digital and Artificial Intelligence Strategy 2026-2031 in the week to 19 December 2026. The five-year roadmap was prepared with the World Bank Group.
 
 </div>
 
@@ -1536,6 +1568,22 @@ South Sudan is developing a National Emergency Telecommunication Plan with suppo
 **[Private Sector Engagement Strategy Sudan](https://www.undp.org/sites/g/files/zskgke326/files/2026-11/undp_private_sector_report.pdf)** — UNDP, 1 November 2026
 
 UNDP published a private sector engagement strategy for Sudan covering 2026 to 2028. It treats small businesses, farmers, traders and diaspora-linked firms as central to recovery from the conflict that began in April 2023. Its entry points are access to finance, renewable energy for productive use, skills training, joint public and private action, and diaspora investment.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central Bank of Sudan monetary and financing policy for 2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[بنك السودان المركزي يناقش مسودة سياساته النقدية والتمويلية للعام 2027م ،مع مديري البنوك والمؤسسات المالية](https://www.suna.sd/posts/bnk-alsodan-almrkzy-ynaksh-msod-syasath-alnkdy-oaltmoyly-llaaam-2027m-maa-mdyry-albnok-oalmossat-almaly)** — Sudan News Agency (SUNA), 23 December 2026
+
+The Central Bank of Sudan has discussed its draft monetary and financing policy for 2027 with banks and exchange firms. Financial inclusion, digital transformation and cybersecurity are among its main features. The draft still awaits approval.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: MOZ
 ledger_rows: 88
 not_held: 13
-record: 0be3916ca80e
+record: 4094e707d177
 ---
 
 # News, Nov – Dec 2026
@@ -290,7 +290,7 @@ Mozambique's Assembly gave final approval on 15 December 2026 to a telecom law t
 
 **[Conselho Consultivo do INTIC destaca avanços na regulação e desenvolvimento digital](https://intic.gov.mz/conselho-consultivo-do-intic-destaca-avancos-na-regulacao-e-desenvolvimento-digital/)** — INTIC, 23 December 2026
 
-2026 review: 42 platform licences, 10 data centres, 61 institutions inspected, 82% of indicators met.
+Mozambique's ICT regulator, INTIC, used its 2026 year-end review to report on its work. It had registered 168 intermediary service and platform providers and licensed 42. It had also licensed 10 data centres and 11 cloud providers.
 
 </div>
 
@@ -298,7 +298,7 @@ Mozambique's Assembly gave final approval on 15 December 2026 to a telecom law t
 
 **[Moçambique lança Sistema de Certificação Digital e Serviço de Assinaturas Electrónicas](https://intic.gov.mz/mocambique-lanca-sistema-de-certificacao-digital-e-servico-de-assinaturas-electronicas/)** — INTIC, 23 December 2026
 
-Minister ties launch to digital sovereignty and next names second-level certification authorities.
+Mozambique launched a digital certification system and an electronic signature service in Maputo on 22 December 2026. More than 41 entities have signed up, and over 7,000 electronic signatures have been made.
 
 </div>
 
@@ -1558,7 +1558,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Mozambique: Movitel improves transparency in mobile service package usage](https://clubofmozambique.com/news/mozambique-movitel-improves-transparency-in-mobile-service-package-usage/)** — Club of Mozambique, 22 December 2026
 
-Automatic renewal switched off 15 December for affected users after data-depletion and unauthorised-charge complaints.
+Movitel in Mozambique switched off automatic package renewal for affected customers on 15 December 2026. This followed complaints about fast data use, high prices and charges for subscriptions that customers had not authorised.
 
 </div>
 

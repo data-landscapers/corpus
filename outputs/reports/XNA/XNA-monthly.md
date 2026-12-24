@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: XNA
 ledger_rows: 15
 not_held: 0
-record: 34023546285e
+record: 0855742e063f
 ---
 
 # News, Nov – Dec 2026
@@ -160,7 +160,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Saudi Arabia Hosts 12th Meeting of Arab Digital Government Leaders to Boost Integration](https://spa.gov.sa/en/N2763008)** — Saudi Press Agency, 23 December 2026
 
-Arab digital government heads meet for 12th time, hosted by Saudi Arabia with ESCWA; AI and shared services.
+Saudi Arabia hosted the 12th meeting of Arab digital government directors online on 22 December 2026, with the UN commission for Western Asia. Delegates discussed joint projects, artificial intelligence, training and possible shared digital services.
 
 </div>
 
@@ -280,7 +280,7 @@ The EU's ambassador to Tunisia stressed the value of e-commerce for small firms.
 
 **[ESCWA advances digital inclusion in the Arab region in the age of AI](https://www.unescwa.org/news/escwa-advances-digital-inclusion-arab-region-age-ai)** — UN ESCWA, 23 December 2026
 
-ESCWA offers a digital inclusion policy template; about 148 million Arabs, around 30%, still offline.
+ESCWA presented a template for national digital inclusion policies in the Arab region at an online event on 15 and 16 December 2026. It said about 148 million people there, around 30%, were still offline.
 
 </div>
 

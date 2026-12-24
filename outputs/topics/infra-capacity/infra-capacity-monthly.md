@@ -1,10 +1,10 @@
 ---
 title: Technical Capacity — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: infra.capacity
 places: BFA; BDI; TCD; CIV; GNQ; GHA; KEN; RWA; ZAF
-record: 57fbaca5e57f
+record: bc9e381aca9f
 ---
 
 # News, Nov – Dec 2026

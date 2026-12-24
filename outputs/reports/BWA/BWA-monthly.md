@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: BWA
 ledger_rows: 45
 not_held: 5
-record: 37648c5d95de
+record: 9fc644491fa7
 ---
 
 # News, Nov – Dec 2026
@@ -670,7 +670,7 @@ Botswana operates a SCADA control centre at the Mmamashia plant near Gaborone fo
 
 **[Botswana - PP-26: Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/botswana/)** — ITU, 1 November 2026
 
-Botswana tells PP-26 it has enacted cyber, data and digital services laws and is still drafting an AI policy.
+Botswana told the ITU Plenipotentiary Conference in 2026 that it has passed data protection, cybersecurity and digital services laws since 2022. It said it is still developing an AI policy.
 
 </div>
 

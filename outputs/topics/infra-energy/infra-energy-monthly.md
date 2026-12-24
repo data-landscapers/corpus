@@ -1,10 +1,10 @@
 ---
 title: Energy — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: infra.energy
 places: AGO; BDI; COD; KEN; MDG; MRT; MOZ; SLE; ZAF; TUN
-record: d00cc5ef4fd0
+record: a6679919ef3c
 ---
 
 # News, Nov – Dec 2026

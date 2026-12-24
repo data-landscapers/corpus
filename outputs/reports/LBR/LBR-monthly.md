@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: LBR
 ledger_rows: 58
 not_held: 6
-record: 42e1149c440d
+record: 1b162c0b88c1
 ---
 
 # News, Nov – Dec 2026
@@ -1008,7 +1008,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Liberia: IIC Survey Finds 95% of Bomi Residents Unaware of How to Request Public Information](https://frontpageafricaonline.com/liberia-iic-survey-finds-95-of-bomi-residents-unaware-of-how-to-request-public-information/)** — FrontPage Africa, 22 December 2026
 
-IIC survey of 403 Bomi residents: 70.7 per cent had never heard of the 2010 FOI Act.
+Liberia's Independent Information Commission surveyed 403 people in Bomi County. It found 94.8% did not know how to file a freedom-of-information request.
 
 </div>
 

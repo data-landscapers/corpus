@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: EGY
 ledger_rows: 152
 not_held: 27
-record: a51dcfee13d4
+record: dfb36be68346
 ---
 
 # News, Nov – Dec 2026
@@ -98,7 +98,7 @@ Youm7 reported on 20 November 2026 a plan to raise Digital Egypt from 250 to 300
 
 **[وزير الاتصالات: تنفيذ 5.5 مليون خط ألياف ضوئية](https://www.youm7.com/story/2026/12/22/وزير-الاتصالات-تنفيذ-5-5-مليون-خط-ألياف-ضوئية/7664954)** — Youm7, 22 December 2026
 
-5.5m fibre lines, 38,000 mobile towers, EGP 600bn over ten years; 300 digital services targeted by June 2027.
+Egypt's ICT minister reported about 5.5 million fibre lines and 38,000 mobile towers. He set a target of 300 digital government services by June 2027 and 400 by 2030.
 
 </div>
 
@@ -306,7 +306,7 @@ Egypt's Senate referred three debate requests to committees on 8 December 2026. 
 
 **[وزارة العمل تحدد 5 مسارات لتنظيم عمل المنصات الرقمية ودمج عمال التوصيل بمنظومة التأمين الاجتماعي.. القيد بالتطبيقات الذكية في سجل رقمي موحد بالمديريات.. وربط قاعدة البيانات بـ"مصر الرقمية" والتأمينات الاجتماعية](https://www.youm7.com/story/2026/12/23/وزارة-العمل-تحدد-5-مسارات-لتنظيم-عمل-المنصات-الرقمية-ودمج/7663591)** — Youm7, 23 December 2026
 
-Delivery-worker insurance protocol covers a major firm and 44 logistics contractors; register linked to Digital Egypt.
+Egypt's labour ministry is working on five tracks to regulate platform work, Youm7 reported on 23 December 2026. They include a single digital register of platform workers and bringing delivery and transport workers into social insurance.
 
 </div>
 
@@ -352,7 +352,7 @@ Egypt's Senate approved in principle on 21 December 2026 a bill on international
 
 **[إطار تشريعي جديد لمواجهة التهرب الضريبي.. مجلس الشيوخ يوافق نهائيا على قانون تبادل المعلومات الضريبية دوليا](https://www.youm7.com/story/2026/12/22/إطار-تشريعي-جديد-لمواجهة-التهرب-الضريبي-مجلس-الشيوخ-يوافق-نهائيا/7664727)** — Youm7, 22 December 2026
 
-Senate gives final approval to tax information exchange law: tougher penalties, confidentiality breaches criminalised.
+Egypt's Senate passed a law on international exchange of tax information on 22 December 2026. It toughens penalties for false or withheld information. Extra data safeguards were proposed and rejected.
 
 </div>
 
@@ -360,7 +360,7 @@ Senate gives final approval to tax information exchange law: tougher penalties, 
 
 **[ماذا يحدث لو أخلت دولة بضمانات سرية المعلومات الضريبية؟.. الشيوخ يوضح الضوابط](https://www.youm7.com/story/2026/12/22/ماذا-يحدث-لو-أخلت-دولة-بضمانات-سرية-المعلومات-الضريبية-الشيوخ/7664709)** — Youm7, 22 December 2026
 
-Senate rejects data-protection and risk-review amendments; rapporteur says Law 151 already exempts the transfers.
+Egypt's Senate rejected members' proposals for extra data safeguards in the tax information exchange bill. They included compulsory suspension after confidentiality breaches and regular risk assessments. The committee and government said the bill and international agreements already provide enough protection.
 
 </div>
 
@@ -1296,7 +1296,7 @@ A Cabinet research centre reported 4.22 million unified medical records under Eg
 
 **[ICT, Investment Ministers Witness Signing of GAFI, Egypt Post Cooperation Protocol](https://mcit.gov.eg/en/Media_Center/Press_Room/Press_Releases/121740)** — Ministry of Communications and Information Technology (Egypt), 23 December 2026
 
-GAFI to use Egypt Post registered e-mail service Bareedi and postal network to deliver official records.
+Egypt's investment authority and Egypt Post have signed a protocol to move official correspondence onto Bareedi, a registered electronic mail service. The postal network will deliver the authority's documents to citizens and investors.
 
 </div>
 

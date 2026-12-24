@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: COD
 ledger_rows: 71
 not_held: 5
-record: 8f5b3b5be5ab
+record: 91cc5148656c
 ---
 
 # News, Nov – Dec 2026
@@ -82,7 +82,7 @@ UNDP is recruiting a Congolese consultant on digital infrastructure, data and AI
 
 **[Inclusion numérique des femmes : un moteur de transformation économique, de cohésion sociale et de souveraineté nationale](http://www.adiac-congo.com/node/172915)** — Les Depeches de Brazzaville, 23 December 2026
 
-Digital economy minister wants women's network Renafin to feed data into 2030 sector policy roadmap.
+DR Congo's digital economy minister said a roadmap to 2030 for the sector's policy is being drawn up. He asked Renafin, a new women's digital inclusion network, to contribute data and recommendations.
 
 </div>
 
@@ -214,7 +214,7 @@ The Agence Congolaise de Presse reported on 17 December 2026 that a member of th
 
 **[RDC : des journalistes sous pression et privés d'Internet dans le territoire de Fizi](https://rsf.org/fr/rdc-des-journalistes-sous-pression-et-priv%C3%A9s-d-internet-dans-le-territoire-de-fizi)** — Reporters sans frontières, 4 December 2026
 
-RSF: army cut Fizi's internet and phones on 3 July, seized community radios' Starlink kits.
+The army cut internet and phone access in Fizi, South Kivu, in July 2026, Reporters Without Borders says. Access returned only briefly in October. Authorities also seized community radio stations' Starlink kits.
 
 </div>
 

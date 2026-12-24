@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: KEN
 ledger_rows: 221
 not_held: 5
-record: a5ace2e655e4
+record: 5dbd0a64c4f3
 ---
 
 # News, Nov – Dec 2026
@@ -284,7 +284,7 @@ KICTANet reported on 21 December 2026 on its Internet Governance Forum session a
 
 **[E-books now mandatory for publishers, copies must be filed with the Senate in new law](https://nation.africa/kenya/news/e-books-now-mandatory-for-publishers-copies-must-be-filed-with-the-senate-in-new-law-11257726)** — Daily Nation, 22 December 2026
 
-Publishers must deposit digital copies, with a six-month transition; maximum fines rise tenfold.
+Kenya now requires publishers to deposit digital copies of books, under an amendment law President Ruto signed on 22 December 2026. Publishers have six months to comply. The law also adds the Senate Clerk as a depository and raises maximum fines tenfold.
 
 </div>
 
@@ -298,7 +298,7 @@ Publishers must deposit digital copies, with a six-month transition; maximum fin
 
 **[Court makes it harder to fire workers over social media posts](https://nation.africa/kenya/news/court-makes-it-harder-to-fire-workers-over-social-media-posts-11258710)** — Daily Nation, 23 December 2026
 
-Employer must prove authorship of social media posts before dismissal; ex-CBK employee awarded Sh1.6 million.
+Kenya's Employment and Labour Relations Court held that employers must prove a worker wrote disputed social media posts before dismissal. It awarded a former Central Bank of Kenya employee, sacked in 2018, Sh1.6 million.
 
 </div>
 
@@ -510,7 +510,7 @@ Kenya's High Court voided the health cooperation framework with the United State
 
 **[Ruto seeks court intervention to revive Sh208 billion US health deal](https://www.standardmedia.co.ke/health/health-science/article/2001564715/ruto-seeks-court-intervention-to-revive-sh208-billion-us-health-deal)** — The Standard, 22 December 2026
 
-Appeal seeks to suspend High Court ruling on US health deal; government cites over USD 1.6 billion in funding.
+Kenya's government has asked the Court of Appeal to suspend a High Court ruling against its health agreements with the United States. It says more than USD 1.6 billion in planned funding is at risk.
 
 </div>
 
@@ -898,7 +898,7 @@ In a Daily Nation opinion piece on 21 December 2026, Kwamchetsi Makokha discusse
 
 **[The Voice You Haven’t Heard: Why Kenyan Women’s Voices Are Getting Lost in Moderation](https://www.kictanet.or.ke/the-voice-you-havent-heard-why-kenyan-womens-voices-are-getting-lost-in-moderation/)** — KICTANet, 23 December 2026
 
-KICTANet tracker: 78% of 444 documented online abuse cases targeted women; only 12 reported to platforms.
+Women were the target in 78% of 444 online abuse cases documented by KICTANet's tracker, the organisation reported on 23 December 2026. Only 12 of the cases had been reported to the platform concerned.
 
 </div>
 
@@ -1694,7 +1694,7 @@ The Universal Postal Union ran a cyber resilience workshop with Posta Kenya in N
 
 **[Heightened Cyber Security Awareness, Surveillance and Monitoring During the Christmas and New Year Holidays – 2026](https://www.sasra.go.ke/download/heightened-cyber-security-awareness-surveillance-and-monitoring-during-the-christmas-and-new-year-holidays-2026/)** — Sacco Societies Regulatory Authority (SASRA), 19 December 2026
 
-Regulator directs SACCOs to run 24/7 cyber monitoring over 25–27 December and 1–3 January.
+Kenya's savings cooperative regulator, SASRA, told regulated societies to monitor cyber threats around the clock over the Christmas and New Year holidays. They must report intrusions immediately.
 
 </div>
 
@@ -1702,7 +1702,7 @@ Regulator directs SACCOs to run 24/7 cyber monitoring over 25–27 December and 
 
 **[Govt Issues New Directive to Kenyan SACCOs Ahead of Christmas](https://www.tuko.co.ke/business-economy/industry/650689-govt-issues-directive-kenyan-saccos-christmas/)** — TUKO.co.ke, 23 December 2026
 
-SASRA orders 24/7 cyber monitoring at regulated SACCOs from 19 December 2026 to 4 January 2027.
+Kenya's savings and credit co-operative regulator has ordered the societies it regulates to keep round-the-clock cyber surveillance over the festive period. The circular of 22 December 2026 covers 19 December to 4 January 2027.
 
 </div>
 
@@ -1780,7 +1780,7 @@ Bank of India said on 21 December 2026 that it had detected an attempt at unauth
 
 **[StanChart pauses SC Shilingi Funds access for security updates](https://businessradar.co.ke/sc-shilingi-funds-access-paused/)** — Business Radar, 22 December 2026
 
-StanChart Kenya paused SC Shilingi Funds access for security updates, with no restoration date.
+Standard Chartered Kenya paused access to its SC Shilingi money market fund platform while carrying out security updates. On 21 December 2026 it said it had no restoration date.
 
 </div>
 
@@ -3482,7 +3482,7 @@ Kenyan start-up Agrails has raised US$3.2 million in seed funding for climate in
 
 **[Why young people are struggling to make a living from agritech](https://nation.africa/kenya/climate/why-young-people-are-struggling-to-make-a-living-from-agritech-11258350)** — Daily Nation, 22 December 2026
 
-Heifer study: over 60 youth-led agritech ventures mapped; USSD and SMS used by 36 per cent of enterprises.
+A Heifer International Kenya study finds that a financing gap holds back youth-led agritech firms. The study mapped more than 60 such ventures.
 
 </div>
 

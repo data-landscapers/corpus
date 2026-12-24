@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: AGO
 ledger_rows: 51
 not_held: 6
-record: 330ed326314b
+record: 4366d798ac92
 ---
 
 # News, Nov – Dec 2026
@@ -464,7 +464,7 @@ Angola's housing fund is moving instalments on state-allocated homes to direct d
 
 **[BNA ‘culpa’ ataque cibernético à Unitel pelo aumento expressivo das reclamações no sistema financeiro](https://valoreconomico.co.ao/artigo/bna-culpa-ataque-cibernetico-a-unitel-pelo-aumento-expressivo-das-reclamacoes-no-sistema-financeiro)** — Valor Económico, 23 December 2026
 
-Q3 complaints up 55% to 24,156 as payment providers stalled after July's Unitel attack.
+Angola's central bank links a surge in financial complaints mainly to July's cyberattack on Unitel. Complaints reached 24,156 in the third quarter. That was 55% more than in the second.
 
 </div>
 
@@ -478,7 +478,7 @@ Q3 complaints up 55% to 24,156 as payment providers stalled after July's Unitel 
 
 **[BNA alerta sobre 32 aplicações ilegais de crédito e esquema de fraude com a marca Bantu Bet](https://www.novojornal.co.ao/sociedade/detalhe/bna-alerta-sobre-32-aplicacoes-ilegais-de-credito-e-esquema-de-fraude-com-a-marca-bantu-bet-76834.html)** — Novo Jornal, 23 December 2026
 
-32 unlicensed lending apps named; a network accused of borrowing the Bantu Bet brand.
+Angola's central bank has warned the public against 32 lending apps and platforms operating without a licence. It also named a network which it says misuses the Bantu Bet betting brand.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: LSO
 ledger_rows: 24
 not_held: 4
-record: 647b7b363a88
+record: 230afcab09a1
 ---
 
 # News, Nov – Dec 2026
@@ -224,7 +224,7 @@ Data Matrix reported on 6 November 2026 that one gigabyte of mobile data in Leso
 
 **[Lesotho: 20% of the Econet Telecom Lesotho network is not responding](https://geocables.com/cable-news/lesotho-operator-outage-20261222)** — GeoCables, 22 December 2026
 
-20 of 41 normally online addresses unreachable at worst; 8 still down after 19 hours.
+Part of Econet Telecom Lesotho's network stopped responding on 22 December 2026, GeoCables measurements show. At worst, 20 of 41 usually reachable addresses were affected, and eight were still down after 19 hours.
 
 </div>
 
@@ -344,7 +344,7 @@ A Harare company director has been charged with laundering US$1,366,700 from an 
 
 **[Performance degradation affecting Lesotho M-Pesa services](https://status.pawapay.io/incidents/sgg7ygkp2tpt)** — pawaPay (status page), 23 December 2026
 
-Lesotho M-Pesa outage on 23 December 2026, 04:47 to 07:40 UTC, then resolved.
+The payment gateway pawaPay reported an outage of M-Pesa services in Lesotho on 23 December 2026. It began at 04:47 UTC and was resolved at 07:40.
 
 </div>
 

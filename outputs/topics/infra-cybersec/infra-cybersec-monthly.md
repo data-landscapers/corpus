@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: infra.cybersec
 places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; UGA; ZMB; ZWE
-record: 55c7efdd51b8
+record: 73a20ec381e3
 ---
 
 # News, Nov – Dec 2026
@@ -1040,6 +1040,28 @@ The Universal Postal Union ran a cyber resilience workshop with Posta Kenya in N
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SACCO regulator cybersecurity directive, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Heightened Cyber Security Awareness, Surveillance and Monitoring During the Christmas and New Year Holidays – 2026](https://www.sasra.go.ke/download/heightened-cyber-security-awareness-surveillance-and-monitoring-during-the-christmas-and-new-year-holidays-2026/)** — Sacco Societies Regulatory Authority (SASRA), 19 December 2026
+
+Kenya's savings cooperative regulator, SASRA, told regulated societies to monitor cyber threats around the clock over the Christmas and New Year holidays. They must report intrusions immediately.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt Issues New Directive to Kenyan SACCOs Ahead of Christmas](https://www.tuko.co.ke/business-economy/industry/650689-govt-issues-directive-kenyan-saccos-christmas/)** — TUKO.co.ke, 23 December 2026
+
+Kenya's savings and credit co-operative regulator has ordered the societies it regulates to keep round-the-clock cyber surveillance over the festive period. The circular of 22 December 2026 covers 19 December to 4 January 2027.
+
+</div>
+
+</div>
+
 
 
 
@@ -1053,6 +1075,20 @@ The Universal Postal Union ran a cyber resilience workshop with Posta Kenya in N
 **[Bank of India reports second cyber incident in overseas operations in three days](https://www.cnbctv18.com/business/companies/bank-of-india-reports-second-cyber-incident-in-overseas-operations-in-three-days-20058384.htm)** — CNBC TV18, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
 Bank of India said on 21 December 2026 that it had detected an attempt at unauthorised access to its Ugandan subsidiary's mobile banking app. It came days after a similar incident at its Kenyan operation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Suspension of access to Standard Chartered Kenya's SC Shilingi Funds platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[StanChart pauses SC Shilingi Funds access for security updates](https://businessradar.co.ke/sc-shilingi-funds-access-paused/)** — Business Radar, 22 December 2026
+
+Standard Chartered Kenya paused access to its SC Shilingi money market fund platform while carrying out security updates. On 21 December 2026 it said it had no restoration date.
 
 </div>
 
@@ -1438,6 +1474,43 @@ Moroccan authorities arrested a Moroccan suspected of helping to run an internat
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Macroprudential framework for cyber-risk surveillance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué de presse : vingt-quatrième réunion du Comité de Coordination et de Surveillance des Risques Systémiques](https://www.ammc.ma/sites/default/files/CdP_CCSRS24_Fr_0.pdf)** — Autorité Marocaine du Marché des Capitaux (AMMC), 22 December 2026
+
+Morocco's systemic risk committee reported progress on monitoring cyber risk to the financial system at its meeting of 22 December 2026. It also said a Casablanca Bourse trading platform incident has led to an action plan.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[رغم التقلبات الدولية .. النظام المالي المغربي يحافظ على هوامش أمان مريحة](https://www.hespress.com/%d8%b1%d8%ba%d9%85-%d8%a7%d9%84%d8%aa%d9%82%d9%84%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d9%86%d8%b8%d8%a7%d9%85-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a-%d8%a7%d9%84-1860392.html)** — Hespress, 23 December 2026
+
+Morocco's systemic risk committee says a framework for monitoring cyber risk to finance is advancing. A stock exchange platform incident led to an action plan. The committee is following it closely.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Shared "security dome" for national data and applications</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Données personnelles : Rahhou promet une « coupole de sécurité », le RNI réclame d’indemniser les victimes de fuites](https://ledesk.ma/2026/12/23/donnees-personnelles-rahhou-promet-une-coupole-de-securite-le-rni-reclame-dindemniser-les-victimes-de-fuites/)** — Le Desk, 23 December 2026
+
+Morocco's digital minister wants a shared security shield for national data, built with cloud firms. He gave no cost or timetable. A question on compensating leak victims went unanswered.
+
+</div>
+
+</div>
+
 ## Namibia
 
 <div class="monthly-story" markdown="1">
@@ -1505,6 +1578,20 @@ FIRST, the global incident-response forum, published an interview on 4 December 
 **[Expert warns Namibian organisations of undetected cyberattacks - The Namibian](https://www.namibian.com.na/expert-warns-namibian-organisations-of-undetected-cyberattacks/)** — The Namibian, 17 December 2026
 
 An ICT consultant warned on 17 December 2026 that Namibian organisations may have been breached without knowing it. Nam-CSIRT recorded about 325,000 cyber-events between April and September 2026. The article states that no cybercrime act or data protection law is in force.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyberattack on NamWater</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NAM-CSIRT investigates cyberattack on NamWater](https://www.nampa.org/text/23097253)** — Namibia Press Agency (NAMPA), 23 December 2026
+
+Namibia's cyber incident response team is investigating a cyberattack on the IT systems of the water utility NamWater. The attack was detected on 19 December 2026.
 
 </div>
 

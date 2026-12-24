@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: DZA
 ledger_rows: 78
 not_held: 6
-record: adb1122785fc
+record: 32ca12d19b6a
 ---
 
 # News, Nov – Dec 2026
@@ -156,7 +156,7 @@ Algeria's High Commission for Digitisation spoke on a digitalisation bill on 13 
 
 **[Postes et Télécommunications : 17 chantiers en 2027 pour accélérer la transition numérique](https://lavoiedalgerie.dz/postes-et-telecommunications-17-chantiers-en-2027-pour-accelerer-la-transition-numerique/2026/23/00/)** — La Voie d'Algérie, 23 December 2026
 
-International capacity 13.2 Tbps, target 20.72 Tbps in 2027; law 18-04 update planned on infrastructure sharing.
+Algeria's post and telecommunications minister set out 17 workstreams for 2027 to a parliamentary committee on 22 December 2026. They include completing the move to fibre to the home and raising international capacity from 13.2 to 20.72 Tbps.
 
 </div>
 
@@ -1242,7 +1242,7 @@ Echorouk reported on 20 December 2026 on Fellah Links, a platform proposed by Am
 
 **[الجامعة الجزائرية... 5 آلاف منتج قابل للتسويق ينتظر استثمارات القطاع الخاص](https://www.echoroukonline.com/الجامعة-الجزائرية-5-آلاف-منتج-قابل-للت)** — Echorouk El Yawmi, 22 December 2026
 
-Universities claim 5,000 marketable products; goal of 50,000 AI specialists by 2030.
+Algeria aims to train 50,000 AI specialists by 2030, a higher-education ministry representative said. The representative also cited about 5,000 marketable university products awaiting private investment.
 
 </div>
 

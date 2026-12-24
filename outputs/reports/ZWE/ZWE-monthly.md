@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: ZWE
 ledger_rows: 79
 not_held: 5
-record: e35411812a58
+record: 36d3dd29574c
 ---
 
 # News, Nov – Dec 2026
@@ -284,7 +284,7 @@ Zimbabwe's ICT ministry welcomed the 2027 budget at the country's AI and Innovat
 
 **[Proposed Estimates of Expenditure for the Year Ending December 31, 2027](https://zimtreasury.co.zw/wp-content/uploads/2026/12/2027-Proposed-book-3-12-26.pdf)** — Ministry of Finance, Economic Development and Investment Promotion (Zimbabwe), 19 November 2026
 
-Proposed 2027 estimates: ZiG50m for ZIMRA AI tax analytics; ZiG30.8m for data centre upkeep.
+Zimbabwe's proposed spending estimates for 2027 were presented to Parliament on 19 November 2026. They include ZiG50 million for AI tax analytics at the revenue authority and ZiG30.8 million for data centre upkeep.
 
 </div>
 
@@ -462,7 +462,7 @@ Zimbabwe's TelOne wants the government and the Mutapa Investment Fund, its share
 
 **[Huge tax yawn: Econet data prices cheaper than regional rivals](https://news-days.com/huge-tax-yawn-econet-data-prices-cheaper-than-regional-rivals/)** — NewsDay, 22 December 2026
 
-Unattributed comparison: tax takes 24c of each data dollar in Zimbabwe, 13.5c in South Africa; Econet 5GB at US$9.
+An analysis reported by NewsDay finds several Econet data bundles cheaper than comparable MTN and Vodacom offers in South Africa. It says taxes and charges take 24 US cents of each data dollar in Zimbabwe, against 13.5 cents.
 
 </div>
 
@@ -636,7 +636,7 @@ Bulawayo City Council is moving to link its systems with Zimbabwe's revenue auth
 
 **[Zimbabwe eyes 2027 digital ID rollout as it builds sovereign digital infrastructure](https://www.biometricupdate.com/202612/zimbabwe-eyes-2027-digital-id-rollout-as-it-builds-sovereign-digital-infrastructure)** — Biometric Update, 23 December 2026
 
-Minister dates digital ID to 2027 and Pangolin AI to Q1 2027; 12-member digital regulatory committee named.
+Zimbabwe's ICT minister said on 9 December 2026 that national ID cards will become digital IDs in 2027. The rollout had been expected in 2025, and no technical specification or consent mechanism has been published.
 
 </div>
 

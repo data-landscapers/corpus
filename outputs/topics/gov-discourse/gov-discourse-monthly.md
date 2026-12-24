@@ -1,10 +1,10 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: gov.discourse
 places: DZA; AGO; BWA; BFA; CAF; TCD; CIV; EGY; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MWI; MAR; NGA; RWA; SEN; SSD; TZA; TUN; ZMB; ZWE
-record: 884e857cb8e1
+record: 818049631593
 ---
 
 # News, Nov – Dec 2026
@@ -575,6 +575,20 @@ Rigathi Gachagua, leader of Kenya's Democracy for the Citizens Party, vowed on 6
 **[Truth as a casualty of politics](https://nation.africa/kenya/blogs-opinion/opinion/truth-as-a-casualty-of-politics-11256030)** — Daily Nation, 21 December 2026
 
 In a Daily Nation opinion piece on 21 December 2026, Kwamchetsi Makokha discusses disinformation in the age of AI before Kenya's 2027 election. He also considers the limits of automated tools for establishing what is true.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KICTANet online gender-based violence tracker and lexicons</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Voice You Haven’t Heard: Why Kenyan Women’s Voices Are Getting Lost in Moderation](https://www.kictanet.or.ke/the-voice-you-havent-heard-why-kenyan-womens-voices-are-getting-lost-in-moderation/)** — KICTANet, 23 December 2026
+
+Women were the target in 78% of 444 online abuse cases documented by KICTANet's tracker, the organisation reported on 23 December 2026. Only 12 of the cases had been reported to the platform concerned.
 
 </div>
 

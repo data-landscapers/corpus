@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: NAM
 ledger_rows: 64
 not_held: 8
-record: ae68262545ec
+record: 539db26f301d
 ---
 
 # News, Nov – Dec 2026
@@ -530,7 +530,7 @@ An ICT consultant warned on 17 December 2026 that Namibian organisations may hav
 
 **[NAM-CSIRT investigates cyberattack on NamWater](https://www.nampa.org/text/23097253)** — Namibia Press Agency (NAMPA), 23 December 2026
 
-Attack on water utility's IT systems detected 19 December; NAM-CSIRT investigating.
+Namibia's cyber incident response team is investigating a cyberattack on the IT systems of the water utility NamWater. The attack was detected on 19 December 2026.
 
 </div>
 

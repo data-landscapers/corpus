@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: TZA
 ledger_rows: 97
 not_held: 4
-record: 91d89babf401
+record: a35ba6e613c7
 ---
 
 # News, Nov – Dec 2026
@@ -838,7 +838,7 @@ Tanzania's communications ministry met the European Union and UNICEF in Dar es S
 
 **[Tanzania government steps up oversight of religious institutions](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-government-steps-up-oversight-of-religious-institutions-11256226)** — The Citizen, 21 December 2026
 
-Tanzania: NIDA has registered 27,968,297 people, 88.8% of adults, home affairs minister says.
+Tanzania's home affairs minister said on 20 December 2026 that the National Identification Authority had registered 27,968,297 people. He put this at 88.8% of adults, based on 2022 census figures.
 
 </div>
 
@@ -1068,7 +1068,7 @@ pawaPay reported an outage of Yas and Vodacom services in Tanzania from 14:45 UT
 
 **[Performance degradation affecting Tanzania Yas & Vodacom services](https://status.pawapay.io/incidents/tqswdd1vjjnm)** — pawaPay (status page), 23 December 2026
 
-pawaPay reports a fresh Tanzania Yas and Vodacom mobile money outage under investigation on 23 December 2026.
+Payment firm pawaPay reported an outage of Yas and Vodacom services in Tanzania at 15:18 UTC on 23 December 2026. Its notice said the fault was under investigation.
 
 </div>
 
@@ -1076,7 +1076,7 @@ pawaPay reports a fresh Tanzania Yas and Vodacom mobile money outage under inves
 
 **[Performance degradation affecting Tanzania Yas and Vodacom services](https://status.pawapay.io/incidents/xkb5td554tx9)** — pawaPay (status page), 23 December 2026
 
-pawaPay reports Tanzania Yas and Vodacom mobile money instability on 22 December 2026, resolved the next morning.
+pawaPay reported instability on Tanzania's Yas and Vodacom mobile money services from 22 December 2026. It marked the incident resolved early on 23 December.
 
 </div>
 
@@ -1118,7 +1118,7 @@ Fare cards for Dar es Salaam's rapid transit buses are on sale again at TSh10,00
 
 **[Tourism operators urged to prepare for cashless payments](https://www.thecitizen.co.tz/tanzania/news/national/tourism-operators-urged-to-prepare-for-cashless-payments-11258970)** — The Citizen, 23 December 2026
 
-Cashless payment mandatory for all Tanzanian tourism transactions from 1 January 2027; operators seek leeway.
+Tanzania's revenue authority says every tourism transaction must be cashless from 1 January 2027. Tour operators point to patchy connectivity in national parks and want foreign visitors to be allowed limited use of cash.
 
 </div>
 
@@ -1638,7 +1638,7 @@ Tanzania's science commission and South Korea's Incheon Innovation Cluster are p
 
 **[App mpya kuwaunganisha wadau wa mazingira](https://www.mwananchi.co.tz/mw/habari/biashara/app-mpya-kuwaunganisha-wadau-wa-mazingira-11258852)** — Mwananchi, 23 December 2026
 
-Climate Pamoja App launched in Dar es Salaam to link youth and climate actors, funded by UNDP and Norway.
+Young environmental campaigners launched the Climate Pamoja app in Dar es Salaam to share information on climate meetings and decisions. UNDP and the Norwegian embassy funded it.
 
 </div>
 

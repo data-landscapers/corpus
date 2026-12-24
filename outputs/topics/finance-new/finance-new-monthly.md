@@ -1,10 +1,10 @@
 ---
 title: New investments — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: finance.new
 places: DZA; AGO; BEN; BFA; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
-record: a79e47ed7c4a
+record: 5dd2129acfa3
 ---
 
 # News, Nov – Dec 2026
@@ -684,6 +684,58 @@ A National Assembly committee examined ratification of additional WARDIP financi
 **[الجمعية الوطنية تصادق على مشروعي قانونين يتعلقان باتفاقيتي تمويل للصمود وشبكات الأمان والتحول الرقمي](https://web.archive.org/web/20261116235219/https://www.ami.mr/archives/273211)** — Agence Mauritanienne d'Information (AMI), 16 November 2026
 
 Mauritania's National Assembly adopted two bills on 16 November 2026 ratifying financing agreements with the International Development Association. One covers a social safety-net and resilience operation. The other is additional financing, signed on 16 September 2026, for the Digital Transformation in Africa project under the West Africa Regional Digital Integration Programme.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Second reforms for inclusive and sustainable growth operation (World Bank, US$40m)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritania Second Reforms for Inclusive and Sustainable Growth Development Policy Financing: Program Document](https://documents.worldbank.org/curated/en/099120226162015298/pdf/BOSIB-cbbdfb50-4200-4025-abc8-240a313662f1.pdf)** — World Bank, 2 December 2026
+
+A World Bank programme document sets out a proposed USD 40m credit for Mauritania's second reform operation. It covers a cadastral data repository and electronic land transactions, with targets for 2028.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Supports Mauritania’s Reforms to Expand Jobs and Economic Opportunities](https://www.worldbank.org/en/news/press-release/2026/12/22/world-bank-supports-mauritania-s-reforms-to-expand-jobs-and-economic-opportunities)** — World Bank, 22 December 2026
+
+The World Bank has approved US$40 million for Mauritania's second reform support operation. Among the measures it backs is a national digital land registry to improve property identification and tax collection.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[La Banque mondiale approuve un financement de 40 millions de dollars pour appuyer la deuxième phase des réformes économiques](https://lequotidien.mr/la-banque-mondiale-approuve-un-financement-de-40-millions-de-dollars-pour-appuyer-la-deuxieme-phase-des-reformes-economiques/)** — Le Quotidien de Nouakchott, 23 December 2026
+
+The World Bank approved USD 40m for the second phase of Mauritania's economic reforms. The programme provides for a national digital land registry, meant to make property easier to identify and to improve tax collection.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public procurement capacity project (Islamic Development Bank)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lancement d’un atelier consacré au projet de modernisation du système de la commande publique](https://ami.mr/category/Activités-gouvernementales/article/209638-Lancement-d’un-atelier-consacré-au-projet-de-modernisation-du-système-de-la-comm)** — Agence Mauritanienne d'Information (AMI), 22 December 2026
+
+Mauritania launched a workshop on a project to modernise public procurement. The project covers a national training system, published assessments of practitioners' skills and support for oversight bodies.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’ARMP lance un projet de 2,11 millions de dollars pour renforcer les capacités dans les marchés publics](https://lequotidien.mr/larmp-lance-un-projet-de-211-millions-de-dollars-pour-renforcer-les-capacites-dans-les-marches-publics/)** — Le Quotidien de Nouakchott, 23 December 2026
+
+Mauritania's public procurement regulator launched a three-year, US$2.11 million capacity project on 22 December 2026, with US$1.77 million from the Islamic Development Bank. It covers a sustainable procurement strategy, specialist training and a national accreditation system.
 
 </div>
 

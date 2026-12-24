@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: SWZ
 ledger_rows: 40
 not_held: 3
-record: 6dec4c6ca4b8
+record: 6393140ff881
 ---
 
 # News, Nov – Dec 2026
@@ -224,7 +224,7 @@ Summarised under [Standards](#standards).
 
 **[Eswatini Chooses to Lead the AI Future!](https://www.linkedin.com/posts/eswatini-standards-authority_improvingtheworldwelivein-eswasa-standards-activity-7534261150352568322-Dva_)** — Eswatini Standards Authority - Eswasa, 3 December 2026
 
-National AI Safety and Standards Programme launched; AI strategy in drafting; SADC convening February 2027.
+Eswatini's ICT ministry and standards authority have launched a National AI Safety and Standards Programme in Mbabane. It leads to a SADC meeting on AI safety in February 2027 and an Africa-wide summit in July 2027.
 
 </div>
 

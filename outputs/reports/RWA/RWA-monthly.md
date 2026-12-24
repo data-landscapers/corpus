@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: RWA
 ledger_rows: 65
 not_held: 7
-record: 580a68f336b4
+record: 15e28756ed78
 ---
 
 # News, Nov – Dec 2026
@@ -144,7 +144,7 @@ Rwanda Biomedical Centre and Chad's National Institute of Public Health signed a
 
 **[COMMUNIQUÉ: Smart Africa Trust Alliance (SATA) Supervisory Committee — Ministerial Meeting](https://smartafrica.org/communique-smart-africa-trust-alliance-sata-supervisory-committee-ministerial-meeting/)** — Smart Africa, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-SATA ministers from 13 states set four priorities; officer-assisted ID checks at airports to be prepared.
+Ministers of the Smart Africa Trust Alliance agreed four priorities for cross-border digital ID at a meeting in Accra. They include consolidating the Benin, Ghana and Rwanda pilot and preparing legal and data protection arrangements. Nineteen states have signed the alliance's declaration.
 
 </div>
 

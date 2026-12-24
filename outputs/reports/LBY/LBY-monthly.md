@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: LBY
 ledger_rows: 61
 not_held: 3
-record: f55aa7c1cea0
+record: 6f333c09ca49
 ---
 
 # News, Nov – Dec 2026
@@ -382,7 +382,7 @@ Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a l
 
 **[قادربوه يدعو أمام مجلس النواب إلى لجنة عليا لمطابقة البيانات المالية للدولة](https://alwasat.ly/news/489466)** — Alwasat (Bawabat Al-Wasat), 23 December 2026
 
-Qadrbouh proposes committee to reconcile state financial data; cites USD 26bn versus USD 17bn oil revenue for 2024.
+The head of Libya's Administrative Control Authority asked the House of Representatives for a high committee to reconcile state financial data. He cited 2024 oil revenue of about USD 26bn in National Oil Corporation records. The figure for central bank deposits was about USD 17bn.
 
 </div>
 
@@ -506,7 +506,7 @@ Berniq Airways, a private carrier based in Benghazi, announced a partnership wit
 
 **[Masarat Fintech Expands Palm Payment Service to 2.5 Million Customers](https://libyaherald.com/2026/12/masarat-fintechs-contactless-palm-payment-within-reach-of-more-than-25-million-libyan-bank-customers/)** — Libya Herald, 23 December 2026
 
-Masarat says palm-vein payment reaches over 2.5 million customers of Libya's three largest banks.
+Masarat FinTech says more than 2.5 million Libyan bank customers can now use its contactless palm payment. The announcement was made on 23 December 2026.
 
 </div>
 
@@ -694,7 +694,7 @@ Libya's Government of National Unity health ministry launched a platform on 20 D
 
 **[الغوج يبحث إطلاق منظومة وطنية لتتبع الأدوية](https://alwasat.ly/news/489286)** — Alwasat (Bawabat Al-Wasat), 22 December 2026
 
-Libya weighs national medicine track-and-trace system presented by the Libyan Numbering Association.
+Libya's health minister discussed a national system for tracking medicines and medical products on 21 December 2026. The recommendations are to be redrafted before adoption.
 
 </div>
 
@@ -868,7 +868,7 @@ Libya's Julyana Free Zone has introduced the NAVIS N4 terminal operating system,
 
 **[Libya Ministry of Labour Signs MoU for Single Window Service System](https://libyaherald.com/2026/12/ministry-of-labour-rehabilitation-and-libya-post-company-sign-mou-to-implement-single-window-system/)** — Libya Herald, 22 December 2026
 
-MoU puts labour, health, tax and passport procedures at unified service points in Libya Post offices.
+Libya's Labour Ministry and Libya Post have signed an agreement to offer a single service window through post offices. It covers labour, health, tax and passport procedures.
 
 </div>
 

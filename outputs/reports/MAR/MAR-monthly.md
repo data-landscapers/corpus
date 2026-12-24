@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: MAR
 ledger_rows: 128
 not_held: 11
-record: 25e14c7b9294
+record: 3fe560a96257
 ---
 
 # News, Nov – Dec 2026
@@ -376,7 +376,7 @@ Morocco's education ministry told staff to prevent the filming or recording of p
 
 **[La CNDP publie un avis d’appel à manifestation d’intérêt en vue d’étudier des mécanismes de Harnais au sein des systèmes d’Intelligence Artificielle](https://www.cndp.ma/la-cndp-publie-un-avis-dappel-a-manifestation-dinteret-en-vue-detudier-des-mecanismes-de-harnais-au-sein-des-systemes-dintelligence-artificielle/)** — CNDP, 22 December 2026
 
-Unpaid partners sought on controls for LLM and agentic AI using personal data; closes 31 January 2027.
+Morocco's data protection authority is seeking partners to study safeguards for AI systems that use personal data. The work is unpaid and will inform a formal ruling. Expressions of interest close on 31 January 2027.
 
 </div>
 
@@ -390,7 +390,7 @@ Unpaid partners sought on controls for LLM and agentic AI using personal data; c
 
 **[790 ألف قضية و755 ألف موقوف.. الأمن الوطني يكشف حصيلة 2026](https://assabah.ma/972810.html)** — Assabah, 22 December 2026
 
-17,835 cybercrime cases in 2026, 721 suspects (up 73%); AI in investigations planned for 2027-2031.
+Morocco's national police reported 17,835 cybercrime and online blackmail cases in 2026, with 721 suspects brought before prosecutors. Its 2027-2031 strategy provides for wider use of information systems and AI in investigations.
 
 </div>
 
@@ -884,7 +884,7 @@ Summarised under [Data protection](#data-protection).
 
 **[Communiqué de presse : vingt-quatrième réunion du Comité de Coordination et de Surveillance des Risques Systémiques](https://www.ammc.ma/sites/default/files/CdP_CCSRS24_Fr_0.pdf)** — Autorité Marocaine du Marché des Capitaux (AMMC), 22 December 2026
 
-Systemic-risk committee reports progress on a macroprudential cyber-risk framework; risks judged moderate.
+Morocco's systemic risk committee reported progress on monitoring cyber risk to the financial system at its meeting of 22 December 2026. It also said a Casablanca Bourse trading platform incident has led to an action plan.
 
 </div>
 
@@ -892,7 +892,7 @@ Systemic-risk committee reports progress on a macroprudential cyber-risk framewo
 
 **[رغم التقلبات الدولية .. النظام المالي المغربي يحافظ على هوامش أمان مريحة](https://www.hespress.com/%d8%b1%d8%ba%d9%85-%d8%a7%d9%84%d8%aa%d9%82%d9%84%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d9%86%d8%b8%d8%a7%d9%85-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a-%d8%a7%d9%84-1860392.html)** — Hespress, 23 December 2026
 
-Committee's 24th meeting also follows up the Casablanca bourse trading-platform incident of 2026.
+Morocco's systemic risk committee says a framework for monitoring cyber risk to finance is advancing. A stock exchange platform incident led to an action plan. The committee is following it closely.
 
 </div>
 
@@ -906,7 +906,7 @@ Committee's 24th meeting also follows up the Casablanca bourse trading-platform 
 
 **[Données personnelles : Rahhou promet une « coupole de sécurité », le RNI réclame d’indemniser les victimes de fuites](https://ledesk.ma/2026/12/23/donnees-personnelles-rahhou-promet-une-coupole-de-securite-le-rni-reclame-dindemniser-les-victimes-de-fuites/)** — Le Desk, 23 December 2026
 
-Minister pledges a cloud-built 'security dome' for state data; no cost or timetable; RNI asks about compensation.
+Morocco's digital minister wants a shared security shield for national data, built with cloud firms. He gave no cost or timetable. A question on compensating leak victims went unanswered.
 
 </div>
 
@@ -1172,7 +1172,7 @@ Morocco's digital transition ministry has tendered a platform to measure the dig
 
 **[رقم معاملات قياسي للمحافظة العقارية](https://www.hespress.com/%d8%b1%d9%82%d9%85-%d9%85%d8%b9%d8%a7%d9%85%d9%84%d8%a7%d8%aa-%d9%82%d9%8a%d8%a7%d8%b3%d9%8a-%d9%84%d9%84%d9%85%d8%ad%d8%a7%d9%81%d8%b8%d8%a9-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-1859989.html)** — Hespress, 22 December 2026
 
-2026 turnover Dh12.2bn, 453,500 new land titles; IT master plan and cybersecurity work continue.
+Morocco's land registry agency reported 2026 turnover of 12.2 billion dirhams, up 12%, and 453,500 new land titles. At its board meeting on 22 December, it said work on its information systems plan and cybersecurity continues.
 
 </div>
 
@@ -1290,7 +1290,7 @@ Morocco's medicines agency is moving towards a digital early-warning system for 
 
 **[الجامعة تفرض الرقمنة في تكوين المدربين](https://assabah.ma/972561.html)** — Assabah, 22 December 2026
 
-Federation moves coach-course enrolment, results and QR-secured diplomas onto one platform.
+Morocco's football federation has launched a digital platform to manage coach training. It covers the process from enrolment to diplomas secured with QR codes.
 
 </div>
 
@@ -1610,7 +1610,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[محامون متوجسون من التصويت الإلكتروني](https://assabah.ma/972883.html)** — Assabah, 23 December 2026
 
-Casablanca lawyers question company-run e-voting: legality, hacking risk and member data under Law 09-08.
+Some Casablanca lawyers have objected to a company running electronic voting in the bar council elections on 25 December 2026. They cite hacking risk, doubts over legality and the handling of members' personal data under Law 09-08.
 
 </div>
 
@@ -1728,7 +1728,7 @@ Casablanca's council was due to vote on about Dh100 million for digital transfor
 
 **[Morocco’s 2027 Finance Bill: AI moves from strategy to government action](https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335)** — TelQuel, 5 November 2026
 
-2027 finance bill: AI ministry MAD1.34bn, Cloud First circular expected, sovereign cloud, 50MW Jazari centre.
+Morocco's 2027 budget papers give the artificial intelligence ministry 1.34 billion dirhams, TelQuel reported. Plans include Darija and Amazigh models and a sovereign cloud. A 50 MW data centre is also listed.
 
 </div>
 
@@ -1916,7 +1916,7 @@ On 24 November 2026, Morocco's AI and digital ministry presented its 2027 budget
 
 **[Maroc Telecom annonce une alliance stratégique entre Moov Africa Bénin et SBIN](https://www.iam.ma/w/maroc-telecom-annonce-une-alliance-strat%C3%A9gique-entre-moov-africa-b%C3%A9nin-et-sbin)** — Maroc Telecom, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
-State operator SBIN to be bought and absorbed by Moov Africa Bénin; Maroc Telecom takes 61%.
+Maroc Telecom and the Beninese state have signed a contract for Moov Africa Bénin to acquire the state operator SBIN, with a merger to follow. Maroc Telecom would hold 61% of the combined company. The deal still needs regulatory approval.
 
 </div>
 
@@ -1924,7 +1924,7 @@ State operator SBIN to be bought and absorbed by Moov Africa Bénin; Maroc Telec
 
 **[Télécom Bénin : vers une fusion entre Moov Africa et l’opérateur télécoms national](https://www.agenceecofin.com/actualites-numerique/2312-144662-telecom-benin-vers-une-fusion-entre-moov-africa-et-l-operateur-telecoms-national)** — Agence Ecofin, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
-Celtiis held 33.85% of mobile subscriptions at end-September 2026; wholesale business's fate unstated.
+Maroc Telecom announced an agreement with Benin for Moov Africa Benin to buy and absorb SBIN, the state operator behind the Celtiis brand. The Moroccan group would hold 61% of the combined company.
 
 </div>
 
@@ -1938,7 +1938,7 @@ Celtiis held 33.85% of mobile subscriptions at end-September 2026; wholesale bus
 
 **[Maroc Telecom renforce ses ambitions technologiques avec l'acquisition de Dataprotect, acteur de référence de la cybersécurité au Maroc](https://www.iam.ma/w/maroc-telecom-renforce-ses-ambitions-technologiques-avec-l-acquisition-de-dataprotect-acteur-de-r%C3%A9f%C3%A9rence-de-la-cybers%C3%A9curit%C3%A9-au-maroc-1)** — Maroc Telecom, 22 December 2026
 
-Release: 100% over five years; Dataprotect expects Dh340m turnover, about 45% from abroad.
+Maroc Telecom has signed to acquire Dataprotect, a Moroccan cybersecurity firm, taking 75% at completion and the rest over five years. The price was not disclosed, and the competition council must approve the deal.
 
 </div>
 
@@ -1946,7 +1946,7 @@ Release: 100% over five years; Dataprotect expects Dh340m turnover, about 45% fr
 
 **[اتصالات المغرب تستحوذ على "داتابروتيكت" المتخصصة في الأمن السيبراني](https://www.hespress.com/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%aa%d8%b3%d8%aa%d8%ad%d9%88%d8%b0-%d8%b9%d9%84%d9%89-%d8%af%d8%a7%d8%aa%d8%a7%d8%a8%d8%b1%d9%88%d8%aa%d9%8a%d9%83-1860263.html)** — Hespress, 23 December 2026
 
-75% at completion, rest over five years; price undisclosed, competition-council approval pending.
+Maroc Telecom signed to buy all of Dataprotect, a Moroccan cybersecurity firm, taking 75% at completion and the rest over five years. No price was disclosed. The deal still needs approval, including from the Competition Council.
 
 </div>
 

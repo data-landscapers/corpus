@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: XCA
 ledger_rows: 18
 not_held: 0
-record: e4849d6fde88
+record: 0e4b6cc75f78
 ---
 
 # News, Nov – Dec 2026
@@ -84,7 +84,7 @@ Central Africa's financial market regulator, COSUMAF, and the banks BGFIBank Gab
 
 **[Consultation publique sur des projets d’instructions et de règlements de la COSUMAF – du 23 décembre 2026 au 23 janvier 2027](https://cosumaf.org/actualites/consultation-publique-sur-des-projets-dinstructions-et-de-reglements-de-la-cosumaf-du-23-decembre-2026-au-23-janvier-2027)** — COSUMAF, 22 December 2026
 
-Drafts include digital-asset provider licensing and token-offer documents; comments 23 Dec 2026 to 23 Jan 2027.
+COSUMAF, Central Africa's financial market regulator, is consulting on seven draft rules from 23 December 2026 to 23 January 2027. They include licensing digital-asset service providers and information documents for token offers.
 
 </div>
 
@@ -92,7 +92,7 @@ Drafts include digital-asset provider licensing and token-offer documents; comme
 
 **[COSUMAF : projets d’Instructions et de Règlement soumis à consultation publique (23 décembre 2026 - 23 janvier 2027)](https://cosumaf.org/files/documents/01MAGQDPQ8WXA8YJD80V4XG1GY.docx)** — COSUMAF, 22 December 2026
 
-Draft texts under consultation include digital-asset provider licensing and token-offer information documents.
+COSUMAF, the Central African financial market regulator, is consulting on draft rules to license digital asset service providers and govern token offer documents. Comments run from 23 December 2026 to 23 January 2027.
 
 </div>
 
@@ -258,7 +258,7 @@ West and Central African port officials drafted port cybersecurity roadmaps at a
 
 **[CEMAC | Risque informatique & cybersécurité : la COBAC prépare des sanctions financières contre les établissements négligents dès mars 2027](https://droitmediasfinance.com/index.php/actualites/droit-tech-fintech/1481-cemac-risque-informatique-cybersecurite-la-cobac-prepare-des-sanctions-financieres-contre-les-etablissements-negligents-des-mars-2027)** — Droit Médias Finance, 22 December 2026
 
-11 February 2026 circular: IT and cyber audits due by 28 February 2027, penalty payments from 1 March 2027.
+Central Africa's banking commission, COBAC, warned supervised institutions in a circular dated 11 February 2026 to manage IT and cyber risk properly. Those that fail face penalty payments from 1 March 2027.
 
 </div>
 
@@ -318,7 +318,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[CEMAC : dès le 1er janvier 2027, 23 services bancaires deviennent obligatoirement gratuits](https://gabonmediatime.com/cemac-des-le-1er-janvier-2027-23-services-bancaires-deviennent-obligatoirement-gratuits/)** — Gabon Media Time, 22 December 2026
 
-R-2026-01, adopted 29 October 2026, replaces R-2020-04; free minimum service from 1 January 2027.
+A regulation from the Central African banking commission makes 23 basic services free from 1 January 2027 at banks, microfinance and payment institutions. They include digital balance checks and card payments within the CEMAC zone.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Domestic budget appropriations and expenditure — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: finance.budget
 places: BEN; CIV; GIN; LBR; MLI; MRT; MAR; MOZ; NAM; SEN; SYC; SOM; SDN; TUN; ZMB; ZWE
-record: ec01f20fbb40
+record: 9f33126096ae
 ---
 
 # News, Nov – Dec 2026
@@ -408,6 +408,20 @@ Techzim reported on 19 November 2026 that Zimbabwe's 2027 Budget allocates about
 **[ICT Ministry welcomes 2027 Budget measures to reduce mobile phone costs](https://www.heraldonline.co.zw/ict-ministry-welcomes-2027-budget-measures-to-reduce-mobile-phone-costs/)** — The Herald, 2 December 2026
 
 Zimbabwe's ICT ministry welcomed the 2027 budget at the country's AI and Innovation Week in Harare. The budget removes the 25% duty on mobile phones and defers VAT on telecom equipment. It gives the ministry over ZWG1 billion. The money covers last-mile connectivity, school ICT labs, an AI laboratory and local device production.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Data Centre allocation in the 2027 budget proposal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Proposed Estimates of Expenditure for the Year Ending December 31, 2027](https://zimtreasury.co.zw/wp-content/uploads/2026/12/2027-Proposed-book-3-12-26.pdf)** — Ministry of Finance, Economic Development and Investment Promotion (Zimbabwe), 19 November 2026
+
+Zimbabwe's proposed spending estimates for 2027 were presented to Parliament on 19 November 2026. They include ZiG50 million for AI tax analytics at the revenue authority and ZiG30.8 million for data centre upkeep.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: gov.legislate
-places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 69764b45824f
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: f218cb93469e
 ---
 
 # News, Nov – Dec 2026
@@ -88,6 +88,8 @@ record: 69764b45824f
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-sudan">South Sudan</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
@@ -131,6 +133,20 @@ Al Jazair Al Youm reported, citing sources, that Algerian authorities have draft
 **[فضاء تكنولوجي آمن وموحّد تحت السيادة الوطنية](https://www.ech-chaab.com/new/2026/12/14/%d9%81%d8%b6%d8%a7%d8%a1-%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a-%d8%a2%d9%85%d9%86-%d9%88%d9%85%d9%88%d8%ad%d9%91%d8%af-%d8%aa%d8%ad%d9%80%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%af%d8%a9/)** — Ech-Chaab, 14 December 2026
 
 Algeria's High Commission for Digitisation spoke on a digitalisation bill on 13 December 2026. It said the government's General Secretariat is completing its study of the bill. The commission described rules on digital rights, sovereignty and official digital documents. It also described a sovereign data-exchange network.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revision of Law 18-04 on post and electronic communications</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Postes et Télécommunications : 17 chantiers en 2027 pour accélérer la transition numérique](https://lavoiedalgerie.dz/postes-et-telecommunications-17-chantiers-en-2027-pour-accelerer-la-transition-numerique/2026/23/00/)** — La Voie d'Algérie, 23 December 2026
+
+Algeria's post and telecommunications minister set out 17 workstreams for 2027 to a parliamentary committee on 22 December 2026. They include completing the move to fibre to the home and raising international capacity from 13.2 to 20.72 Tbps.
 
 </div>
 
@@ -751,6 +767,14 @@ Egypt's Senate referred three debate requests to committees on 8 December 2026. 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[وزارة العمل تحدد 5 مسارات لتنظيم عمل المنصات الرقمية ودمج عمال التوصيل بمنظومة التأمين الاجتماعي.. القيد بالتطبيقات الذكية في سجل رقمي موحد بالمديريات.. وربط قاعدة البيانات بـ"مصر الرقمية" والتأمينات الاجتماعية](https://www.youm7.com/story/2026/12/23/وزارة-العمل-تحدد-5-مسارات-لتنظيم-عمل-المنصات-الرقمية-ودمج/7663591)** — Youm7, 23 December 2026
+
+Egypt's labour ministry is working on five tracks to regulate platform work, Youm7 reported on 23 December 2026. They include a single digital register of platform workers and bringing delivery and transport workers into social insurance.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -786,6 +810,22 @@ The Senate's economic and finance committee approved, with amendments, the gover
 **[الشيوخ يوافق على مشروع قانون جديد لتنظيم التبادل الدولى للمعلومات الضريبية](https://www.youm7.com/story/2026/12/21/%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%89-%D9%84%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA/7663504)** — Youm7, 21 December 2026
 
 Egypt's Senate approved in principle on 21 December 2026 a bill on international exchange of information for tax purposes. It includes confidentiality safeguards and penalties aimed at keeping the information accurate and protected.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[إطار تشريعي جديد لمواجهة التهرب الضريبي.. مجلس الشيوخ يوافق نهائيا على قانون تبادل المعلومات الضريبية دوليا](https://www.youm7.com/story/2026/12/22/إطار-تشريعي-جديد-لمواجهة-التهرب-الضريبي-مجلس-الشيوخ-يوافق-نهائيا/7664727)** — Youm7, 22 December 2026
+
+Egypt's Senate passed a law on international exchange of tax information on 22 December 2026. It toughens penalties for false or withheld information. Extra data safeguards were proposed and rejected.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ماذا يحدث لو أخلت دولة بضمانات سرية المعلومات الضريبية؟.. الشيوخ يوضح الضوابط](https://www.youm7.com/story/2026/12/22/ماذا-يحدث-لو-أخلت-دولة-بضمانات-سرية-المعلومات-الضريبية-الشيوخ/7664709)** — Youm7, 22 December 2026
+
+Egypt's Senate rejected members' proposals for extra data safeguards in the tax information exchange bill. They included compulsory suspension after confidentiality breaches and regular risk assessments. The committee and government said the bill and international agreements already provide enough protection.
 
 </div>
 
@@ -836,6 +876,14 @@ Equatorial Guinea's Chamber of Deputies unanimously passed a digital communicati
 **[Discurso de Efua Asangono en la clausura del Segundo Periodo Ordinario de Sesiones del Parlamento 2026](https://www.guineaecuatorialpress.com/noticias/discurso_de_efua_asangono_en_la_clausura_del_segundo_periodo_ordinario_de_sesiones_del_parlamento_2026)** — Oficina de Información y Prensa de Guinea Ecuatorial, 1 December 2026
 
 The Senate president of Equatorial Guinea closed the parliamentary session in a speech reported on 1 December 2026. She urged training young people in artificial intelligence to protect cultural and linguistic sovereignty. She said the Senate unanimously passed the 2027 budget and hydrocarbons, mining and press freedom bills.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[El presidente de la República sanciona cinco leyes y siete decretos en materias económicas, instituciones y energéticas](https://ahoraeg.com/politica/2026/12/23/el-presidente-de-la-republica-sanciona-cinco-leyes-y-siete-decretos-en-materias-economicas-instituciones-y-energeticas/)** — AHORAEG, 23 December 2026
+
+Equatorial Guinea's President has sanctioned Decree 151/2026, part of a package of laws and decrees. It governs access to and shared use of public and private electronic communications infrastructure.
 
 </div>
 
@@ -1007,6 +1055,22 @@ Ghana's Communications Ministry presented 15 proposed digital-ecosystem bills to
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Competition Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Build first, open later: Ghana’s digital trade gains depend on the rules it writes at home](https://thebftonline.com/article/build-first-open-later-ghana-s-digital-trade-gains-depend-on-the-rules-it-writes-at-home)** — Business & Financial Times, 22 December 2026
+
+A GIMPA law thesis argues that Ghana should open digital trade only as domestic reforms are made. It points to gaps including a stalled Competition Bill and no rule on moving data across borders.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -1064,6 +1128,14 @@ Guinea-Bissau's Council of Ministers examined a draft Electronic Transactions La
 **[Presidente de transição preside sessão ordinária do Conselho de Ministros](https://conosaba.blogspot.com/2026/12/presidente-de-transicao-preside-sessao.html)** — Conosaba do Porto, 22 December 2026
 
 Guinea-Bissau's justice minister put the African Union convention on cybersecurity and personal data protection to the Council of Ministers on 22 December 2026. The report gives no outcome.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Governo adopta Convenção sobre Combate à Fraude nas Telecomunicações](https://ang.gw/governo-adopta-convencao-sobre-combate-a-fraude-nas-telecomunicacoes/)** — Agencia de Noticias da Guine (ANG), 23 December 2026
+
+Guinea-Bissau's Council of Ministers adopted the African Union's Malabo Convention on cybersecurity and personal data protection on 22 December 2026. It also adopted a convention setting up an international alliance against telecom and cyber fraud.
 
 </div>
 
@@ -1246,6 +1318,34 @@ Kenya's National Assembly has approved accession to the Budapest Convention on C
 **[Starting on the Right Track: What Africa’s Persons with Disabilities Want from AI](https://www.kictanet.or.ke/starting-on-the-right-track-what-africas-persons-with-disabilities-want-from-ai/)** — KICTANet, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 KICTANet reported on 21 December 2026 on its Internet Governance Forum session about AI and African persons with disabilities. It called for compulsory algorithmic impact assessments before public bodies deploy AI. It also sought accessibility standards in public procurement.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Books and Newspapers (Amendment) Act 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[E-books now mandatory for publishers, copies must be filed with the Senate in new law](https://nation.africa/kenya/news/e-books-now-mandatory-for-publishers-copies-must-be-filed-with-the-senate-in-new-law-11257726)** — Daily Nation, 22 December 2026
+
+Kenya now requires publishers to deposit digital copies of books, under an amendment law President Ruto signed on 22 December 2026. Publishers have six months to comply. The law also adds the Senate Clerk as a depository and raises maximum fines tenfold.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mumia v Central Bank of Kenya ruling on dismissal over social media posts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Court makes it harder to fire workers over social media posts](https://nation.africa/kenya/news/court-makes-it-harder-to-fire-workers-over-social-media-posts-11258710)** — Daily Nation, 23 December 2026
+
+Kenya's Employment and Labour Relations Court held that employers must prove a worker wrote disputed social media posts before dismissal. It awarded a former Central Bank of Kenya employee, sacked in 2018, Sh1.6 million.
 
 </div>
 
@@ -1530,6 +1630,20 @@ Mauritius's Data Protection Commissioner said an amendment bill will go to Parli
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public Health Bill 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritius National Assembly, Debate No. 37 of 2026 (unrevised), 18 December 2026: Private Notice Question on the National e-Health Project](https://mauritiusassembly.govmu.org/mauritiusassembly/index.php/download/482/2026/27574/debate-no-37-of-2026-unrevised-friday-18-december-2026.pdf)** — National Assembly of Mauritius, 18 December 2026
+
+Mauritius's health minister told the National Assembly on 18 December 2026 that his ministry has spent Rs557 million on the e-Health project since 2022. Of that, Rs273 million was transferred to UNDP, which manages the project.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -1798,6 +1912,21 @@ Mozambique's parliament approved a revised telecommunications law on 14 December
 **[INCM transforma-se em Autoridade Reguladora das Comunicações (ARECOM)](https://www.incm.gov.mz/2026/12/15/incm-transforma-se-em-autoridade-reguladora-das-comunicacoes-arecom/)** — Instituto Nacional das Comunicações de Moçambique, 15 December 2026
 
 Mozambique's Assembly gave final approval on 15 December 2026 to a telecom law that turns INCM into the Communications Regulatory Authority, ARECOM. Interception and service suspension would need a judge, and operators must report cyberattacks on user data. New internet providers are exempt from the regulatory fee for two years.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyber Security Law implementing regulations</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Moçambique lança Sistema de Certificação Digital e Serviço de Assinaturas Electrónicas](https://intic.gov.mz/mocambique-lanca-sistema-de-certificacao-digital-e-servico-de-assinaturas-electronicas/)** — INTIC, 23 December 2026
+
+Mozambique launched a digital certification system and an electronic signature service in Maputo on 22 December 2026. More than 41 entities have signed up, and over 7,000 electronic signatures have been made.
 
 </div>
 
@@ -2267,6 +2396,29 @@ Senegal's Supreme Court held a panel on AI, art and intellectual property on 16 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Advertising Code bill (22/2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Code de la publicité : ce que le ministre Bacary Sarr voulait changer dans le secteur](https://www.seneweb.com/fr/news/Politique/code-de-la-publicite-ce-que-le-ministre-bacary-sarr-voulait-changer-dans-le-secteur_n_999007229.html)** — Seneweb, 23 December 2026
+
+Senegal's draft Advertising Code went to the National Assembly plenary on 23 December 2026, after a joint committee had rejected it by majority. The bill would replace a 1983 law and extend to online advertising.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Publicité au Sénégal : Les députés s’inquiètent du contrôle de Meta, Google et TikTok](https://www.seneweb.com/fr/news/Politique/publicite-au-senegal-les-deputes-sinquietent-du-controle-de-meta-google-et-tiktok_n_999007239.html)** — Seneweb, 23 December 2026
+
+Senegalese deputies asked how Meta, Google and TikTok can be made to pay without a local presence. The question arose on the advertising code bill. The communication minister said some platforms act on unlawful content.
+
+</div>
+
+
+</div>
+
 ## Seychelles
 
 <div class="monthly-story" markdown="1">
@@ -2566,6 +2718,14 @@ Pick n Pay took its asap! online grocery platform offline after identifying atte
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Red light flashing for data as SA breaches top 3 000 in 2026](https://www.citizen.co.za/news/south-africa/red-light-flashing-for-data-as-sa-breaches-top-3-000-in-2026/)** — The Citizen, 23 December 2026
+
+South Africa's Information Regulator says it has received more than 3,000 data breach notifications so far in 2026, double the previous year's number. Financial services account for 1,627. Land Bank and Standard Bank are under investigation.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2637,6 +2797,22 @@ South Africa's regulator ICASA seized Jozi FM's broadcasting equipment under a c
 **[Icasa seizes Jozi FM equipment in compliance crackdown](https://www.timeslive.co.za/tshisa-live/2026-12-21-icasa-seizes-jozi-fm-equipment-in-compliance-crackdown/)** — TimesLIVE (Sunday Times), 21 December 2026
 
 ICASA seized Jozi FM's equipment on 21 December 2026, using a court order obtained on 18 December. The regulator had announced on 12 December that it would act over continuing compliance failures. The station keeps its licence.
+
+</div>
+
+</div>
+
+## South Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT Authority</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICT Minister Updates President Kiir On Plans To Strengthen South Sudan’s Digital Capacity](https://ssbc.gov.ss/news-detail.php?cat=news&id=1095)** — South Sudan Broadcasting Corporation (SSBC), 30 November 2026
+
+South Sudan's caretaker ICT minister, Ateny Wek Ateny, briefed President Salva Kiir on plans for a national ICT Authority. He said talks were under way on memoranda with international organisations covering digital infrastructure and technical capacity.
 
 </div>
 

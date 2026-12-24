@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: CIV
 ledger_rows: 105
 not_held: 9
-record: ca52dc3f17be
+record: 1685a12b59ca
 ---
 
 # News, Nov – Dec 2026
@@ -484,7 +484,7 @@ Côte d'Ivoire's rural connectivity programme (PNCR) and universal-service agenc
 
 **[Destruction des câbles télécoms sur des chantiers / ISOC CI interpelle les autorités](https://www.infosdivoire.net/news/post/destruction-des-cables-telecoms-sur-des-chantiers-isoc-ci-interpelle-les-autorites)** — Infos d'Ivoire, 30 November 2026
 
-Roadworks cable cuts hit 2,600-plus Angré subscribers; ISOC CI asks authorities to act.
+Internet Society Côte d'Ivoire asked the authorities on 5 November 2026 to stop roadworks cutting telecom cables. It cited two incidents at Angré Djorobité that interrupted service to more than 2,600 subscribers.
 
 </div>
 
@@ -888,7 +888,7 @@ Croissance Afrique examines Senegal's switch from levies on mobile money transac
 
 **[En Côte d’Ivoire, Anouar Traboulsi développe une solution unique de paiement électronique](https://www.wearetech.africa/fr/fils/tech-stars/en-cote-d-ivoire-anouar-traboulsi-developpe-une-solution-unique-de-paiement-electronique)** — wearetech.africa, 23 December 2026
 
-Profile of Green-Pay, an Abidjan firm unifying card and mobile-money acceptance for merchants.
+WeAreTech profiles Anouar Traboulsi, who co-founded the Abidjan fintech Green-Pay in 2019. Its terminals and app let merchants accept bank cards and mobile money through one system, and also handle utility bills and money transfers.
 
 </div>
 
@@ -1128,7 +1128,7 @@ Côte d'Ivoire's employment directorate and the universal service agency ANSUT i
 
 **[Côte d’Ivoire appoints Hafou Toure as Executive Director of La Poste](https://techreviewafrica.com/news/8987/c-te-d-ivoire-appoints-hafou-toure-as-executive-director-of-la-poste)** — Tech Review Africa, 23 December 2026
 
-Hafou Toure named La Poste chief, tasked with modernisation and e-commerce under 2026–2028 roadmap.
+Côte d'Ivoire has appointed Hafou Toure as executive director of La Poste. The brief is to modernise the postal operator and speed up online commerce under the 2026–2028 digital transformation roadmap.
 
 </div>
 

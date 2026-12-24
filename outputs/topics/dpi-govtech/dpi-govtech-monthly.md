@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: c65e4c497149
+record: b8657aa421b1
 ---
 
 # News, Nov – Dec 2026
@@ -1120,6 +1120,20 @@ Côte d'Ivoire's employment directorate and the universal service agency ANSUT i
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Modernisation of La Poste under the 2026-2028 digital roadmap</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire appoints Hafou Toure as Executive Director of La Poste](https://techreviewafrica.com/news/8987/c-te-d-ivoire-appoints-hafou-toure-as-executive-director-of-la-poste)** — Tech Review Africa, 23 December 2026
+
+Côte d'Ivoire has appointed Hafou Toure as executive director of La Poste. The brief is to modernise the postal operator and speed up online commerce under the 2026–2028 digital transformation roadmap.
+
+</div>
+
+</div>
+
 ## Djibouti
 
 <div class="monthly-story" markdown="1">
@@ -1997,6 +2011,20 @@ Ghana Immigration Service said in December 2026 that evisa.immigration.gov.gh is
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Police drone monitoring of crowded markets</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Police deploys drones to monitor pickpockets at Makola, Kantamanto markets](https://www.myjoyonline.com/police-deploys-drones-to-monitor-pickpockets-at-makola-kantamanto-markets/)** — MyJoyOnline, 23 December 2026
+
+Ghana's police have begun testing drones to watch crowded markets in Accra, including Makola and Kantamanto, the Interior Minister said. The aim is to deter pickpockets over the Christmas season.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -2663,6 +2691,20 @@ Libya's Julyana Free Zone has introduced the NAVIS N4 terminal operating system,
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Single window for government services in post offices (labour ministry and Libya Post)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Libya Ministry of Labour Signs MoU for Single Window Service System](https://libyaherald.com/2026/12/ministry-of-labour-rehabilitation-and-libya-post-company-sign-mou-to-implement-single-window-system/)** — Libya Herald, 22 December 2026
+
+Libya's Labour Ministry and Libya Post have signed an agreement to offer a single service window through post offices. It covers labour, health, tax and passport procedures.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -2847,6 +2889,20 @@ Malawi's Office of the President and Cabinet presented a public sector innovatio
 **[Immigration tackles three-year passport backlog](https://malawi24.com/2026/12/18/immigration-tackles-three-year-passport-backlog/)** — Malawi24, 18 December 2026
 
 Malawi's immigration department is clearing passport applications dating back to 2023, reported in December 2026. It is also piloting passport services at the Johannesburg consulate, with a Standard Bank payment gateway and biometric capture.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ESCOM Microsoft licences and network infrastructure tender</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[K3 billion for Microsoft licences, K2 billion to track cars: Inside Ace Holdings’ K9 billion ESCOM deals](https://malawi24.com/2026/12/23/escom-ace-holdings-microsoft-licences/)** — Malawi24, 23 December 2026
+
+Malawi's state power supplier ESCOM named Ace Holdings preferred bidder for about K6 billion of Microsoft licences and network systems. Its notice of 12 December 2026 gives no licence numbers or terms, Malawi24 reported.
 
 </div>
 
@@ -3220,6 +3276,21 @@ Morocco's public prosecution service launched Khadamat on 18 December 2026, an o
 **[Morocco outlines administrative reform measures, allocates 2 billion dirhams for Amazigh promotion](https://techreviewafrica.com/news/8931/morocco-outlines-administrative-reform-measures-allocates-2-billion-dirhams-for-amazigh-promotion)** — Tech Review Africa, 21 December 2026
 
 Morocco's administrative reform minister told the House of Councillors on 15 December 2026 that a Dh2 billion fund supports official use of Amazigh. Measures include its use in digital services and AI-based tools. She also announced a draft decentralisation plan for 2026-2028.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic voting in Casablanca bar council elections</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[محامون متوجسون من التصويت الإلكتروني](https://assabah.ma/972883.html)** — Assabah, 23 December 2026
+
+Some Casablanca lawyers have objected to a company running electronic voting in the bar council elections on 25 December 2026. They cite hacking risk, doubts over legality and the handling of members' personal data under Law 09-08.
 
 </div>
 
@@ -3665,6 +3736,14 @@ Nigeria's electoral commission said it will use an electronic polling unit resul
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[2027: Group asks INEC to suspend compulsory use of e-EC8A](https://www.vanguardngr.com/2026/12/2027-group-asks-inec-to-suspend-compulsory-use-of-e-ec8a/)** — Vanguard, 22 December 2026
+
+Cadrell Advocacy Centre has served Nigeria's electoral commission with a pre-action notice dated 20 December 2026. It demands an end to compulsory e-EC8A result validation, which it says the Electoral Act 2026 does not authorise.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3705,6 +3784,34 @@ Nigeria's Chartered Institute of Taxation and Mazars Innovation Technologies sig
 **[Defence Ministry tops FG’s 2026 website rankings as 291 MDAs fall below established standard](https://thenationonlineng.net/defence-ministry-tops-fgs-2026-website-rankings-as-291-mdas-fall-below-established-standard/)** — The Nation, 22 December 2026
 
 Nigeria's 2026 scorecard of federal websites found 291 of 324 ministries and agencies below the set standard. About 66% scored zero on data protection, mostly for lacking adequate privacy notices.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NPF Vigilant fraud reporting app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Police introduce app to help Nigerians recover scam funds within 24 hours](https://www.vanguardngr.com/2026/12/police-introduce-app-to-help-nigerians-recover-scam-funds-within-24-hours/)** — Vanguard, 22 December 2026
+
+Nigeria's police spokesperson said on 22 December 2026 that the NPF Vigilant App would have eligible scam payments reversed within 24 hours of a report. The app launched on 1 September, and no recovery figures were given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Simplified Customs Advance Declaration System (SCADS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Customs Unveils SCADS To Strengthen E-Commerce Oversight, Trade Security](https://kapitalfm.gov.ng/2026/12/23/customs-unveils-scads-to-strengthen-e-commerce-oversight-trade-security/)** — Kapital FM, 23 December 2026
+
+Nigeria's customs service has unveiled a digital advance declaration system covering e-commerce parcels, passenger baggage and SIM-enabled devices. An official said the baggage module raised more than N5 billion from about 1,400 declarations in three months.
 
 </div>
 
@@ -4748,6 +4855,20 @@ Tunisia's order of pharmacists is to launch APOTHICARE, its official free app, o
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Industrial Land Agency (AFI) online platform for plots and services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الرئيس المدير العام للوكالة العقارية الصناعية لـ"الصباح نيوز ": نعمل على أن تكون المناطق الصناعية ذكية ومستدامة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d8%ac%d9%87%d8%a7%d8%aa/1130022-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d9%84%d9%84%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-4/)** — Assabah News, 22 December 2026
+
+Tunisia's Industrial Land Agency says new industrial zones are to have fibre, smart lighting and surveillance cameras. An online platform for acquiring plots is due to follow from the start of 2027.
+
+</div>
+
+</div>
+
 ## Uganda
 
 <div class="monthly-story" markdown="1">
@@ -4868,6 +4989,20 @@ Uganda's trade ministry has opened a single online portal for import and export 
 **[NITA-U Rolls Out UgMeet to Boost Secure Virtual Collaboration Across Government](https://nita.go.ug/news-updates/nita-u-rolls-out-ugmeet-boost-secure-virtual-collaboration-across-government)** — NITA-U, 18 December 2026
 
 Uganda's IT authority, NITA-U, has introduced UgMeet, a locally hosted video conferencing platform for ministries, agencies and district governments. The authority says it strengthens data sovereignty and helps manage software subscription costs. It was reported on 18 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Makerere University electronic academic transcripts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Makerere to issue academic transcripts electronically](https://nilepost.co.ug/news/396503/makerere-to-issue-academic-transcripts-electronically)** — Nile Post, 23 December 2026
+
+Makerere University will issue transcripts electronically from its 77th graduation. Graduates will be told by SMS or email to download them. Employers and universities will be able to verify them.
 
 </div>
 

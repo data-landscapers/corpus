@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: UGA
 ledger_rows: 110
 not_held: 10
-record: 6a13fb526115
+record: bc55ee311788
 ---
 
 # News, Nov – Dec 2026
@@ -1338,7 +1338,7 @@ Uganda's IT authority, NITA-U, has introduced UgMeet, a locally hosted video con
 
 **[Makerere to issue academic transcripts electronically](https://nilepost.co.ug/news/396503/makerere-to-issue-academic-transcripts-electronically)** — Nile Post, 23 December 2026
 
-From the 77th graduation, graduands download transcripts online; announced 22 December 2026.
+Makerere University will issue transcripts electronically from its 77th graduation. Graduates will be told by SMS or email to download them. Employers and universities will be able to verify them.
 
 </div>
 

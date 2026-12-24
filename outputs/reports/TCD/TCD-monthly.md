@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: TCD
 ledger_rows: 43
 not_held: 23
-record: f6f6953532b1
+record: c85b3c8f5484
 ---
 
 # News, Nov – Dec 2026
@@ -296,7 +296,7 @@ Chad took administrative reception of a new fibre line in December 2026. The 405
 
 **[Chad: internet down for 45 min](https://geocables.com/cable-news/chad-connectivity-drop-20261222)** — GeoCables, 22 December 2026
 
-Share of answering networks fell 75% from 16:15 UTC on 22 December; cause not given.
+GeoCables measurements show internet connectivity in Chad falling by 75% for about 45 minutes on 22 December 2026.
 
 </div>
 

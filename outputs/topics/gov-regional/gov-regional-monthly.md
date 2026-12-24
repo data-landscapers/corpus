@@ -1,10 +1,10 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: gov.regional
 places: DZA; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 98bb4819be49
+record: 2af06ead8830
 ---
 
 # News, Nov – Dec 2026
@@ -269,6 +269,7 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -280,6 +281,21 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 **[Fibre optic: six new countries invited to widen the Trans-Saharan Backbone](https://www.wearetech.africa/fr/fils/actualites/tech/fibre-optique-six-nouveaux-pays-sollicites-pour-elargir-la-dorsale-transsaharienne)** — wearetech.africa, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
 
 Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African Republic, Senegal and Sudan onto the Trans-Saharan fibre committee. Their participation has yet to be confirmed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AES free-roaming protocol</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Sommet de Ouagadougou : L’AES dégage 15 grandes priorités pour bâtir la fédération](https://www.linfodrome.com/international/129153-sommet-de-ouagadougou-l-aes-degage-15-grandes-priorites-pour-batir-la-federation)** — Linfodrome, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+
+Burkina Faso, Mali and Niger adopted 15 priorities at the Alliance of Sahel States summit in Ouagadougou on 23 December 2026. They include ending mobile roaming charges between members, developing confederal media and acting against disinformation.
 
 </div>
 
@@ -566,6 +582,14 @@ Djibouti opened the second African Official Gazettes Forum on 16 December 2026. 
 **[Clôture du Forum africain des journaux officiels 2026 : Sous le signe d’une information juridique moderne, accessible à tous](https://www.lanation.dj/cloture-du-forum-africain-des-journaux-officiels-2026-sous-le-signe-dune-information-juridique-moderne-accessible-a-tous/)** — La Nation, 20 December 2026
 
 Djibouti's second African Official Gazettes Forum closed on Thursday 17 December 2026 with delegations from 29 countries. It produced a Djibouti Declaration, and a draft continental charter remains in consultation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le chef de l’Etat préside la 18ème séance du Conseil des ministres | LA NATION](https://www.lanation.dj/le-chef-de-letat-preside-la-18eme-seance-du-conseil-des-ministres-4/)** — La Nation, 23 December 2026
+
+Djibouti's Council of Ministers approved a 2027 budget of FDJ 433.8 million for ANSIE, the state information systems agency, on 22 December 2026. It covers data centre licences, back-up hosting and a national platform for exchanging data.
 
 </div>
 
@@ -1345,6 +1369,22 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 
 </div>
 
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sahel confederation free roaming</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Sommet de Ouagadougou : L’AES dégage 15 grandes priorités pour bâtir la fédération](https://www.linfodrome.com/international/129153-sommet-de-ouagadougou-l-aes-degage-15-grandes-priorites-pour-batir-la-federation)** — Linfodrome, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+
+Burkina Faso, Mali and Niger adopted 15 priorities at the Alliance of Sahel States summit in Ouagadougou on 23 December 2026. They include ending mobile roaming charges between members, developing confederal media and acting against disinformation.
+
+</div>
+
 </div>
 
 ## Mauritania
@@ -1446,6 +1486,14 @@ A Mauritius Supreme Court judgment of 14 December 2026 says AFRINIC's board must
 **[AFRINIC Communiqué: Notice of Appeal against the Supreme Court Judgment of 14 December 2026](https://www.afrinic.net/afrinic-communique-16122026)** — AFRINIC, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 AFRINIC said on 16 December 2026 that Cloud Innovation Ltd had appealed the Supreme Court of Mauritius judgment of 14 December. Under Mauritian law the stay of execution keeps the Receiver in place and defers the board's takeover.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Afrinic receivership suspension put on hold for now](https://www.heise.de/en/news/Afrinic-receivership-suspension-put-on-hold-for-now-11569354.html)** — heise online, 22 December 2026
+
+Cloud Innovation says it has sued over AFRINIC's appointment of a chief executive, besides appealing the 14 December 2026 receivership judgment. This leaves Mike Silber's January start in doubt.
 
 </div>
 
@@ -1665,6 +1713,7 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1676,6 +1725,21 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 **[Identification biométrique : le Niger étudie le modèle e-ID du Togo](https://actulome.com/identification-biometrique-niger-modele-e-id-togo/)** — Actu Lomé, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
 
 A delegation from Niger's national identification agency visited Lomé in the week of 3 December 2026 to study Togo's e-ID programme. Lieutenant-Colonel Ibrahim Dambadji Moussa led it, and Togo's national identification agency received it. The programme had registered more than 6 million people by the end of September 2026. No co-operation agreement was announced.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AES free-roaming protocol</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Sommet de Ouagadougou : L’AES dégage 15 grandes priorités pour bâtir la fédération](https://www.linfodrome.com/international/129153-sommet-de-ouagadougou-l-aes-degage-15-grandes-priorites-pour-batir-la-federation)** — Linfodrome, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
+
+Burkina Faso, Mali and Niger adopted 15 priorities at the Alliance of Sahel States summit in Ouagadougou on 23 December 2026. They include ending mobile roaming charges between members, developing confederal media and acting against disinformation.
 
 </div>
 
@@ -1866,6 +1930,20 @@ A COMESA workshop to validate a draft model policy and regulatory framework for 
 **[Rwanda and Chad sign health cooperation agreement following exchanges in digital health and disease surveillance](https://radiotv10.rw/en/rwanda-and-chad-sign-health-cooperation-agreement-following-exchanges-in-digital-health-and-disease-surveillance/)** — RADIOTV10, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
 
 Rwanda Biomedical Centre and Chad's National Institute of Public Health signed a memorandum by videoconference on 17 December 2026. It covers digital health, disease surveillance, research and capacity building.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cross-border digital identity pilot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[COMMUNIQUÉ: Smart Africa Trust Alliance (SATA) Supervisory Committee — Ministerial Meeting](https://smartafrica.org/communique-smart-africa-trust-alliance-sata-supervisory-committee-ministerial-meeting/)** — Smart Africa, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Ministers of the Smart Africa Trust Alliance agreed four priorities for cross-border digital ID at a meeting in Accra. They include consolidating the Benin, Ghana and Rwanda pilot and preparing legal and data protection arrangements. Nineteen states have signed the alliance's declaration.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: include.access
-places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GHA; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; SSD; TZA; TUN; UGA; ZMB; ZWE
-record: 999e34ff4eeb
+places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GHA; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; SSD; TZA; TUN; UGA; ZMB; ZWE
+record: 44ce98272f24
 ---
 
 # News, Nov – Dec 2026
@@ -43,6 +43,8 @@ record: 999e34ff4eeb
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -170,6 +172,22 @@ MTN Mobile Money Bénin held its first customer dialogue in Cotonou on 10 Decemb
 **[Burkina/Santé : 'Lafiako', une plateforme numérique pour traiter les plaintes dans le système de santé](https://lefaso.net/spip.php?article150463)** — leFaso.net, 2 November 2026
 
 Burkina Faso's Ministry of Health has launched Lafiako, a digital platform for complaints, information requests and suggestions, leFaso.net reported on 2 November 2026. It covers public and private health facilities. Each request is logged and passed to the responsible body, with a target of an answer within ten days. The platform works alongside 108 reception services, the toll-free line 3535 and a WhatsApp number.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Complaints received by the consumer league</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Protection des consommateurs : Plus de 700 plaintes enregistrées en 2026 auprès de la Ligue des consommateurs du Burkina](https://lefaso.net/Protection-des-consommateurs-Plus-de-700-plaintes-enregistrees-en-2026-aupres)** — leFaso.net, 21 December 2026
+
+Burkina Faso's consumer league logged more than 700 complaints in 2026, most of them about mobile telephony. Orange users reported failed transactions, poor networks and unwanted subscriptions. The league wrote to two operators on 17 December demanding stronger security and compensation.
 
 </div>
 
@@ -539,6 +557,20 @@ Korle Bu Teaching Hospital in Ghana has placed QR codes at its service points. P
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">One-Time Access Code for Free Primary Healthcare</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[One-time access code affecting Free Primary Healthcare delivery](https://www.graphic.com.gh/news/health/ghana-news-one-time-access-code-affecting-free-primary-healthcare-delivery.html)** — Graphic Online, 22 December 2026
+
+The one-time access code required for Ghana's Free Primary Healthcare is keeping some people from care, a health rights group said. People without a phone or a number linked to their insurance card struggle to obtain it.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -578,6 +610,22 @@ Safaricom said Fuliza, its M-PESA overdraft service, earned KES 4.9 billion in t
 **[Early-Stage Capital Alone Will Not Build a Commercial Assistive Technology Market in Africa](https://techafricanews.com/2026/12/09/momentous-pilot-fund-assistive-technology-africa/)** — Tech Africa News, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 The Assistive Technologies for Disability Trust and the Judith Neilson Foundation have launched a US$500,000 pilot fund. It will invest in up to five early-stage African startups building digital solutions for disabled people, with technical assistance alongside the money.
+
+</div>
+
+</div>
+
+## Liberia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Freedom of Information Act awareness, Bomi survey</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia: IIC Survey Finds 95% of Bomi Residents Unaware of How to Request Public Information](https://frontpageafricaonline.com/liberia-iic-survey-finds-95-of-bomi-residents-unaware-of-how-to-request-public-information/)** — FrontPage Africa, 22 December 2026
+
+Liberia's Independent Information Commission surveyed 403 people in Bomi County. It found 94.8% did not know how to file a freedom-of-information request.
 
 </div>
 
@@ -798,6 +846,21 @@ Mozambique's Education Ministry discussed a partnership with the Machel Fidus as
 **[Governo e Vodacom estabelecem cooperação para ampliar acesso dos professores às tecnologias digitais](https://integritymagazine.co.mz/arquivos/76956)** — Integrity Magazine, 19 December 2026
 
 Mozambique's Ministry of Education and Culture signed a cooperation agreement with Vodacom, reported on 19 December 2026, covering connectivity, device purchase, financial services and benefits for teachers. An eight to 12 week pilot comes before any national roll-out.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Movitel's opt-in renewal of service packages</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique: Movitel improves transparency in mobile service package usage](https://clubofmozambique.com/news/mozambique-movitel-improves-transparency-in-mobile-service-package-usage/)** — Club of Mozambique, 22 December 2026
+
+Movitel in Mozambique switched off automatic package renewal for affected customers on 15 December 2026. This followed complaints about fast data use, high prices and charges for subscriptions that customers had not authorised.
 
 </div>
 

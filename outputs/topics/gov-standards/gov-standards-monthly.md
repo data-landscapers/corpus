@@ -1,10 +1,10 @@
 ---
 title: Standards — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: gov.standards
-places: DZA; BEN; BWA; CMR; TCD; CIV; DJI; EGY; SWZ; GHA; KEN; LBR; MRT; MAR; NGA; RWA; SEN; ZAF; SDN; TGO; TUN; UGA; ZMB
-record: 1cb43a7a6ec3
+places: DZA; BEN; BWA; CMR; TCD; COM; CIV; DJI; EGY; SWZ; GHA; KEN; LBR; MRT; MAR; NGA; RWA; SEN; ZAF; SDN; TGO; TUN; UGA; ZMB
+record: bc2b9866fcd9
 ---
 
 # News, Nov – Dec 2026
@@ -19,6 +19,8 @@ record: 1cb43a7a6ec3
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -209,6 +211,22 @@ Chad's regulator ARCEP opened its 16th national quality-of-service audit of Airt
 
 </div>
 
+## Comoros
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Country-code top-level domain registry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Développement numérique: Said Mouniou Ahamada : « Nous avons fait le choix de faire confiance à l’expertise comorienne »](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/d%C3%A9veloppement-num%C3%A9rique-said-mouniou-ahamada-%C2%AB-nous-avons-fait-le-choix-de-faire-confiance-%C3%A0-l%E2%80%99expertise-comorienne-%C2%BB-.html)** — La Gazette des Comores, 23 December 2026
+
+Comoros' government datacentre now holds more than half of the administration's data, says the head of the digital agency. Local engineers also built a new state email service. The .km registry has been modernised.
+
+</div>
+
+</div>
+
 ## Cote d'Ivoire
 
 <div class="monthly-story" markdown="1">
@@ -310,6 +328,22 @@ On 19 November 2026 the Egyptian Exchange announced board approval of its first 
 **[ISO - ESWASA - Eswatini Standards Authority](https://www.iso.org/member/304927.html)** — International Organization for Standardization, 9 November 2026
 
 The ISO membership page, on file under 9 November 2026, lists the Eswatini Standards Authority as a correspondent member of ISO. It describes a body that opened on 2 April 2007, has sixteen staff and is governed by a ten-member Council. Its technical department holds an information centre, a standards development unit and a testing unit.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AI Safety and Standards Programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Eswatini Chooses to Lead the AI Future!](https://www.linkedin.com/posts/eswatini-standards-authority_improvingtheworldwelivein-eswasa-standards-activity-7534261150352568322-Dva_)** — Eswatini Standards Authority - Eswasa, 3 December 2026
+
+Eswatini's ICT ministry and standards authority have launched a National AI Safety and Standards Programme in Mbabane. It leads to a SADC meeting on AI safety in February 2027 and an Africa-wide summit in July 2027.
 
 </div>
 

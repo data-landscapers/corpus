@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: MDG
 ledger_rows: 47
 not_held: 4
-record: ceda1540e995
+record: b442aef5166e
 ---
 
 # News, Nov – Dec 2026
@@ -886,7 +886,7 @@ Transparency International's Madagascar chapter and Resource Justice Network Mad
 
 **[Coopération : Deux accords renforcent la sécurité maritime](https://www.lexpress.mg/2026/12/cooperation-deux-accords-renforcent-la.html)** — L'Express de Madagascar, 23 December 2026
 
-Gendarmerie and meteorology agreements cover information sharing and real-time weather data at ports.
+Madagascar's port, maritime and river agency signed two agreements on 22 December 2026. One covers information sharing with the gendarmerie; the other gives ports real-time weather data and cyclone warnings from the meteorology directorate.
 
 </div>
 

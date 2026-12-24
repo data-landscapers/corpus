@@ -1,10 +1,10 @@
 ---
 title: MoUs and other agreements — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: finance.mou
 places: BEN; BWA; BDI; CAF; CIV; COD; EGY; KEN; MUS; MOZ; NGA; SEN; ZAF; TZA; TUN; ZWE
-record: d2c679492f01
+record: f5e495350499
 ---
 
 # News, Nov – Dec 2026
@@ -354,6 +354,20 @@ Senegal's telecoms ministry and Sonatel held the first follow-up committee of th
 **[Sénégal : Sonatel renforce son implication dans le New Deal Technologique](https://www.wearetech.africa/fr/fils/actualites/tech/senegal-sonatel-renforce-son-implication-dans-le-new-deal-technologique)** — wearetech.africa, 30 November 2026
 
 Senegal's Ministry of Telecommunications and Digital Affairs and Sonatel signed a three-year memorandum of understanding on 27 November 2026. It covers the four strategic axes of the New Deal Technologique and a fifth on valorising public digital assets. Sonatel is to help mobilise financing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNDP-Sonatel innovation and digital-inclusion memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP Senegal and Sonatel sign MoU to advance innovation and digital inclusion](https://techreviewafrica.com/news/8979/undp-senegal-and-sonatel-sign-mou-to-advance-innovation-and-digital-inclusion)** — Tech Review Africa, 23 December 2026
+
+UNDP Senegal and Sonatel signed an agreement on 22 December 2026 to work together on innovation and digital inclusion. It links UniPods, ODC Clubs and Sonatel Academy, with pilot projects to follow and no sum stated.
 
 </div>
 

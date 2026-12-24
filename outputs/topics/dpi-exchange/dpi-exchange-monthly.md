@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: dpi.exchange
 places: DZA; BEN; BDI; CMR; CPV; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: e9912a12282c
+record: 52382683363e
 ---
 
 # News, Nov – Dec 2026
@@ -561,6 +561,20 @@ A Cabinet research centre reported 4.22 million unified medical records under Eg
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bareedi registered electronic mail at the investment authority</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICT, Investment Ministers Witness Signing of GAFI, Egypt Post Cooperation Protocol](https://mcit.gov.eg/en/Media_Center/Press_Room/Press_Releases/121740)** — Ministry of Communications and Information Technology (Egypt), 23 December 2026
+
+Egypt's investment authority and Egypt Post have signed a protocol to move official correspondence onto Bareedi, a registered electronic mail service. The postal network will deliver the authority's documents to citizens and investors.
+
+</div>
+
+</div>
+
 ## Equatorial Guinea
 
 <div class="monthly-story" markdown="1">
@@ -774,6 +788,20 @@ Libya's labour minister, Ali al-Abed, said on 19 November 2026 that he and his E
 **[وزير العمل: ربط إلكتروني وقاعدة بيانات مشتركة لتنظيم تشغيل العمالة المصرية في ليبيا](https://www.youm7.com/story/2026/11/20/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B1%D8%A8%D8%B7-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%88%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9/7625973)** — Youm7, 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
 Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a labour agreement in Cairo on 19 November. It provides for a shared database of Egyptian workers in Libya and for reactivating the electronic link between the two labour ministries. Egypt is preparing labour offices in Tripoli and Benghazi, and one in Dubai.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Proposed high committee to reconcile state financial data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[قادربوه يدعو أمام مجلس النواب إلى لجنة عليا لمطابقة البيانات المالية للدولة](https://alwasat.ly/news/489466)** — Alwasat (Bawabat Al-Wasat), 23 December 2026
+
+The head of Libya's Administrative Control Authority asked the House of Representatives for a high committee to reconcile state financial data. He cited 2024 oil revenue of about USD 26bn in National Oil Corporation records. The figure for central bank deposits was about USD 17bn.
 
 </div>
 

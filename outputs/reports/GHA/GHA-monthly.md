@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: GHA
 ledger_rows: 158
 not_held: 9
-record: 02dc94c8c6fa
+record: 8dc4103bb1b4
 ---
 
 # News, Nov – Dec 2026
@@ -184,7 +184,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Build first, open later: Ghana’s digital trade gains depend on the rules it writes at home](https://thebftonline.com/article/build-first-open-later-ghana-s-digital-trade-gains-depend-on-the-rules-it-writes-at-home)** — Business & Financial Times, 22 December 2026
 
-LL.M. thesis: no cross-border data rule or competition law; stage digital trade opening behind domestic reform.
+A GIMPA law thesis argues that Ghana should open digital trade only as domestic reforms are made. It points to gaps including a stalled Competition Bill and no rule on moving data across borders.
 
 </div>
 
@@ -408,7 +408,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[COMMUNIQUÉ: Smart Africa Trust Alliance (SATA) Supervisory Committee — Ministerial Meeting](https://smartafrica.org/communique-smart-africa-trust-alliance-sata-supervisory-committee-ministerial-meeting/)** — Smart Africa, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-SATA ministers from 13 states set four priorities; officer-assisted ID checks at airports to be prepared.
+Ministers of the Smart Africa Trust Alliance agreed four priorities for cross-border digital ID at a meeting in Accra. They include consolidating the Benin, Ghana and Rwanda pilot and preparing legal and data protection arrangements. Nineteen states have signed the alliance's declaration.
 
 </div>
 
@@ -672,7 +672,7 @@ MTN Ghana said on 14 December 2026 that it will give relief to customers affecte
 
 **[MTN compensation delayed over verification of affected customers – NCA](https://gna.org.gh/2026/12/mtn-compensation-delayed-over-verification-of-affected-customers-nca/)** — Ghana News Agency, 22 December 2026
 
-Regulator wants raw data and a sound eligibility method before MTN pays outage compensation.
+Ghana's communications regulator is holding back MTN's outage compensation until it has verified who was affected. It has questioned MTN's method and asked for raw data on the 9 December 2026 outage, which hit more than 2.8 million customers.
 
 </div>
 
@@ -772,7 +772,7 @@ Ghana's communications minister, Samuel Nartey George, said on 19 December 2026 
 
 **[NCA plans crackdown on abuse of emergency number 112](https://www.myjoyonline.com/nca-plans-crackdown-on-abuse-of-emergency-number-112/)** — MyJoyOnline, 22 December 2026
 
-NCA weighs naming and prosecuting 112 prank callers; fire service logged 109,179 hoaxes in Q1 2026.
+Ghana's communications regulator says it is considering criminal action against persistent prank callers to the 112 emergency line. The fire service recorded 109,179 prank calls on 112 and 192 in the first quarter of 2026.
 
 </div>
 
@@ -1334,7 +1334,7 @@ Simprints won an OpenAI Foundation grant for three years of research on offline 
 
 **[Muntaka proposes linking Traffitech offences to Ghana Card, passport services to enforce compliance](https://www.myjoyonline.com/muntaka-proposes-linking-traffitech-offences-to-ghana-card-passport-services-to-enforce-compliance/)** — MyJoyOnline, 22 December 2026
 
-Minister floats deactivating Ghana Card and passport services for unpaid fines; legal review to follow.
+Ghana's interior minister said the government is considering blocking Ghana Card and passport services for motorists with unpaid Traffitech fines. He said the legal issues would be examined before enforcement is tightened.
 
 </div>
 
@@ -1342,7 +1342,7 @@ Minister floats deactivating Ghana Card and passport services for unpaid fines; 
 
 **[Traffitech to start arresting drink driving, wrong parking, road worthiness, no insurance and other offences from 2027 after successful over-speeding, red light arrests - Muntaka](https://www.graphic.com.gh/news/general-news/traffitech-to-start-arresting-drink-driving-wrong-parking-road-worthiness-no-insurance-and-other-offences-from-2027-after-successful-over-speeding-red-light-arrests-muntaka.html)** — Graphic Online, 23 December 2026
 
-Drink-driving, parking, insurance offences join from 2027; about 31% of TraffiTech fines paid.
+Ghana's TraffiTech-GH system will cover drink-driving, parking, roadworthiness and insurance offences from 2027. The Interior Minister put fine payment at about 31%. He proposed withholding Ghana Cards and passports from defaulters.
 
 </div>
 
@@ -1972,7 +1972,7 @@ Ghana Immigration Service said in December 2026 that evisa.immigration.gov.gh is
 
 **[Police deploys drones to monitor pickpockets at Makola, Kantamanto markets](https://www.myjoyonline.com/police-deploys-drones-to-monitor-pickpockets-at-makola-kantamanto-markets/)** — MyJoyOnline, 23 December 2026
 
-Interior Minister: police testing drones over Makola and Kantamanto against pickpockets this Christmas.
+Ghana's police have begun testing drones to watch crowded markets in Accra, including Makola and Kantamanto, the Interior Minister said. The aim is to deter pickpockets over the Christmas season.
 
 </div>
 
@@ -2028,7 +2028,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[Mahama orders TraffiTech mobile units onto highways to clamp down on speeding ahead of Christmas](https://www.myjoyonline.com/mahama-orders-traffitech-mobile-units-onto-highways-to-clamp-down-on-speeding-ahead-of-christmas/)** — MyJoyOnline, 23 December 2026
 
-Mahama orders mobile speed cameras onto highways for the Christmas travel season.
+President Mahama wants mobile TraffiTech speed units on Ghana's main highways. He said he had asked for them for the Christmas season.
 
 </div>
 
@@ -2072,7 +2072,7 @@ The WHO Africa regional office reported on 4 December 2026 that Ghana's Cyber Se
 
 **[UNDP and WHO assess Ghana’s digital health readiness for artificial intelligence integration](https://techreviewafrica.com/news/8982/undp-and-who-assess-ghana-s-digital-health-readiness-for-artificial-intelligence-integration)** — Tech Review Africa, 23 December 2026
 
-Six-area readiness review: governance, data, infrastructure, workforce, regulation, financing.
+UNDP and the World Health Organization are testing how ready Ghana's health system is for AI. The review covers governance, data, infrastructure, staff and financing. A UN trust fund pays for it.
 
 </div>
 
@@ -2136,7 +2136,7 @@ A team at Ghana's Kwame Nkrumah University of Science and Technology showed Aman
 
 **[Codetrain develops AI platform to promote Ga language](https://www.graphic.com.gh/news/general-news/codetrain-develops-ai-platform-to-promote-ga-language.html)** — Graphic Online, 21 December 2026
 
-Speak GA draws on 4,875 verified words and 363,000 example sentences, with community contributions.
+Ghanaian firm Codetrain Africa has developed Speak GA, an AI platform for learning and preserving the Ga language. It draws on 4,875 verified words and phrases and more than 363,000 example sentences.
 
 </div>
 
@@ -2516,7 +2516,7 @@ Korle Bu Teaching Hospital in Ghana has placed QR codes at its service points. P
 
 **[One-time access code affecting Free Primary Healthcare delivery](https://www.graphic.com.gh/news/health/ghana-news-one-time-access-code-affecting-free-primary-healthcare-delivery.html)** — Graphic Online, 22 December 2026
 
-Rights group finds phone-based one-time codes delaying or blocking free primary care in Oti and Bono East.
+The one-time access code required for Ghana's Free Primary Healthcare is keeping some people from care, a health rights group said. People without a phone or a number linked to their insurance card struggle to obtain it.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 9b022d2136cd
+record: cb11994048c8
 ---
 
 # News, Nov – Dec 2026
@@ -272,6 +272,20 @@ Benin's Minister of Digital Transformation and Innovation presented a 2027 minis
 **[Stronger Site Economics Have Not Yet Closed the Financing Gap for Rural 4G](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — Tech Africa News, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
 NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G upgrades raised pilot-site revenue by up to 40%. On 27 November 2026 the AFRIGREEN Debt Impact Fund committee approved a senior secured facility of up to EUR 10 million. It is for solar and storage at sites in Cote d'Ivoire used by MTN. Signing is targeted for January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fixed and mobile internet subscriptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécom Bénin : vers une fusion entre Moov Africa et l’opérateur télécoms national](https://www.agenceecofin.com/actualites-numerique/2312-144662-telecom-benin-vers-une-fusion-entre-moov-africa-et-l-operateur-telecoms-national)** — Agence Ecofin, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+Maroc Telecom announced an agreement with Benin for Moov Africa Benin to buy and absorb SBIN, the state operator behind the Celtiis brand. The Moroccan group would hold 61% of the combined company.
 
 </div>
 
@@ -605,6 +619,20 @@ Chad took administrative reception of a new fibre line in December 2026. The 405
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National connectivity drops (GeoCables measurement)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chad: internet down for 45 min](https://geocables.com/cable-news/chad-connectivity-drop-20261222)** — GeoCables, 22 December 2026
+
+GeoCables measurements show internet connectivity in Chad falling by 75% for about 45 minutes on 22 December 2026.
+
+</div>
+
+</div>
+
 ## Comoros
 
 <div class="monthly-story" markdown="1">
@@ -700,6 +728,20 @@ In an interview published on 9 November 2026, the director general of Côte d'Iv
 **[Connectivité rurale : les satellites Leo et les réseaux mobiles envisagés pour connecter les zones reculées](https://www.linfodrome.com/economie/127576-connectivite-rurale-les-satellites-leo-et-les-reseaux-mobiles-envisages-pour-connecter-les-zones-reculees)** — Linfodrome, 13 November 2026
 
 Côte d'Ivoire's rural connectivity programme (PNCR) and universal-service agency ANSUT have begun a feasibility study on satellite solutions for localities that operators will not serve. The study covers how financing would be split between the state, satellite providers and operators, a panel at the Ivoire Tech Forum heard on 12 November 2026. The PNCR built about 578 radio sites in 2024-2025. They cover some 684 localities and about 900,000 people.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Third-party damage to telecommunications cables</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Destruction des câbles télécoms sur des chantiers / ISOC CI interpelle les autorités](https://www.infosdivoire.net/news/post/destruction-des-cables-telecoms-sur-des-chantiers-isoc-ci-interpelle-les-autorites)** — Infos d'Ivoire, 30 November 2026
+
+Internet Society Côte d'Ivoire asked the authorities on 5 November 2026 to stop roadworks cutting telecom cables. It cited two incidents at Angré Djorobité that interrupted service to more than 2,600 subscribers.
 
 </div>
 
@@ -902,6 +944,7 @@ Egypt's telecoms regulator NTRA plans to upgrade 6 million more fixed internet l
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1036,6 +1079,14 @@ GETESA in Equatorial Guinea now offers consumer eSIMs on a cloud platform from T
 **[Caso TDT: La Fiscalía General alcanza un acuerdo extrajudicial con la empresa Wayang Technical Solutions](https://ahoraeg.com/politica/2026/12/21/caso-tdt-la-fiscalia-general-alcanza-un-acuerdo-extrajudicial-con-la-empresa-wayang-technical-solutions/)** — AHORAEG, 21 December 2026
 
 Equatorial Guinea's Attorney General reached an out-of-court settlement with Wayang Technical Solutions, AHORAEG reported on 21 December 2026. It concerns alleged irregularities in the digital television project. Inspections had found only four of twelve stations fit for acceptance. Some still needed corrections.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[La liberación de los dos españoles detenidos del Caso TDT queda pendiente del primer pago del acuerdo extrajudicial](https://ahoraeg.com/politica/2026/12/22/la-liberacion-de-los-dos-espanoles-detenidos-del-caso-tdt-queda-pendiente-del-primer-pago-del-acuerdo-extrajudicial/)** — AHORAEG, 22 December 2026
+
+Equatorial Guinea says its digital television settlement with Wayang Technical Solutions is in force. Two detained Spanish employees are to be freed once the first payment is proven.
 
 </div>
 
@@ -1249,6 +1300,14 @@ MTN Ghana said on 14 December 2026 that it will give relief to customers affecte
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[MTN compensation delayed over verification of affected customers – NCA](https://gna.org.gh/2026/12/mtn-compensation-delayed-over-verification-of-affected-customers-nca/)** — Ghana News Agency, 22 December 2026
+
+Ghana's communications regulator is holding back MTN's outage compensation until it has verified who was affected. It has questioned MTN's method and asked for raw data on the 9 December 2026 outage, which hit more than 2.8 million customers.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1292,6 +1351,7 @@ IMANI Africa's policy brief says Ghana's telecoms regulation lacks verifiable pe
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1303,6 +1363,20 @@ IMANI Africa's policy brief says Ghana's telecoms regulation lacks verifiable pe
 **[Government begins one-month nationwide 5G test ahead of 2027 rollout](https://www.ghanaweb.com/GhanaHomePage/business/Government-begins-one-month-nationwide-5G-test-ahead-of-2027-rollout-2066815)** — GhanaWeb, 20 December 2026
 
 Ghana's communications minister, Samuel Nartey George, said on 19 December 2026 that he had directed the National Communications Authority the day before to run a one-month live 5G test across all networks. A full rollout is planned for 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National emergency number 112</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCA plans crackdown on abuse of emergency number 112](https://www.myjoyonline.com/nca-plans-crackdown-on-abuse-of-emergency-number-112/)** — MyJoyOnline, 22 December 2026
+
+Ghana's communications regulator says it is considering criminal action against persistent prank callers to the 112 emergency line. The fire service recorded 109,179 prank calls on 112 and 192 in the first quarter of 2026.
 
 </div>
 
@@ -1673,6 +1747,20 @@ Data Matrix reported on 6 November 2026 that one gigabyte of mobile data in Leso
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Outages on the Econet Telecom Lesotho network (GeoCables measurement)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lesotho: 20% of the Econet Telecom Lesotho network is not responding](https://geocables.com/cable-news/lesotho-operator-outage-20261222)** — GeoCables, 22 December 2026
+
+Part of Econet Telecom Lesotho's network stopped responding on 22 December 2026, GeoCables measurements show. At worst, 20 of 41 usually reachable addresses were affected, and eight were still down after 19 hours.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -2010,6 +2098,22 @@ Mauritania's regulator ARE fined Mauritel, Mattel and Chinguitel a combined MRU 
 **[L’Autorité de régulation confirme des amendes de plus de 421 millions MRU à l’encontre de Mauritel, Mattel et Chinguitel](https://lequotidien.mr/?p=43284)** — Le Quotidien de Nouakchott, 18 November 2026
 
 Mauritania's regulator ARE rejected appeals by Mauritel, Mattel and Chinguitel and confirmed their MRU 421.2 million quality-of-service fines on or about 16 November 2026. It refused their offer of extra network investment in exchange for cutting the fines. Each fine is 3 per cent of turnover: about MRU 262.1 million, 108.8 million and 50.4 million respectively.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’ARE met en demeure les opérateurs mobiles (Communiqué)](https://www.cridem.org/C_Info.php?article=799627)** — Autorité de Régulation (Mauritania), communiqué via CRIDEM, 21 December 2026
+
+Mauritania's regulator gave Mauritel, Mattel and Chinguitel 30 days to fix shortfalls in mobile voice and data quality. Its checks ran from 9 November to 15 December 2026 in Nouakchott, Nouadhibou and along the road between them.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[سلطة التنظيم تنذر شركات الاتصالات الثلاث وتُمهلها 30 يوماً لتصحيح اختلالات الجودة](https://lequotidien.mr/ar/%d8%b3%d9%84%d8%b7%d8%a9-%d8%a7%d9%84%d8%aa%d9%86%d8%b8%d9%8a%d9%85-%d8%aa%d9%86%d8%b0%d8%b1-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%ab/)** — Le Quotidien de Nouakchott, 21 December 2026
+
+Mauritania's telecoms regulator gave Mauritel, Mattel and Chinguitel 30 days on 21 December 2026 to fix service quality failures. It may impose legal penalties if they do not comply.
 
 </div>
 
@@ -4326,6 +4430,20 @@ Econet Wireless Zimbabwe says it needs US$500 million over three years to move a
 **[TelOne seeks legacy debt warehousing to enable new investment](https://www.telecompaper.com/news/telone-seeks-legacy-debt-warehousing-to-enable-new-investment--1592178)** — Telecompaper, 17 December 2026
 
 Zimbabwe's TelOne wants the government and the Mutapa Investment Fund, its shareholders, to take over its US$427 million legacy debt (reported 17 December 2026). The operator says the debt hampers investment and network upgrades.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax and regulatory share of mobile data bundle prices</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Huge tax yawn: Econet data prices cheaper than regional rivals](https://news-days.com/huge-tax-yawn-econet-data-prices-cheaper-than-regional-rivals/)** — NewsDay, 22 December 2026
+
+An analysis reported by NewsDay finds several Econet data bundles cheaper than comparable MTN and Vodacom offers in South Africa. It says taxes and charges take 24 US cents of each data dollar in Zimbabwe, against 13.5 cents.
 
 </div>
 

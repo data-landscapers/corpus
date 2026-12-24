@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 8a80bee3773e
+record: e945b2bc03ee
 ---
 
 # News, Nov – Dec 2026
@@ -202,6 +202,14 @@ Benin's digital minister Mahuna Akplogan told the Cyber Africa Forum in Cotonou 
 
 <div class="bulletin-item" markdown="1">
 
+**[Botswana - PP-26: Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/botswana/)** — ITU, 1 November 2026
+
+Botswana told the ITU Plenipotentiary Conference in 2026 that it has passed data protection, cybersecurity and digital services laws since 2022. It said it is still developing an AI policy.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Southern Africa’s AI ambitions face reality check](https://itweb.africa/article/southern-africas-ai-ambitions-face-reality-check/KWEBbvyLd4mqmRjO)** — ITWeb Africa, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 A 2026 skills survey by South Africa's IITPSA attributes 24% of the reported skills gap to missing workplace experience and 20% to education and training. ICT body presidents from five countries discussed it in Johannesburg. In Botswana, 60% of unemployed graduates are reported to hold ICT degrees.
@@ -287,6 +295,20 @@ A second account of Burkina Faso's AI task force says the 40 experts work in fiv
 **[Dataset Card for CamSpoken](https://huggingface.co/datasets/lab-237/camspoken)** — LAB 237, 1 November 2026
 
 LAB 237, an independent AI research lab in Cameroon, has published CamSpoken, a spoken-language dataset on Hugging Face. Version 1.0 holds 228 pilot examples for testing language inference in Cameroon Pidgin English and Camfranglais, licensed for non-commercial research.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AI strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SOMMET DU COMMONWEALTH 2026 : Le Cameroun acte son virage vers l’intelligence artificielle à Antigua](https://www.forumlibre.net/sommet-du-commonwealth-2026-le-cameroun-acte-son-virage-vers-lintelligence-artificielle-a-antigua/)** — Forum Libre, 5 November 2026
+
+Cameroon's prime minister announced the adoption of a national AI strategy at the Commonwealth summit in Antigua on 5 November 2026. A central scenario cited by Forum Libre puts its ten-year economic gain at USD 1.06 billion.
 
 </div>
 
@@ -745,6 +767,20 @@ This is the full report of the UNDP assessment of Ethiopia's artificial intellig
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI-enabled ultrasound under the maternal and child health compact</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mohamed bin Zayed Foundation for Humanity Announces US$135 Million Health Investment Across Africa, Liberia to Receive US$10 Million](https://frontpageafricaonline.com/mohamed-bin-zayed-foundation-for-humanity-announces-us135-million-health-investment-across-africa-liberia-to-receive-us10-million/)** — FrontPageAfrica, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
+
+The Mohamed bin Zayed Foundation for Humanity announced US$135 million on 26 November 2026 for medicines and health equipment in nine African countries. Liberia is due US$10 million. Ethiopia's US$20 million includes ultrasound equipment that uses artificial intelligence.
+
+</div>
+
+</div>
+
 ## Gabon
 
 <div class="monthly-story" markdown="1">
@@ -799,6 +835,16 @@ Ghana's interior minister told Parliament that road crashes fell 29.6% in Novemb
 
 </div>
 
+
+<div class="bulletin-item" markdown="1">
+
+**[Mahama orders TraffiTech mobile units onto highways to clamp down on speeding ahead of Christmas](https://www.myjoyonline.com/mahama-orders-traffitech-mobile-units-onto-highways-to-clamp-down-on-speeding-ahead-of-christmas/)** — MyJoyOnline, 23 December 2026
+
+President Mahama wants mobile TraffiTech speed units on Ghana's main highways. He said he had asked for them for the Christmas season.
+
+</div>
+
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -824,6 +870,14 @@ AI Hub Ghana was launched in Accra on 24 November 2026 to connect Ghanaian AI de
 **[Giving communities a voice in Ghana's digital health future](https://afro.who.int/countries/ghana/news/giving-communities-voice-ghanas-digital-health-future)** — WHO Regional Office for Africa, 4 December 2026
 
 The WHO Africa regional office reported on 4 December 2026 that Ghana's Cyber Security Authority, with WHO and UNDP support, has held community discussions in the Western Region in 2026. The topics were digital health literacy, digital rights and responsible AI use. The sessions are part of a project on using AI to improve health outcomes.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP and WHO assess Ghana’s digital health readiness for artificial intelligence integration](https://techreviewafrica.com/news/8982/undp-and-who-assess-ghana-s-digital-health-readiness-for-artificial-intelligence-integration)** — Tech Review Africa, 23 December 2026
+
+UNDP and the World Health Organization are testing how ready Ghana's health system is for AI. The review covers governance, data, infrastructure, staff and financing. A UN trust fund pays for it.
 
 </div>
 
@@ -874,6 +928,20 @@ Google said its AI Community Centre in Accra received more than 11,000 visitors 
 **[KNUST Unveils AI-Powered Platform to Search Ghana’s Parliamentary Records](https://www.knust.edu.gh/news/news-items/knust-unveils-ai-powered-platform-search-ghanas-parliamentary-records)** — Kwame Nkrumah University of Science and Technology, 21 December 2026
 
 A team at Ghana's Kwame Nkrumah University of Science and Technology showed Amaneɛbɔ, a prototype that searches parliamentary records by text or voice. It works in English, Twi, Ga and Ewe and gives citations.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Speak GA language platform (Codetrain Africa)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Codetrain develops AI platform to promote Ga language](https://www.graphic.com.gh/news/general-news/codetrain-develops-ai-platform-to-promote-ga-language.html)** — Graphic Online, 21 December 2026
+
+Ghanaian firm Codetrain Africa has developed Speak GA, an AI platform for learning and preserving the Ga language. It draws on 4,875 verified words and phrases and more than 363,000 example sentences.
 
 </div>
 
@@ -2431,6 +2499,7 @@ Opposition MP Zivai Mhetu asked Parliament to waive fines issued by Harare's AI-
 
 
 </div>
+
 
 
 

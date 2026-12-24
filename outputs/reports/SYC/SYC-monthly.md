@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-24
 place: SYC
 ledger_rows: 37
 not_held: 6
-record: cb1bea7c8015
+record: ff78d0166c0e
 ---
 
 # News, Nov – Dec 2026
@@ -46,7 +46,7 @@ record: cb1bea7c8015
 
 **[2027 Budget: Estimates of Revenue and Expenditure for the Fiscal Year Ending 31st December 2027, Part 1](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-1-ESTIMATES-OF-REVENUE-AND-EXPENDITURE-FOR-THE-FISCAL-YEAR-ENDING-31ST-DECEMBER-2027.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, 1 November 2026
 
-FY2027 estimates with programme budgets, including implementation of a National Digital and AI Strategic Plan.
+Seychelles' 2027 budget estimates propose SCR 186.4 million for the Department of Information Communications Technology. Its programme priorities include more public services online, stronger cyber defences and implementing a National Digital and AI Strategic Plan for 2027–2031.
 
 </div>
 
