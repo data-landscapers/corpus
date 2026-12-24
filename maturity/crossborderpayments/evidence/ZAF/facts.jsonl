@@ -141,3 +141,4 @@
 {"n": 827, "slug": "2026-12-21-the-climate-data-gap-why-africa-needs-better-environmental-monitoring", "facts": [], "systems": [], "note": "A continental explainer on weather stations; nothing is stated about South Africa."}
 {"n": 829, "slug": "2026-12-21-intelwatch-watchtower-gvg-lesotho-zimbabwe", "facts": [], "systems": [], "note": "Nothing on cross-border payment services."}
 {"n": 830, "slug": "2026-12-21-zaf-google-ai-founders-2026", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 834, "slug": "2026-12-21-xaf-paymentexpert-remittance-corridors-papss", "facts": [{"sub_indicator": "crossborder", "aspect": "corridor", "value": "inservice", "fact": "Payment Expert says legacy banks are still used in South Africa for transfers to Malawi, which remain expensive.", "as_of": "2026-12-21", "date_precision": "day", "system": "South Africa to Malawi remittance corridor", "class": "crossborder"}], "systems": [], "note": ""}

@@ -52,3 +52,4 @@
 {"n": 243, "slug": "2026-12-15-zimbabwe-data-price-gap", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
 {"n": 247, "slug": "2026-12-16-bwa-connecting-every-community-bridging-botswanas-digital-divide", "facts": [], "systems": [], "note": "Not about cross-border payments."}
 {"n": 248, "slug": "2026-12-16-bwa-fnb-launches-google-pay", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 258, "slug": "2026-12-21-xaf-paymentexpert-remittance-corridors-papss", "facts": [{"sub_indicator": "crossborder", "aspect": "corridor", "value": "inservice", "fact": "Payment Expert describes a South Africa to Botswana remittance corridor handled by legacy banks, with an average cost it puts at 16%.", "as_of": "2026-12-21", "date_precision": "day", "system": "South Africa to Botswana remittance corridor", "class": "crossborder"}], "systems": [], "note": ""}

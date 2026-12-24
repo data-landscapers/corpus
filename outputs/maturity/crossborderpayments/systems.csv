@@ -278,6 +278,7 @@ KEN,Xend,Kenya,crossborder,Airtel Money,TerraPay,,2026-12-16-zmb-airtel-money-pa
 KEN,Lipa Kama Kawaida (M-PESA),Kenya,crossborder,M-PESA,Safaricom,,2026-12-21-safaricom-expands-m-pesa-cross-border-payments-to-tanzania-uganda-and
 KEN,TerraPay Xend,Kenya,crossborder,Xend,TerraPay,,2026-12-19-xea-safaricom-airtel-merchant-payments-six-markets
 KEN,East African Payment System,Kenya,crossborder,,,,2026-12-21-eac-south-sudan-prepares-east-african-payment-system
+KEN,Lipa Kama Kawaida,KEN,crossborder,M-PESA,Safaricom,,2026-12-21-ken-mpesa-cross-border-merchant-payments-eac
 LBR,PAPSS,PAPSS,crossborder,Afreximbank,Afreximbank,,2025-04-02-cbl-eg-saamoi-remarks-papss-rollout-financial-education-launch
 LBR,Orange Money,Orange Money Liberia,other,,Orange Liberia,,2026-06-10-lbr-bnb-liberia-and-orange-money-launch-cross-border-mobile-remittance-ser
 LBR,Lonestar Cell MTN MoMo,Liberia,other,,Lonestar Cell MTN,,2024-08-05-lbr-new-partnership-aims-to-boost-liberia-s-mobile-money-transfer-services
@@ -434,6 +435,7 @@ RWA,Xend,Rwanda,crossborder,Airtel Money,TerraPay,,2026-12-16-zmb-airtel-money-p
 RWA,Lipa Kama Kawaida (M-PESA),Rwanda,crossborder,MTN MoMo,Safaricom,,2026-12-21-safaricom-expands-m-pesa-cross-border-payments-to-tanzania-uganda-and
 RWA,TerraPay Xend,Rwanda,crossborder,Xend,TerraPay,,2026-12-19-xea-safaricom-airtel-merchant-payments-six-markets
 RWA,East African Payment System,Rwanda,crossborder,,,,2026-12-21-eac-south-sudan-prepares-east-african-payment-system
+RWA,Lipa Kama Kawaida,RWA,crossborder,MTN Mobile Money,,,2026-12-21-ken-mpesa-cross-border-merchant-payments-eac
 SDN,Bankak,Sudan,other,mobile banking app,Bank of Khartoum,,2026-10-09-sdn-alarabiya-bankak-app-outage-no-access-to-funds
 SDN,electronic payment framework linked to Saudi mobile banking apps,Sudan,crossborder,,"Ministry of Finance, with Ministry of Digital Transformation and Telecommunications",,2026-08-30-sdn-businessinsider-saudi-remittance-payment-framework
 SDN,Elevate,"Sudan (Sudanese-founded fintech, operations moved abroad)",other,,Elevate,,2024-06-06-sdn-sudanese-fintech-startup-elevate-escapes-unrest-lands-5m-for-global-pl
@@ -452,6 +454,7 @@ SEN,PI-SPI (Plateforme Interopérable du Système de Paiement Instantané),Seneg
 SEN,PI-SPI,UEMOA (all eight states),crossborder,"interoperable instant payment platform, 24/7",BCEAO,,2026-01-01-bceao-services-financiers-numeriques-uemoa-2024
 SEN,PI-SPI,Senegal,crossborder,PI-SPI,BCEAO,,2026-12-14-uemoa-cbao-paiements-digitaux-amadou-malick-ly
 SEN,PI-SPI,Senegal,crossborder,PI-SPI,BCEAO,,2026-12-21-licences-arrived-venture-dried-up-the-new-math-for-waemu-payments-fint
+SEN,PI-SPI,Sénégal,crossborder,PI-SPI,BCEAO,,2026-12-21-xwa-ecofin-mobile-money-taxe-change-adresse
 SLE,PAPSS,Sierra Leone,crossborder,continental payment rail,Pan-African Payment and Settlement System,,2025-05-19-papss-list-of-live-commercial-banks-sierra-leone
 SLE,Afrimoney,Sierra Leone,crossborder,Afrimoney,Africell,,2026-06-26-gmb-afrimoney-connects-the-gambia-and-sierra-leone-directly-in-historic-fi
 SLE,Tranglo,Sierra Leone,crossborder,Tranglo payment hub,Tranglo,,2025-07-01-tcd-tranglo-grows-footprint-in-africa-with-5-new-countries
@@ -539,6 +542,7 @@ TZA,Xend,Tanzania,crossborder,Airtel Money,TerraPay,,2026-12-16-zmb-airtel-money
 TZA,East African Payment System,Tanzania,crossborder,,,,2026-12-21-eac-south-sudan-prepares-east-african-payment-system
 TZA,Lipa Kama Kawaida (M-PESA),Tanzania,crossborder,Vodacom Tanzania,Safaricom,,2026-12-21-safaricom-expands-m-pesa-cross-border-payments-to-tanzania-uganda-and
 TZA,TerraPay Xend,Tanzania,crossborder,Xend,TerraPay,,2026-12-19-xea-safaricom-airtel-merchant-payments-six-markets
+TZA,Lipa Kama Kawaida,TZA,crossborder,Vodacom M-Pesa,,,2026-12-21-ken-mpesa-cross-border-merchant-payments-eac
 UGA,PAPSS,Uganda,crossborder,Pan-African Payment and Settlement System,PAPSS,participating bank: UBA Uganda,2026-08-03-papss-uba-uganda-joins
 UGA,COMESA Digital Retail Payment Platform,Uganda,crossborder,,COMESA,,2025-03-01-comesa-eu-partnership-shaping-a-digital-future
 UGA,EAPS,Uganda,crossborder,,,,2025-10-06 BoU's New Payment System Cuts Delays and Boosts E-Money by 28.6%
@@ -560,6 +564,7 @@ UGA,PayPal integration with Equity Mobile App and Equity Business Online,Uganda,
 UGA,Lipa Kama Kawaida (M-PESA),Uganda,crossborder,MTN MoMo,Safaricom,,2026-12-21-safaricom-expands-m-pesa-cross-border-payments-to-tanzania-uganda-and
 UGA,TerraPay Xend,Uganda,crossborder,Xend,TerraPay,,2026-12-19-xea-safaricom-airtel-merchant-payments-six-markets
 UGA,East African Payment System,Uganda,crossborder,,,,2026-12-21-eac-south-sudan-prepares-east-african-payment-system
+UGA,Lipa Kama Kawaida,UGA,crossborder,MTN Mobile Money,,,2026-12-21-ken-mpesa-cross-border-merchant-payments-eac
 ZAF,CIPS,South Africa,crossborder,,CIPS,,2025-11-21-itweb-standard-bank-cips-live-sarb
 ZAF,CIPS,South Africa,crossborder,,CIPS,,2025-11-20-cips-goes-live-standard-bank-sarb-inauguration
 ZAF,CIPS,South Africa,crossborder,,China,,2025-06-19-standard-bank-first-african-bank-cips-access
