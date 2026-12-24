@@ -48,3 +48,5 @@
 {"n": 163, "slug": "2026-12-16-dji-forum-journaux-officiels-interoperabilite", "facts": [], "systems": [], "note": "No AI model, dataset or computing built in the country stated."}
 {"n": 165, "slug": "2026-12-17-dji-cybersecurite-enjeu-national-moubarek-barre-hassan", "facts": [], "systems": [], "note": "Interviewee's AI research is at GCC Financial with no place stated; no model, dataset or AI computing in Djibouti is named."}
 {"n": 171, "slug": "2026-12-22-dji-fajo-anph-journal-officiel-accessible", "facts": [], "systems": [], "note": "Nothing on AI models, datasets or computing."}
+{"n": 172, "slug": "2026-09-15-dji-h-e-safia-mohamed-ali-gadileh", "facts": [], "systems": [{"system": "LARIA", "country_label": "Djibouti", "class": "other", "platform": "", "owner": "Université de Djibouti", "tiers": ""}], "note": "An AI laboratory (LARIA) at the University of Djibouti is named, but no model, dataset or AI computing under way or in service."}
+{"n": 173, "slug": "2026-12-22-dji-inde-forme-journalistes-medias-numeriques", "facts": [], "systems": [], "note": "No AI model, dataset or computing built or hosted in Djibouti is stated."}

@@ -227,3 +227,6 @@
 {"n": 629, "slug": "2026-12-21-egy-atwa-safe-governed-ai-use", "facts": [], "systems": [], "note": "No AI model, dataset or computing is mentioned."}
 {"n": 630, "slug": "2026-12-20-egy-environment-digital-services-pollution-map", "facts": [], "systems": [], "note": "No AI model, dataset or computing built or hosted in Egypt is mentioned."}
 {"n": 631, "slug": "2026-12-21-innovation-village-ai-chip-controls-africa", "facts": [{"sub_indicator": "localai", "aspect": "build", "value": "underway", "fact": "Innovation Village reports that Cassava Technologies has announced plans to expand its NVIDIA-powered AI Factory infrastructure into Egypt.", "as_of": "2026-12-21", "date_precision": "day", "system": "Cassava AI Factory", "class": "localai"}], "systems": [], "note": ""}
+{"n": 633, "slug": "2026-12-23-egy-government-responsible-ai-use-policy", "facts": [], "systems": [], "note": "No AI model, dataset or AI computing built or hosted in Egypt is named."}
+{"n": 634, "slug": "2026-12-23-egy-labour-ministry-platform-worker-register", "facts": [], "systems": [], "note": "No AI model, dataset or computing facility is stated."}
+{"n": 635, "slug": "2026-12-21-egy-ntra-itu-smart-city-accreditation", "facts": [], "systems": [], "note": "No AI model, AI dataset or AI computing is stated; remarks on AI are aspirations or general commitments."}
