@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-CMR,aiharm,rule,coverage,none,2026-10-19,CMR-001;CMR-002;CMR-003,,
+CMR,aiharm,rule,coverage,draft,2026-02-20,CMR-005,CMR-004=none;CMR-001=none;CMR-002=none;CMR-003=none,
 CMR,aiharm,authority,coverage,,,,,nothing found
 CMR,aiharm,enforced,coverage,,,,,nothing found

@@ -140,3 +140,4 @@
 {"n": 439, "slug": "2025-05-07-zwe-ai-governance-in-zimbabwe", "facts": [], "systems": [], "note": "Regulatory gaps on AI and a data law right to object to automated processing are mentioned; no rule or authority on AI harms is stated, nor a clear statement of none."}
 {"n": 440, "slug": "2026-12-21-ken-kictanet-disabilities-ai-right-track", "facts": [], "systems": [], "note": "Only an AI strategy named; no AI harm rule."}
 {"n": 441, "slug": "2026-12-21-the-children-southern-africa-must-listen-to", "facts": [], "systems": [], "note": "A Vice President's caution; no rule or authority."}
+{"n": 444, "slug": "2026-12-23-zwe-zimbabwe-2027-digital-id-rollout", "facts": [], "systems": [{"system": "National Digital Regulatory Committee", "country_label": "Zimbabwe", "class": "aiharm", "platform": "", "owner": "", "tiers": ""}], "note": "A 12-member committee is appointed to guide AI governance, but no law or decree designating it and no rule or draft rule is stated."}
