@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: GAB
-ledger_rows: 52
+ledger_rows: 55
 not_held: 9
-record: 5b010f3ccf56
+record: c8225e941fff
 ---
 
 # News, Nov – Dec 2026
@@ -790,6 +790,20 @@ Under Gabon's KIMBA Connect programme, the start-up Hexa Compute signed a commer
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maison des Savoirs et de l'Innovation, Oyem</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Oyem : la Maison des Savoirs et de l’Innovation officiellement inaugurée](https://www.gabonreview.com/oyem-la-maison-des-savoirs-et-de-linnovation-officiellement-inauguree/)** — GabonReview, 23 December 2026
+
+Oyem knowledge and innovation house opened; first campus of the Digital University of Gabon to open in the town.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -894,6 +908,20 @@ Gabon's posts and ICT institute, INPTIC, held its first board meeting in Librevi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Université Numérique du Gabon, first campus at Oyem</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Oyem : la Maison des Savoirs et de l’Innovation officiellement inaugurée](https://www.gabonreview.com/oyem-la-maison-des-savoirs-et-de-linnovation-officiellement-inauguree/)** — GabonReview, 23 December 2026
+
+Summarised under [Innovation ecosystem](#innovation-ecosystem).
+
+</div>
+
+</div>
+
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -933,6 +961,28 @@ Gabon's social affairs minister met World Bank representatives in Libreville on 
 **[SNDS 2026-2030 : Deuxième mission de l'expert international Alain Brilleau à l'INSTAT Gabon](https://new.instatgabon.org/fr/actualite/snds-2026-2030-deuxieme-mission-de-l-expert-international-alain-brilleau-a-l-instat-gabon)** — INSTAT Gabon, 1 November 2026
 
 International expert Alain Brilleau held a second mission at Gabon's statistics institute in Libreville from 1 to 13 November 2026. It prepares three documents: an evaluation of the 2023-2025 strategy, a diagnosis of the national statistical system, and strategic orientations for 2026-2030. The work falls under the World Bank-financed regional statistics project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Employment and Training Observatory (ONEF)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Communiqué final du Conseil des ministres du 15 décembre 2026](https://agpgabon.ga/wp-content/uploads/2026/12/Communique-final-du-15-decembre-2026-JAL-.pdf)** — Présidence de la République gabonaise, 15 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chômage : le Gabon accélère la mise en place de son Observatoire national de l'emploi](https://www.gabonreview.com/chomage-le-gabon-accelere-la-mise-en-place-de-son-observatoire-national-de-lemploi/)** — GabonReview, 23 December 2026
+
+Vice-president chairs session to get ONEF, the jobs and training data observatory, running; timetable set.
 
 </div>
 

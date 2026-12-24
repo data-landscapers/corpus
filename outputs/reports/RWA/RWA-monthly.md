@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: RWA
-ledger_rows: 64
+ledger_rows: 65
 not_held: 7
-record: 9f3d70e07067
+record: 580a68f336b4
 ---
 
 # News, Nov – Dec 2026
@@ -131,6 +131,20 @@ A COMESA workshop to validate a draft model policy and regulatory framework for 
 **[Rwanda and Chad sign health cooperation agreement following exchanges in digital health and disease surveillance](https://radiotv10.rw/en/rwanda-and-chad-sign-health-cooperation-agreement-following-exchanges-in-digital-health-and-disease-surveillance/)** — RADIOTV10, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
 
 Rwanda Biomedical Centre and Chad's National Institute of Public Health signed a memorandum by videoconference on 17 December 2026. It covers digital health, disease surveillance, research and capacity building.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cross-border digital identity pilot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[COMMUNIQUÉ: Smart Africa Trust Alliance (SATA) Supervisory Committee — Ministerial Meeting](https://smartafrica.org/communique-smart-africa-trust-alliance-sata-supervisory-committee-ministerial-meeting/)** — Smart Africa, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+SATA ministers from 13 states set four priorities; officer-assisted ID checks at airports to be prepared.
 
 </div>
 

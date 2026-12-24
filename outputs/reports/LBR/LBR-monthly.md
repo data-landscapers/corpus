@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: LBR
-ledger_rows: 57
+ledger_rows: 58
 not_held: 6
-record: 8106008fcc8d
+record: 42e1149c440d
 ---
 
 # News, Nov – Dec 2026
@@ -995,6 +995,20 @@ Summarised under [Connectivity](#connectivity).
 **[IIC Moves To Strengthen Public Access To Information](https://gnnliberia.com/iic-moves-to-strengthen-public-access-to-information/)** — GNN Liberia, 18 November 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Freedom of Information Act awareness, Bomi survey</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia: IIC Survey Finds 95% of Bomi Residents Unaware of How to Request Public Information](https://frontpageafricaonline.com/liberia-iic-survey-finds-95-of-bomi-residents-unaware-of-how-to-request-public-information/)** — FrontPage Africa, 22 December 2026
+
+IIC survey of 403 Bomi residents: 70.7 per cent had never heard of the 2010 FOI Act.
 
 </div>
 

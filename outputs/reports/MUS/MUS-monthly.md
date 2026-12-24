@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: MUS
-ledger_rows: 60
+ledger_rows: 61
 not_held: 6
-record: 01b10550b7e1
+record: 80632d098467
 ---
 
 # News, Nov – Dec 2026
@@ -224,6 +224,20 @@ Mauritius's Data Protection Commissioner said an amendment bill will go to Parli
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public Health Bill 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritius National Assembly, Debate No. 37 of 2026 (unrevised), 18 December 2026: Private Notice Question on the National e-Health Project](https://mauritiusassembly.govmu.org/mauritiusassembly/index.php/download/482/2026/27574/debate-no-37-of-2026-unrevised-friday-18-december-2026.pdf)** — National Assembly of Mauritius, 18 December 2026
+
+Unrevised Hansard: minister puts e-Health spending since 2022 at Rs 557 million.
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -307,6 +321,14 @@ A Mauritius Supreme Court judgment of 14 December 2026 says AFRINIC's board must
 **[AFRINIC Communiqué: Notice of Appeal against the Supreme Court Judgment of 14 December 2026](https://www.afrinic.net/afrinic-communique-16122026)** — AFRINIC, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 AFRINIC said on 16 December 2026 that Cloud Innovation Ltd had appealed the Supreme Court of Mauritius judgment of 14 December. Under Mauritian law the stay of execution keeps the Receiver in place and defers the board's takeover.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Afrinic receivership suspension put on hold for now](https://www.heise.de/en/news/Afrinic-receivership-suspension-put-on-hold-for-now-11569354.html)** — heise online, 22 December 2026
+
+Cloud Innovation tells heise it has also sued over CEO appointment; receiver stays while appeal runs.
 
 </div>
 
@@ -678,11 +700,27 @@ Mauritius's health minister told the National Assembly on 18 December 2026 that 
 
 <p class="monthly-story__name">E-Health electronic medical record</p>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Mauritius National Assembly, Debate No. 37 of 2026 (unrevised), 18 December 2026: Private Notice Question on the National e-Health Project](https://mauritiusassembly.govmu.org/mauritiusassembly/index.php/download/482/2026/27574/debate-no-37-of-2026-unrevised-friday-18-december-2026.pdf)** — National Assembly of Mauritius, 18 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 <div class="bulletin-item" markdown="1">
 
 **[E-Health : le déploiement national repoussé à mars 2027](https://lexpress.mu/s/e-health-le-deploiement-national-repousse-a-mars-2027-565980)** — L'Express (Maurice), 19 December 2026
 
 Mauritius has pushed its national e-health rollout back to 15 March 2027 in a fourth contract extension. The health minister told the National Assembly on 18 December 2026 that 46 of about 150 facilities are equipped.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Santé publique : E-health : des millions dépensés, des failles de sécurité et un déploiement qui s’éternise](https://lexpress.mu/s/e-health-des-millions-depenses-des-failles-de-securite-et-un-deploiement-qui-seternise-566110)** — L'Express (Maurice), 23 December 2026
+
+Confidential audit: patient data poorly encrypted, 516 devices idle, no digital health law by September 2026.
 
 </div>
 

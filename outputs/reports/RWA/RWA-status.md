@@ -1,12 +1,12 @@
 ---
 title: Rwanda: status report
-compiled: 2026-12-22
+compiled: 2026-12-23
 place: RWA
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 9
-sources_cited: 311
+sources_cited: 312
 sections_written: 39
 not_established: 0
 acquire_lines: 55
@@ -193,7 +193,7 @@ In March 2026 [the identification agency said the credential comes in three form
 
 In 2023 [the population register underneath it was a centralised electronic database covering about 98% of the population](https://doi.org/10.1596/35121). [The national ID card and number were widely used by adults aged 16 and over in 2020](https://documents1.worldbank.org/curated/en/279741611941779893/pdf/People-s-Perspectives-on-ID-and-Civil-Registration-in-Rwanda-Research-Report.pdf). [A bank account, community-based health insurance, public healthcare and social protection registration all required it in 2020](https://documents1.worldbank.org/curated/en/279741611941779893/pdf/People-s-Perspectives-on-ID-and-Civil-Registration-in-Rwanda-Research-Report.pdf). [Every SIM registration is verified biometrically against the agency's records](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Sectors/ICT/Regulatory_Instruments/ICT_Regulations_and_Guidelines/Regulation_Governing_SIM_Card_Registration_in_Rwanda.pdf).
 
-In 2021 [no identity-specific judicial oversight existed, and grievances ran through administrative review before the agency, then judicial review](https://digitalid.design/RIA%20docs/CIS_DigitalID_RIA_Rwanda_31.10.21.pdf). [Institutional access to the database rested on memoranda of understanding, not on binding legislation](https://digitalid.design/RIA%20docs/CIS_DigitalID_RIA_Rwanda_31.10.21.pdf). [Over 50 ministries, departments and agencies had an API integration with the national ID database in 2024](https://dial.global/wp-content/uploads/2024/08/rwanda-final.pdf). In October 2026 [Rwanda, Ghana and Benin announced that they had connected their identity systems through the Smart Africa Data Exchange and verified identities end to end on synthetic data](https://smartafrica.org/benin-ghana-and-rwanda-take-major-step-towards-africas-single-digital-market-through-cross-border-digital-identity-interoperability/). [An operational border pilot awaits national approvals](https://smartafrica.org/benin-ghana-and-rwanda-take-major-step-towards-africas-single-digital-market-through-cross-border-digital-identity-interoperability/).
+In 2021 [no identity-specific judicial oversight existed, and grievances ran through administrative review before the agency, then judicial review](https://digitalid.design/RIA%20docs/CIS_DigitalID_RIA_Rwanda_31.10.21.pdf). [Institutional access to the database rested on memoranda of understanding, not on binding legislation](https://digitalid.design/RIA%20docs/CIS_DigitalID_RIA_Rwanda_31.10.21.pdf). [Over 50 ministries, departments and agencies had an API integration with the national ID database in 2024](https://dial.global/wp-content/uploads/2024/08/rwanda-final.pdf). In October 2026 [Rwanda, Ghana and Benin announced that they had connected their identity systems through the Smart Africa Data Exchange, tested on synthetic data](https://smartafrica.org/benin-ghana-and-rwanda-take-major-step-towards-africas-single-digital-market-through-cross-border-digital-identity-interoperability/). [In a communiqué of 22 December 2026 the alliance's ministers backed officer-assisted identity checks at designated airports, subject to national authorisation](https://smartafrica.org/communique-smart-africa-trust-alliance-sata-supervisory-committee-ministerial-meeting/).
 
 ### Digital Payments and Fintech
 <!-- dpi.pay -->

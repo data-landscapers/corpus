@@ -1,11 +1,11 @@
 ---
 title: Central Africa — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: XCA
-ledger_rows: 16
+ledger_rows: 18
 not_held: 0
-record: e1e76480ebe7
+record: e4849d6fde88
 ---
 
 # News, Nov – Dec 2026
@@ -77,6 +77,22 @@ The Bank of Central African States (BEAC) is holding the second CEMAC Fintech Fo
 **[Gabon crypto day 2026 : banques et régulateurs à la table de la blockchain](https://www.echosdeleco.com/articles/gabon-crypto-day-2026-banques-et-regulateurs-a-la-table-de-la-blockchain)** — Les Échos de l’Éco, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a>
 
 Central Africa's financial market regulator, COSUMAF, and the banks BGFIBank Gabon and UBA Gabon attended a crypto-asset event in Libreville on 5 December 2026. The regional Banking Commission has barred credit and payment institutions from holding crypto-assets since May 2022. The report records no new decision.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Consultation publique sur des projets d’instructions et de règlements de la COSUMAF – du 23 décembre 2026 au 23 janvier 2027](https://cosumaf.org/actualites/consultation-publique-sur-des-projets-dinstructions-et-de-reglements-de-la-cosumaf-du-23-decembre-2026-au-23-janvier-2027)** — COSUMAF, 22 December 2026
+
+Drafts include digital-asset provider licensing and token-offer documents; comments 23 Dec 2026 to 23 Jan 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[COSUMAF : projets d’Instructions et de Règlement soumis à consultation publique (23 décembre 2026 - 23 janvier 2027)](https://cosumaf.org/files/documents/01MAGQDPQ8WXA8YJD80V4XG1GY.docx)** — COSUMAF, 22 December 2026
+
+Draft texts under consultation include digital-asset provider licensing and token-offer information documents.
 
 </div>
 
@@ -234,6 +250,20 @@ West and Central African port officials drafted port cybersecurity roadmaps at a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">COBAC Regulation R-2024/01 on IT-risk management</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CEMAC | Risque informatique & cybersécurité : la COBAC prépare des sanctions financières contre les établissements négligents dès mars 2027](https://droitmediasfinance.com/index.php/actualites/droit-tech-fintech/1481-cemac-risque-informatique-cybersecurite-la-cobac-prepare-des-sanctions-financieres-contre-les-etablissements-negligents-des-mars-2027)** — Droit Médias Finance, 22 December 2026
+
+11 February 2026 circular: IT and cyber audits due by 28 February 2027, penalty payments from 1 March 2027.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -275,6 +305,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Gouvernance financière : L’Umac adopte plusieurs mesures pour renforcer la régulation du système financier communautaire](https://lefinancierdafrique.com/open/2026/12/21/gouvernance-financiere-lumac-adopte-plusieurs-mesures-pour-renforcer-la-regulation-du-systeme-financier-communautaire/)** — Le Financier d’Afrique, 21 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">COBAC Regulation R-2026-01 on free basic banking services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CEMAC : dès le 1er janvier 2027, 23 services bancaires deviennent obligatoirement gratuits](https://gabonmediatime.com/cemac-des-le-1er-janvier-2027-23-services-bancaires-deviennent-obligatoirement-gratuits/)** — Gabon Media Time, 22 December 2026
+
+R-2026-01, adopted 29 October 2026, replaces R-2020-04; free minimum service from 1 January 2027.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: AGO
-ledger_rows: 49
+ledger_rows: 51
 not_held: 6
-record: 0d87a153a20d
+record: 330ed326314b
 ---
 
 # News, Nov – Dec 2026
@@ -451,6 +451,34 @@ Angola's KWiK instant-payment system cleared 5.09 million transfers in November 
 **[Fundo de Fomento Habitacional inova sistema de cobrança das prestações das habitações](https://minfin.gov.ao/sala-de-imprensa/noticias/noticia/fundo-de-fomento-habitacional-inova-sistema-de-cobranca-das-prestacoes-das-habitacoes)** — Ministério das Finanças de Angola, 20 December 2026
 
 Angola's housing fund is moving instalments on state-allocated homes to direct debit from bank accounts. It plans to cover 42,000 contracts by 2027 and 40,000 more in 2028.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Complaints to the financial system, central bank ranking</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BNA ‘culpa’ ataque cibernético à Unitel pelo aumento expressivo das reclamações no sistema financeiro](https://valoreconomico.co.ao/artigo/bna-culpa-ataque-cibernetico-a-unitel-pelo-aumento-expressivo-das-reclamacoes-no-sistema-financeiro)** — Valor Económico, 23 December 2026
+
+Q3 complaints up 55% to 24,156 as payment providers stalled after July's Unitel attack.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public warnings on unauthorised financial activity</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BNA alerta sobre 32 aplicações ilegais de crédito e esquema de fraude com a marca Bantu Bet](https://www.novojornal.co.ao/sociedade/detalhe/bna-alerta-sobre-32-aplicacoes-ilegais-de-credito-e-esquema-de-fraude-com-a-marca-bantu-bet-76834.html)** — Novo Jornal, 23 December 2026
+
+32 unlicensed lending apps named; a network accused of borrowing the Bantu Bet brand.
 
 </div>
 

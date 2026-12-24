@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: DZA
-ledger_rows: 73
+ledger_rows: 78
 not_held: 6
-record: bb19010a1235
+record: adb1122785fc
 ---
 
 # News, Nov – Dec 2026
@@ -143,6 +143,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[فضاء تكنولوجي آمن وموحّد تحت السيادة الوطنية](https://www.ech-chaab.com/new/2026/12/14/%d9%81%d8%b6%d8%a7%d8%a1-%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a-%d8%a2%d9%85%d9%86-%d9%88%d9%85%d9%88%d8%ad%d9%91%d8%af-%d8%aa%d8%ad%d9%80%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%af%d8%a9/)** — Ech-Chaab, 14 December 2026
 
 Algeria's High Commission for Digitisation spoke on a digitalisation bill on 13 December 2026. It said the government's General Secretariat is completing its study of the bill. The commission described rules on digital rights, sovereignty and official digital documents. It also described a sovereign data-exchange network.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revision of Law 18-04 on post and electronic communications</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Postes et Télécommunications : 17 chantiers en 2027 pour accélérer la transition numérique](https://lavoiedalgerie.dz/postes-et-telecommunications-17-chantiers-en-2027-pour-accelerer-la-transition-numerique/2026/23/00/)** — La Voie d'Algérie, 23 December 2026
+
+International capacity 13.2 Tbps, target 20.72 Tbps in 2027; law 18-04 update planned on infrastructure sharing.
 
 </div>
 
@@ -368,6 +382,14 @@ Algeria's telecoms minister announced a project on 22 December 2026 to bring mob
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Postes et Télécommunications : 17 chantiers en 2027 pour accélérer la transition numérique](https://lavoiedalgerie.dz/postes-et-telecommunications-17-chantiers-en-2027-pour-accelerer-la-transition-numerique/2026/23/00/)** — La Voie d'Algérie, 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -435,6 +457,20 @@ Summarised under [Connectivity](#connectivity).
 **[Téléphonie mobile : lancement d'un projet visant à couvrir 3 000 zones supplémentaires à travers le territoire national](https://news.radioalgerie.dz/fr/node/102127)** — Radio Algérienne, 22 December 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Equipped international bandwidth</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Postes et Télécommunications : 17 chantiers en 2027 pour accélérer la transition numérique](https://lavoiedalgerie.dz/postes-et-telecommunications-17-chantiers-en-2027-pour-accelerer-la-transition-numerique/2026/23/00/)** — La Voie d'Algérie, 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -785,6 +821,20 @@ Algeria published decree 26-396 on 16 December 2026, amending its rules on non-c
 **[Algeria Caps Cash Transactions at 1 Million Dinars for Certain Purchases](https://www.echoroukonline.com/algeria-caps-cash-transactions-at-1-million-dinars-for-certain-purchases)** — Echorouk El Yawmi, 18 December 2026
 
 An Algerian decree published on 16 December 2026 amends the 2015 rules on non-cash payment. Purchases such as precious metals and art from one million dinars must go through banks. Property and vehicle sales and compulsory insurance must do so at any value.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Postal ATM and mobile post office programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Postes et Télécommunications : 17 chantiers en 2027 pour accélérer la transition numérique](https://lavoiedalgerie.dz/postes-et-telecommunications-17-chantiers-en-2027-pour-accelerer-la-transition-numerique/2026/23/00/)** — La Voie d'Algérie, 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -1179,6 +1229,34 @@ Huawei Algeria and the GAAN, a grouping of Algerian digital companies, signed a 
 **[“فلاح لينكس”… منصة رقمية لربط الفلاحين بالخبراء والأسواق والذكاء الاصطناعي](https://www.echoroukonline.com/%d9%81%d9%84%d8%a7%d8%ad-%d9%84%d9%8a%d9%86%d9%83%d8%b3-%d9%85%d9%86%d8%b5%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d9%84%d8%b1%d8%a8%d8%b7-%d8%a7%d9%84%d9%81%d9%84%d8%a7%d8%ad%d9%8a%d9%86-%d8%a8)** — Echorouk El Yawmi, 20 December 2026
 
 Echorouk reported on 20 December 2026 on Fellah Links, a platform proposed by Amina Chaker for Algerian farmers. It would connect smallholders with experts, suppliers and markets and use artificial intelligence to help reduce risk.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Higher-education prototype funding, 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الجامعة الجزائرية... 5 آلاف منتج قابل للتسويق ينتظر استثمارات القطاع الخاص](https://www.echoroukonline.com/الجامعة-الجزائرية-5-آلاف-منتج-قابل-للت)** — Echorouk El Yawmi, 22 December 2026
+
+Universities claim 5,000 marketable products; goal of 50,000 AI specialists by 2030.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">University economic subsidiaries</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الجامعة الجزائرية... 5 آلاف منتج قابل للتسويق ينتظر استثمارات القطاع الخاص](https://www.echoroukonline.com/الجامعة-الجزائرية-5-آلاف-منتج-قابل-للت)** — Echorouk El Yawmi, 22 December 2026
+
+Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 </div>
 

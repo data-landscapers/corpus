@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: GMB
-ledger_rows: 31
+ledger_rows: 32
 not_held: 2
-record: 5bf2264e1940
+record: 192cd946b0ce
 ---
 
 # News, Nov – Dec 2026
@@ -497,6 +497,20 @@ Comium Gambia said in a paid statement that Sonatel has completed its purchase o
 **[Gambia to Open University Innovation Hub to Turn Research Into Products](https://www.ecofinagency.com/news-services/1611-60858-gambia-to-open-university-innovation-hub-to-turn-research-into-products)** — Ecofin Agency, 16 November 2026
 
 The Gambia's first National Research and Innovation Fund round gave GMD15 million to 17 of 159 applicant projects. Vice-President Jallow announced it on 29 October 2026. A UNDP-financed University Innovation Pod was due to open on 18 November 2026 at USET's Kanifing campus. It has AI, robotics and prototyping labs.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Innova3 Canary Islands-West Africa business project (Interreg MAC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innova3 project connects Canary Islands and West African businesses with €2.64 million](https://lavozcanaria.com/en/gran-canaria/santa-cruz-de-tenerife/innova3-project-connects-canary-islands-and-west-african-businesses-with-264-million)** — La Voz Canaria, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+EUR 2.64m, 42-month Interreg MAC project; seed projects in Cape Verde, Gambia, Senegal; AI tender platform.
 
 </div>
 

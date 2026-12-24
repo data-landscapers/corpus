@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: ETH
-ledger_rows: 78
+ledger_rows: 79
 not_held: 5
-record: 1c79d5dcdacc
+record: 651f0b410224
 ---
 
 # News, Nov – Dec 2026
@@ -1127,6 +1127,20 @@ A UNDP assessment, commissioned with the Ethiopian AI Institute, scores Ethiopia
 **[Ethiopia Artificial Intelligence Landscape Assessment (AILA), full report](https://www.undp.org/sites/g/files/zskgke326/files/2026-12/ethiopia_artificial_intelligence_landscape_assessment_report_undp_dec_14_2026_0.pdf)** — United Nations Development Programme, 15 December 2026
 
 This is the full report of the UNDP assessment of Ethiopia's artificial intelligence landscape, commissioned by UNDP and dated 2026. Its summary is given under the shorter publication of the same assessment.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI-enabled ultrasound under the maternal and child health compact</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mohamed bin Zayed Foundation for Humanity Announces US$135 Million Health Investment Across Africa, Liberia to Receive US$10 Million](https://frontpageafricaonline.com/mohamed-bin-zayed-foundation-for-humanity-announces-us135-million-health-investment-across-africa-liberia-to-receive-us10-million/)** — FrontPageAfrica, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
+
+Nine-country health funding announced 26 Nov 2026; Ethiopia's US$20m includes AI-enabled ultrasound.
 
 </div>
 

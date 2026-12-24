@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: GIN
-ledger_rows: 43
+ledger_rows: 44
 not_held: 2
-record: 6cd99541712c
+record: 37c6588601c1
 ---
 
 # News, Nov – Dec 2026
@@ -507,6 +507,20 @@ Guinea's digital economy minister opened a refitted, connected post office showr
 **[Gbessia : la délivrance des extraits de naissance numériques suspendue depuis deux mois faute de papier sécurisé](https://agpguinee.com/gbessia-la-delivrance-des-extraits-de-naissance-numeriques-suspendue-depuis-deux-mois-faute-de-papier-securise/)** — Agence Guinéenne de Presse, 7 December 2026
 
 Conakry's Gbessia commune has not issued digital birth extracts since 6 October 2026 because secure paper has run out. Its civil registration officer said other communes were affected too, some for up to four months.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Registre Social Unifie (RSU)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : le FDSI passe au crible la base de données du Registre social unifié, près de 4,6 millions de personnes recensées](https://mediaguinee.com/2026/12/guinee-le-fdsi-passe-au-crible-la-base-de-donnees-du-registre-social-unifie-pres-de-46-millions-de-personnes-recensees/)** — Mediaguinee, 23 December 2026
+
+Evaluation covers 977,610 households and 4,624,634 people in Guinea's social registry.
 
 </div>
 

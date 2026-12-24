@@ -1,11 +1,11 @@
 ---
 title: Equatorial Guinea — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: GNQ
 ledger_rows: 27
 not_held: 6
-record: abf524636781
+record: 4a8882c60227
 ---
 
 # News, Nov – Dec 2026
@@ -124,6 +124,14 @@ The Senate president of Equatorial Guinea closed the parliamentary session in a 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[El presidente de la República sanciona cinco leyes y siete decretos en materias económicas, instituciones y energéticas](https://ahoraeg.com/politica/2026/12/23/el-presidente-de-la-republica-sanciona-cinco-leyes-y-siete-decretos-en-materias-economicas-instituciones-y-energeticas/)** — AHORAEG, 23 December 2026
+
+Decree 151/2026 on shared communications infrastructure is among 5 laws and 7 decrees sanctioned.
+
+</div>
+
 </div>
 
 ## ICT Infrastructure
@@ -170,6 +178,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[El presidente de la República sanciona cinco leyes y siete decretos en materias económicas, instituciones y energéticas](https://ahoraeg.com/politica/2026/12/23/el-presidente-de-la-republica-sanciona-cinco-leyes-y-siete-decretos-en-materias-economicas-instituciones-y-energeticas/)** — AHORAEG, 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -209,6 +225,14 @@ GETESA in Equatorial Guinea now offers consumer eSIMs on a cloud platform from T
 **[Caso TDT: La Fiscalía General alcanza un acuerdo extrajudicial con la empresa Wayang Technical Solutions](https://ahoraeg.com/politica/2026/12/21/caso-tdt-la-fiscalia-general-alcanza-un-acuerdo-extrajudicial-con-la-empresa-wayang-technical-solutions/)** — AHORAEG, 21 December 2026
 
 Equatorial Guinea's Attorney General reached an out-of-court settlement with Wayang Technical Solutions, AHORAEG reported on 21 December 2026. It concerns alleged irregularities in the digital television project. Inspections had found only four of twelve stations fit for acceptance. Some still needed corrections.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[La liberación de los dos españoles detenidos del Caso TDT queda pendiente del primer pago del acuerdo extrajudicial](https://ahoraeg.com/politica/2026/12/22/la-liberacion-de-los-dos-espanoles-detenidos-del-caso-tdt-queda-pendiente-del-primer-pago-del-acuerdo-extrajudicial/)** — AHORAEG, 22 December 2026
+
+Release of two detained Spaniards waits on Wayang's first payment under the digital TV settlement.
 
 </div>
 
