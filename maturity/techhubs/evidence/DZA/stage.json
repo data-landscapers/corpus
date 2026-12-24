@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "DZA-007",
-      "gaps": "No source found since October 2023 says hubs with programmes are in service in two or more cities: the ministry names incubators at Bordj Bou Arreridj and Oran with no programme or cohort. The Sidi-Abdellah cyberpark's thirty companies cannot count while that rung is unmet.",
-      "note": "Parent check 2026-11-15: Ooredoo's T-Start incubates 21 startups and took four more in December 2025 (DZA-007), so 2 to 3. The ministry page names incubators in Bordj Bou Arreridj and Oran with no programme or cohort (DZA-009), so not 4, and the cyberpark's tenants (DZA-010) cannot reach 5 past it.",
-      "as_at": "2026-11-15"
+      "gaps": "No source found since October 2023 says hubs with programmes are in service in two or more cities: the ministry names incubators at Bordj Bou Arreridj and Oran with no programme or cohort, and a count of 134 university incubators (DZA-013) names none either. The Sidi-Abdellah cyberpark's thirty companies cannot count while that rung is unmet.",
+      "note": "Stage 4c: a count of 134 university incubators in December 2026 (DZA-013) names no programme or cohort, so is read as hubs under way and 4 is not met. Ooredoo's T-Start cohort (DZA-007) holds 3.",
+      "as_at": "2026-12-24"
     }
   ]
 }

@@ -59,6 +59,7 @@ CIV,Fondation Jeunesse Numerique,Cote d'Ivoire,hub,,Fondation Jeunesse Numerique
 CIV,Orange Digital Center Yamoussoukro,Orange Digital Center Yamoussoukro,hub,,Orange Cote d'Ivoire,,2026-12-03-civ-orange-cote-d-ivoire-opens-fourth-orange-digital-center-yamoussoukro
 CIV,"Orange Digital Center, Abidjan-Plateau",Côte d'Ivoire,other,,,,2026-12-10-civ-digigreen-agri-formation-jeunes
 CIV,Korea-Côte d'Ivoire Cooperation Centre (CSCTICAO),CIV,other,"culture, sports and digital centre",supervised by the Ministry of Sports,,2026-12-09-civ-koica-preliminary-survey-expert-youth-digital-capacity-project
+CIV,Hub national d'IA,Côte d'Ivoire,hub,,government,,2025-05-19-civ-aip-le-gouvernement-mise-sur-des-projets-structurants-pour-ancrer-lint
 CMR,Douala Tech Park,Cameroon,hub,,Institut JFN,,2025-07-01-algeria-cameroon-innovation-hubs--techcabal
 CMR,ActivSpaces,Cameroon,hub,,,,2025-07-01-algeria-cameroon-innovation-hubs--techcabal
 CMR,Orange Fab,Cameroon,hub,,Orange,,2025-07-01-algeria-cameroon-innovation-hubs--techcabal
@@ -129,6 +130,8 @@ DZA,T-Start,Algeria,hub,,Ooredoo Algerie,,2025-12-24-dza-ooredoo-algerie-accompa
 DZA,Sidi-Abdellah cyberpark,Algeria,hub,,ANPT,,2023-12-17-dza-technology-parks
 DZA,Research network incubators,incubateurs,hub,,Ministry of Higher Education and Scientific Research,,2026-12-13-dza-programmes-recherche-cybersecurite-ia
 DZA,Algeria Venture,Algeria Venture,hub,public accelerator,government,,2026-12-19-dza-fonds-startups-capital-7-milliards-da
+DZA,university business incubators,Algeria,hub,,higher-education sector,,2026-12-22-dza-university-innovation-ai-specialists-2030
+DZA,incubateurs d'affaires,Algeria,hub,,,,2025-02-18-dza-ia-cybersecurite-et-robotique-algerie-telecom-va-lancer-un-fonds-dinve
 EGY,innovation centres,Egypt,hub,,Ministry of Communications and IT,,2026-10-21-egy-minister-ict-egypt-tops-africa-fixed-internet-speed-digital-sovereignty
 EGY,WE Innovate Star,Egypt,hub,,Telecom Egypt,,2026-11-08-egy-telecom-egypt-e-finance-mou-we-innovate-star-graduation
 EGY,Smart Village,Egypt,hub,,MCIT,,2013-02-18-egy-mcit-national-ict-strategy-2012-2017
@@ -166,6 +169,7 @@ GAB,Agri'Futur,Gabon,hub,,Pivot 4.0 / SIIAG,,2025-09-12-gab-l-association-pivot-
 GAB,SING,Gabon,hub,,Societe d'incubation numerique du Gabon,,2024-05-02-gab-technologie-la-sing-annonce-sa-nouvelle-cohorte-innovation-4-0
 GAB,SING SA,Gabon,hub,,,,2024-01-27-gab-gabon-lancement-de-la-4eme-edition-du-programme-cohorte-innovation-4-0
 GAB,Ogooue Labs,Ogooue Labs,hub,,,,2024-01-25-gab-le-gabon-entend-accelerer-la-digitalisation-de-son-economie
+GAB,Maison des Savoirs et de l'Innovation d'Oyem (MaSIO),Gabon,other,,,,2026-12-23-gab-oyem-masio-digital-university-campus
 GHA,MoMo Fintech Lab,Ghana,hub,,Mobile Money Fintech Limited,"Accra, Kumasi, Tamale zones",2026-08-17-hubtel-momo-fintech-lab-ghana
 GHA,Digital Youth Hubs,Digital Youth Hubs,hub,,Government of Ghana,,2025-12-11-gha-2026-budget-through-lens-of-communication-digital-transformation
 GHA,Kosmos Innovation Center,Ghana,hub,,KIC,incubation,2026-11-09-gha-ghana-awards-100-000-to-ten-agritech-startups-to-expand-agricultural-b
@@ -358,6 +362,7 @@ NGA,Abuja Centre for Entrepreneurship,Abuja Centre for Entrepreneurship,hub,,KOI
 NGA,National Digital Innovation and Entrepreneurship Centre,Nigeria,hub,,NITDA,,2025-04-11-nga-nitdef-bank-profits-push-tech-fund-contributions-to-n34-3-billion-in-2
 NGA,Akano Artificial Intelligence City,Nigeria,other,,Tim Akano (proposed),,2026-12-19-nga-africa-taiwan-sign-landmark-semiconductor-skills-transfer-agreement
 NGA,National Connect NextGen Hackathon,NGA,other,,Federal government with Ericsson and Tech Revolution Africa,,2026-12-17-nga-shettima-tips-nigerian-tech-to-go-global-says-we-can-rival-worlds-best
+NGA,iDICE Startup Bridge Founders Lab,Nigeria,hub,,iDICE Programme,,2026-12-23-nga-idice-founders-lab-grants
 RWA,Rwanda ICT Chamber,Rwanda,hub,,Rwanda ICT Chamber,,2026-10-02-rwa-ktpress-mastercard-foundation-edtech-fellowship-eight-startups
 RWA,Kigali Innovation City,Rwanda,hub,,,,2026-09-26-techtrends-africa-startup-ecosystems-outside-lagos-nairobi
 RWA,CyberHub,"CyberHub, University of Rwanda College of Science and Technology",other,,University of Rwanda,,2026-10-26-rwa-connectingafrica-ncsa-airtel-mtn-cyberhub-partnerships
@@ -404,6 +409,7 @@ SEN,UniPod de l'Université Assane Seck de Ziguinchor,SEN,hub,UniPod,"State of S
 SEN,UniPod de Diamniadio,SEN,hub,UniPod,,,2026-12-19-sen-unipod-ziguinchor-souverainete-technologique
 SEN,UniPod de Ziguinchor,Senegal,hub,,"Universite Assane Seck de Ziguinchor, Government of Senegal, UNDP",,2026-12-22-sen-undp-unipod-ziguinchor
 SEN,AI Transformation Center,Senegal,hub,,"Ministry of Higher Education, Research and Innovation",,2026-12-22-sen-elice-koica-ai-transformation-center-pmc
+SEN,ISEP de Diamniadio incubation and makerspace,Senegal,hub,,ISEP de Diamniadio,,2026-12-23-sen-cooperation-coree-du-sud-centre-transformation-ia-diamniadio
 SLE,UniPod Sierra Leone,Sierra Leone,hub,,"University of Sierra Leone, UNDP",,2026-07-13-sierra-leone-unipod-innovation-hub-launch-fourah-bay-college
 SLE,DPG Accelerator Lab,Sierra Leone,hub,,MoCTI with UNICEF,,2024-04-17-sierra-leone-mocti-directorate-of-innovation
 SLE,Innovation SL,Sierra Leone,hub,,,,2025-11-01-invest-salone-angel-investment-brief-sierra-leone

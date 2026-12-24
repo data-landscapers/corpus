@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "SEN-004;SEN-005",
-      "gaps": "No cohort is placed at a hub outside Dakar: the directory's Teranga Tech Incub names four cities and no cohort, and the UniPod inaugurated at Ziguinchor in December 2026 names none. No source found since October 2023 says a science or technology park is in service with tenants.",
-      "note": "A second UniPod was inaugurated at Ziguinchor in December 2026 with no cohort programme stated, so hubs with programmes are still shown in Dakar only. Stage 3, not 4.",
-      "as_at": "2026-12-19"
+      "gaps": "No cohort is placed at a hub outside the Dakar region: the Teranga Tech Incub listing names four cities and no cohort, the Ziguinchor UniPod names none, and the incubation at ISEP de Diamniadio (SEN-017) is in the Dakar region with no cohort named. No source found since October 2023 says a science or technology park is in service with tenants.",
+      "note": "Stage 4c: incubation at ISEP de Diamniadio from 2021 to 2026 (SEN-017) is beside Dakar and names no cohort, so hubs with programmes are not shown in a second city. Stage 3, not 4.",
+      "as_at": "2026-12-24"
     }
   ]
 }
