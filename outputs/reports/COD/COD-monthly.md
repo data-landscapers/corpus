@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: COD
-ledger_rows: 69
+ledger_rows: 71
 not_held: 5
-record: eb39832622da
+record: 8f5b3b5be5ab
 ---
 
 # News, Nov – Dec 2026
@@ -69,6 +69,20 @@ DR Congo's digital economy minister opened a review of seven draft cybersecurity
 **[Consultant en Infrastructures Numériques,données, IA et analyse territoriale](https://www.ungm.org/Public/Notice/325136)** — United Nations Global Marketplace (UNDP DRC), 8 December 2026
 
 UNDP is recruiting a Congolese consultant on digital infrastructure, data and AI for the Democratic Republic of the Congo. The 30-day assignment supports a national diagnostic and the drafting of a National Digital Plan for 2026-2030.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sectoral digital economy policy 2026-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inclusion numérique des femmes : un moteur de transformation économique, de cohésion sociale et de souveraineté nationale](http://www.adiac-congo.com/node/172915)** — Les Depeches de Brazzaville, 23 December 2026
+
+Digital economy minister wants women's network Renafin to feed data into 2030 sector policy roadmap.
 
 </div>
 
@@ -191,6 +205,20 @@ The Agence Congolaise de Presse reported on 17 December 2026 that a member of th
 </div>
 
 ### Data protection
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile network service in conflict-held eastern territories</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : des journalistes sous pression et privés d'Internet dans le territoire de Fizi](https://rsf.org/fr/rdc-des-journalistes-sous-pression-et-priv%C3%A9s-d-internet-dans-le-territoire-de-fizi)** — Reporters sans frontières, 4 December 2026
+
+RSF: army cut Fizi's internet and phones on 3 July, seized community radios' Starlink kits.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

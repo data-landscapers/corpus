@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: DJI
-ledger_rows: 35
-not_held: 10
-record: 27503d9c8c06
+ledger_rows: 41
+not_held: 9
+record: d6bc346f2e89
 ---
 
 # News, Nov – Dec 2026
@@ -96,6 +96,14 @@ Djibouti's second African Official Gazettes Forum closed on Thursday 17 December
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Le chef de l’Etat préside la 18ème séance du Conseil des ministres | LA NATION](https://www.lanation.dj/le-chef-de-letat-preside-la-18eme-seance-du-conseil-des-ministres-4/)** — La Nation, 23 December 2026
+
+ANSIE 2027 budget FDJ 433.8m: Datacenter back-up site, X-Road support, national interoperability platform.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -166,6 +174,20 @@ Summarised under [Standards](#standards).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Domestic budget appropriation for digital transformation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Le chef de l’Etat préside la 18ème séance du Conseil des ministres | LA NATION](https://www.lanation.dj/le-chef-de-letat-preside-la-18eme-seance-du-conseil-des-ministres-4/)** — La Nation, 23 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
 ### New investments
 
 <div class="monthly-story" markdown="1">
@@ -209,6 +231,8 @@ The EU committed €20 million in Addis Ababa on 25 November 2026 to a four-year
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
@@ -251,6 +275,22 @@ Djibouti plans to connect 104 more public sites to fibre by December 2026, among
 **[Djibouti Telecom Still Has the Mobile Market to Itself 12 Years After Reform Talks Began](https://www.ecofinagency.com/news/2012-62035-djibouti-telecom-still-has-the-mobile-market-to-itself-12-years-after-reform-talks-began)** — Ecofin Agency, 20 December 2026
 
 A World Bank and IFC diagnostic from 2026 found that Djibouti Telecom remained in December the only mobile operator and the main supplier of internet transit. Wholesale bandwidth costs about USD 4 per Mbps a month, twice the USD 2 charged in Mombasa. Three internet providers have been newly licensed.
+
+</div>
+
+</div>
+
+### Data Storage
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central government data centre</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Le chef de l’Etat préside la 18ème séance du Conseil des ministres | LA NATION](https://www.lanation.dj/le-chef-de-letat-preside-la-18eme-seance-du-conseil-des-ministres-4/)** — La Nation, 23 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -307,6 +347,8 @@ Summarised under [Cybersecurity](#cybersecurity).
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
@@ -337,6 +379,20 @@ Djibouti's customs administration and its partners are to review the consultatio
 **[Corridor Djibouti-Ethiopie : le port et le rail vont connecter leurs systèmes](https://web.archive.org/web/20261205024125/https://www.adi.dj/article/139169)** — Agence Djiboutienne d'Information, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
 
 The heads of Djibouti's port community system operator DPCS and the Ethio-Djibouti Railway met in Djibouti and discussed a system-to-system connection between the two. It would cover real-time train tracking, electronic manifests and digital exchange of freight documents. The agency ADI reported the meeting on 4 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National data exchange layer (X-Road)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Le chef de l’Etat préside la 18ème séance du Conseil des ministres | LA NATION](https://www.lanation.dj/le-chef-de-letat-preside-la-18eme-seance-du-conseil-des-ministres-4/)** — La Nation, 23 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -414,6 +470,36 @@ Djibouti's MERAS and Ethiopia's SantimPay opened an assembly line for payment te
 
 </div>
 
+### Registries
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Beneficial ownership register</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Le chef de l’Etat préside la 18ème séance du Conseil des ministres | LA NATION](https://www.lanation.dj/le-chef-de-letat-preside-la-18eme-seance-du-conseil-des-ministres-4/)** — La Nation, 23 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Registre de Commerce et des Sociétés</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Le chef de l’Etat préside la 18ème séance du Conseil des ministres | LA NATION](https://www.lanation.dj/le-chef-de-letat-preside-la-18eme-seance-du-conseil-des-ministres-4/)** — La Nation, 23 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -425,6 +511,20 @@ Djibouti's MERAS and Ethiopia's SantimPay opened an assembly line for payment te
 **[Le chef de l’Etat préside les travaux de la 15e séance du Conseil des ministres](https://www.adi.dj/public/article/139144)** — Agence Djiboutienne d’Information (ADI), 25 November 2026
 
 Djibouti's Council of Ministers heard that gender-based violence cases recorded by GBVIMS rose 25% to 971 in 2025. It reviewed the 2027 budget at FDJ 188 billion, and a minister reported on the ITU Plenipotentiary Conference.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Criminal-records register (casier judiciaire)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Le chef de l’Etat préside la 18ème séance du Conseil des ministres | LA NATION](https://www.lanation.dj/le-chef-de-letat-preside-la-18eme-seance-du-conseil-des-ministres-4/)** — La Nation, 23 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 

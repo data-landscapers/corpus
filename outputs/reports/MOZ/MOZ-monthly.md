@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: MOZ
-ledger_rows: 84
+ledger_rows: 88
 not_held: 13
-record: e5ef2c1d9f47
+record: 0be3916ca80e
 ---
 
 # News, Nov – Dec 2026
@@ -282,6 +282,56 @@ Mozambique's Assembly gave final approval on 15 December 2026 to a telecom law t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyber Security Law implementing regulations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conselho Consultivo do INTIC destaca avanços na regulação e desenvolvimento digital](https://intic.gov.mz/conselho-consultivo-do-intic-destaca-avancos-na-regulacao-e-desenvolvimento-digital/)** — INTIC, 23 December 2026
+
+2026 review: 42 platform licences, 10 data centres, 61 institutions inspected, 82% of indicators met.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Moçambique lança Sistema de Certificação Digital e Serviço de Assinaturas Electrónicas](https://intic.gov.mz/mocambique-lanca-sistema-de-certificacao-digital-e-servico-de-assinaturas-electronicas/)** — INTIC, 23 December 2026
+
+Minister ties launch to digital sovereignty and next names second-level certification authorities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data centre and cloud computing regulations (Decrees 71/2025 and 72/2025)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Conselho Consultivo do INTIC destaca avanços na regulação e desenvolvimento digital](https://intic.gov.mz/conselho-consultivo-do-intic-destaca-avancos-na-regulacao-e-desenvolvimento-digital/)** — INTIC, 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital-operator licences issued</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Conselho Consultivo do INTIC destaca avanços na regulação e desenvolvimento digital](https://intic.gov.mz/conselho-consultivo-do-intic-destaca-avancos-na-regulacao-e-desenvolvimento-digital/)** — INTIC, 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -293,6 +343,14 @@ Mozambique's Assembly gave final approval on 15 December 2026 to a telecom law t
 **[INTIC reforça regulação do ecossistema digital com mais de 300 entidades registadas e operadores licenciados](https://revista.tempo.co.mz/intic-reforca-regulacao-do-ecossistema-digital-com-mais-de-300-entidades-registadas-e-operadores-licenciados)** — Revista Tempo, 24 November 2026
 
 Mozambique's ICT institute INTIC had registered over 300 electronic service intermediaries and platform operators by 24 November 2026. More than 50 of them hold licences. Registration began in October 2023 under Decree 59/2023, and licensing in January 2026 under Decree 44/2025.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Conselho Consultivo do INTIC destaca avanços na regulação e desenvolvimento digital](https://intic.gov.mz/conselho-consultivo-do-intic-destaca-avancos-na-regulacao-e-desenvolvimento-digital/)** — INTIC, 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -1028,6 +1086,22 @@ Summarised under [Data Storage](#data-storage).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Conselho Consultivo do INTIC destaca avanços na regulação e desenvolvimento digital](https://intic.gov.mz/conselho-consultivo-do-intic-destaca-avancos-na-regulacao-e-desenvolvimento-digital/)** — INTIC, 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Moçambique lança Sistema de Certificação Digital e Serviço de Assinaturas Electrónicas](https://intic.gov.mz/mocambique-lanca-sistema-de-certificacao-digital-e-servico-de-assinaturas-electronicas/)** — INTIC, 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1471,6 +1545,20 @@ Mozambique's Ministry of Education and Culture signed a cooperation agreement wi
 **[Mozambique begins national roaming trials in five provinces](https://clubofmozambique.com/news/mozambique-begins-national-roaming-trials-in-five-provinces/)** — Club of Mozambique, 21 December 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Movitel's opt-in renewal of service packages</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique: Movitel improves transparency in mobile service package usage](https://clubofmozambique.com/news/mozambique-movitel-improves-transparency-in-mobile-service-package-usage/)** — Club of Mozambique, 22 December 2026
+
+Automatic renewal switched off 15 December for affected users after data-depletion and unauthorised-charge complaints.
 
 </div>
 
