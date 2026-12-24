@@ -12,7 +12,7 @@
 
 **Delivery plan.** The President said in September 2026 that the strategy [and action plan](<https://dailynews.gov.bw/news-detail/93397>) would be formally launched in November 2026.
 
-**Reporting.** A [EUR 4.85 million project](<https://www.expertisefrance.fr/en/projects/digital-transformation-botswana>) runs from August 2024 to August 2027. It supports a monitoring and evaluation framework and a progress dashboard for the strategy.
+**Reporting.** A [EUR 4.85 million project](<https://www.expertisefrance.fr/en/projects/digital-transformation-botswana>) runs from August 2024 to August 2027. It supports a monitoring and evaluation framework and a progress dashboard for the strategy. In November 2026 the communications minister [credited the national digital transformation strategy with wider access to digital services and stronger infrastructure](<https://pp.itu.int/2026/en/itu_policy_statements/botswana/>), giving no figure against its targets.
 
 **Last twelve months.** On [23 September 2026](<https://dailynews.gov.bw/news-detail/93397>) the President spoke to the UN Economic Commission for Africa. The President said the strategy and action plan would be formally launched in November 2026.
 

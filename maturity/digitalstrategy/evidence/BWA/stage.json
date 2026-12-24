@@ -9,14 +9,14 @@
       "text": "",
       "period": "to:2026",
       "plan": "",
-      "reporting": "",
+      "reporting": "activity",
       "last12": "",
       "cap": "",
       "flags": "text unpublished",
       "stage_sources": "BWA-013;BWA-004;BWA-010",
       "gaps": "No row says the SmartBots text is published, and none gives a delivery plan or a progress report. The period (2021-2026) is from a third-party repository and ends this year; BWA-001 (23 September 2026) says the strategy and action plan will be formally launched in November 2026, which sits oddly beside the 2020 cabinet adoption and is not read as un-adopting it. BWA-047 (ESTDEV, 2020) says the strategy was created in 2020 and does not state adoption; it adds nothing to the rung. The rung above needs a public text.",
-      "note": "Staged on the SmartBots Digital Transformation Strategy: adopted by cabinet in February 2020 (BWA-013), period to 2026 not ended at the as-at, but no public text has been found. Body and domestic finance rows are held, so the cap would not bind.",
-      "as_at": "2026-10-17"
+      "note": "Staged on the SmartBots Digital Transformation Strategy: adopted by cabinet in February 2020 (BWA-013), period to 2026 not ended at the as-at, but no public text has been found. The minister's November 2026 credit to the strategy (BWA-050) is implementation claimed, measured against nothing, so it does not raise the rung.",
+      "as_at": "2026-12-24"
     }
   ]
 }
