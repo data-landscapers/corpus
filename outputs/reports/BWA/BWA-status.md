@@ -1,12 +1,12 @@
 ---
 title: Botswana: status report
-compiled: 2026-12-22
+compiled: 2026-12-24
 place: BWA
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-02
 intersections_read: 10
-sources_cited: 254
+sources_cited: 255
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -144,7 +144,7 @@ The largest single commitment is the World Bank's USD 13 million health informat
 
 [In October 2026 the universal access fund had deployed 12 mobile broadband and voice sites with Orange Botswana along the 1,900km Trans-Kalahari Highway, for P34.5 million](https://itweb.africa/article/botswana-invests-in-highway-connectivity/8OKdWqDXOgQqbznQ). [Closing the remaining 4G gaps on the corridor is costed at about N$52 million across 13 sites](https://observer24.com.na/trans-kalahari-4g-rollout-requires-n52m/) (August 2026).
 
-[In August 2026 BTC targeted a commercial 5G launch in Gaborone by October 2026, behind Mascom and Orange, both live since 2022](https://www.itweb.africa/article/btc-steps-into-botswanas-5g-race/KWEBbvyLb2RqmRjO). No BTC 5G launch had been found as at November 2026. [On 20 November 2026 BTC and Starlink announced a direct-to-mobile satellite service for standard 4G smartphones outside terrestrial coverage](https://techafricanews.com/2026/11/20/btc-starlink-direct-to-mobile-satellite-service-botswana/). [Its commercial launch is set for early 2027, with no pricing announced](https://itweb.africa/article/starlink-brings-satellite-to-mobile-to-botswana/Gb3BwMWaGzDv2k6V).
+[In August 2026 BTC targeted a commercial 5G launch in Gaborone by October 2026, behind Mascom and Orange, both live since 2022](https://www.itweb.africa/article/btc-steps-into-botswanas-5g-race/KWEBbvyLb2RqmRjO). No BTC 5G launch had been found as at November 2026. [On 20 November 2026 BTC and Starlink announced a direct-to-mobile satellite service for standard 4G smartphones outside terrestrial coverage](https://techafricanews.com/2026/11/20/btc-starlink-direct-to-mobile-satellite-service-botswana/). [Its commercial launch is set for early 2027, with no pricing announced](https://itweb.africa/article/starlink-brings-satellite-to-mobile-to-botswana/Gb3BwMWaGzDv2k6V). [In November 2026 the communications minister said rules that could impede satellite connectivity were under review](https://pp.itu.int/2026/en/itu_policy_statements/botswana/).
 
 ### Data Storage
 <!-- infra.store -->
@@ -301,7 +301,7 @@ That is roughly eight and a half times the entire ICT envelope in the same progr
 ### AI
 <!-- tech.ai -->
 
-[At the end of October 2026 the president of the Botswana Information Technology Society said the national AI policy had been submitted to Parliament](https://itweb.africa/article/southern-africas-ai-ambitions-face-reality-check/KWEBbvyLd4mqmRjO). No parliamentary record of it has been found. [The policy had reached an advanced stage by December 2025](https://www.unesco.org/ethics-ai/en/botswana), and [in August 2026 UNESCO was still working with Botswana and six other southern African states on drafting national AI policies](https://spikedmedia.co.zw/one-voice-for-africas-data-inside-harares-push-to-harmonise-the-rules-of-the-digital-age/). [A UNESCO readiness assessment examined the country's legal, social, gender, economic and infrastructural readiness in 2025](https://www.iicba.unesco.org/en/africa-education-knowledge-platform/botswana-artificial-intelligence-readiness-assessment-report). [On 3 November 2025 a minister told the UNESCO General Conference that Botswana had validated the AI Readiness Assessment Methodology](https://dailynews.gov.bw/news-detail/88917). [A 2023 civil-society digital-rights review had found AI regulation still evolving](https://paradigmhq.org/wp-content/uploads/2024/06/Botswana-Londa-Report.pdf).
+[At the end of October 2026 the president of the Botswana Information Technology Society said the national AI policy had been submitted to Parliament](https://itweb.africa/article/southern-africas-ai-ambitions-face-reality-check/KWEBbvyLd4mqmRjO). No parliamentary record of it has been found. [The communications minister's statement to the ITU conference in November 2026 said Botswana is developing an AI policy](https://pp.itu.int/2026/en/itu_policy_statements/botswana/). [The policy had reached an advanced stage by December 2025](https://www.unesco.org/ethics-ai/en/botswana), and [in August 2026 UNESCO was still working with Botswana and six other southern African states on drafting national AI policies](https://spikedmedia.co.zw/one-voice-for-africas-data-inside-harares-push-to-harmonise-the-rules-of-the-digital-age/). [A UNESCO readiness assessment examined the country's legal, social, gender, economic and infrastructural readiness in 2025](https://www.iicba.unesco.org/en/africa-education-knowledge-platform/botswana-artificial-intelligence-readiness-assessment-report). [On 3 November 2025 a minister told the UNESCO General Conference that Botswana had validated the AI Readiness Assessment Methodology](https://dailynews.gov.bw/news-detail/88917). [A 2023 civil-society digital-rights review had found AI regulation still evolving](https://paradigmhq.org/wp-content/uploads/2024/06/Botswana-Londa-Report.pdf).
 
 [On 13 October 2026 Botswana signed a digital transformation agreement with Huawei that covers AI-powered public security for the police](https://dailynews.gov.bw/news-detail/93668). [The joint statement issued with China the same day commits Botswana to consider joining the World AI Cooperation Organization](https://tz.china-embassy.gov.cn/chn/zgyw/202610/t20261013_12039645.htm). [In June 2025 the United States donated AI tuberculosis-detection software to the Ministry of Health](https://bw.usembassy.gov/usg-donates-tb-ai-software-to-moh/). [On 15 September 2026 OpenEvidence and Penn Medicine said an AI clinical decision-support platform would be extended to Botswana, with no timetable, site count or cost](https://yourbotswana.com/openevidence-and-penn-medicine-partner-to-extend-ai-clinical-decision-support-to-botswana/).
 

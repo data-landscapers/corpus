@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: MWI
-ledger_rows: 64
+ledger_rows: 65
 not_held: 28
-record: 78303849298a
+record: 9dfa4e40e661
 ---
 
 # News, Nov – Dec 2026
@@ -755,6 +755,20 @@ Malawi's Office of the President and Cabinet presented a public sector innovatio
 **[Immigration tackles three-year passport backlog](https://malawi24.com/2026/12/18/immigration-tackles-three-year-passport-backlog/)** — Malawi24, 18 December 2026
 
 Malawi's immigration department is clearing passport applications dating back to 2023, reported in December 2026. It is also piloting passport services at the Johannesburg consulate, with a Standard Bank payment gateway and biometric capture.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ESCOM Microsoft licences and network infrastructure tender</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[K3 billion for Microsoft licences, K2 billion to track cars: Inside Ace Holdings’ K9 billion ESCOM deals](https://malawi24.com/2026/12/23/escom-ace-holdings-microsoft-licences/)** — Malawi24, 23 December 2026
+
+ESCOM names Ace Holdings for K6bn Microsoft licence and network tender; licence count and terms undisclosed.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Seychelles — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: SYC
-ledger_rows: 28
+ledger_rows: 37
 not_held: 6
-record: 157e08013ed3
+record: cb1bea7c8015
 ---
 
 # News, Nov – Dec 2026
@@ -32,9 +32,33 @@ record: 157e08013ed3
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-protection">Data protection</a>
 </nav>
 
 ### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital and AI Strategy 2026-2031</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2027 Budget: Estimates of Revenue and Expenditure for the Fiscal Year Ending 31st December 2027, Part 1](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-1-ESTIMATES-OF-REVENUE-AND-EXPENDITURE-FOR-THE-FISCAL-YEAR-ENDING-31ST-DECEMBER-2027.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, 1 November 2026
+
+FY2027 estimates with programme budgets, including implementation of a National Digital and AI Strategic Plan.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Seychelles launches five-year roadmap to drive ‘Smart Island Nation’ vision](https://www.nation.sc/articles/33668/seychelles-launches-five-year-roadmap-to-drive-smart-island-nation-vision)** — Seychelles Nation, 19 December 2026
+
+Seychelles launched its Digital and Artificial Intelligence Strategy 2026-2031 in the week to 19 December 2026. The five-year roadmap was prepared with the World Bank Group.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -73,20 +97,6 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Digital and AI Strategy 2026-2031</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Seychelles launches five-year roadmap to drive ‘Smart Island Nation’ vision](https://www.nation.sc/articles/33668/seychelles-launches-five-year-roadmap-to-drive-smart-island-nation-vision)** — Seychelles Nation, 19 December 2026
-
-Seychelles launched its Digital and Artificial Intelligence Strategy 2026-2031 in the week to 19 December 2026. The five-year roadmap was prepared with the World Bank Group.
 
 </div>
 
@@ -153,6 +163,22 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Seychelles to introduce mandatory pension contributions for foreign workers in 2027](https://www.seychellesnewsagency.com/articles/22836/seychelles-to-introduce-mandatory-pension-contributions-for-foreign-workers-in-2027)** — Seychelles News Agency, 17 December 2026
 
 Seychelles' National Assembly approved pension amendments on 15 December 2026. Electronic payroll filing becomes mandatory, and foreign workers must contribute from 1 January 2027. Remote digital services are being developed for members who leave the country.
+
+</div>
+
+</div>
+
+### Data protection
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Establishment of the Data Protection Act</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2027 Budget: Estimates of Revenue and Expenditure for the Fiscal Year Ending 31st December 2027, Part 1](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-1-ESTIMATES-OF-REVENUE-AND-EXPENDITURE-FOR-THE-FISCAL-YEAR-ENDING-31ST-DECEMBER-2027.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, 1 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -276,6 +302,34 @@ Seychelles' Ministry of Finance published Part 2 of its 2027 budget book. It cov
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Government Security Operations Centre</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2027 Budget: Estimates of Revenue and Expenditure for the Fiscal Year Ending 31st December 2027, Part 1](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-1-ESTIMATES-OF-REVENUE-AND-EXPENDITURE-FOR-THE-FISCAL-YEAR-ENDING-31ST-DECEMBER-2027.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, 1 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Critical Information Infrastructure Protection Policy</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2027 Budget: Estimates of Revenue and Expenditure for the Fiscal Year Ending 31st December 2027, Part 1](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-1-ESTIMATES-OF-REVENUE-AND-EXPENDITURE-FOR-THE-FISCAL-YEAR-ENDING-31ST-DECEMBER-2027.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, 1 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Cybersecurity Act</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -382,6 +436,62 @@ Seychelles gazetted the National Addressing System Bill on 30 November 2026. It 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Child Care Registration and Inspection Information System (CRIIS)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2027 Budget: Estimates of Revenue and Expenditure for the Fiscal Year Ending 31st December 2027, Part 1](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-1-ESTIMATES-OF-REVENUE-AND-EXPENDITURE-FOR-THE-FISCAL-YEAR-ENDING-31ST-DECEMBER-2027.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, 1 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Curatelle Information System</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2027 Budget: Estimates of Revenue and Expenditure for the Fiscal Year Ending 31st December 2027, Part 1](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-1-ESTIMATES-OF-REVENUE-AND-EXPENDITURE-FOR-THE-FISCAL-YEAR-ENDING-31ST-DECEMBER-2027.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, 1 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SeySEAT audit management software (Auditor General)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2027 Budget: Estimates of Revenue and Expenditure for the Fiscal Year Ending 31st December 2027, Part 1](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-1-ESTIMATES-OF-REVENUE-AND-EXPENDITURE-FOR-THE-FISCAL-YEAR-ENDING-31ST-DECEMBER-2027.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, 1 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecom Licensing System (communications regulator)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2027 Budget: Estimates of Revenue and Expenditure for the Fiscal Year Ending 31st December 2027, Part 1](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-1-ESTIMATES-OF-REVENUE-AND-EXPENDITURE-FOR-THE-FISCAL-YEAR-ENDING-31ST-DECEMBER-2027.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, 1 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Tailored Intelligence for Actionable Early Warning Systems (TIAEWS) project and its disaster risk information system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -395,6 +505,20 @@ Seychelles' US$2.05 million early warning project, funded by China, has been ext
 </div>
 
 ### Other GovTech and e-Gov
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Use and coverage of electronic channels for public services</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2027 Budget: Estimates of Revenue and Expenditure for the Fiscal Year Ending 31st December 2027, Part 1](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-1-ESTIMATES-OF-REVENUE-AND-EXPENDITURE-FOR-THE-FISCAL-YEAR-ENDING-31ST-DECEMBER-2027.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, 1 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -495,6 +619,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 </nav>
 
 ### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Bureau of Statistics Digital Transformation Roadmap</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2027 Budget: Estimates of Revenue and Expenditure for the Fiscal Year Ending 31st December 2027, Part 1](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-1-ESTIMATES-OF-REVENUE-AND-EXPENDITURE-FOR-THE-FISCAL-YEAR-ENDING-31ST-DECEMBER-2027.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, 1 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: TUN
-ledger_rows: 79
+ledger_rows: 81
 not_held: 4
-record: 85baf1aeb857
+record: 24ac811346d8
 ---
 
 # News, Nov – Dec 2026
@@ -938,6 +938,20 @@ Tunisia's order of pharmacists is to launch APOTHICARE, its official free app, o
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Industrial Land Agency (AFI) online platform for plots and services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الرئيس المدير العام للوكالة العقارية الصناعية لـ"الصباح نيوز ": نعمل على أن تكون المناطق الصناعية ذكية ومستدامة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d8%ac%d9%87%d8%a7%d8%aa/1130022-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d9%84%d9%84%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-4/)** — Assabah News, 22 December 2026
+
+Tunisia's Industrial Land Agency plans smart zones and an online plot-acquisition platform from 2027.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -1101,6 +1115,20 @@ Tunisia's telecom operators and internet providers earned 334.1 million dinars i
 **[بورصة تونس تطوّر نظام التداول](https://www.alchourouk.com/article/%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D9%88%D9%86%D8%B3-%D8%AA%D8%B7%D9%88%D9%91%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%84)** — Al Chourouk, 11 December 2026
 
 The Tunis stock exchange announced that a new version of its Optiq electronic trading system starts on 14 December 2026. Trading rules are unchanged.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smart industrial zones (Industrial Land Agency)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الرئيس المدير العام للوكالة العقارية الصناعية لـ"الصباح نيوز ": نعمل على أن تكون المناطق الصناعية ذكية ومستدامة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d8%ac%d9%87%d8%a7%d8%aa/1130022-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d9%84%d9%84%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-4/)** — Assabah News, 22 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 

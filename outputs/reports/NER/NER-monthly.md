@@ -1,11 +1,11 @@
 ---
 title: Niger — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: NER
-ledger_rows: 26
+ledger_rows: 27
 not_held: 1
-record: 433282442a94
+record: 588eb18a19cf
 ---
 
 # News, Nov – Dec 2026
@@ -134,6 +134,14 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué final de la troisième session ordinaire du Collège des Chefs d'État de la Confédération des États du Sahel](https://aconews.net/confederation-aes-le-communique-final-de-la-troisieme-session-ordinaire-du-college-des-chefs-detat/)** — Aconews, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
+
+AES adopts Year III roadmap; welcomes validated digital and postal framework convention and free roaming.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -145,6 +153,28 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 **[Identification biométrique : le Niger étudie le modèle e-ID du Togo](https://actulome.com/identification-biometrique-niger-modele-e-id-togo/)** — Actu Lomé, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
 
 A delegation from Niger's national identification agency visited Lomé in the week of 3 December 2026 to study Togo's e-ID programme. Lieutenant-Colonel Ibrahim Dambadji Moussa led it, and Togo's national identification agency received it. The programme had registered more than 6 million people by the end of September 2026. No co-operation agreement was announced.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AES free-roaming protocol</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Communiqué final de la troisième session ordinaire du Collège des Chefs d'État de la Confédération des États du Sahel](https://aconews.net/confederation-aes-le-communique-final-de-la-troisieme-session-ordinaire-du-college-des-chefs-detat/)** — Aconews, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sommet de Ouagadougou : L’AES dégage 15 grandes priorités pour bâtir la fédération](https://www.linfodrome.com/international/129153-sommet-de-ouagadougou-l-aes-degage-15-grandes-priorites-pour-batir-la-federation)** — Linfodrome, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
+
+Sahel confederation summit sets 15 priorities, including ending mobile roaming fees.
 
 </div>
 

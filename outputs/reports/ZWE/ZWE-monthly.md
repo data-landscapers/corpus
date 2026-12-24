@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: ZWE
-ledger_rows: 74
+ledger_rows: 79
 not_held: 5
-record: 2bac61ed8c3a
+record: e35411812a58
 ---
 
 # News, Nov – Dec 2026
@@ -276,6 +276,20 @@ Zimbabwe's ICT ministry welcomed the 2027 budget at the country's AI and Innovat
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Data Centre allocation in the 2027 budget proposal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Proposed Estimates of Expenditure for the Year Ending December 31, 2027](https://zimtreasury.co.zw/wp-content/uploads/2026/12/2027-Proposed-book-3-12-26.pdf)** — Ministry of Finance, Economic Development and Investment Promotion (Zimbabwe), 19 November 2026
+
+Proposed 2027 estimates: ZiG50m for ZIMRA AI tax analytics; ZiG30.8m for data centre upkeep.
+
+</div>
+
+</div>
+
 ### MoUs and other agreements
 
 <div class="monthly-story" markdown="1">
@@ -440,6 +454,20 @@ Zimbabwe's TelOne wants the government and the Mutapa Investment Fund, its share
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax and regulatory share of mobile data bundle prices</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Huge tax yawn: Econet data prices cheaper than regional rivals](https://news-days.com/huge-tax-yawn-econet-data-prices-cheaper-than-regional-rivals/)** — NewsDay, 22 December 2026
+
+Unattributed comparison: tax takes 24c of each data dollar in Zimbabwe, 13.5c in South Africa; Econet 5GB at US$9.
+
+</div>
+
+</div>
+
 ### Technical Capacity
 
 <div class="monthly-story" markdown="1">
@@ -457,6 +485,20 @@ Summarised under [Connectivity](#connectivity).
 </div>
 
 ### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government public key infrastructure</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Proposed Estimates of Expenditure for the Year Ending December 31, 2027](https://zimtreasury.co.zw/wp-content/uploads/2026/12/2027-Proposed-book-3-12-26.pdf)** — Ministry of Finance, Economic Development and Investment Promotion (Zimbabwe), 19 November 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -498,6 +540,8 @@ Zimbabwe's ICT minister told a National Defence University course that cybersecu
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -577,6 +621,22 @@ Zimbabwe's mines minister, Polite Kambamura, said on 1 December 2026 that a digi
 **[BCC moves to link up with ZIMRA system for data sharing](https://news-days.com/bcc-moves-to-link-up-with-zimra-system-for-data-sharing/)** — NewsDay, 3 December 2026
 
 Bulawayo City Council is moving to link its systems with Zimbabwe's revenue authority to share data and improve tax compliance. Its finance director put the proposal to council on 14 November 2026.
+
+</div>
+
+</div>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National digital identity</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe eyes 2027 digital ID rollout as it builds sovereign digital infrastructure](https://www.biometricupdate.com/202612/zimbabwe-eyes-2027-digital-id-rollout-as-it-builds-sovereign-digital-infrastructure)** — Biometric Update, 23 December 2026
+
+Minister dates digital ID to 2027 and Pangolin AI to Q1 2027; 12-member digital regulatory committee named.
 
 </div>
 
@@ -975,6 +1035,20 @@ Opposition MP Zivai Mhetu asked Parliament to waive fines issued by Harare's AI-
 **[Zimbabwe introduces electronic traffic management system to save lives](https://www.connectingafrica.com/regulation/zimbabwe-introduces-electronic-traffic-management-system-to-save-lives)** — Connecting Africa, 15 December 2026
 
 Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revenue authority AI-driven tax intelligence programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Proposed Estimates of Expenditure for the Year Ending December 31, 2027](https://zimtreasury.co.zw/wp-content/uploads/2026/12/2027-Proposed-book-3-12-26.pdf)** — Ministry of Finance, Economic Development and Investment Promotion (Zimbabwe), 19 November 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
 
 </div>
 

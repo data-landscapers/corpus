@@ -1,11 +1,11 @@
 ---
 title: Lesotho — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: LSO
-ledger_rows: 22
+ledger_rows: 24
 not_held: 4
-record: 415165075cb5
+record: 647b7b363a88
 ---
 
 # News, Nov – Dec 2026
@@ -216,6 +216,20 @@ Data Matrix reported on 6 November 2026 that one gigabyte of mobile data in Leso
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Outages on the Econet Telecom Lesotho network (GeoCables measurement)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lesotho: 20% of the Econet Telecom Lesotho network is not responding](https://geocables.com/cable-news/lesotho-operator-outage-20261222)** — GeoCables, 22 December 2026
+
+20 of 41 normally online addresses unreachable at worst; 8 still down after 19 hours.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -317,6 +331,20 @@ Standard Lesotho Bank launched direct participation in China's Cross-Border Inte
 **[Harare businessman in court over US$1.36m Lesotho bank fraud proceeds](https://www.newzimbabwe.com/harare-businessman-in-court-over-us1-36m-lesotho-bank-fraud-proceeds/)** — NewZimbabwe, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
 
 A Harare company director has been charged with laundering US$1,366,700 from an alleged fraud on Lesotho Post Bank, reported in December 2026. Cards from accounts opened at two Lesotho branches were allegedly used abroad. The state says US$1,356,700 was recovered.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">M-Pesa service disruptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Lesotho M-Pesa services](https://status.pawapay.io/incidents/sgg7ygkp2tpt)** — pawaPay (status page), 23 December 2026
+
+Lesotho M-Pesa outage on 23 December 2026, 04:47 to 07:40 UTC, then resolved.
 
 </div>
 

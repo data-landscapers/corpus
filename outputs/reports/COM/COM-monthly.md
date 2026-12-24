@@ -1,11 +1,11 @@
 ---
 title: Comoros — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: COM
-ledger_rows: 20
+ledger_rows: 22
 not_held: 21
-record: 60332baf6a8a
+record: 482e51c2d2ae
 ---
 
 # News, Nov – Dec 2026
@@ -34,6 +34,8 @@ record: 60332baf6a8a
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#standards">Standards</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -47,6 +49,22 @@ record: 60332baf6a8a
 **[Transformation numérique I L’Anaden et le Pnud lancent l’évaluation de l’état de préparation des Comores](https://alwatwan.net/societe/transformation-num%C3%A9rique-i-l%E2%80%99anaden-et-le-pnud-lancent-l%E2%80%99%C3%A9valuation-de-l%E2%80%99%C3%A9tat-de-pr%C3%A9paration-des-comores.html)** — Al-Watwan, 23 November 2026
 
 Comoros' national digital development agency, Anaden, and UNDP launched a Digital Readiness Assessment in Moroni on 19 November 2026. The assessment covers five pillars: population, connectivity, government, regulatory framework and the economy. Its stated purpose is to identify gaps and priorities so that the government, development partners and the private sector can direct digital investment.
+
+</div>
+
+</div>
+
+### Standards
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Country-code top-level domain registry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Développement numérique: Said Mouniou Ahamada : « Nous avons fait le choix de faire confiance à l’expertise comorienne »](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/d%C3%A9veloppement-num%C3%A9rique-said-mouniou-ahamada-%C2%AB-nous-avons-fait-le-choix-de-faire-confiance-%C3%A0-l%E2%80%99expertise-comorienne-%C2%BB-.html)** — La Gazette des Comores, 23 December 2026
+
+ANADEN chief: government datacentre live since May 2025, home-built state email, .km modernised.
 
 </div>
 
@@ -179,6 +197,20 @@ The Comoros digital agency ANADEN says its government data centre hosts more tha
 **[Conditions Générales d'Utilisation du Service TELCO MONEY (MVola)](https://www.mvola.km/wp-content/uploads/2026/11/Conditions-Generales-Utilisation.pdf)** — TELCO MONEY S.A., 1 November 2026
 
 Telco Money, the operator of the MVola mobile money service in the Comoros, published its general terms of use dated 1 November 2026. Checks scale with risk. Individuals provide an identity document and a phone check, and firms declare their beneficial owners. Records are kept for 10 years.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Programme national d integration du permis de conduire biometrique</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Permis de conduire : Les règles du jeu vont changer](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/permis-de-conduire-les-r%C3%A8gles-du-jeu-vont-changer-.html)** — La Gazette des Comores, 23 December 2026
+
+Biometric driving licences suspended since August 2024; resumption awaits authorisation of production office.
 
 </div>
 

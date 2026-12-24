@@ -1,11 +1,11 @@
 ---
 title: Namibia — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: NAM
-ledger_rows: 63
+ledger_rows: 64
 not_held: 8
-record: 75fa6db648df
+record: ae68262545ec
 ---
 
 # News, Nov – Dec 2026
@@ -517,6 +517,20 @@ FIRST, the global incident-response forum, published an interview on 4 December 
 **[Expert warns Namibian organisations of undetected cyberattacks - The Namibian](https://www.namibian.com.na/expert-warns-namibian-organisations-of-undetected-cyberattacks/)** — The Namibian, 17 December 2026
 
 An ICT consultant warned on 17 December 2026 that Namibian organisations may have been breached without knowing it. Nam-CSIRT recorded about 325,000 cyber-events between April and September 2026. The article states that no cybercrime act or data protection law is in force.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyberattack on NamWater</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NAM-CSIRT investigates cyberattack on NamWater](https://www.nampa.org/text/23097253)** — Namibia Press Agency (NAMPA), 23 December 2026
+
+Attack on water utility's IT systems detected 19 December; NAM-CSIRT investigating.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Botswana — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: BWA
 ledger_rows: 45
 not_held: 5
-record: 916d61eb0a38
+record: 37648c5d95de
 ---
 
 # News, Nov – Dec 2026
@@ -665,6 +665,14 @@ Botswana operates a SCADA control centre at the Mmamashia plant near Gaborone fo
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">National Artificial Intelligence Policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Botswana - PP-26: Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/botswana/)** — ITU, 1 November 2026
+
+Botswana tells PP-26 it has enacted cyber, data and digital services laws and is still drafting an AI policy.
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
