@@ -10,10 +10,10 @@
       "practice": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MOZ-001;MOZ-002;MOZ-018",
-      "gaps": "The country has ratified the Malabo Convention and has no data protection law in force. The bill passed in detail on 18 December 2026 and awaits a final vote, promulgation and publication.",
-      "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py.",
-      "as_at": "2026-12-19"
+      "stage_sources": "MOZ-024;MOZ-018",
+      "gaps": "The country has ratified the Malabo Convention and has no data protection law in force. The Assembly approved the law on 18 December 2026; its publication and commencement are not shown.",
+      "note": "Stage 4c: INTIC says the Assembly approved the law on 18 December 2026 (MOZ-024). A law passed and not commenced is not a law in force, so stage 1.",
+      "as_at": "2026-12-24"
     }
   ]
 }
