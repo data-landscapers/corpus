@@ -156,6 +156,7 @@ CIV,ANSSI-CI,Agence Nationale de la Securite des Systemes d'Information,response
 CIV,ANSSI,Agence nationale de la sécurité des systèmes d'information,response,,Government of Côte d'Ivoire,,2026-12-04-civ-cote-divoire-lanssi-appelle-les-organisations-publiques-et-privees-a-r
 CIV,Plateforme de lutte contre la cybercriminalité (PLCC),Plateforme de lutte contre la cybercriminalité,other,,,,2026-12-07-civ-cybercriminalite-sextorsion-17-suspects-abobo-fbi
 CIV,Agence nationale de la sécurité des systèmes d'information (ANSSI),ANSSI,response,,,,2026-12-22-aip-consortium-osc-droits-numeriques
+CIV,ANSSI,Agence Nationale de la Sécurité des Systèmes d'Information,response,,,,2026-03-01-civ-les-grands-axes-de-priorites-budget-2026
 CMR,ANTIC Computer Incident Response Team (CIRT),ANTIC CIRT,response,,National Agency for Information and Communication Technologies (ANTIC),national,2026-01-21-antic-cirt-cybersecurity-systems-patnuc-techafricanews
 CMR,ANTIC Computer Incident Response Team (CIRT),ANTIC CIRT,response,,National Agency for Information and Communication Technologies (ANTIC),national,"2026-01-27 Cameroon deploys cybersecurity system to protect DPI, boost digital trust"
 CMR,ANTIC Computer Incident Response Team (CIRT),ANTIC CIRT,response,,National Agency for Information and Communication Technologies (ANTIC),national,2026-01-01-world-bank-cmr-2026-antic-cirt-cybersecurity-patnuc-bw07
@@ -556,6 +557,8 @@ MAR,Direction générale de la sécurité des systèmes d'information (DGSSI),DG
 MAR,DGSSI,Direction générale de la sécurité des systèmes d’information,response,,,,2026-12-14-mar-dgssi-guide-ai-public-sector
 MAR,DGSSI,DGSSI,response,,Government of Morocco,,2026-12-16-mar-telquel-kettani-donnees-ia-confiance
 MAR,Directorate General of Information Systems Security (DGSSI),Directorate General of Information Systems Security (DGSSI),response,,,,2026-12-17-mar-mwn-kabir-cybersecurity-opinion
+MAR,Direction générale de la sécurité des systèmes d'information (DGSSI),Direction générale de la sécurité des systèmes d'information (DGSSI),other,,,,2026-12-23-mar-ledesk-rahhou-coupole-securite-donnees
+MAR,DataProtect security operations centre (SOC),Morocco,other,,DataProtect (Maroc Telecom acquiring),,2026-12-23-mar-maroc-telecom-acquires-dataprotect
 MDG,CIRT (national Computer Incident Response Team),Madagascar,response,,,,2025-12-19-ecofin-madagascar-cybersecurity-strategy-groundwork
 MDG,CIRT (Computer Incident Response Team),Madagascar,response,,,,2025-12-16-madagascar-launches-drafting-national-cybersecurity-strategy
 MDG,CIRT,Madagascar,response,,,,2025-12-15-cybersecurite-strategie-nationale-midi
@@ -603,6 +606,7 @@ MOZ,CSIRT Nacional (nCSIRT.mz),"INTIC, IP (Autoridade Nacional de Segurança Cib
 MOZ,nCSIRT.MZ,CSIRT national,response,,INTIC,,2026-12-09-moz-intic-csirt-gap-assessment-mission
 MOZ,CSIRT Nacional,National CSIRT (INTIC),response,,INTIC,,2026-12-09-moz-intic-budapest-convention-accession-2027
 MOZ,nCSIRT.mz,nCSIRT.mz,response,,,,2026-12-17-mozambique-un-global-mechanism-ict-security
+MOZ,nCSIRT.mz,nCSIRT.mz,response,,INTIC,,2026-12-23-moz-intic-conselho-consultivo-balanco-2026
 MRT,CSIRT national and SOC RIAD (tendered),MRT,response,,"WARDIP-Mauritanie project unit, Ministry of Digital Transformation",,2026-10-09-mrt-wardip-csirt-soc-riad-tender
 MRT,CSIRT national and SOC RIAD (tendered),MRT,response,,"WARDIP-Mauritanie project unit, Ministry of Digital Transformation",,2025-09-01-wardip-appel-offres-csirt-national-soc-riad-additif-2
 MRT,Planned national CERT/CSIRT,MRT,response,,,,2026-06-30-national-cloud-launch-ecofin
@@ -694,6 +698,7 @@ NAM,Nam-CSIRT,Namibia Cyber Security Incident Response Team,response,,Communicat
 NAM,NAM-CSIRT,NAM-CSIRT,response,,Government of Namibia,,2026-12-04-nam-great-things-come-from-tight-constraints
 NAM,Nam-CSIRT,Namibia Cybersecurity Incident Response Team (Nam-CSIRT),response,,,,2026-12-17-nam-expert-warns-undetected-cyberattacks-nam-csirt
 NAM,NAM-CSIRT,NAM-CSIRT,response,,Communications Regulatory Authority of Namibia,,2026-12-17-nam-financial-fraud-n503m-2026
+NAM,Namibia Cyber Security Incident Response Team (NAM-CSIRT),Namibia Cyber Security Incident Response Team (NAM-CSIRT),response,,Communications Regulatory Authority of Namibia (CRAN),,2026-12-23-nam-namwater-cyberattack-nam-csirt
 NER,"centre national de cyber-sécurité (CNAC), with a Security Operations Centre and a CERT",Centre national de cyber-sécurité (CNAC),response,,Ministry of Communication and New Information Technologies,,2025-07-24-national-committee-critical-digital-infrastructure-lesahel
 NER,Agence Nigérienne pour la Société de l'Information (ANSI),NER,other,,State,,2025-07-25-africacert-handshake-symposium-niamey-lesahel
 NER,Centre National de Cybersécurité (CNAC),NER,response,,State (public administrative establishment),,2025-10-11-gouv-conseil-ministres-cnac-ance
@@ -729,6 +734,7 @@ NGA,National CERT Coordination Center,National Computer Emergency Response Team 
 NGA,Integrated Operations Centre,Nigeria Immigration Service,other,,Nigeria Immigration Service,,2026-12-11-nga-thisday-cyber-attacks-nigeria-immigration-passport-data-exposed
 NGA,Cyber Resilience Framework for the Nigerian Communications Sector,Cyber Resilience Framework for the Nigerian Communications Sector,other,,,,2026-12-19-nga-nccide-approves-42-memoranda-egov-master-plan
 NGA,Regulatory Guidelines for Government Information Security Management,Regulatory Guidelines for Government Information Security Management,other,,,,2026-12-19-nga-nccide-approves-42-memoranda-egov-master-plan
+NGA,NPF Vigilant App,Nigeria,other,mobile app,Nigeria Police Force,,2026-12-22-nga-police-introduce-app-to-help-nigerians-recover-scam-funds-within-24-ho
 RWA,Rw-CSIRT,Rwanda,response,,National Cyber Security Authority,,2022-06-30-rw-csirt-rfc-2350-profile
 RWA,Rw-CSIRT,Rwanda,response,,National Cyber Security Authority,,2026-08-05-rw-csirt-about
 RWA,National Cyber Security Authority,Rwanda,response,,,,2026-04-16-ncsa-application-software-security-directives-2026
