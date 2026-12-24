@@ -37,3 +37,6 @@
 {"n": 104, "slug": "2026-12-15-minister-mavetera-urges-operators-to-engage-on-data-costs", "facts": [], "systems": [], "note": "A cabinet committee on data costs is announced; no price or share of income is stated."}
 {"n": 105, "slug": "2026-12-14-bridging-the-digital-divide-young-people-and-policymakers-explore-the-future-of", "facts": [], "systems": [], "note": "High data costs raised with no price or share."}
 {"n": 106, "slug": "2026-12-15-xaf-accountability-lab-eight-lessons", "facts": [], "systems": [], "note": "Data cost named, no price."}
+{"n": 107, "slug": "2026-12-17-zwe-telone-legacy-debt-warehousing", "facts": [], "systems": [], "note": "No mobile data price or share of income."}
+{"n": 108, "slug": "2026-12-09-zwe-econet-500m-4g-5g-migration", "facts": [], "systems": [], "note": "No mobile data price or share of income."}
+{"n": 114, "slug": "2026-12-22-zwe-newsday-econet-data-prices-tax-comparison", "facts": [{"sub_indicator": "price", "aspect": "cost", "value": "price:USD:9:5", "fact": "NewsDay, citing an unattributed analysis of standard 30-day prepaid bundles, reports that Econet's 5GB bundle costs US$9, or US$1.80 per gigabyte.", "as_of": "2026-12-22", "date_precision": "day", "system": "Econet 5GB bundle", "class": "price"}], "systems": [], "note": ""}

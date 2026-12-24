@@ -12,3 +12,4 @@
 {"n": 70, "slug": "2026-12-03-bwa-digital-delta-data-centre-strengthens-digital-infrastructure", "facts": [], "systems": [], "note": "No mobile data price is stated."}
 {"n": 78, "slug": "2026-12-15-zimbabwe-data-price-gap", "facts": [{"sub_indicator": "price", "aspect": "cost", "value": "share:1.38", "fact": "TechCabal reports that ITU data for 2025 show a standard mobile data basket costs 1.38% of monthly gross national income per capita in Botswana.", "as_of": "2025", "date_precision": "year", "system": "ITU mobile data basket", "class": "price"}], "systems": [], "note": ""}
 {"n": 80, "slug": "2026-12-16-bwa-connecting-every-community-bridging-botswanas-digital-divide", "facts": [], "systems": [], "note": "Affordability mentioned with no price or share."}
+{"n": 85, "slug": "2026-11-01-bwa-botswana-pp-26-policy-statement", "facts": [], "systems": [], "note": "Speaks of affordable access but gives no price or share of income."}
