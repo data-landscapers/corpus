@@ -86,3 +86,6 @@
 {"n": 147, "slug": "2026-12-18-mli-amendes-police-paiement-numerique", "facts": [], "systems": [{"system": "TresorPay", "country_label": "Mali", "class": "single-function", "platform": "Tablets in police stations, gendarmerie brigades and road checkpoints", "owner": "", "tiers": ""}], "note": "Fine payment only; no digital record of reports or cases."}
 {"n": 150, "slug": "2026-12-18-mli-contraventions-de-police-interdiction-formelle-du-paiement-en-especes", "facts": [], "systems": [], "note": "Police fine payment is single-function and no station record is stated."}
 {"n": 151, "slug": "2026-12-21-mali-transparence-egouvernance-formation-cadres", "facts": [], "systems": [], "note": "Nothing on police."}
+{"n": 152, "slug": "2026-12-21-mli-dgi-e-vignette-et-timbre", "facts": [], "systems": [], "note": "Police and gendarmerie only attended the presentation; nothing on station records."}
+{"n": 156, "slug": "2026-12-23-mli-canam-biometrie-couverture-maladie-universelle", "facts": [], "systems": [], "note": "Nothing on police."}
+{"n": 157, "slug": "2026-12-23-mli-anpe-budget-2027-plateforme-baara", "facts": [], "systems": [], "note": "National employment agency's 2027 plan and budget; nothing on police."}
