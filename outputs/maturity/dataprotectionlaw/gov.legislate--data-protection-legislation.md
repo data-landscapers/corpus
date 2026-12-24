@@ -536,13 +536,14 @@ Libya's government was drafting a data protection law as of July 2026, with adop
 
 ### Mozambique: 2 Nascent
 
-Mozambique has no data protection law yet; parliament approved the bill in detail on 18 December 2026, with the final vote still to come.
+Mozambique has no data protection law in force; parliament approved one in December 2026, and promulgation is not on record.
 
 *Advancing.*
 
+- INTIC says the Assembly of the Republic approved the Personal Data Protection Law in its detailed (na especialidade) reading on 18 December 2026 ([source, 2026-12-18](https://intic.gov.mz/conselho-consultivo-do-intic-destaca-avancos-na-regulacao-e-desenvolvimento-digital/)).
 - INTIC states that the Assembly of the Republic approved the 59-article Personal Data Protection Bill in detail on 18 December 2026, with a final overall vote, promulgation and publication still to follow ([source, 2026-12-18](https://intic.gov.mz/parlamento-aprova-na-especialidade-proposta-de-lei-de-proteccao-de-dados-pessoais/)).
-- INTIC reports that Mozambique's Assembly of the Republic approved in generality, by consensus, on 15 December 2026 the Council of Ministers' 59-article Personal Data Protection bill covering public and private processing; it is not yet enacted ([source, 2026-12-15](https://intic.gov.mz/parlamento-aprova-na-generalidade-proposta-de-lei-de-proteccao-de-dados-pessoais/)).
-- The FRELIMO parliamentary group says the Assembly of the Republic debated the Personal Data Protection bill and approved it in general (na generalidade), not yet in final form ([source, 2026-12-15](https://bpfrelimo.org.mz/2026/12/15/deputados-da-bancada-parlamentar-da-frelimo-defendem-reforco-dos-mecanismos-de-proteccao-de-dados-pessoais/)).
+- The Minister of Communications and Digital Transformation cited the approval in 2026 of the Personal Data Protection Law; no promulgation or entry into force is stated ([source, 2026](https://intic.gov.mz/mocambique-lanca-sistema-de-certificacao-digital-e-servico-de-assinaturas-electronicas/)).
+- The Minister named drafting and approving the regulations of the newly approved laws, including the Personal Data Protection Law, as a priority for 2027 ([source, 2026-12-22](https://intic.gov.mz/mocambique-lanca-sistema-de-certificacao-digital-e-servico-de-assinaturas-electronicas/)).
 - The Assembly of the Republic's Standing Commission (CPAR) decided on 2026-10-01 to place a draft law on Personal Data Protection on the initial 35-item agenda of the 4th Ordinary Session opening 2026-10-28 ([source, 2026-10-01](https://clubofmozambique.com/news/mozambique-parliament-convenes-extraordinary-and-ordinary-sessions-for-october/)).
 - The statement says the Government approved a proposed Personal Data Protection Law and submitted it to the Assembly of the Republic for consideration ([source, 2026-04-20](https://unctad.org/system/files/non-official-document/ecn162026_s08_mr_mozambique_miquidade_en.pdf)).
 

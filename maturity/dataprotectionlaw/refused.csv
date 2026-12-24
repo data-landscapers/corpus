@@ -67,6 +67,7 @@ MAR,347,2026-12-16-mar-telquel-kettani-donnees-ia-confiance,general,authority,co
 MAR,351,2026-12-18-laayoune-apebi-ai-public-procurement,general,authority,constituted,2026-12-17,CNDP,MAR-062,system,2026-12-19
 MAR,364,2026-12-20-mar-al3omk-cndp-risques-ia-protection-donnees,general,authority,constituted,2026-12-17,CNDP,MAR-062,system,2026-12-21
 MAR,366,2026-09-01-mar-maroc-l-emergence-d-une-exigence-de-transparence-de-l-ia-sans-loi-ia,general,authority,constituted,2026-08-31,CNDP,MAR-062,system,2026-12-21
+MAR,371,2026-12-23-mar-lawyers-electronic-voting-bar-elections,general,standing,in-force,2026-12-23,Law 09-08,MAR-095,system,2026-12-24
 MLI,101,2025-05-26-mli-intelligence-artificielle-au-mali-ou-en-est-on-aujourd-hui,general,authority,constituted,2025-02,APDP-Mali,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as MLI-001",2026-10-23
 MLI,131,2025-08-04-mli-usurpation-des-donnees-nina-sur-les-cartes-sim-le-ministere-des-tics-l,general,authority,constituted,2025-08,APDP,MLI-047,system,2026-11-09
 MLI,132,2025-08-02-mli-identification-des-puces-orange-mali-stupefaction-et-coleres,general,authority,constituted,2025-07-29,APDP,MLI-047,system,2026-11-09
@@ -123,6 +124,10 @@ NGA,768,2026-12-21-connecting-africa-hot-startup-auditgate,general,standing,in-f
 NGA,769,2026-12-21-techcabal-nigeria-cloud-hub-data-localisation,general,authority,constituted,2026-12-21,Nigeria Data Protection Commission,NGA-120,system,2026-12-21
 NGA,769,2026-12-21-techcabal-nigeria-cloud-hub-data-localisation,general,standing,in-force,2026-12-21,Nigeria Data Protection Act 2023,NGA-142,unrecovered,2026-12-21
 NGA,772,2026-09-08-nga-legit-efcc-best-start-microfinance-n700m-2fa-bypass,general,authority,constituted,2026-04-01,Nigeria Data Protection Commission (NDPC),NGA-151,system,2026-12-21
+NGA,783,2026-12-23-nga-lagos-court-awards-n10m-damages-over-cctv-surveillance-of-private-offi,general,application,applied,2026-12-03,Nigeria Data Protection Act 2023,NGA-153,system,2026-12-24
+NGA,783,2026-12-23-nga-lagos-court-awards-n10m-damages-over-cctv-surveillance-of-private-offi,general,authority,constituted,2025,Nigeria Data Protection Commission,NGA-120,system,2026-12-24
+NGA,783,2026-12-23-nga-lagos-court-awards-n10m-damages-over-cctv-surveillance-of-private-offi,general,regulations,issued,2025,General Application and Implementation Directive 2025,NGA-143,unrecovered,2026-12-24
+NGA,783,2026-12-23-nga-lagos-court-awards-n10m-damages-over-cctv-surveillance-of-private-offi,general,standing,in-force,2026-12-03,Nigeria Data Protection Act 2023,NGA-142,unrecovered,2026-12-24
 SEN,332,2026-11-30-sen-cdp-senegal-atelier-plan-strategique-2026-2028,general,authority,constituted,2026-11-30,CDP,SEN-030,system,2026-12-02
 TGO,239,2026-12-01-tgo-ipdcp-rendez-vous-du-droit-et-de-la-tech-cotonou-sector-guides,general,authority,constituted,2026-12-01,IPDCP,TGO-053,"ruled: restates the IPDCP acting, already held (4c 2026-12-02)",2026-12-02
 TGO,240,2026-12-01-tgo-ipdcp-tgo-ecommerce-strategy,general,authority,constituted,2026-12-01,Instance de Protection des Donnees a Caractere Personnel (IPDCP),TGO-055,"ruled: restates the IPDCP acting, already held (4c 2026-12-02)",2026-12-02
@@ -165,6 +170,8 @@ ZAF,582,2026-12-18-zaf-sportsmans-warehouse-yotpo-breach,general,standing,in-for
 ZAF,598,2026-12-21-techcabal-truecaller-south-africa-spam-calls,general,standing,in-force,2026-12-21,Protection of Personal Information Act (POPIA),ZAF-111,system,2026-12-21
 ZAF,599,2026-04-17-itweb-polmed-probes-potential-data-breach,general,standing,in-force,2026-04-17,Protection of Personal Information Act (POPIA),ZAF-111,system,2026-12-21
 ZAF,604,2026-12-22-chikunga-safer-digital-platforms,general,standing,in-force,2026-12,Protection of Personal Information Act,ZAF-116,system,2026-12-23
+ZAF,610,2026-12-23-zaf-citizen-data-breaches-top-3000-2026,general,authority,constituted,2026-12-23,Information Regulator,ZAF-114,system,2026-12-24
+ZAF,610,2026-12-23-zaf-citizen-data-breaches-top-3000-2026,general,standing,in-force,2026-12-23,Protection of Personal Information Act,ZAF-116,system,2026-12-24
 ZWE,285,2026-12-01-zwe-ictworks-zwe-health-records,general,authority,constituted,2026-12-01,POTRAZ,ZWE-078,system,2026-12-02
 ZWE,285,2026-12-01-zwe-ictworks-zwe-health-records,general,standing,in-force,2022-03,Cyber and Data Protection Act,ZWE-086,system,2026-12-02
 ZWE,294,2026-12-07-zwe-starlink-point-of-presence-data-sovereignty,general,standing,in-force,2026-12-07,Cyber and Data Protection Act,ZWE-086,system,2026-12-08
@@ -174,3 +181,4 @@ ZWE,310,2026-12-14-bridging-the-digital-divide-young-people-and-policymakers-exp
 ZWE,310,2026-12-14-bridging-the-digital-divide-young-people-and-policymakers-explore-the-future-of,general,standing,in-force,2026-12-14,Cyber and Data Protection Act,ZWE-086,system,2026-12-17
 ZWE,319,2025-05-07-zwe-ai-governance-in-zimbabwe,general,standing,in-force,2021,Cyber and Data Protection Act,ZWE-086,system,2026-12-21
 ZWE,321,2026-12-21-intelwatch-watchtower-gvg-lesotho-zimbabwe,general,authority,constituted,2026-12-21,POTRAZ,ZWE-078,system,2026-12-23
+ZWE,324,2026-12-23-zwe-zimbabwe-2027-digital-id-rollout,general,standing,in-force,2026-12-23,Cyber and Data Protection Act,ZWE-086,system,2026-12-24

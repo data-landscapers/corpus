@@ -5,16 +5,16 @@
       "sub_indicator": "general",
       "stage": "2",
       "authority": "none",
-      "standing": "tabled",
-      "regulations": "",
+      "standing": "passed",
+      "regulations": "none",
       "application": "",
       "last12": "advancing",
       "cap": "",
       "flags": "advancing",
-      "stage_sources": "MOZ-035;MOZ-033;MOZ-034;MOZ-001;MOZ-015",
-      "gaps": "No law is enacted, so regulations and application are not held. The Assembly approved the bill in detail on 18 December 2026 (MOZ-035); the final overall vote, promulgation and publication are not on record. MOZ-013 (October 2025) says the Data Protection Office is not established, so authority stands at none.",
-      "note": "The bill is before the Assembly of the Republic, which approved it in general on 15 December and in detail on 18 December 2026, with a final overall vote still to come, so it is not enacted and the country stays at stage 2. The approvals inside the twelve months are the advancing event.",
-      "as_at": "2026-12-19"
+      "stage_sources": "MOZ-038;MOZ-035;MOZ-040;MOZ-041;MOZ-001;MOZ-015",
+      "gaps": "No promulgation or publication of the law is on record, so it is not enacted and application is not held. INTIC said on 18 December 2026 that a final overall vote was still to come; on 22 December the minister listed the law among those approved in 2026 (MOZ-040). Its regulations are a 2027 priority (MOZ-041). MOZ-013 (October 2025) says the Data Protection Office is not established, so authority stands at none.",
+      "note": "The Assembly approved the law in December 2026 and nothing shows it promulgated, so it is passed, not enacted, and the country stays at stage 2. The approvals inside the twelve months are the advancing event.",
+      "as_at": "2026-12-24"
     }
   ]
 }
