@@ -9,10 +9,10 @@
       "remote": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MOZ-027;MOZ-029;MOZ-028",
-      "gaps": "No source found since October 2023 says a mobile ID, ID wallet or signed credential is in service. A November 2025 report of more than 500 institutions signing (MOZ-007) is not borne out by INTIC's December 2026 count of more than 42.",
-      "note": "Stage 4c: INTIC counts more than 42 bodies using SCDM signatures (MOZ-027) and more than 40 under the Root Certification Authority (MOZ-029), and the mobile digital ID is still in procurement (MOZ-001). Kept at 4 on the rung as worded; an e-signature system used by several bodies may be read as one service, which is stage 3.",
-      "as_at": "2026-12-11"
+      "stage_sources": "MOZ-027;MOZ-029;MOZ-028;MOZ-032;MOZ-033",
+      "gaps": "No source found since October 2023 says a mobile ID, ID wallet or signed credential is in service for people to prove who they are online. A November 2025 report of more than 500 institutions signing (MOZ-007) is not borne out by the December 2026 counts of more than 41 and 42.",
+      "note": "Stage 4c: the certification system and e-signature service were officially launched on 22 December 2026 with more than 41 bodies joined (MOZ-032, MOZ-033), beside INTIC's count of more than 42 using them (MOZ-027). Kept at 4 on the rung as worded: the certificates sign documents, and the mobile digital ID was still in procurement (MOZ-001).",
+      "as_at": "2026-12-24"
     }
   ]
 }

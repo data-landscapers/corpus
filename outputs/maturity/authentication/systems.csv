@@ -59,6 +59,7 @@ BEN,SIGIBé,SIGIBé (Système intégré de gestion des impôts du Bénin),other,
 BEN,PNIF,Benin,other,online microcredit platform,"Government, with the National Microfinance Fund",,2026-11-24-ben-benin-la-pnif-propose-des-credits-de-50-000-a-50-millions-de-fcfa-en-l
 BEN,Smart Africa Data Exchange,Benin,authentication,,Smart Africa,,2026-12-06-xaf-how-digital-infrastructure-is-holding-back-africas-cross-border-trade
 BEN,Smart Africa Data Exchange Initiative,BEN,authentication,,Smart Africa Alliance,,2026-12-11-xaf-africas-private-sector-dpi-coalition-sets-priorities-for-cross-border
+BEN,Smart Africa Data Exchange (SADX),Benin,authentication,SADX,Smart Africa,,2026-12-22-gha-smart-africa-trust-alliance-ministerial-communique
 BFA,SIM and cybercafe subscriber identification,Burkina Faso,other,operators' subscriber identification databases,electronic communications providers; regulator ARCEP,,2018-12-31-bfa-decret-2018-1270-identification-abonnes-sim-cnib
 BFA,Office National d'Identification database,Burkina Faso,other,,Office National d'Identification,,2018-12-31-bfa-decret-2018-1270-identification-abonnes-sim-cnib
 BFA,Office national d'identification,Burkina Faso,other,,ONI,,2026-08-03-niger-mission-technique-burkina-identite-numerique
@@ -413,6 +414,7 @@ GHA,NITA Electronic Document Wallet,Ghana,other,,NITA,,2026-12-01-ghana-digital-
 GHA,Smart Africa Data Exchange,Ghana,authentication,,Smart Africa,,2026-12-06-xaf-how-digital-infrastructure-is-holding-back-africas-cross-border-trade
 GHA,NIA identity verification platform,Ghana,authentication,,National Identification Authority,,2026-03-21-gha-identity-before-connectivity-why-ghanas-sim-registration-will-succeed
 GHA,Smart Africa Data Exchange Initiative,GHA,authentication,,Smart Africa Alliance,,2026-12-11-xaf-africas-private-sector-dpi-coalition-sets-priorities-for-cross-border
+GHA,Smart Africa Data Exchange (SADX),Ghana,authentication,SADX,Smart Africa,,2026-12-22-gha-smart-africa-trust-alliance-ministerial-communique
 GIN,fichier électoral biométrique (DGE),Guinea,other,,DGE,,2026-01-22-mediaguinee-dge-oneci-convention-fichier-electoral
 GIN,Registre national des personnes physiques (RNPP),Guinea,other,,ONECI,,2026-01-22-mediaguinee-dge-oneci-convention-fichier-electoral
 GIN,Registre national d'identité (RNPP),Guinea,other,,ONECI,,2026-07-25-mediaguinee-oneci-ng-tech-rnpp
@@ -492,6 +494,7 @@ LBY,Libya digital identity project (digital identity wallet),Libya,authenticatio
 LBY,National digital identity,Libya,other,,,,2024-10-01-lby-libya-dpi-map
 LBY,Civil Status Authority link for wife-and-children grant,Libya,other,,Ministry of Social Affairs,,2025-02-10-lby-lana-social-affairs-civil-registry-data-link
 LBY,Dawlati,Libya,other,government services portal,Government of National Unity,,2026-12-15-lby-almada-dawlati-39000-users
+LBY,Palm Payment,Libya,other,,Masarat FinTech,,2026-12-23-lby-masarat-palm-payment-2-5-million-customers
 LSO,FinMark Trust Lesotho-South Africa cross-border identity verification pilot,Lesotho,other,,FinMark Trust,,2025-08-25-codevelop-sadc-cross-border-digital-identity-framework
 LSO,SADC cross-border DPI framework / federated eKYC ecosystem,Lesotho,other,,"SADC CCBG, Co-Develop, FinMark Trust",,"2025-08-26 SADC regional DPI initiative supports KYC, digital ID interoperability across 16 countries"
 LSO,Lesotho digital identity card,Lesotho,other,,,,2026-06-18-finmark-trust-cross-border-dpi-sadc
@@ -543,6 +546,7 @@ MAR,Tiers de confiance national,Morocco,authentication,,DGSN,,2026-12-22-mar-dgs
 MAR,Mon identité numérique,Morocco; digital ID card version in final phase,authentication,,DGSN,,2026-12-22-mar-dgsn-renouvellement-a-distance-cnie
 MAR,Mon Identité Numérique,Morocco,authentication,,DGSN,,2026-12-22-mar-map-dgsn-bilan-annuel-2026
 MAR,Tiers de Confiance National,Morocco,authentication,,DGSN,,2026-12-22-mar-map-dgsn-bilan-annuel-2026
+MAR,Digital identity project,Morocco,authentication,,DGSN,,2026-12-22-mar-dgsn-2026-annual-report
 MDG,IDMS,MDG,other,,Presidency / UGD (PRODIGY),,2026-03-02-ugd-idms-audit-tdr
 MDG,digital identity card,Madagascar digital identity,other,,Ministry of Digital Development,,2025-08-21-mdg-interview-with-hon-stephanie-delmotte-minister-of-digital-development
 MDG,PKI (ejbca.pki.gov.mg),Madagascar,authentication,EJBCA,,,2025-12-18-worldbank-govtech-dataset-dec2025
@@ -578,6 +582,9 @@ MOZ,Sistema de Certificação Digital de Moçambique (SCDM),Mozambique,authentic
 MOZ,Digital Certification System,Sistema de Certificação Digital / ACRM,authentication,,Government of Mozambique,,2026-12-02-moz-more-than-40-institutions-already-using-electronic-signatures
 MOZ,Sistema de Certificação Digital de Moçambique (SCDM),Sistema de Certificação Digital de Moçambique,authentication,PKI with CertAU and traditional certification chains; Assinador Avançado do INTIC,"INTIC, IP",,2026-12-10-moz-intic-advanced-signer-post-quantum
 MOZ,Autoridade Certificadora Raiz de Moçambique,Root Certification Authority of Mozambique,authentication,,,,2026-12-09-moz-intic-budapest-convention-accession-2027
+MOZ,Sistema de Certificação Digital de Moçambique (SCDM),SCDM,authentication,,,,2026-12-23-moz-intic-conselho-consultivo-balanco-2026
+MOZ,Sistema de Certificação Digital de Moçambique (SCDM),Sistema de Certificação Digital de Moçambique,authentication,,INTIC,,2026-12-23-moz-intic-sistema-certificacao-digital-assinaturas
+MOZ,Serviço de Assinaturas Electrónicas,Serviço de Assinaturas Electrónicas,authentication,,INTIC,,2026-12-23-moz-intic-sistema-certificacao-digital-assinaturas
 MRT,Houwiyeti,Mauritania,other,mobile app,ANRPTS,,2026-08-11-mauritania-houwiyeti-outage-digital-sovereignty
 MRT,Khadamati,Mauritania,other,app,,,2026-08-11-mauritania-houwiyeti-outage-digital-sovereignty
 MRT,Private financial applications (unnamed),Mauritania,other,,,,2026-08-11-mauritania-houwiyeti-outage-digital-sovereignty
@@ -837,6 +844,7 @@ RWA,Smart Africa Data Exchange,Rwanda,authentication,,Smart Africa,,2026-12-06-x
 RWA,Indangamuntu y'ikoranabuhanga (digital ID),Rwanda,authentication,,NIDA,,2025-08-20-rwa-indangamuntu-zikoranabuhanga-abasaga-ibihumbi-20-bamaze-kugaragaraho-a
 RWA,Smart Africa Data Exchange Initiative,RWA,authentication,,Smart Africa Alliance,,2026-12-11-xaf-africas-private-sector-dpi-coalition-sets-priorities-for-cross-border
 RWA,Public Key Infrastructure (PKI) for the National Digital Identity System,Rwanda,authentication,,Rwanda Information Society Authority,,2026-12-21-risa-rwa-pki-upgrade-procurement
+RWA,Smart Africa Data Exchange (SADX),Rwanda,authentication,SADX,Smart Africa,,2026-12-22-gha-smart-africa-trust-alliance-ministerial-communique
 SDN,SudaPass,Sudan,other,,Ministry of Digital Transformation and Communications,,2026-09-26-sdn-suna-omdurman-bank-sudapass-ekyc
 SDN,Omdurman National Bank digital channels,Sudan,other,,Omdurman National Bank,,2026-09-26-sdn-suna-omdurman-bank-sudapass-ekyc
 SDN,SudaPass,Sudan,other,,Ministry of Digital Transformation and Communications,,2026-08-23-sudantribune-bank-of-sudan-sudapass-data-update

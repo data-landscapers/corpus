@@ -197,6 +197,8 @@ Authentication was used across services in 2026; no source found reports remote 
 - INTIC states that more than 42 public and private entities already use SCDM certification and electronic signature services, among them the national printing office, the Administrative Court, the communications regulator and the Ministry of Education and Culture ([source, 2026-12-10](https://intic.gov.mz/a-seguranca-das-assinaturas-electronicas-num-mundo-em-transformacao/)).
 - INTIC's chair said the Root Certification Authority has enabled electronic signatures on more than 5,000 documents in more than 40 public and private institutions ([source, 2026-12-09](https://intic.gov.mz/mocambique-prepara-adesao-a-convencao-de-budapeste-para-reforcar-o-combate-aos-crimes-ciberneticos/)).
 - INTIC's chair said Mozambique's Root Certification Authority has been established and has already enabled the electronic signing of more than 5,000 documents ([source, 2026-12-09](https://intic.gov.mz/mocambique-prepara-adesao-a-convencao-de-budapeste-para-reforcar-o-combate-aos-crimes-ciberneticos/)).
+- INTIC states that the Digital Certification System of Mozambique and the Electronic Signature Service were officially launched on 22 December 2026 under the Electronic Transactions Law ([source, 2026-12-22](https://intic.gov.mz/mocambique-lanca-sistema-de-certificacao-digital-e-servico-de-assinaturas-electronicas/)).
+- INTIC states that by December 2026 more than 41 public administration, private and academic entities had joined the Electronic Signature Service and more than 7,000 electronic signatures had been made ([source, 2026-12](https://intic.gov.mz/mocambique-lanca-sistema-de-certificacao-digital-e-servico-de-assinaturas-electronicas/)).
 
 ### Rwanda: 4 Operating
 
