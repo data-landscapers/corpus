@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "strategy",
-      "stage": "2",
-      "standing": "draft",
+      "stage": "3",
+      "standing": "adopted",
       "use": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "CMR-011;CMR-005;CMR-004",
-      "gaps": "No source found says the strategy has been validated or approved: the minister unveiled it in July 2025, and in May 2026 the PATNUC coordinator said it still awaited validation by the competent institutions. No body named to carry it out has been found.",
-      "note": "Bill's ruling (messages-for-bill 132): a minister's launch is not adoption, and formal validation is needed. The minister unveiled the strategy in July 2025 and in May 2026 it still awaited validation, so it is a strategy being prepared, stage 2.",
-      "as_at": "2026-12-23"
+      "stage_sources": "CMR-018",
+      "gaps": "No source found names a body set up or named to carry out the strategy; a September 2026 brief found the planned AI authority and council not in place (CMR-010).",
+      "note": "The Prime Minister announced the strategy's adoption at the Commonwealth summit on 5 November 2026 (CMR-018), so stage 3; no body to carry it out is named, so not 4.",
+      "as_at": "2026-12-24"
     }
   ]
 }

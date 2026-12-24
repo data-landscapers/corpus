@@ -1,3 +1,3 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-CIV,strategy,standing,coverage,draft,2026-11-24,CIV-001;CIV-002;CIV-004;CIV-005;CIV-006;CIV-007;CIV-008;CIV-009;CIV-010;CIV-011;CIV-012;CIV-013;CIV-014;CIV-017;CIV-018;CIV-019;CIV-020;CIV-022,,
-CIV,strategy,use,coverage,funded,2025-07-15,CIV-021,CIV-003=none,
+CIV,strategy,standing,coverage,draft,2026-11-24,CIV-001;CIV-002;CIV-004;CIV-005;CIV-006;CIV-007;CIV-008;CIV-009;CIV-010;CIV-011;CIV-012;CIV-013;CIV-014;CIV-017;CIV-018;CIV-019;CIV-020;CIV-022;CIV-024;CIV-026,,
+CIV,strategy,use,coverage,funded,2026-03,CIV-021;CIV-027,CIV-023=body;CIV-025=body;CIV-003=none,

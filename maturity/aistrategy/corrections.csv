@@ -121,3 +121,10 @@ ZWE,050,standing,adopted,removed,"Stage 4c: the source record is not held in raw
 UGA,027,standing,none,removed,"a permanent secretary calling a policy and strategy urgently needed does not say none is being written; the same week's rows (UGA-025, UGA-026) report them in preparation (4c 2026-12-19)"
 SYC,006,standing,draft,removed,"the article reports a launch ceremony for a strategy Cabinet had approved on 28 October 2026 (SYC-002); a launch is not a draft"
 BEN,014,use,body,removed,"a budget table titling the ministry as in charge of the strategy names the ministry responsible in general, not a body set up for it; rebuild 2026-12-23"
+GHA,055,standing,draft,removed,a passing citation of the strategy states no status; the adoption is held (4c 2026-12-24)
+ZWE,073,standing,draft,removed,a passing reference names the strategy and states no status; the adoption is held (4c 2026-12-24)
+CIV,024,standing,draft,removed,a passing reference to the strategy states no status; the draft position is held (4c 2026-12-24)
+CIV,026,standing,draft,removed,a passing reference in a budget list states no status; the draft position is held (4c 2026-12-24)
+CIV,027,use,funded,removed,"a 2026 budget priority with no amount or funding named is a plan, not money allocated (4c 2026-12-24)"
+LBY,013,use,body,removed,a minister of state for digital economy and AI is the ministry responsible in general; no body or unit is named for the strategy (4c 2026-12-24)
+DJI,012,standing,adopted,revalued: draft,"a minister saying at a forum that the country has a strategy, naming no government act, is not adoption (messages-for-bill 132; 4c 2026-12-24)"

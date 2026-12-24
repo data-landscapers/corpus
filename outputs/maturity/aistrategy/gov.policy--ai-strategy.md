@@ -22,8 +22,8 @@ The African Union's Continental AI Strategy, adopted in 2024, says member states
 |---|---|
 | 5 Mature | 1 |
 | 4 Operating | 7 |
-| 3 Established | 4 |
-| 2 Nascent | 32 |
+| 3 Established | 5 |
+| 2 Nascent | 31 |
 | 1 Absent | 1 |
 | Unplaced | 5 |
 | No evidence | 4 |
@@ -90,6 +90,12 @@ Seychelles' Cabinet adopted a digital and AI strategy to 2031 in October 2026, w
 - Seychelles' Cabinet approved the Seychelles Digital & AI Strategy 2026-2031 on 28 October 2026 as the national framework for digital and AI transformation through 2031 ([source, 2026-10-28](https://statehouse.gov.sc/news/7318/cabinet-business-wednesday-28-october-2026)).
 - Cabinet approved establishing an Inter-Ministerial Digital and AI Coordination Committee, chaired by the Minister responsible for ICT, with focal points in Ministries to support implementation of the strategy ([source, 2026-10-28](https://statehouse.gov.sc/news/7318/cabinet-business-wednesday-28-october-2026)).
 
+### Cameroon: 3 Established
+
+Cameroon's Prime Minister announced the adoption of its national AI strategy in November 2026; no body to carry it out is known.
+
+- Forum Libre reports that Prime Minister Joseph Dion Ngute, at the Commonwealth summit in Antigua and Barbuda on 5 November 2026, announced the adoption of Cameroon's National Artificial Intelligence Strategy ([source, 2026-11-05](https://www.forumlibre.net/sommet-du-commonwealth-2026-le-cameroun-acte-son-virage-vers-lintelligence-artificielle-a-antigua/)).
+
 ### Ghana: 3 Established
 
 Ghana's President launched a national AI strategy in April 2026; no source found reports the body to carry it out.
@@ -150,17 +156,9 @@ Burundi's national AI strategy for 2025 to 2030 was validated at a workshop in A
 
 - The article says Burundi's national AI strategy 2025-2030 was validated in April 2026 with UNDP support, and that it has still to move from the national framework to first applications; it records validation, not approval or launch by the government ([source, 2026-04](https://www.wearetech.africa/fr/fils/actualites/tech/intelligence-artificielle-a-seoul-le-burundi-presente-ses-ambitions)).
 
-### Cameroon: 2 Nascent
-
-Cameroon's minister unveiled a national AI strategy in July 2025; in May 2026 it still awaited validation.
-
-- The PATNUC national coordinator says the Ministry of Posts and Telecommunications has elaborated an AI strategic development plan that is receiving attention at government level and awaits validation by the competent institutions ([source, 2026-05-07](https://cameroon-tribune.cm/article.html/76479/en.html/bold-initiatives-are-being-undertaken-at-accelerating-digital-transformation)).
-- L'Economie reports that the national AI development strategy was unveiled by the Minister of Posts and Telecommunications at CONIA on 7-8 July 2025 ([source, 2025-07](https://leconomie.info/strategie-nationale-de-lintelligence-artificielle-un-cadre-clair-pour-le-futur-numerique-du-cameroun/)).
-- TechAfrica News reports that the government officially launched its first National AI Strategy (SNIA), unveiled by the Minister of Posts and Telecommunications at the second CONIA consultations; the date is the article's publication date ([source, 2025-07-08](https://techafricanews.com/2025/07/08/cameroon-unveils-2040-ai-roadmap-anchored-on-seven-strategic-pillars/)).
-
 ### Cape Verde: 2 Nascent
 
-Cape Verde began work on a national AI strategy at a kick-off meeting in April 2026; no source found says how far it has gone.
+Cape Verde began work on a national AI strategy in April 2026 and was still drawing it up in September.
 
 - Cape Verde launched the development of a national Artificial Intelligence Strategy at a kick-off meeting (reported held 28 April 2026) with government officials, external consultants and EU representatives; the strategy is still to be written ([source, 2026-04-28](https://techafricanews.com/2026/05/04/cape-verde-launches-national-data-and-ai-strategies-to-modernize-public-administration/)).
 
@@ -218,7 +216,7 @@ Gabon's AI strategy for 2026 to 2030 was presented for validation in December 20
 
 ### Gambia: 2 Nascent
 
-The Gambia said in April 2026 that it was developing a national AI policy and strategy; no source found says how far it has gone.
+The Gambia was finalising a national AI policy in September 2026; no source found says it has been adopted.
 
 - In its national statement to the 29th session of the UN CSTD (Geneva, 20-24 April 2026), The Gambia says it is currently developing a National AI Policy and Strategy, led by the Ministry of Communications and Digital Economy; the statement carries no date of its own, so the as_of is the document's published date (2026-04), a proxy from the session dates ([source, 2026-04](https://unctad.org/system/files/non-official-document/ecn162026_s08_ai_gambia_en.pdf)).
 
