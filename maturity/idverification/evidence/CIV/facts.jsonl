@@ -35,3 +35,4 @@
 {"n": 105, "slug": "2024-01-01-iiag-2024-profile-cote-divoire", "facts": [], "systems": [], "note": "Governance index profile; states nothing of other systems checking people against the national ID."}
 {"n": 110, "slug": "2026-12-10-civ-linfodrome-oneci-modernisation-digitalisation-etat-civil", "facts": [], "systems": [{"system": "NNI / RNPP", "country_label": "National identification number and register of natural persons", "class": "other", "platform": "", "owner": "ONECI", "tiers": ""}], "note": "Interoperability with other bodies is stated as an aim; no other system is said to check against the ID or to be linking to it."}
 {"n": 112, "slug": "2026-10-01-2026-iiag-scorecard-cote-d-ivoire", "facts": [], "systems": [], "note": "No system checking people against a national ID mentioned."}
+{"n": 113, "slug": "2026-12-22-gha-smart-africa-trust-alliance-ministerial-communique", "facts": [], "systems": [], "note": "No use of the ID by another system stated."}

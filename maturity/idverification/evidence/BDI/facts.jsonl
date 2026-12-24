@@ -6,3 +6,4 @@
 {"n": 28, "slug": "2025-01-01-bdi-central-bank-of-burundi-presentation-at-id4africa-2025", "facts": [], "systems": [], "note": "The deck says there is no trusted digitally verifiable ID, so nothing checks against a national ID."}
 {"n": 33, "slug": "2025-12-18-worldbank-govtech-dataset-dec2025", "facts": [], "systems": [], "note": "Database line only; it states no system checking the ID.", "claims": {"gtmi-beaf8c3a5a": "nothing: contradicted by BDI-001"}}
 {"n": 35, "slug": "2026-11-06-dpi-map-2026-11-12", "facts": [], "systems": [], "note": "Database record only; both claims are a no.", "claims": {"dpimap-2eb5c788cb": "nothing: a database's no", "dpimap-9865031d27": "nothing: a database's no"}}
+{"n": 58, "slug": "2026-12-22-gha-smart-africa-trust-alliance-ministerial-communique", "facts": [], "systems": [], "note": "No use of the ID by another system stated."}

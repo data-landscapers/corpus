@@ -7,3 +7,4 @@
 {"n": 34, "slug": "2025-12-18-worldbank-govtech-dataset-dec2025", "facts": [], "systems": [], "note": "Database line only; it states no system checking the ID.", "claims": {"gtmi-22f86f538d": "nothing: link is a UNECA PDF, not another system checking the ID"}}
 {"n": 35, "slug": "2025-01-29-gin-this-fintech-has-a-fix-for-the-biggest-cross-border-payments-issues-in", "facts": [], "systems": [], "note": "Mobile wallet KYC is mentioned with no check against the national ID stated."}
 {"n": 59, "slug": "2026-12-15-xwa-ecowas-biometric-id-travel-document-liberia", "facts": [], "systems": [], "note": "No system checking against an ID."}
+{"n": 60, "slug": "2026-12-22-gha-smart-africa-trust-alliance-ministerial-communique", "facts": [], "systems": [], "note": "No use of the ID by another system stated."}
