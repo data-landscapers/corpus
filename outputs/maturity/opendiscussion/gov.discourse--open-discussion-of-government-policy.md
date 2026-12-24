@@ -23,8 +23,8 @@ The African Commission's Declaration of Principles on Freedom of Expression and 
 | 5 Mature | 0 |
 | 4 Operating | 0 |
 | 3 Established | 0 |
-| 2 Nascent | 30 |
-| 1 Absent | 18 |
+| 2 Nascent | 29 |
+| 1 Absent | 19 |
 | Unplaced | 6 |
 | No evidence | 0 |
 
@@ -76,13 +76,6 @@ Police arrested a journalist over a Facebook post in November 2025; no source fo
 In 2025 Côte d'Ivoire's opposition denounced an activist's arrest and courts jailed people for social-media speech; no source found says whether any internet cut occurred.
 
 - The opposition party PPA-CI, through Justin Kone Katinan, publicly denounced the arrest of its activist as a violation of freedom of expression ([source, 2025-09-03](https://www.rfi.fr/fr/afrique/20250903-c%C3%B4te-d-ivoire-un-cyberactiviste-interpell%C3%A9-apr%C3%A8s-avoir-%C3%A9voqu%C3%A9-les-d%C3%A9lib%C3%A9rations-du-conseil-constitutionnel)).
-
-### DR Congo: 2 Nascent
-
-A rights group criticised government policy in public in 2026, but a journalist was jailed over a post in September 2026.
-
-- LINAPYCO's Fidele Mbilizi Mutimanwa criticised the DRC state's non-implementation of the African Commission's 2022 Batwa decision and of national law 22/030, and park clearance operations, at an ACHPR89 side event; the article gives no event date, so its published date is used ([source, 2026-10-17](https://ishr.ch/latest-updates/achpr89-side-event-protecting-our-land-our-environment-and-digital-space-in-africa/)).
-- The Committee to Protect Journalists says journalist Tresor Muntu was detained on 15 September 2026 and charged with defamation and publishing false news for sharing a post criticising a provincial politician, and jailed on 16 September ([source, 2026-09-15](https://cpj.org/2026/09/drc-journalist-detained-prosecuted-for-sharing-x-post-on-whatsapp/)).
 
 ### Eswatini: 2 Nascent
 
@@ -258,6 +251,12 @@ The internet was shut down nationwide on the March 2026 election day, and a righ
 
 - telecoms.com, citing NetBlocks, reports a nation-scale internet disruption on Congo's March 2026 presidential election day that appears to have been imposed; no operator or the regulator ARPCE commented ([source, 2026-03-15](https://www.telecoms.com/telecoms-law/internet-goes-down-in-congo-in-time-for-the-election)).
 - ISS Africa says an ad hoc internet shutdown occurred in Congo-Brazzaville during its March 2026 presidential polls ([source, 2026-03](https://issafrica.org/iss-today/internet-shutdowns-won-t-solve-central-africa-s-political-crises)).
+
+### DR Congo: 1 Absent
+
+The army cut internet and phones in Fizi from July 2026, and a journalist was jailed over a post that September.
+
+- Reporters Without Borders says the armed forces (FARDC) cut the internet and telephone network in Fizi territory, South Kivu, on 3 July 2026; service returned for a few hours on 12 October, and the territory was cut off again at publication ([source, 2026-12-04](https://rsf.org/fr/rdc-des-journalistes-sous-pression-et-priv%C3%A9s-d-internet-dans-le-territoire-de-fizi)).
 
 ### Djibouti: 1 Absent
 

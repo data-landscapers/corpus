@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "discussion",
-      "stage": "2",
+      "stage": "1",
       "debate": "criticised",
-      "connection": "",
+      "connection": "cut",
       "penalty": "punished",
       "cap": "",
       "flags": "",
-      "stage_sources": "COD-003;COD-002",
-      "gaps": "A person was arrested, charged or jailed, or an outlet suspended or closed, for what was said or published, inside the last twelve months.",
-      "note": "Counted from the four questions by study-ladder-opendiscussion.py.",
-      "as_at": "2026-10-20"
+      "stage_sources": "COD-014",
+      "gaps": "",
+      "note": "Reporters Without Borders says the armed forces cut internet and telephone service in Fizi territory on 3 July 2026, still cut at its December publication: a cut inside twelve months, so stage 1.",
+      "as_at": "2026-12-24"
     }
   ]
 }
