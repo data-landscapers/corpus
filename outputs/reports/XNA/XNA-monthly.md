@@ -1,11 +1,11 @@
 ---
 title: North Africa — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: XNA
-ledger_rows: 13
+ledger_rows: 15
 not_held: 0
-record: 273b03b7fcf8
+record: 34023546285e
 ---
 
 # News, Nov – Dec 2026
@@ -20,6 +20,8 @@ record: 273b03b7fcf8
 <a href="#shared-systems-and-infrastructure">Shared systems and infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#coordination-and-collaboration">Coordination and collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#capacity-and-inclusion">Capacity and inclusion</a>
 </nav>
 
 ## Institutions and mandates
@@ -150,6 +152,20 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Meeting of Arab e-government programme directors (ESCWA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Saudi Arabia Hosts 12th Meeting of Arab Digital Government Leaders to Boost Integration](https://spa.gov.sa/en/N2763008)** — Saudi Press Agency, 23 December 2026
+
+Arab digital government heads meet for 12th time, hosted by Saudi Arabia with ESCWA; AI and shared services.
+
+</div>
+
+</div>
+
 ## Instruments and harmonisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Instruments and harmonisation">
@@ -243,6 +259,28 @@ The World Bank assessed digital public infrastructure in 21 countries of the Mid
 **[UE - MENA: Appui total au commerce électronique](https://www.mosaiquefm.net/fr/national-tunisie/1539579/commerce-electronique-11-8-millions-deuros-pour-huit-pays)** — Mosaïque FM, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
 The EU's ambassador to Tunisia stressed the value of e-commerce for small firms. Sixteen Tunisian experts were certified to support 110 of them. The work is part of a EUR 11.8 million digital trade project. It spans eight countries in the Middle East and North Africa.
+
+</div>
+
+</div>
+
+## Capacity and inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity and inclusion">
+<a href="#access-to-services">Access to services</a>
+</nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ESCWA National Digital Inclusion Policy Template for the Arab Region</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ESCWA advances digital inclusion in the Arab region in the age of AI](https://www.unescwa.org/news/escwa-advances-digital-inclusion-arab-region-age-ai)** — UN ESCWA, 23 December 2026
+
+ESCWA offers a digital inclusion policy template; about 148 million Arabs, around 30%, still offline.
 
 </div>
 

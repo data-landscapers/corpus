@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: UGA
-ledger_rows: 109
+ledger_rows: 110
 not_held: 10
-record: c2036a5828c5
+record: 6a13fb526115
 ---
 
 # News, Nov – Dec 2026
@@ -1325,6 +1325,20 @@ Uganda's trade ministry has opened a single online portal for import and export 
 **[NITA-U Rolls Out UgMeet to Boost Secure Virtual Collaboration Across Government](https://nita.go.ug/news-updates/nita-u-rolls-out-ugmeet-boost-secure-virtual-collaboration-across-government)** — NITA-U, 18 December 2026
 
 Uganda's IT authority, NITA-U, has introduced UgMeet, a locally hosted video conferencing platform for ministries, agencies and district governments. The authority says it strengthens data sovereignty and helps manage software subscription costs. It was reported on 18 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Makerere University electronic academic transcripts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Makerere to issue academic transcripts electronically](https://nilepost.co.ug/news/396503/makerere-to-issue-academic-transcripts-electronically)** — Nile Post, 23 December 2026
+
+From the 77th graduation, graduands download transcripts online; announced 22 December 2026.
 
 </div>
 

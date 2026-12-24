@@ -1,11 +1,11 @@
 ---
 title: East Africa — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: XEA
-ledger_rows: 44
+ledger_rows: 45
 not_held: 0
-record: 79250792b4ba
+record: 65ec739216dc
 ---
 
 # News, Nov – Dec 2026
@@ -603,6 +603,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[EAC and Expertise France Sign Cooperation Agreement to Advance Regional Cybersecurity and Digital Governance](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3717-eac-and-expertise-france-sign-cooperation-agreement-to-advance-regional-cybersecurity-and-digital-governance%20)** — East African Community, 15 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IGAD violent-extremism strategy 2026-2030, digital and cybersecurity measures</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Can IGAD’s Cyber Pillar Deliver? Assessing the 2026–2030 P/CVE Strategy’s Approach to Online Violent Extremism](https://gnet-research.org/2026/12/23/can-igads-cyber-pillar-deliver-assessing-the-2026-2030-p-cve-strategys-approach-to-online-violent-extremism/)** — Global Network on Extremism and Technology (GNET), 23 December 2026
+
+Brenda Mwale: IGAD 2026-2030 strategy leaves radicalisation and extremist content undefined for AI monitoring.
 
 </div>
 
