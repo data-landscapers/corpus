@@ -70,3 +70,6 @@ BFA,e-service,e-service,certificate,,,online platform for citizens to request di
 BFA,VENEEM,Burkina Faso,civil,"web and smartphone, works offline",Ministry of Territorial Administration and Mobility (MATS),health facilities and civil-status centres,2024-11-12-bfa-burkina24-veneem-identifiant-unique-etat-civil
 BFA,Poa register scanning,Burkina Faso,archive,,,,2026-11-24-bfa-modernisation-de-letat-civil-a-reo-tenado-et-poa-la-digitalisation-fac
 BFA,Veneem,BFA,civil,Veneem,Government of Burkina Faso,commune,2026-12-09-bfa-markoye-falagountou-civil-registration-equipment-iamgold-undp
+BFA,Système intégré de gestion de l'état civil (SIGEC),Burkina Faso,civil,VENEEM,"DGMEC, ministère de l'Administration territoriale et de la Mobilité",,2026-12-23-bfa-numerisation-des-registres-d-etat-civil
+BFA,Système d'archivage électronique (SAE),Burkina Faso,archive,SIGEC,DGMEC,,2026-12-23-bfa-numerisation-des-registres-d-etat-civil
+BFA,Demande d'actes d'état civil en ligne (DAL),Burkina Faso,certificate,SIGEC,DGMEC,,2026-12-23-bfa-numerisation-des-registres-d-etat-civil
