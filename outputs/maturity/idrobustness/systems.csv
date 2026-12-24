@@ -501,6 +501,7 @@ MAR,Electronic CNIE,Morocco,other,,DGSN,,2024-10-07-mar-dgsn-bank-al-maghrib-ide
 MAR,carte nationale d'identité électronique,Morocco,idsystem,,,,2026-12-11-mar-telquel-digital-divide-legal-divide
 MAR,Carte nationale d'identité électronique (CNIE),Morocco,idsystem,,DGSN,,2026-12-22-mar-dgsn-renouvellement-a-distance-cnie
 MAR,Carte Nationale d'Identité Électronique (CNIE),Morocco,idsystem,,DGSN,,2026-12-22-mar-map-dgsn-bilan-annuel-2026
+MAR,National electronic identity card,Morocco,idsystem,,DGSN,,2026-12-22-mar-dgsn-2026-annual-report
 MDG,IDMS,Madagascar,idsystem,,Government of Madagascar (PRODIGY/UGD),,2026-03-10-ami-idms-audit-firm-digital-gov-mg
 MDG,IDMS,MDG,idsystem,,Presidency / UGD (PRODIGY),,2026-03-02-ugd-idms-audit-tdr
 MDG,Izaho tokana,Madagascar,idsystem,,Ministry of Interior and Decentralisation,,2026-09-17-mdg-2424-izaho-tokana-2-phase-deux
@@ -729,6 +730,7 @@ SDN,national ID number,SDN,idsystem,,,,2026-12-09-sdn-sudanhorizon-opens-the-fil
 SDN,national identification number,Sudan,idsystem,,Civil Registry,,2026-01-07-sdn-sudan-exempts-idps-from-fees-for-reissuing-lost-national-numbers
 SDN,National number,SDN,idsystem,,,,2026-12-17-sdn-kassala-civil-registry-centre-foundation
 SDN,National number,Sudan,idsystem,,Ministry of Interior,,2026-12-21-sdn-national-number-accepted-as-entry-document
+SDN,identity card for foreign nationals of Sudanese origin,SDN,other,,Sudan Police Forces,,2026-12-21-sdn-identity-card-foreign-nationals-of-sudanese-origin
 SEN,ECOWAS biometric identity card,Senegal,idsystem,Malaysian contractor,Ministry of Interior (DAF),,2026-09-30-sen-vipeoples-passports-id-cards-national-expertise
 SEN,DAF national identity card files,Senegal,idsystem,,Direction de l'automatisation des fichiers (Interior Ministry),,2026-09-24-sen-beninwebtv-daf-cyberattack-data-intact
 SEN,carte nationale d'identite,Senegal,idsystem,,DAF,,2026-04-07-aps-daf-reprise-production-cni
@@ -930,6 +932,7 @@ TZA,National eID card (NIDA),Tanzania,idsystem,EMPTECH,National Identification A
 TZA,Biometric Registration Assistant (BRA) HIV fingerprint registry,Tanzania,other,BRA integrated with facility CTC2 databases,"Ministry of Health, National AIDS, STI and Hepatitis Program","3,271 health facilities",2026-12-10-tza-tanzania-expands-fingerprint-identification-for-hiv-care-to-3271-facil
 TZA,ZAN ID,Tanzania (Zanzibar),other,,Zanzibar Civil Status Registration Agency,,2026-12-17-tza-digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar
 TZA,NIDA identification number,Tanzania,idsystem,,National Identification Authority (NIDA),,2026-12-20-tza-citizen-nida-ids-street-youth
+TZA,National Identification Authority registration,National Identification Authority,idsystem,,National Identification Authority,,2026-12-21-tza-citizen-katambi-religious-oversight-sim-fraud-nida
 UGA,Uganda new national ID card,Uganda,idsystem,,NIRA,,2026-09-11-business-focus-nira-new-national-ids-fail-services
 UGA,National Identification Register / national ID card,UGA,idsystem,,NIRA,,2026-08-22-independent-new-id-rollout-qr-code-verification-hurdle
 UGA,NIRA national identity platform on MOSIP,Uganda,idsystem,MOSIP,NIRA,,2026-02-19-mosip-brownfield-sierra-leone-migration
