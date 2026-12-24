@@ -1,5 +1,5 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-COM,inhouse,inhouse,coverage,outsourced,2026-05-18,COM-001,,
-COM,inhouse,agency,coverage,,,,,nothing found
-COM,inhouse,built,coverage,,,,,nothing found
-COM,inhouse,own,coverage,,,,,nothing found
+COM,inhouse,inhouse,coverage,yes,2026-12-23,COM-002,COM-001=outsourced,
+COM,inhouse,agency,coverage,operating,2026-12-23,COM-003,,
+COM,inhouse,built,coverage,live,2026-12-23,COM-004,,
+COM,inhouse,own,coverage,entire,2026-12-23,COM-005;COM-006,,

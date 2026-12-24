@@ -21,10 +21,10 @@ The African Charter on the Values and Principles of Public Service and Administr
 | Stage | Countries |
 |---|---|
 | 5 Mature | 18 |
-| 4 Operating | 6 |
+| 4 Operating | 7 |
 | 3 Established | 8 |
 | 2 Nascent | 13 |
-| 1 Absent | 2 |
+| 1 Absent | 1 |
 | Unplaced | 4 |
 | No evidence | 3 |
 
@@ -214,6 +214,16 @@ Government staff built a system that went live in 2025; fewer than three systems
 - The Minister of Communications and Innovation said government services are currently housed at the Department of Shared Digital Services, which government intends to migrate to the new Bofinet data centre (document published 2025-11-25, no other date given) ([source, 2025-11-25](https://www.mmegi.bw/business/govt-moves-to-in-house-local-data/news)).
 - The Botswana Examinations Council's 2024/25 annual report says its in-house DataSmart application was developed and deployed to capture marks for the PSLE, JCE and BGCSE ([source, 2025-03](https://www.bec.co.bw/images/2025/annual-report/bec-annual-report-2025-final-09-12-25_.pdf)).
 
+### Comoros: 4 Operating
+
+A government agency runs a state datacentre and built an email service in use by 2026; no third in-house system is known.
+
+- ANADEN's director says the agency's own engineers developed the government email service in Comoros and that ANADEN controls its maintenance ([source, 2026-12-23](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/d%C3%A9veloppement-num%C3%A9rique-said-mouniou-ahamada-%C2%AB-nous-avons-fait-le-choix-de-faire-confiance-%C3%A0-l%E2%80%99expertise-comorienne-%C2%BB-.html)).
+- ANADEN's director says the Administration datacentre the agency runs, in service since 19 May 2025, pools the state's IT resources and hosts more than half of the administration's data ([source, 2026-12-23](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/d%C3%A9veloppement-num%C3%A9rique-said-mouniou-ahamada-%C2%AB-nous-avons-fait-le-choix-de-faire-confiance-%C3%A0-l%E2%80%99expertise-comorienne-%C2%BB-.html)).
+- ANADEN's director says the government email service, designed, deployed and secured by Comorian engineers within a public institution after the agency took up the work in 2025, is now fully operational ([source, 2026-12-23](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/d%C3%A9veloppement-num%C3%A9rique-said-mouniou-ahamada-%C2%AB-nous-avons-fait-le-choix-de-faire-confiance-%C3%A0-l%E2%80%99expertise-comorienne-%C2%BB-.html)).
+- ANADEN's director says the government email service was designed, deployed and secured by Comorian engineers within a public institution ([source, 2026-12-23](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/d%C3%A9veloppement-num%C3%A9rique-said-mouniou-ahamada-%C2%AB-nous-avons-fait-le-choix-de-faire-confiance-%C3%A0-l%E2%80%99expertise-comorienne-%C2%BB-.html)).
+- ANADEN, designated in 2024 to manage the .km domain, modernised registration and management with a platform, one of the projects the interview describes as carried out with Comorian engineers ([source, 2026-12-23](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/d%C3%A9veloppement-num%C3%A9rique-said-mouniou-ahamada-%C2%AB-nous-avons-fait-le-choix-de-faire-confiance-%C3%A0-l%E2%80%99expertise-comorienne-%C2%BB-.html)).
+
 ### Equatorial Guinea: 4 Operating
 
 The Supreme Court's own staff built a website that went live in 2025; fewer than three systems are known to be built or run in-house.
@@ -269,11 +279,13 @@ A government technology body runs systems for the rest of government by 2025; no
 
 ### Mozambique: 3 Established
 
-A government technology body runs systems for the rest of government by 2026; no in-house build is known since 2023.
+A government technology body runs systems for the rest of government by 2026; no dated in-house launch is known since 2023.
 
 - INAGE's service catalogue, retrieved 2026-08-08, lists server rental, application hosting, application development and government network connection (GovNET, MoRENet) as services for public bodies; the date is the retrieval date ([source, 2026-08-08](https://web.archive.org/web/20250421095033/https://www.inage.gov.mz/?p=2697)).
 - INTIC says the SCDM digital signature system is implemented and managed by Mozambican professionals, cutting dependence on external consultants ([source, 2025-01-14](https://intic.gov.mz/sistema-de-certificacao-digital-mocambique-registou-crescimento-na-adesao-de-assinaturas-electronicas-em-2024/)).
 - INTIC offers the SCDM signature service free to government, and more than 10 public institutions use it ([source, 2025-01-14](https://intic.gov.mz/sistema-de-certificacao-digital-mocambique-registou-crescimento-na-adesao-de-assinaturas-electronicas-em-2024/)).
+- INTIC states that it administers the State Root Certification Authority, established in November 2023 ([source, 2026-12-23](https://intic.gov.mz/mocambique-lanca-sistema-de-certificacao-digital-e-servico-de-assinaturas-electronicas/)).
+- INTIC states that it provides an Electronic Signature Service used by public bodies including the National Press and the Ministry of Education ([source, 2026-12](https://intic.gov.mz/mocambique-lanca-sistema-de-certificacao-digital-e-servico-de-assinaturas-electronicas/)).
 
 ### Rwanda: 3 Established
 
@@ -396,12 +408,6 @@ Customs IT staff built and ran customs systems in 2025; no government body runni
 The tax directorate's servers and tax system were run with outside experts and suppliers in 2026; no system run by government staff is known.
 
 - Expertise France's posting of 4 September 2026 says the EU-funded SAFE project recruits local IT experts to run the DGID servers and administer SIGICA for the finance ministry, with the SIGICA publisher and an outside contractor delivering SIGICA modules and SIM_ba ([source, 2026-09-04](https://expertise-france.gestmax.fr/i5pour100/16150/1/safe-rca-expert-e-local-e-en-informatique-h-f)).
-
-### Comoros: 1 Absent
-
-The health insurance system depended heavily on outside developers in 2026; no system run by government staff is known.
-
-- The AMG Comoros SIG lead says the health insurance openIMIS system still depends heavily on external developers, with only two local developers trained and the local firm ETECH not operating ([source, 2026-05-18](https://openimis.atlassian.net/wiki/spaces/OP/pages/5154603013/Webinaire+Souverainet+Appropriation+des+syst+mes+de+sant+num+riques)).
 
 ### Burundi: Unplaced
 

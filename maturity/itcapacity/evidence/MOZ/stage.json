@@ -1,19 +1,19 @@
 {
- "iso3": "MOZ",
- "cells": [
-  {
-   "sub_indicator": "inhouse",
-   "stage": "3",
-   "inhouse": "yes",
-   "agency": "operating",
-   "built": "",
-   "own": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MOZ-002;MOZ-004;MOZ-005",
-   "gaps": "No source found says a system built by government staff went live since November 2023.",
-   "note": "INAGE runs hosting and development services for public bodies, and INTIC's own staff run the state signature service used by more than ten institutions. No system built by government staff is shown going live since November 2023.",
-   "as_at": "2026-11-27"
-  }
- ]
+  "iso3": "MOZ",
+  "cells": [
+    {
+      "sub_indicator": "inhouse",
+      "stage": "3",
+      "inhouse": "yes",
+      "agency": "operating",
+      "built": "",
+      "own": "entire",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MOZ-002;MOZ-004;MOZ-005;MOZ-007;MOZ-008",
+      "gaps": "No source found gives a go-live date since October 2023 for a system government staff built. The Document Flow Platform built by ATDI (MOZ-010) was shown working on 22 December 2026 with no date for its launch.",
+      "note": "INAGE and INTIC run systems for public bodies, so stage 3. The platform ATDI built is not shown to have gone live in the window, and only it and the signature service are named as in-house systems.",
+      "as_at": "2026-12-24"
+    }
+  ]
 }
