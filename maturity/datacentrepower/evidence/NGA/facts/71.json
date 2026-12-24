@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-22-nga-punch-kasi-cloud-lekki-ai-redesign",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Kasi Cloud Lekki data centre campus",
+   "country_label": "Nigeria",
+   "class": "other",
+   "platform": "",
+   "owner": "Kasi Cloud",
+   "tiers": ""
+  }
+ ],
+ "note": "The closed-loop cooling described is for a facility whose first customers are expected in 2027, so it is not a data centre in service; no power supply arrangement is stated."
+}

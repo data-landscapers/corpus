@@ -1,0 +1,15 @@
+{
+ "slug": "2026-11-18-tcd-le-tchad-sollicite-lappui-de-luit-pour-accelerer-le-developpement-de-l",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Datacenter national",
+   "country_label": "Tchad",
+   "class": "datacentre",
+   "platform": "",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "Names a national data centre but does not say it rents space or computing to others, nor give a Tier or a cloud region."
+}

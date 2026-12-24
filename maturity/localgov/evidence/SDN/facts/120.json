@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-21-sdn-north-kordofan-isali-electronic-collection-pilot",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Isali electronic collection system",
+   "country_label": "إيصالي",
+   "class": "application",
+   "platform": "Isali",
+   "owner": "North Kordofan State revenue development and collection agency",
+   "tiers": "state agency branches in localities"
+  }
+ ],
+ "note": "A state revenue agency's trial of an e-collection application; weak networks at some remote units are mentioned, but no local government office is said to be connected."
+}

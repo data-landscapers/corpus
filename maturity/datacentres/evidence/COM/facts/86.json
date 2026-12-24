@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-23-com-anaden-said-mouniou-datacenter-messagerie",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Datacenter de l'Administration",
+   "country_label": "Datacenter de l'Administration",
+   "class": "other",
+   "platform": "",
+   "owner": "State (ANADEN)",
+   "tiers": ""
+  }
+ ],
+ "note": "The Administration datacentre is described as serving the state; nothing says it rents to other organisations."
+}

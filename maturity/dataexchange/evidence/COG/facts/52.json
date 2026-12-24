@@ -1,0 +1,15 @@
+{
+ "slug": "2026-09-23-cog-adiac-sifec-etat-civil-operationnalisation",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Système intégré des faits d'état civil (Sifec)",
+   "country_label": "Congo",
+   "class": "other",
+   "platform": "",
+   "owner": "ministère de l'Intérieur et de la Décentralisation",
+   "tiers": ""
+  }
+ ],
+ "note": "Sifec is a civil-registration system awaiting deployment; no data exchange platform between public bodies is stated."
+}
