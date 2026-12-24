@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "govai",
-      "stage": "4",
+      "stage": "5",
       "use": "inservice",
       "bodies": "several",
-      "rules": "",
+      "rules": "rules",
       "cap": "",
       "flags": "",
-      "stage_sources": "EGY-002",
-      "gaps": "The procurement guideline (EGY-020, EGY-021) binds a contractor only through tender papers. Youm7 (EGY-024) reports a government AI-use policy but names no issuing body, so it is not shown to come from the central digital authority.",
-      "note": "Stays at 4: AI is in service in several bodies. The policy Youm7 reported covers government bodies' own use, but its issuer is not named, so the rules rung is not met.",
-      "as_at": "2026-12-12"
+      "stage_sources": "EGY-002;EGY-029;EGY-028",
+      "gaps": "No register of government AI systems is held. The procurement guideline (EGY-020, EGY-021) binds a contractor only through tender papers.",
+      "note": "The National Council for AI issued a use policy for government bodies, in force from 1 October 2026 (EGY-029), and Youm7 reports the communications ministry announced it (EGY-028). With AI in service in several bodies, stage 5.",
+      "as_at": "2026-12-24"
     }
   ]
 }

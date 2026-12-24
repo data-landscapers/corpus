@@ -1,6 +1,6 @@
 # Use of AI in government administration: AI in administration
 
-*As at 2026-11-11.*
+*As at 2026-12-24.*
 
 ## The norm
 
@@ -20,8 +20,8 @@ The Continental AI Strategy asks for AI adopted in the public sector under a gov
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 0 |
-| 4 Operating | 22 |
+| 5 Mature | 1 |
+| 4 Operating | 21 |
 | 3 Established | 17 |
 | 2 Nascent | 5 |
 | 1 Absent | 1 |
@@ -29,6 +29,14 @@ The Continental AI Strategy asks for AI adopted in the public sector under a gov
 | No evidence | 8 |
 
 ## Countries
+
+### Egypt: 5 Mature
+
+AI was in service in several bodies in 2026 and a national policy governs government use; no register of systems is known.
+
+- The same report counts more than 40 AI applications across government and banking ([source, 2026-06](https://techafricanews.com/2026/09/25/egypt-ai-council-national-ai-strategy-quantum-computing/)).
+- The National Council for Artificial Intelligence, Quantum Computing and Emerging Technologies issued a Policy on the Responsible Use of AI in Egyptian Government Entities, effective 1 October 2026, setting permitted, restricted and prohibited uses for ministries, agencies, public authorities, local administration units and state-owned companies ([source, 2026-10-01](https://www.ai.gov.eg/SynchedFiles/en/Resources/Policy%20on%20the%20Responsible%20Use%20of%20Artificial%20Intelligence%20in%20Egyptian%20Government%20Entities.pdf)).
+- Youm7 reports that the Ministry of Communications and Information Technology announced a policy setting rules for how government bodies develop, buy, operate and use AI, including human review of outputs and retention of use records for at least five years ([source, 2026-12-23](https://www.youm7.com/story/2026/12/23/الحكومة-تحظر-استضافة-البيانات-الحكومية-والشخصية-سحابيًا-ضمن-ضوابط-الذكاء/7666327)).
 
 ### Algeria: 4 Operating
 
@@ -65,12 +73,6 @@ AI is in service at Cape Verde's labour inspectorate and its elections commissio
 - Cabo Verde's National Elections Commission says it already uses artificial intelligence for several activities, including civic education and content creation ([source, 2024-10-16](https://www.balai.cv/noticias/cne-aponta-esforco-colaborativo-conjunto-de-varias-instituicoes-como-estrategia-para-garantir-integridade-do-sistema-eleitoral/)).
 - Minister Adélsia Almeida said the labour inspectorate (IGT) portal and integrated management system, launched 2026-11-03 and already complete, integrates Artificial Intelligence features for workers and employers ([source, 2026-11-03](https://www.inforpress.cv/en/nova-plataforma-digital-da-igt-permite-apresentar-queixas-laborais-e-solicitar-servicos-on-line-ministra)).
 - The ILO says the General Labour Inspectorate's portal, launched in Praia on 3 November 2026, includes an AI-powered virtual assistant that answers workers' and employers' questions on labour law, including in Kriolu ([source, 2026-11-03](https://www.ilo.org/resource/article/ilo-supports-digital-transformation-cabo-verde%E2%80%99s-general-labour)).
-
-### Egypt: 4 Operating
-
-AI was in service in several bodies in 2026; a December 2026 report of a government AI-use policy names no issuer; rules are not known.
-
-- The same report counts more than 40 AI applications across government and banking ([source, 2026-06](https://techafricanews.com/2026/09/25/egypt-ai-council-national-ai-strategy-quantum-computing/)).
 
 ### Ethiopia: 4 Operating
 
