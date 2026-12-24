@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-COM,sovereignty,rule,coverage,underway,2026-12-18,COM-001;COM-005;COM-006,,
-COM,sovereignty,hosted,coverage,national,2026-12-18,COM-002;COM-003;COM-004;COM-007,,
+COM,sovereignty,rule,coverage,underway,2026-12-23,COM-001;COM-005;COM-006;COM-008,,
+COM,sovereignty,hosted,coverage,national,2026-12-23,COM-002;COM-003;COM-004;COM-007;COM-009;COM-010,,
 COM,sovereignty,terms,coverage,,,,,nothing found

@@ -70,6 +70,7 @@ COM,Stratégie nationale de gouvernance des données,Comores,other,,"Ministère 
 COM,Data Center of the Public Administration,Data Center of the Public Administration,other,,ANADEN and Comores Câbles (co-managed),"described as Tier 3, unattributed",2024-01-01-digwatch-comoros-country-profile
 COM,Data center de l'administration publique,Comoros,sovereignty,data centre,ANADEN and Comores Cables,,2025-05-20-com-journee-mondiale-des-telecommunications-i-une-journee-pour-une-double
 COM,Datacenter de l'Administration,Comoros,sovereignty,,State (ANADEN),,2026-12-18-com-anaden-ecosysteme-souverainete-numerique
+COM,Datacenter de l'Administration,Datacenter de l'Administration,sovereignty,,State (ANADEN),,2026-12-23-com-anaden-said-mouniou-datacenter-messagerie
 CPV,National Data Center,National Data Center,other,"Huawei eGovernment Cloud, FusionCloud",NOSi,,2018-07-05-bringing-the-digital-world-to-cape-verde-huawei-case-studies
 CPV,"eGovernment network (1,142 organisations)",eGovernment network,other,Huawei routers and switches,NOSi,,2018-07-05-bringing-the-digital-world-to-cape-verde-huawei-case-studies
 CPV,"National data center (NOSi, Cape Verde)",national data center,other,Huawei eGovernment Cloud / FusionCloud,,,2018-07-05-bringing-the-digital-world-to-cape-verde-huawei-case-studies
@@ -321,3 +322,4 @@ ZMB,Zambia National Data Centre (ZNDC),Zambia National Data Centre,other,,Govern
 ZWE,Zimbabwe Centre for High Performance Computing (ZCHPC) data center,Zimbabwe,other,"national HPC / supercomputer, University of Zimbabwe, Zimbabwe Science Park 1","ZCHPC, custodian of the national HPC infrastructure (University of Zimbabwe); owner not stated beyond that",,2025-08-15-developzim-zchpc-hpc-phase-2-commissioned
 ZWE,National Data Centre,Zimbabwe,sovereignty,"government data centre, Harare, commissioned 2021 with Inspur Group and Sino-Zimbabwe",Government of Zimbabwe,Tier 4 upgrade planned,2026-09-17-zwe-thisisafrica-passport-database-sovereignty
 ZWE,e-passport programme,Zimbabwe,other,Garsu Pasaulis BOOT agreement,Ministry of Home Affairs,,2026-09-17-zwe-thisisafrica-passport-database-sovereignty
+ZWE,Project Pangolin (Pangolin AI) national data platform,Zimbabwe,other,,,,2026-12-23-zwe-zimbabwe-2027-digital-id-rollout
