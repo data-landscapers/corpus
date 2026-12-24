@@ -93,3 +93,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-20,ZAF,gov.legislate--ai-legislation-regulations,ladder,1,1,ZAF-009;ZAF-007,Ladder rewritten 2026-12-20: rung 2 now states a text begun in a ministry is a draft; the cell was recounted against it.
 2026-12-20,ZMB,gov.legislate--ai-legislation-regulations,ladder,2,2,ZMB-001;ZMB-002,Ladder rewritten 2026-12-20: rung 2 now states a text begun in a ministry is a draft; the cell was recounted against it.
 2026-12-20,ZWE,gov.legislate--ai-legislation-regulations,ladder,1,1,ZWE-001,Ladder rewritten 2026-12-20: rung 2 now states a text begun in a ministry is a draft; the cell was recounted against it.
+2026-12-24,CIV,gov.legislate--ai-legislation-regulations,fact,1,2,CIV-002,A May 2025 statement by the digital minister that a bill on AI was being prepared was added. It counts as a draft.

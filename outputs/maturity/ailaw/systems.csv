@@ -2,11 +2,15 @@ iso3,system,country_label,class,platform,owner,tiers,sources
 AGO,Revised Personal Data Protection Law (2011 law under revision),Lei de Proteção de Dados Pessoais,other,,,,2026-03-19-data-protection-africas-default-ai-policy-tool
 BEN,National AI policy or strategy,,other,,,,2026-07-23-cipesa-politics-of-ai-governance-regulation
 BEN,AI strategy or draft AI policy (soft law),,other,,,,2026-01-23-okolo-raji-global-majority-international-ai-governance
+BEN,Niyel-led shared AI governance guidelines,Benin,other,,Niyel,,2026-07-09-wearetech-six-francophone-ai-governance-framework
+BEN,"Code du numérique, article 576",BEN,other,,,,2026-06-27-ben-plusieurs-arrestations-apres-l-usage-malveillant-de-l-ia
+BEN,Billet juridique sur l'usage des outils d'intelligence artificielle générative par les agents publics,BEN,other,,ASIN,,2026-06-01-asin-benin-billet-juridique-ia-generative-agents-publics
 BFA,National AI Action Plan 2026-2028,Burkina Faso,other,,"Ministry of Digital Transition, Posts and Electronic Communications",,2025-09-01 National AI strategy to guide Burkina Faso's digital transformation
 BWA,National AI policy,Botswana,other,,Government of Botswana,,2026-11-03-bwa-southern-africa-s-ai-ambitions-face-reality-check
 CPV,National Artificial Intelligence Strategy,Estratégia Nacional de Inteligência Artificial,other,,Ministry of Digital Economy,,2026-05-04-national-data-ai-strategies-techafricanews
 CPV,National AI Diagnostic (AILA),Cabo Verde,other,,DGTED with UNDP,,2026-11-12-cpv-aila-ai-readiness-diagnostic-validation
 DJI,Code du numerique,Code du numerique,other,,Government of Djibouti,,2026-08-26-dji-intelligence-artificielle-ou-en-est-reellement-djibouti
+DJI,code numérique,Djibouti,other,,,,2026-09-15-dji-h-e-safia-mohamed-ali-gadileh
 DZA,Law No. 25-11,"Law No. 25-11 (data protection, July 2025)",other,,,,2026-03-19-data-protection-africas-default-ai-policy-tool
 EGY,National Artificial Intelligence Strategy,Egypt National AI Strategy,other,,National Council for Artificial Intelligence,,2026-07-28-how-african-governments-are-regulating-ai
 EGY,National Artificial Intelligence Strategy,Egypt National AI Strategy,other,,,,2026-07-23-cipesa-politics-of-ai-governance-regulation
@@ -62,6 +66,7 @@ KEN,Artificial Intelligence Bill 2026,Kenya,law,,,,2026-12-01-equality-now-kenya
 KEN,AI bill,AI bill,law,,,,2026-12-03-ken-kictanet-ai-online-abuse-women-panel
 KEN,regulatory framework for AI-enabled services and digital platforms,Kenya,law,,Communications Authority of Kenya,,2026-12-08-ken-ca-ai-digital-platforms-framework
 KEN,"Artificial Intelligence Bill, 2026",Kenya,law,,Senator Karen Nyamu (sponsor),,2026-12-14-ken-ai-bill-planned-january-2027
+KEN,Artificial Intelligence Bill 2026,Kenya,law,,,,2026-12-23-ken-opinion-senate-rejecting-ai-bill
 LBY,National Artificial Intelligence Ethics Charter,AI Ethics Charter,other,,"Prime Minister's Office, Government of National Unity","government, private and academic sectors",2026-06-01-lana-dbeibah-adopts-ai-ethics-charter-national-strategy
 LBY,National Artificial Intelligence Strategy 2026-2030,National AI Strategy 2026-2030,other,,Minister of State for Digital Economy and Artificial Intelligence,,2026-06-01-lana-dbeibah-adopts-ai-ethics-charter-national-strategy
 LBY,National Strategy for Artificial Intelligence in the State of Libya 2025-2030,National AI Strategy 2025-2030,other,,General Information Authority (GIA),,2025-10-30-national-ai-strategy-2025-2030-published-libyaherald
@@ -117,6 +122,7 @@ RWA,National AI Policy,National AI Policy,other,,Government of Rwanda,,2026-09-1
 RWA,National AI policy,Rwanda's AI policy,other,,Ministry of ICT and Innovation (Responsible AI office); RURA and NCSA named for regulation and data protection oversight,,2026-07-23-cipesa-politics-of-ai-governance-regulation
 SDN,Data and Artificial Intelligence Regulation Bill 2026,Sudan,law,,Ministry of Digital Transformation and Communications,,2026-11-01-sdn-sudan-council-of-ministers-approves-draft-cybersecurity-data-ai-digital-transformation-laws
 SDN,Data and Artificial Intelligence Regulation Bill 2026,Sudan,law,,Ministry of Digital Transformation and Communications,,2026-11-01-sdn-sudaray-cabinet-approves-three-cybersecurity-data-ai-digital-laws
+SOM,AI regulatory framework,Somalia,law,,National Communications Authority of Somalia,,2026-05-01-som-somali-creators-innovators-have-now-access-to-the-services-of-anthropi
 TGO,politique nationale d'utilisation de l'IA dans l'enseignement technique et la formation professionnelle,politique nationale d'utilisation de l'IA (ETFP),other,,"Ministère de l'Enseignement technique, de la Formation professionnelle et de l'Apprentissage",technical and vocational education sub-sector,2025-09-23-togo-etfp-politique-utilisation-ia-en-cours-elaboration
 TUN,stratégie nationale de l'intelligence artificielle,stratégie nationale en matière d'intelligence artificielle,other,,Ministry of Communication Technologies,,2026-05-25-tunisie-strategie-ia-sante-agriculture-souverainete-numerique
 TUN,Sanad (Diwan Bot version 2 adapted),Tunisia,other,AI audit platform,Tunisia's Court of Accounts,,2026-11-28-lby-diwan-bot-ai-audit-platform-libya-tunisia

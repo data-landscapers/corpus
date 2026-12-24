@@ -23,8 +23,8 @@ The African Union's Continental AI Strategy, adopted in 2024, asks member states
 | 5 Mature | 0 |
 | 4 Operating | 0 |
 | 3 Established | 8 |
-| 2 Nascent | 15 |
-| 1 Absent | 20 |
+| 2 Nascent | 16 |
+| 1 Absent | 19 |
 | Unplaced | 0 |
 | No evidence | 11 |
 
@@ -101,6 +101,12 @@ A draft AI law was out for public consultation in 2026; no rule on AI is in forc
 A bill adopted in April 2026 sets an ethical framework for AI in research; no source found says whether it is in force.
 
 - The Congolese National Assembly adopted on 8 April 2026 a bill on the orientation and development of scientific research that introduces an ethical framework for AI and institutes a national committee to oversee responsible AI use; the report does not say it is in force ([source, 2026-04-08](https://www.aci.cg/congo-recherche-scientifique-une-nouvelle-loi-pour-structurer-le-secteur-et-encadrer-lia/)).
+
+### Cote d'Ivoire: 2 Nascent
+
+The digital minister said in May 2025 that an AI bill was being prepared; no rule on AI is in force.
+
+- The Minister of Digital Transition, Ibrahim Kalil Konaté, said a bill specifically on artificial intelligence is being prepared and will soon be submitted to Parliament ([source, 2025-05-19](https://www.aip.ci/aip-le-gouvernement-mise-sur-des-projets-structurants-pour-ancrer-lintelligence-artificielle-dans-le-developpement-de-la-cote-divoire/)).
 
 ### Equatorial Guinea: 2 Nascent
 
@@ -211,12 +217,6 @@ A June 2026 account says Cameroon has no AI law and no draft; no binding rule on
 In April 2026 a minister said Chad's digital texts cannot regulate AI and set up a committee; no draft law is known.
 
 - On 27 April 2026 the telecoms minister said existing digital texts no longer allow AI to be regulated, and installed a 34-member committee with 45 days to propose updated texts; no draft text on AI is named, and the article describes the current legal vacuum on AI ([source, 2026-04-27](https://www.digitalbusiness.africa/tchad-le-gouvernement-accelere-la-refonte-du-cadre-juridique-du-numerique-pour-encadrer-lia-et-renforcer-la-souverainete-digitale/)).
-
-### Cote d'Ivoire: 1 Absent
-
-In March 2026 an expert said Cote d'Ivoire has no AI-specific law; no draft has been found.
-
-- Digital Mag reports digital-law expert Dr Ibrahim Coulibaly saying at a 11 March 2026 conference that Cote d'Ivoire has no AI-specific law and relies on soft law over existing digital texts ([source, 2026-03-11](https://digitalmag.ci/digitalisation-et-regulation-de-la-technologie-de-lintelligence-artificielle-ia-en-cote-divoire/)).
 
 ### DR Congo: 1 Absent
 
