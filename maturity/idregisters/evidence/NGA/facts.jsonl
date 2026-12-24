@@ -175,3 +175,12 @@
 {"n": 874, "slug": "2026-12-16-nga-immigration-breach-accountability", "facts": [], "systems": [], "note": "Passport applications can require a NIN, but no register keyed on it is stated."}
 {"n": 875, "slug": "2026-12-16-nga-moonshot-telcos-digital-infrastructure", "facts": [], "systems": [], "note": "BVN enrolment is a bank register story; no public register keyed on the ID number stated."}
 {"n": 878, "slug": "2026-12-17-xaf-odugu-the-new-geopolitics-of-africas-digital-economy", "facts": [], "systems": [], "note": "Nothing stated."}
+{"n": 881, "slug": "2026-12-18-nga-dataphyte-digital-governance-scorecard", "facts": [], "systems": [], "note": "A civil society director cites integration of identity information across agencies including tax authorities, without saying any register is keyed on the national ID number."}
+{"n": 882, "slug": "2026-12-16-nga-nitda-scale-framework-digital-commerce", "facts": [], "systems": [], "note": "No register keyed on the ID number is mentioned."}
+{"n": 883, "slug": "2026-12-19-nga-nimc-bags-three-servicom-awards-moves-to-build-ai-driven-identity-mana", "facts": [], "systems": [], "note": "No public register keyed on the NIN is named."}
+{"n": 884, "slug": "2026-12-19-nga-nccide-approves-42-memoranda-egov-master-plan", "facts": [], "systems": [{"system": "Lagos State Residents Registration Agency resident identity management system", "country_label": "Lagos State Residents Registration Agency resident identity management system", "class": "other", "platform": "", "owner": "LASRRA", "tiers": ""}], "note": "The LASRRA and NIMC collaboration is praised; no register keyed on the ID number stated."}
+{"n": 892, "slug": "2026-12-21-connecting-africa-hot-startup-auditgate", "facts": [], "systems": [], "note": "No public register keyed on the ID stated."}
+{"n": 893, "slug": "2026-12-19-nga-abdulrauf-constitutional-right-data-protection", "facts": [], "systems": [], "note": "No public register is said to use the national ID number."}
+{"n": 894, "slug": "2026-12-19-nga-itpulse-afrinic-election-excluded-holders", "facts": [], "systems": [], "note": "No public register keyed on the ID number."}
+{"n": 896, "slug": "2026-05-07-allafrica-police-n713m-bank-fraud-syndicate", "facts": [], "systems": [], "note": "No public register keyed on the ID number."}
+{"n": 900, "slug": "2026-10-01-2026-iiag-scorecard-nigeria", "facts": [], "systems": [], "note": "Index scores only; no ID register stated."}
