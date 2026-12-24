@@ -1,11 +1,11 @@
 ---
 title: Guinea-Bissau — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: GNB
 ledger_rows: 13
 not_held: 2
-record: 85dd11cc42d3
+record: 338838e484b0
 ---
 
 # News, Nov – Dec 2026
@@ -84,6 +84,14 @@ Guinea-Bissau's justice minister put the African Union convention on cybersecuri
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Governo adopta Convenção sobre Combate à Fraude nas Telecomunicações](https://ang.gw/governo-adopta-convencao-sobre-combate-a-fraude-nas-telecomunicacoes/)** — Agencia de Noticias da Guine (ANG), 23 December 2026
+
+Council of Ministers adopts Malabo Convention and a telecom anti-fraud alliance convention.
+
+</div>
+
 </div>
 
 ### Regional collaboration
@@ -95,6 +103,14 @@ Guinea-Bissau's justice minister put the African Union convention on cybersecuri
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Presidente de transição preside sessão ordinária do Conselho de Ministros](https://conosaba.blogspot.com/2026/12/presidente-de-transicao-preside-sessao.html)** — Conosaba do Porto, 22 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Governo adopta Convenção sobre Combate à Fraude nas Telecomunicações](https://ang.gw/governo-adopta-convencao-sobre-combate-a-fraude-nas-telecomunicacoes/)** — Agencia de Noticias da Guine (ANG), 23 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
 

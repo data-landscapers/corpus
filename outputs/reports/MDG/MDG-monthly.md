@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: MDG
-ledger_rows: 46
+ledger_rows: 47
 not_held: 4
-record: d623fb4d61fe
+record: ceda1540e995
 ---
 
 # News, Nov – Dec 2026
@@ -826,6 +826,8 @@ Ambohitrimanjaka has opened the first digital library among the communes of Ambo
 <a href="#national-statistics">National statistics</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#open-data">Open data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
@@ -869,6 +871,22 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 **[TRANSPARENCE - Un observatoire surveille le secteur extractif](https://www.lexpress.mg/2026/12/transparence-un-observatoire-surveille.html)** — L'Express de Madagascar, 12 December 2026
 
 Transparency International's Madagascar chapter and Resource Justice Network Madagascar launched a mining observatory on 11 December 2026. It will collect and publish information on extraction and take reports from the field.
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Port weather-monitoring agreement (APMF and the meteorology directorate)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Coopération : Deux accords renforcent la sécurité maritime](https://www.lexpress.mg/2026/12/cooperation-deux-accords-renforcent-la.html)** — L'Express de Madagascar, 23 December 2026
+
+Gendarmerie and meteorology agreements cover information sharing and real-time weather data at ports.
 
 </div>
 
