@@ -198,6 +198,7 @@ CIV,2024-10-30-civ-ordonnance-2024-950-modification-ordonnance-2017-500-abrogati
 CIV,2025-03-18-civ-la-cote-d-ivoire-fait-un-bond-en-avant-avec-de-nouvelles-initiatives-n,,2026-10-22
 CIV,2025-03-21-civ-course-a-l-ia-les-depenses-d-investissement-en-cote-d-ivoire-pourraien,,2026-10-22
 CIV,2025-04-04-civ-ansut-rnhd-pilier-transformation-numerique,,2026-11-05
+CIV,2025-05-19-civ-aip-le-gouvernement-mise-sur-des-projets-structurants-pour-ancrer-lint,,2026-12-24
 CIV,2025-05-21-civ-la-cote-d-ivoire-prepare-le-lancement-de-son-datacenter-national-souve,,2026-11-01
 CIV,2025-05-23-civ-commerce-10-ans-apres-sa-mise-en-service-le-guichet-unique-du-commerce,,2026-10-27
 CIV,2025-06-17-senate-approves-cybersecurity-egov-bill-techreviewafrica,,2026-10-19
@@ -360,6 +361,7 @@ COM,2026-12-01-com-projet-e-administration-80-des-activites-prevues-ont-ete-real
 COM,2026-12-03-xaf-undp-sdg-blockchain-accelerator-third-cohort,,2026-12-05
 COM,2026-12-10-com-iga-bahrain-reengineering-government-services-comoros,,2026-12-13
 COM,2026-12-15-com-comores-telecom-troisieme-liaison,,2026-12-16
+COM,2026-12-23-com-permis-biometrique-suspendu,,2026-12-24
 CPV,2023-11-18-cpv-o-desenvolvimento-da-plataforma-do-comercio-externo-representa-o-cumpr,,2026-10-27
 CPV,2024-01-01-nosi-operational-nucleus-information-society,,2026-10-19
 CPV,2024-06-22-cpv-nosi-e-os-seus-25-anos,,2026-11-08
@@ -524,6 +526,9 @@ EGY,2026-12-18-egy-labour-ministry-six-digital-services,,2026-12-19
 EGY,2026-12-20-egy-environment-digital-services-pollution-map,,2026-12-23
 EGY,2026-12-20-egy-ntra-luxor-digital-awareness-campaign,,2026-12-21
 EGY,2026-12-21-egy-caoa-national-government-recruitment-platform,,2026-12-21
+EGY,2026-12-22-egy-minister-fibre-towers-digital-services-targets,,2026-12-24
+EGY,2026-12-23-egy-government-responsible-ai-use-policy,,2026-12-24
+EGY,2026-12-23-egy-labour-ministry-platform-worker-register,,2026-12-24
 ERI,"2024-09-23 South Africa, Mauritius and Tunisia Lead E-Government Progress in Africa (UN EGDI 2024)",,2026-10-19
 ERI,2024-09-24-eri-embassy-us-launch-caps-online-consular,,2026-10-19
 ERI,2024-10-30-un-egovernment-survey-2024-technical-appendix,,2026-10-19
@@ -991,8 +996,10 @@ MAR,2026-12-16-mar-alittihad-digital-sovereignty-study-day,,2026-12-19
 MAR,2026-12-18-mar-medi1-khadamat-launch,,2026-12-19
 MAR,2026-12-18-mar-public-services-digitisation-874-online-services-for-16-5-digital-inte,,2026-12-20
 MAR,2026-12-18-mar-telquel-khadamat-ministere-public,,2026-12-19
+MAR,2026-12-22-mar-dgsn-2026-annual-report,,2026-12-24
 MAR,2026-12-22-mar-dgsn-renouvellement-a-distance-cnie,,2026-12-23
 MAR,2026-12-22-mar-map-dgsn-bilan-annuel-2026,,2026-12-23
+MAR,2026-12-23-mar-ledesk-rahhou-coupole-securite-donnees,,2026-12-24
 MDG,2024-01-01-un-egov-survey-2024-chapter2-burundi-excerpt,,2026-10-19
 MDG,2024-02-01-mdg-ugd-tdr-firme-developpement-services,,2026-10-19
 MDG,2024-02-16-mdg-publicdigital-mahatoky-one-stop-counter,,2026-10-19
@@ -1222,6 +1229,7 @@ MWI,2026-06-27-mwi-ppda-again-extends-e-procurement-deadline,,2026-12-16
 MWI,2026-07-07 Malawi integrates immigration e-services,,2026-10-19
 MWI,2026-07-13-mwi-undp-digital-innovation-egovernment-recognition,,2026-10-19
 MWI,2026-08-06-mwi-malawi-showcases-digital-transformation-and-ai-agenda-at-regional-digi,,2026-10-22
+MWI,2026-08-30-mwi-malawi-advances-digital-transformation-and-national-ai-strategy,,2026-12-24
 MWI,2026-09-04-broadcastmediaafrica-malawi-dmap-phase2-worldbank,,2026-10-19
 MWI,2026-09-24-mwi-unima-leads-ai-model-development-for-agrometeorological-advisory-syste,,2026-11-26
 MWI,2026-10-14-mwi-macra-rfp-content-delivery-platform,,2026-10-19
@@ -1943,6 +1951,7 @@ ZAF,2026-12-15-zaf-pick-n-pay-asap-offline,,2026-12-18
 ZAF,2026-12-17-xaf-odugu-the-new-geopolitics-of-africas-digital-economy,,2026-12-18
 ZAF,2026-12-18-zaf-pick-n-pay-asap-back-online,,2026-12-19
 ZAF,2026-12-21-xaf-ishengoma-right-to-explanation-digital-government,,2026-12-21
+ZAF,2026-12-23-xaf-wef-small-language-models-african-ai-language-gap,,2026-12-24
 ZMB,2023-12-01-zmb-an-assessment-of-government-efforts-towards-the-implementation-of-an-i,,2026-11-12
 ZMB,2024-01-01-zmb-codevelop-zambia-ekyc-openg2p,,2026-11-07
 ZMB,2024-02-21-zmb-current-law-doesn-t-support-digitisation-smart-zambia-tells-pac,,2026-10-28
