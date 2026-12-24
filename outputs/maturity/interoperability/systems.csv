@@ -72,6 +72,7 @@ COD,Biometric civil service registry (ENCORE),ENCORE,other,,Ministry of Civil Se
 COD,DRCPass,DRCPass,other,,,,2025-07-21-dr-congo-public-service-waste-biometric-id-registry-biometricupdate
 COD,Enterprise architecture and interoperability framework for government services (to be designed),Democratic Republic of Congo,other,,"Ministry of Post, Telecommunications and Digital Affairs",,2026-10-28-democratic-republic-of-congo-seeks-consultancy-for-500-million-digital-prog
 COD,Cadre national de partage des données sanitaires,COD,other,,,,2026-12-08-cod-fao-une-sante-partage-donnees-sanitaires
+COD,Hub national du commerce,DR Congo,other,Addinn (MoU),Ministry of Foreign Trade,,2026-12-22-cod-addinn-hub-national-du-commerce
 COG,Architecture Numérique Nationale,Architecture Numérique Nationale (DPI),framework,,"Ministry of Posts, Telecommunications and Digital Economy",public and private information systems,2026-09-02-mpten-architecture-numerique-nationale-digital-public-infrastructure-dpi
 COG,plateforme d'échange de données entre les administrations,inter-administration data exchange platform,other,,"Ministry of Posts, Telecommunications and Digital Economy",national administrations,2026-07-28-cg-feuille-de-route-numerique-tribune
 COG,Fouta,Fouta (switch monétique national),other,,"Ministère des Finances, du Budget et du Portefeuille public","national (taxpayers, Treasury, tax and customs administrations)",2026-08-03-leconomie-congo-paiement-impots-taxes-en-ligne
@@ -124,6 +125,7 @@ DZA,Dispositif national de gouvernance des données,dispositif national de gouve
 DZA,Système national d'interopérabilité,système national d'interopérabilité,framework,,Haut commissariat à la numérisation,public institutions and administrations; public-service bodies and enterprises where integrated,2025-12-30-joradp-decret-25-320-gouvernance-donnees
 DZA,Réseau d'interconnexion national sécurisé,réseau d'interconnexion national sécurisé,other,,Haut commissariat à la numérisation,"public institutions, administrations and public-service bodies, separate from the internet",2025-12-30-joradp-decret-25-320-gouvernance-donnees
 DZA,Cadastral and land databases of the Direction générale des Domaines (notary access),bases cadastrales et foncières,other,,"Ministry of Finance, Direction générale des Domaines",national; notaries via Chambre nationale du notariat,2025-08-16-transactions-immobilieres-interoperabilite-nouvel-accord
+DZA,المركز الوطني الجزائري للخدمات الرقمية,National Digital Services Centre,other,,,,2026-12-20-dza-echchaab-haji-indice-egouvernement-onu
 EGY,Government Digital Transformer (المحول الرقمي الحكومي),المحول الرقمي الحكومي,other,,Ministry of Communications and Information Technology,105 government bodies connected,2026-07-19-rabt-105-jiha-hukumiyya-242-khidma-mansat-misr-al-raqmiyya
 EGY,Digital Egypt platform (منصة مصر الرقمية),منصة مصر الرقمية,other,,Ministry of Communications and Information Technology,"central government services, 242 services",2026-07-19-rabt-105-jiha-hukumiyya-242-khidma-mansat-misr-al-raqmiyya
 EGY,Digital Egypt platform,Digital Egypt platform,other,,Ministry of Communications and Information Technology,"central government; 210 services, 10.7 million users in 2025",2026-01-02-mcit-egypt-ict-sector-achievements-2025
@@ -139,6 +141,7 @@ ETH,Ethiopian eGovernment Interoperability Framework (EeGIF),EeGIF,framework,,Mi
 ETH,E-Services Portal,E-Services Portal,other,Perago,Ministry of Innovation and Technology,eight ministries and public departments onboarded,2023-02-01-mint-assessment-provision-e-government-services
 ETH,Ethiopian National Enterprise Architecture Framework (ENEAF),ENEAF,other,,,,2023-02-01-mint-assessment-provision-e-government-services
 ETH,Data Exchange Platform,Ethiopia,,,Information Network Security Administration (INSA),,2026-11-06-dpi-map-2026-11-12
+ETH,EthSwitch payment interoperability framework,Ethiopia,other,,EthSwitch,,2026-12-22-eth-mpesa-interoperable-qr-ethswitch
 GAB,government interoperability platform,interoperability platform,other,,ANINF / Ministry of Digital Economy (steering committee),government information systems,2026-09-09-techafricanews-gabon-four-digital-projects
 GAB,eGabon-SIS,projet de Renforcement du système d'information de santé eGabon-SIS,other,,ANINF with the Ministry of Health,"health facilities, military teaching hospitals",2026-06-24-agp-gabon-sante-cloture-projet-egabon-sis
 GAB,Gabon Connect,Portail Gabon Connect,other,IKA Technology,Government of Gabon,central administrations,2026-02-19-presidence-ga-audience-ika-technology-gabon-connect

@@ -4,3 +4,4 @@
 {"n": 41, "slug": "2026-10-27-bfa-burkina-faso-plus-de-433-000-menages-recenses-dans-le-registre-social", "facts": [], "systems": [], "note": "The document states nothing this study asks for Burkina Faso."}
 {"n": 46, "slug": "2025-12-18-worldbank-govtech-dataset-dec2025", "facts": [], "systems": [], "note": "Framework claim already held; enterprise architecture not assessed.", "claims": {"gtmi-f0ab7f8496": "nothing: enterprise architecture not assessed, bare no", "gtmi-0d8065321e": "nothing: held as BFA-001"}}
 {"n": 47, "slug": "2026-11-06-dpi-map-2026-11-12", "facts": [], "systems": [], "note": "DPI Map names a coordination unit only; no aspect holds that.", "claims": {"dpimap-173f74732d": "nothing: coordination unit, not assessed"}}
+{"n": 58, "slug": "2026-12-22-bfa-mines-six-plateformes-dematerialisation", "facts": [], "systems": [], "note": "No interoperability framework is mentioned."}
