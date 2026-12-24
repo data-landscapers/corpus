@@ -340,6 +340,7 @@ NGA,e-tax card,Nigeria,revenue,ATM/debit card online payment,,,2010-01-01-nga-cb
 NGA,Electronic Fiscal System (EFS) e-invoicing,Nigeria,other,,FIRS,,2025-08-11-nga-mtn-ihs-huawei-adopt-nigeria-s-new-e-fiscal-platform-for-tax-payments
 NGA,MEMS,Nigeria,revenue,MEMS,NIMASA,,2026-12-06-nga-nimasa-to-roll-out-ai-powered-mems-to-digitise-maritime-regulation-boost-revenue
 NGA,TaxPro Max,Nigeria,revenue,FIRS e-tax platform with Flutterwave gateway,Federal Inland Revenue Service,,2025-03-20-nga-paying-your-taxes-to-the-firs-is-now-easier-with-flutterwave
+NGA,Simplified Customs Advance Declaration System (SCADS),Nigeria,revenue,,Nigeria Customs Service,,2026-12-23-nga-customs-scads-ecommerce-declaration
 RWA,eKash,Rwanda,other,"open-source, AfricaNenda-supported",National Bank of Rwanda via RSwitch,,2026-07-27-rwanda-unifies-digital-payments-national-launch-ekash
 RWA,M-Declaration,Rwanda,revenue,mobile dial-in,Rwanda Revenue Authority,,2013-12-31-rwa-worldbank-m-declaration-small-businesses
 RWA,e-filing,Rwanda,revenue,online,Rwanda Revenue Authority,,2013-12-31-rwa-worldbank-m-declaration-small-businesses
@@ -462,6 +463,7 @@ TZA,Government Electronic Payment Gateway (GePG),GePG,revenue,,,,2026-10-20-tza-
 TZA,Government Electronic Payment Gateway (GePG),Tanzania,revenue,,,,2025-06-01-tza-wsis-20-country-report-tanzania
 TZA,E-filing system,Tanzania Revenue Authority e-filing,other,,Tanzania Revenue Authority,large taxpayers,2025-10-14-tza-e-filing-system-determinant-of-vat-revenue-collection-in-tanzania-a-ca
 TZA,ZanMalipo,Tanzania (Zanzibar),other,,,,2026-12-17-tza-digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar
+TZA,Government Electronic Payment Gateway (GePG),TZA,revenue,,,,2026-12-23-tza-citizen-tourism-cashless-mandate-2027
 UGA,MTN Mobile Money,Uganda,other,,MTN Uganda,,2026-09-25-uga-mtn-mobile-money-toll-payments
 UGA,MTN MoMo,Uganda,other,mobile money,MTN Uganda,,2025-12-23 URA Launches Enhanced Tax Payment Services on MTN MoMo to Boost Digital Compliance
 UGA,URA tax payment on MTN MoMo,Uganda,revenue,USSD *165*18#,URA,,2025-12-23 URA Launches Enhanced Tax Payment Services on MTN MoMo to Boost Digital Compliance
