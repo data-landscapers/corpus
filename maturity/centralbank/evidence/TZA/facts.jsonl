@@ -144,3 +144,9 @@
 {"n": 676, "slug": "2026-12-20-xaf-africabusiness-dpi-competitive-advantage", "facts": [], "systems": [], "note": "Nothing on the central bank."}
 {"n": 678, "slug": "2026-12-22-tza-mkuna-digital-payments-informal-economy", "facts": [], "systems": [], "note": "The central bank is not mentioned."}
 {"n": 679, "slug": "2026-12-22-kcb-group-completes-minority-stake-acquisition-in-pesapal", "facts": [{"sub_indicator": "centralbank", "aspect": "mandate", "value": "licensing", "fact": "Tech Africa News reports that the payments company Pesapal is licensed by the Bank of Tanzania as a payment service provider.", "as_of": "2026-12-22", "date_precision": "day", "system": "Bank of Tanzania payment service provider licence", "class": "oversight"}], "systems": [], "note": ""}
+{"n": 680, "slug": "2026-12-23-tza-citizen-tourism-cashless-mandate-2027", "facts": [], "systems": [], "note": "The Bank of Tanzania is only urged by an association to act; no mandate, licensing, switch or PAPSS statement."}
+{"n": 681, "slug": "2026-12-23-ken-techcabal-kcb-completes-pesapal-stake", "facts": [], "systems": [], "note": "Only the competition regulator's review is stated; no central bank role."}
+{"n": 682, "slug": "2026-12-23-pawapay-performance-degradation-affecting-tanzania-yas-and-voda-554tx9", "facts": [], "systems": [], "note": "No central bank role is mentioned."}
+{"n": 683, "slug": "2026-12-23-pawapay-performance-degradation-affecting-tanzania-yas-vodacom-1vjjnm", "facts": [], "systems": [], "note": "Gateway outage notice; nothing on the central bank."}
+{"n": 684, "slug": "2026-12-21-ken-mpesa-cross-border-merchant-payments-eac", "facts": [], "systems": [], "note": "No central bank role, licensing, switch or PAPSS is mentioned."}
+{"n": 685, "slug": "2026-12-21-xaf-paymentexpert-remittance-corridors-papss", "facts": [], "systems": [], "note": "Nothing on a central bank payments role."}

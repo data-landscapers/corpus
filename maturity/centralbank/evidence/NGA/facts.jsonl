@@ -251,3 +251,9 @@
 {"n": 1275, "slug": "2026-12-22-techcabal-nigeria-receiving-banks-scams", "facts": [], "systems": [{"system": "NIBSS", "country_label": "Nigeria", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "The central bank's fraud guidelines and app transaction cap are consumer rules; nothing on licensing providers or overseeing the switch."}
 {"n": 1276, "slug": "2026-10-01-2026-iiag-scorecard-nigeria", "facts": [], "systems": [], "note": "Index scores only; nothing on the central bank's systems."}
 {"n": 1277, "slug": "2026-12-22-cbn-nitda-nibss-assess-local-data-centres", "facts": [], "systems": [], "note": "A CBN payments supervision department and data directive are mentioned, with nothing on licensing providers or a switch."}
+{"n": 1280, "slug": "2026-12-23-nga-dss-arraigns-yunusa-momo-psb-n340m", "facts": [], "systems": [], "note": "The central bank is not mentioned; no licensing, oversight or switch is stated."}
+{"n": 1282, "slug": "2026-12-23-nga-customs-scads-ecommerce-declaration", "facts": [], "systems": [], "note": "Nothing on the central bank."}
+{"n": 1283, "slug": "2026-12-23-nga-how-fraudsters-use-ai-to-deceive-nigerians-steal-money-sec", "facts": [], "systems": [], "note": "Nothing on the central bank's payments role."}
+{"n": 1284, "slug": "2026-12-23-nga-techcabal-detty-december-money", "facts": [], "systems": [], "note": "The NIBSS instant payments figure is given with no central bank role, oversight or licensing stated."}
+{"n": 1285, "slug": "2026-12-22-nga-paga-employee-arraigned-n3-98bn", "facts": [], "systems": [], "note": "No central bank role, licensing or switch oversight is stated."}
+{"n": 1286, "slug": "2026-12-22-nga-punch-kasi-cloud-lekki-ai-redesign", "facts": [], "systems": [], "note": "Only the Central Bank of Nigeria's June 2026 directive on local storage of payment data, which answers no question on mandate, licensing, switch or PAPSS."}

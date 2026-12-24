@@ -126,3 +126,8 @@
 {"n": 504, "slug": "2026-12-15-xwa-bceao-liste-api-business-pi-spi-homologuees-15-dec-2026", "facts": [], "systems": [{"system": "PI-SPI", "country_label": "Côte d'Ivoire", "class": "oversight", "platform": "", "owner": "BCEAO", "tiers": ""}], "note": "Approved APIs only; the list does not say the platform carries payments, and approving an API is not licensing a provider."}
 {"n": 505, "slug": "2026-11-09-xwa-bceao-liste-api-business-pi-spi-homologuees-nov2026", "facts": [], "systems": [{"system": "PI-SPI", "country_label": "Côte d'Ivoire", "class": "oversight", "platform": "", "owner": "BCEAO", "tiers": ""}], "note": "Approved APIs only; the list does not say the platform carries payments, and approving an API is not licensing a provider."}
 {"n": 506, "slug": "2026-12-21-civ-digitalmag-e-commerce-248-milliards", "facts": [], "systems": [], "note": "Nothing on the central bank."}
+{"n": 507, "slug": "2026-12-23-civ-green-pay-traboulsi", "facts": [], "systems": [], "note": "No central bank role stated."}
+{"n": 508, "slug": "2026-12-21-xwa-ecofin-mobile-money-taxe-change-adresse", "facts": [], "systems": [], "note": "Nothing on a central bank role stated for Côte d'Ivoire by name."}
+{"n": 509, "slug": "2026-12-22-xwa-waramina-uemoa-comptes-monnaie-electronique-imf-fas-2025", "facts": [], "systems": [], "note": "Nothing on a central bank mandate, licensing, switch or PAPSS."}
+{"n": 510, "slug": "2026-03-01-civ-les-grands-axes-de-priorites-budget-2026", "facts": [], "systems": [], "note": "No central bank role is mentioned."}
+{"n": 511, "slug": "2026-12-21-xwa-coomson-bawumia-papss-eco-opinion", "facts": [], "systems": [], "note": "No central bank role stated; PAPSS participation of the country is not stated."}
