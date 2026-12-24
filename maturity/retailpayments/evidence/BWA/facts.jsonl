@@ -50,3 +50,4 @@
 {"n": 236, "slug": "2026-12-15-zimbabwe-data-price-gap", "facts": [], "systems": [], "note": "Nothing on retail digital payment services."}
 {"n": 240, "slug": "2026-12-16-bwa-connecting-every-community-bridging-botswanas-digital-divide", "facts": [], "systems": [], "note": "No payment service stated."}
 {"n": 241, "slug": "2026-12-16-bwa-fnb-launches-google-pay", "facts": [], "systems": [{"system": "Google Pay (FNB Botswana)", "country_label": "Botswana", "class": "other", "platform": "card tokenisation wallet", "owner": "FNB Botswana", "tiers": ""}], "note": "A bank's Visa card wallet, not mobile money or e-money, and no wallet-bank switch."}
+{"n": 251, "slug": "2026-12-21-xaf-paymentexpert-remittance-corridors-papss", "facts": [], "systems": [], "note": "Nothing on domestic retail digital payments."}

@@ -87,3 +87,4 @@
 {"n": 239, "slug": "2026-12-22-dza-bank-abc-inclusion-financiere-sini", "facts": [], "systems": [{"system": "CIB / Dahabia", "country_label": "Algérie", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Only card payment of bills and a call to develop mobile payment; no mobile money or e-money service stated."}
 {"n": 240, "slug": "2026-10-01-2026-iiag-scorecard-algeria", "facts": [], "systems": [], "note": "Index scorecard: scores and ranks only, not recorded."}
 {"n": 241, "slug": "2026-12-22-dza-zerrouki-apn-couverture-3000-zones", "facts": [], "systems": [], "note": "Payment cards and postal accounts for traders only; no mobile money, e-money wallet or switch."}
+{"n": 243, "slug": "2026-12-23-dza-lavoie-postes-telecoms-17-chantiers-2027", "facts": [], "systems": [], "note": "Developing electronic payment is only a stated aim; no mobile money service, interoperability or switch is stated."}
