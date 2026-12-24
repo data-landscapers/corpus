@@ -12,7 +12,7 @@
       "stage_sources": "STP-002;STP-001",
       "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
       "note": "SOFF's diagnostic says INM's forecast unit uses EUMETSAT observations from its PUMA station in its forecasting (May 2024). It does not use further observations for early warning, and no warning is said to draw on satellite data.",
-      "as_at": "2026-12-12"
+      "as_at": "2026-12-24"
     }
   ]
 }

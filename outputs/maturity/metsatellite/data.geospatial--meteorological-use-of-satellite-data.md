@@ -1,6 +1,6 @@
 # Meteorological use of satellite data: satellite data in weather services
 
-*As at 2026-12-14.*
+*As at 2026-12-24.*
 
 ## The norm
 
@@ -14,21 +14,35 @@ The Integrated African Strategy on Meteorology asks for sustained access to geos
 | 2 Receiving | Yes to 1: by its own station or any other route |
 | 3 Used in forecasts | Yes to 2: the service is said to use the data in its forecasts |
 | 4 Warnings issued | Yes to 3 |
-| 5 Certified | Yes to 4 |
+| 5 Certified | Yes to 4: the certificate's stated scope takes in public forecasts, warnings, climate services or every branch; aviation only, or no stated scope, does not count |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 0 |
-| 4 Operating | 13 |
-| 3 Established | 28 |
+| 5 Mature | 2 |
+| 4 Operating | 11 |
+| 3 Established | 30 |
 | 2 Nascent | 11 |
 | 1 Absent | 0 |
-| Unplaced | 1 |
-| No evidence | 1 |
+| Unplaced | 0 |
+| No evidence | 0 |
 
 ## Countries
+
+### Cote d'Ivoire: 5 Mature
+
+The weather service issued warnings from satellite nowcasts in 2024 and reported ISO 9001 certification for all activities in 2026.
+
+- Konaté says an orange alert was issued when unprecedented rainfall was predicted in Abidjan in June 2024, on early warning platforms underpinned by Meteosat nowcasts ([source, 2024-06](https://www.preventionweb.net/news/towards-early-warnings-all-africa)).
+- SODEXAM, which houses the national meteorology service, says Bureau Veritas has granted it ISO 9001:2015 certification for all its activities, with five minor non-conformities to be corrected within 28 days ([source, 2026-06](https://sodexam.com/wp-content/uploads/2026/06/A_82ok-compressed.pdf)).
+
+### Rwanda: 5 Mature
+
+The weather service used satellite data in warnings in 2026 and holds a quality certificate covering its public forecasts.
+
+- Meteo Rwanda says its severe thunderstorm warning lead time rose from 15 minutes in 2021 to a projected 60 minutes in 2026, with a significant jump since MTG start, and describes impact-based flash flood and storm warnings ([source, 2026-05](https://www-cdn.eumetsat.int/files/2026-05/9%20-RWANDA_MTG_and_Radar_Synergy_PDF.pdf)).
+- The Rwanda Standards Board's directory lists the Rwanda Meteorology Agency's quality management certificate as valid to 2028, with a scope that takes in daily to seasonal forecasts to the public ([source, 2025-09](https://www.rsb.gov.rw/certifications/directories/qms-certified-companies)).
 
 ### Burkina Faso: 4 Operating
 
@@ -37,25 +51,12 @@ The weather service used satellite data in forecasts and warnings in 2025; wheth
 - ANAM states that the PUMA 2025 and CLIMSA stations strengthen its forecasting capacity and that the higher-resolution satellite images raise the precision of its short- and medium-term forecasts ([source, 2025-08](https://meteoburkina.bf/news/lanam-poursuit-la-modernisation-de-ses-infrastructures-des-stations-de-derni%C3%A8re-g%C3%A9n%C3%A9ration-pour-mieux-servir-le-burkina-faso/)).
 - ANAM states that the 10-minute satellite data reception is decisive for tracking fast weather events and for issuing more responsive early alerts, and that the images help early detection of violent storms ([source, 2025-08](https://meteoburkina.bf/news/lanam-poursuit-la-modernisation-de-ses-infrastructures-des-stations-de-derni%C3%A8re-g%C3%A9n%C3%A9ration-pour-mieux-servir-le-burkina-faso/)).
 
-### Cote d'Ivoire: 4 Operating
-
-The weather service issued warnings from satellite nowcasts in 2024; ISO 9001 certification is not known.
-
-- Daouda Konaté, director of Côte d'Ivoire's national meteorology service, says Meteosat data enable forecasters to deliver the nowcasts that underpin its early warning platforms ([source, 2024](https://www.preventionweb.net/news/towards-early-warnings-all-africa)).
-- Konaté says an orange alert was issued when unprecedented rainfall was predicted in Abidjan in June 2024, on early warning platforms underpinned by Meteosat nowcasts ([source, 2024-06](https://www.preventionweb.net/news/towards-early-warnings-all-africa)).
-
 ### Egypt: 4 Operating
 
 The weather service used satellite data in forecasts and warnings in 2026; whether its ISO 9001 certificate covers public forecasts is not stated.
 
 - Egyptian Meteorological Authority forecasting director Mahmoud Shahin says third-generation satellites give images of the atmosphere about every two and a half minutes, which support forecasting and early warning by tracking clouds, fog and dust storms ([source, 2026-09-24](https://www.egyptke.com/293734)).
 - Shahin says the Authority has applied an early warning system since 2020 that combines observation, including satellites, with numerical models to deliver warnings to citizens and agencies ([source, 2026-09-24](https://www.egyptke.com/293734)).
-
-### Ethiopia: 4 Operating
-
-The national weather service issued warnings drawing on satellite data in 2026; ISO 9001 certification is not on record.
-
-- The Ethiopian Meteorological Institute's page carries a Rapidly Developing Thunderstorms convection warning product for nowcasting, produced with NWC-SAF software ([source, 2026-08-28](https://web.archive.org/web/20260916030843/https://www.ethiomet.gov.et/satellite-imagery/)).
 
 ### Libya: 4 Operating
 
@@ -84,13 +85,6 @@ The national weather service issued warnings drawing on satellite data in 2023; 
 
 - WMO says meteorological warnings based on satellite-aided forecasts were disseminated through community radio and volunteers, and ahead of Cyclone Freddy in 2023 ([source, 2023](https://wmo.int/site/science-action/weather-forecasts-and-early-warnings/mozambiques-life-saving-early-warning-systems)).
 
-### Rwanda: 4 Operating
-
-The weather service used satellite data in forecasts and warnings in 2026; whether its current ISO 9001 certificate covers public forecasts is not stated.
-
-- Meteo Rwanda's deck says it runs PUMA-2025 reception stations giving real-time processing and visualisation of MTG satellite data alongside its radar network ([source, 2026-05](https://www-cdn.eumetsat.int/files/2026-05/9%20-RWANDA_MTG_and_Radar_Synergy_PDF.pdf)).
-- Meteo Rwanda says its severe thunderstorm warning lead time rose from 15 minutes in 2021 to a projected 60 minutes in 2026, with a significant jump since MTG start, and describes impact-based flash flood and storm warnings ([source, 2026-05](https://www-cdn.eumetsat.int/files/2026-05/9%20-RWANDA_MTG_and_Radar_Synergy_PDF.pdf)).
-
 ### Senegal: 4 Operating
 
 The national weather service issued warnings drawing on satellite data in 2026; ISO 9001 certification is not on record.
@@ -118,6 +112,13 @@ The weather agency issued rain alerts from its own analysis of satellite images 
 The national weather service issued warnings drawing on satellite data in 2024; ISO 9001 certification is not on record.
 
 - The Institut National de la Meteorologie presented the role of EUMETSAT products in supporting Tunisia's flood and drought early warning systems ([source, 2024-09-16](https://www-cdn.eumetsat.int/files/2025-01/Report%20of%20the%2016th%20EUMETSAT%20User%20Forum%20in%20Africa%20-%20EN%20-%20FINAL_1.pdf)).
+
+### Zimbabwe: 4 Operating
+
+The weather service used satellite imagery in its forecasts and severe weather alerts in 2026; ISO 9001 certification is not known.
+
+- The Meteorological Services Department's newsletter says meteorologists in its forecast office blend satellite imagery, global models and local observations into daily forecasts ([source, 2026-05](https://www.weatherzw.org.zw/documents/884/MSD_Newsletter_May_2026.pdf)).
+- The same newsletter says the blend of satellite imagery, models and observations goes into the department's severe weather alerts, including flash flood warnings ([source, 2026-05](https://www.weatherzw.org.zw/documents/884/MSD_Newsletter_May_2026.pdf)).
 
 ### Algeria: 3 Established
 
@@ -189,6 +190,12 @@ The weather service issued satellite images with a thunderstorm update in 2026; 
 
 - The Eswatini Meteorological Service issued satellite images (EUMETView/EUMETSAT) with a lightning caution as thunderstorms developed over Lubombo and Shiselweni, as relayed by Climate and Environment News Network ([source, 2026-11-01](https://www.linkedin.com/posts/climate-and-environment-news-network_eswatini-weather-alert-afternoon-thunderstorms-activity-7522883153208750081-WtRj)).
 - The African Union Commission's ClimSA deck lists Eswatini among 41 of 49 member states with a PUMA station installed as at 12 May 2026; the station carries satellite imagery ([source, 2026-05-12](https://www-cdn.eumetsat.int/files/2026-05/7-%20Infrastructure%20and%20Capacity%20Building_AUC_PDF.pdf)).
+
+### Ethiopia: 3 Established
+
+The weather institute showed satellite products on its website in 2026; no source found says its warnings draw on satellite data.
+
+- The Ethiopian Meteorological Institute's satellite imagery page publishes Meteosat SEVIRI products including precipitation rate, dust RGB and a nowcasting product for rapidly developing thunderstorms ([source, 2026-08-28](https://web.archive.org/web/20260916030843/https://www.ethiomet.gov.et/satellite-imagery/)).
 
 ### Ghana: 3 Established
 
@@ -288,6 +295,12 @@ The weather service printed satellite rainfall estimates in its weekly outlook i
 
 - The South Sudan Meteorological Service's weekly outlook for 4-11 November 2026 shows satellite and gauge-estimated rainfall in its own bulletin ([source, 2026-11](https://meteosouthsudan.com.ss/documents/95/South_Sudan_Weekly_Outlook___04_-_11_November_2026.pdf)).
 
+### Sudan: 3 Established
+
+The weather authority used satellite rainfall estimates in a 2024 seasonal forecast; no source found says its warnings draw on them.
+
+- The Sudan Meteorological Authority says its seasonal rainfall forecast for June to September 2024 used satellite-derived rainfall estimates with gauge data ([source, 2024-06-03](https://meteosudan.sd/documents/28/SUNCOF1_statement_2024_English.docx.pdf)).
+
 ### Tanzania: 3 Established
 
 The weather service used satellite imagery in its forecasts in 2024 and 2025; warnings drawn from satellite data since October 2023 are not known.
@@ -333,6 +346,12 @@ A satellite receiving station was contracted for the weather service by May 2026
 
 - The African Union Commission's ClimSA deck lists Eritrea among eight member states still pending a PUMA station as at 12 May 2026, under a Tecnavia service contract for all 49 member states ([source, 2026-05-12](https://www-cdn.eumetsat.int/files/2026-05/7-%20Infrastructure%20and%20Capacity%20Building_AUC_PDF.pdf)).
 
+### Gabon: 2 Nascent
+
+A satellite receiving station was contracted for Gabon and still pending in May 2026; use in forecasts is not known.
+
+- The African Union Commission's ClimSA deck lists Gabon among eight member states still pending a PUMA station as at 12 May 2026, under a Tecnavia service contract for all 49 member states ([source, 2026-05-12](https://www-cdn.eumetsat.int/files/2026-05/7-%20Infrastructure%20and%20Capacity%20Building_AUC_PDF.pdf)).
+
 ### Gambia: 2 Nascent
 
 The national weather service was receiving or installing a satellite data stream in 2024; its use in forecasts is not on record.
@@ -363,21 +382,3 @@ The national weather service was receiving or installing a satellite data stream
 The national weather service was receiving a satellite data stream in 2026; its use in forecasts is not on record.
 
 - The Ministry of Water and Environment page says the National Meteorological Centre has a Synergie system receiving satellite imagery in twelve infra-red and visible channels, plus an MDD system receiving satellite data and NWP products ([source, 2026](https://mwe.go.ug/about/departments/meteorological-services/forecasting-services)).
-
-### Zimbabwe: 2 Nascent
-
-The national weather service was receiving a satellite data stream in 2026; its use in forecasts is not on record.
-
-- The Zimbabwe Meteorological Services Department's newsletter says the PUMA 2025 station for METEOSAT Third Generation was installed with reception confirmed satisfactory and the station 'fully operational and capable of receiving satellite data', with an EUMETCAST licence request submitted ([source, 2026-03](https://www.weatherzw.org.zw/documents/776/MSD_Newsletter_February_-_March_2026.pdf)).
-
-### Gabon: Unplaced
-
-Nothing found since 2023 names satellite data in the national weather service, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether the national weather service receives or uses satellite data.
-
-### Sudan: No evidence
-
-Nothing found names satellite data in the national weather service or says there is none, so no stage is set.
-
-Not established: Nothing found says whether the national weather service uses satellite data.

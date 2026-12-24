@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "2",
-      "stream": "underway",
-      "warnings": "",
+      "stage": "4",
+      "stream": "inservice",
+      "warnings": "issued",
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZWE-001",
-      "gaps": "No source found since November 2023 says the weather service uses satellite data in its forecasts.",
-      "note": "The PUMA 2025 station is fully operational and receiving data (March 2026). Nothing says forecasts use it yet.",
-      "as_at": "2026-12-04"
+      "stage_sources": "ZWE-003;ZWE-004",
+      "gaps": "No source found since October 2023 says the weather service holds ISO 9001 certification.",
+      "note": "The department's May 2026 newsletter says forecasters blend satellite imagery into daily forecasts and severe weather alerts, so 4. No certificate is reported.",
+      "as_at": "2026-12-24"
     }
   ]
 }

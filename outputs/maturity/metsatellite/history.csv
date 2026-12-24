@@ -187,3 +187,57 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-14,MAR,data.geospatial--meteorological-use-of-satellite-data,ruling,5,4,MAR-001;MAR-003;MAR-004,"ISO 9001 certification counts only where a source shows it covers public forecasts, warnings or climate services; no source states this certificate's scope."
 2026-12-14,RWA,data.geospatial--meteorological-use-of-satellite-data,ruling,5,4,RWA-004;RWA-005,"ISO 9001 certification counts only where a source shows it covers public forecasts, warnings or climate services; no source states this certificate's scope."
 2026-12-14,SYC,data.geospatial--meteorological-use-of-satellite-data,ruling,5,4,SYC-001;SYC-004,"ISO 9001 certification counts only where it covers public forecasts, warnings or climate services; the November 2026 audit keeps it for aeronautical services only."
+2026-12-24,AGO,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,AGO-002,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,BDI,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,BDI-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,BEN,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,BEN-002,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,BFA,data.geospatial--meteorological-use-of-satellite-data,ladder,4,4,BFA-002;BFA-003,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,BWA,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,BWA-002;BWA-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,CAF,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,CAF-003;CAF-002,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,CMR,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,CMR-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,COD,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,COD-003;COD-001;COD-002,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,COG,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,COG-002,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,COM,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,COM-004;COM-005,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,CPV,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,CPV-003,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,DJI,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,DJI-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,DZA,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,DZA-004,Held: under question 4 as rewritten 2026-12-24 the certificate on file does not count.
+2026-12-24,EGY,data.geospatial--meteorological-use-of-satellite-data,ladder,4,4,EGY-002;EGY-003,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,ERI,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,ERI-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,GHA,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,GHA-007;GHA-006,Held: under question 4 as rewritten 2026-12-24 the certificate on file does not count.
+2026-12-24,GIN,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,GIN-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,GMB,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,GMB-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,GNB,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,GNB-003;GNB-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,GNQ,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,GNQ-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,KEN,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,KEN-002;KEN-003,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,LBR,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,LBR-003;LBR-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,LBY,data.geospatial--meteorological-use-of-satellite-data,ladder,4,4,LBY-002,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,LSO,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,LSO-002,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,MAR,data.geospatial--meteorological-use-of-satellite-data,ladder,4,4,MAR-001;MAR-003;MAR-004,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,MDG,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,MDG-003;MDG-002,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,MLI,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,MLI-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,MOZ,data.geospatial--meteorological-use-of-satellite-data,ladder,4,4,MOZ-004,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,MRT,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,MRT-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,MUS,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,MUS-005,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,MWI,data.geospatial--meteorological-use-of-satellite-data,ladder,4,4,MWI-004;MWI-005,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,NAM,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,NAM-004;NAM-003,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,NER,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,NER-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,NGA,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,NGA-002;NGA-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,SEN,data.geospatial--meteorological-use-of-satellite-data,ladder,4,4,SEN-002,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,SLE,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,SLE-002;SLE-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,SOM,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,SOM-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,SSD,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,SSD-004,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,STP,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,STP-002;STP-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,SWZ,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,SWZ-002;SWZ-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,SYC,data.geospatial--meteorological-use-of-satellite-data,ladder,4,4,SYC-001;SYC-004,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,TCD,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,TCD-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,TGO,data.geospatial--meteorological-use-of-satellite-data,ladder,4,4,TGO-002;TGO-003;TGO-004;TGO-005,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,TUN,data.geospatial--meteorological-use-of-satellite-data,ladder,4,4,TUN-003,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,TZA,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,TZA-001;TZA-002,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,UGA,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,UGA-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,ZAF,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,ZAF-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,ZMB,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,ZMB-003;ZMB-001,Held under question 4 as rewritten 2026-12-24.
+2026-12-24,ETH,data.geospatial--meteorological-use-of-satellite-data,ladder,4,3,ETH-001,A thunderstorm product on the institute's site shows it uses satellite data; no source says it issues warnings from it.
+2026-12-24,CIV,data.geospatial--meteorological-use-of-satellite-data,review,4,5,CIV-002;CIV-003,A held bulletin of June 2026 says the certificate takes in all the activities of the weather company.
+2026-12-24,RWA,data.geospatial--meteorological-use-of-satellite-data,review,4,5,RWA-005;RWA-008,The standards board's directory shows a current certificate that covers public forecasts.
+2026-12-24,GAB,data.geospatial--meteorological-use-of-satellite-data,review,unplaced,2,GAB-002,"A receiving station contracted and pending in May 2026 counts, as it does for other states on the same list."
+2026-12-24,SDN,data.geospatial--meteorological-use-of-satellite-data,review,no evidence,3,SDN-002,A 2024 seasonal forecast by the weather authority used satellite rainfall estimates.
+2026-12-24,ZWE,data.geospatial--meteorological-use-of-satellite-data,review,2,4,ZWE-003;ZWE-004,A held May 2026 newsletter says the department's forecasts and severe weather alerts draw on satellite imagery.

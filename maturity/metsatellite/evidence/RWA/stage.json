@@ -1,18 +1,18 @@
 {
-  "iso3": "RWA",
-  "cells": [
-    {
-      "sub_indicator": "metsat",
-      "stage": "4",
-      "stream": "inservice",
-      "warnings": "issued",
-      "certified": "",
-      "cap": "",
-      "flags": "",
-      "stage_sources": "RWA-004;RWA-005",
-      "gaps": "Meteo Rwanda's 2026 deck says its operations are ISO 9001:2015 certified without stating the scope; the 2022 audit that covered all branches described a certificate valid to 2025.",
-      "note": "Meteo Rwanda says MTG data feed its impact-based warnings (May 2026). No current source shows its ISO 9001 certificate covers public forecasts or warnings, so not 5.",
-      "as_at": "2026-12-14"
-    }
-  ]
+ "iso3": "RWA",
+ "cells": [
+  {
+   "sub_indicator": "metsat",
+   "stage": "5",
+   "stream": "inservice",
+   "warnings": "issued",
+   "certified": "certified",
+   "cap": "",
+   "flags": "",
+   "stage_sources": "RWA-005;RWA-008",
+   "gaps": "",
+   "note": "The standards board's directory lists Meteo Rwanda's certificate as valid with public forecasts in scope, and MTG data feed its warnings, so 5.",
+   "as_at": "2026-12-24"
+  }
+ ]
 }

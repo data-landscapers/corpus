@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-ZWE,metsat,stream,coverage,inservice,2026-03,ZWE-001,ZWE-002=underway,
-ZWE,metsat,warnings,coverage,,,,,nothing found
+ZWE,metsat,stream,coverage,inservice,2026-05,ZWE-003,ZWE-001=underway;ZWE-002=underway,
+ZWE,metsat,warnings,coverage,issued,2026-05,ZWE-004,,
 ZWE,metsat,certified,coverage,,,,,nothing found

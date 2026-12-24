@@ -31,7 +31,7 @@ Asked in order. Each is answered with a date and a link.
 | 1 | Does the weather service receive satellite data? | A source from the last three years says the national meteorological service gets satellite data by any route: its own receiving station installed, contracted or being upgraded, a PUMA station the African Union Commission lists as installed or contracted for the country, EUMETCast, or satellite products taken from the internet |
 | 2 | Does it use it in forecasts? | A source from the last three years says the national meteorological service uses satellite data or products in its forecasts or nowcasting, or shows them on its own site or lists them among its operational tools |
 | 3 | Does it issue warnings from it? | A source from the last three years says the national meteorological service issues early warnings or impact-based forecasts that draw on satellite data |
-| 4 | Is the service ISO 9001-certified? | A source from the last three years says the national meteorological service holds ISO 9001 certification that covers its public forecasts, warnings or climate services |
+| 4 | Is the service ISO 9001-certified? | A source from the last three years says the national meteorological service holds ISO 9001 certification, and a source shows that certificate's scope takes in public forecasts, warnings, climate services or all the service's branches |
 
 ## 3. The ladders
 
@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Receiving | Yes to 1: by its own station or any other route |
 | 3 Used in forecasts | Yes to 2: the service is said to use the data in its forecasts |
 | 4 Warnings issued | Yes to 3 |
-| 5 Certified | Yes to 4 |
+| 5 Certified | Yes to 4: the certificate's stated scope takes in public forecasts, warnings, climate services or every branch; aviation only, or no stated scope, does not count |
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. `study.json` holds this as three aspects: `stream` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `warnings` (`issued`) for 3 and `certified` (`certified`) for 4.
 
@@ -55,6 +55,14 @@ Asked in order. Each is answered with a date and a link.
 - **Question 2 is use by the service, stated**: the service or a reviewer says satellite data or products go into its forecasts or nowcasts; a receiver it put into service is said to supply its forecasting; it shows satellite products on its own site or lists them among its operational tools; or it runs a forecasting tool built on satellite estimates, such as flash flood guidance. A station installed and receiving with nothing said of forecasts stays at 2, and so do a pilot, training, and a ministry tool being piloted.
 
 **Certification must cover public forecasts or warnings** *(Bill, 2026-12-14, message 226)*. A certificate for aeronautical services alone does not answer question 4, and nor does one whose scope no source states. Burkina Faso, Egypt, Morocco and Rwanda, scope unstated, fall 5→4; Seychelles falls 5→4, its November 2026 audit keeping certification for aeronautical services only.
+
+**A satellite warning product shown on the service's site is use (question 2), not a warning issued** (2026-12-24): question 3 needs an alert or forecast the service puts out.
+
+**Question 4, rewritten 2026-12-24** (five rulings under message 226 turned on scope). Read the certificate's scope from what a source states, never from the standard's name or the agency's role:
+
+- **Counts**: a scope naming public forecasts, warnings or climate services, or all the service's branches or departments.
+- **Does not count**: aeronautical or aviation services only; a certificate or renewal with no stated scope, including "meteorological assistance"; an audit, tender or order that names no scope; a certificate past the validity a source gives, with no later renewal; a plan to widen it.
+- **The `certified` column** holds `certified` only where the answer is yes.
 
 ## 4. The norm
 

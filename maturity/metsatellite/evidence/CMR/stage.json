@@ -12,7 +12,7 @@
       "stage_sources": "CMR-001",
       "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
       "note": "The service's own page offers EUMETSAT satellite nowcasting products with real-time visualisation (January 2026), and satellite products shown on its own site are in use (ladder rewritten 2026-12-04). Nothing says its warnings draw on them.",
-      "as_at": "2026-12-04"
+      "as_at": "2026-12-24"
     }
   ]
 }

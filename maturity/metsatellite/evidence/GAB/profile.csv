@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-GAB,metsat,stream,coverage,inservice,2009-10-27,GAB-001,,nothing dated since 2023-11-12
+GAB,metsat,stream,coverage,inservice,2009-10-27,GAB-001,GAB-002=underway,
 GAB,metsat,warnings,coverage,,,,,nothing found
 GAB,metsat,certified,coverage,,,,,nothing found

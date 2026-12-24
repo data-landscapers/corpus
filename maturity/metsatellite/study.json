@@ -62,9 +62,9 @@
     "The national meteorological service gets satellite data by any route: its own receiving station installed, contracted or being upgraded, a PUMA station listed for the country, EUMETCast or the internet.",
     "The national meteorological service is said to use satellite data or products in its forecasts or nowcasting, shows them on its own site or lists them among its operational tools.",
     "The national meteorological service issues early warnings or impact-based forecasts that draw on satellite data.",
-    "The national meteorological service holds ISO 9001 certification that a source shows covers its public forecasts, warnings or climate services; a certificate for aviation services alone does not count."
+    "The national meteorological service holds ISO 9001 certification, and a source shows its scope takes in public forecasts, warnings, climate services or all the service's branches; a certificate for aviation services alone, or with no stated scope, does not count."
    ],
-   "criteria_of": "ab9abb3f2f62"
+   "criteria_of": "85bc7e0d17c1"
   }
  ],
  "classes": [
@@ -115,8 +115,8 @@
   }
  ],
  "flags": [],
- "searched": "2026-12-04",
- "ladder_rewritten": "2026-12-04",
+ "searched": "2026-12-24",
+ "ladder_rewritten": "2026-12-24",
  "ladder": {
   "counter": "first",
   "sub": "metsat",
