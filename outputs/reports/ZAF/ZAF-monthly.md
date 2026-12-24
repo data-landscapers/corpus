@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: ZAF
-ledger_rows: 177
+ledger_rows: 178
 not_held: 14
-record: a9b0b6627890
+record: 4f4e187b313f
 ---
 
 # News, Nov – Dec 2026
@@ -336,6 +336,14 @@ Pick n Pay took its asap! online grocery platform offline after identifying atte
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Red light flashing for data as SA breaches top 3 000 in 2026](https://www.citizen.co.za/news/south-africa/red-light-flashing-for-data-as-sa-breaches-top-3-000-in-2026/)** — The Citizen, 23 December 2026
+
+Over 3,000 breach notifications in 2026, twice last year's; financial services 1,627; Land Bank, Standard Bank probed.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -467,6 +475,20 @@ President Ramaphosa appointed Lebogang Stroom to chair South Africa's Informatio
 **[Opt-out registry tweaks won’t delay direct marketing enforcement](https://www.itweb.co.za/article/opt-out-registry-tweaks-wont-delay-direct-marketing-enforcement/P3gQ2qGADrY7nRD1)** — ITWeb South Africa, 15 December 2026
 
 South Africa's National Consumer Commission has given direct marketers until the end of January 2027 to register on its opt-out registry. Enforcement still starts in April 2027, and consumer blocking in May 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Information Regulator investigations of Land Bank and Standard Bank</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Red light flashing for data as SA breaches top 3 000 in 2026](https://www.citizen.co.za/news/south-africa/red-light-flashing-for-data-as-sa-breaches-top-3-000-in-2026/)** — The Citizen, 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 

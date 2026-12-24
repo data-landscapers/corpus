@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-24
+period: 2026-11-01 to 2026-12-24
 place: TCD
-ledger_rows: 42
+ledger_rows: 43
 not_held: 23
-record: 00c9127f7f68
+record: f6f6953532b1
 ---
 
 # News, Nov – Dec 2026
@@ -283,6 +283,20 @@ Chad provisionally accepted its 559 km section of the Trans-Saharan fibre backbo
 **[Batha: fibre now links Ngoura, Ati and Oum-Hadjer](https://manara.td/batha-la-fibre-optique-relie-desormais-ngoura-ati-et-oum-hadjer/)** — manara.td, 14 December 2026
 
 Chad took administrative reception of a new fibre line in December 2026. The 405 km line links Ngoura, Ati and Oum-Hadjer in Batha province.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National connectivity drops (GeoCables measurement)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chad: internet down for 45 min](https://geocables.com/cable-news/chad-connectivity-drop-20261222)** — GeoCables, 22 December 2026
+
+Share of answering networks fell 75% from 16:15 UTC on 22 December; cause not given.
 
 </div>
 
