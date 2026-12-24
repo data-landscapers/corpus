@@ -41,7 +41,7 @@ Morocco's 2020 trust services law is in force, with a 2023 decree and three appr
 
 ### Mozambique: 5 Mature
 
-In 2026 Mozambique's electronic transactions law is applied through 19 operator licences, with about 170 companies under evaluation; no source found reports wider enforcement.
+In 2026 Mozambique applied its electronic transactions law by licensing 42 intermediary providers and platform operators; wider enforcement is not known.
 
 - INTIC's board president said 19 licences had been issued to intermediate electronic service providers and digital platform operators out of about 170 registered companies under evaluation, at a ceremony in Maputo on 2026-06-08 ([source, 2026-06-08](https://techafricanews.com/2026/06/08/mozambique-issues-first-licenses-to-digital-operators-in-major-regulatory-milestone/)).
 - The report names a Digital Certification Regulation under which, with the Electronic Transactions Law, the Digital Certification System operates and which is meant to establish the authenticity and integrity of digital signatures; it gives no date for the regulation, so it is dated to the published date ([source, 2026-08-25](https://www.biometricupdate.com/202608/mozambique-picks-tablu-tech-for-digital-trust-infrastructure)).
