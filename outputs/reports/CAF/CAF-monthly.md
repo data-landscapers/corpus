@@ -3,9 +3,9 @@ title: Central African Republic — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: CAF
-ledger_rows: 24
+ledger_rows: 25
 not_held: 5
-record: cac9be02d8dc
+record: c76d59c7ed49
 ---
 
 # News, Nov – Dec 2026
@@ -277,8 +277,26 @@ The Central African Republic's statistics institute is training its prefectural 
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
+<a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
+
+### AI
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Umuganda Sango speech-data collection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RCA AI Pioneers : collecte de données en sango pour l'inclusion numérique](https://www.linkedin.com/feed/update/urn:li:activity:7528074036770336769)** — RCA AI Pioneers, 16 November 2026
+
+Paid Sango voice and transcription contributions sought in CAR for a project run with Digital Umuganda.
+
+</div>
+
+</div>
 
 ### Innovation ecosystem
 

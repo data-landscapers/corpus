@@ -6,7 +6,7 @@ region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-26
 intersections_read: 6
-sources_cited: 197
+sources_cited: 198
 sections_written: 39
 not_established: 1
 acquire_lines: 27
@@ -265,7 +265,7 @@ Of the five citizen- or business-facing portals the 2025 index assesses — publ
 
 [In 2024 MSF installed an AI-assisted chest X-ray screening device at Batangafo hospital with the health authorities](https://www.msf.ch/nos-actualites/articles/republique-centrafricaine-lia-au-service-du-depistage-tuberculose). [In 2025 it detected 90 of the 203 tuberculosis cases found in the zone](https://www.msf.ch/nos-actualites/articles/republique-centrafricaine-lia-au-service-du-depistage-tuberculose). [An AI model built with the national tuberculosis programme mapped likely hotspots across Bangui on 100-metre grids](https://theunion.org/news/mapping-tb-with-ai-brings-new-hope-for-surveillance-in-low-resource-settings) (2025). [In August 2024 the Institut Pasteur de Bangui presented MEDICINE, a four-year project pairing AI diagnostic aids with rapid tests for childhood fever](https://www.afrique-sur7.fr/diagnostic-de-la-fievre-infantile-lintelligence-artificielle-descend-dans-larene-en-centrafrique).
 
-[In May 2026 MEYNG published SangoAI, a translation system for Sango built on a 581-entry verified lexicon](https://huggingface.co/blog/MEYNG/sangoai). [The same month SPJ Labs announced RCA Langues, an initiative to collect voice data in Sango and some thirty other languages for speech recognition and synthesis](https://fr.linkedin.com/posts/spjlabs_rcalangues-s%C3%A4ng%C3%B6langues-swmrca-activity-7462202836089724930-6rbd).
+[In May 2026 MEYNG published SangoAI, a translation system for Sango built on a 581-entry verified lexicon](https://huggingface.co/blog/MEYNG/sangoai). [The same month SPJ Labs announced RCA Langues, an initiative to collect voice data in Sango and some thirty other languages for speech recognition and synthesis](https://fr.linkedin.com/posts/spjlabs_rcalangues-s%C3%A4ng%C3%B6langues-swmrca-activity-7462202836089724930-6rbd). [In November 2026 RCA AI Pioneers called for paid contributors to record, transcribe and check Sango speech for a project with Digital Umuganda](https://www.linkedin.com/feed/update/urn:li:activity:7528074036770336769).
 
 ### ICT Industry
 <!-- tech.industry -->
