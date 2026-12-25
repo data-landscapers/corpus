@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: SEN
-ledger_rows: 119
+ledger_rows: 124
 not_held: 2
-record: b3beccbe0760
+record: ffdab64b36dc
 ---
 
 # News, Nov – Dec 2026
@@ -164,6 +164,22 @@ Senegal's Council of Ministers adopted a draft General Tax Code in December 2026
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Projet de loi n° 45/2026 portant Code général des impôts](https://www.vie-publique.sn/docs/22795320-a571-4761-85b9-4de6417418b1/projet-loi-45-2026-code-general-impots-senegal.pdf)** — République du Sénégal, 21 December 2026
+
+Draft tax code of 850 articles brings digital-economy taxation and digital service intermediaries into scope.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sénégal : réforme fiscale et digitalisation des impôts](https://www.financialafrik.com/2026/12/24/senegal-digitalisation-reforme-fiscale-transformation-economique/)** — Financial Afrik, 24 December 2026
+
+Senegal draft tax code, bill 45/2026 of 850 articles, due before the National Assembly on 28 December.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -282,6 +298,20 @@ The head of Senegal's space studies agency proposed a national geospatial AI pla
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Labour Code (2026) provisions on workers' personal data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattaques au Sénégal : vos données sont-elles à l’abri ?](https://lepetitjournal.com/dakar/cyberattaques-au-senegal-vos-donnees-sont-elles-labri-463356)** — Le Petit Journal Dakar, 22 December 2026
+
+Tax, ID and Treasury breaches; new cyber law, but 2008 data protection law still unreformed.
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -356,9 +386,9 @@ Ten African states are founding members of the World Artificial Intelligence Coo
 
 <div class="bulletin-item" markdown="1">
 
-**[Senegal strengthens role in global AI governance through WAICO](https://techreviewafrica.com/news/8957/senegal-strengthens-role-in-global-ai-governance-through-waico)** — Tech Review Africa, 22 December 2026
+**[WAICO : le Sénégal contribue activement à l’installation de l’Organisation mondiale de coopération en intelligence artificielle](https://www.mctn.sn/actualite/publication-1798022958?category_slug=actualit%C3%A9s)** — Ministère des Télécommunications et du Numérique, 22 December 2026
 
-The council of the World AI Cooperation Organisation adopted its founding rules in Shanghai on 19 December 2026. Senegal helped negotiate them and pressed for financial rules that reflect developing countries' circumstances.
+Ministry account: Dakar tabled drafting proposals; three founding texts adopted, Secretary-General elected.
 
 </div>
 
@@ -891,6 +921,14 @@ Senegal's coordination committee for the National Interoperability Platform met 
 **[Senegal targets integrated digital public services in 2027 with ID, civil registry reforms](https://www.biometricupdate.com/202612/senegal-targets-integrated-digital-public-services-in-2027-with-id-civil-registry-reforms)** — Biometric Update, 17 December 2026
 
 Senegal held a workshop on 16 and 17 December 2026. It set out to choose priority services for shared digital infrastructure in 2027. A pilot of the SenIN national digital ID, built on MOSIP, is due soon. The telecommunications ministry's secretary-general announced it.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[New Deal technologique : vers des services publics numériques à fort impact](https://www.mctn.sn/actualite/publication-1798031948?category_slug=actualit%C3%A9s)** — Ministère des Télécommunications et du Numérique, 23 December 2026
+
+Ministry account of DPI use-case workshop: e-Senegal portal, PINS, SENTRESOR; integration bootcamp due Q1 2027.
 
 </div>
 
@@ -1628,6 +1666,28 @@ A consortium of the Korea Productivity Center, Elice and KAIST won a Korean aid 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[코이카, 세네갈 AI 전환센터 만든다…서아프리카 '디지털 거점'](https://www.yna.co.kr/view/AKR20261222166100371)** — Yonhap News Agency, 23 December 2026
+
+KOICA sets USD 14.5m, 2026-2033 for Senegal AI centre; PMC contract of about KRW 6.73bn signed 27 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yodi Score AI credit scoring in the CIF cooperative finance network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innovations, conformité et gouvernance : la CIF couronne le champion régional du Hackathon d’innovations et adopte ses orientations 2027 à Lomé](https://croissanceafrique.com/innovations-conformite-et-gouvernance-la-cif-couronne-le-champion-regional-du-hackathon-dinnovations-et-adopte-ses-orientations-2027-a-lome/)** — Croissance Afrique, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
+
+Togo's AI credit-scoring engine Yodi Score wins 4m FCFA; pilot in Togo, Benin, Mali, then Burkina Faso, Senegal.
+
+</div>
+
 </div>
 
 ### ICT Industry
@@ -1798,6 +1858,34 @@ The Innova3 project, led by Proexca, held its launch meeting on 17 December 2026
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Medicare chronic-disease monitoring application</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Santé numérique : De nouvelles innovations pour faciliter la vie des patients](https://www.seneweb.com/en/news/Sante/sante-numerique-de-nouvelles-innovations-pour-faciliter-la-vie-des-patients_n_999007350.html)** — Seneweb, 24 December 2026
+
+Two apps by young Senegalese trainees target chronic-disease follow-up and pharmacy stock search; funding lacking.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PharmaConnect medicine-finder and pharmacy stock application</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Santé numérique : De nouvelles innovations pour faciliter la vie des patients](https://www.seneweb.com/en/news/Sante/sante-numerique-de-nouvelles-innovations-pour-faciliter-la-vie-des-patients_n_999007350.html)** — Seneweb, 24 December 2026
+
+Summarised under [Innovation ecosystem](#innovation-ecosystem).
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -1961,6 +2049,20 @@ Summarised under [Cybersecurity](#cybersecurity).
 **[Supporting women micro-entrepreneurs in LMICs to use mobile phones for business: 10 things we learned](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/supporting-women-micro-entrepreneurs-in-lmics-to-use-mobile-phones-for-business-10-things-we-learned/)** — GSMA, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 GSMA set out lessons in December 2026 from research in ten low and middle-income countries on women running very small businesses. In nine of them, women were less likely than men to use a mobile phone for business.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smartphone access and mobile-data affordability among young people in two secondary cities (DigiSen)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Everyone Connected, but Is Everyone Included?](https://actu.epfl.ch/news/everyone-connected-but-is-everyone-included/)** — EPFL, 23 December 2026
+
+DigiSen findings: near-universal youth smartphone access in two Senegalese cities, but mobile data hard to afford.
 
 </div>
 
