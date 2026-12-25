@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: MAR
-ledger_rows: 128
+ledger_rows: 137
 not_held: 11
-record: 3fe560a96257
+record: b459da9c2950
 ---
 
 # News, Nov – Dec 2026
@@ -900,6 +900,20 @@ Morocco's systemic risk committee says a framework for monitoring cyber risk to 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Bank Al-Maghrib and National Defence Administration cybersecurity agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[توقيع اتفاقية شراكة بين بنك المغرب وإدارة الدفاع الوطني](https://2m.ma/ar/news/%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9-%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%88%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-20261223)** — 2M.ma, 23 December 2026
+
+Agreement sets formal cyber-threat information sharing between the banking sector and national defence.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Shared "security dome" for national data and applications</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1372,6 +1386,28 @@ Morocco's Watiqa portal for civil-status documents was still down on 18 November
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">UN e-government index position</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital Morocco 2030 : Acquis et lacunes après deux années de mise en œuvre](https://medias24.com/chronique/digital-morocco-2030-acquis-et-lacunes-apres-deux-annees-de-mise-en-oeuvre/)** — Médias24, 23 November 2026
+
+A Médias24 columnist reviewed Morocco's Digital Morocco 2030 strategy two years after its adoption in September 2024. Digital export revenue of MAD 27.08 billion in 2025 exceeded the 2026 target of MAD 25 billion. 5G coverage reached 52.6% against a 25% target.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Administration électronique : le DG de l'ADD partage l'expérience marocaine avec les pays de la région arabe](https://2m.ma/fr/news/Administration-%C3%A9lectronique-le-DG-de-l-ADD-partage-l-exp%C3%A9rience-20261224)** — 2M.ma, 24 December 2026
+
+18 data-exchange use cases, 1,840 bodies on Chikaya, 760 open datasets, 54,000 trained.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">E-ROKHSATI driving-licence platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1616,6 +1652,34 @@ Some Casablanca lawyers have objected to a company running electronic voting in 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital mail office for administrations (Bureau d'ordre numérique)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Administration électronique : le DG de l'ADD partage l'expérience marocaine avec les pays de la région arabe](https://2m.ma/fr/news/Administration-%C3%A9lectronique-le-DG-de-l-ADD-partage-l-exp%C3%A9rience-20261224)** — 2M.ma, 24 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mawiidi appointments platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Administration électronique : le DG de l'ADD partage l'expérience marocaine avec les pays de la région arabe](https://2m.ma/fr/news/Administration-%C3%A9lectronique-le-DG-de-l-ADD-partage-l-exp%C3%A9rience-20261224)** — 2M.ma, 24 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1708,6 +1772,20 @@ Casablanca's council was due to vote on about Dh100 million for digital transfor
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fès-Meknès regional company for digital development and territorial intelligence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[فاس-مكناس .. إحداث شركة للتنمية الجهوية مخصصة للتنمية الرقمية والذكاء الترابي](https://2m.ma/ar/news/%D9%81%D8%A7%D8%B3-%D9%85%D9%83%D9%86%D8%A7%D8%B3-%D8%A5%D8%AD%D8%AF%D8%A7%D8%AB-%D8%B4%D8%B1%D9%83%D8%A9-%D9%84%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%87%D9%88%D9%8A%D8%A9-%D9%85%D8%AE%D8%B5%D8%B5%D8%A9-%D9%84%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-20261224)** — 2M.ma, 24 December 2026
+
+MAD 10m regional company for digitising public services, AI tools and territorial data.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -1795,6 +1873,14 @@ Ahmed Rahhou is Morocco's Minister of AI, Digital Transition and Administrative 
 **[لتحديث إدارته.. المغرب يراهن على إصدار أول نموذج لغوي وطني مفتوح المصدر](https://ar.telquel.ma/%d9%84%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a5%d8%af%d8%a7%d8%b1%d8%aa%d9%87-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%89-%d8%a5%d8%b5%d8%af%d8%a7%d8%b1-%d8%a3/)** — TelQuel Arabi, 6 December 2026
 
 Morocco's digital transition ministry plans to release the country's first national open-source language model in 2027, according to its draft budget presented to a parliamentary committee. The plan also includes a voice version of the Idarati administrative portal. Investment appropriations for 2027 are about MAD 1.079 billion.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الذكاء الاصطناعي.. إطلاق برنامج وطني لتأهيل المهن ومواكبة التحولات التكنولوجية في مختلف القطاعات](https://maroc.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%87%D9%86-%D9%88%D9%85%D9%88%D8%A7%D9%83%D8%A8%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA)** — Maroc.ma, 23 December 2026
+
+AI-augmented doctors, teachers, judges, officials; 5,000 trainers; Idarati assistant in testing.
 
 </div>
 
@@ -1892,6 +1978,28 @@ Morocco's social-support agency has tendered a WhatsApp chatbot for direct-aid b
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National programme for AI-augmented professions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[M. Ahmed Rahhou a exposé les principales actions dans les domaines des startups, de l'IA et de la digitalisation](https://www.mmsp.gov.ma/fr/actualites/m-ahmed-rahhou-expos%C3%A9-les-principales-actions-et-mesures-mises-en-%C5%93uvre-dans-les-domaines-de-l%E2%80%99accompagnement-des-startups-du-d%C3%A9veloppement-de-l%E2%80%99intelligence-artificielle-de-la-digitalisation-des-services-publics-et-des-entreprises)** — Ministère de la Transition numérique et de la Réforme de l'administration (Maroc), 22 December 2026
+
+Minister outlines 840-startup programme, 874 services on Idarati and AI training targets to councillors.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الذكاء الاصطناعي.. إطلاق برنامج وطني لتأهيل المهن ومواكبة التحولات التكنولوجية في مختلف القطاعات](https://maroc.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%87%D9%86-%D9%88%D9%85%D9%88%D8%A7%D9%83%D8%A8%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA)** — Maroc.ma, 23 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -1980,6 +2088,14 @@ Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[M. Ahmed Rahhou a exposé les principales actions dans les domaines des startups, de l'IA et de la digitalisation](https://www.mmsp.gov.ma/fr/actualites/m-ahmed-rahhou-expos%C3%A9-les-principales-actions-et-mesures-mises-en-%C5%93uvre-dans-les-domaines-de-l%E2%80%99accompagnement-des-startups-du-d%C3%A9veloppement-de-l%E2%80%99intelligence-artificielle-de-la-digitalisation-des-services-publics-et-des-entreprises)** — Ministère de la Transition numérique et de la Réforme de l'administration (Maroc), 22 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1996,11 +2112,43 @@ Morocco's digital transition ministry signed a partnership agreement with the Al
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Technopark network</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[M. Ahmed Rahhou a exposé les principales actions dans les domaines des startups, de l'IA et de la digitalisation](https://www.mmsp.gov.ma/fr/actualites/m-ahmed-rahhou-expos%C3%A9-les-principales-actions-et-mesures-mises-en-%C5%93uvre-dans-les-domaines-de-l%E2%80%99accompagnement-des-startups-du-d%C3%A9veloppement-de-l%E2%80%99intelligence-artificielle-de-la-digitalisation-des-services-publics-et-des-entreprises)** — Ministère de la Transition numérique et de la Réforme de l'administration (Maroc), 22 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 </nav>
+
+### Literacy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">People trained in digital inclusion by the Digital Development Agency</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Administration électronique : le DG de l'ADD partage l'expérience marocaine avec les pays de la région arabe](https://2m.ma/fr/news/Administration-%C3%A9lectronique-le-DG-de-l-ADD-partage-l-exp%C3%A9rience-20261224)** — 2M.ma, 24 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
 
 ### Training and skills
 
@@ -2111,6 +2259,28 @@ Al Akhawayn University launched a cybersecurity clinic initiative for Africa wit
 **[Cooperation fosters skills development](https://www.chinadaily.com.cn/a/202612/15/WS6b209026e4b03ebf851a23dc.html)** — China Daily, 15 December 2026
 
 Morocco's vocational training office OFPPT and Tianjin College of Commerce made their cross-border e-commerce Luban Workshop partnership open-ended in February 2026. China Daily reported this after a Moroccan delegation visited on 8 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National programme to train 5,000 AI trainers</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[M. Ahmed Rahhou a exposé les principales actions dans les domaines des startups, de l'IA et de la digitalisation](https://www.mmsp.gov.ma/fr/actualites/m-ahmed-rahhou-expos%C3%A9-les-principales-actions-et-mesures-mises-en-%C5%93uvre-dans-les-domaines-de-l%E2%80%99accompagnement-des-startups-du-d%C3%A9veloppement-de-l%E2%80%99intelligence-artificielle-de-la-digitalisation-des-services-publics-et-des-entreprises)** — Ministère de la Transition numérique et de la Réforme de l'administration (Maroc), 22 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الذكاء الاصطناعي.. إطلاق برنامج وطني لتأهيل المهن ومواكبة التحولات التكنولوجية في مختلف القطاعات](https://maroc.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%87%D9%86-%D9%88%D9%85%D9%88%D8%A7%D9%83%D8%A8%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA)** — Maroc.ma, 23 December 2026
+
+Summarised under [AI](#ai).
 
 </div>
 
@@ -2259,6 +2429,14 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Rabat: Coup d’envoi de la 3ème édition du Hackathon Open Data sous le signe de l’innovation à fort impact](https://maroc.ma/fr/actualites/rabat-coup-denvoi-de-la-3eme-edition-du-hackathon-open-data-sous-le-signe-de-linnovation-fort-impact)** — Maroc.ma, 21 December 2026
 
 Morocco's Digital Development Agency opened its third open data hackathon in Rabat on 21 December 2026. It reported more than 1,900 datasets from 51 public bodies on data.gov.ma.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Administration électronique : le DG de l'ADD partage l'expérience marocaine avec les pays de la région arabe](https://2m.ma/fr/news/Administration-%C3%A9lectronique-le-DG-de-l-ADD-partage-l-exp%C3%A9rience-20261224)** — 2M.ma, 24 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
