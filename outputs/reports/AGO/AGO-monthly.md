@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: AGO
-ledger_rows: 51
+ledger_rows: 53
 not_held: 6
-record: 4366d798ac92
+record: 2f3609f7b936
 ---
 
 # News, Nov – Dec 2026
@@ -231,6 +231,20 @@ Angola's draft 2027 budget cuts the broadband network allocation by 27 per cent.
 **[Conecta Angola: Governo projecta aumentar para 146 o número de sites activos até 2027](https://pti.ao/conecta-angola-governo-projecta-aumentar-para-146-o-numero-de-sites-activos-ate-2027/)** — Portal de T.I., 10 December 2026
 
 Angola plans to raise the number of active Conecta Angola satellite sites from 46 to 146 by 2027, according to a finance ministry report of October 2026. The sites would reach an estimated 795,760 people.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BCS East-West and East-South fibre corridors</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Think, Believe, Connect: Building an Africa Where “Geography No Longer Determines Connectivity”](https://www.telecomreviewafrica.com/articles/exclusive-interviews/29628-think-believe-connect-building-an-africa-where-geography-no-longer-determines-connectivity/)** — Africa Telecom Review, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+BCS says it plans 3,000 km more fibre in DRC in 2027 as it builds east-west corridors.
 
 </div>
 
@@ -495,6 +509,20 @@ Angola's central bank has warned the public against 32 lending apps and platform
 **[Angola assina empréstimo de 273,8 milhões USD do BAD para governação económica e agricultura](https://www.novojornal.co.ao/economia/detalhe/angola-assina-emprestimo-de-2738-milhoes-usd-do-bad-para-governacao-economica-e-agricultura-76807.html)** — Novo Jornal, 21 December 2026
 
 Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Beneficial ownership register</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola cria Central de Registo do Beneficiário Efectivo e reforça controlo das empresas](https://www.fetrans.ao/artigo/governo-avanca-com-registo-dos-verdadeiros-donos-das-empresas-e-aperta-exigencias-ao-sector-empresarial)** — Fetrans, 24 December 2026
+
+Council of Ministers approved rules 22 Dec; existing firms face a 15 Feb 2027 registration deadline.
 
 </div>
 

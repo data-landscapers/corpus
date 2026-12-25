@@ -1,11 +1,11 @@
 ---
 title: Burundi — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: BDI
-ledger_rows: 26
+ledger_rows: 27
 not_held: 6
-record: 63823b7e483c
+record: 5faa150c8ee5
 ---
 
 # News, Nov – Dec 2026
@@ -327,6 +327,20 @@ A Burundi central bank spokesperson gave figures on the BurundiPay instant-payme
 **[Burundi : Le nouveau Système Intégré de Gestion des Finances publiques installé](https://www.digitalbusiness.africa/burundi-le-nouveau-systeme-integre-de-gestion-des-finances-publiques-installe/)** — Digital Business Africa, 18 November 2026
 
 Summarised under [Technical Capacity](#technical-capacity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National public health observatory (ONSP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BURUNDI : L’INSP mise sur des données sanitaires fiables pour améliorer la prise de décision en santé.](https://open.enabel.be/en/news/burundi-l-insp-mise-sur-des-donnees-sanitaires-fiables-pour-ameliorer-la-prise-de-decision-en-sante)** — Enabel, 24 December 2026
+
+About twenty health ministry staff updated national health observatory data in Gitega, 7-11 December.
 
 </div>
 

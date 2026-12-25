@@ -1,11 +1,11 @@
 ---
 title: Botswana — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: BWA
-ledger_rows: 45
+ledger_rows: 47
 not_held: 5
-record: 9fc644491fa7
+record: 83cb09b428cf
 ---
 
 # News, Nov – Dec 2026
@@ -325,6 +325,42 @@ Seriteq Business Solutions of Botswana has signed an agreement with Namibia's De
 **[Connecting Every Community: Bridging Botswana’s Digital Divide](https://www.thegazette.news/business-2/connecting-every-community-bridging-botswanas-digital-divide/)** — Botswana Gazette, 16 December 2026
 
 In an opinion piece, the head of BoFiNet says 227 of Botswana's 503 towns and villages are on the national backbone. The fibre footprint is now nearly 14,000 km.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guidelines for Sharing of Communications Infrastructure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guidelines for Sharing of Communications Infrastructure in Botswana (December 2026)](https://www.bocra.org.bw/sites/default/files/sites/default/files/documents/GUIDELINES%20FOR%20SHARING%20OF%20COMMUNICATIONS%20INFRASTRUCTURE%20IN%20BOTSWANA%202026.pdf)** — Botswana Communications Regulatory Authority, 22 December 2026
+
+Active network sharing added; in force 1 January 2027, existing deals have until 30 June 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Botswana Overhauls Network-Sharing Rules to Open Telecom Market to More Competition](https://www.ecofinagency.com/news-digital/2312-62084-botswana-overhauls-network-sharing-rules-to-open-telecom-market-to-more-competition)** — Ecofin Agency, 23 December 2026
+
+Cost-based reference offers, 30-day decisions; Orange 43%, Mascom 41%, BTC 16% mobile share (March 2026).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile telephony subscriptions</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Botswana Overhauls Network-Sharing Rules to Open Telecom Market to More Competition](https://www.ecofinagency.com/news-digital/2312-62084-botswana-overhauls-network-sharing-rules-to-open-telecom-market-to-more-competition)** — Ecofin Agency, 23 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
