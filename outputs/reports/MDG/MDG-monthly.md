@@ -3,9 +3,9 @@ title: Madagascar — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: MDG
-ledger_rows: 50
+ledger_rows: 51
 not_held: 4
-record: c7cfc42d5919
+record: 26a43412058a
 ---
 
 # News, Nov – Dec 2026
@@ -406,6 +406,14 @@ Madagascar's electoral commission suspended access to its website as a precautio
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Processus électoral-CENI : Plus de 10 millions d’électeurs inscrits](https://midi-madagasikara.mg/plus-de-10-millions-delecteurs-inscrits/)** — Midi Madagasikara, 24 December 2026
+
+10,036,156 voters on the rebuilt roll; online sign-up hit by cyberattacks; final list due 25 April 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -520,6 +528,14 @@ Madagascar's tax directorate postponed all deadlines due on 15 December 2026. It
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Fiscalité : La plateforme e-Hetra rétablie, échéances reportées au 30 décembre](https://midi-madagasikara.mg/la-plateforme-e-hetra-retablie-echeances-reportees-au-30-decembre/)** — Midi Madagasikara, 24 December 2026
+
+Online filing and payment back after outage; deadline of 30 December 2026 with no late penalties.
+
+</div>
+
 </div>
 
 ### Registries
@@ -555,6 +571,20 @@ Summarised under [Registries](#registries).
 **[IDENTITÉ - L’état civil numérique face au défi de la coordination](https://www.lexpress.mg/2026/11/identite-letat-civil-numerique-face-au.html)** — L'Express de Madagascar, 30 November 2026
 
 Madagascar's civil-registration and identity centre (CNECI) and data-protection commission (CMIL) began mapping digital civil-registration initiatives on 27 November 2026. The OIF supports the work, which runs to March 2027. It covers initiatives that are not coordinated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electoral roll reconstitution</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Processus électoral-CENI : Plus de 10 millions d’électeurs inscrits](https://midi-madagasikara.mg/plus-de-10-millions-delecteurs-inscrits/)** — Midi Madagasikara, 24 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
 
 </div>
 
@@ -609,6 +639,14 @@ Madagascar's Ministry of Higher Education and Scientific Research has put its e-
 **[E-COURRIER eto amin’ny MESUPRES : Mitohy ny fampiofanana](https://www.mesupres.gov.mg/actualites/detail/659)** — Ministère de l'Enseignement Supérieur et de la Recherche Scientifique (MESUPRES), 18 December 2026
 
 Madagascar's higher-education ministry trained university staff on its e-Courrier document platform from 11 to 18 December 2026. Anosy University is next.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Oniversiten’Anôsy : Mitohy ny fampahafantarana sy fampiofanana momba ny sehatra e-Courrier](https://mesupres.gov.mg/actualites/detail/662)** — MESUPRES (Ministry of Higher Education and Scientific Research, Madagascar), 22 December 2026
+
+Anosy University staff trained on the ministry's e-Courrier document platform, completed 22 December.
 
 </div>
 
