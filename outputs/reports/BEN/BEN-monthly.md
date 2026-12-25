@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: BEN
-ledger_rows: 85
+ledger_rows: 88
 not_held: 4
-record: 2d543afa7cee
+record: 4f490fd50695
 ---
 
 # News, Nov – Dec 2026
@@ -459,6 +459,20 @@ UNICEF Benin and the MTN Benin Foundation signed a two-year framework agreement 
 **[TERRA BÉNIN et PPMEC II pour accélérer la sécurisation foncière](https://fraternite.bj/terra-benin-et-ppmec-ii-pour-accelerer-la-securisation-fonciere/)** — Fraternite, 7 November 2026
 
 Benin's land agency ANDF launched the TERRA BÉNIN and PPMEC II programmes in Cotonou on 6 November 2026, Fraternité reported. They extend the national cadastre, which holds 643,993 registered parcels in 12 communes. TERRA BÉNIN's first phase (2025-2030) has USD 100 million from the World Bank and targets 1.5 million parcels in 14 communes. PPMEC II (2026-2031) has EUR 20 million from the Netherlands. It covers six more communes and the e-Foncier Bénin platform.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Netherlands grant for the ePME small-business platform (ADPME)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Support for "Agence de Developpement des Petites et Moyennes Entreprises du Benin" to setting up online Platform for Small and Medium Entreprises](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-7-PPR-250002225)** — Ministry of Foreign Affairs of the Netherlands, 17 December 2026
+
+EUR 778,132 Dutch grant to Benin's ADPME for the ePME online one-stop shop for small firms, committed 2026-12-17.
 
 </div>
 
@@ -1148,6 +1162,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yodi Score AI credit scoring in the CIF cooperative finance network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innovations, conformité et gouvernance : la CIF couronne le champion régional du Hackathon d’innovations et adopte ses orientations 2027 à Lomé](https://croissanceafrique.com/innovations-conformite-et-gouvernance-la-cif-couronne-le-champion-regional-du-hackathon-dinnovations-et-adopte-ses-orientations-2027-a-lome/)** — Croissance Afrique, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+Togo's AI credit-scoring engine Yodi Score wins 4m FCFA; pilot in Togo, Benin, Mali, then Burkina Faso, Senegal.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -1489,6 +1517,20 @@ Summarised under [Open data](#open-data).
 **[Image satellitaire](https://www.meteobenin.bj/image-satellitaire/)** — Météo-Bénin, 4 December 2026
 
 Météo-Bénin's satellite imagery page presents Meteosat products covering cloud and land colour, active fires and rainfall estimates. It explains how the products are derived and what they can be used for.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Météo-Bénin online weather alerts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Alertes météorologiques](https://www.meteobenin.bj/alertes-meteorologiques/)** — METEO-BENIN, 16 December 2026
+
+Météo-Bénin's public page lists expired fog and rainstorm alerts from December 2026.
 
 </div>
 
