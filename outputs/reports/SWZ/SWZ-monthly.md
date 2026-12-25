@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: SWZ
 ledger_rows: 41
 not_held: 2
-record: 1122e1131d80
+record: 1b0c6f7a1b64
 ---
 
 # News, Nov – Dec 2026
@@ -166,7 +166,7 @@ UNICEF said children from seven Southern African countries presented recommendat
 
 **[ISO - ESWASA - Eswatini Standards Authority](https://www.iso.org/member/304927.html)** — International Organization for Standardization, 9 November 2026
 
-The ISO membership page, on file under 9 November 2026, lists the Eswatini Standards Authority as a correspondent member of ISO. It describes a body that opened on 2 April 2007, has sixteen staff and is governed by a ten-member Council. Its technical department holds an information centre, a standards development unit and a testing unit.
+The ISO membership page, on file under 9 November 2026, lists the Eswatini Standards Authority as a member body of ISO, participating in two technical committees and observing 15. It describes a body that opened on 2 April 2007, has sixteen staff and is governed by a ten-member Council. Its technical department holds an information centre, a standards development unit and a testing unit.
 
 </div>
 
@@ -326,7 +326,7 @@ Eswatini's government switched off 16 systems hosted at the Royal Science and Te
 
 **[NO DATA COMPROMISED IN RSTP CYBERATTACK – SAVANNAH](https://eswatinipositivenews.online/no-data-compromised-in-rstp-cyberattack-savannah/)** — Eswatini Positive News, 1 December 2026
 
-Eswatini's ICT minister told the Senate on 30 November 2026 that no data was compromised in the recent cyberattack on the Royal Science and Technology Park data centre. He said government is procuring a replacement for its ageing system. He cited budget limits.
+Eswatini's ICT minister told the Senate on 30 November 2026 that no data was compromised in the recent cyberattack on the Royal Science and Technology Park data centre. She said government is procuring a replacement for its ageing system. She cited budget limits.
 
 </div>
 
