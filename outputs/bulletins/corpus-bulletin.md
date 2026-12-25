@@ -886,7 +886,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[Registre social unique : Les autorités locales de Ngazidja sensibilisées](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/registre-social-unique-les-autorit%C3%A9s-locales-de-ngazidja-sensibilis%C3%A9es-.html)** — La Gazette des Comores, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
 
-Comoros has opened a digital enrolment phase for its single social registry, aiming for 100,000 households. More than 80,000 are already registered. Local authorities on Ngazidja were consulted on 23 December 2026. <span class="bulletin-item__also">*Also under [Access to services](#access-to-services).*</span>
+Comoros has opened a digital enrolment phase for its single social registry, aiming for 100,000 households. More than 80,000 are already registered. Local authorities on Ngazidja were briefed on it on 23 December 2026. <span class="bulletin-item__also">*Also under [Access to services](#access-to-services).*</span>
 
 </div>
 
