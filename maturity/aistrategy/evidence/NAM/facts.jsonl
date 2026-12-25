@@ -22,3 +22,5 @@
 {"n": 75, "slug": "2026-12-07-nam-africas-health-data-africas-rules-cphia", "facts": [], "systems": [], "note": "Opinion recommends a public register of health and AI tools; states nothing on a national AI strategy."}
 {"n": 76, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "No fact: nothing in the document states a national AI strategy standing.", "claims": {"unegov-8c0f92a339": "nothing: a digital strategy, not an AI strategy; AI named in it does not count"}}
 {"n": 80, "slug": "2026-12-18-xaf-orf-ai-diffusion-india-africa", "facts": [], "systems": [], "note": "No national AI strategy stated for Namibia."}
+{"n": 83, "slug": "2026-10-01-nam-okalai-ai-first-of-their-kind-models-for-the-long-tail", "facts": [], "systems": [], "note": "No government AI strategy is mentioned."}
+{"n": 84, "slug": "2026-01-01-nam-unam-hpc-high-performance-computing-at-the-university-of-namibia", "facts": [], "systems": [], "note": "No government AI strategy stated."}
