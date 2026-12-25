@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: BFA
-ledger_rows: 55
+ledger_rows: 57
 not_held: 6
-record: e7e67a75b37a
+record: 145415ab22a4
 ---
 
 # News, Nov – Dec 2026
@@ -55,6 +55,20 @@ record: e7e67a75b37a
 **[Burkina Faso : Compte rendu du Conseil des ministres du jeudi 17 décembre 2026](https://lefaso.net/Burkina-Faso-Compte-rendu-du-conseil-des-ministres-du-jeudi-17-decembre-2026)** — leFaso.net, 17 December 2026
 
 Burkina Faso's Council of Ministers adopted five postal-sector decrees on 17 December 2026. They cover licensing, fees, dead mail, universal service standards and compensation, and provide for licences to be issued through a paperless procedure.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Draft law on digital-platform and social-media content</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : Un avant-projet de loi pour encadrer les contenus des réseaux sociaux à l’examen](https://netafrique.net/burkina-faso-un-avant-projet-de-loi-pour-encadrer-les-contenus-des-reseaux-sociaux-a-lexamen/)** — NetAfrique, 24 December 2026
+
+Draft bill on platform and user duties, illicit content and child protection under technical review 23 December.
 
 </div>
 
@@ -819,6 +833,20 @@ Burkina Faso announced on 14 December 2026 a task force of 40 experts. It is to 
 **[Burkina: 40 experts mobilisés pour concevoir une intelligence artificielle nationale](https://www.wakatsera.com/burkina-40-experts-mobilises-pour-concevoir-une-intelligence-artificielle-nationale/)** — Wakat Séra, 16 December 2026
 
 A second account of Burkina Faso's AI task force says the 40 experts work in five teams on a national language model. The work is steered through the innovation and technology-watch secretariat.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yodi Score AI credit scoring in the CIF cooperative finance network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innovations, conformité et gouvernance : la CIF couronne le champion régional du Hackathon d’innovations et adopte ses orientations 2027 à Lomé](https://croissanceafrique.com/innovations-conformite-et-gouvernance-la-cif-couronne-le-champion-regional-du-hackathon-dinnovations-et-adopte-ses-orientations-2027-a-lome/)** — Croissance Afrique, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+Togo's AI credit-scoring engine Yodi Score wins 4m FCFA; pilot in Togo, Benin, Mali, then Burkina Faso, Senegal.
 
 </div>
 
