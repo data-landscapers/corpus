@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: MUS
 ledger_rows: 62
 not_held: 6
-record: 901bc1e0ebad
+record: 6a73989a18e9
 ---
 
 # News, Nov – Dec 2026
@@ -616,7 +616,7 @@ Mauritius is setting up an advisory task force on cyber threats to critical infr
 
 **[Strengthening Preparedness and Response Against Cyber Threats](https://gis.govmu.org/gis/?page_id=4022&id=3442)** — Government Information Service (Mauritius), 23 December 2026
 
-National Cybersecurity Committee asks sector regulators to issue or reinforce cybersecurity guidelines.
+Mauritius's National Cybersecurity Committee and CERT-MU have urged organisations and the public to stay alert to cyber threats. They also asked sector regulators to issue or reinforce cybersecurity guidelines.
 
 </div>
 

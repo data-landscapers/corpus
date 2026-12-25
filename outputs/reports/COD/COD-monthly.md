@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: COD
 ledger_rows: 75
 not_held: 5
-record: bcbd1b5a5322
+record: 3b2d7cf5fb19
 ---
 
 # News, Nov – Dec 2026
@@ -150,7 +150,7 @@ A presidential ordinance read on 4 December 2026 named the board of ARPTIC, whic
 
 **[RDC : la Cour constitutionnelle tranche sur la gestion institutionnelle d’une autorité de régulation](https://acp.cd/nation/rdc-la-cour-constitutionnelle-tranche-sur-la-gestion-institutionnelle-dune-autorite-de-regulation/)** — Agence congolaise de presse, 23 December 2026
 
-R.Const.2769: president holds security and cybersecurity side of ARPTIC; government holds management and policy.
+DR Congo's Constitutional Court ruled on the telecoms regulator ARPTIC on 23 December 2026. The President holds authority over security matters, including cybersecurity. The government handles management, supervision, sector policy and proposed appointments.
 
 </div>
 
@@ -434,7 +434,7 @@ Residents of Bunia, in the Democratic Republic of the Congo, have faced serious 
 
 **[Think, Believe, Connect: Building an Africa Where “Geography No Longer Determines Connectivity”](https://www.telecomreviewafrica.com/articles/exclusive-interviews/29628-think-believe-connect-building-an-africa-where-geography-no-longer-determines-connectivity/)** — Africa Telecom Review, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-BCS says it plans 3,000 km more fibre in DRC in 2027 as it builds east-west corridors.
+BCS says it will open East-West and East-South fibre corridors in early 2027. Its founder reports about 4,700 km of fibre in DR Congo, with 3,000 km more planned in 2027.
 
 </div>
 
@@ -954,7 +954,7 @@ DR Congo's non-tax revenue agency reported provisional 2026 collections of CDF 5
 
 **[RD Congo : un dispositif technologique innovant pour mieux gérer les flux des jeux de hasard](https://www.linfodrome.com/societe/129197-rd-congo-un-dispositif-technologique-innovant-pour-mieux-gerer-les-flux-des-jeux-de-hasard)** — L'Infodrome, 24 December 2026
 
-PPP worth over USD 7.7m (reported Dec 2026) to design, finance and run a central gambling transaction platform.
+DR Congo's finance ministry has agreed a public-private partnership with PAYMETRUST for a platform tracking gambling money flows. The deal is valued at more than US$7.7 million. No signature date was given.
 
 </div>
 
@@ -1078,7 +1078,7 @@ The Democratic Republic of the Congo's Planning Ministry received IT equipment f
 
 **[RDC : le lancement officiel du fil d’actualités de l’ACP annoncé au 30 décembre](https://acp.cd/nation/rdc-le-lancement-officiel-du-fil-dactualites-de-lacp-annonce-au-30-decembre/)** — Agence congolaise de presse, 23 December 2026
 
-State news agency moves production and dispatch to digital from 30 Dec 2026 after four-year trial.
+DR Congo's state news agency ACP will launch its digital newswire on 30 December 2026. It says the government has supplied the equipment needed to move fully to digital working.
 
 </div>
 
@@ -1354,7 +1354,7 @@ A National Network of Women for Digital Inclusion was launched in Kinshasa in De
 
 **[RDC : 3 000 sites de connectivité rurale visés d’ici 2030, annonce Judith Suminwa](https://www.radiookapi.net/2026/12/23/actualite/societe/rdc-3-000-sites-de-connectivite-rurale-vises-dici-2030-annonce-judith)** — Radio Okapi, 23 December 2026
 
-First of 40 pilot sites opened 22 Dec 2026; several hundred more due from 2027; 100 community digital centres by 2030.
+DR Congo's universal service fund opened its first rural connectivity site at Nkamba on 22 December 2026. The Prime Minister set a target of 3,000 sites and 100 community digital centres by 2030.
 
 </div>
 

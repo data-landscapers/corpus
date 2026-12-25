@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: CAF
 ledger_rows: 24
 not_held: 5
-record: 222a2a5a9ac2
+record: cac9be02d8dc
 ---
 
 # News, Nov – Dec 2026
@@ -66,7 +66,7 @@ Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African
 
 **[Inclusion numérique : la Centrafrique mise sur des centres numériques communautaires](https://www.agenceecofin.com/actualites-numerique/2412-144683-inclusion-numerique-la-centrafrique-mise-sur-des-centres-numeriques-communautaires)** — Agence Ecofin, 24 December 2026
 
-President announces community digital centres from 2027; CAR CARDIP component put at $14.5m.
+President Touadéra announced on 22 December 2026 that the Central African Republic plans community digital centres from 2027. They fall under a World Bank-backed regional programme. The national component, put at US$14.5 million, also extends fibre.
 
 </div>
 
@@ -268,7 +268,7 @@ Summarised under [MoUs and other agreements](#mous-and-other-agreements).
 
 **[ICASEES : atelier de renforcement des capacités des Chefs de Service préfectoraux en outil de collecte et de traitement des données](https://icasees.org/actualites/toutes-les-actualites/455-icasees-atelier-chefs-service-prefectoraux-collecte-traitement-donnees)** — ICASEES, 23 December 2026
 
-UNDP-funded KoboToolbox training for prefectural statistics chiefs, 22-26 December 2026.
+The Central African Republic's statistics institute is training its prefectural statistics chiefs in data collection and processing tools. The five-day workshop runs from 22 to 26 December 2026. UNDP funds it.
 
 </div>
 
@@ -426,7 +426,7 @@ The Central African Republic's statistics institute began ten days of training o
 
 **[ICASEES : appel à candidature, devenez Administrateur de Données Sectorielles (ADS)](https://icasees.org/actualites/toutes-les-actualites/456-icasees-appel-candidature-administrateur-donnees-sectorielles-ads)** — ICASEES, 24 December 2026
 
-Six-month certified course in statistics and AI for ministry data officers; registration opens 18 January 2027.
+The Central African Republic's statistics institute is creating a data administrator role for ministries and public offices. The first group will train for six months in statistics and AI. Registration opens on 18 January 2027.
 
 </div>
 

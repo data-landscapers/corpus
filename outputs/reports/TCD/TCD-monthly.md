@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: TCD
 ledger_rows: 44
 not_held: 23
-record: 8ff822b9d498
+record: 3d1729a3c7f7
 ---
 
 # News, Nov – Dec 2026
@@ -180,7 +180,7 @@ Fondation Hirondelle and the European Union gave computer and mobile reporting e
 
 **[Tchad : une journée de réflexion pour lutter contre la désinformation](https://tchadinfos.com/2026/12/23/tchad-une-journee-de-reflexion-pour-lutter-contre-la-desinformation/)** — Tchadinfos, 23 December 2026
 
-Recommendations include a fact-checker in every newsroom and a public journalism school.
+Chad's communication ministry held a day on disinformation on 22 December 2026, with French embassy funding. Workshops covered response, online moderation and artificial intelligence. Participants recommended a fact-checker in every newsroom and a public journalism school.
 
 </div>
 

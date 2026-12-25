@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: MOZ
 ledger_rows: 90
 not_held: 13
-record: 13a689b047d4
+record: 6dd90fefa902
 ---
 
 # News, Nov – Dec 2026
@@ -812,7 +812,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Propostas para reforçar a comunicação sobre Segurança Cibernética em Moçambique](https://intic.gov.mz/propostas-para-reforcar-a-comunicacao-sobre-seguranca-cibernetica-em-mocambique/)** — INTIC, 23 December 2026
 
-Mapiko diagnostic urges public awareness, journalist training and investment ahead of an INTIC advocacy strategy.
+Mozambique's ICT institute INTIC has reviewed a diagnostic for a cybersecurity and data protection communication strategy. The report stresses public awareness and education on data protection.
 
 </div>
 
@@ -1632,7 +1632,7 @@ Mozambique has approved AML CONNECT, a national system for statistics on money l
 
 **[Moçambique e Estados Unidos negoceiam reforço da cooperação nas comunicações e transformação digital](https://forbesafricalusofona.com/mocambique-e-estados-unidos-negoceiam-reforco-da-cooperacao-nas-comunicacoes-e-transformacao-digital/)** — Forbes África Lusófona, 23 December 2026
 
-Muchanga and US official Frank Garcia discuss connectivity, cybersecurity and digital investment; no sum stated.
+Mozambique and the United States discussed closer cooperation on connectivity, digital government and cybersecurity. The meeting took place in Maputo on 14 December 2026. No financing was stated.
 
 </div>
 

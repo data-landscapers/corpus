@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: BDI
 ledger_rows: 27
 not_held: 6
-record: 5faa150c8ee5
+record: 8e81f7b3c33d
 ---
 
 # News, Nov – Dec 2026
@@ -340,7 +340,7 @@ Summarised under [Technical Capacity](#technical-capacity).
 
 **[BURUNDI : L’INSP mise sur des données sanitaires fiables pour améliorer la prise de décision en santé.](https://open.enabel.be/en/news/burundi-l-insp-mise-sur-des-donnees-sanitaires-fiables-pour-ameliorer-la-prise-de-decision-en-sante)** — Enabel, 24 December 2026
 
-About twenty health ministry staff updated national health observatory data in Gitega, 7-11 December.
+About twenty health ministry staff met in Gitega from 7 to 11 December 2026 to update Burundi's public health observatory data. The EU funds the support project, which Enabel runs.
 
 </div>
 

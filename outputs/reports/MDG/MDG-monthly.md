@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: MDG
 ledger_rows: 50
 not_held: 4
-record: a57fcc88227b
+record: c7cfc42d5919
 ---
 
 # News, Nov – Dec 2026
@@ -304,7 +304,7 @@ A World Bank appraisal review printed on 17 December 2026 covers extra financing
 
 **[Fanolorana fitaovana Starlink ho an’ireo Oniversite 19 manerana ny Nosy](https://www.mesupres.gov.mg/actualites/detail/663)** — Ministère de l’Enseignement Supérieur et de la Recherche Scientifique (MESUPRES), 23 December 2026
 
-Digital ministry hands kits for public universities at Vakinankaratra.
+Madagascar's digital ministry handed over Starlink equipment for the country's universities on 23 December 2026. It is meant to widen internet access for teaching, research and administration.
 
 </div>
 
@@ -692,7 +692,7 @@ Madagascar's customs service inaugurated a mobile export scanner at Toamasina po
 
 **[ÉDUCATION – Les procédures de demande, ainsi que le suivi et le retrait des diplômes de l’enseignement technique passent au numérique](https://www.2424.mg/education-les-procedures-de-demande-ainsi-que-le-suivi-et-le-retrait-des-diplomes-de-lenseignement-technique-passent-au-numerique)** — 2424.mg, 24 December 2026
 
-diplome-technique.mg takes 2026 requests; rejection notices, tracking, optional home delivery.
+Madagascar's technical education ministry has put diploma requests online for the 2026 session, at diplome-technique.mg. Applicants get tracking notifications. The first diplomas are due in early 2027.
 
 </div>
 
@@ -714,7 +714,7 @@ diplome-technique.mg takes 2026 requests; rejection notices, tracking, optional 
 
 **[Fahazoana fitaovana « Kit Starlink »: Ho haingana kokoa ny asa eny anivon’ny distrika](https://newsmada.com/2026/12/24/fahazoana-fitaovana-kit-starlink-ho-haingana-kokoa-ny-asa-eny-anivonny-distrika/)** — Newsmada, 24 December 2026
 
-120 kits to Interior ministry to link districts with central government.
+Madagascar's 120 districts received Starlink kits, handed to the Interior and Decentralisation Ministry, as reported in December 2026. The aim is to speed district work and data transfer to central government.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: CPV
 ledger_rows: 39
 not_held: 19
-record: 192b49549c15
+record: e483cea9f451
 ---
 
 # News, Nov – Dec 2026
@@ -86,7 +86,7 @@ Cabo Verde's regulator, ARME, has opened a consultation on identifying and signp
 
 **[Hélio Varela alerta para redução de quase metade da verba destinada ao sector digital](https://www.inforpress.cv/pt/helio-varela-alerta-para-reducao-de-quase-metade-da-verba-destinada-ao-sector-digital)** — Inforpress, 23 December 2026
 
-Engineer says OE2027 nearly halves digital funding; National Cybersecurity Council still not operational.
+A Cabo Verdean systems engineer says the 2027 budget nearly halves digital funding. He also says the National Cybersecurity Council and incident response bodies provided for in law are not yet operating.
 
 </div>
 

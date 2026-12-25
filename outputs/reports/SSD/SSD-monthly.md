@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: SSD
 ledger_rows: 31
 not_held: 9
-record: 2694c39e1023
+record: 0eda7c1a1e71
 ---
 
 # News, Nov – Dec 2026
@@ -340,7 +340,7 @@ A University of Juba economist assessed South Sudan's SSIPSS payment system, lau
 
 **[Central Bank governor declares digital banking mandatory](https://www.sudanspost.com/central-bank-governor-declares-digital-banking-mandatory/)** — Sudans Post, 23 December 2026
 
-Bank of South Sudan governor declares digital banking mandatory as government payments move off cheques.
+Addis Ababa Othow, governor of the Bank of South Sudan, told staff on 22 December 2026 that digital banking is mandatory. He said the central bank must lead the shift away from cash.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: BFA
 ledger_rows: 57
 not_held: 6
-record: 145415ab22a4
+record: b2575eb64937
 ---
 
 # News, Nov – Dec 2026
@@ -68,7 +68,7 @@ Burkina Faso's Council of Ministers adopted five postal-sector decrees on 17 Dec
 
 **[Burkina Faso : Un avant-projet de loi pour encadrer les contenus des réseaux sociaux à l’examen](https://netafrique.net/burkina-faso-un-avant-projet-de-loi-pour-encadrer-les-contenus-des-reseaux-sociaux-a-lexamen/)** — NetAfrique, 24 December 2026
 
-Draft bill on platform and user duties, illicit content and child protection under technical review 23 December.
+Burkina Faso's bill-vetting committee received a preliminary draft law on social media content on 23 December 2026. It would set duties for platforms and users on illegal content, disinformation and child protection. It is not yet law.
 
 </div>
 
@@ -846,7 +846,7 @@ A second account of Burkina Faso's AI task force says the 40 experts work in fiv
 
 **[Innovations, conformité et gouvernance : la CIF couronne le champion régional du Hackathon d’innovations et adopte ses orientations 2027 à Lomé](https://croissanceafrique.com/innovations-conformite-et-gouvernance-la-cif-couronne-le-champion-regional-du-hackathon-dinnovations-et-adopte-ses-orientations-2027-a-lome/)** — Croissance Afrique, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-Togo's AI credit-scoring engine Yodi Score wins 4m FCFA; pilot in Togo, Benin, Mali, then Burkina Faso, Senegal.
+The cooperative finance confederation CIF gave its regional hackathon prize to Yodi Score, a Togolese AI credit-scoring tool for microfinance. It is due a six-month pilot in Togo, Benin and Mali. Burkina Faso and Senegal would follow.
 
 </div>
 

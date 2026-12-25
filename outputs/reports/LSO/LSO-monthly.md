@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: LSO
 ledger_rows: 25
 not_held: 4
-record: 0763c47a421d
+record: 3d2923ad992a
 ---
 
 # News, Nov – Dec 2026
@@ -428,7 +428,7 @@ Ten African states are founding members of the World Artificial Intelligence Coo
 
 **[Econet rolls out affordable AI platform](https://lestimes.com/?p=92285)** — Lesotho Times, 24 December 2026
 
-Econet sells access to four AI models by airtime token bundles from one loti, with a 90-day trial.
+Econet Telecom Lesotho launched EcoAI Tokens in December 2026. Customers pay with airtime, from M1, to use ChatGPT, Claude, Gemini and Mistral.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: TUN
 ledger_rows: 84
 not_held: 4
-record: 6e729fcecd67
+record: 946670eecb1d
 ---
 
 # News, Nov – Dec 2026
@@ -410,7 +410,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Cyberattaques en Tunisie: les chiffres qui devraient faire réfléchir les patrons](https://managers.tn/2026/12/23/cyberattaques-en-tunisie-les-chiffres-qui-devraient-faire-reflechir-les-patrons/)** — Managers, 23 December 2026
 
-DDoS attacks: 7,000 in Q1 2026, nearly 28,000 in Q2; 35,000 in H1 against 25,300 in all 2025.
+Tunisia's cybersecurity agency counted 35,000 denial-of-service attacks in the first half of 2026. It had counted 25,300 in all of 2025. Most of the 2026 attacks came in the second quarter.
 
 </div>
 
@@ -470,7 +470,7 @@ Tunisia's national business registry signed a cooperation agreement with the nat
 
 **[Attestation d’assurance transport : la FTUSA, la Douane et le CNI signent la convention d’interopérabilité](https://www.ftusanet.org/en/attestation-dassurance-transport-la-ftusa-la-douane-et-le-cni-signent-la-convention-dinteroperabilite-23-decembre-2026/)** — FTUSA, 23 December 2026
 
-Customs to check cargo insurance certificates in real time by single API via CNI; no go-live date yet.
+Tunisia's insurers' federation, Customs and the National IT Centre signed an agreement on 23 December 2026. It provides for real-time checks of goods-transport insurance certificates through the centre's exchange platform. The service is not yet live.
 
 </div>
 
@@ -1200,7 +1200,7 @@ The KOICA and ILO IPTIC project in Tunisia aims to create and finance 75 ICT-bas
 
 **[TRIBUNE – Innovation numérique en Tunisie : du laboratoire au marché, le défi de la conversion économique](https://www.leconomistemaghrebin.com/2026/12/23/tribune-innovation-numerique-en-tunisie-du-laboratoire-au-marche-le-defi-de-la-conversion-economique/)** — L’Economiste Maghrébin, 23 December 2026
 
-Op-ed: Tunisia must turn research into firms; public buyers may reserve up to 10% of purchases for startups.
+An opinion piece by Abdelwaheb Ben Moussa argues that Tunisia turns too little research into firms, products and jobs. It says support must continue from prototype through to sales and export.
 
 </div>
 

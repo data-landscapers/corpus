@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: TZA
 ledger_rows: 99
 not_held: 4
-record: ffe5a15eaa22
+record: 5d69090c0fcd
 ---
 
 # News, Nov – Dec 2026
@@ -100,7 +100,7 @@ Tanzania's Fair Competition Commission has proposed a national e-commerce policy
 
 **[Education Ministry sets rules for AI use in schools](https://www.therespondents.co.tz/2026/12/education-ministry-sets-rules-for-ai.html)** — The Respondent Online, 24 December 2026
 
-Separate AI and ICT guidelines for teaching and learning, announced by Permanent Secretary in Mwanza.
+Tanzania's education ministry said it has drawn up separate guidelines on using AI and ICT in teaching and learning. Permanent Secretary Carolyne Nombo spoke in Mwanza in December 2026.
 
 </div>
 
@@ -866,7 +866,7 @@ Tanzania's home affairs minister said on 20 December 2026 that the National Iden
 
 **[Sikonge takes NIDA services closer to residents](https://dailynews.co.tz/sikonge-takes-nida-services-closer-to-residents/)** — Daily News (Tanzania), 23 December 2026
 
-District says NIDA will register and issue IDs in villages and wards from January 2027.
+Sikonge District in Tanzania said the national ID authority will register residents in villages and wards from January 2027. Residents will also receive their IDs there.
 
 </div>
 
@@ -1154,7 +1154,7 @@ Tanzania's revenue authority says every tourism transaction must be cashless fro
 
 **[Bank of Tanzania insists on December 31 deadline for digital payments](https://www.thecitizen.co.tz/tanzania/business/bank-of-tanzania-insists-on-december-31-deadline-for-digital-payments-11259272)** — The Citizen (Tanzania), 24 December 2026
 
-Governor rules out extension; covered businesses need e-payment facilities from 1 January 2027.
+The Bank of Tanzania ruled out extending the 31 December 2026 deadline for businesses to install electronic payment facilities. Traders cited network outages and customers' preference for cash.
 
 </div>
 
@@ -1470,7 +1470,7 @@ Five more Huduma Pamoja one-stop centres are due to open through Tanzania's post
 
 **[UPU highlights role of postal networks in digital inclusion and cyber resilience at IGF2026](https://techreviewafrica.com/news/9000/upu-highlights-role-of-postal-networks-in-digital-inclusion-and-cyber-resilience-at-igf2026)** — Tech Review Africa, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
 
-UPU and Tanzania Posts launch a Connect.Post project to help scale Huduma Pamoja service centres.
+The Universal Postal Union and Tanzania Posts Corporation launched a Connect.Post project at the Internet Governance Forum in Nairobi in December 2026. It aims to help expand the Huduma Pamoja initiative.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: BEN
 ledger_rows: 88
 not_held: 4
-record: 4f490fd50695
+record: daae8008cd55
 ---
 
 # News, Nov – Dec 2026
@@ -472,7 +472,7 @@ Benin's land agency ANDF launched the TERRA BÉNIN and PPMEC II programmes in Co
 
 **[Support for "Agence de Developpement des Petites et Moyennes Entreprises du Benin" to setting up online Platform for Small and Medium Entreprises](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-7-PPR-250002225)** — Ministry of Foreign Affairs of the Netherlands, 17 December 2026
 
-EUR 778,132 Dutch grant to Benin's ADPME for the ePME online one-stop shop for small firms, committed 2026-12-17.
+The Dutch foreign ministry reports a EUR 778,132 grant to Benin's small business agency, ADPME. It will pay for setting up ePME, an online one-stop shop for services to small and medium firms.
 
 </div>
 
@@ -1170,7 +1170,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Innovations, conformité et gouvernance : la CIF couronne le champion régional du Hackathon d’innovations et adopte ses orientations 2027 à Lomé](https://croissanceafrique.com/innovations-conformite-et-gouvernance-la-cif-couronne-le-champion-regional-du-hackathon-dinnovations-et-adopte-ses-orientations-2027-a-lome/)** — Croissance Afrique, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-Togo's AI credit-scoring engine Yodi Score wins 4m FCFA; pilot in Togo, Benin, Mali, then Burkina Faso, Senegal.
+The cooperative finance confederation CIF gave its regional hackathon prize to Yodi Score, a Togolese AI credit-scoring tool for microfinance. It is due a six-month pilot in Togo, Benin and Mali. Burkina Faso and Senegal would follow.
 
 </div>
 
@@ -1530,7 +1530,7 @@ Météo-Bénin's satellite imagery page presents Meteosat products covering clou
 
 **[Alertes météorologiques](https://www.meteobenin.bj/alertes-meteorologiques/)** — METEO-BENIN, 16 December 2026
 
-Météo-Bénin's public page lists expired fog and rainstorm alerts from December 2026.
+Météo-Bénin lists expired weather alerts on a public page. They include a fog warning for the south on 16 December 2026 and storm warnings earlier that month.
 
 </div>
 

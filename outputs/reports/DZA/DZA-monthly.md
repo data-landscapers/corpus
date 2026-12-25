@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: DZA
 ledger_rows: 83
 not_held: 6
-record: 842cd1427ff7
+record: 0e0c336b00ac
 ---
 
 # News, Nov – Dec 2026
@@ -470,7 +470,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Communiqué ARPCE : couverture et qualité de service des réseaux GSM et 3G](https://www.arpce.dz/fr/pub/b4s2n8)** — ARPCE, 22 December 2026
 
-DA 209m fines on Mobilis, Djezzy, Ooredoo for road coverage and quality failures; earlier figure corrected.
+Algeria's telecoms regulator fined the three mobile operators about DA 209 million for failing 2G and 3G obligations on roads. Mobilis accounts for DA 134.9 million. The decisions date from April and October 2026.
 
 </div>
 
@@ -580,7 +580,7 @@ Summarised under [Data Storage](#data-storage).
 
 **[تدشين أول منصة للذكاء الاصطناعي بـ16 وحدة معالجة رسوميات في الجزائر](https://www.horizons.dz/language/ar/2026/12/%d8%aa%d8%af%d8%b4%d9%8a%d9%86-%d8%a3%d9%88%d9%84-%d9%85%d9%86%d8%b5%d8%a9-%d9%84%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a8%d9%8016-%d9%88%d8%ad%d8%af/)** — Horizons, 24 December 2026
 
-16-GPU research platform opens at CERIST; expansion to hundreds of GPUs expected in coming months.
+Algeria's CERIST research centre has opened an AI platform with 16 graphics processors. Horizons calls it the country's first and says it should grow to hundreds in the coming months.
 
 </div>
 
@@ -656,7 +656,7 @@ Prime Minister Sifi Ghrieb launched a digital platform on 5 November 2026 to tra
 
 **[Air Algérie prend 50 % dans le capital de la filiale numérique de Serport](https://www.tsa-algerie.com/air-algerie-prend-50-dans-le-capital-de-la-filiale-numerique-de-serport/)** — TSA Algérie, 22 December 2026
 
-Protocol signed 22 December gives Air Algérie half of Serport's port community system company, eyeing multimodal use.
+Air Algérie agreed to take half of Algeria Port Community System, the Serport company that runs the port data exchange platform. The aim is to extend the platform to air transport and freight.
 
 </div>
 
@@ -890,7 +890,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Paiement électronique : Djezzy et la BNA s'allient pour équiper des commerçants en TPE](https://www.tsa-algerie.com/paiement-electronique-djezzy-et-la-bna-sallient-pour-equiper-des-commercants-en-tpe/)** — TSA Algérie, 24 December 2026
 
-Payment terminals for Djezzy points of sale, with e-KYC onboarding and remote installation tracking.
+Djezzy and Banque Nationale d'Algérie agreed to put payment terminals in Djezzy's sales outlets. Merchants will be able to enrol online with electronic identity checks.
 
 </div>
 
@@ -1284,7 +1284,7 @@ Huawei Algeria and the GAAN, a grouping of Algerian digital companies, signed a 
 
 **[Journal officiel de la République algérienne N° 88 du 20 décembre 2026 (arrêté du 18 novembre 2026 approuvant le règlement COSOB n° 26-02 sur les conseillers en investissement participatif)](https://www.joradp.dz/FTP/jo-francais/2026/F2026088.pdf)** — Secrétariat général du Gouvernement — Journal officiel de la République algérienne démocratique et populaire, 20 December 2026
 
-Arrêté approves COSOB rule lifting crowdfunding ceiling to DA 50m a project, DA 1m per participant.
+Algeria raised the crowdfunding limit to DA 50 million per project over 12 months. Each participant may put at most DA 1 million into one project. The change appears in the Official Journal of 20 December 2026.
 
 </div>
 
@@ -1292,7 +1292,7 @@ Arrêté approves COSOB rule lifting crowdfunding ceiling to DA 50m a project, D
 
 **[Start-up : le plafond du financement participatif passe à 50 millions de dinars](https://algerie-eco.com/2026/12/22/start-up-le-plafond-du-financement-participatif-passe-a-50-millions-de-dinars/)** — Algerie Eco, 22 December 2026
 
-Cosob raises crowdfunding ceiling from DA 20m to 50m per project; DA 1m cap per participant.
+Algeria's securities commission raised the crowdfunding limit for start-ups and innovative projects from DA 20 million to DA 50 million a project. One participant may invest at most DA 1 million in any project.
 
 </div>
 

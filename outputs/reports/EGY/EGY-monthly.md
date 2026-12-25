@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: EGY
 ledger_rows: 163
 not_held: 27
-record: 3da537d9ba56
+record: 01e5af201f06
 ---
 
 # News, Nov – Dec 2026
@@ -106,7 +106,7 @@ Egypt's ICT minister reported about 5.5 million fibre lines and 38,000 mobile to
 
 **[$12 billion in digital exports, 215,000 jobs: telecoms targets under the economic transformation programme to 2030](https://ictbusiness.org/en/telecoms-targets-to-2030-12-billion-digital-exports-215000-jobs/)** — ICT Business, 24 December 2026
 
-Egypt's 2027-2030 transformation programme sets targets for digital exports, data centres, AI compute and e-services.
+Egypt's economic programme for 2027 to 2030 targets US$10-12 billion in digital exports. It also seeks US$1.2 billion in data centre investment and 5,000 processors for government AI. It aims for 400 digital services serving about 50 million users.
 
 </div>
 
@@ -114,7 +114,7 @@ Egypt's 2027-2030 transformation programme sets targets for digital exports, dat
 
 **[وزير الاتصالات: نستهدف زيادة عدد خدمات «مصر الرقمية» إلى 500 خدمة](https://www.almasryalyoum.com/news/details/4447499)** — Al-Masry Al-Youm, 24 December 2026
 
-Egypt's ICT minister targets 500 Digital Egypt services, from 256, and 5-7 data centres of up to 300 MW.
+Egypt's ICT minister said the government aims to raise Digital Egypt services from 256 to 500. He also set a 2030 goal of US$12 billion in digital exports, up from US$7.4 billion.
 
 </div>
 
@@ -782,7 +782,7 @@ Germany's development agency GIZ and Egypt's chambers of commerce federation sig
 
 **[ليبيا تستفيد من التجربة المصرية في «التحول الرقمي»](https://www.eanlibya.com/%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%AA%D8%B3%D8%AA%D9%81%D9%8A%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84/)** — عين ليبيا, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
 
-Team formed under Decision 504 to turn 25 November minutes with Egypt into digitisation steps and timetables.
+Libya's finance minister met the team handling cooperation with Egypt on 23 December 2026. The team is to turn minutes agreed with Egypt into digital transformation steps and timetables.
 
 </div>
 
@@ -796,7 +796,7 @@ Team formed under Decision 504 to turn 25 November minutes with Egypt into digit
 
 **[توقيع مذكرة تفاهم بين صندوق مصر السيادي وشركة «بنية تاورز»](https://www.youm7.com/story/2026/12/23/%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D8%A8%D9%8A%D9%86-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D9%8A-%D9%88%D8%B4%D8%B1%D9%83%D8%A9-%C2%AB%D8%A8%D9%86%D9%8A%D8%A9-%D8%AA%D8%A7%D9%88%D8%B1%D8%B2%C2%BB/7665699)** — Youm7, 23 December 2026
 
-Egypt's sovereign fund signs an MoU with Benya Towers to study investing in shared mobile towers.
+An infrastructure arm of Egypt's sovereign fund has signed a memorandum with Benya Towers. They will study investing in shared mobile towers, subject to due diligence. No sum was stated.
 
 </div>
 
@@ -936,13 +936,15 @@ Egypt's telecoms regulator NTRA plans to upgrade 6 million more fixed internet l
 
 **[Telecom Egypt Q3 2026 Earnings Call Transcript](https://ir.te.eg/IRMedia/Financial_Information/Conference_Call_Transcript/2026/Conference_Call_Transcript79acd8a3-669a-4c11-8c70-50cdceee9245.pdf)** — Telecom Egypt, 12 November 2026
 
+Telecom Egypt told investors that nine-month revenue rose 19% to EGP 93.6 billion. It wants fibre to reach about half of connected units by 2030. It also plans to lift data centre capacity from 7 MW to at least 17 MW.
+
 </div>
 
 <div class="bulletin-item" markdown="1">
 
 **[Corporate Presentation telecomegypt December 2026](https://ir.te.eg/IRMedia/Financial_Information/2026/Financial_Information87db3465-46bc-48ab-bce5-4a6b9c4657dc.pdf)** — Telecom Egypt, 3 December 2026
 
-Telecom Egypt presents FTTH plan of about USD 500m over five years, targeting 48.1% penetration by 2030.
+Telecom Egypt presented a plan to spend about USD 500 million on fibre to the home over five years. It targets 48.1% penetration and 7.8 million fibre customers by 2030.
 
 </div>
 
@@ -1250,7 +1252,7 @@ ESET Middle East and e-finance Egypt signed a memorandum of understanding at Cai
 
 **[وزير التعليم العالي: تحويل 8 جامعات حكومية إلى الفئة الأولى عالميًا خلال 3 سنوات](https://www.almasryalyoum.com/news/details/4445460)** — Al-Masry Al-Youm, 22 December 2026
 
-Free HPC cloud for researchers, MOHE Sec Portal, and up to EGP 80bn to lift 8 universities to Tier 1.
+Egypt's higher education ministry launched a free high-performance computing cloud for AI research and a university security portal. It is also working on an initiative worth up to EGP 80 billion. The aim is to lift eight public universities to Tier 1 within three years.
 
 </div>
 
@@ -1552,7 +1554,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Cooperation protocol to develop commercial register system and boost digital transformation](https://ictbusiness.org/en/cooperation-protocol-to-develop-commercial-register-system-and-boost-digital/)** — ICT Business, 24 December 2026
 
-Protocol to put Egypt's commercial register on the Digital Egypt portal, linked to other government bodies.
+Egypt's supply and communications ministries signed a protocol to complete the commercial register system. Its services will go on the Digital Egypt portal. The work includes e-signature, digital identity and links to other government bodies.
 
 </div>
 
@@ -1990,7 +1992,7 @@ Egypt's Central Agency for Organization and Administration launched careers.gov.
 
 **[Egypt launches nationwide online system for nursery licensing](https://sis.gov.eg/en/media-center/news/egypt-launches-nationwide-online-system-for-nursery-licensing/)** — State Information Service, 23 December 2026
 
-Egypt opens nationwide online nursery licensing with a unified national nursery database.
+Egypt has launched a national online system for licensing nurseries. Applicants can upload documents and track their applications. It was built with the communications ministry.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: CMR
 ledger_rows: 68
 not_held: 4
-record: 7a78b67f1395
+record: 3ce8291b9d59
 ---
 
 # News, Nov – Dec 2026
@@ -464,7 +464,7 @@ Cameroon's telecoms regulator approved a budget of CFAF 80.6 billion for 2027 in
 
 **[Prévenir le public des manipulations attendues avant qu’elles ne circulent](https://www.camer.be/actualites/societe/cameroun-prevenir-le-public-des-manipulations-attendues-avant-quelles-ne-circulent)** — Camer.be, 22 December 2026
 
-ADISI's Kamtchang sets out five disinformation trends and proposals ahead of the 7 February 2027 double vote.
+Paul Joël Kamtchang of ADISI-Cameroun and DataCheck described five recent disinformation trends in an interview. They include forged official documents and AI-manipulated content. He proposed ways to help journalists and fact-checkers ahead of the votes due on 7 February 2027.
 
 </div>
 

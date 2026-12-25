@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: KEN
 ledger_rows: 225
 not_held: 5
-record: 78ee05f74256
+record: aa1eceda721a
 ---
 
 # News, Nov – Dec 2026
@@ -312,7 +312,7 @@ Kenya's Employment and Labour Relations Court held that employers must prove a w
 
 **[Death by a thousand rules](https://techcabal.com/2026/12/24/2026-regulators-african-tech-fine-print/)** — TechCabal, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-Stablecoin capital floors, NRS crypto portal deadline and digital VAT in 32 countries; no enacted AI law yet.
+TechCabal's year review says many narrow rules raised the cost of running African tech firms in 2026. Examples include Nigeria's capital floors for stablecoin issuers, in effect since November, and its tax portal for crypto firms.
 
 </div>
 
@@ -418,7 +418,7 @@ Kenya's High Court set aside a KSh1.25 million compensation award made by the Da
 
 **[Judge cancels KES 1.25m award to woman who found CCTV facing ultrasound table](https://tech-ish.com/2026/12/25/new-data-commissioner-kenya-data-leak-complaint/)** — tech-ish, 25 December 2026
 
-Rehearing of clinic CCTV complaint due for directions on 21 January 2027; camera removal order stands.
+Kenya's High Court has set aside a KES 1.25 million award to a woman who found a CCTV camera facing a clinic's examination table. The judge sent the complaint back for a hearing and questioned the Data Commissioner's power to order compensation. The order to remove the camera stands.
 
 </div>
 
@@ -540,7 +540,7 @@ Kenya's government has asked the Court of Appeal to suspend a High Court ruling 
 
 **[Court rejects govt bid to suspend ruling nullifying Sh325bn US health deal](https://www.capitalfm.africa/court-rejects-govt-bid-to-suspend-ruling-nullifying-sh325bn-us-health-deal/)** — Capital FM, 24 December 2026
 
-Appeal judges refuse interim orders; US health and data deals stay nullified until a March 2027 appeal hearing.
+Kenya's Court of Appeal refused on 22 December 2026 to suspend a ruling that nullified the Kenya-US health framework and data sharing agreement. The government's appeal is due to be heard in March 2027.
 
 </div>
 
@@ -2120,7 +2120,7 @@ Safaricom reported over 3.7 million customer opt-ins for M-PESA Shiriki Pay as a
 
 **[Regulatory Directive to Payment Service Providers (PSPs) on Customer and Merchant Onboarding](https://centralbank.go.ke/wp-content/uploads/page/Regulatory-Directive-to-Payment-Service-Providers-on-Customer-and-Merchant-Onboarding.pdf)** — Central Bank of Kenya, 1 December 2026
 
-Four identity-assurance levels for payment firms; no onboarding on an AI decision alone.
+The Central Bank of Kenya set mandatory rules for how payment service providers sign up customers and merchants. Providers must assign each one of four identity assurance levels according to risk. They may not onboard anyone on an AI decision alone.
 
 </div>
 
@@ -2136,7 +2136,7 @@ A December 2026 directive from the Central Bank of Kenya applies to payment serv
 
 **[CBK says AI alone can't decide who gets an M-PESA account](https://tech-ish.com/2026/12/23/cbk-ai-mobile-money-account/)** — tech-ish, 23 December 2026
 
-Directive gives no start date; people must review serious automated alerts before action against till traders.
+A Central Bank of Kenya directive says AI alone cannot approve a mobile money account or business till. People must oversee the systems and review rejected or disputed applications. The directive gives no start date.
 
 </div>
 
@@ -2334,7 +2334,7 @@ pawaPay reported degraded M-Pesa services in Kenya from 13 December 2026, with U
 
 **[Government launches HSNP cash transfers through e-Citizen](https://www.kenyanews.go.ke/government-launches-hsnp-cash-transfers-through-e-citizen/)** — Kenya News Agency, 22 December 2026
 
-Sh722.52m to 133,800 households in eight arid counties; 77.1% have activated eWallets.
+Kenya moved Hunger Safety Net Programme payments from commercial banks to mobile money through e-Citizen. The launch paid Sh722.52 million to 133,800 households. Of these, 103,177 had activated their electronic wallets.
 
 </div>
 
@@ -3106,7 +3106,7 @@ Kenya's Technopolis Development Authority and Makueni County signed a memorandum
 
 **[World Bank Flags Governance Flaws in Nairobi’s E-Permitting Building Approval System](https://nairobiwire.com/2026/12/world-bank-nairobi-e-permitting-governance-flaws.html)** — Nairobi Wire, 24 December 2026
 
-World Bank finds Nairobi's online building permits still beset by outages, delays and room for discretion.
+A World Bank report says Nairobi's electronic building approval system, launched in 2011, still has outages and delays. It also leaves room for discretion. The report says technology alone will not fix governance problems.
 
 </div>
 
@@ -3852,7 +3852,7 @@ The Assistive Technologies for Disability Trust and the Judith Neilson Foundatio
 
 **[Ushuru Mashinani: KRA Takes Tax Help to the Neighbourhood Business](https://techweez.com/2026/12/24/kra-ushuru-mashinani-service-partners/)** — Techweez, 24 December 2026
 
-2,165 accredited help points against a 20,000 target by June 2028; data safeguards and fee limits unexplained.
+The Kenya Revenue Authority listed 2,165 accredited tax help partners in all 47 counties as at November 2026. Its goal is 20,000 by June 2028. Techweez found no published account of how partners' access to data is controlled or logged.
 
 </div>
 

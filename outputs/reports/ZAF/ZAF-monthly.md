@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: ZAF
 ledger_rows: 195
 not_held: 14
-record: 57860172f2a0
+record: 65520ce7ad67
 ---
 
 # News, Nov – Dec 2026
@@ -502,7 +502,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Meet the regulator mandated to protect your data as breaches accelerate](https://www.moneyweb.co.za/news/tech/meet-the-regulator-mandated-to-protect-your-data-as-breaches-accelerate/)** — Moneyweb, 24 December 2026
 
-New chair says regulator needs double its R140m budget; four investigators face nearly 3,000 breach reports.
+South Africa's Information Regulator has four investigators and a budget of R140.32 million for 2026/27. Its new chair, Lebogang Stroom, says it needs double that. It is on track for nearly 3,000 breach notifications in the year to March 2027.
 
 </div>
 
@@ -756,7 +756,7 @@ Maziv, parent of Vumatel and Dark Fibre Africa, has secured R20 billion of commi
 
 **[10 South African fintechs to watch in 2027](https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/)** — TechCabal, 24 December 2026
 
-TechCabal picks ten South African fintechs to watch in 2027, from instalments to taxi payments.
+A list of ten South African fintechs to watch in 2027 has been published. It includes Float, Stitch, Happy Pay, NjiaPay and Lumepay. Their work spans instalment credit, payments infrastructure and cross-border transfers.
 
 </div>
 
@@ -2040,7 +2040,7 @@ South Africa's Prudential Authority gave Pepkor conditional approval under Secti
 
 **[Additional City customer offices going cashless](https://www.capetown.gov.za/media-and-news/additional-city-customer-offices-going-cashless/)** — City of Cape Town, 24 December 2026
 
-Three more Cape Town offices refuse cash from January 2027; fully cashless target of July 2027 being explored.
+Cape Town will stop taking cash at three more offices from 1 January 2027: Parow and Civic Centre vehicle licensing and the Fish Hoek customer centre. The city will also explore going fully cashless by 1 July 2027.
 
 </div>
 
@@ -2734,7 +2734,7 @@ The South African Revenue Service said on 21 December 2026 that its Lwazi assist
 
 **[AI for all: China's open-source models, smart solutions fuel development of developing countries](https://en.people.cn/n3/2026/1223/c90000-20532294.html)** — People's Daily Online (Xinhua), 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Xinhua cites MAZU weather warnings in Djibouti, Qwen in Uganda, AI diagnostics in Guinea and South Africa.
+A Xinhua feature presents China's open-source AI models as help for developing countries. Its African examples include a Qwen-based model covering 68 African languages, built by a Ugandan non-profit.
 
 </div>
 
@@ -2748,7 +2748,7 @@ Xinhua cites MAZU weather warnings in Djibouti, Qwen in Uganda, AI diagnostics i
 
 **[Computer Vision in African Agriculture: How AI Eyes Are Watching the Farm](https://techtrends.africa/computer-vision-in-african-agriculture/)** — TechTrends Africa, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Explainer: crop-disease computer vision in Africa mostly reaches larger farms, not smallholders.
+A TechTrends Africa explainer reviews AI image tools that spot crop disease from phones and drones. It finds the technology useful but unfinished and unevenly shared. In one East African test, a phone app beat extension officers at recognising cassava symptoms.
 
 </div>
 
@@ -2762,7 +2762,7 @@ Explainer: crop-disease computer vision in Africa mostly reaches larger farms, n
 
 **[South African AI startup takes its accounting tool to Canada](https://techcabal.com/2026/12/24/south-african-ca-assistant-expands-canada/)** — TechCabal, 24 December 2026
 
-CA Assistant claims 1,000+ South African accountants, 100 paying, as it builds a Canadian version.
+CA Assistant, a South African AI accounting research tool, is expanding to Canada. It reports more than 1,000 accountants signed up, of whom 100 pay.
 
 </div>
 
@@ -2776,7 +2776,7 @@ CA Assistant claims 1,000+ South African accountants, 100 paying, as it builds a
 
 **[Zach Hobden-Brown brings AI décor try-on to retail websites](https://www.wearetech.africa/fr/fils/tech-stars/zach-hobden-brown-integre-aux-sites-marchands-l-essayage-de-deco-par-ia)** — wearetech.africa, 24 December 2026
 
-Founded 2025, South African firm embeds AI wallpaper and art previews in retailers' websites.
+Lekker AI, a South African firm founded in 2025, offers retailers a tool that shows wallpaper and art in a photo of the shopper's room. Shoppers can then ask for a quote or order a sample. Zach Hobden-Brown is a co-founder.
 
 </div>
 
@@ -2880,7 +2880,7 @@ The Citizen traced on 21 December 2026 how MTN's 49 per cent stake in Irancell b
 
 **[Stuart Blyth digitises management for equipment repairers and rental firms](https://www.wearetech.africa/fr/fils/tech-stars/stuart-blyth-numerise-la-gestion-des-reparateurs-et-des-loueurs-d-equipements)** — wearetech.africa, 24 December 2026
 
-South African firm founded 2018 runs repair and rental bookings, billing and fleet tracking online.
+Hubtiger, co-founded by South African Stuart Blyth in 2018, sells software to equipment repair workshops and rental firms. It handles online bookings, job tracking, billing and customer messages.
 
 </div>
 

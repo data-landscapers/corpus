@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: ZWE
 ledger_rows: 79
 not_held: 5
-record: 8c32dcf58c94
+record: 2841cce01f36
 ---
 
 # News, Nov – Dec 2026
@@ -842,7 +842,7 @@ Zimbabwe's Judicial Service Commission said on 11 December 2026 that five courts
 
 **[Thirteen local courts to go digital from January next year](https://www.heraldonline.co.zw/thirteen-local-courts-to-go-digital-from-january-next-year/)** — The Herald (Zimbabwe), 24 December 2026
 
-From 1 January 2027 filing and correspondence at eight Harare and five Bulawayo province courts go electronic.
+Thirteen magistrates' courts in Harare and Bulawayo provinces will move to electronic case management from 1 January 2027. Filing and correspondence will be electronic, and court users must register on the system.
 
 </div>
 

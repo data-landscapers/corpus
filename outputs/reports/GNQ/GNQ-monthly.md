@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: GNQ
 ledger_rows: 27
 not_held: 6
-record: cded3847bfcb
+record: 713101575ea0
 ---
 
 # News, Nov – Dec 2026
@@ -136,7 +136,7 @@ Equatorial Guinea's President has sanctioned Decree 151/2026, part of a package 
 
 **[La nueva Ley de Prensa y del Ejercicio del Periodismo en Guinea Ecuatorial figura entre las leyes sancionadas por el Jefe de Estado](https://ahoraeg.com/politica/2026/12/24/__trashed-35/)** — AhoraEG, 24 December 2026
 
-Law 14/2026 sanctioned 23 December: digital-era journalism, access-to-information right, no admin penalty for criticism.
+Equatorial Guinea's Head of State sanctioned Law 14/2026 on press freedom and journalism, announced in December 2026. It replaces a 1997 law that made no specific provision for digital journalism. It also recognises a right to request information from public bodies without giving reasons.
 
 </div>
 

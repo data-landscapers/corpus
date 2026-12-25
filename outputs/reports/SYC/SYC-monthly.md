@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: SYC
 ledger_rows: 45
 not_held: 6
-record: 4b92a56abe3d
+record: ffd045860746
 ---
 
 # News, Nov – Dec 2026
@@ -196,7 +196,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Seychelles Launches Zenerasyon Digital Platform to Promote Volunteerism,Social Action](https://nilepost.co.ug/global-watch/396716/seychelles-launches-zenerasyon-digital-platform-to-promote-volunteerismsocial-action)** — Nile Post, 24 December 2026
 
-74 initiatives, points redeemable for phones; run by Seychelles-Russia Friendship Association, launched 18 Dec 2026.
+Seychelles has a new digital volunteering platform, Zenerasyon, launched in December 2026 with 74 initiatives. The Seychelles-Russia Friendship Association runs it with the GlobUs expert club. Volunteers earn points they can exchange for rewards.
 
 </div>
 
@@ -690,7 +690,7 @@ The Seychelles Meteorological Authority said on 4 November 2026 that it passed a
 
 **[SMA Capacity Report 2019-2026](https://www.meteo.sc/publications/sma-capacity-report-2019-2026/)** — Seychelles Meteorological Authority, 16 December 2026
 
-By Nov 2026: WIS2.0 box, CAP warnings, 42-station network, flash-flood guidance; radar still in procurement.
+The Seychelles Meteorological Authority reviewed its progress since 2019. By November 2026 it ran 24-hour forecasting, 42 surface stations and alerts in the Common Alerting Protocol format. A Doppler weather radar proposed for Praslin was still in preparation and procurement.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: ZMB
 ledger_rows: 85
 not_held: 26
-record: f3352db7c1a1
+record: c1507da2efa7
 ---
 
 # News, Nov – Dec 2026
@@ -370,7 +370,7 @@ MTN Zambia launched MTN Home Fibre, a fixed household broadband service, reporte
 
 **[MTN Zambia Awarded C Band Spectrum by ZICTA](https://www.techtrends.co.zm/mtn-zambia-awarded-c-band-spectrum-by-zicta/)** — Techtrends Zambia, 24 December 2026
 
-Regulator awards MTN Zambia 80 MHz of 5G C-band, due live in the first quarter of 2027.
+MTN Zambia says the regulator, ZICTA, has awarded it 80 MHz of C-band spectrum, doubling its holding to 160 MHz. The company expects the new block to be live in the first quarter of 2027.
 
 </div>
 
@@ -412,7 +412,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[CSM Tech Wins USD 250,000 Zambia Contract for Electronic Auction Platform, Expands World Bank-Backed Digital Procurement Footprint in Africa](https://cxotoday.com/media-coverage/csm-tech-wins-usd-250000-zambia-contract-for-electronic-auction-platform-expands-world-bank-backed-digital-procurement-footprint-in-africa)** — CXOtoday, 24 December 2026
 
-USD 250,000 contract for a reverse-auction platform to award Zambia's subsidised broadband work.
+India's CSM Tech says it has won a USD 250,000 contract, excluding taxes, from the Smart Zambia Institute. The reverse-auction platform will be used to award broadband subsidy contracts under a World Bank-backed project.
 
 </div>
 
@@ -624,7 +624,7 @@ Zambia's Home Affairs minister told Parliament in December 2026 that his ministr
 
 **[Govt approves Kitumba Economic Zone, extends suspension of duties on tricycles, others](https://www.zambiamonitor.com/govt-approves-kitumba-economic-zone-extends-suspension-of-duties-on-tricycles-others/)** — Zambia Monitor, 23 December 2026
 
-Cabinet approves programme for integrated digital ID and ratification of the World AI Cooperation Organisation.
+Zambia's Cabinet met on 21 December 2026 and approved a digitalisation programme to speed up integrated digital identification. It also approved ratifying the agreement on the World AI Cooperation Organisation.
 
 </div>
 
@@ -932,7 +932,7 @@ Zambia's Public Service Management Division has received ICT equipment from Germ
 
 **[Digital Boost for HR Management in the Public Service](https://www.linkedin.com/posts/giz-zambia_cabinetoffice-psmd-publicservice-activity-7541027383026298880-q6Xw)** — GIZ Zambia, 22 December 2026
 
-GIZ donates computers and routers for Zambia's new public service HR system and electronic registry.
+A GIZ programme has donated laptops, desktops and routers to Zambia's Public Service Management Division. The equipment supports a new human resource management system and electronic registry. No value was stated.
 
 </div>
 
@@ -940,7 +940,7 @@ GIZ donates computers and routers for Zambia's new public service HR system and 
 
 **[Ministry of Justice goes digital](https://diggers.news/local/2026/12/24/ministry-of-justice-goes-digitaljustice-ministry-declares-end-to-paper-files-as-it-goes-digital/)** — News Diggers, 24 December 2026
 
-Justice ministry declares end to paper files and manual approvals as it shifts to digital working.
+Zambia's Ministry of Justice has declared an end to manual files and paper-based approvals. Its permanent secretary for administration announced the move at training on a human resource system.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: SWZ
 ledger_rows: 41
 not_held: 2
-record: a2bb4a947fd6
+record: 1122e1131d80
 ---
 
 # News, Nov – Dec 2026
@@ -670,7 +670,7 @@ Eswatini's Ministry of ICT handed Udacity scholarships under the UAE-funded Code
 
 **[Eswatini cuts vertical HIV transmission to 3%, showing why data systems matter](https://www.dailymaverick.co.za/article/2026-12-22-eswatini-cuts-vertical-hiv-transmission-to-3-showing-why-data-systems-matter/)** — Daily Maverick, 22 December 2026
 
-Unicef and health ministry staff credit stronger data systems for Eswatini's 3% vertical HIV transmission milestone.
+Unicef and health ministry staff wrote that Eswatini has cut mother-to-child HIV transmission to 3%. They argue that stronger data systems helped, through better analysis, validation and monitoring.
 
 </div>
 

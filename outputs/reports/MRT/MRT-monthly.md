@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: MRT
 ledger_rows: 49
 not_held: 2
-record: bc96a980421d
+record: e78d99841309
 ---
 
 # News, Nov – Dec 2026
@@ -110,7 +110,7 @@ Mauritania ordered 311 online gambling platforms closed and more than 4,500 subd
 
 **[Le gouvernement justifie le blocage des plateformes de paris en ligne et renforce la surveillance numérique](https://lequotidien.mr/le-gouvernement-justifie-le-blocage-des-plateformes-de-paris-en-ligne-et-renforce-la-surveillance-numerique/)** — Le Quotidien, 24 December 2026
 
-Spokesperson cites presidential instruction; Interior and Digital Transformation ministries to block mirror links.
+Mauritania's government said in December 2026 that the President ordered its block on online betting sites. The Interior and Digital Transformation ministries are working together to find and block alternative links.
 
 </div>
 
@@ -692,7 +692,7 @@ Mauritania's embassy in Abidjan announced two platforms on the Khadamati app on 
 
 **[سلك الأطباء يطلق منصة إلكترونية للتصويت في انتخاباته](https://www.alakhbar.info/6b2ce9e51d94e10001351292/)** — Alakhbar, 24 December 2026
 
-Doctors activate voting accounts linked to the national Houwiyeti app before 3 January 2027 elections.
+Mauritania's medical order opened an online voting platform tied to the Houwiyeti national ID app in December 2026. It asked registered doctors to activate accounts before elections on 3 January 2027.
 
 </div>
 
@@ -848,7 +848,7 @@ Mauritania's electoral commission held a workshop in Nouakchott to train journal
 
 **[الذكاء الاصطناعي يقتحم التكوين المهني بشراكة حكومية جديدة](http://mauriactu.info/ar/articles/8248)** — MauriActu, 24 December 2026
 
-Two ministries set up joint technical committee to bring digital tools and AI into vocational training.
+Mauritania's vocational training and digital transformation ministries formed a joint technical committee in December 2026. It will set digital priorities and propose projects to bring AI and digital tools into vocational training.
 
 </div>
 
@@ -940,7 +940,7 @@ Mauritania's digital transformation ministry and UNDP opened a regional training
 
 **[Avis d'alerte 020 du 10.12.2026](https://meteomauritanie.mr/alertes/avis-dalerte-020-du-10122026/)** — Office National de la Météorologie, 10 December 2026
 
-CAP alert of 10 December 2026: sandstorm cutting visibility across southern and central Mauritania.
+Mauritania's meteorological office warned on 10 December 2026 of sand and dust reducing visibility. The alert covered the southern strip and centre of the country. It advised care on the roads and protection for people with asthma, children and older people.
 
 </div>
 

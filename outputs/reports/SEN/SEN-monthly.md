@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: SEN
 ledger_rows: 124
 not_held: 2
-record: ffdab64b36dc
+record: 33ccfbde5563
 ---
 
 # News, Nov – Dec 2026
@@ -168,7 +168,7 @@ Senegal's Council of Ministers adopted a draft General Tax Code in December 2026
 
 **[Projet de loi n° 45/2026 portant Code général des impôts](https://www.vie-publique.sn/docs/22795320-a571-4761-85b9-4de6417418b1/projet-loi-45-2026-code-general-impots-senegal.pdf)** — République du Sénégal, 21 December 2026
 
-Draft tax code of 850 articles brings digital-economy taxation and digital service intermediaries into scope.
+Senegal's draft tax code would levy a 3% digital services tax on non-resident firms. It applies above CFA 50 million in Senegalese receipts or 1,000 users in the country. The National Assembly had yet to vote.
 
 </div>
 
@@ -176,7 +176,7 @@ Draft tax code of 850 articles brings digital-economy taxation and digital servi
 
 **[Sénégal : réforme fiscale et digitalisation des impôts](https://www.financialafrik.com/2026/12/24/senegal-digitalisation-reforme-fiscale-transformation-economique/)** — Financial Afrik, 24 December 2026
 
-Senegal draft tax code, bill 45/2026 of 850 articles, due before the National Assembly on 28 December.
+Senegal's draft General Tax Code was due before the National Assembly on 28 December 2026 and was not yet in force. It would cover digital business by foreign firms with a significant economic presence.
 
 </div>
 
@@ -306,7 +306,7 @@ The head of Senegal's space studies agency proposed a national geospatial AI pla
 
 **[Cyberattaques au Sénégal : vos données sont-elles à l’abri ?](https://lepetitjournal.com/dakar/cyberattaques-au-senegal-vos-donnees-sont-elles-labri-463356)** — Le Petit Journal Dakar, 22 December 2026
 
-Tax, ID and Treasury breaches; new cyber law, but 2008 data protection law still unreformed.
+Le Petit Journal reviewed breaches reported at Senegal's tax, identity document and Treasury services. A law of September 2026 creates a national cybersecurity authority. Reform of the 2008 data protection law had still not passed.
 
 </div>
 
@@ -388,7 +388,7 @@ Ten African states are founding members of the World Artificial Intelligence Coo
 
 **[WAICO : le Sénégal contribue activement à l’installation de l’Organisation mondiale de coopération en intelligence artificielle](https://www.mctn.sn/actualite/publication-1798022958?category_slug=actualit%C3%A9s)** — Ministère des Télécommunications et du Numérique, 22 December 2026
 
-Ministry account: Dakar tabled drafting proposals; three founding texts adopted, Secretary-General elected.
+Senegal's ministry says it helped negotiate the founding rules of WAICO, a world body for AI cooperation. The Executive Council adopted them in Shanghai on 19 December 2026. Dakar pressed for financial rules that reflect developing countries' circumstances.
 
 </div>
 
@@ -928,7 +928,7 @@ Senegal held a workshop on 16 and 17 December 2026. It set out to choose priorit
 
 **[New Deal technologique : vers des services publics numériques à fort impact](https://www.mctn.sn/actualite/publication-1798031948?category_slug=actualit%C3%A9s)** — Ministère des Télécommunications et du Numérique, 23 December 2026
 
-Ministry account of DPI use-case workshop: e-Senegal portal, PINS, SENTRESOR; integration bootcamp due Q1 2027.
+Senegal's telecommunications ministry held a workshop on 16 and 17 December 2026 to rank digital public infrastructure use cases. The aim is to improve services through the e-Senegal portal.
 
 </div>
 
@@ -1670,7 +1670,7 @@ A consortium of the Korea Productivity Center, Elice and KAIST won a Korean aid 
 
 **[코이카, 세네갈 AI 전환센터 만든다…서아프리카 '디지털 거점'](https://www.yna.co.kr/view/AKR20261222166100371)** — Yonhap News Agency, 23 December 2026
 
-KOICA sets USD 14.5m, 2026-2033 for Senegal AI centre; PMC contract of about KRW 6.73bn signed 27 November.
+South Korea's aid agency KOICA is starting a USD 14.5m grant project for an AI transformation centre in Senegal. It runs from 2026 to 2033 near Diamniadio. A project management consortium was contracted on 27 November 2026.
 
 </div>
 
@@ -1684,7 +1684,7 @@ KOICA sets USD 14.5m, 2026-2033 for Senegal AI centre; PMC contract of about KRW
 
 **[Innovations, conformité et gouvernance : la CIF couronne le champion régional du Hackathon d’innovations et adopte ses orientations 2027 à Lomé](https://croissanceafrique.com/innovations-conformite-et-gouvernance-la-cif-couronne-le-champion-regional-du-hackathon-dinnovations-et-adopte-ses-orientations-2027-a-lome/)** — Croissance Afrique, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
 
-Togo's AI credit-scoring engine Yodi Score wins 4m FCFA; pilot in Togo, Benin, Mali, then Burkina Faso, Senegal.
+The cooperative finance confederation CIF gave its regional hackathon prize to Yodi Score, a Togolese AI credit-scoring tool for microfinance. It is due a six-month pilot in Togo, Benin and Mali. Burkina Faso and Senegal would follow.
 
 </div>
 
@@ -1866,7 +1866,7 @@ The Innova3 project, led by Proexca, held its launch meeting on 17 December 2026
 
 **[Santé numérique : De nouvelles innovations pour faciliter la vie des patients](https://www.seneweb.com/en/news/Sante/sante-numerique-de-nouvelles-innovations-pour-faciliter-la-vie-des-patients_n_999007350.html)** — Seneweb, 24 December 2026
 
-Two apps by young Senegalese trainees target chronic-disease follow-up and pharmacy stock search; funding lacking.
+Young trainees in Senegal have built two health apps. MEDICARE helps follow patients with diabetes and hypertension. PHARMACONNECT shows which pharmacies stock a medicine, but wider rollout depends on funding.
 
 </div>
 
@@ -2062,7 +2062,7 @@ GSMA set out lessons in December 2026 from research in ten low and middle-income
 
 **[Everyone Connected, but Is Everyone Included?](https://actu.epfl.ch/news/everyone-connected-but-is-everyone-included/)** — EPFL, 23 December 2026
 
-DigiSen findings: near-universal youth smartphone access in two Senegalese cities, but mobile data hard to afford.
+A three-year EPFL research project has reported on digital inequality among young people in Saint-Louis and Ziguinchor. It finds that access to phones and networks does not by itself bring digital inclusion.
 
 </div>
 

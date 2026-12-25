@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: SDN
 ledger_rows: 66
 not_held: 5
-record: 005f8cb774a9
+record: ba75a37bf511
 ---
 
 # News, Nov – Dec 2026
@@ -748,7 +748,7 @@ Sudan's Ministry of Finance connected Gulf Bank to the state's E-Sadad electroni
 
 **[Accounts Bureau orders state employees’ salaries to be paid into their bank accounts](https://elhasel.com/en/news/story/518)** — Elhasel, 22 December 2026
 
-Circular No. 12: cash and money-changer payment banned from January 2027; six months to arrange.
+Sudan ordered public bodies to pay salaries and entitlements into employees' bank accounts. Cash payment ends from January 2027. The order is in Financial Circular No. 12 of 16 December 2026.
 
 </div>
 
@@ -756,7 +756,7 @@ Circular No. 12: cash and money-changer payment banned from January 2027; six mo
 
 **[Transferring Salaries into Bank Accounts: A Financial Reform that Tests the Readiness of the Banking System](https://sudanhorizon.com/transferring-salaries-into-bank-accounts-a-financial-reform-that-tests-the-readiness-of-the-banking-system/)** — Sudan Horizon, 22 December 2026
 
-Ex-banker: closed branches, power and telecom gaps argue for phasing, exemptions, fee-free accounts.
+A Sudan Horizon analysis asks whether banks can handle the order to pay state salaries into accounts. It cites closed branches, uneven access and unreliable power and telecoms since the war.
 
 </div>
 
@@ -770,7 +770,7 @@ Ex-banker: closed branches, power and telecom gaps argue for phasing, exemptions
 
 **[تعاون مصري سوداني في التخطيط الاستراتيجي والمدفوعات الرقمية](https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%85%D8%B5%D8%B1%D9%8A-%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A-%D9%88%D8%A7%D9%84%D9%85%D8%AF%D9%81%D9%88%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/)** — Egyptian State Information Service, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
-Cairo offers planning training and Sahl e-payments expertise; Sudanese delegation expected early January.
+Egypt has offered Sudan help with strategic planning and with electronic payments through the company Sahl. The offer came at a meeting of ministers reported on 23 December 2026. Sudan welcomed the payments proposal.
 
 </div>
 

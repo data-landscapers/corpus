@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: GHA
 ledger_rows: 162
 not_held: 9
-record: 981fe9ac4607
+record: dbb7a6b35784
 ---
 
 # News, Nov – Dec 2026
@@ -800,7 +800,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[NCA records 795 telecom network incidents between January and November](https://gna.org.gh/2026/12/nca-records-795-telecom-network-incidents-between-january-and-november/)** — Ghana News Agency, 24 December 2026
 
-Power and fibre cuts 85% of 795 outages; call-drop ceiling cut to 1%; spectrum raised over US$200m.
+Ghana's communications regulator recorded 795 telecom network incidents from January to November 2026. Power problems and fibre cuts caused 85%. The regulator plans tighter backup power and maintenance conditions for tower firms.
 
 </div>
 
@@ -920,7 +920,7 @@ Ghana's communications minister, Samuel Nartey George, told Parliament that the 
 
 **[CSA, ORC resolve dispute over cybersecurity service licensing](https://www.myjoyonline.com/csa-orc-resolve-dispute-over-cybersecurity-service-licensing/)** — MyJoyOnline, 24 December 2026
 
-Joint statement says licence-fee and administrative concerns resolved; no terms or penalty outcome given.
+Ghana's Cyber Security Authority and company registrar said they have settled a dispute. It concerned licence fees and related requirements for cybersecurity services.
 
 </div>
 
@@ -2072,7 +2072,7 @@ President Mahama wants mobile TraffiTech speed units on Ghana's main highways. H
 
 **[Road crashes decline by 29.6 per cent in November - MTTD](https://gna.org.gh/2026/12/road-crashes-decline-by-29-6-per-cent-in-november-mttd/)** — Ghana News Agency, 23 December 2026
 
-Police MTTD: crash deaths 244 to 190 year on year; pedestrian deaths at level-grade crossings 80 to 49.
+Ghana's police say road crashes fell 29.6% year on year in November 2026, from 1,385 to 975. They attribute the drop to TrafficTech-GH, an automated traffic enforcement system.
 
 </div>
 
@@ -2194,7 +2194,7 @@ Ghanaian firm Codetrain Africa has developed Speak GA, an AI platform for learni
 
 **[Computer Vision in African Agriculture: How AI Eyes Are Watching the Farm](https://techtrends.africa/computer-vision-in-african-agriculture/)** — TechTrends Africa, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Explainer: crop-disease computer vision in Africa mostly reaches larger farms, not smallholders.
+A TechTrends Africa explainer reviews AI image tools that spot crop disease from phones and drones. It finds the technology useful but unfinished and unevenly shared. In one East African test, a phone app beat extension officers at recognising cassava symptoms.
 
 </div>
 
@@ -2720,7 +2720,7 @@ Ghana's Environmental Protection Agency launched a national air quality data hub
 
 **[EPA launches national air quality data hub to track pollution in real time](https://www.myjoyonline.com/epa-launches-national-air-quality-data-hub-to-track-pollution-in-real-time/)** — MyJoyOnline, 24 December 2026
 
-Real-time hub at aqdatahub.epa.gov.gh takes public pollution reports; 55 Breathe Accra sensors to join.
+Ghana's Environmental Protection Authority launched a national air quality data hub on 18 December. It pools readings from monitoring networks in real time and takes pollution reports from the public.
 
 </div>
 
@@ -2736,7 +2736,7 @@ Real-time hub at aqdatahub.epa.gov.gh takes public pollution reports; 55 Breathe
 
 **[Weather Warning: Thunderstorms approaching the coastal and middle sectors](https://www.meteo.gov.gh/alerts/weather-warning-thunderstorms-approaching-the-coastal-and-middle-sectors/)** — Ghana Meteorological Agency, 3 November 2026
 
-Common Alerting Protocol warning of thunderstorms over southern and middle regions, 3 November 2026.
+Ghana's Meteorological Agency issued a moderate thunderstorm warning on 3 November 2026. It covered Greater Accra, Volta, Central, Eastern, Western and Ashanti. The alert followed the Common Alerting Protocol format.
 
 </div>
 

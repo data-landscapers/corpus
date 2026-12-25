@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: XWA
 ledger_rows: 60
 not_held: 1
-record: a0e59d645af8
+record: 3600d3775c91
 ---
 
 # News, Nov – Dec 2026
@@ -594,7 +594,7 @@ The West African summit in Abuja on 13 December 2026 announced a counter-terrori
 
 **[Work begins on BonafID, a shared identity service for research and education institutions across Africa](https://wacren.net/en/news/work-begins-on-bonafid-a-shared-identity-service-for-research-and-education-institutions-across-africa/)** — WACREN, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
 
-Federated login for universities, anchored at Nigeria's NOUN with a Togo pilot planned; EU co-funded.
+WACREN, Eko-Konnect and DAASI International have started work on BonafID. It is an open-source shared identity service for research and education bodies. The National Open University of Nigeria will lead the pilot, and a Togo pilot is planned.
 
 </div>
 

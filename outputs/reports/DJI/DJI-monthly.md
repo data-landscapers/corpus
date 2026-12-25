@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: DJI
 ledger_rows: 42
 not_held: 9
-record: fb81c7a63b63
+record: a1447ce4e3db
 ---
 
 # News, Nov – Dec 2026
@@ -458,7 +458,7 @@ Djibouti opened its third FinTech Forum on 20 December 2026, with three days of 
 
 **[Mobile money à Djibouti : 1 million de comptes, 180 000 actifs](https://doingbuzz.com/djibouti-mobile-money-fintech-forum/)** — DoingBuzz, 24 December 2026
 
-Over 1m e-money accounts in 2025 but barely 180,000 active; figures presented at FinTech Forum.
+Djibouti had just over one million electronic money accounts in 2025, but only about 180,000 were active. The figures were given at a fintech forum held from 20 to 22 December 2026.
 
 </div>
 

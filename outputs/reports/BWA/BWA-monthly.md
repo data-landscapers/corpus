@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: BWA
 ledger_rows: 47
 not_held: 5
-record: 83cb09b428cf
+record: 1144a2a32059
 ---
 
 # News, Nov – Dec 2026
@@ -338,7 +338,7 @@ In an opinion piece, the head of BoFiNet says 227 of Botswana's 503 towns and vi
 
 **[Guidelines for Sharing of Communications Infrastructure in Botswana (December 2026)](https://www.bocra.org.bw/sites/default/files/sites/default/files/documents/GUIDELINES%20FOR%20SHARING%20OF%20COMMUNICATIONS%20INFRASTRUCTURE%20IN%20BOTSWANA%202026.pdf)** — Botswana Communications Regulatory Authority, 22 December 2026
 
-Active network sharing added; in force 1 January 2027, existing deals have until 30 June 2027.
+Botswana's communications regulator issued new infrastructure sharing guidelines that extend sharing to active network equipment. They take effect on 1 January 2027. Existing agreements have until 30 June 2027 to comply.
 
 </div>
 
@@ -346,7 +346,7 @@ Active network sharing added; in force 1 January 2027, existing deals have until
 
 **[Botswana Overhauls Network-Sharing Rules to Open Telecom Market to More Competition](https://www.ecofinagency.com/news-digital/2312-62084-botswana-overhauls-network-sharing-rules-to-open-telecom-market-to-more-competition)** — Ecofin Agency, 23 December 2026
 
-Cost-based reference offers, 30-day decisions; Orange 43%, Mascom 41%, BTC 16% mobile share (March 2026).
+Botswana will let telecom operators share active network equipment from 1 January 2027. Operators must publish cost-based access fees. They must decide complete sharing requests within 30 days.
 
 </div>
 

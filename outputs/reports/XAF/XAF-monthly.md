@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: XAF
 ledger_rows: 220
 not_held: 3
-record: 12c6d509ac56
+record: fb8ba9858049
 ---
 
 # News, Nov – Dec 2026
@@ -1254,7 +1254,7 @@ Dataphyte Foundation launched KolaBit, a tool that records automated crawler vis
 
 **[Registry 03, record by record: Philanthropic capital flows into the African AI ecosystem](https://kwetchi.com/registry/02/)** — Kwetchi Intelligence, 24 December 2026
 
-Third-party registry lists 295 philanthropic flows into African AI since 2020.
+Kwetchi Intelligence published a December 2026 edition of its registry of philanthropic money for African AI. It counts 295 flows, each with its parties, public terms and dated sources. They include grants from the Gates Foundation and Google.
 
 </div>
 
@@ -1268,7 +1268,7 @@ Third-party registry lists 295 philanthropic flows into African AI since 2020.
 
 **[Computer Vision in African Agriculture: How AI Eyes Are Watching the Farm](https://techtrends.africa/computer-vision-in-african-agriculture/)** — TechTrends Africa, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-Explainer: crop-disease computer vision in Africa mostly reaches larger farms, not smallholders.
+A TechTrends Africa explainer reviews AI image tools that spot crop disease from phones and drones. It finds the technology useful but unfinished and unevenly shared. In one East African test, a phone app beat extension officers at recognising cassava symptoms.
 
 </div>
 
@@ -1634,7 +1634,7 @@ AFRINIC's annual report and transfer file both record nine resource transfers in
 
 **[Think, Believe, Connect: Building an Africa Where “Geography No Longer Determines Connectivity”](https://www.telecomreviewafrica.com/articles/exclusive-interviews/29628-think-believe-connect-building-an-africa-where-geography-no-longer-determines-connectivity/)** — Africa Telecom Review, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
 
-BCS says it plans 3,000 km more fibre in DRC in 2027 as it builds east-west corridors.
+BCS says it will open East-West and East-South fibre corridors in early 2027. Its founder reports about 4,700 km of fibre in DR Congo, with 3,000 km more planned in 2027.
 
 </div>
 
@@ -1648,7 +1648,7 @@ BCS says it plans 3,000 km more fibre in DRC in 2027 as it builds east-west corr
 
 **[What 241,000 km of Fiber Reveals About Africa’s Backbone](https://www.telecomreviewafrica.com/articles/reports-and-coverage/29642-what-241000-km-of-fiber-reveals-about-africas-backbone/)** — Africa Telecom Review, 24 December 2026
 
-Salience maps 241,000 km of operational fibre backbone in Africa and about 18,000 km of missing links.
+Salience Consulting says it has mapped more than 241,000 km of working fibre backbone in Africa, plus 28,500 km of planned routes. It estimates about 18,000 km of links are missing for backup routing. It found no fibre backbone in Eritrea.
 
 </div>
 
@@ -1664,7 +1664,7 @@ Salience maps 241,000 km of operational fibre backbone in Africa and about 18,00
 
 **[Building Africa’s AI Infrastructure: Lessons from Lagos](https://www.undp.org/africa/blog/building-africas-ai-infrastructure-lessons-lagos)** — UNDP Regional Bureau for Africa, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
 
-Togo procurement chatbot and Rwanda legal apps; power, cooling and staff matter as much as GPU counts.
+UNDP has published lessons from a week of AI infrastructure training in Lagos for teams from seven African countries. It says power, cooling and skilled staff need attention alongside graphics processors.
 
 </div>
 

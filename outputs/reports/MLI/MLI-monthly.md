@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: MLI
 ledger_rows: 53
 not_held: 1
-record: bdc6762dcd07
+record: 9df79607bba3
 ---
 
 # News, Nov – Dec 2026
@@ -512,7 +512,7 @@ Mali's tax directorate presented a platform for paying vehicle tax and buying fi
 
 **[Mali : NDC ENERGIES renforce ses services de proximité grâce à un partenariat avec Orange Money](https://mali24.info/mali-ndc-energies-renforce-ses-services-de-proximite-grace-a-un-partenariat-avec-orange-money/)** — Mali 24, 23 December 2026
 
-SARALI offer rolled out at fuel stations; no station count or terms given.
+Mali's fuel distributor NDC Energies has announced a partnership with Orange Money. It will offer the SARALI service at its filling stations. No terms or station numbers were published.
 
 </div>
 
@@ -866,7 +866,7 @@ Sira Sojourner Touré of Mali shared first prize in a competition for young Afri
 
 **[Innovations, conformité et gouvernance : la CIF couronne le champion régional du Hackathon d’innovations et adopte ses orientations 2027 à Lomé](https://croissanceafrique.com/innovations-conformite-et-gouvernance-la-cif-couronne-le-champion-regional-du-hackathon-dinnovations-et-adopte-ses-orientations-2027-a-lome/)** — Croissance Afrique, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-Togo's AI credit-scoring engine Yodi Score wins 4m FCFA; pilot in Togo, Benin, Mali, then Burkina Faso, Senegal.
+The cooperative finance confederation CIF gave its regional hackathon prize to Yodi Score, a Togolese AI credit-scoring tool for microfinance. It is due a six-month pilot in Togo, Benin and Mali. Burkina Faso and Senegal would follow.
 
 </div>
 

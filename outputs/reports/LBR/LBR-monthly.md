@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: LBR
 ledger_rows: 59
 not_held: 6
-record: ea22477e46ef
+record: bf57112e41db
 ---
 
 # News, Nov – Dec 2026
@@ -700,7 +700,7 @@ Summarised under [Registries](#registries).
 
 **[Justice Ministry Trains Corrections Officers in Gbarpolu, Targets Three More Counties](https://liberianinvestigator.com/moj-gbarpolu-corrections-gender-data-training/)** — The Liberian Investigator, 23 December 2026
 
-Corrections officers trained to send daily prison data by tablet to the Justice Ministry in Monrovia.
+Liberia's Justice Ministry has trained corrections officers in Gbarpolu to manage gender-responsive data. Daily data will be sent by tablet to the ministry in Monrovia. The training is expected to reach three more counties.
 
 </div>
 

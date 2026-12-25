@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: GMB
 ledger_rows: 34
 not_held: 2
-record: 56dcd61404b2
+record: e53d33e44e37
 ---
 
 # News, Nov – Dec 2026
@@ -424,7 +424,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[GRA’s Commissioner Of Customs Speaks To The Standard](https://standard.gm/gras-commissioner-of-customs-speaks-to-the-standard/)** — The Standard, 24 December 2026
 
-ASYCUDA World, Single Window, transit tracking; Integrated Tax Administration System still being prepared.
+The Gambia's Commissioner of Customs told The Standard that ASYCUDA World and a National Single Window have automated key customs processes. He also cited electronic cargo tracking and digital excise stamps. Annual revenue authority collections rose from about D2.98 billion in 2006 to over D25.3 billion in 2025, he said.
 
 </div>
 
@@ -658,7 +658,7 @@ Summarised under [National statistics](#national-statistics).
 
 **[Alerts](https://meteogambia.gm/alerts/)** — Department of Water Resources - The Gambia, 15 December 2026
 
-Gambian met alert page lists past CAP-style warnings, the latest issued 15 December 2026.
+The Gambia's meteorological service lists past weather warnings on a public web page. The latest, on rough seas and high waves, was issued on 15 December 2026.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: UGA
 ledger_rows: 124
 not_held: 10
-record: f077de308f50
+record: 8099161730c7
 ---
 
 # News, Nov – Dec 2026
@@ -166,7 +166,7 @@ A Megatrends Afrika brief from December 2026 argues that China exports no single
 
 **[As digital offences evolve, UCC and ODPP strengthen their response](https://www.ucc.co.ug/as-digital-offences-evolve-ucc-and-odpp-strengthen-their-response/)** — Uganda Communications Commission, 23 December 2026
 
-Uganda's communications regulator and prosecutors held a three-day meeting on digital offences.
+Uganda's communications regulator and public prosecutors met for three days on communications offences. Topics included cybercrime investigation and electronic evidence.
 
 </div>
 
@@ -476,7 +476,7 @@ Savanna Telecom announced plans on 17 November 2026 for one million more fibre h
 
 **[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
 
-Q3 2026: 50.6m active mobile and 19.6m mobile internet subscriptions; telecom revenue UGX 1.74 trillion.
+Uganda had 50.6 million active mobile and 19.6 million mobile internet subscriptions in September 2026. Fibre reached 86,229 km, up from 80,257 km in June. Quarterly telecom revenue was UGX 1.74 trillion.
 
 </div>
 
@@ -1748,7 +1748,7 @@ Uganda's Ministry of Public Service is drafting a Public Service Digital Learnin
 
 **[NIK supports the development of Uganda’s Supreme Audit Institution: EU Twinning project launched in Kampala](https://www.nik.gov.pl/en/news/nik-supports-the-development-of-uganda-s-supreme-audit-institution-eu-twinning-project-launched-in-kampala.html)** — NIK (Supreme Audit Office of Poland), 22 December 2026
 
-EUR 2m, three-year EU Twinning; Poland's audit office to build IT and cybersecurity audit capacity.
+Uganda's Auditor General and Poland's Supreme Audit Office began a three-year EU-funded project, launched on 14 October 2026. It will build capacity to audit information technology, cybersecurity and digital systems.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: COM
 ledger_rows: 22
 not_held: 21
-record: 86e15326375c
+record: b69095790578
 ---
 
 # News, Nov – Dec 2026
@@ -234,7 +234,7 @@ On 9 November 2026 the Comorian health and social protection minister met a Worl
 
 **[Registre social unique : Les autorités locales de Ngazidja sensibilisées](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/registre-social-unique-les-autorit%C3%A9s-locales-de-ngazidja-sensibilis%C3%A9es-.html)** — La Gazette des Comores, 24 December 2026
 
-Digitised enrolment phase targets 100,000 households in social registry, up from over 80,000; 56 data collectors.
+Comoros has opened a digital enrolment phase for its single social registry, aiming for 100,000 households. More than 80,000 are already registered. Local authorities on Ngazidja were consulted on 23 December 2026.
 
 </div>
 

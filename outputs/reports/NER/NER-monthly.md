@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: NER
 ledger_rows: 28
 not_held: 1
-record: f8ec4499d41f
+record: 989187bd33c8
 ---
 
 # News, Nov – Dec 2026
@@ -438,7 +438,7 @@ Niger's tourism and crafts minister launched a 72-hour digital skills course on 
 
 **[Région de Niamey : Quelques 250 jeunes filles artisanes à l’école de l'usage du numérique](https://anp.ne/region-de-niamey-quelques-250-jeunes-filles-artisanes-a-lecole-de-lusage-du-numerique/)** — Agence Nigérienne de Presse, 23 December 2026
 
-Training for 250 young women artisans pairs an online sales platform, three months' support and UNDP computers.
+Niger has begun digital training for 250 young women artisans in Niamey. The programme includes an online sales platform, three months of support and computers from UNDP.
 
 </div>
 
@@ -480,7 +480,7 @@ Niger's vocational training ministry signed a three-year, renewable agreement wi
 
 **[Marketing digital et Intelligence Artificielle : Le MCNTI accompagne les PME nigériennes dans leur transformation numérique](https://mcnti.gouv.ne/marketing-digital-et-intelligence-artificielle-le-mcnti-accompagne-les-pme-nigeriennes-dans-leur-transformation-numerique/)** — MCNTI (Niger), 22 December 2026
 
-AI-in-digital-marketing training for Niger's SMEs, run by CoNIA with FONAP support, opens in Niamey.
+Niger's communications ministry opened training in AI for digital marketing for small and medium firms in Niamey. The AI community CoNIA runs it with support from the FONAP fund.
 
 </div>
 

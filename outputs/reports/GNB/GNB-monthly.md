@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: GNB
 ledger_rows: 14
 not_held: 2
-record: d54a13f2d010
+record: 3e55fe580374
 ---
 
 # News, Nov – Dec 2026
@@ -130,7 +130,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Alertas](https://meteoguinebissau.gw/alertas/)** — Instituto Nacional de Meteorologia da Guiné-Bissau, 15 December 2026
 
-Guinea-Bissau met institute alert archive lists dated warnings up to 15 December 2026.
+Guinea-Bissau's meteorological institute publishes an archive of dated weather alerts. It includes wind warnings issued in December 2026 and fog warnings from November.
 
 </div>
 

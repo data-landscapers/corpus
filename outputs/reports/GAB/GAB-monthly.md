@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: GAB
 ledger_rows: 56
 not_held: 9
-record: 5e8f7eb861bc
+record: ca9ced670080
 ---
 
 # News, Nov – Dec 2026
@@ -916,7 +916,7 @@ Gabon's posts and ICT institute, INPTIC, held its first board meeting in Librevi
 
 **[Gabon/Formation en IA : l'incubateur Ogooué Labs lance le projet « École 241 Kids »](https://agpgabon.ga/gabon-formation-en-ia-lincubateur-ogooue-labs-lance-le-projet-ecole-241-kids/)** — Agence Gabonaise de Presse, 22 December 2026
 
-90 Libreville secondary pupils, AI and robotics training Jan-May 2027; AFG Bank Gabon and Canal+ fund it.
+Gabon's Ogooué Labs incubator launched a four-month AI, robotics and web programme for 90 secondary pupils in Greater Libreville. AFG Bank Gabon and Fondation Canal+ fund it. Applications close on 15 January 2027.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: COG
 ledger_rows: 34
 not_held: 6
-record: 9a1dde1fc47c
+record: eb9436a6559e
 ---
 
 # News, Nov – Dec 2026
@@ -414,7 +414,7 @@ On 19 December 2026 the outgoing head of the Republic of the Congo's road transp
 
 **[Lancement officiel du Répertoire national des sûretés mobilières (RNSM)](https://www.finances.gouv.cg/fr/articles/lancement-officiel-du-r%C3%A9pertoire-national-des-s%C3%BBret%C3%A9s-mobili%C3%A8res-rnsm)** — Ministère des finances, du budget et du portefeuille public (Congo), 22 December 2026
 
-CNEF-run online collateral register under Decree 2024-88; lenders have six months to enter existing securities.
+Congo launched an online national register of movable securities on 22 December 2026. The national economic and financial committee runs it. Banks and microfinance firms have six months to register their existing securities.
 
 </div>
 
@@ -636,7 +636,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[Congo/Statistiques : Le PTBA 2027 du projet HISWACA adopté à 14 milliards de FCFA](https://www.aci.cg/congo-statistiques-le-ptba-2027-du-projet-hiswaca-adopte-a-14-milliards-de-fcfa/)** — Agence Congolaise d'information, 24 December 2026
 
-CFAF 14bn 2027 programme for World Bank-funded statistics project; nearly 8bn for surveys and census preparation.
+Congo approved a 2027 budget of CFAF 14 billion for its HISWACA statistics project on 23 December 2026. Nearly CFAF 8 billion is for major statistical operations.
 
 </div>
 

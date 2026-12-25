@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: TGO
 ledger_rows: 70
 not_held: 12
-record: 67fea7d1c500
+record: c9a1c2f0bde7
 ---
 
 # News, Nov – Dec 2026
@@ -528,7 +528,7 @@ Togo's cybersecurity agency and Cyber Defense Africa launched mFIN-CERT.tg in Lo
 
 **[Africa Cyber Hub recrute son futur Directeur Général](http://www.numerique.gouv.tg/actualites/african-cyber-hub-recrute-son-futur-directeur-general)** — République Togolaise (numerique.gouv.tg), 24 December 2026
 
-Director-general vacancy at Lomé's Africa Cyber Hub; operations, training-certification and research divisions.
+The Africa Cyber Hub in Lomé is recruiting a director general, according to a December 2026 notice. The pan-African centre has divisions for operations, training and certification, and research.
 
 </div>
 
@@ -674,7 +674,7 @@ Togo's security ministry reported in December 2026 that 212,484 national identit
 
 **[Work begins on BonafID, a shared identity service for research and education institutions across Africa](https://wacren.net/en/news/work-begins-on-bonafid-a-shared-identity-service-for-research-and-education-institutions-across-africa/)** — WACREN, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Federated login for universities, anchored at Nigeria's NOUN with a Togo pilot planned; EU co-funded.
+WACREN, Eko-Konnect and DAASI International have started work on BonafID. It is an open-source shared identity service for research and education bodies. The National Open University of Nigeria will lead the pilot, and a Togo pilot is planned.
 
 </div>
 
@@ -810,7 +810,7 @@ The UN Department of Economic and Social Affairs published the full 2026 E-Gover
 
 **[Le virage numérique se confirme](https://www.republicoftogo.com/toutes-les-rubriques/politique/le-virage-numerique-se-confirme)** — République Togolaise (republicoftogo.com), 23 December 2026
 
-Togo up 18 places in the 2026 UN E-Government Survey, index up 42%, now in the high EGDI group.
+Togo rose 18 places in the UN E-Government Survey 2026, a government site reported. Its index score grew 42%, which put the country in the high group.
 
 </div>
 
@@ -956,7 +956,7 @@ The Ayre Think Tank published an AI readiness index at the Commonwealth summit i
 
 **[Innovations, conformité et gouvernance : la CIF couronne le champion régional du Hackathon d’innovations et adopte ses orientations 2027 à Lomé](https://croissanceafrique.com/innovations-conformite-et-gouvernance-la-cif-couronne-le-champion-regional-du-hackathon-dinnovations-et-adopte-ses-orientations-2027-a-lome/)** — Croissance Afrique, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-Togo's AI credit-scoring engine Yodi Score wins 4m FCFA; pilot in Togo, Benin, Mali, then Burkina Faso, Senegal.
+The cooperative finance confederation CIF gave its regional hackathon prize to Yodi Score, a Togolese AI credit-scoring tool for microfinance. It is due a six-month pilot in Togo, Benin and Mali. Burkina Faso and Senegal would follow.
 
 </div>
 

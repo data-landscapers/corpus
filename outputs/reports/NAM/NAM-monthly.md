@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: NAM
 ledger_rows: 65
 not_held: 8
-record: cc5a1ad648d3
+record: 8d7495fd7c77
 ---
 
 # News, Nov – Dec 2026
@@ -538,7 +538,7 @@ Namibia's cyber incident response team is investigating a cyberattack on the IT 
 
 **[NAM-CSIRT URGES FESTIVE SEASON CYBERSECURITY](https://nbcnews.na/node/120639)** — Namibian Broadcasting Corporation, 24 December 2026
 
-NAM-CSIRT ties NamWater attack to the RansomHouse group and urges festive-season vigilance.
+Namibia's cyber incident response team detected an attack on the IT systems of the Namibia Water Corporation. Investigators linked it to the ransomware group RansomHouse. The team urged organisations to use multi-factor authentication and update software over the festive season.
 
 </div>
 
@@ -1106,7 +1106,7 @@ SASSCAL held a workshop in Windhoek on 25 November 2026 for about 60 participant
 
 **[Strong winds expected in southern Namibia](https://www.namibian.com.na/strong-winds-expected-in-southern-namibia/)** — The Namibian, 23 December 2026
 
-Namibia Meteorological Service warns southern towns of 80km/h gusts on 23-24 December 2026.
+The Namibia Meteorological Service warned of strong winds in southern towns on 23 and 24 December 2026. Gusts of 80 km/h were expected.
 
 </div>
 

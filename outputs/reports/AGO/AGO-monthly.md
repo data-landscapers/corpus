@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: AGO
 ledger_rows: 53
 not_held: 6
-record: 2f3609f7b936
+record: f8a1fdcf2f9f
 ---
 
 # News, Nov – Dec 2026
@@ -244,7 +244,7 @@ Angola plans to raise the number of active Conecta Angola satellite sites from 4
 
 **[Think, Believe, Connect: Building an Africa Where “Geography No Longer Determines Connectivity”](https://www.telecomreviewafrica.com/articles/exclusive-interviews/29628-think-believe-connect-building-an-africa-where-geography-no-longer-determines-connectivity/)** — Africa Telecom Review, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-BCS says it plans 3,000 km more fibre in DRC in 2027 as it builds east-west corridors.
+BCS says it will open East-West and East-South fibre corridors in early 2027. Its founder reports about 4,700 km of fibre in DR Congo, with 3,000 km more planned in 2027.
 
 </div>
 
@@ -522,7 +522,7 @@ Summarised under [New investments](#new-investments).
 
 **[Angola cria Central de Registo do Beneficiário Efectivo e reforça controlo das empresas](https://www.fetrans.ao/artigo/governo-avanca-com-registo-dos-verdadeiros-donos-das-empresas-e-aperta-exigencias-ao-sector-empresarial)** — Fetrans, 24 December 2026
 
-Council of Ministers approved rules 22 Dec; existing firms face a 15 Feb 2027 registration deadline.
+Angola's Council of Ministers approved rules for a beneficial ownership registry on 22 December 2026. The registry sits under the Justice Ministry. Existing entities have 180 days from 19 August 2026 to register.
 
 </div>
 

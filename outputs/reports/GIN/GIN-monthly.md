@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: GIN
 ledger_rows: 46
 not_held: 2
-record: c5b6f9bb4e6f
+record: c3ec2ec38467
 ---
 
 # News, Nov – Dec 2026
@@ -386,7 +386,7 @@ Guinea's fibre project funded by Bpifrance has reached a handover visit, with th
 
 **[Guinée : la GFO et Bpifrance franchissent une nouvelle étape dans le développement des infrastructures numériques](https://www.guinee360.com/24/12/2026/guinee-la-gfo-et-bpifrance-franchissent-une-nouvelle-etape-dans-le-developpement-des-infrastructures-numeriques/)** — Guinee360, 24 December 2026
 
-Over 4,750 km and 43 sites at end-November 2026; Bpifrance-backed programme covers about 763 km.
+Guinea's fibre company, GFO, reported more than 4,750 km of fibre and 43 technical sites at the end of November 2026. A Bpifrance delegation visited Conakry on 17 December to review the network project it helps finance.
 
 </div>
 
@@ -770,7 +770,7 @@ The Sindain team launched Yewtin, a free AI translation tool between Pular, Fren
 
 **[AI for all: China's open-source models, smart solutions fuel development of developing countries](https://en.people.cn/n3/2026/1223/c90000-20532294.html)** — People's Daily Online (Xinhua), 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Xinhua cites MAZU weather warnings in Djibouti, Qwen in Uganda, AI diagnostics in Guinea and South Africa.
+A Xinhua feature presents China's open-source AI models as help for developing countries. Its African examples include a Qwen-based model covering 68 African languages, built by a Ugandan non-profit.
 
 </div>
 
@@ -826,7 +826,7 @@ Guinea's High Authority for Communication said on 17 December 2026 that it plans
 
 **[PLFI 2027 : la HAC sollicite davantage de moyens pour renforcer ses missions de régulation](https://ledjely.com/2026/12/23/plfi-2027-la-hac-sollicite-davantage-de-moyens-pour-renforcer-ses-missions-de-regulation/)** — Le Djély, 23 December 2026
 
-HAC seeks more 2027 funds for social-network regulation and seven regional offices; no sum published.
+Guinea's communication authority has asked deputies for more money in the 2027 budget. Its plans include stronger regulation of digital media and social networks. It also announced a responsible-use campaign for 11 to 18 January 2027.
 
 </div>
 
@@ -842,7 +842,7 @@ HAC seeks more 2027 funds for social-network regulation and seven regional offic
 
 **[DIGITAL SUMMIT 2026 : Conakry au cœur des enjeux de l'intelligence artificielle et de la transformation numérique](https://guineemining.com/digital-summit-2026-conakry-au-coeur-des-enjeux-de-lintelligence-artificielle-et-de-la-transformation-numerique/)** — Guinéemining, 22 December 2026
 
-Second Digital Summit in Conakry, two days on AI skills and inclusion under EU co-funded DigiT Africa.
+Université Mercure International opened its second Digital Summit in Conakry on 22 December 2026. The two-day meeting covers AI skills, innovation and digital inclusion. It forms part of the EU co-funded DigiT Africa project.
 
 </div>
 

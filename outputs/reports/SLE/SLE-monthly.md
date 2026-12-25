@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: SLE
 ledger_rows: 56
 not_held: 4
-record: dfb9280b67ce
+record: 875493f51ac4
 ---
 
 # News, Nov – Dec 2026
@@ -320,7 +320,7 @@ Four men face a 61-count indictment for fraud and forgery at the Sierra Leone Ro
 
 **[Cybersecurity Incidents Affecting Financial Services (Bank of Sierra Leone public notice)](https://daybreaknewspapersl.com/?p=5080)** — Daybreak Newspaper, 24 December 2026
 
-Bank of Sierra Leone reports cyber incidents hitting some banks; says no customer accounts compromised so far.
+The Bank of Sierra Leone reported cybersecurity incidents affecting some banking and financial services in December 2026. It said no customer accounts had been compromised on current information. Real-time transactions could be delayed.
 
 </div>
 
@@ -740,7 +740,7 @@ Sierra Leone's Immigration Department set 1 January 2027 to finish digitalising 
 
 **[DSTI Engages Creators of GOV.UK on Government Digital Services](https://sierraloaded.sl/news/dsti-engages-creators-advance-digital/)** — Sierraloaded, 24 December 2026
 
-Sierra Leone science directorate talks to Public Digital as it builds info.gov.sl government information portal.
+Sierra Leone's science and innovation directorate is building info.gov.sl, a single government information portal, with the information ministry. The site was still under construction when officials met the consultancy Public Digital in London.
 
 </div>
 

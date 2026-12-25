@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: RWA
 ledger_rows: 69
 not_held: 7
-record: 088a2cb1c026
+record: 9ad4b6dbc209
 ---
 
 # News, Nov – Dec 2026
@@ -158,7 +158,7 @@ Ministers of the Smart Africa Trust Alliance agreed four priorities for cross-bo
 
 **[La BRVM et la Bourse du Rwanda s’allient pour développer la finance durable](https://www.aip.ci/cote-divoire-aip-la-brvm-et-la-bourse-du-rwanda-sallient-pour-developper-la-finance-durable/)** — Agence Ivoirienne de Presse, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
-Abidjan MoU of 22 December covers trading platforms, market surveillance, data management and interoperability.
+West Africa's regional exchange, BRVM, and the Rwanda Stock Exchange signed a memorandum in Abidjan on 22 December 2026. It covers sustainable finance, trading platforms, market surveillance and data management. The two will also study interoperability.
 
 </div>
 
@@ -440,7 +440,7 @@ Rwanda's information society authority issued a World Bank-funded tender to upgr
 
 **[Building Africa’s AI Infrastructure: Lessons from Lagos](https://www.undp.org/africa/blog/building-africas-ai-infrastructure-lessons-lagos)** — UNDP Regional Bureau for Africa, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Togo procurement chatbot and Rwanda legal apps; power, cooling and staff matter as much as GPU counts.
+UNDP has published lessons from a week of AI infrastructure training in Lagos for teams from seven African countries. It says power, cooling and skilled staff need attention alongside graphics processors.
 
 </div>
 

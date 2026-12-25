@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: LBY
 ledger_rows: 62
 not_held: 3
-record: 552839745259
+record: 7cb354b169cc
 ---
 
 # News, Nov – Dec 2026
@@ -182,7 +182,7 @@ Libya's Audit Bureau and Turkey's Court of Accounts discussed data analysis and 
 
 **[ليبيا تستفيد من التجربة المصرية في «التحول الرقمي»](https://www.eanlibya.com/%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%AA%D8%B3%D8%AA%D9%81%D9%8A%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84/)** — عين ليبيا, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
-Team formed under Decision 504 to turn 25 November minutes with Egypt into digitisation steps and timetables.
+Libya's finance minister met the team handling cooperation with Egypt on 23 December 2026. The team is to turn minutes agreed with Egypt into digital transformation steps and timetables.
 
 </div>
 
@@ -688,7 +688,7 @@ Libya's labour minister reviewed the ministry's digital systems, according to a 
 
 **[منظومة جديدة لتنظيم سوق العمل.. العابد يكشف موعد إطلاقها](https://www.eanlibya.com/%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D8%A8%D8%AF-%D9%8A/)** — عين ليبيا, 24 December 2026
 
-Private-sector registration system for firms and workers due early 2027, with links to other bodies.
+Libya's Labour Ministry said a system to register data on private firms and their workers is due at the start of 2027. It will verify data and link electronically to related bodies.
 
 </div>
 

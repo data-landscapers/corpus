@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: CIV
 ledger_rows: 109
 not_held: 9
-record: cea3f74c1d08
+record: bceb3f1e8e12
 ---
 
 # News, Nov – Dec 2026
@@ -254,7 +254,7 @@ Senegal's and Côte d'Ivoire's telecoms regulators formally launched free roamin
 
 **[Assurance numérique : la SIIN mise sur l’innovation ouverte pour accompagner la transformation du secteur](https://news.abidjan.net/articles/750548/assurance-numerique-la-siin-mise-sur-linnovation-ouverte-pour-accompagner-la-transformation-du-secteur)** — Abidjan.net, 23 December 2026
 
-SIIN launches as CIMA technical service provider; regulator says insurers stay liable for digital chain.
+SIIN launched in Abidjan on 22 December 2026 as a technical service provider for digital insurance under CIMA rules. The insurance directorate stressed that insurers remain responsible for the whole digital distribution chain.
 
 </div>
 
@@ -268,7 +268,7 @@ SIIN launches as CIMA technical service provider; regulator says insurers stay l
 
 **[La BRVM et la Bourse du Rwanda s’allient pour développer la finance durable](https://www.aip.ci/cote-divoire-aip-la-brvm-et-la-bourse-du-rwanda-sallient-pour-developper-la-finance-durable/)** — Agence Ivoirienne de Presse, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-Abidjan MoU of 22 December covers trading platforms, market surveillance, data management and interoperability.
+West Africa's regional exchange, BRVM, and the Rwanda Stock Exchange signed a memorandum in Abidjan on 22 December 2026. It covers sustainable finance, trading platforms, market surveillance and data management. The two will also study interoperability.
 
 </div>
 

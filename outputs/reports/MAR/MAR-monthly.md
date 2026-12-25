@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: MAR
 ledger_rows: 137
 not_held: 11
-record: b459da9c2950
+record: 0d6e500992f6
 ---
 
 # News, Nov – Dec 2026
@@ -906,7 +906,7 @@ Morocco's systemic risk committee says a framework for monitoring cyber risk to 
 
 **[توقيع اتفاقية شراكة بين بنك المغرب وإدارة الدفاع الوطني](https://2m.ma/ar/news/%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9-%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%88%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-20261223)** — 2M.ma, 23 December 2026
 
-Agreement sets formal cyber-threat information sharing between the banking sector and national defence.
+Morocco's central bank and National Defence Administration have signed a cybersecurity agreement for banking. It sets a formal framework for sharing threat information and coordinating preventive and corrective measures.
 
 </div>
 
@@ -1400,7 +1400,7 @@ A Médias24 columnist reviewed Morocco's Digital Morocco 2030 strategy two years
 
 **[Administration électronique : le DG de l'ADD partage l'expérience marocaine avec les pays de la région arabe](https://2m.ma/fr/news/Administration-%C3%A9lectronique-le-DG-de-l-ADD-partage-l-exp%C3%A9rience-20261224)** — 2M.ma, 24 December 2026
 
-18 data-exchange use cases, 1,840 bodies on Chikaya, 760 open datasets, 54,000 trained.
+Morocco's Digital Development Agency told an ESCWA meeting in December 2026 that the national data-exchange platform carries 18 use cases. It said over 1,840 administrations are on the Chikaya complaints platform. The open-data portal holds 760 datasets.
 
 </div>
 
@@ -1780,7 +1780,7 @@ Casablanca's council was due to vote on about Dh100 million for digital transfor
 
 **[فاس-مكناس .. إحداث شركة للتنمية الجهوية مخصصة للتنمية الرقمية والذكاء الترابي](https://2m.ma/ar/news/%D9%81%D8%A7%D8%B3-%D9%85%D9%83%D9%86%D8%A7%D8%B3-%D8%A5%D8%AD%D8%AF%D8%A7%D8%AB-%D8%B4%D8%B1%D9%83%D8%A9-%D9%84%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%87%D9%88%D9%8A%D8%A9-%D9%85%D8%AE%D8%B5%D8%B5%D8%A9-%D9%84%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-20261224)** — 2M.ma, 24 December 2026
 
-MAD 10m regional company for digitising public services, AI tools and territorial data.
+The Fès-Meknès regional council approved a regional company for digital development on 24 December 2026. The region will hold a majority of its MAD 10 million starting capital. Communes under 10,000 people are to get basic services free.
 
 </div>
 
@@ -1880,7 +1880,7 @@ Morocco's digital transition ministry plans to release the country's first natio
 
 **[الذكاء الاصطناعي.. إطلاق برنامج وطني لتأهيل المهن ومواكبة التحولات التكنولوجية في مختلف القطاعات](https://maroc.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%87%D9%86-%D9%88%D9%85%D9%88%D8%A7%D9%83%D8%A8%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA)** — Maroc.ma, 23 December 2026
 
-AI-augmented doctors, teachers, judges, officials; 5,000 trainers; Idarati assistant in testing.
+Morocco's government plans a national programme of AI-assisted professions, including health, education and justice. The responsible minister said it includes training 5,000 trainers. An assistant called Idarati is being tested.
 
 </div>
 
@@ -1986,7 +1986,7 @@ Morocco's social-support agency has tendered a WhatsApp chatbot for direct-aid b
 
 **[M. Ahmed Rahhou a exposé les principales actions dans les domaines des startups, de l'IA et de la digitalisation](https://www.mmsp.gov.ma/fr/actualites/m-ahmed-rahhou-expos%C3%A9-les-principales-actions-et-mesures-mises-en-%C5%93uvre-dans-les-domaines-de-l%E2%80%99accompagnement-des-startups-du-d%C3%A9veloppement-de-l%E2%80%99intelligence-artificielle-de-la-digitalisation-des-services-publics-et-des-entreprises)** — Ministère de la Transition numérique et de la Réforme de l'administration (Maroc), 22 December 2026
 
-Minister outlines 840-startup programme, 874 services on Idarati and AI training targets to councillors.
+Morocco's digital transition minister told the Chamber of Councillors about a three-year programme for 840 start-ups. Total investment is about MAD 758 million. He said the Idarati portal carries 874 digital services.
 
 </div>
 
