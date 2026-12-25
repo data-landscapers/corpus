@@ -3,9 +3,9 @@ title: Kenya — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: KEN
-ledger_rows: 225
+ledger_rows: 229
 not_held: 5
-record: aa1eceda721a
+record: 60a8e89c7533
 ---
 
 # News, Nov – Dec 2026
@@ -299,6 +299,28 @@ Kenya now requires publishers to deposit digital copies of books, under an amend
 **[Court makes it harder to fire workers over social media posts](https://nation.africa/kenya/news/court-makes-it-harder-to-fire-workers-over-social-media-posts-11258710)** — Daily Nation, 23 December 2026
 
 Kenya's Employment and Labour Relations Court held that employers must prove a worker wrote disputed social media posts before dismissal. It awarded a former Central Bank of Kenya employee, sacked in 2018, Sh1.6 million.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Payroll Obligation Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inside government's new plan to rein in payroll fraud](https://nation.africa/kenya/news/inside-government-s-new-plan-to-rein-in-payroll-fraud--11259416)** — Daily Nation, 23 December 2026
+
+Draft bill, awaiting Cabinet, would make officials personally liable for unremitted payroll deductions.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[How State agencies hired minors, faked birth dates in Sh6.2bn payroll scandal](https://nation.africa/kenya/news/state-agencies-hired-minors-faked-birth-dates-payroll-scandal-11260258)** — Daily Nation, 25 December 2026
+
+92 files sent to prosecutors; audit found altered birth dates, shared bank accounts and staff posted before hiring.
 
 </div>
 
@@ -909,6 +931,14 @@ The Eastleigh Voice reported on 3 December 2026 that analysts warn of a risk. Th
 **[Gachagua vows January protests over proposed 2027 elections technology](https://www.standardmedia.co.ke/politics/article/2001563759/gachagua-vows-january-protests-over-proposed-2027-elections-technology)** — The Standard, 6 December 2026
 
 Rigathi Gachagua, leader of Kenya's Democracy for the Citizens Party, vowed on 6 December 2026 to organise street protests in January 2027. The aim is to stop Miru Systems technology being used in the 2027 General Election. He alleged that the technology had been associated with electoral manipulation in other countries.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gachagua ultimatum to IEBC: Protests are coming if MIRU isn't dropped](https://nation.africa/kenya/news/politics/gachagua-ultimatum-to-iebc-protests-are-coming-if-miru-isn-t-dropped-11260722)** — Daily Nation, 25 December 2026
+
+United Opposition threatens protests and general strike if review board upholds the Miru election technology award.
 
 </div>
 
@@ -2368,6 +2398,20 @@ Economics journalist Fiacre Kakpo argues that removing mobile money taxes does n
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">I&M Bank digital trade-finance platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[I&M Bank expands digital trade finance as Kenyan banks compete for business](https://techtrendske.co.ke/2026/12/23/im-bank-trade-finance/)** — TechTrendsKE, 23 December 2026
+
+I&M moves trade finance to a Trade Com digital platform, Kenya first, then Tanzania, Rwanda, Uganda and Mauritius.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -2802,6 +2846,14 @@ Kenya's electoral commission and Miru Systems defended a KSh14.3 billion electio
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Gachagua ultimatum to IEBC: Protests are coming if MIRU isn't dropped](https://nation.africa/kenya/news/politics/gachagua-ultimatum-to-iebc-protests-are-coming-if-miru-isn-t-dropped-11260722)** — Daily Nation, 25 December 2026
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3057,6 +3109,50 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 **[Court halts eCitizen-only travel, marine cargo insurance requirement](https://www.standardmedia.co.ke/crime-and-justice/article/2001564517/court-halts-ecitizen-only-travel-marine-cargo-insurance-requirement)** — The Standard, 18 December 2026
 
 Kenya's High Court issued interim orders against requiring marine cargo insurance to be processed only through eCitizen, reported in December 2026. The petition also challenges mandatory travel health insurance for visitors on the platform. The case is due for mention on 22 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Forensic audit of the government payroll</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Inside government's new plan to rein in payroll fraud](https://nation.africa/kenya/news/inside-government-s-new-plan-to-rein-in-payroll-fraud--11259416)** — Daily Nation, 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[How State agencies hired minors, faked birth dates in Sh6.2bn payroll scandal](https://nation.africa/kenya/news/state-agencies-hired-minors-faked-birth-dates-payroll-scandal-11260258)** — Daily Nation, 25 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National government payroll migration to the central human resource system (HRIS)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Inside government's new plan to rein in payroll fraud](https://nation.africa/kenya/news/inside-government-s-new-plan-to-rein-in-payroll-fraud--11259416)** — Daily Nation, 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[How State agencies hired minors, faked birth dates in Sh6.2bn payroll scandal](https://nation.africa/kenya/news/state-agencies-hired-minors-faked-birth-dates-payroll-scandal-11260258)** — Daily Nation, 25 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
