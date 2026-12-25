@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: DJI
-ledger_rows: 41
+ledger_rows: 42
 not_held: 9
-record: 7383f6d42012
+record: fb81c7a63b63
 ---
 
 # News, Nov – Dec 2026
@@ -454,6 +454,14 @@ Djibouti opened its third FinTech Forum on 20 December 2026, with three days of 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Mobile money à Djibouti : 1 million de comptes, 180 000 actifs](https://doingbuzz.com/djibouti-mobile-money-fintech-forum/)** — DoingBuzz, 24 December 2026
+
+Over 1m e-money accounts in 2025 but barely 180,000 active; figures presented at FinTech Forum.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -465,6 +473,20 @@ Djibouti opened its third FinTech Forum on 20 December 2026, with three days of 
 **[MERAS/SantimPay : un partenariat stratégique pour conquérir le marché régional](https://www.lanation.dj/meras-santimpay-un-partenariat-strategique-pour-conquerir-le-marche-regional/)** — La Nation, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
 
 Djibouti's MERAS and Ethiopia's SantimPay opened an assembly line for payment terminals in Addis Ababa, reported in December 2026. The partnership also includes training for young Djiboutians.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Active electronic-money accounts</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Mobile money à Djibouti : 1 million de comptes, 180 000 actifs](https://doingbuzz.com/djibouti-mobile-money-fintech-forum/)** — DoingBuzz, 24 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: CPV
-ledger_rows: 37
+ledger_rows: 39
 not_held: 19
-record: 9aaea241fa7b
+record: 192b49549c15
 ---
 
 # News, Nov – Dec 2026
@@ -71,8 +71,26 @@ Cabo Verde's regulator, ARME, has opened a consultation on identifying and signp
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#new-investments">New investments</a>
 </nav>
+
+### Domestic budget appropriations and expenditure
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cabo Verde Plataforma Digital e da Inovacao programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hélio Varela alerta para redução de quase metade da verba destinada ao sector digital](https://www.inforpress.cv/pt/helio-varela-alerta-para-reducao-de-quase-metade-da-verba-destinada-ao-sector-digital)** — Inforpress, 23 December 2026
+
+Engineer says OE2027 nearly halves digital funding; National Cybersecurity Council still not operational.
+
+</div>
+
+</div>
 
 ### New investments
 
@@ -227,6 +245,20 @@ West and Central African port officials drafted port cybersecurity roadmaps at a
 **[Enapor testa capacidade de resposta a crises cibernéticas no setor portuário](https://mindelinsite.com/atualidade/enapor-testa-capacidade-de-resposta-a-crises-ciberneticas-no-setor-portuario/)** — Mindel Insite, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
 Enapor, Cabo Verde's port company, joined a full-scale cyber-crisis exercise in Abidjan from 8 to 11 December 2026. It was held for the 11 partner ports of the EU-funded SCOPE Africa project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Conselho Nacional de Cibersegurança</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Hélio Varela alerta para redução de quase metade da verba destinada ao sector digital](https://www.inforpress.cv/pt/helio-varela-alerta-para-reducao-de-quase-metade-da-verba-destinada-ao-sector-digital)** — Inforpress, 23 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
 
 </div>
 

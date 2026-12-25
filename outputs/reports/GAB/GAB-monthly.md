@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: GAB
-ledger_rows: 55
+ledger_rows: 56
 not_held: 9
-record: 68044203f280
+record: 5e8f7eb861bc
 ---
 
 # News, Nov – Dec 2026
@@ -903,6 +903,20 @@ In Gabon, 110 young people received network and cybersecurity certificates on 15
 **[Gabon/Numérique : l'INPTIC structure sa gouvernance](https://agpgabon.ga/gabon-numerique-linptic-structure-sa-gouvernance/)** — Agence Gabonaise de Presse, 22 December 2026
 
 Gabon's posts and ICT institute, INPTIC, held its first board meeting in Libreville on 22 December 2026. The board examined the institute's situation, its operations and its development priorities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">École 241 Kids (Ogooué Labs)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon/Formation en IA : l'incubateur Ogooué Labs lance le projet « École 241 Kids »](https://agpgabon.ga/gabon-formation-en-ia-lincubateur-ogooue-labs-lance-le-projet-ecole-241-kids/)** — Agence Gabonaise de Presse, 22 December 2026
+
+90 Libreville secondary pupils, AI and robotics training Jan-May 2027; AFG Bank Gabon and Canal+ fund it.
 
 </div>
 
