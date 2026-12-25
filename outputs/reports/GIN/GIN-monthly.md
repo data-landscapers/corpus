@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: GIN
-ledger_rows: 44
+ledger_rows: 46
 not_held: 2
-record: 222fe5cd92f8
+record: c5b6f9bb4e6f
 ---
 
 # News, Nov – Dec 2026
@@ -382,6 +382,14 @@ Guinea's fibre project funded by Bpifrance has reached a handover visit, with th
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : la GFO et Bpifrance franchissent une nouvelle étape dans le développement des infrastructures numériques](https://www.guinee360.com/24/12/2026/guinee-la-gfo-et-bpifrance-franchissent-une-nouvelle-etape-dans-le-developpement-des-infrastructures-numeriques/)** — Guinee360, 24 December 2026
+
+Over 4,750 km and 43 sites at end-November 2026; Bpifrance-backed programme covers about 763 km.
+
+</div>
+
 </div>
 
 ### Cybersecurity
@@ -754,6 +762,20 @@ The Sindain team launched Yewtin, a free AI translation tool between Pular, Fren
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Chinese AI eye-screening and paediatric tools at a Guinean hospital</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI for all: China's open-source models, smart solutions fuel development of developing countries](https://en.people.cn/n3/2026/1223/c90000-20532294.html)** — People's Daily Online (Xinhua), 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Xinhua cites MAZU weather warnings in Djibouti, Qwen in Uganda, AI diagnostics in Guinea and South Africa.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -782,6 +804,8 @@ Guinea's digital-economy ministry launched the World Bank's E-GATE e-commerce pr
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
 <a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#training-and-skills">Training and skills</a>
 </nav>
 
 ### Literacy
@@ -795,6 +819,30 @@ Guinea's digital-economy ministry launched the World Bank's E-GATE e-commerce pr
 **[Guinée : la HAC annonce une semaine nationale de sensibilisation dès janvier pour « humaniser l’espace numérique »](https://guineenews.org/2026/12/18/guinee-la-hac-annonce-une-semaine-nationale-de-sensibilisation-des-janvier-pour-humaniser-lespace-numerique/)** — Guinéenews, 18 December 2026
 
 Guinea's High Authority for Communication said on 17 December 2026 that it plans a national week on responsible social media use. It is due in early January 2027 and targets young people, pupils and students. The announcement follows the authority's first sanctions.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[PLFI 2027 : la HAC sollicite davantage de moyens pour renforcer ses missions de régulation](https://ledjely.com/2026/12/23/plfi-2027-la-hac-sollicite-davantage-de-moyens-pour-renforcer-ses-missions-de-regulation/)** — Le Djély, 23 December 2026
+
+HAC seeks more 2027 funds for social-network regulation and seven regional offices; no sum published.
+
+</div>
+
+</div>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DigiT Africa higher-education digital project (Erasmus+)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DIGITAL SUMMIT 2026 : Conakry au cœur des enjeux de l'intelligence artificielle et de la transformation numérique](https://guineemining.com/digital-summit-2026-conakry-au-coeur-des-enjeux-de-lintelligence-artificielle-et-de-la-transformation-numerique/)** — Guinéemining, 22 December 2026
+
+Second Digital Summit in Conakry, two days on AI skills and inclusion under EU co-funded DigiT Africa.
 
 </div>
 
