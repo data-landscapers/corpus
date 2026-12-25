@@ -3,9 +3,9 @@ title: Gabon — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: GAB
-ledger_rows: 56
+ledger_rows: 58
 not_held: 9
-record: ca9ced670080
+record: e8a1fcf6629e
 ---
 
 # News, Nov – Dec 2026
@@ -936,6 +936,20 @@ Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">D-CLIC digital training programme (Francophonie)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Numérique : des parchemins pour 300 jeunes formés du programme D-Clic](https://union.sonapresse.com/fr/numerique-des-parchemins-pour-300-jeunes-formes-du-programme-d-clic)** — L'Union - Sonapresse, 24 December 2026
+
+300 trained in web, content and digital marketing in Libreville and Port-Gentil, 54% women.
+
+</div>
+
+</div>
+
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -962,6 +976,8 @@ Gabon's social affairs minister met World Bank representatives in Libreville on 
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#open-data">Open data</a>
 </nav>
 
 ### National statistics
@@ -1011,6 +1027,22 @@ Gabon set a timetable on 22 December 2026 for bringing its National Employment a
 **[Eau et énergie, le Gabon veut bâtir ses politiques publiques sur des données fiables](https://www.tvplusafrique.com/a/7rHY8Gwy)** — TV+ Afrique, 21 December 2026
 
 Gabon's water and energy ministry held a workshop towards an integrated information system for the two sectors. It cited a shortage of reliable and current statistics.
+
+</div>
+
+</div>
+
+### Open data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">OCTET open research-data platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pourquoi un étudiant gabonais doit-il télécharger les données d'un autre pays pour étudier le sien ?](https://fr.linkedin.com/posts/chantry-olanda-eyiba-53828a275_gabon-opendata-openscience-activity-7529220938840694784-b--A)** — Chantry Olanda-Eyiba (LinkedIn), 19 November 2026
+
+OCTET open research-data platform for Gabon; 10,000-entry Mbede numeral corpus online under CC-BY 4.0.
 
 </div>
 
