@@ -3,9 +3,9 @@ title: Cote d'Ivoire — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: CIV
-ledger_rows: 109
+ledger_rows: 111
 not_held: 9
-record: bceb3f1e8e12
+record: 6d73e52acba2
 ---
 
 # News, Nov – Dec 2026
@@ -362,6 +362,20 @@ Ten Ivorian civil society organisations launched a two-month digital rights and 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DAHI-Sentinelle youth mediation and anti-disinformation project (UNDP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tech4Peace : Le PNUD forme 80 jeunes à la lutte contre la désinformation en Afrique de l’Ouest](https://www.linfodrome.com/societe/129184-tech4peace-le-pnud-forme-80-jeunes-a-la-lutte-contre-la-desinformation-en-afrique-de-l-ouest)** — Linfodrome, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+About 80 youths from 11 countries trained at Grand-Bassam, 1-4 December; Dutch-funded network to 2030.
+
+</div>
+
+</div>
+
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
@@ -555,6 +569,20 @@ MTN Côte d'Ivoire launched 5G officially on 11 December 2026, the first operato
 </div>
 
 ### Technical Capacity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National mini-supercomputer</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : l’accès au calcul, nouveau chantier de la stratégie nationale sur l’IA](https://www.wearetech.africa/fr/fils/actualites/tech/cote-d-ivoire-l-acces-au-calcul-nouveau-chantier-de-la-strategie-nationale-sur-l-ia)** — We are Tech, 17 November 2026
+
+AISCA pact as route to compute the 2030 AI strategy wants: supercomputer access, a national mini-supercomputer.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
