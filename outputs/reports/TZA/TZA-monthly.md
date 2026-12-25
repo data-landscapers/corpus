@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: TZA
-ledger_rows: 97
+ledger_rows: 99
 not_held: 4
-record: a35ba6e613c7
+record: ffe5a15eaa22
 ---
 
 # News, Nov – Dec 2026
@@ -87,6 +87,20 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 **[FCC yataka sera ya taifa biashara mtandaoni](https://habarileo.co.tz/fcc-yataka-sera-ya-taifa-biashara-mtandaoni/)** — habarileo.co.tz, 14 December 2026
 
 Tanzania's Fair Competition Commission has proposed a national e-commerce policy, as reported in December 2026. Its research found several bodies regulating online trade, without a policy, operating guidance or adequate coordination.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guidelines on ICT use in teaching and learning</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Education Ministry sets rules for AI use in schools](https://www.therespondents.co.tz/2026/12/education-ministry-sets-rules-for-ai.html)** — The Respondent Online, 24 December 2026
+
+Separate AI and ICT guidelines for teaching and learning, announced by Permanent Secretary in Mwanza.
 
 </div>
 
@@ -844,6 +858,20 @@ Tanzania's home affairs minister said on 20 December 2026 that the National Iden
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sikonge District village registration for national identity</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sikonge takes NIDA services closer to residents](https://dailynews.co.tz/sikonge-takes-nida-services-closer-to-residents/)** — Daily News (Tanzania), 23 December 2026
+
+District says NIDA will register and issue IDs in villages and wards from January 2027.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -1119,6 +1147,14 @@ Fare cards for Dar es Salaam's rapid transit buses are on sale again at TSh10,00
 **[Tourism operators urged to prepare for cashless payments](https://www.thecitizen.co.tz/tanzania/news/national/tourism-operators-urged-to-prepare-for-cashless-payments-11258970)** — The Citizen, 23 December 2026
 
 Tanzania's revenue authority says every tourism transaction must be cashless from 1 January 2027. Tour operators point to patchy connectivity in national parks and want foreign visitors to be allowed limited use of cash.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bank of Tanzania insists on December 31 deadline for digital payments](https://www.thecitizen.co.tz/tanzania/business/bank-of-tanzania-insists-on-december-31-deadline-for-digital-payments-11259272)** — The Citizen (Tanzania), 24 December 2026
+
+Governor rules out extension; covered businesses need e-payment facilities from 1 January 2027.
 
 </div>
 
@@ -1427,6 +1463,14 @@ Tanzania's Public Procurement Appeals Authority plans to record and transcribe a
 **[Tanzania expands digital public services with five new Huduma Pamoja centres](https://techreviewafrica.com/news/8901/tanzania-expands-digital-public-services-with-five-new-huduma-pamoja-centres)** — Tech Review Africa, 18 December 2026
 
 Five more Huduma Pamoja one-stop centres are due to open through Tanzania's postal network, according to a report of 18 December 2026. Japan funds the project through the Universal Postal Union. The centres are expected to reach 60,000 more people a year.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UPU highlights role of postal networks in digital inclusion and cyber resilience at IGF2026](https://techreviewafrica.com/news/9000/upu-highlights-role-of-postal-networks-in-digital-inclusion-and-cyber-resilience-at-igf2026)** — Tech Review Africa, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
+
+UPU and Tanzania Posts launch a Connect.Post project to help scale Huduma Pamoja service centres.
 
 </div>
 
