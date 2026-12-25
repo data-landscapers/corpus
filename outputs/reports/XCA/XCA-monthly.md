@@ -1,11 +1,11 @@
 ---
 title: Central Africa — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: XCA
-ledger_rows: 18
+ledger_rows: 19
 not_held: 0
-record: 0e4b6cc75f78
+record: 5aab09778d62
 ---
 
 # News, Nov – Dec 2026
@@ -51,6 +51,20 @@ Subscribers of the four main mobile operators in Gabon and Cameroon have paid lo
 **[CEMAC Fintech Forum 2026 : La BEAC réunit l’écosystème à Douala](https://www.camerounweb.com/CameroonHomePage/business/CEMAC-Fintech-Forum-2026-La-BEAC-r-unit-l-cosyst-me-Douala-801886)** — CamerounWeb, 17 December 2026
 
 The Bank of Central African States (BEAC) is holding the second CEMAC Fintech Forum in Douala on 17 and 18 December 2026. The theme is innovation for financial inclusion, and attendees include banks, fintechs, investors and regulators.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ECCAS-CEMAC digital knowledge-management platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Intégration régionale, facilitation des échanges, etc.: Le dispositif renforcé](http://www.cameroon-tribune.cm/article.html/83924/fr.html/integration-regionale-facilitation-echanges-etc.-le-dispositif-renforce)** — Cameroon Tribune, 25 December 2026
+
+Closing workshop in Yaoundé asks for a joint ECCAS–CEMAC knowledge platform to keep the programme's databases in use.
 
 </div>
 
