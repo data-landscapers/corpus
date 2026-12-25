@@ -1,12 +1,12 @@
 ---
 title: Ethiopia: status report
-compiled: 2026-12-23
+compiled: 2026-12-25
 place: ETH
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 8
-sources_cited: 301
+sources_cited: 302
 sections_written: 39
 not_established: 0
 acquire_lines: 67
@@ -405,7 +405,7 @@ Nineteen of the 23 categories scored in that inventory sit between 3 and 5 out o
 
 In July 2025 the Ethiopian Communications Authority stated that [no discussions with Starlink had taken place, were under way or were planned](https://www.linkedin.com/posts/ethiopian-communications-authority_home-eca-activity-7346822754987393024-LHoH). No application for satellite broadband entry has been found. [In December 2025 the Space Science and Geospatial Institute's digital addressing system was in use in 73 cities](https://web.archive.org/web/20260120234552/https://ssgi.gov.et/edas-for-three-cities/).
 
-[By April 2025 the meteorology institute had daily rainfall and temperature series from 1981 at about 4 km resolution, built from station and satellite data](https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2025.1551188/full). [On 31 May 2023 it agreed with the China Meteorological Administration on a satellite data broadcasting system and a cloud early-warning platform](https://www.cma.gov.cn/en/international/BeltAndRoad/KeyNews/202306/t20230602_5550255.html). [In June 2026 the agriculture ministry's data hub published soil-nutrient maps built from field samples and satellite data](https://web.archive.org/web/20260613004216/https://data.moa.gov.et/dataset/). [In May 2026 the Agricultural Transformation Institute launched satellite rangeland-health monitoring for Afar and Dire Dawa, already running in Borana zone](https://ati.gov.et/workshop-on-national-rangeland-health-monitoring-system-nrms-validation-and-launching-of-afar-and-dire-dawa-rangeland-monitoring-system/).
+[By April 2025 the meteorology institute had daily rainfall and temperature series from 1981 at about 4 km resolution, built from station and satellite data](https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2025.1551188/full). [In October 2025 its 17 synoptic stations reported to the global weather data network every three hours, and none of its roughly 300 automatic stations did](https://etrp.wmo.int/pluginfile.php/97222/mod_page/content/17/Observation-Network.pdf). [A fault in the sharing system meant the institute was sending data abroad by email](https://etrp.wmo.int/pluginfile.php/97222/mod_page/content/17/Observation-Network.pdf) (October 2025). [On 31 May 2023 it agreed with the China Meteorological Administration on a satellite data broadcasting system and a cloud early-warning platform](https://www.cma.gov.cn/en/international/BeltAndRoad/KeyNews/202306/t20230602_5550255.html). [In June 2026 the agriculture ministry's data hub published soil-nutrient maps built from field samples and satellite data](https://web.archive.org/web/20260613004216/https://data.moa.gov.et/dataset/). [In May 2026 the Agricultural Transformation Institute launched satellite rangeland-health monitoring for Afar and Dire Dawa, already running in Borana zone](https://ati.gov.et/workshop-on-national-rangeland-health-monitoring-system-nrms-validation-and-launching-of-afar-and-dire-dawa-rangeland-monitoring-system/).
 
 [In December 2026 the innovation ministry told parliament that Ethiopia's third Earth-observation satellite, ET-RSS2, was being assembled and tested in China](https://techafricanews.com/2026/12/09/ethiopia-advances-third-earth-observation-satellite-assembly-china/). [Fifteen Ethiopian specialists began a 60-day engagement on it there on 19 November 2026, and launch is expected in the current Ethiopian year](https://techafricanews.com/2026/12/09/ethiopia-advances-third-earth-observation-satellite-assembly-china/). [The Space Science and Geospatial Institute's two earlier satellites have reached the end of their operational lives](https://techafricanews.com/2026/12/09/ethiopia-advances-third-earth-observation-satellite-assembly-china/) (December 2026).
 
