@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: MOZ
-ledger_rows: 88
+ledger_rows: 90
 not_held: 13
-record: 4094e707d177
+record: 13a689b047d4
 ---
 
 # News, Nov – Dec 2026
@@ -30,6 +30,8 @@ record: 4094e707d177
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
@@ -797,6 +799,20 @@ Summarised under [Connectivity](#connectivity).
 **[Moçambique participa no Mecanismo Global das Nações Unidas sobre Segurança Cibernética](https://intic.gov.mz/mocambique-participa-no-mecanismo-global-das-nacoes-unidas-sobre-seguranca-cibernetica/)** — INTIC Mozambique, 17 December 2026
 
 Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyber security and data protection advocacy and communication strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Propostas para reforçar a comunicação sobre Segurança Cibernética em Moçambique](https://intic.gov.mz/propostas-para-reforcar-a-comunicacao-sobre-seguranca-cibernetica-em-mocambique/)** — INTIC, 23 December 2026
+
+Mapiko diagnostic urges public awareness, journalist training and investment ahead of an INTIC advocacy strategy.
 
 </div>
 
@@ -1595,6 +1611,28 @@ INTIC took part in the formal kick-off of Mozambique's national household and in
 **[Mozambique centralises data to combat money laundering](https://clubofmozambique.com/news/mozambique-centralises-data-to-combat-money-laundering/)** — Club of Mozambique, 7 December 2026
 
 Mozambique has approved AML CONNECT, a national system for statistics on money laundering and terrorist financing, by Resolution 95/2026. All institutions in the national prevention system must supply and update data, Club of Mozambique reported on 7 December 2026. The country left the Financial Action Task Force grey list in October 2025.
+
+</div>
+
+</div>
+
+## Geopolitics
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
+</nav>
+
+### US / hyperscaler activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">United States communications and digital cooperation talks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Moçambique e Estados Unidos negoceiam reforço da cooperação nas comunicações e transformação digital](https://forbesafricalusofona.com/mocambique-e-estados-unidos-negoceiam-reforco-da-cooperacao-nas-comunicacoes-e-transformacao-digital/)** — Forbes África Lusófona, 23 December 2026
+
+Muchanga and US official Frank Garcia discuss connectivity, cybersecurity and digital investment; no sum stated.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: MLI
-ledger_rows: 51
+ledger_rows: 53
 not_held: 1
-record: 75c53522aa87
+record: bdc6762dcd07
 ---
 
 # News, Nov – Dec 2026
@@ -504,6 +504,20 @@ Mali's tax directorate presented a platform for paying vehicle tax and buying fi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange Money SARALI offer at NDC Energies service stations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mali : NDC ENERGIES renforce ses services de proximité grâce à un partenariat avec Orange Money](https://mali24.info/mali-ndc-energies-renforce-ses-services-de-proximite-grace-a-un-partenariat-avec-orange-money/)** — Mali 24, 23 December 2026
+
+SARALI offer rolled out at fuel stations; no station count or terms given.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -839,6 +853,20 @@ L'Essor reports on the TresorPay platform for collecting civil registry revenue 
 **[IA et santé des jeunes : la Malienne Sira Sojourner Touré remporte 15 000 dollars](https://malijet.com/la_sante_au_mali/313165-ia-et-sante-des-jeunes-la-malienne-sira-sojourner-toure-re.html)** — Malijet, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Sira Sojourner Touré of Mali shared first prize in a competition for young African health innovators, receiving USD 15,000. Her chatbot answers young people's questions on sexual health and family planning through WhatsApp or Messenger.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yodi Score AI credit-scoring pilot in microfinance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innovations, conformité et gouvernance : la CIF couronne le champion régional du Hackathon d’innovations et adopte ses orientations 2027 à Lomé](https://croissanceafrique.com/innovations-conformite-et-gouvernance-la-cif-couronne-le-champion-regional-du-hackathon-dinnovations-et-adopte-ses-orientations-2027-a-lome/)** — Croissance Afrique, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+Togo's AI credit-scoring engine Yodi Score wins 4m FCFA; pilot in Togo, Benin, Mali, then Burkina Faso, Senegal.
 
 </div>
 
