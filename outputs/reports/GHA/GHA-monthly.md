@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: GHA
-ledger_rows: 158
+ledger_rows: 162
 not_held: 9
-record: 8dc4103bb1b4
+record: 981fe9ac4607
 ---
 
 # News, Nov – Dec 2026
@@ -792,6 +792,34 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Call drop rate limit for mobile operators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCA records 795 telecom network incidents between January and November](https://gna.org.gh/2026/12/nca-records-795-telecom-network-incidents-between-january-and-november/)** — Ghana News Agency, 24 December 2026
+
+Power and fibre cuts 85% of 795 outages; call-drop ceiling cut to 1%; spectrum raised over US$200m.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecommunications network incidents</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[NCA records 795 telecom network incidents between January and November](https://gna.org.gh/2026/12/nca-records-795-telecom-network-incidents-between-january-and-november/)** — Ghana News Agency, 24 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -885,6 +913,14 @@ The article explains the AI agent attacks the Bank of Ghana blamed for banking a
 **[CSA imposes GH¢1.08M penalty on 22 unlicensed Cybersecurity Service Providers](https://www.gbcghanaonline.com/general/csa-imposes-gh%C2%A21-08m-penalty-on-22-unlicensed-cybersecurity-service-providers/2026/)** — GBC Ghana Online, 28 November 2026
 
 Ghana's communications minister, Samuel Nartey George, told Parliament that the Cyber Security Authority has imposed penalties totalling GH¢1.08 million on 22 unlicensed cybersecurity service providers. GH¢600,000 has been recovered, about 55.6 per cent. The authority is pursuing the remaining GH¢480,000. The penalties fall under the Cybersecurity Act, 2020 (Act 1038). The authority has begun arrangements to publish an updated list of licensed providers.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[CSA, ORC resolve dispute over cybersecurity service licensing](https://www.myjoyonline.com/csa-orc-resolve-dispute-over-cybersecurity-service-licensing/)** — MyJoyOnline, 24 December 2026
+
+Joint statement says licence-fee and administrative concerns resolved; no terms or penalty outcome given.
 
 </div>
 
@@ -2032,6 +2068,14 @@ President Mahama wants mobile TraffiTech speed units on Ghana's main highways. H
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Road crashes decline by 29.6 per cent in November - MTTD](https://gna.org.gh/2026/12/road-crashes-decline-by-29-6-per-cent-in-november-mttd/)** — Ghana News Agency, 23 December 2026
+
+Police MTTD: crash deaths 244 to 190 year on year; pedestrian deaths at level-grade crossings 80 to 49.
+
+</div>
+
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Traffitech to start arresting drink driving, wrong parking, road worthiness, no insurance and other offences from 2027 after successful over-speeding, red light arrests - Muntaka](https://www.graphic.com.gh/news/general-news/traffitech-to-start-arresting-drink-driving-wrong-parking-road-worthiness-no-insurance-and-other-offences-from-2027-after-successful-over-speeding-red-light-arrests-muntaka.html)** — Graphic Online, 23 December 2026
@@ -2137,6 +2181,20 @@ A team at Ghana's Kwame Nkrumah University of Science and Technology showed Aman
 **[Codetrain develops AI platform to promote Ga language](https://www.graphic.com.gh/news/general-news/codetrain-develops-ai-platform-to-promote-ga-language.html)** — Graphic Online, 21 December 2026
 
 Ghanaian firm Codetrain Africa has developed Speak GA, an AI platform for learning and preserving the Ga language. It draws on 4,875 verified words and phrases and more than 363,000 example sentences.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CADI AI cashew crop-health tool (KaraAgro AI)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Computer Vision in African Agriculture: How AI Eyes Are Watching the Farm](https://techtrends.africa/computer-vision-in-african-agriculture/)** — TechTrends Africa, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Explainer: crop-disease computer vision in Africa mostly reaches larger farms, not smallholders.
 
 </div>
 
@@ -2658,9 +2716,31 @@ Ghana's Environmental Protection Agency launched a national air quality data hub
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[EPA launches national air quality data hub to track pollution in real time](https://www.myjoyonline.com/epa-launches-national-air-quality-data-hub-to-track-pollution-in-real-time/)** — MyJoyOnline, 24 December 2026
+
+Real-time hub at aqdatahub.epa.gov.gh takes public pollution reports; 55 Breathe Accra sensors to join.
+
+</div>
+
 </div>
 
 ### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Meteorological agency Common Alerting Protocol warnings</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Weather Warning: Thunderstorms approaching the coastal and middle sectors](https://www.meteo.gov.gh/alerts/weather-warning-thunderstorms-approaching-the-coastal-and-middle-sectors/)** — Ghana Meteorological Agency, 3 November 2026
+
+Common Alerting Protocol warning of thunderstorms over southern and middle regions, 3 November 2026.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
