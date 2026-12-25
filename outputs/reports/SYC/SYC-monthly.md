@@ -1,11 +1,11 @@
 ---
 title: Seychelles — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: SYC
-ledger_rows: 37
+ledger_rows: 45
 not_held: 6
-record: ff78d0166c0e
+record: 4b92a56abe3d
 ---
 
 # News, Nov – Dec 2026
@@ -34,6 +34,8 @@ record: ff78d0166c0e
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -179,6 +181,22 @@ Seychelles' National Assembly approved pension amendments on 15 December 2026. E
 **[2027 Budget: Estimates of Revenue and Expenditure for the Fiscal Year Ending 31st December 2027, Part 1](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-1-ESTIMATES-OF-REVENUE-AND-EXPENDITURE-FOR-THE-FISCAL-YEAR-ENDING-31ST-DECEMBER-2027.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, 1 November 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zenerasyon digital volunteering platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Seychelles Launches Zenerasyon Digital Platform to Promote Volunteerism,Social Action](https://nilepost.co.ug/global-watch/396716/seychelles-launches-zenerasyon-digital-platform-to-promote-volunteerismsocial-action)** — Nile Post, 24 December 2026
+
+74 initiatives, points redeemable for phones; run by Seychelles-Russia Friendship Association, launched 18 Dec 2026.
 
 </div>
 
@@ -659,6 +677,104 @@ The African Development Bank invited expressions of interest for a resident advi
 **[SMA Successfully Passes Surveillance Audit, Setting the Stage for Broader ISO Certification](https://www.meteo.sc/news/sma-successfully-passes-surveillance-audit-setting-the-stage-for-broader-iso-certification/)** — Seychelles Meteorological Authority, 4 November 2026
 
 The Seychelles Meteorological Authority said on 4 November 2026 that it passed an annual surveillance audit by the British Standards Institution, held on 3 and 4 November. The audit confirms its ISO 9001:2015 certification for aeronautical meteorological services. The authority plans to extend certification to its non-aviation services.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Flash Flood Guidance System (FFGS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SMA Capacity Report 2019-2026](https://www.meteo.sc/publications/sma-capacity-report-2019-2026/)** — Seychelles Meteorological Authority, 16 December 2026
+
+By Nov 2026: WIS2.0 box, CAP warnings, 42-station network, flash-flood guidance; radar still in procurement.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GBON observing network upgrade (SOFF)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[SMA Capacity Report 2019-2026](https://www.meteo.sc/publications/sma-capacity-report-2019-2026/)** — Seychelles Meteorological Authority, 16 December 2026
+
+Summarised under [Geospatial data](#geospatial-data).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Meteorological Authority impact-based forecasts and Common Alerting Protocol warnings</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[SMA Capacity Report 2019-2026](https://www.meteo.sc/publications/sma-capacity-report-2019-2026/)** — Seychelles Meteorological Authority, 16 December 2026
+
+Summarised under [Geospatial data](#geospatial-data).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Meteorological Authority satellite products and WIS2 node</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[SMA Capacity Report 2019-2026](https://www.meteo.sc/publications/sma-capacity-report-2019-2026/)** — Seychelles Meteorological Authority, 16 December 2026
+
+Summarised under [Geospatial data](#geospatial-data).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Meteorology Act revision</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[SMA Capacity Report 2019-2026](https://www.meteo.sc/publications/sma-capacity-report-2019-2026/)** — Seychelles Meteorological Authority, 16 December 2026
+
+Summarised under [Geospatial data](#geospatial-data).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Seychelles Meteorological Authority weather radar, Praslin</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[SMA Capacity Report 2019-2026](https://www.meteo.sc/publications/sma-capacity-report-2019-2026/)** — Seychelles Meteorological Authority, 16 December 2026
+
+Summarised under [Geospatial data](#geospatial-data).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SMA Observation Network Evolution platform (SMA-ONE)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[SMA Capacity Report 2019-2026](https://www.meteo.sc/publications/sma-capacity-report-2019-2026/)** — Seychelles Meteorological Authority, 16 December 2026
+
+Summarised under [Geospatial data](#geospatial-data).
 
 </div>
 

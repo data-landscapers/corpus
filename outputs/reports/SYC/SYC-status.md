@@ -1,12 +1,12 @@
 ---
 title: Seychelles: status report
-compiled: 2026-12-24
+compiled: 2026-12-25
 place: SYC
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-01
 intersections_read: 6
-sources_cited: 229
+sources_cited: 231
 sections_written: 39
 not_established: 0
 acquire_lines: 50
@@ -342,7 +342,11 @@ Cabinet approved a [National AI in Education Framework 2026-2030 on 22 July 2026
 ### Geospatial data
 <!-- data.geospatial -->
 
-[The Meteorological Authority's forecasters use EUMETSAT satellite products for nowcasting](https://alliancehydromet.org/wp-content/uploads/2025/06/CHD-Report-Seychelles-final-draft_12June2025.pdf) (2025). The authority also [runs a WIS2.0 node for World Meteorological Organization data](https://alliancehydromet.org/wp-content/uploads/2025/06/CHD-Report-Seychelles-final-draft_12June2025.pdf). It [has no weather radar and no formal data-sharing policy](https://alliancehydromet.org/wp-content/uploads/2025/06/CHD-Report-Seychelles-final-draft_12June2025.pdf). [In 2023 one of the six surface stations the global basic observing network requires of Seychelles was reporting](https://www.un-soff.org/wp-content/uploads/2023/09/Seychelles_SOFF-Readiness-Funding-Request.pdf). [A US$3.31 million request through the World Bank to rehabilitate the airport surface and upper-air stations and six outer-island stations over 2027 to 2031 was in the pipeline in October 2026](https://www.un-soff.org/wp-content/uploads/2026/10/Seychelles-IFR-FINAL.pdf). [For its December 2023 climate communication the climate ministry had land-cover change maps for 2000 and 2018 produced from Landsat imagery](https://unfccc.int/sites/default/files/resource/TNC%20FEB%202024%20-FINAL.pdf). [A recruited remote-sensing expert made them, and the ministry said its own expert still needed training to map further years](https://unfccc.int/sites/default/files/resource/TNC%20FEB%202024%20-FINAL.pdf). Geospatial data reaches the public through one service, the lands ministry's [WebGIS platform, which gives public search access to land parcels, survey beacons and planning layers](https://www.webgis.gov.sc/map_default.phtml?config=default). It is compiled periodically rather than live. The Lands Department holds the authoritative survey records separately.
+[In November 2026 the Meteorological Authority reported a 42-station surface observation network, a WIS2.0 box for exchanging World Meteorological Organization data and warnings issued in the Common Alerting Protocol](https://www.meteo.sc/publications/sma-capacity-report-2019-2026/). [It implemented a Flash Flood Guidance System in September 2026](https://www.meteo.sc/publications/sma-capacity-report-2019-2026/). [Its forecasters use EUMETSAT satellite products for nowcasting](https://alliancehydromet.org/wp-content/uploads/2025/06/CHD-Report-Seychelles-final-draft_12June2025.pdf) (2025). [It had no formal data-sharing policy in 2025](https://alliancehydromet.org/wp-content/uploads/2025/06/CHD-Report-Seychelles-final-draft_12June2025.pdf). [Its own weather radar was due on Praslin by the end of 2023](https://www.nation.sc/articles/16180/state-of-the-art-radar-set-to-improve-weather-forecasts--by-patrick-joubert); [in November 2026 it was still at the preparation and procurement stage](https://www.meteo.sc/publications/sma-capacity-report-2019-2026/).
+
+[In 2023 one of the six surface stations the global basic observing network requires of Seychelles was reporting](https://www.un-soff.org/wp-content/uploads/2023/09/Seychelles_SOFF-Readiness-Funding-Request.pdf). [A US$3.31 million request through the World Bank covers the airport surface and upper-air stations and six outer-island stations over 2027 to 2031](https://www.un-soff.org/wp-content/uploads/2026/10/Seychelles-IFR-FINAL.pdf). [The authority says the investment funding request was approved in October 2026](https://www.meteo.sc/publications/sma-capacity-report-2019-2026/).
+
+[For its December 2023 climate communication the climate ministry had land-cover change maps for 2000 and 2018 produced from Landsat imagery](https://unfccc.int/sites/default/files/resource/TNC%20FEB%202024%20-FINAL.pdf). [A recruited remote-sensing expert made them, and the ministry said its own expert still needed training to map further years](https://unfccc.int/sites/default/files/resource/TNC%20FEB%202024%20-FINAL.pdf). The lands ministry's [WebGIS platform gives public search access to land parcels, survey beacons and planning layers](https://www.webgis.gov.sc/map_default.phtml?config=default) (2024). [The ministry says its data is not live and does not take the place of licensed surveys](https://www.webgis.gov.sc/map_default.phtml?config=default).
 
 ## Geopolitics
 
