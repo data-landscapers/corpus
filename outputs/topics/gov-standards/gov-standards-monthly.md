@@ -1,10 +1,10 @@
 ---
 title: Standards — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: gov.standards
-places: DZA; BEN; BWA; CMR; TCD; COM; CIV; DJI; EGY; SWZ; GHA; KEN; LBR; MRT; MAR; NGA; RWA; SEN; ZAF; SDN; TGO; TUN; UGA; ZMB
-record: bc2b9866fcd9
+places: DZA; BEN; BWA; CMR; TCD; COM; CIV; DJI; EGY; SWZ; GHA; GNB; KEN; LBR; MRT; MAR; NGA; RWA; SEN; ZAF; SDN; TGO; TUN; UGA; ZMB
+record: b2c6facffbc3
 ---
 
 # News, Nov – Dec 2026
@@ -31,6 +31,8 @@ record: bc2b9866fcd9
 <a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea-bissau">Guinea-Bissau</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -415,6 +417,22 @@ Ghana's communications minister gave government institutions until 31 December 2
 
 </div>
 
+## Guinea-Bissau
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Common Alerting Protocol</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Alertas](https://meteoguinebissau.gw/alertas/)** — Instituto Nacional de Meteorologia da Guiné-Bissau, 15 December 2026
+
+Guinea-Bissau's meteorological institute publishes an archive of dated weather alerts. It includes wind warnings issued in December 2026 and fog warnings from November.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -648,6 +666,20 @@ NITDA is consulting on licensing guidelines for Compliance Assurance Firms to as
 **[No new tax on mobile phones, NCC tells Nigerians](https://www.vanguardngr.com/2026/12/no-new-tax-on-mobile-phones-ncc-tells-nigerians/)** — Vanguard, 21 December 2026
 
 Nigeria's communications regulator denied telling phone dealers to charge buyers for verifying device identity (IMEI) numbers. Vanguard reported the denial on 21 December 2026. The regulator said manufacturers, importers and suppliers pay before sale.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Know Your Phone, Know The Owner device-ownership framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG approves new measures to tackle phone theft, fake govt websites](https://punchng.com/fg-approves-new-measures-to-tackle-phone-theft-fake-govt-websites/)** — Punch, 24 December 2026
+
+Nigeria's digital economy council approved frameworks on verifying mobile phone ownership and protecting government websites, according to their proposer, AMCODET. An inter-agency committee is to plan the website protection within 60 days.
 
 </div>
 

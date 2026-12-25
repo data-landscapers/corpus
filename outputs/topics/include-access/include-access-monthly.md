@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: include.access
 places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GHA; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; SSD; TZA; TUN; UGA; ZMB; ZWE
-record: 44ce98272f24
+record: b3771aba9ced
 ---
 
 # News, Nov – Dec 2026
@@ -615,6 +615,20 @@ The Assistive Technologies for Disability Trust and the Judith Neilson Foundatio
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ushuru Mashinani tax help partners</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ushuru Mashinani: KRA Takes Tax Help to the Neighbourhood Business](https://techweez.com/2026/12/24/kra-ushuru-mashinani-service-partners/)** — Techweez, 24 December 2026
+
+The Kenya Revenue Authority listed 2,165 accredited tax help partners in all 47 counties as at November 2026. Its goal is 20,000 by June 2028. Techweez found no published account of how partners' access to data is controlled or logged.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -1140,6 +1154,8 @@ Uganda's NITA-U invited bids on 9 November 2026 for telecentre infrastructure an
 </div>
 
 </div>
+
+
 
 <div class="monthly-story" markdown="1">
 

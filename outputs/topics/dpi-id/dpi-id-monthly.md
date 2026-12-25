@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: dpi.id
 places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 9d355fd4ed16
+record: b631adca54c8
 ---
 
 # News, Nov – Dec 2026
@@ -1170,6 +1170,20 @@ A researcher presented flaws in the passport, visa and border systems of six cou
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BonafID shared identity service for universities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Work begins on BonafID, a shared identity service for research and education institutions across Africa](https://wacren.net/en/news/work-begins-on-bonafid-a-shared-identity-service-for-research-and-education-institutions-across-africa/)** — WACREN, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+WACREN, Eko-Konnect and DAASI International have started work on BonafID. It is an open-source shared identity service for research and education bodies. The National Open University of Nigeria will lead the pilot, and a Togo pilot is planned.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -1590,6 +1604,20 @@ Tanzania's home affairs minister said on 20 December 2026 that the National Iden
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sikonge District village registration for national identity</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sikonge takes NIDA services closer to residents](https://dailynews.co.tz/sikonge-takes-nida-services-closer-to-residents/)** — Daily News (Tanzania), 23 December 2026
+
+Sikonge District in Tanzania said the national ID authority will register residents in villages and wards from January 2027. Residents will also receive their IDs there.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -1615,6 +1643,20 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 **[Le Gal. de brigade Calixte Batossie Madjoulba présente le bilan sécuritaire 2026](https://togopresse.tg/le-gal-de-brigade-calixte-batossie-madjoulba-presente-le-bilan-securitaire-2026/)** — Togo-Presse, 18 December 2026
 
 Togo's security ministry reported in December 2026 that 212,484 national identity cards and 85,805 passports had been issued during the year. It also pledged to step up the fight against cybercrime.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BonafID shared identity service, TogoRER pilot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Work begins on BonafID, a shared identity service for research and education institutions across Africa](https://wacren.net/en/news/work-begins-on-bonafid-a-shared-identity-service-for-research-and-education-institutions-across-africa/)** — WACREN, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+WACREN, Eko-Konnect and DAASI International have started work on BonafID. It is an open-source shared identity service for research and education bodies. The National Open University of Nigeria will lead the pilot, and a Togo pilot is planned.
 
 </div>
 
@@ -1783,6 +1825,20 @@ Sudan's human resources and interior ministers agreed on 21 December 2026 that a
 **[We’re bringing digital IDs in Jan to fight crime – Govt](https://diggers.news/local/2026/12/19/were-bringing-digital-ids-in-jan-to-fight-crime-govt/)** — News Diggers, 19 December 2026
 
 Zambia's Home Affairs minister told Parliament in December 2026 that his ministry aims to go digital, with national digital IDs, by January 2027. He said authorities would be able to retrieve a person's details by facial recognition.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zambia Digitalisation Programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt approves Kitumba Economic Zone, extends suspension of duties on tricycles, others](https://www.zambiamonitor.com/govt-approves-kitumba-economic-zone-extends-suspension-of-duties-on-tricycles-others/)** — Zambia Monitor, 23 December 2026
+
+Zambia's Cabinet met on 21 December 2026 and approved a digitalisation programme to speed up integrated digital identification. It also approved ratifying the agreement on the World AI Cooperation Organisation.
 
 </div>
 

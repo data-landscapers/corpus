@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: e945b2bc03ee
+record: 8f5c8a65dd9b
 ---
 
 # News, Nov – Dec 2026
@@ -194,6 +194,22 @@ Benin's digital minister Mahuna Akplogan told the Cyber Africa Forum in Cotonou 
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yodi Score AI credit scoring in the CIF cooperative finance network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innovations, conformité et gouvernance : la CIF couronne le champion régional du Hackathon d’innovations et adopte ses orientations 2027 à Lomé](https://croissanceafrique.com/innovations-conformite-et-gouvernance-la-cif-couronne-le-champion-regional-du-hackathon-dinnovations-et-adopte-ses-orientations-2027-a-lome/)** — Croissance Afrique, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+The cooperative finance confederation CIF gave its regional hackathon prize to Yodi Score, a Togolese AI credit-scoring tool for microfinance. It is due a six-month pilot in Togo, Benin and Mali. Burkina Faso and Senegal would follow.
+
+</div>
+
+</div>
+
 ## Botswana
 
 <div class="monthly-story" markdown="1">
@@ -279,6 +295,20 @@ Burkina Faso announced on 14 December 2026 a task force of 40 experts. It is to 
 **[Burkina: 40 experts mobilisés pour concevoir une intelligence artificielle nationale](https://www.wakatsera.com/burkina-40-experts-mobilises-pour-concevoir-une-intelligence-artificielle-nationale/)** — Wakat Séra, 16 December 2026
 
 A second account of Burkina Faso's AI task force says the 40 experts work in five teams on a national language model. The work is steered through the innovation and technology-watch secretariat.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yodi Score AI credit scoring in the CIF cooperative finance network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innovations, conformité et gouvernance : la CIF couronne le champion régional du Hackathon d’innovations et adopte ses orientations 2027 à Lomé](https://croissanceafrique.com/innovations-conformite-et-gouvernance-la-cif-couronne-le-champion-regional-du-hackathon-dinnovations-et-adopte-ses-orientations-2027-a-lome/)** — Croissance Afrique, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+The cooperative finance confederation CIF gave its regional hackathon prize to Yodi Score, a Togolese AI credit-scoring tool for microfinance. It is due a six-month pilot in Togo, Benin and Mali. Burkina Faso and Senegal would follow.
 
 </div>
 
@@ -844,6 +874,14 @@ President Mahama wants mobile TraffiTech speed units on Ghana's main highways. H
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Road crashes decline by 29.6 per cent in November - MTTD](https://gna.org.gh/2026/12/road-crashes-decline-by-29-6-per-cent-in-november-mttd/)** — Ghana News Agency, 23 December 2026
+
+Ghana's police say road crashes fell 29.6% year on year in November 2026, from 1,385 to 975. They attribute the drop to TrafficTech-GH, an automated traffic enforcement system.
+
+</div>
+
 
 </div>
 
@@ -947,6 +985,20 @@ Ghanaian firm Codetrain Africa has developed Speak GA, an AI platform for learni
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CADI AI cashew crop-health tool (KaraAgro AI)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Computer Vision in African Agriculture: How AI Eyes Are Watching the Farm](https://techtrends.africa/computer-vision-in-african-agriculture/)** — TechTrends Africa, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+A TechTrends Africa explainer reviews AI image tools that spot crop disease from phones and drones. It finds the technology useful but unfinished and unevenly shared. In one East African test, a phone app beat extension officers at recognising cassava symptoms.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -980,6 +1032,20 @@ Guinea's media authority, the HAC, adopted campaign coverage rules on 1 December
 **[Yewtin est en ligne](https://fr.linkedin.com/posts/sindain_yewtin-sindain-guin%C3%A9e-activity-7531912581846839296-mF2S)** — Sindain, 27 November 2026
 
 The Sindain team launched Yewtin, a free AI translation tool between Pular, French and English, in November 2026. A Pular voice feature is still being validated, and the team says other Guinean languages will follow.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Chinese AI eye-screening and paediatric tools at a Guinean hospital</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI for all: China's open-source models, smart solutions fuel development of developing countries](https://en.people.cn/n3/2026/1223/c90000-20532294.html)** — People's Daily Online (Xinhua), 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+A Xinhua feature presents China's open-source AI models as help for developing countries. Its African examples include a Qwen-based model covering 68 African languages, built by a Ugandan non-profit.
 
 </div>
 
@@ -1194,6 +1260,20 @@ Ten African states are founding members of the World Artificial Intelligence Coo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EcoAI Tokens</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Econet rolls out affordable AI platform](https://lestimes.com/?p=92285)** — Lesotho Times, 24 December 2026
+
+Econet Telecom Lesotho launched EcoAI Tokens in December 2026. Customers pay with airtime, from M1, to use ChatGPT, Claude, Gemini and Mistral.
+
+</div>
+
+</div>
+
 ## Libya
 
 <div class="monthly-story" markdown="1">
@@ -1374,6 +1454,20 @@ Sira Sojourner Touré of Mali shared first prize in a competition for young Afri
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yodi Score AI credit-scoring pilot in microfinance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innovations, conformité et gouvernance : la CIF couronne le champion régional du Hackathon d’innovations et adopte ses orientations 2027 à Lomé](https://croissanceafrique.com/innovations-conformite-et-gouvernance-la-cif-couronne-le-champion-regional-du-hackathon-dinnovations-et-adopte-ses-orientations-2027-a-lome/)** — Croissance Afrique, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+The cooperative finance confederation CIF gave its regional hackathon prize to Yodi Score, a Togolese AI credit-scoring tool for microfinance. It is due a six-month pilot in Togo, Benin and Mali. Burkina Faso and Senegal would follow.
+
+</div>
+
+</div>
+
 ## Mauritania
 
 <div class="monthly-story" markdown="1">
@@ -1517,6 +1611,7 @@ Morocco's digital transition ministry plans to release the country's first natio
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1595,6 +1690,21 @@ Morocco's Lalla Salma Foundation and the International Agency for Research on Ca
 Morocco's social-support agency has tendered a WhatsApp chatbot for direct-aid beneficiaries, working in classical Arabic, darija and French. Personal data is to be anonymised before any external AI model sees it.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National programme for AI-augmented professions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[M. Ahmed Rahhou a exposé les principales actions dans les domaines des startups, de l'IA et de la digitalisation](https://www.mmsp.gov.ma/fr/actualites/m-ahmed-rahhou-expos%C3%A9-les-principales-actions-et-mesures-mises-en-%C5%93uvre-dans-les-domaines-de-l%E2%80%99accompagnement-des-startups-du-d%C3%A9veloppement-de-l%E2%80%99intelligence-artificielle-de-la-digitalisation-des-services-publics-et-des-entreprises)** — Ministère de la Transition numérique et de la Réforme de l'administration (Maroc), 22 December 2026
+
+Morocco's digital transition minister told the Chamber of Councillors about a three-year programme for 840 start-ups. Total investment is about MAD 758 million. He said the Idarati portal carries 874 digital services.
+
+</div>
+
 
 </div>
 
@@ -1944,6 +2054,28 @@ A consortium of the Korea Productivity Center, Elice and KAIST won a Korean aid 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[코이카, 세네갈 AI 전환센터 만든다…서아프리카 '디지털 거점'](https://www.yna.co.kr/view/AKR20261222166100371)** — Yonhap News Agency, 23 December 2026
+
+South Korea's aid agency KOICA is starting a USD 14.5m grant project for an AI transformation centre in Senegal. It runs from 2026 to 2033 near Diamniadio. A project management consortium was contracted on 27 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yodi Score AI credit scoring in the CIF cooperative finance network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innovations, conformité et gouvernance : la CIF couronne le champion régional du Hackathon d’innovations et adopte ses orientations 2027 à Lomé](https://croissanceafrique.com/innovations-conformite-et-gouvernance-la-cif-couronne-le-champion-regional-du-hackathon-dinnovations-et-adopte-ses-orientations-2027-a-lome/)** — Croissance Afrique, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
+
+The cooperative finance confederation CIF gave its regional hackathon prize to Yodi Score, a Togolese AI credit-scoring tool for microfinance. It is due a six-month pilot in Togo, Benin and Mali. Burkina Faso and Senegal would follow.
+
+</div>
+
 </div>
 
 ## Somalia
@@ -2157,6 +2289,62 @@ The South African Revenue Service said on 21 December 2026 that its Lwazi assist
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI traditional Chinese medicine diagnostic tool, Johannesburg</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI for all: China's open-source models, smart solutions fuel development of developing countries](https://en.people.cn/n3/2026/1223/c90000-20532294.html)** — People's Daily Online (Xinhua), 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+A Xinhua feature presents China's open-source AI models as help for developing countries. Its African examples include a Qwen-based model covering 68 African languages, built by a Ugandan non-profit.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Aerobotics orchard monitoring</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Computer Vision in African Agriculture: How AI Eyes Are Watching the Farm](https://techtrends.africa/computer-vision-in-african-agriculture/)** — TechTrends Africa, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+A TechTrends Africa explainer reviews AI image tools that spot crop disease from phones and drones. It finds the technology useful but unfinished and unevenly shared. In one East African test, a phone app beat extension officers at recognising cassava symptoms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CA Assistant accounting research tool</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South African AI startup takes its accounting tool to Canada](https://techcabal.com/2026/12/24/south-african-ca-assistant-expands-canada/)** — TechCabal, 24 December 2026
+
+CA Assistant, a South African AI accounting research tool, is expanding to Canada. It reports more than 1,000 accountants signed up, of whom 100 pay.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lekker AI décor visualiser</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zach Hobden-Brown brings AI décor try-on to retail websites](https://www.wearetech.africa/fr/fils/tech-stars/zach-hobden-brown-integre-aux-sites-marchands-l-essayage-de-deco-par-ia)** — wearetech.africa, 24 December 2026
+
+Lekker AI, a South African firm founded in 2025, offers retailers a tool that shows wallpaper and art in a photo of the shopper's room. Shoppers can then ask for a quote or order a sample. Zach Hobden-Brown is a co-founder.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -2307,6 +2495,20 @@ UNDP says Togo has had a GPU server at the Lomé Data Centre since July 2026, ru
 **[IA : jusqu’à 262 millions de dollars de gain potentiel pour le Togo](https://www.republicoftogo.com/toutes-les-rubriques/eco-finance/ia-jusqu-a-262-millions-de-dollars-de-gain-potentiel-pour-le-togo)** — République Togolaise (republicoftogo.com), 5 November 2026
 
 The Ayre Think Tank published an AI readiness index at the Commonwealth summit in Antigua and Barbuda, reported on 5 November 2026. Togo scored 42.6 out of 100, against a readiness threshold of 53, and ranked 37th of 56 countries. The study puts the ten-year economic gain from AI at 83 to 262 million dollars, using IMF scenarios.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yodi Score AI credit scoring for microfinance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innovations, conformité et gouvernance : la CIF couronne le champion régional du Hackathon d’innovations et adopte ses orientations 2027 à Lomé](https://croissanceafrique.com/innovations-conformite-et-gouvernance-la-cif-couronne-le-champion-regional-du-hackathon-dinnovations-et-adopte-ses-orientations-2027-a-lome/)** — Croissance Afrique, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+The cooperative finance confederation CIF gave its regional hackathon prize to Yodi Score, a Togolese AI credit-scoring tool for microfinance. It is due a six-month pilot in Togo, Benin and Mali. Burkina Faso and Senegal would follow.
 
 </div>
 

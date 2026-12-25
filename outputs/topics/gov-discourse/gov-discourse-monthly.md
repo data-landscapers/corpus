@@ -1,10 +1,10 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: gov.discourse
-places: DZA; AGO; BWA; BFA; CAF; TCD; CIV; EGY; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MWI; MAR; NGA; RWA; SEN; SSD; TZA; TUN; ZMB; ZWE
-record: 818049631593
+places: DZA; AGO; BWA; BFA; CMR; CAF; TCD; CIV; EGY; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MWI; MAR; NGA; RWA; SEN; SYC; SSD; TZA; TUN; ZMB; ZWE
+record: 144db1fc3487
 ---
 
 # News, Nov – Dec 2026
@@ -17,6 +17,8 @@ record: 818049631593
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -49,6 +51,8 @@ record: 818049631593
 <a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#seychelles">Seychelles</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-sudan">South Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -147,6 +151,22 @@ Burkina Faso's Transitional Legislative Assembly adopted a new press and broadca
 
 </div>
 
+## Cameroon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MyDataCheck verification tools (DataCheck, ADISI-Cameroun)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Prévenir le public des manipulations attendues avant qu’elles ne circulent](https://www.camer.be/actualites/societe/cameroun-prevenir-le-public-des-manipulations-attendues-avant-quelles-ne-circulent)** — Camer.be, 22 December 2026
+
+Paul Joël Kamtchang of ADISI-Cameroun and DataCheck described five recent disinformation trends in an interview. They include forged official documents and AI-manipulated content. He proposed ways to help journalists and fact-checkers ahead of the votes due on 7 February 2027.
+
+</div>
+
+</div>
+
 ## Central African Republic
 
 <div class="monthly-story" markdown="1">
@@ -202,6 +222,20 @@ A delegation from IGF Tchad and Youth IGF Tchad is attending the Internet Govern
 **[Tchad : la Fondation Hirondelle et l'UE dotent des médias d'équipements contre la désinformation](https://www.alwihdainfo.com/tchad-la-fondation-hirondelle-et-lue-dotent-des-medias-dequipements-contre-la-desinformation/)** — Alwihda Info, 22 December 2026
 
 Fondation Hirondelle and the European Union gave computer and mobile reporting equipment to Chadian partner media on 22 December 2026. The work is part of a project against disinformation in Chad and the central Sahel.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communication ministry's disinformation recommendations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : une journée de réflexion pour lutter contre la désinformation](https://tchadinfos.com/2026/12/23/tchad-une-journee-de-reflexion-pour-lutter-contre-la-desinformation/)** — Tchadinfos, 23 December 2026
+
+Chad's communication ministry held a day on disinformation on 22 December 2026, with French embassy funding. Workshops covered response, online moderation and artificial intelligence. Participants recommended a fact-checker in every newsroom and a public journalism school.
 
 </div>
 
@@ -809,6 +843,22 @@ Senegal's police asked TikTok on 30 November 2026 to remove videos promoting sea
 **[IGF 2026 – Daily 4](https://dig.watch/newsletters/events/igf-2026-daily-4)** — Digital Watch Observatory, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Diplo's digest of day three of IGF 2026 covers child safety online, AI governance, cybersecurity and infrastructure financing. It records that Senegal said it would make its national forum a permanent space for monitoring digital rules.
+
+</div>
+
+</div>
+
+## Seychelles
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zenerasyon digital volunteering platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Seychelles Launches Zenerasyon Digital Platform to Promote Volunteerism,Social Action](https://nilepost.co.ug/global-watch/396716/seychelles-launches-zenerasyon-digital-platform-to-promote-volunteerismsocial-action)** — Nile Post, 24 December 2026
+
+Seychelles has a new digital volunteering platform, Zenerasyon, launched in December 2026 with 74 initiatives. The Seychelles-Russia Friendship Association runs it with the GlobUs expert club. Volunteers earn points they can exchange for rewards.
 
 </div>
 

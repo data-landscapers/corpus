@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: dpi.exchange
 places: DZA; BEN; BDI; CMR; CPV; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 52382683363e
+record: 50b1184303e4
 ---
 
 # News, Nov – Dec 2026
@@ -100,6 +100,20 @@ record: 52382683363e
 **[إطلاق منصة رقمية لمتابعة أسعار المواد الاستهلاكية ووفرتها](https://www.echoroukonline.com/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%85%d9%86%d8%b5%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d9%84%d9%85%d8%aa%d8%a7%d8%a8%d8%b9%d8%a9-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%af)** — Echorouk El Yawmi, 5 November 2026
 
 Prime Minister Sifi Ghrieb launched a digital platform on 5 November 2026 to track the daily prices and availability of basic goods in every wilaya. It is meant to trace goods along the national supply chain. He announced it to the walis by videoconference.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Algeria Port Community System (APCS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Air Algérie prend 50 % dans le capital de la filiale numérique de Serport](https://www.tsa-algerie.com/air-algerie-prend-50-dans-le-capital-de-la-filiale-numerique-de-serport/)** — TSA Algérie, 22 December 2026
+
+Air Algérie agreed to take half of Algeria Port Community System, the Serport company that runs the port data exchange platform. The aim is to extend the platform to air transport and freight.
 
 </div>
 
@@ -1064,6 +1078,20 @@ Nigeria's disease control centre set up a community of practice for digital publ
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Poverty Intelligence Lab</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tinubu’s Govt Set To Roll Out National Poverty Intelligence Lab In January](https://independent.ng/tinubus-govt-set-to-roll-out-national-poverty-intelligence-lab-in-january/)** — Independent (Nigeria), 23 December 2026
+
+Nigeria plans to launch a National Poverty Intelligence Lab in January 2027. It will map poverty down to local government level. Agencies will share data but keep ownership of their databases.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -1175,6 +1203,14 @@ Senegal's coordination committee for the National Interoperability Platform met 
 **[Senegal targets integrated digital public services in 2027 with ID, civil registry reforms](https://www.biometricupdate.com/202612/senegal-targets-integrated-digital-public-services-in-2027-with-id-civil-registry-reforms)** — Biometric Update, 17 December 2026
 
 Senegal held a workshop on 16 and 17 December 2026. It set out to choose priority services for shared digital infrastructure in 2027. A pilot of the SenIN national digital ID, built on MOSIP, is due soon. The telecommunications ministry's secretary-general announced it.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[New Deal technologique : vers des services publics numériques à fort impact](https://www.mctn.sn/actualite/publication-1798031948?category_slug=actualit%C3%A9s)** — Ministère des Télécommunications et du Numérique, 23 December 2026
+
+Senegal's telecommunications ministry held a workshop on 16 and 17 December 2026 to rank digital public infrastructure use cases. The aim is to improve services through the e-Senegal portal.
 
 </div>
 
@@ -1395,6 +1431,20 @@ Tunisia's trade ministry named a national electronic single window for import, e
 **[RNE-CNFCPP : un accord pour renforcer la formation continue en Tunisie](https://www.webmanagercenter.com/2026/11/27/578164/rne-cnfcpp-un-accord-pour-renforcer-la-formation-continue-en-tunisie/)** — Webmanagercenter, 27 November 2026
 
 Tunisia's national business registry signed a cooperation agreement with the national continuing-training centre, reported on 27 November 2026. The agreement covers staff training. At the signing the two bodies also discussed an interoperability system for automated exchange of data and economic statistics. The signing date is not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cargo-insurance certificate exchange between insurers and customs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Attestation d’assurance transport : la FTUSA, la Douane et le CNI signent la convention d’interopérabilité](https://www.ftusanet.org/en/attestation-dassurance-transport-la-ftusa-la-douane-et-le-cni-signent-la-convention-dinteroperabilite-23-decembre-2026/)** — FTUSA, 23 December 2026
+
+Tunisia's insurers' federation, Customs and the National IT Centre signed an agreement on 23 December 2026. It provides for real-time checks of goods-transport insurance certificates through the centre's exchange platform. The service is not yet live.
 
 </div>
 

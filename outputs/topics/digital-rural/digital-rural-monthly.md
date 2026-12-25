@@ -1,10 +1,10 @@
 ---
 title: Rural digital data capture — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: digital.rural
-places: BDI; CMR; ETH; GAB; MOZ; NGA; SDN; TZA; UGA; ZMB; ZWE
-record: 6869d4a627d3
+places: BDI; CMR; CAF; ETH; GAB; MOZ; NGA; SDN; TZA; UGA; ZMB; ZWE
+record: e7ecb8e7afca
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: 6869d4a627d3
 <a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -60,6 +62,22 @@ SES and the ITU's Partner2Connect coalition plan to connect 30 rural schools in 
 **[Filières cacao et café: Un outil national pour sécuriser les exportations](https://www.cameroon-tribune.cm/article.html/83431/en.html/filieres-cacao-cafe-un-outil-national-pour-securiser-les-exportations)** — Cameroon Tribune, 10 December 2026
 
 Cameroon's cocoa and coffee interprofessional council and the European Forest Institute began rolling out CamerTrace in Douala on 9 December 2026. The national platform is to give plot-level traceability evidence. The EU Deforestation Regulation applies from 30 December 2026.
+
+</div>
+
+</div>
+
+## Central African Republic
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Offline data collection by the statistics institute's prefectural services (KoboToolbox)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASEES : atelier de renforcement des capacités des Chefs de Service préfectoraux en outil de collecte et de traitement des données](https://icasees.org/actualites/toutes-les-actualites/455-icasees-atelier-chefs-service-prefectoraux-collecte-traitement-donnees)** — ICASEES, 23 December 2026
+
+The Central African Republic's statistics institute is training its prefectural statistics chiefs in data collection and processing tools. The five-day workshop runs from 22 to 26 December 2026. UNDP funds it.
 
 </div>
 

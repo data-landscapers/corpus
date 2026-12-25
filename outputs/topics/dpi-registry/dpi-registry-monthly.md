@@ -1,16 +1,18 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: dpi.registry
-places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SDN; TGO; TUN; UGA; ZWE
-record: 8612fa3fb006
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; EGY; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SDN; TGO; TUN; UGA; ZWE
+record: f2a47022a87b
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -33,6 +35,8 @@ record: 8612fa3fb006
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -106,6 +110,22 @@ Algeria's national property directorate, DGDN, launched a new version of the Fad
 **[CNRC : nouvelle fonctionnalité numérique pour la confirmation de l’authenticité des informations des bénéficiaires effectifs](https://news.radioalgerie.dz/fr/node/102109)** — Radio Algérienne, 22 December 2026
 
 Algeria's commercial register now lets companies confirm their beneficial owner information online through the SIDJILCOM portal. The deadline has been extended to 31 January 2027.
+
+</div>
+
+</div>
+
+## Angola
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Beneficial ownership register</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola cria Central de Registo do Beneficiário Efectivo e reforça controlo das empresas](https://www.fetrans.ao/artigo/governo-avanca-com-registo-dos-verdadeiros-donos-das-empresas-e-aperta-exigencias-ao-sector-empresarial)** — Fetrans, 24 December 2026
+
+Angola's Council of Ministers approved rules for a beneficial ownership registry on 22 December 2026. The registry sits under the Justice Ministry. Existing entities have 180 days from 19 August 2026 to register.
 
 </div>
 
@@ -341,6 +361,14 @@ On 9 November 2026 the Comorian health and social protection minister met a Worl
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Registre social unique : Les autorités locales de Ngazidja sensibilisées](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/registre-social-unique-les-autorit%C3%A9s-locales-de-ngazidja-sensibilis%C3%A9es-.html)** — La Gazette des Comores, 24 December 2026
+
+Comoros has opened a digital enrolment phase for its single social registry, aiming for 100,000 households. More than 80,000 are already registered. Local authorities on Ngazidja were consulted on 23 December 2026.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -404,6 +432,20 @@ Congo's trade ministry set out plans on 8 December 2026 for five digital platfor
 **[Direction générale des transports terrestres : consolider les acquis](https://www.adiac-congo.com/content/direction-generale-des-transports-terrestres-consolider-les-acquis-172870)** — Les Dépêches de Brazzaville, 19 December 2026
 
 On 19 December 2026 the outgoing head of the Republic of the Congo's road transport directorate listed its achievements. They are the Brazzaville licence and registration hub, zero-cash payments and a national vehicle register.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National register of movable securities (RNSM, Decree 2024-88)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lancement officiel du Répertoire national des sûretés mobilières (RNSM)](https://www.finances.gouv.cg/fr/articles/lancement-officiel-du-r%C3%A9pertoire-national-des-s%C3%BBret%C3%A9s-mobili%C3%A8res-rnsm)** — Ministère des finances, du budget et du portefeuille public (Congo), 22 December 2026
+
+Congo launched an online national register of movable securities on 22 December 2026. The national economic and financial committee runs it. Banks and microfinance firms have six months to register their existing securities.
 
 </div>
 
@@ -494,6 +536,22 @@ President Tshisekedi told the Congolese Parliament on 14 December 2026 that over
 **[Identification biométrique des Agents Publics : le VPM Jean-Pierre Lihau réceptionne un lot de matériels pour renforcer les opérations sur le terrain - Portail de la Fonction Publique RDC](https://fonctionpublique.gouv.cd/identification-biometrique-des-agents-publics-le-vpm-jean-pierre-lihau-receptionne-un-lot-de-materiels-pour-renforcer-les-operations-sur-le-terrain/)** — Portail de la Fonction publique (RDC), 30 November 2026
 
 The DR Congo civil service ministry received computers, scanners, fingerprint readers and cards from the World Bank, reported on 30 November 2026. They support biometric identification of public servants. They also support clean-up of the civil service reference file in every province.
+
+</div>
+
+</div>
+
+## Egypt
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Commercial register size and digitisation state</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cooperation protocol to develop commercial register system and boost digital transformation](https://ictbusiness.org/en/cooperation-protocol-to-develop-commercial-register-system-and-boost-digital/)** — ICT Business, 24 December 2026
+
+Egypt's supply and communications ministries signed a protocol to complete the commercial register system. Its services will go on the Digital Egypt portal. The work includes e-signature, digital identity and links to other government bodies.
 
 </div>
 

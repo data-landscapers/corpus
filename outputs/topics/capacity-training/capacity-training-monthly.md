@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: capacity.training
-places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 61834bf92261
+places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 10804ad5785a
 ---
 
 # News, Nov – Dec 2026
@@ -43,6 +43,8 @@ record: 61834bf92261
 <a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -590,6 +592,20 @@ Eswatini's Ministry of ICT handed Udacity scholarships under the UAE-funded Code
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unicef Data Mentorship Programme for health professionals</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Eswatini cuts vertical HIV transmission to 3%, showing why data systems matter](https://www.dailymaverick.co.za/article/2026-12-22-eswatini-cuts-vertical-hiv-transmission-to-3-showing-why-data-systems-matter/)** — Daily Maverick, 22 December 2026
+
+Unicef and health ministry staff wrote that Eswatini has cut mother-to-child HIV transmission to 3%. They argue that stronger data systems helped, through better analysis, validation and monitoring.
+
+</div>
+
+</div>
+
 ## Gabon
 
 <div class="monthly-story" markdown="1">
@@ -631,6 +647,20 @@ In Gabon, 110 young people received network and cybersecurity certificates on 15
 **[Gabon/Numérique : l'INPTIC structure sa gouvernance](https://agpgabon.ga/gabon-numerique-linptic-structure-sa-gouvernance/)** — Agence Gabonaise de Presse, 22 December 2026
 
 Gabon's posts and ICT institute, INPTIC, held its first board meeting in Libreville on 22 December 2026. The board examined the institute's situation, its operations and its development priorities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">École 241 Kids (Ogooué Labs)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon/Formation en IA : l'incubateur Ogooué Labs lance le projet « École 241 Kids »](https://agpgabon.ga/gabon-formation-en-ia-lincubateur-ogooue-labs-lance-le-projet-ecole-241-kids/)** — Agence Gabonaise de Presse, 22 December 2026
+
+Gabon's Ogooué Labs incubator launched a four-month AI, robotics and web programme for 90 secondary pupils in Greater Libreville. AFG Bank Gabon and Fondation Canal+ fund it. Applications close on 15 January 2027.
 
 </div>
 
@@ -834,6 +864,22 @@ KOICA has completed a US$1.17 million volunteer programme in New Juaben, Ghana, 
 **[Speakers at TAF AI Centre launch caution against allowing AI to replace human thinking](https://www.myjoyonline.com/speakers-at-taf-ai-centre-launch-caution-against-allowing-ai-to-replace-human-thinking/)** — MyJoyOnline, 19 December 2026
 
 The African Founders College opened an AI Centre of Excellence in Accra in December 2026 to teach applied AI without tuition fees. Speakers at the launch warned against letting AI replace human thinking.
+
+</div>
+
+</div>
+
+## Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DigiT Africa higher-education digital project (Erasmus+)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DIGITAL SUMMIT 2026 : Conakry au cœur des enjeux de l'intelligence artificielle et de la transformation numérique](https://guineemining.com/digital-summit-2026-conakry-au-coeur-des-enjeux-de-lintelligence-artificielle-et-de-la-transformation-numerique/)** — Guinéemining, 22 December 2026
+
+Université Mercure International opened its second Digital Summit in Conakry on 22 December 2026. The two-day meeting covers AI skills, innovation and digital inclusion. It forms part of the EU co-funded DigiT Africa project.
 
 </div>
 
@@ -1088,6 +1134,20 @@ Mauritania's electoral commission held a workshop in Nouakchott to train journal
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Joint technical committee on digital tools and AI in vocational training</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الذكاء الاصطناعي يقتحم التكوين المهني بشراكة حكومية جديدة](http://mauriactu.info/ar/articles/8248)** — MauriActu, 24 December 2026
+
+Mauritania's vocational training and digital transformation ministries formed a joint technical committee in December 2026. It will set digital priorities and propose projects to bring AI and digital tools into vocational training.
+
+</div>
+
+</div>
+
 ## Mauritius
 
 <div class="monthly-story" markdown="1">
@@ -1256,6 +1316,14 @@ Niger's tourism and crafts minister launched a 72-hour digital skills course on 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Région de Niamey : Quelques 250 jeunes filles artisanes à l’école de l'usage du numérique](https://anp.ne/region-de-niamey-quelques-250-jeunes-filles-artisanes-a-lecole-de-lusage-du-numerique/)** — Agence Nigérienne de Presse, 23 December 2026
+
+Niger has begun digital training for 250 young women artisans in Niamey. The programme includes an online sales platform, three months of support and computers from UNDP.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1281,6 +1349,20 @@ The third Niger Digital Day, organised by the Digital Niger association, closed 
 **[Niger : l’intelligence artificielle fait son entrée dans la formation professionnelle](https://www.journalduniger.com/niger-ia-digitalisation-formation-professionnelle-dhy-technologie/)** — Journal du Niger, 14 December 2026
 
 Niger's vocational training ministry signed a three-year, renewable agreement with DHY Technologie on 11 December 2026. It covers bringing digital tools and AI into courses, training instructors and adding internships.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CoNIA training for small firms on AI in digital marketing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Marketing digital et Intelligence Artificielle : Le MCNTI accompagne les PME nigériennes dans leur transformation numérique](https://mcnti.gouv.ne/marketing-digital-et-intelligence-artificielle-le-mcnti-accompagne-les-pme-nigeriennes-dans-leur-transformation-numerique/)** — MCNTI (Niger), 22 December 2026
+
+Niger's communications ministry opened training in AI for digital marketing for small and medium firms in Niamey. The AI community CoNIA runs it with support from the FONAP fund.
 
 </div>
 
@@ -1561,6 +1643,20 @@ Kano's World Bank-assisted AGILE project began five days of digital literacy tra
 **[NITDA Trains 5,000 Women Across Five Nigerian States in Digital Skills](https://techafricanews.com/2026/12/22/nitda-trains-5000-women-digital-skills-five-nigerian-states/)** — Tech Africa News, 22 December 2026
 
 Nigeria's IT agency says it has trained 5,000 women in digital skills in Katsina, Jigawa, Adamawa, Zamfara and Bauchi. The two-week programme was run with the TechBridge Foundation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kasi Cloud Academy internship programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Coy Set to Host Data Locally, Opens to Customers in January](https://www.thisdaylive.com/2026/12/24/coy-set-to-host-data-locally-opens-to-customers-in-january/)** — THISDAY, 24 December 2026
+
+Kasi Cloud says its data centre in Lagos will take customers from the first quarter of 2027. It plans to host financial transaction data. The Central Bank of Nigeria has set 1 January 2027 for that data to be hosted locally.
 
 </div>
 
@@ -2146,6 +2242,20 @@ Uganda's Next Media expects its Next Creata programme to train over 9,000 young 
 **[Government develops digital learning framework to overhaul civil servant training](https://www.monitor.co.ug/uganda/news/national/government-develops-digital-learning-framework-to-overhaul-civil-servant-training-11251366)** — Daily Monitor, 15 December 2026
 
 Uganda's Ministry of Public Service is drafting a Public Service Digital Learning Framework for civil servants. It would replace separate e-learning systems and costly face-to-face training. A consultation in Kampala reviewed it on 12 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EU Twinning project with the Auditor General</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NIK supports the development of Uganda’s Supreme Audit Institution: EU Twinning project launched in Kampala](https://www.nik.gov.pl/en/news/nik-supports-the-development-of-uganda-s-supreme-audit-institution-eu-twinning-project-launched-in-kampala.html)** — NIK (Supreme Audit Office of Poland), 22 December 2026
+
+Uganda's Auditor General and Poland's Supreme Audit Office began a three-year EU-funded project, launched on 14 October 2026. It will build capacity to audit information technology, cybersecurity and digital systems.
 
 </div>
 

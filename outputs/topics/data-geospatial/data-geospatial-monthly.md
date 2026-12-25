@@ -1,10 +1,10 @@
 ---
 title: Geospatial data — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: data.geospatial
-places: DZA; AGO; BEN; BDI; CMR; CIV; COD; EGY; ETH; KEN; LBR; LBY; MDG; MLI; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SSD; TGO; TUN
-record: 4efa4493b491
+places: DZA; AGO; BEN; BDI; CMR; CIV; COD; EGY; ETH; GMB; GHA; KEN; LBR; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SOM; SSD; TGO; TUN
+record: 08fde7b07574
 ---
 
 # News, Nov – Dec 2026
@@ -28,6 +28,10 @@ record: 4efa4493b491
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gambia">Gambia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
@@ -37,6 +41,8 @@ record: 4efa4493b491
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -53,6 +59,8 @@ record: 4efa4493b491
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#seychelles">Seychelles</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-sudan">South Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -120,6 +128,20 @@ Angola's space programme office, GGPEN, launched Observa+ Comercial on 15 Decemb
 **[Image satellitaire](https://www.meteobenin.bj/image-satellitaire/)** — Météo-Bénin, 4 December 2026
 
 Météo-Bénin's satellite imagery page presents Meteosat products covering cloud and land colour, active fires and rainfall estimates. It explains how the products are derived and what they can be used for.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Météo-Bénin online weather alerts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Alertes météorologiques](https://www.meteobenin.bj/alertes-meteorologiques/)** — METEO-BENIN, 16 December 2026
+
+Météo-Bénin lists expired weather alerts on a public page. They include a fog warning for the south on 16 December 2026 and storm warnings earlier that month.
 
 </div>
 
@@ -216,6 +238,38 @@ An Egyptian Space Agency official said the agency runs four satellites and uses 
 **[Ethiopia Advances Assembly of Third Earth-Observation Satellite in China](https://techafricanews.com/2026/12/09/ethiopia-advances-third-earth-observation-satellite-assembly-china/)** — Tech Africa News, 9 December 2026
 
 Ethiopia's third Earth observation satellite, ET-RSS2, is being assembled and tested in China with 15 Ethiopian specialists taking part. Their 60-day engagement began on 19 November 2026, and launch is expected in the current Ethiopian year.
+
+</div>
+
+</div>
+
+## Gambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online weather alerts and satellite imagery (meteogambia.gm)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Alerts](https://meteogambia.gm/alerts/)** — Department of Water Resources - The Gambia, 15 December 2026
+
+The Gambia's meteorological service lists past weather warnings on a public web page. The latest, on rough seas and high waves, was issued on 15 December 2026.
+
+</div>
+
+</div>
+
+## Ghana
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Meteorological agency Common Alerting Protocol warnings</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Weather Warning: Thunderstorms approaching the coastal and middle sectors](https://www.meteo.gov.gh/alerts/weather-warning-thunderstorms-approaching-the-coastal-and-middle-sectors/)** — Ghana Meteorological Agency, 3 November 2026
+
+Ghana's Meteorological Agency issued a moderate thunderstorm warning on 3 November 2026. It covered Greater Accra, Volta, Central, Eastern, Western and Ashanti. The alert followed the Common Alerting Protocol format.
 
 </div>
 
@@ -323,6 +377,22 @@ MALI-METEO is the national weather service. It publishes a daily colour-coded vi
 
 </div>
 
+## Mauritania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National meteorological alert notices (Common Alerting Protocol)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Avis d'alerte 020 du 10.12.2026](https://meteomauritanie.mr/alertes/avis-dalerte-020-du-10122026/)** — Office National de la Météorologie, 10 December 2026
+
+Mauritania's meteorological office warned on 10 December 2026 of sand and dust reducing visibility. The alert covered the southern strip and centre of the country. It advised care on the roads and protection for people with asthma, children and older people.
+
+</div>
+
+</div>
+
 ## Mauritius
 
 <div class="monthly-story" markdown="1">
@@ -366,6 +436,20 @@ Morocco's national meteorology directorate has put out an open tender. The tende
 **[SASSCAL Hosts AgriWatch Prototype Verification Workshop in Windhoek](https://www.linkedin.com/posts/southern-african-science-service-centre-for-climate-change-and-adaptive-land-management-sasscal_sasscal-agriwatch-climateservices-activity-7531335654312595456-Ak-G)** — SASSCAL, 25 November 2026
 
 SASSCAL held a workshop in Windhoek on 25 November 2026 for about 60 participants to test its AgriWatch prototype. The online service uses satellite data on rainfall, vegetation and temperature to monitor crops and rangeland, down to individual farms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Meteorological service severe weather warnings</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Strong winds expected in southern Namibia](https://www.namibian.com.na/strong-winds-expected-in-southern-namibia/)** — The Namibian, 23 December 2026
+
+The Namibia Meteorological Service warned of strong winds in southern towns on 23 and 24 December 2026. Gusts of 80 km/h were expected.
 
 </div>
 
@@ -546,6 +630,22 @@ Senegal's inter-institutional geomatics coordination group met Canada's ambassad
 **[SMA Successfully Passes Surveillance Audit, Setting the Stage for Broader ISO Certification](https://www.meteo.sc/news/sma-successfully-passes-surveillance-audit-setting-the-stage-for-broader-iso-certification/)** — Seychelles Meteorological Authority, 4 November 2026
 
 The Seychelles Meteorological Authority said on 4 November 2026 that it passed an annual surveillance audit by the British Standards Institution, held on 3 and 4 November. The audit confirms its ISO 9001:2015 certification for aeronautical meteorological services. The authority plans to extend certification to its non-aviation services.
+
+</div>
+
+</div>
+
+## Somalia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Somaliland geodetic control-point programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Breaking the Conflation Bottleneck in Data-Sparse Regions: A Persistent Entity Identifier Framework for Somaliland](https://isprs-archives.copernicus.org/articles/L-M-2-2026/163/2026/isprs-archives-L-M-2-2026-163-2026.html)** — ISPRS Archives, 23 December 2026
+
+A research paper proposes a framework of persistent identifiers for merging building data in Somaliland. It addresses places where no reference dataset exists.
 
 </div>
 

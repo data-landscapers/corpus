@@ -1,10 +1,10 @@
 ---
 title: Literacy — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: capacity.literacy
 places: BFA; CPV; COG; CIV; COD; EGY; GAB; GMB; GHA; GIN; KEN; LBR; MDG; MWI; MUS; MOZ; NGA; SEN; SLE; ZAF; SDN; TGO; TUN; UGA; ZMB
-record: 5d61be0f4bdf
+record: 9227377d592f
 ---
 
 # News, Nov – Dec 2026
@@ -315,6 +315,14 @@ Guinea's High Authority for Communication said on 17 December 2026 that it plans
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[PLFI 2027 : la HAC sollicite davantage de moyens pour renforcer ses missions de régulation](https://ledjely.com/2026/12/23/plfi-2027-la-hac-sollicite-davantage-de-moyens-pour-renforcer-ses-missions-de-regulation/)** — Le Djély, 23 December 2026
+
+Guinea's communication authority has asked deputies for more money in the 2027 budget. Its plans include stronger regulation of digital media and social networks. It also announced a responsible-use campaign for 11 to 18 January 2027.
+
+</div>
+
 </div>
 
 ## Kenya
@@ -505,6 +513,20 @@ A World Bank–Mastercard Foundation partnership is supporting digital skills wo
 **[NDSTEP: Tinubu Targets 95% Digital Literacy Among Students by 2030 as FG Distributes 3,000 Digital Devices to Ondo Students](https://statehouse.gov.ng/ndstep-tinubu-targets-95-digital-literacy-among-students-by-2030-as-fg-distributes-3000-digital-devices-to-ondo-students/)** — The State House, Abuja, 11 December 2026
 
 Nigeria's presidency pledged digital literacy for 95% of students by 2030, as the NDSTEP programme handed out 3,000 devices in Ondo. The programme is designed to equip one million students.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jigawa State digital literacy programmes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Jigawa Ranks First Nationwide in Digital Literacy](https://von.gov.ng/jigawa-ranks-first-nationwide-in-digital-literacy/)** — Voice of Nigeria, 22 December 2026
+
+Nigeria's information technology agency, NITDA, ranked Jigawa State first for digital literacy and inclusion among participating governments and organisations. The state's IT agency reported 52,814 participants across 20 programmes.
 
 </div>
 

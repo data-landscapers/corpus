@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: data.statistics
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: 2bd101cf19d5
+record: 1410a787fdf8
 ---
 
 # News, Nov – Dec 2026
@@ -289,6 +289,20 @@ The Central African Republic's statistics institute began ten days of training o
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sectoral data administrator role and certificate</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASEES : appel à candidature, devenez Administrateur de Données Sectorielles (ADS)](https://icasees.org/actualites/toutes-les-actualites/456-icasees-appel-candidature-administrateur-donnees-sectorielles-ads)** — ICASEES, 24 December 2026
+
+The Central African Republic's statistics institute is creating a data administrator role for ministries and public offices. The first group will train for six months in statistics and AI. Registration opens on 18 January 2027.
+
+</div>
+
+</div>
+
 ## Chad
 
 <div class="monthly-story" markdown="1">
@@ -340,6 +354,21 @@ Comoros' statistics institute is training staff for the pilot of its fifth popul
 **[L’Ins et Mtn Télécom s’unissent pour digitaliser les statistiques nationales](https://labreveonline.com/lins-et-mtn-tlcom-sunissent-pour-digitaliser-les-statistiques-nationales/)** — La Brève Online, 8 November 2026
 
 Congo's statistics institute and MTN Congo agreed to form a joint working group, La Breve Online reported on 8 November 2026. The group is to diagnose the institute's digitalisation needs and draft a roadmap for a memorandum. Its scope includes SIM-based field collection, data-centre hosting and SMS dissemination, under SDMX standards.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistics harmonisation and improvement project (HISWACA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Congo/Statistiques : Le PTBA 2027 du projet HISWACA adopté à 14 milliards de FCFA](https://www.aci.cg/congo-statistiques-le-ptba-2027-du-projet-hiswaca-adopte-a-14-milliards-de-fcfa/)** — Agence Congolaise d'information, 24 December 2026
+
+Congo approved a 2027 budget of CFAF 14 billion for its HISWACA statistics project on 23 December 2026. Nearly CFAF 8 billion is for major statistical operations.
 
 </div>
 

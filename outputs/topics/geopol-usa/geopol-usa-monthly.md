@@ -1,10 +1,10 @@
 ---
 title: US / hyperscaler activities — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: geopol.usa
-places: CPV; SWZ; GHA; MDG; NGA; ZAF; ZMB
-record: d57209202ba5
+places: CPV; SWZ; GHA; MDG; MOZ; NGA; ZAF; ZMB
+record: 465afd469b0b
 ---
 
 # News, Nov – Dec 2026
@@ -17,6 +17,8 @@ record: d57209202ba5
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -98,6 +100,22 @@ Madagascar and the United States signed a judicial cooperation agreement against
 **[Le ministère de la Justice affirme ne pas avoir engagé de poursuites contre les cinq Africains réclamés par Washington avant la demande d’extradition](https://www.2424.mg/cyberescroquerie-le-ministere-de-la-justice-affirme-navoir-jamais-engage-de-poursuites-contre-les-cinq-africains-recherches-par-washington)** — 2424.mg, 13 November 2026
 
 Madagascar's Ministry of Justice said on 13 November 2026 that it had brought no proceedings against five Africans wanted by Washington before the extradition request. It said two had never entered the country and three arrived in January 2025. A Malaysian described as the network's leader is in prison there.
+
+</div>
+
+</div>
+
+## Mozambique
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">United States communications and digital cooperation talks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Moçambique e Estados Unidos negoceiam reforço da cooperação nas comunicações e transformação digital](https://forbesafricalusofona.com/mocambique-e-estados-unidos-negoceiam-reforco-da-cooperacao-nas-comunicacoes-e-transformacao-digital/)** — Forbes África Lusófona, 23 December 2026
+
+Mozambique and the United States discussed closer cooperation on connectivity, digital government and cybersecurity. The meeting took place in Maputo on 14 December 2026. No financing was stated.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: digital.localgov
-places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GIN; KEN; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; UGA
-record: d4c443daa8ef
+places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GIN; KEN; MDG; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; UGA
+record: d9e6396a0360
 ---
 
 # News, Nov – Dec 2026
@@ -39,6 +39,8 @@ record: d4c443daa8ef
 <a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -470,6 +472,36 @@ Kenya's Technopolis Development Authority and Makueni County signed a memorandum
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nairobi electronic construction permitting system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Flags Governance Flaws in Nairobi’s E-Permitting Building Approval System](https://nairobiwire.com/2026/12/world-bank-nairobi-e-permitting-governance-flaws.html)** — Nairobi Wire, 24 December 2026
+
+A World Bank report says Nairobi's electronic building approval system, launched in 2011, still has outages and delays. It also leaves room for discretion. The report says technology alone will not fix governance problems.
+
+</div>
+
+</div>
+
+## Madagascar
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Starlink kits for the 120 districts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fahazoana fitaovana « Kit Starlink »: Ho haingana kokoa ny asa eny anivon’ny distrika](https://newsmada.com/2026/12/24/fahazoana-fitaovana-kit-starlink-ho-haingana-kokoa-ny-asa-eny-anivonny-distrika/)** — Newsmada, 24 December 2026
+
+Madagascar's 120 districts received Starlink kits, handed to the Interior and Decentralisation Ministry, as reported in December 2026. The aim is to speed district work and data transfer to central government.
+
+</div>
+
+</div>
+
 ## Malawi
 
 <div class="monthly-story" markdown="1">
@@ -617,6 +649,20 @@ Speakers at a Tangier data forum on 15 December 2026 called for more detailed lo
 **[رقمنة بـ10 ملايير سنتيم في الدار البيضاء](https://www.hespress.com/%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d8%a8%d9%8010-%d9%85%d9%84%d8%a7%d9%8a%d9%8a%d8%b1-%d8%b3%d9%86%d8%aa%d9%8a%d9%85-%d9%81%d9%8a-%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%a7%d9%84%d8%a8%d9%8a%d8%b6%d8%a7%d8%a1-1859045.html)** — Hespress, 21 December 2026
 
 Casablanca's council was due to vote on about Dh100 million for digital transformation over three years. Hespress reported this on 21 December 2026. The local development company Casablanca Services would run the projects. They include cybersecurity for municipal platforms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fès-Meknès regional company for digital development and territorial intelligence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[فاس-مكناس .. إحداث شركة للتنمية الجهوية مخصصة للتنمية الرقمية والذكاء الترابي](https://2m.ma/ar/news/%D9%81%D8%A7%D8%B3-%D9%85%D9%83%D9%86%D8%A7%D8%B3-%D8%A5%D8%AD%D8%AF%D8%A7%D8%AB-%D8%B4%D8%B1%D9%83%D8%A9-%D9%84%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%87%D9%88%D9%8A%D8%A9-%D9%85%D8%AE%D8%B5%D8%B5%D8%A9-%D9%84%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-20261224)** — 2M.ma, 24 December 2026
+
+The Fès-Meknès regional council approved a regional company for digital development on 24 December 2026. The region will hold a majority of its MAD 10 million starting capital. Communes under 10,000 people are to get basic services free.
 
 </div>
 
@@ -797,6 +843,21 @@ A Nigerian index of digital governance in the 36 states, launched on 21 December
 </div>
 
 ## Somalia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financial Management Information System rollout to member states</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Auditor General Ahmed Isse Gutale signs 2027 Annual Overall Audit Plan](https://sonna.so/en/article/auditor-general-ahmed-isse-gutale-signs-2027-annual-overall-audit-plan)** — Somali National News Agency (SONNA), 22 December 2026
+
+Somalia's Accountant General said a unified system for managing Federal Member State budgets would launch on 23 December 2026. It is meant to support audit work. The Auditor General also signed the 2027 audit plan.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

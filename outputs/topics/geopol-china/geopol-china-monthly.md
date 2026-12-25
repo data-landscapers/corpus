@@ -1,10 +1,10 @@
 ---
 title: China activities — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: geopol.china
 places: AGO; DJI; ETH; GAB; KEN; RWA; TZA; TGO; TUN; ZMB
-record: adf9be4cf4aa
+record: b741a0fc76ed
 ---
 
 # News, Nov – Dec 2026
@@ -279,5 +279,6 @@ Zambia's Ministry of Technology and Science asked China, including Huawei, to he
 Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
 
 </div>
+
 
 </div>

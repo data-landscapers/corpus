@@ -1,10 +1,10 @@
 ---
 title: Digital divides — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: include.divides
 places: AGO; BFA; CPV; CAF; CIV; COD; ERI; ETH; GHA; KEN; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; SDN; TZA; ZWE
-record: 69d28964e292
+record: dad84a1d078f
 ---
 
 # News, Nov – Dec 2026
@@ -173,6 +173,20 @@ DigiFemmes Côte d'Ivoire presented SafeHER Digital on 16 December 2026, a progr
 **[RDC : lancement du Réseau national des femmes pour l'inclusion numérique](https://acp.cd/business/rdc-lancement-du-reseau-national-des-femmes-pour-linclusion-numerique/)** — Agence Congolaise de Presse, 14 December 2026
 
 A National Network of Women for Digital Inclusion was launched in Kinshasa in December 2026. A representative of the digital minister set out four priorities, including connecting all 145 territories and producing data broken down by sex.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Universal service fund pilot sites</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : 3 000 sites de connectivité rurale visés d’ici 2030, annonce Judith Suminwa](https://www.radiookapi.net/2026/12/23/actualite/societe/rdc-3-000-sites-de-connectivite-rurale-vises-dici-2030-annonce-judith)** — Radio Okapi, 23 December 2026
+
+DR Congo's universal service fund opened its first rural connectivity site at Nkamba on 22 December 2026. The Prime Minister set a target of 3,000 sites and 100 community digital centres by 2030.
 
 </div>
 
@@ -451,6 +465,20 @@ Sightsavers announced a four-and-a-half-year programme to give digital and entre
 **[Supporting women micro-entrepreneurs in LMICs to use mobile phones for business: 10 things we learned](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/supporting-women-micro-entrepreneurs-in-lmics-to-use-mobile-phones-for-business-10-things-we-learned/)** — GSMA, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 GSMA set out lessons in December 2026 from research in ten low and middle-income countries on women running very small businesses. In nine of them, women were less likely than men to use a mobile phone for business.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smartphone access and mobile-data affordability among young people in two secondary cities (DigiSen)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Everyone Connected, but Is Everyone Included?](https://actu.epfl.ch/news/everyone-connected-but-is-everyone-included/)** — EPFL, 23 December 2026
+
+A three-year EPFL research project has reported on digital inequality among young people in Saint-Louis and Ziguinchor. It finds that access to phones and networks does not by itself bring digital inclusion.
 
 </div>
 

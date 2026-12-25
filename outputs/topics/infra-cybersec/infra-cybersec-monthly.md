@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: infra.cybersec
-places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; UGA; ZMB; ZWE
-record: 73a20ec381e3
+places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 4671e8a95785
 ---
 
 # News, Nov – Dec 2026
@@ -62,6 +62,8 @@ record: 73a20ec381e3
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mozambique">Mozambique</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#namibia">Namibia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#niger">Niger</a>
@@ -87,6 +89,8 @@ record: 73a20ec381e3
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -615,6 +619,20 @@ ESET Middle East and e-finance Egypt signed a memorandum of understanding at Cai
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">University security operations portal (MOHE Sec Portal)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير التعليم العالي: تحويل 8 جامعات حكومية إلى الفئة الأولى عالميًا خلال 3 سنوات](https://www.almasryalyoum.com/news/details/4445460)** — Al-Masry Al-Youm, 22 December 2026
+
+Egypt's higher education ministry launched a free high-performance computing cloud for AI research and a university security portal. It is also working on an initiative worth up to EGP 80 billion. The aim is to lift eight public universities to Tier 1 within three years.
+
+</div>
+
+</div>
+
 ## Ethiopia
 
 <div class="monthly-story" markdown="1">
@@ -715,6 +733,20 @@ The article explains the AI agent attacks the Bank of Ghana blamed for banking a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity Act licensing enforcement</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[CSA, ORC resolve dispute over cybersecurity service licensing](https://www.myjoyonline.com/csa-orc-resolve-dispute-over-cybersecurity-service-licensing/)** — MyJoyOnline, 24 December 2026
+
+Ghana's Cyber Security Authority and company registrar said they have settled a dispute. It concerned licence fees and related requirements for cybersecurity services.
+
+</div>
+
+</div>
 
 
 <div class="monthly-story" markdown="1">
@@ -1420,6 +1452,20 @@ Mauritius is setting up an advisory task force on cyber threats to critical infr
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Cybersecurity Committee</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Strengthening Preparedness and Response Against Cyber Threats](https://gis.govmu.org/gis/?page_id=4022&id=3442)** — Government Information Service (Mauritius), 23 December 2026
+
+Mauritius's National Cybersecurity Committee and CERT-MU have urged organisations and the public to stay alert to cyber threats. They also asked sector regulators to issue or reinforce cybersecurity guidelines.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -1499,6 +1545,20 @@ Morocco's systemic risk committee says a framework for monitoring cyber risk to 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Bank Al-Maghrib and National Defence Administration cybersecurity agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[توقيع اتفاقية شراكة بين بنك المغرب وإدارة الدفاع الوطني](https://2m.ma/ar/news/%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9-%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%88%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-20261223)** — 2M.ma, 23 December 2026
+
+Morocco's central bank and National Defence Administration have signed a cybersecurity agreement for banking. It sets a formal framework for sharing threat information and coordinating preventive and corrective measures.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Shared "security dome" for national data and applications</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1506,6 +1566,22 @@ Morocco's systemic risk committee says a framework for monitoring cyber risk to 
 **[Données personnelles : Rahhou promet une « coupole de sécurité », le RNI réclame d’indemniser les victimes de fuites](https://ledesk.ma/2026/12/23/donnees-personnelles-rahhou-promet-une-coupole-de-securite-le-rni-reclame-dindemniser-les-victimes-de-fuites/)** — Le Desk, 23 December 2026
 
 Morocco's digital minister wants a shared security shield for national data, built with cloud firms. He gave no cost or timetable. A question on compensating leak victims went unanswered.
+
+</div>
+
+</div>
+
+## Mozambique
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyber security and data protection advocacy and communication strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Propostas para reforçar a comunicação sobre Segurança Cibernética em Moçambique](https://intic.gov.mz/propostas-para-reforcar-a-comunicacao-sobre-seguranca-cibernetica-em-mocambique/)** — INTIC, 23 December 2026
+
+Mozambique's ICT institute INTIC has reviewed a diagnostic for a cybersecurity and data protection communication strategy. The report stresses public awareness and education on data protection.
 
 </div>
 
@@ -1595,6 +1671,14 @@ Namibia's cyber incident response team is investigating a cyberattack on the IT 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[NAM-CSIRT URGES FESTIVE SEASON CYBERSECURITY](https://nbcnews.na/node/120639)** — Namibian Broadcasting Corporation, 24 December 2026
+
+Namibia's cyber incident response team detected an attack on the IT systems of the Namibia Water Corporation. Investigators linked it to the ransomware group RansomHouse. The team urged organisations to use multi-factor authentication and update software over the festive season.
+
+</div>
+
 </div>
 
 ## Niger
@@ -1666,6 +1750,23 @@ Speakers at the 2026 Nigeria Internet Governance Forum in Abuja called for inves
 **[Nigeria says AI has blocked millions of cyberattacks after passport data breach](https://www.myjoyonline.com/nigeria-says-ai-has-blocked-millions-of-cyberattacks-after-passport-data-breach/)** — MyJoyOnline, 11 December 2026
 
 Nigeria's interior minister said an AI-based system had blocked more than 72 million attempted attacks on immigration systems since January 2026. A security researcher said he had exploited flaws in the immigration systems of six countries, including Nigeria.
+
+</div>
+
+</div>
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Spam calls identified in Nigeria by Truecaller</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Truecaller Blocks 48.9 Billion Spam Calls, Protects Nigerians Against Scammers](https://radionigerialagos.gov.ng/truecaller-blocks-48-9-billion-spam-calls-protects-nigerians-against-scammers/)** — Radio Nigeria Lagos, 24 December 2026
+
+Truecaller says it identified 69.2 billion spam calls in Nigeria from January to mid-December 2026. The company says it blocked 48.9 billion and issued 630 million fraud warnings.
 
 </div>
 
@@ -1795,6 +1896,20 @@ A panel in Dakar on 18 December 2026 agreed that ransoms should not be paid as a
 **[Four Remanded As Police Close Case in SLRSA Fraud Trial - A-Z Multimedia Corporation](https://a-zsl.com/four-remanded-as-police-close-case-in-slrsa-fraud-trial/)** — A-Z Multimedia Corporation, 19 November 2026
 
 Four men face a 61-count indictment for fraud and forgery at the Sierra Leone Road Safety Authority. They are accused of printing vehicle registration documents and RFID stickers without authority on 22 September 2026. The prosecution closed its case at Pademba Road Court in Freetown. The magistrate refused bail and adjourned the case to 23 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity incidents affecting financial services, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybersecurity Incidents Affecting Financial Services (Bank of Sierra Leone public notice)](https://daybreaknewspapersl.com/?p=5080)** — Daybreak Newspaper, 24 December 2026
+
+The Bank of Sierra Leone reported cybersecurity incidents affecting some banking and financial services in December 2026. It said no customer accounts had been compromised on current information. Real-time transactions could be delayed.
 
 </div>
 
@@ -2379,6 +2494,36 @@ Togo's cybersecurity agency and Cyber Defense Africa set 10 December 2026 for th
 **[Cybersécurité : le Togo lance un CERT dédié à la microfinance](https://www.republiquetogolaise.tg/gouvernance-economique/1112-12585-cybersecurite-le-togo-lance-un-cert-dedie-a-la-microfinance)** — Togo Officiel (République Togolaise), 11 December 2026
 
 Togo's cybersecurity agency and Cyber Defense Africa launched mFIN-CERT.tg in Lomé on 10 December 2026, an incident response centre for microfinance. The sector counted 4.8 million beneficiaries and 517 billion CFA francs in deposits at 30 September 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africa Cyber Hub</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa Cyber Hub recrute son futur Directeur Général](http://www.numerique.gouv.tg/actualites/african-cyber-hub-recrute-son-futur-directeur-general)** — République Togolaise (numerique.gouv.tg), 24 December 2026
+
+The Africa Cyber Hub in Lomé is recruiting a director general, according to a December 2026 notice. The pan-African centre has divisions for operations, training and certification, and research.
+
+</div>
+
+</div>
+
+## Tunisia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Incidents declared by the national CERT</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattaques en Tunisie: les chiffres qui devraient faire réfléchir les patrons](https://managers.tn/2026/12/23/cyberattaques-en-tunisie-les-chiffres-qui-devraient-faire-reflechir-les-patrons/)** — Managers, 23 December 2026
+
+Tunisia's cybersecurity agency counted 35,000 denial-of-service attacks in the first half of 2026. It had counted 25,300 in all of 2025. Most of the 2026 attacks came in the second quarter.
 
 </div>
 

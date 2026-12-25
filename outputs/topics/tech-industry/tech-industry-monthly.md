@@ -1,10 +1,10 @@
 ---
 title: ICT Industry — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: tech.industry
 places: DZA; BEN; BWA; CMR; CPV; CIV; COD; EGY; GNQ; SWZ; ETH; GMB; GIN; KEN; MDG; MAR; NAM; NGA; RWA; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
-record: 5644869ff35c
+record: 7e847d0fc6ba
 ---
 
 # News, Nov – Dec 2026
@@ -642,6 +642,20 @@ Omni, a business-to-business commerce company in Nigeria, Ghana and Côte d'Ivoi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Blaaiz acquisition of Knit</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Blaaiz acquires Canada’s Knit to bring its stablecoin payments in-house](https://www.wearetech.africa/fr/fils/breves/breves-simple/blaaiz-rachete-le-canadien-knit-pour-internaliser-ses-paiements-en-stablecoins)** — wearetech.africa, 24 December 2026
+
+Blaaiz, a fintech founded by Nigerians, said it has bought Knit, a Toronto stablecoin infrastructure firm. The deal closed in July 2026, and no price was disclosed.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -820,6 +834,20 @@ A study estimated that content piracy cost South Africa R643 million in lawful r
 **[How the celebrated MTN Iran investment became a liability](https://www.citizen.co.za/business/how-the-celebrated-mtn-iran-investment-became-a-liability/)** — The Citizen, 21 December 2026
 
 The Citizen traced on 21 December 2026 how MTN's 49 per cent stake in Irancell became a liability. MTN bought the stake in 2005. It began with an equity payment of about $85 million. There was also a €300 million licence fee.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hubtiger repair and rental software</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Stuart Blyth digitises management for equipment repairers and rental firms](https://www.wearetech.africa/fr/fils/tech-stars/stuart-blyth-numerise-la-gestion-des-reparateurs-et-des-loueurs-d-equipements)** — wearetech.africa, 24 December 2026
+
+Hubtiger, co-founded by South African Stuart Blyth in 2018, sells software to equipment repair workshops and rental firms. It handles online bookings, job tracking, billing and customer messages.
 
 </div>
 

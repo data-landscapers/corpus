@@ -1,16 +1,18 @@
 ---
 title: Domestic budget appropriations and expenditure — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: finance.budget
-places: BEN; CIV; GIN; LBR; MLI; MRT; MAR; MOZ; NAM; SEN; SYC; SOM; SDN; TUN; ZMB; ZWE
-record: 9f33126096ae
+places: BEN; CPV; CIV; GIN; LBR; MLI; MRT; MAR; MOZ; NAM; SEN; SYC; SOM; SDN; TUN; ZMB; ZWE
+record: 9691ebdb7b54
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#benin">Benin</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -82,6 +84,22 @@ Benin's Ministry of Economy and Finance published its budget execution report to
 **[Personal data protection: APDP seeks 1.08 billion FCFA budget for 2027 and requests additional funding](https://beninwebtv.bj/en/personal-data-protection-apdp-seeks-1-08-billion-fcfa-budget-for-2027-and-requests-additional-funding/)** — Bénin Web TV, 1 December 2026
 
 Benin's draft finance bill for 2027 allocates 1,077,277,000 CFA francs to the Personal Data Protection Authority (APDP), 45.9% above its revised 2026 budget. Its president presented the request to the National Assembly's Budget Committee in Porto-Novo on 30 November 2026. He put the authority's needs at 1,862,348,000 FCFA and asked deputies to support an additional 785,071,000 FCFA.
+
+</div>
+
+</div>
+
+## Cape Verde
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cabo Verde Plataforma Digital e da Inovacao programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hélio Varela alerta para redução de quase metade da verba destinada ao sector digital](https://www.inforpress.cv/pt/helio-varela-alerta-para-reducao-de-quase-metade-da-verba-destinada-ao-sector-digital)** — Inforpress, 23 December 2026
+
+A Cabo Verdean systems engineer says the 2027 budget nearly halves digital funding. He also says the National Cybersecurity Council and incident response bodies provided for in law are not yet operating.
 
 </div>
 

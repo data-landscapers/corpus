@@ -1,10 +1,10 @@
 ---
 title: New investments — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: finance.new
-places: DZA; AGO; BEN; BFA; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
-record: 5dd2129acfa3
+places: DZA; AGO; BEN; BFA; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; MWI; MLI; MRT; MAR; MOZ; NGA; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
+record: 23005f3f3e37
 ---
 
 # News, Nov – Dec 2026
@@ -49,6 +49,8 @@ record: 5dd2129acfa3
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -122,6 +124,20 @@ Angola's president approved a USD 273.7 million financing agreement with the Afr
 **[TERRA BÉNIN et PPMEC II pour accélérer la sécurisation foncière](https://fraternite.bj/terra-benin-et-ppmec-ii-pour-accelerer-la-securisation-fonciere/)** — Fraternite, 7 November 2026
 
 Benin's land agency ANDF launched the TERRA BÉNIN and PPMEC II programmes in Cotonou on 6 November 2026, Fraternité reported. They extend the national cadastre, which holds 643,993 registered parcels in 12 communes. TERRA BÉNIN's first phase (2025-2030) has USD 100 million from the World Bank and targets 1.5 million parcels in 14 communes. PPMEC II (2026-2031) has EUR 20 million from the Netherlands. It covers six more communes and the e-Foncier Bénin platform.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Netherlands grant for the ePME small-business platform (ADPME)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Support for "Agence de Developpement des Petites et Moyennes Entreprises du Benin" to setting up online Platform for Small and Medium Entreprises](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-7-PPR-250002225)** — Ministry of Foreign Affairs of the Netherlands, 17 December 2026
+
+The Dutch foreign ministry reports a EUR 778,132 grant to Benin's small business agency, ADPME. It will pay for setting up ePME, an online one-stop shop for services to small and medium firms.
 
 </div>
 
@@ -839,6 +855,30 @@ AfriqueMatin sets out the European Investment Bank's country loans within the EU
 
 </div>
 
+## Nigeria
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IFC investment in ThriveAgric</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IFC — ThriveAgric investment and advisory partnership, 2026](https://ebs.publicnow.com/view/70E8D232230DE30D216B642CB9A2EDAC2FF84D52)** — IFC, 21 December 2026
+
+The International Finance Corporation signed a USD 2 million investment in ThriveAgric, a Nigerian farm technology company, on 21 December 2026. The agreement also includes technical and advisory support.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ThriveAgric Partners with IFC to Accelerate Agricultural Transformation Across Africa](https://ebs.publicnow.com/view/70E8D232230DE30D216B642CB9A2EDAC2FF84D52)** — International Finance Corporation, 21 December 2026
+
+ThriveAgric and the International Finance Corporation signed an investment and advisory agreement in Lagos. It includes USD 2 million from the corporation. The partners aim to arrange finance for 600,000 smallholder farmers.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -1002,6 +1042,20 @@ The United Kingdom and South Africa pledged up to £27 million for joint researc
 **[Maziv secures R20bn to refinance debt](https://www.itweb.co.za/article/maziv-secures-r20bn-to-refinance-debt/Gb3BwMWaGOWv2k6V)** — ITWeb South Africa, 10 December 2026
 
 Maziv, parent of Vumatel and Dark Fibre Africa, has secured R20 billion of committed funding to refinance its senior debt. A further R14 billion is uncommitted, and RMB and Standard Bank arranged the deal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FMO local-currency funding for Lula</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[10 South African fintechs to watch in 2027](https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/)** — TechCabal, 24 December 2026
+
+A list of ten South African fintechs to watch in 2027 has been published. It includes Float, Stitch, Happy Pay, NjiaPay and Lumepay. Their work spans instalment credit, payments infrastructure and cross-border transfers.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: gov.protect
 places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 453e08cd5e44
+record: 9749c014943e
 ---
 
 # News, Nov – Dec 2026
@@ -660,6 +660,14 @@ Kenya's High Court set aside a KSh1.25 million compensation award made by the Da
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Judge cancels KES 1.25m award to woman who found CCTV facing ultrasound table](https://tech-ish.com/2026/12/25/new-data-commissioner-kenya-data-leak-complaint/)** — tech-ish, 25 December 2026
+
+Kenya's High Court has set aside a KES 1.25 million award to a woman who found a CCTV camera facing a clinic's examination table. The judge sent the complaint back for a hearing and questioned the Data Commissioner's power to order compensation. The order to remove the camera stands.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -747,6 +755,7 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 
 
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -761,6 +770,7 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 Kenya's High Court nullified the health cooperation framework and the data sharing agreement signed with the United States in December 2025. It found that public participation had been lacking. It also held that the data agreement failed to provide for a required data protection impact assessment.
 
 </div>
+
 
 
 </div>
@@ -1367,6 +1377,20 @@ The head of Senegal's space studies agency proposed a national geospatial AI pla
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Labour Code (2026) provisions on workers' personal data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattaques au Sénégal : vos données sont-elles à l’abri ?](https://lepetitjournal.com/dakar/cyberattaques-au-senegal-vos-donnees-sont-elles-labri-463356)** — Le Petit Journal Dakar, 22 December 2026
+
+Le Petit Journal reviewed breaches reported at Senegal's tax, identity document and Treasury services. A law of September 2026 creates a national cybersecurity authority. Reform of the 2008 data protection law had still not passed.
+
+</div>
+
+</div>
+
 ## Sierra Leone
 
 <div class="monthly-story" markdown="1">
@@ -1485,6 +1509,21 @@ President Ramaphosa appointed Lebogang Stroom to chair South Africa's Informatio
 **[Opt-out registry tweaks won’t delay direct marketing enforcement](https://www.itweb.co.za/article/opt-out-registry-tweaks-wont-delay-direct-marketing-enforcement/P3gQ2qGADrY7nRD1)** — ITWeb South Africa, 15 December 2026
 
 South Africa's National Consumer Commission has given direct marketers until the end of January 2027 to register on its opt-out registry. Enforcement still starts in April 2027, and consumer blocking in May 2027.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Information Regulator investigators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Meet the regulator mandated to protect your data as breaches accelerate](https://www.moneyweb.co.za/news/tech/meet-the-regulator-mandated-to-protect-your-data-as-breaches-accelerate/)** — Moneyweb, 24 December 2026
+
+South Africa's Information Regulator has four investigators and a budget of R140.32 million for 2026/27. Its new chair, Lebogang Stroom, says it needs double that. It is on track for nearly 3,000 breach notifications in the year to March 2027.
 
 </div>
 

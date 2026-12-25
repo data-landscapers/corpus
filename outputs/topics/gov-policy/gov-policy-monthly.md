@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: gov.policy
 places: DZA; AGO; BEN; BWA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 95dfd2ada431
+record: 936b96279843
 ---
 
 # News, Nov – Dec 2026
@@ -521,6 +521,15 @@ Egypt's ICT minister reported about 5.5 million fibre lines and 38,000 mobile to
 
 </div>
 
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الاتصالات: نستهدف زيادة عدد خدمات «مصر الرقمية» إلى 500 خدمة](https://www.almasryalyoum.com/news/details/4447499)** — Al-Masry Al-Youm, 24 December 2026
+
+Egypt's ICT minister said the government aims to raise Digital Egypt services from 256 to 500. He also set a 2030 goal of US$12 billion in digital exports, up from US$7.4 billion.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1010,6 +1019,14 @@ Mauritania's national police chief announced that all gambling and betting platf
 **[Mauritanie : 311 plateformes bloquées, la chasse aux paris en ligne s’intensifie](https://www.linfodrome.com/international/129079-mauritanie-311-plateformes-bloquees-la-chasse-aux-paris-en-ligne-s-intensifie)** — Linfodrome, 21 December 2026
 
 Mauritania ordered 311 online gambling platforms closed and more than 4,500 subdomains blocked from 18 December 2026. The Interior Ministry cites youth protection and the 1983 penal code. It says new platforms will be closed as they are found.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le gouvernement justifie le blocage des plateformes de paris en ligne et renforce la surveillance numérique](https://lequotidien.mr/le-gouvernement-justifie-le-blocage-des-plateformes-de-paris-en-ligne-et-renforce-la-surveillance-numerique/)** — Le Quotidien, 24 December 2026
+
+Mauritania's government said in December 2026 that the President ordered its block on online betting sites. The Interior and Digital Transformation ministries are working together to find and block alternative links.
 
 </div>
 
@@ -1628,6 +1645,20 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 **[FCC yataka sera ya taifa biashara mtandaoni](https://habarileo.co.tz/fcc-yataka-sera-ya-taifa-biashara-mtandaoni/)** — habarileo.co.tz, 14 December 2026
 
 Tanzania's Fair Competition Commission has proposed a national e-commerce policy, as reported in December 2026. Its research found several bodies regulating online trade, without a policy, operating guidance or adequate coordination.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guidelines on ICT use in teaching and learning</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Education Ministry sets rules for AI use in schools](https://www.therespondents.co.tz/2026/12/education-ministry-sets-rules-for-ai.html)** — The Respondent Online, 24 December 2026
+
+Tanzania's education ministry said it has drawn up separate guidelines on using AI and ICT in teaching and learning. Permanent Secretary Carolyne Nombo spoke in Mwanza in December 2026.
 
 </div>
 

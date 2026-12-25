@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 715486b80381
+record: 4cf1828af231
 ---
 
 # News, Nov – Dec 2026
@@ -260,6 +260,21 @@ Algeria published decree 26-396 on 16 December 2026, amending its rules on non-c
 **[Algeria Caps Cash Transactions at 1 Million Dinars for Certain Purchases](https://www.echoroukonline.com/algeria-caps-cash-transactions-at-1-million-dinars-for-certain-purchases)** — Echorouk El Yawmi, 18 December 2026
 
 An Algerian decree published on 16 December 2026 amends the 2015 rules on non-cash payment. Purchases such as precious metals and art from one million dinars must go through banks. Property and vehicle sales and compulsory insurance must do so at any value.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Djezzy and BNA merchant payment-terminal agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Paiement électronique : Djezzy et la BNA s'allient pour équiper des commerçants en TPE](https://www.tsa-algerie.com/paiement-electronique-djezzy-et-la-bna-sallient-pour-equiper-des-commercants-en-tpe/)** — TSA Algérie, 24 December 2026
+
+Djezzy and Banque Nationale d'Algérie agreed to put payment terminals in Djezzy's sales outlets. Merchants will be able to enrol online with electronic identity checks.
 
 </div>
 
@@ -1193,6 +1208,7 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 Djibouti opened its third FinTech Forum on 20 December 2026, with three days of talks on cross-border payments and trade under the African Continental Free Trade Area. Sessions cover linking national payment systems, costs and financial inclusion.
 
 </div>
+
 
 </div>
 
@@ -2169,6 +2185,36 @@ Safaricom reported over 3.7 million customer opt-ins for M-PESA Shiriki Pay as a
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Central bank directive on payment service providers' customer and merchant verification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Regulatory Directive to Payment Service Providers (PSPs) on Customer and Merchant Onboarding](https://centralbank.go.ke/wp-content/uploads/page/Regulatory-Directive-to-Payment-Service-Providers-on-Customer-and-Merchant-Onboarding.pdf)** — Central Bank of Kenya, 1 December 2026
+
+The Central Bank of Kenya set mandatory rules for how payment service providers sign up customers and merchants. Providers must assign each one of four identity assurance levels according to risk. They may not onboard anyone on an AI decision alone.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBK Tightens Digital Payment and AI Verification Rules](https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules)** — The Kenyan Wall Street, 14 December 2026
+
+A December 2026 directive from the Central Bank of Kenya applies to payment service providers. It bars them from taking on customers or merchants on an AI decision alone. It also sets four levels of identity verification. Incidents must be reported within 24 hours.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBK says AI alone can't decide who gets an M-PESA account](https://tech-ish.com/2026/12/23/cbk-ai-mobile-money-account/)** — tech-ish, 23 December 2026
+
+A Central Bank of Kenya directive says AI alone cannot approve a mobile money account or business till. People must oversee the systems and review rejected or disputed applications. The directive gives no start date.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Diaspora remittance inflows</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2267,20 +2313,6 @@ A lawyer has asked Kenya's Competition Authority to freeze Kenya Power's plan to
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Central bank directive on payment service providers' customer and merchant verification</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CBK Tightens Digital Payment and AI Verification Rules](https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules)** — The Kenyan Wall Street, 14 December 2026
-
-A December 2026 directive from the Central Bank of Kenya applies to payment service providers. It bars them from taking on customers or merchants on an AI decision alone. It also sets four levels of identity verification. Incidents must be reported within 24 hours.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2347,6 +2379,20 @@ KCB M-PESA told customers on 18 December 2026 of a temporary service disruption.
 **[Performance degradation affecting Kenya M-Pesa services](https://status.pawapay.io/incidents/qr9q73bqh47d)** — pawaPay (status page), 21 December 2026
 
 pawaPay reported degraded M-Pesa services in Kenya from 13 December 2026, with USSD deposits still affected on 15 December. It posted the incident as resolved on 21 December.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hunger Safety Net Programme payments through eCitizen</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government launches HSNP cash transfers through e-Citizen](https://www.kenyanews.go.ke/government-launches-hsnp-cash-transfers-through-e-citizen/)** — Kenya News Agency, 22 December 2026
+
+Kenya moved Hunger Safety Net Programme payments from commercial banks to mobile money through e-Citizen. The launch paid Sh722.52 million to 133,800 households. Of these, 103,177 had activated their electronic wallets.
 
 </div>
 
@@ -2899,6 +2945,20 @@ Mali's security ministry banned cash payment of police fines on 18 December 2026
 **[Présentation de la plateforme de paiement en ligne de la vignette automobile et des timbres fiscaux « e-Vignette et Timbre »](https://www.dgi.gouv.ml/presentation-de-la-plateforme-de-paiement-en-ligne-de-la-vignette-automobile-et-des-timbres-fiscaux-e-vignette-et-timbre/)** — Direction Générale des Impôts du Mali, 21 December 2026
 
 Mali's tax directorate presented a platform for paying vehicle tax and buying fiscal stamps online on 17 December 2026. It plans to deploy it on 1 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange Money SARALI offer at NDC Energies service stations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mali : NDC ENERGIES renforce ses services de proximité grâce à un partenariat avec Orange Money](https://mali24.info/mali-ndc-energies-renforce-ses-services-de-proximite-grace-a-un-partenariat-avec-orange-money/)** — Mali 24, 23 December 2026
+
+Mali's fuel distributor NDC Energies has announced a partnership with Orange Money. It will offer the SARALI service at its filling stations. No terms or station numbers were published.
 
 </div>
 
@@ -4130,6 +4190,20 @@ South Africa's Prudential Authority gave Pepkor conditional approval under Secti
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cashless municipal service offices, Cape Town</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Additional City customer offices going cashless](https://www.capetown.gov.za/media-and-news/additional-city-customer-offices-going-cashless/)** — City of Cape Town, 24 December 2026
+
+Cape Town will stop taking cash at three more offices from 1 January 2027: Parow and Civic Centre vehicle licensing and the Fish Hoek customer centre. The city will also explore going fully cashless by 1 July 2027.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -4149,6 +4223,14 @@ On 24 November 2026, South Sudan's central bank and finance ministry launched th
 **[Opinion| South Sudan leaps away from the cheque book](https://www.radiotamazuj.org/en/news/article/opinion-south-sudan-leaps-away-from-the-cheque-book)** — Radio Tamazuj, 24 November 2026
 
 A University of Juba economist assessed South Sudan's SSIPSS payment system, launched on 24 November 2026. He argues the rails digitise arrears but do not create cash. He urges a rule of no commitment without cash and quarterly IFMIS reports.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Central Bank governor declares digital banking mandatory](https://www.sudanspost.com/central-bank-governor-declares-digital-banking-mandatory/)** — Sudans Post, 23 December 2026
+
+Addis Ababa Othow, governor of the Bank of South Sudan, told staff on 22 December 2026 that digital banking is mandatory. He said the central bank must lead the shift away from cash.
 
 </div>
 
@@ -4265,6 +4347,42 @@ MTN Sudan's financial technology arm relaunched its MoMo mobile money service in
 **[Finance Ministry Connects Gulf Bank to “E-Sadad” Electronic Payment System](https://sudanhorizon.com/finance-ministry-connects-gulf-bank-to-e-sadad-electronic-payment-system/)** — Sudan Horizon, 20 December 2026
 
 Sudan's Ministry of Finance connected Gulf Bank to the state's E-Sadad electronic payment system on 20 December 2026. The banks and telecoms signed to the platform now number 39.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financial Circular 12 of 2026 on paying state salaries into bank accounts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Accounts Bureau orders state employees’ salaries to be paid into their bank accounts](https://elhasel.com/en/news/story/518)** — Elhasel, 22 December 2026
+
+Sudan ordered public bodies to pay salaries and entitlements into employees' bank accounts. Cash payment ends from January 2027. The order is in Financial Circular No. 12 of 16 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Transferring Salaries into Bank Accounts: A Financial Reform that Tests the Readiness of the Banking System](https://sudanhorizon.com/transferring-salaries-into-bank-accounts-a-financial-reform-that-tests-the-readiness-of-the-banking-system/)** — Sudan Horizon, 22 December 2026
+
+A Sudan Horizon analysis asks whether banks can handle the order to pay state salaries into accounts. It cites closed branches, uneven access and unreliable power and telecoms since the war.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egyptian offer of electronic-payments support through Sahl</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تعاون مصري سوداني في التخطيط الاستراتيجي والمدفوعات الرقمية](https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%85%D8%B5%D8%B1%D9%8A-%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A-%D9%88%D8%A7%D9%84%D9%85%D8%AF%D9%81%D9%88%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/)** — Egyptian State Information Service, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+Egypt has offered Sudan help with strategic planning and with electronic payments through the company Sahl. The offer came at a meeting of ministers reported on 23 December 2026. Sudan welcomed the payments proposal.
 
 </div>
 
@@ -4518,6 +4636,14 @@ Fare cards for Dar es Salaam's rapid transit buses are on sale again at TSh10,00
 **[Tourism operators urged to prepare for cashless payments](https://www.thecitizen.co.tz/tanzania/news/national/tourism-operators-urged-to-prepare-for-cashless-payments-11258970)** — The Citizen, 23 December 2026
 
 Tanzania's revenue authority says every tourism transaction must be cashless from 1 January 2027. Tour operators point to patchy connectivity in national parks and want foreign visitors to be allowed limited use of cash.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bank of Tanzania insists on December 31 deadline for digital payments](https://www.thecitizen.co.tz/tanzania/business/bank-of-tanzania-insists-on-december-31-deadline-for-digital-payments-11259272)** — The Citizen (Tanzania), 24 December 2026
+
+The Bank of Tanzania ruled out extending the 31 December 2026 deadline for businesses to install electronic payment facilities. Traders cited network outages and customers' preference for cash.
 
 </div>
 

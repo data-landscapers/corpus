@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: dpi.mis
-places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: d22d0836c381
+places: DZA; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 54fef474d7c5
 ---
 
 # News, Nov – Dec 2026
@@ -17,6 +17,8 @@ record: d22d0836c381
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -305,6 +307,22 @@ The African Development Bank Group approved US$107.2 million in budget support f
 
 </div>
 
+## Burundi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National public health observatory (ONSP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BURUNDI : L’INSP mise sur des données sanitaires fiables pour améliorer la prise de décision en santé.](https://open.enabel.be/en/news/burundi-l-insp-mise-sur-des-donnees-sanitaires-fiables-pour-ameliorer-la-prise-de-decision-en-sante)** — Enabel, 24 December 2026
+
+About twenty health ministry staff met in Gitega from 7 to 11 December 2026 to update Burundi's public health observatory data. The EU funds the support project, which Enabel runs.
+
+</div>
+
+</div>
+
 ## Cameroon
 
 <div class="monthly-story" markdown="1">
@@ -541,6 +559,20 @@ DR Congo's non-tax revenue agency, DGRAD, opened a LOGIRAD revenue centre in Kol
 **[RDC : la DGRAD dépasse de 1,25% ses assignations budgétaires pour l’exercice 2026](https://acp.cd/business/rdc-la-dgrad-depasse-de-125-ses-assignations-budgetaires-pour-lexercice-2026/)** — Agence Congolaise de Presse, 22 December 2026
 
 DR Congo's non-tax revenue agency reported provisional 2026 collections of CDF 5,543.29 billion, 101.25% of its target. About 70% of the revenue it supervised to the end of October passed through its Logirad platform.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central platform for gambling-sector money flows (PAYMETRUST partnership)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RD Congo : un dispositif technologique innovant pour mieux gérer les flux des jeux de hasard](https://www.linfodrome.com/societe/129197-rd-congo-un-dispositif-technologique-innovant-pour-mieux-gerer-les-flux-des-jeux-de-hasard)** — L'Infodrome, 24 December 2026
+
+DR Congo's finance ministry has agreed a public-private partnership with PAYMETRUST for a platform tracking gambling money flows. The deal is valued at more than US$7.7 million. No signature date was given.
 
 </div>
 
@@ -1077,6 +1109,21 @@ Liberia's medicines regulator has set out plans for integrated regulatory and la
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Justice ministry tablet reporting of gender-responsive corrections data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Justice Ministry Trains Corrections Officers in Gbarpolu, Targets Three More Counties](https://liberianinvestigator.com/moj-gbarpolu-corrections-gender-data-training/)** — The Liberian Investigator, 23 December 2026
+
+Liberia's Justice Ministry has trained corrections officers in Gbarpolu to manage gender-responsive data. Daily data will be sent by tablet to the ministry in Monrovia. The training is expected to reach three more counties.
+
+</div>
+
+</div>
+
 ## Libya
 
 <div class="monthly-story" markdown="1">
@@ -1116,6 +1163,14 @@ Libya's health ministry in Tripoli has signed a cooperation agreement with the A
 **[وزير العمل والتأهيل يتفقد مركز المعلومات والتوثيق ويطّلع على تحديثات المنظومة الرقمية ومشروعات التحول الإلكتروني](https://labour.gov.ly/media/news/44)** — Ministry of Labour and Rehabilitation, Libya, 17 December 2026
 
 Libya's labour minister reviewed the ministry's digital systems, according to a ministry report of 17 December 2026. Plans include links to the civil, commercial and tax registries and the Dawlati platform.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[منظومة جديدة لتنظيم سوق العمل.. العابد يكشف موعد إطلاقها](https://www.eanlibya.com/%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D8%A8%D8%AF-%D9%8A/)** — عين ليبيا, 24 December 2026
+
+Libya's Labour Ministry said a system to register data on private firms and their workers is due at the start of 2027. It will verify data and link electronically to related bodies.
 
 </div>
 
@@ -1901,6 +1956,20 @@ Somalia's Council of Ministers appointed Feisal Mohamed Hashi on 12 November 202
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Somaliland Fisheries Data Management System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[What AI could do for Somaliland’s fisheries](https://www.geeska.com/en/what-ai-could-do-somalilands-fisheries)** — Geeska, 23 December 2026
+
+An analyst argues that Somaliland needs better fisheries data before AI can help manage fish stocks. He suggests drawing on Taiwan's expertise in fisheries science.
+
+</div>
+
+</div>
+
 ## South Africa
 
 <div class="monthly-story" markdown="1">
@@ -2359,6 +2428,22 @@ Zambia's Public Service Management Division has received ICT equipment from Germ
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Digital Boost for HR Management in the Public Service](https://www.linkedin.com/posts/giz-zambia_cabinetoffice-psmd-publicservice-activity-7541027383026298880-q6Xw)** — GIZ Zambia, 22 December 2026
+
+A GIZ programme has donated laptops, desktops and routers to Zambia's Public Service Management Division. The equipment supports a new human resource management system and electronic registry. No value was stated.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ministry of Justice goes digital](https://diggers.news/local/2026/12/24/ministry-of-justice-goes-digitaljustice-ministry-declares-end-to-paper-files-as-it-goes-digital/)** — News Diggers, 24 December 2026
+
+Zambia's Ministry of Justice has declared an end to manual files and paper-based approvals. Its permanent secretary for administration announced the move at training on a human resource system.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2451,6 +2536,14 @@ UNDP Zimbabwe opened a request for proposals on 25 November 2026, closing 30 Nov
 **[Bulawayo courts go digital as JSC rolls out electronic case system](https://www.heraldonline.co.zw/bulawayo-courts-go-digital-as-jsc-rolls-out-electronic-case-system/)** — The Herald (Zimbabwe), 12 December 2026
 
 Zimbabwe's Judicial Service Commission said on 11 December 2026 that five courts in Bulawayo province will move to electronic case management by 31 December. The phase completes the rollout in magistrates' courts.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Thirteen local courts to go digital from January next year](https://www.heraldonline.co.zw/thirteen-local-courts-to-go-digital-from-january-next-year/)** — The Herald (Zimbabwe), 24 December 2026
+
+Thirteen magistrates' courts in Harare and Bulawayo provinces will move to electronic case management from 1 January 2027. Filing and correspondence will be electronic, and court users must register on the system.
 
 </div>
 

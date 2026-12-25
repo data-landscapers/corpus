@@ -1,15 +1,17 @@
 ---
 title: Technical Capacity — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: infra.capacity
-places: BFA; BDI; TCD; CIV; GNQ; GHA; KEN; RWA; ZAF
-record: bc9e381aca9f
+places: DZA; BFA; BDI; TCD; CIV; GNQ; GHA; KEN; RWA; ZAF
+record: 55bbad9cd4be
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
@@ -28,6 +30,22 @@ record: bc9e381aca9f
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 </nav>
+
+## Algeria
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CERIST AI computing infrastructure for research</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تدشين أول منصة للذكاء الاصطناعي بـ16 وحدة معالجة رسوميات في الجزائر](https://www.horizons.dz/language/ar/2026/12/%d8%aa%d8%af%d8%b4%d9%8a%d9%86-%d8%a3%d9%88%d9%84-%d9%85%d9%86%d8%b5%d8%a9-%d9%84%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a8%d9%8016-%d9%88%d8%ad%d8%af/)** — Horizons, 24 December 2026
+
+Algeria's CERIST research centre has opened an AI platform with 16 graphics processors. Horizons calls it the country's first and says it should grow to hundreds in the coming months.
+
+</div>
+
+</div>
 
 ## Burkina Faso
 
@@ -180,6 +198,20 @@ A KfW-financed request for expressions of interest seeks a firm to upgrade and s
 **[Specific Procurement Notice – PKI Upgrade](https://www.risa.gov.rw/publications/tenders/tender-details/specific-procurement-notice-pki-upgrade)** — Rwanda Information Society Authority, 21 December 2026
 
 Rwanda's information society authority issued a World Bank-funded tender to upgrade the public key infrastructure for the national digital identity system. Proposals are due on 26 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sovereign AI compute</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Building Africa’s AI Infrastructure: Lessons from Lagos](https://www.undp.org/africa/blog/building-africas-ai-infrastructure-lessons-lagos)** — UNDP Regional Bureau for Africa, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+UNDP has published lessons from a week of AI infrastructure training in Lagos for teams from seven African countries. It says power, cooling and skilled staff need attention alongside graphics processors.
 
 </div>
 

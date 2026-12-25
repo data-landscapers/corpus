@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: b8657aa421b1
+record: fda2ffd2bc2a
 ---
 
 # News, Nov – Dec 2026
@@ -1120,6 +1120,7 @@ Côte d'Ivoire's employment directorate and the universal service agency ANSUT i
 
 </div>
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Modernisation of La Poste under the 2026-2028 digital roadmap</p>
@@ -1290,6 +1291,20 @@ The National Assembly of the DR Congo launched a digitisation programme on 15 De
 **[Guylain Nyembo réceptionne des équipements avec l’UNICEF pour lancer le MeSAG](https://www.journaldekinshasa.com/guylain-nyembo-receptionne-des-equipements-avec-lunicef-pour-lancer-le-mesag/)** — Journal de Kinshasa, 18 December 2026
 
 The Democratic Republic of the Congo's Planning Ministry received IT equipment from UNICEF on 18 December 2026 to start the MeSAG mechanism for monitoring government action. MeSAG draws on the SISAG information system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State news agency digital newswire (ACP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : le lancement officiel du fil d’actualités de l’ACP annoncé au 30 décembre](https://acp.cd/nation/rdc-le-lancement-officiel-du-fil-dactualites-de-lacp-annonce-au-30-decembre/)** — Agence congolaise de presse, 23 December 2026
+
+DR Congo's state news agency ACP will launch its digital newswire on 30 December 2026. It says the government has supplied the equipment needed to move fully to digital working.
 
 </div>
 
@@ -1514,6 +1529,20 @@ Egypt's labour ministry added three services on the Digital Egypt platform, brin
 **[منصة جديدة للتوظيف الحكومى](https://gate.ahram.org.eg/daily/news/205809/27/1039426/%D9%85%D8%B5%D8%B1/%D9%85%D9%86%D8%B5%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%89.aspx)** — Al-Ahram, 21 December 2026
 
 Egypt's Central Agency for Organization and Administration launched careers.gov.eg, a national platform for government job notices and online applications, Al-Ahram reported on 21 December 2026. It replaces the government jobs portal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nursery licensing online system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt launches nationwide online system for nursery licensing](https://sis.gov.eg/en/media-center/news/egypt-launches-nationwide-online-system-for-nursery-licensing/)** — State Information Service, 23 December 2026
+
+Egypt has launched a national online system for licensing nurseries. Applicants can upload documents and track their applications. It was built with the communications ministry.
 
 </div>
 
@@ -1892,6 +1921,23 @@ The Gambia's Independent Electoral Commission announced on 2 December 2026 that 
 **[MoPS warns of salary and pension suspension for unverified civil servants](https://thepoint.gm/africa/gambia/headlines/mops-warns-of-salary-and-pension-suspension-for-unverified-civil-servants)** — The Point, 14 December 2026
 
 The Gambia will suspend salaries and pensions of civil servants and pensioners still unverified on 31 December 2026. A final verification exercise runs from 16 to 30 December. It requires a national identity card and a tax identification certificate, among other documents.
+
+</div>
+
+</div>
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fuel Integrity Solution (Gambia Revenue Authority)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GRA’s Commissioner Of Customs Speaks To The Standard](https://standard.gm/gras-commissioner-of-customs-speaks-to-the-standard/)** — The Standard, 24 December 2026
+
+The Gambia's Commissioner of Customs told The Standard that ASYCUDA World and a National Single Window have automated key customs processes. He also cited electronic cargo tracking and digital excise stamps. Annual revenue authority collections rose from about D2.98 billion in 2006 to over D25.3 billion in 2025, he said.
 
 </div>
 
@@ -2813,6 +2859,20 @@ Madagascar's customs service inaugurated a mobile export scanner at Toamasina po
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Technical education diploma platform (diplome-technique.mg)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ÉDUCATION – Les procédures de demande, ainsi que le suivi et le retrait des diplômes de l’enseignement technique passent au numérique](https://www.2424.mg/education-les-procedures-de-demande-ainsi-que-le-suivi-et-le-retrait-des-diplomes-de-lenseignement-technique-passent-au-numerique)** — 2424.mg, 24 December 2026
+
+Madagascar's technical education ministry has put diploma requests online for the 2026 session, at diplome-technique.mg. Applicants get tracking notifications. The first diplomas are due in early 2027.
+
+</div>
+
+</div>
+
 ## Malawi
 
 <div class="monthly-story" markdown="1">
@@ -3084,6 +3144,20 @@ Mauritania's embassy in Abidjan announced two platforms on the Khadamati app on 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Medical order's online voting platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[سلك الأطباء يطلق منصة إلكترونية للتصويت في انتخاباته](https://www.alakhbar.info/6b2ce9e51d94e10001351292/)** — Alakhbar, 24 December 2026
+
+Mauritania's medical order opened an online voting platform tied to the Houwiyeti national ID app in December 2026. It asked registered doctors to activate accounts before elections on 3 January 2027.
+
+</div>
+
+</div>
+
 ## Mauritius
 
 <div class="monthly-story" markdown="1">
@@ -3173,6 +3247,21 @@ Morocco's General Directorate of National Security opened its Epolice portal on 
 Morocco's Watiqa portal for civil-status documents was still down on 18 November 2026, after several days. No official explanation was given. Days earlier, digital transition minister Ahmed Rahhou had told MPs that repeated platform outages were unacceptable.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UN e-government index position</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital Morocco 2030 : Acquis et lacunes après deux années de mise en œuvre](https://medias24.com/chronique/digital-morocco-2030-acquis-et-lacunes-apres-deux-annees-de-mise-en-oeuvre/)** — Médias24, 23 November 2026
+
+A Médias24 columnist reviewed Morocco's Digital Morocco 2030 strategy two years after its adoption in September 2024. Digital export revenue of MAD 27.08 billion in 2025 exceeded the 2026 target of MAD 25 billion. 5G coverage reached 52.6% against a 25% target.
+
+</div>
+
 
 </div>
 
@@ -3758,6 +3847,14 @@ Nigeria's Financial Reporting Council plans to launch Project OMNI on 23 Decembe
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[FRC launches digital platform to strengthen regulatory enforcement](https://www.vanguardngr.com/2026/12/frc-launches-digital-platform-to-strengthen-regulatory-enforcement/)** — Vanguard, 24 December 2026
+
+Nigeria's Financial Reporting Council launched Project OMNI in December 2026. The digital platform for compliance monitoring and enforcement will be rolled out in phases.
+
+</div>
+
 </div>
 
 
@@ -4159,6 +4256,20 @@ Sierra Leone's Immigration Department set 1 January 2027 to finish digitalising 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">info.gov.sl government information portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DSTI Engages Creators of GOV.UK on Government Digital Services](https://sierraloaded.sl/news/dsti-engages-creators-advance-digital/)** — Sierraloaded, 24 December 2026
+
+Sierra Leone's science and innovation directorate is building info.gov.sl, a single government information portal, with the information ministry. The site was still under construction when officials met the consultancy Public Digital in London.
+
+</div>
+
+</div>
+
 ## Somalia
 
 <div class="monthly-story" markdown="1">
@@ -4199,6 +4310,34 @@ Somalia's lower house has introduced electronic voting, microphones at members' 
 **[Somalia to Expand Digital Police Systems Nationwide to Curb Abuses](https://www.dawan.africa/news/somalia-to-expand-digital-police-systems-nationwide-to-curb-abuses)** — Dawan Africa, 20 December 2026
 
 On 20 December 2026 President Hassan Sheikh Mohamud called for digital systems linking police stations and command centres to be extended across the country. He said they would let operations be monitored and officers held to account.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Halmeel one-stop public service centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia plans single centre for all 78 government services by end-2027](https://www.dawan.africa/news/somalia-plans-single-centre-for-all-78-government-services-by-end-2027)** — Dawan Africa, 23 December 2026
+
+Somalia aims to offer all 78 federal government services at its Halmeel centre in Mogadishu by the end of 2027. The centre's director general set out the plan. Eleven agencies are serving there on a pilot basis.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Halmeel unified digital government services platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia Plans to Move Government Services Online](https://www.dawan.africa/news/somalia-plans-to-move-government-services-online)** — Dawan Africa, 23 December 2026
+
+Somalia plans to move government services online, the head of its Halmeel service centre said. Citizens would apply, pay and receive documents remotely. He hopes work to explore the system will start in the new year.
 
 </div>
 
@@ -4634,6 +4773,14 @@ Five more Huduma Pamoja one-stop centres are due to open through Tanzania's post
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[UPU highlights role of postal networks in digital inclusion and cyber resilience at IGF2026](https://techreviewafrica.com/news/9000/upu-highlights-role-of-postal-networks-in-digital-inclusion-and-cyber-resilience-at-igf2026)** — Tech Review Africa, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
+
+The Universal Postal Union and Tanzania Posts Corporation launched a Connect.Post project at the Internet Governance Forum in Nairobi in December 2026. It aims to help expand the Huduma Pamoja initiative.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -4669,6 +4816,28 @@ Togo's public-sector pension fund, the Caisse de retraite du Togo, is moving the
 **[BIOSECU CRT / Le contrôle de vie des retraités entre dans l'ère du numérique - Ministère des Finances et du Budget](https://finances.gouv.tg/biosecu-crt-le-controle-de-vie-des-retraites-entre-dans-lere-du-numerique/)** — Ministère des Finances et du Budget, Togo, 17 November 2026
 
 Togo's finance minister launched BIOSECU-CRT on 16 November 2026, an online facial-recognition check that pensioners are alive. It covers the Caisse de Retraites du Togo's 40,043 beneficiaries as at end-October 2026. It reuses the CNSS's BIOSECU system, built with the Togolese integrator LIKSOFT, and enrolment is open to 16 February 2027. The CRT and INAM are to merge into one social security institute.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Government Development Index position</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[United Nations E-Government Survey 2026: From Digital Government to Agentic Government (25th Anniversary Edition)](https://desapublications.un.org/file/23141/download)** — United Nations Department of Economic and Social Affairs, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The UN Department of Economic and Social Affairs published the full 2026 E-Government Survey report on 19 November 2026. It finds 151 of 194 countries in the high or very high groups of the E-Government Development Index and 1.95 billion people in countries below the global average. It has a chapter on agentic government.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le virage numérique se confirme](https://www.republicoftogo.com/toutes-les-rubriques/politique/le-virage-numerique-se-confirme)** — République Togolaise (republicoftogo.com), 23 December 2026
+
+Togo rose 18 places in the UN E-Government Survey 2026, a government site reported. Its index score grew 42%, which put the country in the high group.
 
 </div>
 

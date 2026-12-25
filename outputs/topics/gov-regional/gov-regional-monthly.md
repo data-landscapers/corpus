@@ -1,10 +1,10 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: gov.regional
 places: DZA; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 2af06ead8830
+record: f28424ba33e4
 ---
 
 # News, Nov – Dec 2026
@@ -363,6 +363,20 @@ Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regional digital integration programme accession</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inclusion numérique : la Centrafrique mise sur des centres numériques communautaires](https://www.agenceecofin.com/actualites-numerique/2412-144683-inclusion-numerique-la-centrafrique-mise-sur-des-centres-numeriques-communautaires)** — Agence Ecofin, 24 December 2026
+
+President Touadéra announced on 22 December 2026 that the Central African Republic plans community digital centres from 2027. They fall under a World Bank-backed regional programme. The national component, put at US$14.5 million, also extends fibre.
+
+</div>
+
+</div>
+
 ## Chad
 
 <div class="monthly-story" markdown="1">
@@ -542,6 +556,34 @@ The telecoms regulators of Senegal and Côte d'Ivoire launched free roaming betw
 **[Le Sénégal et la Côte d’Ivoire officialisent le free roaming et renforcent leur coopération](https://www.agenceecofin.com/actualites-numerique/1812-144581-le-senegal-et-la-cote-d-ivoire-officialisent-le-free-roaming-et-renforcent-leur-cooperation)** — Agence Ecofin, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
 Senegal's and Côte d'Ivoire's telecoms regulators formally launched free roaming in Dakar on 17 December 2026 and signed a new cooperation agreement. The arrangement has applied since 1 October 2025. Visitors receive calls free for up to 30 days, capped at 300 minutes.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CIMA regulation on electronic and digital insurance distribution (No. 01/2024)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Assurance numérique : la SIIN mise sur l’innovation ouverte pour accompagner la transformation du secteur](https://news.abidjan.net/articles/750548/assurance-numerique-la-siin-mise-sur-linnovation-ouverte-pour-accompagner-la-transformation-du-secteur)** — Abidjan.net, 23 December 2026
+
+SIIN launched in Abidjan on 22 December 2026 as a technical service provider for digital insurance under CIMA rules. The insurance directorate stressed that insurers remain responsible for the whole digital distribution chain.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Memorandum between the regional exchange BRVM and the Rwanda Stock Exchange</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La BRVM et la Bourse du Rwanda s’allient pour développer la finance durable](https://www.aip.ci/cote-divoire-aip-la-brvm-et-la-bourse-du-rwanda-sallient-pour-developper-la-finance-durable/)** — Agence Ivoirienne de Presse, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+West Africa's regional exchange, BRVM, and the Rwanda Stock Exchange signed a memorandum in Abidjan on 22 December 2026. It covers sustainable finance, trading platforms, market surveillance and data management. The two will also study interoperability.
 
 </div>
 
@@ -1271,6 +1313,20 @@ Libya's Audit Bureau and Turkey's Court of Accounts discussed data analysis and 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Libya-Egypt finance ministries cooperation on digital transformation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ليبيا تستفيد من التجربة المصرية في «التحول الرقمي»](https://www.eanlibya.com/%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%AA%D8%B3%D8%AA%D9%81%D9%8A%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84/)** — عين ليبيا, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+Libya's finance minister met the team handling cooperation with Egypt on 23 December 2026. The team is to turn minutes agreed with Egypt into digital transformation steps and timetables.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -1949,6 +2005,20 @@ Ministers of the Smart Africa Trust Alliance agreed four priorities for cross-bo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Memorandum between the Rwanda Stock Exchange and the regional exchange BRVM</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La BRVM et la Bourse du Rwanda s’allient pour développer la finance durable](https://www.aip.ci/cote-divoire-aip-la-brvm-et-la-bourse-du-rwanda-sallient-pour-developper-la-finance-durable/)** — Agence Ivoirienne de Presse, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+West Africa's regional exchange, BRVM, and the Rwanda Stock Exchange signed a memorandum in Abidjan on 22 December 2026. It covers sustainable finance, trading platforms, market surveillance and data management. The two will also study interoperability.
+
+</div>
+
+</div>
+
 ## Senegal
 
 <div class="monthly-story" markdown="1">
@@ -1981,9 +2051,9 @@ Ten African states are founding members of the World Artificial Intelligence Coo
 
 <div class="bulletin-item" markdown="1">
 
-**[Senegal strengthens role in global AI governance through WAICO](https://techreviewafrica.com/news/8957/senegal-strengthens-role-in-global-ai-governance-through-waico)** — Tech Review Africa, 22 December 2026
+**[WAICO : le Sénégal contribue activement à l’installation de l’Organisation mondiale de coopération en intelligence artificielle](https://www.mctn.sn/actualite/publication-1798022958?category_slug=actualit%C3%A9s)** — Ministère des Télécommunications et du Numérique, 22 December 2026
 
-The council of the World AI Cooperation Organisation adopted its founding rules in Shanghai on 19 December 2026. Senegal helped negotiate them and pressed for financial rules that reflect developing countries' circumstances.
+Senegal's ministry says it helped negotiate the founding rules of WAICO, a world body for AI cooperation. The Executive Council adopted them in Shanghai on 19 December 2026. Dakar pressed for financial rules that reflect developing countries' circumstances.
 
 </div>
 

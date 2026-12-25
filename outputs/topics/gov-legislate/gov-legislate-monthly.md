@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: gov.legislate
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: f218cb93469e
+record: a071ce483b21
 ---
 
 # News, Nov – Dec 2026
@@ -288,6 +288,20 @@ Burkina Faso's Council of Ministers adopted five postal-sector decrees on 17 Dec
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Draft law on digital-platform and social-media content</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : Un avant-projet de loi pour encadrer les contenus des réseaux sociaux à l’examen](https://netafrique.net/burkina-faso-un-avant-projet-de-loi-pour-encadrer-les-contenus-des-reseaux-sociaux-a-lexamen/)** — NetAfrique, 24 December 2026
+
+Burkina Faso's bill-vetting committee received a preliminary draft law on social media content on 23 December 2026. It would set duties for platforms and users on illegal content, disinformation and child protection. It is not yet law.
+
+</div>
+
+</div>
+
 ## Cameroon
 
 <div class="monthly-story" markdown="1">
@@ -549,6 +563,14 @@ The DRC digital economy ministry and the telecoms regulator ARPTC opened a works
 **[L’ARPTC laisse place à l’ARPTIC: Félix Tshisekedi nomme Sandra Tshibonge Mbiya et Damien Kayindo Wa Katsuva, PCA et DG](https://actualite.cd/2026/12/05/larptc-laisse-place-larptic-felix-tshisekedi-nomme-sandra-tshibonge-mbiya-et-damien)** — ACTUALITE.CD, 5 December 2026
 
 A presidential ordinance read on 4 December 2026 named the board of ARPTIC, which replaces DR Congo's telecoms regulator ARPTC. Sandra Tshibonge Mbiya is chair and Damien Kayindo Wa Katsuva is director general. The new authority sits under the minister for posts and telecommunications.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : la Cour constitutionnelle tranche sur la gestion institutionnelle d’une autorité de régulation](https://acp.cd/nation/rdc-la-cour-constitutionnelle-tranche-sur-la-gestion-institutionnelle-dune-autorite-de-regulation/)** — Agence congolaise de presse, 23 December 2026
+
+DR Congo's Constitutional Court ruled on the telecoms regulator ARPTIC on 23 December 2026. The President holds authority over security matters, including cybersecurity. The government handles management, supervision, sector policy and proposed appointments.
 
 </div>
 
@@ -884,6 +906,14 @@ The Senate president of Equatorial Guinea closed the parliamentary session in a 
 **[El presidente de la República sanciona cinco leyes y siete decretos en materias económicas, instituciones y energéticas](https://ahoraeg.com/politica/2026/12/23/el-presidente-de-la-republica-sanciona-cinco-leyes-y-siete-decretos-en-materias-economicas-instituciones-y-energeticas/)** — AHORAEG, 23 December 2026
 
 Equatorial Guinea's President has sanctioned Decree 151/2026, part of a package of laws and decrees. It governs access to and shared use of public and private electronic communications infrastructure.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[La nueva Ley de Prensa y del Ejercicio del Periodismo en Guinea Ecuatorial figura entre las leyes sancionadas por el Jefe de Estado](https://ahoraeg.com/politica/2026/12/24/__trashed-35/)** — AhoraEG, 24 December 2026
+
+Equatorial Guinea's Head of State sanctioned Law 14/2026 on press freedom and journalism, announced in December 2026. It replaces a 1997 law that made no specific provision for digital journalism. It also recognises a right to request information from public bodies without giving reasons.
 
 </div>
 
@@ -1346,6 +1376,20 @@ Kenya now requires publishers to deposit digital copies of books, under an amend
 **[Court makes it harder to fire workers over social media posts](https://nation.africa/kenya/news/court-makes-it-harder-to-fire-workers-over-social-media-posts-11258710)** — Daily Nation, 23 December 2026
 
 Kenya's Employment and Labour Relations Court held that employers must prove a worker wrote disputed social media posts before dismissal. It awarded a former Central Bank of Kenya employee, sacked in 2018, Sh1.6 million.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Draft crypto-asset tax reporting regulations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Death by a thousand rules](https://techcabal.com/2026/12/24/2026-regulators-african-tech-fine-print/)** — TechCabal, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+TechCabal's year review says many narrow rules raised the cost of running African tech firms in 2026. Examples include Nigeria's capital floors for stablecoin issuers, in effect since November, and its tax portal for crypto firms.
 
 </div>
 
@@ -2232,6 +2276,14 @@ Nigeria's telecoms regulator has published a draft framework on protecting fibre
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Maida: We're cleaning up spectrum, betting on fibre for 2027](https://guardian.ng/technology/maida-were-cleaning-up-spectrum-betting-on-fibre-for-2027/)** — The Guardian (Nigeria), 23 December 2026
+
+Nigeria's telecoms regulator says it is preparing wholesale fibre rules with regulated access prices. Its chief executive also said ministers have approved a fibre protection procedure that penalises contractors.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2243,6 +2295,20 @@ Nigeria's telecoms regulator has published a draft framework on protecting fibre
 **[AZU ISHIEKWENE: Big Tech Took Our Content, Audiences, Now NPO Is Seeking Redress](https://www.thisdaylive.com/2026/12/21/azu-ishiekwene-big-tech-took-our-content-audiences-now-npo-is-seeking-redress/)** — ThisDay, 21 December 2026
 
 The competition commission is running a market inquiry on the Nigerian Press Organisation's complaint against big technology platforms. Publisher Azu Ishiekwene gave an interview published on 21 December 2026. He said advertising revenue had fallen by 60 to 70 per cent in some cases.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Private enforcement of data-protection rights</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[In 2026, Nigerians sued for their data rights and won seven of ten cases](https://innovation-village.com/in-2026-nigerians-sued-for-their-data-rights-and-won-seven-of-ten-cases/)** — Innovation Village, 24 December 2026
+
+Nigerians won seven of ten reported data privacy rulings in 2026, according to Innovation Village. They include a December Federal High Court order against Glovo. Two judgments involving Meta are under appeal.
 
 </div>
 
@@ -2377,6 +2443,22 @@ Senegal's cybersecurity directorate said on 18 December 2026 that draft decrees 
 **[New General Tax Code: digital economy, mobile money and foreign platforms in the tax base](https://www.socialnetlink.org/2026/12/14/nouveau-code-general-des-impots-economie-numerique-mobile-money/)** — SocialNetLink, 14 December 2026
 
 Senegal's Council of Ministers adopted a draft General Tax Code in December 2026 that extends the tax base to the digital economy and electronic money. It would tax non-resident digital firms with a significant presence. The National Assembly has yet to vote, and no rates were published.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Projet de loi n° 45/2026 portant Code général des impôts](https://www.vie-publique.sn/docs/22795320-a571-4761-85b9-4de6417418b1/projet-loi-45-2026-code-general-impots-senegal.pdf)** — République du Sénégal, 21 December 2026
+
+Senegal's draft tax code would levy a 3% digital services tax on non-resident firms. It applies above CFA 50 million in Senegalese receipts or 1,000 users in the country. The National Assembly had yet to vote.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sénégal : réforme fiscale et digitalisation des impôts](https://www.financialafrik.com/2026/12/24/senegal-digitalisation-reforme-fiscale-transformation-economique/)** — Financial Afrik, 24 December 2026
+
+Senegal's draft General Tax Code was due before the National Assembly on 28 December 2026 and was not yet in force. It would cover digital business by foreign firms with a significant economic presence.
 
 </div>
 
@@ -3001,6 +3083,20 @@ A Ugandan parliamentary committee reported that about 1,500 of an estimated 4,00
 **[China's Digital Cooperation with Uganda and Rwanda](https://www.megatrends-afrika.de/10.18449/2026MTA-PB57/)** — Megatrends Afrika (SWP), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
 A Megatrends Afrika brief from December 2026 argues that China exports no single model of digital authoritarianism. It says Chinese cooperation serves surveillance and policing in Uganda and state-led modernisation in Rwanda. China Eximbank lent about US$255.9 million to Uganda for its backbone and e-government between 2007 and 2023.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communications regulator's delegated prosecution powers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[As digital offences evolve, UCC and ODPP strengthen their response](https://www.ucc.co.ug/as-digital-offences-evolve-ucc-and-odpp-strengthen-their-response/)** — Uganda Communications Commission, 23 December 2026
+
+Uganda's communications regulator and public prosecutors met for three days on communications offences. Topics included cybercrime investigation and electronic evidence.
 
 </div>
 

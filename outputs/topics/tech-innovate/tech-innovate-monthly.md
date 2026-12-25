@@ -1,10 +1,10 @@
 ---
 title: Innovation ecosystem — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: tech.innovate
 places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; MWI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: a93ca0f3de27
+record: 1e026c60790b
 ---
 
 # News, Nov – Dec 2026
@@ -106,6 +106,28 @@ Algeria signed grant agreements for 65 agritech projects, 40 at idea stage and 2
 **[Huawei Algérie et le GAAN signent une convention de partenariat](https://algerie54.dz/huawei-algerie-et-le-gaan-signent-une-convention-de-partenariat)** — Algérie 54, 15 December 2026
 
 Huawei Algeria and the GAAN, a grouping of Algerian digital companies, signed a partnership agreement in Algiers. It covers skills transfer and digital transformation, and Huawei Algeria also joined the GAAN as a member.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Crowdfunding regime (COSOB regulation 23-01, amended by 26-02)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Journal officiel de la République algérienne N° 88 du 20 décembre 2026 (arrêté du 18 novembre 2026 approuvant le règlement COSOB n° 26-02 sur les conseillers en investissement participatif)](https://www.joradp.dz/FTP/jo-francais/2026/F2026088.pdf)** — Secrétariat général du Gouvernement — Journal officiel de la République algérienne démocratique et populaire, 20 December 2026
+
+Algeria raised the crowdfunding limit to DA 50 million per project over 12 months. Each participant may put at most DA 1 million into one project. The change appears in the Official Journal of 20 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Start-up : le plafond du financement participatif passe à 50 millions de dinars](https://algerie-eco.com/2026/12/22/start-up-le-plafond-du-financement-participatif-passe-a-50-millions-de-dinars/)** — Algerie Eco, 22 December 2026
+
+Algeria's securities commission raised the crowdfunding limit for start-ups and innovative projects from DA 20 million to DA 50 million a project. One participant may invest at most DA 1 million in any project.
 
 </div>
 
@@ -1423,6 +1445,20 @@ Togo's digital minister, Cina Lawson, said the founding start-ups of TogoTech ha
 **[75 startups et 11 plans régionaux pour booster l’emploi en Tunisie](https://www.leconomistemaghrebin.com/2026/11/29/75-startups-et-11-plans-regionaux-pour-booster-lemploi-en-tunisie/)** — L’Économiste Maghrébin, 29 November 2026
 
 The KOICA and ILO IPTIC project in Tunisia aims to create and finance 75 ICT-based startups, according to a KOICA statement reported on 29 November 2026. Eleven regional employment plans have been launched, with a target of covering all 24 governorates by the end of 2027. A digital tool is planned to track progress. No funding amount is given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public-procurement reserve for startups and innovative purchases</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TRIBUNE – Innovation numérique en Tunisie : du laboratoire au marché, le défi de la conversion économique](https://www.leconomistemaghrebin.com/2026/12/23/tribune-innovation-numerique-en-tunisie-du-laboratoire-au-marche-le-defi-de-la-conversion-economique/)** — L’Economiste Maghrébin, 23 December 2026
+
+An opinion piece by Abdelwaheb Ben Moussa argues that Tunisia turns too little research into firms, products and jobs. It says support must continue from prototype through to sales and export.
 
 </div>
 

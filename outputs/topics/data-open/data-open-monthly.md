@@ -1,10 +1,10 @@
 ---
 title: Open data — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: data.open
 places: AGO; BWA; BFA; CAF; TCD; COD; GHA; GNB; KEN; LBR; LBY; MDG; MWI; MUS; MAR; NGA; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
-record: 92cd4a60ac96
+record: 49a2439b958c
 ---
 
 # News, Nov – Dec 2026
@@ -235,6 +235,14 @@ Ghana's Environmental Protection Agency launched a national air quality data hub
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[EPA launches national air quality data hub to track pollution in real time](https://www.myjoyonline.com/epa-launches-national-air-quality-data-hub-to-track-pollution-in-real-time/)** — MyJoyOnline, 24 December 2026
+
+Ghana's Environmental Protection Authority launched a national air quality data hub on 18 December. It pools readings from monitoring networks in real time and takes pollution reports from the public.
+
+</div>
+
 </div>
 
 ## Guinea-Bissau
@@ -427,6 +435,7 @@ Defi Media listed commitments in the Mauritian government's 2025-2029 programme 
 Morocco's Digital Development Agency opened its third open data hackathon in Rabat on 21 December 2026. It reported more than 1,900 datasets from 51 public bodies on data.gov.ma.
 
 </div>
+
 
 </div>
 

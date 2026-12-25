@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: cb11994048c8
+record: 8b5b914f6e95
 ---
 
 # News, Nov – Dec 2026
@@ -203,6 +203,26 @@ Algeria expects a new submarine cable link to Europe, through the Medusa system,
 
 </div>
 
+
+
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator’s sanctions on 2G and 3G coverage and quality of service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué ARPCE : couverture et qualité de service des réseaux GSM et 3G](https://www.arpce.dz/fr/pub/b4s2n8)** — ARPCE, 22 December 2026
+
+Algeria's telecoms regulator fined the three mobile operators about DA 209 million for failing 2G and 3G obligations on roads. Mobilis accounts for DA 134.9 million. The decisions date from April and October 2026.
+
+</div>
+
+</div>
+
 ## Angola
 
 <div class="monthly-story" markdown="1">
@@ -242,6 +262,20 @@ Angola's draft 2027 budget cuts the broadband network allocation by 27 per cent.
 **[Conecta Angola: Governo projecta aumentar para 146 o número de sites activos até 2027](https://pti.ao/conecta-angola-governo-projecta-aumentar-para-146-o-numero-de-sites-activos-ate-2027/)** — Portal de T.I., 10 December 2026
 
 Angola plans to raise the number of active Conecta Angola satellite sites from 46 to 146 by 2027, according to a finance ministry report of October 2026. The sites would reach an estimated 795,760 people.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BCS East-West and East-South fibre corridors</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Think, Believe, Connect: Building an Africa Where “Geography No Longer Determines Connectivity”](https://www.telecomreviewafrica.com/articles/exclusive-interviews/29628-think-believe-connect-building-an-africa-where-geography-no-longer-determines-connectivity/)** — Africa Telecom Review, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+BCS says it will open East-West and East-South fibre corridors in early 2027. Its founder reports about 4,700 km of fibre in DR Congo, with 3,000 km more planned in 2027.
 
 </div>
 
@@ -368,6 +402,21 @@ Seriteq Business Solutions of Botswana has signed an agreement with Namibia's De
 In an opinion piece, the head of BoFiNet says 227 of Botswana's 503 towns and villages are on the national backbone. The fibre footprint is now nearly 14,000 km.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guidelines for Sharing of Communications Infrastructure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guidelines for Sharing of Communications Infrastructure in Botswana (December 2026)](https://www.bocra.org.bw/sites/default/files/sites/default/files/documents/GUIDELINES%20FOR%20SHARING%20OF%20COMMUNICATIONS%20INFRASTRUCTURE%20IN%20BOTSWANA%202026.pdf)** — Botswana Communications Regulatory Authority, 22 December 2026
+
+Botswana's communications regulator issued new infrastructure sharing guidelines that extend sharing to active network equipment. They take effect on 1 January 2027. Existing agreements have until 30 June 2027 to comply.
+
+</div>
+
 
 </div>
 
@@ -930,6 +979,20 @@ Residents of Bunia, in the Democratic Republic of the Congo, have faced serious 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BCS East-West and East-South fibre corridors</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Think, Believe, Connect: Building an Africa Where “Geography No Longer Determines Connectivity”](https://www.telecomreviewafrica.com/articles/exclusive-interviews/29628-think-believe-connect-building-an-africa-where-geography-no-longer-determines-connectivity/)** — Africa Telecom Review, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+BCS says it will open East-West and East-South fibre corridors in early 2027. Its founder reports about 4,700 km of fibre in DR Congo, with 3,000 km more planned in 2027.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -941,6 +1004,22 @@ Residents of Bunia, in the Democratic Republic of the Congo, have faced serious 
 **[6 Million New Lines and Fiber Optics Doubled: NTRA Unveils Egypt”s Internet Development Roadmap](https://www.technotime.net/18185)** — Techno Time, 2 November 2026
 
 Egypt's telecoms regulator NTRA plans to upgrade 6 million more fixed internet lines over three years. Fibre-backed lines would then pass 90% of the fixed network. Spokesperson Mohamed Ibrahim put fixed internet users above 13 million, with more than 5.5 million lines already on fibre. He gave 38,000 cell towers, with 40,000 targeted by end-2026. He said 450 MHz has been released to mobile operators.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Telecom Egypt Q3 2026 Earnings Call Transcript](https://ir.te.eg/IRMedia/Financial_Information/Conference_Call_Transcript/2026/Conference_Call_Transcript79acd8a3-669a-4c11-8c70-50cdceee9245.pdf)** — Telecom Egypt, 12 November 2026
+
+Telecom Egypt told investors that nine-month revenue rose 19% to EGP 93.6 billion. It wants fibre to reach about half of connected units by 2030. It also plans to lift data centre capacity from 7 MW to at least 17 MW.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Corporate Presentation telecomegypt December 2026](https://ir.te.eg/IRMedia/Financial_Information/2026/Financial_Information87db3465-46bc-48ab-bce5-4a6b9c4657dc.pdf)** — Telecom Egypt, 3 December 2026
+
+Telecom Egypt presented a plan to spend about USD 500 million on fibre to the home over five years. It targets 48.1% penetration and 7.8 million fibre customers by 2030.
 
 </div>
 
@@ -1454,6 +1533,14 @@ Guinea's fibre project funded by Bpifrance has reached a handover visit, with th
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : la GFO et Bpifrance franchissent une nouvelle étape dans le développement des infrastructures numériques](https://www.guinee360.com/24/12/2026/guinee-la-gfo-et-bpifrance-franchissent-une-nouvelle-etape-dans-le-developpement-des-infrastructures-numeriques/)** — Guinee360, 24 December 2026
+
+Guinea's fibre company, GFO, reported more than 4,750 km of fibre and 43 technical sites at the end of November 2026. A Bpifrance delegation visited Conakry on 17 December to review the network project it helps finance.
+
+</div>
+
 </div>
 
 ## Guinea-Bissau
@@ -1884,6 +1971,20 @@ Madagascar has asked the World Bank for an additional USD 100 million IBRD credi
 **[Digital and Energy Connectivity for Inclusion in Madagascar Project (P178701): Additional Financing Appraisal Environmental and Social Review Summary](https://documents1.worldbank.org/curated/en/099121726084540473/txt/P178701-0ac01abe-ccb6-4c32-875a-311291baa0dc.txt)** — World Bank, 17 December 2026
 
 A World Bank appraisal review printed on 17 December 2026 covers extra financing for Madagascar's DECIM connectivity project. It would add biometric ID cards, public-finance digitalisation and support for the incident response team. It gives a total project cost of 475 million, with no currency printed, and shows no approval.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Starlink equipment for the public universities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fanolorana fitaovana Starlink ho an’ireo Oniversite 19 manerana ny Nosy](https://www.mesupres.gov.mg/actualites/detail/663)** — Ministère de l’Enseignement Supérieur et de la Recherche Scientifique (MESUPRES), 23 December 2026
+
+Madagascar's digital ministry handed over Starlink equipment for the country's universities on 23 December 2026. It is meant to widen internet access for teaching, research and administration.
 
 </div>
 
@@ -2717,6 +2818,7 @@ The Nigerian Communications Commission said on 12 November 2026 that it is devel
 The Nigerian Communications Commission is considering an Incentive-Based Spectrum Investment Framework. Operators would receive spectrum incentives for measurable commitments on coverage, capacity and quality. Monthly data use rose from about 518,000 terabytes in January 2023 to 1.73 million in September 2026.
 
 </div>
+
 
 </div>
 
@@ -4195,6 +4297,8 @@ Savanna Telecom announced plans on 17 November 2026 for one million more fibre h
 
 </div>
 
+
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Kalangala Connect Lake Victoria subsea cable</p>
@@ -4208,6 +4312,8 @@ Uganda launched its first submarine fibre-optic cable under Lake Victoria, the D
 </div>
 
 </div>
+
+
 
 <div class="monthly-story" markdown="1">
 
@@ -4307,6 +4413,7 @@ MTN Zambia launched MTN Home Fibre, a fixed household broadband service, reporte
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -4318,6 +4425,21 @@ MTN Zambia launched MTN Home Fibre, a fixed household broadband service, reporte
 **[Nokia and Airtel Africa Achieve Global First in Mobile Network Innovation in Zambia](https://techafricanews.com/2026/12/21/nokia-airtel-africa-dual-band-massive-mimo-zambia/)** — Tech Africa News, 21 December 2026
 
 Airtel Africa and Nokia have activated dual-band FDD Massive MIMO radio equipment on a live Airtel Zambia site in Ndola, which they call a world first. Field testing will assess whether it raises capacity without extra spectrum.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic auction platform for broadband subsidies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CSM Tech Wins USD 250,000 Zambia Contract for Electronic Auction Platform, Expands World Bank-Backed Digital Procurement Footprint in Africa](https://cxotoday.com/media-coverage/csm-tech-wins-usd-250000-zambia-contract-for-electronic-auction-platform-expands-world-bank-backed-digital-procurement-footprint-in-africa)** — CXOtoday, 24 December 2026
+
+India's CSM Tech says it has won a USD 250,000 contract, excluding taxes, from the Smart Zambia Institute. The reverse-auction platform will be used to award broadband subsidy contracts under a World Bank-backed project.
 
 </div>
 
