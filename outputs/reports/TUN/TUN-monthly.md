@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: TUN
-ledger_rows: 81
+ledger_rows: 84
 not_held: 4
-record: 516d0f0fc3ac
+record: 6e729fcecd67
 ---
 
 # News, Nov – Dec 2026
@@ -402,6 +402,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Incidents declared by the national CERT</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattaques en Tunisie: les chiffres qui devraient faire réfléchir les patrons](https://managers.tn/2026/12/23/cyberattaques-en-tunisie-les-chiffres-qui-devraient-faire-reflechir-les-patrons/)** — Managers, 23 December 2026
+
+DDoS attacks: 7,000 in Q1 2026, nearly 28,000 in Q2; 35,000 in H1 against 25,300 in all 2025.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -443,6 +457,20 @@ Tunisia's trade ministry named a national electronic single window for import, e
 **[RNE-CNFCPP : un accord pour renforcer la formation continue en Tunisie](https://www.webmanagercenter.com/2026/11/27/578164/rne-cnfcpp-un-accord-pour-renforcer-la-formation-continue-en-tunisie/)** — Webmanagercenter, 27 November 2026
 
 Tunisia's national business registry signed a cooperation agreement with the national continuing-training centre, reported on 27 November 2026. The agreement covers staff training. At the signing the two bodies also discussed an interoperability system for automated exchange of data and economic statistics. The signing date is not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cargo-insurance certificate exchange between insurers and customs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Attestation d’assurance transport : la FTUSA, la Douane et le CNI signent la convention d’interopérabilité](https://www.ftusanet.org/en/attestation-dassurance-transport-la-ftusa-la-douane-et-le-cni-signent-la-convention-dinteroperabilite-23-decembre-2026/)** — FTUSA, 23 December 2026
+
+Customs to check cargo insurance certificates in real time by single API via CNI; no go-live date yet.
 
 </div>
 
@@ -1159,6 +1187,20 @@ Summarised under [Domestic budget appropriations and expenditure](#domestic-budg
 **[75 startups et 11 plans régionaux pour booster l’emploi en Tunisie](https://www.leconomistemaghrebin.com/2026/11/29/75-startups-et-11-plans-regionaux-pour-booster-lemploi-en-tunisie/)** — L’Économiste Maghrébin, 29 November 2026
 
 The KOICA and ILO IPTIC project in Tunisia aims to create and finance 75 ICT-based startups, according to a KOICA statement reported on 29 November 2026. Eleven regional employment plans have been launched, with a target of covering all 24 governorates by the end of 2027. A digital tool is planned to track progress. No funding amount is given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public-procurement reserve for startups and innovative purchases</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TRIBUNE – Innovation numérique en Tunisie : du laboratoire au marché, le défi de la conversion économique](https://www.leconomistemaghrebin.com/2026/12/23/tribune-innovation-numerique-en-tunisie-du-laboratoire-au-marche-le-defi-de-la-conversion-economique/)** — L’Economiste Maghrébin, 23 December 2026
+
+Op-ed: Tunisia must turn research into firms; public buyers may reserve up to 10% of purchases for startups.
 
 </div>
 
