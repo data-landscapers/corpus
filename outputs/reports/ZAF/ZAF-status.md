@@ -1,12 +1,12 @@
 ---
 title: South Africa: status report
-compiled: 2026-12-23
+compiled: 2026-12-25
 place: ZAF
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 12
-sources_cited: 393
+sources_cited: 394
 sections_written: 39
 not_established: 1
 acquire_lines: 49
@@ -409,7 +409,7 @@ The [dataset behind South Africa's first broadband map is owned by the Developme
 
 In July 2026 Deputy President Paul Mashatile [launched BrainSAT Satellite Services, a state-backed satellite operator](https://mybroadband.co.za/news/broadband/656335-state-backed-south-african-satellite-internet-and-phone-company-launched.html). [It is a South African company running on Emirati Space42 capacity, Ka-band broadband and Thuraya handsets](https://mybroadband.co.za/news/broadband/656335-state-backed-south-african-satellite-internet-and-phone-company-launched.html). [It works under a national SATCOM strategy whose stated destination is an eventually South African-owned satellite](https://mybroadband.co.za/news/broadband/656335-state-backed-south-african-satellite-internet-and-phone-company-launched.html). [Amazon Leo will enter in 2027 through Herotel](https://www.dailymaverick.co.za/article/2026-07-15-herotel-chosen-as-amazon-leo-distributor-in-maziv-race-for-satellite-internet/) as its licensed local partner, an arrangement that raises no ownership question. Starlink has neither. It [reached its 27th African country in July 2026 without launching in South Africa](https://mybroadband.co.za/news/broadband/658586-starlink-launches-in-27th-african-country-before-south-africa.html). Its rollout is [held up on black economic empowerment compliance](https://www.techinafrica.com/starlink-partners-airtel-vodacom-rival-ally/). The only lawful route left to a new entrant is [acquiring an existing licensee](https://techcentral.co.za/south-africas-broadband-future-is-being-decided-in-orbit-not-in-pretoria/283150/) under the Electronic Communications Act.
 
-Operational use runs through the Weather Service, which [receives EUMETSAT satellite imagery every 15 minutes alongside 14 radars and 214 automatic weather stations](https://knowledgehub.health.gov.za/system/files/2024-11/SAWS_Early%20Warning%20Systems_Nov%202024-FV%20%28wecompress.com%29.pdf) (November 2024). In 2025 an [early-warning roadmap to 2029 was costed at about R1bn](https://testing.weathersa.co.za/assets/documents/ROADMAP_BOOKLET_FINAL_WEB_VERSION.pdf). [It found cell broadcast in place but not activated](https://testing.weathersa.co.za/assets/documents/ROADMAP_BOOKLET_FINAL_WEB_VERSION.pdf). On the data itself, the state's standing national geospatial holding is the Chief Surveyor General's [digital cadastral layer](http://csg.dlrrd.gov.za/func.htm) of farms, erven and holdings across all provinces.
+In November 2024 the Weather Service [received EUMETSAT satellite imagery every 15 minutes and ran 14 radars](https://knowledgehub.health.gov.za/system/files/2024-11/SAWS_Early%20Warning%20Systems_Nov%202024-FV%20%28wecompress.com%29.pdf). In October 2025 [it reported 247 automatic weather stations, 100 of them sharing data internationally every hour](https://etrp.wmo.int/pluginfile.php/97222/mod_page/content/17/Observation-Network.pdf). In 2025 an [early-warning roadmap to 2029 was costed at about R1bn](https://testing.weathersa.co.za/assets/documents/ROADMAP_BOOKLET_FINAL_WEB_VERSION.pdf). [It found cell broadcast in place but not activated](https://testing.weathersa.co.za/assets/documents/ROADMAP_BOOKLET_FINAL_WEB_VERSION.pdf). On the data itself, the state's standing national geospatial holding is the Chief Surveyor General's [digital cadastral layer](http://csg.dlrrd.gov.za/func.htm) of farms, erven and holdings across all provinces.
 
 ## Geopolitics
 

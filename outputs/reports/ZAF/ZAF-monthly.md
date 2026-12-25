@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: ZAF
-ledger_rows: 178
+ledger_rows: 195
 not_held: 14
-record: 153f6f63674e
+record: 57860172f2a0
 ---
 
 # News, Nov – Dec 2026
@@ -494,6 +494,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Information Regulator investigators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Meet the regulator mandated to protect your data as breaches accelerate](https://www.moneyweb.co.za/news/tech/meet-the-regulator-mandated-to-protect-your-data-as-breaches-accelerate/)** — Moneyweb, 24 December 2026
+
+New chair says regulator needs double its R140m budget; four investigators face nearly 3,000 breach reports.
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -729,6 +743,20 @@ The United Kingdom and South Africa pledged up to £27 million for joint researc
 **[Maziv secures R20bn to refinance debt](https://www.itweb.co.za/article/maziv-secures-r20bn-to-refinance-debt/Gb3BwMWaGOWv2k6V)** — ITWeb South Africa, 10 December 2026
 
 Maziv, parent of Vumatel and Dark Fibre Africa, has secured R20 billion of committed funding to refinance its senior debt. A further R14 billion is uncommitted, and RMB and Standard Bank arranged the deal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FMO local-currency funding for Lula</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[10 South African fintechs to watch in 2027](https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/)** — TechCabal, 24 December 2026
+
+TechCabal picks ten South African fintechs to watch in 2027, from instalments to taxi payments.
 
 </div>
 
@@ -2004,6 +2032,132 @@ South Africa's Prudential Authority gave Pepkor conditional approval under Secti
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cashless municipal service offices, Cape Town</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Additional City customer offices going cashless](https://www.capetown.gov.za/media-and-news/additional-city-customer-offices-going-cashless/)** — City of Cape Town, 24 December 2026
+
+Three more Cape Town offices refuse cash from January 2027; fully cashless target of July 2027 being explored.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Float card instalments</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[10 South African fintechs to watch in 2027](https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/)** — TechCabal, 24 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Happy Pay buy-now-pay-later</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[10 South African fintechs to watch in 2027](https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/)** — TechCabal, 24 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">littlefish merchant payments platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[10 South African fintechs to watch in 2027](https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/)** — TechCabal, 24 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lumepay cross-border payments platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[10 South African fintechs to watch in 2027](https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/)** — TechCabal, 24 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NjiaPay payment orchestration</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[10 South African fintechs to watch in 2027](https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/)** — TechCabal, 24 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orca Fraud transaction monitoring</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[10 South African fintechs to watch in 2027](https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/)** — TechCabal, 24 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SAPay minibus-taxi payments</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[10 South African fintechs to watch in 2027](https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/)** — TechCabal, 24 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Stitch payments platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[10 South African fintechs to watch in 2027](https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/)** — TechCabal, 24 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -2572,6 +2726,62 @@ The South African Revenue Service said on 21 December 2026 that its Lwazi assist
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI traditional Chinese medicine diagnostic tool, Johannesburg</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI for all: China's open-source models, smart solutions fuel development of developing countries](https://en.people.cn/n3/2026/1223/c90000-20532294.html)** — People's Daily Online (Xinhua), 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Xinhua cites MAZU weather warnings in Djibouti, Qwen in Uganda, AI diagnostics in Guinea and South Africa.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Aerobotics orchard monitoring</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Computer Vision in African Agriculture: How AI Eyes Are Watching the Farm](https://techtrends.africa/computer-vision-in-african-agriculture/)** — TechTrends Africa, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Explainer: crop-disease computer vision in Africa mostly reaches larger farms, not smallholders.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CA Assistant accounting research tool</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South African AI startup takes its accounting tool to Canada](https://techcabal.com/2026/12/24/south-african-ca-assistant-expands-canada/)** — TechCabal, 24 December 2026
+
+CA Assistant claims 1,000+ South African accountants, 100 paying, as it builds a Canadian version.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lekker AI décor visualiser</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zach Hobden-Brown brings AI décor try-on to retail websites](https://www.wearetech.africa/fr/fils/tech-stars/zach-hobden-brown-integre-aux-sites-marchands-l-essayage-de-deco-par-ia)** — wearetech.africa, 24 December 2026
+
+Founded 2025, South African firm embeds AI wallpaper and art previews in retailers' websites.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -2657,6 +2867,34 @@ A study estimated that content piracy cost South Africa R643 million in lawful r
 **[How the celebrated MTN Iran investment became a liability](https://www.citizen.co.za/business/how-the-celebrated-mtn-iran-investment-became-a-liability/)** — The Citizen, 21 December 2026
 
 The Citizen traced on 21 December 2026 how MTN's 49 per cent stake in Irancell became a liability. MTN bought the stake in 2005. It began with an equity payment of about $85 million. There was also a €300 million licence fee.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hubtiger repair and rental software</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Stuart Blyth digitises management for equipment repairers and rental firms](https://www.wearetech.africa/fr/fils/tech-stars/stuart-blyth-numerise-la-gestion-des-reparateurs-et-des-loueurs-d-equipements)** — wearetech.africa, 24 December 2026
+
+South African firm founded 2018 runs repair and rental bookings, billing and fleet tracking online.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Omnisient alternative-data platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[10 South African fintechs to watch in 2027](https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/)** — TechCabal, 24 December 2026
+
+Summarised under [New investments](#new-investments).
 
 </div>
 
