@@ -3,9 +3,9 @@ title: Libya — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: LBY
-ledger_rows: 62
+ledger_rows: 64
 not_held: 3
-record: 7cb354b169cc
+record: b2c3bdb87686
 ---
 
 # News, Nov – Dec 2026
@@ -403,6 +403,20 @@ The head of Libya's Administrative Control Authority asked the House of Represen
 </div>
 
 ### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Birth and death registration coverage</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تقرير الإحصاءات الحيوية 2026 م النصف سنوي](https://seha.ly/media/statistics_reports/vital-statistics-report_2026lhaZ3H1.pdf)** — Health Information and Documentation Centre, Ministry of Health (Libya), 16 December 2026
+
+Libya vital statistics for the first half of 2026: births, deaths, population by municipality.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1075,6 +1089,28 @@ Libya's Supreme Technical Committee of the National Information System held its 
 **[ليبيا تخطو نحو اعتماد التصنيف الدولي الموحد للأنشطة الاقتصادية](https://alwasat.ly/news/488545)** — Alwasat (Bawabat Al-Wasat), 14 December 2026
 
 Libya began training on 14 December 2026 to adopt the fifth revision of the international classification of economic activities. The Economic Commission for Africa is supporting it. The course includes a trial artificial intelligence tool for classifying activities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vital statistics report from civil registration records</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[تقرير الإحصاءات الحيوية 2026 م النصف سنوي](https://seha.ly/media/statistics_reports/vital-statistics-report_2026lhaZ3H1.pdf)** — Health Information and Documentation Centre, Ministry of Health (Libya), 16 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[«التوثيق الصحي»: عدد سكان ليبيا يتجاوز 9.3 مليون نسمة](https://alwasat.ly/news/489681)** — Alwasat (Bawabat Al-Wasat), 25 December 2026
+
+9,328,631 people in H1 2026 against 9,249,609 in 2025, compiled with the Civil Registry Authority.
 
 </div>
 
