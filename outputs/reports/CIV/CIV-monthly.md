@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: CIV
-ledger_rows: 105
+ledger_rows: 109
 not_held: 9
-record: 1685a12b59ca
+record: cea3f74c1d08
 ---
 
 # News, Nov – Dec 2026
@@ -241,6 +241,34 @@ The telecoms regulators of Senegal and Côte d'Ivoire launched free roaming betw
 **[Le Sénégal et la Côte d’Ivoire officialisent le free roaming et renforcent leur coopération](https://www.agenceecofin.com/actualites-numerique/1812-144581-le-senegal-et-la-cote-d-ivoire-officialisent-le-free-roaming-et-renforcent-leur-cooperation)** — Agence Ecofin, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
 Senegal's and Côte d'Ivoire's telecoms regulators formally launched free roaming in Dakar on 17 December 2026 and signed a new cooperation agreement. The arrangement has applied since 1 October 2025. Visitors receive calls free for up to 30 days, capped at 300 minutes.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CIMA regulation on electronic and digital insurance distribution (No. 01/2024)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Assurance numérique : la SIIN mise sur l’innovation ouverte pour accompagner la transformation du secteur](https://news.abidjan.net/articles/750548/assurance-numerique-la-siin-mise-sur-linnovation-ouverte-pour-accompagner-la-transformation-du-secteur)** — Abidjan.net, 23 December 2026
+
+SIIN launches as CIMA technical service provider; regulator says insurers stay liable for digital chain.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Memorandum between the regional exchange BRVM and the Rwanda Stock Exchange</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La BRVM et la Bourse du Rwanda s’allient pour développer la finance durable](https://www.aip.ci/cote-divoire-aip-la-brvm-et-la-bourse-du-rwanda-sallient-pour-developper-la-finance-durable/)** — Agence Ivoirienne de Presse, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Abidjan MoU of 22 December covers trading platforms, market surveillance, data management and interoperability.
 
 </div>
 
@@ -1122,6 +1150,20 @@ Côte d'Ivoire's employment directorate and the universal service agency ANSUT i
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Digital motor-insurance certificate (e-Attestation, ASACI)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Assurance numérique : la SIIN mise sur l’innovation ouverte pour accompagner la transformation du secteur](https://news.abidjan.net/articles/750548/assurance-numerique-la-siin-mise-sur-linnovation-ouverte-pour-accompagner-la-transformation-du-secteur)** — Abidjan.net, 23 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Modernisation of La Poste under the 2026-2028 digital roadmap</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1313,6 +1355,20 @@ Enabel opened a EUR 200,000 call for programmes supporting circular economy busi
 **[Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers](https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/)** — TechCabal, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 Omni, a business-to-business commerce company in Nigeria, Ghana and Côte d'Ivoire, has bought Lagos startup Pika Insights for an undisclosed sum. Pika's tools record sales by informal retailers. The deal was announced on 21 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SIIN digital-insurance technical services</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Assurance numérique : la SIIN mise sur l’innovation ouverte pour accompagner la transformation du secteur](https://news.abidjan.net/articles/750548/assurance-numerique-la-siin-mise-sur-linnovation-ouverte-pour-accompagner-la-transformation-du-secteur)** — Abidjan.net, 23 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 

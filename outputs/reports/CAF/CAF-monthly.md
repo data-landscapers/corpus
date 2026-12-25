@@ -1,11 +1,11 @@
 ---
 title: Central African Republic — News, Nov – Dec 2026
-compiled: 2026-12-19
-period: 2026-11-01 to 2026-12-19
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: CAF
-ledger_rows: 19
+ledger_rows: 24
 not_held: 5
-record: 5e19c920288c
+record: 222a2a5a9ac2
 ---
 
 # News, Nov – Dec 2026
@@ -20,6 +20,8 @@ record: 5e19c920288c
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -56,6 +58,20 @@ Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regional digital integration programme accession</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inclusion numérique : la Centrafrique mise sur des centres numériques communautaires](https://www.agenceecofin.com/actualites-numerique/2412-144683-inclusion-numerique-la-centrafrique-mise-sur-des-centres-numeriques-communautaires)** — Agence Ecofin, 24 December 2026
+
+President announces community digital centres from 2027; CAR CARDIP component put at $14.5m.
+
+</div>
+
+</div>
+
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -76,6 +92,8 @@ The Central African Republic's communication council has published online a guid
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
 <a href="#mous-and-other-agreements">MoUs and other agreements</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#new-investments">New investments</a>
 </nav>
 
 ### MoUs and other agreements
@@ -89,6 +107,22 @@ The Central African Republic's communication council has published online a guid
 **[La RCA mise sur l’IA pour numériser ses cadastres](https://www.alwihdainfo.com/la-rca-mise-sur-lia-pour-numeriser-ses-cadastres/)** — Alwihda Info, 10 December 2026
 
 The Central African Republic plans to digitise its mining, land, agricultural and forest cadastres with the AI company Amini. Economy Minister Marc Mandaba chaired a video meeting with the firm on 8 December 2026. A first scoping mission is expected in Bangui from January 2027.
+
+</div>
+
+</div>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central Africa digital integration programme component</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Inclusion numérique : la Centrafrique mise sur des centres numériques communautaires](https://www.agenceecofin.com/actualites-numerique/2412-144683-inclusion-numerique-la-centrafrique-mise-sur-des-centres-numeriques-communautaires)** — Agence Ecofin, 24 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -218,6 +252,28 @@ Summarised under [MoUs and other agreements](#mous-and-other-agreements).
 
 </div>
 
+## Digitalisation
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
+<a href="#rural-digital-data-capture">Rural digital data capture</a>
+</nav>
+
+### Rural digital data capture
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Offline data collection by the statistics institute's prefectural services (KoboToolbox)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASEES : atelier de renforcement des capacités des Chefs de Service préfectoraux en outil de collecte et de traitement des données](https://icasees.org/actualites/toutes-les-actualites/455-icasees-atelier-chefs-service-prefectoraux-collecte-traitement-donnees)** — ICASEES, 23 December 2026
+
+UNDP-funded KoboToolbox training for prefectural statistics chiefs, 22-26 December 2026.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -294,6 +350,20 @@ UNHCR's October 2026 update says Sudan began issuing refugee identity cards in W
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Community digital centres (CARDIP)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Inclusion numérique : la Centrafrique mise sur des centres numériques communautaires](https://www.agenceecofin.com/actualites-numerique/2412-144683-inclusion-numerique-la-centrafrique-mise-sur-des-centres-numeriques-communautaires)** — Agence Ecofin, 24 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
 ### Digital divides
 
 <div class="monthly-story" markdown="1">
@@ -343,6 +413,20 @@ The Central African Republic's statistics institute presented census results on 
 **[ICASEES : atelier de formation sur l’extension de la base de l’IHPC et le logiciel MATRIX](https://icasees.org/actualites/toutes-les-actualites/452-icasees-atelier-formation-extension-base-ihpc-logiciel-matrix)** — ICASEES, 18 December 2026
 
 The Central African Republic's statistics institute began ten days of training on 17 December 2026 for price collectors and supervisors. The consumer price index is to cover 13 towns from 2027, up from six, using CEMAC's MATRIX application.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sectoral data administrator role and certificate</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASEES : appel à candidature, devenez Administrateur de Données Sectorielles (ADS)](https://icasees.org/actualites/toutes-les-actualites/456-icasees-appel-candidature-administrateur-donnees-sectorielles-ads)** — ICASEES, 24 December 2026
+
+Six-month certified course in statistics and AI for ministry data officers; registration opens 18 January 2027.
 
 </div>
 
