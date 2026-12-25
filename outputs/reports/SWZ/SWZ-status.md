@@ -1,12 +1,12 @@
 ---
 title: Eswatini: status report
-compiled: 2026-12-24
+compiled: 2026-12-25
 place: SWZ
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 7
-sources_cited: 278
+sources_cited: 280
 sections_written: 39
 not_established: 1
 acquire_lines: 57
@@ -375,6 +375,8 @@ In 2020 [urban households had electricity at rates well above rural ones](https:
 <!-- data.geospatial -->
 
 [In 2025 the National Drought Management Center, the agriculture ministry and the meteorological service validated a monthly Combined Drought Indicator for each inkhundla](https://wiki.cloud.akvo.org/books/droughtmap-hub/page/operational-handbook). [The indicator is built from CHIRPS rainfall and MODIS satellite data, and published openly on the Eswatini DroughtMap Hub](https://wiki.cloud.akvo.org/books/droughtmap-hub/page/operational-handbook). [In 2021 drone and Sentinel-2 imagery were piloted together for crop monitoring at four sites for the disaster management agency](https://www.ctc-n.org/system/files/dossier/3b/Framework%20and%20Case%20Study%20Report_UAV_and_Satellite_Remote_Sensing_for_Agricultural_Monitoring_and_Vulnerability_Assessments_in_the_Kingdom_of_Eswatini_final%20%281%29.pdf). [In September 2026 the disaster management agency and the meteorological service began rolling out impact-based forecasting for early warnings](https://eswatinipositivenews.online/eswatini-shifts-to-impact-based-forecasting-for-stronger-early-warnings/). [The Surveyor General's Department holds nationwide cadastral maps and survey records on a GIS platform built with Japan International Cooperation Agency support](https://www.gov.sz/index.php/departments-sp-623334762/surveyor-general). [Its Swazi Nation Land records are outdated and incomplete, and the platform has no link to the Deeds Registry](https://www.gov.sz/index.php/departments-sp-623334762/surveyor-general).
+
+[In 2024/25 the meteorology department ran a network at 72 locations, including 34 automatic weather stations](https://parliament.gov.sz/publications/parliament_reports/docs/ANNUAL%20REPORT%20TOURISM%202025.pdf). [Resource constraints meant only 23 of the 34 were inspected or serviced that year](https://parliament.gov.sz/publications/parliament_reports/docs/ANNUAL%20REPORT%20TOURISM%202025.pdf). [It issued 22 weather alerts in the Common Alerting Protocol over the year](https://parliament.gov.sz/publications/parliament_reports/docs/ANNUAL%20REPORT%20TOURISM%202025.pdf). [In 2023 it was listed with Meteosat reception and the PUMA and Synergie workstations](http://www.meteo.fr/temps/domtom/La_Reunion/webcmrs9.0/anglais/cmrs/plan_op/RAI_TCC-25_OperationalPlan_WMO-Nr1178_EN.pdf), and [in 2024/25 it reported Synergie unserviceable](https://parliament.gov.sz/publications/parliament_reports/docs/ANNUAL%20REPORT%20TOURISM%202025.pdf). [A climate model was installed on the department's high-performance computer in 2024/25, for use in the national seasonal forecast](https://parliament.gov.sz/publications/parliament_reports/docs/ANNUAL%20REPORT%20TOURISM%202025.pdf).
 
 [In April 2026 the government commissioned a Starlink satellite gateway to extend internet connectivity nationwide](https://techafricanews.com/2026/04/28/eswatini-commissions-starlink-satellite-gateway-to-expand-nationwide-internet-connectivity/). [It followed the July 2025 launch of Paratus Eswatini, an authorised Starlink Business reseller](https://itweb.africa/article/recently-launched-paratus-eswatini-aims-to-drive-starlink-business-tech-adoption/j5alr7QAOeQ7pYQk).
 

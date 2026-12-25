@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: TCD
-ledger_rows: 43
+ledger_rows: 44
 not_held: 23
-record: c85b3c8f5484
+record: 8ff822b9d498
 ---
 
 # News, Nov – Dec 2026
@@ -167,6 +167,20 @@ A delegation from IGF Tchad and Youth IGF Tchad is attending the Internet Govern
 **[Tchad : la Fondation Hirondelle et l'UE dotent des médias d'équipements contre la désinformation](https://www.alwihdainfo.com/tchad-la-fondation-hirondelle-et-lue-dotent-des-medias-dequipements-contre-la-desinformation/)** — Alwihda Info, 22 December 2026
 
 Fondation Hirondelle and the European Union gave computer and mobile reporting equipment to Chadian partner media on 22 December 2026. The work is part of a project against disinformation in Chad and the central Sahel.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communication ministry's disinformation recommendations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : une journée de réflexion pour lutter contre la désinformation](https://tchadinfos.com/2026/12/23/tchad-une-journee-de-reflexion-pour-lutter-contre-la-desinformation/)** — Tchadinfos, 23 December 2026
+
+Recommendations include a fact-checker in every newsroom and a public journalism school.
 
 </div>
 

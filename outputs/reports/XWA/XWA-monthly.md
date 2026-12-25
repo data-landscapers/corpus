@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: XWA
-ledger_rows: 59
+ledger_rows: 60
 not_held: 1
-record: ae698aa4a9e3
+record: a0e59d645af8
 ---
 
 # News, Nov – Dec 2026
@@ -581,6 +581,20 @@ West African leaders decided on 13 December 2026 that the regional biometric ide
 **[La Cédéao annonce une brigade antiterroriste pour mi-2027 et avance sur son projet de monnaie unique](https://www.rfi.fr/fr/afrique/20261213-la-c%C3%A9d%C3%A9ao-annonce-une-brigade-antiterroriste-pour-mi-2027-et-avance-sur-son-projet-de-monnaie-unique)** — RFI, 13 December 2026
 
 The West African summit in Abuja on 13 December 2026 announced a counter-terrorism brigade, due to start by July 2027. Leaders also reaffirmed the biometric identity card for travel and the single currency project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BonafID identity service for universities and research institutions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Work begins on BonafID, a shared identity service for research and education institutions across Africa](https://wacren.net/en/news/work-begins-on-bonafid-a-shared-identity-service-for-research-and-education-institutions-across-africa/)** — WACREN, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
+
+Federated login for universities, anchored at Nigeria's NOUN with a Togo pilot planned; EU co-funded.
 
 </div>
 

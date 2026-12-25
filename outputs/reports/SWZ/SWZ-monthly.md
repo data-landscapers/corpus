@@ -1,11 +1,11 @@
 ---
 title: Eswatini — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: SWZ
-ledger_rows: 40
-not_held: 3
-record: 6393140ff881
+ledger_rows: 41
+not_held: 2
+record: a2bb4a947fd6
 ---
 
 # News, Nov – Dec 2026
@@ -657,6 +657,20 @@ Summarised under [Connectivity](#connectivity).
 **[UAE-FUNDED CODERS ESWATINI TARGETS 300 000 EMASWATI – ICT MINISTER - Eswatini Positive News](https://eswatinipositivenews.online/uae-funded-coders-eswatini-targets-300-000-emaswati-ict-minister/)** — Eswatini Positive News, 25 November 2026
 
 Eswatini's Ministry of ICT handed Udacity scholarships under the UAE-funded Coders Eswatini Programme to the Ministry of Education and Training, as reported on 25 November 2026. ICT minister Savannah Maziya asked that teachers be the main beneficiaries of the courses in AI, data science, programming and Android development. The programme targets 300,000 emaSwati.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unicef Data Mentorship Programme for health professionals</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Eswatini cuts vertical HIV transmission to 3%, showing why data systems matter](https://www.dailymaverick.co.za/article/2026-12-22-eswatini-cuts-vertical-hiv-transmission-to-3-showing-why-data-systems-matter/)** — Daily Maverick, 22 December 2026
+
+Unicef and health ministry staff credit stronger data systems for Eswatini's 3% vertical HIV transmission milestone.
 
 </div>
 
