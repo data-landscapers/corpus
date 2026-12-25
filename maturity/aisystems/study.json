@@ -3,7 +3,7 @@
  "study_file": "maturity-study-aisystems.md",
  "pass": "first",
  "searched": "2026-12-09",
- "ladder_rewritten": "2026-12-09",
+ "ladder_rewritten": "2026-12-25",
  "window_from": "2023-10-01",
  "story_cap": 20,
  "subjects": [
@@ -56,7 +56,7 @@
     "A source from the past three years says no AI model, dataset or AI computing is developed or hosted in the country.",
     "A national AI model, dataset or AI computing facility is being built, piloted, or planned with a named builder, funder or site.",
     "An AI model or dataset that a source shows was built in the country, by a maker it places there, is released or in use, or AI computing is in service there.",
-    "A facility with GPU servers or other AI accelerators is in service in the country; desktop AI computers and workstations do not count.",
+    "GPU servers or other AI accelerators are in service at a site in the country; one server counts, desktop AI computers, workstations and computing with no accelerator named do not.",
     "National AI computing, models or datasets are open to researchers, startups or other countries, with outside users named or counted; government use and downloads do not count."
    ],
    "criteria_of": "4484c63efb17"

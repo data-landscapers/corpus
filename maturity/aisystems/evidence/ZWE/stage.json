@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "ZWE-005",
       "gaps": "No source found since October 2023 says national AI computing, models or datasets are open to named or counted users.",
-      "note": "AI computing is in service at Zimbabwe Open University and, since 7 December 2026, on the Zimbabwe AI Institute's platform, which is open to researchers and startups. No user of either is named or counted, so not 5.",
-      "as_at": "2026-12-11"
+      "note": "Zimbabwe Open University's Nvidia GPU server is AI computing in service (ZWE-005). The Zimbabwe AI Institute's platform, live since 7 December 2026, names no accelerator, and no user of either is named or counted, so not 5.",
+      "as_at": "2026-12-25"
     }
   ]
 }

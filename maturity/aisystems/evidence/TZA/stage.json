@@ -12,7 +12,7 @@
       "stage_sources": "TZA-016;TZA-015",
       "gaps": "The AfriAI Lab counts 16 researchers on its infrastructure without saying any came from outside the University of Dodoma.",
       "note": "The University of Dodoma's AfriAI Lab runs NVIDIA A30 and A6000 GPU servers and shares its crop-disease datasets. No outside user of that computing is named, so not 5.",
-      "as_at": "2026-12-14"
+      "as_at": "2026-12-25"
     }
   ]
 }

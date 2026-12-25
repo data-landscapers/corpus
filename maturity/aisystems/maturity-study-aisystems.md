@@ -30,7 +30,7 @@ Asked in order. Each is answered with a date and a link.
 |---|---|---|
 | 1 | Is a national AI model, dataset or AI computing facility under way? | A source from the last three years says one is being built, piloted, or planned with a named builder, funder or site |
 | 2 | Is one built or hosted in the country in service? | A source from the last three years shows an AI model built in the country released or in use, a dataset built in the country for AI published, or AI computing in service in the country |
-| 3 | Is AI computing in service in the country? | A source from the last three years says a facility with GPU servers or other AI accelerators is in service in the country; desktop AI computers and workstations do not count |
+| 3 | Is AI computing in service in the country? | A source from the last three years shows GPU servers or other AI accelerators in service at a site in the country. One server counts. These do not: a desktop AI computer or workstation; a supercomputer or "AI computing" with no accelerator named; a service whose hardware site is not stated; hardware planned, bought or delivered but not yet in service |
 | 4 | Is it shared with users? | A source from the last three years says national AI computing, models or datasets are open to researchers, startups or other countries, with users from outside the body that runs them named or counted |
 
 ## 3. The ladders
@@ -56,6 +56,8 @@ Asked in order. Each is answered with a date and a link.
 - **In service means released or in use.** A pilot or an unreleased prototype is under way.
 - **A maker's name does not place it** *(Bill, 2026-12-14, message 219)*: a maker called after the country, such as "AI Eswatini", with no source stating its base, does not show the work was done there. Eswatini falls 3→2.
 - **A facility means GPU servers, not desktops** *(Bill, 2026-12-14, message 218)*: desktop AI computers, such as NVIDIA DGX Spark units, and a single GPU workstation do not answer question 3. Madagascar and Mauritania fall 4→3; Tanzania stays at 4 on the University of Dodoma's NVIDIA A30 and A6000 GPU servers.
+
+- **Question 3 rewritten under R185** *(2026-12-25)*: three of the four rulings since the last rewrite turned on what counts as AI computing (messages 218, 219). The row now states the test the cells already follow.
 
 ## 4. The norm
 

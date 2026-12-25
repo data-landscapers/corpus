@@ -12,7 +12,7 @@
       "stage_sources": "KEN-038;KEN-036",
       "gaps": "No count of the users of KENET's GPU cluster has been found; one outside user is named.",
       "note": "KENET's CHUI GPU cluster, launched in March 2026, is free to researchers (KEN-038), and KENET names a Technical University of Kenya team that trained a model on its cluster (KEN-036). Stage 5 is the top rung.",
-      "as_at": "2026-12-11"
+      "as_at": "2026-12-25"
     }
   ]
 }

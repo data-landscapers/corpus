@@ -1,6 +1,6 @@
 # Development of national / regional AI systems: AI built at home
 
-*As at 2026-12-09.*
+*As at 2026-12-25.*
 
 ## The norm
 

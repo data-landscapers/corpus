@@ -12,7 +12,7 @@
       "stage_sources": "CIV-016;CIV-014",
       "gaps": "No source found since October 2023 says national AI computing, models or datasets are open to named users.",
       "note": "The national computing centre's supercomputer, with 12 GPU nodes, has been in place since June 2018 and was shown in 2025 (CIV-016, CIV-014): AI computing in service. No user of it is named or counted, so not 5.",
-      "as_at": "2026-12-11"
+      "as_at": "2026-12-25"
     }
   ]
 }

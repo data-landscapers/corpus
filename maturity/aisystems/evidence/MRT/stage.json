@@ -12,7 +12,7 @@
       "stage_sources": "MRT-004",
       "gaps": "SupNum's two NVIDIA DGX Spark stations are desktop AI computers; no source found since October 2023 says a facility with GPU servers or AI accelerators is in service in the country.",
       "note": "MauriAI of Nouakchott has publicly released Hassaniya speech datasets (October 2026). The only AI computing found is two desktop DGX Spark stations, so not 4.",
-      "as_at": "2026-12-14"
+      "as_at": "2026-12-25"
     }
   ]
 }

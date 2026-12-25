@@ -12,7 +12,7 @@
       "stage_sources": "MDG-004",
       "gaps": "Ingedata's NVIDIA DGX Spark units are desktop AI computers; no source found since October 2023 says a facility with GPU servers or AI accelerators is in service in the country.",
       "note": "Artifisialy released ABIDI v1, a Malagasy text-to-speech model, as a free public alpha in November 2025. The only AI computing found is desktop DGX Spark units, so not 4.",
-      "as_at": "2026-12-14"
+      "as_at": "2026-12-25"
     }
   ]
 }
