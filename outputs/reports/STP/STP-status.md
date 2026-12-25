@@ -6,7 +6,7 @@ region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-19
 intersections_read: 8
-sources_cited: 246
+sources_cited: 247
 sections_written: 39
 not_established: 0
 acquire_lines: 33
@@ -101,7 +101,7 @@ On 5 September 2024 China and São Tomé and Príncipe [raised their relationshi
 
 On 9 February 2026 the tax directorate [signed a memorandum with the tourism directorate to share data on licensed tourism and hospitality businesses](https://web.archive.org/web/20220615234443/https://impostos.financas.gov.st/index.php/component/k2/itemlist/category/77-direccao). [The data is used to cross-check registration and tax compliance and to enforce electronic invoicing](https://web.archive.org/web/20220615234443/https://impostos.financas.gov.st/index.php/component/k2/itemlist/category/77-direccao). No other data-sharing instrument between agencies has been found.
 
-In October 2025 the country's consulate in Berlin [said its citizenship and investment unit had signed a contract with Atlas Sovereign Smart Solutions, led by IOPn with Betabytes](https://saotomeprincipe.de/2025/10/13/ki-investitionen-in-sao-tome-e-principe/). [The page says the contract is to raise up to US$10 billion over ten years for a data centre, AI facilities, digital identity, a digital finance ministry and a Web3 free trade zone](https://saotomeprincipe.de/2025/10/13/ki-investitionen-in-sao-tome-e-principe/) (October 2025). No counterparty document, and no record of any of it beginning, has been found.
+In October 2025 the country's citizenship and investment unit [announced a memorandum of understanding with Atlas Sovereign Smart Solutions, a joint venture of IOPn and Betabytes](https://mid-east.info/sao-tome-and-principes-dubai-based-ciu-partners-with-atlas-sovereign-smart-solutions-led-by-iopn-to-drive-national-digital-transformation/). [It sets a framework to raise up to US$10 billion over ten years for a modular data centre, AI facilities, a digital treasury and a Web3 free zone](https://mid-east.info/sao-tome-and-principes-dubai-based-ciu-partners-with-atlas-sovereign-smart-solutions-led-by-iopn-to-drive-national-digital-transformation/) (October 2025). [The consulate in Berlin described the agreement as a contract](https://saotomeprincipe.de/2025/10/13/ki-investitionen-in-sao-tome-e-principe/). Neither the memorandum's text nor any record of the work beginning has been found.
 
 ### New investments
 <!-- finance.new -->
@@ -411,7 +411,7 @@ In April 2026 [the Electoral System Reform Project (PReSE), funded with 500,000 
 ### Gulf/UAE activities
 <!-- geopol.gulf -->
 
-In October 2025 the consulate in Berlin [said the Citizenship and Investment Unit had contracted Atlas Sovereign Smart Solutions LLC](https://saotomeprincipe.de/2025/10/13/ki-investitionen-in-sao-tome-e-principe/). [IOPn leads the venture, with Betabytes](https://saotomeprincipe.de/2025/10/13/ki-investitionen-in-sao-tome-e-principe/). [It says the aim is to raise up to US$10 billion over ten years from citizenship by investment, through a new National Transformation Fund](https://saotomeprincipe.de/2025/10/13/ki-investitionen-in-sao-tome-e-principe/) (October 2025). [The plan names a modular data centre, an NVIDIA-certified AI academy and an AI factory](https://saotomeprincipe.de/2025/10/13/ki-investitionen-in-sao-tome-e-principe/). [It adds digital identity systems and a Web3 free trade zone](https://saotomeprincipe.de/2025/10/13/ki-investitionen-in-sao-tome-e-principe/). No counterparty document, and no record of any part of it beginning, has been found.
+In October 2025 the Citizenship and Investment Unit, which operates from Dubai, [announced a memorandum of understanding with Atlas Sovereign Smart Solutions LLC](https://mid-east.info/sao-tome-and-principes-dubai-based-ciu-partners-with-atlas-sovereign-smart-solutions-led-by-iopn-to-drive-national-digital-transformation/). [The company is a joint venture of the UAE-based IOPn and Betabytes](https://mid-east.info/sao-tome-and-principes-dubai-based-ciu-partners-with-atlas-sovereign-smart-solutions-led-by-iopn-to-drive-national-digital-transformation/). [The memorandum sets a framework to raise up to US$10 billion over ten years](https://mid-east.info/sao-tome-and-principes-dubai-based-ciu-partners-with-atlas-sovereign-smart-solutions-led-by-iopn-to-drive-national-digital-transformation/) (October 2025). [Its projects include a modular data centre, an NVIDIA-certified AI academy, an AI factory, a digital treasury and a Web3 free zone](https://mid-east.info/sao-tome-and-principes-dubai-based-ciu-partners-with-atlas-sovereign-smart-solutions-led-by-iopn-to-drive-national-digital-transformation/). [The consulate in Berlin called the agreement a contract, and said citizenship by investment would pay for it through a new National Transformation Fund](https://saotomeprincipe.de/2025/10/13/ki-investitionen-in-sao-tome-e-principe/). Neither the memorandum's text nor any record of the work beginning has been found.
 
 In October 2017 [the head of the UAE civil aviation authority and the country's infrastructure minister signed an air transport services agreement](https://www.mofa.gov.ae/en/MediaHub/News/2019/2017/10/28/28-10-2017-UAE-Sao-Tome-and-Principe).
 
