@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: BFA
 ledger_rows: 57
 not_held: 6
-record: b2575eb64937
+record: 20ff690857e2
 ---
 
 # News, Nov – Dec 2026
@@ -811,6 +811,14 @@ Burkina Faso's minister for digital transition, Aminata Zerbo/Sabané, announced
 **[Burkina Faso’s Sahal Tech Partners with Old Rock Group to Develop African Language AI](https://techafricanews.com/2026/11/06/burkina-fasos-sahal-tech-partners-with-old-rock-group-to-develop-african-language-ai/)** — Tech Africa News, 6 November 2026
 
 Sahal Tech Innovation Labs of Burkina Faso signed an agreement with Old Rock Group in Ouagadougou on 2 November 2026 to build the Sahal African Language Data Platform. It starts with datasets and AI for Mooré, Dioula, Fulfuldé and Bambara. Old Rock is to support project structuring, infrastructure and training.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pour que l’IA parle mooré et dioula, Sahal Tech Innovation Labs lance SALDP](https://saldp.com/)** — Sahal Tech Innovation Labs, 3 December 2026
+
+Collection of consented, paid Mooré and Dioula speech began 3 December 2026; data hosted in Burkina Faso.
 
 </div>
 
