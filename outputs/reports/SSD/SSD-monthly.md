@@ -1,11 +1,11 @@
 ---
 title: South Sudan — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: SSD
 ledger_rows: 31
 not_held: 9
-record: 081cf774f453
+record: 2694c39e1023
 ---
 
 # News, Nov – Dec 2026
@@ -333,6 +333,14 @@ On 24 November 2026, South Sudan's central bank and finance ministry launched th
 **[Opinion| South Sudan leaps away from the cheque book](https://www.radiotamazuj.org/en/news/article/opinion-south-sudan-leaps-away-from-the-cheque-book)** — Radio Tamazuj, 24 November 2026
 
 A University of Juba economist assessed South Sudan's SSIPSS payment system, launched on 24 November 2026. He argues the rails digitise arrears but do not create cash. He urges a rule of no commitment without cash and quarterly IFMIS reports.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Central Bank governor declares digital banking mandatory](https://www.sudanspost.com/central-bank-governor-declares-digital-banking-mandatory/)** — Sudans Post, 23 December 2026
+
+Bank of South Sudan governor declares digital banking mandatory as government payments move off cheques.
 
 </div>
 

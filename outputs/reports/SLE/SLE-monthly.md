@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-23
-period: 2026-11-01 to 2026-12-23
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: SLE
-ledger_rows: 54
+ledger_rows: 56
 not_held: 4
-record: 26884e201e21
+record: dfb9280b67ce
 ---
 
 # News, Nov – Dec 2026
@@ -307,6 +307,20 @@ Sierra Leone's ministries of energy and of communication, technology and innovat
 **[Four Remanded As Police Close Case in SLRSA Fraud Trial - A-Z Multimedia Corporation](https://a-zsl.com/four-remanded-as-police-close-case-in-slrsa-fraud-trial/)** — A-Z Multimedia Corporation, 19 November 2026
 
 Four men face a 61-count indictment for fraud and forgery at the Sierra Leone Road Safety Authority. They are accused of printing vehicle registration documents and RFID stickers without authority on 22 September 2026. The prosecution closed its case at Pademba Road Court in Freetown. The magistrate refused bail and adjourned the case to 23 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity incidents affecting financial services, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybersecurity Incidents Affecting Financial Services (Bank of Sierra Leone public notice)](https://daybreaknewspapersl.com/?p=5080)** — Daybreak Newspaper, 24 December 2026
+
+Bank of Sierra Leone reports cyber incidents hitting some banks; says no customer accounts compromised so far.
 
 </div>
 
@@ -713,6 +727,20 @@ Africell Sierra Leone and the Immigration Department signed an agreement giving 
 **[Sierra Leone Immigration to Fully Digitalise Passport Applications by January 2027](https://sierraloaded.sl/news/sierra-leone-immigration-department-targets/)** — Sierra Loaded, 16 December 2026
 
 Sierra Leone's Immigration Department set 1 January 2027 to finish digitalising ordinary passport services. Online application, payment and biometric booking are already in place. Residence permits and e-visas have also moved online.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">info.gov.sl government information portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DSTI Engages Creators of GOV.UK on Government Digital Services](https://sierraloaded.sl/news/dsti-engages-creators-advance-digital/)** — Sierraloaded, 24 December 2026
+
+Sierra Leone science directorate talks to Public Digital as it builds info.gov.sl government information portal.
 
 </div>
 
