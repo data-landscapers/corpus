@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: DZA
-ledger_rows: 78
+ledger_rows: 83
 not_held: 6
-record: 32ca12d19b6a
+record: 842cd1427ff7
 ---
 
 # News, Nov – Dec 2026
@@ -464,6 +464,20 @@ Summarised under [Connectivity](#connectivity).
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Regulator’s sanctions on 2G and 3G coverage and quality of service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué ARPCE : couverture et qualité de service des réseaux GSM et 3G](https://www.arpce.dz/fr/pub/b4s2n8)** — ARPCE, 22 December 2026
+
+DA 209m fines on Mobilis, Djezzy, Ooredoo for road coverage and quality failures; earlier figure corrected.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Equipped international bandwidth</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -558,6 +572,20 @@ Summarised under [Data Storage](#data-storage).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CERIST AI computing infrastructure for research</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تدشين أول منصة للذكاء الاصطناعي بـ16 وحدة معالجة رسوميات في الجزائر](https://www.horizons.dz/language/ar/2026/12/%d8%aa%d8%af%d8%b4%d9%8a%d9%86-%d8%a3%d9%88%d9%84-%d9%85%d9%86%d8%b5%d8%a9-%d9%84%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a8%d9%8016-%d9%88%d8%ad%d8%af/)** — Horizons, 24 December 2026
+
+16-GPU research platform opens at CERIST; expansion to hundreds of GPUs expected in coming months.
+
+</div>
+
+</div>
+
 ### Cybersecurity
 
 <div class="monthly-story" markdown="1">
@@ -615,6 +643,20 @@ Algerian police brought 43 suspects before a cybercrime prosecutor over fake soc
 **[إطلاق منصة رقمية لمتابعة أسعار المواد الاستهلاكية ووفرتها](https://www.echoroukonline.com/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%85%d9%86%d8%b5%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d9%84%d9%85%d8%aa%d8%a7%d8%a8%d8%b9%d8%a9-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%af)** — Echorouk El Yawmi, 5 November 2026
 
 Prime Minister Sifi Ghrieb launched a digital platform on 5 November 2026 to track the daily prices and availability of basic goods in every wilaya. It is meant to trace goods along the national supply chain. He announced it to the walis by videoconference.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Algeria Port Community System (APCS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Air Algérie prend 50 % dans le capital de la filiale numérique de Serport](https://www.tsa-algerie.com/air-algerie-prend-50-dans-le-capital-de-la-filiale-numerique-de-serport/)** — TSA Algérie, 22 December 2026
+
+Protocol signed 22 December gives Air Algérie half of Serport's port community system company, eyeing multimodal use.
 
 </div>
 
@@ -835,6 +877,20 @@ An Algerian decree published on 16 December 2026 amends the 2015 rules on non-ca
 **[Postes et Télécommunications : 17 chantiers en 2027 pour accélérer la transition numérique](https://lavoiedalgerie.dz/postes-et-telecommunications-17-chantiers-en-2027-pour-accelerer-la-transition-numerique/2026/23/00/)** — La Voie d'Algérie, 23 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Djezzy and BNA merchant payment-terminal agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Paiement électronique : Djezzy et la BNA s'allient pour équiper des commerçants en TPE](https://www.tsa-algerie.com/paiement-electronique-djezzy-et-la-bna-sallient-pour-equiper-des-commercants-en-tpe/)** — TSA Algérie, 24 December 2026
+
+Payment terminals for Djezzy points of sale, with e-KYC onboarding and remote installation tracking.
 
 </div>
 
@@ -1215,6 +1271,28 @@ Algeria signed grant agreements for 65 agritech projects, 40 at idea stage and 2
 **[Huawei Algérie et le GAAN signent une convention de partenariat](https://algerie54.dz/huawei-algerie-et-le-gaan-signent-une-convention-de-partenariat)** — Algérie 54, 15 December 2026
 
 Huawei Algeria and the GAAN, a grouping of Algerian digital companies, signed a partnership agreement in Algiers. It covers skills transfer and digital transformation, and Huawei Algeria also joined the GAAN as a member.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Crowdfunding regime (COSOB regulation 23-01, amended by 26-02)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Journal officiel de la République algérienne N° 88 du 20 décembre 2026 (arrêté du 18 novembre 2026 approuvant le règlement COSOB n° 26-02 sur les conseillers en investissement participatif)](https://www.joradp.dz/FTP/jo-francais/2026/F2026088.pdf)** — Secrétariat général du Gouvernement — Journal officiel de la République algérienne démocratique et populaire, 20 December 2026
+
+Arrêté approves COSOB rule lifting crowdfunding ceiling to DA 50m a project, DA 1m per participant.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Start-up : le plafond du financement participatif passe à 50 millions de dinars](https://algerie-eco.com/2026/12/22/start-up-le-plafond-du-financement-participatif-passe-a-50-millions-de-dinars/)** — Algerie Eco, 22 December 2026
+
+Cosob raises crowdfunding ceiling from DA 20m to 50m per project; DA 1m cap per participant.
 
 </div>
 
