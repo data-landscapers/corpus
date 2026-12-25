@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: UGA
-ledger_rows: 110
+ledger_rows: 124
 not_held: 10
-record: bc55ee311788
+record: f077de308f50
 ---
 
 # News, Nov – Dec 2026
@@ -153,6 +153,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[China's Digital Cooperation with Uganda and Rwanda](https://www.megatrends-afrika.de/10.18449/2026MTA-PB57/)** — Megatrends Afrika (SWP), 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
 A Megatrends Afrika brief from December 2026 argues that China exports no single model of digital authoritarianism. It says Chinese cooperation serves surveillance and policing in Uganda and state-led modernisation in Rwanda. China Eximbank lent about US$255.9 million to Uganda for its backbone and e-government between 2007 and 2023.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communications regulator's delegated prosecution powers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[As digital offences evolve, UCC and ODPP strengthen their response](https://www.ucc.co.ug/as-digital-offences-evolve-ucc-and-odpp-strengthen-their-response/)** — Uganda Communications Commission, 23 December 2026
+
+Uganda's communications regulator and prosecutors held a three-day meeting on digital offences.
 
 </div>
 
@@ -456,6 +470,34 @@ Savanna Telecom announced plans on 17 November 2026 for one million more fibre h
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Active mobile subscriptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
+
+Q3 2026: 50.6m active mobile and 19.6m mobile internet subscriptions; telecom revenue UGX 1.74 trillion.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Deployed optical fibre</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Kalangala Connect Lake Victoria subsea cable</p>
 
 <div class="bulletin-item" markdown="1">
@@ -463,6 +505,34 @@ Savanna Telecom announced plans on 17 November 2026 for one million more fibre h
 **[Uganda launches first Lake Victoria submarine internet cable](https://www.monitor.co.ug/uganda/news/national/uganda-launches-first-lake-victoria-submarine-internet-cable-5677782)** — Daily Monitor, 20 November 2026
 
 Uganda launched its first submarine fibre-optic cable under Lake Victoria, the Daily Monitor reported on 20 November 2026. The Kalangala Connect cable runs six kilometres from Bukakkata on the mainland to Bogoma on Buggala Island. It is meant to improve connectivity in the Ssese Islands.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile broadband subscriptions</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smartphones in use</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -555,6 +625,62 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 </div>
 
 ### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Global Cybersecurity Index score</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Legitimate pay-TV subscriptions</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Malware infections</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National computer emergency response team</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1490,6 +1616,20 @@ Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National Communications Testbed</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Central bank regulatory sandbox framework</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -1560,6 +1700,20 @@ Uganda's national teachers' union plans to buy an initial 10,000 laptops for mem
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Digital skilling for faith-based health centres</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Next Creata digital creative skills programme</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1581,6 +1735,20 @@ Uganda's Next Media expects its Next Creata programme to train over 9,000 young 
 **[Government develops digital learning framework to overhaul civil servant training](https://www.monitor.co.ug/uganda/news/national/government-develops-digital-learning-framework-to-overhaul-civil-servant-training-11251366)** — Daily Monitor, 15 December 2026
 
 Uganda's Ministry of Public Service is drafting a Public Service Digital Learning Framework for civil servants. It would replace separate e-learning systems and costly face-to-face training. A consultation in Kampala reviewed it on 12 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EU Twinning project with the Auditor General</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NIK supports the development of Uganda’s Supreme Audit Institution: EU Twinning project launched in Kampala](https://www.nik.gov.pl/en/news/nik-supports-the-development-of-uganda-s-supreme-audit-institution-eu-twinning-project-launched-in-kampala.html)** — NIK (Supreme Audit Office of Poland), 22 December 2026
+
+EUR 2m, three-year EU Twinning; Poland's audit office to build IT and cybersecurity audit capacity.
 
 </div>
 
@@ -1635,6 +1803,34 @@ Uganda's Deputy Speaker, Thomas Tayebwa, asked a Tsinghua University delegation 
 **[Request for Bids | Small Works (One-Envelope Bidding Process) · National Information Technology Authority- Uganda (NITA-U) · TenderPilot](https://tenderpilotug.com/t/gu-110198)** — TenderPilot (NITA-U notice), 9 November 2026
 
 Uganda's NITA-U invited bids on 9 November 2026 for telecentre infrastructure and connectivity in refugee-host communities. The contract, under the World Bank-financed Uganda Digital Acceleration Project, has three regional lots. Bids close on 3 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Average monthly consumer data spend</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Uganda Sign Language digitisation grant (UCUSAF)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
