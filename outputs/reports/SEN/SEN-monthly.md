@@ -3,9 +3,9 @@ title: Senegal — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: SEN
-ledger_rows: 124
+ledger_rows: 126
 not_held: 2
-record: 33ccfbde5563
+record: 00da71a600ae
 ---
 
 # News, Nov – Dec 2026
@@ -224,6 +224,14 @@ A joint committee of Senegal's National Assembly rejected the advertising code b
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Code de la publicité : Le texte renvoyé en commission](https://lesoleil.sn/actualites/code-de-la-publicite-le-texte-renvoye-en-commission/)** — Le Soleil, 25 December 2026
+
+At government request the plenary sent bill 22/2026 back to committee for a second reading.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -389,6 +397,20 @@ Ten African states are founding members of the World Artificial Intelligence Coo
 **[WAICO : le Sénégal contribue activement à l’installation de l’Organisation mondiale de coopération en intelligence artificielle](https://www.mctn.sn/actualite/publication-1798022958?category_slug=actualit%C3%A9s)** — Ministère des Télécommunications et du Numérique, 22 December 2026
 
 Senegal's ministry says it helped negotiate the founding rules of WAICO, a world body for AI cooperation. The Executive Council adopted them in Shanghai on 19 December 2026. Dakar pressed for financial rules that reflect developing countries' circumstances.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecoms regulators' cooperation memorandum with the Comoros</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Comoros’ ANRTIC and Senegal’s ARTP sign MoU to deepen digital and telecommunications cooperation](https://techreviewafrica.com/news/9015/comoros-anrtic-and-senegals-artp-sign-mou-to-deepen-digital-and-telecommunications)** — Tech Review Africa, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
+
+Regulators agree in Dakar, 24 Dec 2026, to exchange telecom and digital expertise.
 
 </div>
 
@@ -1230,6 +1252,14 @@ pawaPay reported an outage of Wave services in Senegal from 12:09 UTC on 21 Dece
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Senegal Orange services](https://status.pawapay.io/incidents/stybwtc50qhb)** — pawaPay (status page), 24 December 2026
+
+pawaPay logs a Senegal Orange outage on 24 December 2026, 02:29 to 07:10 UTC; resolved.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1241,6 +1271,20 @@ pawaPay reported an outage of Wave services in Senegal from 12:09 UTC on 21 Dece
 **[Cybercriminalité et Mobile Money : Le casse-tête de la sécurité des données face aux arnaques](https://www.lejecos.com/Cybercriminalite-et-Mobile-Money-Le-casse-tete-de-la-securite-des-donnees-face-aux-arnaques_a32077.html)** — Lejecos, 21 December 2026
 
 A Senegalese panel on mobile money fraud heard that police receive thousands of complaints about electronic scams. A representative of Wave said about 20% of rural Africans have no identity document.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">LONASEPAY national lottery winnings payment platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Jeux de grattage : « Wurus » et « Xeweul » arrivent avec LONASEPAY, la nouvelle plateforme de la LONASE](https://www.seneweb.com/fr/news/Societe/jeux-de-grattage-wurus-et-xeweul-arrivent-avec-lonasepay-la-nouvelle-plateforme-de-la-lonase_n_999007391.html)** — Seneweb, 25 December 2026
+
+LONASE launches a digital platform for paying lottery winnings, unveiled at Thiès on 24 December 2026.
 
 </div>
 
