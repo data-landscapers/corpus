@@ -3,9 +3,9 @@ title: Mozambique — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: MOZ
-ledger_rows: 90
+ledger_rows: 91
 not_held: 13
-record: 6dd90fefa902
+record: 2d7d699e7900
 ---
 
 # News, Nov – Dec 2026
@@ -1341,6 +1341,20 @@ The 2026 Ayre Index, reported on 6 November 2026, ranks Mozambique 44th of 56 Co
 **[Chapo launches PROSPERA to strengthen households' productive capacity](https://aimnews.org/2026/11/11/chapo-launches-prospera-to-strengthen-households-productive-capacity/)** — Agência de Informação de Moçambique (AIM), 11 November 2026
 
 Summarised under [Rural digital data capture](#rural-digital-data-capture).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CATfrica platform for Mozambican languages in AI</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Investigador moçambicano Felermino Ali cria CATfrica para levar línguas nacionais à inteligência artificial](https://vozdoindico.com/noticia/investigador-mocambicano-felermino-ali-cria-catfrica-para-levar-linguas-nacionais-a-inteligencia-art)** — Voz do Índico, 1 December 2026
+
+UniLúrio researcher launches CATfrica to bring Mozambican languages into AI, starting with Emakhuwa.
 
 </div>
 
