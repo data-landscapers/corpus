@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: ZMB
-ledger_rows: 81
+ledger_rows: 85
 not_held: 26
-record: 5c90bd379b7d
+record: f3352db7c1a1
 ---
 
 # News, Nov – Dec 2026
@@ -366,6 +366,14 @@ MTN Zambia launched MTN Home Fibre, a fixed household broadband service, reporte
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[MTN Zambia Awarded C Band Spectrum by ZICTA](https://www.techtrends.co.zm/mtn-zambia-awarded-c-band-spectrum-by-zicta/)** — Techtrends Zambia, 24 December 2026
+
+Regulator awards MTN Zambia 80 MHz of 5G C-band, due live in the first quarter of 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -377,6 +385,48 @@ MTN Zambia launched MTN Home Fibre, a fixed household broadband service, reporte
 **[Nokia and Airtel Africa Achieve Global First in Mobile Network Innovation in Zambia](https://techafricanews.com/2026/12/21/nokia-airtel-africa-dual-band-massive-mimo-zambia/)** — Tech Africa News, 21 December 2026
 
 Airtel Africa and Nokia have activated dual-band FDD Massive MIMO radio equipment on a live Airtel Zambia site in Ndola, which they call a world first. Field testing will assess whether it raises capacity without extra spectrum.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">C-band spectrum award, 2026</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[MTN Zambia Awarded C Band Spectrum by ZICTA](https://www.techtrends.co.zm/mtn-zambia-awarded-c-band-spectrum-by-zicta/)** — Techtrends Zambia, 24 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic auction platform for broadband subsidies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CSM Tech Wins USD 250,000 Zambia Contract for Electronic Auction Platform, Expands World Bank-Backed Digital Procurement Footprint in Africa](https://cxotoday.com/media-coverage/csm-tech-wins-usd-250000-zambia-contract-for-electronic-auction-platform-expands-world-bank-backed-digital-procurement-footprint-in-africa)** — CXOtoday, 24 December 2026
+
+USD 250,000 contract for a reverse-auction platform to award Zambia's subsidised broadband work.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN 5G mobile service</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[MTN Zambia Awarded C Band Spectrum by ZICTA](https://www.techtrends.co.zm/mtn-zambia-awarded-c-band-spectrum-by-zicta/)** — Techtrends Zambia, 24 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -561,6 +611,20 @@ Zambia's Smart Zambia Institute listed consultancy work on e-service integration
 **[We’re bringing digital IDs in Jan to fight crime – Govt](https://diggers.news/local/2026/12/19/were-bringing-digital-ids-in-jan-to-fight-crime-govt/)** — News Diggers, 19 December 2026
 
 Zambia's Home Affairs minister told Parliament in December 2026 that his ministry aims to go digital, with national digital IDs, by January 2027. He said authorities would be able to retrieve a person's details by facial recognition.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zambia Digitalisation Programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt approves Kitumba Economic Zone, extends suspension of duties on tricycles, others](https://www.zambiamonitor.com/govt-approves-kitumba-economic-zone-extends-suspension-of-duties-on-tricycles-others/)** — Zambia Monitor, 23 December 2026
+
+Cabinet approves programme for integrated digital ID and ratification of the World AI Cooperation Organisation.
 
 </div>
 
@@ -861,6 +925,22 @@ Zambia's health insurance authority is having an integrated management informati
 **[PSMD receives ICT equipment to boost digitalisation](https://www.lusakatimes.com/2026/12/18/psmd-receives-ict-equipment-to-boost-digitalisation/)** — Lusaka Times, 18 December 2026
 
 Zambia's Public Service Management Division has received ICT equipment from German development cooperation through GIZ. It is for the human resource management system and an electronic registry. The report of 18 December 2026 gives no value.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital Boost for HR Management in the Public Service](https://www.linkedin.com/posts/giz-zambia_cabinetoffice-psmd-publicservice-activity-7541027383026298880-q6Xw)** — GIZ Zambia, 22 December 2026
+
+GIZ donates computers and routers for Zambia's new public service HR system and electronic registry.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ministry of Justice goes digital](https://diggers.news/local/2026/12/24/ministry-of-justice-goes-digitaljustice-ministry-declares-end-to-paper-files-as-it-goes-digital/)** — News Diggers, 24 December 2026
+
+Justice ministry declares end to paper files and manual approvals as it shifts to digital working.
 
 </div>
 
@@ -1443,6 +1523,14 @@ Summarised under [Training and skills](#training-and-skills).
 **[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
 
 Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Govt approves Kitumba Economic Zone, extends suspension of duties on tricycles, others](https://www.zambiamonitor.com/govt-approves-kitumba-economic-zone-extends-suspension-of-duties-on-tricycles-others/)** — Zambia Monitor, 23 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
