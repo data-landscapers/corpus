@@ -3,9 +3,9 @@ title: Tunisia — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: TUN
-ledger_rows: 84
+ledger_rows: 88
 not_held: 4
-record: 946670eecb1d
+record: 4caae19480cf
 ---
 
 # News, Nov – Dec 2026
@@ -652,6 +652,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Warehouse electronic declaration system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة التجارة: أكثر من 1000 مخزن ينخرط في منظومة التصريح الإلكتروني](https://www.alchourouk.com/article/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-1000-%D9%85%D8%AE%D8%B2%D9%86-%D9%8A%D9%86%D8%AE%D8%B1%D8%B7-%D9%81%D9%8A-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A)** — Al Chourouk, 24 December 2026
+
+Over 1,000 warehouses on electronic declaration, per headline; minister calls for clear storage rules.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -980,6 +994,34 @@ Tunisia's Industrial Land Agency says new industrial zones are to have fibre, sm
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National service status platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الدّفاع: الخدمة الوطنية إحدى الآليات الأساسية لترسيخ روح المواطنة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1130425-%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%af%d9%91%d9%81%d8%a7%d8%b9-%d8%a7%d9%84%d8%ae%d8%af%d9%85%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d8%a5%d8%ad%d8%af%d9%89-%d8%a7%d9%84%d8%a2%d9%84/)** — Assabah News, 24 December 2026
+
+Remote military-status platform to be expedited for residents and diaspora; new national service law in draft.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Action plan to digitise medical-expense reimbursement and retirement procedures</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الارتقاء بالخدمات في مجالات الضمان الاجتماعي والتغطية الصحية محور مجلس وزاري مضيّق](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1130669-%d8%a7%d9%84%d8%a7%d8%b1%d8%aa%d9%82%d8%a7%d8%a1-%d8%a8%d8%a7%d9%84%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d9%81%d9%8a-%d9%85%d8%ac%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b6%d9%85%d8%a7%d9%86-%d8%a7%d9%84/)** — Assabah News, 25 December 2026
+
+Council approves digitising medical reimbursement and retirement processes, plus unified drug coding.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -1071,6 +1113,20 @@ Tunisia's agriculture ministry reviewed the Aqua Min 360 app at a working sessio
 **[محكمة المحاسبات: المصادقة على استراتيجية لتوظيف الذكاء الاصطناعي و ورقمنة الأرشيف](https://www.alchourouk.com/article/%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%AF%D9%82%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%88-%D9%88%D8%B1%D9%82%D9%85%D9%86%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%B4%D9%8A%D9%81)** — Al Chourouk, 24 November 2026
 
 Tunisia's Court of Audit has approved a strategy for using AI that covers 46 possible use cases, its deputy first president Fadhila Gargouri told a joint plenary of both chambers on 24 November 2026. The strategy sits alongside an integrated information system, archive digitisation and risk-management teams. The plenary was debating the court's 2027 budget.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dalanda Tunisian-dialect AI assistant</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dalanda is finally live!](https://www.linkedin.com/posts/seneca-innovation-center_dalanda-is-finally-live-an-ai-that-activity-7532001588253753345-Q-5D)** — Seneca Innovation Center, 27 November 2026
+
+Seneca Innovation Center opens an open-source chatbot reading Derja in Arabic script, Arabizi and French mix.
 
 </div>
 
