@@ -1,4 +1,6 @@
 ﻿date,incident_id,organisation,change,summary,sources
+2026-12-25,SLE-004,Unnamed banks and other financial services,Added,Added: Sierra Leone's central bank reports cyber incidents affecting some banks and financial services.,https://daybreaknewspapersl.com/?p=5080
+2026-12-25,NAM-004,Namibia Water Corporation (NamWater),Updated,The national cyber response team linked the NamWater attack to the RansomHouse ransomware group.,https://www.nampa.org/text/23097253 | https://nbcnews.na/node/120639
 2026-12-24,NAM-004,Namibia Water Corporation (NamWater),Added,"Added: a cyberattack on NamWater's IT systems, detected on 19 December.",https://www.nampa.org/text/23097253
 2026-12-24,NGA-020,Paga Technologies,Added,Added: alleged N3.98bn theft through Paga's payment systems; four charged.,https://punchng.com/paga-employee-three-others-arraigned-over-alleged-n3-98bn/
 2026-12-24,NGA-021,Keystone Bank,Added,Added: a conviction revealed a theft from Keystone Bank through its application interface.,https://www.vanguardngr.com/2026/12/court-jails-bank-hacker-six-months-for-n64m-fraud-in-lagos/
