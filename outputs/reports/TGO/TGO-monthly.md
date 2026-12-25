@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: TGO
-ledger_rows: 66
+ledger_rows: 70
 not_held: 12
-record: ee084dfc1ee3
+record: 67fea7d1c500
 ---
 
 # News, Nov – Dec 2026
@@ -520,6 +520,20 @@ Togo's cybersecurity agency and Cyber Defense Africa launched mFIN-CERT.tg in Lo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africa Cyber Hub</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa Cyber Hub recrute son futur Directeur Général](http://www.numerique.gouv.tg/actualites/african-cyber-hub-recrute-son-futur-directeur-general)** — République Togolaise (numerique.gouv.tg), 24 December 2026
+
+Director-general vacancy at Lomé's Africa Cyber Hub; operations, training-certification and research divisions.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -652,6 +666,20 @@ Togo's security ministry reported in December 2026 that 212,484 national identit
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BonafID shared identity service, TogoRER pilot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Work begins on BonafID, a shared identity service for research and education institutions across Africa](https://wacren.net/en/news/work-begins-on-bonafid-a-shared-identity-service-for-research-and-education-institutions-across-africa/)** — WACREN, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Federated login for universities, anchored at Nigeria's NOUN with a Togo pilot planned; EU co-funded.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -761,6 +789,28 @@ Togo's public-sector pension fund, the Caisse de retraite du Togo, is moving the
 **[BIOSECU CRT / Le contrôle de vie des retraités entre dans l'ère du numérique - Ministère des Finances et du Budget](https://finances.gouv.tg/biosecu-crt-le-controle-de-vie-des-retraites-entre-dans-lere-du-numerique/)** — Ministère des Finances et du Budget, Togo, 17 November 2026
 
 Togo's finance minister launched BIOSECU-CRT on 16 November 2026, an online facial-recognition check that pensioners are alive. It covers the Caisse de Retraites du Togo's 40,043 beneficiaries as at end-October 2026. It reuses the CNSS's BIOSECU system, built with the Togolese integrator LIKSOFT, and enrolment is open to 16 February 2027. The CRT and INAM are to merge into one social security institute.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Government Development Index position</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[United Nations E-Government Survey 2026: From Digital Government to Agentic Government (25th Anniversary Edition)](https://desapublications.un.org/file/23141/download)** — United Nations Department of Economic and Social Affairs, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The UN Department of Economic and Social Affairs published the full 2026 E-Government Survey report on 19 November 2026. It finds 151 of 194 countries in the high or very high groups of the E-Government Development Index and 1.95 billion people in countries below the global average. It has a chapter on agentic government.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le virage numérique se confirme](https://www.republicoftogo.com/toutes-les-rubriques/politique/le-virage-numerique-se-confirme)** — République Togolaise (republicoftogo.com), 23 December 2026
+
+Togo up 18 places in the 2026 UN E-Government Survey, index up 42%, now in the high EGDI group.
 
 </div>
 
@@ -893,6 +943,20 @@ UNDP says Togo has had a GPU server at the Lomé Data Centre since July 2026, ru
 **[IA : jusqu’à 262 millions de dollars de gain potentiel pour le Togo](https://www.republicoftogo.com/toutes-les-rubriques/eco-finance/ia-jusqu-a-262-millions-de-dollars-de-gain-potentiel-pour-le-togo)** — République Togolaise (republicoftogo.com), 5 November 2026
 
 The Ayre Think Tank published an AI readiness index at the Commonwealth summit in Antigua and Barbuda, reported on 5 November 2026. Togo scored 42.6 out of 100, against a readiness threshold of 53, and ranked 37th of 56 countries. The study puts the ten-year economic gain from AI at 83 to 262 million dollars, using IMF scenarios.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yodi Score AI credit scoring for microfinance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innovations, conformité et gouvernance : la CIF couronne le champion régional du Hackathon d’innovations et adopte ses orientations 2027 à Lomé](https://croissanceafrique.com/innovations-conformite-et-gouvernance-la-cif-couronne-le-champion-regional-du-hackathon-dinnovations-et-adopte-ses-orientations-2027-a-lome/)** — Croissance Afrique, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+Togo's AI credit-scoring engine Yodi Score wins 4m FCFA; pilot in Togo, Benin, Mali, then Burkina Faso, Senegal.
 
 </div>
 
