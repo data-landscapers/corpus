@@ -1,6 +1,6 @@
 ---
 title: Senegal: finance
-compiled: 2026-12-23
+compiled: 2026-12-25
 place: SEN
 ---
 
@@ -16,7 +16,7 @@ place: SEN
 <tr><th scope="row">Registries</th><td class="num">80</td><td class="num">13</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">22</td><td class="num zero"></td><td class="num total">115</td></tr>
 <tr><th scope="row">ICT Industry</th><td class="num">73</td><td class="num">6</td><td class="num zero"></td><td class="num">5</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">84</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num zero"></td><td class="num zero"></td><td class="num">4</td><td class="num">40</td><td class="num">14</td><td class="num zero"></td><td class="num zero"></td><td class="num total">59</td></tr>
-<tr><th scope="row">Training and skills</th><td class="num">42</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">1</td><td class="num zero"></td><td class="num total">43</td></tr>
+<tr><th scope="row">Training and skills</th><td class="num">42</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">15</td><td class="num zero"></td><td class="num total">57</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">16</td><td class="num">&lt;1</td><td class="num">1</td><td class="num">&lt;1</td><td class="num">2</td><td class="num">12</td><td class="num zero"></td><td class="num total">31</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">6</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">1</td><td class="num">10</td><td class="num">5</td><td class="num zero"></td><td class="num total">22</td></tr>
 <tr><th scope="row">Innovation ecosystem</th><td class="num">8</td><td class="num zero"></td><td class="num">1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">9</td></tr>
@@ -30,10 +30,10 @@ place: SEN
 <tr><th scope="row">Geospatial data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Literacy</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">784</td><td class="num">50</td><td class="num">159</td><td class="num">152</td><td class="num">224</td><td class="num">119</td><td class="num">16</td><td class="num total">1,504</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">784</td><td class="num">50</td><td class="num">159</td><td class="num">152</td><td class="num">224</td><td class="num">134</td><td class="num">16</td><td class="num total">1,519</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/SEN/all-finance.html">Full table &mdash; 210 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/SEN/all-finance.html">Full table &mdash; 211 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/SEN/SEN-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -71,7 +71,7 @@ place: SEN
 <tr><th scope="row">Digital Payments and Fintech</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">0</td><td class="num">137</td><td class="num zero"></td><td class="num total">138</td></tr>
 <tr><th scope="row">Registries</th><td class="num">80</td><td class="num">13</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">20</td><td class="num total">113</td></tr>
 <tr><th scope="row">ICT Industry</th><td class="num">73</td><td class="num">6</td><td class="num zero"></td><td class="num">5</td><td class="num zero"></td><td class="num zero"></td><td class="num total">84</td></tr>
-<tr><th scope="row">Training and skills</th><td class="num">42</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">42</td></tr>
+<tr><th scope="row">Training and skills</th><td class="num">42</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">15</td><td class="num total">57</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num zero"></td><td class="num zero"></td><td class="num">4</td><td class="num">21</td><td class="num zero"></td><td class="num zero"></td><td class="num total">25</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">16</td><td class="num">&lt;1</td><td class="num">1</td><td class="num">&lt;1</td><td class="num">2</td><td class="num">&lt;1</td><td class="num total">20</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">6</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">10</td><td class="num zero"></td><td class="num total">16</td></tr>
@@ -86,10 +86,10 @@ place: SEN
 <tr><th scope="row">Geospatial data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Literacy</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">784</td><td class="num">50</td><td class="num">159</td><td class="num">131</td><td class="num">210</td><td class="num">74</td><td class="num total">1,408</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">784</td><td class="num">50</td><td class="num">159</td><td class="num">131</td><td class="num">210</td><td class="num">88</td><td class="num total">1,423</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/SEN/finance.html">Full table &mdash; 180 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/SEN/finance.html">Full table &mdash; 181 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/SEN/SEN-nonstate.csv" download>&darr; Download CSV</a>
 </div>

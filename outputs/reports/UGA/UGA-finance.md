@@ -1,6 +1,6 @@
 ---
 title: Uganda: finance
-compiled: 2026-12-19
+compiled: 2026-12-25
 place: UGA
 ---
 
@@ -38,7 +38,7 @@ place: UGA
 <tfoot><tr><th scope="row">All topics</th><td class="num">418</td><td class="num">87</td><td class="num">190</td><td class="num">275</td><td class="num">389</td><td class="num">249</td><td class="num total">1,608</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/UGA/all-finance.html">Full table &mdash; 690 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/UGA/all-finance.html">Full table &mdash; 691 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/UGA/UGA-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -103,6 +103,6 @@ place: UGA
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/UGA/finance.html">Full table &mdash; 252 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/UGA/finance.html">Full table &mdash; 253 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/UGA/UGA-nonstate.csv" download>&darr; Download CSV</a>
 </div>
