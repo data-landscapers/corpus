@@ -3,9 +3,9 @@ title: Tanzania — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: TZA
-ledger_rows: 99
+ledger_rows: 101
 not_held: 4
-record: 5d69090c0fcd
+record: fb7b5a678516
 ---
 
 # News, Nov – Dec 2026
@@ -734,6 +734,20 @@ Tanzania's government said numbers used for fraud will be traced back to the age
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bank accounts closed by police over online fraud</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Polisi wafunga akaunti 107 za matapeli, watuhumiwa wakamatwa](https://www.mwananchi.co.tz/mw/habari/kitaifa/polisi-wafunga-akaunti-107-za-matapeli-watuhumiwa-wakamatwa-11260384)** — Mwananchi, 24 December 2026
+
+Police year-end statement: 107 fraud-linked bank accounts closed; suspects, three foreigners among them, charged.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -1105,6 +1119,22 @@ Payment firm pawaPay reported an outage of Yas and Vodacom services in Tanzania 
 **[Performance degradation affecting Tanzania Yas and Vodacom services](https://status.pawapay.io/incidents/xkb5td554tx9)** — pawaPay (status page), 23 December 2026
 
 pawaPay reported instability on Tanzania's Yas and Vodacom mobile money services from 22 December 2026. It marked the incident resolved early on 23 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Yas & Vodacom services](https://status.pawapay.io/incidents/mj48n1xf0qqb)** — pawaPay (status page), 24 December 2026
+
+Yas and Vodacom Tanzania outage on pawaPay from 13:38 UTC on 24 December 2026; resolved 02:47 next day.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Airtel/Yas/Vodacom services](https://status.pawapay.io/incidents/vbd9lrsvrd5h)** — pawaPay (status page), 25 December 2026
+
+pawaPay flags instability in Tanzania Airtel, Yas and Vodacom services on 25 December 2026.
 
 </div>
 
@@ -1578,6 +1608,22 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 <div class="bulletin-item" markdown="1">
 
+**[Jamii LLM: Breaking language barriers, unlocking opportunities](https://dailynews.co.tz/jamii-llm-breaking-language-barriers-unlocking-opportunities/)** — Daily News, 14 December 2026
+
+Columnist on the Kiswahili model launched at Tanzania's second AI Forum, and the safeguards it needs.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IGF 2026 Day 1 CR 3 OF #10 Lost in Translation? Advancing African Language Integration](https://intgovforum.org/en/content/igf-2026-day-1-cr-3-of-10-lost-in-translation-advancing-african-language-integration)** — Internet Governance Forum, 15 December 2026
+
+IGF session hears Tanzania has launched Jamii LLM in Kiswahili and is building an AI institution in Dodoma.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Lost in Translation? Advancing African Language Integration \[OF\] (IGF 2026 session report)](https://dig.watch/event/igf-2026/lost-in-translation-advancing-african-language-integration-of)** — Digital Watch Observatory, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A Tanzanian official told the IGF on 15 December 2026 that the government had launched the open-source Jamii LLM a week earlier. The official also described a vetted Swahili corpus and a planned Pan-African language data centre.
@@ -1747,6 +1793,20 @@ A Mwananchi article argues that girls in Tanzania may not benefit equally from t
 **[Sustainability Plan and 2030 Vision](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-7-PPR-260002019)** — Ministry of Foreign Affairs of the Netherlands, 12 November 2026
 
 The Dutch foreign ministry reports a EUR 20,000 grant to train IT professionals through Tech Knowledge Hub Tanzania. It runs from 2026 to 2027. The hub aims to graduate 75 professionals a year without needing further grants.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government ICT training programme for pre-primary and primary teachers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Walimu 1,600 kuimarisha ufundishaji kwa TEHAMA](https://www.mwananchi.co.tz/mw/uchaguzi/walimu-1-600-kuimarisha-ufundishaji-kwa-tehama-11260058)** — Mwananchi, 24 December 2026
+
+1,600 primary teachers trained in ICT and AI use at Kibaha; programme has reached 800 schools in 18 regions.
 
 </div>
 
