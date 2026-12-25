@@ -1,0 +1,199 @@
+catalogue: 55,666 sources listed -> outputs/catalogue/ (5,266 CRS records held for citation, not listed)
+  raw-catalogue.json 51.7 MB, raw-catalogue.csv 18.9 MB (11 columns, published), catalogue-internal.csv 25.1 MB (13 columns, not published)
+  facets: 62 places, 40 topics, 18332 publishers, 53 years
+names: 3,005,310 names over 55,666 documents -> outputs/names/
+  20880 shards, 118.11 MB gzipped; per query median 0.4 KB, p90 11.2 KB, max 1063.0 KB
+entity-names: 12,552 of 18,200 slugs named (68%) -> lookups/entity-names.csv
+  full 10,958, partial 856, acronym 732, hand 6
+  5,648 unnamed — the page falls back to the prettified slug
+titles: 166,463 titles and hero lines over 55,666 documents -> outputs/titles/
+  7143 shards, 59.02 MB gzipped; per query median 0.9 KB, p90 23.1 KB, max 737.9 KB
+  1,914 with no keyable word, in the 0 shard the page falls back to
+all: 16901 uncached catalogue sources; 187 with candidates; 1016 sentences; 12 capped at 30; 0 unreadable; 0 coarse-dated
+wrote 2 batches to C:\whos-who-work\candidates\all
+  signatory: Wilson Gakpetor - raw/2026/2026-12-02-ben-sgg-compte-rendu-conseil-des-ministres.md
+  signatory: Siyabulela Makunga - raw/2026/2026-09-30-zaf-compcom-statement-decisions-mtn-ihs-conditions.md
+  signatory: Bayo Onanuga - raw/2026/2026-06-26-state-house-tinubu-signs-nimc-act-2026.md
+  signatory: Pingdwendé Gilbert OUEDRAOGO, Porte-parole du Gouvernement - raw/2026/2026-04-02-bfa-conseil-ministres-2-avril-2026.md
+  signatory: Rosemary Kisembo - raw/2024/2024-10-15-nira-press-statement-mass-enrolment-status.md
+19267 author rows from 16575 sources; 264 with a stated post; 2707 organisations
+199 contributed pieces shown as Contributing author: section 118, bio 60, tagline 31
+  skipped   346  posted on a platform, no outlet
+  skipped    24  repository copy with no journal named
+  skipped    19  stated organisation truncated (default row instead)
+  skipped    17  name not 2-6 words
+  skipped    13  domain not in publications.csv
+  skipped     7  stated post fails the position test (default row instead)
+  skipped     5  signed a government record, not its author
+wrote build\whos-who\authors.csv
+73324 tuples; 61124 resolved, 12200 dropped
+  resolved  hint: 32740
+  resolved  author: 19236
+  dropped   no slug matches: 10989
+  resolved  country, untagged: 3879
+  resolved  stem, untagged: 2622
+  resolved  name, untagged: 2205
+  dropped   source not in catalogue: 881
+  dropped   two untagged slugs match equally: 325
+  resolved  country, tagged: 205
+  resolved  stem: 194
+  resolved  initialism: 26
+  resolved  name: 17
+  dropped   country with no government slug: 3
+  dropped   two tags match equally: 2
+9972 organisations (1321 government, 8651 other); 16 hand; 33 government slugs folded into another; 114 by abbreviation or name
+names: {'display': 5448, 'government': 69, 'written': 4434, 'unnamed': 172, 'author': 5}; 172 slugs left unnamed, 255 rows
+  unnamed moete-egypt (6) written 'Ministry of Education and Technical Education'
+  unnamed office-of-the-prime-minister-equatorial-guinea (5) written 'Gobierno de Guinea Ecuatorial'
+  unnamed mocde-gambia (5) written 'Ministry of Communication and Digital Economy'
+  unnamed mainone-cable-company-mainone-mdx-i (5) written 'MainOne'
+  unnamed federal-tax-service-russia (5) written 'FTS of Russia'
+  unnamed onacc-cameroun (4) written 'Observatoire National sur les Changements Climatiques'
+  unnamed mten-tchad (4) written "Ministère des Télécommunications et de l'Economie numérique"
+  unnamed mmeap-cabo-verde (4) written 'Ministério da Modernização do Estado e da Administração Pública'
+  unnamed joao-lourenco (4) written 'Angola'
+  unnamed iso-iec-jtc-1 (4) written 'JTC 1'
+  unnamed somalia-moifar (3) written 'Ministry of Interior, Federal Affairs and Reconciliation'
+  unnamed gov-cv (3) written 'Governo de Cabo Verde'
+  unnamed fsd-mocambique (3) written 'FSDMoç'
+  unnamed felix-tshisekedi (3) written 'République démocratique du Congo'
+  unnamed fct-internal-revenue-service (3) written 'FCT-IRS'
+wrote lookups\organisations.csv
+73324 tuples; 60657 facts; dropped: {'no organisation': 12200, 'organisation unnamed': 255, 'government, not a head of state or government': 199, 'name under two words once titles are off': 13}
+737 shorter name(s) joined to a fuller one holding the same position
+29438 people (58 new ids, 0 retired); 1675 with more than one written form; 60608 positions; 3388 merge candidates
+lint 5: 0 breach(es)
+whos-who-publish: 36,461 rows, 29,318 people, 9,789 organisations, 30,618 sources; index 845,858 bytes compressed
+  dropped 193: organisation is a person's tag
+  wrote 7 file(s)
+scope lint: 60932 record(s) — 60545 in remit, 387 XGL unverified, 0 unaccounted for
+
+  387 placed XGL with no geopol.* tag — admissible only if it treats the developing world generally, which is a reading:
+    2026-12-24  2026-12-24-finnfund-advisory-framework-emerging-markets-digital
+        Procurement of technical expertise, capacity building and advisory services to support Finnfund'
+        places=['XGL'] topics=['tech.industry']
+    2026-12-22  2026-12-22-xgl-undp-beyond-buzz-ai-anti-corruption
+        Beyond the buzz: Can AI help curb corruption?
+        places=['XGL'] topics=['tech.ai', 'gov.discourse']
+    2026-12-22  2026-12-22-ajunews-korea-2027-policy-edcf-k-ai-package
+        2027 Economic Policy Direction: government backs overseas push of Korean AI chips with policy fi
+        places=['XGL'] topics=['tech.ai', 'finance.new']
+    2026-12-08  2026-12-08-xgl-undp-compendium-ai-anti-corruption
+        Beyond the Buzz: Real-World Applications of Artificial Intelligence in the Public Sector for Pre
+        places=['XGL'] topics=['tech.ai', 'gov.discourse']
+    2026-11-26  2026-11-26-iati-nl-kvk-27378529-pst26mc02-rvo-fintech-market-consultation-egypt-jordan
+        Market Consultation Fintech
+        places=['XGL'] topics=['dpi.pay', 'finance.new']
+    … and 382 more (--list to raise the cap)
+  before 2015: 17 non-state deals left out
+  scope: 3 non-state deals left out, 413 counted at half, 2 at their stated digital amount; 8 NOT YET ASSESSED, counted in full - judge them into lookups/deal-scope.csv: afdb-stp-isp-capem, eu-stp-prese, european-union-office-of-the-auditor-general-uganda-2026, iati-nl-kvk-27378529-pst26mc02, iati-nl-kvk-27378529-pst26mc04, iati-xm-dac-7-ppr-250002225, ifc-thriveagric-2026, koica-sen-ai-transformation-center-2026
+  AGO: 51 non-state, 200 domestic  [budgets/budgets-AGO.csv: FY2024 0->41; FY2025 2->52; FY2026 9->53; FY2027 0->54]
+  BDI: 50 non-state, 176 domestic  [budgets/budgets-BDI.csv: FY2024 1->29; FY2025 10->73; FY2026 2->74]
+  BEN: 60 non-state, 126 domestic  [budgets/budgets-BEN.csv: FY2024 6->32; FY2025 6->37; FY2026 7->52; FY2027 0->5]
+  BFA: 84 non-state, 498 domestic  [budgets/budgets-BFA.csv: FY2024 6->168; FY2025 6->142; FY2026 6->185]
+  BWA: 36 non-state, 159 domestic  [budgets/budgets-BWA.csv: FY2024 17->51; FY2025 19->49; FY2026 24->57]
+  CAF: 24 non-state, 122 domestic  [budgets/budgets-CAF.csv: FY2024 8->36; FY2025 12->35; FY2026 34->51]
+  CIV: 117 non-state, 716 domestic  [budgets/budgets-CIV.csv: FY2024 21->209; FY2025 20->251; FY2026 20->255]
+  CMR: 128 non-state, 67 domestic  [budgets/budgets-CMR.csv: FY2024 3->29; FY2025 3->11; FY2026 2->14; FY2027 0->13]
+  COD: 156 non-state, 603 domestic  [budgets/budgets-COD.csv: FY2024 2->136; FY2025 2->128; FY2026 2->157; FY2027 0->182]
+  COG: 19 non-state, 15 domestic  [budgets/budgets-COG.csv: FY2024 3->2; FY2025 5->4; FY2026 4->4; FY2027 0->4]
+  COM: 15 non-state, 37 domestic  [budgets/budgets-COM.csv: FY2024 2->11; FY2025 6->11; FY2026 6->15]
+  CPV: 61 non-state, 40 domestic  [budgets/budgets-CPV.csv: FY2024 10->13; FY2025 10->13; FY2026 10->9; FY2027 0->3]
+  DJI: 23 non-state, 5 domestic  [budgets/budgets-DJI.csv: FY2024 0->2; FY2025 0->2; FY2026 0->1]
+  DZA: 33 non-state, 36 domestic  [budgets/budgets-DZA.csv: FY2024 0->16; FY2025 0->10; FY2026 4->10]
+  EGY: 95 non-state, 132 domestic  [budgets/budgets-EGY.csv: FY2024 0->44; FY2025 1->44; FY2026 0->44]
+  ERI: 10 non-state, 0 domestic
+  ETH: 217 non-state, 370 domestic  [budgets/budgets-ETH.csv: FY2024 15->115; FY2025 10->130; FY2026 9->125]
+  GAB: 22 non-state, 35 domestic  [budgets/budgets-GAB.csv: FY2024 0->10; FY2025 0->11; FY2026 0->14]
+  GHA: 230 non-state, 159 domestic  [budgets/budgets-GHA.csv: FY2024 2->50; FY2025 0->49; FY2026 10->48; FY2027 0->12]
+  GIN: 36 non-state, 302 domestic  [budgets/budgets-GIN.csv: FY2024 0->82; FY2025 0->110; FY2026 0->110]
+  GMB: 24 non-state, 91 domestic  [budgets/budgets-GMB.csv: FY2024 0->18; FY2025 0->21; FY2026 0->24; FY2027 0->28]
+  GNB: 32 non-state, 14 domestic  [budgets/budgets-GNB.csv: FY2025 0->8; FY2026 0->6]
+  GNQ: 20 non-state, 229 domestic  [budgets/budgets-GNQ.csv: FY2024 0->106; FY2025 0->10; FY2026 0->113]
+  KEN: 380 non-state, 158 domestic  [budgets/budgets-KEN.csv: FY2024 8->56; FY2025 5->49; FY2026 4->53]
+  LBR: 48 non-state, 62 domestic  [budgets/budgets-LBR.csv: FY2024 0->13; FY2025 0->13; FY2026 0->14; FY2027 0->22]
+  LBY: 11 non-state, 78 domestic  [budgets/budgets-LBY.csv: FY2024 0->42; FY2025 0->36]
+  LSO: 39 non-state, 39 domestic  [budgets/budgets-LSO.csv: FY2024 0->13; FY2025 0->13; FY2026 0->13]
+  MAR: 82 non-state, 316 domestic  [budgets/budgets-MAR.csv: FY2024 0->163; FY2025 0->145; FY2026 0->4; FY2027 0->4]
+  MDG: 77 non-state, 442 domestic  [budgets/budgets-MDG.csv: FY2024 0->120; FY2025 0->96; FY2026 0->112; FY2027 0->114]
+  MLI: 109 non-state, 275 domestic  [budgets/budgets-MLI.csv: FY2024 0->36; FY2025 0->36; FY2026 0->103; FY2027 0->100]
+  MOZ: 162 non-state, 110 domestic  [budgets/budgets-MOZ.csv: FY2024 0->31; FY2025 0->48; FY2026 6->31]
+  MRT: 34 non-state, 433 domestic  [budgets/budgets-MRT.csv: FY2024 0->127; FY2025 0->116; FY2026 0->96; FY2027 0->94]
+  MUS: 14 non-state, 317 domestic  [budgets/budgets-MUS.csv: FY2024 0->100; FY2025 0->100; FY2026 0->117]
+  MWI: 128 non-state, 554 domestic  [budgets/budgets-MWI.csv: FY2024 0->195; FY2025 0->181; FY2026 0->178]
+  NAM: 35 non-state, 75 domestic  [budgets/budgets-NAM.csv: FY2024 0->25; FY2025 0->15; FY2026 0->35]
+  NER: 48 non-state, 285 domestic  [budgets/budgets-NER.csv: FY2024 0->90; FY2025 0->94; FY2026 0->101]
+  NGA: 382 non-state, 3085 domestic  [budgets/budgets-NGA.csv: FY2024 5->759; FY2025 6->1117; FY2026 6->1209]
+  RWA: 197 non-state, 119 domestic  [budgets/budgets-RWA.csv: FY2024 10->42; FY2025 9->37; FY2026 9->40]
+  SDN: 14 non-state, 0 domestic
+  SEN: 181 non-state, 30 domestic  [budgets/budgets-SEN.csv: FY2024 1->2; FY2025 0->1; FY2026 1->25; FY2027 0->2]
+  SLE: 52 non-state, 205 domestic  [budgets/budgets-SLE.csv: FY2024 0->84; FY2025 0->57; FY2026 1->45; FY2027 0->19]
+  SOM: 36 non-state, 35 domestic  [budgets/budgets-SOM.csv: FY2024 0->4; FY2025 0->5; FY2026 0->13; FY2027 0->13]
+  SSD: 26 non-state, 36 domestic  [budgets/budgets-SSD.csv: FY2024 0->20; FY2025 0->16]
+  STP: 36 non-state, 24 domestic  [budgets/budgets-STP.csv: FY2024 0->24]
+  SWZ: 19 non-state, 51 domestic  [budgets/budgets-SWZ.csv: FY2024 0->20; FY2025 0->17; FY2026 0->14]
+  SYC: 5 non-state, 94 domestic  [budgets/budgets-SYC.csv: FY2024 0->25; FY2025 0->21; FY2026 0->25; FY2027 0->23]
+  TCD: 30 non-state, 24 domestic  [budgets/budgets-TCD.csv: FY2024 0->8; FY2025 0->7; FY2026 0->9]
+  TGO: 39 non-state, 134 domestic  [budgets/budgets-TGO.csv: FY2024 0->39; FY2025 0->40; FY2026 0->47; FY2027 0->8]
+  TUN: 87 non-state, 173 domestic  [budgets/budgets-TUN.csv: FY2024 0->92; FY2025 0->77; FY2026 0->2; FY2027 0->2]
+  TZA: 305 non-state, 396 domestic  [budgets/budgets-TZA.csv: FY2024 0->122; FY2025 1->125; FY2026 1->149]
+  UGA: 253 non-state, 438 domestic  [budgets/budgets-UGA.csv: FY2024 0->133; FY2025 0->139; FY2026 0->166]
+  XAF: 627 non-state, 0 domestic
+  XCA: 3 non-state, 0 domestic
+  XEA: 67 non-state, 0 domestic
+  XGL: 40 non-state, 0 domestic
+  XNA: 18 non-state, 0 domestic
+  XSA: 18 non-state, 0 domestic
+  XSS: 567 non-state, 0 domestic
+  XWA: 56 non-state, 0 domestic
+  ZAF: 233 non-state, 236 domestic  [budgets/budgets-ZAF.csv: FY2024 18->78; FY2025 16->79; FY2026 18->78]
+  ZMB: 88 non-state, 193 domestic  [budgets/budgets-ZMB.csv: FY2024 0->42; FY2025 0->45; FY2026 1->46; FY2027 0->60]
+  ZWE: 86 non-state, 112 domestic  [budgets/budgets-ZWE.csv: FY2024 0->24; FY2025 0->37; FY2026 5->31; FY2027 0->20]
+wrote CSV exports for 62 places to outputs/non-state-finance/ and outputs/budgets/ + all-nonstate.csv (6095 deals)
+budget-watch followups: 0 queued
+budget-watch coverage: 50 countries, absent 122, held 532, not due 306 -> outputs\budgets\coverage.csv
+stage 1 — vocab snapshot:
+  vocab -> outputs/vocab/ (countries.csv, sweep-daily.csv, sweep-financiers.csv, sweep-journals.csv, sweep-newspapers.csv, sweep-regional-orgs.csv, sweep-thinktanks.csv, taxonomy.md)
+stage 2 — catalogue:
+  $ build-catalogue.py
+stage 2b — names index:
+  $ build-names-index.py
+stage 2c — entity display names:
+  $ build-entity-names.py
+stage 2d — title and hero index:
+  $ build-title-index.py
+stage 2e — Who's Who candidates, organisations, people, page:
+  $ whos-who-candidates.py --all
+  $ whos-who-authors.py
+  $ whos-who-orgs.py
+  $ whos-who-people.py
+  $ whos-who-publish.py
+stage 2a — scope lint (reports, never gates):
+stage 3 — finance + budgets (all places):
+  $ build-finance-page.py --all
+stage 3a — budget follow-ups and coverage:
+  $ budget-watch.py followups
+  $ budget-watch.py coverage
+stage 4 — report-update work order (authoring is the model stage that follows):
+  56 units hold 357 unconsidered sources — stage 4 authors these
+    NGA  20
+    ZAF  15
+    SEN  14
+    KEN  13
+    EGY  12
+    GHA  11
+    ZMB  11
+    MAR  10
+    XAF  10
+    DZA  9
+    TZA  9
+    COD  8
+    … and 44 more units
+
+JOB 1 outputs/ —
+  catalogue records : 55667
+  finance places    : 63   deals : 6675   budget files : 52
+  report units      : 60   status docs : 54
+  -> C:\CORPUS\outputs
+
+not in this driver (model authoring / deferred): report initialisation from wiki, nightly report update, monthly narratives, topics.
