@@ -3,9 +3,9 @@ title: South Africa — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: ZAF
-ledger_rows: 195
+ledger_rows: 198
 not_held: 14
-record: 65520ce7ad67
+record: 86bcbc653f44
 ---
 
 # News, Nov – Dec 2026
@@ -601,6 +601,20 @@ Nine southern African countries signed the Maseru Declaration on protecting chil
 **[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Immigration Directive No. 35 of 2026, Lesotho border passport-stamp exemption</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Major reprieve for cross-border travellers](https://lestimes.com/?p=92290)** — Lesotho Times, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a>
+
+Directive 35 of 2026 swaps stamps for scanning for frequent Lesotho crossers; eMCS still logs every movement.
 
 </div>
 
@@ -1755,6 +1769,34 @@ Old Mutual Rewards told affected members on 21 December 2026 of unauthorised acc
 **[Truecaller data shows South Africa gets 108 million spam calls a day](https://techcabal.com/2026/12/21/sa-108-million-spam-calls-truecaller/)** — TechCabal, 21 December 2026
 
 Truecaller reported on 14 December 2026 that South Africans received an average of 108 million spam calls a day in October and November. Users blocked 2.5 billion calls, up 17.6 per cent on a year earlier.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rain delivery-system security incident</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rain hacked and customer data exposed](https://mybroadband.co.za/news/security/684192-rain-hacked-and-customer-data-exposed.html)** — MyBroadband, 23 December 2026
+
+Rain says an intruder reached its delivery system on 21 December 2026, possibly exposing addresses and ID numbers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pepkor +MORE loyalty platform breach</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pepkor security breach exposes data of 1.57 million customers](https://www.citizen.co.za/news/pepkor-security-breach-exposes-data-of-1-57-million-customers/)** — The Citizen, 24 December 2026
+
+Pepkor +MORE loyalty breach of 17 December 2026 may have exposed data of 1.57 million customers.
 
 </div>
 
